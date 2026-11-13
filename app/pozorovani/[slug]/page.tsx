@@ -17,6 +17,7 @@ import { HeatWavesArticle } from "../../components/HeatWavesArticle";
 import { SnowPermafrostArticle } from "../../components/SnowPermafrostArticle";
 import { StratosphericCoolingArticle } from "../../components/StratosphericCoolingArticle";
 import { PageLead } from "../../components/PageLead";
+import { RelatedProjections } from "../../components/RelatedProjections";
 import { SolarIrradianceArticle } from "../../components/SolarIrradianceArticle";
 import { evidenceBySlug, evidenceTopics } from "../../data/evidence";
 
@@ -36,6 +37,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
     return <div className="page-shell">
       <PageLead eyebrow="Pozorování / Atmosféra" title={topic.title} meta="13. listopadu 2026"><p>Družicové měření odrazu slunečního světla a úniku tepelného záření. Globální součet, změny v čase a vlastnosti oblaků.</p></PageLead>
       <CloudRadiationArticle />
+      <RelatedProjections section="observations" slug={slug} />
       <Link className="text-link catalog-back-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
     </div>;
   }
@@ -44,6 +46,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
     return <div className="page-shell">
       <PageLead eyebrow="Pozorování / Atmosféra" title="Stopy lodí a průmyslu v oblacích" meta="6. listopadu 2026"><p>Jak družicové snímky a letecké průlety zachycují změny kapek, odrazivosti a kapalné vody a co ukazují zveřejněná data z lodního koridoru v Atlantiku.</p></PageLead>
       <CloudTracksArticle />
+      <RelatedProjections section="observations" slug={slug} />
       <Link className="text-link catalog-back-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
     </div>;
   }
@@ -52,6 +55,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
     return <div className="page-shell">
       <PageLead eyebrow="Pozorování / Atmosféra" title="Proměny slunečního záření" meta="6. listopadu 2026"><p>Jak družice měří sluneční příkon nad atmosférou, jak se porovnávají přístroje a co ukazuje graf z veřejných dat SORCE TIM.</p></PageLead>
       <SolarIrradianceArticle />
+      <RelatedProjections section="observations" slug={slug} />
       <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
     </div>;
   }
@@ -70,6 +74,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </p>
         </PageLead>
         <GmstArticle />
+        <RelatedProjections section="observations" slug={slug} />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
     );
@@ -89,6 +94,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </p>
         </PageLead>
         <StratosphericCoolingArticle />
+        <RelatedProjections section="observations" slug={slug} />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
     );
@@ -108,6 +114,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </p>
         </PageLead>
         <AtmosphericCo2Article />
+        <RelatedProjections section="observations" slug={slug} />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
     );
@@ -127,6 +134,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </p>
         </PageLead>
         <AtmosphericHumidityArticle />
+        <RelatedProjections section="observations" slug={slug} />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
     );
@@ -146,6 +154,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </p>
         </PageLead>
         <PrecipitationArticle />
+        <RelatedProjections section="observations" slug={slug} />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
     );
@@ -165,6 +174,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </p>
         </PageLead>
         <OceanHeatArticle />
+        <RelatedProjections section="observations" slug={slug} />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
     );
@@ -184,6 +194,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </p>
         </PageLead>
         <GlobalMeanSeaLevelArticle />
+        <RelatedProjections section="observations" slug={slug} />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
     );
@@ -203,6 +214,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </p>
         </PageLead>
         <OceanAcidificationArticle />
+        <RelatedProjections section="observations" slug={slug} />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
     );
@@ -222,6 +234,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </p>
         </PageLead>
         <ArcticSeaIceArticle />
+        <RelatedProjections section="observations" slug={slug} />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
     );
@@ -241,6 +254,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </p>
         </PageLead>
         <MountainGlaciersArticle />
+        <RelatedProjections section="observations" slug={slug} />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
     );
@@ -260,6 +274,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </p>
         </PageLead>
         <IceSheetsArticle />
+        <RelatedProjections section="observations" slug={slug} />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
     );
@@ -279,6 +294,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </p>
         </PageLead>
         <SnowPermafrostArticle />
+        <RelatedProjections section="observations" slug={slug} />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
     );
@@ -298,6 +314,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </p>
         </PageLead>
         <PhenologyArticle />
+        <RelatedProjections section="observations" slug={slug} />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
     );
@@ -317,6 +334,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </p>
         </PageLead>
         <HeatWavesArticle />
+        <RelatedProjections section="observations" slug={slug} />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
     );
@@ -338,6 +356,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
           </ol>
         </div>
       </section>
+      <RelatedProjections section="observations" slug={slug} />
       <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
     </div>
   );

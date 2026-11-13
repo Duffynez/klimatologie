@@ -118,7 +118,9 @@ Autor, název a rok vydání publikace zůstávají pouze v katalogu zdrojů. Da
 
 ## 7. Projekce a důsledky
 
-Projekce a důsledky jsou zatím osnovy přímo v příslušných souborech `page.tsx`. Přidání dlaždice proto nevyžaduje datový katalog, ale ani automaticky nevytvoří detailní adresu.
+Témata Projekcí upravujte v `app/data/projections.ts`. Každá karta má stálou kotvu, otázku nebo vymezení a dostupné odkazy na odpovídající pozorování a mechanismy. Pokud přímé podklady pro téma chybí, uveďte, jaká veličina nebo postup je k doplnění potřeba. Zpětné odkazy se odvozují z katalogu. Při změně ověřte obě strany odkazu ve statickém exportu. Nová karta přidává kotvu na `/projekce/`.
+
+Důsledky mají příklady dopadů přímo ve stránce `app/dusledky/page.tsx`.
 
 ## 8. Citace v textu
 

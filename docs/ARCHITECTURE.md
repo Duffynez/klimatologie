@@ -49,8 +49,8 @@ Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržovan�
 | `/metody/[slug]/` | `app/metody/[slug]/page.tsx` | Katalog metod; hotové články se připojují ručně. |
 | `/mechanismy/` | `app/mechanismy/page.tsx` | `app/data/mechanisms.ts`. |
 | `/mechanismy/[slug]/` | `app/mechanismy/[slug]/page.tsx` | Plné články připojené podle slugu a obecné detailní stránky ostatních témat. |
-| `/projekce/` | `app/projekce/page.tsx` | Lokální pole témat přímo v souboru stránky. |
-| `/dusledky/` | `app/dusledky/page.tsx` | Lokální pole témat přímo v souboru stránky. |
+| `/projekce/` | `app/projekce/page.tsx` | Katalog `app/data/projections.ts` a průvodce čtením projekcí. |
+| `/dusledky/` | `app/dusledky/page.tsx` | Příklady dopadů s odkazy na pozorování, mechanismy a zdroje. |
 | `/historie/` | `app/historie/page.tsx` | `app/data/history.ts` a zdroje podle ID. |
 | `/zdroje/` | `app/zdroje/page.tsx` | Spojené pole `sources` z `app/data/sources.ts`. |
 
@@ -109,7 +109,9 @@ Sníh na souši a mořský led mají samostatná témata. Původní adresa `/mec
 
 ### Projekce a důsledky
 
-Tyto dvě sekce zatím nemají samostatné datové katalogy ani detailní adresy. Jejich osnovy jsou pole přímo v souborech `page.tsx`.
+Rozcestník Projekcí skládá tematické skupiny z `app/data/projections.ts`. Odkazy z karet vedou na pozorování a mechanismy, podle potřeby do konkrétních oddílů. Komponenta `RelatedProjections` ze stejných záznamů odvozuje zpětné odkazy z detailních stránek. Jednotlivé karty mají vlastní kotvy na `/projekce/`.
+
+Důsledky mají příklady dopadů přímo ve stránce `app/dusledky/page.tsx`.
 
 ## 5. Článkové komponenty
 
@@ -140,6 +142,7 @@ Rovnice zapisujeme v TeXu přes `Equation` a `InlineMath` ze souboru `app/compon
 | `evidence.ts` | Seznam pozorování a jejich veřejné slugs. |
 | `methods.ts` | Seznam metod, jejich kategorií a slugs. |
 | `mechanisms.ts` | Seznam mechanismů, kategorií a rozlišujících důkazů. |
+| `projections.ts` | Témata projekcí, jejich kotvy a vazby na pozorování a mechanismy. |
 | `history.ts` | Výběr milníků a jejich stručné vysvětlení. Bibliografii neduplikuje, odkazuje na ID zdroje. |
 | `sources.ts` | Typ `Source`, základní zdroje, spojení katalogů a funkce pro odkazy. |
 | `articleSources.ts` | Většina zdrojů odborných článků a jejich stav otevřeného přístupu. |
@@ -264,7 +267,6 @@ Dokumentace má také popsat místa, kde architektura není ideální:
 - plné články a jejich hlavičky nejsou propojené jedním registrem;
 - zdroje jsou z historických důvodů rozdělené mezi dva ruční soubory;
 - sitemap se udržuje ručně;
-- projekce a důsledky mají osnovu přímo ve stránce;
 - auditní manifesty se po každé změně katalogu neobnovují automaticky;
 - jeden globální CSS soubor má velký rozsah dopadu.
 

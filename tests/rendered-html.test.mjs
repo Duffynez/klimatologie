@@ -1527,16 +1527,16 @@ test("groups all 23 mechanism topics by their link to observations and preserves
 
 test("publishes projections and links each consequence to observations, a mechanism and sources", async () => {
   const [projections, consequences, header, sitemap] = await Promise.all([
-    readFile(new URL("app/projekce/page.tsx", root), "utf8"),
+    readFile(new URL("dist/client/projekce/index.html", root), "utf8"),
     readFile(new URL("dist/client/dusledky/index.html", root), "utf8"),
     readFile(new URL("app/components/SiteHeader.tsx", root), "utf8"),
     readFile(new URL("public/sitemap.xml", root), "utf8"),
   ]);
 
-  assert.equal((projections.match(/summary: "/g) ?? []).length, 6);
   assert.match(projections, /Co lze říci o budoucím klimatu/);
-  assert.match(projections, /Ověřování modelů/);
-  assert.match(projections, /Nejistota a časový horizont/);
+  assert.match(projections, /Jak se modely ověřují/);
+  assert.match(projections, /Proč se výsledky liší/);
+  assert.match(projections, /href="\/zdroje#WEB_PERUN_Klimaticke_Scenare"/);
   assert.match(consequences, /<h1>Jak se změna klimatu projevuje\?<\/h1>/);
   assert.doesNotMatch(consequences, /chybějící zdroj/);
   assert.doesNotMatch(projections + consequences, /Obsah připravujeme/);
@@ -1560,6 +1560,55 @@ test("publishes projections and links each consequence to observations, a mechan
   assert.match(header, /href: "\/dusledky", label: "Důsledky"/);
   assert.match(sitemap, /https:\/\/klimatologie\.eu\/projekce\//);
   assert.match(sitemap, /https:\/\/klimatologie\.eu\/dusledky\//);
+});
+
+test("projection cards point to real evidence sections and receive reciprocal links", async () => {
+  const html = await readFile(new URL("dist/client/projekce/index.html", root), "utf8");
+  const main = html.match(/<main>([\s\S]*?)<\/main>/)?.[1];
+  assert.ok(main);
+  assert.ok(hasArticleLink(main, "/dusledky"));
+  const targets = new Map();
+
+  for (const [, id] of main.matchAll(/href="#([^"]+)"/g)) {
+    assert.ok(main.includes('id="' + id + '"'), "Missing projection anchor #" + id);
+  }
+
+  const cards = [...main.matchAll(/<article\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)];
+  assert.ok(cards.length >= 37, "Keep the agreed scope of the catalogue");
+  const cardIds = new Set(cards.map(([, id]) => id));
+  assert.equal(cardIds.size, cards.length, "Projection cards need unique shareable anchors");
+  for (const id of ["globalni-teplota", "vlny-veder", "silne-srazky", "oceanske-proudeni", "arkticky-morsky-led", "globalni-hladina-more", "uhlikovy-cyklus", "body-zvratu", "kveteni-a-tah-ptaku"]) {
+    assert.ok(cardIds.has(id), "Missing projection topic " + id);
+  }
+
+  const guide = main.match(/<h3 id="overovani-modelu">([\s\S]*?)<\/section>/)?.[1];
+  assert.ok(guide);
+  for (const [id, content] of [...cards.map(([, id, content]) => [id, content]), ["overovani-modelu", guide]]) {
+    for (const [, path, anchor] of content.matchAll(/href="(\/(?:pozorovani|mechanismy)\/[^"/#]+)\/?(?:#([^"]+))?"/g)) {
+      if (!targets.has(path)) {
+        targets.set(path, await readFile(new URL("dist/client" + path + "/index.html", root), "utf8"));
+      }
+      const target = targets.get(path);
+      if (anchor) assert.ok(target.includes('id="' + anchor + '"'), "Missing article anchor " + path + "#" + anchor);
+      assert.match(target, /id="navazujici-projekce"/, "Missing related projections on " + path);
+      assert.ok(target.includes('href="/projekce/#' + id + '"'), "Missing return from " + path + " to #" + id);
+    }
+  }
+
+  const arctic = cards.find(([, id]) => id === "arkticky-morsky-led")[2];
+  assert.ok(hasArticleLink(arctic, "/pozorovani/ubytek-arktickeho-ledu"));
+  assert.ok(hasArticleLink(arctic, "/mechanismy/vznik-tani-a-pohyb-morskeho-ledu"));
+
+  const consequences = await readFile(new URL("dist/client/dusledky/index.html", root), "utf8");
+  for (const [, id] of main.matchAll(/href="\/dusledky\/#([^"]+)"/g)) {
+    assert.ok(consequences.includes('id="' + id + '"'), "Missing consequence anchor #" + id);
+  }
+
+  const sources = await readFile(new URL("dist/client/zdroje/index.html", root), "utf8");
+  for (const [, id] of main.matchAll(/href="\/zdroje#([^"]+)"/g)) {
+    assert.ok(sources.includes('id="' + id + '"'), "Missing projection source card " + id);
+  }
+  assert.doesNotMatch(main, /citation--missing/);
 });
 
 test("publishes a complete, chronological history with traceable sources and stable anchors", async () => {

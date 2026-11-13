@@ -2016,6 +2016,28 @@ video.article-figure__media {
 .article-related-mechanism { margin: 32px 0; padding: 20px 24px 4px; border-left: 4px solid var(--sea); }
 .article-related-mechanism .eyebrow { margin-bottom: 10px; }
 
+.article-projections {
+  width: min(100%, 770px);
+  margin: 28px 0 20px;
+  padding: 16px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.article-projections h2 {
+  margin: 0 0 8px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.25rem;
+}
+
+.article-projections ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
 .energy-comparison__hint { display: none; }
 @media (max-width: 740px) {
   .energy-comparison__hint { display: block; margin: 0 0 .6rem; color: var(--muted); font-size: .85rem; }
