@@ -14,7 +14,7 @@ Název článku tvoří konkrétní otázka zakončená otazníkem. Ptá se po p
 
 ### 1. Jak si nyní vysvětlujeme toto pozorování
 
-Úvod má nejvýše dva odstavce. Připomene konkrétní zjištění a odkáže na příslušný pozorovací článek. Vymezí, co potřebujeme vysvětlit, například směr a velikost změny, její časový průběh nebo prostorové rozložení. Další vlastnosti pozorování představíme tam, kde je použijeme při testu.
+Úvod má nejvýše dva odstavce. Začneme konkrétním pozorováním a ukážeme, co na něm potřebujeme vysvětlit. Například po erupci Pinatuba slábla stopa hlavního oblaku popela na družicových snímcích. Vrstva vysoko v atmosféře přitom dál zeslabovala sluneční světlo. Čtenář má důvod ptát se, co v ní přetrvalo. Potřebný pojem vysvětlíme u jevu, kterému pomáhá porozumět. Odkážeme na příslušný pozorovací článek. Další vlastnosti pozorování představíme tam, kde je použijeme při testu. [Příklad s oblakem po erupci Pinatuba](https://klimatologie.eu/mechanismy/sopecne-aerosoly/#test-popel-slozeni)
 
 Pokud některé potřebné pozorování na webu chybí, doplníme je podle [OBSERVATIONS.md](OBSERVATIONS.md). To platí i pro pozorování, která potřebujeme k porovnání vysvětlení. Články propojíme obousměrně podle [docs/CONTENT-WORKFLOW.md](docs/CONTENT-WORKFLOW.md).
 
@@ -24,7 +24,7 @@ Diagram má jednu až tři větve. Vybíráme odborně relevantní možnosti, kt
 
 Při srovnání tří hypotéz použijeme nadpis „Tři hypotézy a jejich předpovědi“, při jiném počtu upravíme číslovku. U kontrolních variant nebo jiného uspořádání pojmenujeme skutečný předmět srovnání. Bezprostředně pod nadpisem stručně vysvětlíme, že diagram porovnává očekávání s výsledky zkoušek a že odkaz z názvu vede k příslušnému příběhu.
 
-V krátkém odstavci před diagramem objasníme jednotky a podmínky potřebné k jeho přečtení. Vysvětlíme, co veličina v daném porovnání vyjadřuje, k jaké oblasti či ploše se vztahuje a co znamená její změna v čase. Rozlišíme hodnotu veličiny od rychlosti její změny.
+Před diagramem objasníme jednotky a podmínky, které čtenář potřebuje k porovnání a které ještě nezná z úvodu. Vysvětlíme, co veličina v daném porovnání vyjadřuje, k jaké oblasti či ploše se vztahuje a co znamená její změna v čase. Rozlišíme hodnotu veličiny od rychlosti její změny.
 
 **Hypotéza → rozlišující předpověď → jak hypotézu testujeme → výsledek testů → dnešní hodnocení.**
 
@@ -40,18 +40,18 @@ Každá větev diagramu má vlastní souvislý příběh. Vysvětlíme, jak by n
 
 U historické hypotézy popíšeme doložené okolnosti vzniku, které pomáhají porozumět předpovědi nebo testu. Uvedeme podle pramenů období, autory i problém, na který reagovali. Vysvětlíme, proč byla hypotéza při tehdejších poznatcích rozumná. Doloženou ranou kvantitativní formulaci zařadíme tam, kde pomáhá pochopit test. Údaje o prvenství a o zveřejnění předpovědi před měřením musí mít oporu v pramenech. U kontrolních variant vysvětlíme, proč byly zvoleny a co se mezi nimi mění. Pokud se poznání měnilo postupně, projdeme doložené kroky, které přinesly nový druh měření, náročnější test, nezávislé ověření nebo vysvětlení dřívějšího rozporu.
 
-U každého rozhodujícího testu zachováme následující návaznost.
+Následující kroky patří ke každému rozhodujícímu testu. Jednoduché porovnání můžeme vysvětlit v jediném odstavci. K další zkoušce přejdeme přes otázku, kterou předchozí výsledek nechal otevřenou, nebo ukážeme, co lze ověřit nezávisle.
 
 1. **Předpověď.** Vysvětlíme potřebné pojmy, uvedeme očekávaný rozdíl a objasníme, proč vyplývá z vysvětlení.
 2. **Zkouška.** Popíšeme skutečně provedené porovnání. Čtenář musí vědět, co se měřilo nebo počítalo, s čím se výsledek srovnával a za jakých podmínek.
-3. **Výsledek.** Uvedeme rozhodující hodnotu či vlastnost změny, období, oblast a podstatnou nejistotu. Vysvětlíme, zda se výsledek shoduje s předpovědí v mezích nejistoty a jak velký rozdíl nejistota připouští.
+3. **Výsledek.** Uvedeme rozhodující hodnotu či vlastnost změny, období, oblast a podstatnou nejistotu. Předpovídá-li hypotéza pokles, řekneme, zda veličina klesla, vzrostla nebo zda měření připouští oba směry. Vysvětlíme, zda se výsledek shoduje s předpovědí v mezích nejistoty a jak velký rozdíl nejistota připouští.
 4. **Závěr.** Vyložíme, kterou část vysvětlení porovnání ověřuje, jakou má váhu vůči ostatním možnostem a kam jeho závěr sahá.
 
 Test společný více příběhům rozvedeme jednou. V ostatních stručně vysvětlíme, co jeho výsledek znamená pro danou možnost, a odkážeme přímo na popis zkoušky. Další srovnávací tabulku použijeme, jen pokud objasní vztah, který diagram nepokrývá.
 
 U rozhodujícího porovnání odkážeme na konkrétní tabulku, obrázek, oddíl původní práce nebo datovou řadu, kde lze výsledek ověřit. Popíšeme, která ověření používají stejné vstupy, metody nebo předpoklady a která poskytují nezávislou kontrolu. Pokud se výsledky rozcházejí, ukážeme, čeho se rozdíl týká a jak ovlivňuje závěr. V mechanismovém článku objasníme měření a zpracování v rozsahu potřebném k pochopení úsudku. Vznik pozorování rozvádí pozorovací článek, měřicí a výpočetní postup metodický článek. Odkážeme na jejich příslušné části.
 
-Závěr příběhu zdůvodní hodnocení v diagramu.
+Pokud hodnocení v diagramu vyplývá už z poslední zkoušky, stačí je zdůvodnit u jejího výsledku. Samostatný závěr příběhu má smysl tam, kde teprve spojení několika výsledků ukáže, jak vysvětlení obstálo.
 
 - **Vyvrácená hypotéza.** Konkrétní předpověď je v rozporu s pozorováním. Uvedeme, která předpověď selhala a v jakých podmínkách.
 - **Nedostatečné vysvětlení.** Proces může působit, jeho velikost nebo průběh však stačí jen na část pozorované změny, případně vysvětluje jen některé její vlastnosti. Uvedeme, co vysvětluje.
@@ -62,7 +62,7 @@ Při prvním otevření článku jsou příběhy rozbalené. Každý lze samosta
 
 ### 4. Jaké vysvětlení dnes nejlépe obstojí a proč
 
-Bezprostředně pod nadpisem jedním souvislým odstavcem shrneme, jak a proč dopadly porovnávané možnosti. Navážeme na už rozebrané testy a jejich zdroje. Podle souhrnu důkazů pojmenujeme nejlépe podpořené vysvětlení, podpořenou kombinaci procesů nebo otevřenou otázku. Poslední věta uvede, kterou část příčinného děje nyní objasníme. Současné odborné hodnocení opřeme o odborné syntézy a jeho závěry doložíme původními pracemi rozebranými v příbězích.
+Nejlépe doložené vysvětlení pojmenujeme při výkladu prvního kroku příčinného děje. Pokud závěr vyžaduje srovnání více možností, připomeneme rozhodující rozdíl nebo vysvětlíme, jak se účinky jednotlivých procesů doplňují. Zůstává-li příčina otevřená, vymezíme, co už o ději víme a kde se možná vysvětlení rozcházejí. Současné odborné hodnocení opřeme o odborné syntézy a jeho závěry doložíme původními pracemi rozebranými v příbězích.
 
 Definujeme vysvětlovaný proces a projdeme kroky od příčiny přes změny v systému k pozorovanému následku. U každého kroku vysvětlíme fyzikální, chemický nebo biologický důvod a navážeme na jeho ověření. Zpětnou vazbu zařadíme ke změně, na kterou reaguje. Při souběhu procesů objasníme roli a důkazní oporu příspěvku každého z nich.
 
