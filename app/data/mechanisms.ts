@@ -73,12 +73,12 @@ export const climateMechanisms: ClimateMechanism[] = [
     slug: "sopecne-aerosoly",
     title: "Proč mohou velké sopečné erupce ochladit Zemi?",
     category: "Záření a složení atmosféry",
-    cardSummary: "Popel, sirné kapky a testy ochlazení po erupci Pinatuba.",
+    cardSummary: "Po erupci Pinatuba se povrch ochladil a vzduch vysoko nad ním se oteplil. Co ukázala měření částic a světla?",
     observations: [
       { href: "/pozorovani/gmst/#pinatubo", label: "Ochlazení povrchu po erupci Pinatuba" },
       { href: "/pozorovani/stratosfericke-ochlazovani/#pinatubo", label: "Oteplení stratosféry po erupci Pinatuba" },
     ],
-    summary: "Proč po erupci Pinatuba klesla teplota u povrchu, zatímco spodní stratosféra se oteplila? Dvě hypotézy a jejich ověření měřením částic, záření a teploty.",
+    summary: "Několik dní po výbuchu Pinatuba už bylo na družicových snímcích těžké rozeznat hlavní oblak popela. Ještě o dva měsíce později se ale od Země odráželo víc slunečního světla než obvykle. Co zůstalo ve vzduchu tak dlouho?",
     distinguishingEvidence: "Časová návaznost mezi erupcí, změnou množství stratosférických částic, průchodem záření a teplotou. Porovnání ochlazení povrchu s oteplením části stratosféry a následným odezněním účinku.",
   },
   {
