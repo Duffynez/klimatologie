@@ -9,7 +9,7 @@ test("thermal expansion connects laboratory controls to ocean measurements and r
   const html = await readFile(new URL("dist/client" + route + "/index.html", root), "utf8");
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body, "The final mechanism must have a complete article");
-  assert.match(html, /<p class="page-lead__meta">13\. listopadu 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">21\. listopadu 2026<\/p>/);
   assert.doesNotMatch(body, /katex-error|_vinext\/image/);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
   for (const id of ["zmena-hustoty", "test-laborator", "test-ocean", "test-presnost", "mechanismus", "slanost", "vrstvy", "zaver"]) assert.ok(body.includes('id="' + id + '"'), id);
