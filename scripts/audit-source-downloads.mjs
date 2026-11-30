@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { sourceRecordMatches } from "./source-records.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const dataDir = path.join(root, "app", "data");
@@ -650,7 +651,7 @@ function linkedFileRelation(record, file) {
 }
 
 function parseSourceRecords(text) {
-  return [...text.matchAll(/^\s*\{[^\n]*\bid:\s*"(?:\\.|[^"\\])*"[^\n]*\},?$/gm)].map((match) => {
+  return [...sourceRecordMatches(text)].map((match) => {
     const line = match[0];
     return {
       id: stringField(line, "id"),

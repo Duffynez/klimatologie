@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { GlobalWarmingProjectionArticle } from "../../components/GlobalWarmingProjectionArticle";
 import { PageLead } from "../../components/PageLead";
 import { SourceLink } from "../../components/SourceLink";
 import { projectionBySlug, projections } from "../../data/projections";
@@ -26,9 +27,20 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
 
   return (
     <div className="page-shell">
-      <PageLead eyebrow={`Projekce / ${topic.category}`} title={topic.title}>
-        <p>{topic.description}</p>
+      <PageLead
+        eyebrow={`Projekce / ${topic.category}`}
+        title={topic.title}
+        meta={topic.updated && (
+          <time dateTime={topic.updated}>
+            {new Date(topic.updated).toLocaleDateString("cs-CZ", {
+              day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
+            })}
+          </time>
+        )}
+      >
+        <p>{topic.description}{topic.source.citation && <> <SourceLink id={topic.source.id}>{topic.source.citation}</SourceLink></>}</p>
       </PageLead>
+      {slug === "globalni-otepleni" && <GlobalWarmingProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">
         <h2 id="podklady">Podklady k projekci</h2>
         <ul className="grid gap-2">
@@ -36,6 +48,9 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
           <li><Link className="text-link" href={topic.mechanism.href}>{topic.mechanism.label}</Link></li>
           <li><SourceLink id={topic.source.id}>{topic.source.label}</SourceLink></li>
           {topic.dataSource && <li><SourceLink id={topic.dataSource.id}>{topic.dataSource.label}</SourceLink></li>}
+          {topic.furtherSources?.map(source => (
+            <li key={source.id}><SourceLink id={source.id}>{source.label}</SourceLink></li>
+          ))}
         </ul>
       </section>
       <Link className="text-link catalog-back-link" href={`/projekce/#${topic.slug}`}>

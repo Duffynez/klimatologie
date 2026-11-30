@@ -15,7 +15,7 @@ export const scopeByArea = {
 } as const satisfies Record<string, ProjectionScope>;
 
 type EvidenceLink = { href: string; label: string };
-type ProjectionSource = { id: string; label: string };
+type ProjectionSource = { id: string; label: string; citation?: string };
 
 type Projection = {
   slug: string;
@@ -24,10 +24,12 @@ type Projection = {
   area: keyof typeof scopeByArea;
   summary: string;
   description: string;
+  updated?: string;
   observation: EvidenceLink;
   mechanism: EvidenceLink;
   source: ProjectionSource;
   dataSource?: ProjectionSource;
+  furtherSources?: ProjectionSource[];
 };
 
 export const projections: Projection[] = [
@@ -37,10 +39,17 @@ export const projections: Projection[] = [
     title: "O kolik se může Země oteplit do poloviny a konce století?",
     category: "Teplota a energetická bilance Země",
     summary: "Průměrná teplota Země v letech 2041–2060 a 2081–2100 při nízkých a vysokých emisích.",
-    description: "Projekce ukazují, o kolik bude povrch Země v letech 2041–2060 a 2081–2100 teplejší oproti průměru let 1850–1900. Rozdíl mezi scénáři s nízkými a vysokými emisemi do konce století narůstá.",
+    description: "Při nízkých emisích by byla Země v polovině století podle odhadu IPCC o 1,7 °C teplejší než v letech 1850–1900. Na konci století by rozdíl činil 1,8 °C. Při velmi vysokých emisích vychází pro stejná období oteplení o 2,4 °C a 4,4 °C.",
+    updated: "2026-11-30",
     observation: { href: "/pozorovani/gmst/#pozorovani", label: "Dosavadní růst globální teploty" },
     mechanism: { href: "/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni-princip", label: "Proč se povrch Země otepluje" },
-    source: { id: "DOI_10_5285_98af2184e13e4b91893ab72f301790db", label: "Teplotní křivky pro pět scénářů" },
+    source: { id: "DOI_10_1017_9781009157896_001", label: "Odhady oteplení pro pět scénářů (IPCC, tabulka SPM.1)", citation: "(IPCC 2021, tab. SPM.1)" },
+    dataSource: { id: "DOI_10_5285_98af2184e13e4b91893ab72f301790db", label: "Teplotní křivky pro pět scénářů (data k obrázku SPM.8)" },
+    furtherSources: [
+      { id: "DOI_10_1017_9781009157896_006", label: "Jak IPCC odvodil výsledné oteplení (kapitola 4, obr. 4.11 a tabulka 4.5)" },
+      { id: "DOI_10_1017_9781009157896_009", label: "Proč se při vyšší koncentraci CO₂ mění teplota povrchu (IPCC, kapitola 7)" },
+      { id: "DOI_10_1029_2019GL085378", label: "Starší projekce ve srovnání s pozdějším měřením (Hausfather a kol. 2020)" },
+    ],
   },
   {
     slug: "cetnost-mimoradne-horkych-dnu",

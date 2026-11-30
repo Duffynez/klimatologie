@@ -1,0 +1,34 @@
+.panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 12px;
+}
+
+.panels img {
+  height: auto;
+}
+
+.table {
+  width: 100%;
+  margin-block: 16px;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+}
+
+.table caption {
+  padding-bottom: 10px;
+  color: var(--muted);
+  text-align: left;
+}
+
+.table :is(th, td) {
+  padding: 8px 4px;
+  border-bottom: 1px solid var(--line);
+}
+
+.table small {
+  display: block;
+  color: var(--muted);
+  font-weight: normal;
+}

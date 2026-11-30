@@ -1646,6 +1646,46 @@ test("groups all 23 mechanism topics by their link to observations and preserves
   assert.match(sitemap, /https:\/\/klimatologie\.eu\/mechanismy\/energeticka-bilance-snehu-a-morskeho-ledu\//);
 });
 
+test("publishes the global warming projection with the assessed IPCC periods, intervals and sources", async () => {
+  const site = new URL("dist/client/", root);
+  const page = await readFile(new URL("projekce/globalni-otepleni/index.html", site), "utf8");
+  const body = page.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "Projection 01 must contain the full article");
+  assert.match(page, /<time dateTime="2026-11-30">30\. listopadu 2026<\/time>/i);
+  assert.match(body, /id="odhad"[\s\S]*id="graf"[\s\S]*id="emise"[\s\S]*id="shrnuti"[\s\S]*class="method-conclusion"/);
+  assert.match(body, /<details[^>]*><summary>Jak číst rozpětí/);
+  assert.doesNotMatch(page, /citation--missing|chybějící zdroj/);
+
+  const assets = new URL("media/projekce/globalni-otepleni/", site);
+  const data = JSON.parse(await readFile(new URL("spm1.json", assets), "utf8"));
+  assert.equal(data.doi, "10.1017/9781009157896.001");
+  assert.equal(data.reference, "1850–1900");
+  assert.deepEqual(data.scenarios.map(s => [s.id, s.mid.best, s.late.best]), [
+    ["SSP1-1.9", 1.6, 1.4], ["SSP1-2.6", 1.7, 1.8], ["SSP2-4.5", 2.0, 2.7],
+    ["SSP3-7.0", 2.1, 3.6], ["SSP5-8.5", 2.4, 4.4],
+  ]);
+  const text = body.replace(/<[^>]+>/g, "");
+  const number = value => value.toFixed(1).replace(".", ",");
+  for (const period of ["mid", "late"]) {
+    const filename = `otepleni-${period}.svg`;
+    const graphic = await readFile(new URL(filename, assets), "utf8");
+    assert.ok(body.includes(`/media/projekce/globalni-otepleni/${filename}`));
+    assert.ok(graphic.includes(data.periods[period]));
+    for (const scenario of data.scenarios) {
+      const { best, low, high } = scenario[period];
+      assert.ok(graphic.includes(scenario.id));
+      assert.ok(graphic.includes(`>${number(best)}</text>`));
+      assert.ok(text.includes(`${number(best)}(${number(low)}–${number(high)})`));
+    }
+  }
+  for (const [, href] of body.matchAll(/href="(\/[^"]+)"/g)) {
+    const [path, anchor] = href.slice(1).split("#");
+    const file = path.endsWith(".json") ? path : path.replace(/\/$/, "") + "/index.html";
+    const target = await readFile(new URL(file, site), "utf8");
+    if (anchor) assert.ok(target.includes(`id="${anchor}"`), href);
+  }
+});
+
 test("links each projection topic and consequence to observations, a mechanism and sources", async () => {
   const [projections, consequences, header, sitemap] = await Promise.all([
     readFile(new URL("dist/client/projekce/index.html", root), "utf8"),

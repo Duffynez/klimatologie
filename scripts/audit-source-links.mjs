@@ -1,5 +1,6 @@
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
+import { sourceRecordMatches } from "./source-records.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const componentsDir = path.join(root, "app", "components");
@@ -13,7 +14,7 @@ const sourceTexts = await Promise.all(sourceFiles.map(async (file) => {
   }
 }));
 const sourceText = sourceTexts.join("\n");
-const sourceRecords = [...sourceText.matchAll(/^\s*\{[^\n]*\bid:\s*"([^"]+)"[^\n]*\},?$/gm)]
+const sourceRecords = [...sourceRecordMatches(sourceText)]
   .map((match) => {
     const url = match[0].match(/\bexternalUrl:\s*"([^"]+)"/)?.[1];
     return { id: match[1], url: url ? normalizeUrl(url) : null };
