@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import frequency from "../../public/media/projekce/cetnost-mimoradne-horkych-dnu/cetnost.json";
 import { SourceLink } from "./SourceLink";
+import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/cetnost-mimoradne-horkych-dnu";
 const dataset = "DOI_10_5285_93d1b84fbb144901809eaf67b35eb5c4";
@@ -23,21 +24,25 @@ function FrequencyFigure() {
       </figure>
       <details className="method-details">
         <summary>Číselné hodnoty a původní data</summary>
-        <div className="method-data-output method-data-output--compact">
-          <table>
-            <caption>Počet let s překročením hranice za desetiletí</caption>
-            <thead><tr><th scope="col">Globální oteplení</th><th scope="col">Medián</th><th scope="col">5.–95. percentil</th></tr></thead>
-            <tbody>
-              {frequency.levels.map(row => (
-                <tr key={row.warming}>
-                  <th scope="row">+{row.warming.toLocaleString("cs-CZ")} °C</th>
-                  <td>{decimal.format(row.median)}</td>
-                  <td>{decimal.format(row.low)}–{decimal.format(row.high)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <table className={styles.table}>
+          <caption>Počet let s překročením hranice za desetiletí</caption>
+          <thead>
+            <tr>
+              <th scope="col">Globální oteplení</th>
+              <th scope="col" className="whitespace-nowrap">Medián</th>
+              <th scope="col">5.–95. percentil</th>
+            </tr>
+          </thead>
+          <tbody>
+            {frequency.levels.map(row => (
+              <tr key={row.warming}>
+                <th scope="row">+{row.warming.toLocaleString("cs-CZ")} °C</th>
+                <td>{decimal.format(row.median)}</td>
+                <td>{decimal.format(row.low)}–{decimal.format(row.high)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
         <p>
           V původním souboru najdete ve sloupci <code>warming_level</code> oteplení vůči letům 1850–1900.
           Sloupce <code>50th</code>, <code>5th</code> a <code>95th</code> obsahují střední odhad a obě meze rozpětí.

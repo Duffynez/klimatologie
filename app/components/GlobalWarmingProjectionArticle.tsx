@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import estimates from "../../public/media/projekce/globalni-otepleni/spm1.json";
 import { SourceLink } from "./SourceLink";
-import styles from "./GlobalWarmingProjectionArticle.module.css";
+import styles from "./ProjectionFigure.module.css";
 
 const mediaPath = "/media/projekce/globalni-otepleni";
 const assessment = "DOI_10_1017_9781009157896_006";
