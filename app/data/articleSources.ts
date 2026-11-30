@@ -4,6 +4,28 @@ import type { Source } from "./sources";
 // Stable IDs are referenced from SourceLink components; do not rename them after publication.
 const rawArticleSources: Source[] = [
   {
+    id: "DOI_10_1175_JCLI_D_19_1013_1",
+    title: "Changes in Annual Extremes of Daily Temperature and Precipitation in CMIP6 Models",
+    author: "Chao Li, Francis W. Zwiers, Xuebin Zhang, Guilong Li, Ying Sun a Michael Wehner",
+    year: 2021, category: "science", type: "Původní studie klimatických projekcí",
+    publication: "Journal of Climate 34, s. 3441–3460. Oddíl 2b popisuje odhad místních teplotních hranic a pravděpodobnosti jejich překročení z ročních maxim.",
+    externalUrl: "https://doi.org/10.1175/JCLI-D-19-1013.1",
+    openAccessUrl: "https://dspace.library.uvic.ca/bitstreams/82d3763c-379b-414d-a94c-322b3123df76/download",
+    openAccessLinkLabel: "Číst plný text v repozitáři University of Victoria (PDF)",
+    availability: "open-access", topics: ["projekce", "teplotní extrémy", "četnost vedra"],
+  },
+  {
+    id: "DOI_10_1038_s41598_022_27220_9",
+    title: "Anthropogenic influence on extremes and risk hotspots",
+    author: "Francisco Estrada, Pierre Perron a Yohei Yamamoto",
+    year: 2023, category: "science", type: "Statistická analýza pozorovaných extrémů",
+    publication: "Scientific Reports 13, článek 35. Obrázek 1A porovnává pravděpodobnost překročení místní desetileté teplotní hranice v letech 1961–1990 a v roce 2018.",
+    externalUrl: "https://doi.org/10.1038/s41598-022-27220-9",
+    openAccessUrl: "https://www.nature.com/articles/s41598-022-27220-9.pdf",
+    openAccessLinkLabel: "Číst celý článek v Scientific Reports (PDF)",
+    availability: "open-access", topics: ["pozorování", "teplotní extrémy", "četnost vedra", "HadEX3"],
+  },
+  {
     id: "DOI_10_1017_9781009157896_001",
     title: "Summary for Policymakers",
     author: "Mezivládní panel pro změnu klimatu (IPCC)",

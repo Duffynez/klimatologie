@@ -1686,6 +1686,49 @@ test("publishes the global warming projection with the assessed IPCC periods, in
   }
 });
 
+test("the hot-day projection plots the ten-year threshold and uses the published CEDA percentiles", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "cetnost-mimoradne-horkych-dnu";
+  const asset = name => new URL(`media/projekce/${slug}/${name}`, site);
+  const [html, csv, json, graphic] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    readFile(asset("TXx_freq_change_10_year_event.csv"), "utf8"),
+    readFile(asset("cetnost.json"), "utf8"),
+    readFile(asset("cetnost-vedra.svg"), "utf8"),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  assert.match(body, /id="hranice"[\s\S]*id="vypocet"[\s\S]*id="graf"[\s\S]*id="mereni"[\s\S]*class="method-conclusion"/);
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  const data = JSON.parse(json);
+  assert.equal(data.reference, "1850–1900");
+  assert.equal(data.baselineYearsPerDecade, 1);
+  const [header, ...rows] = csv.trim().split(/\r?\n/);
+  assert.equal(header, "warming_level,50th,17th,83th,5th,95th,");
+  const expected = rows.map(row => {
+    const [warming, median, , , low, high] = row.split(",").map(Number);
+    return { warming, median, low, high };
+  });
+  assert.deepEqual(data.levels, expected);
+  assert.deepEqual(expected.map(row => row.warming), [1, 1.5, 2, 3, 4]);
+  assert.deepEqual(expected.find(row => row.warming === 2), { warming: 2, median: 5.57, low: 3.77, high: 6.03 });
+  assert.equal((graphic.match(/<circle\b/g) ?? []).length, expected.length + 1);
+  assert.ok(body.includes(`/media/projekce/${slug}/cetnost-vedra.svg`));
+  assert.ok(body.includes(`/media/projekce/${slug}/TXx_freq_change_10_year_event.csv`));
+  const visibleText = body.replace(/<[^>]+>/g, "");
+  const format = value => value.toFixed(2).replace(".", ",");
+  for (const row of expected) {
+    assert.ok(visibleText.includes(`${format(row.median)}${format(row.low)}–${format(row.high)}`));
+    assert.ok(graphic.includes(`>${row.median.toFixed(1).replace(".", ",")}</text>`));
+  }
+  for (const [, href] of body.matchAll(/href="(\/[^"]+#[-\w]+)"/g)) {
+    const [path, anchor] = href.slice(1).split("#");
+    const target = await readFile(new URL(path.replace(/\/$/, "") + "/index.html", site), "utf8");
+    assert.ok(target.includes(`id="${anchor}"`), href);
+  }
+});
+
 test("links each projection topic and consequence to observations, a mechanism and sources", async () => {
   const [projections, consequences, header, sitemap] = await Promise.all([
     readFile(new URL("dist/client/projekce/index.html", root), "utf8"),
