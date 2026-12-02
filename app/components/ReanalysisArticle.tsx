@@ -49,7 +49,7 @@ export function ReanalysisArticle() {
           další čas, porovnáme je s předpovědí a stav znovu upravíme. Upravenému
           odhadu se říká <strong>analýza</strong>. Z něj model pokračuje dál.
           Reanalýza tak postupuje minulostí v opakovaných cyklech.{" "}
-          <SourceLink id="WEB_ECMWF_Data_Assimilation">(návaznost předpovědi a analýzy)</SourceLink>
+          <SourceLink id="DOI_10_1002_qj_3598">(návaznost předpovědi a analýzy v 20CRv3, oddíl 2)</SourceLink>
         </p>
 
         <h3>Měření musí odpovídat tomu, co počítá model</h3>
@@ -81,7 +81,7 @@ export function ReanalysisArticle() {
           v hektopascalech, tedy hPa. Jeden hPa odpovídá 100 Pa. Je-li měřený
           tlak vyšší než výchozí odhad, oprava má odhad zvýšit. Velikost rozdílu
           však ještě neříká, jak daleko se k měření posuneme.{" "}
-          <SourceLink id="WEB_ECMWF_Bouttier_Courtier_Assimilation">(kombinace dvou odhadů, oddíl 10)</SourceLink>
+          <SourceLink id="WEB_ECMWF_Bouttier_Courtier_Assimilation">(kombinace dvou odhadů, oddíl 5)</SourceLink>
         </p>
         <p>
           K oběma hodnotám přiřadíme standardní nejistotu: míru možného
@@ -92,7 +92,7 @@ export function ReanalysisArticle() {
           Pro následující vztah předpokládáme odstranění soustavných posunů
           a vzájemně nekorelované chyby obou vstupů. To znamená, že jejich
           odchylky nemají společnou lineární vazbu.{" "}
-          <SourceLink id="WEB_ECMWF_Bouttier_Courtier_Assimilation">(předpoklady a nejistoty vstupů, oddíly 10 a 11)</SourceLink>
+          <SourceLink id="WEB_ECMWF_Bouttier_Courtier_Assimilation">(předpoklady o chybách, oddíly 4.1 a 5)</SourceLink>
         </p>
         <Equation tex={[
           String.raw`K=\frac{u_b^2}{u_b^2+u_o^2}`,
@@ -108,7 +108,7 @@ export function ReanalysisArticle() {
           leží výsledek uprostřed. Za uvedených předpokladů tato váha dává
           ze všech takových lineárních kombinací nejmenší střední čtverec chyby,
           tedy nejmenší očekávaný průměr chyb umocněných na druhou.{" "}
-          <SourceLink id="WEB_ECMWF_Bouttier_Courtier_Assimilation">(odvození váhy)</SourceLink>
+          <SourceLink id="WEB_ECMWF_Bouttier_Courtier_Assimilation">(odvození váhy, oddíl 5)</SourceLink>
         </p>
 
         <h3>Soubor možných stavů přenese opravu do okolí</h3>
@@ -171,7 +171,7 @@ export function ReanalysisArticle() {
           polí lze sledovat pohyb tlakových níží a proudění vzduchu.
           Srážky vznikají výpočtem tvorby a vypadávání vody z oblaků v modelu.{" "}
           <SourceLink id="DOI_10_1175_JCLI_D_20_0505_1">(časový rozsah a klimatologické použití)</SourceLink>{" "}
-          <SourceLink id="DATA_NOAA_20CRv3_Pressure_1888">(výstupní síť a jednotky)</SourceLink>
+          <SourceLink id="WEB_NOAA_20CRv3_1888_Prmsl_Metadata">(výstupní síť a jednotky podle NOAA)</SourceLink>
         </p>
         <p>
           Pravidelný záznam umožňuje počítat četnost bouří, průměrné proudění
@@ -229,7 +229,8 @@ export function ReanalysisArticle() {
           Společný je princip průběžné opravy modelového stavu dostupnými
           pozorováními.{" "}
           <SourceLink id="WEB_Copernicus_ERA5_hourly_data_on_single_levels_from_1940_to_p_7e4f50d4">(rozsah dat ERA5)</SourceLink>{" "}
-          <SourceLink id="WEB_ECMWF_Data_Assimilation">(oceán a pevninský povrch)</SourceLink>
+          <SourceLink id="DOI_10_3389_feart_2021_698876">(asimilace teploty a slanosti oceánu)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1002_qj_3803">(asimilace půdní vlhkosti v ERA5, oddíl 2.3)</SourceLink>
         </p>
         <p>
           Souvislé pokrytí ERA5 pomáhá také při
@@ -364,7 +365,7 @@ export function ReanalysisArticle() {
           s rozdílnou výškou povrchu. V původních souborech je v Pa,
           proto každou hodnotu vydělíme 100 a získáme hPa. Totéž provedeme
           se směrodatnou odchylkou.{" "}
-          <SourceLink id="DATA_NOAA_20CRv3_Pressure_1888">(původní data a metadata proměnné prmsl)</SourceLink>
+          <SourceLink id="DATA_NOAA_20CRv3_Pressure_1888">(oba přesné výřezy NOAA, průměr a směrodatná odchylka)</SourceLink>
         </p>
         <p>
           Dne 13. března ve 12 UTC vychází tlak <strong>1 001,84 hPa</strong>
@@ -474,7 +475,8 @@ export function ReanalysisArticle() {
             běžně na síti <strong>0,25° × 0,25°</strong>.{" "}
             <SourceLink id="DOI_10_1175_JCLI_D_20_0505_1">(rozsah 20CRv3)</SourceLink>{" "}
             <SourceLink id="WEB_Copernicus_ERA5_hourly_data_on_single_levels_from_1940_to_p_7e4f50d4">(rozsah ERA5)</SourceLink>{" "}
-            <SourceLink id="WEB_ECMWF_Data_Assimilation">(další použití)</SourceLink>
+            <SourceLink id="DOI_10_3389_feart_2021_698876">(oceánská reanalýza GLORYS12)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1002_qj_3803">(asimilace nad pevninou)</SourceLink>
           </p>
         </div>
       </div>

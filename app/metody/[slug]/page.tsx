@@ -116,7 +116,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "asimilace-dat-a-reanalyzy") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Zpracování dat a vyhodnocování výsledků" title="Asimilace dat a reanalýzy" meta="13. listopadu 2026">
+        <PageLead eyebrow="Metody / Zpracování dat a vyhodnocování výsledků" title="Asimilace dat a reanalýzy" meta="2. prosince 2026">
           <p>Jak se měření propojují s fyzikálním modelem a vytvářejí souvislý obraz minulého počasí.
             Souborový Kalmanův filtr, reanalýza 20CR a výpočet z veřejných údajů o tlaku.</p>
         </PageLead>
@@ -129,7 +129,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "vycisleni-a-prenos-nejistoty") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Zpracování dat a vyhodnocování výsledků" title="Vyčíslení a přenos nejistoty" meta="31. října 2026">
+        <PageLead eyebrow="Metody / Zpracování dat a vyhodnocování výsledků" title="Vyčíslení a přenos nejistoty" meta="2. prosince 2026">
           <p>Jak se nejistoty měření a společné vlivy přenášejí do výsledku.
             Standardní nejistota, intervaly a výpočet z 200 veřejných realizací globální teploty.</p>
         </PageLead>
@@ -142,7 +142,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "analyza-casovych-zmen-a-extremu") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Zpracování dat a vyhodnocování výsledků" title="Analýza časových změn a extrémů" meta="31. října 2026">
+        <PageLead eyebrow="Metody / Zpracování dat a vyhodnocování výsledků" title="Analýza časových změn a extrémů" meta="2. prosince 2026">
           <p>Jak odlišíme roční kolísání od dlouhodobého vývoje a jak ze stejných měření
             vybereme extrémy. Výpočet trendu, jeho statistické průkaznosti a teplotních ukazatelů z veřejných denních dat.</p>
         </PageLead>

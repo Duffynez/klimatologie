@@ -5365,7 +5365,7 @@ test("time changes and extremes publish the full method, reproducible example an
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak rozpoznáváme změny v čase", "Nejistoty a ověření", "Příklad na denních teplotách z Blue Hill", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">31\. října 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">2\. prosince 2026<\/p>/);
   assert.match(heat, /<p class="page-lead__meta">2\. prosince 2026<\/p>/);
   assert.match(rain, /<p class="page-lead__meta">13\. listopadu 2026<\/p>/);
   for (const observation of [heat, rain]) assert.match(observation, /href="\/metody\/analyza-casovych-zmen-a-extremu\/?(?:#[^"]+)?"/);
@@ -5471,7 +5471,7 @@ test("uncertainty method explains propagation, links observations and publishes 
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak určujeme nejistotu výsledku", "Spolehlivost odhadu a jeho ověření", "Příklad na globální teplotě roku 2024", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">31\. října 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">2\. prosince 2026<\/p>/);
   for (const text of ["1,187449", "0,021262", "0,003618", "1,187 ± 0,042", "0,02093", "0,02875", "1961–1990", "standardní nejistota", "Monte Carlo"]) assert.ok(body.includes(text), text);
   assert.match(body, /href="\/pozorovani\/gmst\/?(?:#[^"]+)?"/);
   assert.match(observation, /href="\/metody\/vycisleni-a-prenos-nejistoty\/?(?:#[^"]+)?"/);
@@ -5484,7 +5484,7 @@ test("uncertainty method explains propagation, links observations and publishes 
   const limits = body.match(/<details\b[^>]*>([\s\S]*?)<\/details>/)?.[1];
   assert.ok(limits.replace(/<[^>]*>/g, " ").trim().split(/\s+/).length <= 600);
   const ids = new Set([...source.matchAll(/<SourceLink id="([^"]+)"/g)].map(m => m[1]));
-  assert.equal(ids.size, 14);
+  assert.equal(ids.size, 16);
   for (const id of ids) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing uncertainty reference " + id);
@@ -5569,7 +5569,7 @@ test("reanalysis explains assimilation and links open references and observation
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak měření a model společně rekonstruují atmosféru", "Nejistoty a ověření reanalýzy", "Příklad tlaku u New Yorku v březnu 1888", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">13\. listopadu 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">2\. prosince 2026<\/p>/);
   for (const text of ["pozorovací operátor", "kovariance", "Kalman", "1 001,84 hPa", "999,60 hPa", "1 003,09 hPa", "80 realizací", "41° s. š., 74° z. d."]) assert.ok(body.includes(text), text);
   assert.match(body, /href="\/pozorovani\/gmst\/?(?:#[^"]+)?"/);
   assert.match(observation, /href="\/metody\/asimilace-dat-a-reanalyzy\/?(?:#[^"]+)?"/);
@@ -6259,7 +6259,8 @@ test("precipitation mechanisms connect distinct scales, six tests, open sources 
   for (const route of ["pozorovani/srazky-a-privalove-srazky", "metody/srazkomery-a-disdrometry", "metody/asimilace-dat-a-reanalyzy"]) {
     const linked = await readFile(new URL("dist/client/" + route + "/index.html", root), "utf8");
     assert.ok(linked.includes("/mechanismy/" + slug + "/"), "Missing reciprocal link " + route);
-    assert.match(linked, /13\. listopadu 2026/);
+    const updated = route === "metody/asimilace-dat-a-reanalyzy" ? "2. prosince 2026" : "13. listopadu 2026";
+    assert.ok(linked.includes('<p class="page-lead__meta">' + updated + '</p>'), "Unexpected date for " + route);
   }
   for (const [,href] of body.matchAll(/href="(\/[^"]+)"/g)) {
     if (href.startsWith("/media/")) continue;

@@ -392,7 +392,7 @@ export function UncertaintyArticle() {
           nejistotu pokrytí. Anomálie zde znamená rozdíl vůči průměru let
           1961–1990. Výpočet začíná u již zpracovaných globálních hodnot.
           Předchozí spojování měření a tvorbu realizací dokládá původní práce.{" "}
-          <SourceLink id="DATA_HadCRUT_5_2_0_0_Annual_Ensemble">(přesná verze veřejných dat)</SourceLink>{" "}
+          <SourceLink id="DATA_HadCRUT_5_2_0_0_Annual_Ensemble">(CSV s ročními realizacemi a katalog verze 5.2.0.0)</SourceLink>{" "}
           <SourceLink id="DOI_10_1029_2019jd032361">(vznik vstupů)</SourceLink>
         </p>
         <p>
@@ -403,7 +403,8 @@ export function UncertaintyArticle() {
           Tato hodnota zachycuje nejistoty obsažené v realizacích.
           Samostatný příspěvek pokrytí ve zdrojovém souboru je přibližně
           <strong> 0,003618 °C</strong>.{" "}
-          <SourceLink id="WEB_HadCRUT5_Supporting_Information">(souhrn realizací, vztahy 23 a 24)</SourceLink>
+          <SourceLink id="WEB_HadCRUT5_Supporting_Information">(souhrn realizací, vztahy 23 a 24)</SourceLink>{" "}
+          <SourceLink id="DATA_HadCRUT_5_2_0_0_Annual_Components">(soubor se složkou pokrytí)</SourceLink>
         </p>
         <p>
           Metodika HadCRUT5 kombinuje tyto dva příspěvky jako nekorelované.
@@ -438,13 +439,14 @@ export function UncertaintyArticle() {
           </figcaption>
         </figure>
         <p>
-          Pro kontrolu použijeme také veřejný soubor hotových složek nejistoty
-          a soubor výsledných intervalů. Náš průměr, obě dílčí nejistoty,
+          Pro kontrolu u Met Office stáhneme{" "}
+          <SourceLink id="DATA_HadCRUT_5_2_0_0_Annual_Components">složky nejistoty (CSV)</SourceLink>{" "}
+          a <SourceLink id="DATA_HadCRUT_5_2_0_0_Annual_Summary">souhrnné intervaly (CSV)</SourceLink>.
+          Náš průměr, obě dílčí nejistoty,
           jejich kombinace i meze intervalu se se zveřejněnými čísly shodují
           s rozdílem menším než 0,0000001 °C. Tento velmi malý rozdíl odpovídá
           zaokrouhlení desetinných hodnot v souborech. Ověřuje zopakování
-          výpočtu, fyzikální podklady odhadu zůstávají převzaté z HadCRUT5.{" "}
-          <SourceLink id="DATA_HadCRUT_5_2_0_0_Annual_Ensemble">(realizace, složky a souhrnný výsledek)</SourceLink>
+          výpočtu, fyzikální podklady odhadu zůstávají převzaté z HadCRUT5.
         </p>
         <details className="method-details">
           <summary>Data, skript a kontrola společných vlivů</summary>

@@ -315,12 +315,13 @@ export function TimeExtremesArticle() {
         <h2>Příklad na denních teplotách z Blue Hill</h2>
         <p>
           Použijeme stanici Blue Hill LCD v americkém Massachusetts,
-          označenou v GHCN-Daily jako USW00014753. Z veřejného souboru
+          označenou v GHCN-Daily jako USW00014753. Ze staničního souboru
           vybereme denní maxima od 1. ledna 1961 do 31. prosince 2024.
           Záznam obsahuje všech 23 376 kalendářních dnů a žádný vybraný údaj
           nemá příznak nevyhovující kvality. Pracujeme s verzí archivu
           3.35-upd-2026102817, staženou 30. října 2026.{" "}
-          <SourceLink id="DOI_10_7289_v5d21vhz">(veřejný archiv NOAA)</SourceLink>{" "}
+          <SourceLink id="DATA_NOAA_GHCND_Blue_Hill_USW00014753">(staniční soubor Blue Hill a kopie použitá v příkladu)</SourceLink>{" "}
+          <SourceLink id="DOI_10_7289_v5d21vhz">(databáze NOAA GHCN-Daily)</SourceLink>{" "}
           <SourceLink id="WEB_NOAA_GHCND_Format">(formát a příznaky údajů)</SourceLink>
         </p>
         <p>
@@ -365,7 +366,7 @@ export function TimeExtremesArticle() {
             Nahoře jsou odchylky průměrů denních maxim vůči letům 1961–1990.
             Dole jsou absolutní roční maxima TXx. Svislé osy mají různé
             měřítko, protože zobrazují jiné ukazatele.
-            Vlastní výpočet z <SourceLink id="DOI_10_7289_v5d21vhz">veřejných dat NOAA GHCN-Daily</SourceLink>.
+            Vlastní výpočet z <SourceLink id="DATA_NOAA_GHCND_Blue_Hill_USW00014753">denních dat stanice Blue Hill</SourceLink>.
           </figcaption>
         </figure>
         <p>
