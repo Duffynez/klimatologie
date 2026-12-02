@@ -61,30 +61,43 @@ export default function ConsequencesPage() {
       <div id="tematicke-okruhy" className={styles.directory}>
         <nav className={styles.shortcuts} aria-label="Oblasti důsledků">
           {consequenceAreas.map((area) => (
-            <a key={area.id} href={`#${area.id}`}>{area.title}</a>
+            <a key={area.id} href={`#${area.id}`} data-area={area.id} aria-labelledby={`vyber-${area.id}`}>
+              <span className={styles.areaTitle} id={`vyber-${area.id}`}>{area.title}</span>
+              <span className={styles.areaGroups}>{area.groups.map((group) => group.title).join(" · ")}</span>
+              <span className={styles.jumpArrow} aria-hidden="true">↓</span>
+            </a>
           ))}
         </nav>
-        <div className={styles.columns}>
-          {consequenceAreas.map((area) => (
-            <section className={styles.area} aria-labelledby={area.id} key={area.id}>
+        {consequenceAreas.map((area) => (
+          <section className={styles.area} aria-labelledby={area.id} data-area={area.id} key={area.id}>
+            <div className="method-catalog__heading">
               <h2 id={area.id} tabIndex={-1}>{area.title}</h2>
-              {area.groups.map((group) => (
-                <div className={styles.group} key={group.id}>
-                  <h3 id={group.id}>{group.title}</h3>
-                  <ul role="list">
-                    {group.topics.map((topic) => (
-                      <li key={topic.id}>
-                        <a className={styles.tile} id={`tema-${topic.id}`} href={topic.articleHref ?? `#${topic.id}`}>
-                          {topic.title}<span aria-hidden="true">→</span>
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </section>
-          ))}
-        </div>
+            </div>
+            {area.groups.map((group) => (
+              <div className={styles.group} key={group.id}>
+                <h3 id={group.id} tabIndex={-1}>{group.title}</h3>
+                <ul className={styles.tiles} role="list">
+                  {group.topics.map((topic) => (
+                    <li key={topic.id}>
+                      <a
+                        className={`method-tile ${styles.tile}`}
+                        id={`tema-${topic.id}`}
+                        href={topic.articleHref ?? `#${topic.id}`}
+                        aria-labelledby={`karta-${topic.id} akce-${topic.id}`}
+                      >
+                        <h4 id={`karta-${topic.id}`}>{topic.title}</h4>
+                        <p>{topic.question ?? topic.description}</p>
+                        <span className={styles.action} id={`akce-${topic.id}`}>
+                          {topic.articleHref ? "Přečíst článek" : "Otevřít téma"} <span aria-hidden="true">→</span>
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </section>
+        ))}
       </div>
     </div>
   );
