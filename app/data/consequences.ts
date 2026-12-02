@@ -188,11 +188,16 @@ export const consequenceAreas: ConsequenceArea[] = [
         topics: [
           {
             id: "jarni-mraz-v-sadech",
-            title: "Jarní mráz v kvetoucích sadech",
-            question: "Zvyšuje časnější kvetení riziko, že jarní mráz poškodí úrodu?",
-            description: "V jednom sadu můžeme porovnat, kdy stromy kvetly, ve kterých nocích mrzlo a kolik květů mráz poškodil. Při sklizni pak lze zjistit, jakou úrodu tyto stromy přinesly.",
+            title: "Jarní mráz a úroda",
+            articleHref: "/dusledky/jarni-mraz-v-sadech/",
+            description: "V dubnu 2024 pomrzly v Česku květy jabloní i mladé výhony révy. V Austrálii vědci změřili, kolik zrn po mrazu chybělo pšenici. Ve Francii museli pěstitelé znovu zasít cukrovku.",
             observation: { href: "/pozorovani/fenologicke-posuny/#terenni-pozorovani", label: "Jak se zaznamenává doba kvetení" },
             mechanism: { href: "/mechanismy/biologicke-mechanismy-fenologickych-zmen/#jak-mechanismus-funguje", label: "Co určuje, kdy se pupen otevře" },
+            study: {
+              title: "Kvetoucí pšenice u Horshamu",
+              summary: "V roce 2016 sklidili vědci z parcel vystavených dvěma mrazivým nocím 4 679 kilogramů zrna na hektar. Na kontrolních parcelách stejné odrůdy byl výnos 6 822 kilogramů na hektar.",
+              sources: [{ id: "DOI_10_1111_jac_12319", label: "Teplota v porostu a sklizeň jednotlivých variant" }],
+            },
           },
           {
             id: "horko-sucho-a-vynos-psenice",

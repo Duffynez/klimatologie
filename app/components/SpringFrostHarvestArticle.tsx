@@ -1,0 +1,234 @@
+import Link from "next/link";
+import { SourceLink } from "./SourceLink";
+
+export function SpringFrostHarvestArticle() {
+  return (
+    <article className="article-layout">
+      <div className="article-prose">
+        <details className="method-details">
+          <summary>Obsah článku</summary>
+          <nav aria-label="Části článku">
+            <ul>
+              <li><a href="#cesko">Česká sklizeň po dubnu 2024</a></li>
+              <li><a href="#jednotlive-stromy">Úroda jednotlivých stromů</a></li>
+              <li><a href="#psenice">Mráz při kvetení pšenice</a></li>
+              <li><a href="#ochrana">Výnos chráněných sadů a vinic</a></li>
+              <li><a href="#raseni">Cukrovka a réva ve Francii</a></li>
+              <li><a href="#shrnuti">Shrnutí</a></li>
+            </ul>
+          </nav>
+        </details>
+
+        <h2 id="cesko">Česká sklizeň po dubnu 2024</h2>
+        <p>
+          Jabloně, hrušně a třešně na mnoha místech rozkvetly po teplém únoru a březnu krátce před návratem mrazu.
+          V noci z 22. na 23. dubna naměřila například stanice v Hejnicích ve dvou metrech nad zemí −6,5 °C. Český hydrometeorologický
+          ústav zaznamenal v té době na ovocných stromech pomrzlé květy i malé plody. Z květu, který mráz
+          zničí, už jablko nevyroste. Abychom věděli, v jaké fázi mráz strom zastihl, potřebujeme k teplotě také{" "}
+          <Link href="/pozorovani/fenologicke-posuny/#terenni-pozorovani">záznam o kvetení konkrétní rostliny</Link>.
+          Po období zimního klidu se za teplých dnů urychlí{" "}
+          <Link href="/mechanismy/biologicke-mechanismy-fenologickych-zmen/#jak-mechanismus-funguje">vývoj květu v pupenu</Link>.
+          Při stejném dubnovém datu tak může mráz jeden rok zastihnout strom se zavřenými pupeny a jiný rok
+          s otevřenými květy.{" "}
+          <SourceLink id="WEB_CHMU_Mraz_Duben_2024">(Němec a Hájková, měření a pozorování z dubna 2024)</SourceLink>
+        </p>
+        <p>
+          Velikost úrody zjistil Ústřední kontrolní a zkušební ústav zemědělský z hlášení pěstitelů po
+          sklizni. V jeho tabulce na straně 4 stojí v řádku „Jabloně“ vedle sebe 36 040 tun za rok 2024
+          a 113 882 tun jako roční průměr za léta 2019–2023. Podíl obou čísel ukazuje, že se v produkčních
+          sadech sklidilo jen 31,6 % tohoto průměru. Část rozdílu může souviset i s úbytkem sadů. Jen mezi
+          roky 2023 a 2024 klesla evidovaná plocha jabloní z 5 108 na 4 708 hektarů. Když na straně 2
+          vydělíte sklizeň z řádku „Jablka celkem“ přesnou plochou zapsanou v registru sadů
+          (36 040,29 tuny děleno 4 708,11 hektaru), vyjde výnos 7,65 tuny na hektar.{" "}
+          <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(ÚKZÚZ, tabulky sklizně na stranách 2 a 4)</SourceLink>
+        </p>
+        <p>
+          Na moravských vinicích réva rašila už koncem března. Dubnové mrazy zasáhly mladé výhony.
+          Z vedlejších pupenů pak vyrostly nové, takže poškozené keře vstoupily do květu později. Při vinobraní
+          se v celém Česku sklidilo 69 279 tun hroznů oproti 76 976 tunám v roce 2023. Klesl i výnos z hektaru,
+          ze 4,73 na 4,32 tuny. Rozdíl mezi dvěma vinobraními zahrnuje vše, co se za sezónu na vinicích stalo.
+          Například v místech, kde při kvetení hodně pršelo, pozorovali pěstitelé u citlivých odrůd opadávání květů.
+          Část úbytku, která připadá na samotný dubnový mráz, z celostátního součtu nevyčteme.{" "}
+          <SourceLink id="WEB_MZE_Reva_Vinna_2025">(Réva vinná a víno 2025, tabulka 4 a příloha 1)</SourceLink>
+        </p>
+
+        <h2 id="jednotlive-stromy">Úroda jednotlivých stromů</h2>
+        <p>
+          V Holovousích na Jičínsku sledovali výzkumníci v letech 2007–2018 stejnou výsadbu třinácti odrůd
+          jabloní. U každé odrůdy pozorovali patnáct stromů. Za začátek kvetení označili den, kdy se otevřela
+          alespoň desetina květů. Při sklizni zaznamenali kilogramy jablek z každého stromu zvlášť. V roce
+          2011, kdy mráz poškodil květy a mladé plody, vyšlo na strom v průměru jen 0,29 kilogramu. Průměr
+          za všech dvanáct let včetně roku 2011 byl 7,75 kilogramu. V roce 2017 rovněž za květu mrzlo,
+          minimum však dosáhlo jen −0,7 °C a výzkumníci úbytek nasazených plodů ani sklizně nezaznamenali.{" "}
+          <SourceLink id="2019_Suran_Fiala_Uroda_Jabloni">(Suran a Fiala 2019, tabulky 10–12)</SourceLink>
+        </p>
+        <p>
+          Část škody může při vážení uniknout. Některá jablka po dubnových mrazech v Česku ještě dorostla,
+          ale kvůli velikosti a vzhledu se hodila už jen ke zpracování. Ve Švýcarsku porovnali vědci
+          ve stejných sadech sklizené množství i cenu za kilogram. V záznamech z let 1997–2014 souvisel mírný
+          mráz při kvetení s nižší cenou, a to i po započtení pohybů cen na trhu mezi roky. U sklizeného
+          množství byl rozdíl v mezích běžného kolísání. Švýcarští pěstitelé uváděli prodejní cenu bez počtu
+          jablek v jednotlivých jakostních třídách. O horší jakosti tedy v tomto případě svědčí cena jen nepřímo.{" "}
+          <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(závěrečné hlášení českých pěstitelů)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1038_s41598_020_64806_7">(Dalhaus a kol. 2020, obrázek 2)</SourceLink>
+        </p>
+
+        <h2 id="psenice">Mráz při kvetení pšenice</h2>
+        <p>
+          Také u obilí musí z květu vzniknout to, co nakonec sklidíme. V každém klasu pšenice kvete více
+          drobných květů. Pokud mráz poškodí jejich rozmnožovací orgány, některá zrna se vůbec nezaloží.
+          U australského města Horsham mohli vědci tento následek oddělit od rozdílů mezi ročníky. Na přelomu
+          října a listopadu 2016, během tamního jara, ochladili část kvetoucího porostu odrůdy Yitpi
+          v přenosných komorách. Na sousedních kontrolních parcelách stejná pšenice kvetla za přirozené
+          teploty, která v té době pod nulu neklesla. Každou variantu zopakovali čtyřikrát. Při zralosti
+          ručně sklidili rostliny z ploch o velikosti 0,24 m², vzorky usušili a zjistili počet a hmotnost zrn.{" "}
+          <SourceLink id="DOI_10_1111_jac_12319">(Nuttall a kol. 2019, průběh pokusu a sklizeň)</SourceLink>
+        </p>
+        <figure className="method-data-output method-data-output--compact">
+          <div className="method-data-output__table-wrap">
+            <table aria-describedby="psenice-podklady">
+              <caption>Pšenice u Horshamu v roce 2016. Tři varianty téhož polního pokusu</caption>
+              <thead>
+                <tr><th scope="col">Noci při kvetení</th><th scope="col">Počet zrn na m²</th><th scope="col">Výnos (kg/ha)</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Bez ochlazení</th><td>15 890</td><td>6 822</td></tr>
+                <tr><th scope="row">Jedna noc, minimum −2,2 °C</th><td>14 804</td><td>6 783</td></tr>
+                <tr><th scope="row">Dvě noci, minima −2,6 a −1,6 °C</th><td>9 586</td><td>4 679</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figcaption id="psenice-podklady">
+            Teploty jsou průměry nočních minim vzduchu v porostu ze čtyř opakování. V původních tabulkách
+            mají tyto tři skupiny označení Ambient, A1 a A6.{" "}
+            <SourceLink id="DOI_10_1111_jac_12319">(tabulka 3 pro teploty a tabulka 4 pro sklizeň)</SourceLink>
+          </figcaption>
+        </figure>
+        <p>
+          Po jediné noci s minimem −2,2 °C se výnos od kontroly průkazně nelišil. Po dvou nocích uvedených
+          na posledním řádku chybělo při sklizni 2 143 kilogramů zrna na hektar, tedy 31 % z kontrolních
+          6 822 kilogramů. Zrna, která se vyvinula, byla dokonce těžší. Na metr čtvereční jich však
+          v průměru připadlo o 6 304 méně. Při srovnání všech šesti způsobů ochlazení vědci zjistili, že pro
+          výnos byla vedle teploty důležitá také doba, po kterou kvetoucí klasy zůstaly v mrazu.{" "}
+          <SourceLink id="DOI_10_1111_jac_12319">(Nuttall a kol., tabulka 4 a obrázek 3)</SourceLink>
+        </p>
+        <p>
+          V západoaustralském Dale sledovali jiní výzkumníci na poli přirozený mráz. Za chladných nocí
+          přihřívali některé parcely, aby v nich vzduch mezi klasy zůstal nad nulou. U pšenice odrůdy
+          Wyalkatchem zaseté v polovině dubna 2019 vyšel v modelu ze tří opakování výnos 2,3 tuny na hektar
+          na chráněných parcelách a 0,8 tuny na nechráněných. Pšenice zasetá o měsíc později měla při
+          kvetení méně mrazivých nocí. U ní vyšly výnosy 5,0 a 4,5 tuny na hektar a rozdíl mezi chráněným
+          a nechráněným porostem byl v mezích kolísání pokusu. V obou termínech šlo o stejnou odrůdu.
+          Termín setí změnil, které noci ji zastihly v nejcitlivější části vývoje.{" "}
+          <SourceLink id="DOI_10_3390_genes13040578">(Leske a Biddulph 2022, obrázek 4 a tabulka 1)</SourceLink>
+        </p>
+
+        <h2 id="ochrana">Výnos chráněných sadů a vinic</h2>
+        <p>
+          Pokus, ve kterém část rostlin projde stejnou nocí pod ochranou, se dá udělat také v sadu nebo
+          ve vinici. Bianca Drepperová s kolegy vyhledala práce, které srovnávaly ochranné opatření
+          s rostlinami ponechanými bez ochrany. Do systematického přehledu zařadili 104 prací. Většina pokusů sledovala poškození
+          pupenů a květů. Některé skončily už ranním odečtem teploty. V datové příloze lze u 32 prací
+          dohledat číselný výnos jak u chráněných, tak u kontrolních rostlin. Při postřikování vodou během
+          mrazu přežívalo více květů a pěstitelé sklízeli vyšší úrodu. V obou ohledech patřilo
+          postřikování k nejúčinnějším ze srovnávaných postupů.
+          Pouze devět ze všech 104 prací však uvedlo, nakolik se výsledky mezi opakováními lišily.
+          Pro společný odhad, kolik úrody ochrana zachrání při konkrétním mrazu, tak podklady nestačily.{" "}
+          <SourceLink id="DOI_10_1186_s13750_022_00281_z">(Drepperová a kol. 2022, výběr studií a obrázky 6 a 10)</SourceLink>{" "}
+          <SourceLink id="DATA_Drepper_2022_Vynosy">(údaje z jednotlivých pokusů)</SourceLink>
+        </p>
+
+        <h2 id="raseni">Cukrovka a réva ve Francii</h2>
+        <p>
+          Na polích jižně od Paříže a v kraji Champagne zasáhly dubnové mrazy roku 2021 cukrovku krátce
+          poté, co vzešla. Zemědělci museli znovu osít asi 50 000 hektarů, přibližně osminu francouzské
+          plochy cukrovky. V dalších měsících řepě přály teploty i srážky. Celostátní výnos dosáhl
+          85,7 tuny na hektar, o 4 % víc než v průměru let 2016–2020. U cukrovky tak škodu po mrazu
+          dokládá už plocha, kterou bylo třeba přesít. Výnos při sklizni zahrnuje i řepu z nového výsevu.{" "}
+          <SourceLink id="DATA_Agreste_Cukrovka_2021">(Agreste, sklizeň cukrovky 2021, strana 1)</SourceLink>
+        </p>
+        <p>
+          Mezi 6. a 8. dubnem téhož roku mrzlo i na vinicích ve střední Francii. Réva tam po mimořádně
+          teplém březnu už vyrašila. Ovlivnilo oteplování pravděpodobnost, že mráz révu zastihne právě
+          v tomto období? Robert Vautard s kolegy srovnal měření se 172 simulacemi klimatu. Zkoumali
+          nejprve nejchladnější noc v pevném období od dubna do července. V klimatu bez oteplení lidskou
+          činností by stejně vzácná noc byla podle jejich odhadu asi o 1,2 °C chladnější, s rozmezím
+          0,75 až 1,7 °C.{" "}
+          <SourceLink id="DOI_10_5194_nhess_23_1045_2023">(Vautard a kol. 2023, obrázek 8)</SourceLink>
+        </p>
+        <p>
+          Potom počítali od zimního slunovratu, kolik tepla se nasčítalo ve dnech s průměrnou teplotou
+          nad 5 °C. Tím odhadli, kdy už mohla réva vyrašit, a nejnižší teplotu hledali až po dosažení
+          této hranice. V teplejším klimatu mohou rostliny stejné množství tepla nasbírat dříve, kdy ještě přicházejí
+          chladnější noci. Pravděpodobnost mrazu tak silného jako v roce 2021 po odhadnutém rašení byla
+          podle modelů oproti předprůmyslovému klimatu přibližně o polovinu vyšší. Zvýšení mohlo být podle
+          95% intervalu spolehlivosti mezi 10 a 110 %. Tento výsledek popisuje načasování a sílu mrazu.
+          K vyčíslení ztráty hroznů bychom ještě potřebovali vědět, kolik keřů tehdy opravdu vyrašilo,
+          jak je chlad zasáhl a kolik hroznů později přinesly.{" "}
+          <SourceLink id="DOI_10_5194_nhess_23_1045_2023">(výpočet začátku rašení a srovnání s předprůmyslovým klimatem)</SourceLink>
+        </p>
+        <details className="method-details">
+          <summary>Co omezuje srovnání sklizní a jak ověřit podklady</summary>
+          <p>
+            V české evidenci se u jablek rozlišuje plocha, ze které ústav získal hlášení, a celá plocha
+            v registru. V odrůdové tabulce za rok 2024 jde o 4 016,05 a 4 708,11 hektaru. Pro kontrolu
+            celostátního výnosu patří do jmenovatele druhé číslo. Výsledek se vztahuje k produkčním
+            sadům. Zahrádkář, který doma zváží svá jablka, měří další část české úrody.{" "}
+            <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(ÚKZÚZ, strana 2)</SourceLink>
+          </p>
+          <p>
+            Pro kontrolu počtu studií o výnosu otevřete v datové příloze přehledu list Data. Ponechte řádky
+            s číselnou hodnotou zároveň ve sloupcích <i>Yield Intervention</i> a <i>Yield Control Population</i>.
+            Těchto řádků je 248. Jedna práce může zkoušet více odrůd či zásahů, proto po započtení každého{" "}
+            <i>Article Id</i> pouze jednou zbývá 32 prací. Oba australské pokusy s pšenicí do tohoto
+            přehledu zaměřeného na ovoce a révu nevstupují.{" "}
+            <SourceLink id="DATA_Drepper_2022_Vynosy">(datová příloha 4)</SourceLink>
+          </p>
+          <p>
+            Ve francouzské studii znamená například den s průměrnou teplotou 9 °C příspěvek čtyř stupňodnů,
+            tedy čtyř stupňů nad zvolenou hranicí za jeden den. Autoři vyzkoušeli pro začátek sledování
+            mrazu součty 150, 250 a 350 stupňodnů, protože ani odrůdy révy neraší současně. Pozorování
+            ukazovala po odhadnutém začátku rašení výraznější zesílení mrazů než modely. Autoři proto
+            odhady z měření a modelů zveřejnili odděleně.{" "}
+            <SourceLink id="DOI_10_5194_nhess_23_1045_2023">(Vautard a kol., výpočet stupňodnů a obrázek 8)</SourceLink>
+          </p>
+        </details>
+
+        <h2 id="shrnuti">Shrnutí</h2>
+        <div className="method-conclusion">
+          <p>
+            Po mrazech v dubnu 2024 daly české produkční sady 36 040 tun jablek, přibližně třetinu ročního
+            průměru 113 882 tun z let 2019–2023. V době mrazů pozorovatelé viděli zničené květy a plůdky.
+            Na vinicích tehdy pomrzly mladé výhony. Réva dokázala vyrašit z náhradních pupenů a do květu
+            vstoupila později. U obou plodin tedy víme, kterou část rostliny chlad zasáhl. Celostátní sklizeň
+            navíc ovlivnila plocha výsadeb a další průběh sezóny.{" "}
+            <SourceLink id="WEB_CHMU_Mraz_Duben_2024">(pozorování ČHMÚ)</SourceLink>{" "}
+            <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(sklizeň jablek)</SourceLink>{" "}
+            <SourceLink id="WEB_MZE_Reva_Vinna_2025">(poškození révy a vinobraní)</SourceLink>
+          </p>
+          <p>
+            U kvetoucí pšenice mohou po mrazu chybět celá zrna. U Horshamu v roce 2016 sklidili po dvou
+            mrazivých nocích 4 679 kilogramů zrna z hektaru oproti 6 822 kilogramům na kontrolních parcelách.
+            Po jedné noci s minimem −2,2 °C zůstal výnos blízký kontrole. Také v západoaustralském
+            Dale utrpěla pšenice větší ztrátu při tom termínu setí, kdy její kvetení zasáhlo více mrazivých
+            nocí. U cukrovky měli francouzští pěstitelé po mrazech v dubnu 2021 ještě čas znovu zasít.
+            Přestože museli přesít asi osminu plochy, nakonec sklidili z hektaru o 4 % víc než
+            v průměru let 2016–2020.{" "}
+            <SourceLink id="DOI_10_1111_jac_12319">(polní pokus u Horshamu)</SourceLink>{" "}
+            <SourceLink id="DOI_10_3390_genes13040578">(dva termíny setí v Dale)</SourceLink>{" "}
+            <SourceLink id="DATA_Agreste_Cukrovka_2021">(francouzská evidence cukrovky)</SourceLink>
+          </p>
+          <p>
+            Pokud réva vyraší dříve, mohou ji ještě zasáhnout chladnější noci. Pro střední Francii
+            odhadli vědci, že mráz tak silný jako v dubnu 2021 přichází po vyrašení révy vlivem oteplování
+            přibližně o polovinu častěji než v předprůmyslovém klimatu. Odhadované zvýšení pravděpodobnosti
+            sahá od 10 do 110 %. K vyčíslení podílu oteplování na ztrátě české úrody by bylo třeba
+            porovnat skutečný průběh jara s tím, jak by proběhlo bez lidského oteplování. K tomu potřebujeme
+            pro stejné pozemky spojit místní teploty s dobou rašení či kvetení a s výnosem po mrazu.{" "}
+            <SourceLink id="DOI_10_5194_nhess_23_1045_2023">(Vautard a kol., mráz po rašení ve střední Francii)</SourceLink>
+          </p>
+        </div>
+      </div>
+    </article>
+  );
+}
