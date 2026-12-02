@@ -585,7 +585,9 @@ export function HeatWavesArticle() {
         </p>
         <p>
           Co během veder v červnu 2021 zaznamenaly nemocnice, ukazuje článek{" "}
-          <Link href="/dusledky/vedra-a-zdravi/">Vedra a návštěvy pohotovostí</Link>.
+          <Link href="/dusledky/vedra-a-zdravi/">Vedra a návštěvy pohotovostí</Link>. Jak se poznala srpnová
+          vedra roku 2015 v české evidenci zemřelých, ukazuje článek{" "}
+          <Link href="/dusledky/umrti-v-horkych-dnech/">Úmrtí v horkých dnech</Link>.
         </p>
 
         <h2>Prameny a data</h2>

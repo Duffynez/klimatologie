@@ -1965,6 +1965,7 @@ test("links each projection topic and consequence to observations, a mechanism a
       "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-ustrice", "ledni-medvedi-na-sousi"],
     },
   };
+  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
   const tileTargets = [];
@@ -1979,7 +1980,7 @@ test("links each projection topic and consequence to observations, a mechanism a
       const ids = tiles.map(([, attrs]) => {
         const id = attrs.match(/id="tema-([^"]+)"/)?.[1];
         assert.ok(id, groupId);
-        const href = id === "vedra-a-zdravi" ? "/dusledky/vedra-a-zdravi/" : `#${id}`;
+        const href = fullArticles.has(id) ? `/dusledky/${id}/` : `#${id}`;
         assert.ok(attrs.includes(`href="${href}"`), href);
         return id;
       });
@@ -1991,7 +1992,7 @@ test("links each projection topic and consequence to observations, a mechanism a
   const details = [...consequences.matchAll(/<article\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)];
   assert.equal(new Set(tileTargets).size, tileTargets.length);
   assert.deepEqual(details.map(([, id]) => id), tileTargets);
-  const studyIds = ["vedra-a-zdravi", "povoden-v-krnove", "permafrost-a-stavby", "snih-a-letni-prutoky", "hnizdeni-a-potrava", "ledni-medvedi-na-sousi"];
+  const studyIds = [...fullArticles, "povoden-v-krnove", "permafrost-a-stavby", "snih-a-letni-prutoky", "hnizdeni-a-potrava", "ledni-medvedi-na-sousi"];
   for (const [, id, detail] of details) {
     assert.ok(detail.includes(`href="#tema-${id}"`), "Missing return link for " + id);
     assert.match(detail, /<h2\b[^>]*>[^<?]+<\/h2><p>[^<]/, id);
@@ -2117,10 +2118,45 @@ test("publishes the heat and emergency visits article with checkable daily data 
   }
 });
 
+test("publishes the Czech heat mortality article and the daily counts behind its graph", async () => {
+  const path = "/dusledky/umrti-v-horkych-dnech/";
+  const assets = "/media/dusledky/umrti-v-horkych-dnech/srpen-2015";
+  const [html, csv, sources, sitemap] = await Promise.all([
+    readFile(new URL("dist/client" + path + "index.html", root), "utf8"),
+    readFile(new URL("dist/client" + assets + ".csv", root), "utf8"),
+    readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
+    readFile(new URL("public/sitemap.xml", root), "utf8"),
+  ]);
+  assert.ok(html.includes("<h1>Úmrtí v horkých dnech</h1>"));
+  assert.ok(html.includes('href="/dusledky/#tema-umrti-v-horkych-dnech"'));
+  assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body);
+  const headings = [...body.matchAll(/<h2 id="([^"]+)">/g)].map(match => match[1]);
+  assert.equal(headings[0], "srpen-v-cesku");
+  assert.equal(headings.at(-1), "shrnuti");
+  assert.deepEqual([...body.matchAll(/href="#([^"]+)"/g)].map(match => match[1]), headings);
+  for (const match of body.matchAll(/href="\/zdroje#([^"]+)"/g)) {
+    assert.ok(sources.includes('id="' + match[1] + '"'), match[1]);
+  }
+  for (const extension of [".png", ".csv", ".py"]) assert.ok(body.includes(assets + extension));
+  const [header, ...rows] = csv.trim().split(/\r?\n/);
+  assert.equal(header, "datum,zem_celkem");
+  const counts = rows.map((row, i) => {
+    const [day, value] = row.split(",");
+    assert.equal(day, "2015-08-" + String(i + 1).padStart(2, "0"));
+    return Number(value);
+  });
+  assert.equal(counts.length, 31);
+  assert.equal(counts[13], 385);
+  assert.equal(counts.slice(2, 15).reduce((sum, count) => sum + count, 0), 4351);
+});
+
 test("leaves local consequence fragments to the browser and other routes to the router", async () => {
   for (const [page, marker, fragments] of [
     ["/dusledky/", "tematicke-okruhy", ["#vedra-a-zdravi", "#tema-vedra-a-zdravi", ""]],
     ["/dusledky/vedra-a-zdravi/", "clanek-vedra-a-zdravi", ["#cesko", "#diagnozy", "#prehledove-studie", ""]],
+    ["/dusledky/umrti-v-horkych-dnech/", "clanek-umrti-v-horkych-dnech", ["#dve-vlny", "#podil-oteplovani", "#shrnuti", ""]],
   ]) {
     const html = await readFile(new URL("dist/client" + page + "index.html", root), "utf8");
     const beforeFirstHeading = html.slice(html.indexOf("<main>"), html.indexOf("<h1>"));

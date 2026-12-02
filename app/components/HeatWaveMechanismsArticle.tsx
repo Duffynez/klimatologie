@@ -267,7 +267,9 @@ export function HeatWaveMechanismsArticle() {
     <p>
       Na rozbor teplot v červnu 2021 navazuje článek{" "}
       <Link href="/dusledky/vedra-a-zdravi/">Vedra a návštěvy pohotovostí</Link>, který sleduje
-      zdravotní potíže zaznamenané během téže události.
+      zdravotní potíže zaznamenané během téže události. Odhad, kolik úmrtí v Praze lze
+      připsat oteplování způsobenému člověkem, rozebírá článek{" "}
+      <Link href="/dusledky/umrti-v-horkych-dnech/#podil-oteplovani">Úmrtí v horkých dnech</Link>.
     </p>
 
     <h2 id="prameny">Prameny, data a vlastní podklady</h2>

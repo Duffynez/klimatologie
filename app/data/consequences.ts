@@ -62,10 +62,18 @@ export const consequenceAreas: ConsequenceArea[] = [
           {
             id: "umrti-v-horkych-dnech",
             title: "Úmrtí v horkých dnech",
-            question: "Jak vědci odhadují, kolik úmrtí lze připsat horku?",
-            description: "Počet úmrtí v horkých dnech se porovnává s odhadem, kolik lidí by ve stejné populaci a ve stejných dnech zemřelo za mírnějšího počasí.",
+            articleHref: "/dusledky/umrti-v-horkych-dnech/",
+            description: "Od 3. do 15. srpna 2015 zemřelo v Česku 4 351 lidí. Z denních záznamů a měření teploty lze odhadnout, o kolik více lidí umíralo za veder.",
             observation: { href: "/pozorovani/vlny-veder/#hranice-a-trvani", label: "Podle čeho se pozná vlna veder" },
             mechanism: { href: "/mechanismy/mechanismy-vln-veder/#teplotni-posun", label: "Proč může přibýt horkých dnů za sebou" },
+            study: {
+              title: "Třináct srpnových dnů v Česku",
+              summary: "Během veder v roce 2015 byl denní počet úmrtí z přirozených příčin v průměru o 20,4 % vyšší, než vědci očekávali pro stejné dny bez vlny veder.",
+              sources: [
+                { id: "DATA_UZIS_Denni_Umrti", label: "Původní denní počty" },
+                { id: "DOI_10_3390_ijerph14121562", label: "Srovnání vln veder v Česku" },
+              ],
+            },
           },
         ],
       },
