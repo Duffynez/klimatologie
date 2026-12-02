@@ -86,8 +86,7 @@ export function PollenAnalysisArticle() {
           <figcaption>
             Skutečný pohled na pyl v preparátu. Vedle zaoblených zrn jsou
             viditelné i větší nepravidelné zbytky organické hmoty.
-            Fotografie ukazuje podobu mikroskopického rozboru, nepochází
-            z jezera použitého v příkladu. Diana Carriker, USGS, 2018.
+            Snímek pořídila Diana Carriker z USGS v roce 2018.
             Public domain, převzato beze změny.{" "}
             <SourceLink id="WEB_USGS_Pollen_Microscope">Původní snímek a podmínky použití</SourceLink>.
           </figcaption>
@@ -184,7 +183,8 @@ export function PollenAnalysisArticle() {
           ve stupních Celsia nebo roční úhrn srážek v milimetrech.
           Soubor LegacyClimate 1.0 takto a dalšími statistickými postupy
           zpracovává 2 594 pylových záznamů severní polokoule.
-          Jeho řady pokrývají posledních 30 000 let a některé sahají hlouběji.
+          Řady společně pokrývají posledních 30 000 let a některé sahají
+          dál do minulosti.
           Společné zpracování umožňuje porovnávat průběh klimatických změn
           mezi oblastmi.{" "}
           <SourceLink id="DOI_10_5194_essd_15_2235_2023">(Herzschuhová a kol. 2023, LegacyClimate 1.0)</SourceLink>
@@ -252,9 +252,9 @@ export function PollenAnalysisArticle() {
           proto neodpovídá přímo procentu plochy pokryté rostlinou.
           V souboru LegacyClimate měla metoda moderních obdob při kontrole
           na vynechávaných dnešních vzorcích souhrnnou chybu odhadu
-          červencové teploty, označovanou RMSEP, v průměru 1,90 °C. Tato míra popisuje rozdíly
-          mezi odhadem a známou teplotou, nikoli o zaručenou přesnost
-          každého starého vzorku.{" "}
+          červencové teploty, označovanou RMSEP, v průměru 1,90 °C.
+          Tato míra shrnuje odchylky od známých teplot u dnešních vzorků.
+          Přesnost jednotlivých odhadů ze starých vzorků se může lišit.{" "}
           <SourceLink id="DOI_10_5194_essd_15_2235_2023">(Herzschuhová a kol. 2023, ověření rekonstrukcí)</SourceLink>
         </p>
         <details className="article-details">
@@ -320,7 +320,9 @@ export function PollenAnalysisArticle() {
           Použijeme veřejný soubor 19 vzorků ze sedimentárního jádra PG1351.
           Pro souvislou ukázku vybíráme všech 11 vzorků mladšího úseku,
           datovaných od 144 460 do 117 460 let před rokem 1950.
-          Pracujeme se zveřejněnými procenty a převzatým modelem stáří.
+          Přebíráme zveřejněné podíly pylu i stáří vzorků, které v tabulce
+          vychází z modelu Nowaczyka a spoluautorů.{" "}
+          <SourceLink id="DOI_10_5194_cp_9_2413_2013">(Nowaczyk a kol. 2013, model stáří)</SourceLink>{" "}
           Jednotlivé počty zrn tento soubor neobsahuje.
           Opakujeme tedy vyhodnocení pylového složení, které následuje
           po laboratorním počítání.{" "}
@@ -356,9 +358,9 @@ export function PollenAnalysisArticle() {
           Ve starším vzorku dostáváme součtem 40,9 + 47,2 podíl 88,1 %.
           V mladším je to 2,9 + 0,0, tedy 2,9 %.
           Společné zastoupení trav a pelyňků se mezi těmito vzorky snížilo
-          o 85,2 procentního bodu. Současně výrazně přibylo pylu bříz
-          zakrslého typu a olší. Následující diagram ukazuje obě hodnoty
-          v kontextu všech 11 vzorků. Starší leží dole, mladší nahoře.
+          o 85,2 procentního bodu. Současně výrazně vzrostly podíly pylu
+          bříz zakrslého typu a olší. Diagram ukazuje tyto podíly
+          ve všech 11 vzorcích. Starší leží dole, mladší nahoře.
         </p>
         <figure className="article-figure article-figure--scroll-mobile">
           <div className="article-figure__scroll" tabIndex={0} role="region" aria-label="Pylový diagram, na úzké obrazovce lze posouvat vodorovně">

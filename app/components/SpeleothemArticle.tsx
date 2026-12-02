@@ -209,7 +209,8 @@ export function SpeleothemArticle() {
           Vznikne časová řada: na vodorovné ose grafu je doba vzniku vrstvy,
           na svislé její δ¹⁸O. Pro zvýraznění delších změn lze vedle
           jednotlivých měření zobrazit klouzavý průměr.
-          U Bu4 autoři použili 21 sousedních hodnot. Jejich součet vydělíme
+          Pro Bu4 studie uvádí klouzavý průměr z 21 měření.
+          V naší ukázce sečteme 21 sousedních hodnot, vydělíme součet
           číslem 21 a výsledek přiřadíme prostřednímu vzorku.
           Pak okno posuneme o jeden vzorek a výpočet zopakujeme.
           Vyhlazená křivka tak ukáže společný průběh několika sousedních
@@ -302,7 +303,8 @@ export function SpeleothemArticle() {
           stopové prvky a údaje o vzorcích a datování.
           Umožňuje porovnávat proměny vodního oběhu mezi oblastmi
           a zkoumat, nakolik je zachycují klimatické modely.{" "}
-          <SourceLink id="DOI_10_5194_essd_16_1933_2024">(Kaushalová a kol. 2024, SISALv3)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_essd_16_1933_2024">(Kaushalová a kol. 2024, popis databáze)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5287_ora_2nanwp4rk">(původní data SISALv3)</SourceLink>{" "}
           Obdobnou vazbu mezi růstem minerálního archivu a složením vody
           najdeme také u <Link href="/metody/koralova-sclerochronologie">korálových koster</Link>.
         </p>
@@ -312,9 +314,10 @@ export function SpeleothemArticle() {
           Výsledek ovlivňuje stáří vrstev, zachování kalcitu i místní cesta
           vody od srážek ke krápníku. Samotné δ¹⁸O proto neurčuje jednoznačně
           teplotu ani množství srážek. Opora metody spočívá také v přímém
-          porovnání dešťové a skapové vody. Baker a spoluautoři nalezli
-          u 163 skapových míst ve 39 jeskyních silný souběh jejich
-          izotopového složení. Rozdíly mezi oblastmi však ukazují,
+          porovnání srážek a skapové vody. Baker a spoluautoři srovnali
+          δ¹⁸O skapové vody na 163 místech ve 39 jeskyních s průměrem δ¹⁸O
+          srážek váženým jejich množstvím. Obě veličiny spolu silně souvisely.
+          Rozdíly mezi oblastmi ukazují,
           že klimatický význam je potřeba určovat pro dané místo.{" "}
           <SourceLink id="DOI_10_1038_s41467_019_11027_w">(Baker a kol. 2019)</SourceLink>
         </p>

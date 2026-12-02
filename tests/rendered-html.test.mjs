@@ -4598,7 +4598,7 @@ test("speleothems connect measured isotope values to a dated, reproducible 21-sa
   assert.match(body, /<h2>Shrnutí<\/h2><div class="method-conclusion"><p>/);
   assert.doesNotMatch(body, /katex-error|Potřebné informace/);
   assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/);
-  assert.match(html, /31\. října 2026/);
+  assert.match(html, /2\. prosince 2026/);
   assert.match(body, /−5,05 ‰/);
   assert.match(body, /přibližně 292 let/);
   assert.match(body, /již kalibrovanými hodnotami/);
@@ -4613,6 +4613,9 @@ test("speleothems connect measured isotope values to a dated, reproducible 21-sa
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing speleothem source " + id);
     assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    if (id === "DOI_10_3133_ofr01257") {
+      assert.ok(card.includes('href="https://pubs.usgs.gov/of/2001/of01-257/pdf/ofr01-257.pdf"'));
+    }
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
   }
@@ -4664,14 +4667,18 @@ test("pollen analysis publishes the complete method with linked open sources and
   assert.match(body, /Jednotlivé počty zrn tento soubor neobsahuje/);
   assert.doesNotMatch(body, /katex-error|Potřebné informace/);
   assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/);
-  assert.match(html, /28\. října 2026/);
+  assert.match(html, /2\. prosince 2026/);
   assert.ok(sediment.includes('href="/metody/pylova-analyza-a-mikrofosilie"'));
   const uncertainty = body.match(/<details\b[^>]*>([\s\S]*?)<\/details>/)?.[1];
   assert.ok(uncertainty.replace(/<[^>]*>/g, " ").trim().split(/\s+/).length <= 600);
   for (const id of new Set([...source.matchAll(/<SourceLink id="([^"]+)"/g)].map(m => m[1]))) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing pollen source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    if (id === "DOI_10_1594_PANGAEA_915749") {
+      assert.match(card, /href="https:\/\/doi\.pangaea\.de\/10\.1594\/PANGAEA\.915749\?format=textfile"[^>]*>Stáhnout původní data PG1351 \(TSV\)/);
+    } else {
+      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    }
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
   }

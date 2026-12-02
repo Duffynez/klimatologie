@@ -240,7 +240,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "pylova-analyza-a-mikrofosilie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Přírodní archivy" title="Pylová analýza a mikrofosilie" meta="28. října 2026">
+        <PageLead eyebrow="Metody / Přírodní archivy" title="Pylová analýza a mikrofosilie" meta="2. prosince 2026">
           <p>
             Jak z pylu uchovaného v jezerních vrstvách poznáváme minulou vegetaci a klima.
             Příprava vzorku, mikroskopický rozbor a vyhodnocení skutečných dat z Čukotky.
@@ -255,7 +255,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "krapniky-a-jeskynni-sedimenty") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Přírodní archivy" title="Krápníky a jeskynní sedimenty" meta="31. října 2026">
+        <PageLead eyebrow="Metody / Přírodní archivy" title="Krápníky a jeskynní sedimenty" meta="2. prosince 2026">
           <p>Jak vznikají vrstvy krápníku, jak určujeme jejich stáří a co jejich složení vypovídá o minulém prostředí. Postup a ověřitelný výpočet se skutečnými daty z Bunkerhöhle.</p>
         </PageLead>
         <SpeleothemArticle />
