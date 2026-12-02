@@ -5,7 +5,7 @@ import { SourceLink } from "../../components/SourceLink";
 
 export const metadata: Metadata = {
   title: "Vedra a návštěvy pohotovostí",
-  description: "Kolik návštěv kvůli horku zachytily pohotovosti na severozápadě USA v červnu 2021? Denní počty ze tří nemocnic v Seattlu lze porovnat s naměřenou teplotou.",
+  description: "Co za veder zaznamenaly české, francouzské a další urgentní příjmy? Denní údaje z Gaborone, Karáčí a Seattlu ukazují, jak se počítá nárůst návštěv.",
 };
 
 export default function HeatEmergencyVisitsPage() {
@@ -17,12 +17,12 @@ export default function HeatEmergencyVisitsPage() {
         meta={<time dateTime="2026-12-02">2. prosince 2026</time>}
       >
         <p>
-          V pondělí 28. června 2021 během vlny veder zaznamenaly pohotovosti ve čtyřech státech
-          na severozápadě USA <strong>1 038 návštěv kvůli horku</strong>. Stejná pracoviště
-          zaznamenala 28. června 2019 takových návštěv devět. Co se v nejteplejších dnech dělo
-          přímo v nemocnicích, zachycují podrobnější údaje ze Seattlu.{" "}
-          <SourceLink id="DOI_10_15585_mmwr_mm7029e1">(Schramm a kol. 2021)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1002_emp2_13098">(Wettstein a kol. 2024)</SourceLink>
+          Za veder přichází na nemocniční pohotovosti více lidí s přehřátím nebo dehydratací.
+          Celková návštěvnost přitom může zůstat téměř stejná. Ve Francii to ukázaly denní počty
+          ze 49 pohotovostí. Také v Česku hlásily některé urgentní příjmy během veder více pacientů,
+          zatímco jinde výraznější změnu nezaznamenali.{" "}
+          <SourceLink id="DOI_10_1186_1472_6947_9_14">(Josseran a kol. 2009)</SourceLink>{" "}
+          <SourceLink id="WEB_MZCR_Vedra_Urgentni_Prijmy_2026">(hlášení českých nemocnic, 2026)</SourceLink>
         </p>
       </PageLead>
       <HeatEmergencyVisitsArticle />

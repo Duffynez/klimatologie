@@ -535,7 +535,7 @@ export function HeatWavesArticle() {
           Původní studie použila <SourceLink id="WEB_Wyoming_Upper_Air_Archive">archiv University of Wyoming</SourceLink>.
         </p>
 
-        <h3>Česká republika</h3>
+        <h3 id="vedra-v-cesku">Česká republika</h3>
         <p>
           Souhrn ČHMÚ z června 2026 dovoluje číst pevnou hranici 30 °C přímo v počtu dnů. Průměr pro Českou
           republiku činil 5 tropických dnů za rok v období 1961–1990, přibližně 11 v letech 1991–2020 a více než 13 v

@@ -24,6 +24,10 @@ Rozlišíme tři otázky. Kolik případů se zaznamenalo během události? Koli
 
 ## 6. Co výsledek potvrzuje a kde má meze
 
+U obecně pojmenovaného důsledku prověříme původní práce z Česka, dalších částí Evropy a odlišných podmínek jinde ve světě. Jeden podrobně rozebraný případ ukáže, jak vznikl výsledek. Další nezávislé studie musí čtenáři umožnit posoudit, kde se vztah opakuje, kde má jinou velikost a kde se jej nepodařilo rozlišit. U každé vybrané práce uvedeme, co měřila, s čím to srovnala a jak dopadla. Země zastoupené v jedné práci se společnou metodou představují jedno mezinárodní srovnání.
+
+Český výsledek hledáme nejdříve pro stejný ukazatel. Pokud máme jen příbuzné měření, vysvětlíme jeho vztah k otázce a přiznáme mezeru. Zahraniční odhad nepřenášíme na českou populaci bez podkladu. Pokud důkazy postačují jen pro jedno místo nebo událost, vymezíme podle toho také titulek a závěr.
+
 Popíšeme konkrétní kontrolu a její výsledek. Může jít o jiný způsob měření, změnu definice případu nebo srovnání s jiným místem. Pokud dva rozbory čerpají ze stejných záznamů, uvedeme jejich překryv. Vysvětlíme, v čem se výsledky shodují, čím mohou vznikat rozdíly a kam až závěr sahá. Chybějící ověření pojmenujeme. Podstatná omezení a zveřejněné rozmezí odhadu patří k výsledku. Podrobnější rozbor nejistot se řídí [STYLE.md](STYLE.md).
 
 Závěr odpoví na původní otázku nejlépe doloženým výsledkem. Uvede také, která část vysvětlení zůstává otevřená, pokud je pro odpověď důležitá.

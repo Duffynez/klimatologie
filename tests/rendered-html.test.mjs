@@ -1983,13 +1983,21 @@ test("publishes the heat and emergency visits article with checkable daily data 
 
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  const rows = [...body.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>([^<]+)<\/td><td>(\d+)<\/td><\/tr>/g)]
+  const seattleTable = body.match(/<table aria-describedby="seattle-podklady">([\s\S]*?)<\/table>/)?.[1];
+  assert.ok(seattleTable);
+  const rows = [...seattleTable.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>([^<]+)<\/td><td>(\d+)<\/td><\/tr>/g)]
     .map(([, day, temperature, visits]) => [day, temperature, Number(visits)]);
   assert.deepEqual(rows, [
     ["5. června", "18,9", 12], ["6. června", "12,8", 12], ["7. června", "17,2", 9],
     ["26. června", "38,9", 20], ["27. června", "40,0", 29], ["28. června", "42,2", 64],
   ]);
+  const hospitalTable = body.match(/<table aria-describedby="dve-nemocnice-podklady">([\s\S]*?)<\/table>/)?.[1];
+  assert.ok(hospitalTable);
+  const means = [...hospitalTable.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>([^<]+)<\/td><td>([^<]+)<\/td><\/tr>/g)]
+    .map(([, city, other, hot]) => [city, other, hot]);
+  assert.deepEqual(means, [["Gaborone", "60,9", "68,7"], ["Karáčí", "157,6", "171,0"]]);
   for (const [href, anchor] of [
+    ["/pozorovani/vlny-veder/", "vedra-v-cesku"],
     ["/pozorovani/vlny-veder/", "severni-amerika-2021"],
     ["/mechanismy/mechanismy-vln-veder/", "predpoved-2021"],
   ]) {
@@ -2000,6 +2008,10 @@ test("publishes the heat and emergency visits article with checkable daily data 
   for (const id of [
     "DOI_10_15585_mmwr_mm7029e1", "DOI_10_1002_emp2_13098", "DATA_Wettstein_2024_Seattle_Supplement",
     "DATA_NOAA_Seattle_Tacoma_TMAX_2021_06", "WEB_NIOSH_Heat_Related_Illnesses", "DOI_10_1038_s41467_024_48280_7",
+    "WEB_MZCR_Vedra_Urgentni_Prijmy_2026", "DOI_10_1787_9119ebd1_en", "DOI_10_1093_ije_dyaf051",
+    "DOI_10_1186_1472_6947_9_14", "DOI_10_3390_ijerph17061957", "DOI_10_1371_journal_pone_0214242",
+    "DOI_10_7910_DVN_QHPZOX", "DOI_10_1038_s41467_026_73338_z", "DOI_10_1007_s10584_026_04247_9",
+    "DOI_10_1186_s12940_026_01289_5",
   ]) {
     assert.ok(body.includes('href="/zdroje#' + id + '"') && catalogue.includes('id="' + id + '"'), id);
   }

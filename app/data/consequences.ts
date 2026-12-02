@@ -47,9 +47,9 @@ export const consequenceAreas: ConsequenceArea[] = [
             id: "vedra-a-zdravi",
             title: "Vedra a návštěvy pohotovostí",
             articleHref: "/dusledky/vedra-a-zdravi/",
-            question: "Kolik návštěv kvůli horku zaznamenaly pohotovosti za veder v červnu 2021?",
-            description: "V záznamech pohotovostí vědci hledali potíže spojené s horkem podle důvodu návštěvy a diagnózy. Když stejný pacient přišel dvakrát, započítali dvě návštěvy.",
-            observation: { href: "/pozorovani/vlny-veder/#severni-amerika-2021", label: "Teploty při vlně veder v červnu 2021" },
+            question: "Jak se za veder mění návštěvnost pohotovostí v Česku a ve světě?",
+            description: "České a zahraniční studie počítají návštěvy při přehřátí i při jiných potížích. Z denních záznamů nemocnic v Gaborone, Karáčí a Seattlu si lze rozdíly ověřit.",
+            observation: { href: "/pozorovani/vlny-veder/#vedra-v-cesku", label: "Jak v Česku přibývá tropických dnů" },
             mechanism: { href: "/mechanismy/mechanismy-vln-veder/#predpoved-2021", label: "Jak oteplení zesílilo tuto vlnu veder" },
             study: {
               title: "Šest dnů na severozápadě USA",
