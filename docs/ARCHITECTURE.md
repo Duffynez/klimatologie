@@ -52,7 +52,7 @@ Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržovan�
 | `/projekce/` | `app/projekce/page.tsx` | `app/data/projections.ts`. Kategorie a dlaždice vykresluje stejná komponenta `TopicCatalog` jako u metod. |
 | `/projekce/uzemi/[scope]/` | `app/projekce/uzemi/[scope]/page.tsx` | Tři statické výběry podle území. Stejný rozcestník v `ProjectionDirectory` zachovává tematické skupiny a čísla dlaždic. |
 | `/projekce/[slug]/` | `app/projekce/[slug]/page.tsx` | Popis tématu nebo celý článek podle [PROJECTIONS.md](../PROJECTIONS.md) a jeho vazby na pozorování, mechanismus a zdroj projekce. |
-| `/dusledky/` | `app/dusledky/page.tsx` | Lokální pole témat přímo v souboru stránky. |
+| `/dusledky/` | `app/dusledky/page.tsx` | Tematické oblasti, otázky a příklady v `app/data/consequences.ts`. |
 | `/historie/` | `app/historie/page.tsx` | `app/data/history.ts` a zdroje podle ID. |
 | `/zdroje/` | `app/zdroje/page.tsx` | Spojené pole `sources` z `app/data/sources.ts`. |
 
@@ -111,7 +111,7 @@ Sníh na souši a mořský led mají samostatná témata. Původní adresa `/mec
 
 ### Projekce a důsledky
 
-Dlaždice projekce vede na vlastní stránku tématu. Její HTML `id` odpovídá slugu, takže původní odkazy na `/projekce/#slug` vedou přímo k příslušné dlaždici. Důsledky mají osnovu v `app/dusledky/page.tsx`.
+Dlaždice projekce vede na vlastní stránku tématu. Její HTML `id` odpovídá slugu, takže původní odkazy na `/projekce/#slug` vedou přímo k příslušné dlaždici. U důsledků otevírá odkaz `/dusledky/#id` příslušné téma na úvodní stránce. Výběr řídí CSS pomocí `:target`. Odkaz zpět míří na konkrétní dlaždici s kotvou `#tema-id`. Krátký skript se načte před spuštěním Vinextu a při změně kotvy ponechá navigaci prohlížeči. Tím zabrání opakovanému načítání téže stránky na GitHub Pages.
 
 ## 5. Článkové komponenty
 

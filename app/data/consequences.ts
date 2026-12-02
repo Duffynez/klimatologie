@@ -1,0 +1,271 @@
+type ArticleLink = { href: string; label: string };
+
+export type ConsequenceTopic = {
+  id: string;
+  title: string;
+  question: string;
+  description: string;
+  observation: ArticleLink;
+  mechanism: ArticleLink;
+  study?: {
+    title: string;
+    summary: string;
+    sources: { id: string; label: string }[];
+  };
+};
+
+type ConsequenceArea = {
+  id: string;
+  title: string;
+  groups: { id: string; title: string; topics: ConsequenceTopic[] }[];
+};
+
+const rainfall = {
+  href: "/pozorovani/srazky-a-privalove-srazky/#ukazatele",
+  label: "Jak se počítá množství srážek",
+};
+const rainDistribution = {
+  href: "/mechanismy/termodynamika-a-dynamika-srazek/#oblasti-a-obdobi",
+  label: "Jak počet deštivých dnů ovlivňuje celkové množství srážek",
+};
+const drySoilAndHeat = {
+  href: "/mechanismy/mechanismy-vln-veder/#energie-a-voda",
+  label: "Proč vysychání půdy zesiluje vedro",
+};
+
+export const consequenceAreas: ConsequenceArea[] = [
+  {
+    id: "zdravi-a-sidla",
+    title: "Zdraví a sídla",
+    groups: [
+      {
+        id: "lidske-zdravi",
+        title: "Lidské zdraví",
+        topics: [
+          {
+            id: "vedra-a-zdravi",
+            title: "Vedra a návštěvy pohotovostí",
+            question: "Kolik návštěv kvůli horku zaznamenaly pohotovosti za veder v červnu 2021?",
+            description: "V záznamech pohotovostí vědci hledali potíže spojené s horkem podle důvodu návštěvy a diagnózy. Když stejný pacient přišel dvakrát, započítali dvě návštěvy.",
+            observation: { href: "/pozorovani/vlny-veder/#severni-amerika-2021", label: "Teploty při vlně veder v červnu 2021" },
+            mechanism: { href: "/mechanismy/mechanismy-vln-veder/#predpoved-2021", label: "Jak oteplení zesílilo tuto vlnu veder" },
+            study: {
+              title: "Šest dnů na severozápadě USA",
+              summary: "Pohotovosti zapojené do sledování v Oregonu, Washingtonu, Idahu a na Aljašce zaznamenaly za květen a červen 2021 celkem 3 504 návštěv kvůli horku. Z toho 2 779 připadlo na 25. až 30. června, tedy přibližně čtyři pětiny.",
+              sources: [{ id: "DOI_10_15585_mmwr_mm7029e1", label: "Rozbor návštěv a graf denních počtů" }],
+            },
+          },
+          {
+            id: "umrti-v-horkych-dnech",
+            title: "Úmrtí v horkých dnech",
+            question: "Jak vědci odhadují, kolik úmrtí lze připsat horku?",
+            description: "Počet úmrtí v horkých dnech se porovnává s odhadem, kolik lidí by ve stejné populaci a ve stejných dnech zemřelo za mírnějšího počasí.",
+            observation: { href: "/pozorovani/vlny-veder/#hranice-a-trvani", label: "Podle čeho se pozná vlna veder" },
+            mechanism: { href: "/mechanismy/mechanismy-vln-veder/#teplotni-posun", label: "Proč může přibýt horkých dnů za sebou" },
+          },
+        ],
+      },
+      {
+        id: "povodne-a-zivot-na-pobrezi",
+        title: "Záplavy",
+        topics: [
+          {
+            id: "povoden-v-krnove",
+            title: "Rozliv povodně v Krnově",
+            question: "Kam v Krnově dosáhla řeka a jak se zjišťují škody na domech?",
+            description: "Mapa rozlivu ukazuje, které území řeka zaplavila. Rozsah škod v domech lze zjistit z prohlídek budov, dobu vystěhování ze záznamů o tom, kdy se obyvatelé mohli vrátit.",
+            observation: { href: "/pozorovani/srazky-a-privalove-srazky/#pozorovani", label: "Měření vydatných srážek" },
+            mechanism: { href: "/mechanismy/termodynamika-a-dynamika-srazek/#mechanismus", label: "Co určuje intenzitu deště" },
+            study: {
+              title: "Povodeň v září 2024",
+              summary: "Hladina Opavy vystoupila v Krnově na 595 cm nad nulou vodočtu. Odborníci zakreslili rozsah záplav podle údajů z terénu a snímků z letadel a družic. Samostatná modelová studie odhadla vliv oteplení na srážky v zasažené části střední Evropy.",
+              sources: [
+                { id: "WEB_CHMU_Krnov_Opava_271", label: "Vodočet v Krnově" },
+                { id: "DATA_VUV_Rozliv_Povodne_2024", label: "Mapa rozlivu" },
+                { id: "DOI_10_1038_s43247_024_01847_0", label: "Studie srážek při níži Boris" },
+              ],
+            },
+          },
+          {
+            id: "priliv-v-pobreznich-ulicich",
+            title: "Příliv v pobřežních ulicích",
+            question: "Jak často zaplaví příliv pobřežní ulici, když stoupá místní hladina moře?",
+            description: "U konkrétní ulice můžeme spočítat dny, kdy na ni moře dosáhlo i bez bouře. Záznamy o zaplavení se pak dají srovnat s výškou přílivu na místním vodočtu.",
+            observation: { href: "/pozorovani/gmsl/#pobrezni-mereni", label: "Měření výšky moře na pobřeží" },
+            mechanism: { href: "/mechanismy/bilance-globalni-hladiny-more/#mistni-hladina", label: "Proč se vzestup hladiny liší pobřeží od pobřeží" },
+          },
+        ],
+      },
+      {
+        id: "budovy-energie-a-doprava",
+        title: "Budovy a doprava",
+        topics: [
+          {
+            id: "vytapeni-a-chlazeni-domu",
+            title: "Vytápění a chlazení domů",
+            question: "Jak se mění spotřeba energie na zimní vytápění a letní chlazení?",
+            description: "Odečty spotřeby v jednom domě lze porovnat s venkovní teplotou v různých letech. Při srovnání záleží také na tom, jestli se dům mezitím zateplil nebo se změnil počet jeho obyvatel.",
+            observation: { href: "/pozorovani/gmst/#mereni-vzduchu", label: "Měření venkovní teploty na stanicích" },
+            mechanism: { href: "/mechanismy/mechanismy-vln-veder/#mechanismus", label: "Jak se mění síla a trvání letních veder" },
+          },
+          {
+            id: "nizka-voda-a-plavba-na-labi",
+            title: "Nízká voda a plavba na Labi",
+            question: "Při jak nízkém stavu vody na Labi musí lodě vézt méně nákladu?",
+            description: "Omezení závisí na hloubce plavební dráhy i na ponoru naložené lodi. Přepravní záznamy ukážou, kolik tun nákladu lodě při různých stavech vody skutečně vezly.",
+            observation: { href: "/pozorovani/snehova-pokryvka-a-permafrost/#zasoba-v-povodich", label: "Zimní zásoba vody v českých povodích" },
+            mechanism: rainDistribution,
+          },
+          {
+            id: "permafrost-a-stavby",
+            title: "Domy na rozmrzající půdě",
+            question: "Co se děje s domy a potrubím, když pod nimi rozmrzá půda?",
+            description: "Letecké snímky zachytí místa, kde terén poklesl. Záznamy o poruchách a zkušenosti obyvatel pomohou určit, které stavby a sítě byly zasaženy.",
+            observation: { href: "/pozorovani/snehova-pokryvka-a-permafrost/#snih-a-teplota-pudy", label: "Rozmrzání a sesedání půdy na Aljašce" },
+            mechanism: { href: "/mechanismy/prenos-tepla-do-pudy-a-tani-permafrostu/#jak-mechanismus-funguje", label: "Jak teplo proniká do zmrzlé půdy" },
+            study: {
+              title: "Domy a vodovod v aljašské obci Point Lay",
+              summary: "Na leteckých snímcích z let 1949, 1974 a 2019 vědci sledovali, kde v zastavěné části obce přibývaly propadliny po tání půdního ledu. Množství ledu v půdě zjišťovali z vrtů. Obyvatelé při rozhovorech popsali poškození domů a poruchy vodovodu a kanalizace.",
+              sources: [
+                { id: "DOI_10_1088_2752_664X_adf1ac", label: "Studie v Point Lay" },
+                { id: "DOI_10_18739_A2Z892H2J", label: "Data o změnách terénu" },
+              ],
+            },
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: "voda-a-zemedelstvi",
+    title: "Voda a zemědělství",
+    groups: [
+      {
+        id: "voda-v-ceske-krajine",
+        title: "Voda v české krajině",
+        topics: [
+          {
+            id: "snih-a-letni-prutoky",
+            title: "Zimní sníh a letní průtoky řek",
+            question: "Kolik vody teče v létě českými řekami po zimě chudé na sníh?",
+            description: "Dvěma podobně suchým létům mohou předcházet zimy s různým množstvím sněhu. Takové srovnání pomáhá rozlišit vliv zimních zásob vody a letního deště.",
+            observation: { href: "/pozorovani/snehova-pokryvka-a-permafrost/#zasoba-v-povodich", label: "Zásoba vody ve sněhu" },
+            mechanism: { href: "/mechanismy/vznik-a-zanik-snehove-pokryvky-na-sousi/#mechanismus", label: "Jak se mění zásoba sněhu a doba tání" },
+            study: {
+              title: "59 českých horských povodí",
+              summary: "Vědci pomocí modelu porovnali zásobu sněhu a průtoky v letech 1980 až 2014. Ve většině povodí vycházel letní průtok napájený podzemní vodou nejnižší v letech s malou zásobou sněhu a zároveň s nedostatkem letního deště.",
+              sources: [
+                { id: "DOI_10_5194_hess_24_3475_2020", label: "Studie českých povodí" },
+                { id: "DOI_10_5281_zenodo_3894699", label: "Výstupy modelu" },
+              ],
+            },
+          },
+          {
+            id: "sucho-a-voda-ve-studnich",
+            title: "Sucho a voda ve studních",
+            question: "Kdy se sucho projeví ve studních a jakou roli hrají odběry vody?",
+            description: "Hladina v mělké a hlubší studni může na nedostatek deště reagovat s různým zpožděním. K vysvětlení poklesu pomohou také údaje o čerpání v okolí.",
+            observation: rainfall,
+            mechanism: rainDistribution,
+          },
+        ],
+      },
+      {
+        id: "uroda-a-potraviny",
+        title: "Úroda",
+        topics: [
+          {
+            id: "jarni-mraz-v-sadech",
+            title: "Jarní mráz v kvetoucích sadech",
+            question: "Zvyšuje časnější kvetení riziko, že jarní mráz poškodí úrodu?",
+            description: "V jednom sadu můžeme porovnat, kdy stromy kvetly, ve kterých nocích mrzlo a kolik květů mráz poškodil. Při sklizni pak lze zjistit, jakou úrodu tyto stromy přinesly.",
+            observation: { href: "/pozorovani/fenologicke-posuny/#terenni-pozorovani", label: "Jak se zaznamenává doba kvetení" },
+            mechanism: { href: "/mechanismy/biologicke-mechanismy-fenologickych-zmen/#jak-mechanismus-funguje", label: "Co určuje, kdy se pupen otevře" },
+          },
+          {
+            id: "horko-sucho-a-vynos-psenice",
+            title: "Horko, sucho a výnos pšenice",
+            question: "Jak závisí výnos pšenice na tom, kdy přijde horko a sucho?",
+            description: "Horký týden může zastihnout jedno pole v květu a jiné při růstu zrna. K porovnání sklizně potřebujeme znát také odrůdu a množství vody v půdě.",
+            observation: { href: "/pozorovani/vlny-veder/#mereni-teploty", label: "Měření nejvyšších a nejnižších denních teplot" },
+            mechanism: drySoilAndHeat,
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: "ziva-priroda",
+    title: "Živá příroda",
+    groups: [
+      {
+        id: "lesy-a-volne-zijici-zivocichove",
+        title: "Na souši",
+        topics: [
+          {
+            id: "sucho-a-odumirani-smrku",
+            title: "Sucho a odumírání smrků",
+            question: "Proč při stejném suchu některé smrkové porosty odumřou a jiné přežijí?",
+            description: "U sousedních porostů lze porovnat podíl odumřelých stromů, vlhkost půdy, druhové složení lesa i míru napadení kůrovcem.",
+            observation: rainfall,
+            mechanism: drySoilAndHeat,
+          },
+          {
+            id: "hnizdeni-a-potrava",
+            title: "Hnízdění sýkor a dostupnost housenek",
+            question: "Kdy mají časně hnízdící sýkory výhodu?",
+            description: "Při dlouhodobém sledování hnízd lze zjistit, kolik potomků z časných a pozdních snůšek se do oblasti vrátí a samo tam zahnízdí.",
+            observation: { href: "/pozorovani/fenologicke-posuny/#pozorovani", label: "Posuny sezónních jevů u rostlin a ptáků" },
+            mechanism: { href: "/mechanismy/biologicke-mechanismy-fenologickych-zmen/#jak-mechanismus-funguje", label: "Jak prostředí mění načasování sezónních jevů" },
+            study: {
+              title: "Sýkory koňadry v nizozemském parku Hoge Veluwe",
+              summary: "Vědci sledovali hnízdění sýkor a množství housenek. Časné hnízdění přinášelo větší výhodu v letech, kdy housenek bylo nejvíc už před obdobím největší potřeby potravy mláďat. Výhodu posoudili podle počtu potomků, kteří později ve sledované populaci sami hnízdili.",
+              sources: [
+                { id: "DOI_10_1098_rspb_2021_1337", label: "Studie hnízdění a potravy" },
+                { id: "DOI_10_5061_dryad_f1vhhmgx6", label: "Data z Hoge Veluwe" },
+              ],
+            },
+          },
+        ],
+      },
+      {
+        id: "morsky-zivot",
+        title: "Moře a mořský led",
+        topics: [
+          {
+            id: "beleni-a-obnova-koralu",
+            title: "Bělení a obnova korálových útesů",
+            question: "Kdy se korálový útes po mořské vlně veder zotaví?",
+            description: "Na snímcích stejných míst pořízených s odstupem měsíců a let můžeme sledovat, které kolonie po vybělení přežily a kde znovu přibývá živých korálů.",
+            observation: { href: "/pozorovani/tepelny-obsah-oceanu/#mereni-profilu", label: "Měření teploty vody v různých hloubkách" },
+            mechanism: { href: "/mechanismy/pohlcovani-a-presun-tepla-oceanem/#pres-hladinu", label: "Jak oceán přijímá a ztrácí teplo na hladině" },
+          },
+          {
+            id: "okyselovani-more-a-ustrice",
+            title: "Okyselování moře a schránky ústřic",
+            question: "Jak okyselování mořské vody ovlivňuje tvorbu schránek mladých ústřic?",
+            description: "V pokusu s larvami ústřic lze při stejné teplotě sledovat růst první schránky ve vodě s různou koncentrací rozpuštěného oxidu uhličitého.",
+            observation: { href: "/pozorovani/acidifikace-oceanu/#casovy-zaznam", label: "Dlouhodobá měření kyselosti mořské vody" },
+            mechanism: { href: "/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie/#mechanismus", label: "Co se ve vodě mění s přibývajícím oxidem uhličitým" },
+          },
+          {
+            id: "ledni-medvedi-na-sousi",
+            title: "Lední medvědi na souši",
+            question: "Jak se mění hmotnost ledních medvědů, když nemohou lovit z mořského ledu?",
+            description: "U západního pobřeží Hudsonova zálivu tráví lední medvědi období bez mořského ledu převážně na souši, kde mají omezený přístup k tuleňům.",
+            observation: { href: "/pozorovani/ubytek-arktickeho-ledu/#pozorovani", label: "Úbytek arktického mořského ledu" },
+            mechanism: { href: "/mechanismy/vznik-tani-a-pohyb-morskeho-ledu/#jak-mechanismus-funguje", label: "Jak mořský led vzniká, taje a pohybuje se" },
+            study: {
+              title: "Vážení medvědů u Hudsonova zálivu",
+              summary: "V letech 2019 až 2022 vědci vážili medvědy na začátku a na konci přibližně třítýdenního sledování na souši. Hmotnost klesla u 19 z 20 sledovaných zvířat.",
+              sources: [
+                { id: "DOI_10_1038_s41467_023_44682_1", label: "Studie medvědů na souši" },
+                { id: "DATA_Pagano_2024_Polar_Bears", label: "Data ke grafům studie" },
+              ],
+            },
+          },
+        ],
+      },
+    ],
+  },
+];

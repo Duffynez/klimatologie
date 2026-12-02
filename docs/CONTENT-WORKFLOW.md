@@ -124,7 +124,7 @@ Při rozpracování tématu v článek postupujte podle [standardu pro projekce]
 
 Do pole `area` uveďte území, pro které platí výsledek. Celosvětové součty, průměry a mapy patří pod „Celý svět“. U regionální studie uveďte konkrétní oblast a při prvním použití ji přiřaďte v `scopeByArea` k výběru „Regiony světa“. Pro výsledek z českého území zvolte „Česko“. Dlaždice pak automaticky dostane také malý obrys českých hranic. Podkladem obrysu je [mapa státních hranic Natural Earth v měřítku 1 : 50 milionům](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/).
 
-Témata a příklady důsledků se upravují přímo v `app/dusledky/page.tsx`.
+Téma důsledků zařaďte do příslušné oblasti a skupiny v `app/data/consequences.ts`. Na dlaždici se zobrazí krátký název. Po otevření čtenář uvidí otázku, vysvětlení a odkazy na konkrétní pozorování a mechanismus. K doloženému příkladu připojte výsledek a zdroje z katalogu. Zveřejněná ID témat a skupin zachovejte kvůli přímým odkazům.
 
 ## 8. Citace v textu
 

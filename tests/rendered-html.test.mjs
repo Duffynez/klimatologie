@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import { readFile, readdir } from "node:fs/promises";
 import test from "node:test";
 import { stripTypeScriptTypes } from "node:module";
+import { runInNewContext } from "node:vm";
 
 test("thermal expansion connects laboratory controls to ocean measurements and reproducible density examples", async () => {
   const route = "/mechanismy/tepelna-roztaznost-morske-vody";
@@ -1896,38 +1897,57 @@ test("links each projection topic and consequence to observations, a mechanism a
   assert.doesNotMatch(projections + consequences, /chybějící zdroj/);
   assert.doesNotMatch(projections + consequences, /Obsah připravujeme/);
 
-  assert.match(consequences, /<div class="mechanism-catalog">/);
-  const groups = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
-  const studyIdsByGroup = {
-    "lidske-zdravi": ["vedra-a-zdravi"],
-    "voda-v-ceske-krajine": ["snih-a-letni-prutoky"],
-    "uroda-a-potraviny": [],
-    "povodne-a-zivot-na-pobrezi": ["povoden-v-krnove"],
-    "lesy-a-volne-zijici-zivocichove": ["hnizdeni-a-potrava"],
-    "morsky-zivot": ["ledni-medvedi-na-sousi"],
-    "budovy-energie-a-doprava": ["permafrost-a-stavby"],
+  const areasWithTopics = {
+    "zdravi-a-sidla": {
+      "lidske-zdravi": ["vedra-a-zdravi", "umrti-v-horkych-dnech"],
+      "povodne-a-zivot-na-pobrezi": ["povoden-v-krnove", "priliv-v-pobreznich-ulicich"],
+      "budovy-energie-a-doprava": ["vytapeni-a-chlazeni-domu", "nizka-voda-a-plavba-na-labi", "permafrost-a-stavby"],
+    },
+    "voda-a-zemedelstvi": {
+      "voda-v-ceske-krajine": ["snih-a-letni-prutoky", "sucho-a-voda-ve-studnich"],
+      "uroda-a-potraviny": ["jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice"],
+    },
+    "ziva-priroda": {
+      "lesy-a-volne-zijici-zivocichove": ["sucho-a-odumirani-smrku", "hnizdeni-a-potrava"],
+      "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-ustrice", "ledni-medvedi-na-sousi"],
+    },
   };
-  assert.deepEqual(groups.map(([, id]) => id), Object.keys(studyIdsByGroup));
-  for (const [, id, group] of groups) {
-    assert.ok(consequences.includes(`href="#${id}"`));
-    assert.ok(group.includes(`<h2 id="${id}">`));
-    assert.match(group, /<div class="mechanism-catalog__grid">/, id);
-    const questions = group.match(/<h3>[^<]+\?<\/h3>/g) ?? [];
-    const tiles = group.match(/<article class="mechanism-tile"><(?:a|div)\b[^>]*\bclass="mechanism-tile__content"[^>]*><h3>/g) ?? [];
-    assert.ok(questions.length >= 2, `Missing proposed questions in ${id}`);
-    assert.equal(tiles.length, questions.length, `Each question in ${id} needs its own catalogue tile`);
-    assert.ok(group.includes(`<span>${tiles.length}</span>`), `Incorrect topic count in ${id}`);
-    const studyIds = [...group.matchAll(/<article\b[^>]*id="([^"]+)"/g)].map(([, studyId]) => studyId);
-    assert.deepEqual(studyIds, studyIdsByGroup[id]);
-    const tileLinks = [...group.matchAll(/<a\b(?=[^>]*\bclass="mechanism-tile__content")[^>]*\bhref="#([^"]+)"/g)].map(([, target]) => target);
-    assert.deepEqual(tileLinks, studyIds);
+  const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
+  assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
+  const tileTargets = [];
+  for (const [, areaId, area] of consequenceSections) {
+    assert.ok(consequences.includes(`href="#${areaId}"`), areaId);
+    assert.ok(area.includes(`<h2 id="${areaId}"`), areaId);
+    const groups = [...area.matchAll(/<h3 id="([^"]+)">[^<]+<\/h3><ul\b[^>]*>([\s\S]*?)<\/ul>/g)];
+    assert.deepEqual(groups.map(([, id]) => id), Object.keys(areasWithTopics[areaId]));
+    for (const [, groupId, list] of groups) {
+      const tiles = [...list.matchAll(/<li><a\b([^>]*)>([^<]+)<span aria-hidden="true">→<\/span><\/a><\/li>/g)];
+      assert.equal(tiles.length, (list.match(/<li>/g) ?? []).length, "The whole tile must be one link");
+      const ids = tiles.map(([, attrs]) => {
+        const id = attrs.match(/href="#([^"]+)"/)?.[1];
+        assert.ok(id && attrs.includes(`id="tema-${id}"`), groupId);
+        return id;
+      });
+      assert.deepEqual(ids, areasWithTopics[areaId][groupId]);
+      tileTargets.push(...ids);
+    }
   }
 
-  const examples = [...consequences.matchAll(/<article\b[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)];
+  const details = [...consequences.matchAll(/<article\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)];
+  assert.equal(new Set(tileTargets).size, tileTargets.length);
+  assert.deepEqual(details.map(([, id]) => id), tileTargets);
+  const studyIds = ["vedra-a-zdravi", "povoden-v-krnove", "permafrost-a-stavby", "snih-a-letni-prutoky", "hnizdeni-a-potrava", "ledni-medvedi-na-sousi"];
+  for (const [, id, detail] of details) {
+    assert.ok(detail.includes(`href="#tema-${id}"`), "Missing return link for " + id);
+    assert.match(detail, /<h2\b[^>]*>[^<]+\?<\/h2><p>[^<]+<\/p>/, id);
+  }
   const targets = new Map();
-  for (const [id, html] of [...topics, ...examples.map(([, id, section]) => [id, section])]) {
-    const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map((match) => match[1]);
-    for (const section of ["/pozorovani/", "/mechanismy/", "/zdroje"]) {
+  const needsSource = new Set([...topics.map(([id]) => id), ...studyIds]);
+  for (const [id, html] of [...topics, ...details.map(([, id, detail]) => [id, detail])]) {
+    const hrefs = [...html.matchAll(/href="(\/[^"]+)"/g)].map((match) => match[1]);
+    const sections = ["/pozorovani/", "/mechanismy/"];
+    if (needsSource.has(id)) sections.push("/zdroje");
+    for (const section of sections) {
       assert.ok(hrefs.some((href) => href.startsWith(section)), `Missing ${section} link in ${id}`);
     }
     for (const href of hrefs) {
@@ -1942,6 +1962,33 @@ test("links each projection topic and consequence to observations, a mechanism a
   assert.match(header, /href: "\/dusledky", label: "Důsledky"/);
   assert.match(sitemap, /https:\/\/klimatologie\.eu\/projekce\//);
   assert.match(sitemap, /https:\/\/klimatologie\.eu\/dusledky\//);
+});
+
+test("leaves local consequence fragments to the browser and other routes to the router", async () => {
+  const html = await readFile(new URL("dist/client/dusledky/index.html", root), "utf8");
+  const beforeFirstHeading = html.slice(html.indexOf("<main>"), html.indexOf("<h1>"));
+  const guard = beforeFirstHeading.match(/<script>([\s\S]*?)<\/script>/)?.[1];
+  assert.ok(guard, "Fragment handling must be installed before the deferred router starts");
+  const location = new URL("https://klimatologie.eu/dusledky/");
+  const window = Object.assign(new EventTarget(), { location });
+  let directoryMounted = true;
+  const document = { getElementById: (id) => id === "tematicke-okruhy" && directoryMounted };
+  runInNewContext(guard, { window, location, document });
+  const routed = [];
+  window.addEventListener("popstate", () => routed.push(location.href));
+  for (const hash of ["#vedra-a-zdravi", "#tema-vedra-a-zdravi", ""]) {
+    location.hash = hash;
+    window.dispatchEvent(new Event("popstate"));
+  }
+  assert.deepEqual(routed, []);
+  for (const path of ["/pozorovani/", "/dusledky/?vyber=1"]) {
+    location.href = new URL(path, location).href;
+    window.dispatchEvent(new Event("popstate"));
+  }
+  directoryMounted = false;
+  location.href = "https://klimatologie.eu/dusledky/";
+  window.dispatchEvent(new Event("popstate"));
+  assert.deepEqual(routed.map((href) => href.replace(location.origin, "")), ["/pozorovani/", "/dusledky/?vyber=1", "/dusledky/"]);
 });
 
 test("publishes a complete, chronological history with traceable sources and stable anchors", async () => {
