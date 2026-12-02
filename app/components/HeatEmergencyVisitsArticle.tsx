@@ -43,6 +43,13 @@ export function HeatEmergencyVisitsArticle() {
           <SourceLink id="DOI_10_1787_9119ebd1_en">(Le Thi a kol. 2025, tabulky 3.1, 3.3 a 4.1)</SourceLink>
         </p>
         <p>
+          Kolik lidí se v Česku vůbec léčilo s přímými následky horka? Všeobecná zdravotní pojišťovna
+          v roce 2024 evidovala 1 665 pojištěnců léčených s diagnózou „Účinky horka a světla“.
+          U 66 z nich vykázala akutní hospitalizaci. V tabulce počítá lidi a zahrnuje i ošetření
+          v ordinacích. Kolik z těchto pacientů prošlo pohotovostí, z ní samostatně nevyčteme.{" "}
+          <SourceLink id="WEB_VZP_Ucinky_Horka_2025">(VZP ČR, počty léčených a hospitalizovaných)</SourceLink>
+        </p>
+        <p>
           Jinou část péče zachytil tým Tomáše Janoše. Spojil denní teploty s <strong>8 634 643
           výjezdy záchranky</strong> k pacientům v 76 okresech a v Praze v letech
           2010–2019. Nejmenší počet výjezdů vyšel v souhrnném modelu při průměrné denní teplotě
@@ -64,7 +71,41 @@ export function HeatEmergencyVisitsArticle() {
           <SourceLink id="WEB_NIOSH_Heat_Related_Illnesses">(NIOSH, přehled onemocnění z horka)</SourceLink>
         </p>
 
-        <h2 id="evropa">Ve Francii přibylo starších pacientů. Co ukázalo pět let v Londýně?</h2>
+        <h2 id="prehledove-studie">Co se opakuje napříč studiemi?</h2>
+        <p>
+          Za vedra přibývá návštěv kvůli přehřátí. Pro nemocnici je ale důležitá ještě druhá otázka.
+          Přijde celkem více lidí, když započítá všechny důvody návštěvy? Wendy Jingyi Wu a její
+          kolegové hledali v šesti odborných databázích práce vydané anglicky od roku 2000 do srpna
+          2021. Vybrali 31 studií o dospělých na pohotovostech.
+          V 18 pracích našli za veder nárůst návštěvnosti. V pěti se rozdíl v celkovém počtu nepodařilo
+          spolehlivě rozlišit, přesto v nich přibylo pacientů v některých věkových skupinách nebo
+          s určitými diagnózami. Zbývajících osm prací dny veder s ostatními dny takto nesrovnalo.{" "}
+          <SourceLink id="DOI_10_1111_1742_6723_14317">(Wu a kol. 2023, oddíl o návštěvách pohotovostí)</SourceLink>
+        </p>
+        <p>
+          Ali PoshtMashhadi a jeho kolegové v přehledu výzkumu z let 2012–2024 našli 42 prací
+          o teplotě a neodkladné péči. Z nich 22 zkoumalo vlny veder. Přehled zahrnuje i práce
+          o výjezdech záchranek, chladném počasí nebo běžném kolísání teploty. Za horkého počasí
+          přibývali na pohotovostech také pacienti s úrazy nebo se zhoršením chronických nemocí.
+          Část autorů počítala návštěvy během několikadenních veder,
+          jiní odhadovali změnu na každý stupeň oteplení. Příkladem druhého postupu je Verona,
+          jejíž denní záznamy si níže můžeme sami přepočítat.{" "}
+          <SourceLink id="DOI_10_1016_j_scitotenv_2025_178869">(PoshtMashhadi a kol. 2025, oddíly 3.3 a 3.4)</SourceLink>
+        </p>
+        <h3 id="starsi-pacienti">Jak velký rozdíl vyšel u starších lidí?</h3>
+        <p>
+          Tým Antonia Pinta shromáždil 55 prací o využívání zdravotní péče lidmi od 60 let se
+          zvýšenou zranitelností. Pro pohotovosti uvádí samostatný výpočet z 12 prací. Autoři
+          statisticky spojili poměry, které jednotlivé týmy odhadly pro návštěvu za vlny veder
+          vůči srovnávacím dnům. Jednička by znamenala stejnou pravděpodobnost návštěvy v obou
+          obdobích. Společný odhad vyšel <strong>1,09</strong> (95% interval spolehlivosti
+          1,06 až 1,13). Studie se však značně lišily ve výběru pacientů, diagnóz i v tom,
+          jaké počasí už označily za vlnu veder. Rozmezí 1,06 až 1,13 vyjadřuje přesnost
+          společného odhadu. Rozptyl mezi jednotlivými místy byl větší.{" "}
+          <SourceLink id="DOI_10_3390_diseases14050176">(Pinto a kol. 2026, obrázek 5 a tabulka 3)</SourceLink>
+        </p>
+
+        <h2 id="evropa">Jak se vedra projevila na evropských pohotovostech?</h2>
         <p>
           Loïc Josseran a jeho kolegové porovnali 18 dnů v červenci 2006, kdy alespoň v části
           Francie platila výstraha před vedrem, se 74 ostatními dny téhož léta. Na 49 pohotovostech
@@ -82,6 +123,63 @@ export function HeatEmergencyVisitsArticle() {
           (95% interval spolehlivosti 0,8 až 1,4 %). Delší řada tak zachytila i malou změnu
           celkové návštěvnosti, kterou je během jediné vlny veder těžší rozeznat.{" "}
           <SourceLink id="DOI_10_3390_ijerph17061957">(Corcuera Hotz a Hajat 2020, tabulka 2)</SourceLink>
+        </p>
+        <h3 id="verona-a-palma">Pocitová teplota ve Veroně a několikadenní vedro na Mallorce</h3>
+        <p>
+          Ve fakultní nemocnici ve Veroně zveřejnil tým Laury Ghirardi denní počty návštěv
+          místních obyvatel za dvě teplé sezony v letech 2011 a 2012. Z teploty vzduchu a jeho
+          vlhkosti vypočítal pocitovou teplotu a zprůměroval ji za den návštěvy a tři předchozí
+          dny. Hranice, nad níž celková návštěvnost rostla strměji, vyšla pro tento čtyřdenní
+          průměr na 28,6 °C. Nad ní připadlo na každý další stupeň o 3,75 % více návštěv
+          (autoři uvádějí 90% interval 3,01 až 4,49 %). Při výpočtu zohlednili také den v týdnu,
+          měsíc a znečištění vzduchu prachem.{" "}
+          <SourceLink id="DOI_10_1371_journal_pone_0141054">(Ghirardi a kol. 2015, obrázek 1 a tabulka 1)</SourceLink>
+        </p>
+        <p>
+          Rozdíl je vidět i v původních datech. V souboru S1 jsou pro každý den tři řádky,
+          po jednom pro každou věkovou skupinu. Sečteme-li návštěvy ve sloupci „visits“, dostaneme
+          za 75 dnů nad hranicí 28,6 °C celkem 12 082 návštěv, tedy <strong>161,1 návštěvy
+          denně</strong>. Za zbývajících 173 dnů vychází 24 990 návštěv, tedy <strong>144,5
+          denně</strong>. K rozdělení dnů slouží sloupec „tempapp_l03“. Tento prostý průměr
+          srovnává dvě skupiny dnů. Odhad 3,75 % výše odpovídá změně při oteplení o jeden stupeň.{" "}
+          <SourceLink id="DOI_10_1371_journal_pone_0141054_s002">(denní data z Verony, příloha S1)</SourceLink>
+        </p>
+        <p>
+          V nemocnici Son Espases v Palmě na Mallorce porovnali pohotovost a intenzivní péči
+          v letech 2016–2021. Za vlnu veder považovali alespoň dva dny po sobě s maximem
+          nejméně 35 °C. Ke dnům veder připočetli i následující týden, aby zachytili opožděné
+          potíže. Proti ostatním dnům vyšlo o 12 % více návštěv pohotovosti (95% interval
+          7 až 18 %). U přijetí na intenzivní péči se průkazná změna neukázala. Odhad odpovídal
+          poklesu o 2 %, ale interval sahal od poklesu o 17 % po nárůst o 14 %.{" "}
+          <SourceLink id="DOI_10_1007_s00420_024_02082_y">(Bujosa Mateu a kol. 2024, tabulka 3)</SourceLink>
+        </p>
+
+        <h2 id="deti">Kdy po horkém dni přicházejí na pohotovost děti?</h2>
+        <p>
+          Při hledání odpovědi záleží i na tom, kolik dní po vedru nemocnice sleduje. Přehled
+          Laury Schapiro a jejích kolegů zahrnuje 113 publikací o vlivu horka na zdraví dětí.
+          Z nich se 22 věnuje návštěvám pohotovostí nebo přijetím do nemocnice. Osm pochází
+          z Austrálie a sedm z USA. Dvě z prací, o něž přehled opírá závěr o pohotovostech,
+          umožňují sledovat děti až týden po horkém dni.{" "}
+          <SourceLink id="DOI_10_1016_j_joclim_2024_100335">(Schapiro a kol. 2024, oddíl 3.2.2)</SourceLink>
+        </p>
+        <p>
+          Ve dvou nemocnicích v kanadském městě London zaznamenali od června do srpna v letech
+          2002–2019 celkem 95 454 dětských návštěv. Místní maximum 33,1 °C patřilo
+          k nejteplejšímu procentu letních dnů. Ve srovnání s maximem 21 °C byl odhadovaný
+          počet návštěv při započtení odezvy až do sedmého dne o 22 % vyšší
+          (95% interval 12 až 32 %). Nejzřetelněji se zvýšení projevilo druhý až pátý den po horku.{" "}
+          <SourceLink id="DOI_10_1093_pch_pxaa096">(Wilk a kol. 2021, obrázek 1)</SourceLink>
+        </p>
+        <p>
+          V USA spojil tým Aarona Bernsteina 3,8 milionu návštěv ze 47 dětských nemocnic
+          od května do září let 2016–2018. Pro každou nemocnici porovnal denní maximum na hranici
+          nejteplejších pěti procent místních dnů s teplotou, při níž model odhadoval nejnižší
+          návštěvnost. Při započtení následků až do sedmého dne vyšlo u všech důvodů návštěvy
+          zvýšení o 17 % (95% interval 12 až 21 %). U potíží z horka včetně dehydratace a poruch
+          hospodaření se solemi činilo 83 % (31 až 157 %). I v týchž nemocnicích tedy záleží
+          na tom, s jakými potížemi děti přišly.{" "}
+          <SourceLink id="DOI_10_1289_EHP8083">(Bernstein a kol. 2022, obrázek 2)</SourceLink>
         </p>
 
         <h2 id="gaborone-a-karaci">Kolik lidí přišlo po prudkém oteplení v Gaborone a v Karáčí?</h2>
@@ -126,8 +224,18 @@ export function HeatEmergencyVisitsArticle() {
           Jde o prosté denní průměry. Svou roli mohl hrát také den v týdnu a dvě městské nemocnice
           zachycují jen část obyvatel svých zemí.
         </p>
+        <h3 id="cina-a-dalsi-zeme">Liší se výsledek i mezi oblastmi jedné země?</h3>
         <p>
-          Mnohem širší území prozkoumal Wenhua Yu se spoluautory. Ve více než 100 milionech letních návštěv
+          V Číně sestavil tým Yu Wang denní součty ze 631 782 návštěv na 18 místech během čtyř
+          letních období od roku 2014 do roku 2017. Při zvýšení průměrné denní teploty o 1 °C
+          vyšlo v souhrnu o 1,07 % více návštěv (95% interval 0,46 až 1,67 %). Stejným postupem
+          vyšel na jihu nárůst o 1,96 % (0,92 až 3,02 %) a na severu o 0,55 %
+          (od poklesu o 0,64 % po nárůst o 1,76 %). V severních oblastech tedy data připouštějí
+          i téměř stejnou návštěvnost při obou teplotách.{" "}
+          <SourceLink id="DOI_10_1016_j_envint_2020_105486">(Wang a kol. 2020, tabulky 1 až 3)</SourceLink>
+        </p>
+        <p>
+          Wenhua Yu se spoluautory porovnal také různé země. Ve více než 100 milionech letních návštěv
           z let 2000–2019 porovnali počasí v den návštěvy s počasím ve stejné dny v týdnu téhož měsíce a roku.
           Ve všech pěti sledovaných oblastech rostla za velmi horkých dnů šance na návštěvu.
           Soubor zahrnoval brazilské regiony, část Kanady, Nový Jižní Wales v Austrálii,
@@ -136,6 +244,25 @@ export function HeatEmergencyVisitsArticle() {
           V Novém Jižním Walesu ve druhé části sledovaného období zeslábla, v brazilských
           regionech naopak zesílila.{" "}
           <SourceLink id="DOI_10_1038_s41467_026_73338_z">(Yu a kol. 2026, obrázky 3 až 5)</SourceLink>
+        </p>
+
+        <h2 id="singapur-a-chile">Koho zachytí záznamy o přímých účincích horka?</h2>
+        <p>
+          V Singapore General Hospital prošli lékaři záznamy své pohotovosti z let 2008–2020
+          a vybrali pacienty s diagnózou, jako je vyčerpání z horka, mdloba z horka nebo úpal.
+          Mezi více než 1,8 milionu záznamů našli 426 takových případů. Polovině pacientů
+          bylo nejvýše 32 let. Ze 19 dnů, kdy
+          s potížemi z horka přišli alespoň čtyři lidé, připadlo 12 na singapurský maraton
+          nebo doprovodné závody.{" "}
+          <SourceLink id="DOI_10_1177_20101058241232182">(Okada a kol. 2024, výsledky a obrázek 2)</SourceLink>
+        </p>
+        <p>
+          V Chile sleduje ministerstvo zdravotnictví ošetření spojená s vystavením horku v síti
+          pohotovostí po celé zemi. Uprostřed jihoamerického léta vykázala síť 2. ledna 2026
+          celkem 35 takových ošetření, druhý den 78 a třetí den 53. Každý bod v denním grafu
+          představuje skutečně vykázaná ošetření. K odhadu, kolik návštěv navíc přineslo počasí,
+          bychom potřebovali znát také očekávaný počet za srovnatelných chladnějších dnů.{" "}
+          <SourceLink id="WEB_MINSAL_Chile_Urgencias_Calor_2026">(chilské ministerstvo zdravotnictví, denní graf na straně 5)</SourceLink>
         </p>
 
         <h2 id="ctyri-staty">Proč na severozápadě USA napočítali za stejný den 1 090 i 1 038 návštěv?</h2>
@@ -237,6 +364,19 @@ export function HeatEmergencyVisitsArticle() {
         <details className="method-details">
           <summary>Jak zopakovat přepočet a kde má srovnání meze?</summary>
           <p>
+            Některé původní práce čteme v několika přehledech. Například kalifornskou vlnu veder
+            z roku 2006, kterou zkoumal tým Kim Knowlton, uvádějí ve svých tabulkách Wu i Pinto.
+            Dětský přehled výslovně vychází z obou zde popsaných studií z Kanady a USA.
+            Počty prací z těchto přehledů proto nelze sčítat jako nezávislá pozorování.
+            V metaanalýze starších pacientů navíc autoři kombinovali poměry rizik, četností i šancí.
+            Odhady se mezi studiemi lišily víc, než by vysvětlila samotná náhodná nepřesnost
+            (ukazatel různorodosti I² = 94,4 %). Autoři také upozorňují, že studie s určitými
+            výsledky mohly mít větší šanci na zveřejnění.{" "}
+            <SourceLink id="DOI_10_1111_1742_6723_14317">(Wu, tabulka 3)</SourceLink>{" "}
+            <SourceLink id="DOI_10_3390_diseases14050176">(Pinto, tabulka 3 a obrázek 5)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1016_j_joclim_2024_100335">(Schapiro, odkazy 26 a 27)</SourceLink>
+          </p>
+          <p>
             V souboru z Harvard Dataverse vyberte ve sloupci „hospital“ kód „marina“ pro Gaborone
             nebo „aku“ pro Karáčí. Ponechte řádky s číslem ve sloupcích „attendences“ (počet
             návštěv) i „EHIaccl“ (teplotní rozdíl). V každé nemocnici oddělte hodnoty „EHIaccl“
@@ -266,11 +406,12 @@ export function HeatEmergencyVisitsArticle() {
 
         <div className="method-conclusion">
           <p>
-            Při vedrech přibývá lidí ošetřených s potížemi z horka i tam, kde se celkový počet
-            návštěv změní málo. Česká hlášení, dlouhé evropské řady i denní záznamy jednotlivých
-            nemocnic zachycují různé části tohoto děje. Pro odhad, kolika návštěvám by se předešlo
-            bez lidského oteplování, už v některých regionech existují výpočty. Pro českého
-            pacienta ani českou nemocnici nelze tuto část určit pouhým převzetím zahraničního procenta.
+            Ve vedru přibývá ošetření kvůli přehřátí a dehydrataci. Zda to poznáme i v celkové
+            návštěvnosti pohotovosti, záleží na tom, kdo na ni chodí, jak silné vedro přišlo
+            a kolik dnů po něm sledujeme. Ve francouzských datech změna vynikla u lidí od 75 let,
+            v kanadských dětských nemocnicích až s odstupem několika dní. Pro Česko známe odhad
+            návštěv s vybranými diagnózami. Podíl českých návštěv, který už lze připsat lidskému
+            oteplování, z těchto údajů zatím určit neumíme.
           </p>
         </div>
       </div>

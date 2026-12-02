@@ -1996,6 +1996,14 @@ test("publishes the heat and emergency visits article with checkable daily data 
   const means = [...hospitalTable.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>([^<]+)<\/td><td>([^<]+)<\/td><\/tr>/g)]
     .map(([, city, other, hot]) => [city, other, hot]);
   assert.deepEqual(means, [["Gaborone", "60,9", "68,7"], ["Karáčí", "157,6", "171,0"]]);
+  const summaries = body.slice(body.indexOf('id="prehledove-studie"'), body.indexOf('id="evropa"'));
+  for (const id of ["DOI_10_1111_1742_6723_14317", "DOI_10_1016_j_scitotenv_2025_178869", "DOI_10_3390_diseases14050176"]) {
+    assert.ok(summaries.includes('href="/zdroje#' + id + '"'), id);
+  }
+  const pediatric = body.slice(body.indexOf('id="deti"'), body.indexOf('id="gaborone-a-karaci"'));
+  for (const id of ["DOI_10_1016_j_joclim_2024_100335", "DOI_10_1093_pch_pxaa096", "DOI_10_1289_EHP8083"]) {
+    assert.ok(pediatric.includes('href="/zdroje#' + id + '"'), id);
+  }
   for (const [href, anchor] of [
     ["/pozorovani/vlny-veder/", "vedra-v-cesku"],
     ["/pozorovani/vlny-veder/", "severni-amerika-2021"],
@@ -2011,7 +2019,11 @@ test("publishes the heat and emergency visits article with checkable daily data 
     "WEB_MZCR_Vedra_Urgentni_Prijmy_2026", "DOI_10_1787_9119ebd1_en", "DOI_10_1093_ije_dyaf051",
     "DOI_10_1186_1472_6947_9_14", "DOI_10_3390_ijerph17061957", "DOI_10_1371_journal_pone_0214242",
     "DOI_10_7910_DVN_QHPZOX", "DOI_10_1038_s41467_026_73338_z", "DOI_10_1007_s10584_026_04247_9",
-    "DOI_10_1186_s12940_026_01289_5",
+    "DOI_10_1186_s12940_026_01289_5", "WEB_VZP_Ucinky_Horka_2025", "DOI_10_1371_journal_pone_0141054",
+    "DOI_10_1371_journal_pone_0141054_s002", "DOI_10_1007_s00420_024_02082_y", "DOI_10_1016_j_envint_2020_105486",
+    "DOI_10_1177_20101058241232182", "WEB_MINSAL_Chile_Urgencias_Calor_2026", "DOI_10_1111_1742_6723_14317",
+    "DOI_10_1016_j_scitotenv_2025_178869", "DOI_10_3390_diseases14050176", "DOI_10_1016_j_joclim_2024_100335",
+    "DOI_10_1093_pch_pxaa096", "DOI_10_1289_EHP8083",
   ]) {
     assert.ok(body.includes('href="/zdroje#' + id + '"') && catalogue.includes('id="' + id + '"'), id);
   }

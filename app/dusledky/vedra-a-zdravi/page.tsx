@@ -5,7 +5,7 @@ import { SourceLink } from "../../components/SourceLink";
 
 export const metadata: Metadata = {
   title: "Vedra a návštěvy pohotovostí",
-  description: "Co za veder zaznamenaly české, francouzské a další urgentní příjmy? Denní údaje z Gaborone, Karáčí a Seattlu ukazují, jak se počítá nárůst návštěv.",
+  description: "Jak vedro mění návštěvnost pohotovostí? Česká data, čtyři přehledy výzkumu a denní záznamy nemocnic ukazují rozdíly mezi věkovými skupinami i diagnózami.",
 };
 
 export default function HeatEmergencyVisitsPage() {
@@ -18,10 +18,10 @@ export default function HeatEmergencyVisitsPage() {
       >
         <p>
           Za veder přichází na nemocniční pohotovosti více lidí s přehřátím nebo dehydratací.
-          Celková návštěvnost přitom může zůstat téměř stejná. Ve Francii to ukázaly denní počty
-          ze 49 pohotovostí. Také v Česku hlásily některé urgentní příjmy během veder více pacientů,
-          zatímco jinde výraznější změnu nezaznamenali.{" "}
-          <SourceLink id="DOI_10_1186_1472_6947_9_14">(Josseran a kol. 2009)</SourceLink>{" "}
+          Celková návštěvnost přitom může zůstat téměř stejná. Přehled 31 studií o dospělých
+          ukazuje, že změnu někdy poznáme až po rozdělení pacientů podle věku nebo důvodu návštěvy.
+          Také české urgentní příjmy hlásily během stejných veder různou zkušenost.{" "}
+          <SourceLink id="DOI_10_1111_1742_6723_14317">(Wu a kol. 2023)</SourceLink>{" "}
           <SourceLink id="WEB_MZCR_Vedra_Urgentni_Prijmy_2026">(hlášení českých nemocnic, 2026)</SourceLink>
         </p>
       </PageLead>
