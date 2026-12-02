@@ -492,9 +492,8 @@ const rawArticleSources: Source[] = [
     author: "Thibaut Champagnol, Service de la statistique et de la prospective", year: 2022,
     publication: "Agreste, Synthèses conjoncturelles č. 391. První strana uvádí plochu přesetou po mrazech, sklizené množství cukrovky a výnos na hektar.",
     type: "Zemědělská statistika", category: "organization",
-    externalUrl: "https://agreste.agriculture.gouv.fr/agreste-web/disaron/SynGcu22391/detail/",
-    openAccessUrl: "https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/SynGcu22391/consyn391202205_Bettrave.pdf",
-    openAccessLinkLabel: "Otevřít zprávu o sklizni (PDF)",
+    externalUrl: "https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/SynGcu22391/consyn391202205_Bettrave.pdf",
+    externalLinkLabel: "Otevřít zprávu o sklizni (PDF)",
     availability: "open-access", topics: ["důsledky", "jarní mráz", "úroda", "cukrovka", "Francie"],
   },
   {
