@@ -2047,7 +2047,7 @@ test("publishes the heat and emergency visits article with checkable daily data 
   const headings = [...body.matchAll(/<h[23] id="([^"]+)">([^<]+)<\/h[23]>/g)].map(([, id, title]) => [id, title]);
   assert.equal(headings[0][0], "cesko");
   assert.deepEqual(sections, headings.filter(([id]) => listed.has(id)), "Contents must follow the article and use its headings");
-  for (const id of ["cesko", "diagnozy", "ledvinova-kolika", "bez-domova", "prehledove-studie", "podil-otepleni"]) assert.ok(listed.has(id), id);
+  for (const id of ["cesko", "diagnozy", "ledvinova-kolika", "bez-domova", "prehledove-studie", "podil-otepleni", "shrnuti"]) assert.ok(listed.has(id), id);
   assert.doesNotMatch(body, /<(?:h[23]|summary|caption)\b[^>]*>[^<]*\?/);
   const diagnosisTable = body.match(/<table aria-describedby="diagnozy-usa-podklady">([\s\S]*?)<\/table>/)?.[1];
   assert.ok(diagnosisTable);

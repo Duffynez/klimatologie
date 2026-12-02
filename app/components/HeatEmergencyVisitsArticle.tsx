@@ -52,6 +52,7 @@ export function HeatEmergencyVisitsArticle() {
               <li><a href="#cina-a-dalsi-zeme">Rozdíly mezi regiony a zeměmi</a></li>
               <li><a href="#prehledove-studie">Přehledové studie</a></li>
               <li><a href="#podil-otepleni">Podíl oteplování způsobeného člověkem</a></li>
+              <li><a href="#shrnuti">Shrnutí</a></li>
             </ul>
           </nav>
         </details>
@@ -583,14 +584,46 @@ export function HeatEmergencyVisitsArticle() {
           </p>
         </details>
 
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
-            Ve vedru přibývá ošetření kvůli přehřátí a dehydrataci. Zda to poznáme i v celkové
-            návštěvnosti pohotovosti, záleží na tom, kdo na ni chodí, jak silné vedro přišlo
-            a kolik dnů po něm sledujeme. Ve francouzských datech změna vynikla u lidí od 75 let,
-            v kanadských dětských nemocnicích až s odstupem několika dní. Pro Česko známe odhad
-            návštěv s vybranými diagnózami. Podíl českých návštěv, který už lze připsat lidskému
-            oteplování, z těchto údajů zatím určit neumíme.
+            Za červnových veder roku 2026 hlásila Fakultní nemocnice Ostrava asi o pětinu více
+            pacientů. Fakultní nemocnice Brno ve stejné době výraznější změnu nezaznamenala.
+            Nemocnice neuvedly výchozí počty ani období, s nímž srovnávaly. Jejich hlášení
+            tak popisují zkušenost jednotlivých pracovišť. V českých datech sledovala OECD
+            návštěvy s přehřátím, dehydratací nebo nízkou hladinou sodíku v krvi. Tyto návštěvy
+            byly v součtu častější v nejteplejší desetině týdnů než v týdnech s obvyklou teplotou.{" "}
+            <SourceLink id="WEB_MZCR_Vedra_Urgentni_Prijmy_2026">(hlášení českých nemocnic)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1787_9119ebd1_en">(OECD, tabulka 4.1)</SourceLink>
+          </p>
+          <p>
+            Největší změnu někdy poznáme až podle toho, s čím lidé přišli. Ve třech nemocnicích
+            v Seattlu napočítali za tři dny na vrcholu veder v červnu 2021 celkem 909 návštěv
+            dospělých. Ve stejných dnech týdne o tři týdny dříve jich bylo 888. Návštěv tedy
+            přibylo jen 21, zatímco počet ošetření pro přímé účinky horka, dehydrataci nebo
+            poruchy rovnováhy tekutin a solí vzrostl z 33 na 113.{" "}
+            <SourceLink id="DATA_Wettstein_2024_Seattle_Supplement">(Wettstein a kol., tabulky S2 a S4)</SourceLink>
+          </p>
+          <p>
+            V přehledu studií o dospělých našel tým Wendy Wu 23 prací, které přímo porovnávaly
+            dny veder s ostatními dny. V 18 z nich za veder vzrostl i celkový počet návštěv.
+            Ve zbývajících pěti se nárůst projevil jen u některých skupin pacientů nebo diagnóz.
+            Záleží také na tom, kolik dní po vedru ještě započítáme. Ve dvou nemocnicích
+            v kanadském městě London byl nárůst
+            dětských návštěv nejzřetelnější od druhého do pátého dne po horkém dni.{" "}
+            <SourceLink id="DOI_10_1111_1742_6723_14317">(Wu a kol. 2023)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1093_pch_pxaa096">(Wilk a kol. 2021, obrázek 1)</SourceLink>
+          </p>
+          <p>
+            Na severozápadě USA vědci pro 28. červen 2021 odhadli i příspěvek oteplování
+            způsobeného člověkem. Vypočítali, jak časté by byly návštěvy kvůli horku při teplotě,
+            která by byla v klimatu bez lidského oteplování stejně neobvyklá jako teplota naměřená
+            toho dne. Bez tohoto oteplování by podle modelu byl podíl návštěv kvůli horku mezi
+            všemi návštěvami pohotovostí v regionu asi o 27 % nižší. Pro obdobný výpočet v Česku
+            bychom potřebovali znát vztah mezi
+            místní teplotou a denními počty návštěv podle diagnózy i to, jak vysokých teplot by
+            tu vedra dosahovala bez lidského vlivu.{" "}
+            <SourceLink id="DOI_10_1007_s10584_026_04247_9">(Young a kol. 2026, obrázek 4B)</SourceLink>
           </p>
         </div>
       </div>
