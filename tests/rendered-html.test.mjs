@@ -4425,6 +4425,7 @@ test("dendrochronology publishes the full method, open evidence and unchanged me
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing dendrochronology source " + id);
     assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    if (id === "1917_Douglass_Tree_Records") assert.match(card, /sim_american-forests_1917-12_23_288\/page\/732\//);
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
   }
@@ -4454,7 +4455,7 @@ test("coral sclerochronology publishes a sourced method and a reproducible negat
   assert.match(body, /<h2>Shrnutí<\/h2><div class="method-conclusion"><p>/);
   assert.doesNotMatch(body, /katex-error|Potřebné informace/);
   assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/);
-  assert.match(html, /31\. října 2026/);
+  assert.match(html, /2\. prosince 2026/);
   assert.match(body, /26,32 °C/);
   assert.match(body, /26,16 °C/);
   assert.match(body, /není nezávislou zkouškou převodu/);
@@ -4468,6 +4469,7 @@ test("coral sclerochronology publishes a sourced method and a reproducible negat
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing coral source " + id);
     assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    if (id === "DOI_10_7289_V5T72FNM") assert.ok(card.includes('href="https://klimatologie.eu/data/methods/coral-sclerochronology/ersst-fiji-original.txt"'));
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
   }

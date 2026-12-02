@@ -70,8 +70,8 @@ export function DendrochronologyArticle() {
             Odběr borovice těžké při výzkumu růstu a minulého prostředí
             v Dinosaur National Monument v USA. Nahoře je přírůstový nebozez
             v kmeni a vyjímání vzorku, dole vývrt s viditelnými letokruhy.
-            Sestava fotografií zveřejněná USGS v roce 2023.
-            Foto: ReBecca Hunt-Foster / National Park Service, beze změny.{" "}
+            USGS zveřejnil sestavu v roce 2023.
+            Foto ReBecca Hunt-Foster / National Park Service.{" "}
             <SourceLink id="WEB_USGS_Tree_Coring_2023">Původ a kontext snímků</SourceLink>.{" "}
             <SourceLink id="WEB_NPS_Public_Domain">Dílo americké federální správy, public domain v USA</SourceLink>.
           </figcaption>
@@ -222,7 +222,7 @@ export function DendrochronologyArticle() {
           záznam začínající rokem 1883. Šířka letokruhů se zde vztahovala
           především k teplotám v červnu a červenci. Výsledná rekonstrukce
           proto popisuje tuto část roku v dané oblasti.{" "}
-          <SourceLink id="DOI_10_1016_j_quascirev_2013_04_008">(Briffa a kol. 2013, oddíl 8)</SourceLink>
+          <SourceLink id="DOI_10_1016_j_quascirev_2013_04_008">(Briffa a kol. 2013, oddíl 11)</SourceLink>
         </p>
         <p>
           Převod na stupně Celsia se stanoví z překryvu obou záznamů.
@@ -236,7 +236,8 @@ export function DendrochronologyArticle() {
         </p>
         <p>
           Spojení živých a zachovaných mrtvých stromů umožnilo v této studii
-          rekonstruovat letní teploty Jamalu za více než dva tisíce let.
+          rekonstruovat červnové a červencové teploty Jamalu pro období
+          od roku 96 př. n. l. do roku 2005.
           Jde o regionální sezónní záznam. Navazuje na přístrojová měření,
           jejichž vznik a prostorové skládání vysvětluje článek o{" "}
           <Link href="/pozorovani/gmst/#mereni-vzduchu">globální teplotě u povrchu</Link>.
@@ -245,7 +246,8 @@ export function DendrochronologyArticle() {
           u nichž se časová osa obvykle sestavuje z datovacích opěrných bodů.
           Letokruhy umožňují při zachovaném a ověřeném ročním sledu přiřazovat
           přírůstky přímo ke kalendářním rokům.{" "}
-          <SourceLink id="DOI_10_1016_j_quascirev_2013_04_008">(Briffa a kol. 2013)</SourceLink>
+          <SourceLink id="DOI_10_1016_j_quascirev_2013_04_008">(Briffa a kol. 2013, obr. 11)</SourceLink>{" "}
+          <SourceLink id="DATA_Briffa_2013_Yamal_TRW_JJ">(zveřejněná rekonstrukce Jamalu)</SourceLink>
         </p>
 
         <h3>Vývoj metody a další vlastnosti letokruhů</h3>
@@ -385,9 +387,10 @@ export function DendrochronologyArticle() {
         <details className="article-details">
           <summary>Data a postup pro zopakování</summary>
           <p>
-            Použit je soubor <code>yam/yad.raw</code> z archivu
-            <code> raw-2016-03-09.zip</code>, přístup 28. října 2026.
-            Lokalitu popisuje doplněk SM2 v tabulkách YT1 a YT2.
+            Použit je soubor <code>raw-2016-03-09/yam/yad.raw</code> z archivu
+            <code> raw-2016-03-09.zip</code>, ověřeného 2. prosince 2026.
+            Místo odběru a zastoupení vzorků popisují tabulky YT1 a YT2{" "}
+            <SourceLink id="WEB_Briffa_2013_Yamal_Methods">v doplňku SM2</SourceLink>.
             Příloha CSV obsahuje roky 1949–1990, aby byly dostupné
             i krajní hodnoty potřebné pro oba posuny.
             V každém porovnání zůstává přesně 40 dvojic.

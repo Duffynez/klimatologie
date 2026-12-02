@@ -267,7 +267,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "koralova-sclerochronologie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Přírodní archivy" title="Korálová sclerochronologie" meta="31. října 2026">
+        <PageLead eyebrow="Metody / Přírodní archivy" title="Korálová sclerochronologie" meta="2. prosince 2026">
           <p>Jak růstové vrstvy a chemické složení korálové kostry uchovávají záznam teploty moře. Odběr, datování, laboratorní měření a výpočet se skutečnými daty z Fidži.</p>
         </PageLead>
         <CoralSclerochronologyArticle />
@@ -279,7 +279,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "dendrochronologie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Přírodní archivy" title="Dendrochronologie" meta="31. října 2026">
+        <PageLead eyebrow="Metody / Přírodní archivy" title="Dendrochronologie" meta="2. prosince 2026">
           <p>Jak přiřazujeme letokruhům konkrétní roky, měříme růst stromů a využíváme jej k poznání minulého klimatu.</p>
         </PageLead>
         <DendrochronologyArticle />

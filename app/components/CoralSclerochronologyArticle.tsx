@@ -64,7 +64,7 @@ export function CoralSclerochronologyArticle() {
         <figure className="article-figure article-figure--instrument">
           <Image className="article-figure__media" src="/media/coral-sclerochronology/coral-coring.jpg"
             alt="Potápěč drží podvodní vrtačku nad mohutnou korálovou kolonií. Dlouhá vrtací sestava směřuje svisle do kostry a v místě odběru se uvolňuje světlý zákal."
-            width={666} height={888} unoptimized />
+            width={1000} height={1333} unoptimized />
           <figcaption>
             Odběr jádra korálu <i>Diploria strigosa</i> v národním parku
             Dry Tortugas na Floridě, přibližně v roce 2015.
@@ -81,7 +81,7 @@ export function CoralSclerochronologyArticle() {
           Po vyčištění a vysušení ji badatelé rentgenovali.
           Na snímku se ukázaly pravidelně se střídající pásy hustoty,
           podle kterých mohli postupovat od mladé části ke starší.{" "}
-          <SourceLink id="DOI_10_1126_sciadv_ado5107">(D’Olivo a kol. 2024, Coral collection and preparation)</SourceLink>
+          <SourceLink id="DOI_10_1126_sciadv_ado5107">(D’Olivo a kol. 2024, Coral core collection and sampling)</SourceLink>
         </p>
 
         <h3>Jak vrstvy dostanou letopočet</h3>
@@ -93,7 +93,7 @@ export function CoralSclerochronologyArticle() {
           Po chemickém rozboru připojili také sezónní kolísání Sr/Ca,
           které zachycuje střídání teplejší a chladnější části roku.
           Ve společném období je porovnali s průběhem měřených teplot.{" "}
-          <SourceLink id="DOI_10_1126_sciadv_ado5107">(D’Olivo a kol. 2024, Chronology)</SourceLink>
+          <SourceLink id="DOI_10_1126_sciadv_ado5107">(D’Olivo a kol. 2024, Core chronology)</SourceLink>
         </p>
         <p>
           Výsledkem je vztah mezi polohou v jádře a časem.
@@ -177,7 +177,7 @@ export function CoralSclerochronologyArticle() {
           Ta mezi sousedními datovanými hodnotami předpokládá plynulou změnu
           po přímce a umožní určit hodnotu v požadovaném čase.
           Ve veřejném souboru je pro každý rok jedna hodnota Sr/Ca.{" "}
-          <SourceLink id="DOI_10_1126_sciadv_ado5107">(D’Olivo a kol. 2024, Chronology)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1126_sciadv_ado5107">(D’Olivo a kol. 2024, Core chronology)</SourceLink>{" "}
           <SourceLink id="DOI_10_25921_t9g1_vr70">(roční data NOAA NCEI)</SourceLink>
         </p>
 
@@ -198,7 +198,7 @@ export function CoralSclerochronologyArticle() {
           v zeměpisné šířce i délce. Pro Fidži autoři zvolili uzel
           na 18° jižní šířky a 180° délky a použili roční průměry teplot.{" "}
           <SourceLink id="DOI_10_1126_sciadv_ado5107">(D’Olivo a kol. 2024, teplotní kalibrace)</SourceLink>{" "}
-          <SourceLink id="DOI_10_7289_V5T72FNM">(Huang a kol. 2017, ERSSTv5)</SourceLink>
+          <SourceLink id="DOI_10_1175_JCLI_D_16_0836_1">(Huang a kol. 2017, vznik ERSSTv5)</SourceLink>
         </p>
         <p>
           Zvolený převod přizpůsobuje korálový záznam průměru a velikosti
@@ -280,7 +280,9 @@ export function CoralSclerochronologyArticle() {
           <Link href="/metody/hmotnostni-a-izotopova-spektrometrie">hmotnostní a izotopová spektrometrie</Link>.
           Mladé i fosilní korály, tedy zachované kostry již odumřelých kolonií,
           se shromažďují do veřejných souborů, například CoralHydro2k.{" "}
-          <SourceLink id="WEB_NCAR_Coral_Geochemistry_2023">(Lawmanová a NCAR 2023, spojené analýzy a databáze)</SourceLink>
+          <SourceLink id="WEB_NCAR_Coral_Geochemistry_2023">(Lawmanová a NCAR 2023, spojené analýzy)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_essd_15_2081_2023">(Walter a kol. 2023, sestavení databáze)</SourceLink>{" "}
+          <SourceLink id="DOI_10_25921_yp94_v135">(data CoralHydro2k)</SourceLink>
         </p>
 
         <p>
@@ -302,8 +304,9 @@ export function CoralSclerochronologyArticle() {
         <h2>Nejistoty a kontrola výsledku</h2>
         <p>
           Rekonstrukci ovlivňuje datování, zachování kostry, růst korálu
-          i vztah Sr/Ca k teplotě. U F14 vykazují korálová a přístrojová
-          teplotní křivka ve společném období korelaci přibližně 0,39.
+          i vztah Sr/Ca k teplotě. U F14 vykazují teplota odvozená z korálu
+          a rekonstruovaná teplota ze souboru ERSSTv5 ve společném období
+          korelaci přibližně 0,39.
           Tento ukazatel vyjadřuje souběh jejich vzestupů a poklesů.
           Shoda je zde jen částečná.
           Stejné období zároveň slouží ke kalibraci, takže toto porovnání
