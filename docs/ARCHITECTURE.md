@@ -42,7 +42,7 @@ Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržovan�
 
 | Adresa | Zdroj stránky | Zdroj obsahu |
 | --- | --- | --- |
-| `/` | `app/page.tsx` | Úvod s ukázkou pozorování, metody a mechanismu, zásadami projektu, rozcestníkem a výběrem pozorování. |
+| `/` | `app/page.tsx` | Klikací krajina klimatických pozorování, zásady projektu, rozcestník a knihovna zdrojů. |
 | `/pozorovani/` | `app/pozorovani/page.tsx` | `app/data/evidence.ts`. |
 | `/pozorovani/[slug]/` | `app/pozorovani/[slug]/page.tsx` | Katalog `evidence.ts` a ručně připojené komponenty `*Article.tsx`. |
 | `/metody/` | `app/metody/page.tsx` | `app/data/methods.ts`. |
@@ -199,6 +199,8 @@ Filtr větve nabízí Všechny, Vědu, Politiku a Společnost a kulturu. Po volb
 Interakce mají popisky, stav zaškrtnutí nebo stisknutí, oznámení počtu a prázdný stav. Oblasti jsou rozlišeny barvou, důležitost číslem a slovním označením. Rozvržení a mobilní úpravy jsou v `HistoryTimeline.module.css`. Obsahový standard je [HISTORY.md](../HISTORY.md).
 
 ## 9. Interaktivní části
+
+Úvodní `ObservationLandscape.tsx` propojuje místa v krajině s nákresy jednotlivých měření. Soubor `app/data/landscape.ts` přiřazuje pozorováním z katalogu jejich polohu, výsledek s obdobím, popisky nákresu a ID zdrojů. Obě vektorové kresby jsou v `public/media/krajina-pozorovani/`. Stránka vykreslí výchozí pozorování ledovců už do statického HTML. Po výběru dalšího tématu si prohlížeč pro danou kartu pamatuje poslední pozorování v každé oblasti.
 
 Většina webu je serverově vyrenderovaný statický obsah. Hlavní klientskou komponentou je `SourceLibrary.tsx`, označená `"use client"`. V prohlížeči udržuje:
 

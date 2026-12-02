@@ -1484,7 +1484,7 @@ test("routes every published article source through the central catalogue", asyn
   }
 });
 
-test("publishes the home page with a linked observation example", async () => {
+test("publishes the interactive landscape with every observation and its measurement sources", async () => {
   const [home, layout, header, footer, robots, sitemap] = await Promise.all([
     readFile(new URL("dist/client/index.html", root), "utf8"),
     readFile(new URL("app/layout.tsx", root), "utf8"),
@@ -1495,8 +1495,35 @@ test("publishes the home page with a linked observation example", async () => {
   ]);
 
   assert.match(home, /<h1>Klima, které můžete zkoumat sami\.<\/h1>/);
-  assert.match(home, /href="#ledovce"/);
-  assert.match(home, /earth-europe\.jpg/);
+  assert.match(home, /href="#detail-pozorovani"/);
+  assert.match(home, /Co v krajině sledujeme\?/);
+  assert.doesNotMatch(home, /<img\b[^>]*earth-europe|usgs-grinnell-1938-2019/);
+  const [evidence, landscape, panorama, drawings, library] = await Promise.all([
+    readFile(new URL("app/data/evidence.ts", root), "utf8"),
+    readFile(new URL("app/data/landscape.ts", root), "utf8"),
+    readFile(new URL("dist/client/media/krajina-pozorovani/krajina.svg", root), "utf8"),
+    readFile(new URL("dist/client/media/krajina-pozorovani/mereni.svg", root), "utf8"),
+    readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
+  ]);
+  const { landscapeGroups } = await import(
+    "data:text/javascript;base64," + Buffer.from(stripTypeScriptTypes(landscape)).toString("base64")
+  );
+  const options = home.match(/<select\b[^>]*aria-controls="krajina-pozorovani detail-pozorovani"[\s\S]*?<\/select>/)?.[0];
+  assert.ok(options, "The observation picker must be present in static HTML");
+  const offered = [...options.matchAll(/<option\b[^>]*\bvalue="([^"]+)"/g)].map(match => match[1]).sort();
+  const topics = landscapeGroups.flatMap(group => group.observations);
+  assert.deepEqual(offered, [...evidence.matchAll(/slug: "([^"]+)"/g)].map(match => match[1]).sort());
+  assert.deepEqual(topics.map(topic => topic.slug).sort(), offered);
+  assert.equal(new Set(topics.map(topic => topic.drawing)).size, offered.length);
+  for (const topic of topics) {
+    assert.ok(panorama.includes(`id="ko-a-${topic.drawing}"`), topic.slug);
+    assert.ok(drawings.includes(`<symbol id="ko-f-${topic.drawing}"`), topic.slug);
+    assert.equal(topic.annotations.length, 2, topic.slug);
+    const article = await readFile(new URL(`dist/client/pozorovani/${topic.slug}/index.html`, root), "utf8");
+    assert.ok(article.includes(`id="${topic.articleSection ?? "pozorovani"}"`), topic.slug);
+    assert.ok(topic.sources.length, topic.slug);
+    for (const source of topic.sources) assert.ok(library.includes(`id="${source.id}"`), source.id);
+  }
   const glacierExample = home.match(/<section[^>]*id="ledovce"[\s\S]*?<\/section>/)?.[0];
   assert.ok(glacierExample);
   assert.ok(home.indexOf(glacierExample) < home.indexOf('id="rozcestnik-nadpis"'));
@@ -1504,6 +1531,7 @@ test("publishes the home page with a linked observation example", async () => {
     "/pozorovani/ustup-ledovcu/#pozorovani",
     "/metody/terenni-mereni-bilance-ledovcu/#terenni-odecty",
     "/mechanismy/hmotnostni-bilance-horskych-ledovcu/",
+    "/zdroje#DOI_10_1038_s41586_024_08545_z",
   ]) assert.ok(glacierExample.includes('href="' + href + '"'), "Missing example link " + href);
   const directory = home.match(/<section[^>]*aria-labelledby="rozcestnik-nadpis"[\s\S]*?<\/section>/)?.[0];
   assert.ok(directory && hasArticleLink(directory, "/mechanismy/"));
