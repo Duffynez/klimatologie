@@ -111,7 +111,7 @@ export function BoreholeTemperatureArticle() {
             sledování teploty trvale zmrzlého podloží i studiu klimatické
             teplotní stopy. Fotografie z práce G. D. Clowa / USGS (2014),
             obrázek 3. Převzato beze změny, licence CC BY 3.0.{" "}
-            <SourceLink id="DOI_10_5194_essd_6_201_2014">(původní snímek a popis stanoviště)</SourceLink>{" "}
+            <SourceLink id="WEB_Clow_Koluktak_Fig3_2014">(původní snímek, obrázek 3 na straně 203)</SourceLink>{" "}
             <SourceLink id="WEB_CC_BY_3_0">(licence)</SourceLink>
           </figcaption>
         </figure>
@@ -219,7 +219,8 @@ export function BoreholeTemperatureArticle() {
           místní rekonstrukce. Globální zpracování Cuesty-Valera
           a spoluautorů vycházelo z 1 079 vybraných profilů a pro každý
           rekonstruovalo 400 let před měřením.{" "}
-          <SourceLink id="DOI_10_5194_cp_17_451_2021">(výběr dat a společné časové zařazení)</SourceLink>
+          <SourceLink id="DOI_10_5194_cp_17_451_2021">(výběr dat a společné časové zařazení)</SourceLink>{" "}
+          <SourceLink id="DOI_10_6084_m9_figshare_13516487_v4">(Xibalbá, data všech 1 079 profilů)</SourceLink>
         </p>
         <p>
           Sklon teplotního profilu umožňuje určit také <strong>tok tepla</strong>,
@@ -258,11 +259,11 @@ export function BoreholeTemperatureArticle() {
           teplot a v 80. letech v nich vědci rozpoznali stopu povrchového
           oteplování. Od roku 1993 USGS vyvíjela přesnější polární měřicí
           sestavu, která umožnila zachycovat menší teplotní rozdíly.
-          Pozdější mezinárodní databáze zpřístupnily společné zpracování
-          vrtů z více kontinentů, běžně za posledních 500 let.{" "}
+          V roce 2000 Huang, Pollack a Shen použili data z 616 vrtů
+          k odhadu změn povrchové teploty za posledních 500 let.{" "}
           <SourceLink id="DOI_10_5194_essd_6_201_2014">(Clow 2014, historie programu)</SourceLink>{" "}
           <SourceLink id="DOI_10_3133_tm2E3">(Clow 2008, vývoj přístroje)</SourceLink>{" "}
-          <SourceLink id="WEB_NOAA_Borehole_CZ_HV105N_2016">(databáze Huang, Pollack a Shen, vymezení rekonstrukcí)</SourceLink>
+          <SourceLink id="DOI_10_1038_35001556">(Huang, Pollack a Shen 2000, rekonstrukce za pět století)</SourceLink>
         </p>
         <p>
           Také led vede teplo a uchovává stopu minulých povrchových teplot.
@@ -359,14 +360,16 @@ export function BoreholeTemperatureArticle() {
         </p>
         <p>
           Zvolíme hloubkové intervaly použité ve studii Cuesty-Valera
-          a spoluautorů. Pro výpočet ponecháme 29 měření do 300 metrů
-          a pozadí určíme z 11 bodů mezi 200 a 300 metry včetně krajních
-          hodnot. Hledáme přímku s nejmenším součtem čtverců rozdílů
+          a spoluautorů. Pro výpočet ponecháme 29 měření do 300 metrů.
+          Stejné hodnoty jsou v souboru <code>CZ_hv_105n.txt</code> ve zveřejněné
+          databázi z této studie. Pozadí určíme z 11 bodů mezi 200 a 300 metry
+          včetně krajních hodnot. Hledáme přímku s nejmenším součtem čtverců rozdílů
           mezi ní a těmito naměřenými teplotami. Každý bod má stejnou váhu.
           Vyjde průsečík <InlineMath tex="T_0" /> přibližně 7,9891 °C
           a gradient <InlineMath tex="g" /> přibližně 0,038582 K/m,
           tedy 38,582 K na kilometr.{" "}
-          <SourceLink id="DOI_10_5194_cp_17_451_2021">(volba hloubek a způsob odhadu pozadí)</SourceLink>
+          <SourceLink id="DOI_10_5194_cp_17_451_2021">(volba hloubek a způsob odhadu pozadí)</SourceLink>{" "}
+          <SourceLink id="DOI_10_6084_m9_figshare_13516487_v4">(Xibalbá, vybraná měření českého vrtu)</SourceLink>
         </p>
         <p>
           V hloubce 50 metrů byla naměřena teplota 11,170 °C.
@@ -439,11 +442,11 @@ export function BoreholeTemperatureArticle() {
           <p>
             Metoda rekonstruuje dlouhodobé změny teploty zemského povrchu
             a pomáhá určit tok i zásobu tepla v podzemí.
-            Horninové vrty se běžně používají pro posledních 500 let.
+            U souborů horninových vrtů je doložena rekonstrukce za 500 let.
             Ledovcové provedení má doložený dosah alespoň 4 000 let,
             například při hloubce 1 200 m na Law Dome.
             Časový dosah závisí na hloubce a vlastnostech prostředí.{" "}
-            <SourceLink id="WEB_NOAA_Borehole_CZ_HV105N_2016">(horninové vrty)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1038_35001556">(horninové vrty)</SourceLink>{" "}
             <SourceLink id="DOI_10_3189_172756499781821102">(led)</SourceLink>
           </p>
         </div>

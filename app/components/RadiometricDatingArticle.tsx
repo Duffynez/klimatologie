@@ -354,7 +354,7 @@ export function RadiometricDatingArticle() {
           Číslo 31 označuje jednu směrodatnou odchylku měření.
           Začneme tímto zveřejněným laboratorním výsledkem. Původní studie pracovala s konvenčním radiouhlíkovým datováním.
           Zde zopakujeme následný převod naměřeného stáří na kalendářní čas.{" "}
-          <SourceLink id="DOI_10_1191_0959683606hl964rp">(Joerin a kol. 2006, tabulka 3)</SourceLink>
+          <SourceLink id="DOI_10_1191_0959683606hl964rp">(Joerin a kol. 2006, tabulka 3 na straně 700)</SourceLink>
         </p>
         <p>
           Nejprve můžeme ověřit význam laboratorního čísla. Obrácením vztahu

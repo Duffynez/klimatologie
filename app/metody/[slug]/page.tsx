@@ -181,7 +181,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "rekonstrukce-teploty-z-vrtu") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Přírodní archivy" title="Rekonstrukce teploty z vrtů" meta="31. října 2026">
+        <PageLead eyebrow="Metody / Přírodní archivy" title="Rekonstrukce teploty z vrtů" meta="2. prosince 2026">
           <p>Jak změny teploty povrchu zanechávají stopu v horninách a ledu.
             Měření ve vrtu, oddělení hlubinného tepla a rekonstrukce minulosti
             s výpočtem na skutečném českém teplotním profilu.</p>
@@ -195,7 +195,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "radiometricke-a-expozicni-datovani") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Přírodní archivy" title="Radiometrické a expoziční datování" meta="31. října 2026">
+        <PageLead eyebrow="Metody / Přírodní archivy" title="Radiometrické a expoziční datování" meta="2. prosince 2026">
           <p>Jak určujeme stáří dřeva a dobu odkrytí hornin. Radiouhlíkové měření,
             kalendářní kalibrace, datování ledovcových morén a výpočet na skutečném vzorku ze švýcarských Alp.</p>
         </PageLead>

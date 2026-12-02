@@ -4939,6 +4939,7 @@ test("radiometric dating connects a complete article, calibration data and open 
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing dating source " + id);
     assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    if (id === "DOI_10_1191_0959683606hl964rp") assert.match(card, /joerin06hol\.pdf#page=4"/);
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
   }
@@ -4998,7 +4999,7 @@ test("borehole reconstruction publishes a complete article linked to permafrost 
   assert.deepEqual([...body.matchAll(/<h2>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak teplota v podzemí uchovává minulost", "Nejistoty a ověření", "Příklad: teplotní profil českého vrtu", "Shrnutí",
   ]);
-  assert.match(html, /31\. října 2026/);
+  assert.match(html, /2\. prosince 2026/);
   assert.match(body, /CZ-hv-105n/);
   assert.match(body, /1,252 °C/);
   assert.match(body, /0,3–0,4 °C/);
@@ -5016,7 +5017,11 @@ test("borehole reconstruction publishes a complete article linked to permafrost 
   for (const id of new Set([...source.matchAll(/<SourceLink id="([^"]+)"/g)].map(m => m[1]))) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing borehole source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    if (id === "DOI_10_6084_m9_figshare_13516487_v4") {
+      assert.match(card, /href="https:\/\/ndownloader\.figshare\.com\/files\/31073704"[^>]*>Stáhnout profily vrtů Xibalbá \(ZIP\)/);
+    } else {
+      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    }
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
   }
