@@ -32,6 +32,9 @@ function TopicDetail({ topic }: { topic: ConsequenceTopic }) {
       </a>
       <h2 id={`otazka-${topic.id}`}>{topic.question}</h2>
       <p>{topic.description}</p>
+      {topic.articleHref && (
+        <p><a className="text-link" href={topic.articleHref}>Přečíst celý článek „{topic.title}“</a></p>
+      )}
       {study && (
         <div className={styles.study}>
           <h3>{study.title}</h3>
@@ -83,7 +86,7 @@ export default function ConsequencesPage() {
                   <ul role="list">
                     {group.topics.map((topic) => (
                       <li key={topic.id}>
-                        <a className={styles.tile} id={`tema-${topic.id}`} href={`#${topic.id}`}>
+                        <a className={styles.tile} id={`tema-${topic.id}`} href={topic.articleHref ?? `#${topic.id}`}>
                           {topic.title}<span aria-hidden="true">→</span>
                         </a>
                       </li>

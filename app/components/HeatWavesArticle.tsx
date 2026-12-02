@@ -583,6 +583,10 @@ export function HeatWavesArticle() {
           Navazující vysvětlení <Link href="/mechanismy/mechanismy-vln-veder/#hypotezy">Proč jsou vlny veder častější a silnější?</Link>{" "}
           porovnává příspěvek proudění, oteplování a půdní vody. Zde uvedená měření jsou podkladem jeho testů.
         </p>
+        <p>
+          Co během veder v červnu 2021 zaznamenaly nemocnice, ukazuje článek{" "}
+          <Link href="/dusledky/vedra-a-zdravi/">Vedra a návštěvy pohotovostí</Link>.
+        </p>
 
         <h2>Prameny a data</h2>
         <div className="article-source-groups">

@@ -1924,8 +1924,10 @@ test("links each projection topic and consequence to observations, a mechanism a
       const tiles = [...list.matchAll(/<li><a\b([^>]*)>([^<]+)<span aria-hidden="true">→<\/span><\/a><\/li>/g)];
       assert.equal(tiles.length, (list.match(/<li>/g) ?? []).length, "The whole tile must be one link");
       const ids = tiles.map(([, attrs]) => {
-        const id = attrs.match(/href="#([^"]+)"/)?.[1];
-        assert.ok(id && attrs.includes(`id="tema-${id}"`), groupId);
+        const id = attrs.match(/id="tema-([^"]+)"/)?.[1];
+        assert.ok(id, groupId);
+        const href = id === "vedra-a-zdravi" ? "/dusledky/vedra-a-zdravi/" : `#${id}`;
+        assert.ok(attrs.includes(`href="${href}"`), href);
         return id;
       });
       assert.deepEqual(ids, areasWithTopics[areaId][groupId]);
@@ -1962,6 +1964,45 @@ test("links each projection topic and consequence to observations, a mechanism a
   assert.match(header, /href: "\/dusledky", label: "Důsledky"/);
   assert.match(sitemap, /https:\/\/klimatologie\.eu\/projekce\//);
   assert.match(sitemap, /https:\/\/klimatologie\.eu\/dusledky\//);
+});
+
+test("publishes the heat and emergency visits article with checkable daily data and working evidence links", async () => {
+  const path = "/dusledky/vedra-a-zdravi/";
+  const [html, directory, catalogue, sitemap] = await Promise.all([
+    readFile(new URL("dist/client" + path + "index.html", root), "utf8"),
+    readFile(new URL("dist/client/dusledky/index.html", root), "utf8"),
+    readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
+    readFile(new URL("public/sitemap.xml", root), "utf8"),
+  ]);
+  assert.match(html, /<h1>Vedra a návštěvy pohotovostí<\/h1>/);
+  assert.match(html, /<time dateTime="2026-12-02">2\. prosince 2026<\/time>/i);
+  assert.ok(html.includes('href="/dusledky/#tema-vedra-a-zdravi"'));
+  const legacyDetail = directory.match(/<article\b[^>]*\bid="vedra-a-zdravi"[^>]*>([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(legacyDetail?.includes('href="' + path + '"'));
+  assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
+
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body);
+  const rows = [...body.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>([^<]+)<\/td><td>(\d+)<\/td><\/tr>/g)]
+    .map(([, day, temperature, visits]) => [day, temperature, Number(visits)]);
+  assert.deepEqual(rows, [
+    ["5. června", "18,9", 12], ["6. června", "12,8", 12], ["7. června", "17,2", 9],
+    ["26. června", "38,9", 20], ["27. června", "40,0", 29], ["28. června", "42,2", 64],
+  ]);
+  for (const [href, anchor] of [
+    ["/pozorovani/vlny-veder/", "severni-amerika-2021"],
+    ["/mechanismy/mechanismy-vln-veder/", "predpoved-2021"],
+  ]) {
+    const related = await readFile(new URL("dist/client" + href + "index.html", root), "utf8");
+    assert.ok(body.includes('href="' + href + "#" + anchor + '"'));
+    assert.ok(related.includes('id="' + anchor + '"') && related.includes('href="' + path + '"'));
+  }
+  for (const id of [
+    "DOI_10_15585_mmwr_mm7029e1", "DOI_10_1002_emp2_13098", "DATA_Wettstein_2024_Seattle_Supplement",
+    "DATA_NOAA_Seattle_Tacoma_TMAX_2021_06", "WEB_NIOSH_Heat_Related_Illnesses", "DOI_10_1038_s41467_024_48280_7",
+  ]) {
+    assert.ok(body.includes('href="/zdroje#' + id + '"') && catalogue.includes('id="' + id + '"'), id);
+  }
 });
 
 test("leaves local consequence fragments to the browser and other routes to the router", async () => {
@@ -3021,7 +3062,7 @@ test("publishes a sourced heat-wave article that keeps definitions and observati
 
   assert.match(evidencePage, /HeatWavesArticle/);
   assert.match(evidencePage, /title="Vlny veder"/);
-  assert.match(evidencePage, /title="Vlny veder"\s+meta="6\. listopadu 2026"/);
+  assert.match(evidencePage, /title="Vlny veder"\s+meta="2\. prosince 2026"/);
   assert.match(article, /Vlna veder je souvislé období několika dnů/);
   assert.match(article, /Jak vzniká zveřejněný záznam/);
   assert.match(article, /Standardní ukazatel WSDI/);
@@ -3071,7 +3112,7 @@ test("gives every heat-wave source public access and preserves corrected measure
   assert.match(articleHtml, /WSDI tedy neudává počet událostí/);
   assert.match(articleHtml, /nemusely připadat na stejné datum/);
   assert.match(articleHtml, /neuvádí úplný seznam použitých stanic/);
-  assert.match(articleHtml, /<p class="page-lead__meta">6\. listopadu 2026<\/p>/);
+  assert.match(articleHtml, /<p class="page-lead__meta">2\. prosince 2026<\/p>/);
   assert.doesNotMatch(articleHtml, /Sadegh et al\., 2018|133 homogenizovaných českých stanic|souvislá zasažená plocha/);
   assert.equal((articleHtml.match(/class="article-figure__scroll"/g) ?? []).length, 2);
 });
@@ -5194,7 +5235,7 @@ test("time changes and extremes publish the full method, reproducible example an
     "Jak rozpoznáváme změny v čase", "Nejistoty a ověření", "Příklad na denních teplotách z Blue Hill", "Shrnutí",
   ]);
   assert.match(html, /<p class="page-lead__meta">31\. října 2026<\/p>/);
-  assert.match(heat, /<p class="page-lead__meta">6\. listopadu 2026<\/p>/);
+  assert.match(heat, /<p class="page-lead__meta">2\. prosince 2026<\/p>/);
   assert.match(rain, /<p class="page-lead__meta">13\. listopadu 2026<\/p>/);
   for (const observation of [heat, rain]) assert.match(observation, /href="\/metody\/analyza-casovych-zmen-a-extremu\/?(?:#[^"]+)?"/);
   for (const slug of ["vlny-veder", "srazky-a-privalove-srazky"]) assert.ok(hasArticleLink(body, "/pozorovani/" + slug));

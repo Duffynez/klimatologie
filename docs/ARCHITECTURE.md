@@ -1,6 +1,6 @@
 # Architektura Klimatologie.eu
 
-Tento dokument popisuje současný technický stav repozitáře. Odborný obsah článků se řídí soubory `AGENTS.md`, `CONTENT.md`, [OBSERVATIONS.md](../OBSERVATIONS.md), `METHODS.md` a `MECHANISMS.md`. Společný jazyk a srozumitelný výklad stanovuje [STYLE.md](../STYLE.md). Podklady pro konkrétní úkol vybíráme podle [AGENTS.md](../AGENTS.md).
+Tento dokument popisuje současný technický stav repozitáře. Odborný obsah článků se řídí soubory `AGENTS.md`, `CONTENT.md` a standardy pro [pozorování](../OBSERVATIONS.md), [metody](../METHODS.md), [mechanismy](../MECHANISMS.md), [projekce](../PROJECTIONS.md) a [důsledky](../CONSEQUENCES.md). Společný jazyk a srozumitelný výklad stanovuje [STYLE.md](../STYLE.md). Podklady pro konkrétní úkol vybíráme podle [AGENTS.md](../AGENTS.md).
 
 ## 1. Základní charakter projektu
 
@@ -53,6 +53,7 @@ Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržovan�
 | `/projekce/uzemi/[scope]/` | `app/projekce/uzemi/[scope]/page.tsx` | Tři statické výběry podle území. Stejný rozcestník v `ProjectionDirectory` zachovává tematické skupiny a čísla dlaždic. |
 | `/projekce/[slug]/` | `app/projekce/[slug]/page.tsx` | Popis tématu nebo celý článek podle [PROJECTIONS.md](../PROJECTIONS.md) a jeho vazby na pozorování, mechanismus a zdroj projekce. |
 | `/dusledky/` | `app/dusledky/page.tsx` | Tematické oblasti, otázky a příklady v `app/data/consequences.ts`. |
+| `/dusledky/vedra-a-zdravi/` | `app/dusledky/vedra-a-zdravi/page.tsx` | Článek o pohotovostech ve vlně veder, propojený s dlaždicí přes `articleHref`. |
 | `/historie/` | `app/historie/page.tsx` | `app/data/history.ts` a zdroje podle ID. |
 | `/zdroje/` | `app/zdroje/page.tsx` | Spojené pole `sources` z `app/data/sources.ts`. |
 
@@ -112,6 +113,8 @@ Sníh na souši a mořský led mají samostatná témata. Původní adresa `/mec
 ### Projekce a důsledky
 
 Dlaždice projekce vede na vlastní stránku tématu. Její HTML `id` odpovídá slugu, takže původní odkazy na `/projekce/#slug` vedou přímo k příslušné dlaždici. U důsledků otevírá odkaz `/dusledky/#id` příslušné téma na úvodní stránce. Výběr řídí CSS pomocí `:target`. Odkaz zpět míří na konkrétní dlaždici s kotvou `#tema-id`. Krátký skript se načte před spuštěním Vinextu a při změně kotvy ponechá navigaci prohlížeči. Tím zabrání opakovanému načítání téže stránky na GitHub Pages.
+
+U důsledku s vlastním článkem vede dlaždice přímo na adresu uvedenou v `articleHref`. Na tuto adresu odkazuje také krátké vysvětlení pod původní kotvou.
 
 ## 5. Článkové komponenty
 
@@ -268,7 +271,7 @@ Dokumentace má také popsat místa, kde architektura není ideální:
 - plné články a jejich hlavičky nejsou propojené jedním registrem;
 - zdroje jsou z historických důvodů rozdělené mezi dva ruční soubory;
 - sitemap se udržuje ručně;
-- důsledky mají osnovu přímo ve stránce.
+- témata důsledků jsou v `app/data/consequences.ts`, plné články mají vlastní stránku a článkovou komponentu.
 - auditní manifesty se po každé změně katalogu neobnovují automaticky;
 - jeden globální CSS soubor má velký rozsah dopadu.
 

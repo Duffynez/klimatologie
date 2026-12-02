@@ -126,6 +126,8 @@ Do pole `area` uveďte území, pro které platí výsledek. Celosvětové souč
 
 Téma důsledků zařaďte do příslušné oblasti a skupiny v `app/data/consequences.ts`. Na dlaždici se zobrazí krátký název. Po otevření čtenář uvidí otázku, vysvětlení a odkazy na konkrétní pozorování a mechanismus. K doloženému příkladu připojte výsledek a zdroje z katalogu. Zveřejněná ID témat a skupin zachovejte kvůli přímým odkazům.
 
+Plný článek zpracujte podle [standardu pro důsledky](../CONSEQUENCES.md). Text uložte do článkové komponenty a připojte ji na stránce `app/dusledky/<id>/page.tsx` s titulkem, datem a perexem. Adresu `/dusledky/<id>/` zapište do pole `articleHref` u tématu a do `public/sitemap.xml`. Dlaždice pak otevře přímo článek. Z původního krátkého vysvětlení na `/dusledky/#<id>` lze přejít na stejný článek. Odkaz zpět z článku vede na dlaždici `/dusledky/#tema-<id>`.
+
 ## 8. Citace v textu
 
 Pro souvislý odborný výklad používejte:

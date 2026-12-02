@@ -27,8 +27,8 @@ Na začátku úkolu se seznam s příslušnými pravidly podle této tabulky. Č
 | Práce | Závazný podklad |
 | --- | --- |
 | Psaní a jazyková redakce | [STYLE.md](STYLE.md), společná pravidla jazyka a vysvětlování. |
-| Tvorba nebo věcná revize obsahu | Příslušné oddíly [CONTENT.md](CONTENT.md). Podle typu článku také [OBSERVATIONS.md](OBSERVATIONS.md), [METHODS.md](METHODS.md), [MECHANISMS.md](MECHANISMS.md) nebo [PROJECTIONS.md](PROJECTIONS.md). |
-| Redakce vysvětlení nebo struktury pozorování, metody, mechanismu či projekce | Použijeme [OBSERVATIONS.md](OBSERVATIONS.md), [METHODS.md](METHODS.md), [MECHANISMS.md](MECHANISMS.md) nebo [PROJECTIONS.md](PROJECTIONS.md) podle typu článku. |
+| Tvorba nebo věcná revize obsahu | Příslušné oddíly [CONTENT.md](CONTENT.md). Podle typu článku také [OBSERVATIONS.md](OBSERVATIONS.md), [METHODS.md](METHODS.md), [MECHANISMS.md](MECHANISMS.md), [PROJECTIONS.md](PROJECTIONS.md) nebo [CONSEQUENCES.md](CONSEQUENCES.md). |
+| Redakce vysvětlení nebo struktury článku | Použijeme [OBSERVATIONS.md](OBSERVATIONS.md), [METHODS.md](METHODS.md), [MECHANISMS.md](MECHANISMS.md), [PROJECTIONS.md](PROJECTIONS.md) nebo [CONSEQUENCES.md](CONSEQUENCES.md) podle typu článku. |
 | Výběr, obsah nebo podoba historických milníků | [HISTORY.md](HISTORY.md). |
 | Přidání či připojení článku, tématu nebo média k webu | [docs/CONTENT-WORKFLOW.md](docs/CONTENT-WORKFLOW.md). |
 | Citace, dostupnost zdrojů a archiv | Pravidla zdrojů v [CONTENT.md](CONTENT.md), technický postup v [docs/SOURCES-AND-ARCHIVE.md](docs/SOURCES-AND-ARCHIVE.md). |

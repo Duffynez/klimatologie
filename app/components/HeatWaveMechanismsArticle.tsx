@@ -264,6 +264,12 @@ export function HeatWaveMechanismsArticle() {
       Tento výklad podporují srovnání dnů s podobným prouděním i pokusy, v nichž vědci změnili vlhkost půdy nebo zopakovali předpověď skutečného vedra v chladnějším klimatu. Velikost těchto vlivů se místo od místa liší.
     </p></div>
 
+    <p>
+      Na rozbor teplot v červnu 2021 navazuje článek{" "}
+      <Link href="/dusledky/vedra-a-zdravi/">Vedra a návštěvy pohotovostí</Link>, který sleduje
+      zdravotní potíže zaznamenané během téže události.
+    </p>
+
     <h2 id="prameny">Prameny, data a vlastní podklady</h2>
     <div className="article-source-groups">
       <section><h3>Proudění a rozlišující testy</h3><ul>

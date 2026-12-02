@@ -5,6 +5,7 @@ export type ConsequenceTopic = {
   title: string;
   question: string;
   description: string;
+  articleHref?: string;
   observation: ArticleLink;
   mechanism: ArticleLink;
   study?: {
@@ -45,6 +46,7 @@ export const consequenceAreas: ConsequenceArea[] = [
           {
             id: "vedra-a-zdravi",
             title: "Vedra a návštěvy pohotovostí",
+            articleHref: "/dusledky/vedra-a-zdravi/",
             question: "Kolik návštěv kvůli horku zaznamenaly pohotovosti za veder v červnu 2021?",
             description: "V záznamech pohotovostí vědci hledali potíže spojené s horkem podle důvodu návštěvy a diagnózy. Když stejný pacient přišel dvakrát, započítali dvě návštěvy.",
             observation: { href: "/pozorovani/vlny-veder/#severni-amerika-2021", label: "Teploty při vlně veder v červnu 2021" },
