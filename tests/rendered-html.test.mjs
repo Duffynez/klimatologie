@@ -2023,7 +2023,7 @@ test("publishes a complete, chronological history with traceable sources and sta
     assert.ok(card.includes(historyCategories[event.category].label));
     assert.equal(historyPeriods.filter(period => event.year >= period.from && event.year <= period.to).length, 1);
     assert.ok(event.paragraphs.length > 0);
-    for (const paragraph of event.paragraphs) {
+    for (const paragraph of [...event.paragraphs, ...(event.sourceNotes ?? [])]) {
       assert.ok(paragraph.text.trim());
       assert.doesNotMatch(paragraph.text, /;/);
       assert.ok(paragraph.references.length > 0);
@@ -2031,6 +2031,14 @@ test("publishes a complete, chronological history with traceable sources and sta
         assert.ok(card.includes('/zdroje#' + reference.sourceId));
         assert.ok(catalogue.includes('id="' + reference.sourceId + '"'), reference.sourceId);
       }
+    }
+    if (event.image) {
+      assert.ok(card.includes(event.image.src));
+      assert.ok(card.includes(event.image.alt));
+      assert.ok(card.includes(event.image.caption));
+      assert.ok(card.includes(event.image.credit));
+      assert.ok(catalogue.includes('id="' + event.image.sourceId + '"'));
+      assert.ok((await readFile(new URL("public" + event.image.src, root))).length > 0);
     }
     for (const link of event.relatedLinks) {
       assert.ok(hasArticleLink(card, link.href));
@@ -2188,6 +2196,34 @@ test("publishes accessible importance controls and complete content without Java
   assert.match(html, /<noscript><p>Filtry vyžadují JavaScript/);
   assert.match(styles, /\.legacyNotice\s*\{[^}]*display:\s*none/);
   assert.match(styles, /\.legacyNotice:target\s*\{[^}]*display:\s*block/);
+});
+
+test("restores all history filter combinations from shareable URLs, including an empty selection", async () => {
+  const text = await readFile(new URL("app/components/historyFilters.ts", root), "utf8");
+  const { historyFiltersFromSearch, historySearchForFilters, defaultHistoryFilters } = await import(
+    "data:text/javascript;base64," + Buffer.from(stripTypeScriptTypes(text)).toString("base64")
+  );
+  const scopes = [
+    { branch: "all", category: "all" },
+    { branch: "science", category: "all" },
+    { branch: "politics", category: "all" },
+    { branch: "culture", category: "all" },
+    ...["observations", "methods", "mechanisms"].map(category => ({ branch: "science", category })),
+  ];
+  for (const scope of scopes) {
+    for (let mask = 0; mask < 8; mask++) {
+      const filters = { ...scope, importances: [1, 2, 3].filter(value => mask & (1 << (value - 1))) };
+      const search = historySearchForFilters(filters, "?utm_source=reference&oblast=methods");
+      assert.deepEqual(historyFiltersFromSearch(search), filters);
+      assert.equal(new URLSearchParams(search).get("utm_source"), "reference");
+    }
+  }
+  assert.equal(historyFiltersFromSearch("?utm_source=reference"), null);
+  assert.deepEqual(historyFiltersFromSearch("?vetev=invalid&oblast=methods&dulezitost=invalid"), defaultHistoryFilters);
+  assert.deepEqual(historyFiltersFromSearch("?vetev=politics&oblast=methods&dulezitost=3,1,3,9"),
+    { branch: "politics", category: "all", importances: [1, 3] });
+  assert.deepEqual(historyFiltersFromSearch("?vetev=science&oblast=methods"),
+    { branch: "science", category: "methods", importances: [1] });
 });
 
 test("publishes the global surface temperature article instead of the generic placeholder", async () => {

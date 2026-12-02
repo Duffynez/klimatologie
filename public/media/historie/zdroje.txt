@@ -1,0 +1,19 @@
+Obrázky historické osy
+Ověřeno 2. prosince 2026
+
+hawkins-globalni-pruhy-2018.png
+Autor: Ed Hawkins, University of Reading
+Původní zveřejnění: Warming stripes, 22. května 2018
+https://www.climate-lab-book.ac.uk/2018/warming-stripes/
+Původní soubor: https://www.climate-lab-book.ac.uk/files/2018/05/globalcore.png
+Licence: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+Licence pro texty a obrázky je uvedena v patičce původního autorského webu.
+Soubor je převzat bez úprav. Jde o globální roční teploty 1850–2017 podle HadCRUT4,
+nikoli o současnou aktualizaci pruhů. Celá barevná škála pokrývá 1,35 °C.
+
+Osa také používá existující /media/atmospheric-co2/mauna-loa-1958.jpg.
+Autor: NOAA Global Monitoring Laboratory. Dílo federální vlády USA.
+Galerie: https://gml.noaa.gov/obop/mlo/gallery/NOAA_MaunaLoa_Aerial%20Photos%20of%20the%20Mauna%20Loa%20Observatory/index.html
+Soubor: https://gml.noaa.gov/obop/mlo/gallery/NOAA_MaunaLoa_Aerial%20Photos%20of%20the%20Mauna%20Loa%20Observatory/NOAA_MaunaLoa_1958_ArielView.jpg
+Fotografie zachycuje observatoř v roce 1958. Nebyla při úpravě osy měněna.

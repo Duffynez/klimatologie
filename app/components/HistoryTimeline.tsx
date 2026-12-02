@@ -3,7 +3,7 @@
 import { useEffect, useState, useSyncExternalStore, type ReactNode } from "react";
 import Link from "next/link";
 import type { HistoryBranch, HistoryCategory, HistoryImportance, HistoryPeriod } from "../data/history";
-import { allHistoryFilters, defaultHistoryFilters, historyFiltersForAnchor, matchesHistoryFilters, toggleHistoryImportance } from "./historyFilters";
+import { allHistoryFilters, defaultHistoryFilters, historyFiltersForAnchor, historyFiltersFromSearch, historySearchForFilters, matchesHistoryFilters, toggleHistoryImportance, type HistoryFilters } from "./historyFilters";
 import styles from "./HistoryTimeline.module.css";
 
 export type HistoryTimelineItem = {
@@ -15,9 +15,22 @@ export type HistoryTimelineItem = {
   content: ReactNode;
 };
 
-const subscribeToHydration = () => () => {};
-const clientSnapshot = () => true;
-const serverSnapshot = () => false;
+const filterChangeEvent = "historyfilterschange";
+const subscribeToLocation = (onChange: () => void) => {
+  const events = ["popstate", "hashchange", filterChangeEvent];
+  events.forEach(event => window.addEventListener(event, onChange));
+  return () => events.forEach(event => window.removeEventListener(event, onChange));
+};
+const locationSnapshot = () => window.location.href;
+const serverLocationSnapshot = () => null;
+const mobileQuery = "(max-width: 700px)";
+const subscribeToMobile = (onChange: () => void) => {
+  const query = window.matchMedia(mobileQuery);
+  query.addEventListener("change", onChange);
+  return () => query.removeEventListener("change", onChange);
+};
+const mobileSnapshot = () => window.matchMedia(mobileQuery).matches;
+const serverMobileSnapshot = () => false;
 
 export function HistoryTimeline({ items, periods, branches, categories, importances }: {
   items: HistoryTimelineItem[];
@@ -26,10 +39,16 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
   categories: { value: HistoryCategory; branch: HistoryBranch; label: string; description: string; href: string | null }[];
   importances: { value: HistoryImportance; label: string; description: string; filterLabel: string }[];
 }) {
-  const [selection, setSelection] = useState(defaultHistoryFilters);
-  // Static HTML remains complete. Once hydrated, the overview starts with level 1.
-  const hydrated = useSyncExternalStore(subscribeToHydration, clientSnapshot, serverSnapshot);
-  const filters = hydrated ? selection : allHistoryFilters;
+  // The URL is the client state, including on Back/Forward and on a shared link.
+  // Static HTML remains complete and does not depend on query parameters.
+  const locationHref = useSyncExternalStore(subscribeToLocation, locationSnapshot, serverLocationSnapshot);
+  const location = locationHref ? new URL(locationHref) : null;
+  const filters = location
+    ? historyFiltersForAnchor(items, location.hash) ?? historyFiltersFromSearch(location.search) ?? defaultHistoryFilters
+    : allHistoryFilters;
+  const mobile = useSyncExternalStore(subscribeToMobile, mobileSnapshot, serverMobileSnapshot);
+  const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
+  const filtersOpen = !mobile || mobileFiltersOpen;
   const { branch, category, importances: selectedImportances } = filters;
   const matches = (item: HistoryTimelineItem) => matchesHistoryFilters(item, filters);
   const activeCategory = categories.find(option => option.value === category);
@@ -39,27 +58,40 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
   const countFor = (overrides: Partial<typeof filters>) =>
     items.filter(item => matchesHistoryFilters(item, { ...filters, ...overrides })).length;
 
-  const selectBranch = (value: HistoryBranch | "all") => {
-    setSelection(current => ({ ...current, branch: value, category: "all" }));
+  const setSelection = (next: HistoryFilters) => {
+    const url = new URL(window.location.href);
+    url.search = historySearchForFilters(next, url.search);
+    // A previous deep link must not override a later, deliberate filter change.
+    if (url.hash.startsWith("#milnik-")) url.hash = "";
+    window.history.replaceState(window.history.state, "", url);
+    window.dispatchEvent(new Event(filterChangeEvent));
   };
+  const selectBranch = (value: HistoryBranch | "all") => setSelection({ ...filters, branch: value, category: "all" });
   const reset = () => setSelection(allHistoryFilters);
-  const selectAllImportances = () => setSelection(current => ({ ...current, importances: allHistoryFilters.importances }));
+  const selectAllImportances = () => setSelection({ ...filters, importances: allHistoryFilters.importances });
+  const selectionLabel = [
+    activeCategory?.label ?? branches.find(option => option.value === branch)?.label ?? "Všechny části",
+    selectedImportances.length ? `důležitost ${selectedImportances.join(", ")}` : "žádný stupeň",
+  ].join(" · ");
 
   useEffect(() => {
-    const revealLinkedMilestone = () => {
-      const linkedFilters = historyFiltersForAnchor(items, window.location.hash);
-      if (!linkedFilters) return;
-      setSelection(linkedFilters);
-      requestAnimationFrame(() => document.getElementById(window.location.hash.slice(1))?.scrollIntoView());
-    };
-    revealLinkedMilestone();
-    window.addEventListener("hashchange", revealLinkedMilestone);
-    return () => window.removeEventListener("hashchange", revealLinkedMilestone);
-  }, [items]);
+    if (!locationHref) return;
+    const hash = new URL(locationHref).hash;
+    if (!historyFiltersForAnchor(items, hash)) return;
+    const frame = requestAnimationFrame(() => document.getElementById(hash.slice(1))?.scrollIntoView());
+    return () => cancelAnimationFrame(frame);
+  }, [items, locationHref]);
 
   return (
     <div id="historicka-osa" className={styles.timeline}>
       <div className={styles.filters} role="region" aria-label="Filtry historické osy">
+        <button type="button" className={styles.filterToggle} hidden={!mobile}
+          aria-expanded={filtersOpen} aria-controls="history-filter-controls"
+          onClick={() => setMobileFiltersOpen(open => !open)}>
+          <span>{filtersOpen ? "Skrýt filtry" : "Upravit filtry"}</span>
+          <span className={styles.selectionLabel}>{selectionLabel}</span>
+        </button>
+        <div id="history-filter-controls" className={styles.filterControls} hidden={!filtersOpen}>
         <fieldset className={styles.importances} aria-describedby="history-importance-help">
           <legend>Důležitost milníků</legend>
           <p id="history-importance-help" className={styles.filterHelp}>
@@ -72,8 +104,8 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
                 <input type="checkbox" className={styles.importanceCheckbox}
                   data-history-importance-option={option.value} aria-label={option.filterLabel}
                   checked={selectedImportances.includes(option.value)}
-                  onChange={() => setSelection(current => toggleHistoryImportance(current, option.value))} />
-                <span>{option.filterLabel}</span>
+                  onChange={() => setSelection(toggleHistoryImportance(filters, option.value))} />
+                <span>{option.value} · {option.label}</span>
                 <span className={styles.choiceCount} aria-hidden="true">
                   {countFor({ importances: [option.value] })}
                 </span>
@@ -108,7 +140,7 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
           <div className={styles.categoryChoices}>
             <button type="button" className={styles.categoryChoice} data-history-category="all"
               aria-label="Všechny oblasti" aria-pressed={category === "all"}
-              onClick={() => setSelection(current => ({ ...current, category: "all" }))}>
+              onClick={() => setSelection({ ...filters, category: "all" })}>
               <span className={styles.choiceHeading}>
                 <span>Všechny oblasti</span>
                 <span className={styles.choiceCount} aria-hidden="true">
@@ -122,7 +154,7 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
                 data-history-category={option.value} aria-label={option.label}
                 aria-describedby={`history-area-${option.value}-description`}
                 aria-pressed={category === option.value}
-                onClick={() => setSelection(current => ({ ...current, category: option.value }))}>
+                onClick={() => setSelection({ ...filters, category: option.value })}>
                 <span className={styles.choiceHeading}>
                   <span>{option.label}</span>
                   <span className={styles.choiceCount} aria-hidden="true">
@@ -136,6 +168,8 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
             ))}
           </div>
         </fieldset>
+        </div>
+        <div className={styles.filterFooter}>
         <p className={styles.count} role="status" aria-live="polite" aria-atomic="true">
           Zobrazeno {visibleItems.length} z {items.length} milníků
         </p>
@@ -145,6 +179,7 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
             Prozkoumat {activeCategory.label.toLocaleLowerCase("cs")} →
           </Link>
         )}
+        </div>
       </div>
       <noscript><p>Filtry vyžadují JavaScript. Níže je celý výběr milníků všech tří stupňů důležitosti.</p></noscript>
 

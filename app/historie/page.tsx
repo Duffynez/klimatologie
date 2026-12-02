@@ -1,16 +1,33 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { Citation } from "../components/Citation";
 import { PageLead } from "../components/PageLead";
 import { HistoryTimeline, type HistoryTimelineItem } from "../components/HistoryTimeline";
 import styles from "../components/HistoryTimeline.module.css";
-import { historyBranches, historyCategories, historyEvents, historyImportances, historyLegacyLinks, historyPeriods, type HistoryBranch, type HistoryCategory, type HistoryImportance } from "../data/history";
+import { historyBranches, historyCategories, historyEvents, historyImportances, historyLegacyLinks, historyPeriods, type HistoryBranch, type HistoryCategory, type HistoryImportance, type HistoryParagraph } from "../data/history";
 import { sourceById } from "../data/sources";
 
 export const metadata: Metadata = {
   title: "Historie",
   description: "Milníky poznání změny klimatu, klimatické politiky a společenského vnímání. Chronologická osa se třemi stupni důležitosti, filtry a prameny.",
 };
+
+function MilestoneParagraph({ paragraph, lead = false }: { paragraph: HistoryParagraph; lead?: boolean }) {
+  return (
+    <p className={`${styles.paragraph}${lead ? ` ${styles.leadParagraph}` : ""}`}>
+      {paragraph.text}{" "}
+      <span className={styles.references}>
+        {paragraph.references.map(reference => (
+          <span key={reference.sourceId + "-" + (reference.locator ?? "")}>
+            <Citation id={reference.sourceId} />
+            {reference.locator && <span className={styles.locator}> ({reference.locator})</span>}{" "}
+          </span>
+        ))}
+      </span>
+    </p>
+  );
+}
 
 export default function HistoryPage() {
   const ids = new Set<string>();
@@ -35,10 +52,11 @@ export default function HistoryPage() {
       throw new Error("History event must belong to one period: " + event.id);
     }
     if (!event.title.trim() || !event.dateMeaning.trim() || !event.paragraphs.length ||
-      event.paragraphs.some(paragraph => !paragraph.text.trim() || !paragraph.references.length)) {
+      [...event.paragraphs, ...(event.sourceNotes ?? [])].some(paragraph => !paragraph.text.trim() || !paragraph.references.length)) {
       throw new Error("Incomplete history event: " + event.id);
     }
-    const references = event.paragraphs.flatMap(paragraph => paragraph.references);
+    const references = [...event.paragraphs, ...(event.sourceNotes ?? [])].flatMap(paragraph => paragraph.references);
+    if (event.image) references.push({ sourceId: event.image.sourceId });
     const sources = [...new Set(references.map(reference => reference.sourceId))].map(id => {
       const source = sourceById(id);
       if (!source) throw new Error("Missing history source " + id + " in " + event.id);
@@ -73,20 +91,23 @@ export default function HistoryPage() {
             </p>
             <h3 id={"nazev-" + event.id} className={styles.title}>{event.title}</h3>
             {event.paragraphs.map((paragraph, paragraphIndex) => (
-              <p key={paragraphIndex} className={styles.paragraph}>
-                {paragraph.text}{" "}
-                <span className={styles.references}>
-                  {paragraph.references.map(reference => (
-                    <span key={reference.sourceId + "-" + (reference.locator ?? "")}>
-                      <Citation id={reference.sourceId} />
-                      {reference.locator && <span className={styles.locator}> ({reference.locator})</span>}{" "}
-                    </span>
-                  ))}
-                </span>
-              </p>
+              <MilestoneParagraph key={paragraphIndex} paragraph={paragraph} lead={paragraphIndex === 0} />
             ))}
+            {event.image && (
+              <figure className={styles.figure}>
+                <Image src={event.image.src} alt={event.image.alt} width={event.image.width} height={event.image.height}
+                  sizes="(max-width: 700px) 90vw, 680px" unoptimized />
+                <figcaption>{event.image.caption}{" "}{event.image.credit}{" "}
+                  {event.image.license && <><a href={event.image.license.href}>{event.image.license.label}</a>.{" "}</>}
+                  <Citation id={event.image.sourceId} />
+                </figcaption>
+              </figure>
+            )}
             <details className={styles.sources}>
               <summary>Prameny k milníku</summary>
+              {event.sourceNotes && <div className={styles.sourceNote}>
+                {event.sourceNotes.map((paragraph, index) => <MilestoneParagraph key={index} paragraph={paragraph} />)}
+              </div>}
               <ul>
                 {sources.map(source => (
                   <li key={source.id}>
@@ -128,11 +149,10 @@ export default function HistoryPage() {
   });
 
   return (
-    <div className="page-shell">
-      <PageLead eyebrow="Věda, politika, společnost" title="Historie poznání a vnímání změny klimatu."
-        meta="13. listopadu 2026">
-        <p>Jak jsme zjistili, že se klima mění, co tyto změny způsobuje a jak na ně reagovaly státy i společnost. Osa vybírá zásadní objevy, měření, klimatická rozhodnutí, kulturní díla a společenské události, které utvářely veřejnou debatu o klimatu.</p>
-        <p>Milníky mají tři stupně důležitosti: zásadní (1), důležité (2) a doplňující (3). Ve filtru je můžete libovolně kombinovat. Vědu lze dále filtrovat na pozorování, metody a mechanismy.</p>
+    <div className={`page-shell ${styles.page}`}>
+      <PageLead eyebrow="Věda, politika, společnost" title="Historie poznání a vnímání změny klimatu"
+        meta="2. prosince 2026">
+        <p>Jak jsme zjistili, že se klima mění, jak jsme poznávali příčiny a jak reagovaly státy i společnost. Vybrané objevy, měření, dohody a kulturní události s odkazy na původní prameny.</p>
       </PageLead>
       {legacyNotices}
       <HistoryTimeline items={items} periods={historyPeriods}

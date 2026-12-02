@@ -1,3 +1,9 @@
+.page { padding-top: 32px; }
+.page :global(.page-lead) { gap: 32px; padding-bottom: 24px; }
+.page :global(.page-lead h1) { font-size: clamp(2rem, 3.2vw, 3rem); line-height: 1.15; }
+.page :global(.page-lead__copy) { font-size: 1rem; }
+.page :global(.page-lead__copy p:last-child) { margin-bottom: 0; }
+
 .timeline {
   --history-accent: var(--sea);
   --history-surface: var(--white);
@@ -7,7 +13,7 @@
   --history-branch-surface: #eaf5f5;
   --history-branch-border: #9bc4c9;
   max-width: 1020px;
-  margin: 36px auto 72px;
+  margin: 24px auto 72px;
   scroll-margin-top: 110px;
 }
 
@@ -60,14 +66,17 @@
 }
 
 .filters {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 16px 24px;
-  padding: 24px;
+  padding: 18px 20px;
   border: 1px solid var(--line);
+  border-radius: 5px;
   background: var(--white);
 }
+
+.filterControls { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 18px 24px; }
+.filterControls[hidden], .filterToggle[hidden] { display: none; }
+.filterFooter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.filterToggle { display: flex; flex-direction: column; gap: 4px; width: 100%; min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--sea); text-align: left; font: inherit; font-weight: 700; cursor: pointer; }
+.selectionLabel { color: var(--muted); font-size: 0.875rem; font-weight: 400; }
 
 .branches,
 .importances,
@@ -82,17 +91,16 @@
 .branches legend,
 .importances legend,
 .categories legend {
-  margin-bottom: 12px;
+  margin-bottom: 8px;
   color: var(--ink);
   font-size: 0.88rem;
   font-weight: 700;
 }
 
-.categories { padding-top: 12px; border-top: 1px solid var(--line); }
+.categories { grid-column: 1 / -1; padding-top: 12px; border-top: 1px solid var(--line); }
 .categories[hidden] { display: none; }
 .branchChoices { display: flex; flex-wrap: wrap; gap: 8px; }
-.importances { padding-bottom: 20px; border-bottom: 1px solid var(--line); }
-.filterHelp { margin: -2px 0 14px; color: var(--muted); font-size: 0.84rem; }
+.filterHelp { margin: 0 0 8px; color: var(--muted); font-size: 0.875rem; }
 .importanceChoices { display: flex; flex-wrap: wrap; gap: 8px; }
 
 .categoryChoices {
@@ -131,13 +139,13 @@
 }
 .branchChoice[aria-pressed="true"] { border-color: var(--history-branch-accent); background: var(--history-branch-accent); color: var(--white); }
 .branchChoice:hover { border-color: var(--history-branch-accent); }
-.importanceChoice { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; color: var(--ink); border-color: var(--line); background: var(--white); }
+.importanceChoice { display: inline-flex; align-items: center; gap: 8px; padding: 8px 10px; color: var(--ink); border-color: var(--line); background: var(--white); }
 .importanceChoice[data-selected="true"] { border-color: var(--sea); background: #edf5f2; font-weight: 700; }
 .importanceChoice:hover { border-color: var(--ink); }
 .importanceChoice:focus-within { outline: 3px solid var(--sea); outline-offset: 3px; }
 .importanceChoice .choiceCount { margin-left: auto; }
 .importanceCheckbox { flex: 0 0 auto; width: 18px; height: 18px; margin: 0; accent-color: var(--sea); cursor: pointer; }
-.selectAllImportances { min-height: 44px; margin-top: 8px; padding: 8px 0; border: 0; background: transparent; color: var(--sea); font: inherit; font-size: 0.84rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.selectAllImportances { min-height: 44px; margin-top: 0; padding: 8px 0; border: 0; background: transparent; color: var(--sea); font: inherit; font-size: 0.875rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .reset { padding: 7px 10px; background: transparent; color: var(--sea); border-color: var(--line); font-size: 0.82rem; }
 .reset:hover { border-color: var(--sea); }
 .categoryChoice { display: flex; flex-direction: column; align-items: stretch; border-top: 4px solid var(--history-accent); }
@@ -165,8 +173,8 @@
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 12px 22px;
-  padding: 22px 0 12px;
+  gap: 8px 20px;
+  padding: 18px 0 0;
   font-size: 0.9rem;
 }
 
@@ -211,6 +219,12 @@
 .importanceLabel[data-history-importance="1"] { font-weight: 700; border-width: 2px; }
 .title { margin: 0 0 15px; font-family: Georgia, "Times New Roman", serif; font-size: 1.45rem; font-weight: 400; line-height: 1.25; text-wrap: pretty; }
 .paragraph { margin: 0 0 15px; color: var(--ink); overflow-wrap: break-word; }
+.leadParagraph { font-size: 1.04rem; }
+.sourceNote { margin: 12px 0; }
+.figure { margin: 22px 0; }
+.figure img { display: block; max-width: 100%; height: auto; border-radius: 3px; }
+.figure figcaption { margin-top: 10px; color: var(--muted); font-size: 0.875rem; line-height: 1.6; }
+.figure a { color: var(--sea); }
 .references { font-size: 0.82rem; line-height: 1.6; }
 .references > span { display: inline; }
 .locator { color: var(--muted); }
@@ -229,19 +243,26 @@
 .legacyNotice a { color: var(--sea); }
 
 @media (max-width: 900px) {
+  .filterControls { grid-template-columns: minmax(0, 1fr); }
   .categoryChoices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 700px) {
-  .timeline { margin-top: 24px; }
-  .filters { padding: 14px; gap: 16px; }
+  .page { padding-top: 24px; }
+  .page :global(.page-lead) { gap: 18px; padding-bottom: 20px; }
+  .page :global(.page-lead h1) { font-size: 2rem; }
+  .timeline { margin-top: 20px; }
+  .filters { padding: 14px; }
+  .filterControls { margin-top: 16px; }
+  .filterFooter { gap: 6px 12px; }
   .categoryChoice { padding: 12px 10px; }
-  .importanceChoices { display: grid; grid-template-columns: minmax(0, 1fr); }
   .importanceLabel { margin-left: 0; }
   .milestone { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 20px 16px; }
   .date { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 16px; }
   .date span { margin: 0; }
   .title { font-size: 1.3rem; }
+  .periodNav { gap: 8px 16px; font-size: 0.875rem; }
+  .periodNav span { flex-basis: 100%; }
   .timeline, .period, .event, .legacyNotice { scroll-margin-top: 145px; }
 }
 

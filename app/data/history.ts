@@ -49,6 +49,7 @@ export const historyImportances = {
 } as const satisfies Record<HistoryImportance, { label: string; description: string; filterLabel: string }>;
 
 export type HistoryReference = { sourceId: string; locator?: string };
+export type HistoryParagraph = { text: string; references: HistoryReference[] };
 export type HistoryEvent = {
   id: string;
   year: number;
@@ -56,7 +57,9 @@ export type HistoryEvent = {
   title: string;
   category: HistoryCategory;
   importance: HistoryImportance;
-  paragraphs: { text: string; references: HistoryReference[] }[];
+  paragraphs: HistoryParagraph[];
+  sourceNotes?: HistoryParagraph[];
+  image?: { src: string; width: number; height: number; alt: string; caption: string; credit: string; sourceId: string; license?: { label: string; href: string } };
   relatedLinks: { href: string; label: string }[];
 };
 export type HistoryPeriod = { id: string; label: string; from: number; to: number };
@@ -909,7 +912,7 @@ export const historyEvents: HistoryEvent[] = [
         ]
       },
       {
-        text: "Pravidelný záznam umožnil posuzovat hromadění CO₂ podle opakovaných měření stejnou metodou. Samotná křivka ovšem popisuje koncentraci. Určení zdrojů přibývajícího uhlíku a jeho teplotního účinku vyžaduje další měření a fyzikální vysvětlení.",
+        text: "Opakovaná měření stejnou metodou umožnila sledovat hromadění CO₂ v atmosféře a porovnávat jednotlivé roky. Zdroje přibývajícího uhlíku a jeho účinek na teplotu zkoumají navazující měření a fyzikální výpočty.",
         references: [
           {
             sourceId: "1958_Keeling"
@@ -917,6 +920,13 @@ export const historyEvents: HistoryEvent[] = [
         ]
       }
     ],
+    image: {
+      src: "/media/atmospheric-co2/mauna-loa-1958.jpg", width: 2817, height: 2156,
+      alt: "Letecký pohled na budovy observatoře Mauna Loa na sopečném svahu v roce 1958",
+      caption: "Observatoř Mauna Loa v roce 1958, kdy zde začalo pravidelné měření atmosférického CO₂.",
+      credit: "Fotografie NOAA Global Monitoring Laboratory, dílo federální vlády USA.",
+      sourceId: "WEB_NOAA_Mauna_Loa_Observatory_NOAA_Global_Monitoring_Lab_fe0040dc"
+    },
     relatedLinks: [
       {
         href: "/pozorovani/atmosfericka-koncentrace-co2/",
@@ -1177,7 +1187,7 @@ export const historyEvents: HistoryEvent[] = [
         ]
       },
       {
-        text: "Instituce vytvořila trvalý postup společného hodnocení. Její vznik ale není novým měřením ani samostatným důkazem příčin oteplování. Takové závěry musí být dohledatelné v podkladovém výzkumu. První hodnotící zpráva panelu následovala v roce 1990 a je zde vedena jako vědecká syntéza.",
+        text: "Vznikl stálý postup, který vládám poskytuje společný přehled výsledků klimatického výzkumu a jejich odborného posouzení. Panel hodnotí zveřejněný výzkum, z něhož vycházejí jeho závěry. První hodnotící zprávu vydal v roce 1990.",
         references: [
           {
             sourceId: "1990_IPCC_FAR",
@@ -1361,9 +1371,11 @@ export const historyEvents: HistoryEvent[] = [
       {
         text: "Na konci mladšího dryasu, chladného období při ústupu poslední doby ledové, našli prudké zvýšení sněhových přírůstků. Podle jejich rekonstrukce se mohly zdvojnásobit během jednoho až tří let. Záznam tak doložil, že regionální klima může přejít do odlišného stavu velmi rychle. Výsledek se týkal sněhových přírůstků v Grónsku a zpřesnil časový průběh již známé náhlé klimatické změny.",
         references: [{ sourceId: "1993_Alley", locator: "s. 528–529, obrázek 2" }]
-      },
+      }
+    ],
+    sourceNotes: [
       {
-        text: "Veřejný archiv PANGAEA zpřístupňuje související soubor ročních vrstev a odvozených přírůstků. Jeho popis výslovně rozlišuje tuto pozdější kompilaci od přesných podkladů článku z roku 1993.",
+        text: "Veřejný archiv PANGAEA zpřístupňuje související soubor ročních vrstev a odvozených přírůstků. Jde o pozdější kompilaci, nikoli o přesné podklady článku z roku 1993.",
         references: [{ sourceId: "DOI_10_1594_PANGAEA_55534", locator: "popis parametru Accumulation of snow/ice per year a datový soubor" }]
       }
     ],
@@ -1715,14 +1727,18 @@ export const historyEvents: HistoryEvent[] = [
     importance: 2,
     paragraphs: [
       {
-        text: "Britský parlament přijal Climate Change Act, který uložil vládě stanovovat závazné emisní rozpočty pro navazující pětiletá období. Rozpočet omezuje celkové emise země za dané období po odečtení odstraňovaných skleníkových plynů. Zákon upravuje také započítávání emisních kreditů, tedy jednotek představujících snížení emisí nebo odstranění plynů. První období zahrnovalo roky 2008–2012. Původním dlouhodobým cílem bylo do roku 2050 snížit takto počítané emise nejméně o 80 % vůči referenci roku 1990.",
-        references: [{ sourceId: "2008_UK_Climate_Change_Act", locator: "oddíly 1, 4 a 26–27, původní znění" }]
+        text: "Britský parlament přijal Climate Change Act, který uložil vládě stanovovat závazné emisní rozpočty pro navazující pětiletá období. Rozpočet omezuje celkové emise země za dané období po odečtení odstraňovaných skleníkových plynů. Zákon upravuje také započítávání emisních kreditů, tedy jednotek představujících snížení emisí nebo odstranění plynů. První období zahrnovalo roky 2008–2012. Původním dlouhodobým cílem bylo do roku 2050 snížit takto počítané emise nejméně o 80 % proti výchozí základně stanovené zákonem.",
+        references: [{ sourceId: "2008_UK_Climate_Change_Act", locator: "oddíly 1, 4, 25 a 26–27, původní znění" }]
       },
       {
         text: "Zákon ustavil odborný Výbor pro změnu klimatu, který radí s nastavením rozpočtů a předkládá parlamentu pravidelné zprávy o dosaženém pokroku. Dlouhodobý klimatický cíl tak doplnila kratší závazná období, průběžné odborné hodnocení a povinnost vlády reagovat. Jde o změnu způsobu rozhodování a kontroly klimatické politiky, jejíž plnění lze posuzovat po jednotlivých obdobích.",
         references: [{ sourceId: "2008_UK_Climate_Change_Act", locator: "oddíly 32, 34 a 36–37" }]
       }
     ],
+    sourceNotes: [{
+      text: "Výchozí základna používá pro CO₂, metan a oxid dusný rok 1990. Pro hydrofluorované uhlovodíky, perfluorované uhlovodíky a fluorid sírový používá rok 1995. Jde o původní podobu zákona z roku 2008.",
+      references: [{ sourceId: "2008_UK_Climate_Change_Act", locator: "oddíly 1 a 25, původní znění" }]
+    }],
     relatedLinks: []
   },
   {
@@ -1954,6 +1970,14 @@ export const historyEvents: HistoryEvent[] = [
         references: [{ sourceId: "WEB_Reading_Climate_Stripes", locator: "úvod a popisy místní a globální verze" }]
       }
     ],
+    image: {
+      src: "/media/historie/hawkins-globalni-pruhy-2018.png", width: 3200, height: 1800,
+      alt: "Klimatické pruhy globálních teplot od roku 1850 do roku 2017, s převahou modrých odstínů na začátku a červených na konci",
+      caption: "Globální verze zveřejněná v roce 2018. Jeden pruh představuje jeden rok, zleva od roku 1850 do roku 2017. Modré odstíny označují chladnější roky, červené teplejší. Celá barevná škála pokrývá rozdíl 1,35 °C. Podkladem je teplotní záznam HadCRUT4.",
+      credit: "Ed Hawkins, University of Reading. Původní grafika bez úprav.",
+      sourceId: "2018_Hawkins_Warming_Stripes",
+      license: { label: "CC BY-SA 4.0", href: "https://creativecommons.org/licenses/by-sa/4.0/" }
+    },
     relatedLinks: [
       { href: "/pozorovani/gmst/", label: "Z jakých měření vzniká záznam globální teploty" }
     ]

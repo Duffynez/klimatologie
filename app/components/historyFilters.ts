@@ -16,6 +16,32 @@ type FilterableMilestone = {
 export const defaultHistoryFilters: HistoryFilters = { branch: "all", category: "all", importances: [1] };
 export const allHistoryFilters: HistoryFilters = { branch: "all", category: "all", importances: [1, 2, 3] };
 
+// An explicit empty importance parameter represents the empty selection.
+export function historyFiltersFromSearch(search: string): HistoryFilters | null {
+  const params = new URLSearchParams(search);
+  if (!["vetev", "oblast", "dulezitost"].some(key => params.has(key))) return null;
+  const branch = params.get("vetev");
+  const category = params.get("oblast");
+  const values = params.get("dulezitost");
+  const importances = allHistoryFilters.importances.filter(value => values?.split(",").includes(String(value)));
+  return {
+    branch: branch === "science" || branch === "politics" || branch === "culture" ? branch : "all",
+    category: branch === "science" && (category === "observations" || category === "methods" || category === "mechanisms")
+      ? category : "all",
+    importances: values === "" || importances.length ? importances : defaultHistoryFilters.importances,
+  };
+}
+
+export function historySearchForFilters(filters: HistoryFilters, search = ""): string {
+  const params = new URLSearchParams(search);
+  if (filters.branch === "all") params.delete("vetev");
+  else params.set("vetev", filters.branch);
+  if (filters.branch !== "science" || filters.category === "all") params.delete("oblast");
+  else params.set("oblast", filters.category);
+  params.set("dulezitost", filters.importances.join(","));
+  return "?" + params.toString();
+}
+
 export function toggleHistoryImportance(filters: HistoryFilters, importance: HistoryImportance): HistoryFilters {
   return {
     ...filters,
