@@ -15,12 +15,40 @@ const hospitalDays = [
   { city: "Karáčí", other: { days: 2714, visits: 427708 }, hot: { days: 68, visits: 11625 } },
 ];
 
+const usVisitsByCause = [
+  { cause: "Všechny návštěvy", change: "+7,8", interval: "+7,3 až +8,2" },
+  { cause: "Potíže z horka", change: "+66,3", interval: "+60,2 až +72,7" },
+  { cause: "Vybrané nemoci ledvin", change: "+30,4", interval: "+23,4 až +37,8" },
+  { cause: "Duševní poruchy", change: "+7,9", interval: "+5,2 až +10,7" },
+  { cause: "Nemoci srdce a cév", change: "−2,2", interval: "−3,7 až −0,6" },
+  { cause: "Nemoci dýchací soustavy", change: "−5,0", interval: "−6,5 až −3,4" },
+  { cause: "Epilepsie", change: "−3,3", interval: "−11,2 až +5,3" },
+];
+
 const oneDecimal = new Intl.NumberFormat("cs-CZ", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
 export function HeatEmergencyVisitsArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
+        <details className="method-details">
+          <summary>Obsah článku</summary>
+          <nav aria-label="Části článku">
+            <ul>
+              <li><a href="#cesko">České nemocnice, pojišťovna a záchranná služba</a></li>
+              <li><a href="#prehledove-studie">Co se shoduje v přehledech studií</a></li>
+              <li><a href="#diagnozy">Co ukáže hlavní a vedlejší diagnóza</a></li>
+              <li><a href="#ledvinova-kolika">Kdy přicházejí pacienti s ledvinovými kameny</a></li>
+              <li><a href="#evropa">Evropské pohotovosti a denní údaje z Verony</a></li>
+              <li><a href="#deti">Dětské pohotovosti</a></li>
+              <li><a href="#gaborone-a-karaci">Gaborone, Karáčí a srovnání mezi zeměmi</a></li>
+              <li><a href="#singapur-a-chile">Ošetření v Singapuru a Chile</a></li>
+              <li><a href="#bez-domova">Lidé bez domova</a></li>
+              <li><a href="#ctyri-staty">Vlna veder na severozápadě USA</a></li>
+              <li><a href="#podil-otepleni">Jakou část návštěv lze připsat lidskému oteplování</a></li>
+            </ul>
+          </nav>
+        </details>
         <h2 id="cesko">Co zachytily české urgentní příjmy?</h2>
         <p>
           Při vedrech v červnu 2026 hlásila Fakultní nemocnice Ostrava přibližně o pětinu více pacientů.
@@ -29,6 +57,16 @@ export function HeatEmergencyVisitsArticle() {
           období, vůči kterému nemocnice změnu posuzovaly. Hlášení tak vypovídají o zkušenosti těchto
           pracovišť. Celostátní odhad vyžaduje údaje sbírané delší dobu stejným způsobem.{" "}
           <SourceLink id="WEB_MZCR_Vedra_Urgentni_Prijmy_2026">(Ministerstvo zdravotnictví ČR, 2026)</SourceLink>
+        </p>
+        <p>
+          Co lze o téže ostravské nemocnici ověřit v celostátních datech? V roce 2025 vykázala
+          47 115 třídění pacientů podle naléhavosti potíží u 34 795 různých pojištěnců. V tabulce
+          se toto třídění označuje jako triáž s kódem 06720. Patří sem výkony,
+          u kterých nemocnice ve stejný den u téhož pacienta nevykázala také převzetí od záchranky.
+          V tabulce Ústavu zdravotnických informací a statistiky jsou oba údaje vedle sebe
+          v buňkách O132 a P132. K ověření nárůstu při červnových vedrech bychom potřebovali počty
+          po dnech. Tato tabulka je sčítá za celý rok.{" "}
+          <SourceLink id="DATA_UZIS_Urgentni_Prijmy_2025">(ÚZIS, list Data, řádek 132)</SourceLink>
         </p>
         <p>
           Christine Le Thi a její kolegové z OECD porovnali návštěvy urgentních příjmů při
@@ -44,10 +82,12 @@ export function HeatEmergencyVisitsArticle() {
         </p>
         <p>
           Kolik lidí se v Česku vůbec léčilo s přímými následky horka? Všeobecná zdravotní pojišťovna
-          v roce 2024 evidovala 1 665 pojištěnců léčených s diagnózou „Účinky horka a světla“.
-          U 66 z nich vykázala akutní hospitalizaci. V tabulce počítá lidi a zahrnuje i ošetření
-          v ordinacích. Kolik z těchto pacientů prošlo pohotovostí, z ní samostatně nevyčteme.{" "}
-          <SourceLink id="WEB_VZP_Ucinky_Horka_2025">(VZP ČR, počty léčených a hospitalizovaných)</SourceLink>
+          evidovala v roce 2024 s diagnózou „Účinky horka a světla“ 1 665 léčených pojištěnců,
+          v roce 2025 jich bylo 1 277. Počet akutních hospitalizací přitom klesl ze 66 na 61.
+          Pojišťovna do počtu léčených zahrnuje také ošetření v ordinacích. Z těchto dvou ročních
+          součtů proto nevyčteme, kolik lidí přišlo na pohotovost za konkrétní vlny veder.{" "}
+          <SourceLink id="WEB_VZP_Ucinky_Horka_2025">(VZP ČR, tabulka do roku 2024)</SourceLink>{" "}
+          <SourceLink id="WEB_VZP_Ucinky_Horka_2026">(aktualizace s údaji za rok 2025)</SourceLink>
         </p>
         <p>
           Jinou část péče zachytil tým Tomáše Janoše. Spojil denní teploty s <strong>8 634 643
@@ -103,6 +143,91 @@ export function HeatEmergencyVisitsArticle() {
           jaké počasí už označily za vlnu veder. Rozmezí 1,06 až 1,13 vyjadřuje přesnost
           společného odhadu. Rozptyl mezi jednotlivými místy byl větší.{" "}
           <SourceLink id="DOI_10_3390_diseases14050176">(Pinto a kol. 2026, obrázek 5 a tabulka 3)</SourceLink>
+        </p>
+
+        <h2 id="diagnozy">Co se ztratí, když se počítá jen hlavní diagnóza?</h2>
+        <p>
+          Ve Francii může lékař k hlavnímu důvodu ošetření zapsat až deset dalších diagnóz.
+          Émile Falola a jeho kolegové prošli záznamy pohotovostí v evropské části Francie od
+          1. června do 15. září 2023. Našli <strong>16 361 návštěv</strong>, při nichž lékař
+          na kterémkoli místě uvedl přehřátí, dehydrataci nebo nízkou hladinu sodíku v krvi.
+          Hlavní diagnózu bylo možné určit u 16 339 návštěv. U 4 314 z nich šlo o jiný zdravotní
+          problém. Lékař mohl například u dítěte s průjmem zapsat střevní infekci jako hlavní
+          diagnózu a dehydrataci jako vedlejší. Kdyby se počítala jen hlavní diagnóza,
+          unikla by přibližně čtvrtina takto zachycených návštěv. Samotný zápis
+          dehydratace ovšem neurčuje, jak velkou roli u daného pacienta sehrálo venkovní horko.{" "}
+          <SourceLink id="WEB_SPF_Falola_Urgences_2023">(Falola a kol. 2025, oddíl o diagnózách)</SourceLink>
+        </p>
+        <p>
+          U dětí mladších šesti let, které do tohoto francouzského výběru patřily, byla ve 47 %
+          případů hlavní diagnózou dehydratace. Mezi lidmi ve věku 6 až 39 let připadlo 58,9 %
+          na přehřátí. Od 60 let byla nejčastější nízká hladina sodíku v krvi (41,9 %).
+          Tyto podíly popisují celé sledované léto. Když autoři vybrali pouze oblasti a dny,
+          kdy v místě probíhala některá ze čtyř vln veder, zůstalo 2 242 návštěv.{" "}
+          <SourceLink id="WEB_SPF_Falola_Urgences_2023">(hlavní diagnózy podle věku a výsledky za dny veder)</SourceLink>
+        </p>
+        <h3 id="diagnozy-usa">Kterých návštěv přibylo mezi 22 miliony ošetření v USA?</h3>
+        <p>
+          Shengzhi Sun a jeho kolegové spojili téměř 22 milionů návštěv dospělých pojištěnců
+          v USA od května do září let 2010–2019 s teplotou v okrese bydliště. Ke dni návštěvy
+          přiřadili pro srovnání stejné dny v týdnu téhož měsíce a roku. Pro každý okres pak
+          porovnali dvě denní maxima. První bylo na hranici pěti procent nejteplejších dnů teplé
+          sezony, druhé na hranici jednoho procenta nejchladnějších. Započítali den vedra
+          i následujících pět dnů. U všech návštěv dohromady vyšel nárůst o 7,8 %. Při obvyklé
+          četnosti návštěv v tomto souboru to podle autorů odpovídalo 8,4 návštěvy navíc
+          na 100 000 lidí za den (95% interval 7,9 až 8,8).{" "}
+          <SourceLink id="DOI_10_1136_bmj_2021_065653">(Sun a kol. 2021, metody a tabulka 1)</SourceLink>
+        </p>
+        <figure className="method-data-output method-data-output--compact heat-diagnoses-table">
+          <div className="method-data-output__table-wrap">
+            <table aria-describedby="diagnozy-usa-podklady">
+              <caption>O kolik se mezi chladným a velmi horkým dnem změnilo riziko návštěvy pohotovosti v USA</caption>
+              <thead>
+                <tr><th scope="col">Důvod návštěvy</th><th scope="col">Změna (%)</th><th scope="col">95% interval (%)</th></tr>
+              </thead>
+              <tbody>
+                {usVisitsByCause.map(({ cause, change, interval }) => (
+                  <tr key={cause}><th scope="row">{cause}</th><td>{change}</td><td>{interval}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <figcaption id="diagnozy-usa-podklady">
+            Každý řádek vztahuje změnu k návštěvám pro danou příčinu. Mezi potíže z horka autoři
+            řadili i dehydrataci a poruchy hospodaření těla s vodou a solemi. Epilepsii zvolili
+            předem jako kontrolu postupu. Její interval zahrnuje i nulovou změnu.{" "}
+            <SourceLink id="DOI_10_1136_bmj_2021_065653">(tabulka 1, sloupec relativní změny při extrémním horku)</SourceLink>
+          </figcaption>
+        </figure>
+        <p>
+          V americkém souboru byla souvislost nejsilnější už v den vedra a část nárůstu přetrvala
+          ještě jeden až dva dny. Studie přiřadila návštěvu k jediné hlavní diagnóze. Pacient se
+          srdečním onemocněním ošetřený především pro dehydrataci se tedy mohl započítat mezi
+          potíže z horka. Výsledky se vztahují na lidi s komerčním zdravotním pojištěním
+          nebo s pojištěním v programu Medicare Advantage.{" "}
+          <SourceLink id="DOI_10_1136_bmj_2021_065653">(výběr pojištěnců, diagnózy a obrázek 3)</SourceLink>
+        </p>
+        <h3 id="ledvinova-kolika">Za jak dlouho po vedru přicházejí lidé s močovými kameny?</h3>
+        <p>
+          Pokud člověk vypotí více vody, než doplní, může se jeho moč více zahustit. Látky, které
+          tvoří kameny, pak mohou snadněji krystalizovat. V Soulu sledovali SeoYeon Lee a její
+          kolegové 14 518 pacientů, kteří přišli na čtyři pohotovosti s kameny v močových cestách
+          v letech 2005–2013. Když se člověk vrátil během sedmi dnů, započítali jen první návštěvu.
+          Při průměrné denní teplotě 29 °C oproti 13 °C vyšlo po započtení odezvy za dvacet dnů
+          odhadované riziko návštěvy 2,54násobné (95% interval 1,67 až 3,87). Nárůst byl patrný už během
+          prvních pěti dnů. Ze dne ošetření lékaři zjistí, kdy kámen působil obtíže. Dobu jeho
+          vzniku tyto záznamy neurčují.{" "}
+          <SourceLink id="DOI_10_3346_jkms_2016_31_5_750">(Lee a kol. 2016, tabulka 3 a obrázek 1)</SourceLink>
+        </p>
+        <p>
+          Práci ze Soulu zahrnula také metaanalýza týmu Hoimonty Mazumder. Z 26 studií o ledvinové
+          kolice, tedy prudké bolesti často vyvolané močovým kamenem, bylo možné 23 použít pro
+          výpočet účinku vyšší teploty. Na vzestup průměrné denní teploty o 1 °C připadlo
+          v souhrnu zvýšení rizika o 2,4 % (95% interval 2,0 až 2,8 %). Autoři zahrnuli různé
+          způsoby evidence včetně pohotovostí a hospitalizací. Výsledky jednotlivých studií
+          se natolik lišily, že samotný společný odhad poskytuje málo informací o velikosti
+          nárůstu v konkrétní nemocnici.{" "}
+          <SourceLink id="DOI_10_1016_j_xkme_2025_101179">(Mazumder a kol. 2026, tabulka 1 a výsledky metaanalýzy)</SourceLink>
         </p>
 
         <h2 id="evropa">Jak se vedra projevila na evropských pohotovostech?</h2>
@@ -263,6 +388,31 @@ export function HeatEmergencyVisitsArticle() {
           představuje skutečně vykázaná ošetření. K odhadu, kolik návštěv navíc přineslo počasí,
           bychom potřebovali znát také očekávaný počet za srovnatelných chladnějších dnů.{" "}
           <SourceLink id="WEB_MINSAL_Chile_Urgencias_Calor_2026">(chilské ministerstvo zdravotnictví, denní graf na straně 5)</SourceLink>
+        </p>
+
+        <h2 id="bez-domova">Jak se dá sledovat vliv veder u lidí bez domova?</h2>
+        <p>
+          Ve dvou nemocnicích v kalifornském okrese San Diego zaznamenával personál při příjmu
+          také to, zda má pacient kde bydlet. Od května do září let 2012–2019 připadlo 24 688
+          z 242 262 návštěv na lidi bez domova. Přiřadit jim teplotu podle trvalé adresy bývá
+          obtížné. Tým Lary Schwarz proto dal při výpočtu místních teplot větší váhu oblastem,
+          kde sčítání zachytilo více lidí bez domova. Při alespoň dvou dnech po sobě s maximem
+          nad hranicí nejteplejšího procenta místních dnů vyšel oproti srovnávacím dnům poměr
+          šancí na návštěvu 1,29 (95% interval 1,02 až 1,64). Tuto hranici splnily během osmi
+          teplých sezon jen čtyři události.{" "}
+          <SourceLink id="DOI_10_2105_AJPH_2021_306557">(Schwarz a kol. 2022, tabulka 2 a obrázek 1)</SourceLink>
+        </p>
+        <p>
+          V Londýně sledovali jinou část péče. V letech 2011–2019 našli nejméně 148 177
+          akutních přijetí na nemocniční lůžko se záznamem „bez stálé adresy“. Při denním maximu
+          25 °C oproti 6 °C vyšlo přibližně o 36 % vyšší riziko přijetí (95% interval
+          po zaokrouhlení 22 až 58 %). Do této skupiny se mohl dostat i člověk, který svou adresu
+          nechtěl uvést. Obě práce rozebírá přehled Jolly Noor a jejích kolegů. Z 11 zařazených
+          studií se čtyři zabývaly neodkladnou péčí. Rozdíl mezi ošetřením na pohotovosti
+          a přijetím na lůžko je jedním z důvodů, proč z nich nelze vyčíst jedno procento
+          platné pro všechna města.{" "}
+          <SourceLink id="DOI_10_2105_AJPH_2023_307351">(Hajat a kol. 2023, obrázek 1)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1007_s11524_025_00968_x">(Noor a kol. 2025, oddíl o neodkladné péči)</SourceLink>
         </p>
 
         <h2 id="ctyri-staty">Proč na severozápadě USA napočítali za stejný den 1 090 i 1 038 návštěv?</h2>

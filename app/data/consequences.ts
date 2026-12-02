@@ -48,13 +48,13 @@ export const consequenceAreas: ConsequenceArea[] = [
             title: "Vedra a návštěvy pohotovostí",
             articleHref: "/dusledky/vedra-a-zdravi/",
             question: "Jak se za veder mění návštěvnost pohotovostí v Česku a ve světě?",
-            description: "České a zahraniční studie počítají návštěvy při přehřátí i při jiných potížích. Z denních záznamů nemocnic v Gaborone, Karáčí a Seattlu si lze rozdíly ověřit.",
+            description: "Které potíže přivádějí lidi na pohotovost už v den vedra a které až později? Článek spojuje české údaje se studiemi z Evropy, Afriky, Asie, Ameriky a Austrálie.",
             observation: { href: "/pozorovani/vlny-veder/#vedra-v-cesku", label: "Jak v Česku přibývá tropických dnů" },
             mechanism: { href: "/mechanismy/mechanismy-vln-veder/#predpoved-2021", label: "Jak oteplení zesílilo tuto vlnu veder" },
             study: {
-              title: "Šest dnů na severozápadě USA",
-              summary: "Pohotovosti zapojené do sledování v Oregonu, Washingtonu, Idahu a na Aljašce zaznamenaly za květen a červen 2021 celkem 3 504 návštěv kvůli horku. Z toho 2 779 připadlo na 25. až 30. června, tedy přibližně čtyři pětiny.",
-              sources: [{ id: "DOI_10_15585_mmwr_mm7029e1", label: "Rozbor návštěv a graf denních počtů" }],
+              title: "Co zachytí vedlejší diagnóza",
+              summary: "Francouzské pohotovosti zaznamenaly v létě 2023 přehřátí, dehydrataci nebo nízkou hladinu sodíku při 16 361 návštěvách. U 4 314 z nich byl hlavním důvodem ošetření jiný zdravotní problém.",
+              sources: [{ id: "WEB_SPF_Falola_Urgences_2023", label: "Francouzská studie s rozpisem diagnóz" }],
             },
           },
           {

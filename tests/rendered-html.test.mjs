@@ -1979,10 +1979,29 @@ test("publishes the heat and emergency visits article with checkable daily data 
   assert.ok(html.includes('href="/dusledky/#tema-vedra-a-zdravi"'));
   const legacyDetail = directory.match(/<article\b[^>]*\bid="vedra-a-zdravi"[^>]*>([\s\S]*?)<\/article>/)?.[1];
   assert.ok(legacyDetail?.includes('href="' + path + '"'));
+  assert.ok(legacyDetail.includes('href="/zdroje#WEB_SPF_Falola_Urgences_2023"'));
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
 
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(contents);
+  const sections = [...contents.matchAll(/href="#([^"]+)"/g)].map(([, id]) => id);
+  for (const id of ["cesko", "diagnozy", "ledvinova-kolika", "bez-domova"]) assert.ok(sections.includes(id), id);
+  for (const id of sections) assert.ok(body.includes('id="' + id + '"'), id);
+  const diagnosisTable = body.match(/<table aria-describedby="diagnozy-usa-podklady">([\s\S]*?)<\/table>/)?.[1];
+  assert.ok(diagnosisTable);
+  const estimates = [...diagnosisTable.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>([^<]+)<\/td><td>([^<]+)<\/td><\/tr>/g)]
+    .map(([, cause, change, interval]) => [cause, change, interval]);
+  assert.deepEqual(estimates, [
+    ["Všechny návštěvy", "+7,8", "+7,3 až +8,2"],
+    ["Potíže z horka", "+66,3", "+60,2 až +72,7"],
+    ["Vybrané nemoci ledvin", "+30,4", "+23,4 až +37,8"],
+    ["Duševní poruchy", "+7,9", "+5,2 až +10,7"],
+    ["Nemoci srdce a cév", "−2,2", "−3,7 až −0,6"],
+    ["Nemoci dýchací soustavy", "−5,0", "−6,5 až −3,4"],
+    ["Epilepsie", "−3,3", "−11,2 až +5,3"],
+  ]);
   const seattleTable = body.match(/<table aria-describedby="seattle-podklady">([\s\S]*?)<\/table>/)?.[1];
   assert.ok(seattleTable);
   const rows = [...seattleTable.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>([^<]+)<\/td><td>(\d+)<\/td><\/tr>/g)]
@@ -2024,6 +2043,9 @@ test("publishes the heat and emergency visits article with checkable daily data 
     "DOI_10_1177_20101058241232182", "WEB_MINSAL_Chile_Urgencias_Calor_2026", "DOI_10_1111_1742_6723_14317",
     "DOI_10_1016_j_scitotenv_2025_178869", "DOI_10_3390_diseases14050176", "DOI_10_1016_j_joclim_2024_100335",
     "DOI_10_1093_pch_pxaa096", "DOI_10_1289_EHP8083",
+    "DATA_UZIS_Urgentni_Prijmy_2025", "WEB_VZP_Ucinky_Horka_2026", "WEB_SPF_Falola_Urgences_2023",
+    "DOI_10_1136_bmj_2021_065653", "DOI_10_3346_jkms_2016_31_5_750", "DOI_10_1016_j_xkme_2025_101179",
+    "DOI_10_2105_AJPH_2021_306557", "DOI_10_2105_AJPH_2023_307351", "DOI_10_1007_s11524_025_00968_x",
   ]) {
     assert.ok(body.includes('href="/zdroje#' + id + '"') && catalogue.includes('id="' + id + '"'), id);
   }
