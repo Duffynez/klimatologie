@@ -1946,7 +1946,7 @@ test("links each projection topic and consequence to observations, a mechanism a
     assert.ok(counts.every(n => n > 0));
     assert.equal(counts.reduce((sum, count) => sum + count, 0), expected.length);
   }
-  assert.match(consequences, /<h1>Co znamená změna klimatu pro lidi a přírodu\?<\/h1>/);
+  assert.match(consequences, /<h1>Důsledky změny klimatu<\/h1>/);
   assert.doesNotMatch(projections + consequences, /chybějící zdroj/);
   assert.doesNotMatch(projections + consequences, /Obsah připravujeme/);
 
@@ -1994,7 +1994,7 @@ test("links each projection topic and consequence to observations, a mechanism a
   const studyIds = ["vedra-a-zdravi", "povoden-v-krnove", "permafrost-a-stavby", "snih-a-letni-prutoky", "hnizdeni-a-potrava", "ledni-medvedi-na-sousi"];
   for (const [, id, detail] of details) {
     assert.ok(detail.includes(`href="#tema-${id}"`), "Missing return link for " + id);
-    assert.match(detail, /<h2\b[^>]*>[^<]+\?<\/h2><p>[^<]+<\/p>/, id);
+    assert.match(detail, /<h2\b[^>]*>[^<?]+<\/h2><p>[^<]/, id);
   }
   const targets = new Map();
   const needsSource = new Set([...topics.map(([id]) => id), ...studyIds]);
@@ -2032,16 +2032,23 @@ test("publishes the heat and emergency visits article with checkable daily data 
   assert.ok(html.includes('href="/dusledky/#tema-vedra-a-zdravi"'));
   const legacyDetail = directory.match(/<article\b[^>]*\bid="vedra-a-zdravi"[^>]*>([\s\S]*?)<\/article>/)?.[1];
   assert.ok(legacyDetail?.includes('href="' + path + '"'));
-  assert.ok(legacyDetail.includes('href="/zdroje#WEB_SPF_Falola_Urgences_2023"'));
+  assert.ok(legacyDetail.includes('href="/zdroje#WEB_MZCR_Vedra_Urgentni_Prijmy_2026"'));
+  assert.ok(legacyDetail.includes('href="/zdroje#DATA_UZIS_Urgentni_Prijmy_2025"'));
+  const lead = html.match(/<div class="page-lead__copy"><p>([\s\S]*?)<\/p>/)?.[1];
+  assert.ok(lead?.includes("Fakultní nemocnice Ostrava") && lead.includes("Fakultní nemocnice Brno"));
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
 
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
   const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
   assert.ok(contents);
-  const sections = [...contents.matchAll(/href="#([^"]+)"/g)].map(([, id]) => id);
-  for (const id of ["cesko", "diagnozy", "ledvinova-kolika", "bez-domova"]) assert.ok(sections.includes(id), id);
-  for (const id of sections) assert.ok(body.includes('id="' + id + '"'), id);
+  const sections = [...contents.matchAll(/<a href="#([^"]+)">([^<]+)<\/a>/g)].map(([, id, title]) => [id, title]);
+  const listed = new Set(sections.map(([id]) => id));
+  const headings = [...body.matchAll(/<h[23] id="([^"]+)">([^<]+)<\/h[23]>/g)].map(([, id, title]) => [id, title]);
+  assert.equal(headings[0][0], "cesko");
+  assert.deepEqual(sections, headings.filter(([id]) => listed.has(id)), "Contents must follow the article and use its headings");
+  for (const id of ["cesko", "diagnozy", "ledvinova-kolika", "bez-domova", "prehledove-studie", "podil-otepleni"]) assert.ok(listed.has(id), id);
+  assert.doesNotMatch(body, /<(?:h[23]|summary|caption)\b[^>]*>[^<]*\?/);
   const diagnosisTable = body.match(/<table aria-describedby="diagnozy-usa-podklady">([\s\S]*?)<\/table>/)?.[1];
   assert.ok(diagnosisTable);
   const estimates = [...diagnosisTable.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>([^<]+)<\/td><td>([^<]+)<\/td><\/tr>/g)]
@@ -2068,12 +2075,18 @@ test("publishes the heat and emergency visits article with checkable daily data 
   const means = [...hospitalTable.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>([^<]+)<\/td><td>([^<]+)<\/td><\/tr>/g)]
     .map(([, city, other, hot]) => [city, other, hot]);
   assert.deepEqual(means, [["Gaborone", "60,9", "68,7"], ["Karáčí", "157,6", "171,0"]]);
-  const summaries = body.slice(body.indexOf('id="prehledove-studie"'), body.indexOf('id="evropa"'));
-  for (const id of ["DOI_10_1111_1742_6723_14317", "DOI_10_1016_j_scitotenv_2025_178869", "DOI_10_3390_diseases14050176"]) {
+  const reviewStart = body.indexOf('id="prehledove-studie"');
+  const cases = body.slice(0, reviewStart);
+  for (const id of ["tri-nemocnice", "ctyri-staty", "deti", "cina-a-dalsi-zeme"]) assert.ok(cases.includes('id="' + id + '"'), id);
+  const summaries = body.slice(reviewStart, body.indexOf('id="podil-otepleni"'));
+  for (const id of [
+    "DOI_10_1111_1742_6723_14317", "DOI_10_1016_j_scitotenv_2025_178869", "DOI_10_3390_diseases14050176",
+    "DOI_10_1016_j_joclim_2024_100335", "DOI_10_1016_j_xkme_2025_101179", "DOI_10_1007_s11524_025_00968_x",
+  ]) {
     assert.ok(summaries.includes('href="/zdroje#' + id + '"'), id);
   }
-  const pediatric = body.slice(body.indexOf('id="deti"'), body.indexOf('id="gaborone-a-karaci"'));
-  for (const id of ["DOI_10_1016_j_joclim_2024_100335", "DOI_10_1093_pch_pxaa096", "DOI_10_1289_EHP8083"]) {
+  const pediatric = body.slice(body.indexOf('id="deti"'), body.indexOf('id="bez-domova"'));
+  for (const id of ["DOI_10_1093_pch_pxaa096", "DOI_10_1289_EHP8083"]) {
     assert.ok(pediatric.includes('href="/zdroje#' + id + '"'), id);
   }
   for (const [href, anchor] of [
@@ -2105,30 +2118,35 @@ test("publishes the heat and emergency visits article with checkable daily data 
 });
 
 test("leaves local consequence fragments to the browser and other routes to the router", async () => {
-  const html = await readFile(new URL("dist/client/dusledky/index.html", root), "utf8");
-  const beforeFirstHeading = html.slice(html.indexOf("<main>"), html.indexOf("<h1>"));
-  const guard = beforeFirstHeading.match(/<script>([\s\S]*?)<\/script>/)?.[1];
-  assert.ok(guard, "Fragment handling must be installed before the deferred router starts");
-  const location = new URL("https://klimatologie.eu/dusledky/");
-  const window = Object.assign(new EventTarget(), { location });
-  let directoryMounted = true;
-  const document = { getElementById: (id) => id === "tematicke-okruhy" && directoryMounted };
-  runInNewContext(guard, { window, location, document });
-  const routed = [];
-  window.addEventListener("popstate", () => routed.push(location.href));
-  for (const hash of ["#vedra-a-zdravi", "#tema-vedra-a-zdravi", ""]) {
-    location.hash = hash;
+  for (const [page, marker, fragments] of [
+    ["/dusledky/", "tematicke-okruhy", ["#vedra-a-zdravi", "#tema-vedra-a-zdravi", ""]],
+    ["/dusledky/vedra-a-zdravi/", "clanek-vedra-a-zdravi", ["#cesko", "#diagnozy", "#prehledove-studie", ""]],
+  ]) {
+    const html = await readFile(new URL("dist/client" + page + "index.html", root), "utf8");
+    const beforeFirstHeading = html.slice(html.indexOf("<main>"), html.indexOf("<h1>"));
+    const guard = beforeFirstHeading.match(/<script>([\s\S]*?)<\/script>/)?.[1];
+    assert.ok(guard && html.includes('id="' + marker + '"'), page);
+    const location = new URL(page, "https://klimatologie.eu");
+    const window = Object.assign(new EventTarget(), { location });
+    let pageMounted = true;
+    const document = { getElementById: (id) => id === marker && pageMounted };
+    runInNewContext(guard, { window, location, document });
+    const routed = [];
+    window.addEventListener("popstate", () => routed.push(location.href));
+    for (const hash of fragments) {
+      location.hash = hash;
+      window.dispatchEvent(new Event("popstate"));
+    }
+    assert.deepEqual(routed, []);
+    for (const path of ["/pozorovani/", page + "?vyber=1"]) {
+      location.href = new URL(path, location).href;
+      window.dispatchEvent(new Event("popstate"));
+    }
+    pageMounted = false;
+    location.href = new URL(page, location).href;
     window.dispatchEvent(new Event("popstate"));
+    assert.deepEqual(routed.map((href) => href.replace(location.origin, "")), ["/pozorovani/", page + "?vyber=1", page]);
   }
-  assert.deepEqual(routed, []);
-  for (const path of ["/pozorovani/", "/dusledky/?vyber=1"]) {
-    location.href = new URL(path, location).href;
-    window.dispatchEvent(new Event("popstate"));
-  }
-  directoryMounted = false;
-  location.href = "https://klimatologie.eu/dusledky/";
-  window.dispatchEvent(new Event("popstate"));
-  assert.deepEqual(routed.map((href) => href.replace(location.origin, "")), ["/pozorovani/", "/dusledky/?vyber=1", "/dusledky/"]);
 });
 
 test("publishes a complete, chronological history with traceable sources and stable anchors", async () => {

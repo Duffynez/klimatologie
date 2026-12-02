@@ -3,25 +3,13 @@ import Link from "next/link";
 import { PageLead } from "../components/PageLead";
 import { SourceLink } from "../components/SourceLink";
 import { consequenceAreas, type ConsequenceTopic } from "../data/consequences";
+import { LocalFragmentNavigation } from "./LocalFragmentNavigation";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
   title: "Důsledky změny klimatu",
   description: "Vedra a zdraví, voda v české krajině, úroda a živá příroda. Souvislosti s měřením klimatu a příklady z výzkumu.",
 };
-
-// Register before Vinext's module runs. Its popstate handler would fetch the
-// current route again for a fragment change and loop on GitHub Pages' RSC MIME type.
-const keepTopicNavigationLocal = `
-  (() => {
-    const { pathname, search } = window.location;
-    window.addEventListener("popstate", (event) => {
-      if (location.pathname === pathname && location.search === search && document.getElementById("tematicke-okruhy")) {
-        event.stopImmediatePropagation();
-      }
-    }, true);
-  })();
-`;
 
 function TopicDetail({ topic }: { topic: ConsequenceTopic }) {
   const { study } = topic;
@@ -30,8 +18,8 @@ function TopicDetail({ topic }: { topic: ConsequenceTopic }) {
       <a className={styles.back} href={`#tema-${topic.id}`}>
         <span aria-hidden="true">←</span> Zpět na přehled témat
       </a>
-      <h2 id={`otazka-${topic.id}`}>{topic.question}</h2>
-      <p>{topic.description}</p>
+      <h2 id={`otazka-${topic.id}`}>{topic.title}</h2>
+      <p>{topic.question && `${topic.question} `}{topic.description}</p>
       {topic.articleHref && (
         <p><a className="text-link" href={topic.articleHref}>Přečíst celý článek „{topic.title}“</a></p>
       )}
@@ -65,8 +53,8 @@ export default function ConsequencesPage() {
 
   return (
     <div className={`page-shell ${styles.page}`}>
-      <script dangerouslySetInnerHTML={{ __html: keepTopicNavigationLocal }} />
-      <PageLead eyebrow="Důsledky" title="Co znamená změna klimatu pro lidi a přírodu?" />
+      <LocalFragmentNavigation markerId="tematicke-okruhy" />
+      <PageLead eyebrow="Lidé a příroda" title="Důsledky změny klimatu" />
 
       {topics.map((topic) => <TopicDetail key={topic.id} topic={topic} />)}
 

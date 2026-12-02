@@ -2,29 +2,28 @@ import type { Metadata } from "next";
 import { HeatEmergencyVisitsArticle } from "../../components/HeatEmergencyVisitsArticle";
 import { PageLead } from "../../components/PageLead";
 import { SourceLink } from "../../components/SourceLink";
+import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 
 export const metadata: Metadata = {
   title: "Vedra a návštěvy pohotovostí",
-  description: "Kdo přichází na pohotovost za horkých dnů a s jakým zpožděním? Česká data, šest přehledových studií a zkušenosti nemocnic od Francie po Jižní Koreu.",
+  description: "Červnová vedra v Ostravě a Brně, denní počty návštěv v zahraničních nemocnicích a výsledky šesti přehledových studií.",
 };
 
 export default function HeatEmergencyVisitsPage() {
   return (
-    <div className="page-shell">
+    <div className="page-shell" id="clanek-vedra-a-zdravi">
+      <LocalFragmentNavigation markerId="clanek-vedra-a-zdravi" />
       <PageLead
         eyebrow="Důsledky / Lidské zdraví"
         title="Vedra a návštěvy pohotovostí"
         meta={<time dateTime="2026-12-02">2. prosince 2026</time>}
       >
         <p>
-          Celkový počet návštěv pohotovosti se za vedra může změnit jen málo, i když přibývá lidí
-          s přehřátím nebo dehydratací. Záleží také na tom, co se dá vyčíst ze zdravotnických
-          záznamů. Ve Francii by v létě 2023 přibližně čtvrtina návštěv se sledovanými potížemi
-          unikla, kdyby se počítala jen hlavní diagnóza. V Česku máme jak svědectví nemocnic
-          z konkrétních horkých dnů, tak údaje o tom, kolik lidí za celý rok ošetřily.{" "}
-          <SourceLink id="DOI_10_1111_1742_6723_14317">(Wu a kol. 2023)</SourceLink>{" "}
-          <SourceLink id="WEB_SPF_Falola_Urgences_2023">(francouzská studie)</SourceLink>{" "}
-          <SourceLink id="DATA_UZIS_Urgentni_Prijmy_2025">(česká data o urgentních příjmech)</SourceLink>
+          V červnu 2026 hlásila Fakultní nemocnice Ostrava při vedrech přibližně o pětinu více
+          pacientů. Fakultní nemocnice Brno ve stejné době výraznější nárůst nezaznamenala.
+          Mezi potížemi, s nimiž lidé vyhledávali pomoc, české nemocnice uváděly dehydrataci,
+          kolapsy a zhoršení chronických onemocnění.{" "}
+          <SourceLink id="WEB_MZCR_Vedra_Urgentni_Prijmy_2026">(hlášení nemocnic z 26. června 2026)</SourceLink>
         </p>
       </PageLead>
       <HeatEmergencyVisitsArticle />

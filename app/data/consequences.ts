@@ -3,7 +3,7 @@ type ArticleLink = { href: string; label: string };
 export type ConsequenceTopic = {
   id: string;
   title: string;
-  question: string;
+  question?: string;
   description: string;
   articleHref?: string;
   observation: ArticleLink;
@@ -47,14 +47,16 @@ export const consequenceAreas: ConsequenceArea[] = [
             id: "vedra-a-zdravi",
             title: "Vedra a návštěvy pohotovostí",
             articleHref: "/dusledky/vedra-a-zdravi/",
-            question: "Jak se za veder mění návštěvnost pohotovostí v Česku a ve světě?",
-            description: "Které potíže přivádějí lidi na pohotovost už v den vedra a které až později? Článek spojuje české údaje se studiemi z Evropy, Afriky, Asie, Ameriky a Austrálie.",
+            description: "Při vedrech v červnu 2026 hlásila Fakultní nemocnice Ostrava přibližně o pětinu více pacientů. Fakultní nemocnice Brno ve stejné době výraznější nárůst nezaznamenala.",
             observation: { href: "/pozorovani/vlny-veder/#vedra-v-cesku", label: "Jak v Česku přibývá tropických dnů" },
             mechanism: { href: "/mechanismy/mechanismy-vln-veder/#predpoved-2021", label: "Jak oteplení zesílilo tuto vlnu veder" },
             study: {
-              title: "Co zachytí vedlejší diagnóza",
-              summary: "Francouzské pohotovosti zaznamenaly v létě 2023 přehřátí, dehydrataci nebo nízkou hladinu sodíku při 16 361 návštěvách. U 4 314 z nich byl hlavním důvodem ošetření jiný zdravotní problém.",
-              sources: [{ id: "WEB_SPF_Falola_Urgences_2023", label: "Francouzská studie s rozpisem diagnóz" }],
+              title: "Třídění pacientů v Ostravě",
+              summary: "Za rok 2025 vykázala nemocnice 47 115 třídění podle naléhavosti u 34 795 různých pojištěnců. Oba údaje jsou v řádku 132 tabulky ÚZIS.",
+              sources: [
+                { id: "WEB_MZCR_Vedra_Urgentni_Prijmy_2026", label: "Červnová hlášení nemocnic" },
+                { id: "DATA_UZIS_Urgentni_Prijmy_2025", label: "Roční počty podle nemocnic" },
+              ],
             },
           },
           {
