@@ -23,8 +23,8 @@ function WarmingFigure() {
           ))}
         </div>
         <figcaption>
-          O kolik se změní průměrná teplota celé Země vůči letům 1850–1900. Bod označuje nejlepší odhad,
-          vodorovná úsečka velmi pravděpodobné rozpětí při daných emisích. Obě období mají stejnou stupnici.
+          V obou grafech se oteplení počítá vůči průměru let 1850–1900. Bod je nejlepší odhad pro daný scénář.
+          Vodorovná úsečka vyznačuje prostředních 90 % odhadu při těchto emisích. Obě období mají stejnou stupnici.
           Graf Klimatologie.eu podle <SourceLink id={table}>tabulky SPM.1 zprávy IPCC (2021)</SourceLink>.
         </figcaption>
       </figure>
@@ -50,129 +50,135 @@ export function GlobalWarmingProjectionArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2 id="odhad">Jak se od měření dostaneme k teplotě na konci století?</h2>
-        <p className="article-prose__intro">
+        <p id="odhad" className="article-prose__intro">
           V letech 2011–2020 bylo u povrchu Země v průměru o 1,09 °C tepleji než v letech 1850–1900.
-          Ke stejnému staršímu období se vztahují i údaje o budoucím oteplení. Když tedy pro konec století čteme
-          údaj 2,7 °C, část této změny už teploměry zachytily. <SourceLink id={table}>(IPCC 2021, oddíl A.1.2 a tab. SPM.1)</SourceLink>
+          Víme to z <Link href="/pozorovani/gmst/#pozorovani">měření teploty</Link> vzduchu na pevnině a povrchové
+          vody v oceánech. Vůči stejnému období let 1850–1900 počítá Mezivládní panel pro změnu klimatu (IPCC)
+          také budoucí oteplení. Když tedy pro konec století čteme údaj 1,8 °C, první stupeň z této změny už
+          teploměry zachytily. <SourceLink id="DOI_10_1029_2019jd032361">(Morice a kol. 2021)</SourceLink> <SourceLink id={table}>(IPCC 2021, A.1.2 a tab. SPM.1)</SourceLink>
         </p>
         <p>
-          Jak získáme jedno číslo pro celou planetu? Colin Morice a jeho kolegové při sestavování dat HadCRUT5 spojili měření
-          teploty vzduchu na pevnině s měřením povrchové vody z lodí a bójí. U každého místa nejdřív určili,
-          o kolik se jeho teplota lišila od místního dlouhodobého průměru pro stejný měsíc. Tak lze do jednoho výpočtu
-          zahrnout tropické moře i horskou stanici. Při výpočtu světového průměru rozhoduje, jak velkou plochu daná
-          oblast zastupuje. Podrobný postup ukazuje <Link href="/pozorovani/gmst/#pozorovani">pozorování globální teploty</Link>. <SourceLink id="DOI_10_1029_2019jd032361">(Morice a kol. 2021)</SourceLink>
+          Pro další vývoj si vezměme dvě možnosti. V první svět rychle snižuje emise oxidu uhličitého (CO₂).
+          Ve druhé polovině století už lidé odebírají z atmosféry tolik CO₂, kolik ho do ní vypouštějí.
+          Ve druhé možnosti emise rostou tak rychle, že kolem roku 2050 svět vypouští za rok zhruba dvojnásobek
+          toho, co na začátku projekce v roce 2015. Takovým zadáním se říká emisní scénáře. Zahrnují i další
+          látky, třeba metan. Pro složení atmosféry odpovídající každému scénáři pak vědci počítají, jak se
+          bude měnit teplota povrchu. <SourceLink id={table}>(IPCC 2021, rámeček SPM.1)</SourceLink>
         </p>
         <p>
-          Kolik tepla ještě přibude, závisí mimo jiné na tom, kolik oxidu uhličitého vypustíme.
-          Když jeho koncentrace vzroste, do vesmíru zpočátku uniká méně tepelného záření. Část energie, kterou Země přijímá
-          od Slunce, se tak navíc ukládá především do oceánu. Povrch se postupně otepluje a s rostoucí teplotou
-          vyzařuje více energie. Jak tento děj známe z měření, vysvětluje článek
-          o <Link className="text-link" href="/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni-princip">energetické bilanci Země</Link>. <SourceLink id="DOI_10_1017_9781009157896_009">(Forster a kol. 2021)</SourceLink>
-        </p>
-        <p>
-          Aby se dal tento vývoj spočítat, vědci zvolí, jak se budou v čase měnit emise skleníkových plynů a dalších látek.
-          Takovému zadání říkají scénář. Vezměme prostřední z pěti srovnávaných scénářů, označený SSP2-4.5. V něm svět
-          do poloviny století vypouští každý rok zhruba tolik CO₂ jako na začátku projekce. Modely pak počítají,
-          jak se při odpovídajícím složení atmosféry mění tok energie, kolik tepla přijímá oceán a jak se vyvíjí teplota u povrchu.
-          Pro polovinu století vědci průměrují teplotu za roky 2041–2060, pro konec století za roky 2081–2100.
-          Jednotlivé horké či chladné roky tak mají na výsledek menší vliv. <SourceLink id={table}>(IPCC 2021, rámeček SPM.1 a tab. SPM.1)</SourceLink>
-        </p>
-        <h3 id="kontrola-mereni">Jak teploměry pomáhají posoudit, které oteplení čekat?</h3>
-        <p>
-          I se stejným zadáním se některé modelové světy oteplují rychleji než jiné. Katarzyna Tokarska a její kolegové si všimli,
-          že tyto rozdíly lze sledovat i zpětně. U každého modelu porovnali dvě čísla. První udávalo, jak rychle se v něm
-          oteplovalo v letech 1981–2017. Druhé říkalo, jaké oteplení týž model očekává později v daném scénáři.
-          Modely, které se oteplovaly rychleji v minulosti, zpravidla počítaly s větším oteplením i v budoucnu.
-          Ze dvou souborů měření přitom vycházelo pro minulé období asi 0,19 °C za desetiletí. Podle této hodnoty mohli
-          autoři určit, která část vypočtených budoucích teplot lépe odpovídá dosavadnímu vývoji. <SourceLink id="DOI_10_1126_sciadv_aaz9549">(Tokarska a kol. 2020, obr. 5 a 6)</SourceLink>
-        </p>
-        <p>
-          Jak velký rozdíl to udělá? Claudia Tebaldi a její kolegové použili tento postup na 38 modelů se středními
-          emisemi. Pro roky 2081–2100 jim původně vycházelo oteplení o 2,39 °C vůči letům 1986–2005. Po zapojení měření
-          klesl střední odhad na 2,00 °C. Horní mez se posunula z 3,50 na 2,80 °C. Emise i sestava modelů zůstaly
-          v obou výpočtech stejné. Dolní dvojice řádků grafu ukazuje, jak znalost minulých teplot změnila střed i rozpětí odhadu. <SourceLink id="DOI_10_5194_esd_12_253_2021">(Tebaldi a kol. 2021, tab. A6)</SourceLink>
-        </p>
-        <ProjectionStudyFigure id="graf-mereni" src={`${mediaPath}/mereni-a-modely.svg`} height={270}
-          alt="Při středních emisích se po zapojení měření posunul odhad oteplení z 1,57 na 1,30 °C pro polovinu století a z 2,39 na 2,00 °C pro jeho konec. Výchozí období je 1986–2005."
-          dataHref={`${mediaPath}/mereni-a-modely.json`} dataLabel="Stáhnout hodnoty a meze (JSON)">
-          Kruh a kosočtverec ukazují střední odhad před zapojením měření a po něm. Úsečky vyznačují rozpětí od 5. do 95. percentilu.
-          Všechny čtyři řádky se vztahují k průměru let 1986–2005. Graf Klimatologie.eu podle <SourceLink id="DOI_10_5194_esd_12_253_2021">tabulky A6 studie Tebaldi a kol. (2021, CC BY 4.0)</SourceLink>.
-        </ProjectionStudyFigure>
-        <h3 id="vysledek-ipcc">Jak z těchto výpočtů vzniklo výsledných 2,7 °C?</h3>
-        <p>
-          Při sestavování výsledné projekce porovnal Mezivládní panel pro změnu klimatu (IPCC) dvě cesty. Na jedné straně
-          stály výpočty klimatických modelů zpřesněné několika postupy pomocí měření. Na druhé straně byl jednodušší
-          model výměny tepla mezi povrchem a hlubokým oceánem. V něm vědci využili dva již dříve odvozené údaje
-          o citlivosti klimatu na CO₂. Jeden říká, jak moc se Země ohřeje do chvíle, kdy postupně rostoucí koncentrace
-          CO₂ dosáhne dvojnásobku. Druhý popisuje oteplení, pokud koncentrace na dvojnásobku zůstane tak dlouho, že se
-          novým podmínkám přizpůsobí i hluboký oceán. <SourceLink id={assessment}>(Lee a kol. 2021, oddíl 4.3.4 a obr. 4.11)</SourceLink>
-        </p>
-        <p>
-          Oběma cestám dal IPCC stejnou váhu. Zprůměroval jejich střední odhady a stejně spojil i dolní a horní meze.
-          V prostředním scénáři vychází pro konec století oteplení asi o 1,8 °C vůči letům 1995–2014.
-          Tehdy už bylo o 0,85 °C tepleji než v letech 1850–1900. Součet po zaokrouhlení dává <strong>2,7 °C
-          nad průměrem let 1850–1900</strong>. V následujícím grafu to ukazuje řádek „Střední“ pro roky 2081–2100. <SourceLink id={assessment}>(Lee a kol. 2021, tab. 4.5)</SourceLink>
+          Pro polovinu století se počítá průměr za roky 2041–2060. Jednotlivé mimořádně teplé nebo chladné roky pak
+          mají na výsledek menší vliv. Při nízkých emisích vychází nejlepší odhad na <strong>1,7 °C</strong>,
+          při velmi vysokých na <strong>2,4 °C</strong> nad průměrem let 1850–1900. Teď se podívejme o čtyřicet let dál.
+          Pro období 2081–2100 se první odhad posunul jen na <strong>1,8 °C</strong>. Druhý se zvýšil
+          na <strong>4,4 °C</strong>. <SourceLink id={table}>(IPCC 2021, tab. SPM.1)</SourceLink>
         </p>
         <WarmingFigure />
-        <h2 id="emise">Proč se rozdíl mezi scénáři do konce století zvětší?</h2>
+        <h2 id="emise">Proč se rozdíl mezi oběma scénáři zvětšuje</h2>
         <p>
-          Ve scénáři s nízkými emisemi (SSP1-2.6) svět během století dosáhne čisté nuly u emisí CO₂. V tu chvíli
-          lidé z atmosféry odebírají tolik CO₂, kolik ho do ní vypouštějí. Ve scénáři s velmi vysokými emisemi (SSP5-8.5)
-          se naopak roční emise do poloviny století zhruba zdvojnásobí. Čím déle tyto dvě cesty trvají, tím více se liší
-          celkové množství vypuštěného CO₂. V polovině století dělí střední odhady oteplení obou scénářů
-          <strong> 0,7 °C</strong>. Na konci století už je mezi nimi <strong>2,6 °C</strong>. <SourceLink id={table}>(IPCC 2021, rámeček SPM.1, oddíl D.1 a tab. SPM.1)</SourceLink>
-        </p>
-        <h3 id="zastaveni-emisi">Proč může teplota po zastavení emisí zůstat blízko dosažené hodnoty?</h3>
-        <p>
-          V nízkém scénáři se teplota mezi polovinou a koncem století změní jen málo. Proč by po zastavení emisí CO₂
-          neměla zase rychle klesnout? Andrew MacDougall a jeho kolegové oddělili účinek CO₂ od ostatních vlivů
-          v pokusu s osmnácti modely. Nechali koncentraci CO₂ nejprve růst a vypočítali, kolik uhlíku bylo k takovému
-          růstu potřeba vypustit. Jakmile součet dosáhl tisíce miliard tun uhlíku, přísun zastavili. Ostatní vnější
-          vlivy včetně dalších skleníkových plynů ponechali po celý pokus na předindustriální úrovni. <SourceLink id="DOI_10_5194_bg_17_2987_2020">(MacDougall a kol. 2020, pokus A1)</SourceLink>
+          Oxid uhličitý vypuštěný letos se v ovzduší přidává k tomu, který v něm zůstal z dřívějších let.
+          Část plynu pohltí pevnina a oceán. Část zůstane v atmosféře, kde ovlivňuje, kolik tepla Země
+          vyzáří do vesmíru. Při vyšší koncentraci CO₂ zpočátku uniká méně energie, než kolik jí Země přijímá
+          od Slunce. Přebytečná energie se ukládá hlavně v oceánu a teplota u povrchu roste. Tento děj popisujeme
+          v článku o <Link className="text-link" href="/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni-princip">energetické bilanci Země</Link>. <SourceLink id="DOI_10_1017_9781009157896_009">(Forster a kol. 2021)</SourceLink>
         </p>
         <p>
-          V modelech začalo CO₂ v atmosféře ubývat, protože jej oceán a pevnina dál pohlcovaly. To působilo na povrch
-          ochlazujícím směrem. Současně však oceán odebíral povrchu teplo pomaleji než před zastavením emisí.
-          V blízkosti povrchu tak zůstávalo více tepla. Tam, kde se oba účinky téměř vyrovnaly, se teplota změnila
-          jen málo. Kolem padesátého roku po zastavení emisí vyšel medián změny −0,05 °C vůči okamžiku zastavení.
-          Jednotlivé modely sahaly od ochlazení o 0,36 °C po oteplení o 0,29 °C. Ve skutečném emisním scénáři se
-          k tomuto účinku CO₂ přidávají také změny dalších látek v atmosféře. <SourceLink id="DOI_10_5194_bg_17_2987_2020">(MacDougall a kol. 2020, tab. 5 a oddíl 4.1)</SourceLink>
+          Pro oteplení způsobené CO₂ je proto důležité, kolik ho lidé vypustí celkem. Dokud jsou emise kladné,
+          i rok s nižšími emisemi tento součet zvětší. Podle nejlepšího odhadu IPCC připadá na každých dalších
+          tisíc miliard tun vypuštěného CO₂ přibližně 0,45 °C oteplení. Pravděpodobné rozpětí je 0,27 až 0,63 °C.
+          Při velmi vysokých emisích stačí světu na vypuštění stejného množství CO₂ méně let. Při klesajících
+          emisích se tato doba prodlužuje. Proto se v průběhu desetiletí zvětšuje i rozdíl mezi teplotami
+          v obou scénářích. <SourceLink id={table}>(IPCC 2021, D.1.1 a obr. SPM.4)</SourceLink>
+        </p>
+        <p id="zastaveni-emisi">
+          Co by se s teplotou stalo, kdyby lidé přestali CO₂ vypouštět úplně? Andrew MacDougall a jeho kolegové
+          nechali v osmnácti klimatických modelech nejprve růst koncentraci CO₂. Pak v každém z nich emise naráz
+          zastavili. Ostatní vnější vlivy ponechali po celý pokus stejné. O padesát let později se v jednom modelu
+          povrch ochladil o 0,36 °C, v jiném se oteplil o 0,29 °C. Uprostřed všech osmnácti výsledků vyšlo
+          ochlazení o pouhých 0,05 °C. <SourceLink id="DOI_10_5194_bg_17_2987_2020">(MacDougall a kol. 2020, pokus A1 a tab. 5)</SourceLink>
+        </p>
+        <p>
+          Proč se teplota v tolika modelech změnila jen málo? Po zastavení emisí oceán a pevnina dál odebíraly
+          CO₂ z atmosféry. Jak ho ubývalo, mohlo ze Země unikat do vesmíru víc tepelného záření. To povrch
+          ochlazovalo. Oceán ale zároveň odváděl teplo z povrchu do hloubky pomaleji než dřív. U povrchu tak
+          zůstávalo víc energie. Tam, kde se oba účinky zhruba vyrovnaly, se teplota udržela blízko hodnoty,
+          které dosáhla při zastavení emisí. <SourceLink id="DOI_10_5194_bg_17_2987_2020">(MacDougall a kol. 2020, oddíl 4.1)</SourceLink>
         </p>
         <ProjectionStudyFigure id="graf-nulove-emise" src={`${mediaPath}/nulove-emise.svg`} height={270}
-          alt="Po zastavení emisí CO₂ se v části modelů povrch dál otepluje, v jiných chladne. Medián změny je po 25 letech −0,01 °C, po 50 letech −0,05 °C a po 90 letech −0,08 °C."
+          alt="Padesát let po zastavení emisí CO₂ sahají změny teploty v osmnácti modelech od −0,36 do +0,29 °C. Prostřední hodnota je −0,05 °C."
           dataHref={`${mediaPath}/nulove-emise.json`} dataLabel="Stáhnout výsledky 18 modelů (JSON)">
-          Nula na svislé ose označuje globální teplotu při zastavení emisí. Každá tenká čára spojuje tři výsledky jednoho
-          modelu. Zvýrazněná čára ukazuje medián. U značky 50 je průměr za 40. až 59. rok po zastavení emisí.
+          V pokusu se před zastavením emisí uvolnilo přibližně 3 670 miliard tun CO₂. Každá tenká čára
+          spojuje tři výsledky jednoho modelu. Nula označuje teplotu při zastavení emisí. Bod u značky 50 ukazuje
+          průměr za 40. až 59. rok po jejich zastavení. Silná čára prochází prostředními hodnotami.
           Graf Klimatologie.eu podle <SourceLink id="DOI_10_5194_bg_17_2987_2020">tabulky 5 studie MacDougall a kol. (2020, CC BY 4.0)</SourceLink>.
         </ProjectionStudyFigure>
-        <h3 id="starsi-projekce">Co ukázala měření po vydání starších projekcí?</h3>
+
+        <h2 id="starsi-projekce">Jak dopadl odhad z roku 1988</h2>
         <p>
-          Zeke Hausfather a jeho kolegové porovnali 17 dříve zveřejněných projekcí s teplotami naměřenými po jejich vydání.
-          V deseti případech se vypočítané tempo oteplování v mezích nejistoty shodovalo s pozorovaným. Starší výpočty ovšem
-          vycházely z tehdejších představ o tom, jak se změní složení atmosféry. Autoři proto porovnali, jak silný vliv
-          člověka na tok záření původní model předpokládal a jaký dnes odvozujeme pro stejnou dobu. Potom spočítali, o kolik
-          se Země v modelu i ve skutečnosti oteplila na každý watt tohoto působení na metr čtvereční. Tak našli shodu ve 14 ze 17 případů. Modely tedy
-          dokázaly vystihnout teplotní odezvu i v některých případech, kdy se původní předpoklady o budoucím vývoji nenaplnily. <SourceLink id="DOI_10_1029_2019GL085378">(Hausfather a kol. 2020, obr. 2)</SourceLink>
+          V roce 1988 zveřejnil James Hansen se spolupracovníky tři křivky globální teploty pro nadcházející
+          desetiletí. Všechny spočítali stejným modelem.
+          Měnili mimo jiné předpoklad, jak rychle bude v atmosféře přibývat skleníkových plynů.
+          Prostřední scénář tehdy považovali za nejpravděpodobnější. Když později Zeke Hausfather s kolegy
+          porovnali jeho výsledek s měřením za roky 1988–2017, ukázalo se, že v modelu teplota stoupala
+          asi o polovinu rychleji než ve skutečnosti. <SourceLink id="DOI_10_1029_JD093iD08p09341">(Hansen a kol. 1988)</SourceLink> <SourceLink id="DOI_10_1029_2019GL085378">(Hausfather a kol. 2020, obr. 3)</SourceLink>
+        </p>
+        <p>
+          Velkou část rozdílu vysvětlilo to, co se předpokládalo o metanu a některých plynech používaných
+          jako chladiva. Jejich množství v ovzduší rostlo pomaleji než v Hansenově scénáři a jejich účinek
+          na únik tepla do vesmíru byl proto slabší. Hausfatherův tým pak přepočítal oteplení v modelu
+          i v měřeních na každý dodatečný watt na metr čtvereční. Mohl tak porovnat, jak silně se povrch
+          ohřál při stejné změně toku energie. V tomto srovnání se výsledek Hansenova modelu s měřením
+          v mezích nejistoty shodoval. <SourceLink id="DOI_10_1029_2019GL085378">(Hausfather a kol. 2020, obr. 3)</SourceLink>
+        </p>
+        <p>
+          Celkem vědci prověřili sedmnáct starších projekcí. Deset jich v mezích nejistoty vystihlo, jak rychle
+          se po jejich vydání oteplovalo. Když u všech sedmnácti porovnali oteplení připadající na stejnou změnu
+          toku energie, s pozorováním se jich shodovalo čtrnáct. <SourceLink id="DOI_10_1029_2019GL085378">(Hausfather a kol. 2020, obr. 2)</SourceLink>
+        </p>
+        <h2 id="kontrola-mereni">Co už teploměry říkají o konci století</h2>
+        <p>
+          I dnešní modely mohou spočítat, jak se Země oteplovala v letech, pro která máme měření.
+          V letech 1981–2017 ukázaly teploměry růst asi o 0,19 °C za desetiletí. Katarzyna Tokarska a její
+          kolegové pro každý model spočítali, jak rychle v něm teplota rostla v témže období.
+          Kde rostla rychleji, vycházelo zpravidla větší oteplení
+          i do konce století. Z tohoto vztahu mohli vyčíst, které budoucí teploty lépe odpovídají tempu,
+          jež už teploměry zaznamenaly. <SourceLink id="DOI_10_1126_sciadv_aaz9549">(Tokarska a kol. 2020, obr. 5 a 6)</SourceLink>
+        </p>
+        <p id="vysledek-ipcc">
+          IPCC porovnal takto zpřesněné výpočty s dalším odhadem založeným na tom, jak citlivě povrch reaguje na
+          přibývající CO₂ a jak rychle teplo proniká do oceánu. Oba postupy dostaly stejnou váhu. Ve středním scénáři
+          zůstávají roční emise CO₂ do poloviny století zhruba na počáteční úrovni. Pro konec století pak vyšlo
+          oteplení o 2,7 °C vůči letům 1850–1900. I při těchto emisích ale zůstává
+          například nejistota v tom, kolik tepla přijme hluboký oceán. Velmi pravděpodobné rozpětí proto sahá
+          od 2,1 do 3,5 °C. <SourceLink id={assessment}>(Lee a kol. 2021, obr. 4.11 a tab. 4.5)</SourceLink>
         </p>
         <details className="method-details">
-          <summary>Jak číst rozpětí u jednoho scénáře?</summary>
+          <summary>Jak se počítá odhad 2,7 °C a jeho rozpětí?</summary>
           <p>
-            I kdybychom budoucí emise znali, zůstává například nejistota v tom, jak rychle bude oceán přijímat teplo.
-            Pro konec století při středních emisích proto IPCC vedle nejlepšího odhadu 2,7 °C uvádí velmi pravděpodobné
-            rozpětí 2,1 až 3,5 °C. Jeho hranice odpovídají 5. a 95. percentilu, mezi nimi leží prostředních 90 % odhadu
-            pro daný scénář. Jak pravděpodobné je, že svět půjde právě touto emisní cestou, IPCC v této tabulce nehodnotí. <SourceLink id={assessment}>(Lee a kol. 2021, tab. 4.5)</SourceLink>
+            Claudia Tebaldi a její kolegové srovnali 38 modelů pro stejný scénář se středními emisemi.
+            Pro roky 2081–2100 jim původně vycházelo oteplení o 2,39 °C vůči období 1986–2005.
+            Když využili i naměřené tempo oteplování, střední odhad klesl na 2,00 °C a horní mez z 3,50 na 2,80 °C.
+            V tomto grafu se oteplení počítá od teplejšího výchozího období než v hlavním grafu s pěti scénáři.
+            <SourceLink id="DOI_10_5194_esd_12_253_2021"> (Tebaldi a kol. 2021, tab. A6)</SourceLink>
+          </p>
+          <ProjectionStudyFigure id="graf-mereni" src={`${mediaPath}/mereni-a-modely.svg`} height={270}
+            alt="Pro konec století střední odhad po zapojení měření klesl z 2,39 na 2,00 °C vůči letům 1986–2005. Horní mez klesla z 3,50 na 2,80 °C."
+            dataHref={`${mediaPath}/mereni-a-modely.json`} dataLabel="Stáhnout hodnoty a meze (JSON)">
+            Kruh označuje odhad ze samotných modelů, kosočtverec odhad po zapojení měření. Úsečky ukazují
+            prostředních 90 % výsledného rozdělení. Graf Klimatologie.eu podle <SourceLink id="DOI_10_5194_esd_12_253_2021">tabulky A6 studie Tebaldi a kol. (2021, CC BY 4.0)</SourceLink>.
+          </ProjectionStudyFigure>
+          <p>
+            IPCC spojil výsledky několika takových výpočtů s odhadem z jednoduššího modelu výměny tepla mezi
+            povrchem a hlubokým oceánem. Pro střední emise dostal na konci století přibližně 1,8 °C oteplení
+            vůči rokům 1995–2014. Tehdy už bylo o 0,85 °C tepleji než v letech 1850–1900. Po přičtení této změny
+            a zaokrouhlení vychází 2,7 °C v hlavním grafu. Úsečka u tohoto bodu vyznačuje prostředních 90 % odhadu
+            pro daný scénář. Vypovídá o reakci klimatu za předpokladu těchto emisí. <SourceLink id={assessment}>(Lee a kol. 2021, oddíl 4.3.4 a tab. 4.5)</SourceLink>
           </p>
         </details>
-        <h2 id="shrnuti">Shrnutí</h2>
-        <div className="method-conclusion">
-          <p>
-            Při nízkých emisích vychází pro roky 2041–2060 globální oteplení o 1,7 °C a pro roky 2081–2100 o 1,8 °C
-            vůči průměru let 1850–1900. Při velmi vysokých emisích jsou odhady pro stejná období 2,4 °C a 4,4 °C.
-            V prvním scénáři se tak mezi polovinou a koncem století globální teplota změní jen málo.
-            Ve druhém za stejnou dobu přibudou další dva stupně. <SourceLink id={table}>(IPCC 2021, tab. SPM.1)</SourceLink>
-          </p>
-        </div>
+        <p id="shrnuti">
+          Děti narozené kolem roku 2050 by při nízkých emisích slavily čtyřicítku na Zemi v průměru
+          asi o desetinu stupně teplejší, než byla v době jejich narození. Při velmi vysokých emisích by se
+          za stejnou část jejich života planeta oteplila přibližně o dva stupně. <SourceLink id={table}>(IPCC 2021, tab. SPM.1)</SourceLink>
+        </p>
       </div>
     </article>
   );

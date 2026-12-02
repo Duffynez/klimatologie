@@ -1683,8 +1683,8 @@ test("publishes the global warming projection with the assessed IPCC periods, in
   const date = page.match(/<time dateTime="(\d{4}-\d{2}-\d{2})">([^<]+)<\/time>/i);
   assert.ok(date, "The projection shows its revision date");
   assert.equal(date[2], new Date(date[1]).toLocaleDateString("cs-CZ", { dateStyle: "long", timeZone: "UTC" }));
-  assert.match(body, /id="odhad"[\s\S]*id="graf"[\s\S]*id="emise"[\s\S]*id="shrnuti"[\s\S]*class="method-conclusion"/);
-  assert.match(body, /<details[^>]*><summary>Jak číst rozpětí/);
+  assert.match(body, /<figure\b[^>]*\bid="graf"/);
+  assert.ok(body.includes('href="/media/projekce/globalni-otepleni/spm1.json"'));
   assert.doesNotMatch(page, /citation--missing|chybějící zdroj/);
 
   const assets = new URL("media/projekce/globalni-otepleni/", site);
@@ -1729,7 +1729,7 @@ test("the hot-day projection plots the ten-year threshold and uses the published
   ]);
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body, "The catalogue entry must display the full projection");
-  assert.match(body, /id="hranice"[\s\S]*id="vypocet"[\s\S]*id="graf"[\s\S]*id="mereni"[\s\S]*class="method-conclusion"/);
+  assert.match(body, /<figure\b[^>]*\bid="graf"/);
   assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
   assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
   const data = JSON.parse(json);

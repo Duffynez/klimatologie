@@ -25,7 +25,7 @@ odkazu. Každá taková kopie musí mít ověřené právo ke sdílení.
 
 ## Přidání odborné stránky
 
-Povinný obsah, stavbu výkladu a doprovod článku určují standardy pro [pozorování](OBSERVATIONS.md), [metody](METHODS.md), [mechanismy](MECHANISMS.md), [projekce](PROJECTIONS.md) a [důsledky](CONSEQUENCES.md). Následující pravidla citací a sazby platí společně.
+Pravidla citací a sazby platí pro všechny odborné články. Vlastní požadavky na obsah a stavbu mají [pozorování](OBSERVATIONS.md), [metody](METHODS.md), [mechanismy](MECHANISMS.md) a [důsledky](CONSEQUENCES.md).
 
 V souvislém článku citujte přes komponentu `SourceLink` a ID zdroje. Komponentu `Citation` používejte pro kompaktní hranaté citace, například na historické ose. Obě automaticky přebírají barvu kategorie zdroje. Barvu nepřidávejte ručně. Neopisujte adresy zdrojů přímo do odborných odstavců.
 
