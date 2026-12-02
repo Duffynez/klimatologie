@@ -1,0 +1,16 @@
+{
+  "authors": "V. V. Kharin a kol. (2018)",
+  "doi": "10.1002/2018EF000813",
+  "source": "https://dspace.library.uvic.ca/server/api/core/bitstreams/9365e700-8497-4825-a5cb-6f4a0755a957/content#page=9",
+  "table": "1, Warm Temperature Extremes TXx, 20-year event",
+  "globalWarmingReference": "1861–1880",
+  "threshold": "Místní dvacetiletá hranice při globálním oteplení o 1 °C.",
+  "baselineAnnualProbability": 0.05,
+  "warming": [1.0, 1.5, 2.0],
+  "columns": ["oblast SREX", "poměr četností při +1 °C", "při +1,5 °C", "při +2 °C"],
+  "rows": [
+    ["Východní Afrika", 1, 3.82, 9.22],
+    ["Střední Evropa", 1, 2.15, 3.90],
+    ["Východní Asie", 1, 1.86, 3.17]
+  ]
+}

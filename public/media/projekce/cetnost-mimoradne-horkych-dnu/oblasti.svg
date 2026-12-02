@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="262" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 262" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Stejně vzácné vedro ve třech oblastech</title>
+	<desc>Místní dvacetiletá hranice byla určena při globálním oteplení o 1 °C. Výpočet podle tabulky 1 studie Kharin a kol.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="262"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-262)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="262" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="18" y="236" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,472) scale(1,-1)">Pravděpodobnost překročení za jeden rok (%)</text>
+			<path d="M 43,43 L 287,43 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="26.772" y="38.0" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">0</text>
+			<path d="M 43,75.5 L 287,75.5 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="19.543999999999997" y="70.5" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,141) scale(1,-1)">10</text>
+			<path d="M 43,108 L 287,108 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="19.543999999999997" y="103.0" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,206) scale(1,-1)">20</text>
+			<path d="M 43,140.5 L 287,140.5 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="19.543999999999997" y="135.5" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,271) scale(1,-1)">30</text>
+			<path d="M 43,173 L 287,173 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="19.543999999999997" y="168.0" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,336) scale(1,-1)">40</text>
+			<path d="M 43,205.5 L 287,205.5 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="19.543999999999997" y="200.5" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,401) scale(1,-1)">50</text>
+			<polyline points="53 59.25, 167.5 105.075, 282 192.825" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.6; fill: None; fill-rule: evenodd;"/>
+			<circle cx="167.5" cy="105.075" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<circle cx="282.0" cy="192.82500000000002" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<path d="M 288,192.825 L 301,192.825 Z" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="306" y="188.82500000000002" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,377) scale(1,-1)">Východní Afrika</text>
+			<polyline points="53 59.25, 167.5 77.9375, 282 106.375" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.6; fill: None; fill-rule: evenodd; stroke-dasharray: 7, 3;"/>
+			<circle cx="167.5" cy="77.9375" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="282.0" cy="106.375" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 288,106.375 L 301,114.375 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="306" y="110.375" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,220) scale(1,-1)">Střední Evropa</text>
+			<polyline points="53 59.25, 167.5 73.225, 282 94.5125" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.6; fill: None; fill-rule: evenodd; stroke-dasharray: 2, 3;"/>
+			<circle cx="167.5" cy="73.225" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<circle cx="282.0" cy="94.5125" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 288,94.5125 L 301,82.5125 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="306" y="78.5125" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,157) scale(1,-1)">Východní Asie</text>
+			<circle cx="53" cy="59.25" r="4.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="55" y="71.25" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,142) scale(1,-1)">5 %</text>
+			<text x="35.22" y="23" style="font-family: Arial, sans-serif; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,46) scale(1,-1)">+1 °C</text>
+			<text x="143.882" y="23" style="font-family: Arial, sans-serif; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,46) scale(1,-1)">+1,5 °C</text>
+			<text x="264.22" y="23" style="font-family: Arial, sans-serif; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,46) scale(1,-1)">+2 °C</text>
+			<text x="52.10199999999999" y="4" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,8) scale(1,-1)">Globální oteplení vůči letům 1861–1880</text>
+		</g>
+	</g>
+</svg>

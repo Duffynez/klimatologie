@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="266" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 266" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Šedesát nejteplejších dnů roku na jedné pražské stanici</title>
+	<desc>Každý bod představuje jeden rok. Kosočtverec označuje překročení hranice 34,4 °C. Zdroj měření: ČHMÚ.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="266"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-266)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="266" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="18" y="242" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,484) scale(1,-1)">Nejvyšší teplota roku v Klementinu (°C)</text>
+			<path d="M 36,57 L 426,57 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="14.543999999999999" y="53" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,106) scale(1,-1)">30</text>
+			<path d="M 36,93 L 426,93 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="14.543999999999999" y="89" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,178) scale(1,-1)">32</text>
+			<path d="M 36,129 L 426,129 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="14.543999999999999" y="125" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,250) scale(1,-1)">34</text>
+			<path d="M 36,165 L 426,165 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="14.543999999999999" y="161" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,322) scale(1,-1)">36</text>
+			<path d="M 36,201 L 426,201 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="14.543999999999999" y="197" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,394) scale(1,-1)">38</text>
+			<path d="M 231.57,38 L 231.57,208 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 2, 4;"/>
+			<text x="65.41900000000001" y="216" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,432) scale(1,-1)">Nad hranicí 3 z 30 let</text>
+			<text x="255.32699999999997" y="216" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,432) scale(1,-1)">Nad hranicí 18 z 30 let</text>
+			<path d="M 36,136.2 L 426,136.2 Z" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 1.4; stroke-dasharray: 5, 3;"/>
+			<circle cx="41.0" cy="105.60000000000005" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="47.46" cy="121.80000000000003" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="53.92" cy="127.19999999999997" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="60.379999999999995" cy="114.60000000000005" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="66.84" cy="134.39999999999995" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="73.3" cy="85.80000000000003" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="79.75999999999999" cy="136.2" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="86.22" cy="112.80000000000003" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="92.68" cy="121.80000000000003" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="99.14" cy="96.60000000000005" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="105.6" cy="127.19999999999997" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="112.06" cy="120.0" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="118.52" cy="82.19999999999997" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="124.98 145.9, 129.28 141.6, 124.98 137.3, 120.68 141.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<circle cx="131.44" cy="67.80000000000003" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="137.9" cy="129.0" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="144.36" cy="69.6" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="150.82" cy="58.800000000000026" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="157.28" cy="87.6" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="163.74" cy="100.19999999999997" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="170.2" cy="69.6" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="176.66" cy="105.60000000000005" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="183.12 201.7, 187.42 197.4, 183.12 193.1, 178.82 197.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<polygon points="189.58 169.3, 193.88 165, 189.58 160.7, 185.28 165" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<circle cx="196.04" cy="93.0" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="202.5" cy="129.0" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="208.96" cy="84.0" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="215.42" cy="112.80000000000003" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="221.88" cy="120.0" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="228.34" cy="120.0" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="234.8" cy="136.2" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="241.26 165.7, 245.56 161.4, 241.26 157.1, 236.96 161.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<circle cx="247.72" cy="87.6" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="254.18 169.3, 258.48 165, 254.18 160.7, 249.88 165" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<polygon points="260.64 151.3, 264.94 147, 260.64 142.7, 256.34 147" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<circle cx="267.1" cy="87.6" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="273.56" cy="114.60000000000005" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="280.02 171.1, 284.32 166.8, 280.02 162.5, 275.72 166.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<polygon points="286.48 151.3, 290.78 147, 286.48 142.7, 282.18 147" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<polygon points="292.94 162.1, 297.24 157.8, 292.94 153.5, 288.64 157.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<circle cx="299.4" cy="103.80000000000003" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="305.86 144.1, 310.16 139.8, 305.86 135.5, 301.56 139.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<polygon points="312.32 183.7, 316.62 179.4, 312.32 175.1, 308.02 179.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<circle cx="318.78" cy="102.0" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="325.24 176.5, 329.54 172.2, 325.24 167.9, 320.94 172.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<polygon points="331.7 156.7, 336 152.4, 331.7 148.1, 327.4 152.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<polygon points="338.16 192.7, 342.46 188.4, 338.16 184.1, 333.86 188.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<circle cx="344.62" cy="112.80000000000003" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="351.08" cy="130.8" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="357.54 172.9, 361.84 168.6, 357.54 164.3, 353.24 168.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<circle cx="364.0" cy="109.19999999999997" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="370.46 171.1, 374.76 166.8, 370.46 162.5, 366.16 166.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<polygon points="376.92 198.1, 381.22 193.8, 376.92 189.5, 372.62 193.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<circle cx="383.38" cy="136.2" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="389.84 183.7, 394.14 179.4, 389.84 175.1, 385.54 179.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<circle cx="396.3" cy="123.60000000000005" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="402.76 162.1, 407.06 157.8, 402.76 153.5, 398.46 157.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<polygon points="409.22 154.9, 413.52 150.6, 409.22 146.3, 404.92 150.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<polygon points="415.68 199.9, 419.98 195.6, 415.68 191.3, 411.38 195.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<circle cx="422.14" cy="120.0" r="3.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="26.543999999999997" y="21" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,42) scale(1,-1)">1961</text>
+			<text x="149.28400000000002" y="21" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,42) scale(1,-1)">1980</text>
+			<text x="278.484" y="21" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,42) scale(1,-1)">2000</text>
+			<text x="407.68399999999997" y="21" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,42) scale(1,-1)">2020</text>
+			<path d="M 88,8 L 109,8 Z" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 1.4; stroke-dasharray: 5, 3;"/>
+			<text x="116" y="4" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,8) scale(1,-1)">Hranice 34,4 °C podle let 1961–1990</text>
+		</g>
+	</g>
+</svg>
