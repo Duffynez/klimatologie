@@ -331,7 +331,8 @@ const rawArticleSources: Source[] = [
     year: 2021, publication: "BMJ 375, e065653. Tabulka 1 obsahuje odhady podle diagnózy a obrázek 3 ukazuje jejich průběh po horkém dni.",
     type: "Původní epidemiologická studie", category: "science",
     externalUrl: "https://doi.org/10.1136/bmj-2021-065653",
-    openAccessUrl: "https://www.bmj.com/content/375/bmj-2021-065653",
+    openAccessUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9397126/",
+    openAccessLinkLabel: "Číst plný text s tabulkou výsledků v PubMed Central",
     availability: "open-access", topics: ["důsledky", "zdraví", "vlny veder"],
   },
   {
