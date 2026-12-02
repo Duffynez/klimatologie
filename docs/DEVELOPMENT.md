@@ -141,7 +141,7 @@ Workflow `.github/workflows/deploy-pages.yml` se spouští:
 - automaticky po pushi do `main`;
 - ručně přes `workflow_dispatch`.
 
-Build job používá Ubuntu, Node 22 a pnpm 10. Po `pnpm install --frozen-lockfile` spustí `pnpm build` a nahraje `dist/client`. Deploy job předá artefakt GitHub Pages.
+Build job používá Ubuntu, Node 22 a pnpm 10. Po `pnpm install --frozen-lockfile` spustí `pnpm build` a nahraje `dist/client`. Na konci sestavení zjistí aktuální revizi větve `main`. Jen pokud se shoduje se sestavenou revizí, předá job `deploy` artefakt GitHub Pages. Opožděný běh se starší revizí tak nepřepíše novější vydání.
 
 Důležité: workflow v současnosti nespouští lint ani testy. Úspěšné nasazení znamená, že web šel sestavit, nikoliv že prošly všechny redakční pojistky.
 
