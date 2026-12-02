@@ -1,6 +1,6 @@
 # Architektura Klimatologie.eu
 
-Tento dokument popisuje současný technický stav repozitáře. Odborný obsah článků se řídí soubory `AGENTS.md`, `CONTENT.md` a standardy pro [pozorování](../OBSERVATIONS.md), [metody](../METHODS.md), [mechanismy](../MECHANISMS.md), [projekce](../PROJECTIONS.md) a [důsledky](../CONSEQUENCES.md). Společný jazyk a srozumitelný výklad stanovuje [STYLE.md](../STYLE.md). Podklady pro konkrétní úkol vybíráme podle [AGENTS.md](../AGENTS.md).
+Tento dokument popisuje současný technický stav repozitáře. Odborný obsah článků se řídí soubory `AGENTS.md` a `CONTENT.md`. Vlastní standardy mají [pozorování](../OBSERVATIONS.md), [metody](../METHODS.md), [mechanismy](../MECHANISMS.md) a [důsledky](../CONSEQUENCES.md). Společný jazyk a srozumitelný výklad stanovuje [STYLE.md](../STYLE.md). Podklady pro konkrétní úkol vybíráme podle [AGENTS.md](../AGENTS.md).
 
 ## 1. Základní charakter projektu
 
@@ -51,7 +51,7 @@ Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržovan�
 | `/mechanismy/[slug]/` | `app/mechanismy/[slug]/page.tsx` | Plné články připojené podle slugu a obecné detailní stránky ostatních témat. |
 | `/projekce/` | `app/projekce/page.tsx` | `app/data/projections.ts`. Kategorie a dlaždice vykresluje stejná komponenta `TopicCatalog` jako u metod. |
 | `/projekce/uzemi/[scope]/` | `app/projekce/uzemi/[scope]/page.tsx` | Tři statické výběry podle území. Stejný rozcestník v `ProjectionDirectory` zachovává tematické skupiny a čísla dlaždic. |
-| `/projekce/[slug]/` | `app/projekce/[slug]/page.tsx` | Popis tématu nebo celý článek podle [PROJECTIONS.md](../PROJECTIONS.md) a jeho vazby na pozorování, mechanismus a zdroj projekce. |
+| `/projekce/[slug]/` | `app/projekce/[slug]/page.tsx` | Popis tématu nebo celý článek s odkazy na pozorování, mechanismus a zdroj projekce. |
 | `/dusledky/` | `app/dusledky/page.tsx` | Tematické oblasti, otázky a příklady v `app/data/consequences.ts`. |
 | `/dusledky/vedra-a-zdravi/` | `app/dusledky/vedra-a-zdravi/page.tsx` | Článek o pohotovostech ve vlně veder, propojený s dlaždicí přes `articleHref`. |
 | `/historie/` | `app/historie/page.tsx` | `app/data/history.ts` a zdroje podle ID. |

@@ -4,6 +4,18 @@ import type { Source } from "./sources";
 // Stable IDs are referenced from SourceLink components; do not rename them after publication.
 const rawArticleSources: Source[] = [
   {
+    id: "DOI_10_1029_JD093iD08p09341",
+    title: "Global climate changes as forecast by Goddard Institute for Space Studies three-dimensional model",
+    author: "J. Hansen, I. Fung, A. Lacis, D. Rind, S. Lebedeff, R. Ruedy, G. Russell a P. Stone",
+    year: 1988, category: "science", type: "Původní modelová studie",
+    publication: "Journal of Geophysical Research 93, s. 9341–9364. Autoři zveřejnili průběh globální teploty pro tři různé předpoklady o budoucím složení atmosféry.",
+    externalUrl: "https://doi.org/10.1029/JD093iD08p09341",
+    openAccessUrl: "https://www.giss.nasa.gov/pubs/docs/1988/1988_Hansen_ha02700w.pdf",
+    openAccessLinkLabel: "Číst původní studii v archivu NASA (PDF)",
+    availability: "open-access", citationLabel: "Hansen a kol. 1988",
+    topics: ["projekce", "globální teplota", "klimatické modely"],
+  },
+  {
     id: "DOI_10_1126_sciadv_aaz9549",
     title: "Past warming trend constrains future warming in CMIP6 models",
     author: "Katarzyna B. Tokarska, Martin B. Stolpe, Sebastian Sippel, Erich M. Fischer, Christopher J. Smith, Flavio Lehner a Reto Knutti",

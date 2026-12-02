@@ -120,7 +120,7 @@ Autor, název a rok vydání publikace zůstávají pouze v katalogu zdrojů. Da
 
 Téma projekce přidejte do `app/data/projections.ts`. Kategorie, název otázky a krátký popis se zobrazí ve stejné dlaždici jako u metod. Na stránce tématu se zobrazí delší popis a odkazy na pozorování, mechanismus a zdroj projekce. Adresu `/projekce/[slug]/` doplňte do `public/sitemap.xml`. Slug již publikovaného tématu zachovejte také kvůli odkazům na kotvu dlaždice.
 
-Při rozpracování tématu v článek postupujte podle [standardu pro projekce](../PROJECTIONS.md). Popis tématu upravte na perex s odpovědí. Text připojte na stávající stránce podle slugu a pod nadpis doplňte datum poslední úpravy. Zkontrolujte, že čísla a popis grafu souhlasí s konkrétní tabulkou nebo daty uvedenými v citaci. Vlastní podklady ke grafu ukládejte do `public/media/projekce/<slug>/`.
+Text článku připojte na stávající stránce podle slugu. V katalogu upravte perex v poli `description` a datum poslední úpravy v poli `updated`. Vlastní podklady ke grafu ukládejte do `public/media/projekce/<slug>/`.
 
 Do pole `area` uveďte území, pro které platí výsledek. Celosvětové součty, průměry a mapy patří pod „Celý svět“. U regionální studie uveďte konkrétní oblast a při prvním použití ji přiřaďte v `scopeByArea` k výběru „Regiony světa“. Pro výsledek z českého území zvolte „Česko“. Dlaždice pak automaticky dostane také malý obrys českých hranic. Podkladem obrysu je [mapa státních hranic Natural Earth v měřítku 1 : 50 milionům](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/).
 
