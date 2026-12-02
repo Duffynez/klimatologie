@@ -395,7 +395,8 @@ export function QualityHomogenizationArticle() {
           Pracujeme se dvěma zveřejněnými soubory NOAA, QCU a QCF. Ukázka
           porovnává jejich údaje a převzaté homogenizační úpravy, původní
           hledání zlomů v celé síti zde znovu neprovádí.{" "}
-          <SourceLink id="WEB_NOAA_GHCNMv4_20261029">(vstupní data NOAA)</SourceLink>
+          <SourceLink id="WEB_NOAA_GHCNMv4_20261029">(výřezy QCU a QCF použité v příkladu)</SourceLink>{" "}
+          <SourceLink id="WEB_NOAA_GHCNMv4_Current_Archive">(aktuální balíky NOAA)</SourceLink>
         </p>
         <p>
           Nejprve spárujeme stejné měsíce a přečteme jejich hodnoty i příznaky.

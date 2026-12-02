@@ -155,7 +155,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "prostorove-zpracovani-a-plosne-prumery") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Zpracování dat a vyhodnocování výsledků" title="Prostorové zpracování a plošné průměry" meta="31. října 2026">
+        <PageLead eyebrow="Metody / Zpracování dat a vyhodnocování výsledků" title="Prostorové zpracování a plošné průměry" meta="2. prosince 2026">
           <p>Jak z nerovnoměrně rozmístěných měření vzniká mapa a průměr území.
             Teplotní odchylky, plošné váhy, odhadování mezer a výpočet ze skutečných dat CRUTEM5.</p>
         </PageLead>
@@ -168,7 +168,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "kontrola-kvality-a-homogenizace") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Zpracování dat a vyhodnocování výsledků" title="Kontrola kvality a homogenizace" meta="31. října 2026">
+        <PageLead eyebrow="Metody / Zpracování dat a vyhodnocování výsledků" title="Kontrola kvality a homogenizace" meta="2. prosince 2026">
           <p>Jak se prověřují jednotlivé údaje a upravují dlouhodobé posuny po změně měření.
             Porovnávání meteorologických stanic a opakovatelný příklad na teplotách z Ruzyně.</p>
         </PageLead>

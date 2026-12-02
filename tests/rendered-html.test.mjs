@@ -5087,7 +5087,7 @@ test("quality control and homogenization connects a complete method to global te
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak získáme srovnatelný klimatický záznam", "Nejistoty a ověření", "Příklad: kontrola a úpravy teplot v Ruzyni", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">31\. října 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">2\. prosince 2026<\/p>/);
   assert.match(observation, /<p class="page-lead__meta">13\. listopadu 2026<\/p>/);
   assert.match(body, /EZM00011518/);
   assert.match(body, /v4\.0\.1\.20261029/);
@@ -5108,7 +5108,12 @@ test("quality control and homogenization connects a complete method to global te
   for (const id of new Set([...source.matchAll(/<SourceLink id="([^"]+)"/g)].map(m => m[1]))) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing homogenization source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    if (id === "WEB_NOAA_GHCNMv4_20261029") {
+      assert.ok(card.includes('href="https://klimatologie.eu/data/methods/homogenization/EZM00011518.qcu-original.dat"'));
+      assert.ok(card.includes('href="https://klimatologie.eu/data/methods/homogenization/EZM00011518.qcf-original.dat"'));
+    } else {
+      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    }
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
   }
@@ -5182,7 +5187,7 @@ test("spatial processing publishes a complete method with reciprocal GMST links 
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak z měření sestavíme mapu a průměr území", "Nejistoty a ověření výsledku", "Příklad na šestnácti buňkách nad Evropou", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">31\. října 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">2\. prosince 2026<\/p>/);
   assert.match(body, /5\.2\.0\.0/);
   assert.match(body, /1,35 °C/);
   assert.match(body, /1,16 °C/);
@@ -5202,7 +5207,11 @@ test("spatial processing publishes a complete method with reciprocal GMST links 
   for (const id of ids) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing spatial processing source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    if (id === "DATA_CRUTEM_5_2_0_0_Grids") {
+      assert.match(card, /href="https:\/\/www\.metoffice\.gov\.uk\/hadobs\/crutem5\/data\/CRUTEM\.5\.2\.0\.0\/grids\/CRUTEM\.5\.2\.0\.0\.anomalies\.nc"[^>]*>Stáhnout původní mřížku CRUTEM5 \(NetCDF\)/);
+    } else {
+      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    }
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
   }

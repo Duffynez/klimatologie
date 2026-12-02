@@ -206,7 +206,7 @@ export function SpatialAveragesArticle() {
           zastupuje každá buňka část oceánské plochy. Její váha odpovídá velikosti
           této plochy. Součet vážených odchylek se vydělí celkovou zastoupenou
           plochou a výsledkem je průměrná změna výšky hladiny.{" "}
-          <SourceLink id="DOI_10_5067_nsind_gmsv1">(NASA SSH: výpočet globální hladiny)</SourceLink>
+          <SourceLink id="WEB_NASA_SSH_Indicators_User_Guide_2025">(příručka NASA-SSH, oddíl GMSL)</SourceLink>
         </p>
         <p>
           U <Link href="/pozorovani/tepelny-obsah-oceanu/#soucet-tepla">obsahu tepla</Link>{" "}
