@@ -1861,11 +1861,12 @@ test("the projection figures use the original reference periods and the station 
 });
 
 test("links each projection topic and consequence to observations, a mechanism and sources", async () => {
-  const [projections, consequences, header, sitemap] = await Promise.all([
+  const [projections, consequences, header, sitemap, consequenceData] = await Promise.all([
     readFile(new URL("dist/client/projekce/index.html", root), "utf8"),
     readFile(new URL("dist/client/dusledky/index.html", root), "utf8"),
     readFile(new URL("app/components/SiteHeader.tsx", root), "utf8"),
     readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("app/data/consequences.ts", root), "utf8"),
   ]);
 
   assert.match(projections, /<h1>Jak se může změnit klima\?<\/h1>/);
@@ -1968,20 +1969,36 @@ test("links each projection topic and consequence to observations, a mechanism a
   const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
+  const { consequenceAreas } = await import(
+    "data:text/javascript;base64," + Buffer.from(stripTypeScriptTypes(consequenceData)).toString("base64")
+  );
+  const topicsById = new Map(consequenceAreas.flatMap(area =>
+    area.groups.flatMap(group => group.topics.map(topic => [topic.id, topic]))
+  ));
+  for (const id of fullArticles) {
+    assert.equal(topicsById.get(id)?.articleHref, `/dusledky/${id}/`, id);
+  }
   const tileTargets = [];
   for (const [, areaId, area] of consequenceSections) {
     assert.ok(consequences.includes(`href="#${areaId}"`), areaId);
+    assert.ok(consequences.includes(`id="vyber-${areaId}"`), areaId);
     assert.ok(area.includes(`<h2 id="${areaId}"`), areaId);
-    const groups = [...area.matchAll(/<h3 id="([^"]+)">[^<]+<\/h3><ul\b[^>]*>([\s\S]*?)<\/ul>/g)];
+    const groups = [...area.matchAll(/<h3 id="([^"]+)"[^>]*>[^<]+<\/h3><ul\b[^>]*>([\s\S]*?)<\/ul>/g)];
     assert.deepEqual(groups.map(([, id]) => id), Object.keys(areasWithTopics[areaId]));
     for (const [, groupId, list] of groups) {
-      const tiles = [...list.matchAll(/<li><a\b([^>]*)>([^<]+)<span aria-hidden="true">→<\/span><\/a><\/li>/g)];
+      const tiles = [...list.matchAll(/<li><a\b([^>]*)>([\s\S]*?)<\/a><\/li>/g)];
       assert.equal(tiles.length, (list.match(/<li>/g) ?? []).length, "The whole tile must be one link");
-      const ids = tiles.map(([, attrs]) => {
+      const ids = tiles.map(([, attrs, body]) => {
         const id = attrs.match(/id="tema-([^"]+)"/)?.[1];
-        assert.ok(id, groupId);
-        const href = fullArticles.has(id) ? `/dusledky/${id}/` : `#${id}`;
+        const topic = topicsById.get(id);
+        assert.ok(topic, groupId);
+        const href = topic.articleHref ?? `#${id}`;
         assert.ok(attrs.includes(`href="${href}"`), href);
+        assert.ok(attrs.includes(`aria-labelledby="karta-${id} akce-${id}"`), id);
+        assert.ok(body.includes(`<h4 id="karta-${id}">${topic.title}</h4>`), id);
+        assert.ok(body.includes(`<p>${topic.question ?? topic.description}</p>`), id);
+        assert.ok(body.includes(`id="akce-${id}">${topic.articleHref ? "Přečíst článek" : "Otevřít téma"}`), id);
+        assert.doesNotMatch(body, /<a\b/);
         return id;
       });
       assert.deepEqual(ids, areasWithTopics[areaId][groupId]);
