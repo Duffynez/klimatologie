@@ -2,6 +2,8 @@
 
 [Klimatologie.eu](https://klimatologie.eu/) je český statický web o tom, co v klimatu pozorujeme, jak tato pozorování vznikají a proč z nich lze vyvozovat vědecké závěry. Projekt je stavěný tak, aby čtenář nemusel věřit samotnému webu: podstatná tvrzení vedou k metodám, původním pracím, veřejným datům a otevřeným plným textům.
 
+Stav jednotlivých částí, časovou osu vývoje a vodítka pro převzetí práce najdete v [předání projektu další AI](PREDANI.md).
+
 ## Co je pro projekt závazné
 
 Cíle projektu, společné zásady a rozcestník závazných podkladů podle úkolu obsahuje [AGENTS.md](AGENTS.md). Pravidla používáme podle rozsahu práce. Již přečtené a nezměněné znění dostupné v aktuálním kontextu není nutné znovu načítat.
@@ -43,10 +45,10 @@ Vinext sestaví aplikaci jako statický web. GitHub Actions po každém pushi do
 | `app/components/*Article.tsx` | Ručně psané plné články. |
 | `app/components/SourceLink.tsx` | Přirozená citace uvnitř článku, která vede na příslušnou kartu zdroje. |
 | `app/components/Citation.tsx` | Krátká hranatá citace používaná například na historické ose. |
-| `app/data/evidence.ts` | Katalog čtrnácti pozorování. |
+| `app/data/evidence.ts` | Katalog pozorování s jejich veřejnými adresami. |
 | `app/data/methods.ts` | Katalog měřicích a analytických metod. |
 | `app/data/mechanisms.ts` | Katalog klimatických mechanismů. |
-| `app/data/history.ts` | Vědecké a politické milníky historické osy. |
+| `app/data/history.ts` | Milníky ve třech větvích historické osy (Věda, Politika, Společnost a kultura). |
 | `app/data/sources.ts` | Typ zdroje, základní záznamy, spojení všech zdrojů a pomocné funkce. |
 | `app/data/articleSources.ts` | Rozsáhlý katalog zdrojů odborných článků a mapa otevřeného přístupu. |
 | `app/data/sourceArchive.ts` | Generované propojení zdrojů s kopiemi na Google Drivu. Neupravuje se ručně. |

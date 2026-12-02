@@ -22,6 +22,8 @@ Tyto cíle jsou určující pro veškerý obsah a redakční práci. Ostatní pr
 
 ## Které dokumenty použít
 
+Pro první orientaci slouží [předání projektu další AI](PREDANI.md). Obsahuje datovaný přehled sekcí, jejich vzájemných vazeb, otevřené práce a historie vývoje.
+
 Na začátku úkolu se seznam s příslušnými pravidly podle této tabulky. Čti jen dokumenty nebo oddíly potřebné pro daný úkol. Již přečtené a nezměněné části dostupné v aktuálním kontextu používej bez opakovaného načítání. Pokud jejich aktuální znění nemáš k dispozici nebo se změnily, přečti je znovu.
 
 | Práce | Závazný podklad |
