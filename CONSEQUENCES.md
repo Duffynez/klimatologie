@@ -28,6 +28,8 @@ U obecně pojmenovaného důsledku prověříme původní práce z Česka, dalš
 
 Český výsledek hledáme nejdříve pro stejný ukazatel. Pokud máme jen příbuzné měření, vysvětlíme jeho vztah k otázce a přiznáme mezeru. Zahraniční odhad nepřenášíme na českou populaci bez podkladu. Pokud důkazy postačují jen pro jedno místo nebo událost, vymezíme podle toho také titulek a závěr.
 
+Vyhledáme také systematické přehledy a metaanalýzy, které se daného následku týkají. U použitého přehledu řekneme, jaké práce vybíral, kolik se jich týká přímo naší otázky a ve kterých výsledcích se shodují nebo rozcházejí. U společného číselného odhadu vysvětlíme, co autoři spojili, vůči čemu změnu měřili a jak se lišily výsledky jednotlivých studií. Ukážeme také, které z našich příkladů už přehled zahrnuje.
+
 Popíšeme konkrétní kontrolu a její výsledek. Může jít o jiný způsob měření, změnu definice případu nebo srovnání s jiným místem. Pokud dva rozbory čerpají ze stejných záznamů, uvedeme jejich překryv. Vysvětlíme, v čem se výsledky shodují, čím mohou vznikat rozdíly a kam až závěr sahá. Chybějící ověření pojmenujeme. Podstatná omezení a zveřejněné rozmezí odhadu patří k výsledku. Podrobnější rozbor nejistot se řídí [STYLE.md](STYLE.md).
 
 Závěr odpoví na původní otázku nejlépe doloženým výsledkem. Uvede také, která část vysvětlení zůstává otevřená, pokud je pro odpověď důležitá.

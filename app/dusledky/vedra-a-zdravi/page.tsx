@@ -5,7 +5,7 @@ import { SourceLink } from "../../components/SourceLink";
 
 export const metadata: Metadata = {
   title: "Vedra a návštěvy pohotovostí",
-  description: "Co za veder zaznamenaly české, francouzské a další urgentní příjmy? Denní údaje z Gaborone, Karáčí a Seattlu ukazují, jak se počítá nárůst návštěv.",
+  description: "Kdo přichází na pohotovost za horkých dnů a s jakým zpožděním? Česká data, šest přehledových studií a zkušenosti nemocnic od Francie po Jižní Koreu.",
 };
 
 export default function HeatEmergencyVisitsPage() {
@@ -17,12 +17,14 @@ export default function HeatEmergencyVisitsPage() {
         meta={<time dateTime="2026-12-02">2. prosince 2026</time>}
       >
         <p>
-          Za veder přichází na nemocniční pohotovosti více lidí s přehřátím nebo dehydratací.
-          Celková návštěvnost přitom může zůstat téměř stejná. Ve Francii to ukázaly denní počty
-          ze 49 pohotovostí. Také v Česku hlásily některé urgentní příjmy během veder více pacientů,
-          zatímco jinde výraznější změnu nezaznamenali.{" "}
-          <SourceLink id="DOI_10_1186_1472_6947_9_14">(Josseran a kol. 2009)</SourceLink>{" "}
-          <SourceLink id="WEB_MZCR_Vedra_Urgentni_Prijmy_2026">(hlášení českých nemocnic, 2026)</SourceLink>
+          Celkový počet návštěv pohotovosti se za vedra může změnit jen málo, i když přibývá lidí
+          s přehřátím nebo dehydratací. Záleží také na tom, co se dá vyčíst ze zdravotnických
+          záznamů. Ve Francii by v létě 2023 přibližně čtvrtina návštěv se sledovanými potížemi
+          unikla, kdyby se počítala jen hlavní diagnóza. V Česku máme jak svědectví nemocnic
+          z konkrétních horkých dnů, tak údaje o tom, kolik lidí za celý rok ošetřily.{" "}
+          <SourceLink id="DOI_10_1111_1742_6723_14317">(Wu a kol. 2023)</SourceLink>{" "}
+          <SourceLink id="WEB_SPF_Falola_Urgences_2023">(francouzská studie)</SourceLink>{" "}
+          <SourceLink id="DATA_UZIS_Urgentni_Prijmy_2025">(česká data o urgentních příjmech)</SourceLink>
         </p>
       </PageLead>
       <HeatEmergencyVisitsArticle />

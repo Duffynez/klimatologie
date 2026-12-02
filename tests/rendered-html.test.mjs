@@ -1711,10 +1711,63 @@ test("publishes the global warming projection with the assessed IPCC periods, in
   }
   for (const [, href] of body.matchAll(/href="(\/[^"]+)"/g)) {
     const [path, anchor] = href.slice(1).split("#");
-    const file = path.endsWith(".json") ? path : path.replace(/\/$/, "") + "/index.html";
+    const file = path.startsWith("media/") ? path : path.replace(/\/$/, "") + "/index.html";
     const target = await readFile(new URL(file, site), "utf8");
     if (anchor) assert.ok(target.includes(`id="${anchor}"`), href);
   }
+});
+
+test("publishes the three temperature comparisons with complete, reproducible time series", async () => {
+  const site = new URL("dist/client/", root);
+  const assets = new URL("media/projekce/globalni-otepleni/", site);
+  const page = await readFile(new URL("projekce/globalni-otepleni/index.html", site), "utf8");
+  const csv = async name => (await readFile(new URL(name, assets), "utf8"))
+    .trimEnd().split(/\r?\n/).slice(1).map(row => row.split(","));
+  const seriesCounts = { "prubeh-ipcc": 5, "modely-ssp245": 32, "scenare-cmip7": 7 };
+  for (const [name, count] of Object.entries(seriesCounts)) {
+    assert.ok(page.includes(`/media/projekce/globalni-otepleni/${name}.svg`));
+    const svg = await readFile(new URL(name + ".svg", assets), "utf8");
+    assert.match(svg, /<title>/);
+    assert.match(svg, /<desc>/);
+    assert.equal((svg.match(/<polyline\b/g) ?? []).length, count);
+  }
+  const assessed = await csv("prubeh-ipcc.csv");
+  const scenarios = new Set(assessed.map(row => row[0]));
+  assert.equal(scenarios.size, 5);
+  for (const id of scenarios) {
+    const selected = assessed.filter(row => row[0] === id);
+    assert.equal(selected.length, 85);
+    selected.forEach(([, year, lower, central, upper], i) => {
+      assert.equal(+year, 2015 + i);
+      assert.ok(+lower <= +central && +central <= +upper);
+    });
+  }
+  const modelRows = await csv("modely-ssp245.csv");
+  const models = new Set(modelRows.map(row => row[0]));
+  assert.equal(models.size, 32);
+  for (const id of models) {
+    const series = modelRows.filter(row => row[0] === id);
+    const years = [...Array.from({ length: 51 }, (_, i) => 1850 + i), ...Array.from({ length: 151 }, (_, i) => 1950 + i)];
+    assert.deepEqual(series.map(row => +row[2]), years);
+    const average = rows => rows.reduce((sum, row) => sum + Number(row[3]), 0) / rows.length;
+    assert.ok(Math.abs(average(series.slice(0, 51))) < 1e-6);
+    const rolling = series.filter(row => row[4] !== "");
+    assert.equal(rolling.length, 76);
+    for (const row of rolling) {
+      const start = years.indexOf(Number(row[2]) - 9);
+      assert.ok(Math.abs(average(series.slice(start, start + 20)) - Number(row[4])) < 1e-6);
+    }
+  }
+  const fair = JSON.parse(await readFile(new URL("scenare-cmip7.json", assets), "utf8"));
+  assert.equal(fair.configurations, 841);
+  assert.deepEqual(fair.years, Array.from({ length: 76 }, (_, i) => i + 2025));
+  assert.deepEqual(fair.scenarios.map(s => s.id), ["VL", "LN", "L", "ML", "M", "H", "HL"]);
+  for (const s of fair.scenarios) {
+    assert.equal(s.median.length, fair.years.length);
+    s.median.forEach((value, i) => assert.ok(s.p05[i] <= value && value <= s.p95[i]));
+  }
+  assert.equal(fair.scenarios.find(s => s.id === "H").median.at(-1).toFixed(1), "3.5");
+  assert.equal(fair.scenarios.find(s => s.id === "VL").median.at(-1).toFixed(1), "1.6");
 });
 
 test("the hot-day projection plots the ten-year threshold and uses the published CEDA percentiles", async () => {
@@ -1979,10 +2032,29 @@ test("publishes the heat and emergency visits article with checkable daily data 
   assert.ok(html.includes('href="/dusledky/#tema-vedra-a-zdravi"'));
   const legacyDetail = directory.match(/<article\b[^>]*\bid="vedra-a-zdravi"[^>]*>([\s\S]*?)<\/article>/)?.[1];
   assert.ok(legacyDetail?.includes('href="' + path + '"'));
+  assert.ok(legacyDetail.includes('href="/zdroje#WEB_SPF_Falola_Urgences_2023"'));
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
 
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(contents);
+  const sections = [...contents.matchAll(/href="#([^"]+)"/g)].map(([, id]) => id);
+  for (const id of ["cesko", "diagnozy", "ledvinova-kolika", "bez-domova"]) assert.ok(sections.includes(id), id);
+  for (const id of sections) assert.ok(body.includes('id="' + id + '"'), id);
+  const diagnosisTable = body.match(/<table aria-describedby="diagnozy-usa-podklady">([\s\S]*?)<\/table>/)?.[1];
+  assert.ok(diagnosisTable);
+  const estimates = [...diagnosisTable.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>([^<]+)<\/td><td>([^<]+)<\/td><\/tr>/g)]
+    .map(([, cause, change, interval]) => [cause, change, interval]);
+  assert.deepEqual(estimates, [
+    ["Všechny návštěvy", "+7,8", "+7,3 až +8,2"],
+    ["Potíže z horka", "+66,3", "+60,2 až +72,7"],
+    ["Vybrané nemoci ledvin", "+30,4", "+23,4 až +37,8"],
+    ["Duševní poruchy", "+7,9", "+5,2 až +10,7"],
+    ["Nemoci srdce a cév", "−2,2", "−3,7 až −0,6"],
+    ["Nemoci dýchací soustavy", "−5,0", "−6,5 až −3,4"],
+    ["Epilepsie", "−3,3", "−11,2 až +5,3"],
+  ]);
   const seattleTable = body.match(/<table aria-describedby="seattle-podklady">([\s\S]*?)<\/table>/)?.[1];
   assert.ok(seattleTable);
   const rows = [...seattleTable.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>([^<]+)<\/td><td>(\d+)<\/td><\/tr>/g)]
@@ -1996,6 +2068,14 @@ test("publishes the heat and emergency visits article with checkable daily data 
   const means = [...hospitalTable.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>([^<]+)<\/td><td>([^<]+)<\/td><\/tr>/g)]
     .map(([, city, other, hot]) => [city, other, hot]);
   assert.deepEqual(means, [["Gaborone", "60,9", "68,7"], ["Karáčí", "157,6", "171,0"]]);
+  const summaries = body.slice(body.indexOf('id="prehledove-studie"'), body.indexOf('id="evropa"'));
+  for (const id of ["DOI_10_1111_1742_6723_14317", "DOI_10_1016_j_scitotenv_2025_178869", "DOI_10_3390_diseases14050176"]) {
+    assert.ok(summaries.includes('href="/zdroje#' + id + '"'), id);
+  }
+  const pediatric = body.slice(body.indexOf('id="deti"'), body.indexOf('id="gaborone-a-karaci"'));
+  for (const id of ["DOI_10_1016_j_joclim_2024_100335", "DOI_10_1093_pch_pxaa096", "DOI_10_1289_EHP8083"]) {
+    assert.ok(pediatric.includes('href="/zdroje#' + id + '"'), id);
+  }
   for (const [href, anchor] of [
     ["/pozorovani/vlny-veder/", "vedra-v-cesku"],
     ["/pozorovani/vlny-veder/", "severni-amerika-2021"],
@@ -2011,7 +2091,14 @@ test("publishes the heat and emergency visits article with checkable daily data 
     "WEB_MZCR_Vedra_Urgentni_Prijmy_2026", "DOI_10_1787_9119ebd1_en", "DOI_10_1093_ije_dyaf051",
     "DOI_10_1186_1472_6947_9_14", "DOI_10_3390_ijerph17061957", "DOI_10_1371_journal_pone_0214242",
     "DOI_10_7910_DVN_QHPZOX", "DOI_10_1038_s41467_026_73338_z", "DOI_10_1007_s10584_026_04247_9",
-    "DOI_10_1186_s12940_026_01289_5",
+    "DOI_10_1186_s12940_026_01289_5", "WEB_VZP_Ucinky_Horka_2025", "DOI_10_1371_journal_pone_0141054",
+    "DOI_10_1371_journal_pone_0141054_s002", "DOI_10_1007_s00420_024_02082_y", "DOI_10_1016_j_envint_2020_105486",
+    "DOI_10_1177_20101058241232182", "WEB_MINSAL_Chile_Urgencias_Calor_2026", "DOI_10_1111_1742_6723_14317",
+    "DOI_10_1016_j_scitotenv_2025_178869", "DOI_10_3390_diseases14050176", "DOI_10_1016_j_joclim_2024_100335",
+    "DOI_10_1093_pch_pxaa096", "DOI_10_1289_EHP8083",
+    "DATA_UZIS_Urgentni_Prijmy_2025", "WEB_VZP_Ucinky_Horka_2026", "WEB_SPF_Falola_Urgences_2023",
+    "DOI_10_1136_bmj_2021_065653", "DOI_10_3346_jkms_2016_31_5_750", "DOI_10_1016_j_xkme_2025_101179",
+    "DOI_10_2105_AJPH_2021_306557", "DOI_10_2105_AJPH_2023_307351", "DOI_10_1007_s11524_025_00968_x",
   ]) {
     assert.ok(body.includes('href="/zdroje#' + id + '"') && catalogue.includes('id="' + id + '"'), id);
   }
@@ -5075,7 +5162,7 @@ test("quality control and homogenization connects a complete method to global te
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak získáme srovnatelný klimatický záznam", "Nejistoty a ověření", "Příklad: kontrola a úpravy teplot v Ruzyni", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">31\. října 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">2\. prosince 2026<\/p>/);
   assert.match(observation, /<p class="page-lead__meta">13\. listopadu 2026<\/p>/);
   assert.match(body, /EZM00011518/);
   assert.match(body, /v4\.0\.1\.20261029/);
@@ -5096,7 +5183,12 @@ test("quality control and homogenization connects a complete method to global te
   for (const id of new Set([...source.matchAll(/<SourceLink id="([^"]+)"/g)].map(m => m[1]))) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing homogenization source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    if (id === "WEB_NOAA_GHCNMv4_20261029") {
+      assert.ok(card.includes('href="https://klimatologie.eu/data/methods/homogenization/EZM00011518.qcu-original.dat"'));
+      assert.ok(card.includes('href="https://klimatologie.eu/data/methods/homogenization/EZM00011518.qcf-original.dat"'));
+    } else {
+      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    }
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
   }
@@ -5170,7 +5262,7 @@ test("spatial processing publishes a complete method with reciprocal GMST links 
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak z měření sestavíme mapu a průměr území", "Nejistoty a ověření výsledku", "Příklad na šestnácti buňkách nad Evropou", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">31\. října 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">2\. prosince 2026<\/p>/);
   assert.match(body, /5\.2\.0\.0/);
   assert.match(body, /1,35 °C/);
   assert.match(body, /1,16 °C/);
@@ -5190,7 +5282,11 @@ test("spatial processing publishes a complete method with reciprocal GMST links 
   for (const id of ids) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing spatial processing source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    if (id === "DATA_CRUTEM_5_2_0_0_Grids") {
+      assert.match(card, /href="https:\/\/www\.metoffice\.gov\.uk\/hadobs\/crutem5\/data\/CRUTEM\.5\.2\.0\.0\/grids\/CRUTEM\.5\.2\.0\.0\.anomalies\.nc"[^>]*>Stáhnout původní mřížku CRUTEM5 \(NetCDF\)/);
+    } else {
+      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    }
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
   }

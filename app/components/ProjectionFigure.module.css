@@ -32,3 +32,16 @@
   color: var(--muted);
   font-weight: normal;
 }
+
+.pathwayTable {
+  table-layout: fixed;
+}
+
+.pathwayTable th:first-child {
+  width: 38%;
+}
+
+.pathwayTable thead th,
+.pathwayTable small span {
+  white-space: nowrap;
+}

@@ -17,6 +17,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      main_sha: ${{ steps.main_head.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -32,9 +34,17 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/client
+      - name: Read current main revision
+        id: main_head
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          main_sha=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          echo "sha=$main_sha" >> "$GITHUB_OUTPUT"
 
   deploy:
     needs: build
+    if: needs.build.outputs.main_sha == github.sha
     runs-on: ubuntu-latest
     environment:
       name: github-pages
