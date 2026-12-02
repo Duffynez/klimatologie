@@ -102,7 +102,7 @@ export function ChemicalPaleothermometersArticle() {
           vycházejí postupně. Detektor jejich příchod zaznamenává. Záznam
           tvoří píky, krátká zvýšení signálu nad základní úroveň.
           Poloha píku pomáhá látku rozpoznat a jeho plocha slouží k určení množství.{" "}
-          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, oddíl 12.4)</SourceLink>
+          <SourceLink id="WEB_Harvey_Gas_Chromatography_12_4">(Harvey, oddíl 12.4)</SourceLink>
         </p>
         <p>
           Použít lze například plamenový ionizační detektor. Látky vystupující
@@ -111,7 +111,7 @@ export function ChemicalPaleothermometersArticle() {
           vytváří měřitelný proud. Změna tohoto proudu v čase pak tvoří pík
           v záznamu. Tak vzniká elektrický signál, který můžeme porovnat
           se signálem známého množství látky.{" "}
-          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, plamenový ionizační detektor)</SourceLink>
+          <SourceLink id="WEB_Harvey_Gas_Chromatography_12_4">(Harvey, plamenový ionizační detektor)</SourceLink>
         </p>
         <p>
           Plochu píku musíme převést na množství pomocí reference. Do rozboru
@@ -121,7 +121,7 @@ export function ChemicalPaleothermometersArticle() {
           získáme množství alkenonu. Ve zde použité studii byl standardem
           uhlovodík s 36 atomy uhlíku, přidaný před měřením připraveného výluhu.
           Tato analytická kalibrace nám poskytne množství obou látek.{" "}
-          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, kalibrace s vnitřním standardem)</SourceLink>{" "}
+          <SourceLink id="WEB_Harvey_Gas_Chromatography_12_4">(Harvey, kalibrace s vnitřním standardem)</SourceLink>{" "}
           <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(Fujine a kol. 2003, použitá reference)</SourceLink>
         </p>
         <p>
@@ -158,7 +158,7 @@ export function ChemicalPaleothermometersArticle() {
           přiřadit teplotu i indexu naměřenému v usazenině.
           Klasická kultivační kalibrace Prahla a kolegů z roku 1988
           pokrývala 8 až 25 °C a měla podobu přímky:{" "}
-          <SourceLink id="DOI_10_1029_2000GC000058">(Prahl a kol. 2000, popis původních pokusů)</SourceLink>
+          <SourceLink id="DOI_10_1029_2000GC000058">(Prahl a kol. 2000, kalibrační rovnice a její rozsah)</SourceLink>
         </p>
         <Equation tex={String.raw`U_{37}^{K'}=0{,}034\,\mathrm{^{\circ}C^{-1}}\,T+0{,}039`} />
         <p>
@@ -289,7 +289,7 @@ export function ChemicalPaleothermometersArticle() {
             ztráty při extrakci. Při velmi malém množství C₃₇:₃ se jeho pík
             přibližuje šumu a index se blíží jedničce. Další oteplení se pak
             projevuje stále menší změnou indexu.{" "}
-            <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey)</SourceLink>{" "}
+            <SourceLink id="WEB_Harvey_Gas_Chromatography_12_4">(Harvey)</SourceLink>{" "}
             <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018)</SourceLink>
           </p>
           <h3>Co ověřuje porovnání s oceánem</h3>
@@ -333,7 +333,7 @@ export function ChemicalPaleothermometersArticle() {
           pod mořským dnem. Veřejná data začínají hotovými koncentracemi
           jednotlivých látek. Předchozí laboratorní kroky popisuje jejich studie.{" "}
           <SourceLink id="WEB_ODP_1151_Alkenones_Table2">(původní tabulka T2)</SourceLink>{" "}
-          <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(metodika rozboru)</SourceLink>
+          <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(metodika rozboru a rovnice převodu)</SourceLink>
         </p>
         <p>
           Pro C₃₇:₂ tabulka uvádí 30,39 a pro C₃₇:₃ hodnotu 24,64.
@@ -384,7 +384,7 @@ export function ChemicalPaleothermometersArticle() {
             dnem rostoucí směrem dolů. Modrozelené body představují jednotlivé
             vzorky, oranžový kroužek označuje vzorek z výpočtu.
             Hloubku ponecháváme v metrech, původní tabulka nedává přesné stáří
-            každé vrstvy. Vlastní graf ze všech 75 publikovaných koncentrací.{" "}
+            každé vrstvy. Vlastní graf z publikovaných koncentrací v 75 vzorcích.{" "}
             <SourceLink id="WEB_ODP_1151_Alkenones_Table2">Zdroj dat</SourceLink>.
           </figcaption>
         </figure>
@@ -406,7 +406,10 @@ export function ChemicalPaleothermometersArticle() {
             v posledním řádku. Původní data zachováváme beze změny.
           </p>
           <ul>
-            <li><a href="/data/methods/organic-thermometers/fujine2003-table-original.txt">Původní tabulka T2</a></li>
+            <li>
+              <SourceLink id="WEB_ODP_1151_Alkenones_Table2">Tabulka T2 v archivu ODP</SourceLink>{" "}
+              a <a href="/data/methods/organic-thermometers/fujine2003-table-original.txt">vstup pro skript (HTML uložené jako TXT)</a>
+            </li>
             <li><a href="/data/methods/organic-thermometers/results.tsv">Všech 75 vzorků a přepočtené teploty</a></li>
             <li><a href="/data/methods/organic-thermometers/reproduce.py">Skript pro výpočet a graf</a></li>
             <li><a href="/data/methods/organic-thermometers/README.txt">Návod a popis dat</a></li>

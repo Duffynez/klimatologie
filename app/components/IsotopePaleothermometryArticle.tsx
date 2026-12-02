@@ -80,7 +80,8 @@ export function IsotopePaleothermometryArticle() {
           opěrnými body. Izotopový rozbor pak poskytne údaj o prostředí pro
           tuto část časového záznamu. V databázi PalMod jsou proto vedle
           chemických měření uloženy i podklady časových os.{" "}
-          <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020, databáze PalMod za posledních 130 000 let)</SourceLink>
+          <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020, popis databáze PalMod za posledních 130 000 let)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1594_PANGAEA_908831">(PalMod, data verze 1.0)</SourceLink>
         </p>
 
         <h3>Co měří laboratoř</h3>
@@ -358,7 +359,7 @@ export function IsotopePaleothermometryArticle() {
           ±0,2 °C. Ukázka reprodukuje převod původních měření na teplotu.
           Vzorky byly součástí kalibrace, takže jejich shoda s přímkou
           nepředstavuje nový nezávislý test.{" "}
-          <SourceLink id="DOI_10_25921_0n13_nf40">(NOAA, data a doprovodný popis pokusu)</SourceLink>
+          <a href="/data/methods/isotope-temperature/bemis1998-readme.txt">Původní popis pokusu NOAA</a>.
         </p>
         <figure className="article-figure">
           <Image src="/media/isotope-temperature/calibration-check.svg" width={760} height={640}

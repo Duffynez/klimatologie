@@ -1,0 +1,13 @@
+# Kontrola zdrojů izotopové paleotermometrie a chemických paleoteploměrů
+
+2. prosince 2026. Metody 37 a 38 v pořadí katalogu. V prohlížeči bylo prokliknuto 25 původních zdrojových karet. Všechny tři práce u vydavatele Wiley se otevřely v plném znění bez přihlášení.
+
+## Izotopová paleotermometrie
+
+- Tlačítko NOAA původně otevíralo seznam souborů. Nyní vede přímo na tabulku se 135 laboratorními měřeními. Čerstvě stažená tabulka a průvodní popis se bajtově shodují se soubory v článku. Výběr 39 měření odpovídá slabému osvětlení a koncentraci uhličitanových iontů 171 µmol/kg. Průměr pro pět měření v lázni o teplotě 19,0 °C vychází 19,1016 °C. [Měření NOAA](https://www.ncei.noaa.gov/pub/data/paleo/paleocean/by_contributor/bemis1998/lab_forams.txt) · [Popis sloupců a podmínek pokusu](https://www.ncei.noaa.gov/pub/data/paleo/paleocean/by_contributor/bemis1998/readme_bemis1998.txt)
+- Vedle článku o databázi PalMod je odkaz přímo k souborům LiPD, R a NetCDF pro verzi 1.0, kterou studie dokumentuje. McKinneyho práci lze otevřít jako úplné sedmistránkové PDF přímo z repozitáře. U fotografie dírkonošců přibyl přímý odkaz na soubor, který se shoduje s kopií v článku. [PalMod 1.0](https://doi.pangaea.de/10.1594/PANGAEA.908831?format=html#download) · [McKinney a kol. 1950](https://authors.library.caltech.edu/records/1m3xb-kg611/files/MCKrsi50.pdf?download=1) · [Fotografie USGS](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/forams_1.jpg)
+
+## Chemické a biologické paleoteploměry
+
+- Citace Harveyho učebnice vedla na obsah. Nyní otevírá oddíl 12.4 s plynovou chromatografií, plamenovým ionizačním detektorem a kvantifikací z plochy píku. Karta snímku řasy vede na jeho samostatnou stránku PLOS s autorskými údaji a umožňuje stáhnout PNG, které se bajtově shoduje s kopií v článku. [Harvey, oddíl 12.4](https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/12%3A_Chromatographic_and_Electrophoretic_Methods/12.04%3A_Gas_Chromatography) · [Snímek v PLOS](https://journals.plos.org/plosbiology/article?id=10.1371/image.pbio.v09.i06)
+- Tabulka T2 v archivu ODP je čitelná v prohlížeči. U podkladů je nově označen také formát kopie pro skript. Čerstvě stažená tabulka se bajtově shoduje s touto kopií. Výpočet ze všech 75 původních řádků dává pro první vzorek 15,0954 °C. Největší rozdíl oproti hodnotám zaokrouhleným v publikaci je 0,0498 °C. Použitou rovnici uvádí původní metodika ODP. [Tabulka T2](https://www-odp.tamu.edu/publications/186_SR/111/111_t2.htm) · [Metodika Fujina a kol.](https://www-odp.tamu.edu/publications/186_SR/111/111_3.htm)

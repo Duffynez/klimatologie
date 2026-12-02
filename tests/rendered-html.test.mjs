@@ -4746,6 +4746,9 @@ test("isotope paleothermometry publishes its complete calibrated pathway with op
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing isotope source " + id);
     assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    if (id === "DOI_10_25921_0n13_nf40") {
+      assert.match(card, /href="https:\/\/www\.ncei\.noaa\.gov\/pub\/data\/paleo\/paleocean\/by_contributor\/bemis1998\/lab_forams\.txt"/);
+    }
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
   }

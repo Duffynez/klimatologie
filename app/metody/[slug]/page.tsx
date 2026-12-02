@@ -208,7 +208,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "chemicke-a-biologicke-paleoteplomery") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Přírodní archivy" title="Chemické a biologické paleoteploměry" meta="29. října 2026">
+        <PageLead eyebrow="Metody / Přírodní archivy" title="Chemické a biologické paleoteploměry" meta="2. prosince 2026">
           <p>
             Jak z organických látek a mořských schránek určujeme minulé teploty vody.
             Alkenonový teploměr krok za krokem, další varianty a přepočet
@@ -224,7 +224,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "izotopova-paleotermometrie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Přírodní archivy" title="Izotopová paleotermometrie" meta="28. října 2026">
+        <PageLead eyebrow="Metody / Přírodní archivy" title="Izotopová paleotermometrie" meta="2. prosince 2026">
           <p>
             Jak z izotopového složení mořských schránek určujeme teplotu vody,
             ve které vznikly. Od přípravy vzorku a laboratorního měření
