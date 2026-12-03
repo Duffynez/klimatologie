@@ -17,7 +17,7 @@ export function EarthEnergyBalanceArticle() {
           {' '}přibylo za roky 1971–2020 celkem 381 ± 61 zettajoulů. Zettajoule je 10²¹ joulů
           a uvedené rozmezí představuje přibližně 95% interval spolehlivosti.
           Asi 89 % přírůstku připadlo na oceán.{' '}
-          <SourceLink id="DOI_10_5194_essd_15_1675_2023">(von Schuckmannová a kol. 2023)</SourceLink>
+          <SourceLink id="DOI_10_5194_essd_15_1675_2023">(von Schuckmannová a kol. 2023, oddíl 6 a obr. 8)</SourceLink>
         </p>
         <p>
           Výměna tepla mezi vodou a vzduchem dokáže změnit jak{' '}
@@ -742,7 +742,7 @@ export function EarthEnergyBalanceArticle() {
           <section>
             <h3>Veřejná data a podklady grafů</h3>
             <ul>
-              <li><SourceLink id="DATA_GCOS_EHI_1960_2020">Inventura energie GCOS 1960–2020</SourceLink>: data k součtům jednotlivých prostředí, licence CC BY 4.0.</li>
+              <li><SourceLink id="DATA_GCOS_EHI_1960_2020">Katalog dat inventury energie GCOS 1960–2020</SourceLink>. Původní řady se stahují po přihlášení k DKRZ. Výsledky za oceán, pevninu, atmosféru a led jsou veřejně v <SourceLink id="DOI_10_5194_essd_15_1675_2023">oddílu 6 a obr. 8 studie von Schuckmannové a kol.</SourceLink></li>
               <li><SourceLink id="DATA_CERES_PRP_2021">Data CERES k rozkladu radiačních změn</SourceLink>: příspěvky z analýzy Loeba a kolegů za září 2002 až březen 2020.</li>
               <li><a href="/media/energeticka-bilance-zeme/porovnani-trendu.csv" download>Hodnoty porovnávacího grafu</a> a <a href="/media/energeticka-bilance-zeme/README.txt">popis podkladů</a>. Přepis publikovaných souhrnných odhadů, nikoli nové zpracování jednotlivých měření.</li>
               <li><a href="/media/energeticka-bilance-zeme/generate_figures.py" download>Skript pro vytvoření grafu a schématu</a>. Vlastní grafika Klimatologie.eu, CC BY 4.0. Číselný podklad: Loeb a kol. 2021, CC BY 4.0.</li>

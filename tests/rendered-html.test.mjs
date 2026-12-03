@@ -5907,6 +5907,9 @@ test("publishes the full energy-balance mechanism with evidence, sources and ret
       "Include each investigation in the bibliography");
   }
   const sourcePage = await readFile(new URL("dist/client/zdroje/index.html", root), "utf8");
+  const heatInventoryCard = sourcePage.match(/<article[^>]+id="DATA_GCOS_EHI_1960_2020"[\s\S]*?<\/article>/)?.[0];
+  assert.match(heatInventoryCard, /entry\?acronym=GCOS_EHI_1960-2020_OHC_d_v2/);
+  assert.match(heatInventoryCard, /vyžaduje přihlášení ke stažení/);
   for (const id of ["DOI_10_1029_2008GL034864", "DOI_10_1038_nature12534", "DOI_10_1073_pnas_1305332110", "DOI_10_1029_2008JD010114"]) {
     const card = sourcePage.match(new RegExp(String.raw`<article[^>]+id="${id}"[\s\S]*?</article>`));
     assert.ok(card, "Publish a source card for " + id);
@@ -6227,6 +6230,10 @@ test("publishes the CO2 origin mechanism with three illustrated stories and trac
   }
   const bibliography = body.slice(body.indexOf('<h2 id="prameny"'));
   const sources = await readFile(new URL("dist/client/zdroje/index.html", root), "utf8");
+  const carbonBudgetCard = sources.match(/<article[^>]+id="DATA_GCB_2025"[\s\S]*?<\/article>/)?.[0];
+  assert.match(carbonBudgetCard, /meta\.icos-cp\.eu\/objects\/qSjPBsV1drZnYdH-yCJMmkGn/);
+  const oceanCarbonCard = sources.match(/<article[^>]+id="DATA_GRUBER_2019_OCEAN"[\s\S]*?<\/article>/)?.[0];
+  assert.match(oceanCarbonCard, /inv_dcant_emlr_cstar_gruber_94-07_vs1\.nc/);
   for (const id of new Set([...body.matchAll(/href="\/zdroje#([^"]+)"/g)].map(m => m[1]))) {
     assert.ok(bibliography.includes('href="/zdroje#' + id + '"'), "Missing bibliography " + id);
     const card = sources.match(new RegExp('<article[^>]+id="' + id + '"[\\s\\S]*?</article>'))?.[0];

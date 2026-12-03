@@ -252,7 +252,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
   if (slug === "energeticka-bilance-zeme") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow={`Mechanismy / ${mechanism.category}`} title={mechanism.title} meta="20. listopadu 2026">
+        <PageLead eyebrow={`Mechanismy / ${mechanism.category}`} title={mechanism.title} meta="3. prosince 2026">
           <p>Země může získávat více energie i při slabším slunečním příkonu. Rozhoduje také, kolik světla odrazí a kolik energie vyzáří do vesmíru.</p>
         </PageLead>
         <EarthEnergyBalanceArticle />
@@ -264,7 +264,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
   if (slug === "puvod-rustu-atmosferickeho-co2") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="20. listopadu 2026">
+        <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="3. prosince 2026">
           <p>{mechanism.summary}</p>
         </PageLead>
         <CarbonDioxideOriginArticle />

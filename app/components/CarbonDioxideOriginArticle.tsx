@@ -87,7 +87,7 @@ export function CarbonDioxideOriginArticle() {
             <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíl 2.5)</SourceLink>
           </p>
           <Graphic name="ocean" alt="Oceánská hypotéza a dvě kontroly přenosu uhlíku. Oteplení a přísun vody z hloubky mohou podporovat uvolňování CO₂. Celková výměna v letech 2015–2024 však směřovala do oceánu. Odhad jeho zásoby antropogenního uhlíku vzrostl mezi roky 1994 a 2007 o 34 ± 4 miliardy tun.">
-            Horní část ukazuje možný zdroj, spodní panely výsledky dvou zkoušek. Korálová označuje uvolňování a tyrkysová pohlcování CO₂. Šipka uvnitř vody představuje proudění. „Místní propad“ znamená oblast, která CO₂ čistě přijímá. Šipky nejsou stupnicí velikosti toku. Druhý test ověřuje ukládání zjištěné prvním, samotný odhad antropogenní zásoby nenahrazuje bilanci všech toků. <SourceLink id="DOI_10_1126_science_aau5153">(Gruber a kol. 2019)</SourceLink>{" "}<SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026)</SourceLink>
+            Horní část ukazuje možný zdroj, spodní panely výsledky dvou zkoušek. Korálová označuje uvolňování a tyrkysová pohlcování CO₂. Šipka uvnitř vody představuje proudění. „Místní propad“ znamená oblast, která CO₂ čistě přijímá. Šipky ukazují směr toku. První test odhaduje čistý tok přes hladinu v letech 2015–2024. Druhý sleduje přírůstek zásoby uhlíku z lidské činnosti v letech 1994–2007. <SourceLink id="DOI_10_1126_science_aau5153">(Gruber a kol. 2019)</SourceLink>{" "}<SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026)</SourceLink>
           </Graphic>
           <h4 id="ocean-hladina" className={styles.testHeading}>Kterým směrem přechází CO₂ přes hladinu?</h4>
           <p>
@@ -119,7 +119,8 @@ export function CarbonDioxideOriginArticle() {
             Za celé období 1994–2007 tak podle odhadu přibylo v oceánu 34 ± 4 miliardy tun uhlíku z lidské činnosti. Jeho rozložení v hloubce odpovídalo tomu, že vstoupil přes hladinu a dál ho nesla voda.
             Odběry tak dokládají ukládání části emisí už v dřívějším období. O celkovém směru výměny v letech
             2015–2024 vypovídají měření na hladině, která zahrnují také přirozené uvolňování CO₂.{" "}
-            <SourceLink id="DOI_10_1126_science_aau5153">(Gruber a kol. 2019, obr. 1 a tab. 2)</SourceLink>
+            <SourceLink id="DOI_10_1126_science_aau5153">(Gruber a kol. 2019, obr. 1 a tab. 2)</SourceLink>{" "}
+            <SourceLink id="DATA_GRUBER_2019_OCEAN">(mřížka změny zásoby u NOAA)</SourceLink>
           </p>
         </HypothesisStory>
 
@@ -265,7 +266,8 @@ export function CarbonDioxideOriginArticle() {
             které vyšlo v květnu 2026. První dva řádky sečteme a od výsledku odečteme pohlcování na dalších dvou
             řádcích. Výsledek můžeme porovnat s měřením v posledním řádku. U fosilních paliv a průmyslu je již
             odečten CO₂, který postupně vážou cementové materiály při chemické reakci zvané karbonatace.{" "}
-            <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, tab. 7)</SourceLink>
+            <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, tab. 7)</SourceLink>{" "}
+            <SourceLink id="DATA_GCB_2025">(globální datová tabulka, verze 1.0)</SourceLink>
           </p>
           <div className={styles.tableScroll}>
             <table className={styles.budget}>
@@ -404,7 +406,7 @@ export function CarbonDioxideOriginArticle() {
           </ul></section>
           <section><h3>Pozorování, data a podklady grafik</h3><ul>
             <li><SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_8f52d95b">NOAA: Mauna Loa</SourceLink>: tabulky přímého měření. Použitá čísla odpovídají verzi v navazujícím pozorovacím článku.</li>
-            <li><SourceLink id="DATA_GCB_2025">Datový doplněk Global Carbon Budget 2025</SourceLink>: globální a národní bilance, verze 1.0.</li>
+            <li><SourceLink id="DATA_GCB_2025">Datový doplněk Global Carbon Budget 2025</SourceLink>. Karta odkazuje na globální tabulku ve verzi 1.0 a na celé vydání s národními bilancemi.</li>
             <li><SourceLink id="DATA_GRUBER_2019_OCEAN">NOAA: oceánský uhlík 1994–2007</SourceLink>: původní zpracované výsledky Gruberova týmu a dokumentace.</li>
             <li><SourceLink id="DATA_SCRIPPS_O2">Scripps O₂: veřejná měření</SourceLink>: současné staniční záznamy CO₂ a poměru kyslíku k dusíku.</li>
             <li><a href={`${media}/podklady.csv`}>Přepis čísel použitých v článku a grafikách</a>, <a href={`${media}/podklady.txt`}>význam údajů, prameny a licence</a>. Přepis souhrnných výsledků nenahrazuje původní měření.</li>
