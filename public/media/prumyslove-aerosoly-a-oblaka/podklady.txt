@@ -20,11 +20,13 @@ Při stejném množství kapalné vody vede vyšší počet kapek k menším roz
 Twomey (1974), Pollution and the Planetary Albedo.
 https://climate-dynamics.org/wp-content/uploads/2016/06/twomey74a.pdf
 Twomey (1977), The Influence of Pollution on the Shortwave Albedo of Clouds.
-https://atmos.washington.edu/academics/classes/2008Q2/591A/Articles/twomey_i1520-0469-34-7-1149.pdf
-Test 1: 27. června 1994, Tai He a Mount Vernon ve stejné vzduchové hmotě. Tai He vytvořila stopu, Mount Vernon ne. Rozdíl odpovídal velikostnímu spektru a schopnosti částic tvořit kapky. Durkee a kol. (2000), oddíl 4a2. Tato práce i Hobbs a kol. využívají společnou kampaň, nejsou nezávislými opakováními v různých letech.
+https://journals.ametsoc.org/downloadpdf/view/journals/atsc/34/7/1520-0469_1977_034_1149_tiopot_2_0_co_2.pdf
+Test 1: 27. června 1994, Tai He a Mount Vernon ve stejné vzduchové hmotě. Družice zachytily viditelnou stopu za Tai He. Rozdíl mezi loděmi odpovídal velikostnímu spektru a schopnosti částic tvořit kapky. Původní porovnání je v oddílu 5 studie Noone a kol. (2000). Hodnoty 70 až 100 kapek v krychlovém centimetru v okolním oblaku uvádí Durkee a kol. (2000) v oddílu 4a2. Obě práce i Hobbs a kol. vycházejí ze stejné terénní kampaně.
+https://www.vliz.be/imisdocs/publications/ocrd/100395.pdf
 Test 2: od roku 2020 globální limit síry v lodním palivu klesl z 3,5 % na 0,5 % hmotnosti, alternativou je odpovídající čištění spalin. Družicová analýza koridoru jihovýchodního Atlantiku v letech 2002–2022 porovnává pozorované oblaky s odhadem bez lodí. Výraznější je zeslabení změny velikosti kapek, méně průkazná je změna odrazivosti. Obrázkový pojem okolní oblak představuje statistický odhad z okolních měření a povětrnostních podmínek.
 Diamond (2023), hlavní text a doplněk, tabulky S1 a S2.
 https://acp.copernicus.org/articles/23/8259/2023/
+https://acp.copernicus.org/articles/23/8259/2023/acp-23-8259-2023-supplement.pdf
 Přesná čísla, jednotky, období a 95% intervaly použité v navazujícím pozorování jsou v /media/stopy-v-oblacich/diamond-2023-table-s1.csv. Tato čísla nejsou odměřována z AI ilustrace.
 
 GEOMETRICKÝ PŘÍKLAD V TEXTU

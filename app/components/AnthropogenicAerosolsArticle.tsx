@@ -129,20 +129,23 @@ export function AnthropogenicAerosolsArticle() {
         <SourceLink id="DOI_10_1175_Hobbs_2000_EFSWRT">(Hobbs a kol. 2000)</SourceLink>{" "}
         <SourceLink id="DOI_10_5194_acp_23_8259_2023">(Diamond 2023)</SourceLink>
       </p>
-      <Graphic name="castice-a-kapky" alt="Částice z emisí slouží jako zárodky kapek. Při stejném množství vody více menších kapek zesílí rozptyl světla. První test porovnává dvě lodě v témže vzduchu. Druhý sleduje zeslabení změny kapek po omezení síry v palivu v jihovýchodním Atlantiku.">Srovnání kapek předpokládá stejné množství kapalné vody. Nakreslený počet a rozměry kapek nepředstavují naměřený vzorek. U druhého testu je „okolní oblak“ zkratkou pro statistický odhad sestavený z okolních měření a povětrnostních podmínek. <SourceLink id="DOI_10_1175_Twomey_1977_TIOPOT">(Twomey 1977)</SourceLink>{" "}<SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">(Durkee a kol. 2000)</SourceLink>{" "}<SourceLink id="DOI_10_5194_acp_23_8259_2023">(Diamond 2023)</SourceLink></Graphic>
+      <Graphic name="castice-a-kapky" alt="Částice z emisí slouží jako zárodky kapek. Při stejném množství vody více menších kapek zesílí rozptyl světla. První test porovnává dvě lodě v témže vzduchu. Druhý sleduje zeslabení změny kapek po omezení síry v palivu v jihovýchodním Atlantiku.">Srovnání kapek předpokládá stejné množství kapalné vody. Nakreslený počet a rozměry kapek nepředstavují naměřený vzorek. U druhého testu je „okolní oblak“ zkratkou pro statistický odhad sestavený z okolních měření a povětrnostních podmínek. <SourceLink id="DOI_10_1175_Twomey_1977_TIOPOT">(Twomey 1977)</SourceLink>{" "}<SourceLink id="DOI_10_1175_Noone_2000_ACSOSF">(Noone a kol. 2000)</SourceLink>{" "}<SourceLink id="DOI_10_5194_acp_23_8259_2023">(Diamond 2023)</SourceLink></Graphic>
       <h4 id="test-dve-lode" className={styles.testHeading}>Čím se lišily spaliny dvou lodí ve stejném vzduchu?</h4>
       <p>
         Takovou dvojici zastihli vědci 27. června 1994.
         Nákladní loď Tai He i vojenská loď Mount Vernon pluly u Kalifornie ve stejné vzduchové hmotě.
         V okolním oblaku bylo u obou lodí přibližně 70 až 100 kapek v krychlovém centimetru vzduchu.
         Za Tai He vznikla viditelná stopa, za Mount Vernon žádnou nepozorovali.
-        Podmínky pro vznik kapek tedy byly podobné a vědci mohli hledat příčinu rozdílu přímo ve spalinách.
+        Podmínky pro vznik kapek tedy byly podobné a vědci mohli hledat příčinu rozdílu přímo ve spalinách.{" "}
+        <SourceLink id="DOI_10_1175_Noone_2000_ACSOSF">(Noone a kol. 2000, oddíly 2, 3 a 5)</SourceLink>{" "}
+        <SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">(Durkee a kol. 2000, oddíl 4a2)</SourceLink>
       </p>
       <p>
         Za Mount Vernon převažovaly velmi malé částice, zatímco Tai He vypouštěla ve velkém množství i částice větší.
         Vědci proto ve vzorcích spalin změřili celkový počet částic a zjistili, kolik z nich při stejné vlhkosti poslouží jako zárodky kapek.
         Za Tai He byl podíl takových částic vyšší.
         Do podobného oblaku tedy lodě dodávaly částice s různou schopností tvořit kapky a stopa se objevila tam, kde ji toto vysvětlení předpovídalo.{" "}
+        <SourceLink id="DOI_10_1175_Noone_2000_ACSOSF">(Noone a kol. 2000, oddíl 5)</SourceLink>{" "}
         <SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">(Durkee a kol. 2000, oddíl 4a2)</SourceLink>
       </p>
       <p>
@@ -188,17 +191,18 @@ export function AnthropogenicAerosolsArticle() {
         Měřítkem je zde mikrometr, miliontina metru.
         V září až listopadu let 2017–2019 byl efektivní poloměr v lodní trase o 0,46 mikrometru menší než v odhadu bez lodí.
         V týchž měsících let 2020–2022 už rozdíl činil jen 0,16 mikrometru.
-        Zmenšení kapek bylo po změně paliva nejslabší ze všech sedmi sledovaných tříletých období.
+        Zmenšení kapek bylo po změně paliva nejslabší ze všech sedmi sledovaných tříletých období.{" "}
+        <SourceLink id="DOI_10_5194_acp_23_8259_2023_supplement">(Diamond 2023, tabulka S1)</SourceLink>
       </p>
       <p>
-        Odrazivost udává, jaká část dopadajícího světla se vrací vzhůru.
-        Při úplně zatažené obloze byl odhadovaný podíl odraženého světla v lodní trase před změnou paliva o 0,83 procentního bodu vyšší než bez místních emisí.
+        Odrazivost pro zataženou oblohu Diamond odhadl z družicových měření. Vyjadřuje, jaká část dopadajícího slunečního záření se vrací do vesmíru. Do odhadu se promítá i rozptyl a pohlcování záření nad oblaky.
+        Před změnou paliva byl tento podíl v lodní trase o 0,83 procentního bodu vyšší než v odhadu bez místních emisí.
         Po změně paliva se rozdíl zmenšil na 0,36 procentního bodu.
         U tohoto posledního odhadu zahrnuje 95% interval spolehlivosti i nulu.
         Změna účinku lodí se tedy ve velikosti kapek projevila zřetelněji než v jasu oblaků.
         Obě srovnání i jejich nejistoty zachycuje <Link href="/pozorovani/stopy-v-oblacich/#vysledky">graf v článku o pozorování</Link>.{" "}
-        <SourceLink id="DOI_10_5194_acp_22_641_2022">(Christensen a kol. 2022)</SourceLink>{" "}
-        <SourceLink id="DOI_10_5194_acp_23_8259_2023">(Diamond 2023)</SourceLink>
+        <SourceLink id="DOI_10_5194_acp_23_8259_2023">(Diamond 2023, oddíl A1)</SourceLink>{" "}
+        <SourceLink id="DOI_10_5194_acp_23_8259_2023_supplement">(Diamond 2023, tabulky S1 a S2)</SourceLink>
       </p>
     </HypothesisStory>
 
@@ -338,17 +342,20 @@ export function AnthropogenicAerosolsArticle() {
         <li><SourceLink id="DOI_10_1016_0004_6981_74_90004_3">Twomey 1974: původní vysvětlení vlivu částic na odrazivost</SourceLink></li>
         <li><SourceLink id="DOI_10_1175_Twomey_1977_TIOPOT">Twomey 1977: počet a velikost kapek, výpočet rozptylu</SourceLink></li>
         <li><SourceLink id="DOI_10_1175_Hobbs_2000_EFSWRT">Hobbs a kol. 2000: částice, teplo a vodní pára v lodních emisích</SourceLink></li>
+        <li><SourceLink id="DOI_10_1175_Noone_2000_ACSOSF">Noone a kol. 2000</SourceLink>, letecká a družicová měření u lodí Tai He a Mount Vernon</li>
         <li><SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">Durkee a kol. 2000: porovnání lodí a modelové zkoušky MAST</SourceLink></li>
         <li><SourceLink id="DOI_10_5194_acp_8_1153_2008">Rose a kol. 2008: kontrolované pokusy se vznikem kapek</SourceLink></li>
       </ul></section>
       <section><h3>Novější testy a souhrn poznání</h3><ul>
         <li><SourceLink id="DOI_10_1126_sciadv_abn7988">Yuan a kol. 2022: výskyt lodních stop v letech 2003–2020</SourceLink></li>
         <li><SourceLink id="DOI_10_5194_acp_23_8259_2023">Diamond 2023: změna kapek a odrazivosti v atlantském koridoru</SourceLink></li>
+        <li><SourceLink id="DOI_10_5194_acp_23_8259_2023_supplement">Diamond 2023, tabulky S1 a S2</SourceLink>, publikované hodnoty a jejich intervaly</li>
         <li><SourceLink id="DOI_10_1038_s41586_019_1423_9">Toll a kol. 2019: přírůstky a úbytky kapalné vody</SourceLink></li>
         <li><SourceLink id="DOI_10_5194_acp_22_641_2022">Christensen a kol. 2022: syntéza přirozených experimentů</SourceLink></li>
         <li><SourceLink id="DOI_10_1017_9781009157896_009">IPCC AR6, kapitola 7: hodnocení celkového radiačního účinku</SourceLink></li>
       </ul></section>
       <section><h3>Možnost vlastní kontroly</h3><ul>
+        <li><SourceLink id="DATA_Diamond_2023_7864530">Družicová data a výsledky analýzy</SourceLink> a <SourceLink id="CODE_Diamond_2023_8165409">výpočetní kód studie Diamond 2023</SourceLink></li>
         <li><Link href="/pozorovani/stopy-v-oblacich/#data">Pozorování: snímek, datové archivy, graf a jeho reprodukce</Link></li>
         <li><Link href="/metody/opticke-a-multispektralni-snimkovani/">Optické a multispektrální snímkování</Link> a <Link href="/metody/mereni-radiacnich-toku/">měření radiačních toků</Link></li>
         <li><a href={media + "/podklady.txt"}>Věcné podklady ilustrací</a> a <a href={media + "/prompts.json"}>zadání pro jejich vytvoření</a>. Ilustrace ani geometrický příklad nepředstavují naměřená data.</li>

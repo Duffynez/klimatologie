@@ -78,6 +78,9 @@ Ozonové a teplotní trendové řady nemají totožné počátky ani prostorové
 
 PŮVODNÍ PROFILY
 NOAA GML: https://gml.noaa.gov/ozwv/ozsondes/
-https://gml.noaa.gov/aftp/data/ozwv/Ozonesonde/
-Jednotlivé veřejné profily. V článku jsou historické výsledky převzaty ze studií, nejsou prezentovány jako nový vlastní trend z tohoto archivu.
+Jižní pól, veřejné profily po 100 m výšky:
+https://gml.noaa.gov/aftp/data/ozwv/Ozonesonde/South%20Pole,%20Antartica/100%20Meter%20Average%20Files/
+Syowa, veřejné profily Japan Meteorological Agency v archivu WOUDC:
+https://woudc.org/archive/Archive-NewFormat/OzoneSonde_1.0_1/stn101/
+Tyto dva archivy používá studie Solomon a kol. (2017) pro ozon. Teplotní trendy a modelové výsledky přebíráme ze studií uvedených výše.
 
