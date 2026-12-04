@@ -1954,7 +1954,7 @@ test("links each projection topic and consequence to observations, a mechanism a
   const areasWithTopics = {
     "zdravi-a-sidla": {
       "lidske-zdravi": ["vedra-a-zdravi", "umrti-v-horkych-dnech"],
-      "povodne-a-zivot-na-pobrezi": ["povoden-v-krnove", "priliv-v-pobreznich-ulicich"],
+      "povodne-a-zivot-na-pobrezi": ["povodne", "priliv-v-pobreznich-ulicich"],
       "budovy-energie-a-doprava": ["vytapeni-a-chlazeni-domu", "nizka-voda-a-plavba-na-labi", "permafrost-a-stavby"],
     },
     "voda-a-zemedelstvi": {
@@ -1966,7 +1966,7 @@ test("links each projection topic and consequence to observations, a mechanism a
       "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-ustrice", "ledni-medvedi-na-sousi"],
     },
   };
-  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povoden-v-krnove", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice"]);
+  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
   const { consequenceAreas } = await import(
@@ -2218,30 +2218,79 @@ test("publishes the harvest article from the existing frost tile with reproducib
   }
 });
 
-test("publishes the Krnov flood map alongside the municipal housing inventory", async () => {
-  const page = "/dusledky/povoden-v-krnove/";
+test("publishes the flood consequences article with Krnov as one of its sections", async () => {
+  const page = "/dusledky/povodne/";
   const media = "/media/dusledky/povoden-v-krnove/";
-  const [html, sources, geometry, map] = await Promise.all([
+  const [html, sources, directory, sitemap, geometry, map] = await Promise.all([
     readFile(new URL("dist/client" + page + "index.html", root), "utf8"),
     readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
+    readFile(new URL("dist/client/dusledky/index.html", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
     readFile(new URL("dist/client" + media + "rozliv.geojson", root), "utf8"),
     readFile(new URL("dist/client" + media + "rozliv.png", root)),
   ]);
-  assert.match(html, /<h1>Rozliv povodně v Krnově<\/h1>/);
-  assert.match(html, /<th scope="row">Bytové<\/th><td>81<\/td><td>103<\/td>/);
-  assert.ok(html.includes('href="/dusledky/#tema-povoden-v-krnove"'));
+  assert.match(html, /<h1>Povodně a jejich následky<\/h1>/);
+  assert.ok(html.includes('href="/dusledky/#tema-povodne"'));
+  assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + page + "</loc>"));
+  assert.ok(directory.includes('"povoden-v-krnove":"povodne"'), "legacy topic anchor");
+
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body && !html.includes("citation--missing"));
+  assert.doesNotMatch(body.replace(/&[a-z#0-9]+;/gi, ""), /;/, "Czech article text must not contain semicolons");
+  // Článek se jmenuje podle důsledku. Místní událost je oddíl s vlastními pododdíly.
+  const sections = [...body.matchAll(/<h2 id="([^"]+)">/g)].map(match => match[1]);
+  assert.deepEqual(sections, ["zari-2024", "krnov", "ceske-povodne", "evropa", "obeti", "vyse-skod", "vyvoj",
+    "prehledove-studie", "vliv-oteplovani", "vyhled", "shrnuti"]);
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(contents);
+  const headings = [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]);
+  assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]), headings);
+  const krnov = body.slice(body.indexOf('<h2 id="krnov">'), body.indexOf('<h2 id="ceske-povodne">'));
+  for (const id of ["mestske-domy", "mapa-rozlivu", "domy-v-zaplavenem-uzemi", "opava-a-opavice"]) {
+    assert.ok(krnov.includes('<h3 id="' + id + '">'), id);
+  }
+  assert.match(krnov, /<th scope="row">Bytové<\/th><td>81<\/td><td>103<\/td>/);
   for (const file of ["rozliv.png", "rozliv.geojson", "rozliv.py"]) {
-    assert.ok(html.includes('href="' + media + file + '"'), file);
+    assert.ok(krnov.includes('href="' + media + file + '"'), file);
   }
   assert.equal(map.readUInt32BE(16), 1800);
   assert.equal(map.readUInt32BE(20), 1200);
   const feature = JSON.parse(geometry);
   assert.ok(["Polygon", "MultiPolygon"].includes(feature.geometry.type));
   assert.equal(feature.properties.kategorie, 1);
-  assert.doesNotMatch(html, /chybějící zdroj/);
-  for (const id of new Set([...html.matchAll(/href="\/zdroje#([^"]+)"/g)].map(match => match[1]))) {
-    assert.ok(sources.includes('id="' + id + '"'), id);
+
+  const owners = body.match(/<table aria-describedby="skody-2024-podklady">([\s\S]*?)<\/table>/)?.[1];
+  const ownerSum = [...owners.matchAll(/<td>([\d,]+)<\/td>/g)].reduce((sum, [, cell]) => sum + Number(cell.replace(",", ".")), 0);
+  assert.equal(ownerSum.toFixed(1), "68.0");
+  const floods = body.match(/<table aria-describedby="ceske-povodne-podklady">([\s\S]*?)<\/table>/)?.[1];
+  assert.match(floods, /<th scope="row">1997<\/th><td>60<\/td><td>62,6<\/td>/);
+  assert.match(floods, /<th scope="row">2024<\/th><td>6<\/td><td>68,1<\/td>/);
+  assert.equal(Math.round(26914 / 3841), 7);
+  assert.equal(Math.round(100 * 1157 / 1936), 60);
+
+  const sourceIds = new Set([...html.matchAll(/href="\/zdroje#([^"]+)"/g)].map(match => match[1]));
+  for (const id of ["DOC_MV_Povodne_2024_Vyhodnoceni", "DOC_MMR_Strategie_Obnovy_2024", "DOC_Krnov_Mestske_Domy_2024",
+    "DOC_Puncochar_2015_Prevence_Povodni", "DOI_10_3390_w11081682", "DOI_10_1002_2017EF000606",
+    "DOI_10_1038_s41467_018_04253_1", "DOI_10_1126_sciadv_adt7068", "DOI_10_1126_sciadv_aef7703",
+    "DOI_10_1038_s41558_022_01540_0"]) {
+    assert.ok(sourceIds.has(id), id);
   }
+  for (const id of sourceIds) assert.ok(sources.includes('id="' + id + '"'), id);
+  const related = [...body.matchAll(/href="\/((?:pozorovani|mechanismy)\/[^"]+\/)#([^"]+)"/g)];
+  assert.ok(related.some(([, route]) => route.startsWith("pozorovani/")));
+  assert.ok(related.some(([, route]) => route.startsWith("mechanismy/")));
+});
+
+test("keeps the former Krnov flood address as a redirect to the flood article", async () => {
+  const [html, sitemap] = await Promise.all([
+    readFile(new URL("dist/client/dusledky/povoden-v-krnove/index.html", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
+  ]);
+  assert.match(html, /<meta http-equiv="refresh" content="0; url=\/dusledky\/povodne\/#krnov"/i);
+  assert.ok(html.includes('location.replace("/dusledky/povodne/" + (location.hash || "#krnov"))'));
+  assert.ok(html.includes('href="/dusledky/povodne/#krnov"'));
+  assert.match(html, /<link rel="canonical" href="https:\/\/klimatologie\.eu\/dusledky\/povodne\/?"/);
+  assert.ok(!sitemap.includes("/dusledky/povoden-v-krnove/"));
 });
 
 test("publishes the wheat heat and drought article with reproducible Ruzyně yields", async () => {
@@ -2298,7 +2347,7 @@ test("leaves local consequence fragments to the browser and other routes to the 
     ["/dusledky/", "tematicke-okruhy", ["#vedra-a-zdravi", "#tema-vedra-a-zdravi", ""]],
     ["/dusledky/vedra-a-zdravi/", "clanek-vedra-a-zdravi", ["#cesko", "#diagnozy", "#prehledove-studie", ""]],
     ["/dusledky/umrti-v-horkych-dnech/", "clanek-umrti-v-horkych-dnech", ["#dve-vlny", "#podil-oteplovani", "#shrnuti", ""]],
-    ["/dusledky/povoden-v-krnove/", "clanek-povoden-v-krnove", ["#mapa-rozlivu", "#opava-a-opavice", "#vliv-oteplovani", "#shrnuti", ""]],
+    ["/dusledky/povodne/", "clanek-povodne", ["#krnov", "#mapa-rozlivu", "#opava-a-opavice", "#vliv-oteplovani", "#shrnuti", ""]],
     ["/dusledky/jarni-mraz-v-sadech/", "clanek-jarni-mraz", ["#cesko", "#psenice", "#shrnuti", ""]],
     ["/dusledky/horko-sucho-a-vynos-psenice/", "clanek-horko-sucho-psenice", ["#ruzyne", "#teplota-porostu", "#shrnuti", ""]],
   ]) {

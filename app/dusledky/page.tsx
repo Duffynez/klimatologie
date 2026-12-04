@@ -3,7 +3,7 @@ import Link from "next/link";
 import { PageLead } from "../components/PageLead";
 import { QuestionTile } from "../components/QuestionTile";
 import { SourceLink } from "../components/SourceLink";
-import { consequenceAreas, type ConsequenceTopic } from "../data/consequences";
+import { consequenceAreas, legacyTopicIds, type ConsequenceTopic } from "../data/consequences";
 import { LocalFragmentNavigation } from "./LocalFragmentNavigation";
 import styles from "./page.module.css";
 
@@ -51,10 +51,18 @@ function TopicDetail({ topic }: { topic: ConsequenceTopic }) {
 
 export default function ConsequencesPage() {
   const topics = consequenceAreas.flatMap((area) => area.groups.flatMap((group) => group.topics));
+  const legacyScript = `
+    (() => {
+      const legacy = ${JSON.stringify(legacyTopicIds)};
+      const [, prefix, id] = location.hash.match(/^#(tema-)?(.+)$/) ?? [];
+      if (id && legacy[id]) location.replace("#" + (prefix ?? "") + legacy[id]);
+    })();
+  `;
 
   return (
     <div className={`page-shell ${styles.page}`}>
       <LocalFragmentNavigation markerId="tematicke-okruhy" />
+      <script dangerouslySetInnerHTML={{ __html: legacyScript }} />
       <PageLead eyebrow="Lidé a příroda" title="Důsledky změny klimatu">
         <nav className="mechanism-catalog__nav" aria-label="Oblasti důsledků">
           {consequenceAreas.map(({ id, title }) => (
