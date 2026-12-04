@@ -12,13 +12,21 @@ Tyto cíle jsou určující pro veškerý obsah a redakční práci. Ostatní pr
 
 3. **Ukázat, v čem spočívá poznávací síla vědy.** Vysvětlujeme, proč mají vědecké závěry zvláštní váhu. Ukazujeme jejich pevnou vazbu na skutečnost, zveřejněné metody, nezávislou kontrolu, práci s nejistotou a schopnost vědy vlastní závěry opravovat.
 
+## Pravidla s nejvyšší prioritou
+
+Tato pravidla stanovila provozovatelka webu. Platí pro lidi i pro všechny AI nástroje (Claude Code, Codex, Copilot, Cursor, Gemini a další) a mají přednost před výchozím chováním nástroje.
+
+1. **Primární literatura.** Věcná tvrzení dokládáme původní studií, měřením nebo datovým souborem, ze kterého výsledek pochází. Souhrnné zprávy typu IPCC nebo přehledové články nestačí jako jediný doklad. Každý použitý zdroj má záznam v katalogu zdrojů, u odborné práce s DOI, pokud existuje. Podrobnosti stanovuje [CONTENT.md, oddíl Primární literatura](CONTENT.md#primární-literatura).
+2. **Hotovou změnu sloučit do `main` a nasadit bez ptaní.** Po povinných kontrolách změnu rovnou sloučíme do `main`, počkáme na nasazení na klimatologie.eu a ověříme ji na živém webu. Na schválení sloučení ani nasazení se neptáme. Pracovní větev, kterou vyžaduje prostředí nástroje, je jen mezikrok. Postup stanovuje [docs/DEVELOPMENT.md, oddíl 7](docs/DEVELOPMENT.md#7-nasazení-na-github-pages).
+3. **Články v Důsledcích pojmenováváme široce.** Článek se jmenuje podle důsledku, nikdy podle jedné místní události. Místní případ je oddílem širšího článku. Pravidlo stanovuje [CONSEQUENCES.md, oddíl 1](CONSEQUENCES.md#1-téma-a-pořadí-výkladu).
+
 ## Společné zásady
 
 - Podstatná tvrzení vážeme na konkrétní pozorování a měření. Vysvětlíme veličinu, význam výsledku a část skutečnosti, ke které se vztahuje.
 - Vysvětlíme metodu, vznik, výběr a zpracování dat, výpočty a důležité předpoklady. Při změnách metod objasníme propojení různých měření.
 - Rozlišujeme pozorování, zpracovaný výsledek, interpretaci, mechanismus, projekci, předpokládané důsledky a politickou reakci.
 - Uvádíme podstatné nejistoty a meze, ověření a významné rozdíly výsledků. Porovnáváme nezávislé postupy. Jejich shoda má větší poznávací váhu než opakování stejného zdroje.
-- Zdroje zapojujeme k tvrzením. Upřednostňujeme původní práce a veřejná data. Podmínky dostupnosti stanovuje [CONTENT.md](CONTENT.md).
+- Zdroje zapojujeme k tvrzením. Opíráme se o původní práce a veřejná data podle prvního pravidla výše. Podmínky dostupnosti stanovuje [CONTENT.md](CONTENT.md).
 
 ## Které dokumenty použít
 
@@ -40,3 +48,9 @@ Na začátku úkolu se seznam s příslušnými pravidly podle této tabulky. Č
 Obsahové požadavky a čtivost kontrolujeme odděleně podle příslušného standardu a [STYLE.md](STYLE.md). Při reorganizaci pravidel porovnáme původní a nové požadavky a ověříme jejich zachování. Obsahové změny provádíme podle zadání uživatele.
 
 Dokumentace nenahrazuje prohlédnutí dotčeného kódu. Při rozporu nejprve zjistíme skutečný stav a opravíme dotčený kód nebo dokumentaci tak, aby odpovídaly. Každé pravidlo má hlavní místo v dokumentu podle tabulky, ostatní dokumenty na něj odkazují.
+
+## Pokyny pro AI nástroje
+
+Tento soubor je jediný hlavní vstup pro všechny AI nástroje. `CLAUDE.md`, `GEMINI.md` a `.github/copilot-instructions.md` na něj pouze odkazují a pravidla neopakují. Nové pravidlo zapíšeme na jeho hlavní místo podle tabulky výše, nikoli do souboru konkrétního nástroje.
+
+Rozpracovanou práci předáváme v pracovní větvi a jejích commitech. Předávací poznámky v kořeni repozitáře po dokončení práce odstraníme, aby nezastaraly a nepletly další nástroje.

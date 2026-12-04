@@ -160,17 +160,17 @@ Před zveřejněním ověřte:
 
 ## 10. Dokončení a zveřejnění změny
 
-Rozsah kontroly odpovídá zadání a dotčeným souborům. U samotné redakční dokumentace zkontrolujeme zachování požadavků, návaznost odkazů a diff. Build webu ani nasazení nejsou součástí takové úpravy.
+Rozsah kontroly odpovídá zadání a dotčeným souborům. U samotné redakční dokumentace zkontrolujeme zachování požadavků, návaznost odkazů a diff. Build webu není nutný. Změnu i tak sloučíme do `main` podle [docs/DEVELOPMENT.md, oddílu 7](DEVELOPMENT.md#7-nasazení-na-github-pages).
 
 Při zveřejnění článku nebo jiné změny webu ověříme příslušné body:
 
 1. text prošel oddělenou kontrolou obsahu a čtivosti podle [STYLE.md](../STYLE.md) a příslušného odborného standardu.
 2. všechny citace mají existující záznam.
-3. odborné práce mají DOI, pokud existuje, a legálně otevřitelný plný text.
+3. tvrzení dokládá primární literatura podle [CONTENT.md](../CONTENT.md#primární-literatura) a odborné práce mají DOI, pokud existuje, a legálně otevřitelný plný text.
 4. nepoužité záznamy byly bezpečně posouzeny a případně odstraněny.
 5. obrázky a odkazy fungují.
 6. stránka nepřetéká na počítači ani mobilu.
 7. prošly povinné kontroly podle [docs/DEVELOPMENT.md](DEVELOPMENT.md).
 8. sitemap obsahuje každou novou veřejnou adresu.
 9. commit obsahuje pouze související změny.
-10. GitHub Pages dokončil nasazení a změna je ověřená na živém webu.
+10. změna je sloučená do `main`, GitHub Pages dokončil nasazení a změna je ověřená na živém webu.

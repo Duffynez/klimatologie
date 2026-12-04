@@ -2,6 +2,14 @@
 
 Tento dokument stanovuje obsahové a citační požadavky. Společná pravidla jazyka a vysvětlování obsahuje [STYLE.md](STYLE.md). Potřebné podklady podle druhu úkolu vybíráme podle [AGENTS.md](AGENTS.md).
 
+## Primární literatura
+
+Hlavní pravidlo webu: věcné tvrzení dokládáme primární literaturou, tedy původní studií, měřením, datovým souborem nebo metodickým dokumentem, ze kterého výsledek skutečně pochází.
+
+- Souhrnné zprávy (IPCC, WMO, EEA a podobné) a přehledové články nestačí jako jediný doklad tvrzení. Slouží k dohledání původních prací a k doložení, jak obor výsledky souhrnně hodnotí. Když souhrn uvádí číslo nebo závěr, dohledáme a citujeme studii nebo data, ze kterých vychází.
+- Systematické přehledy a metaanalýzy citujeme tam, kde standard výslovně žádá souhrn více prací, například [CONSEQUENCES.md, oddíl 7](CONSEQUENCES.md#7-ověření-a-meze-výsledku). Vedle nich rozebereme alespoň hlavní původní práce, ze kterých vycházejí.
+- Každý použitý zdroj má záznam v katalogu zdrojů podle následujícího oddílu. U odborné práce uvádíme DOI, pokud existuje.
+
 ## Přidání zdroje
 
 1. Nejdřív vytvořte záznam v centrálním katalogu. Základní a historické záznamy jsou v `app/data/sources.ts`, většina zdrojů odborných článků v `app/data/articleSources.ts`. Výsledné pole vždy skládá `sources.ts`. Přesný postup popisuje `docs/SOURCES-AND-ARCHIVE.md`.
