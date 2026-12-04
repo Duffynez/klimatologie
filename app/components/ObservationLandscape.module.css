@@ -50,11 +50,11 @@
   position: absolute; z-index: 2; transform: translate(-50%, -50%); display: grid; place-items: center;
   width: 26px; height: 26px; padding: 0; border: 0; border-radius: 50%; background: transparent;
 }
-.pin::before, .minorPin::before, .detailLink::before {
+.pin::before, .minorPin::before {
   content: ""; display: block; width: 17px; height: 17px; border-radius: 50%; border: 1.4px solid #2d5554;
   background: radial-gradient(circle, #285b58 0 24%, #dfebe1 29%);
 }
-.pin[aria-pressed="true"]::before, .detailLink::before {
+.pin[aria-pressed="true"]::before {
   width: 21px; height: 21px; border-color: #795019;
   background: radial-gradient(circle, #8a5a17 0 23%, #ffe8a6 28% 58%, #ab7729 62% 69%, #ffe8a6 74%);
 }
@@ -78,8 +78,6 @@
 .metricValue { display: block; margin: 2px 0; font: 500 clamp(16px, 2.2cqi, 26px)/1.12 Georgia, serif; letter-spacing: -.035em; }
 .metricPeriod { display: block; color: #567174; font-size: clamp(11px, 1.16cqi, 13px); line-height: 1.23; }
 .caption { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 7px; margin-top: 7px; color: var(--secondary); font-size: .79rem; }
-.detailLink { display: inline-flex; align-items: center; gap: 6px; }
-.detailLink::before { width: 12px; height: 12px; flex-shrink: 0; }
 .scope { margin-left: auto; }
 .mobileMetric { display: none; }
 
