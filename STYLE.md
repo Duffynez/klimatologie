@@ -1,6 +1,6 @@
 # Jazyk a srozumitelné vysvětlování
 
-Tento dokument je společným závazným standardem jazyka a srozumitelného vysvětlování. Platí pro všechny texty Klimatologie.eu, včetně nadpisů, perexů, popisků a shrnutí. Společné obsahové požadavky stanovuje [CONTENT.md](CONTENT.md). Další požadavky mají [pozorování](OBSERVATIONS.md), [metody](METHODS.md), [mechanismy](MECHANISMS.md) a [důsledky](CONSEQUENCES.md). Výběr podkladů podle úkolu určuje [AGENTS.md](AGENTS.md).
+Tento dokument je společným závazným standardem jazyka a srozumitelného vysvětlování. Platí pro všechny texty Klimatologie.eu, včetně nadpisů, katalogových popisů, popisků a shrnutí. Společné obsahové požadavky stanovuje [CONTENT.md](CONTENT.md). Další požadavky mají [pozorování](OBSERVATIONS.md), [metody](METHODS.md), [mechanismy](MECHANISMS.md) a [důsledky](CONSEQUENCES.md). Výběr podkladů podle úkolu určuje [AGENTS.md](AGENTS.md).
 
 ## 1. Čtenář a účel textu
 
@@ -14,7 +14,7 @@ Krátký popisek srozumitelně sdělí svůj obsah a podle potřeby odkáže na 
 
 Definici začínáme tím, co daná věc je, jak funguje nebo co představuje. Potřebné odlišení od příbuzných pojmů vysvětlíme v návaznosti. Odstavce nezačínáme obrannými formulacemi „nejde jen o“, „není to pouze“ nebo „nejistota nevychází jen z“. Čtenáři nepodsouváme omyl, který v textu dosud nevznikl.
 
-V autorském českém textu jsou středníky zakázané, včetně nadpisů, perexů, popisků, tabulek, výčtů a shrnutí. Použijeme tečku, čárku, dvojtečku nebo spojku, případně větu přestavíme se zachováním vztahu mezi sděleními.
+V autorském českém textu jsou středníky zakázané, včetně nadpisů, katalogových popisů, popisků, tabulek, výčtů a shrnutí. Použijeme tečku, čárku, dvojtečku nebo spojku, případně větu přestavíme se zachováním vztahu mezi sděleními.
 
 Ve větě musí být zřejmé, kdo nebo co působí, co se mění a k čemu se výsledek vztahuje. Zájmena mají jasný význam. Dlouhé souvětí rozdělíme, pokud se v něm ztrácí návaznost, a zachováme přitom příčiny, podmínky a další vazby.
 
@@ -63,6 +63,8 @@ Obecné výhrady a výčty toho, co výsledek neprokazuje, nenahrazují vysvětl
 Citace zapojujeme přímo do argumentu. Vysvětlíme, co práce udělala, co zjistila a proč podpírá dané tvrzení. Několik odkazů bez vysvětlení tuto úlohu nesplní. Dostupnost zdrojů a způsob citování stanovuje [CONTENT.md](CONTENT.md).
 
 ## 7. Členění, příklady, obrazy a podrobnosti
+
+Hlavička článku obsahuje jen štítek sekce, nadpis a datum. Úvodní shrnutí (perex) vedle nadpisu ani pod ním nepíšeme. Čtenáře uvede do tématu první odstavec samotného textu článku, který už patří do výkladu a dokládáme jej zdroji jako ostatní text. Stručný popis pro vyhledávače a dlaždice katalogu se zapisuje do katalogových dat a na stránce článku se nezobrazuje.
 
 Pod nadpisem článku uvádíme pouze jedno datum, datum jeho poslední úpravy, například **18. října 2026**. Nepřipojujeme označení „Napsáno“, „Aktualizováno“, „Odborná revize“ ani jiný popis změny. Datum aktualizujeme také při redakční úpravě. Data měření, vydání zdrojů a přístupu k datům zůstávají u příslušných podkladů.
 

@@ -151,9 +151,7 @@ export default function HistoryPage() {
   return (
     <div className={`page-shell ${styles.page}`}>
       <PageLead eyebrow="Věda, politika, společnost" title="Historie poznání a vnímání změny klimatu"
-        meta="2. prosince 2026">
-        <p>Jak jsme zjistili, že se klima mění, jak jsme poznávali příčiny a jak reagovaly státy i společnost. Vybrané objevy, měření, dohody a kulturní události s odkazy na původní prameny.</p>
-      </PageLead>
+        meta="2. prosince 2026" />
       {legacyNotices}
       <HistoryTimeline items={items} periods={historyPeriods}
         importances={Object.entries(historyImportances)

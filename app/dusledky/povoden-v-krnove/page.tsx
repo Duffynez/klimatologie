@@ -18,12 +18,15 @@ export default function KrnovFloodRedirectPage() {
     <div className="page-shell">
       <meta httpEquiv="refresh" content={`0; url=${target}#krnov`} />
       <script dangerouslySetInnerHTML={{ __html: script }} />
-      <PageLead eyebrow="Důsledky / Záplavy" title="Povodně a jejich následky">
-        <p>
-          Povodeň v Krnově v září 2024 je nyní oddílem širšího článku.{" "}
-          <a className="text-link" href={`${target}#krnov`}>Přejít na oddíl „Krnov v září 2024“</a>
-        </p>
-      </PageLead>
+      <PageLead eyebrow="Důsledky / Záplavy" title="Povodně a jejich následky" />
+      <div className="article-layout">
+        <div className="article-prose">
+          <p>
+            Povodeň v Krnově v září 2024 je nyní oddílem širšího článku.{" "}
+            <a className="text-link" href={`${target}#krnov`}>Přejít na oddíl „Krnov v září 2024“</a>
+          </p>
+        </div>
+      </div>
     </div>
   );
 }
