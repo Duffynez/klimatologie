@@ -57,6 +57,7 @@ Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržovan�
 | `/dusledky/umrti-v-horkych-dnech/` | `app/dusledky/umrti-v-horkych-dnech/page.tsx` | Článek o úmrtnosti za veder s českými denními počty z ÚZIS. |
 | `/dusledky/povoden-v-krnove/` | `app/dusledky/povoden-v-krnove/page.tsx` | Rozliv Opavy a Opavice v září 2024, mapa a městská evidence zaplavených domů. |
 | `/dusledky/jarni-mraz-v-sadech/` | `app/dusledky/jarni-mraz-v-sadech/page.tsx` | Jarní mráz a úroda v sadech, na vinicích a na polích. Dlaždice zachovává původní ID tématu. |
+| `/dusledky/horko-sucho-a-vynos-psenice/` | `app/dusledky/horko-sucho-a-vynos-psenice/page.tsx` | Polní pokus se suchem a závlahou v Praze-Ruzyni, horko při kvetení a růstu zrna a odhad vlivu oteplování na sklizeň. |
 | `/historie/` | `app/historie/page.tsx` | `app/data/history.ts` a zdroje podle ID. |
 | `/zdroje/` | `app/zdroje/page.tsx` | Spojené pole `sources` z `app/data/sources.ts`. |
 
