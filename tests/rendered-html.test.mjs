@@ -1872,10 +1872,10 @@ test("links each projection topic and consequence to observations, a mechanism a
   assert.match(projections, /<h1>Jak se může změnit klima\?<\/h1>/);
   const projectionGroups = [...projections.matchAll(/<section class="method-catalog__group"><div class="method-catalog__heading"><h2>([^<]+)<\/h2><span>(\d+)<\/span><\/div><div class="method-catalog__grid">([\s\S]*?)<\/section>/g)];
   assert.deepEqual(projectionGroups.map(([, name]) => name), [
-    "Teplota a energetická bilance Země",
+    "Teplota a vedra",
     "Srážky a voda na pevnině",
     "Proudění vzduchu a bouře",
-    "Sníh, led a permafrost",
+    "Sníh, led a zmrzlá půda",
     "Oceán a hladina moře",
     "Složení atmosféry a koloběh uhlíku",
   ]);
@@ -1906,14 +1906,17 @@ test("links each projection topic and consequence to observations, a mechanism a
     }
   }
   assert.deepEqual(topics.map(([slug]) => slug), [
-    "globalni-otepleni", "cetnost-mimoradne-horkych-dnu", "delka-vln-veder",
-    "rozlozeni-srazek", "nejdestivejsi-den", "letni-prutok",
+    "globalni-otepleni", "teplota-po-zastaveni-emisi-co2", "otepleni-evropy",
+    "cetnost-mimoradne-horkych-dnu", "delka-vln-veder",
+    "rozlozeni-srazek", "nejdestivejsi-den", "letni-prutok", "sucho-a-pudni-vlhkost",
     "nejsilnejsi-tropicke-cyklony", "pacificke-pasaty", "hmotnost-svetovych-ledovcu",
-    "snih-v-ceskych-horach", "arkticke-zari", "vzestup-hladiny", "ohrev-svetoveho-oceanu",
-    "okyselovani-oceanu", "podil-co2-v-atmosfere", "teplota-po-zastaveni-emisi-co2",
+    "snih-v-ceskych-horach", "arkticke-zari", "ledove-prikrovy", "permafrost-a-uhlik",
+    "vzestup-hladiny", "ohrev-svetoveho-oceanu", "atlanticka-cirkulace",
+    "okyselovani-oceanu", "podil-co2-v-atmosfere", "zbyvajici-uhlikovy-rozpocet",
   ]);
   const localAreas = {
-    "delka-vln-veder": "Střední Evropa",
+    "otepleni-evropy": "Evropa",
+    "delka-vln-veder": "Evropa",
     "nejdestivejsi-den": "Střední Evropa",
     "letni-prutok": "Česko",
     "pacificke-pasaty": "Rovníkový Pacifik",
