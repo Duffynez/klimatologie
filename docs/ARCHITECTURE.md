@@ -116,7 +116,7 @@ Sníh na souši a mořský led mají samostatná témata. Původní adresa `/mec
 
 ### Projekce a důsledky
 
-Dlaždice projekce vede na vlastní stránku tématu. Její HTML `id` odpovídá slugu, takže původní odkazy na `/projekce/#slug` vedou přímo k příslušné dlaždici. U důsledků otevírá odkaz `/dusledky/#id` příslušné téma na úvodní stránce. Výběr řídí CSS pomocí `:target`. Odkaz zpět míří na konkrétní dlaždici s kotvou `#tema-id`. Krátký skript se načte před spuštěním Vinextu a při změně kotvy ponechá navigaci prohlížeči. Tím zabrání opakovanému načítání téže stránky na GitHub Pages.
+Dlaždice projekce vede na vlastní stránku tématu. Její HTML `id` odpovídá slugu, takže původní odkazy na `/projekce/#slug` vedou přímo k příslušné dlaždici. Rozcestník důsledků používá stejnou dlaždici `QuestionTile` a stejnou mřížku jako rozcestník mechanismů. Oblasti tvoří oddíly s počtem témat, název skupiny je štítkem dlaždice a kotvu skupiny nese štítek její první dlaždice. U důsledků otevírá odkaz `/dusledky/#id` příslušné téma na úvodní stránce. Výběr řídí CSS pomocí `:target`. Odkaz zpět míří na konkrétní dlaždici s kotvou `#tema-id`. Krátký skript se načte před spuštěním Vinextu a při změně kotvy ponechá navigaci prohlížeči. Tím zabrání opakovanému načítání téže stránky na GitHub Pages.
 
 U důsledku s vlastním článkem vede dlaždice přímo na adresu uvedenou v `articleHref`. Na tuto adresu odkazuje také krátké vysvětlení pod původní kotvou.
 
