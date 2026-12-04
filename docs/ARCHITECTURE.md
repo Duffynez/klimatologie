@@ -54,7 +54,7 @@ Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržovan�
 | `/projekce/[slug]/` | `app/projekce/[slug]/page.tsx` | Popis tématu nebo celý článek s odkazy na pozorování, mechanismus a zdroj projekce. |
 | `/dusledky/` | `app/dusledky/page.tsx` | Tematické oblasti, otázky a příklady v `app/data/consequences.ts`. |
 | `/dusledky/vedra-a-zdravi/` | `app/dusledky/vedra-a-zdravi/page.tsx` | Článek o pohotovostech ve vlně veder, propojený s dlaždicí přes `articleHref`. |
-| `/dusledky/umrti-v-horkych-dnech/` | `app/dusledky/umrti-v-horkych-dnech/page.tsx` | Článek o úmrtnosti za veder s českými denními počty z ÚZIS. |
+| `/dusledky/umrti-v-horkych-dnech/` | `app/dusledky/umrti-v-horkych-dnech/page.tsx` | Článek o úmrtnosti za veder od českých denních počtů z ÚZIS po Evropu, svět, vývoj v Praze a výhled. |
 | `/dusledky/povodne/` | `app/dusledky/povodne/page.tsx` | Povodně a jejich následky: září 2024 v Česku s oddílem o Krnově, české povodně od roku 1997, evropské studie obětí, škod a ochrany, vliv oteplování a výhled. |
 | `/dusledky/povoden-v-krnove/` | `app/dusledky/povoden-v-krnove/page.tsx` | Původní adresa samostatného článku o Krnově. Přesměruje na `/dusledky/povodne/` a zachová kotvu, bez kotvy vede na oddíl `#krnov`. Není v sitemapě. Původní ID tématu převádí na rozcestníku `legacyTopicIds` v `app/data/consequences.ts`. |
 | `/dusledky/jarni-mraz-v-sadech/` | `app/dusledky/jarni-mraz-v-sadech/page.tsx` | Jarní mráz a úroda v sadech, na vinicích a na polích. Dlaždice zachovává původní ID tématu. |
