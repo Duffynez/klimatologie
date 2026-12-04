@@ -89,12 +89,12 @@ U změny stránky je navíc potřeba vizuálně zkontrolovat širokou i mobilní
 
 1. Nikdy neměňte zveřejněné ID zdroje. Je součástí odkazů a kotev na webu.
 2. Novou citaci nejprve založte v centrálním katalogu a až potom použijte její ID v článku.
-3. Odborný argument stavte pouze na legálně otevřitelném plném textu, nikoliv na abstraktu za paywallem.
+3. Odborný argument stavte na primární literatuře (původních studiích a datech), ne jen na souhrnech typu IPCC, a pouze na legálně otevřitelném plném textu, nikoliv na abstraktu za paywallem.
 4. Otevřenou vědeckou práci nekopírujte na Google Drive. Vlastní archiv je určen hlavně pro historické, politické a institucionální dokumenty, u kterých je archivace oprávněná a potřebná.
 5. Nová položka v katalogu sama nevytvoří plný článek. Články se připojují ručně ve směrovací stránce příslušné sekce.
 6. `app/data/sourceArchive.ts` neupravujte ručně. Vzniká ze dvou auditních manifestů.
 7. `public/sitemap.xml` je ručně spravovaný a při přidání zveřejněné adresy se musí aktualizovat.
-8. Push do `main` nasazuje web. Před pushem musí být změna otestovaná lokálně, protože produkční workflow spouští pouze build.
+8. Push do `main` nasazuje web. Před pushem musí být změna otestovaná lokálně, protože produkční workflow spouští pouze build. Otestovanou změnu slučujte do `main` bez čekání na schválení.
 
 ## Nasazení
 

@@ -134,7 +134,7 @@ Produkce nemůže spoléhat na běžící Node server. Proto:
 
 ## 7. Nasazení na GitHub Pages
 
-Pokyn uživatele k opravě v tomto projektu zahrnuje také commit souvisejících změn, push do `main`, nasazení a ověření na veřejném webu. Není třeba znovu žádat o svolení k nasazení. Pokud uživatel v zadání výslovně omezí práci na místní změny nebo kontrolu bez úprav, respektujte toto omezení.
+Každá hotová změna webu, včetně změny dokumentace, se po kontrolách podle oddílu 4 rovnou sloučí do `main`, nasadí a ověří na veřejném webu. O schválení sloučení ani nasazení nežádáme. Pokud prostředí nástroje vyžaduje pracovní větev, po kontrolách ji sloučíme do `main` (pull request s okamžitým sloučením nebo přímý merge) a pracovní větev tím pro daný úkol končí. Pokud uživatel v zadání výslovně omezí práci na místní změny nebo kontrolu bez úprav, respektujte toto omezení.
 
 Workflow `.github/workflows/deploy-pages.yml` se spouští:
 
