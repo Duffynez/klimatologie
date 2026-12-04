@@ -1,0 +1,74 @@
+STAV PRÁCE: HORKO, SUCHO A VÝNOS PŠENICE
+Záznam k 4. prosinci 2026
+
+ZÁMĚR
+Následující téma v kapitole Důsledky je „Horko, sucho a výnos pšenice“.
+Zamýšlená adresa článku je /dusledky/horko-sucho-a-vynos-psenice/.
+Předchozí článek „Jarní mráz a úroda“ zůstává dokončeným předchozím tématem.
+
+CO JE HOTOVÉ
+- Prohledal jsem rozcestník Důsledků a určil následující dlaždici.
+- Prošel jsem standard Důsledků a navazující redakční a technické pokyny projektu.
+- Založil jsem samostatnou pracovní větev `codex/horko-sucho-vynos-psenice`.
+  Její pracovní strom je `work/dusledky-horko-sucho-psenice-2026-12-03`.
+- Ověřil jsem podklady pro příběh článku. Český polní pokus VÚRV v Praze-Ruzyni
+  u odrůdy Rebel v roce 2018 naměřil při omezení deště po odkvětu výnos 4,12 t/ha,
+  při běžných srážkách 7,03 t/ha a při závlaze 8,19 t/ha. V časném růstu zrn
+  byla při poledním měření teplota porostu 36,05 °C na suché parcele, 32,70 °C
+  na parcele zásobované deštěm a 26,90 °C na zavlažované parcele. Jde o teplotu
+  porostu z konkrétního
+  měření, nikoliv o teplotu vzduchu z meteorologické stanice. Pokus sám o sobě
+  neurčuje podíl klimatické změny na výnosu v Česku.
+- Ověřil jsem konečné údaje ČSÚ za rok 2018: v Česku se sklidilo přibližně
+  4,23 milionu tun pšenice ozimé z 773 678 ha, průměrný výnos 5,46 t/ha.
+- Prozkoumal jsem další podklady k tomu, jak záleží na fázi vývoje pšenice:
+  polní pokus z Austrálie poblíž kvetení, komorový pokus z Francie při růstu
+  zrna a metaanalýzu pokusů s kombinací horka a sucha. Pro souvislost mezi
+  konkrétním počasím a lidským vlivem na sklizeň jsem prověřil studii
+  severního Kazachstánu.
+- Pracovní podklady a stažené tabulky jsou v ignorované složce
+  `work/psenice-podklady-20261203/` v hlavním pracovním adresáři.
+
+CO ZŮSTÁVÁ NEDOKONČENÉ
+- Samotný článek ještě není napsaný.
+- Není vytvořená stránka ani článková komponenta.
+- Téma není připojeno jako článek na dlaždici v `app/data/consequences.ts`.
+- Zdroje nejsou přidané do katalogu a nejsou vložené do textu.
+- Adresa není v `public/sitemap.xml` a související záznam v architekturní
+  dokumentaci není doplněn.
+- Nebyly spuštěny kontroly, sestavení ani prohlídka v prohlížeči.
+- Nebyl vytvořen commit, nic nebylo odesláno do `main` a článek není zveřejněn.
+
+NAVAZUJÍCÍ PRÁCE
+1. Napsat souvislý článek podle `CONSEQUENCES.md` a `STYLE.md`. Začít českým
+   polním výsledkem, vysvětlit rozdíl mezi vodou a teplotou porostu a plynule
+   přejít k tomu, jak do výsledku vstupuje fáze kvetení a růstu zrna.
+2. Průběžně rozlišovat konkrétní pokus, sklizňovou statistiku a připisování
+   změny klimatu. Výsledek pokusu v Ruzyni nevydávat za celostátní účinek.
+   U metaanalýzy vysvětlit, že souhrnné procento závisí na vybraných ukazatelích
+   a podmínkách pokusů. Závěr zasadit do místních dat a nejistot.
+3. Přidat zdroje, stránku a odkaz z dlaždice, zachovat odkaz na kotvu původního
+   vysvětlení, doplnit sitemapu a potřebné záznamy podle `docs/CONTENT-WORKFLOW.md`.
+4. Odděleně ověřit věcný obsah, citace, češtinu a čtivost. Pak spustit kontroly
+   předepsané projektem, sestavit web a zkontrolovat článek v běžném i mobilním
+   zobrazení.
+5. Po dokončení navázat na dřívější pokyn uživatele článek rovnou publikovat.
+   Před odesláním znovu zkontrolovat aktuální `main`, aby se nepřepsaly změny
+   ostatních autorů. Po publikaci ověřit běžící web.
+
+HLAVNÍ OVĚŘENÉ PRAMENY
+- Kurešová a kol., český pokus v Praze-Ruzyni, Agronomy 12 (2022), 2941.
+  https://doi.org/10.3390/agronomy12122941
+- Český statistický úřad, definitivní údaje o sklizni 2018.
+  https://csu.gov.cz/produkty/definitivni-udaje-o-sklizni-zemedelskych-plodin-2018
+- Talukder a kol., polní pokus s horkem kolem kvetení pšenice, 2010.
+  https://digital.library.adelaide.edu.au/items/926a48b4-cc0e-4cae-98fb-c9db26ee2c92
+- Girousse, studie horka během časného a pozdního růstu zrna, PLOS ONE, 2023.
+  https://doi.org/10.1371/journal.pone.0285218
+- Chisaka a kol., souhrn pokusů s kombinací sucha a horka, 2026.
+  https://doi.org/10.1016/j.agrformet.2026.111189
+- Romanovska a kol., studie lidského vlivu na pokles produkce pšenice
+  v severním Kazachstánu, Environmental Research: Climate, 2024.
+  https://doi.org/10.1088/2752-5295/ad53f7
+
+Tato poznámka je zatím nový necommitnutý soubor v uvedené pracovní větvi.
