@@ -1,0 +1,28 @@
+{
+  "title": "Síla atlantické cirkulace na 26° severní šířky: měření a projekce do let 2091–2100",
+  "unit": "Sv (1 Sv = milion m³ vody za sekundu)",
+  "license": "Čísla převzatá ze dvou studií s licencí CC BY 4.0. Graf Klimatologie.eu, CC BY 4.0.",
+  "measurements": {
+    "source": "Smeed a kol. 2018, Geophysical Research Letters 45, DOI 10.1002/2017GL076350, oddíl 3",
+    "note": "Průměr měření pole RAPID za vyznačené období. Přesnost ročního průměru je podle autorů asi 0,9 Sv.",
+    "rows": [
+      { "period": "2004–2008", "mean": 18.8 },
+      { "period": "2008–2012", "mean": 15.9 },
+      { "period": "2012–2017", "mean": 16.3 }
+    ]
+  },
+  "projections": {
+    "source": "Weijer a kol. 2020, Geophysical Research Letters 47, e2019GL086075, DOI 10.1029/2019GL086075, oddíl 4 a obr. 2",
+    "reference": "2005–2014",
+    "referenceMean": 17.4,
+    "note": "Studie uvádí zeslabení mezi lety 2005–2014 a 2091–2100 zúžené podle měření RAPID pro většinovou skupinu modelů. Rozpětí je 95% předpovědní interval lineárního vztahu. Pro graf jsme zeslabení odečetli od průměru měření v letech 2005–2014 (17,4 Sv).",
+    "rows": [
+      { "scenario": "SSP1-2.6", "label": "Nízké emise", "decline": 6, "declineLow": 2.5, "declineHigh": 9, "percent": 34 },
+      { "scenario": "SSP5-8.5", "label": "Velmi vysoké emise", "decline": 8, "declineLow": 6, "declineHigh": 11, "percent": 45 }
+    ]
+  },
+  "collapseThreshold": {
+    "value": 6,
+    "source": "Baker a kol. 2025, Nature 638, DOI 10.1038/s41586-024-08544-0. Stejnou hranici 6 Sv používají Drijfhout a kol. 2025, DOI 10.1088/1748-9326/adfa3b."
+  }
+}

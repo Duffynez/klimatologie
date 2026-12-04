@@ -1855,6 +1855,40 @@ test("the soil moisture projection shows the published land fractions and links 
   }
 });
 
+test("the Atlantic circulation projection shows the RAPID measurements and the constrained CMIP6 decline", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "atlanticka-cirkulace";
+  const asset = name => new URL(`media/projekce/${slug}/${name}`, site);
+  const [html, json, graphic] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    readFile(asset("sila-proudeni.json"), "utf8"),
+    readFile(asset("sila-proudeni.svg"), "utf8"),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  assert.match(body, /<figure\b[^>]*\bid="graf"/);
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  const data = JSON.parse(json);
+  assert.equal(data.projections.referenceMean, 17.4);
+  assert.deepEqual(data.measurements.rows.map(row => row.mean), [18.8, 15.9, 16.3]);
+  assert.deepEqual(data.projections.rows.map(row => [row.decline, row.declineLow, row.declineHigh, row.percent]), [[6, 2.5, 9, 34], [8, 6, 11, 45]]);
+  assert.equal(data.collapseThreshold.value, 6);
+  for (const value of ["18,8", "15,9", "16,3", "11,4", "9,4"]) assert.ok(graphic.includes(`>${value}</text>`), value);
+  assert.match(graphic, /<title>[^<]+<\/title>/);
+  assert.ok(body.includes(`/media/projekce/${slug}/sila-proudeni.svg`));
+  assert.ok(body.includes(`/media/projekce/${slug}/sila-proudeni.json`));
+  const visibleText = body.replace(/<[^>]+>/g, "");
+  assert.doesNotMatch(visibleText, /;/);
+  for (const phrase of ["6 Sv (34 %)", "8 Sv (45 %)", "2,5–9,0 Sv", "6,0–11,0 Sv"]) assert.ok(visibleText.includes(phrase), phrase);
+  for (const [, href] of body.matchAll(/href="(\/[^"]+#[-\w]+)"/g)) {
+    const [path, anchor] = href.slice(1).split("#");
+    const target = await readFile(new URL(path.replace(/\/$/, "") + "/index.html", site), "utf8");
+    assert.ok(target.includes(`id="${anchor}"`), href);
+  }
+  for (const [, anchor] of body.matchAll(/href="#([-\w]+)"/g)) assert.ok(body.includes(`id="${anchor}"`), anchor);
+});
+
 test("the projection figures use the original reference periods and the station counts can be reproduced", async () => {
   const site = new URL("dist/client/", root);
   const warming = "globalni-otepleni";
