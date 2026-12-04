@@ -51,17 +51,15 @@ function Graphic({ name, alt, tests, children }: { name: string; alt: string; te
 
 export function PermafrostMechanismsArticle() {
   return <article className="article-layout"><div className="article-prose">
-    <h2 id="co-vysvetlujeme">Půda se otepluje a místy rozmrzá</h2>
+    <h2 id="co-vysvetlujeme">Co se děje pod vrstvou, která v létě rozmrzá?</h2>
     <p className="article-prose__intro">
-      V celosvětovém souboru vrtů vyšlo za období 2007–2016 průměrné oteplování permafrostu <strong>0,29 ± 0,12 °C za desetiletí</strong>.
-      Jde o prostorově vážený trend, číslo za ± vymezuje polovinu 95% intervalu spolehlivosti. V pěti vrtech teplota v hloubce 10 metrů překročila 0 °C.
-      <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#teplota-permafrostu"> Měření permafrostu</Link> tak ukazují jak oteplování dosud zmrzlé půdy, tak místní přechod k rozmrzání.
-      Co dodává potřebnou energii a proč se jednotlivá místa mění různě? <SourceLink id="DOI_10_1038_s41467_018_08240_4">(Biskaborn a kol. 2019)</SourceLink>
+      Na konci léta vědci na tundře měří sondou, jak hluboko půda rozmrzla. Vrstva, která v létě rozmrzá a v zimě znovu promrzá, se nazývá <Link href="/metody/mereni-hloubky-sezonniho-rozmrzani/">aktivní vrstva</Link>.
+      Pod ní bývá permafrost, tedy zemina nebo hornina, která zůstává nejméně dva roky po sobě při teplotě 0 °C nebo nižší. Tuto podmínku může splnit i suchá skála.
     </p>
     <p>
-      Permafrost je půda nebo hornina s teplotou nejvýše 0 °C po alespoň dva po sobě jdoucí roky. Nemusí být tvořen převážně ledem.
-      Nad ním bývá aktivní vrstva, která každé léto rozmrzá a v zimě znovu zamrzá. Zde vysvětlíme oteplování a úbytek zmrzlé půdy na souši.
-      Budeme rozlišovat změnu teploty, tání ledu uvnitř půdy a posun hranice rozmrzání, který sleduje <Link href="/metody/mereni-hloubky-sezonniho-rozmrzani/">terénní měření aktivní vrstvy</Link>.
+      Jak se mění teplota hlouběji? Tým Borise Biskaborna porovnal roční průměry teploty ve 123 vrtech s dostatečně dlouhým záznamem. Při výpočtu světového průměru dostaly větší váhu oblasti, kde permafrost zabírá větší plochu.
+      Za období 2007–2016 vyšlo průměrné oteplení o <strong>0,29 °C za desetiletí</strong>. Nejistotu tohoto odhadu autoři vyjádřili 95% intervalem spolehlivosti od 0,17 do 0,41 °C za desetiletí.
+      V pěti vrtech teplota v hloubce deseti metrů překročila 0 °C. Na těchto místech tak <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#teplota-permafrostu">měření teploty podloží</Link> doložilo i rozmrznutí v hloubce čidla. Odkud může potřebné teplo přicházet? <SourceLink id="DOI_10_1038_s41467_018_08240_4">(Biskaborn a kol. 2019)</SourceLink>
     </p>
 
     <h2 id="hypotezy">Dvě hypotézy a jejich předpovědi</h2>
@@ -72,21 +70,17 @@ export function PermafrostMechanismsArticle() {
     <h2 id="pribehy">Jak vrty a terénní pokusy odhalily cestu tepla</h2>
     <HypothesisStory id="teplo-z-hloubky" number={1} title="Oteplování přichází z hloubky">
       <p>
-        Zmrzlá půda může být hluboká stovky metrů, pod ní však leží teplejší horniny. Teplo odtud proudí vzhůru a omezuje hloubku,
-        do níž může dlouhodobý chlad od povrchu proniknout. Tento geotermální přísun proto patří do každého úplného vysvětlení permafrostu.
-        Pokud bychom mu přisoudili i nové oteplování, museli bychom doložit změnu jeho velikosti nebo podmínek, za kterých půda teplo odvádí.
+        Na severu Aljašky sahá permafrost místy stovky metrů hluboko. Pod ním leží teplejší horniny, ze kterých teplo postupuje vzhůru. Tento přirozený přísun tepla ze zemského nitra se nazývá geotermální tok. Pomáhá určit, jak hluboko může zmrzlá vrstva sahat.
+        Kdyby však nynější oteplování začínalo hluboko pod permafrostem, muselo by se zvýšení teploty projevit nejdřív ve spodní části vrtu.
         <SourceLink id="DOI_10_3133_ofr82535"> (Lachenbruch a kol. 1982)</SourceLink>
       </p>
       <p>
-        Praktickou příležitost k rozlišení poskytly ropné vrty na severu Aljašky. Po objevení ložisek v šedesátých letech bylo potřeba zjistit,
-        proč je permafrost u Prudhoe Bay tak hluboký a jaké vlastnosti má podloží. Arthur Lachenbruch, John Sass, Bruce Marshall a Thomas Moses
-        v práci z roku 1982 spojili teploty ve 14 vrtech s laboratorním měřením horninových zrn. Jejich kvantitativní popis zahrnoval
-        teplotu povrchu, tok z hloubky i vlastnosti materiálu. Tyto příčiny zkoumali společně. <SourceLink id="DOI_10_3133_ofr82535">(Lachenbruch a kol. 1982, s. 3–6)</SourceLink>
+        Po objevu ropy v šedesátých letech získali vědci v Prudhoe Bay na severu Aljašky přístup k hlubokým vrtům. Arthur Lachenbruch a jeho kolegové tak mohli zjistit, proč zde permafrost sahá tak hluboko.
+        Ve studii z roku 1982 porovnali teploty ze 14 vrtů s laboratorním měřením. Na úlomcích hornin vynesených při vrtání zjišťovali, jak dobře zdejší materiál vede teplo. <SourceLink id="DOI_10_3133_ofr82535">(Lachenbruch a kol. 1982, s. 3–6)</SourceLink>
       </p>
       <p>
-        Pro vedení tepla platí jednoduchá představa: čím větší je rozdíl teplot na dané vzdálenosti a čím lépe materiál teplo vede, tím větší tok jím projde.
-        Za stálých podmínek a stejné vodivosti má teplota s hloubkou přibývat přibližně rovnoměrně.
-        Změna přicházející zespodu musí nejprve ovlivnit hlubší vrstvy. Schéma ukazuje tento směr a místo, kde jej můžeme ověřit.
+        Při stejném rozdílu teplot mezi dvěma hloubkami projde dobře vodivou horninou za sekundu více tepla než špatně vodivou. Z vodivosti horniny a z toho, o kolik stupňů se teplota mění na metr hloubky, lze vypočítat tok tepla.
+        Tam, kde má hornina stejnou vodivost a přísun tepla zdola je ustálený, roste teplota s hloubkou rovnoměrně.
         <SourceLink id="DOI_10_3133_ofr82535"> (Lachenbruch a kol. 1982, vedení tepla)</SourceLink>
       </p>
       <Graphic name="teplo-z-hloubky" alt="Teplo z hlubších hornin proudí vzhůru přes spodní hranici permafrostu. Vrt měří celý profil. Oteplení omezené na horní část se od průběhu očekávaného při stálém přísunu zdola odlišuje."
@@ -97,50 +91,35 @@ export function PermafrostMechanismsArticle() {
 
       <h4 id="test-hluboky-profil" className={styles.testHeading}>Test 1 · Hluboký profil a vodivost</h4>
       <p>
-        Zlom v teplotním profilu může vzniknout změnou materiálu i přívodu tepla.
-        Proto autoři porovnávali průběh teploty s vodivostí vzorků a s podílem vody a ledu odvozeným z měření.
-        Přibližně v 600 metrech našli změnu teplotního spádu odpovídající přechodu od pórů vyplněných ledem k pórům s vodou.
-        Před interpretací navíc posoudili teplo vnesené samotným vrtáním. Zvlášť porovnávali devět vrtů, kde už tento zásah při posledním měření představoval méně než několik desetin stupně.
+        Teplotu podloží zvýší už samotné vrtání. Vědci se proto opírali hlavně o devět vrtů, kde z tohoto ohřevu zbývalo při posledním měření podle odhadu nejvýše několik desetin stupně.
+        Přibližně v 600 metrech teplota začala s hloubkou růst rychleji. Led vede teplo lépe než kapalná voda. Naměřený zlom tak odpovídal přechodu od sedimentů s ledem v pórech k hlubším sedimentům, jejichž póry vyplňovala voda.
         <SourceLink id="DOI_10_3133_ofr82535"> (Lachenbruch a kol. 1982, s. 6–17)</SourceLink>
       </p>
       <p>
-        Odhad přirozeného toku zdola činil po převodu jednotek přibližně <strong>0,054 ± 0,008 W/m²</strong>.
-        Watt na metr čtvereční zde udává, kolik energie za sekundu projde jednotkovou vodorovnou plochou podloží.
-        Rozmezí je konzervativní odhad autorů, nikoli statistický interval stejného typu jako v úvodu.
-        Tepelný tok byl podobný jako na dalších místech aljašského pobřeží. Velkou hloubku permafrostu pomáhala vysvětlit vysoká vodivost místních sedimentů.
-        Při stejném toku zdola totiž dobře vodivý materiál potřebuje menší rozdíl teplot na každý metr.
-        Teplota pak s hloubkou roste pomaleji a k bodu tání dospěje hlouběji.
+        Pro Prudhoe Bay vyšel geotermální tok přibližně <strong>0,054 ± 0,008 W/m²</strong>. Každým čtverečním metrem podloží tak za sekundu prošlo vzhůru zhruba 0,054 joulu energie. Rozpětí ± 0,008 W/m² autoři uvedli jako opatrný odhad nejistoty.
+        Podobný tok zjistili i jinde na aljašském pobřeží. Velkou hloubku zdejšího permafrostu vysvětlila dobrá vodivost sedimentů. K přenosu stejného množství tepla jim stačil menší rozdíl teplot na metr. Od studeného povrchu proto teplota rostla s hloubkou pomaleji.
         <SourceLink id="DOI_10_3133_ofr82535"> (Lachenbruch a kol. 1982, tab. 2 a s. 24–25)</SourceLink>
       </p>
       <p>
-        V horních přibližně 160 metrech však teplota vybočovala k vyšším hodnotám oproti prodloužení hlubšího průběhu vzhůru.
-        V hloubce 50 metrů byla průměrná odchylka přibližně 1 °C. Stálý tok zdola tento tvar sám nevytvoří.
-        Rozhodující je umístění odchylky: podloží nese záznam změny u svého horního okraje.
-        Z jediného profilu přitom nelze přesně obnovit každé teplé léto ani bez dalšího odlišit sníh od teploty vzduchu.
+        Vědci pak vzali téměř přímý úsek teplotního profilu ze zmrzlého podloží a prodloužili ho směrem k povrchu. V hloubce 50 metrů ukazovaly teploměry v průměru asi o 1 °C více, než vycházelo podle této přímky.
+        Směrem dolů se rozdíl zmenšoval a v hloubce kolem 160 metrů už byl sotva patrný. Takový průběh odpovídá oteplení, které začalo u povrchu.
         <SourceLink id="DOI_10_3133_ofr82535"> (Lachenbruch a kol. 1982, s. 18–19)</SourceLink>
       </p>
       <p>
-        Geotermální teplo tedy obstálo jako součást dlouhodobé bilance, ale nestačilo vysvětlit mělké oteplení.
-        Není správné odbýt je pouze jako příliš malé: vypočtený dlouhodobý přebytek tepla vstupujícího od povrchu byl v této studii stejného řádu.
-        Mezi zdroji zde rozlišuje hlavně hloubkový průběh. Následující výpočet ověří, zda ho změna u povrchu skutečně dokáže vytvořit.
+        Geotermální tok měl podle téže studie řádově podobnou velikost jako dlouhodobý přebytek tepla, který do půdy vstupoval shora. O tom, odkud přišlo oteplení, tedy vypovídalo hlavně místo, kde teplota vybočila z očekávaného průběhu.
         <SourceLink id="DOI_10_3133_ofr82535"> (Lachenbruch a kol. 1982, s. 23)</SourceLink>
       </p>
     </HypothesisStory>
 
     <HypothesisStory id="teplo-od-povrchu" number={2} title="Oteplování začíná změnou podmínek u povrchu">
       <p>
-        Stejná měření, která určovala tok zdola, poskytla i možnost zkoumat minulou teplotu povrchu. Půda si její změny uchovává,
-        protože vedení tepla trvá. Lachenbruchův tým v roce 1982 navazoval na své výpočty z šedesátých let a porovnal tři jednoduché časové průběhy oteplení.
-        Studie tak nepoužívala samotnou shodu teplot vzduchu a země, ale předpovídala tvar změny uvnitř podloží.
+        Jak dlouho musí být zemský povrch teplejší, aby se změna projevila i sto metrů pod ním? Teplo proniká podložím postupně. Jedno teplé léto se projeví hlavně ve svrchní vrstvě, kdežto změna trvající desítky let ovlivní i větší hloubky.
+        Lachenbruchův tým navázal na své práce ze šedesátých let. Spočítal, jaký teplotní profil by v Prudhoe Bay zanechaly tři různé průběhy oteplování povrchu.
         <SourceLink id="DOI_10_3133_ofr82535"> (Lachenbruch a kol. 1982, s. 18–23)</SourceLink>
       </p>
       <p>
-        Když povrch zůstává teplejší, teplo postupuje do chladnějších vrstev. Krátká epizoda ovlivní hlavně povrch, dlouhé oteplování zasáhne větší hloubku.
-        V předpovědi proto očekáváme postupně slábnoucí a opožděnou změnu směrem dolů. Povrchovou teplotu však určuje také sníh, vegetace a voda.
-        Lachenbruch v roce 1994 výslovně rozebral, jak mohou změnit teplotu permafrostu i bez stejné změny ročního průměru teploty vzduchu.
-        <SourceLink id="DOI_10_3133_ofr94694"> (Lachenbruch 1994, s. 12–17)</SourceLink>
+        Povrch půdy může být teplejší i v letech, kdy se průměrná teplota vzduchu změnila jen málo. V létě záleží například na tom, kolik sluneční energie půda pohltí. V zimě může silnější sněhová pokrývka zpomalit únik tepla z půdy do chladného vzduchu. <SourceLink id="DOI_10_3133_ofr94694"> (Lachenbruch 1994, s. 12–17)</SourceLink>
       </p>
-      <p>Schéma ukazuje dvě cesty ke změně bilance: větší letní přísun tepla a menší zimní ztrátu. Následující testy rozlišují výpočet, opakované měření a zásah do sněhové pokrývky.</p>
       <Graphic name="teplo-od-povrchu" alt="V létě proudí teplo z teplejšího povrchu do půdy a část energie spotřebuje tání ledu. V zimě sněhová závěj omezuje únik tepla do chladného vzduchu, takže půda pod ní zůstává teplejší než okolní tundra."
         tests={[
           { title: "Test 2 · Výpočet změny od povrchu", prediction: "Dlouhé oteplování vytvoří teplou odchylku, která směrem do hloubky slábne.", test: "Porovnáme řešení vedení tepla s velikostí a dosahem odchylky ve vrtech.", result: "Změnu v Prudhoe Bay vystihl odhad oteplení povrchu asi o 1,8 °C v průběhu zhruba století." },
@@ -152,94 +131,71 @@ export function PermafrostMechanismsArticle() {
 
       <h4 id="test-povrchovy-vypocet" className={styles.testHeading}>Test 2 · Výpočet změny od povrchu</h4>
       <p>
-        Vysvětlení od povrchu musí současně vystihnout velikost odchylky a hloubku, v níž už je malá. Autoři proto použili rovnici vedení tepla
-        s vlastnostmi místního zmrzlého sedimentu. Porovnali náhlý skok teploty povrchu, stálé zvýšení přívodu tepla a rovnoměrný růst teploty.
-        Každý průběh zanechá poněkud jinou křivku. Místní data dovolovala především hrubý odhad, protože je ovlivňují i prostorové rozdíly na povrchu.
+        Vědci zadali do výpočtu tepelné vlastnosti místních sedimentů. V jedné variantě teplota povrchu náhle stoupla a pak se už neměnila. Ve druhé náhle a natrvalo vzrostl přísun tepla do půdy. Ve třetí teplota povrchu rostla rovnoměrně.
+        Pro každou variantu spočítali, jak dlouho by oteplování muselo trvat, aby výsledek odpovídal velikosti i hloubce odchylky naměřené ve vrtech.
         <SourceLink id="DOI_10_3133_ofr82535"> (Lachenbruch a kol. 1982, rovnice 13–20)</SourceLink>
       </p>
       <p>
-        Teplota povrchu odvozená z profilů vzrostla přibližně z −10,9 na −9,1 °C, tedy o 1,8 °C.
-        K tomu, aby odchylka ve 160 metrech klesla asi na 0,1 °C, vycházelo podle zvoleného časového průběhu 67, 90 nebo 117 let.
-        To jsou tři modelové odhady trvání, nikoli interval statistické spolehlivosti. Ukazují, že velikost i hloubka změny odpovídají oteplování povrchu v řádu století.
+        Z profilů odvodili, že průměrná teplota povrchu půdy vzrostla přibližně z −10,9 na −9,1 °C, tedy o 1,8 °C. Oteplovala se tak i zemina, která dál zůstávala zmrzlá.
+        Aby v hloubce 160 metrů zbývala teplotní odchylka jen asi 0,1 °C, muselo by od náhlého zvýšení teploty uplynout 67 let. Pro trvale zvýšený přísun tepla vyšlo 90 let a pro rovnoměrný růst teploty 117 let. Všechny tři odhady ukazovaly na oteplení v průběhu zhruba jednoho století.
         <SourceLink id="DOI_10_3133_ofr82535"> (Lachenbruch a kol. 1982, s. 19–22)</SourceLink>
       </p>
       <p>
-        Tento test využívá stejné vrty jako první porovnání, a proto není nezávislým druhým měřením.
-        Jeho přínos spočívá v tom, že navržený mechanismus umí spočítat pozorovaný tvar a jeho časové měřítko.
-        Výsledkem je rekonstrukce teploty povrchu půdy. Rozlišení od teploty vzduchu a nejednoznačnost starších dějů vysvětluje <Link href="/metody/rekonstrukce-teploty-z-vrtu/">metoda rekonstrukce z vrtů</Link>.
+        Výpočet i první odhad toku tepla vycházely z týchž vrtů. Dokládají, že oteplování od povrchu dokáže vysvětlit naměřený tvar profilu. Podobný výsledek ale daly různé průběhy oteplování.
+        Při <Link href="/metody/rekonstrukce-teploty-z-vrtu/">rekonstrukci teploty z vrtů</Link> proto můžeme odhadnout dlouhodobé změny teploty půdy. Jednotlivá teplá léta už v takové hloubce nerozeznáme.
       </p>
 
       <h4 id="test-opakovane-vrty" className={styles.testHeading}>Test 3 · Návrat do stejných vrtů</h4>
       <p>
-        Při pokračujícím oteplování povrchu musí opakované měření zachytit další vývoj teploty v podloží. Pouhé neměnné střídání hornin takový časový rozdíl nevytvoří.
-        Gary Clow zveřejnil v roce 2014 soubor ze 23 hlubokých vrtů severní Aljašky za období 1973–2013.
-        Předběžné vyhodnocení ukázalo ve 20 metrech od konce osmdesátých let oteplení o 2–3 °C, rozdílné podle místa.
-        Jde už o rozdíl mezi skutečnými návštěvami, nikoli jen o zpětný výpočet nepozorovaného století.
+        Při další návštěvě téhož vrtu můžeme dlouhodobý vývoj teploty zachytit přímo. Složení hornin v dané hloubce zůstává stejné, takže rozdíl mezi dvěma měřeními nemůže způsobit střídání vrstev s různou vodivostí.
+        Gary Clow zveřejnil měření z 23 hlubokých vrtů na severu Aljašky za období 1973–2013. Podle jeho předběžného vyhodnocení se půda ve 20 metrech od konce osmdesátých let do konce sledování oteplila přibližně o 2 až 3 °C podle místa.
         <SourceLink id="DOI_10_5194_essd_6_201_2014"> (Clow 2014, oddíly 1 a 3)</SourceLink>
       </p>
       <p>
-        Důležitou kontrolou bylo teplo z vrtání, které s časem odeznívá. U většiny vrtů jeho zbytek do roku 1989 klesl zhruba na 0,1 °C nebo méně,
-        tedy výrazně pod uvedené následné oteplení. Novější soustava měla standardní nejistotu přístrojového měření přibližně 0,003 °C.
-        Celou nejistotu profilu tím nevyčerpává, protože v kapalině vrtu může proudit teplo i jinak než vedením. Postup popisují <Link href="/metody/odporova-termometrie-a-termistory/">termistorová měření</Link>.
+        Pro toto srovnání bylo důležité, že přebytečné teplo vnesené vrtáním postupně uniká do okolí. Do roku 1989 už u většiny vrtů zvyšovalo měřenou teplotu jen asi o 0,1 °C nebo méně. Pozdější naměřené oteplení bylo podstatně větší.
+        U novějších přístrojů činila standardní nejistota teplotního měření asi 0,003 °C. K ní se může přidat například vliv proudění kapaliny uvnitř vrtu, která přenáší teplo mezi hloubkami. Jak čidlo měří teplotu, popisuje článek o <Link href="/metody/odporova-termometrie-a-termistory/">odporové termometrii</Link>.
         <SourceLink id="DOI_10_5194_essd_6_201_2014"> (Clow 2014, oddíly 2–3)</SourceLink>
       </p>
 
       <h4 id="test-snehovy-plot" className={styles.testHeading}>Test 4 · Sníh zachycený plotem</h4>
       <p>
-        Při stejném počasí má silnější sníh v zimě udržet půdu teplejší, protože ztěžuje vedení tepla do chladného vzduchu.
-        Dlouho ležící závěj ale na jaře oddálí ohřev. Výsledek za celý rok proto musíme změřit.
-        Kenneth Hinkel a John Hurd porovnávali v letech 1999–2005 devět míst u sněhového plotu v Barrow se třemi kontrolními místy na tundře.
-        Čidla měřila v hloubkách 5, 30 a 50 centimetrů. <SourceLink id="DOI_10_1657_Hinkel_Hurd_2006">(Hinkel a Hurd 2006)</SourceLink>
+        V Barrow na severu Aljašky zachycoval plot sníh, který vítr odnášel z tundry. Kenneth Hinkel a John Hurd tak mohli porovnat místa, která zažívala stejné počasí, ale lišila se tloušťkou a trváním sněhové pokrývky.
+        V letech 1999–2005 měřili na devíti místech u plotu a na třech místech v okolní tundře. Čidla uložili do půdy v hloubkách 5, 30 a 50 centimetrů. <SourceLink id="DOI_10_1657_Hinkel_Hurd_2006">(Hinkel a Hurd 2006)</SourceLink>
       </p>
       <p>
-        Půda pod závějemi byla v zimě o 2–14 °C teplejší než kontrola, v létě zpravidla o 2–3 °C chladnější.
-        Rozsahy vyjadřují rozdíly míst a podmínek, nikoli nejistotu jednoho průměru. Zpočátku zmrzlá půda v 50 centimetrech na většině ovlivněných míst začala v létě rozmrzat.
-        <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#snih-a-teplota-pudy"> Záznamy pokusu</Link> zahrnují také místní sesedání a vznik tůní.
+        Pod závějemi byla půda v zimě o 2 až 14 °C teplejší než na okolní tundře. Na jaře však sníh u plotu ležel o čtyři až osm týdnů déle. V létě tak půda pod závějemi bývala o 2 až 3 °C chladnější než půda na srovnávacích místech.
+        Za celý rok převažoval vliv zimní sněhové izolace. V hloubce 50 centimetrů půda zpočátku zůstávala zmrzlá i v létě. Během šesti let začala v této hloubce na většině míst ovlivněných závějemi v létě rozmrzat. Někde také poklesl povrch a vznikly tůně. Rozdíly mezi místy zachycují <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#snih-a-teplota-pudy">záznamy pokusu</Link>.
         <SourceLink id="DOI_10_1657_Hinkel_Hurd_2006"> (Hinkel a Hurd 2006, obr. 4 a 8)</SourceLink>
       </p>
       <p>
-        Předpověď zimního účinku sněhu obstála. Celý výsledek však zahrnuje i vodu ze závějí, takže jej nelze vydávat za dokonale oddělený pokus se samotnou izolací.
-        Přínos oproti prosté korelaci je konkrétní změna povrchu a srovnání s blízkou kontrolou. Silné umělé závěje zároveň neposkytují číselnou předpověď pro každou přirozenou změnu sněžení.
+        Na obou stranách plotu i na okolní tundře bylo stejné počasí. Rozdíl v teplotě půdy proto mohli vědci spojit s tím, kam vítr navál sníh. Kromě zimní ochrany před mrazem dodala tající závěj na jaře také vodu. Naměřený výsledek zahrnuje oba vlivy.
       </p>
       <p>
-        Vysvětlení od povrchu tak obstálo ve třech různých úlohách: vypočítalo hloubkový dosah změny, souhlasilo s pozdějším měřením a správně určilo zimní účinek sněhu.
-        Globální vrtné řady z úvodu dokládají, že se oteplování týká mnoha oblastí. Jejich prostorové rozdíly ovšem vyžadují sledovat místní povrch a složení půdy,
-        jak shrnuje odborný přehled Sharon Smithové a spoluautorů z roku 2022. <SourceLink id="DOI_10_1038_s43017_021_00240_1">(Smith a kol. 2022)</SourceLink>
+        Jak se vliv sněhu projevuje mimo tento pokus? V celosvětovém srovnání vrtů z úvodu se na severu v oblastech se souvislým permafrostem půda oteplovala spolu se vzduchem. Tam, kde permafrost pokrývá jen část území, dávali Boris Biskaborn a jeho kolegové oteplování půdy do souvislosti také s větší tloušťkou sněhu. Při výkladu rozdílů mezi vrty proto záleží i na místních údajích o sněhu a vlastnostech podloží. <SourceLink id="DOI_10_1038_s43017_021_00240_1">(Smith a kol. 2022)</SourceLink>
       </p>
     </HypothesisStory>
 
-    <h2 id="jak-mechanismus-funguje">Jak se změna na povrchu promění v rozmrzání</h2>
+    <h2 id="jak-mechanismus-funguje">Co rozhoduje o hloubce rozmrzání?</h2>
     <p>
-      Teplo z hloubky pomáhá určit spodní hranici permafrostu, ale samo nevysvětlilo oteplení soustředěné v horní části vrtů.
-      Změny podmínek u povrchu obstály v porovnání s hloubkovými profily, opakovaným měřením i sněhovým pokusem.
-      Nejlépe podpořené vysvětlení proto spojuje povrchovou tepelnou bilanci s přenosem tepla a táním půdního ledu.
-      Nyní projdeme, co určuje rychlost každého z těchto kroků.
-    </p>
-    <p>
-      Rozmrzání je změna stavu dříve zmrzlé půdy nebo horniny. Tam, kde obsahuje led, musí přiváděná energie zajistit i jeho přeměnu na vodu.
-      Nejprve ale záleží na bilanci: kolik energie povrch přijme ze záření a z okolního vzduchu, kolik jí vyzáří, odvede výparem a předá do podloží.
-      <strong>Půda se může oteplovat větším letním přísunem i menším zimním únikem tepla.</strong> Zvýšení teploty vzduchu je jednou příčinou této změny,
-      sněhový pokus názorně ukázal další. <SourceLink id="DOI_10_3133_ofr94694">(Lachenbruch 1994, s. 12–20)</SourceLink>
+      Půda přijímá energii ze slunečního záření i z teplejšího vzduchu. Část energie povrch vyzáří, část se spotřebuje na vypařování vody a část pronikne do podloží. V zimě může teplo naopak proudit z půdy k chladnějšímu povrchu.
+      <strong>Podloží se může dlouhodobě oteplovat dvěma cestami. Buď v létě přijme více tepla, nebo ho v zimě méně ztratí.</strong> <SourceLink id="DOI_10_3133_ofr94694">(Lachenbruch 1994, s. 12–20)</SourceLink>
     </p>
 
     <h3 id="vedeni-tepla">Proč hlubší vrstvy reagují později</h3>
     <p>
-      Při vedení tepla předává teplejší část materiálu energii chladnější sousední části. Tepelná vodivost udává, jak snadno se to děje,
-      objemová tepelná kapacita určuje energii potřebnou k ohřátí jednoho krychlového metru o jeden stupeň.
-      Vodivost dělená touto kapacitou dává teplotní vodivost: vyšší hodnota znamená rychlejší vyrovnávání teplot.
-      Krátké denní výkyvy tak zanikají blízko povrchu. Roční cyklus pronikne hlouběji a změna trvající desetiletí ještě dál.
+      Teplo se vedením šíří z teplejší části půdy do sousední chladnější části. Jak rychle se teplotní rozdíl vyrovná, závisí na dvou vlastnostech. Tepelná vodivost udává, jak snadno materiálem prochází teplo. Objemová tepelná kapacita říká, kolik energie potřebujeme k ohřátí jednoho metru krychlového o jeden stupeň.
+      Podíl vodivosti a této kapacity se nazývá teplotní vodivost. Čím je větší, tím rychleji změna teploty proniká do hloubky. Denní kolísání zasáhne jen svrchní vrstvu, střídání ročních období proniká hlouběji.
       <SourceLink id="DOI_10_3133_ofr94694"> (Lachenbruch 1994, s. 21–29 a příloha)</SourceLink>
     </p>
     <p>
-      Pro představu vezměme stejnorodé podloží s tepelnými vlastnostmi použitými v aljašském výpočtu.
-      Jednoduchý model pravidelného ročního kolísání předpovídá, že v hloubce 4 metrů zbude asi 37 % povrchového výkyvu a teplotní maximum se zpozdí přibližně o 58 dnů.
-      To je <strong>ilustrační výpočet vedení tepla bez tání</strong>, nikoli nově naměřená řada ani univerzální vlastnost půdy.
+      Představme si půdu, jejíž povrch je v nejteplejší části roku o 10 °C teplejší než v ročním průměru. Při pravidelném ročním kolísání a s tepelnými vlastnostmi z aljašského výpočtu by v hloubce čtyř metrů zbývalo asi 37 % tohoto výkyvu. Teplota by tam vystoupila jen o 3,7 °C nad místní roční průměr a maxima by dosáhla přibližně o 58 dní později.
+      Výpočet předpokládá stejnorodé podloží, ve kterém se teplo šíří pouze vedením a led netaje.
       <SourceLink id="DOI_10_3133_ofr82535"> (Parametr podle Lachenbrucha a kol. 1982, rovnice 19b)</SourceLink>
     </p>
     <details className="article-details">
       <summary>Výpočet zeslabení a zpoždění ročního cyklu</summary>
       <p>
-        V homogenním poloprostoru se stálými vlastnostmi a čistým vedením tepla klesá amplituda sinusového povrchového kolísání exponenciálně.
+        Uvažujeme stejnorodé podloží se stálými tepelnými vlastnostmi. Teplota na povrchu sleduje hladkou sinusovou křivku. S hloubkou se její výkyv zmenšuje.
         Amplituda je polovina rozdílu mezi nejvyšší a nejnižší teplotou cyklu. Hloubku označíme <InlineMath tex="z" /> v metrech,
         periodu <InlineMath tex="P" /> v sekundách a teplotní vodivost <InlineMath tex="\alpha" /> v m²/s. Veličina <InlineMath tex="d" /> je hloubka,
         v níž zbývá přibližně 37 % původní amplitudy. Zpoždění maxima označíme <InlineMath tex="\tau" />.
@@ -248,7 +204,7 @@ export function PermafrostMechanismsArticle() {
       <Equation tex={[String.raw`d=\sqrt{\frac{\alpha P}{\pi}}`, String.raw`\frac{A(z)}{A(0)}=\exp\!\left(-\frac{z}{d}\right)`, String.raw`\tau=\frac{Pz}{2\pi d}`]} />
       <p>
         Pro rok o 365,25 dne vychází <InlineMath tex={String.raw`d\approx4{,}01\,\mathrm{m}`} />.
-        Při osmi metrech zbývá asi 14 % amplitudy a zpoždění činí přibližně 116 dnů.
+        V hloubce osmi metrů tak zbývá asi 14 % povrchové amplitudy a nejvyšší teplota přichází přibližně o 116 dní později než na povrchu.
         Odvození odpovídá rovnici vedení tepla použité v <SourceLink id="DOI_10_3133_ofr82535">Lachenbruchově práci</SourceLink>.
         <a href={`${media}/vypocty.csv`}> Číselné vstupy a výsledky</a> a <a href={`${media}/vypocty.mjs`}>spustitelný výpočet</a> umožňují příklad zopakovat.
       </p>
@@ -256,67 +212,50 @@ export function PermafrostMechanismsArticle() {
 
     <h3 id="energie-na-tani">Proč se teplota při tání mění pomalu</h3>
     <p>
-      Po přiblížení k bodu tání může půda přijímat energii, a přesto se její teplota mění jen málo. Energie se spotřebovává na přeměnu ledu na vodu.
-      Tuto složku nazýváme skupenským teplem. Při podzimním zamrzání se naopak uvolňuje a zpomaluje ochlazování.
-      V jemných pórech a při přítomnosti solí probíhá přeměna v určitém rozmezí teplot pod 0 °C.
-      Téměř stálá teplota proto sama nedokazuje, že se v půdě nic nemění. <SourceLink id="DOI_10_1038_s43017_021_00240_1">(Smith a kol. 2022, vliv půdního ledu)</SourceLink>
+      Když půdní led dosáhne teploty tání, potřebuje k přeměně na vodu další energii. Teploměr tak může dlouho ukazovat téměř stejnou hodnotu, i když ledu kolem čidla ubývá. Energie potřebná k této přeměně se nazývá skupenské teplo tání.
+      Na podzim se při zamrzání vody stejné množství energie uvolní a půda chladne pomaleji. V jemných pórech nebo v půdě obsahující soli může část vody zůstat kapalná i pod 0 °C. <SourceLink id="DOI_10_1038_s43017_021_00240_1">(Smith a kol. 2022, vliv půdního ledu)</SourceLink>
     </p>
     <p>
-      Velikost této spotřeby ukáže záměrně jednoduchý příklad. Vezměme půl metru silnou vrstvu, jejíž objem tvoří ze 40 % led, již na bodu tání.
-      Na ploše jednoho metru čtverečního obsahuje 0,2 m³ ledu. Jeho roztání vyžaduje přibližně <strong>61 milionů joulů na metr čtvereční</strong>.
-      Výpočet používá objemové skupenské teplo ledu přibližně 305 milionů J/m³ podle hodnoty v původním aljašském modelu.
-      Tloušťka a podíl ledu jsou zde zvolené vstupy příkladu. <SourceLink id="DOI_10_3133_ofr82535">(Lachenbruch a kol. 1982, rovnice 31c)</SourceLink>
+      Představme si čtvereční metr terénu a pod ním půl metru silnou vrstvu půdy, jejíž objem tvoří ze 40 % led. Pod tímto čtvercem je tedy 0,2 m³ ledu. Pokud už má teplotu tání, potřebuje k roztání přibližně <strong>61 milionů joulů</strong>.
+      Pro tento příklad jsme zvolili tloušťku vrstvy i podíl ledu. Z aljašské studie pochází údaj, že k roztání jednoho krychlového metru ledu je třeba asi 305 milionů joulů. <SourceLink id="DOI_10_3133_ofr82535">(Lachenbruch a kol. 1982, rovnice 31c)</SourceLink>
     </p>
     <Equation tex={String.raw`\frac{E}{S}=h\,\theta_{\mathrm{i}}\,L_{\mathrm{v}}\approx0{,}5\cdot0{,}4\cdot305=61\,\mathrm{MJ/m^2}`} />
     <p>
       Zde <InlineMath tex="E" /> znamená energii, <InlineMath tex="S" /> plochu, <InlineMath tex="h" /> tloušťku vrstvy v metrech,
       <InlineMath tex={String.raw`\theta_{\mathrm{i}}`} /> objemový podíl ledu a <InlineMath tex={String.raw`L_{\mathrm{v}}`} /> energii potřebnou k roztání jednoho m³ ledu.
-      Zkratka MJ označuje milion joulů. Číslo zahrnuje jen tání. Ohřátí původně studenější půdy a úniky tepla by vyžadovaly další energii.
-      Proto z jednoho teplého léta ani z teplotního trendu nemůžeme bez znalosti půdy určit, kolik metrů rozmrzne.
+      Jeden megajoule (MJ) je milion joulů. Pokud je půda zpočátku chladnější, část dodaného tepla ji teprve ohřeje k bodu tání. K odhadu, jak hluboko půda rozmrzne během léta, proto potřebujeme znát její výchozí teplotu i množství ledu.
     </p>
 
     <h3 id="snih-voda-a-povrch">Jak sníh a voda mění výsledek</h3>
     <p>
-      Sníh obsahuje mnoho vzduchu a obvykle vede teplo hůře než zmrzlá mokrá půda. V zimě tedy brzdí její ochlazování.
-      Na jaře naopak odráží sluneční záření a sám musí roztát, než se odkrytá půda začne výrazněji prohřívat.
-      Záleží na tloušťce, hustotě i době příchodu a odtání sněhu. Suchá organická vrstva může omezovat letní přísun tepla,
-      zatímco změna její vlhkosti nebo odstranění vegetace tepelnou bilanci posune. <SourceLink id="DOI_10_3133_ofr94694">(Lachenbruch 1994, s. 12–17)</SourceLink>
+      Mezi krystalky sněhu je vzduch, který špatně vede teplo. Jak dobře sníh v zimě chrání půdu před chladem, proto závisí na jeho tloušťce i hustotě. Záleží také na tom, zda přikryje půdu už na podzim, nebo až po silných mrazech.
+      Na jaře sníh odráží sluneční světlo a část přijaté energie spotřebuje na vlastní tání. Po jeho odtání může letní ohřívání půdy zpomalit také suchá vrstva mechu a dalších rostlinných zbytků. <SourceLink id="DOI_10_3133_ofr94694">(Lachenbruch 1994, s. 12–17)</SourceLink>
     </p>
     <p>
-      Proudící voda navíc přenáší energii svým pohybem. Půda se pak může prohřívat rychleji, než odpovídá samotnému vedení tepla.
-      Roztání většího množství půdního ledu může způsobit sesednutí. V prohlubni se zachytí voda a změní další přenos tepla,
-      případně voda odteče a poměry se vyvinou jinak. <Link href="/metody/mereni-hloubky-sezonniho-rozmrzani/">Měření rozmrzání proto sleduje i polohu povrchu vůči pevné značce</Link>.
-      Růst aktivní vrstvy měřený od sesedajícího povrchu může skutečný úbytek zmrzlé půdy podhodnotit.
+      Proudící voda přenáší teplo i do míst, kam by samotným vedením dorazilo později. Po roztání ledu může půda sednout a v prohlubni může vzniknout tůň, jako u aljašského plotu. Na svahu může voda z rozmrzlé vrstvy naopak odtéct.
+      Sesedání má důsledek i pro měření. Pokud povrch i hranice rozmrzlé vrstvy poklesnou stejně, sonda zarazená od povrchu naměří stejnou hloubku jako dřív. Teprve <Link href="/metody/mereni-hloubky-sezonniho-rozmrzani/">měření vůči pevné výškové značce</Link> ukáže, že rozmrzání postoupilo níž.
       <SourceLink id="DOI_10_3133_ofr94694"> (Přenos vody a tepla: Lachenbruch 1994)</SourceLink>
     </p>
 
     <p id="nejistoty">
-      Vedení tepla, zimní izolační účinek sněhu a spotřeba energie při tání jsou přímo ověřitelné děje.
-      Nejistější je jejich místní poměr a budoucí rychlost rozmrzání. Hluboký vrt zachycuje zpožděnou odezvu, síť vrtů nepokrývá rovnoměrně všechna území
-      a obsah ledu bývá znám hůře než teplota. <SourceLink id="DOI_10_1038_s43017_021_00240_1">(Smith a kol. 2022)</SourceLink>
+      Při odhadu dalšího vývoje známe teplotu ve vrtech obvykle lépe než množství ledu mezi nimi. Hluboké čidlo navíc reaguje na změnu u povrchu se zpožděním a v některých oblastech je vrtů málo. I tam, kde se dlouhodobé oteplování podařilo změřit, proto zůstává otázkou, jak rychle bude rozmrzání na konkrétním místě postupovat. <SourceLink id="DOI_10_1038_s43017_021_00240_1">(Smith a kol. 2022)</SourceLink>
     </p>
     <details className="article-details" id="meze-vysvetleni">
       <summary>Co by vysvětlení změnilo a kde jednoduchý model nestačí</summary>
       <p>
-        Povrchová rekonstrukce předpokládá známé tepelné vlastnosti a dostatečně jednoduchý přenos tepla.
-        Proudění podzemní vody, svah, jezero nebo změna hranice pobřeží mohou profil změnit také.
-        Dlouhodobý ohřev z hloubky zůstává důležitý například pro permafrost zatopený mořem. Závěr o dnešním oteplování horní části suchozemských vrtů se na takový případ nepřenáší automaticky.
+        Odhad minulé teploty povrchu z jediného vrtu vychází z předpokladu, že známe tepelné vlastnosti podloží a že hlavní roli hraje vedení tepla ve svislém směru. Na svahu, u jezera nebo tam, kde proudí podzemní voda, může teplo přicházet také z boku.
+        Jiné podmínky má permafrost, který po posunu pobřeží zaplavilo moře. Při jeho dlouhodobém rozmrzání může mít významnou úlohu i teplo ze zemského nitra.
         <SourceLink id="DOI_10_3133_ofr82535"> (Lachenbruch a kol. 1982, s. 26–32)</SourceLink>
       </p>
       <p>
-        Pro konkrétní místo by vysvětlení oteplováním od povrchu oslabila nová souvislá řada, v níž změna nejprve roste pod permafrostem a postupuje vzhůru,
-        zatímco měřená bilance u povrchu se nemění. Bylo by třeba ověřit tok zdola, kalibraci a proudění vody.
-        Pokud by naopak po zahrnutí sněhu a tání zůstávalo výrazně rychlejší prohřívání do hloubky, než model předpovídá,
-        hledali bychom chybějící přenos energie, například vodou. To je konkrétní možnost doplnění mechanismu, nikoli důvod ignorovat měření.
+        Kdyby čidla na některém místě zaznamenala oteplení nejdříve pod permafrostem a teprve později blíž k povrchu, zatímco podmínky na povrchu by se neměnily, byl by důvod přezkoumat původ tepla. Pomohla by kontrola čidel, nové měření toku zdola i zjištění, kudy v okolí vrtu proudí voda.
       </p>
     </details>
 
     <h2 id="shrnuti">Shrnutí</h2>
     <div className="method-conclusion"><p>
-      Permafrost se otepluje a rozmrzá, když jeho tepelná bilance umožní dlouhodobé přibývání energie.
-      U sledovaných suchozemských změn rozhodují podmínky u povrchu: větší přísun tepla nebo menší zimní ochlazování.
-      Teplo postupuje do hloubky se zpožděním a jeho část spotřebuje tání ledu. Proto se teplota, hloubka rozmrzání a výška terénu nemusí měnit stejným tempem.
-      Vysvětlení podporuje shoda výpočtu s hloubkovými profily, opakovaná měření i terénní změna sněhové pokrývky.
+      <strong>Když půda v létě přijímá více tepla nebo ho v zimě méně ztrácí, může rozmrzání časem postoupit až pod aktivní vrstvu.</strong> V Prudhoe Bay ukázaly teploty v různých hloubkách, že se podloží ohřívalo od povrchu. U sněhového plotu vědci pozorovali i změnu v půlmetrové hloubce. Závěj půdu chránila před zimními mrazy natolik, že tam časem začala v létě rozmrzat.
+      Kde je v zemi hodně ledu, velká část dodaného tepla se spotřebuje na jeho tání. Teplota pak může zůstávat blízko nuly, i když ledu ubývá a povrch terénu klesá. Vedle teplot z vrtů proto záleží i na tom, kam se posunula hranice rozmrzlé půdy vůči pevné výškové značce.
     </p></div>
 
     <h2 id="prameny">Prameny a veřejné podklady</h2>

@@ -637,7 +637,7 @@ test("publishes the permafrost mechanism with complete evidence paths and reprod
   assert.ok(body, "Publish the full article at the existing catalogue address");
   assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)"/g)].map(m => m[1]), ["co-vysvetlujeme", "hypotezy", "pribehy", "jak-mechanismus-funguje", "shrnuti", "prameny"]);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
-  assert.match(html, /6\. listopadu 2026/);
+  assert.match(html, /<p class="page-lead__meta">21\. listopadu 2026<\/p>/);
   assert.equal((body.match(/<h4 id="test-/g) ?? []).length, 4);
   const bibliography = body.slice(body.indexOf('<h2 id="prameny"'));
   for (const id of new Set([...body.matchAll(/href="\/zdroje#([^"]+)"/g)].map(m => m[1]))) {

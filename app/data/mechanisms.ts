@@ -257,11 +257,11 @@ export const climateMechanisms: ClimateMechanism[] = [
     slug: "prenos-tepla-do-pudy-a-tani-permafrostu",
     title: "Proč rozmrzá permafrost?",
     category: "Kryosféra",
-    cardSummary: "Šíření tepla do zmrzlé půdy a vliv sněhu, vody a vlastností podloží.",
+    cardSummary: "Teploměry v aljašských vrtech ukazují, odkud se půda ohřívá. Pokus se sněhovým plotem vysvětluje, proč záleží i na zimě.",
     observations: [
       { href: "/pozorovani/snehova-pokryvka-a-permafrost/#teplota-permafrostu", label: "Teplota permafrostu ve vrtech" },
     ],
-    summary: "Co odhalují hluboké vrty a pokus se sněhovým plotem o cestě tepla do půdy? Proč oteplování, tání ledu a sesedání terénu nepostupují stejným tempem?",
+    summary: "Na severu Aljašky vydržela závěj u sněhového plotu o čtyři až osm týdnů déle než sníh na okolní tundře. Přesto pod ní časem začala v létě rozmrzat i půda, která dřív zůstávala zmrzlá. Sníh totiž v zimě zpomaloval únik tepla z půdy.",
     distinguishingEvidence: "Zpoždění a zeslabení teplotních změn s hloubkou, porovnané s přenosem tepla a energií potřebnou k tání. Rozdíly mezi místy ověřují vliv sněhové izolace, vody a vlastností podloží.",
   },
   {
