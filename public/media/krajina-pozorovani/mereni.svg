@@ -1,15 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 148">
   <title>Nákresy klimatických měření</title>
   <defs>
-  <linearGradient id="ko-f-sky" x2="0" y2="1"><stop stop-color="#29494c"/><stop offset="1" stop-color="#94aaa0"/></linearGradient>
-  <linearGradient id="ko-f-water" x2="0" y2="1"><stop stop-color="#4a949c"/><stop offset="1" stop-color="#194753"/></linearGradient>
+  <linearGradient id="ko-f-sky" x2="0" y2="1"><stop stop-color="#f4f3ea"/><stop offset="1" stop-color="#dfe9e1"/></linearGradient>
+  <linearGradient id="ko-f-water" x2="0" y2="1"><stop stop-color="#3f918b"/><stop offset="1" stop-color="#144640"/></linearGradient>
   <linearGradient id="ko-f-rock" x2="0" y2="1"><stop stop-color="#8c8063"/><stop offset="1" stop-color="#51574a"/></linearGradient>
   <linearGradient id="ko-f-ice" x2=".32" y2="1"><stop stop-color="#e6f4ea"/><stop offset=".46" stop-color="#c1e3df"/><stop offset="1" stop-color="#75acb7"/></linearGradient>
   <pattern id="ko-f-waves" width="49" height="13" patternUnits="userSpaceOnUse"><path d="M3 7q9-2 17 0t21 0" fill="none" stroke="#bce2da" stroke-width="1" opacity=".48"/></pattern>
+  <g id="ko-ob-satellite" stroke="#264b4d" stroke-width="1.2" stroke-linejoin="round"><path d="M-23-4h14v9h-14zm32 0h14v9H9z" fill="#90bdbb"/><path d="M-18-4v9m5-9v9m27-9v9m5-9v9M-23 .5h14m18 0h14" fill="none" stroke="#456c70" stroke-width=".7"/><path d="M-9 .5h4m10 0h4" fill="none" stroke-width="2"/><path d="M-5-6H5V7H-5z" fill="#f3d392"/><path d="M-2.6 7v3h5V7" fill="#dddcc6"/></g>
   <g id="ko-f-back"><path d="M0 0h400v148H0z" fill="url(#ko-f-sky)"/></g>
   <g id="ko-f-lowhills"><path d="M0 105l36-14 45 4 41-15 32 14 31-4 35 15 50-17 37 7 28-5 65 15v43H0z" fill="#728d7c"/><path d="M0 123q58-18 105-9t99-2 87 8 109-1v29H0z" fill="#4a6856"/></g>
   <g id="ko-f-wet"><path d="M0 101q35-2 67 0t68 0 66 0 67 0 66 0 66 0v47H0z" fill="url(#ko-f-water)" stroke="#cae6dc" stroke-width="1.5"/><path d="M0 106h400v42H0z" fill="url(#ko-f-waves)"/></g>
-  <g id="ko-cloud-shape"><path d="M0 16q5-10 15-9 5-10 17-8 9-10 21-4 6 3 8 9 10-1 16 6 10-1 16 6z" fill="#e1eee2"/><path d="M4 16q26-7 50-3l11-3 15 5z" fill="#bed5ca"/></g>
+  <g id="ko-cloud-shape"><path d="M0 16q5-10 15-9 5-10 17-8 9-10 21-4 6 3 8 9 10-1 16 6 10-1 16 6z" fill="#ffffff" stroke="#9fb8b1" stroke-width=".9" stroke-linejoin="round"/><path d="M4 16q26-7 50-3l11-3 15 5z" fill="#bed5ca"/></g>
   <g id="ko-f-screen" stroke="#365653" stroke-linejoin="round"><path d="M-19-14l5-6h28l6 6z" fill="#e7eddb" stroke-width="1.5"/><path d="M-16-13h33v25h-33z" fill="#d2e0cd" stroke-width="1.5"/><path d="M-12 12v15m25-15v15" fill="none" stroke-width="2.8"/><path d="M-13-9h27m-27 4h27m-27 4h27m-27 4h27m-27 4h27" fill="none" stroke="#72938a" stroke-width="1.5"/></g>
   <g id="ko-f-float"><path d="M0-24v17" stroke="#e9ddbd" stroke-width="2"/><path d="M-4-10h8l2 5v17l-3 9h-5l-4-9V-5z" fill="#ecbd6c" stroke="#254b50" stroke-width="1.6"/><path d="M-5-3H5v7H-5z" fill="#d8e6d9"/><path d="M-3 10h6m-5 4h4" stroke="#7d704d" stroke-width="1.6"/><path d="M3-10l4-4v-4" stroke="#d3e2d7" fill="none" stroke-width="1.6"/></g>
   <g id="ko-f-ship" stroke="#294d4d" stroke-linejoin="round"><path d="M-42-5h83L29 6h-58z" fill="#345958" stroke-width="1.4"/><path d="M-28-6v-8h30v8m-19-8v-8H1v8" fill="#e3e7d2"/><path d="M4-5v-18h4v18" fill="#e9bd73"/><path d="M14-5v-15l13 6v8" fill="none" stroke="#d5dac2" stroke-width="1.6"/><path d="M-14-18h9m-19 7h15m-22 8h55" fill="none" stroke-width="1.5"/></g>
@@ -18,31 +19,31 @@
     <path d="M0 80q69-9 127 4t126 18 98 18l49 6v22H0z" fill="url(#ko-f-rock)"/>
     <path d="M0 132q50-10 122-1t113 14m45-14 70 11" fill="none" stroke="#b6a58b" stroke-width="1.2"/>
     <path d="M0 46q55-2 102 9t80 18 83 21 66 18l29 13q-43-5-71-9-53-5-102-11t-96-9Q44 91 0 98Z" fill="url(#ko-f-ice)" stroke="#ddf0e5" stroke-width="1.4"/>
-    <path d="M0 24q54 0 107 12t96 20 83 15 84 26l27 10" fill="none" stroke="#ffe0a0" stroke-width="2.1" stroke-dasharray="7 4"/>
+    <path d="M0 24q54 0 107 12t96 20 83 15 84 26l27 10" fill="none" stroke="#b85c43" stroke-width="2.1" stroke-dasharray="7 4"/>
     <path d="M4 79q51-5 104 6t86 15m-75-36 11 4-6 7m31-2 9 3-4 4m68 7 13 3-4 5m31 1 11 3" fill="none" stroke="#79aeb7" stroke-width="1.5"/>
     <path d="M188 26v77" stroke="#735640" stroke-width="4"/><path d="M188 32v7m0 7v7m0 7v7m0 7v7" stroke="#f0c16e" stroke-width="4"/>
     <path d="M201 56h9m-9 23h9m-5-22v21m-3-17 3-4 3 4m-6 13 3 4 3-4" fill="none" stroke="#304f50" stroke-width="1.4"/>
   </symbol>
   <symbol id="ko-f-sun" viewBox="0 0 400 148">
-    <use href="#ko-f-back"/><circle cx="40" cy="71" r="52" fill="#c6a463" opacity=".22"/><circle cx="40" cy="71" r="35" fill="#ffe2a1"/><circle cx="40" cy="71" r="42" stroke="#dfc278" fill="none"/>
-    <path d="M5 33l-7-8m19-1-3-8m42 10 5-9m14 21 8-7m0 67 8 5m-32 19 4 9" stroke="#f3d48e" stroke-width="1.6"/>
-    <g fill="none" stroke="#f4d18a" stroke-width="1.9" stroke-linejoin="round"><path d="M94 51l117-1m-6-3 6 3-6 3M103 65l111-1m-6-3 6 3-6 3M96 79l115-1m-6-3 6 3-6 3"/></g>
-    <g transform="translate(269 62) rotate(73) scale(1.7)"><use href="#ko-ob-satellite"/></g><path d="M205 137q91-66 195-59v70H205z" fill="#568b87"/><path d="M200 141q100-78 200-65" stroke="#c6e4dc" stroke-width="3" fill="none"/><path d="M267 120q30-8 48-5l15-10 35 3" stroke="#91b7a3" stroke-width="6" fill="none"/>
+    <use href="#ko-f-back"/><circle cx="40" cy="71" r="52" fill="#c6a463" opacity=".22"/><circle cx="40" cy="71" r="35" fill="#f2c860"/><circle cx="40" cy="71" r="42" stroke="#d2a23c" fill="none"/>
+    <path d="M5 33l-7-8m19-1-3-8m42 10 5-9m14 21 8-7m0 67 8 5m-32 19 4 9" stroke="#d2a23c" stroke-width="1.6"/>
+    <g fill="none" stroke="#c9962e" stroke-width="1.9" stroke-linejoin="round"><path d="M94 51l117-1m-6-3 6 3-6 3M103 65l111-1m-6-3 6 3-6 3M96 79l115-1m-6-3 6 3-6 3"/></g>
+    <g transform="translate(269 62) rotate(73) scale(1.7)"><use href="#ko-ob-satellite"/></g><path d="M205 137q91-66 195-59v70H205z" fill="#568b87"/><path d="M200 141q100-78 200-65" stroke="#8fb5ae" stroke-width="3" fill="none"/><path d="M267 120q30-8 48-5l15-10 35 3" stroke="#91b7a3" stroke-width="6" fill="none"/>
   </symbol>
   <symbol id="ko-f-cloud" viewBox="0 0 400 148">
-    <use href="#ko-f-back"/><use href="#ko-f-lowhills"/><use href="#ko-f-wet"/><circle cx="40" cy="36" r="13" fill="#f3d28a"/>
+    <use href="#ko-f-back"/><use href="#ko-f-lowhills"/><use href="#ko-f-wet"/><circle cx="40" cy="36" r="13" fill="#f2c860"/>
     <use href="#ko-cloud-shape" transform="translate(78 68) scale(1.05)"/><use href="#ko-cloud-shape" transform="translate(225 72) scale(.9)"/>
-    <g fill="none" stroke="#f6ce77" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M62 43l55 28 54-45m-10 2 10-2-3 10"/><path d="M75 41l47 23" stroke-width="1.2"/></g>
-    <g fill="none" stroke="#f5eee1" stroke-width="2.25" stroke-linecap="round"><path d="M244 67q-9-6 0-13t0-13 0-13m-4 5 4-6 4 5m16 33q-8-6 0-12t0-12 0-12m-4 5 4-6 4 5"/><path d="M315 99q-5-5 0-10t0-9" opacity=".7"/></g>
+    <g fill="none" stroke="#c9962e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M62 43l55 28 54-45m-10 2 10-2-3 10"/><path d="M75 41l47 23" stroke-width="1.2"/></g>
+    <g fill="none" stroke="#b85c43" stroke-width="2.25" stroke-linecap="round"><path d="M244 67q-9-6 0-13t0-13 0-13m-4 5 4-6 4 5m16 33q-8-6 0-12t0-12 0-12m-4 5 4-6 4 5"/><path d="M315 99q-5-5 0-10t0-9" opacity=".7"/></g>
     <use href="#ko-ob-satellite" transform="translate(345 24) rotate(-17) scale(.72)"/>
   </symbol>
   <symbol id="ko-f-tracks" viewBox="0 0 400 148">
-    <use href="#ko-f-back"/><use href="#ko-f-wet"/><path d="M0 81q77-11 149 1t154-1l97-5v14q-87 5-160 7t-145-3L0 92z" fill="#b9cfc5"/><path d="M122 91q95-6 183-11l69-4-10 7q-101 3-210 12z" fill="#e8f1e7"/>
-    <use href="#ko-f-ship" transform="translate(247 110) scale(.48)"/><path d="M238 98q-15-7-40-7" fill="none" stroke="#cadad0" stroke-dasharray="3 4"/>
-    <g stroke="#c6d9cd" fill="#476a70" stroke-width="1.65"><circle cx="96" cy="48" r="32"/><circle cx="292" cy="48" r="32"/></g>
+    <use href="#ko-f-back"/><use href="#ko-f-wet"/><path d="M0 81q77-11 149 1t154-1l97-5v14q-87 5-160 7t-145-3L0 92z" fill="#b9cfc5"/><path d="M122 91q95-6 183-11l69-4-10 7q-101 3-210 12z" fill="#ffffff"/>
+    <use href="#ko-f-ship" transform="translate(247 110) scale(.48)"/><path d="M238 98q-15-7-40-7" fill="none" stroke="#7fa39c" stroke-dasharray="3 4"/>
+    <g stroke="#2d5554" fill="#476a70" stroke-width="1.65"><circle cx="96" cy="48" r="32"/><circle cx="292" cy="48" r="32"/></g>
     <g fill="#e5f1e8" stroke="#b3d3cc"><circle cx="82" cy="40" r="7"/><circle cx="100" cy="32" r="6"/><circle cx="111" cy="47" r="7"/><circle cx="88" cy="58" r="7.5"/><circle cx="105" cy="66" r="5"/>
     <circle cx="277" cy="37" r="3.5"/><circle cx="292" cy="29" r="4"/><circle cx="303" cy="37" r="3.6"/><circle cx="312" cy="48" r="3.4"/><circle cx="284" cy="48" r="4"/><circle cx="295" cy="44" r="3.2"/><circle cx="272" cy="49" r="3.6"/><circle cx="279" cy="59" r="4"/><circle cx="291" cy="63" r="3.5"/><circle cx="305" cy="59" r="4.3"/><circle cx="300" cy="69" r="2.8"/></g>
-    <path d="M98 81l-17 8m202-9-23 7" fill="none" stroke="#f2d794" stroke-width="1.4"/>
+    <path d="M98 81l-17 8m202-9-23 7" fill="none" stroke="#2d5554" stroke-width="1.4"/>
   </symbol>
   <symbol id="ko-f-temp" viewBox="0 0 400 148">
     <use href="#ko-f-back"/><use href="#ko-f-lowhills"/><use href="#ko-cloud-shape" transform="translate(176 39) scale(.62)"/>
@@ -52,50 +53,50 @@
     <g transform="translate(290 110)" stroke="#365954" fill="none" stroke-width="1.7"><path d="M-15 0l8-5h14l8 5-4 4H-9z" fill="#f2bd66"/><path d="M0-5v-17m-3 2h7m-4 24v11"/><circle cy="17" r="3.1" fill="#dedec5"/></g>
   </symbol>
   <symbol id="ko-f-strat" viewBox="0 0 400 148">
-    <use href="#ko-f-back"/><path d="M0 64q196-43 400-12v30q-205-29-400 13z" fill="#a2c2b9" opacity=".5"/><path d="M0 64q196-43 400-12M0 95q195-42 400-13" stroke="#c6dfd6" fill="none" stroke-dasharray="6 4" stroke-width="1.2"/>
+    <use href="#ko-f-back"/><path d="M0 64q196-43 400-12v30q-205-29-400 13z" fill="#a2c2b9" opacity=".5"/><path d="M0 64q196-43 400-12M0 95q195-42 400-13" stroke="#7fa39c" fill="none" stroke-dasharray="6 4" stroke-width="1.2"/>
     <path d="M0 134q190-39 400-8v22H0z" fill="#68866f"/><path d="M0 142q190-44 400-9" fill="none" stroke="#a1b3a0"/>
-    <path d="M123 49c-23-8-23-30-10-37 16-9 34 2 32 17-1 8-8 17-15 20l-3 4z" fill="#edddb1" stroke="#76877b" stroke-width="1.2"/><path d="M124 52l3 17m3-17-3 17" stroke="#deeadc" fill="none"/><rect x="122" y="69" width="10" height="9" rx="1" fill="#f2c578" stroke="#526962"/>
-    <use href="#ko-ob-satellite" transform="translate(310 20) rotate(-14) scale(.86)"/><path d="M306 29l-49 37 58-13z" fill="#d3e2be" opacity=".25"/><path d="M306 30l-48 37m49-37 7 23" stroke="#d3dab7" fill="none" stroke-dasharray="4 3"/>
+    <path d="M123 49c-23-8-23-30-10-37 16-9 34 2 32 17-1 8-8 17-15 20l-3 4z" fill="#edddb1" stroke="#76877b" stroke-width="1.2"/><path d="M124 52l3 17m3-17-3 17" stroke="#76877b" fill="none"/><rect x="122" y="69" width="10" height="9" rx="1" fill="#f2c578" stroke="#526962"/>
+    <use href="#ko-ob-satellite" transform="translate(310 20) rotate(-14) scale(.86)"/><path d="M306 29l-49 37 58-13z" fill="#c9962e" opacity=".18"/><path d="M306 30l-48 37m49-37 7 23" stroke="#b08a2e" fill="none" stroke-dasharray="4 3"/>
   </symbol>
   <symbol id="ko-f-co2" viewBox="0 0 400 148">
     <use href="#ko-f-back"/><path d="M0 115h400v33H0z" fill="#5c6e60"/><path d="M0 115h400" stroke="#a3b6a3" stroke-width="2"/>
     <g stroke="#294d4e" stroke-width="2" stroke-linejoin="round">
       <path d="M57 47h50v6H57zM79 51h8v16h-8z" fill="#d7ddc4"/>
       <path d="M77 62h11v10l6 7v24l-5 6H68l-5-6V82l14-10z" fill="#c6e1d8"/><path d="M68 97q9 3 19 0" fill="none" stroke="#88ada7"/>
-      <path d="M277 56h23l6 8v44h-36V64z" fill="#89ad9b"/><path d="M281 47h15v9h-15z" fill="#d6d3ac"/><path d="M279 45h20m-10 0v-7m-7 0h14" fill="none" stroke="#e0c57f"/>
+      <path d="M277 56h23l6 8v44h-36V64z" fill="#89ad9b"/><path d="M281 47h15v9h-15z" fill="#d6d3ac"/><path d="M279 45h20m-10 0v-7m-7 0h14" fill="none" stroke="#b08a2e"/>
       <path d="M145 73h73v35h-73z" fill="#dce2c9"/><rect x="155" y="81" width="33" height="13" fill="#658982"/><path d="M159 90h24" stroke="#c3d5ab"/><circle cx="203" cy="88" r="3.5" fill="#d4ab66"/>
-      <path d="M90 69q24 0 28 12t27 10m73 1h16q13 0 13-14t27-15" fill="none" stroke="#dcc985"/>
+      <path d="M90 69q24 0 28 12t27 10m73 1h16q13 0 13-14t27-15" fill="none" stroke="#b08a2e"/>
     </g>
   </symbol>
   <symbol id="ko-f-vapour" viewBox="0 0 400 148">
     <use href="#ko-f-back"/><use href="#ko-f-lowhills"/><use href="#ko-f-screen" transform="translate(103 84) scale(1.2)"/>
-    <path d="M125 74l56-21m-56 34 56 10" fill="none" stroke="#c8d8c8" stroke-dasharray="4 3"/>
+    <path d="M125 74l56-21m-56 34 56 10" fill="none" stroke="#7fa39c" stroke-dasharray="4 3"/>
     <ellipse cx="259" cy="70" rx="78" ry="43" fill="#42646a" stroke="#c2dbcf" stroke-width="1.6"/>
     <g fill="#c8dcd4"><circle cx="210" cy="58" r="2.6"/><circle cx="238" cy="44" r="3.2"/><circle cx="250" cy="76" r="3"/><circle cx="275" cy="53" r="2.6"/><circle cx="304" cy="81" r="2.4"/><circle cx="207" cy="82" r="2.5"/><circle cx="256" cy="102" r="2.6"/><circle cx="279" cy="89" r="2.7"/></g>
     <g fill="none" stroke="#f4cf82" stroke-width="2.2" stroke-linecap="round"><path d="M214 76l4-4 5 3m31-19 4-4 5 3m22 13 5-4 5 3m-63 25 4-4 5 3m63-35 4-4 4 3"/></g>
   </symbol>
   <symbol id="ko-f-rain" viewBox="0 0 400 148">
-    <use href="#ko-f-back"/><use href="#ko-f-lowhills"/><g stroke="#c0dddb" stroke-width="1.8" stroke-linecap="round"><path d="M82 22l-5 11m36-13-6 14m36-10-6 14m25-15-6 14m28-16-5 13m26-11-5 13m26-11-5 12m26-14-6 13m31-9-5 11m37-15-4 10m25 3-5 11m-217 2-4 9m26-13-4 9"/></g>
+    <use href="#ko-f-back"/><use href="#ko-f-lowhills"/><g stroke="#5f9aa3" stroke-width="1.8" stroke-linecap="round"><path d="M82 22l-5 11m36-13-6 14m36-10-6 14m25-15-6 14m28-16-5 13m26-11-5 13m26-11-5 12m26-14-6 13m31-9-5 11m37-15-4 10m25 3-5 11m-217 2-4 9m26-13-4 9"/></g>
     <g stroke="#345757" stroke-width="1.8" stroke-linejoin="round"><path d="M117 54q62-8 130 0l-43 26v43h-42V80Z" fill="#e1e5d0"/><ellipse cx="182" cy="54" rx="65" ry="5.5" fill="#88a8a4"/><path d="M150 80h66v49h-66z" fill="#cadbd0"/><path d="M154 103q12-2 28 0t30 0v22h-58z" fill="#76b2b7"/><path d="M155 86h12m-12 7h8m-8 7h12m-12 7h8m-8 7h12" fill="none" stroke="#597978"/>
-      <path d="M217 127h35m-11-44v44m-4-40 4-5 4 5m-4 13h8m-8 13h8" stroke="#e7d3a2" fill="none"/>
+      <path d="M217 127h35m-11-44v44m-4-40 4-5 4 5m-4 13h8m-8 13h8" stroke="#b85c43" fill="none"/>
     </g>
   </symbol>
   <symbol id="ko-f-level" viewBox="0 0 400 148">
     <use href="#ko-f-back"/><path d="M0 83l38-6 28 9 16-3 15 16 24 6 36 32 19 11H0z" fill="#758773"/><use href="#ko-f-wet"/><path d="M0 90l49 1 32 10 54 47H0z" fill="url(#ko-f-rock)"/>
     <g stroke="#385652" stroke-linejoin="round"><path d="M87 64h12v73H87z" fill="#e0e0be" stroke-width="1.7"/><path d="M89 70h7m-7 6h4m-4 6h7m-7 6h4m-4 6h7m-7 6h4m-4 6h7m-7 6h4m-4 6h7m-7 6h4" fill="none" stroke-width="1.2"/><path d="M83 100h21" stroke="#f8c56d" stroke-width="2"/></g>
     <use href="#ko-ob-satellite" transform="translate(282 35) rotate(-8) scale(1.3)"/>
-    <g fill="none" stroke="#f6ce80" stroke-linecap="round" stroke-linejoin="round"><path d="M274 52v46m-4-7 4 7 4-7m8 7V53m-4 7 4-7 4 7" stroke-width="1.8"/><path d="M264 102q15-4 30 0m-34 7q19-7 39 0" stroke-width="1.2"/></g>
+    <g fill="none" stroke="#b85c43" stroke-linecap="round" stroke-linejoin="round"><path d="M274 52v46m-4-7 4 7 4-7m8 7V53m-4 7 4-7 4 7" stroke-width="1.8"/><path d="M264 102q15-4 30 0m-34 7q19-7 39 0" stroke-width="1.2"/></g>
   </symbol>
   <symbol id="ko-f-heat" viewBox="0 0 400 148">
     <use href="#ko-f-back"/><path d="M0 32q26-3 52 0t52 0 52 0 52 0 52 0 52 0 52 0 36 0v116H0z" fill="url(#ko-f-water)" stroke="#cae6df" stroke-width="1.8"/>
     <g fill="none" stroke="#97c6c7" stroke-width="1" opacity=".8"><path d="M0 55q59-10 119-1t126-1 155-1m-400 27q56-8 119-1t138-1 143-2m-400 32q73-6 129-2t132 0 139-1m-400 33q94-8 176-3t224-3"/></g>
     <use href="#ko-f-float" transform="translate(145 91)"/><path d="M172 116V50m-4 8 4-8 4 8" stroke="#f1ca80" fill="none" stroke-width="1.8" stroke-dasharray="6 3"/><g stroke="#d4e5d7" stroke-width="1.4" fill="none"><path d="M279 32v105m-5-105h10m-10 37h10m-10 68h10"/></g>
-    <g fill="#f3f3df" font-family="Arial,sans-serif" font-size="16"><text x="290" y="38">0 m</text><text x="290" y="74">700 m</text><text x="290" y="141">2 000 m</text></g>
+    <g fill="#f3f3df" stroke="#1f5a5c" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-family="Arial,sans-serif" font-size="16"><text x="290" y="38">0 m</text><text x="290" y="74">700 m</text><text x="290" y="141">2 000 m</text></g>
   </symbol>
   <symbol id="ko-f-ph" viewBox="0 0 400 148">
     <use href="#ko-f-back"/><use href="#ko-f-wet"/><use href="#ko-f-ship" transform="translate(93 75) scale(.8)"/>
     <path d="M0 78q34-4 64 0t65 0 58 0v70H0z" fill="url(#ko-f-water)" stroke="#c6e2d9" stroke-width="1.3"/><path d="M0 85h185v63H0z" fill="url(#ko-f-waves)"/>
-    <path d="M114 64l15-3v40" fill="none" stroke="#dbcfaa" stroke-width="1.5"/><g stroke="#2b5354" stroke-width="1.3"><path d="M123 99h13v23h-13z" fill="#e5c27d"/><path d="M121 98h17v4h-17zm0 22h17v3h-17z" fill="#b9d1c7"/></g>
+    <path d="M114 64l15-3v40" fill="none" stroke="#8a7a45" stroke-width="1.5"/><g stroke="#2b5354" stroke-width="1.3"><path d="M123 99h13v23h-13z" fill="#e5c27d"/><path d="M121 98h17v4h-17zm0 22h17v3h-17z" fill="#b9d1c7"/></g>
     <path d="M190 117h210v31H190z" fill="#68796a"/><path d="M189 115h211" stroke="#c6cfb2" stroke-width="2"/>
     <g stroke="#365858" stroke-width="1.65" stroke-linejoin="round"><path d="M227 83v29h35V83m-38-4h41" fill="#dbe9df"/><path d="M230 95q7-2 15 0t14 0v13h-29z" fill="#81b7bb"/><path d="M242 65h6v32l-3 6-3-6z" fill="#eee7c8"/>
       <path d="M245 65q3-24 34-16l18 9" fill="none"/><path d="M282 58h67v36h-67z" fill="#d7ddc5"/><rect x="289" y="65" width="38" height="19" fill="#648a84"/><circle cx="337" cy="76" r="3" fill="#d3a85d"/></g>
@@ -106,16 +107,16 @@
     <g fill="#417e87"><path d="M35 32h130v80H35zM235 32h130v80H235z"/></g>
     <g fill="#e1efe9"><path d="M35 32h52v20H35zM235 32h52v20h-26v20h-26z"/></g>
     <g fill="none" stroke="#afcfcb" stroke-width="1"><path d="M35 32h130v80H35zM61 32v80m26-80v80m26-80v80m26-80v80M35 52h130M35 72h130M35 92h130M235 32h130v80H235zM261 32v80m26-80v80m26-80v80m26-80v80M235 52h130M235 72h130M235 92h130"/></g>
-    <path d="M233 30h134v84H233z" stroke="#f0c77b" stroke-width="2.3" fill="none"/><path d="M42 37l9 5-6 6m26-13 9 4m163 18 7 8m16-29 10 7" stroke="#8ebabc" stroke-width="1" fill="none"/>
-    <path d="M38 120h124m76 0h124" stroke="#c0d0bc" stroke-width="1.1"/><path d="M289 119l7 6 13-13" stroke="#f4d28c" stroke-width="2.4" fill="none"/>
+    <path d="M233 30h134v84H233z" stroke="#b85c43" stroke-width="2.3" fill="none"/><path d="M42 37l9 5-6 6m26-13 9 4m163 18 7 8m16-29 10 7" stroke="#8ebabc" stroke-width="1" fill="none"/>
+    <path d="M38 120h124m76 0h124" stroke="#7fa39c" stroke-width="1.1"/><path d="M289 119l7 6 13-13" stroke="#b85c43" stroke-width="2.4" fill="none"/>
   </symbol>
   <symbol id="ko-f-icesheet" viewBox="0 0 400 148">
     <use href="#ko-f-back"/><path d="M0 108q65-7 118 3t125 1 157 6v30H0z" fill="url(#ko-f-water)"/>
     <path d="M32 128q59-14 102-7t86 1 87-10 93 1v35H32z" fill="url(#ko-f-rock)"/>
     <path d="M43 112q28-2 47-17t48-23q62-23 125-14 65 5 137 30v28q-39-5-88-2t-82 10q-60 7-108 0t-78 3z" fill="url(#ko-f-ice)" stroke="#e1f1e8" stroke-width="1.5"/>
     <g stroke="#81b5be" fill="none" stroke-width="1.25"><path d="M56 116q41-3 67-14 61-28 122-23t152 24M72 120q63-4 99-17 73-25 164-2"/><path d="M194 64q32-7 61-4" stroke-dasharray="5 3"/></g>
-    <g transform="translate(94 30) rotate(-17) scale(.73)"><use href="#ko-ob-satellite"/></g><g transform="translate(150 20) rotate(-13) scale(.63)"><use href="#ko-ob-satellite"/></g><path d="M113 28l21-4" stroke="#f9d17c" stroke-width="1.7" stroke-dasharray="3 2"/>
-    <use href="#ko-ob-satellite" transform="translate(300 25) rotate(7) scale(.64)"/><path d="M298 33l-9 29m13-28-3 31" fill="none" stroke="#edcd93" stroke-width="1.2"/>
+    <g transform="translate(94 30) rotate(-17) scale(.73)"><use href="#ko-ob-satellite"/></g><g transform="translate(150 20) rotate(-13) scale(.63)"><use href="#ko-ob-satellite"/></g><path d="M113 28l21-4" stroke="#b85c43" stroke-width="1.7" stroke-dasharray="3 2"/>
+    <use href="#ko-ob-satellite" transform="translate(300 25) rotate(7) scale(.64)"/><path d="M298 33l-9 29m13-28-3 31" fill="none" stroke="#b85c43" stroke-width="1.2"/>
   </symbol>
   <symbol id="ko-f-snow" viewBox="0 0 400 148">
     <use href="#ko-f-back"/><path d="M0 64l59-28 31 12 38-20 39 22 34-8 38 14 42-16 34 8 24-7 61 24v83H0z" fill="#789789"/>
@@ -130,14 +131,14 @@
     <g fill="#c6a277" stroke="#655d45" stroke-width="1.45"><path d="M53 74q-10-4-10-19 10 6 12 15zM93 58q-4-9 5-18 4 10-1 17zM137 43q3-10 14-13 0 13-12 17zM124 68q8-2 17 4-11 4-18-1z"/></g>
     <path d="M278 83q-14-2-22-17 17 2 24 13m26-14q-1-18 14-26 1 18-14 26z" fill="#93ad79" stroke="#547562" stroke-width="1.1"/>
     <g transform="translate(328 55)" fill="#f3dec8" stroke="#987d68" stroke-width="1.15"><ellipse cy="-9" rx="6.5" ry="10"/><ellipse cy="-9" rx="6.5" ry="10" transform="rotate(72)"/><ellipse cy="-9" rx="6.5" ry="10" transform="rotate(144)"/><ellipse cy="-9" rx="6.5" ry="10" transform="rotate(216)"/><ellipse cy="-9" rx="6.5" ry="10" transform="rotate(288)"/><circle r="4.4" fill="#efc775"/></g>
-    <path d="M169 76h46m-7-5 7 5-7 5" stroke="#f3d396" stroke-width="1.7" fill="none"/>
+    <path d="M169 76h46m-7-5 7 5-7 5" stroke="#b85c43" stroke-width="1.7" fill="none"/>
   </symbol>
   <symbol id="ko-f-hot" viewBox="0 0 400 148">
     <use href="#ko-f-back"/><path d="M0 115q62-11 116-1t113-1 125 2l46-3v36H0z" fill="#647765"/>
     <g stroke="#b6cec1" fill="#62847c" stroke-width="1.4"><path d="M29 40h53v52H29zM316 40h53v52h-53z"/></g>
     <g stroke="#f1cf8c" fill="#b89759" stroke-width="1.7"><path d="M101 40h53v52h-53zM173 40h53v52h-53zM245 40h53v52h-53z"/></g>
-    <g fill="none" stroke="#e2e8d2" stroke-width="2" stroke-linecap="round"><path d="M47 36v9m17-9v9m55-9v9m17-9v9m55-9v9m17-9v9m55-9v9m17-9v9m54-9v9m17-9v9"/></g>
+    <g fill="none" stroke="#567174" stroke-width="2" stroke-linecap="round"><path d="M47 36v9m17-9v9m55-9v9m17-9v9m55-9v9m17-9v9m55-9v9m17-9v9m54-9v9m17-9v9"/></g>
     <g fill="none" stroke="#d4e4d7" stroke-width="1.7"><path d="M36 58h39m248 0h39M46 76h20m267 0h20"/></g><g fill="#fff0bc"><circle cx="127" cy="69" r="8"/><circle cx="199" cy="69" r="8"/><circle cx="271" cy="69" r="8"/></g>
-    <path d="M101 100v8h197v-8m-99 8v5" fill="none" stroke="#f5d28d" stroke-width="2"/>
+    <path d="M101 100v8h197v-8m-99 8v5" fill="none" stroke="#b85c43" stroke-width="2"/>
   </symbol>
 </defs></svg>
