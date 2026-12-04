@@ -3,20 +3,20 @@
     <desc id="ko-scene-desc">Kresba spojuje místa měření z různých částí světa. Nad horským ledovcem jsou Slunce a oblaka, na souši měřicí stanice, pod mořskou hladinou plovák a na hladině led.</desc>
 <defs>
   <linearGradient id="ko-base-sky" x2="0" y2="1">
-    <stop offset="0" stop-color="#365c62" />
-    <stop offset="1" stop-color="#7b9991" />
+    <stop offset="0" stop-color="#f4f3ea" />
+    <stop offset="1" stop-color="#dfe9e1" />
   </linearGradient>
   <linearGradient id="ko-base-water" x2="0" y2="1">
-    <stop offset="0" stop-color="#33858e" />
-    <stop offset=".45" stop-color="#267581" />
-    <stop offset="1" stop-color="#113f4b" />
+    <stop offset="0" stop-color="#3a8a85" />
+    <stop offset=".45" stop-color="#24706b" />
+    <stop offset="1" stop-color="#113f3b" />
   </linearGradient>
   <linearGradient id="ko-base-rock" x2="0" y2="1">
     <stop offset="0" stop-color="#736854" />
     <stop offset="1" stop-color="#38443e" />
   </linearGradient>
   <radialGradient id="ko-base-halo">
-    <stop offset="0" stop-color="#f4c86e" stop-opacity=".82" />
+    <stop offset="0" stop-color="#f4c86e" stop-opacity=".6" />
     <stop offset="1" stop-color="#f4c86e" stop-opacity="0" />
   </radialGradient>
   <clipPath id="ko-base-land-clip">
@@ -29,22 +29,22 @@
 
 <path fill="url(#ko-base-sky)" d="M0 0H960V342H0Z"/>
 <circle cx="155" cy="59" r="96" fill="url(#ko-base-halo)"/>
-<circle cx="155" cy="59" r="33" fill="#ffe2a2"/>
-<circle cx="155" cy="59" r="42" fill="none" stroke="#f0c97a" stroke-opacity=".72" />
-<path d="M155 8v-8M113 24l-9-8M101 59H85m27 36-8 8m94-79 9-8m2 44h16" fill="none" stroke="#f5d593" stroke-width="1.7" opacity=".9"/>
+<circle cx="155" cy="59" r="33" fill="#f2c860"/>
+<circle cx="155" cy="59" r="42" fill="none" stroke="#d2a23c" stroke-opacity=".8" />
+<path d="M155 8v-8M113 24l-9-8M101 59H85m27 36-8 8m94-79 9-8m2 44h16" fill="none" stroke="#d2a23c" stroke-width="1.7" opacity=".9"/>
 
-<g fill="none" stroke="#acd1ca">
+<g fill="none" stroke="#7fa39c">
   <path d="M0 113Q432-52 960 91" opacity=".58"/>
   <path d="M0 132Q460-18 960 106" opacity=".46"/>
   <path d="M52 141Q470 28 914 125" stroke-dasharray="5 6" opacity=".56"/>
   <path d="M586 106q72-19 155-5m-122 15q103-19 198 4m-51 14q46 0 100 12" stroke-linecap="round" opacity=".57"/>
 </g>
-<g fill="#d9e8e0">
+<g fill="#ffffff" stroke="#9fb8b1" stroke-width=".9" stroke-linejoin="round">
   <path d="M263 69c8-9 24-11 34-6 6-12 22-18 36-14 10 3 18 8 21 16 15-2 28 1 41 9H254c3-2 5-4 9-5Z" opacity=".9"/>
   <path d="M411 119c8-8 17-10 28-8 7-13 16-18 30-16 11 2 19 8 22 16 12-3 25 1 34 8Z" opacity=".77"/>
   <path d="M752 139c16-8 31-9 47-6 8-10 28-14 39-11 10 3 14 8 17 14 18-2 32 0 46 8H739Z" opacity=".55"/>
   <path d="M738 179q15-9 34-7 14-9 36-4 19-4 40 4 22-1 35 6l-145 1Z" opacity=".45"/>
-  <path d="M754 177q39-8 94-5" fill="none" stroke="#d9e8e0" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M754 177q39-8 94-5" fill="none" stroke="#9fb8b1" stroke-width="1.2" stroke-linecap="round"/>
 </g>
 <g fill="none" stroke="#17484e" stroke-linecap="round" opacity=".75">
   <path d="M435 129l-7 18m23-17-7 18m23-18-7 18m23-17-7 18m23-20-6 15"/>
@@ -62,7 +62,7 @@
 
 <path d="M62 167l68-46 39 20 71-72 37 34 29 21 30-10 53 53 36 0 53 25 44-4 50 21 51 6-30 11-42-4-66-11-51 7-73-12-51 4-76-16-52 2-60 4L0 221v-32Z" fill="#526d53"/>
 <path d="M130 121l38 20 72-72 37 34 29 21 30-10 46 47-38-17-25 8-36-16-21 31-48-20-20 23-54 15-8-9 56-41-18-1-18 7-16-13-20 9Z" fill="#6f978b"/>
-<path d="m169 141 71-72 37 34 29 21 30-10 30 29-25-9-25 9-39-11-17 9-34-28-19 20-12-1-18 13-15-3Z" fill="#e9f6f3"/>
+<path d="m169 141 71-72 37 34 29 21 30-10 30 29-25-9-25 9-39-11-17 9-34-28-19 20-12-1-18 13-15-3Z" fill="#e9f6f3" stroke="#8fb9bd" stroke-width=".9" stroke-linejoin="round"/>
 <path d="m240 74 16 56 22 19 7 13-21-6-14-18-27-18Z" fill="#a8d8df"/>
 <path d="m242 136 23 9 19 15 36 12 26 14" fill="none" stroke="#bde3e7" stroke-width="3" stroke-linecap="round"/>
 <path d="M352 185c22 0 31-11 53-3 18 6 30 10 56 8s38 17 69 13c26-3 42 11 70 11l29 4" fill="none" stroke="#c1e6e5" stroke-width="4.5" stroke-linecap="round"/>
@@ -72,14 +72,14 @@
   <path d="M502 188c0-10 13-13 17-6 4-1 8 3 8 6h-11v6h-3v-6Zm39 11c0-7 8-10 12-5 3-2 7 1 7 5h-8v5h-2v-5Z"/>
 </g>
 
-<path d="M883 214q20-9 37-12 17-5 40-6v18Z" fill="#dbece8"/>
+<path d="M883 214q20-9 37-12 17-5 40-6v18Z" fill="#dbece8" stroke="#8cbdc3" stroke-width=".8"/>
 <path d="M615 214H960V299L856 287 792 278 727 268 683 250 652 229 623 215Z" fill="url(#ko-base-water)"/>
 <g clip-path="url(#ko-base-ocean-clip)" fill="none" stroke="#aad8d9" stroke-linecap="round" opacity=".48">
   <path d="M618 229q115 19 176 5t206 0m-306 17q62 13 153-2t158 7m-259 14q70 7 136 0t120 8m-205 11q68-1 109 6t99 0"/>
   <path d="M751 222q69 10 97 4t103 1" stroke-dasharray="4 5"/>
 </g>
 <path d="M620 214H960" fill="none" stroke="#d4f3eb" stroke-width="1.7"/>
-<path d="m847 213 21-10 16 2 16-12 13 10 12-2 18 12Z" fill="#e9f6f3"/>
+<path d="m847 213 21-10 16 2 16-12 13 10 12-2 18 12Z" fill="#e9f6f3" stroke="#8cbdc3" stroke-width=".8" stroke-linejoin="round"/>
 <path d="m847 213 13 7 40 5 27-4 16-8Z" fill="#a1d3db" fill-opacity=".84"/>
 <path d="M922 232h18m-6 8h18m-133-8h20" fill="none" stroke="#c7e9e4" opacity=".62"/>
 <path d="m699 214 12-3 15 1 11 2-17 2Z" fill="#e1efed"/>
@@ -125,9 +125,9 @@
         <path d="M578 180h16l-2-3h-12z" fill="#dbe6d6" stroke="#456360"/><path d="M580 180v8h12v-8z" fill="#d7e3d3" stroke="#476362"/><path d="M581 182h10m-10 2h10m-10 2h10m-10 3v5m8-5v7" stroke="#557471" stroke-width="1"/>
       </g>
       <g fill="none" stroke-linejoin="round">
-        <path d="M612 44c-11-5-9-17-1-20 11-2 16 11 7 19l-3 3Z" fill="#dacfa6" stroke="#58706a" stroke-width="1.1"/><path d="M613 46l1 8m2-8-2 8" stroke="#c6d6c9" stroke-width=".9"/><rect x="611.8" y="54" width="4.3" height="4" fill="#c5c7a6"/>
-        <path d="M206 27q24-15 51-16" stroke="#b3cdc4" stroke-dasharray="4 4" opacity=".65"/><use href="#ko-ob-satellite" transform="translate(221 21) rotate(-23) scale(.62)"/>
-        <path d="M752 162q33-8 62-7t48-3" stroke="#dce8df" stroke-width="3.1" opacity=".72"/><path d="M758 165q30-8 61-6t46-3" stroke="#9ebfb9" stroke-width="1.4"/>
+        <path d="M612 44c-11-5-9-17-1-20 11-2 16 11 7 19l-3 3Z" fill="#dacfa6" stroke="#58706a" stroke-width="1.1"/><path d="M613 46l1 8m2-8-2 8" stroke="#58706a" stroke-width=".9"/><rect x="611.8" y="54" width="4.3" height="4" fill="#c5c7a6"/>
+        <path d="M206 27q24-15 51-16" stroke="#7fa39c" stroke-dasharray="4 4" opacity=".8"/><use href="#ko-ob-satellite" transform="translate(221 21) rotate(-23) scale(.62)"/>
+        <path d="M752 162q33-8 62-7t48-3" stroke="#ffffff" stroke-width="3.1"/><path d="M758 165q30-8 61-6t46-3" stroke="#7fa39c" stroke-width="1.4"/>
       </g>
       <g fill="none">
         <use href="#ko-ob-ship" transform="translate(686 211) scale(.83)"/><path d="M683 214v15" stroke="#cae6df" stroke-width="1"/><path d="M681 226h4v6h-4z" fill="#cbac71" stroke="#538486" stroke-width=".7"/>
@@ -136,7 +136,7 @@
         <g transform="translate(737 246) rotate(-5)"><path d="M0-10v7m-3 0h6v10l-3 3-3-3z" fill="#e2bb70" stroke="#254b52" stroke-width=".9"/><path d="M-2 1h4m-3 3h3" stroke="#4f6558" stroke-width="1"/></g>
         <path d="M789 215h33m-31 4h24" stroke="#c7e4dc" stroke-width="1.1"/>
         <path d="M947 183q-18 2-30 10l-11 9-12 5 6 5 18-3 15-6 27-4v-17z" fill="#c9e2de" stroke="#8cbdc3" stroke-width=".8"/>
-        <path d="M890 209q21-13 35-20 17-9 35-12v8q-22 4-38 12l-16 11z" fill="#edf6ef"/>
+        <path d="M890 209q21-13 35-20 17-9 35-12v8q-22 4-38 12l-16 11z" fill="#edf6ef" stroke="#8cbdc3" stroke-width=".8" stroke-linejoin="round"/>
         <path d="M929 198q16-6 31-8m-25 12 25-6" stroke="#8bbbc0" stroke-width=".9"/>
         <path d="M815 214l8-5 16 1 9 4-8 3-18 0zM863 210l5-3 8 1 4 3-7 2z" fill="#e2eee8" stroke="#8db6b5" stroke-width=".6"/>
       </g>
