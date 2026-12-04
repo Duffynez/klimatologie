@@ -143,7 +143,6 @@ function LandscapeMap({ shown, active, onPick, onOpenDetail }: {
         </div>
       </div>
       <figcaption className={styles.caption}>
-        <a className={styles.detailLink} href="#detail-pozorovani">{observation.title} · detail měření ↓</a>
         <span className={styles.scope}>Kresba spojuje místa měření z různých částí světa.</span>
         <span className={styles.mobileMetric}>
           <b>{observation.metric.title}</b><strong>{observation.metric.value}</strong>

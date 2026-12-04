@@ -1496,7 +1496,7 @@ test("publishes the interactive landscape with every observation and its measure
   ]);
 
   assert.match(home, /<h1>Klima, které můžete zkoumat sami\.<\/h1>/);
-  assert.match(home, /href="#detail-pozorovani"/);
+  assert.doesNotMatch(home, /href="#detail-pozorovani"/);
   assert.match(home, /Co v krajině sledujeme\?/);
   assert.doesNotMatch(home, /<img\b[^>]*earth-europe|usgs-grinnell-1938-2019/);
   const [evidence, landscape, panorama, drawings, library] = await Promise.all([
