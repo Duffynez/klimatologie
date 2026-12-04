@@ -1,0 +1,3654 @@
+<!doctype html>
+<html lang="en" data-visualize-standalone>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/charts/; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Klima v jednom obraze – Klimatologie.eu</title>
+<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
+
+</head>
+<body>
+<iframe id="codex-visualization" sandbox="allow-scripts" referrerpolicy="no-referrer" title="Klima v jednom obraze – Klimatologie.eu" data-srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot; data-visualize-standalone&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/charts/; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
+&lt;title&gt;Klima v jednom obraze – Klimatologie.eu&lt;/title&gt;
+&lt;style&gt;:root {
+  color-scheme: light dark;
+  background-color: var(
+    --background,
+    var(--color-background-primary, light-dark(rgb(255 255 255), rgb(24 24 24)))
+  ) !important;
+
+  /* Agent-facing contract; keep in sync with SKILL.md. */
+  --background: var(
+    --color-background-primary,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --card: color-mix(in oklab, var(--foreground) 5%, var(--background));
+  --card-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --popover: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255), rgb(45 45 45))
+  );
+  --popover-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --primary: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --primary-foreground: var(
+    --color-text-inverse,
+    light-dark(rgb(255 255 255), rgb(13 13 13))
+  );
+  --secondary: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255 / 96%), rgb(54 54 54 / 96%))
+  );
+  --secondary-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --muted: color-mix(in srgb, var(--foreground) 10%, transparent);
+  --muted-foreground: var(
+    --color-text-secondary,
+    light-dark(rgb(26 28 31 / 49.4%), rgb(255 255 255 / 49.8%))
+  );
+  --accent: var(
+    --color-background-info,
+    light-dark(rgb(229 242 255), rgb(13 39 63))
+  );
+  --accent-foreground: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --destructive: var(
+    --color-text-warning,
+    light-dark(rgb(226 85 7), rgb(255 133 73))
+  );
+  --border: var(
+    --color-border-secondary,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+  --input: var(
+    --color-border-primary,
+    light-dark(
+      rgb(26 28 31 / 11.8%),
+      color-mix(in oklab, rgb(0 0 0) 10%, transparent)
+    )
+  );
+  --ring: var(
+    --color-ring-primary,
+    light-dark(rgb(51 156 255), rgb(131 195 255 / 76%))
+  );
+  --font-size-base: var(--font-text-md-size, 16px);
+  --blue: light-dark(rgb(51 156 255), rgb(51 156 255));
+  --orange: light-dark(rgb(226 85 7), rgb(251 106 34));
+  --green: light-dark(rgb(0 162 64), rgb(64 201 119));
+  --red: light-dark(rgb(224 46 42), rgb(255 103 100));
+  --purple: light-dark(rgb(146 79 247), rgb(173 123 249));
+  --yellow: light-dark(rgb(255 195 0), rgb(255 210 64));
+  --viz-series-1: var(--primary);
+  --viz-series-2: light-dark(rgb(243 136 59), rgb(245 154 86));
+  --viz-series-3: light-dark(rgb(93 201 119), rgb(116 213 139));
+  --viz-series-4: light-dark(rgb(235 119 177), rgb(240 143 192));
+  --viz-series-5: light-dark(rgb(155 121 236), rgb(170 145 239));
+  --viz-series-6: light-dark(rgb(58 185 177), rgb(90 203 194));
+
+  /* Internal implementation variables; not part of the agent contract. */
+  --font-sans:
+    -apple-system-body, ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;,
+    Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;,
+    &quot;Segoe UI Symbol&quot;;
+  --font-mono:
+    ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;,
+    monospace;
+  --font-size-normal: max(11px, var(--font-size-base));
+  --font-size-tooltip: calc(var(--font-size-base) - 1px);
+  --font-size-small: max(11px, calc(var(--font-size-base) - 2px));
+  --font-size-h1: calc(var(--font-size-normal) * 1.7142857143);
+  --font-size-h2: calc(var(--font-size-normal) * 1.4285714286);
+  --font-size-h3: calc(var(--font-size-normal) * 1.2857142857);
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --icon-size: 16px;
+  --line-height-normal: calc(var(--font-size-normal) * 1.5);
+  --line-height-tooltip: calc(var(--font-size-tooltip) * 1.4285714286);
+  --line-height-small: calc(var(--font-size-small) + 4px);
+  --corner-shape: round;
+  --radius: var(--border-radius-lg, 8px);
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: calc(var(--radius) * 0.75);
+  --radius-lg: var(--radius);
+  --radius-2xl: calc(var(--radius) * 2);
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px -1px rgb(0 0 0 / 8%);
+  --checkmark-image: url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 17 17&#x27;%3E%3Cpath d=&#x27;M12.8961 3.64101C13.1297 3.41418 13.4984 3.37523 13.7779 3.56581C14.0571 3.75635 14.1554 4.11331 14.0299 4.41347L13.9615 4.53847L7.71151 13.7045C7.59411 13.8767 7.4063 13.9877 7.19881 14.0072C6.99136 14.0267 6.78564 13.9533 6.63826 13.806L2.88826 10.056L2.79842 9.9457C2.6192 9.67407 2.64927 9.30496 2.88826 9.06581C3.12738 8.82669 3.49647 8.79676 3.76815 8.97597L3.8785 9.06581L7.03084 12.2182L12.8053 3.74941L12.8961 3.64101Z&#x27;/%3E%3C/svg%3E&quot;);
+
+  /* Legacy aliases; not part of the current agent contract. */
+  --viz-bg: transparent;
+  --viz-panel: var(--card);
+  --viz-border: var(--border);
+  --viz-text: var(--foreground);
+  --viz-muted: var(--muted-foreground);
+  --viz-accent: var(--primary);
+  --viz-accent-text: var(--primary-foreground);
+  --viz-accent-bg: var(--accent);
+  --viz-font-size: var(--font-size-base);
+  --viz-warning: var(--destructive);
+}
+
+:root[data-theme=&quot;light&quot;] {
+  color-scheme: light;
+}
+
+:root[data-theme=&quot;dark&quot;] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html &gt; body {
+  /* Preserve MCP aliases for older inline renderers without creating :root cycles. */
+  --color-background-primary: var(
+    --background,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --color-text-primary: var(
+    --foreground,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --color-border-secondary: var(
+    --border,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+
+  margin: 0;
+  padding: var(--visualize-paint-gutter, 0px);
+  color: var(--foreground);
+  background: transparent !important;
+  font-family: var(--font-sans) !important;
+  -webkit-font-smoothing: antialiased;
+  font-size: var(--font-size-base);
+  line-height: calc(var(--font-size-base) * 1.625);
+  font-weight: var(--font-weight-normal);
+}
+
+.cursor-interaction {
+  cursor: var(--cursor-interaction, pointer);
+}
+
+a {
+  color: color-mix(in srgb, var(--viz-accent) 80%, var(--viz-text) 20%);
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+  text-underline-offset: 2px;
+  font-weight: inherit;
+}
+
+a:is(:hover, :focus-visible) {
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 0.5px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-block: 0;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+.table {
+  font-family: var(--font-sans);
+}
+
+h1 {
+  font-size: calc(var(--font-size-base) * 1.5);
+  line-height: 1.3333333333;
+}
+
+h2 {
+  font-size: calc(var(--font-size-base) * 1.25);
+  line-height: 1.4;
+}
+h3 {
+  font-size: calc(var(--font-size-base) * 1.125);
+  line-height: 1.5555555556;
+}
+h4 {
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+}
+h5,
+h6 {
+  font-size: var(--font-size-base);
+  line-height: calc(var(--font-size-base) * 1.625);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+b,
+strong,
+th {
+  font-weight: 600;
+}
+
+code:not(pre code) {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  word-break: break-word;
+}
+pre,
+pre code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.table {
+  width: 100%;
+  color: var(--foreground);
+  font: inherit;
+  text-align: start;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: calc(var(--font-size-base) * 0.875);
+  line-height: calc(var(--font-size-base) * 1.625);
+  font-family: var(--font-sans);
+}
+
+.table :is(th, td) {
+  padding-block: 10px;
+  padding-inline: 0 24px;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+  vertical-align: top;
+  border-bottom-color: color-mix(in srgb, var(--foreground) 5%, transparent);
+}
+.table :is(th, td):not(:last-child) {
+  padding-inline-end: calc(var(--font-size-base) * 1.5);
+}
+
+.table-responsive &gt; .table :is(th, td) {
+  overflow-wrap: break-word;
+}
+
+.table :is(th, td):last-child {
+  padding-inline-end: 0;
+}
+
+.table :is(caption, thead th) {
+  font-weight: 600;
+}
+
+.table thead :is(th, td) {
+  border-bottom-color: var(--border-strong, var(--input));
+  padding-block: calc(var(--font-size-base) / 2);
+  line-height: var(--font-size-base);
+}
+
+.table tbody tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+.table tbody :is(th, td) {
+  padding-block: calc(var(--font-size-base) * 0.625);
+}
+
+.table.table-sm :is(th, td) {
+  padding-block: 8px;
+}
+
+.table.table-sm :is(th, td):not(:last-child) {
+  padding-inline-end: 16px;
+}
+
+.table :is(.text-end, [align=&quot;right&quot;]) {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.table :is(.text-center, [align=&quot;center&quot;]) {
+  text-align: center;
+}
+
+.table .text-nowrap {
+  white-space: nowrap;
+}
+
+#widget {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: transparent !important;
+}
+
+.card {
+  min-width: 0;
+  padding: 12px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  border-radius: var(--radius-2xl);
+  corner-shape: var(--corner-shape);
+  color: var(--card-foreground);
+  background: var(--card);
+}
+
+.widget {
+  min-width: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  box-shadow: 0 0 0 0.5px var(--border-strong, var(--border));
+  color: var(--foreground);
+  background: var(--background);
+}
+
+#widget &gt; :not(.card, .widget, .progress) {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: min(
+    20rem,
+    var(--tooltip-available-width, calc(100vw - 10px)),
+    calc(100vw - 10px)
+  );
+  max-height: min(
+    var(--tooltip-available-height, calc(100vh - 10px)),
+    calc(100vh - 10px)
+  );
+  border: 1px solid var(--border);
+  corner-shape: var(--corner-shape);
+  overflow-wrap: break-word;
+  white-space: normal;
+  pointer-events: none;
+  user-select: none;
+  font-family: var(--font-sans);
+  padding: 5px 12px;
+  border-color: color-mix(
+    in oklab,
+    light-dark(var(--primary-foreground), var(--foreground)) 5%,
+    transparent
+  );
+  border-radius: var(--radius-2xl);
+  color: light-dark(var(--primary-foreground), var(--foreground));
+  background: light-dark(var(--foreground), var(--popover));
+  box-shadow: 0 8px 18px rgb(15 23 42 / 20%);
+  letter-spacing: -0.15px;
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+}
+
+.viz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(180px, 24%), 1fr));
+  gap: 10px;
+}
+
+.viz-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.viz-stat-value {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+.viz-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+hr {
+  width: 100%;
+  height: 1px;
+  margin-block: 6px;
+  border: 0;
+  background: var(--border);
+}
+
+.nav {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 4px;
+}
+
+.progress {
+  display: flex;
+  height: 8px;
+  margin-block: calc((var(--line-height-normal, 1.5em) - 8px) / 2);
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+}
+
+.progress-bar:only-child {
+  border-radius: var(--radius-full);
+}
+
+.progress-bar {
+  height: 100%;
+  flex-shrink: 0;
+  border: 0;
+  background: var(--viz-series-1);
+}
+
+.viz-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  color: color-mix(in srgb, var(--foreground) 40%, var(--muted-foreground));
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  font-family: var(--font-sans);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1;
+}
+
+small,
+.text-small {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.viz-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.viz-controls &gt; .form-label {
+  display: grid;
+  min-width: min(100%, 260px);
+  flex: 1 1 280px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin-bottom: 0;
+}
+
+.viz-controls &gt; .form-label &gt; :is(.form-control, .form-range, .form-select) {
+  grid-column: 1 / -1;
+}
+
+.btn,
+.nav-link,
+.form-check-input,
+.form-control,
+.form-range,
+.form-select {
+  font: inherit;
+}
+
+/* Match inline alignment without overriding a containing flex or grid layout. */
+.btn,
+.nav-link,
+.form-control,
+.form-select,
+.form-range,
+.form-check {
+  vertical-align: middle;
+}
+
+.btn,
+.nav-link {
+  --btn-size: calc(12px + 2 * var(--control-spacing, 12px));
+  appearance: button;
+  display: inline-flex;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0 8px;
+  -webkit-app-region: no-drag;
+  border: 1px solid var(--input);
+  corner-shape: var(--corner-shape);
+  cursor: var(--cursor-interaction, pointer);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-font-smoothing: inherit;
+  font-family: var(--font-sans);
+  height: fit-content;
+  min-height: var(--btn-size);
+  padding-inline: var(--control-spacing, 12px);
+  border-color: transparent;
+  border-radius: var(--radius-full);
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+}
+
+.btn {
+  border-color: var(--border);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+}
+
+/* Codex Button size=&quot;compact&quot;; appearance stays with the button variant. */
+.btn-sm {
+  --btn-size: 24px;
+  padding-inline: 8px;
+  font-size: calc(var(--font-size-base) * 12 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 12 / 16), 1px);
+  line-height: 16px;
+}
+
+.btn:is(.btn-block, .viz-tile) {
+  inline-size: 100%;
+}
+
+.btn.viz-tile {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+a.btn {
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+}
+
+.btn:not(:disabled):hover {
+  background: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.nav-link:not(:disabled):not([aria-disabled=&quot;true&quot;]):hover {
+  background: color-mix(in srgb, var(--foreground) 10%, transparent);
+}
+
+.btn-primary {
+  border-color: var(--border);
+  color: var(--primary-foreground);
+  background: var(--foreground);
+  background-clip: border-box;
+}
+
+.btn-primary .text-muted {
+  color: color-mix(in srgb, var(--primary-foreground) 50%, transparent);
+}
+
+.btn-primary:not(:disabled):hover {
+  background: color-mix(in srgb, var(--foreground) 80%, transparent);
+  background-clip: border-box;
+}
+
+.btn-ghost {
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.btn-ghost:not(:disabled):hover {
+  color: var(--muted-foreground);
+  background: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.nav-pills .nav-link {
+  min-width: 0;
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.nav-justified .nav-link {
+  flex: 1 1 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.nav-pills .nav-link.active {
+  color: var(--foreground);
+  background: var(--muted);
+}
+
+/* Shared preview chrome; product styles stay inside each variant. */
+.viz-dotted-background {
+  background-image: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--foreground) 14%, transparent) 0.8px,
+    transparent 0.8px
+  );
+  background-position: center;
+  background-size: 16px 16px;
+}
+
+.viz-carousel {
+  position: relative;
+  min-width: 0;
+}
+
+.viz-carousel:has(&gt; .viz-carousel-controls) {
+  min-height: calc(60px + var(--viz-carousel-picker-height, 0px));
+  padding-bottom: 60px;
+}
+
+.viz-carousel &gt; [data-variant][hidden] {
+  display: none !important;
+}
+
+.viz-carousel &gt; [data-variant] {
+  isolation: isolate;
+}
+
+.viz-carousel-controls {
+  --viz-carousel-hover: light-dark(
+    color-mix(in srgb, var(--foreground) 5.4%, transparent),
+    color-mix(in srgb, var(--foreground) 7.8%, transparent)
+  );
+  position: absolute;
+  z-index: 2;
+  bottom: 8px;
+  left: 50%;
+  display: flex;
+  width: max-content;
+  /* Leave room for the host&#x27;s design-controls launcher at the trailing edge. */
+  max-width: calc(100% - 96px);
+  align-items: center;
+  gap: 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-sans);
+  /* Match the settings dropdown chrome independently of the content font size. */
+  font-size: 13px;
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+  transform: translateX(-50%);
+  user-select: none;
+}
+
+/* Keep authored mockup button styles out of the shared carousel chrome. */
+.viz-carousel-controls button,
+.viz-carousel-picker &gt; summary {
+  display: flex !important;
+  height: auto !important;
+  min-height: 30px;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px;
+  padding: 0 6px !important;
+  -webkit-app-region: no-drag;
+  border: 0 !important;
+  border-radius: 14px !important;
+  color: inherit !important;
+  background: transparent !important;
+  font: inherit !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.viz-carousel-controls &gt; button,
+.viz-carousel-picker &gt; summary {
+  position: relative;
+  isolation: isolate;
+}
+
+.viz-carousel-controls &gt; button {
+  --icon-size: 16px;
+  width: 30px !important;
+  padding: 0 !important;
+}
+
+.viz-carousel-picker &gt; summary {
+  padding-inline: 12px !important;
+}
+
+.viz-carousel-controls .viz-carousel-caret {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  margin: 0;
+  color: inherit;
+  transform: rotate(180deg);
+}
+
+.viz-carousel-controls &gt; button &gt; svg,
+.viz-carousel-controls .viz-carousel-caret,
+.viz-carousel-count {
+  opacity: 0.5;
+}
+
+.viz-carousel-controls &gt; button::before,
+.viz-carousel-picker &gt; summary::before {
+  position: absolute;
+  z-index: -1;
+  inset: 3px;
+  border-radius: 12px;
+  content: &quot;&quot;;
+  pointer-events: none;
+}
+
+.viz-carousel-controls &gt; button:hover::before,
+.viz-carousel-picker &gt; summary:hover::before {
+  background: var(--viz-carousel-hover);
+}
+
+.viz-carousel-controls &gt; button,
+.viz-carousel-controls [data-lucide],
+.viz-carousel-controls .lucide {
+  flex-shrink: 0;
+}
+
+.viz-carousel-picker {
+  min-width: 0;
+}
+
+.viz-carousel-picker &gt; summary {
+  min-width: 0;
+  list-style: none;
+}
+
+.viz-carousel-picker &gt; summary::-webkit-details-marker {
+  display: none;
+}
+
+.viz-carousel-count {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.viz-carousel-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.viz-carousel-options {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 4px);
+  left: 0;
+  display: flex;
+  max-height: 240px;
+  flex-direction: column;
+  gap: 2px;
+  overflow: auto;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--background);
+  box-shadow: 0 4px 12px light-dark(rgb(0 0 0 / 6%), rgb(0 0 0 / 25%));
+}
+
+.viz-carousel-options &gt; button {
+  border-radius: max(0px, calc(var(--radius-lg) - 5px)) !important;
+  width: 100% !important;
+  min-height: 28px;
+  justify-content: flex-start !important;
+  padding: 4px 8px !important;
+  font-size: var(--font-size-small) !important;
+  text-align: start;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.viz-carousel-options &gt; [aria-current=&quot;true&quot;],
+.viz-carousel-options &gt; button:hover {
+  background: var(--viz-carousel-hover) !important;
+}
+
+.btn:disabled,
+.nav-link:disabled,
+.nav-link[aria-disabled=&quot;true&quot;] {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+[data-lucide] {
+  stroke-width: 1.6;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--foreground);
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  padding: 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding-inline: calc(4px + var(--control-spacing, 12px) / 2);
+  border-color: var(--input);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--popover) 96%, transparent);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.4285714286;
+}
+.form-control:is(
+  [type=&quot;file&quot;],
+  [type=&quot;date&quot;],
+  [type=&quot;datetime-local&quot;],
+  [type=&quot;month&quot;],
+  [type=&quot;week&quot;],
+  [type=&quot;color&quot;]
+) {
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  line-height: 18px;
+}
+.form-control:is(
+  [type=&quot;date&quot;],
+  [type=&quot;datetime-local&quot;],
+  [type=&quot;month&quot;],
+  [type=&quot;week&quot;]
+) {
+  padding-inline: var(--control-spacing, 12px);
+}
+
+.form-control::placeholder {
+  color: var(--muted-foreground);
+}
+
+.form-control[type=&quot;file&quot;] {
+  overflow: hidden;
+  cursor: var(--cursor-interaction, pointer);
+  padding: 0;
+}
+
+.form-control[type=&quot;file&quot;]::file-selector-button {
+  padding: 0 8px;
+  border: 0;
+  border-right: 1px solid var(--input);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: inherit;
+  font: inherit;
+  min-height: calc(10px + 2 * var(--control-spacing, 12px));
+  padding-inline: var(--control-spacing, 12px);
+  margin-inline-end: var(--control-spacing, 12px);
+}
+
+.form-control[type=&quot;file&quot;]:not(:disabled):hover::file-selector-button {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-control-color[type=&quot;color&quot;] {
+  width: 40px;
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding: 3px;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch {
+  border: 0;
+  border-radius: calc(var(--radius-lg) - 4px);
+  corner-shape: var(--corner-shape);
+}
+
+textarea.form-control {
+  height: auto;
+  resize: vertical;
+  min-height: 96px;
+  padding: 8px 10px;
+}
+
+.form-control:focus-visible {
+  border-color: var(--ring);
+  box-shadow: none;
+}
+.form-control:disabled {
+  color: var(--muted-foreground);
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  opacity: 1;
+}
+.form-control[aria-invalid=&quot;true&quot;] {
+  border-color: var(--red);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--red) 20%, transparent);
+}
+
+.form-control:disabled,
+.form-select:disabled {
+  cursor: not-allowed;
+}
+
+.form-select {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: fit-content;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  margin: 0;
+  /* The secondary icon role is 14px at compact density and 16px at web density. */
+  --icon-size: calc(10px + var(--control-spacing, 12px) / 2);
+  /* Settings dropdowns retain a 12px inset and a 4px text-to-chevron gap. */
+  padding: 0 calc(16px + var(--icon-size)) 0 12px;
+  outline: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background-color: var(--secondary);
+  background-image:
+    linear-gradient(
+      45deg,
+      transparent calc(50% - 0.6px),
+      var(--muted-foreground) calc(50% - 0.6px) calc(50% + 0.6px),
+      transparent calc(50% + 0.6px)
+    ),
+    linear-gradient(
+      135deg,
+      transparent calc(50% - 0.6px),
+      var(--muted-foreground) calc(50% - 0.6px) calc(50% + 0.6px),
+      transparent calc(50% + 0.6px)
+    );
+  background-position:
+    calc(100% - 12px - var(--icon-size) / 2) 50%,
+    calc(100% - 12px - var(--icon-size) * 0.18) 50%;
+  background-repeat: no-repeat;
+  background-size: calc(var(--icon-size) * 0.32) calc(var(--icon-size) * 0.32);
+  cursor: var(--cursor-interaction, default);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+}
+
+.form-select :is(option, optgroup) {
+  color: var(--popover-foreground);
+  background-color: var(--popover);
+}
+
+.form-select :is(option, optgroup):disabled {
+  color: var(--muted-foreground);
+}
+
+.form-select:not(:disabled):hover {
+  background-color: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.form-select:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+.form-select:disabled {
+  opacity: 0.4;
+}
+
+.form-check {
+  display: flex;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  align-items: center;
+  gap: 6px;
+}
+
+.form-check-input {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  margin: 0;
+  border: 1px solid var(--input);
+  color: var(--primary-foreground);
+  background-color: transparent;
+  cursor: var(--cursor-interaction, default);
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    box-shadow 150ms;
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+  corner-shape: round;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  width: calc(10px + var(--control-spacing, 12px) / 2);
+  height: calc(10px + var(--control-spacing, 12px) / 2);
+  border-color: var(--border-strong, var(--input));
+  border-radius: calc(var(--radius-sm) / 2);
+  background-color: transparent;
+  color: var(--foreground);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input:not(:disabled):not(:checked):hover {
+  background-color: var(--card);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:is(:checked, :indeterminate) {
+  border-color: var(--border-strong, var(--input));
+  background-color: color-mix(in srgb, var(--popover) 96%, transparent);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:checked::before {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-foreground);
+  content: &quot;&quot;;
+  mask: var(--checkmark-image) center / 12px 12px no-repeat;
+  background-color: var(--foreground);
+}
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:indeterminate::before {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 65%;
+  height: 6.65%;
+  margin: auto;
+  border-radius: var(--radius-full);
+  background: var(--foreground);
+  mask: none;
+  content: &quot;&quot;;
+}
+
+.form-check-input[type=&quot;radio&quot;] {
+  border-radius: var(--radius-full);
+  width: 16px;
+  height: 16px;
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--input);
+}
+
+.form-check-input[type=&quot;radio&quot;]:checked {
+  border: 0;
+  background: radial-gradient(
+    circle,
+    var(--primary-foreground) 0 3px,
+    var(--foreground) 3px
+  );
+  box-shadow: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;]:focus-visible {
+  border-color: var(--ring);
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+}
+.form-check:not(.form-switch) .form-check-input[type=&quot;radio&quot;]:disabled,
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;radio&quot;]:disabled
+  + .form-check-label {
+  opacity: 0.5;
+}
+
+.form-switch .form-check-input:disabled,
+.form-switch .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-check-label {
+  color: var(--foreground);
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-switch .form-check-input {
+  position: relative;
+  width: 32px;
+  height: 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+  box-shadow: none;
+  transition: background-color 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  border: 1px solid light-dark(var(--primary-foreground), var(--foreground));
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-sm);
+  content: &quot;&quot;;
+  transform: translate(2px, -50%);
+  transition: transform 200ms cubic-bezier(0, 0, 0.2, 1);
+  border-color: #fff;
+  background: #fff;
+}
+
+.form-switch .form-check-input:checked {
+  background: var(--blue);
+}
+
+.form-switch .form-check-input:checked::before {
+  transform: translate(14px, -50%);
+}
+
+.form-switch .form-check-input:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+  outline: none;
+}
+
+.form-range {
+  appearance: none;
+  display: block;
+  width: 100%;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  accent-color: var(--primary);
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  outline: none;
+  border-radius: var(--radius-full);
+  color: var(--foreground);
+  background: transparent;
+}
+
+.form-range::-webkit-slider-runnable-track {
+  background: var(--form-range-track, var(--border));
+  height: 2px;
+  border-radius: var(--radius-full);
+}
+
+.form-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  margin-top: -9px;
+  border-color: transparent;
+  background: currentColor;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Outline the native track and thumb, preserving the larger input hit area. */
+.form-range:focus-visible::-webkit-slider-runnable-track {
+  outline: 2px auto Highlight;
+  outline-color: -webkit-focus-ring-color;
+}
+
+.form-range::-moz-range-track {
+  background: var(--form-range-track, var(--border));
+  height: 2px;
+  border-radius: var(--radius-full);
+}
+
+.form-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  border-color: transparent;
+  background: currentColor;
+  box-shadow: var(--shadow-sm);
+}
+
+.form-range:focus-visible::-moz-range-thumb {
+  outline: 2px solid Highlight;
+  outline-offset: 2px;
+}
+
+.form-range:disabled {
+  opacity: 1;
+  cursor: default;
+}
+
+.btn:not(.btn-primary, .viz-tile):is(
+  [aria-pressed=&quot;true&quot;],
+  [aria-selected=&quot;true&quot;],
+  .is-selected
+) {
+  border-color: transparent;
+  color: var(--primary-foreground);
+  background: var(--blue);
+}
+
+.btn.viz-tile:is([aria-pressed=&quot;true&quot;], [aria-selected=&quot;true&quot;], .is-selected) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline-offset: 2px;
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.viz-carousel-controls :is(button, summary):focus-visible {
+  outline: 2px solid var(--ring) !important;
+  outline-offset: 2px !important;
+}
+
+/* Web recipes are the default, including on renderers without inline style queries. */
+@supports (border-radius: if(style(--corner-shape: round): 1px; else: 2px)) {
+  /* Match the host&#x27;s proportional text-sm scale at every text preference. */
+  .tooltip,
+  .viz-badge,
+  .btn,
+  .nav-link,
+  .form-control,
+  .form-select {
+    font-size: if(
+      style(--corner-shape: round): round(
+          nearest,
+          calc(var(--font-size-base) * 14 / 16),
+          1px
+        );
+        else: round(nearest, calc(var(--font-size-base) * 13 / 14), 1px)
+    );
+  }
+
+  .btn-sm {
+    font-size: if(
+      style(--corner-shape: round): round(
+          nearest,
+          calc(var(--font-size-base) * 12 / 16),
+          1px
+        );
+        else: round(nearest, calc(var(--font-size-base) * 12 / 14), 1px)
+    );
+  }
+
+  .btn,
+  .nav-link,
+  .form-select {
+    border-radius: if(
+      style(--corner-shape: round): var(--radius-full); else: var(--radius-lg)
+    );
+  }
+
+  .form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+    border-radius: if(
+      style(--corner-shape: round): calc(var(--radius-sm) / 2);
+        else: calc(var(--radius-lg) * 0.4)
+    );
+  }
+
+  .tooltip {
+    font-weight: if(
+      style(--corner-shape: round): 600; else: var(--font-weight-normal)
+    );
+  }
+}
+
+@media (pointer: coarse) {
+  .viz-carousel:has(&gt; .viz-carousel-controls) {
+    min-height: calc(76px + var(--viz-carousel-picker-height, 0px));
+    padding-bottom: 76px;
+  }
+
+  .btn,
+  .nav-link,
+  .viz-carousel-controls button,
+  .viz-carousel-picker &gt; summary,
+  .form-control,
+  .form-select {
+    --btn-size: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Keep small-screen WebKit from zooming when a text field receives focus. */
+  .form-control,
+  .form-select {
+    font-size: max(16px, calc(var(--font-size-base) * 14 / 16));
+    font-size: max(
+      16px,
+      round(nearest, calc(var(--font-size-base) * 14 / 16), 1px)
+    );
+  }
+  .form-control:is(
+    [type=&quot;file&quot;],
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;week&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;color&quot;]
+  ) {
+    height: 44px;
+    min-height: 44px;
+    font-size: max(16px, calc(var(--font-size-base) * 14 / 16));
+    font-size: max(
+      16px,
+      round(nearest, calc(var(--font-size-base) * 14 / 16), 1px)
+    );
+  }
+
+  .form-control[type=&quot;file&quot;]::file-selector-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .form-control-color[type=&quot;color&quot;] {
+    width: 44px;
+    height: 44px;
+  }
+
+  .form-control:is(
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;week&quot;]
+  ) {
+    min-width: 0;
+    max-width: 100%;
+    padding-block: 8px;
+  }
+
+  .form-check {
+    min-height: 44px;
+    padding-inline: 15px;
+  }
+
+  .form-check-input {
+    position: relative;
+  }
+
+  .form-check-input::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44px;
+    height: 44px;
+    content: &quot;&quot;;
+    transform: translate(-50%, -50%);
+  }
+
+  .form-check-label {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .form-range {
+    height: 44px;
+    touch-action: pan-y;
+  }
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#widget &gt; svg {
+  width: 100%;
+}
+
+/* Model-authored chart rules can otherwise stretch icons after these styles load. */
+svg.lucide {
+  display: block;
+  width: var(--icon-size) !important;
+  height: var(--icon-size) !important;
+  flex: none;
+  margin: 0 !important;
+  stroke-width: 1.6;
+}
+
+.text-warning,
+.text-destructive {
+  color: var(--destructive);
+}
+
+html&gt;body{padding:0}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;script type=&quot;application/json&quot; id=&quot;codex-visualization-widget-state&quot;&gt;__CODEX_VISUALIZATION_WIDGET_STATE__&lt;/script&gt;
+&lt;script&gt;(() =&gt; {
+  const root = document.documentElement;
+  const mediaQuery = globalThis.matchMedia(&quot;(prefers-color-scheme: dark)&quot;);
+  const apply = Reflect.apply;
+  const isArray = Array.isArray;
+  const hasOwn = Object.hasOwn;
+  const parentWindow = globalThis.parent;
+  const stringify = JSON.stringify;
+  const parse = JSON.parse;
+  const encode = TextEncoder.prototype.encode.bind(new TextEncoder());
+  const initialStateElement = document.getElementById(
+    &quot;codex-visualization-widget-state&quot;,
+  );
+  const initialGlobals = parse(initialStateElement?.textContent ?? &quot;{}&quot;);
+  initialStateElement?.remove();
+  /** @type {Record&lt;string, unknown&gt; | null} */
+  let state = initialGlobals.widgetState ?? null;
+  const statePersistence = initialGlobals.statePersistence ?? &quot;none&quot;;
+  let nextStateRequestId = 0;
+  /** @type {Map&lt;number, { resolve: () =&gt; void; reject: (error: Error) =&gt; void; timeout: ReturnType&lt;typeof globalThis.setTimeout&gt;; serializedState: string }&gt;} */
+  const pendingStateWrites = new Map();
+  const persistenceError = () =&gt;
+    Object.assign(
+      new Error(&quot;The host could not persist the widget state update&quot;),
+      {
+        code: -32000,
+        data: { code: &quot;widget_state_persistence_failed&quot;, retryable: false },
+      },
+    );
+  /**
+   * @param {object} prototype
+   * @param {string} property
+   */
+  const getPrototypeGetter = (prototype, property) =&gt; {
+    // oxlint-disable-next-line typescript/unbound-method -- invoked through captured Reflect.apply
+    const getter = Object.getOwnPropertyDescriptor(prototype, property)?.get;
+    if (getter == null) {
+      throw new Error(`Missing ${property} getter`);
+    }
+    return getter;
+  };
+  const getMessageData = getPrototypeGetter(MessageEvent.prototype, &quot;data&quot;);
+  const getMessagePorts = getPrototypeGetter(MessageEvent.prototype, &quot;ports&quot;);
+  const getMessageSource = getPrototypeGetter(MessageEvent.prototype, &quot;source&quot;);
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const addHostMessageListener = MessagePort.prototype.addEventListener;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const postHostMessage = MessagePort.prototype.postMessage;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const startHostPort = MessagePort.prototype.start;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const stopMessagePropagation = Event.prototype.stopImmediatePropagation;
+  /** @type {MessagePort | null} */
+  let hostPort = null;
+  const postToHost = (type, payload) =&gt; {
+    if (hostPort != null) {
+      apply(postHostMessage, hostPort, [{ type, ...payload }]);
+    }
+  };
+  const openExternal = ({ href }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;open-external&quot;, { href });
+    }
+  };
+  const sendFollowUpMessage = ({ context, prompt, title }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;follow-up&quot;, { context, prompt, title });
+    }
+    return Promise.resolve();
+  };
+  /**
+   * @param {Record&lt;string, unknown&gt; | ((previous: Record&lt;string, unknown&gt; | null) =&gt; Record&lt;string, unknown&gt;)} next
+   * @returns {Promise&lt;void&gt;}
+   */
+  const setWidgetState = async (next) =&gt; {
+    const nextState = typeof next === &quot;function&quot; ? next(state) : next;
+    if (
+      nextState == null ||
+      typeof nextState !== &quot;object&quot; ||
+      isArray(nextState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const inputState = stringify(
+      nextState,
+      (_key, /** @type {unknown} */ value) =&gt; {
+        if (
+          typeof value === &quot;undefined&quot; ||
+          typeof value === &quot;function&quot; ||
+          typeof value === &quot;symbol&quot; ||
+          (typeof value === &quot;number&quot; &amp;&amp; !Number.isFinite(value))
+        ) {
+          throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+        }
+        return value;
+      },
+    );
+    const parsedState = parse(inputState);
+    if (
+      parsedState == null ||
+      typeof parsedState !== &quot;object&quot; ||
+      isArray(parsedState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const storedState = {
+      modelContent: null,
+      privateContent: null,
+      ...parsedState,
+    };
+    const serializedState = stringify(storedState);
+    if (encode(serializedState).length &gt; 16 * 1024) {
+      throw new TypeError(
+        &quot;Widget state must be a JSON object of at most 16 KiB&quot;,
+      );
+    }
+    if (
+      hasOwn(storedState, &quot;imageIds&quot;) &amp;&amp;
+      (!isArray(storedState.imageIds) ||
+        storedState.imageIds.some(
+          (/** @type {unknown} */ id) =&gt; typeof id !== &quot;string&quot;,
+        ))
+    ) {
+      throw new TypeError(&quot;Widget state imageIds must be an array of strings&quot;);
+    }
+    if (storedState.imageIds?.length &gt; 0) {
+      throw Object.assign(
+        new TypeError(&quot;Visualization state does not support image attachments&quot;),
+        { code: -32602, data: { code: &quot;images_unsupported&quot; } },
+      );
+    }
+    state = storedState;
+    globalThis.openai.widgetState = state;
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: { widgetState: state } },
+      }),
+    );
+    if (statePersistence === &quot;none&quot;) {
+      throw persistenceError();
+    }
+    const id = ++nextStateRequestId;
+    return new Promise((resolve, reject) =&gt; {
+      const timeout = globalThis.setTimeout(() =&gt; {
+        pendingStateWrites.delete(id);
+        reject(persistenceError());
+      }, 30_000);
+      pendingStateWrites.set(id, { resolve, reject, timeout, serializedState });
+      postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+    });
+  };
+  const mockElement = document.getElementById(&quot;codex-connector-mocks&quot;);
+  const connectorGlobals = {};
+  if (mockElement != null) {
+    const values = new Map(Object.entries(parse(mockElement.textContent)));
+    mockElement.remove();
+    connectorGlobals.visualizationData = {
+      updates: Array.from(values, ([name, value]) =&gt; ({
+        name,
+        revision: 1,
+        state: &quot;ready&quot;,
+        value: { type: &quot;json&quot;, value },
+      })),
+    };
+    connectorGlobals.visualization = {
+      /** @param {string} name @param {(value: unknown) =&gt; void} callback */
+      onData(name, callback) {
+        if (typeof callback !== &quot;function&quot;) {
+          throw new TypeError(&quot;onData requires a callback&quot;);
+        }
+        try {
+          callback(values.get(name));
+        } catch (error) {
+          // oxlint-disable-next-line no-console -- Keep authored callback failures local.
+          console.error(&quot;Live visualization data callback failed&quot;, error);
+        }
+        // A static preview delivers the current fixture once per subscription.
+        return () =&gt; {};
+      },
+    };
+  }
+  const syncTheme = () =&gt; {
+    const theme = mediaQuery.matches ? &quot;dark&quot; : &quot;light&quot;;
+    root.dataset.theme = theme;
+    globalThis.openai = {
+      ...globalThis.openai,
+      ...connectorGlobals,
+      openExternal,
+      sendFollowUpMessage,
+      setWidgetState,
+      theme,
+      visualizationStyleVariables: {},
+      visualizationTheme: theme,
+      widgetState: state,
+      statePersistence,
+      stateModelContext: &quot;none&quot;,
+    };
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: globalThis.openai },
+      }),
+    );
+  };
+  const sendHeight = () =&gt; {
+    postToHost(&quot;height&quot;, {
+      height: Math.ceil(
+        Math.max(
+          document.body.scrollHeight,
+          document.body.getBoundingClientRect().height,
+        ),
+      ),
+    });
+  };
+
+  globalThis.addEventListener(
+    &quot;message&quot;,
+    (event) =&gt; {
+      const data = apply(getMessageData, event, []);
+      const ports = apply(getMessagePorts, event, []);
+      const source = apply(getMessageSource, event, []);
+      if (
+        hostPort != null ||
+        source !== parentWindow ||
+        typeof data !== &quot;object&quot; ||
+        data?.type !== &quot;codex-visualization-initialize&quot; ||
+        !isArray(ports) ||
+        ports.length !== 1
+      ) {
+        return;
+      }
+      apply(stopMessagePropagation, event, []);
+      const nextHostPort = ports[0];
+      try {
+        apply(addHostMessageListener, nextHostPort, [
+          &quot;message&quot;,
+          (event) =&gt; {
+            const data = apply(getMessageData, event, []);
+            if (typeof data === &quot;object&quot; &amp;&amp; data?.type === &quot;measure&quot;) {
+              sendHeight();
+            } else if (
+              typeof data === &quot;object&quot; &amp;&amp;
+              data?.type === &quot;widget-state-result&quot;
+            ) {
+              /** @type {unknown} */
+              const id = data.id;
+              if (typeof id !== &quot;number&quot;) {
+                return;
+              }
+              const pending = pendingStateWrites.get(id);
+              if (pending != null) {
+                pendingStateWrites.delete(id);
+                globalThis.clearTimeout(pending.timeout);
+                if (data.ok === true) {
+                  pending.resolve();
+                } else {
+                  pending.reject(persistenceError());
+                }
+              }
+            }
+          },
+        ]);
+        apply(startHostPort, nextHostPort, []);
+      } catch {
+        return;
+      }
+      hostPort = nextHostPort;
+      for (const [id, { serializedState }] of pendingStateWrites) {
+        postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+      }
+      sendHeight();
+    },
+    { capture: true },
+  );
+  document.currentScript?.remove();
+  mediaQuery.addEventListener(&quot;change&quot;, syncTheme);
+  globalThis.addEventListener(&quot;click&quot;, (event) =&gt; {
+    if (event.defaultPrevented) {
+      return;
+    }
+    let element = null;
+    if (event.target instanceof globalThis.Element) {
+      element = event.target;
+    } else if (event.target instanceof globalThis.Node) {
+      element = event.target.parentElement;
+    }
+    const link = element?.closest(&quot;a[href]&quot;);
+    const href = link?.getAttribute(&quot;href&quot;);
+    if (href == null) {
+      return;
+    }
+    if (href.startsWith(&quot;#&quot;)) {
+      let id;
+      try {
+        id = decodeURIComponent(href.slice(1));
+      } catch {
+        return;
+      }
+      const target = id.length === 0 ? root : document.getElementById(id);
+      if (
+        target == null ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      event.preventDefault();
+      postToHost(&quot;scroll-to&quot;, {
+        top: target.getBoundingClientRect().top + globalThis.scrollY,
+      });
+      return;
+    }
+    event.preventDefault();
+    openExternal({ href });
+  });
+  new ResizeObserver(sendHeight).observe(document.body);
+  syncTheme();
+})();
+&lt;/script&gt;
+&lt;div id=&quot;klimatologie-panorama&quot; lang=&quot;cs&quot;&gt;
+  &lt;div class=&quot;kp-page&quot;&gt;
+    &lt;header class=&quot;kp-header&quot;&gt;
+      &lt;a class=&quot;kp-brand&quot; href=&quot;https://klimatologie.eu/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
+        &lt;span aria-hidden=&quot;true&quot;&gt;K&lt;/span&gt;Klimatologie.eu
+      &lt;/a&gt;
+      &lt;nav aria-label=&quot;Hlavní navigace&quot;&gt;
+        &lt;a href=&quot;https://klimatologie.eu/pozorovani&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Pozorování&lt;/a&gt;
+        &lt;a href=&quot;https://klimatologie.eu/metody&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Metody&lt;/a&gt;
+        &lt;a href=&quot;https://klimatologie.eu/mechanismy&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Mechanismy&lt;/a&gt;
+        &lt;a href=&quot;https://klimatologie.eu/projekce&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Projekce&lt;/a&gt;
+        &lt;a href=&quot;https://klimatologie.eu/zdroje&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Zdroje&lt;/a&gt;
+      &lt;/nav&gt;
+    &lt;/header&gt;
+
+    &lt;section class=&quot;kp-hero&quot; aria-labelledby=&quot;kp-heading&quot;&gt;
+      &lt;div class=&quot;kp-intro&quot;&gt;
+        &lt;h1 id=&quot;kp-heading&quot;&gt;Klima, které můžete zkoumat sami.&lt;/h1&gt;
+        &lt;div class=&quot;kp-intro-side&quot;&gt;
+          &lt;p&gt;Co se mění ve vzduchu, na souši a v oceánu? Každé pozorování můžete sledovat až k původním měřením.&lt;/p&gt;
+          &lt;label for=&quot;kp-map-select&quot;&gt;Zobrazit v krajině&lt;/label&gt;
+          &lt;select id=&quot;kp-map-select&quot; aria-controls=&quot;kp-detail&quot;&gt;&lt;/select&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;kp-overview&quot; aria-label=&quot;Schéma pozorování klimatického systému&quot;&gt;
+        &lt;figure class=&quot;kp-figure&quot;&gt;
+        &lt;div class=&quot;kp-stage&quot;&gt;
+        &lt;svg class=&quot;kp-scene&quot; viewBox=&quot;0 0 960 342&quot; role=&quot;img&quot; aria-labelledby=&quot;kp-scene-title kp-scene-desc&quot;&gt;
+          &lt;title id=&quot;kp-scene-title&quot;&gt;Řez klimatickým systémem&lt;/title&gt;
+          &lt;desc id=&quot;kp-scene-desc&quot;&gt;Řez krajinou od ledovce přes pevninu k moři. Pět popisků ukazuje měření záření, atmosféry, ledu, živé přírody a oceánu. Vybrané pozorování je v krajině označené kroužkem.&lt;/desc&gt;
+          &lt;defs&gt;
+            &lt;linearGradient id=&quot;kp-sky&quot; x2=&quot;0&quot; y2=&quot;1&quot;&gt;
+              &lt;stop offset=&quot;0&quot; stop-color=&quot;var(--scene-sky-top)&quot; /&gt;
+              &lt;stop offset=&quot;1&quot; stop-color=&quot;var(--scene-sky-bottom)&quot; /&gt;
+            &lt;/linearGradient&gt;
+            &lt;linearGradient id=&quot;kp-water&quot; x2=&quot;0&quot; y2=&quot;1&quot;&gt;
+              &lt;stop offset=&quot;0&quot; stop-color=&quot;var(--scene-water-top)&quot; /&gt;
+              &lt;stop offset=&quot;.45&quot; stop-color=&quot;#267581&quot; /&gt;
+              &lt;stop offset=&quot;1&quot; stop-color=&quot;#113f4b&quot; /&gt;
+            &lt;/linearGradient&gt;
+            &lt;linearGradient id=&quot;kp-rock&quot; x2=&quot;0&quot; y2=&quot;1&quot;&gt;
+              &lt;stop offset=&quot;0&quot; stop-color=&quot;var(--scene-rock-top)&quot; /&gt;
+              &lt;stop offset=&quot;1&quot; stop-color=&quot;var(--scene-rock-bottom)&quot; /&gt;
+            &lt;/linearGradient&gt;
+            &lt;radialGradient id=&quot;kp-halo&quot;&gt;
+              &lt;stop offset=&quot;0&quot; stop-color=&quot;#f4c86e&quot; stop-opacity=&quot;.82&quot; /&gt;
+              &lt;stop offset=&quot;1&quot; stop-color=&quot;#f4c86e&quot; stop-opacity=&quot;0&quot; /&gt;
+            &lt;/radialGradient&gt;
+            &lt;clipPath id=&quot;kp-land-clip&quot;&gt;
+              &lt;path d=&quot;M0 188L63 167 130 121 168 141 240 69 277 103 306 124 336 114 389 167 425 167 478 192 522 188 572 209 623 215 652 229 683 250 727 268 792 278 856 287 960 298V342H0Z&quot;/&gt;
+            &lt;/clipPath&gt;
+            &lt;clipPath id=&quot;kp-ocean-clip&quot;&gt;
+              &lt;path d=&quot;M615 214H960V299L856 287 792 278 727 268 683 250 652 229 623 215Z&quot;/&gt;
+            &lt;/clipPath&gt;
+          &lt;/defs&gt;
+
+          &lt;path fill=&quot;url(#kp-sky)&quot; d=&quot;M0 0H960V342H0Z&quot;/&gt;
+          &lt;circle cx=&quot;155&quot; cy=&quot;59&quot; r=&quot;96&quot; fill=&quot;url(#kp-halo)&quot;/&gt;
+          &lt;circle cx=&quot;155&quot; cy=&quot;59&quot; r=&quot;33&quot; fill=&quot;#ffe2a2&quot;/&gt;
+          &lt;circle cx=&quot;155&quot; cy=&quot;59&quot; r=&quot;42&quot; fill=&quot;none&quot; stroke=&quot;#f0c97a&quot; stroke-opacity=&quot;.72&quot; /&gt;
+          &lt;path d=&quot;M155 8v-8M113 24l-9-8M101 59H85m27 36-8 8m94-79 9-8m2 44h16&quot; fill=&quot;none&quot; stroke=&quot;#f5d593&quot; stroke-width=&quot;1.7&quot; opacity=&quot;.9&quot;/&gt;
+
+          &lt;g fill=&quot;none&quot; stroke=&quot;var(--scene-air-line)&quot;&gt;
+            &lt;path d=&quot;M0 113Q432-52 960 91&quot; opacity=&quot;.58&quot;/&gt;
+            &lt;path d=&quot;M0 132Q460-18 960 106&quot; opacity=&quot;.46&quot;/&gt;
+            &lt;path d=&quot;M52 141Q470 28 914 125&quot; stroke-dasharray=&quot;5 6&quot; opacity=&quot;.56&quot;/&gt;
+            &lt;path d=&quot;M586 106q72-19 155-5m-122 15q103-19 198 4m-51 14q46 0 100 12&quot; stroke-linecap=&quot;round&quot; opacity=&quot;.57&quot;/&gt;
+          &lt;/g&gt;
+          &lt;g fill=&quot;var(--scene-cloud)&quot;&gt;
+            &lt;path d=&quot;M263 69c8-9 24-11 34-6 6-12 22-18 36-14 10 3 18 8 21 16 15-2 28 1 41 9H254c3-2 5-4 9-5Z&quot; opacity=&quot;.9&quot;/&gt;
+            &lt;path d=&quot;M411 119c8-8 17-10 28-8 7-13 16-18 30-16 11 2 19 8 22 16 12-3 25 1 34 8Z&quot; opacity=&quot;.77&quot;/&gt;
+            &lt;path d=&quot;M752 139c16-8 31-9 47-6 8-10 28-14 39-11 10 3 14 8 17 14 18-2 32 0 46 8H739Z&quot; opacity=&quot;.55&quot;/&gt;
+            &lt;path d=&quot;M738 179q15-9 34-7 14-9 36-4 19-4 40 4 22-1 35 6l-145 1Z&quot; opacity=&quot;.45&quot;/&gt;
+            &lt;path d=&quot;M754 177q39-8 94-5&quot; fill=&quot;none&quot; stroke=&quot;var(--scene-cloud)&quot; stroke-width=&quot;2.1&quot; stroke-linecap=&quot;round&quot;/&gt;
+          &lt;/g&gt;
+          &lt;g fill=&quot;none&quot; stroke=&quot;var(--scene-rain)&quot; stroke-linecap=&quot;round&quot; opacity=&quot;.75&quot;&gt;
+            &lt;path d=&quot;M435 129l-7 18m23-17-7 18m23-18-7 18m23-17-7 18m23-20-6 15&quot;/&gt;
+            &lt;path d=&quot;M447 154l-6 15m26-14-6 15m21-15-4 11&quot;/&gt;
+          &lt;/g&gt;
+
+          &lt;path d=&quot;M0 168l54-19 55 13 44-40 50 21 57-33 62 46 48-18 32 16 42-11 58 38 51-9 83 23 60-8 66 23H0Z&quot; fill=&quot;var(--scene-distant)&quot;/&gt;
+          &lt;path d=&quot;M0 188L63 167 130 121 168 141 240 69 277 103 306 124 336 114 389 167 425 167 478 192 522 188 572 209 623 215 652 229 683 250 727 268 792 278 856 287 960 298V342H0Z&quot; fill=&quot;url(#kp-rock)&quot;/&gt;
+          &lt;g clip-path=&quot;url(#kp-land-clip)&quot; fill=&quot;none&quot; stroke=&quot;var(--scene-strata)&quot;&gt;
+            &lt;path d=&quot;M-10 244c95-41 170-34 233-9 58 23 108 4 154-3 108-15 153 24 221 35 62 10 118 30 188 40 59 9 106 7 190 24&quot; opacity=&quot;.57&quot;/&gt;
+            &lt;path d=&quot;M-10 264c93-38 165-35 235-11 70 24 111 3 166-2 102-9 162 25 219 39 82 23 121 30 199 43l175 18&quot; opacity=&quot;.42&quot;/&gt;
+            &lt;path d=&quot;M-10 288c81-37 171-37 240-14 62 21 127 12 174 6 75-9 121 18 203 38 35 8 99 17 178 27&quot; opacity=&quot;.28&quot;/&gt;
+            &lt;path d=&quot;M0 322c93-44 165-45 249-24 46 12 100 14 161 7 67-8 131 14 228 36&quot; opacity=&quot;.24&quot;/&gt;
+          &lt;/g&gt;
+
+          &lt;path d=&quot;M62 167l68-46 39 20 71-72 37 34 29 21 30-10 53 53 36 0 53 25 44-4 50 21 51 6-30 11-42-4-66-11-51 7-73-12-51 4-76-16-52 2-60 4L0 221v-32Z&quot; fill=&quot;var(--scene-grass)&quot;/&gt;
+          &lt;path d=&quot;M130 121l38 20 72-72 37 34 29 21 30-10 46 47-38-17-25 8-36-16-21 31-48-20-20 23-54 15-8-9 56-41-18-1-18 7-16-13-20 9Z&quot; fill=&quot;var(--scene-mountain)&quot;/&gt;
+          &lt;path d=&quot;m169 141 71-72 37 34 29 21 30-10 30 29-25-9-25 9-39-11-17 9-34-28-19 20-12-1-18 13-15-3Z&quot; fill=&quot;#e9f6f3&quot;/&gt;
+          &lt;path d=&quot;m240 74 16 56 22 19 7 13-21-6-14-18-27-18Z&quot; fill=&quot;#a8d8df&quot;/&gt;
+          &lt;path d=&quot;m242 136 23 9 19 15 36 12 26 14&quot; fill=&quot;none&quot; stroke=&quot;#bde3e7&quot; stroke-width=&quot;3&quot; stroke-linecap=&quot;round&quot;/&gt;
+          &lt;path d=&quot;M352 185c22 0 31-11 53-3 18 6 30 10 56 8s38 17 69 13c26-3 42 11 70 11l29 4&quot; fill=&quot;none&quot; stroke=&quot;var(--scene-river)&quot; stroke-width=&quot;4.5&quot; stroke-linecap=&quot;round&quot;/&gt;
+
+          &lt;g fill=&quot;var(--scene-trees)&quot;&gt;
+            &lt;path d=&quot;m387 180 6-15 6 15h-5v4h-2v-4Zm16 0 5-13 5 13h-4v4h-2v-4Zm-65-3 5-12 5 12h-4v4h-2v-4Z&quot;/&gt;
+            &lt;path d=&quot;M502 188c0-10 13-13 17-6 4-1 8 3 8 6h-11v6h-3v-6Zm39 11c0-7 8-10 12-5 3-2 7 1 7 5h-8v5h-2v-5Z&quot;/&gt;
+          &lt;/g&gt;
+
+          &lt;path d=&quot;M883 214q20-9 37-12 17-5 40-6v18Z&quot; fill=&quot;#dbece8&quot;/&gt;
+          &lt;path d=&quot;M615 214H960V299L856 287 792 278 727 268 683 250 652 229 623 215Z&quot; fill=&quot;url(#kp-water)&quot;/&gt;
+          &lt;g clip-path=&quot;url(#kp-ocean-clip)&quot; fill=&quot;none&quot; stroke=&quot;#aad8d9&quot; stroke-linecap=&quot;round&quot; opacity=&quot;.48&quot;&gt;
+            &lt;path d=&quot;M618 229q115 19 176 5t206 0m-306 17q62 13 153-2t158 7m-259 14q70 7 136 0t120 8m-205 11q68-1 109 6t99 0&quot;/&gt;
+            &lt;path d=&quot;M751 222q69 10 97 4t103 1&quot; stroke-dasharray=&quot;4 5&quot;/&gt;
+          &lt;/g&gt;
+          &lt;path d=&quot;M620 214H960&quot; fill=&quot;none&quot; stroke=&quot;#d4f3eb&quot; stroke-width=&quot;1.7&quot;/&gt;
+          &lt;path d=&quot;m847 213 21-10 16 2 16-12 13 10 12-2 18 12Z&quot; fill=&quot;#e9f6f3&quot;/&gt;
+          &lt;path d=&quot;m847 213 13 7 40 5 27-4 16-8Z&quot; fill=&quot;#a1d3db&quot; fill-opacity=&quot;.84&quot;/&gt;
+          &lt;path d=&quot;M922 232h18m-6 8h18m-133-8h20&quot; fill=&quot;none&quot; stroke=&quot;#c7e9e4&quot; opacity=&quot;.62&quot;/&gt;
+          &lt;path d=&quot;m699 214 12-3 15 1 11 2-17 2Z&quot; fill=&quot;#e1efed&quot;/&gt;
+
+          &lt;g class=&quot;kp-leaders&quot; fill=&quot;none&quot; stroke=&quot;var(--scene-guides)&quot; stroke-width=&quot;1.5&quot; opacity=&quot;.9&quot;&gt;
+            &lt;path data-leader=&quot;radiation&quot; d=&quot;M328 66l27-19h27&quot;/&gt;
+            &lt;path data-leader=&quot;air&quot; d=&quot;M602 178l67-113h39&quot;/&gt;
+            &lt;path data-leader=&quot;ice&quot; d=&quot;M228 121l-58 94v23&quot;/&gt;
+            &lt;path data-leader=&quot;land&quot; d=&quot;M514 184l-30 47v18&quot;/&gt;
+            &lt;path data-leader=&quot;ocean&quot; d=&quot;M800 214v44&quot;/&gt;
+          &lt;/g&gt;
+          &lt;g class=&quot;kp-pin&quot; data-zone=&quot;radiation&quot; transform=&quot;translate(328 66)&quot;&gt;&lt;circle r=&quot;11&quot;/&gt;&lt;circle r=&quot;3.8&quot;/&gt;&lt;/g&gt;
+          &lt;g class=&quot;kp-pin&quot; data-zone=&quot;air&quot; transform=&quot;translate(602 178)&quot;&gt;&lt;circle r=&quot;11&quot;/&gt;&lt;circle r=&quot;3.8&quot;/&gt;&lt;/g&gt;
+          &lt;g class=&quot;kp-pin&quot; data-zone=&quot;ice&quot; transform=&quot;translate(228 121)&quot;&gt;&lt;circle r=&quot;11&quot;/&gt;&lt;circle r=&quot;3.8&quot;/&gt;&lt;/g&gt;
+          &lt;g class=&quot;kp-pin&quot; data-zone=&quot;land&quot; transform=&quot;translate(514 184)&quot;&gt;&lt;circle r=&quot;11&quot;/&gt;&lt;circle r=&quot;3.8&quot;/&gt;&lt;/g&gt;
+          &lt;g class=&quot;kp-pin&quot; data-zone=&quot;ocean&quot; transform=&quot;translate(800 214)&quot;&gt;&lt;circle r=&quot;11&quot;/&gt;&lt;circle r=&quot;3.8&quot;/&gt;&lt;/g&gt;
+          &lt;g class=&quot;kp-pin&quot; id=&quot;kp-selected-marker&quot; data-selected=&quot;true&quot; visibility=&quot;hidden&quot;&gt;&lt;circle r=&quot;12&quot;/&gt;&lt;circle r=&quot;3.8&quot;/&gt;&lt;/g&gt;
+        &lt;/svg&gt;
+        &lt;div class=&quot;kp-labels&quot; aria-label=&quot;Pět pozorování v krajině&quot;&gt;
+          &lt;button type=&quot;button&quot; class=&quot;kp-label kp-cloud-label&quot; data-jump=&quot;oblaka-a-radiacni-bilance&quot;&gt;&lt;span&gt;Oblaka a energie Země&lt;/span&gt;&lt;strong&gt;−17,9 W/m²&lt;/strong&gt;&lt;small&gt;Převážil odraz slunečního světla&lt;br&gt;červenec 2005 – červen 2015&lt;/small&gt;&lt;/button&gt;
+          &lt;button type=&quot;button&quot; class=&quot;kp-label kp-air-label&quot; data-jump=&quot;gmst&quot;&gt;&lt;span&gt;Teplota u povrchu Země&lt;/span&gt;&lt;strong&gt;+1,09 °C&lt;/strong&gt;&lt;small&gt;Průměr let 2011–2020&lt;br&gt;oproti letům 1850–1900&lt;/small&gt;&lt;/button&gt;
+          &lt;button type=&quot;button&quot; class=&quot;kp-label kp-ice-label&quot; data-jump=&quot;ustup-ledovcu&quot;&gt;&lt;span&gt;Horské ledovce světa&lt;/span&gt;&lt;strong&gt;−273 miliard tun&lt;/strong&gt;&lt;small&gt;Průměrný roční úbytek, 2000–2023&lt;/small&gt;&lt;/button&gt;
+          &lt;button type=&quot;button&quot; class=&quot;kp-label kp-land-label&quot; data-jump=&quot;fenologicke-posuny&quot;&gt;&lt;span&gt;Jaro a léto v evropské přírodě&lt;/span&gt;&lt;strong&gt;O 2,5 dne dříve&lt;/strong&gt;&lt;small&gt;Za desetiletí, 1971–2000&lt;/small&gt;&lt;/button&gt;
+          &lt;button type=&quot;button&quot; class=&quot;kp-label kp-ocean-label&quot; data-jump=&quot;gmsl&quot;&gt;&lt;span&gt;Světový oceán&lt;/span&gt;&lt;strong&gt;+11,1 cm&lt;/strong&gt;&lt;small&gt;Vzestup hladiny, 1993–2023&lt;/small&gt;&lt;/button&gt;
+        &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;figcaption class=&quot;kp-connections&quot;&gt;
+          &lt;div&gt;
+            &lt;h2&gt;&lt;a href=&quot;https://klimatologie.eu/mechanismy/bilance-globalni-hladiny-more/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Proč stoupá hladina moře?&lt;span aria-hidden=&quot;true&quot;&gt; ↗&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+            &lt;p&gt;Mořská voda při ohřevu zvětšuje objem. Tání ledovců na pevnině přidává do oceánu další vodu. Oba příspěvky lze vyčíslit zvlášť.&lt;/p&gt;
+          &lt;/div&gt;
+          &lt;div&gt;
+            &lt;h2&gt;&lt;a href=&quot;https://klimatologie.eu/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Co spojuje vzduch s pH moře?&lt;span aria-hidden=&quot;true&quot;&gt; ↗&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+            &lt;p&gt;Část CO₂ ze vzduchu se rozpouští v oceánu. Následné chemické reakce zvyšují množství vodíkových iontů ve vodě a její pH klesá.&lt;/p&gt;
+          &lt;/div&gt;
+          &lt;div&gt;
+            &lt;h2&gt;&lt;a href=&quot;https://klimatologie.eu/mechanismy/termodynamika-a-dynamika-srazek/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Co živí prudký déšť?&lt;span aria-hidden=&quot;true&quot;&gt; ↗&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+            &lt;p&gt;Teplejší vzduch může před nasycením obsahovat více vodní páry. Pro vydatný déšť záleží také na tom, kolik vlhkého vzduchu do bouřky přitéká a stoupá.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/figcaption&gt;
+        &lt;/figure&gt;
+        &lt;div id=&quot;kp-figure-detail&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;section class=&quot;kp-directory&quot; aria-labelledby=&quot;kp-directory-heading&quot;&gt;
+        &lt;h2 id=&quot;kp-directory-heading&quot;&gt;Co ukazují měření&lt;/h2&gt;
+        &lt;div class=&quot;kp-upper&quot;&gt;
+          &lt;section class=&quot;kp-region kp-radiation&quot; aria-labelledby=&quot;kp-radiation-heading&quot;&gt;
+            &lt;h3 id=&quot;kp-radiation-heading&quot;&gt;Záření a oblaka&lt;/h3&gt;
+            &lt;div class=&quot;kp-topics&quot;&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;slunecni-zareni&quot;&gt;Sluneční záření&lt;/button&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;oblaka-a-radiacni-bilance&quot;&gt;Účinek oblaků&lt;/button&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;stopy-v-oblacich&quot;&gt;Stopy lodí v oblacích&lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/section&gt;
+          &lt;section class=&quot;kp-region kp-air&quot; aria-labelledby=&quot;kp-air-heading&quot;&gt;
+            &lt;h3 id=&quot;kp-air-heading&quot;&gt;Atmosféra&lt;/h3&gt;
+            &lt;div class=&quot;kp-topics&quot;&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;gmst&quot;&gt;Teplota u povrchu&lt;/button&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;stratosfericke-ochlazovani&quot;&gt;Teplota stratosféry&lt;/button&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;atmosfericka-koncentrace-co2&quot;&gt;CO₂ ve vzduchu&lt;/button&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;narust-vlhkosti&quot;&gt;Vlhkost vzduchu&lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/section&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;kp-lower&quot;&gt;
+          &lt;section class=&quot;kp-region kp-ice&quot; aria-labelledby=&quot;kp-ice-heading&quot;&gt;
+            &lt;h3 id=&quot;kp-ice-heading&quot;&gt;Led a sníh&lt;/h3&gt;
+            &lt;div class=&quot;kp-topics&quot;&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;ustup-ledovcu&quot;&gt;Horské ledovce&lt;/button&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;nestabilita-prikrovu&quot;&gt;Ledové příkrovy&lt;/button&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;ubytek-arktickeho-ledu&quot;&gt;Arktický mořský led&lt;/button&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;snehova-pokryvka-a-permafrost&quot;&gt;Sníh a permafrost&lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/section&gt;
+          &lt;section class=&quot;kp-region kp-land&quot; aria-labelledby=&quot;kp-land-heading&quot;&gt;
+            &lt;h3 id=&quot;kp-land-heading&quot;&gt;Počasí a živá příroda&lt;/h3&gt;
+            &lt;div class=&quot;kp-topics&quot;&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;srazky-a-privalove-srazky&quot;&gt;Srážky a přívaly&lt;/button&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;vlny-veder&quot;&gt;Vlny veder&lt;/button&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;fenologicke-posuny&quot;&gt;Rytmus živé přírody&lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/section&gt;
+          &lt;section class=&quot;kp-region kp-ocean&quot; aria-labelledby=&quot;kp-ocean-heading&quot;&gt;
+            &lt;h3 id=&quot;kp-ocean-heading&quot;&gt;Oceán&lt;/h3&gt;
+            &lt;div class=&quot;kp-topics&quot;&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;gmsl&quot;&gt;Hladina moře&lt;/button&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;tepelny-obsah-oceanu&quot;&gt;Teplo v oceánu&lt;/button&gt;
+              &lt;button type=&quot;button&quot; data-topic=&quot;acidifikace-oceanu&quot;&gt;Okyselování oceánu&lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/section&gt;
+        &lt;/div&gt;
+      &lt;/section&gt;
+
+      &lt;section class=&quot;kp-detail&quot; id=&quot;kp-detail&quot; aria-labelledby=&quot;kp-topic-title&quot;&gt;
+        &lt;h2 id=&quot;kp-topic-title&quot;&gt;&lt;/h2&gt;
+        &lt;p class=&quot;kp-finding&quot; id=&quot;kp-topic-description&quot;&gt;&lt;/p&gt;
+        &lt;div class=&quot;kp-detail-body&quot;&gt;
+          &lt;div&gt;&lt;h3&gt;Jak to víme&lt;/h3&gt;&lt;p id=&quot;kp-method&quot;&gt;&lt;/p&gt;&lt;/div&gt;
+          &lt;div&gt;&lt;h3&gt;Jak výsledek číst&lt;/h3&gt;&lt;p id=&quot;kp-limit&quot;&gt;&lt;/p&gt;&lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;kp-detail-links&quot;&gt;
+          &lt;a class=&quot;kp-read&quot; id=&quot;kp-read&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Otevřít pozorování &lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;&lt;/a&gt;
+          &lt;a id=&quot;kp-source&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;&lt;/a&gt;
+          &lt;a id=&quot;kp-extra-source&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; hidden&gt;&lt;/a&gt;
+          &lt;a id=&quot;kp-explain&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;&lt;/a&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;kp-compare&quot; id=&quot;kp-compare&quot; hidden&gt;&lt;span&gt;Porovnat pozorování&lt;/span&gt;&lt;div id=&quot;kp-compare-links&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;/section&gt;
+      &lt;span class=&quot;kp-sr&quot; id=&quot;kp-status&quot; role=&quot;status&quot; aria-live=&quot;polite&quot;&gt;&lt;/span&gt;
+    &lt;/section&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;style&gt;
+  #klimatologie-panorama {
+    color-scheme: light dark;
+    container-type: inline-size;
+    --kp-paper: light-dark(#f6f6f1, #172829);
+    --kp-ink: light-dark(#153235, #eeeeda);
+    --kp-muted: light-dark(#416266, #b8ccce);
+    --kp-sea: light-dark(#1d5d58, #9cd2c2);
+    --kp-line: light-dark(#c9d5ce, #486364);
+    --kp-active: light-dark(#1d5d58, #a2d6c4);
+    --kp-active-text: light-dark(#fff, #123634);
+    --kp-chip: light-dark(#fffdfa, #223738);
+    --kp-detail: light-dark(#eaf1e9, #213a39);
+    --scene-sky-top: light-dark(#bcdbdb, #365c62);
+    --scene-sky-bottom: light-dark(#e7ece0, #7b9991);
+    --scene-air-line: light-dark(#668e8d, #acd1ca);
+    --scene-cloud: light-dark(#fefff5, #d9e8e0);
+    --scene-rain: light-dark(#247888, #17484e);
+    --scene-distant: light-dark(#acc3b1, #688b83);
+    --scene-rock-top: light-dark(#8a765e, #736854);
+    --scene-rock-bottom: light-dark(#4e5548, #38443e);
+    --scene-strata: light-dark(#d8c5a2, #c5b59c);
+    --scene-grass: light-dark(#7e955f, #526d53);
+    --scene-mountain: light-dark(#758d80, #6f978b);
+    --scene-river: light-dark(#aedce0, #c1e6e5);
+    --scene-trees: light-dark(#315e47, #223e36);
+    --scene-water-top: light-dark(#4c9da2, #33858e);
+    --scene-guides: light-dark(#446867, #dce9db);
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--kp-ink);
+  }
+  #klimatologie-panorama * { box-sizing: border-box; }
+  #klimatologie-panorama .kp-page { background: var(--kp-paper); }
+  #klimatologie-panorama .kp-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px 24px;
+    padding: 15px clamp(18px, 4cqi, 44px);
+    border-bottom: 1px solid var(--kp-line);
+  }
+  #klimatologie-panorama .kp-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--kp-ink);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  #klimatologie-panorama .kp-brand span {
+    display: grid;
+    width: 28px;
+    height: 28px;
+    place-items: center;
+    color: var(--kp-sea);
+    border: 1px solid var(--kp-sea);
+    font: 1.1rem Georgia, serif;
+  }
+  #klimatologie-panorama nav {
+    display: flex;
+    gap: 7px 15px;
+    flex-wrap: wrap;
+  }
+  #klimatologie-panorama nav a {
+    color: var(--kp-muted);
+    font-size: .79rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  #klimatologie-panorama a:hover { text-decoration: underline; }
+  #klimatologie-panorama .kp-hero { padding: clamp(23px, 4.2cqi, 44px) clamp(18px, 4cqi, 44px); }
+  #klimatologie-panorama .kp-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(12rem, 17rem);
+    align-items: end;
+    gap: 10px 28px;
+    margin-bottom: clamp(20px, 3cqi, 28px);
+  }
+  #klimatologie-panorama h1 {
+    max-width: 23ch;
+    margin: 0;
+    color: var(--kp-ink);
+    font: 500 clamp(2.12rem, 5.7cqi, 4.1rem)/1.01 Georgia, &quot;Times New Roman&quot;, serif;
+    letter-spacing: -.045em;
+    text-wrap: balance;
+  }
+  #klimatologie-panorama .kp-intro p {
+    max-width: 34ch;
+    margin: 0 0 2px;
+    color: var(--kp-muted);
+    font-size: .95rem;
+    line-height: 1.46;
+  }
+  #klimatologie-panorama .kp-intro-side { display: grid; justify-items: start; gap: 4px; }
+  #klimatologie-panorama .kp-intro-side label { margin-top: 5px; color: var(--kp-sea); font: 700 .76rem/1.3 Arial, sans-serif; }
+  #klimatologie-panorama .kp-intro-side select {
+    width: 100%; max-width: 22rem; min-height: 34px;
+    padding: 5px 8px; border: 1px solid var(--kp-line); border-radius: 4px;
+    background: var(--kp-chip); color: var(--kp-ink); font: 400 .86rem/1.35 Arial, sans-serif;
+  }
+  #klimatologie-panorama .kp-overview {
+    overflow: clip;
+    border: 1px solid var(--kp-line);
+    border-radius: 12px;
+    background: var(--kp-chip);
+  }
+  #klimatologie-panorama .kp-figure { margin: 0; }
+  #klimatologie-panorama .kp-stage { position: relative; }
+  #klimatologie-panorama .kp-labels { position: absolute; inset: 0; pointer-events: none; }
+  #klimatologie-panorama .kp-label {
+    position: absolute;
+    display: grid;
+    justify-items: start;
+    align-content: center;
+    gap: 2px;
+    max-width: 26%;
+    padding: 6px clamp(8px, 1.15cqi, 13px) 7px;
+    border: 1px solid var(--kp-line);
+    border-left: 3px solid var(--kp-sea);
+    border-radius: 4px;
+    background: var(--kp-chip);
+    color: var(--kp-ink);
+    text-align: left;
+    pointer-events: auto;
+  }
+  #klimatologie-panorama .kp-label span,
+  #klimatologie-panorama .kp-label small { font: 400 .73rem/1.26 Arial, Helvetica, sans-serif; color: var(--kp-muted); }
+  #klimatologie-panorama .kp-label span { color: var(--kp-ink); font-weight: 700; }
+  #klimatologie-panorama .kp-label strong { font: 500 clamp(1.05rem, 2.45cqi, 1.58rem)/1.07 Georgia, serif; }
+  #klimatologie-panorama .kp-cloud-label { left: 39%; top: 4%; }
+  #klimatologie-panorama .kp-air-label { left: 73%; top: 8%; }
+  #klimatologie-panorama .kp-ice-label { left: 4%; bottom: 7%; }
+  #klimatologie-panorama .kp-land-label { left: 38%; bottom: 5%; }
+  #klimatologie-panorama .kp-ocean-label { left: 73%; bottom: 4%; }
+  #klimatologie-panorama .kp-label[aria-pressed=&quot;true&quot;] { border-color: var(--kp-sea); background: var(--kp-detail); }
+  #klimatologie-panorama .kp-label:hover { border-color: var(--kp-sea); }
+  #klimatologie-panorama .kp-connections {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(14px, 2.4cqi, 26px); padding: 15px clamp(14px, 2cqi, 22px) 17px;
+  }
+  #klimatologie-panorama .kp-connections h2 { margin: 0 0 5px; font: 500 clamp(1rem, 2cqi, 1.28rem)/1.18 Georgia, serif; }
+  #klimatologie-panorama .kp-connections a { color: var(--kp-sea); text-decoration: none; }
+  #klimatologie-panorama .kp-connections a:hover { text-decoration: underline; }
+  #klimatologie-panorama .kp-connections a span { font: 400 .75rem Arial, sans-serif; white-space: nowrap; }
+  #klimatologie-panorama .kp-connections p { margin: 0; font: 400 .83rem/1.47 Arial, sans-serif; color: var(--kp-muted); }
+  #klimatologie-panorama .kp-directory { margin-top: clamp(22px, 3.2cqi, 34px); }
+  #klimatologie-panorama #kp-directory-heading { margin: 0 0 12px; font: 500 clamp(1.55rem, 3.6cqi, 2.1rem)/1.1 Georgia, serif; }
+  #klimatologie-panorama .kp-upper,
+  #klimatologie-panorama .kp-lower { display: grid; gap: 0; border-top: 1px solid var(--kp-line); }
+  #klimatologie-panorama .kp-upper { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #klimatologie-panorama .kp-lower { grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr) minmax(0, 1fr); }
+  #klimatologie-panorama .kp-region {
+    padding: 12px clamp(10px, 1.9cqi, 19px) 14px;
+    min-width: 0;
+    --zone: var(--kp-sea);
+  }
+  #klimatologie-panorama .kp-region + .kp-region { border-left: 1px solid var(--kp-line); }
+  #klimatologie-panorama .kp-radiation { --zone: light-dark(#87601f, #e8bf78); }
+  #klimatologie-panorama .kp-air { --zone: light-dark(#376965, #a4cfc3); }
+  #klimatologie-panorama .kp-ice { --zone: light-dark(#46667c, #adcbe3); }
+  #klimatologie-panorama .kp-land { --zone: light-dark(#4d6334, #bed794); }
+  #klimatologie-panorama .kp-ocean { --zone: light-dark(#1f6473, #95d0dc); }
+  #klimatologie-panorama .kp-region h3 {
+    margin: 0 0 8px;
+    color: var(--zone);
+    font-size: .85rem;
+    line-height: 1.25;
+    font-weight: 700;
+  }
+  #klimatologie-panorama .kp-region h3::before {
+    content: &quot;&quot;;
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    margin-right: .5em;
+    background: var(--zone);
+    vertical-align: .08em;
+  }
+  #klimatologie-panorama .kp-topics { display: grid; gap: 5px; align-items: stretch; }
+  #klimatologie-panorama .kp-upper .kp-topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #klimatologie-panorama .kp-topics button {
+    display: grid;
+    align-content: start;
+    align-items: start;
+    gap: 3px;
+    min-height: 44px;
+    max-width: 100%;
+    padding: 8px 10px;
+    color: var(--kp-ink);
+    background: color-mix(in srgb, var(--zone) 8%, var(--kp-chip));
+    border: 1px solid transparent;
+    border-radius: 5px;
+    text-align: left;
+    font: 400 .85rem/1.35 Arial, Helvetica, sans-serif;
+    overflow-wrap: anywhere;
+  }
+  #klimatologie-panorama .kp-key { color: var(--zone); font-size: .79rem; }
+  #klimatologie-panorama .kp-scope { color: var(--kp-muted); font: 400 .73rem/1.3 Arial, sans-serif; }
+  #klimatologie-panorama .kp-topics button[aria-pressed=&quot;true&quot;] :is(.kp-key, .kp-scope) { color: inherit; }
+  #klimatologie-panorama .kp-topics button:hover {
+    background: color-mix(in srgb, var(--zone) 16%, var(--kp-chip));
+  }
+  #klimatologie-panorama .kp-topics button[aria-pressed=&quot;true&quot;] {
+    color: var(--kp-active-text);
+    background: var(--kp-active);
+  }
+  #klimatologie-panorama .kp-topics button[data-related=&quot;true&quot;]:not([aria-pressed=&quot;true&quot;]) {
+    border-color: var(--zone);
+  }
+  #klimatologie-panorama .kp-scene {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-block: 1px solid var(--kp-line);
+  }
+  #klimatologie-panorama .kp-pin circle:first-child {
+    fill: #fafff2;
+    fill-opacity: .82;
+    stroke: #366460;
+    stroke-width: 1;
+  }
+  #klimatologie-panorama .kp-pin circle:last-child { fill: #356761; }
+  #klimatologie-panorama .kp-pin[data-selected=&quot;true&quot;] circle:first-child {
+    fill: #fff6d4;
+    fill-opacity: 1;
+    stroke: #945e21;
+    stroke-width: 2.2;
+  }
+  #klimatologie-panorama .kp-pin[data-selected=&quot;true&quot;] circle:last-child { fill: #92591d; }
+  #klimatologie-panorama .kp-detail {
+    display: grid; grid-template-columns: minmax(0, 1fr);
+    grid-column: 1 / -1;
+    gap: 9px;
+    padding: 16px clamp(13px, 2.2cqi, 23px) 17px;
+    background: var(--kp-detail);
+    border-left: 3px solid var(--kp-sea);
+    text-align: left;
+  }
+  #klimatologie-panorama .kp-detail h2 {
+    margin: 0;
+    color: var(--kp-ink);
+    font: 500 clamp(1.15rem, 2.4cqi, 1.6rem)/1.16 Georgia, &quot;Times New Roman&quot;, serif;
+  }
+  #klimatologie-panorama .kp-detail-body { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 24px; }
+  #klimatologie-panorama .kp-detail h3 { margin: 0 0 3px; color: var(--kp-sea); font: 700 .78rem/1.3 Arial, sans-serif; }
+  #klimatologie-panorama .kp-detail h3::before { content: none; }
+  #klimatologie-panorama .kp-detail p {
+    margin: 0;
+    color: var(--kp-muted);
+    font-size: .88rem;
+    line-height: 1.42;
+  }
+  #klimatologie-panorama .kp-detail .kp-finding { color: var(--kp-ink); font-size: .99rem; line-height: 1.43; }
+  #klimatologie-panorama .kp-detail-links {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 7px 17px;
+  }
+  #klimatologie-panorama .kp-compare { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 12px; padding-top: 7px; border-top: 1px solid var(--kp-line); }
+  #klimatologie-panorama .kp-compare &gt; span { font: 400 .77rem/1.36 Arial, sans-serif; color: var(--kp-muted); }
+  #klimatologie-panorama #kp-compare-links { display: flex; flex-wrap: wrap; gap: 3px 14px; }
+  #klimatologie-panorama .kp-compare a { font-weight: 400; }
+  #klimatologie-panorama [hidden] { display: none; }
+  #klimatologie-panorama .kp-sr { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  #klimatologie-panorama .kp-detail a {
+    font-size: .82rem;
+    line-height: 1.36;
+    font-weight: 700;
+    color: var(--kp-sea);
+    text-underline-offset: .17em;
+  }
+  #klimatologie-panorama .kp-read {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--kp-active);
+    color: var(--kp-active-text) !important;
+    border-radius: 4px;
+    padding: 6px 9px;
+    text-decoration: none;
+  }
+  #klimatologie-panorama :is(a, button):focus-visible {
+    outline: 2px solid var(--kp-sea);
+    outline-offset: 2px;
+  }
+  @container (max-width: 760px) {
+    #klimatologie-panorama .kp-upper .kp-topics { grid-template-columns: 1fr; }
+  }
+  @container (max-width: 735px) {
+    #klimatologie-panorama .kp-intro { grid-template-columns: 1fr; }
+    #klimatologie-panorama .kp-intro p { max-width: 58ch; }
+    #klimatologie-panorama .kp-labels { position: static; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1px; background: var(--kp-line); }
+    #klimatologie-panorama .kp-label { position: static; grid-column: span 2; max-width: none; border: 0; border-radius: 0; padding: 8px 10px; align-content: start; }
+    #klimatologie-panorama .kp-label:nth-last-child(-n+2) { grid-column: span 3; }
+    #klimatologie-panorama .kp-label[aria-pressed=&quot;true&quot;] { box-shadow: inset 0 -3px var(--kp-sea); }
+    #klimatologie-panorama .kp-leaders { display: none; }
+    #klimatologie-panorama .kp-connections { border-top: 1px solid var(--kp-line); }
+  }
+  @container (max-width: 585px) {
+    #klimatologie-panorama .kp-header { gap: 2px 14px; padding-block: 8px; }
+    #klimatologie-panorama nav { row-gap: 0; }
+    #klimatologie-panorama .kp-upper,
+    #klimatologie-panorama .kp-lower,
+    #klimatologie-panorama .kp-detail-body,
+    #klimatologie-panorama .kp-connections { grid-template-columns: 1fr; }
+    #klimatologie-panorama .kp-labels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #klimatologie-panorama .kp-label, #klimatologie-panorama .kp-label:nth-last-child(-n+2) { grid-column: auto; }
+    #klimatologie-panorama .kp-labels .kp-label:last-child { grid-column: 1 / -1; }
+    #klimatologie-panorama .kp-region { padding: 13px 0; }
+    #klimatologie-panorama .kp-connections { gap: 12px; }
+    #klimatologie-panorama .kp-region + .kp-region {
+      border-left: 0;
+      border-top: 1px solid var(--kp-line);
+    }
+  }
+  @media (pointer: coarse) {
+    #klimatologie-panorama .kp-intro-side select { min-height: 44px; font-size: 1rem; }
+    #klimatologie-panorama :is(.kp-detail-links, .kp-compare, nav, .kp-connections) a { display: inline-flex; align-items: center; min-height: 44px; }
+    #klimatologie-panorama .kp-detail-links { gap: 1px 14px; }
+  }
+&lt;/style&gt;
+
+&lt;script&gt;
+  (() =&gt; {
+    const root = document.getElementById(&quot;klimatologie-panorama&quot;);
+    if (!root) return;
+    const site = &quot;https://klimatologie.eu&quot;;
+    const topics = {
+      &quot;slunecni-zareni&quot;: {
+        zone: &quot;radiation&quot;,
+        title: &quot;Proměny slunečního záření&quot;,
+        short: &quot;V roce 2015 přicházelo od Slunce o 0,90 W/m² více než v roce 2008.&quot;,
+        scope: &quot;Nad atmosférou Země · dva roční průměry&quot;,
+        finding: &quot;Na metr čtvereční natočený přímo ke Slunci připadalo v roce 2008 průměrně 1 360,78 wattu, v roce 2015 pak 1 361,68 wattu.&quot;,
+        method: &quot;Družicový přístroj TIM měřil dopadající záření. Denní hodnoty jsou přepočtené na stejnou vzdálenost Země od Slunce. Z nich lze spočítat oba roční průměry.&quot;,
+        limit: &quot;Vybrané roky zachycují rozdílné fáze přibližně jedenáctiletého slunečního cyklu. Rozdíl odpovídá asi 0,066 % hodnoty z roku 2008. Dlouhodobý trend vyžaduje srovnání více cyklů.&quot;,
+        source: [&quot;Denní měření SORCE/TIM&quot;, &quot;https://lasp.colorado.edu/sorce/data/tsi-data/&quot;],
+        mechanism: [&quot;slunecni-promenlivost&quot;, &quot;Jak sluneční cyklus ovlivňuje klima?&quot;],
+        at: [155, 59],
+        mapLabel: [&quot;Sluneční záření&quot;, &quot;+0,90 W/m²&quot;, &quot;Nad atmosférou Země&quot;, &quot;rok 2015 oproti roku 2008&quot;]
+      },
+      &quot;oblaka-a-radiacni-bilance&quot;: {
+        zone: &quot;radiation&quot;,
+        title: &quot;Oblaka a radiační bilance&quot;,
+        short: &quot;Oblaka odrazila více energie, než kolik jí zadržela.&quot;,
+        scope: &quot;Celá Země · červenec 2005 – červen 2015&quot;,
+        finding: &quot;V průměru přes celou Zemi oblaka odrazila navíc 45,8 W/m² slunečního záření. Zároveň snížila únik tepelného záření o 28,0 W/m². V bilanci převážil ochlazující účinek.&quot;,
+        method: &quot;Přístroje CERES měří odražené světlo a vyzářené teplo na horní hranici atmosféry. Tým porovnal toky za skutečné oblačnosti s odhadem pro čistou oblohu.&quot;,
+        limit: &quot;NASA uvádí čistý účinek −17,9 wattu na metr čtvereční. Součet zaokrouhlených složek se liší o desetinu wattu. Pro určení, jak se oblaka mění s oteplováním, je třeba sledovat také změny jejich výšky, množství a vlastností.&quot;,
+        anchor: &quot;vysledky&quot;,
+        source: [&quot;NASA CERES · tabulka 6-1&quot;, &quot;https://ceres.larc.nasa.gov/documents/DQ_summaries/CERES_EBAF_Ed4.0_DQS.pdf&quot;],
+        mechanism: [&quot;oblaka-a-jejich-klimaticke-zpetne-vazby&quot;, &quot;Jak oblaka mění oteplování?&quot;],
+        related: [&quot;stopy-v-oblacich&quot;, &quot;slunecni-zareni&quot;]
+      },
+      &quot;stopy-v-oblacich&quot;: {
+        zone: &quot;radiation&quot;,
+        title: &quot;Stopy lodí a průmyslu v oblacích&quot;,
+        short: &quot;Nad lodní trasou měly kapky menší poloměr. V letech 2020–2022 se rozdíl zmenšil.&quot;,
+        scope: &quot;Jihovýchodní Atlantik · září až listopad 2017–2022&quot;,
+        finding: &quot;V oblacích nad lodní trasou vyšel poloměr kapek v letech 2017–2019 o 0,46 mikrometru menší než v odhadu bez lodí. V letech 2020–2022 činil rozdíl 0,16 mikrometru.&quot;,
+        method: &quot;Z odrazu světla na družicových snímcích lze odhadnout velikost kapek. Autoři z okolních oblaků odhadli, jaké kapky by při podobném počasí byly nad trasou bez emisí lodí.&quot;,
+        limit: &quot;Mikrometr je miliontina metru. Výsledek platí pro jednu trasu a stejné tři měsíce v každém roce. Výpočet poloměru dává větší váhu větším kapkám, které silněji ovlivňují odraz světla.&quot;,
+        anchor: &quot;vysledky&quot;,
+        source: [&quot;Družicová studie lodní trasy&quot;, &quot;https://acp.copernicus.org/articles/23/8259/2023/&quot;],
+        extraSource: [&quot;Data použitá ve studii&quot;, &quot;https://doi.org/10.5281/zenodo.7864530&quot;],
+        mechanism: [&quot;prumyslove-aerosoly-a-oblaka&quot;, &quot;Proč se mění jas oblaků?&quot;],
+        related: [&quot;oblaka-a-radiacni-bilance&quot;],
+        at: [784, 173],
+        mapLabel: [&quot;Poloměr kapek nad lodní trasou&quot;, &quot;−0,46 µm&quot;, &quot;Vůči odhadu bez lodí · JV Atlantik&quot;, &quot;září až listopad 2017–2019&quot;]
+      },
+      gmst: {
+        zone: &quot;air&quot;,
+        title: &quot;Globální teplota u povrchu&quot;,
+        short: &quot;U povrchu Země bylo v průměru o 1,09 °C tepleji.&quot;,
+        scope: &quot;Celá Země · 2011–2020 vůči 1850–1900&quot;,
+        finding: &quot;Průměrná teplota u povrchu Země v letech 2011–2020 převyšovala průměr let 1850–1900 o 1,09 °C. Odhadované rozmezí je 0,95 až 1,20 °C.&quot;,
+        method: &quot;Na pevnině se měří teplota vzduchu, na moři teplota povrchové vody. Výzkumné týmy spočítají změnu v jednotlivých oblastech a při výpočtu globálního průměru zohlední jejich plochu.&quot;,
+        limit: &quot;Jde o rozdíl dvou dlouhodobých průměrů. Pevnina se v tomto srovnání ohřála v průměru o 1,59 °C a oceán o 0,88 °C. V dřívějším období byla síť měření řidší.&quot;,
+        source: [&quot;IPCC · oddíl A.1.2&quot;, &quot;https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf#page=5&quot;],
+        extraSource: [&quot;Data HadCRUT5&quot;, &quot;https://www.metoffice.gov.uk/hadobs/hadcrut5/&quot;],
+        mechanism: [&quot;energeticka-bilance-zeme&quot;, &quot;Proč Země získává energii?&quot;],
+        related: [&quot;stratosfericke-ochlazovani&quot;, &quot;tepelny-obsah-oceanu&quot;]
+      },
+      &quot;stratosfericke-ochlazovani&quot;: {
+        zone: &quot;air&quot;,
+        title: &quot;Teplota stratosféry&quot;,
+        short: &quot;Dolní stratosféra se ochlazovala o 0,25 °C za desetiletí.&quot;,
+        scope: &quot;Celá Země · přibližně 13–22 km · 1979–2018&quot;,
+        finding: &quot;Ve vrstvě přibližně 13 až 22 km nad povrchem klesala globální teplota v průměru o 0,25 °C za desetiletí. Ve vyšších vrstvách zjistili autoři ještě rychlejší ochlazování.&quot;,
+        method: &quot;Z mikrovlnného záření kyslíku družice odhadují teplotu v široké vrstvě vzduchu. Autoři porovnali navazující družicové řady s teploměry na meteorologických balónech a dalšími měřeními.&quot;,
+        limit: &quot;Družicový odhad dolní vrstvy je nejcitlivější kolem výšky 17 km. Nejistota odhadnutého tempa v této řadě je ±0,16 °C za desetiletí.&quot;,
+        source: [&quot;Steiner a kol. · porovnání teplotních řad&quot;, &quot;https://eprints.whiterose.ac.uk/id/eprint/163156/&quot;],
+        mechanism: [&quot;zmeny-ozonu-ve-stratosfere&quot;, &quot;Proč se nad Antarktidou ochladila jarní stratosféra?&quot;],
+        related: [&quot;gmst&quot;],
+        at: [653, 19],
+        mapLabel: [&quot;Dolní stratosféra&quot;, &quot;−0,25 °C za desetiletí&quot;, &quot;Celá Země ve výšce 13–22 km&quot;, &quot;1979–2018&quot;]
+      },
+      &quot;atmosfericka-koncentrace-co2&quot;: {
+        zone: &quot;air&quot;,
+        title: &quot;Oxid uhličitý v atmosféře&quot;,
+        short: &quot;Na milion molekul suchého vzduchu přibylo asi 86 molekul CO₂.&quot;,
+        scope: &quot;Globální síť NOAA · 1979 a 2024&quot;,
+        finding: &quot;V roce 1979 připadalo na milion molekul suchého vzduchu v průměru asi 337 molekul CO₂. V roce 2024 jich bylo přibližně 423.&quot;,
+        method: &quot;Stanice odebírají vzorky vzduchu a přístroje se porovnávají se směsí o známém složení. NOAA sestavuje globální povrchový průměr z měření na místech vystavených vzduchu nad oceány.&quot;,
+        limit: &quot;Hodnoty v původní roční tabulce jsou 336,85 a 422,79 ppm. Jedno ppm znamená jeden díl z milionu. Jednotlivé stanice během roku zachycují také sezónní kolísání.&quot;,
+        source: [&quot;NOAA · roční tabulka CO₂&quot;, &quot;https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.txt&quot;],
+        mechanism: [&quot;puvod-rustu-atmosferickeho-co2&quot;, &quot;Proč ve vzduchu přibývá CO₂?&quot;],
+        related: [&quot;acidifikace-oceanu&quot;],
+        at: [651, 98],
+        mapLabel: [&quot;CO₂ v suchém vzduchu&quot;, &quot;337 → 423 ppm&quot;, &quot;Dílů z milionu · globální průměr&quot;, &quot;1979 a 2024&quot;]
+      },
+      &quot;narust-vlhkosti&quot;: {
+        zone: &quot;air&quot;,
+        title: &quot;Vlhkost atmosféry&quot;,
+        short: &quot;U povrchu pevniny přibylo za desetiletí 0,10 g vodní páry na kilogram vzduchu.&quot;,
+        scope: &quot;Měřené oblasti mezi 70° j. š. a 70° s. š. · 1973–2024&quot;,
+        finding: &quot;Na sledované pevnině rostlo množství vodní páry u povrchu v průměru o 0,10 gramu na kilogram vzduchu za desetiletí. Rozmezí odhadu je 0,08 až 0,12 gramu.&quot;,
+        method: &quot;Stanice měří teplotu a vlhkost vzduchu. Při známém tlaku z nich lze určit, jakou část hmotnosti vzduchu tvoří vodní pára. Datová sada HadISDH seskupuje měření podle oblastí.&quot;,
+        limit: &quot;Číslo vyjadřuje skutečné množství vody ve vzduchu. Relativní vlhkost udává, nakolik se vzduch blíží nasycení při své teplotě. Teplejší vzduch může obsahovat více vody a zároveň být dál od nasycení.&quot;,
+        source: [&quot;Met Office · data HadISDH pro pevninu&quot;, &quot;https://www.metoffice.gov.uk/hadobs/hadisdh/onlinematerialLAND.html&quot;],
+        mechanism: [&quot;vodni-para-jako-zpetna-vazba&quot;, &quot;Jak vodní pára ovlivňuje oteplování?&quot;],
+        related: [&quot;srazky-a-privalove-srazky&quot;],
+        at: [643, 165],
+        mapLabel: [&quot;Vodní pára u povrchu&quot;, &quot;+0,10 g/kg&quot;, &quot;Za desetiletí na měřené pevnině&quot;, &quot;1973–2024&quot;]
+      },
+      &quot;srazky-a-privalove-srazky&quot;: {
+        zone: &quot;land&quot;,
+        title: &quot;Srážky a přívalové srážky&quot;,
+        short: &quot;Na 64 % z 8 326 stanic rostl nejvyšší denní úhrn srážek za rok.&quot;,
+        scope: &quot;Stanice ve světě · záznamy z let 1900–2009&quot;,
+        finding: &quot;U 64 % sledovaných stanic rostlo množství srážek spadlých během nejvydatnějšího dne roku. Na zbývajících stanicích mělo toto roční maximum klesající trend.&quot;,
+        method: &quot;Ze záznamu srážkoměru vědci pro každý rok vybrali nejvyšší denní úhrn. Směr vývoje spočítali pro každou z 8 326 stanic, které měly alespoň třicet let měření.&quot;,
+        limit: &quot;Podíl 64 % vyjadřuje podíl stanic ve studii. V některých zemích jsou stanice blízko sebe a jinde zcela chybějí. Roční úhrn srážek i nejsilnější hodinový liják se vyhodnocují zvlášť.&quot;,
+        source: [&quot;Westra a kol. · denní maxima srážek&quot;, &quot;https://journals.ametsoc.org/view/journals/clim/26/11/jcli-d-12-00502.1.xml&quot;],
+        mechanism: [&quot;termodynamika-a-dynamika-srazek&quot;, &quot;Proč se mění množství a intenzita srážek?&quot;],
+        related: [&quot;narust-vlhkosti&quot;],
+        at: [443, 162],
+        mapLabel: [&quot;Rostoucí denní maxima srážek&quot;, &quot;64 % stanic&quot;, &quot;Z 8 326 sledovaných po celém světě&quot;, &quot;záznamy z let 1900–2009&quot;]
+      },
+      gmsl: {
+        zone: &quot;ocean&quot;,
+        title: &quot;Globální střední hladina moře&quot;,
+        short: &quot;Průměrná hladina světového oceánu stoupla o 11,1 cm.&quot;,
+        scope: &quot;Světový oceán · 1993–2023&quot;,
+        finding: &quot;Od začátku roku 1993 do konce roku 2023 stoupla globální hladina o 11,1 cm. Odhadované tempo se zvýšilo z 2,1 na 4,5 milimetru za rok.&quot;,
+        method: &quot;Družice vyšle k moři radarový impuls. Z doby návratu poznáme vzdálenost k hladině. Z výšky dráhy družice pak lze spočítat výšku mořské hladiny a porovnávat opakované přelety.&quot;,
+        limit: &quot;Na obou koncích řady má odhad tempa nejistotu přibližně ±1 mm za rok (90% interval). U konkrétního pobřeží hladinu ovlivňují také mořské proudy a pohyb samotné pevniny.&quot;,
+        source: [&quot;Hamlington a kol. · družicová řada&quot;, &quot;https://www.nature.com/articles/s43247-024-01761-5&quot;],
+        extraSource: [&quot;Družicová měření NASA&quot;, &quot;https://doi.org/10.5067/GMSLM-TJ151&quot;],
+        mechanism: [&quot;bilance-globalni-hladiny-more&quot;, &quot;Proč stoupá hladina moře?&quot;],
+        related: [&quot;tepelny-obsah-oceanu&quot;, &quot;ustup-ledovcu&quot;, &quot;nestabilita-prikrovu&quot;]
+      },
+      &quot;tepelny-obsah-oceanu&quot;: {
+        zone: &quot;ocean&quot;,
+        title: &quot;Obsah tepla v oceánu&quot;,
+        short: &quot;Teplo přibývalo u hladiny i v hloubkách 700 až 2 000 m.&quot;,
+        scope: &quot;Světový oceán · 1955–2023&quot;,
+        finding: &quot;Horních 700 metrů světového oceánu získávalo průměrně 4,4 zettajoulu tepla za rok. Vrstva mezi 700 a 2 000 metry získávala další 2,0 zettajoulu za rok.&quot;,
+        method: &quot;Lodě a později i plováky Argo měří teplotu v různých hloubkách. Vědci z profilů odhadnou změnu teploty v jednotlivých vrstvách a podle množství vody spočítají přírůstek energie.&quot;,
+        limit: &quot;V horních dvou kilometrech činí celkový odhad 6,4 ± 0,3 zettajoulu za rok (90% interval). Zettajoule je 10²¹ joulů. Hlubší voda leží mimo tento výpočet a před rozšířením plováků byly profily řidší.&quot;,
+        source: [&quot;Teplotní profily a výpočet IAPv4&quot;, &quot;https://essd.copernicus.org/articles/16/3517/2024/&quot;],
+        mechanism: [&quot;pohlcovani-a-presun-tepla-oceanem&quot;, &quot;Kde se ukládá teplo v Jižním oceánu?&quot;],
+        related: [&quot;gmsl&quot;],
+        at: [685, 230],
+        mapLabel: [&quot;Teplo ve světovém oceánu&quot;, &quot;+6,4 ZJ za rok&quot;, &quot;Ve vrstvě od hladiny do 2 km&quot;, &quot;1955–2023&quot;]
+      },
+      &quot;acidifikace-oceanu&quot;: {
+        zone: &quot;ocean&quot;,
+        title: &quot;Okyselování oceánu&quot;,
+        short: &quot;U Havaje klesalo pH povrchové vody o 0,0019 za rok.&quot;,
+        scope: &quot;Stanice ALOHA v Tichém oceánu · 1988–2007&quot;,
+        finding: &quot;U Havaje klesalo vypočtené pH povrchové mořské vody průměrně o 0,0019 za rok, s nejistotou ±0,0002. Klesající pH znamená, že ve vodě přibývají vodíkové ionty.&quot;,
+        method: &quot;Tým analyzoval vzorky vody ze stanice ALOHA. pH vypočítal z množství rozpuštěného anorganického uhlíku a schopnosti vody neutralizovat kyselinu. V části let měřil pH také přímo.&quot;,
+        limit: &quot;Oba postupy ukázaly pokles. Číslo platí pro tuto stanici a hloubku. Povrchová mořská voda zůstává mírně zásaditá i při poklesu pH.&quot;,
+        source: [&quot;Dore a kol. · původní studie (PDF)&quot;, &quot;https://hahana.soest.hawaii.edu/cmoreserver/summercourse/2015/documents/Bottjer_05-30/Dore_2009_OA_NPSG.pdf&quot;],
+        extraSource: [&quot;Havajská oceánská časová řada&quot;, &quot;https://hahana.soest.hawaii.edu/hot/&quot;],
+        mechanism: [&quot;pohlcovani-co2-oceanem-a-uhlicitanova-chemie&quot;, &quot;Proč se oceán okyseluje?&quot;],
+        related: [&quot;atmosfericka-koncentrace-co2&quot;],
+        at: [687, 219],
+        mapLabel: [&quot;pH vody u Havaje&quot;, &quot;−0,0019 za rok&quot;, &quot;Povrchová voda na stanici ALOHA&quot;, &quot;1988–2007&quot;]
+      },
+      &quot;ubytek-arktickeho-ledu&quot;: {
+        zone: &quot;ice&quot;,
+        title: &quot;Arktický mořský led&quot;,
+        short: &quot;Zářijový rozsah mořského ledu klesal o 76 100 km² ročně.&quot;,
+        scope: &quot;Severní ledový oceán a přilehlá moře · 1979–2025&quot;,
+        finding: &quot;V září klesal rozsah arktického mořského ledu v průměru o 76 100 km² za rok. V březnu, na konci zimy, činil pokles 38 000 km² za rok.&quot;,
+        method: &quot;Družice rozpoznají z mikrovlnného záření, jakou část mořské plochy pokrývá led. Do rozsahu se započítá celá plocha těch částí mapy, v nichž led pokrývá alespoň 15 %.&quot;,
+        limit: &quot;Září srovnáváme vždy se zářím, březen s březnem. Jde o průměrné tempo za celé období. Pro výpočet objemu ledu bychom potřebovali znát také jeho tloušťku.&quot;,
+        source: [&quot;NOAA · rozsah ledu, tabulka 1&quot;, &quot;https://arctic.noaa.gov/report-card/report-card-2025/sea-ice-2025/&quot;],
+        mechanism: [&quot;vznik-tani-a-pohyb-morskeho-ledu&quot;, &quot;Proč se mění rozsah a tloušťka ledu?&quot;],
+        at: [717, 213],
+        mapLabel: [&quot;Arktický mořský led&quot;, &quot;−76 100 km² za rok&quot;, &quot;Zářijový rozsah mořského ledu&quot;, &quot;1979–2025&quot;]
+      },
+      &quot;ustup-ledovcu&quot;: {
+        zone: &quot;ice&quot;,
+        title: &quot;Horské ledovce&quot;,
+        short: &quot;Světové ledovce ztrácely v průměru 273 miliard tun ledu ročně.&quot;,
+        scope: &quot;Ledovce mimo oba velké příkrovy · 2000–2023&quot;,
+        finding: &quot;V letech 2000–2011 ztrácely ledovce v průměru 231 miliard tun ročně. V letech 2012–2023 už to bylo 314 miliard tun za rok.&quot;,
+        method: &quot;Tým GlaMBIE spojil terénní měření s družicovými odhady změn výšky a hmotnosti ledu. Výsledky porovnal napřed v jednotlivých ledovcových oblastech a pak je sečetl.&quot;,
+        limit: &quot;Za celé období vychází průměrný roční úbytek na 273 ± 16 miliard tun. Jde o ledovce na celém světě včetně těch na okrajích Grónska a Antarktidy. Hmotnost obou velkých příkrovů vědci sledují odděleně.&quot;,
+        source: [&quot;GlaMBIE · výsledky a data&quot;, &quot;https://glambie.org/results/&quot;],
+        mechanism: [&quot;hmotnostni-bilance-horskych-ledovcu&quot;, &quot;Proč se mění hmotnost horských ledovců?&quot;],
+        related: [&quot;gmsl&quot;]
+      },
+      &quot;nestabilita-prikrovu&quot;: {
+        zone: &quot;ice&quot;,
+        title: &quot;Hmotnost ledových příkrovů&quot;,
+        short: &quot;Z Grónska a Antarktidy dohromady ubylo 7 563 miliard tun ledu.&quot;,
+        scope: &quot;Oba pevninské ledové příkrovy · 1992–2020&quot;,
+        finding: &quot;Společný úbytek obou ledových příkrovů odpovídá zvýšení hladiny světového oceánu přibližně o 2,1 cm. Větší díl úbytku za toto období připadal na Grónsko.&quot;,
+        method: &quot;Tým IMBIE porovnal tři postupy. Dva měří z družic výšku ledu nebo jeho gravitační přitažlivost. Třetí porovnává, kolik hmoty na povrchu přibylo po započtení sněžení a tání a kolik ledu odteklo k moři.&quot;,
+        limit: &quot;Autoři uvádějí úbytek 7 563 ± 699 miliard tun. Příspěvek k hladině 2,10 ± 0,19 cm je přepočet téhož množství ledu na celou plochu oceánu.&quot;,
+        source: [&quot;IMBIE · porovnání tří metod&quot;, &quot;https://essd.copernicus.org/articles/15/1597/2023/&quot;],
+        mechanism: [&quot;hmotnostni-bilance-a-dynamika-ledovych-prikrovu&quot;, &quot;Co mění hmotnost ledových příkrovů?&quot;],
+        related: [&quot;gmsl&quot;, &quot;ustup-ledovcu&quot;],
+        at: [942, 199],
+        mapLabel: [&quot;Ledové příkrovy&quot;, &quot;−7 563 miliard tun&quot;, &quot;Grónsko a Antarktida dohromady&quot;, &quot;1992–2020&quot;]
+      },
+      &quot;snehova-pokryvka-a-permafrost&quot;: {
+        zone: &quot;ice&quot;,
+        title: &quot;Sněhová pokrývka a permafrost&quot;,
+        short: &quot;Červnový rozsah sněhu na arktické pevnině se zmenšil zhruba na polovinu.&quot;,
+        scope: &quot;Severně od 60° s. š. bez Grónska · trend 1967–2025&quot;,
+        finding: &quot;V červnu odpovídá dlouhodobý trend přibližně 50% úbytku zasněžené plochy. Při stejném výpočtu pro květen vychází úbytek asi 15 %.&quot;,
+        method: &quot;Z map sněhové pokrývky lze spočítat, kolik pevniny zůstává pod sněhem. Teplotu dlouhodobě zmrzlé půdy měří teploměry ve vrtech v hloubce, kde už během roku málo kolísá.&quot;,
+        limit: &quot;Rozsah sněhu a teplota půdy jsou dvě odlišné veličiny. Samostatná světová síť 123 vrtů zaznamenala v letech 2007–2016 oteplování permafrostu v průměru o 0,29 ± 0,12 °C za desetiletí.&quot;,
+        source: [&quot;NOAA · mapy a rozsah sněhu&quot;, &quot;https://arctic.noaa.gov/report-card/report-card-2025/terrestrial-snow-cover-2025/&quot;],
+        extraSource: [&quot;Studie 123 vrtů v permafrostu&quot;, &quot;https://www.nature.com/articles/s41467-018-08240-4&quot;],
+        mechanism: [&quot;vznik-a-zanik-snehove-pokryvky-na-sousi&quot;, &quot;Proč se mění množství sněhu a délka sněhové sezóny?&quot;],
+        at: [307, 187],
+        mapLabel: [&quot;Rozsah sněhu v červnu&quot;, &quot;Přibližně −50 %&quot;, &quot;Arktická pevnina bez Grónska&quot;, &quot;trend 1967–2025&quot;]
+      },
+      &quot;fenologicke-posuny&quot;: {
+        zone: &quot;land&quot;,
+        title: &quot;Sezónní jevy v živé přírodě&quot;,
+        short: &quot;Jarní a letní fáze přicházely v Evropě o 2,5 dne dříve za desetiletí.&quot;,
+        scope: &quot;21 evropských zemí · 1971–2000&quot;,
+        finding: &quot;Evropské záznamy ukázaly dřívější nástup jarních a letních jevů v průměru o 2,5 dne za desetiletí. U rašení, kvetení a zrání směřovalo k dřívějším termínům 78 % sledovaných řad.&quot;,
+        method: &quot;Pozorovatelé zapisují, kdy na témže místě u téhož druhu nastalo třeba první kvetení. Vědci spočítali posun termínu v každé časové řadě a pak porovnali druhy a místa.&quot;,
+        limit: &quot;Průměr shrnuje více druhů a životních fází. Jednotlivé druhy reagují různě a u podzimního zbarvení a opadu listů se směry změn více rozcházejí.&quot;,
+        source: [&quot;Menzelová a kol. · evropské záznamy&quot;, &quot;https://doi.org/10.1111/j.1365-2486.2006.01193.x&quot;],
+        mechanism: [&quot;biologicke-mechanismy-fenologickych-zmen&quot;, &quot;Co ovlivňuje načasování sezónních jevů?&quot;],
+        related: [&quot;gmst&quot;]
+      },
+      &quot;vlny-veder&quot;: {
+        zone: &quot;land&quot;,
+        title: &quot;Vlny veder&quot;,
+        short: &quot;Ve většině sledovaných oblastí přibyl alespoň jeden den vedra za desetiletí.&quot;,
+        scope: &quot;Teplá část roku · sledované oblasti světa · 1950–2017&quot;,
+        finding: &quot;Ve většině hodnocených oblastí přibývaly dny ve vlnách veder alespoň o jeden den za desetiletí. V řadě oblastí blízko rovníku přibývaly o tři až pět dnů.&quot;,
+        method: &quot;Autoři hledali alespoň tři horké dny za sebou. Denní maximum muselo překročit místní hranici, nad kterou v odpovídající části roku 1961–1990 ležela jen desetina maxim.&quot;,
+        limit: &quot;Počet dnů ve vlnách může růst tím, že jsou vlny delší nebo častější. Pro srovnání jejich intenzity je potřeba spočítat ještě to, o kolik teploty překročily místní hranici.&quot;,
+        source: [&quot;Perkins-Kirkpatricková a Lewisová · regionální výsledky&quot;, &quot;https://www.nature.com/articles/s41467-020-16970-7&quot;],
+        mechanism: [&quot;mechanismy-vln-veder&quot;, &quot;Co podporuje vznik vln veder?&quot;],
+        related: [&quot;gmst&quot;, &quot;narust-vlhkosti&quot;],
+        at: [356, 169],
+        mapLabel: [&quot;Dny ve vlnách veder&quot;, &quot;Alespoň 1 den navíc&quot;, &quot;Za desetiletí ve většině oblastí&quot;, &quot;1950–2017&quot;]
+      }
+    };
+
+    const buttons = Array.from(root.querySelectorAll(&quot;button[data-topic]&quot;));
+    const mapButtons = Array.from(root.querySelectorAll(&quot;button[data-jump]&quot;));
+    const markers = root.querySelectorAll(&quot;.kp-pin[data-zone]&quot;);
+    const extraMarker = root.querySelector(&quot;#kp-selected-marker&quot;);
+    const panel = root.querySelector(&quot;#kp-detail&quot;);
+    const panelHome = root.querySelector(&quot;#kp-figure-detail&quot;);
+    const compareLinks = root.querySelector(&quot;#kp-compare-links&quot;);
+    const chooser = root.querySelector(&quot;#kp-map-select&quot;);
+    const labelEnds = { radiation: [382, 47], air: [708, 65], ice: [170, 238], land: [484, 249], ocean: [800, 258] };
+    const mapViews = mapButtons.map(button =&gt; {
+      const slug = button.dataset.jump;
+      const zone = topics[slug].zone;
+      const leader = root.querySelector(&#x27;[data-leader=&quot;&#x27; + zone + &#x27;&quot;]&#x27;);
+      return { button, slug, zone, leader, path: leader.getAttribute(&quot;d&quot;), initial: Array.from(button.childNodes, node =&gt; node.cloneNode(true)) };
+    });
+    let activeDirectoryButton = null;
+    let narrowDirectory = root.clientWidth &lt;= 585;
+
+    for (const region of root.querySelectorAll(&quot;.kp-region&quot;)) {
+      const group = document.createElement(&quot;optgroup&quot;);
+      group.label = region.querySelector(&quot;h3&quot;).textContent;
+      for (const button of region.querySelectorAll(&quot;[data-topic]&quot;)) {
+        group.append(new Option(button.textContent, button.dataset.topic));
+      }
+      chooser.append(group);
+    }
+
+    for (const button of buttons) {
+      const topic = topics[button.dataset.topic];
+      const key = document.createElement(&quot;strong&quot;);
+      key.className = &quot;kp-key&quot;;
+      key.textContent = button.textContent;
+      const finding = document.createElement(&quot;span&quot;);
+      finding.textContent = topic.short;
+      const scope = document.createElement(&quot;small&quot;);
+      scope.className = &quot;kp-scope&quot;;
+      scope.textContent = topic.scope;
+      button.replaceChildren(key, finding, scope);
+    }
+
+    function observationUrl(slug) {
+      return site + &quot;/pozorovani/&quot; + slug + &quot;/#&quot; + (topics[slug].anchor || &quot;pozorovani&quot;);
+    }
+
+    function setLink(element, label, href) {
+      element.textContent = label + &quot; ↗&quot;;
+      element.href = href;
+    }
+
+    function showInLandscape(slug) {
+      const topic = topics[slug];
+      chooser.value = slug;
+      for (const view of mapViews) {
+        const selected = view.zone === topic.zone;
+        const displayed = selected ? slug : view.slug;
+        const label = topics[displayed].mapLabel;
+        if (view.button.dataset.jump !== displayed) {
+          if (label) {
+            const [name, value, context, period] = label;
+            const title = document.createElement(&quot;span&quot;);
+            const measure = document.createElement(&quot;strong&quot;);
+            const scope = document.createElement(&quot;small&quot;);
+            title.textContent = name;
+            measure.textContent = value;
+            scope.append(context, document.createElement(&quot;br&quot;), period);
+            view.button.replaceChildren(title, measure, scope);
+          } else {
+            view.button.replaceChildren(...view.initial.map(node =&gt; node.cloneNode(true)));
+          }
+          view.button.dataset.jump = displayed;
+        }
+        view.button.setAttribute(&quot;aria-pressed&quot;, String(selected));
+        const path = selected &amp;&amp; topic.at ? &quot;M&quot; + topic.at.join(&quot; &quot;) + &quot;L&quot; + labelEnds[view.zone].join(&quot; &quot;) : view.path;
+        view.leader.setAttribute(&quot;d&quot;, path);
+      }
+      for (const marker of markers) {
+        const selectedZone = marker.dataset.zone === topic.zone;
+        marker.dataset.selected = String(selectedZone &amp;&amp; !topic.at);
+        marker.setAttribute(&quot;visibility&quot;, selectedZone &amp;&amp; topic.at ? &quot;hidden&quot; : &quot;visible&quot;);
+      }
+      extraMarker.setAttribute(&quot;visibility&quot;, topic.at ? &quot;visible&quot; : &quot;hidden&quot;);
+      if (topic.at) extraMarker.setAttribute(&quot;transform&quot;, &quot;translate(&quot; + topic.at.join(&quot; &quot;) + &quot;)&quot;);
+    }
+
+    function placePanel() {
+      if (!activeDirectoryButton) {
+        panelHome.append(panel);
+      } else if (narrowDirectory) {
+        activeDirectoryButton.after(panel);
+      } else {
+        activeDirectoryButton.closest(&quot;.kp-upper, .kp-lower&quot;).after(panel);
+      }
+    }
+
+    function select(slug, origin = null) {
+      if (!Object.hasOwn(topics, slug)) return;
+      const topic = topics[slug];
+      const related = topic.related || [];
+      activeDirectoryButton = origin?.hasAttribute(&quot;data-topic&quot;) ? origin : null;
+      if (origin &amp;&amp; !activeDirectoryButton) root.querySelector(&quot;.kp-stage&quot;).after(panelHome);
+      placePanel();
+      for (const button of buttons) {
+        button.setAttribute(&quot;aria-pressed&quot;, String(button.dataset.topic === slug));
+        button.dataset.related = String(related.includes(button.dataset.topic));
+      }
+      showInLandscape(slug);
+      root.querySelector(&quot;#kp-topic-title&quot;).textContent = topic.title;
+      root.querySelector(&quot;#kp-topic-description&quot;).textContent = topic.finding;
+      root.querySelector(&quot;#kp-method&quot;).textContent = topic.method;
+      root.querySelector(&quot;#kp-limit&quot;).textContent = topic.limit;
+      root.querySelector(&quot;#kp-read&quot;).href = observationUrl(slug);
+      setLink(root.querySelector(&quot;#kp-source&quot;), ...topic.source);
+      const extraSource = root.querySelector(&quot;#kp-extra-source&quot;);
+      extraSource.hidden = !topic.extraSource;
+      if (topic.extraSource) setLink(extraSource, ...topic.extraSource);
+      const [mechanism, question] = topic.mechanism;
+      setLink(root.querySelector(&quot;#kp-explain&quot;), question, site + &quot;/mechanismy/&quot; + mechanism + &quot;/&quot;);
+      root.querySelector(&quot;#kp-compare&quot;).hidden = !related.length;
+      compareLinks.replaceChildren(...related.map(key =&gt; {
+        const link = document.createElement(&quot;a&quot;);
+        link.target = &quot;_blank&quot;;
+        link.rel = &quot;noopener&quot;;
+        setLink(link, topics[key].title, observationUrl(key));
+        return link;
+      }));
+      if (origin) {
+        root.querySelector(&quot;#kp-status&quot;).textContent = topic.title + &quot;. &quot; + topic.short;
+        window.openai?.setWidgetState?.({ modelContent: { selectedObservation: slug } })?.catch(() =&gt; {});
+      }
+    }
+
+    for (const control of [...buttons, ...mapButtons]) {
+      control.setAttribute(&quot;aria-controls&quot;, &quot;kp-detail&quot;);
+      control.addEventListener(&quot;click&quot;, () =&gt; select(control.dataset.topic || control.dataset.jump, control));
+    }
+    chooser.addEventListener(&quot;change&quot;, () =&gt; select(chooser.value, chooser));
+    const initialSlug = window.openai?.widgetState?.modelContent?.selectedObservation;
+    select(Object.hasOwn(topics, initialSlug) ? initialSlug : &quot;gmsl&quot;);
+    if (typeof ResizeObserver === &quot;function&quot;) {
+      new ResizeObserver(entries =&gt; {
+        const narrow = entries[0].contentRect.width &lt;= 585;
+        if (narrow !== narrowDirectory) {
+          narrowDirectory = narrow;
+          placePanel();
+        }
+      }).observe(root);
+    }
+    window.addEventListener(&quot;openai:set_globals&quot;, event =&gt; {
+      const slug = event.detail?.globals?.widgetState?.modelContent?.selectedObservation;
+      if (typeof slug === &quot;string&quot; &amp;&amp; !buttons.some(button =&gt; button.dataset.topic === slug &amp;&amp; button.getAttribute(&quot;aria-pressed&quot;) === &quot;true&quot;)) select(slug);
+    });
+  })();
+&lt;/script&gt;
+
+&lt;script src=&quot;https://unpkg.com/@floating-ui/core@1.7.3/dist/floating-ui.core.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://unpkg.com/@floating-ui/dom@1.7.4/dist/floating-ui.dom.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  if (window.FloatingUIDOM == null) {
+    return;
+  }
+  const { autoUpdate, computePosition, flip, offset, shift, size } =
+    window.FloatingUIDOM;
+  const tooltipPlacements = new Set([&quot;top&quot;, &quot;right&quot;, &quot;bottom&quot;, &quot;left&quot;]);
+  const tooltipId = `codex-visualization-tooltip-${
+    window.crypto?.randomUUID?.() ?? Date.now().toString(36)
+  }`;
+  const tooltipGap = 5;
+  const hoverDelay = 700;
+  const skipDelay = 300;
+  let activeTrigger = null;
+  let pendingTrigger = null;
+  let tooltip = null;
+  let openTimeout = null;
+  let autoUpdateCleanup = null;
+  let positionRequest = 0;
+  let skipDelayUntil = 0;
+  let lastPointerWasTouch = false;
+  let pinnedByTouch = false;
+
+  const getTrigger = (event) =&gt; {
+    for (const target of event.composedPath()) {
+      if (target?.nodeType === Node.ELEMENT_NODE) {
+        const trigger = target.closest(&quot;[data-tooltip]&quot;);
+        if (trigger) return trigger;
+      }
+    }
+    return null;
+  };
+  const containsTarget = (trigger, target) =&gt;
+    target?.nodeType != null &amp;&amp; trigger.contains(target);
+  const getContent = (trigger) =&gt;
+    trigger.getAttribute(&quot;data-tooltip&quot;)?.trim() ?? &quot;&quot;;
+  const getPlacement = (trigger) =&gt; {
+    const placement = trigger.getAttribute(&quot;data-tooltip-placement&quot;);
+    return tooltipPlacements.has(placement) ? placement : &quot;top&quot;;
+  };
+  const getTooltip = () =&gt; {
+    if (tooltip == null) {
+      tooltip = document.createElement(&quot;div&quot;);
+      tooltip.id = tooltipId;
+      tooltip.className = &quot;tooltip&quot;;
+      tooltip.setAttribute(&quot;role&quot;, &quot;tooltip&quot;);
+    }
+    return tooltip;
+  };
+  const setDescribedBy = (trigger, described) =&gt; {
+    const ids = new Set(
+      (trigger.getAttribute(&quot;aria-describedby&quot;) ?? &quot;&quot;)
+        .split(/\s+/)
+        .filter(Boolean),
+    );
+    if (described) {
+      ids.add(tooltipId);
+    } else {
+      ids.delete(tooltipId);
+    }
+    if (ids.size === 0) {
+      trigger.removeAttribute(&quot;aria-describedby&quot;);
+    } else {
+      trigger.setAttribute(&quot;aria-describedby&quot;, [...ids].join(&quot; &quot;));
+    }
+  };
+  const clearOpenTimeout = () =&gt; {
+    if (openTimeout != null) {
+      window.clearTimeout(openTimeout);
+      openTimeout = null;
+    }
+    pendingTrigger = null;
+  };
+  const closeTooltip = (activateSkipDelay = true) =&gt; {
+    clearOpenTimeout();
+    pinnedByTouch = false;
+    positionRequest += 1;
+    autoUpdateCleanup?.();
+    autoUpdateCleanup = null;
+    if (activeTrigger == null) {
+      return;
+    }
+    setDescribedBy(activeTrigger, false);
+    activeTrigger = null;
+    tooltip?.remove();
+    if (activateSkipDelay) {
+      skipDelayUntil = Date.now() + skipDelay;
+    }
+  };
+  const updatePosition = (trigger, floating) =&gt; {
+    const request = ++positionRequest;
+    void computePosition(trigger, floating, {
+      middleware: [
+        offset(tooltipGap),
+        flip({ padding: tooltipGap }),
+        shift({ padding: tooltipGap }),
+        size({
+          padding: tooltipGap,
+          apply({ availableHeight, availableWidth, elements }) {
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-width&quot;,
+              `${Math.max(0, availableWidth)}px`,
+            );
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-height&quot;,
+              `${Math.max(0, availableHeight)}px`,
+            );
+          },
+        }),
+      ],
+      placement: getPlacement(trigger),
+      strategy: &quot;fixed&quot;,
+    })
+      .then(({ x, y }) =&gt; {
+        if (activeTrigger !== trigger || request !== positionRequest) {
+          return;
+        }
+        const scale = window.devicePixelRatio || 1;
+        floating.style.transform = `translate(${Math.round(x * scale) / scale}px, ${Math.round(y * scale) / scale}px)`;
+        floating.style.visibility = &quot;visible&quot;;
+      })
+      .catch(() =&gt; {
+        if (activeTrigger === trigger &amp;&amp; request === positionRequest) {
+          closeTooltip(false);
+        }
+      });
+  };
+  const openTooltip = (trigger) =&gt; {
+    const content = getContent(trigger);
+    if (!trigger.isConnected || content.length === 0) {
+      return;
+    }
+    clearOpenTimeout();
+    if (activeTrigger === trigger) {
+      return;
+    }
+    closeTooltip();
+    const floating = getTooltip();
+    floating.textContent = content;
+    floating.style.visibility = &quot;hidden&quot;;
+    floating.style.transform = &quot;translate(0, 0)&quot;;
+    document.body.appendChild(floating);
+    activeTrigger = trigger;
+    setDescribedBy(trigger, true);
+    autoUpdateCleanup = autoUpdate(trigger, floating, () =&gt; {
+      updatePosition(trigger, floating);
+    });
+  };
+  const requestOpen = (trigger, immediate = false) =&gt; {
+    if (
+      getContent(trigger).length === 0 ||
+      activeTrigger === trigger ||
+      pendingTrigger === trigger
+    ) {
+      return;
+    }
+    clearOpenTimeout();
+    pendingTrigger = trigger;
+    const delay =
+      immediate || activeTrigger != null || Date.now() &lt; skipDelayUntil
+        ? 0
+        : hoverDelay;
+    if (delay === 0) {
+      openTooltip(trigger);
+      return;
+    }
+    openTimeout = window.setTimeout(() =&gt; {
+      openTimeout = null;
+      pendingTrigger = null;
+      openTooltip(trigger);
+    }, delay);
+  };
+  const handlePointerOpen = (event) =&gt; {
+    if (event.pointerType === &quot;touch&quot;) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    requestOpen(trigger);
+  };
+  const handlePointer = (event) =&gt; {
+    lastPointerWasTouch =
+      event.type === &quot;pointerdown&quot; &amp;&amp; event.pointerType === &quot;touch&quot;;
+  };
+  const handleTouchClick = (event) =&gt; {
+    const isTouch = event.pointerType === &quot;touch&quot; || lastPointerWasTouch;
+    lastPointerWasTouch = false;
+    if (!isTouch || event.detail === 0) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (
+      trigger == null ||
+      !trigger.isConnected ||
+      getContent(trigger).length === 0 ||
+      (pinnedByTouch &amp;&amp; activeTrigger === trigger)
+    ) {
+      if (pinnedByTouch) {
+        closeTooltip();
+      }
+      return;
+    }
+    openTooltip(trigger);
+    pinnedByTouch = activeTrigger === trigger;
+    window.setTimeout(() =&gt; {
+      if (activeTrigger === trigger &amp;&amp; !trigger.isConnected) {
+        closeTooltip(false);
+      }
+    }, 0);
+  };
+  const handleLeave = (event) =&gt; {
+    if (pinnedByTouch) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handleFocusIn = (event) =&gt; {
+    const trigger = getTrigger(event);
+    if (trigger?.matches(&quot;:focus-visible&quot;)) {
+      requestOpen(trigger, true);
+    }
+  };
+  const handleKeyDown = (event) =&gt; {
+    if (event.key === &quot;Escape&quot;) {
+      closeTooltip();
+    }
+  };
+  const handleContextMenu = (event) =&gt; {
+    lastPointerWasTouch = false;
+    const trigger = getTrigger(event);
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handlers = {
+    pointerover: handlePointerOpen,
+    pointerdown: handlePointer,
+    pointercancel: handlePointer,
+    click: handleTouchClick,
+    pointerout: handleLeave,
+    focusin: handleFocusIn,
+    focusout: handleLeave,
+    keydown: handleKeyDown,
+    contextmenu: handleContextMenu,
+  };
+  const roots = new Map();
+  const handledEvents = new WeakSet();
+  const handleEvent = (event) =&gt; {
+    if (handledEvents.has(event)) return;
+    handledEvents.add(event);
+    handlers[event.type](event);
+  };
+  const discoverRoots = (node) =&gt; {
+    if (node.shadowRoot) listen(node.shadowRoot);
+    for (const element of node.querySelectorAll(&quot;*&quot;)) {
+      if (element.shadowRoot) listen(element.shadowRoot);
+    }
+  };
+  const listen = (root) =&gt; {
+    if (roots.has(root)) return;
+    for (const type of Object.keys(handlers)) root.addEventListener(type, handleEvent);
+    const observer = new window.MutationObserver((records) =&gt; {
+      for (const { addedNodes } of records) {
+        for (const node of addedNodes) {
+          if (node.nodeType === Node.ELEMENT_NODE) discoverRoots(node);
+        }
+      }
+      for (const [root, cleanup] of roots) {
+        if (root.host &amp;&amp; !root.host.isConnected) {
+          cleanup();
+          roots.delete(root);
+        }
+      }
+      if (activeTrigger &amp;&amp; !activeTrigger.isConnected) closeTooltip(false);
+    });
+    observer.observe(root, { childList: true, subtree: true });
+    roots.set(root, () =&gt; {
+      observer.disconnect();
+      for (const type of Object.keys(handlers)) root.removeEventListener(type, handleEvent);
+    });
+    discoverRoots(root);
+  };
+  const destroy = () =&gt; {
+    closeTooltip(false);
+    lastPointerWasTouch = false;
+    for (const cleanup of roots.values()) cleanup();
+    roots.clear();
+    tooltip = null;
+  };
+
+  // Events between children of one shadow root never reach the document.
+  listen(document);
+  window.addEventListener(&quot;pagehide&quot;, destroy, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-tabs&quot;&gt;
+(() =&gt; {
+  const selector = &#x27;.nav[role=&quot;tablist&quot;] [role=&quot;tab&quot;]&#x27;;
+  const disabled = &#x27;:disabled,[aria-disabled=&quot;true&quot;]&#x27;;
+  const selectTab = (selected) =&gt; {
+    const panelId = selected.getAttribute(&quot;aria-controls&quot;);
+    for (const tab of selected.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;)) {
+      const active = tab === selected;
+      tab.classList.toggle(&quot;active&quot;, active);
+      tab.setAttribute(&quot;aria-selected&quot;, String(active));
+      const id = tab.getAttribute(&quot;aria-controls&quot;);
+      const panel = id &amp;&amp; document.getElementById(id);
+      if (panel != null) {
+        panel.hidden = id !== panelId;
+        if (!panel.hidden &amp;&amp; selected.id) {
+          panel.setAttribute(&quot;aria-labelledby&quot;, selected.id);
+        }
+      }
+    }
+  };
+  const interact = (event) =&gt; {
+    const tab = event.target?.closest?.(selector);
+    if (event.defaultPrevented || tab == null || tab.matches(disabled)) {
+      return;
+    }
+    if (event.type === &quot;click&quot;) {
+      selectTab(tab);
+      return;
+    }
+    const tabs = Array.from(
+      tab.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;),
+    ).filter((candidate) =&gt; !candidate.matches(disabled));
+    const current = tabs.indexOf(tab);
+    let next;
+    if (event.key === &quot;ArrowRight&quot; || event.key === &quot;ArrowDown&quot;) {
+      next = (current + 1) % tabs.length;
+    } else if (event.key === &quot;ArrowLeft&quot; || event.key === &quot;ArrowUp&quot;) {
+      next = (current + tabs.length - 1) % tabs.length;
+    } else if (event.key === &quot;Home&quot;) {
+      next = 0;
+    } else if (event.key === &quot;End&quot;) {
+      next = tabs.length - 1;
+    } else {
+      return;
+    }
+    event.preventDefault();
+    tabs[next].focus();
+    selectTab(tabs[next]);
+  };
+
+  for (const list of document.querySelectorAll(&#x27;.nav[role=&quot;tablist&quot;]&#x27;)) {
+    const selected =
+      list.querySelector(&#x27;[role=&quot;tab&quot;][aria-selected=&quot;true&quot;]&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;].active&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;]&#x27;);
+    if (selected != null) {
+      selectTab(selected);
+    }
+  }
+  document.addEventListener(&quot;click&quot;, interact);
+  document.addEventListener(&quot;keydown&quot;, interact);
+  window.addEventListener(&quot;pagehide&quot;, () =&gt; {
+    document.removeEventListener(&quot;click&quot;, interact);
+    document.removeEventListener(&quot;keydown&quot;, interact);
+  }, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-carousel&quot;&gt;
+  (() =&gt; {
+    for (const root of document.querySelectorAll(&quot;.viz-carousel&quot;)) {
+      const panels = Array.from(
+        root.querySelectorAll(&quot;:scope &gt; [data-variant]&quot;),
+      );
+      if (panels.length === 0) {
+        continue;
+      }
+      root.setAttribute(&quot;role&quot;, &quot;group&quot;);
+      panels.forEach((panel, index) =&gt; {
+        panel.hidden = index !== 0;
+        panel.setAttribute(&quot;role&quot;, &quot;group&quot;);
+        if (!panel.hasAttribute(&quot;aria-label&quot;)) {
+          panel.setAttribute(&quot;aria-label&quot;, panel.dataset.variant);
+        }
+      });
+      root.dataset.activeVariant = panels[0].dataset.variant;
+      if (panels.length === 1) {
+        continue;
+      }
+
+      const controls = document.createElement(&quot;div&quot;);
+      controls.className = &quot;viz-carousel-controls&quot;;
+      // Portable copy of the settings dropdown&#x27;s legacy glyph; no 14px icon-package preset matches it.
+      // https://github.com/openai/openai/blob/master/codex/codex-apps/webview/src/icons/chevron.svg
+      controls.innerHTML = `
+      &lt;button type=&quot;button&quot; class=&quot;viz-carousel-previous cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+      &lt;details class=&quot;viz-carousel-picker&quot;&gt;
+        &lt;summary class=&quot;cursor-interaction&quot;&gt;
+          &lt;span class=&quot;viz-carousel-count tabular-nums&quot;&gt;&lt;/span&gt;
+          &lt;span class=&quot;viz-carousel-name&quot;&gt;&lt;/span&gt;
+          &lt;svg class=&quot;viz-carousel-caret&quot; width=&quot;14&quot; height=&quot;14&quot; viewBox=&quot;0 0 20 21&quot; fill=&quot;none&quot; aria-hidden=&quot;true&quot; focusable=&quot;false&quot;&gt;
+            &lt;path d=&quot;M15.2793 7.71101C15.539 7.45131 15.961 7.45131 16.2207 7.71101C16.4804 7.97071 16.4804 8.39272 16.2207 8.65242L10.4707 14.4024C10.211 14.6621 9.78902 14.6621 9.52932 14.4024L3.77932 8.65242L3.69436 8.54792C3.52385 8.28979 3.55205 7.93828 3.77932 7.71101C4.00659 7.48374 4.3581 7.45554 4.61623 7.62605L4.72073 7.71101L10 12.9903L15.2793 7.71101Z&quot; fill=&quot;currentColor&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;0.6&quot; /&gt;
+          &lt;/svg&gt;
+        &lt;/summary&gt;
+        &lt;div class=&quot;viz-carousel-options&quot;&gt;&lt;/div&gt;
+      &lt;/details&gt;
+      &lt;button type=&quot;button&quot; class=&quot;viz-carousel-next cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;`;
+      const previous = controls.querySelector(&quot;.viz-carousel-previous&quot;);
+      const next = controls.querySelector(&quot;.viz-carousel-next&quot;);
+      const picker = controls.querySelector(&quot;.viz-carousel-picker&quot;);
+      const summary = picker.querySelector(&quot;summary&quot;);
+      const count = controls.querySelector(&quot;.viz-carousel-count&quot;);
+      const name = controls.querySelector(&quot;.viz-carousel-name&quot;);
+      const options = controls.querySelector(&quot;.viz-carousel-options&quot;);
+      const status = document.createElement(&quot;span&quot;);
+      status.className = &quot;sr-only&quot;;
+      status.setAttribute(&quot;role&quot;, &quot;status&quot;);
+      status.setAttribute(&quot;aria-live&quot;, &quot;polite&quot;);
+      status.setAttribute(&quot;aria-atomic&quot;, &quot;true&quot;);
+      previous.setAttribute(
+        &quot;aria-label&quot;,
+        root.dataset.previousLabel ?? &quot;Previous variant&quot;,
+      );
+      next.setAttribute(&quot;aria-label&quot;, root.dataset.nextLabel ?? &quot;Next variant&quot;);
+
+      let active = 0;
+      let mousePointerId = null;
+      let summaryPointerHandled = false;
+      summary.addEventListener(&quot;pointerdown&quot;, (event) =&gt; {
+        summaryPointerHandled =
+          event.pointerType === &quot;mouse&quot; &amp;&amp; event.button === 0 &amp;&amp; !event.ctrlKey;
+        if (!summaryPointerHandled) {
+          return;
+        }
+        event.preventDefault();
+        summary.focus({ preventScroll: true });
+        picker.open = !picker.open;
+        mousePointerId = picker.open ? event.pointerId : null;
+      });
+      summary.addEventListener(&quot;click&quot;, (event) =&gt; {
+        if (summaryPointerHandled &amp;&amp; event.detail &gt; 0) {
+          event.preventDefault();
+        }
+      });
+      const choices = panels.map((panel, index) =&gt; {
+        const choice = document.createElement(&quot;button&quot;);
+        choice.type = &quot;button&quot;;
+        choice.className = &quot;cursor-interaction&quot;;
+        choice.textContent = panel.dataset.variant;
+        choice.addEventListener(&quot;click&quot;, () =&gt; {
+          select(index);
+          summary.focus();
+        });
+        choice.addEventListener(&quot;pointerup&quot;, (event) =&gt; {
+          if (
+            picker.open &amp;&amp;
+            event.pointerType === &quot;mouse&quot; &amp;&amp;
+            event.button === 0 &amp;&amp;
+            event.pointerId === mousePointerId
+          ) {
+            choice.click();
+          }
+        });
+        options.appendChild(choice);
+        return choice;
+      });
+      const select = (index) =&gt; {
+        const changed = active !== index;
+        active = index;
+        panels.forEach((panel, position) =&gt; {
+          panel.hidden = position !== active;
+          choices[position].setAttribute(
+            &quot;aria-current&quot;,
+            String(position === active),
+          );
+        });
+        root.dataset.activeVariant = panels[active].dataset.variant;
+        count.textContent = `${active + 1} / ${panels.length}`;
+        name.textContent = panels[active].dataset.variant;
+        picker.open = false;
+        mousePointerId = null;
+        if (changed) {
+          status.textContent = `${count.textContent}: ${name.textContent}`;
+        }
+      };
+      previous.addEventListener(&quot;click&quot;, () =&gt;
+        select((active + panels.length - 1) % panels.length),
+      );
+      next.addEventListener(&quot;click&quot;, () =&gt;
+        select((active + 1) % panels.length),
+      );
+      picker.addEventListener(&quot;keydown&quot;, (event) =&gt; {
+        if (event.key === &quot;Escape&quot; &amp;&amp; picker.open) {
+          event.preventDefault();
+          picker.open = false;
+          mousePointerId = null;
+          summary.focus();
+          return;
+        }
+        if (event.altKey || event.ctrlKey || event.metaKey) {
+          return;
+        }
+        const index = choices.indexOf(document.activeElement);
+        let nextIndex;
+        if (event.key === &quot;ArrowDown&quot;) {
+          nextIndex = index &lt; 0 ? active : (index + 1) % choices.length;
+        } else if (event.key === &quot;ArrowUp&quot;) {
+          nextIndex = index &lt; 0 ? active : (index + choices.length - 1) % choices.length;
+        } else if (picker.open &amp;&amp; event.key === &quot;Home&quot;) {
+          nextIndex = 0;
+        } else if (picker.open &amp;&amp; event.key === &quot;End&quot;) {
+          nextIndex = choices.length - 1;
+        } else {
+          return;
+        }
+        event.preventDefault();
+        picker.open = true;
+        choices[nextIndex].focus();
+      });
+      picker.addEventListener(&quot;focusout&quot;, (event) =&gt; {
+        if (!picker.contains(event.relatedTarget)) {
+          picker.open = false;
+          mousePointerId = null;
+        }
+      });
+      const dismiss = (event) =&gt; {
+        if (!summary.contains(event.target)) {
+          mousePointerId = null;
+        }
+        if (!picker.contains(event.target)) {
+          picker.open = false;
+        }
+      };
+      const endPointerSelection = () =&gt; {
+        mousePointerId = null;
+      };
+      const sizePicker = () =&gt; {
+        root.style.setProperty(
+          &quot;--viz-carousel-picker-height&quot;,
+          `${picker.open ? options.offsetHeight : 0}px`,
+        );
+      };
+      picker.addEventListener(&quot;toggle&quot;, sizePicker);
+      window.addEventListener(&quot;resize&quot;, sizePicker);
+      document.addEventListener(&quot;pointerdown&quot;, dismiss);
+      document.addEventListener(&quot;pointerup&quot;, endPointerSelection);
+      document.addEventListener(&quot;pointercancel&quot;, endPointerSelection);
+      window.addEventListener(&quot;blur&quot;, endPointerSelection);
+      window.addEventListener(
+        &quot;pagehide&quot;,
+        () =&gt; {
+          document.removeEventListener(&quot;pointerdown&quot;, dismiss);
+          document.removeEventListener(&quot;pointerup&quot;, endPointerSelection);
+          document.removeEventListener(&quot;pointercancel&quot;, endPointerSelection);
+          window.removeEventListener(&quot;blur&quot;, endPointerSelection);
+          window.removeEventListener(&quot;resize&quot;, sizePicker);
+        },
+        { once: true },
+      );
+      root.append(controls, status);
+      select(0);
+    }
+  })();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-lucide&quot; async src=&quot;https://unpkg.com/lucide@1.17.0/dist/umd/lucide.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  const initialize = () =&gt; {
+    globalThis.lucide?.createIcons({ attrs: { width: 16, height: 16 } });
+  };
+  if (globalThis.lucide != null) {
+    initialize();
+    return;
+  }
+  document
+    .getElementById(&quot;codex-visualization-lucide&quot;)
+    ?.addEventListener(&quot;load&quot;, initialize, { once: true });
+})();
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+
+<script>(() => {
+  const frame = document.getElementById("codex-visualization");
+  if (!(frame instanceof HTMLIFrameElement)) {
+    return;
+  }
+  const isShare = document.documentElement.classList.contains(
+    "visualization-share-root",
+  );
+  let viewportHeight = globalThis.innerHeight;
+  let sizeFingerprint = null;
+  let sizeWriteTimeout;
+  let lastSize = null;
+  let pendingSize = null;
+  const storageKey = `codex:visualization-widget-state-v2:${JSON.stringify([
+    globalThis.location.pathname,
+    globalThis.location.search,
+  ])}`;
+  const sizeStorageKey = `${storageKey}:share-size-v1`;
+  const parseState = (serializedState) => {
+    if (
+      typeof serializedState !== "string" ||
+      new TextEncoder().encode(serializedState).length > 16 * 1024
+    ) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    /** @type {unknown} */
+    const state = JSON.parse(serializedState);
+    if (
+      state == null ||
+      typeof state !== "object" ||
+      Array.isArray(state) ||
+      ("imageIds" in state &&
+        (!Array.isArray(state.imageIds) || state.imageIds.length > 0))
+    ) {
+      throw new TypeError("Widget state must be a JSON object");
+    }
+    const storedState = { modelContent: null, privateContent: null, ...state };
+    const canonicalState = JSON.stringify(
+      storedState,
+      (_key, /** @type {unknown} */ value) => {
+        if (typeof value === "number" && !Number.isFinite(value)) {
+          throw new TypeError("Widget state must contain finite numbers");
+        }
+        return value;
+      },
+    );
+    if (new TextEncoder().encode(canonicalState).length > 16 * 1024) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    return storedState;
+  };
+  let storage = null;
+  let state = null;
+  try {
+    const localStorage = globalThis.localStorage;
+    const probeKey = `${storageKey}:probe`;
+    localStorage.setItem(probeKey, "1");
+    localStorage.removeItem(probeKey);
+    storage = localStorage;
+    const savedState = storage.getItem(storageKey);
+    if (savedState != null) {
+      try {
+        state = parseState(savedState);
+      } catch {
+        // Invalid saved state does not disable future writes.
+      }
+    }
+  } catch {
+    storage = null;
+  }
+  const persistSize = () => {
+    globalThis.clearTimeout(sizeWriteTimeout);
+    if (pendingSize == null) {
+      return;
+    }
+    try {
+      storage?.setItem(sizeStorageKey, pendingSize);
+    } catch {
+      // A denied or full cache must not affect the visualization.
+    }
+    pendingSize = null;
+  };
+  if (isShare) {
+    globalThis.addEventListener("pagehide", persistSize);
+  }
+  const initialGlobals = {
+    widgetState: state,
+    statePersistence: storage == null ? "none" : "local",
+  };
+
+  const channel = new MessageChannel();
+  channel.port1.addEventListener("message", (event) => {
+    const data = event.data;
+    if (typeof data !== "object" || data == null) {
+      return;
+    }
+    if (data.type === "widget-state-write") {
+      if (!Number.isSafeInteger(data.id) || data.id <= 0) {
+        return;
+      }
+      let ok = false;
+      try {
+        if (storage != null) {
+          const state = parseState(data.state);
+          storage.setItem(storageKey, JSON.stringify(state));
+          ok = true;
+        }
+      } catch {
+        // Storage denial, quota limits, and invalid state return a failed receipt.
+      }
+      channel.port1.postMessage({
+        type: "widget-state-result",
+        id: data.id,
+        ok,
+      });
+      return;
+    }
+    if (data.type === "height") {
+      const height = data.height;
+      if (
+        typeof height !== "number" ||
+        !Number.isFinite(height) ||
+        height < 0
+      ) {
+        return;
+      }
+      if (height <= 10_000) {
+        const width = isShare && storage != null ? frame.clientWidth : null;
+        frame.style.height = Math.ceil(height) + "px";
+        if (isShare && storage != null) {
+          const size = JSON.stringify({
+            fingerprint: sizeFingerprint,
+            width,
+            viewportHeight: globalThis.innerHeight,
+            dark: globalThis.matchMedia("(prefers-color-scheme: dark)").matches,
+            scale: globalThis.devicePixelRatio,
+            height: Math.ceil(height),
+          });
+          if (size !== lastSize) {
+            lastSize = size;
+            pendingSize = size;
+            globalThis.clearTimeout(sizeWriteTimeout);
+            sizeWriteTimeout = globalThis.setTimeout(persistSize, 100);
+          }
+        }
+      }
+      if (isShare) {
+        // Keep unusually tall content accessible without accepting an unbounded height.
+        if (height > 10_000 && Number.parseFloat(frame.style.height) === 0) {
+          frame.style.removeProperty("height");
+        }
+        frame.scrolling = height > 10_000 ? "auto" : "no";
+        document.documentElement.classList.add("visualization-share-ready");
+      }
+      return;
+    }
+    if (data.type === "scroll-to") {
+      const top = data.top;
+      if (
+        typeof top === "number" &&
+        Number.isFinite(top) &&
+        top >= 0 &&
+        globalThis.navigator.userActivation?.isActive === true
+      ) {
+        globalThis.scrollTo({
+          top: Math.ceil(
+            globalThis.scrollY + frame.getBoundingClientRect().top + top,
+          ),
+        });
+      }
+      return;
+    }
+    if (data.type === "open-external") {
+      const rawHref = data.href;
+      if (typeof rawHref !== "string") {
+        return;
+      }
+      let href;
+      try {
+        const url = new URL(rawHref, document.baseURI);
+        if (url.protocol !== "https:") {
+          return;
+        }
+        href = url.href;
+      } catch {
+        return;
+      }
+      if (globalThis.navigator.userActivation?.isActive === true) {
+        const anchor = document.createElement("a");
+        anchor.href = href;
+        anchor.rel = "noopener noreferrer";
+        anchor.target = "_blank";
+        document.body.appendChild(anchor);
+        anchor.click();
+        anchor.remove();
+      }
+      return;
+    }
+    if (data.type === "follow-up") {
+      const prompt = data.prompt;
+      if (
+        typeof prompt !== "string" ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      const title = data.title;
+      globalThis.prompt(typeof title === "string" ? title : prompt, prompt);
+    }
+  });
+  channel.port1.start();
+  const srcdoc = frame.dataset.srcdoc;
+  if (srcdoc == null) {
+    return;
+  }
+  globalThis.addEventListener("resize", () => {
+    const height = Number.parseFloat(frame.style.height);
+    if (!isShare && (!Number.isFinite(height) || height <= viewportHeight)) {
+      frame.style.removeProperty("height");
+    }
+    viewportHeight = globalThis.innerHeight;
+    channel.port1.postMessage({ type: "measure" });
+  });
+  frame.addEventListener(
+    "load",
+    () => {
+      frame.contentWindow?.postMessage(
+        { type: "codex-visualization-initialize" },
+        "*",
+        [channel.port2],
+      );
+    },
+    { once: true },
+  );
+  // Match the trusted bootstrap element, not the same text in an authored title.
+  const frameHtml = srcdoc.replace(
+    '<script type="application/json" id="codex-visualization-widget-state">__CODEX_VISUALIZATION_WIDGET_STATE__<\/script>',
+    () =>
+      '<script type="application/json" id="codex-visualization-widget-state">' +
+      JSON.stringify(initialGlobals).replaceAll("<", "\\u003c") +
+      "<\/script>",
+  );
+  if (isShare && storage != null) {
+    // Fingerprint the rendered document, including restored widget state, without
+    // storing its content. This is a layout cache, not a security identity.
+    let hash = 5381;
+    for (let index = 0; index < frameHtml.length; index += 1) {
+      hash = (hash * 33 + frameHtml.charCodeAt(index)) % 4_294_967_296;
+    }
+    sizeFingerprint = hash.toString(36);
+    try {
+      const size = JSON.parse(storage.getItem(sizeStorageKey) ?? "null");
+      if (
+        size?.fingerprint === sizeFingerprint &&
+        size.width === frame.clientWidth &&
+        size.viewportHeight === globalThis.innerHeight &&
+        size.dark ===
+          globalThis.matchMedia("(prefers-color-scheme: dark)").matches &&
+        size.scale === globalThis.devicePixelRatio &&
+        typeof size.height === "number" &&
+        Number.isFinite(size.height) &&
+        size.height >= 0 &&
+        size.height <= 10_000
+      ) {
+        frame.style.height = size.height + "px";
+      }
+    } catch {
+      // Ignore missing or invalid cache entries and measure the live frame.
+    }
+  }
+  frame.srcdoc = frameHtml;
+  delete frame.dataset.srcdoc;
+})();
+</script>
+</body>
+</html>

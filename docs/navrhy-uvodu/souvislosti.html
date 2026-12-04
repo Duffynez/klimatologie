@@ -1,0 +1,3426 @@
+<!doctype html>
+<html lang="en" data-visualize-standalone>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/charts/; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Mapa klimatických souvislostí – Klimatologie.eu</title>
+<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
+
+</head>
+<body>
+<iframe id="codex-visualization" sandbox="allow-scripts" referrerpolicy="no-referrer" title="Mapa klimatických souvislostí – Klimatologie.eu" data-srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot; data-visualize-standalone&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/charts/; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
+&lt;title&gt;Mapa klimatických souvislostí – Klimatologie.eu&lt;/title&gt;
+&lt;style&gt;:root {
+  color-scheme: light dark;
+  background-color: var(
+    --background,
+    var(--color-background-primary, light-dark(rgb(255 255 255), rgb(24 24 24)))
+  ) !important;
+
+  /* Agent-facing contract; keep in sync with SKILL.md. */
+  --background: var(
+    --color-background-primary,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --card: color-mix(in oklab, var(--foreground) 5%, var(--background));
+  --card-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --popover: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255), rgb(45 45 45))
+  );
+  --popover-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --primary: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --primary-foreground: var(
+    --color-text-inverse,
+    light-dark(rgb(255 255 255), rgb(13 13 13))
+  );
+  --secondary: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255 / 96%), rgb(54 54 54 / 96%))
+  );
+  --secondary-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --muted: color-mix(in srgb, var(--foreground) 10%, transparent);
+  --muted-foreground: var(
+    --color-text-secondary,
+    light-dark(rgb(26 28 31 / 49.4%), rgb(255 255 255 / 49.8%))
+  );
+  --accent: var(
+    --color-background-info,
+    light-dark(rgb(229 242 255), rgb(13 39 63))
+  );
+  --accent-foreground: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --destructive: var(
+    --color-text-warning,
+    light-dark(rgb(226 85 7), rgb(255 133 73))
+  );
+  --border: var(
+    --color-border-secondary,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+  --input: var(
+    --color-border-primary,
+    light-dark(
+      rgb(26 28 31 / 11.8%),
+      color-mix(in oklab, rgb(0 0 0) 10%, transparent)
+    )
+  );
+  --ring: var(
+    --color-ring-primary,
+    light-dark(rgb(51 156 255), rgb(131 195 255 / 76%))
+  );
+  --font-size-base: var(--font-text-md-size, 16px);
+  --blue: light-dark(rgb(51 156 255), rgb(51 156 255));
+  --orange: light-dark(rgb(226 85 7), rgb(251 106 34));
+  --green: light-dark(rgb(0 162 64), rgb(64 201 119));
+  --red: light-dark(rgb(224 46 42), rgb(255 103 100));
+  --purple: light-dark(rgb(146 79 247), rgb(173 123 249));
+  --yellow: light-dark(rgb(255 195 0), rgb(255 210 64));
+  --viz-series-1: var(--primary);
+  --viz-series-2: light-dark(rgb(243 136 59), rgb(245 154 86));
+  --viz-series-3: light-dark(rgb(93 201 119), rgb(116 213 139));
+  --viz-series-4: light-dark(rgb(235 119 177), rgb(240 143 192));
+  --viz-series-5: light-dark(rgb(155 121 236), rgb(170 145 239));
+  --viz-series-6: light-dark(rgb(58 185 177), rgb(90 203 194));
+
+  /* Internal implementation variables; not part of the agent contract. */
+  --font-sans:
+    -apple-system-body, ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;,
+    Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;,
+    &quot;Segoe UI Symbol&quot;;
+  --font-mono:
+    ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;,
+    monospace;
+  --font-size-normal: max(11px, var(--font-size-base));
+  --font-size-tooltip: calc(var(--font-size-base) - 1px);
+  --font-size-small: max(11px, calc(var(--font-size-base) - 2px));
+  --font-size-h1: calc(var(--font-size-normal) * 1.7142857143);
+  --font-size-h2: calc(var(--font-size-normal) * 1.4285714286);
+  --font-size-h3: calc(var(--font-size-normal) * 1.2857142857);
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --icon-size: 16px;
+  --line-height-normal: calc(var(--font-size-normal) * 1.5);
+  --line-height-tooltip: calc(var(--font-size-tooltip) * 1.4285714286);
+  --line-height-small: calc(var(--font-size-small) + 4px);
+  --corner-shape: round;
+  --radius: var(--border-radius-lg, 8px);
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: calc(var(--radius) * 0.75);
+  --radius-lg: var(--radius);
+  --radius-2xl: calc(var(--radius) * 2);
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px -1px rgb(0 0 0 / 8%);
+  --checkmark-image: url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 17 17&#x27;%3E%3Cpath d=&#x27;M12.8961 3.64101C13.1297 3.41418 13.4984 3.37523 13.7779 3.56581C14.0571 3.75635 14.1554 4.11331 14.0299 4.41347L13.9615 4.53847L7.71151 13.7045C7.59411 13.8767 7.4063 13.9877 7.19881 14.0072C6.99136 14.0267 6.78564 13.9533 6.63826 13.806L2.88826 10.056L2.79842 9.9457C2.6192 9.67407 2.64927 9.30496 2.88826 9.06581C3.12738 8.82669 3.49647 8.79676 3.76815 8.97597L3.8785 9.06581L7.03084 12.2182L12.8053 3.74941L12.8961 3.64101Z&#x27;/%3E%3C/svg%3E&quot;);
+
+  /* Legacy aliases; not part of the current agent contract. */
+  --viz-bg: transparent;
+  --viz-panel: var(--card);
+  --viz-border: var(--border);
+  --viz-text: var(--foreground);
+  --viz-muted: var(--muted-foreground);
+  --viz-accent: var(--primary);
+  --viz-accent-text: var(--primary-foreground);
+  --viz-accent-bg: var(--accent);
+  --viz-font-size: var(--font-size-base);
+  --viz-warning: var(--destructive);
+}
+
+:root[data-theme=&quot;light&quot;] {
+  color-scheme: light;
+}
+
+:root[data-theme=&quot;dark&quot;] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html &gt; body {
+  /* Preserve MCP aliases for older inline renderers without creating :root cycles. */
+  --color-background-primary: var(
+    --background,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --color-text-primary: var(
+    --foreground,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --color-border-secondary: var(
+    --border,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+
+  margin: 0;
+  padding: var(--visualize-paint-gutter, 0px);
+  color: var(--foreground);
+  background: transparent !important;
+  font-family: var(--font-sans) !important;
+  -webkit-font-smoothing: antialiased;
+  font-size: var(--font-size-base);
+  line-height: calc(var(--font-size-base) * 1.625);
+  font-weight: var(--font-weight-normal);
+}
+
+.cursor-interaction {
+  cursor: var(--cursor-interaction, pointer);
+}
+
+a {
+  color: color-mix(in srgb, var(--viz-accent) 80%, var(--viz-text) 20%);
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+  text-underline-offset: 2px;
+  font-weight: inherit;
+}
+
+a:is(:hover, :focus-visible) {
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 0.5px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-block: 0;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+.table {
+  font-family: var(--font-sans);
+}
+
+h1 {
+  font-size: calc(var(--font-size-base) * 1.5);
+  line-height: 1.3333333333;
+}
+
+h2 {
+  font-size: calc(var(--font-size-base) * 1.25);
+  line-height: 1.4;
+}
+h3 {
+  font-size: calc(var(--font-size-base) * 1.125);
+  line-height: 1.5555555556;
+}
+h4 {
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+}
+h5,
+h6 {
+  font-size: var(--font-size-base);
+  line-height: calc(var(--font-size-base) * 1.625);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+b,
+strong,
+th {
+  font-weight: 600;
+}
+
+code:not(pre code) {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  word-break: break-word;
+}
+pre,
+pre code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.table {
+  width: 100%;
+  color: var(--foreground);
+  font: inherit;
+  text-align: start;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: calc(var(--font-size-base) * 0.875);
+  line-height: calc(var(--font-size-base) * 1.625);
+  font-family: var(--font-sans);
+}
+
+.table :is(th, td) {
+  padding-block: 10px;
+  padding-inline: 0 24px;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+  vertical-align: top;
+  border-bottom-color: color-mix(in srgb, var(--foreground) 5%, transparent);
+}
+.table :is(th, td):not(:last-child) {
+  padding-inline-end: calc(var(--font-size-base) * 1.5);
+}
+
+.table-responsive &gt; .table :is(th, td) {
+  overflow-wrap: break-word;
+}
+
+.table :is(th, td):last-child {
+  padding-inline-end: 0;
+}
+
+.table :is(caption, thead th) {
+  font-weight: 600;
+}
+
+.table thead :is(th, td) {
+  border-bottom-color: var(--border-strong, var(--input));
+  padding-block: calc(var(--font-size-base) / 2);
+  line-height: var(--font-size-base);
+}
+
+.table tbody tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+.table tbody :is(th, td) {
+  padding-block: calc(var(--font-size-base) * 0.625);
+}
+
+.table.table-sm :is(th, td) {
+  padding-block: 8px;
+}
+
+.table.table-sm :is(th, td):not(:last-child) {
+  padding-inline-end: 16px;
+}
+
+.table :is(.text-end, [align=&quot;right&quot;]) {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.table :is(.text-center, [align=&quot;center&quot;]) {
+  text-align: center;
+}
+
+.table .text-nowrap {
+  white-space: nowrap;
+}
+
+#widget {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: transparent !important;
+}
+
+.card {
+  min-width: 0;
+  padding: 12px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  border-radius: var(--radius-2xl);
+  corner-shape: var(--corner-shape);
+  color: var(--card-foreground);
+  background: var(--card);
+}
+
+.widget {
+  min-width: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  box-shadow: 0 0 0 0.5px var(--border-strong, var(--border));
+  color: var(--foreground);
+  background: var(--background);
+}
+
+#widget &gt; :not(.card, .widget, .progress) {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: min(
+    20rem,
+    var(--tooltip-available-width, calc(100vw - 10px)),
+    calc(100vw - 10px)
+  );
+  max-height: min(
+    var(--tooltip-available-height, calc(100vh - 10px)),
+    calc(100vh - 10px)
+  );
+  border: 1px solid var(--border);
+  corner-shape: var(--corner-shape);
+  overflow-wrap: break-word;
+  white-space: normal;
+  pointer-events: none;
+  user-select: none;
+  font-family: var(--font-sans);
+  padding: 5px 12px;
+  border-color: color-mix(
+    in oklab,
+    light-dark(var(--primary-foreground), var(--foreground)) 5%,
+    transparent
+  );
+  border-radius: var(--radius-2xl);
+  color: light-dark(var(--primary-foreground), var(--foreground));
+  background: light-dark(var(--foreground), var(--popover));
+  box-shadow: 0 8px 18px rgb(15 23 42 / 20%);
+  letter-spacing: -0.15px;
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+}
+
+.viz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(180px, 24%), 1fr));
+  gap: 10px;
+}
+
+.viz-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.viz-stat-value {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+.viz-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+hr {
+  width: 100%;
+  height: 1px;
+  margin-block: 6px;
+  border: 0;
+  background: var(--border);
+}
+
+.nav {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 4px;
+}
+
+.progress {
+  display: flex;
+  height: 8px;
+  margin-block: calc((var(--line-height-normal, 1.5em) - 8px) / 2);
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+}
+
+.progress-bar:only-child {
+  border-radius: var(--radius-full);
+}
+
+.progress-bar {
+  height: 100%;
+  flex-shrink: 0;
+  border: 0;
+  background: var(--viz-series-1);
+}
+
+.viz-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  color: color-mix(in srgb, var(--foreground) 40%, var(--muted-foreground));
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  font-family: var(--font-sans);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1;
+}
+
+small,
+.text-small {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.viz-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.viz-controls &gt; .form-label {
+  display: grid;
+  min-width: min(100%, 260px);
+  flex: 1 1 280px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin-bottom: 0;
+}
+
+.viz-controls &gt; .form-label &gt; :is(.form-control, .form-range, .form-select) {
+  grid-column: 1 / -1;
+}
+
+.btn,
+.nav-link,
+.form-check-input,
+.form-control,
+.form-range,
+.form-select {
+  font: inherit;
+}
+
+/* Match inline alignment without overriding a containing flex or grid layout. */
+.btn,
+.nav-link,
+.form-control,
+.form-select,
+.form-range,
+.form-check {
+  vertical-align: middle;
+}
+
+.btn,
+.nav-link {
+  --btn-size: calc(12px + 2 * var(--control-spacing, 12px));
+  appearance: button;
+  display: inline-flex;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0 8px;
+  -webkit-app-region: no-drag;
+  border: 1px solid var(--input);
+  corner-shape: var(--corner-shape);
+  cursor: var(--cursor-interaction, pointer);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-font-smoothing: inherit;
+  font-family: var(--font-sans);
+  height: fit-content;
+  min-height: var(--btn-size);
+  padding-inline: var(--control-spacing, 12px);
+  border-color: transparent;
+  border-radius: var(--radius-full);
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+}
+
+.btn {
+  border-color: var(--border);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+}
+
+/* Codex Button size=&quot;compact&quot;; appearance stays with the button variant. */
+.btn-sm {
+  --btn-size: 24px;
+  padding-inline: 8px;
+  font-size: calc(var(--font-size-base) * 12 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 12 / 16), 1px);
+  line-height: 16px;
+}
+
+.btn:is(.btn-block, .viz-tile) {
+  inline-size: 100%;
+}
+
+.btn.viz-tile {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+a.btn {
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+}
+
+.btn:not(:disabled):hover {
+  background: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.nav-link:not(:disabled):not([aria-disabled=&quot;true&quot;]):hover {
+  background: color-mix(in srgb, var(--foreground) 10%, transparent);
+}
+
+.btn-primary {
+  border-color: var(--border);
+  color: var(--primary-foreground);
+  background: var(--foreground);
+  background-clip: border-box;
+}
+
+.btn-primary .text-muted {
+  color: color-mix(in srgb, var(--primary-foreground) 50%, transparent);
+}
+
+.btn-primary:not(:disabled):hover {
+  background: color-mix(in srgb, var(--foreground) 80%, transparent);
+  background-clip: border-box;
+}
+
+.btn-ghost {
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.btn-ghost:not(:disabled):hover {
+  color: var(--muted-foreground);
+  background: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.nav-pills .nav-link {
+  min-width: 0;
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.nav-justified .nav-link {
+  flex: 1 1 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.nav-pills .nav-link.active {
+  color: var(--foreground);
+  background: var(--muted);
+}
+
+/* Shared preview chrome; product styles stay inside each variant. */
+.viz-dotted-background {
+  background-image: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--foreground) 14%, transparent) 0.8px,
+    transparent 0.8px
+  );
+  background-position: center;
+  background-size: 16px 16px;
+}
+
+.viz-carousel {
+  position: relative;
+  min-width: 0;
+}
+
+.viz-carousel:has(&gt; .viz-carousel-controls) {
+  min-height: calc(60px + var(--viz-carousel-picker-height, 0px));
+  padding-bottom: 60px;
+}
+
+.viz-carousel &gt; [data-variant][hidden] {
+  display: none !important;
+}
+
+.viz-carousel &gt; [data-variant] {
+  isolation: isolate;
+}
+
+.viz-carousel-controls {
+  --viz-carousel-hover: light-dark(
+    color-mix(in srgb, var(--foreground) 5.4%, transparent),
+    color-mix(in srgb, var(--foreground) 7.8%, transparent)
+  );
+  position: absolute;
+  z-index: 2;
+  bottom: 8px;
+  left: 50%;
+  display: flex;
+  width: max-content;
+  /* Leave room for the host&#x27;s design-controls launcher at the trailing edge. */
+  max-width: calc(100% - 96px);
+  align-items: center;
+  gap: 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-sans);
+  /* Match the settings dropdown chrome independently of the content font size. */
+  font-size: 13px;
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+  transform: translateX(-50%);
+  user-select: none;
+}
+
+/* Keep authored mockup button styles out of the shared carousel chrome. */
+.viz-carousel-controls button,
+.viz-carousel-picker &gt; summary {
+  display: flex !important;
+  height: auto !important;
+  min-height: 30px;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px;
+  padding: 0 6px !important;
+  -webkit-app-region: no-drag;
+  border: 0 !important;
+  border-radius: 14px !important;
+  color: inherit !important;
+  background: transparent !important;
+  font: inherit !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.viz-carousel-controls &gt; button,
+.viz-carousel-picker &gt; summary {
+  position: relative;
+  isolation: isolate;
+}
+
+.viz-carousel-controls &gt; button {
+  --icon-size: 16px;
+  width: 30px !important;
+  padding: 0 !important;
+}
+
+.viz-carousel-picker &gt; summary {
+  padding-inline: 12px !important;
+}
+
+.viz-carousel-controls .viz-carousel-caret {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  margin: 0;
+  color: inherit;
+  transform: rotate(180deg);
+}
+
+.viz-carousel-controls &gt; button &gt; svg,
+.viz-carousel-controls .viz-carousel-caret,
+.viz-carousel-count {
+  opacity: 0.5;
+}
+
+.viz-carousel-controls &gt; button::before,
+.viz-carousel-picker &gt; summary::before {
+  position: absolute;
+  z-index: -1;
+  inset: 3px;
+  border-radius: 12px;
+  content: &quot;&quot;;
+  pointer-events: none;
+}
+
+.viz-carousel-controls &gt; button:hover::before,
+.viz-carousel-picker &gt; summary:hover::before {
+  background: var(--viz-carousel-hover);
+}
+
+.viz-carousel-controls &gt; button,
+.viz-carousel-controls [data-lucide],
+.viz-carousel-controls .lucide {
+  flex-shrink: 0;
+}
+
+.viz-carousel-picker {
+  min-width: 0;
+}
+
+.viz-carousel-picker &gt; summary {
+  min-width: 0;
+  list-style: none;
+}
+
+.viz-carousel-picker &gt; summary::-webkit-details-marker {
+  display: none;
+}
+
+.viz-carousel-count {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.viz-carousel-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.viz-carousel-options {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 4px);
+  left: 0;
+  display: flex;
+  max-height: 240px;
+  flex-direction: column;
+  gap: 2px;
+  overflow: auto;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--background);
+  box-shadow: 0 4px 12px light-dark(rgb(0 0 0 / 6%), rgb(0 0 0 / 25%));
+}
+
+.viz-carousel-options &gt; button {
+  border-radius: max(0px, calc(var(--radius-lg) - 5px)) !important;
+  width: 100% !important;
+  min-height: 28px;
+  justify-content: flex-start !important;
+  padding: 4px 8px !important;
+  font-size: var(--font-size-small) !important;
+  text-align: start;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.viz-carousel-options &gt; [aria-current=&quot;true&quot;],
+.viz-carousel-options &gt; button:hover {
+  background: var(--viz-carousel-hover) !important;
+}
+
+.btn:disabled,
+.nav-link:disabled,
+.nav-link[aria-disabled=&quot;true&quot;] {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+[data-lucide] {
+  stroke-width: 1.6;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--foreground);
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  padding: 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding-inline: calc(4px + var(--control-spacing, 12px) / 2);
+  border-color: var(--input);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--popover) 96%, transparent);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.4285714286;
+}
+.form-control:is(
+  [type=&quot;file&quot;],
+  [type=&quot;date&quot;],
+  [type=&quot;datetime-local&quot;],
+  [type=&quot;month&quot;],
+  [type=&quot;week&quot;],
+  [type=&quot;color&quot;]
+) {
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  line-height: 18px;
+}
+.form-control:is(
+  [type=&quot;date&quot;],
+  [type=&quot;datetime-local&quot;],
+  [type=&quot;month&quot;],
+  [type=&quot;week&quot;]
+) {
+  padding-inline: var(--control-spacing, 12px);
+}
+
+.form-control::placeholder {
+  color: var(--muted-foreground);
+}
+
+.form-control[type=&quot;file&quot;] {
+  overflow: hidden;
+  cursor: var(--cursor-interaction, pointer);
+  padding: 0;
+}
+
+.form-control[type=&quot;file&quot;]::file-selector-button {
+  padding: 0 8px;
+  border: 0;
+  border-right: 1px solid var(--input);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: inherit;
+  font: inherit;
+  min-height: calc(10px + 2 * var(--control-spacing, 12px));
+  padding-inline: var(--control-spacing, 12px);
+  margin-inline-end: var(--control-spacing, 12px);
+}
+
+.form-control[type=&quot;file&quot;]:not(:disabled):hover::file-selector-button {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-control-color[type=&quot;color&quot;] {
+  width: 40px;
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding: 3px;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch {
+  border: 0;
+  border-radius: calc(var(--radius-lg) - 4px);
+  corner-shape: var(--corner-shape);
+}
+
+textarea.form-control {
+  height: auto;
+  resize: vertical;
+  min-height: 96px;
+  padding: 8px 10px;
+}
+
+.form-control:focus-visible {
+  border-color: var(--ring);
+  box-shadow: none;
+}
+.form-control:disabled {
+  color: var(--muted-foreground);
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  opacity: 1;
+}
+.form-control[aria-invalid=&quot;true&quot;] {
+  border-color: var(--red);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--red) 20%, transparent);
+}
+
+.form-control:disabled,
+.form-select:disabled {
+  cursor: not-allowed;
+}
+
+.form-select {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: fit-content;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  margin: 0;
+  /* The secondary icon role is 14px at compact density and 16px at web density. */
+  --icon-size: calc(10px + var(--control-spacing, 12px) / 2);
+  /* Settings dropdowns retain a 12px inset and a 4px text-to-chevron gap. */
+  padding: 0 calc(16px + var(--icon-size)) 0 12px;
+  outline: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background-color: var(--secondary);
+  background-image:
+    linear-gradient(
+      45deg,
+      transparent calc(50% - 0.6px),
+      var(--muted-foreground) calc(50% - 0.6px) calc(50% + 0.6px),
+      transparent calc(50% + 0.6px)
+    ),
+    linear-gradient(
+      135deg,
+      transparent calc(50% - 0.6px),
+      var(--muted-foreground) calc(50% - 0.6px) calc(50% + 0.6px),
+      transparent calc(50% + 0.6px)
+    );
+  background-position:
+    calc(100% - 12px - var(--icon-size) / 2) 50%,
+    calc(100% - 12px - var(--icon-size) * 0.18) 50%;
+  background-repeat: no-repeat;
+  background-size: calc(var(--icon-size) * 0.32) calc(var(--icon-size) * 0.32);
+  cursor: var(--cursor-interaction, default);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+}
+
+.form-select :is(option, optgroup) {
+  color: var(--popover-foreground);
+  background-color: var(--popover);
+}
+
+.form-select :is(option, optgroup):disabled {
+  color: var(--muted-foreground);
+}
+
+.form-select:not(:disabled):hover {
+  background-color: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.form-select:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+.form-select:disabled {
+  opacity: 0.4;
+}
+
+.form-check {
+  display: flex;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  align-items: center;
+  gap: 6px;
+}
+
+.form-check-input {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  margin: 0;
+  border: 1px solid var(--input);
+  color: var(--primary-foreground);
+  background-color: transparent;
+  cursor: var(--cursor-interaction, default);
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    box-shadow 150ms;
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+  corner-shape: round;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  width: calc(10px + var(--control-spacing, 12px) / 2);
+  height: calc(10px + var(--control-spacing, 12px) / 2);
+  border-color: var(--border-strong, var(--input));
+  border-radius: calc(var(--radius-sm) / 2);
+  background-color: transparent;
+  color: var(--foreground);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input:not(:disabled):not(:checked):hover {
+  background-color: var(--card);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:is(:checked, :indeterminate) {
+  border-color: var(--border-strong, var(--input));
+  background-color: color-mix(in srgb, var(--popover) 96%, transparent);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:checked::before {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-foreground);
+  content: &quot;&quot;;
+  mask: var(--checkmark-image) center / 12px 12px no-repeat;
+  background-color: var(--foreground);
+}
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:indeterminate::before {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 65%;
+  height: 6.65%;
+  margin: auto;
+  border-radius: var(--radius-full);
+  background: var(--foreground);
+  mask: none;
+  content: &quot;&quot;;
+}
+
+.form-check-input[type=&quot;radio&quot;] {
+  border-radius: var(--radius-full);
+  width: 16px;
+  height: 16px;
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--input);
+}
+
+.form-check-input[type=&quot;radio&quot;]:checked {
+  border: 0;
+  background: radial-gradient(
+    circle,
+    var(--primary-foreground) 0 3px,
+    var(--foreground) 3px
+  );
+  box-shadow: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;]:focus-visible {
+  border-color: var(--ring);
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+}
+.form-check:not(.form-switch) .form-check-input[type=&quot;radio&quot;]:disabled,
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;radio&quot;]:disabled
+  + .form-check-label {
+  opacity: 0.5;
+}
+
+.form-switch .form-check-input:disabled,
+.form-switch .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-check-label {
+  color: var(--foreground);
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-switch .form-check-input {
+  position: relative;
+  width: 32px;
+  height: 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+  box-shadow: none;
+  transition: background-color 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  border: 1px solid light-dark(var(--primary-foreground), var(--foreground));
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-sm);
+  content: &quot;&quot;;
+  transform: translate(2px, -50%);
+  transition: transform 200ms cubic-bezier(0, 0, 0.2, 1);
+  border-color: #fff;
+  background: #fff;
+}
+
+.form-switch .form-check-input:checked {
+  background: var(--blue);
+}
+
+.form-switch .form-check-input:checked::before {
+  transform: translate(14px, -50%);
+}
+
+.form-switch .form-check-input:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+  outline: none;
+}
+
+.form-range {
+  appearance: none;
+  display: block;
+  width: 100%;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  accent-color: var(--primary);
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  outline: none;
+  border-radius: var(--radius-full);
+  color: var(--foreground);
+  background: transparent;
+}
+
+.form-range::-webkit-slider-runnable-track {
+  background: var(--form-range-track, var(--border));
+  height: 2px;
+  border-radius: var(--radius-full);
+}
+
+.form-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  margin-top: -9px;
+  border-color: transparent;
+  background: currentColor;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Outline the native track and thumb, preserving the larger input hit area. */
+.form-range:focus-visible::-webkit-slider-runnable-track {
+  outline: 2px auto Highlight;
+  outline-color: -webkit-focus-ring-color;
+}
+
+.form-range::-moz-range-track {
+  background: var(--form-range-track, var(--border));
+  height: 2px;
+  border-radius: var(--radius-full);
+}
+
+.form-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  border-color: transparent;
+  background: currentColor;
+  box-shadow: var(--shadow-sm);
+}
+
+.form-range:focus-visible::-moz-range-thumb {
+  outline: 2px solid Highlight;
+  outline-offset: 2px;
+}
+
+.form-range:disabled {
+  opacity: 1;
+  cursor: default;
+}
+
+.btn:not(.btn-primary, .viz-tile):is(
+  [aria-pressed=&quot;true&quot;],
+  [aria-selected=&quot;true&quot;],
+  .is-selected
+) {
+  border-color: transparent;
+  color: var(--primary-foreground);
+  background: var(--blue);
+}
+
+.btn.viz-tile:is([aria-pressed=&quot;true&quot;], [aria-selected=&quot;true&quot;], .is-selected) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline-offset: 2px;
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.viz-carousel-controls :is(button, summary):focus-visible {
+  outline: 2px solid var(--ring) !important;
+  outline-offset: 2px !important;
+}
+
+/* Web recipes are the default, including on renderers without inline style queries. */
+@supports (border-radius: if(style(--corner-shape: round): 1px; else: 2px)) {
+  /* Match the host&#x27;s proportional text-sm scale at every text preference. */
+  .tooltip,
+  .viz-badge,
+  .btn,
+  .nav-link,
+  .form-control,
+  .form-select {
+    font-size: if(
+      style(--corner-shape: round): round(
+          nearest,
+          calc(var(--font-size-base) * 14 / 16),
+          1px
+        );
+        else: round(nearest, calc(var(--font-size-base) * 13 / 14), 1px)
+    );
+  }
+
+  .btn-sm {
+    font-size: if(
+      style(--corner-shape: round): round(
+          nearest,
+          calc(var(--font-size-base) * 12 / 16),
+          1px
+        );
+        else: round(nearest, calc(var(--font-size-base) * 12 / 14), 1px)
+    );
+  }
+
+  .btn,
+  .nav-link,
+  .form-select {
+    border-radius: if(
+      style(--corner-shape: round): var(--radius-full); else: var(--radius-lg)
+    );
+  }
+
+  .form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+    border-radius: if(
+      style(--corner-shape: round): calc(var(--radius-sm) / 2);
+        else: calc(var(--radius-lg) * 0.4)
+    );
+  }
+
+  .tooltip {
+    font-weight: if(
+      style(--corner-shape: round): 600; else: var(--font-weight-normal)
+    );
+  }
+}
+
+@media (pointer: coarse) {
+  .viz-carousel:has(&gt; .viz-carousel-controls) {
+    min-height: calc(76px + var(--viz-carousel-picker-height, 0px));
+    padding-bottom: 76px;
+  }
+
+  .btn,
+  .nav-link,
+  .viz-carousel-controls button,
+  .viz-carousel-picker &gt; summary,
+  .form-control,
+  .form-select {
+    --btn-size: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Keep small-screen WebKit from zooming when a text field receives focus. */
+  .form-control,
+  .form-select {
+    font-size: max(16px, calc(var(--font-size-base) * 14 / 16));
+    font-size: max(
+      16px,
+      round(nearest, calc(var(--font-size-base) * 14 / 16), 1px)
+    );
+  }
+  .form-control:is(
+    [type=&quot;file&quot;],
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;week&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;color&quot;]
+  ) {
+    height: 44px;
+    min-height: 44px;
+    font-size: max(16px, calc(var(--font-size-base) * 14 / 16));
+    font-size: max(
+      16px,
+      round(nearest, calc(var(--font-size-base) * 14 / 16), 1px)
+    );
+  }
+
+  .form-control[type=&quot;file&quot;]::file-selector-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .form-control-color[type=&quot;color&quot;] {
+    width: 44px;
+    height: 44px;
+  }
+
+  .form-control:is(
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;week&quot;]
+  ) {
+    min-width: 0;
+    max-width: 100%;
+    padding-block: 8px;
+  }
+
+  .form-check {
+    min-height: 44px;
+    padding-inline: 15px;
+  }
+
+  .form-check-input {
+    position: relative;
+  }
+
+  .form-check-input::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44px;
+    height: 44px;
+    content: &quot;&quot;;
+    transform: translate(-50%, -50%);
+  }
+
+  .form-check-label {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .form-range {
+    height: 44px;
+    touch-action: pan-y;
+  }
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#widget &gt; svg {
+  width: 100%;
+}
+
+/* Model-authored chart rules can otherwise stretch icons after these styles load. */
+svg.lucide {
+  display: block;
+  width: var(--icon-size) !important;
+  height: var(--icon-size) !important;
+  flex: none;
+  margin: 0 !important;
+  stroke-width: 1.6;
+}
+
+.text-warning,
+.text-destructive {
+  color: var(--destructive);
+}
+
+html&gt;body{padding:0}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;script type=&quot;application/json&quot; id=&quot;codex-visualization-widget-state&quot;&gt;__CODEX_VISUALIZATION_WIDGET_STATE__&lt;/script&gt;
+&lt;script&gt;(() =&gt; {
+  const root = document.documentElement;
+  const mediaQuery = globalThis.matchMedia(&quot;(prefers-color-scheme: dark)&quot;);
+  const apply = Reflect.apply;
+  const isArray = Array.isArray;
+  const hasOwn = Object.hasOwn;
+  const parentWindow = globalThis.parent;
+  const stringify = JSON.stringify;
+  const parse = JSON.parse;
+  const encode = TextEncoder.prototype.encode.bind(new TextEncoder());
+  const initialStateElement = document.getElementById(
+    &quot;codex-visualization-widget-state&quot;,
+  );
+  const initialGlobals = parse(initialStateElement?.textContent ?? &quot;{}&quot;);
+  initialStateElement?.remove();
+  /** @type {Record&lt;string, unknown&gt; | null} */
+  let state = initialGlobals.widgetState ?? null;
+  const statePersistence = initialGlobals.statePersistence ?? &quot;none&quot;;
+  let nextStateRequestId = 0;
+  /** @type {Map&lt;number, { resolve: () =&gt; void; reject: (error: Error) =&gt; void; timeout: ReturnType&lt;typeof globalThis.setTimeout&gt;; serializedState: string }&gt;} */
+  const pendingStateWrites = new Map();
+  const persistenceError = () =&gt;
+    Object.assign(
+      new Error(&quot;The host could not persist the widget state update&quot;),
+      {
+        code: -32000,
+        data: { code: &quot;widget_state_persistence_failed&quot;, retryable: false },
+      },
+    );
+  /**
+   * @param {object} prototype
+   * @param {string} property
+   */
+  const getPrototypeGetter = (prototype, property) =&gt; {
+    // oxlint-disable-next-line typescript/unbound-method -- invoked through captured Reflect.apply
+    const getter = Object.getOwnPropertyDescriptor(prototype, property)?.get;
+    if (getter == null) {
+      throw new Error(`Missing ${property} getter`);
+    }
+    return getter;
+  };
+  const getMessageData = getPrototypeGetter(MessageEvent.prototype, &quot;data&quot;);
+  const getMessagePorts = getPrototypeGetter(MessageEvent.prototype, &quot;ports&quot;);
+  const getMessageSource = getPrototypeGetter(MessageEvent.prototype, &quot;source&quot;);
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const addHostMessageListener = MessagePort.prototype.addEventListener;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const postHostMessage = MessagePort.prototype.postMessage;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const startHostPort = MessagePort.prototype.start;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const stopMessagePropagation = Event.prototype.stopImmediatePropagation;
+  /** @type {MessagePort | null} */
+  let hostPort = null;
+  const postToHost = (type, payload) =&gt; {
+    if (hostPort != null) {
+      apply(postHostMessage, hostPort, [{ type, ...payload }]);
+    }
+  };
+  const openExternal = ({ href }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;open-external&quot;, { href });
+    }
+  };
+  const sendFollowUpMessage = ({ context, prompt, title }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;follow-up&quot;, { context, prompt, title });
+    }
+    return Promise.resolve();
+  };
+  /**
+   * @param {Record&lt;string, unknown&gt; | ((previous: Record&lt;string, unknown&gt; | null) =&gt; Record&lt;string, unknown&gt;)} next
+   * @returns {Promise&lt;void&gt;}
+   */
+  const setWidgetState = async (next) =&gt; {
+    const nextState = typeof next === &quot;function&quot; ? next(state) : next;
+    if (
+      nextState == null ||
+      typeof nextState !== &quot;object&quot; ||
+      isArray(nextState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const inputState = stringify(
+      nextState,
+      (_key, /** @type {unknown} */ value) =&gt; {
+        if (
+          typeof value === &quot;undefined&quot; ||
+          typeof value === &quot;function&quot; ||
+          typeof value === &quot;symbol&quot; ||
+          (typeof value === &quot;number&quot; &amp;&amp; !Number.isFinite(value))
+        ) {
+          throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+        }
+        return value;
+      },
+    );
+    const parsedState = parse(inputState);
+    if (
+      parsedState == null ||
+      typeof parsedState !== &quot;object&quot; ||
+      isArray(parsedState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const storedState = {
+      modelContent: null,
+      privateContent: null,
+      ...parsedState,
+    };
+    const serializedState = stringify(storedState);
+    if (encode(serializedState).length &gt; 16 * 1024) {
+      throw new TypeError(
+        &quot;Widget state must be a JSON object of at most 16 KiB&quot;,
+      );
+    }
+    if (
+      hasOwn(storedState, &quot;imageIds&quot;) &amp;&amp;
+      (!isArray(storedState.imageIds) ||
+        storedState.imageIds.some(
+          (/** @type {unknown} */ id) =&gt; typeof id !== &quot;string&quot;,
+        ))
+    ) {
+      throw new TypeError(&quot;Widget state imageIds must be an array of strings&quot;);
+    }
+    if (storedState.imageIds?.length &gt; 0) {
+      throw Object.assign(
+        new TypeError(&quot;Visualization state does not support image attachments&quot;),
+        { code: -32602, data: { code: &quot;images_unsupported&quot; } },
+      );
+    }
+    state = storedState;
+    globalThis.openai.widgetState = state;
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: { widgetState: state } },
+      }),
+    );
+    if (statePersistence === &quot;none&quot;) {
+      throw persistenceError();
+    }
+    const id = ++nextStateRequestId;
+    return new Promise((resolve, reject) =&gt; {
+      const timeout = globalThis.setTimeout(() =&gt; {
+        pendingStateWrites.delete(id);
+        reject(persistenceError());
+      }, 30_000);
+      pendingStateWrites.set(id, { resolve, reject, timeout, serializedState });
+      postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+    });
+  };
+  const mockElement = document.getElementById(&quot;codex-connector-mocks&quot;);
+  const connectorGlobals = {};
+  if (mockElement != null) {
+    const values = new Map(Object.entries(parse(mockElement.textContent)));
+    mockElement.remove();
+    connectorGlobals.visualizationData = {
+      updates: Array.from(values, ([name, value]) =&gt; ({
+        name,
+        revision: 1,
+        state: &quot;ready&quot;,
+        value: { type: &quot;json&quot;, value },
+      })),
+    };
+    connectorGlobals.visualization = {
+      /** @param {string} name @param {(value: unknown) =&gt; void} callback */
+      onData(name, callback) {
+        if (typeof callback !== &quot;function&quot;) {
+          throw new TypeError(&quot;onData requires a callback&quot;);
+        }
+        try {
+          callback(values.get(name));
+        } catch (error) {
+          // oxlint-disable-next-line no-console -- Keep authored callback failures local.
+          console.error(&quot;Live visualization data callback failed&quot;, error);
+        }
+        // A static preview delivers the current fixture once per subscription.
+        return () =&gt; {};
+      },
+    };
+  }
+  const syncTheme = () =&gt; {
+    const theme = mediaQuery.matches ? &quot;dark&quot; : &quot;light&quot;;
+    root.dataset.theme = theme;
+    globalThis.openai = {
+      ...globalThis.openai,
+      ...connectorGlobals,
+      openExternal,
+      sendFollowUpMessage,
+      setWidgetState,
+      theme,
+      visualizationStyleVariables: {},
+      visualizationTheme: theme,
+      widgetState: state,
+      statePersistence,
+      stateModelContext: &quot;none&quot;,
+    };
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: globalThis.openai },
+      }),
+    );
+  };
+  const sendHeight = () =&gt; {
+    postToHost(&quot;height&quot;, {
+      height: Math.ceil(
+        Math.max(
+          document.body.scrollHeight,
+          document.body.getBoundingClientRect().height,
+        ),
+      ),
+    });
+  };
+
+  globalThis.addEventListener(
+    &quot;message&quot;,
+    (event) =&gt; {
+      const data = apply(getMessageData, event, []);
+      const ports = apply(getMessagePorts, event, []);
+      const source = apply(getMessageSource, event, []);
+      if (
+        hostPort != null ||
+        source !== parentWindow ||
+        typeof data !== &quot;object&quot; ||
+        data?.type !== &quot;codex-visualization-initialize&quot; ||
+        !isArray(ports) ||
+        ports.length !== 1
+      ) {
+        return;
+      }
+      apply(stopMessagePropagation, event, []);
+      const nextHostPort = ports[0];
+      try {
+        apply(addHostMessageListener, nextHostPort, [
+          &quot;message&quot;,
+          (event) =&gt; {
+            const data = apply(getMessageData, event, []);
+            if (typeof data === &quot;object&quot; &amp;&amp; data?.type === &quot;measure&quot;) {
+              sendHeight();
+            } else if (
+              typeof data === &quot;object&quot; &amp;&amp;
+              data?.type === &quot;widget-state-result&quot;
+            ) {
+              /** @type {unknown} */
+              const id = data.id;
+              if (typeof id !== &quot;number&quot;) {
+                return;
+              }
+              const pending = pendingStateWrites.get(id);
+              if (pending != null) {
+                pendingStateWrites.delete(id);
+                globalThis.clearTimeout(pending.timeout);
+                if (data.ok === true) {
+                  pending.resolve();
+                } else {
+                  pending.reject(persistenceError());
+                }
+              }
+            }
+          },
+        ]);
+        apply(startHostPort, nextHostPort, []);
+      } catch {
+        return;
+      }
+      hostPort = nextHostPort;
+      for (const [id, { serializedState }] of pendingStateWrites) {
+        postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+      }
+      sendHeight();
+    },
+    { capture: true },
+  );
+  document.currentScript?.remove();
+  mediaQuery.addEventListener(&quot;change&quot;, syncTheme);
+  globalThis.addEventListener(&quot;click&quot;, (event) =&gt; {
+    if (event.defaultPrevented) {
+      return;
+    }
+    let element = null;
+    if (event.target instanceof globalThis.Element) {
+      element = event.target;
+    } else if (event.target instanceof globalThis.Node) {
+      element = event.target.parentElement;
+    }
+    const link = element?.closest(&quot;a[href]&quot;);
+    const href = link?.getAttribute(&quot;href&quot;);
+    if (href == null) {
+      return;
+    }
+    if (href.startsWith(&quot;#&quot;)) {
+      let id;
+      try {
+        id = decodeURIComponent(href.slice(1));
+      } catch {
+        return;
+      }
+      const target = id.length === 0 ? root : document.getElementById(id);
+      if (
+        target == null ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      event.preventDefault();
+      postToHost(&quot;scroll-to&quot;, {
+        top: target.getBoundingClientRect().top + globalThis.scrollY,
+      });
+      return;
+    }
+    event.preventDefault();
+    openExternal({ href });
+  });
+  new ResizeObserver(sendHeight).observe(document.body);
+  syncTheme();
+})();
+&lt;/script&gt;
+&lt;div id=&quot;klima-souvislosti&quot; lang=&quot;cs&quot;&gt;
+  &lt;div class=&quot;ks-page&quot; id=&quot;ks-uvod&quot;&gt;
+    &lt;svg class=&quot;ks-defs&quot; aria-hidden=&quot;true&quot; focusable=&quot;false&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;&lt;defs&gt;
+      &lt;pattern id=&quot;ks-hatch&quot; width=&quot;5&quot; height=&quot;5&quot; patternUnits=&quot;userSpaceOnUse&quot;&gt;&lt;path d=&quot;M-1 1L1-1M0 5L5 0M4 6L6 4&quot; fill=&quot;none&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;.8&quot; opacity=&quot;.58&quot;/&gt;&lt;/pattern&gt;
+      &lt;pattern id=&quot;ks-sea-lines&quot; width=&quot;22&quot; height=&quot;8&quot; patternUnits=&quot;userSpaceOnUse&quot;&gt;&lt;path d=&quot;M1 4q5-2 10 0t10 0&quot; fill=&quot;none&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;.8&quot; opacity=&quot;.56&quot;/&gt;&lt;/pattern&gt;
+      &lt;g id=&quot;ks-air-cloud&quot; stroke=&quot;var(--plate-ink)&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M10 40q1-10 12-10 4-13 18-11 8-11 22-6 7 2 10 10 12-2 18 7 13-1 17 10z&quot; fill=&quot;var(--plate-plain)&quot; stroke-width=&quot;1.8&quot;/&gt;&lt;path d=&quot;M18 37q14-5 25-2m10-9q14-3 20 4m3 7l19-1&quot; fill=&quot;none&quot; stroke-width=&quot;1&quot; opacity=&quot;.55&quot;/&gt;&lt;/g&gt;
+      &lt;g id=&quot;ks-sun-mark&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.5&quot;&gt;&lt;circle cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;8&quot; fill=&quot;var(--plate-sun)&quot;/&gt;&lt;path d=&quot;M0-15v4M0 11v4m-15-15h4m22 0h4m-26-11 3 3m16 16 3 3m0-22-3 3m-16 16-3 3&quot; fill=&quot;none&quot;/&gt;&lt;/g&gt;
+      &lt;g id=&quot;ks-co-molecule&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.1&quot;&gt;&lt;path d=&quot;M-8 0H8&quot; stroke-width=&quot;3&quot;/&gt;&lt;circle cx=&quot;-8&quot; r=&quot;3.1&quot; fill=&quot;var(--plate-plain)&quot;/&gt;&lt;circle r=&quot;3.5&quot; fill=&quot;var(--plate-sun)&quot;/&gt;&lt;circle cx=&quot;8&quot; r=&quot;3.1&quot; fill=&quot;var(--plate-plain)&quot;/&gt;&lt;/g&gt;
+      &lt;g id=&quot;ks-rain-cloud&quot;&gt;&lt;use href=&quot;#ks-air-cloud&quot;/&gt;&lt;g stroke=&quot;var(--plate-mid)&quot; fill=&quot;none&quot; stroke-width=&quot;2.1&quot; stroke-linecap=&quot;round&quot;&gt;&lt;path d=&quot;M26 44l-5 9m15-9-5 9m15-9-5 9m15-9-5 9m15-9-5 9m15-9-5 9m15-9-5 9m-45 3-4 8m16-8-4 8m16-8-4 8m16-8-4 8&quot;/&gt;&lt;/g&gt;&lt;/g&gt;
+      &lt;symbol id=&quot;ks-plate-expand&quot; viewBox=&quot;0 0 124 72&quot;&gt;
+        &lt;g fill=&quot;none&quot; stroke=&quot;var(--plate-ink)&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;1.6&quot;&gt;
+          &lt;path d=&quot;M12 17v46h36V17m21-9v55h36V8&quot;/&gt;&lt;path d=&quot;M14 37q8-2 16 0t16 0v24H14zM71 24q8-2 16 0t16 0v37H71z&quot; fill=&quot;var(--plate-pale)&quot;/&gt;&lt;path d=&quot;M15 37q8-2 15 0t16 0v24H15zM71 24q8-2 16 0t16 0v37H71z&quot; fill=&quot;url(#ks-sea-lines)&quot; stroke=&quot;none&quot;/&gt;
+          &lt;path d=&quot;M50 37h15m43-13h9m-9 13h9&quot; stroke-dasharray=&quot;2 3&quot; stroke-width=&quot;1.1&quot;/&gt;&lt;path d=&quot;M114 36V24m-3 3 3-3 3 3&quot; stroke=&quot;var(--plate-ink)&quot;/&gt;
+          &lt;path d=&quot;M76 17q-3-3 0-5t0-6m8 11q-3-3 0-5t0-6m8 11q-3-3 0-5&quot; stroke=&quot;var(--ochre)&quot;/&gt;
+        &lt;/g&gt;
+      &lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-glacier&quot; viewBox=&quot;0 0 124 72&quot;&gt;
+        &lt;g stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.45&quot; stroke-linejoin=&quot;round&quot; fill=&quot;none&quot;&gt;
+          &lt;path d=&quot;M3 53L27 25l9 7L55 7l17 19 9-5 20 27 19 8v9H3z&quot; fill=&quot;var(--plate-pale)&quot;/&gt;
+          &lt;path d=&quot;M3 53l24-28 9 7 19-25-9 20-8 11-2 11-11 6-7 6H3zM70 27l11-6 18 27-9-5-7-11-6 2z&quot; fill=&quot;url(#ks-hatch)&quot; stroke=&quot;none&quot;/&gt;
+          &lt;path d=&quot;M55 8l7 19 9 8 4 9 12 6 6 8H77l-12-8-12-3-4-10-9 1 5-9z&quot; fill=&quot;var(--plate-plain)&quot;/&gt;&lt;path d=&quot;M51 34l9 2m-5 6 9 2m0 4 10 2&quot; stroke=&quot;var(--plate-mid)&quot;/&gt;
+          &lt;path d=&quot;M79 58l16 1 9 4 14 1&quot; stroke=&quot;var(--plate-mid)&quot; stroke-width=&quot;3&quot;/&gt;&lt;path d=&quot;M92 54q11 0 19 6m-2-4 3 4-5 1&quot;/&gt;
+        &lt;/g&gt;
+      &lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-gauge&quot; viewBox=&quot;0 0 124 72&quot;&gt;
+        &lt;g stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.45&quot; stroke-linejoin=&quot;round&quot; fill=&quot;none&quot;&gt;
+          &lt;path d=&quot;M3 44q13-4 26 0t26 0 26 0 26 0l13-1v22H3z&quot; fill=&quot;var(--plate-pale)&quot;/&gt;
+          &lt;path d=&quot;M3 45q13-4 26 0t26 0 26 0 26 0l13-1v21H3z&quot; fill=&quot;url(#ks-sea-lines)&quot; stroke=&quot;none&quot;/&gt;
+          &lt;path d=&quot;M75 5h10v59H75z&quot; fill=&quot;var(--plate-plain)&quot;/&gt;&lt;path d=&quot;M76 10h6m-6 6h4m-4 6h6m-6 6h4m-4 6h6m-6 6h4m-4 6h6m-6 6h4m-4 6h6&quot; stroke-width=&quot;1.3&quot;/&gt;&lt;path d=&quot;M8 52h58&quot; stroke-dasharray=&quot;4 3&quot;/&gt;&lt;path d=&quot;M13 44l10-1m25-1q8 2 18 1&quot; /&gt;
+          &lt;path d=&quot;M101 51V30m-4 5 4-5 4 5&quot; stroke=&quot;var(--ochre)&quot; stroke-width=&quot;2.4&quot;/&gt;
+        &lt;/g&gt;
+      &lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-vapour&quot; viewBox=&quot;0 0 124 72&quot;&gt;
+        &lt;g fill=&quot;none&quot; stroke=&quot;var(--plate-ink)&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;1.6&quot;&gt;
+          &lt;path d=&quot;M3 52q15-4 30 0t30 0 30 0 26 0v13H3z&quot; fill=&quot;var(--plate-pale)&quot;/&gt;&lt;path d=&quot;M3 53q15-4 30 0t30 0 30 0 26 0v12H3z&quot; fill=&quot;url(#ks-sea-lines)&quot; stroke=&quot;none&quot;/&gt;
+          &lt;path d=&quot;M22 45c-8-13 11-8 5-20m-3 4 3-5 4 4m16 16c-6-10 12-12 5-24m-3 5 3-6 5 4m15 19c-6-12 11-12 7-25m-3 5 3-6 4 5&quot; stroke=&quot;var(--plate-mid)&quot; stroke-width=&quot;2.2&quot;/&gt;
+          &lt;use href=&quot;#ks-sun-mark&quot; transform=&quot;translate(101 19)&quot;/&gt;
+        &lt;/g&gt;
+      &lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-updraft&quot; viewBox=&quot;0 0 124 72&quot;&gt;
+        &lt;use href=&quot;#ks-air-cloud&quot; transform=&quot;translate(9 -2) scale(.93)&quot;/&gt;
+        &lt;g fill=&quot;none&quot; stroke=&quot;var(--plate-ink)&quot; stroke-linecap=&quot;round&quot; stroke-width=&quot;1.7&quot;&gt;&lt;path d=&quot;M9 65q31-2 34-28m-4 4 4-6 4 5M34 66q28-5 32-32m-4 5 4-6 4 6M58 67q26-5 30-28m-4 3 4-5 3 5&quot;/&gt;&lt;path d=&quot;M14 58q13-1 17-11m30 12q11-7 13-14&quot; stroke=&quot;var(--plate-mid)&quot; stroke-width=&quot;1&quot;/&gt;&lt;/g&gt;
+      &lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-rain&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;use href=&quot;#ks-rain-cloud&quot; transform=&quot;translate(1 -3)&quot;/&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.2&quot;&gt;&lt;path d=&quot;M4 65h75l7-1&quot;/&gt;&lt;path d=&quot;M91 46h16l-5 9v9h-5v-9z&quot; fill=&quot;var(--plate-plain)&quot;/&gt;&lt;path d=&quot;M98 59h4&quot; stroke=&quot;var(--plate-mid)&quot;/&gt;&lt;/g&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-co2&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--plate-mid)&quot; stroke-width=&quot;1&quot;&gt;&lt;path d=&quot;M3 19q30-11 57 0t57-2M5 42q22-7 49-1t62-1M9 59q29-7 53 0t59-3&quot; stroke-dasharray=&quot;11 4 3 4&quot;/&gt;&lt;/g&gt;&lt;use href=&quot;#ks-co-molecule&quot; transform=&quot;translate(26 33) rotate(-17)&quot;/&gt;&lt;use href=&quot;#ks-co-molecule&quot; transform=&quot;translate(65 18) rotate(25)&quot;/&gt;&lt;use href=&quot;#ks-co-molecule&quot; transform=&quot;translate(84 45) rotate(-20)&quot;/&gt;&lt;use href=&quot;#ks-co-molecule&quot; transform=&quot;translate(45 53) rotate(15)&quot;/&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-exchange&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;path d=&quot;M4 39q14-5 29 0t29 0 28 0 29 0v27H4z&quot; fill=&quot;var(--plate-pale)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.4&quot;/&gt;&lt;path d=&quot;M4 43q18-4 29 0t29 0 28 0 29 0v22H4z&quot; fill=&quot;url(#ks-sea-lines)&quot;/&gt;&lt;use href=&quot;#ks-co-molecule&quot; transform=&quot;translate(28 17) rotate(-9)&quot;/&gt;&lt;use href=&quot;#ks-co-molecule&quot; transform=&quot;translate(93 23) rotate(18)&quot;/&gt;&lt;use href=&quot;#ks-co-molecule&quot; transform=&quot;translate(87 53) rotate(-12)&quot;/&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot;&gt;&lt;path d=&quot;M53 12v39m-5-7 5 7 5-7&quot;/&gt;&lt;path d=&quot;M68 45V28m-3 5 3-5 3 5&quot; stroke-width=&quot;1.25&quot;/&gt;&lt;/g&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-ph&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.6&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M8 19v41h53V19m-55-3h57&quot;/&gt;&lt;path d=&quot;M10 37q10-2 20 0t20 0l9-1v22H10z&quot; fill=&quot;var(--plate-pale)&quot;/&gt;&lt;path d=&quot;M29 4h8v36l-4 6-4-6z&quot; fill=&quot;var(--plate-plain)&quot;/&gt;&lt;path d=&quot;M33 5q12-8 25-1l10 4&quot;/&gt;&lt;path d=&quot;M71 8h43v30H71z&quot; fill=&quot;var(--plate-pale)&quot;/&gt;&lt;path d=&quot;M77 13h31v13H77z&quot; fill=&quot;var(--plate-plain)&quot;/&gt;&lt;path d=&quot;M80 20l5-3 6 4 7 1 5 2&quot; stroke=&quot;var(--ochre)&quot;/&gt;&lt;circle cx=&quot;103&quot; cy=&quot;32&quot; r=&quot;1.2&quot;/&gt;&lt;path d=&quot;M77 32h12&quot;/&gt;&lt;/g&gt;&lt;text x=&quot;81&quot; y=&quot;58&quot; fill=&quot;var(--plate-ink)&quot; font-size=&quot;15&quot; font-family=&quot;Georgia,serif&quot;&gt;pH&lt;/text&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-floe&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;path d=&quot;M4 40q13-3 27 0t29 0 29 0 30 0v24H4z&quot; fill=&quot;var(--plate-pale)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.3&quot;/&gt;&lt;path d=&quot;M4 45q16-2 29 0t29 0 27 0 30 0v19H4z&quot; fill=&quot;url(#ks-sea-lines)&quot;/&gt;&lt;g stroke=&quot;var(--plate-ink)&quot; fill=&quot;var(--plate-plain)&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;1.5&quot;&gt;&lt;path d=&quot;M7 36l9-7 23 1 8 6-4 7-29 1zM55 35l8-5 15 1 6 6-5 5H58zM95 37l5-3 8 1 5 3-6 4h-9z&quot;/&gt;&lt;/g&gt;&lt;path d=&quot;M11 37l22 2 12-3m13 1 17 1 7-2&quot; stroke=&quot;var(--plate-mid)&quot; fill=&quot;none&quot;/&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-dark-water&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;use href=&quot;#ks-sun-mark&quot; transform=&quot;translate(23 16)&quot;/&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--ochre)&quot; stroke-linecap=&quot;round&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M40 19l17 24m-6-2 6 2-1-6m-4-18 17 24m-6-2 6 2-1-6&quot;/&gt;&lt;/g&gt;&lt;path d=&quot;M3 48q13-3 28 0t29 0 29 0 30 0v16H3z&quot; fill=&quot;var(--plate-mid)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.4&quot;/&gt;&lt;path d=&quot;M4 48l6-7 19 2 4 5-6 3H8z&quot; fill=&quot;var(--plate-plain)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.4&quot;/&gt;&lt;path d=&quot;M49 55q12-4 26 0t29 0&quot; stroke=&quot;var(--plate-ink)&quot; fill=&quot;none&quot;/&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-warmwater&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;path d=&quot;M3 35q15-3 30 0t30 0 29 0 27 0v30H3z&quot; fill=&quot;var(--plate-pale)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.4&quot;/&gt;&lt;path d=&quot;M3 45h116v20H3z&quot; fill=&quot;url(#ks-sea-lines)&quot;/&gt;&lt;path d=&quot;M27 33l6-6 15 1 7 5-5 6H31z&quot; fill=&quot;var(--plate-plain)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.2&quot;/&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--ochre)&quot; stroke-width=&quot;1.7&quot;&gt;&lt;path d=&quot;M58 50q8 5 12-3t13-2 13-2m-3-3 4 3-3 4&quot;/&gt;&lt;path d=&quot;M60 58q11 5 18-1&quot; /&gt;&lt;/g&gt;&lt;path d=&quot;M96 10v17a6 6 0 1 0 7 0V10a3.5 3.5 0 0 0-7 0z&quot; fill=&quot;var(--plate-plain)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.45&quot;/&gt;&lt;path d=&quot;M99.5 16v16&quot; stroke=&quot;var(--ochre)&quot; stroke-width=&quot;2.4&quot;/&gt;&lt;circle cx=&quot;99.5&quot; cy=&quot;32&quot; r=&quot;2.7&quot; fill=&quot;var(--plate-sun)&quot;/&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-branch&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--plate-ink)&quot; stroke-linecap=&quot;round&quot;&gt;&lt;path d=&quot;M13 64Q37 42 57 35t45-24&quot; stroke-width=&quot;3&quot;/&gt;&lt;path d=&quot;M39 45l-4-17m20 9 2-15m17 10 15 6&quot; stroke-width=&quot;1.7&quot;/&gt;&lt;/g&gt;&lt;g stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.2&quot; fill=&quot;var(--plate-sun)&quot;&gt;&lt;path d=&quot;M34 31q-6-5-4-14 8 5 7 11zM56 25q-2-7 4-13 3 9-1 12zM91 38q6-1 13 3-10 4-15-1zM99 13q1-7 9-10-1 9-8 12z&quot;/&gt;&lt;/g&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-bud&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;use href=&quot;#ks-sun-mark&quot; transform=&quot;translate(99 20)&quot;/&gt;&lt;path d=&quot;M15 66Q34 43 58 31t18-10&quot; fill=&quot;none&quot; stroke=&quot;var(--plate-ink)&quot; stroke-linecap=&quot;round&quot; stroke-width=&quot;3&quot;/&gt;&lt;g fill=&quot;var(--plate-mid)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;1.45&quot;&gt;&lt;path d=&quot;M37 45Q23 43 21 24q16 5 16 21zM50 36q1-18 18-22-2 16-18 22zM67 28q6-10 18-7-7 10-18 7z&quot;/&gt;&lt;/g&gt;&lt;path d=&quot;M24 28l10 13m19-8 11-14&quot; fill=&quot;none&quot; stroke=&quot;var(--plate-plain)&quot;/&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-flower&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;g stroke=&quot;var(--plate-ink)&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M11 66Q33 49 58 38t24-11&quot; fill=&quot;none&quot; stroke-width=&quot;3&quot;/&gt;&lt;path d=&quot;M40 46q-8-2-14-14 13 2 16 11m14-5q6-14 21-14-5 13-21 14z&quot; fill=&quot;var(--plate-mid)&quot; stroke-width=&quot;1.3&quot;/&gt;&lt;g transform=&quot;translate(82 24)&quot; fill=&quot;var(--plate-plain)&quot; stroke-width=&quot;1.3&quot;&gt;&lt;ellipse cy=&quot;-9&quot; rx=&quot;5.5&quot; ry=&quot;9&quot;/&gt;&lt;ellipse cy=&quot;-9&quot; rx=&quot;5.5&quot; ry=&quot;9&quot; transform=&quot;rotate(72)&quot;/&gt;&lt;ellipse cy=&quot;-9&quot; rx=&quot;5.5&quot; ry=&quot;9&quot; transform=&quot;rotate(144)&quot;/&gt;&lt;ellipse cy=&quot;-9&quot; rx=&quot;5.5&quot; ry=&quot;9&quot; transform=&quot;rotate(216)&quot;/&gt;&lt;ellipse cy=&quot;-9&quot; rx=&quot;5.5&quot; ry=&quot;9&quot; transform=&quot;rotate(288)&quot;/&gt;&lt;circle r=&quot;4.3&quot; fill=&quot;var(--plate-sun)&quot;/&gt;&lt;/g&gt;&lt;/g&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-cloud&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;use href=&quot;#ks-air-cloud&quot; transform=&quot;translate(3 5)&quot;/&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--plate-mid)&quot; stroke-width=&quot;1.2&quot;&gt;&lt;path d=&quot;M8 54q11-5 27-1t30-1m-20 8q18-3 36-1t32-1&quot;/&gt;&lt;/g&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-reflection&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;use href=&quot;#ks-air-cloud&quot; transform=&quot;translate(4 13)&quot;/&gt;&lt;use href=&quot;#ks-sun-mark&quot; transform=&quot;translate(17 16) scale(.72)&quot;/&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--ochre)&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M28 17l26 17L80 8m-7 1 7-1-1 7m-40 4 20 13&quot;/&gt;&lt;/g&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-infrared&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;path d=&quot;M3 62q21-4 41 0t38 0 36-1&quot; fill=&quot;none&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;use href=&quot;#ks-air-cloud&quot; transform=&quot;translate(5 0) scale(.97)&quot;/&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--ochre)&quot; stroke-width=&quot;1.65&quot; stroke-linecap=&quot;round&quot;&gt;&lt;path d=&quot;M33 59q-4-4 1-7t0-7m-3 3 3-5 4 3m21 10q5-3 0-6t1-8m-4 3 4-5 3 4M83 22q-5-4 0-7t1-9m-3 3 3-5 3 5&quot;/&gt;&lt;/g&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-sunspots&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;circle cx=&quot;58&quot; cy=&quot;36&quot; r=&quot;29&quot; fill=&quot;var(--plate-sun)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--ochre)&quot; stroke-width=&quot;1&quot;&gt;&lt;path d=&quot;M37 18q10-6 19-4m-21 24q13 4 25-2m-5 18q11 1 22-7m-6-27q5 3 8 10&quot;/&gt;&lt;/g&gt;&lt;g fill=&quot;var(--plate-ink)&quot;&gt;&lt;ellipse cx=&quot;46&quot; cy=&quot;30&quot; rx=&quot;3.5&quot; ry=&quot;3&quot;/&gt;&lt;ellipse cx=&quot;52&quot; cy=&quot;33&quot; rx=&quot;2.1&quot; ry=&quot;1.6&quot;/&gt;&lt;ellipse cx=&quot;68&quot; cy=&quot;42&quot; rx=&quot;2.7&quot; ry=&quot;2.2&quot;/&gt;&lt;/g&gt;&lt;g stroke=&quot;var(--plate-plain)&quot; stroke-width=&quot;2.7&quot; fill=&quot;none&quot;&gt;&lt;path d=&quot;M72 20q4 3 7 9m-6-1 4 6M37 46l5 4&quot;/&gt;&lt;/g&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-satellite&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;g transform=&quot;rotate(-16 60 33)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;1.45&quot;&gt;&lt;path d=&quot;M6 22h35v19H6zM78 22h34v19H78z&quot; fill=&quot;var(--plate-mid)&quot;/&gt;&lt;path d=&quot;M17 22v19m12-19v19m60-19v19m12-19v19M6 32h35m37 0h34&quot; fill=&quot;none&quot;/&gt;&lt;path d=&quot;M41 32h8m22 0h7&quot; fill=&quot;none&quot; stroke-width=&quot;3&quot;/&gt;&lt;path d=&quot;M49 19h23v26H49z&quot; fill=&quot;var(--plate-pale)&quot;/&gt;&lt;path d=&quot;M55 15h11v5H55z&quot; fill=&quot;var(--plate-sun)&quot;/&gt;&lt;circle cx=&quot;60&quot; cy=&quot;32&quot; r=&quot;5&quot; fill=&quot;var(--plate-plain)&quot;/&gt;&lt;/g&gt;&lt;path d=&quot;M12 65q52-16 100-1&quot; fill=&quot;none&quot; stroke=&quot;var(--plate-mid)&quot; stroke-width=&quot;1.6&quot;/&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-layer&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.45&quot;&gt;&lt;path d=&quot;M4 61q55-23 115 0&quot; stroke-width=&quot;2&quot;/&gt;&lt;path d=&quot;M5 51q54-24 112 0M6 38q53-27 110 0M13 24q48-25 98-3&quot; stroke=&quot;var(--plate-mid)&quot;/&gt;&lt;path d=&quot;M48 51q-5-7 0-12t0-9m-3 3 3-5 3 4m15-2q-4-5 0-9t0-8m-3 4 3-5 3 5&quot; stroke=&quot;var(--ochre)&quot; stroke-width=&quot;1.8&quot;/&gt;&lt;/g&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-ozone&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;path d=&quot;M6 57q48-22 111-4M7 43q49-26 109-6&quot; fill=&quot;none&quot; stroke=&quot;var(--plate-mid)&quot; stroke-width=&quot;1.2&quot;/&gt;&lt;g fill=&quot;var(--plate-pale)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.4&quot;&gt;&lt;circle cx=&quot;27&quot; cy=&quot;34&quot; r=&quot;4.6&quot;/&gt;&lt;circle cx=&quot;35&quot; cy=&quot;29&quot; r=&quot;4.6&quot;/&gt;&lt;circle cx=&quot;43&quot; cy=&quot;34&quot; r=&quot;4.6&quot;/&gt;&lt;circle cx=&quot;77&quot; cy=&quot;25&quot; r=&quot;4.6&quot;/&gt;&lt;circle cx=&quot;85&quot; cy=&quot;20&quot; r=&quot;4.6&quot;/&gt;&lt;circle cx=&quot;93&quot; cy=&quot;25&quot; r=&quot;4.6&quot;/&gt;&lt;/g&gt;&lt;path d=&quot;M53 7l7 6-4 3 7 6-4 3 8 7m-6-1 6 1-1-6&quot; fill=&quot;none&quot; stroke=&quot;var(--ochre)&quot; stroke-width=&quot;1.6&quot;/&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-snow&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;g fill=&quot;var(--plate-plain)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M5 58q15-12 30-7t27-3 28 1 29-1v15H5z&quot; stroke-width=&quot;1.4&quot;/&gt;&lt;/g&gt;&lt;g stroke=&quot;var(--plate-mid)&quot; stroke-width=&quot;1.6&quot; fill=&quot;none&quot;&gt;&lt;path d=&quot;M6 64q24-9 40-3t33-2 39-2M29 13v13m-6-10 12 7m0-7-12 7m32 4v13m-6-10 12 7m0-7-12 7m31-26v13m-6-10 12 7m0-7-12 7m20 6v10m-5-8 10 5m0-5-10 5&quot;/&gt;&lt;/g&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-dry&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;path d=&quot;M4 45q20-6 39 0t38-2 38 0v19H4z&quot; fill=&quot;var(--plate-sun)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.3&quot;/&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.2&quot;&gt;&lt;path d=&quot;M20 43l9 9-4 9m2-11 13 3m27-9-6 6 5 10m-3-7 11 2m25-12 3 8-7 9&quot;/&gt;&lt;path d=&quot;M34 34q-3-5 1-8t0-8m18 17q-3-5 1-8t0-8&quot; stroke=&quot;var(--ochre)&quot;/&gt;&lt;/g&gt;&lt;use href=&quot;#ks-sun-mark&quot; transform=&quot;translate(91 18)&quot;/&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-pressure&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.25&quot;&gt;&lt;path d=&quot;M4 55c34 8 16-40 50-42s32 41 65 21m-115 30c34 6 22-34 51-40s34 35 64 21m-112-2c22 9 23-43 50-39s31 39 60 17&quot;/&gt;&lt;path d=&quot;M51 31c16-16 28 13 12 15-12 2-17-10-12-15z&quot; fill=&quot;var(--plate-pale)&quot;/&gt;&lt;/g&gt;&lt;path d=&quot;M65 36v8m-3-4 3 4 3-4&quot; fill=&quot;none&quot; stroke=&quot;var(--ochre)&quot; stroke-width=&quot;1.7&quot;/&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-irradiance&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;use href=&quot;#ks-sun-mark&quot; transform=&quot;translate(24 15) scale(.8)&quot;/&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--ochre)&quot; stroke-width=&quot;1.8&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M37 18l26 27m-7-2 7 2-1-7m-13-24 26 27m-7-2 7 2-1-7m-12-24 26 27m-7-2 7 2-1-7&quot;/&gt;&lt;/g&gt;&lt;path d=&quot;M9 65q49-18 104-6M13 57q49-18 98-5&quot; fill=&quot;none&quot; stroke=&quot;var(--plate-mid)&quot; stroke-width=&quot;1.4&quot;/&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-snowmelt&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;use href=&quot;#ks-sun-mark&quot; transform=&quot;translate(23 16)&quot;/&gt;&lt;path d=&quot;M5 56q15-9 31-4t24-4 25-2 33-4v20H5z&quot; fill=&quot;var(--plate-pale)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.3&quot;/&gt;&lt;path d=&quot;M5 55q18-10 33-5l11-3 15 3-10 5-18 1-15-1-16 4z&quot; fill=&quot;var(--plate-plain)&quot; stroke=&quot;var(--plate-ink)&quot; stroke-width=&quot;1.2&quot;/&gt;&lt;g fill=&quot;none&quot; stroke=&quot;var(--ochre)&quot; stroke-width=&quot;1.7&quot;&gt;&lt;path d=&quot;M37 22l20 18 21-24m-6 2 6-2v6m-15 0 16 17m-5-1 5 1-1-5&quot;/&gt;&lt;/g&gt;&lt;/symbol&gt;
+      &lt;symbol id=&quot;ks-plate-heatdays&quot; viewBox=&quot;0 0 124 72&quot;&gt;&lt;use href=&quot;#ks-sun-mark&quot; transform=&quot;translate(26 18)&quot;/&gt;&lt;g stroke=&quot;var(--plate-ink)&quot; fill=&quot;none&quot; stroke-width=&quot;1.5&quot;&gt;&lt;path d=&quot;M3 63q23-6 43-2t40-1 31 1&quot; /&gt;&lt;path d=&quot;M67 11v35a8 8 0 1 0 9 0V11a4.5 4.5 0 0 0-9 0z&quot; fill=&quot;var(--plate-plain)&quot;/&gt;&lt;path d=&quot;M71.5 20v33&quot; stroke=&quot;var(--ochre)&quot; stroke-width=&quot;3&quot;/&gt;&lt;circle cx=&quot;71.5&quot; cy=&quot;52.5&quot; r=&quot;4&quot; fill=&quot;var(--plate-sun)&quot;/&gt;&lt;path d=&quot;M81 16h8m-8 7h5m-5 7h8m-8 7h5&quot;/&gt;&lt;path d=&quot;M23 51q-4-5 0-10m12 11q-5-6 0-12m10 11q-3-4 0-10&quot; stroke=&quot;var(--ochre)&quot;/&gt;&lt;/g&gt;&lt;/symbol&gt;
+    &lt;/defs&gt;&lt;/svg&gt;
+    &lt;header class=&quot;ks-header&quot;&gt;
+      &lt;div class=&quot;ks-shell ks-head-inner&quot;&gt;
+        &lt;a class=&quot;ks-brand&quot; href=&quot;#ks-uvod&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;K&lt;/span&gt;Klimatologie.eu&lt;/a&gt;
+        &lt;button type=&quot;button&quot; class=&quot;ks-menu&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;ks-nav&quot;&gt;Menu&lt;/button&gt;
+        &lt;nav id=&quot;ks-nav&quot; aria-label=&quot;Hlavní navigace&quot;&gt;
+          &lt;a href=&quot;#ks-uvod&quot; aria-current=&quot;page&quot;&gt;Úvod&lt;/a&gt;
+          &lt;a href=&quot;https://klimatologie.eu/pozorovani/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Pozorování&lt;/a&gt;
+          &lt;a href=&quot;https://klimatologie.eu/metody/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Metody&lt;/a&gt;
+          &lt;a href=&quot;https://klimatologie.eu/mechanismy/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Mechanismy&lt;/a&gt;
+          &lt;a href=&quot;https://klimatologie.eu/projekce/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Projekce&lt;/a&gt;
+          &lt;a href=&quot;https://klimatologie.eu/dusledky/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Důsledky&lt;/a&gt;
+          &lt;a href=&quot;https://klimatologie.eu/historie/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Historie&lt;/a&gt;
+          &lt;a href=&quot;https://klimatologie.eu/zdroje/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Zdroje&lt;/a&gt;
+        &lt;/nav&gt;
+      &lt;/div&gt;
+    &lt;/header&gt;
+    &lt;main&gt;
+      &lt;section class=&quot;ks-hero&quot; aria-labelledby=&quot;ks-slogan&quot;&gt;
+        &lt;div class=&quot;ks-shell ks-hero-grid&quot;&gt;
+          &lt;div class=&quot;ks-intro&quot;&gt;
+            &lt;h1 id=&quot;ks-slogan&quot;&gt;Klima, &lt;span&gt;které můžete&lt;/span&gt; &lt;em&gt;zkoumat sami.&lt;/em&gt;&lt;/h1&gt;
+            &lt;p&gt;Jak spolu souvisejí teplo v oceánu, tající led a hladina moře? Sledujte, co se děje, jak to měříme a odkud výsledek pochází.&lt;/p&gt;
+            &lt;div class=&quot;ks-actions&quot;&gt;&lt;a class=&quot;ks-primary&quot; href=&quot;#ks-mapa&quot;&gt;Prozkoumat souvislosti &lt;span aria-hidden=&quot;true&quot;&gt;↓&lt;/span&gt;&lt;/a&gt;&lt;a href=&quot;#ks-rejstrik&quot;&gt;Všechna pozorování&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+          &lt;figure class=&quot;ks-budget&quot; aria-labelledby=&quot;ks-budget-title&quot;&gt;
+            &lt;h2 id=&quot;ks-budget-title&quot;&gt;Kam se poděla přebytečná energie?&lt;/h2&gt;
+            &lt;p&gt;Celá Země · 1971–2020&lt;/p&gt;
+            &lt;div class=&quot;ks-budget-center&quot;&gt;
+              &lt;div id=&quot;ks-waffle&quot; role=&quot;img&quot; aria-label=&quot;Ze sta dílů energie připadlo přibližně 89 na oceán, 6 na pevninu, 4 na tání ledu a 1 na atmosféru.&quot;&gt;&lt;/div&gt;
+              &lt;div class=&quot;ks-budget-detail&quot; aria-live=&quot;polite&quot;&gt;
+                &lt;strong id=&quot;ks-energy-value&quot;&gt;89 %&lt;/strong&gt;
+                &lt;span id=&quot;ks-energy-text&quot;&gt;pohltil oceán.&lt;/span&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;ks-energy-keys&quot; role=&quot;group&quot; aria-label=&quot;Zvýraznit podíl energie&quot;&gt;&lt;/div&gt;
+            &lt;figcaption&gt;Jedno políčko odpovídá přibližně 1 % energie, která v soustavě Země přibyla. &lt;a href=&quot;https://essd.copernicus.org/articles/15/1675/2023/#section6&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Studie ↗&lt;/a&gt; · &lt;a href=&quot;https://www.wdc-climate.de/ui/entry?acronym=GCOS_EHI_1960-2020&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Data ↗&lt;/a&gt;&lt;/figcaption&gt;
+          &lt;/figure&gt;
+        &lt;/div&gt;
+      &lt;/section&gt;
+      &lt;section class=&quot;ks-shell ks-atlas&quot; id=&quot;ks-mapa&quot; aria-labelledby=&quot;ks-atlas-title&quot;&gt;
+        &lt;h2 id=&quot;ks-atlas-title&quot;&gt;Jak spolu jevy souvisejí?&lt;/h2&gt;
+        &lt;div class=&quot;ks-routes&quot; role=&quot;group&quot; aria-label=&quot;Vybrat klimatický jev&quot; aria-controls=&quot;ks-sit&quot;&gt;&lt;/div&gt;
+        &lt;details id=&quot;ks-more&quot;&gt;&lt;summary&gt;Další souvislosti&lt;/summary&gt;&lt;div class=&quot;ks-routes&quot; role=&quot;group&quot; aria-label=&quot;Další klimatické jevy&quot; aria-controls=&quot;ks-sit&quot;&gt;&lt;/div&gt;&lt;/details&gt;
+        &lt;figure id=&quot;ks-sit&quot; aria-labelledby=&quot;ks-question&quot;&gt;
+          &lt;div class=&quot;ks-figure-head&quot;&gt;&lt;h3 id=&quot;ks-question&quot;&gt;&lt;/h3&gt;&lt;a id=&quot;ks-explain&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Podrobné vysvětlení ↗&lt;/a&gt;&lt;/div&gt;
+          &lt;div class=&quot;ks-graph&quot; data-layout=&quot;merge&quot;&gt;
+            &lt;svg class=&quot;ks-wires&quot; aria-hidden=&quot;true&quot;&gt;&lt;defs&gt;
+              &lt;marker id=&quot;ks-arrow&quot; markerUnits=&quot;userSpaceOnUse&quot; markerWidth=&quot;10&quot; markerHeight=&quot;10&quot; refX=&quot;8&quot; refY=&quot;5&quot; orient=&quot;auto&quot;&gt;&lt;path d=&quot;M2 1.6L8 5L2 8.4&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.7&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/marker&gt;
+            &lt;/defs&gt;&lt;g class=&quot;ks-lines&quot;&gt;&lt;/g&gt;&lt;/svg&gt;
+          &lt;/div&gt;
+          &lt;div class=&quot;ks-return&quot; hidden&gt;Ohřev vody podporuje další tání.&lt;/div&gt;
+          &lt;figcaption&gt;&lt;span class=&quot;ks-arrow-key&quot; aria-hidden=&quot;true&quot;&gt;⟶&lt;/span&gt;&lt;span&gt;Šipky ukazují směr působení. Vyberte krok a &lt;a href=&quot;#ks-mereni&quot;&gt;prozkoumejte související měření ↓&lt;/a&gt;&lt;/span&gt;&lt;/figcaption&gt;
+        &lt;/figure&gt;
+        &lt;section class=&quot;ks-evidence&quot; id=&quot;ks-mereni&quot; aria-labelledby=&quot;ks-reading-title&quot;&gt;
+          &lt;div class=&quot;ks-evidence-head&quot;&gt;&lt;h3 id=&quot;ks-reading-title&quot;&gt;Co ukazují měření&lt;/h3&gt;&lt;span class=&quot;ks-evidence-controls&quot;&gt;&lt;label for=&quot;ks-observation&quot;&gt;Vybrané pozorování&lt;/label&gt;&lt;select id=&quot;ks-observation&quot;&gt;&lt;/select&gt;&lt;/span&gt;&lt;/div&gt;
+          &lt;div class=&quot;ks-data&quot;&gt;
+            &lt;div class=&quot;ks-fact&quot;&gt;&lt;h4 id=&quot;ks-metric&quot;&gt;&lt;/h4&gt;&lt;div id=&quot;ks-quantity&quot;&gt;&lt;/div&gt;&lt;p id=&quot;ks-scope&quot;&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;div class=&quot;ks-method&quot;&gt;&lt;p id=&quot;ks-finding&quot;&gt;&lt;/p&gt;&lt;h4&gt;Jak se to měří&lt;/h4&gt;&lt;p id=&quot;ks-method&quot;&gt;&lt;/p&gt;
+              &lt;details id=&quot;ks-uncertainty&quot;&gt;&lt;summary&gt;Jak přesný je tento výsledek?&lt;/summary&gt;&lt;p id=&quot;ks-limit&quot;&gt;&lt;/p&gt;&lt;/details&gt;
+              &lt;div class=&quot;ks-links&quot;&gt;&lt;a id=&quot;ks-article&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Celé pozorování ↗&lt;/a&gt;&lt;a id=&quot;ks-source&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;&lt;/a&gt;&lt;a id=&quot;ks-extra&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; hidden&gt;&lt;/a&gt;&lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/section&gt;
+      &lt;/section&gt;
+      &lt;section class=&quot;ks-directory&quot; id=&quot;ks-rejstrik&quot; aria-labelledby=&quot;ks-directory-title&quot;&gt;
+        &lt;div class=&quot;ks-shell&quot;&gt;
+          &lt;div class=&quot;ks-directory-head&quot;&gt;&lt;h2 id=&quot;ks-directory-title&quot;&gt;Kde změny pozorujeme?&lt;/h2&gt;&lt;span&gt;17 pozorování&lt;/span&gt;&lt;/div&gt;
+          &lt;div class=&quot;ks-directory-list&quot;&gt;&lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/section&gt;
+      &lt;section class=&quot;ks-shell ks-purpose&quot; aria-labelledby=&quot;ks-purpose-title&quot;&gt;
+        &lt;h2 id=&quot;ks-purpose-title&quot;&gt;Proč jít až k měření?&lt;/h2&gt;
+        &lt;p&gt;Družice sleduje výšku oceánu. Plováky měří teplotu vody v různých hloubkách. Každý přístroj zachytí jinou část děje. Když jejich výsledky porovnáte, můžete sami posoudit, kolik vzestupu hladiny vysvětluje ohřátá voda. Proto u každého pozorování zpřístupňujeme postup, zdroje i meze výsledku.&lt;/p&gt;
+      &lt;/section&gt;
+    &lt;/main&gt;
+    &lt;footer class=&quot;ks-footer&quot;&gt;&lt;div class=&quot;ks-shell&quot;&gt;&lt;a class=&quot;ks-brand&quot; href=&quot;#ks-uvod&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;K&lt;/span&gt;Klimatologie.eu&lt;/a&gt;&lt;a href=&quot;#ks-uvod&quot;&gt;Zpět nahoru ↑&lt;/a&gt;&lt;/div&gt;&lt;/footer&gt;
+    &lt;p class=&quot;ks-visually-hidden&quot; id=&quot;ks-status&quot; aria-live=&quot;polite&quot;&gt;&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+  #klima-souvislosti { --ink: light-dark(#152e32,#ecf0e5); --sea: light-dark(#175853,#9dd8c9); --paper: light-dark(#f7f6ef,#182c30); --board: light-dark(#fcfbf5,#1c3236); --line: light-dark(#b8c8bd,#46615e); --soft: light-dark(#eaf0e6,#213e3c); --muted: light-dark(#465c5a,#bdcec3); --ochre: light-dark(#815610,#ffcf75); --selected: light-dark(#fbefc9,#403c27); --shadow-line: light-dark(#dce3d6,#36504c); --rule: light-dark(#486c61,#afcbbd); --deep: #102f34; --foam: #f7f5e9; --gold: #f4cb70; --plate-ink: light-dark(#244e4b,#b3d5ca); --plate-mid: light-dark(#79ada3,#629b92); --plate-pale: light-dark(#d5e7db,#304f4c); --plate-plain: light-dark(#fbfbf2,#203a3c); --plate-sun: light-dark(#eac471,#d3ae69); container-type: inline-size; color-scheme: light dark; color: var(--ink); font: 400 16px/1.48 Arial,Helvetica,sans-serif; text-align: left; }
+  #klima-souvislosti *, #klima-souvislosti *::before, #klima-souvislosti *::after { box-sizing: border-box; }
+  #klima-souvislosti :where(h1,h2,h3,h4,p,figure,figcaption,ul,li,nav) { margin: 0; padding: 0; }
+  #klima-souvislosti [hidden] { display: none !important; }
+  #klima-souvislosti .ks-page { background: var(--paper); color: var(--ink); }
+  #klima-souvislosti .ks-shell { width: min(1120px,100%); margin: 0 auto; padding-inline: clamp(16px,3.8cqi,50px); }
+  #klima-souvislosti a { color: var(--sea); text-decoration: underline; text-underline-offset: .21em; text-decoration-thickness: 1px; }
+  #klima-souvislosti a:hover { text-decoration-thickness: 2px; }
+  #klima-souvislosti :where(button,select,summary) { font: inherit; color: inherit; }
+  #klima-souvislosti :where(button,a,select,summary):focus-visible { outline: 3px solid light-dark(#976119,#ffd784); outline-offset: 3px; }
+  #klima-souvislosti h1,#klima-souvislosti h2,#klima-souvislosti h3,#klima-souvislosti h4 { color: inherit; font-family: Georgia,&#x27;Times New Roman&#x27;,serif; font-weight: 700; line-height: 1.09; }
+  #klima-souvislosti h2 { font-size: clamp(1.75rem,4.0cqi,2.7rem); letter-spacing: -.037em; }
+  #klima-souvislosti .ks-header { border-bottom: 1px solid var(--line); }
+  #klima-souvislosti .ks-head-inner, #klima-souvislosti .ks-footer &gt; div { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-block: 11px; }
+  #klima-souvislosti .ks-brand { display: inline-flex; gap: 9px; align-items: center; white-space: nowrap; color: var(--ink); font-weight: 700; text-decoration: none; }
+  #klima-souvislosti .ks-brand span { display: grid; place-items: center; width: 28px; height: 28px; color: var(--sea); border: 1px solid var(--sea); font: 400 18px Georgia,serif; }
+  #ks-nav { display: flex; gap: clamp(10px,1.4cqi,20px); }
+  #ks-nav a { color: var(--ink); text-decoration: none; font-size: .79rem; }
+  #ks-nav a:hover, #ks-nav [aria-current] { text-decoration: underline; text-decoration-color: var(--sea); }
+  #klima-souvislosti .ks-menu { display: none; background: transparent; border: 1px solid var(--line); padding: 6px 12px; border-radius: 4px; }
+  #klima-souvislosti .ks-hero { background: var(--deep); color: var(--foam); border-bottom: 4px solid var(--gold); }
+  #klima-souvislosti .ks-hero-grid { display: grid; grid-template-columns: 1.08fr 1fr; gap: clamp(26px,5.5cqi,88px); align-items: center; padding-block: clamp(25px,3.75cqi,55px); }
+  #klima-souvislosti .ks-intro h1 { font-size: clamp(2.4rem,4.95cqi,4.1rem); line-height: 1.04; letter-spacing: -.052em; color: var(--foam); }
+  #klima-souvislosti .ks-intro h1 :is(span,em) { display: inline-block; }
+  #klima-souvislosti .ks-intro em { font-style: normal; color: var(--gold); }
+  #klima-souvislosti .ks-intro p { margin-top: 15px; max-width: 46ch; color: #e0ebe0; font-size: clamp(.97rem,1.75cqi,1.14rem); }
+  #klima-souvislosti .ks-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 19px; margin-top: 22px; }
+  #klima-souvislosti .ks-actions a { color: var(--foam); font-size: .86rem; font-weight: 700; }
+  #klima-souvislosti a.ks-primary { display: inline-flex; align-items: center; gap: 10px; padding: 9px 14px; border-radius: 5px; background: var(--gold); color: #193438; text-decoration: none; }
+  #klima-souvislosti .ks-primary span { font-size: 1.07rem; }
+  #klima-souvislosti .ks-budget { border-inline-start: 1px solid #536e6a; padding-inline-start: clamp(23px,3.6cqi,50px); }
+  #klima-souvislosti .ks-budget h2 { font-size: clamp(1.28rem,2.15cqi,1.72rem); letter-spacing: -.02em; }
+  #klima-souvislosti .ks-budget &gt; p { margin-top: 3px; color: #bbd2c8; font-size: .8rem; }
+  #klima-souvislosti .ks-budget-center { display: flex; align-items: center; gap: clamp(16px,2.4cqi,34px); margin-block: 14px 12px; }
+  #ks-waffle { flex: 0 0 auto; width: clamp(100px,13.2cqi,160px); aspect-ratio: 1; display: grid; grid-template: repeat(10,1fr) / repeat(10,1fr); gap: 2px; }
+  #klima-souvislosti .ks-cell, #klima-souvislosti .ks-chip { background: var(--sample); }
+  #klima-souvislosti .ks-heat-ocean { --sample: #8ecebe; }
+  #klima-souvislosti .ks-heat-soil { --sample: #edbf6c; }
+  #klima-souvislosti .ks-heat-ice { --sample: repeating-linear-gradient(130deg,#ddecf4 0 3px,#70959a 3px 4.5px); }
+  #klima-souvislosti .ks-heat-air { --sample: radial-gradient(circle,#173b3d 0 22%,#ece7d9 26%); }
+  #ks-waffle[data-focus] .ks-cell:not([data-lit]) { opacity: .31; }
+  #klima-souvislosti .ks-budget-detail { display: grid; align-content: center; gap: 4px; min-width: 0; }
+  #ks-energy-value { color: var(--gold); font: 400 clamp(2.55rem,5.4cqi,4.6rem)/1 Georgia,serif; letter-spacing: -.05em; font-variant-numeric: lining-nums; white-space: nowrap; }
+  #ks-energy-text { color: var(--foam); font-size: clamp(.94rem,1.55cqi,1.08rem); line-height: 1.3; }
+  #klima-souvislosti .ks-energy-keys { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 13px; }
+  #klima-souvislosti .ks-energy-keys button { display: grid; grid-template-columns: 12px 1fr auto; align-items: center; gap: 6px; min-height: 29px; padding: 3px 0; background: transparent; border: 0; border-top: 1px solid #526962; color: #e7eee5; font-size: .76rem; text-align: left; }
+  #klima-souvislosti .ks-energy-keys button[aria-pressed=&quot;true&quot;] { border-color: var(--gold); color: #fff1c7; }
+  #klima-souvislosti .ks-energy-keys b { font-weight: 600; white-space: nowrap; }
+  #klima-souvislosti .ks-chip { width: 9px; height: 9px; }
+  #klima-souvislosti .ks-budget figcaption { margin-top: 8px; color: #c3d6cd; font: 400 .72rem/1.4 Arial,sans-serif; }
+  #klima-souvislosti .ks-budget figcaption a { color: #f1d78f; white-space: nowrap; }
+  #klima-souvislosti .ks-atlas { padding-block: clamp(25px,3.6cqi,44px); }
+  #klima-souvislosti .ks-routes { display: flex; flex-wrap: wrap; gap: 5px; margin: 13px 0 16px; }
+  #klima-souvislosti .ks-routes button { background: transparent; border: 1px solid var(--line); border-radius: 4px; color: var(--sea); min-height: 36px; padding: 6px 13px; font-size: .86rem; font-weight: 600; }
+  #klima-souvislosti .ks-routes button[aria-pressed=&quot;true&quot;] { background: var(--sea); color: var(--board); border-color: var(--sea); }
+  #klima-souvislosti .ks-routes button:hover:not([aria-pressed=&quot;true&quot;]) { background: var(--soft); }
+  #ks-more { margin: -7px 0 12px; }
+  #ks-more summary { width: fit-content; color: var(--sea); font-size: .82rem; text-decoration: underline; text-underline-offset: .21em; }
+  #ks-more .ks-routes { margin: 8px 0 3px; }
+  #ks-sit { background: var(--board); border-top: 2px solid var(--sea); border-bottom: 1px solid var(--line); }
+  #klima-souvislosti .ks-figure-head { display: flex; justify-content: space-between; align-items: center; gap: 9px 16px; flex-wrap: wrap; padding: 17px clamp(14px,2.5cqi,30px) 7px; }
+  #klima-souvislosti .ks-figure-head h3 { font-size: clamp(1.5rem,3cqi,2.1rem); letter-spacing: -.035em; }
+  #klima-souvislosti .ks-figure-head a { font-size: .8rem; font-weight: 600; }
+  #klima-souvislosti .ks-graph { display: grid; align-items: center; position: relative; gap: 10px 0; padding: 14px clamp(12px,2.7cqi,34px); isolation: isolate; background-image: radial-gradient(circle,var(--shadow-line) .7px, transparent .85px); background-size: 13px 13px; }
+  #klima-souvislosti .ks-wires { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; color: var(--sea); overflow: visible; }
+  #klima-souvislosti .ks-wires .ks-lines path { stroke: currentColor; fill: none; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+  #klima-souvislosti .ks-wires circle { fill: currentColor; }
+  #klima-souvislosti .ks-graph[data-layout=&quot;merge&quot;], #klima-souvislosti .ks-graph[data-layout=&quot;split&quot;] { grid-template-columns: minmax(0,1fr) clamp(52px,8cqi,104px) minmax(0,1fr); }
+  #klima-souvislosti .ks-graph[data-layout=&quot;merge&quot;] .ks-node:nth-of-type(1) { grid-area: 1/1; }
+  #klima-souvislosti .ks-graph[data-layout=&quot;merge&quot;] .ks-node:nth-of-type(2) { grid-area: 2/1; }
+  #klima-souvislosti .ks-graph[data-layout=&quot;merge&quot;] .ks-node:nth-of-type(3) { grid-area: 1/3/3/4; }
+  #klima-souvislosti .ks-graph[data-layout=&quot;split&quot;] .ks-node:nth-of-type(1) { grid-area: 1/1/3/2; }
+  #klima-souvislosti .ks-graph[data-layout=&quot;split&quot;] .ks-node:nth-of-type(2) { grid-area: 1/3; }
+  #klima-souvislosti .ks-graph[data-layout=&quot;split&quot;] .ks-node:nth-of-type(3) { grid-area: 2/3; }
+  #klima-souvislosti .ks-graph[data-layout=&quot;chain&quot;],#klima-souvislosti .ks-graph[data-layout=&quot;loop&quot;] { grid-template-columns: repeat(3,minmax(0,1fr)); column-gap: clamp(28px,5.5cqi,74px); align-items: stretch; }
+  #klima-souvislosti .ks-graph[data-layout=&quot;loop&quot;] { padding-bottom: 30px; }
+  #klima-souvislosti .ks-node { display: grid; grid-template-columns: minmax(76px,.72fr) minmax(0,1.3fr); gap: clamp(8px,1.4cqi,16px); align-items: center; min-width: 0; padding: 8px 10px; background: var(--board); border: 1px solid transparent; border-radius: 4px; text-align: left; }
+  #klima-souvislosti .ks-node[aria-pressed=&quot;true&quot;] { background: var(--selected); border-color: var(--ochre); }
+  #klima-souvislosti .ks-node:hover:not([aria-pressed=&quot;true&quot;]) { border-color: var(--line); }
+  #klima-souvislosti .ks-drawing { display: block; width: 100%; max-width: 155px; height: auto; overflow: visible; }
+  #klima-souvislosti .ks-node-text { display: grid; gap: 5px; }
+  #klima-souvislosti .ks-node-text strong { font: 700 clamp(1.03rem,1.8cqi,1.35rem)/1.12 Georgia,serif; }
+  #klima-souvislosti .ks-node-text small { font: 400 .83rem/1.36 Arial,sans-serif; color: var(--muted); }
+  #klima-souvislosti .ks-graph:is([data-layout=&quot;chain&quot;],[data-layout=&quot;loop&quot;]) .ks-node { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 8px; }
+  #klima-souvislosti .ks-return { padding: 2px 12px; text-align: center; font-size: .76rem; color: var(--sea); }
+  #ks-sit figcaption { display: flex; align-items: baseline; gap: 9px; padding: 7px clamp(14px,2.5cqi,30px) 11px; color: var(--muted); font-size: .78rem; }
+  #ks-sit figcaption .ks-arrow-key { font: 400 24px/1 Georgia,serif; color: var(--sea); }
+  #klima-souvislosti .ks-evidence { margin-top: clamp(18px,2.4cqi,32px); }
+  #klima-souvislosti .ks-evidence-head, #klima-souvislosti .ks-directory-head { display: flex; align-items: end; gap: 12px 22px; justify-content: space-between; margin-bottom: 12px; }
+  #klima-souvislosti .ks-evidence-head h3 { font-size: clamp(1.4rem,2.9cqi,2.1rem); letter-spacing: -.035em; }
+  #klima-souvislosti .ks-evidence-controls { display: grid; gap: 3px; }
+  #klima-souvislosti .ks-evidence-controls label { color: var(--muted); font-size: .72rem; }
+  #ks-observation { border: 1px solid var(--line); border-radius: 4px; background: var(--board); color: var(--ink); padding: 6px 9px; max-width: 100%; min-height: 34px; font-size: .84rem; }
+  #klima-souvislosti .ks-data { display: grid; grid-template-columns: minmax(0,.82fr) minmax(0,1.4fr); border-block: 1px solid var(--line); }
+  #klima-souvislosti .ks-fact { padding: clamp(16px,2.4cqi,29px); background: var(--soft); align-self: stretch; border-inline-start: 4px solid var(--sea); }
+  #ks-metric { font: 700 .9rem/1.3 Arial,sans-serif; color: var(--sea); }
+  #ks-quantity { margin: 7px 0; font: 400 clamp(1.9rem,4.1cqi,3.35rem)/1.05 Georgia,serif; letter-spacing: -.045em; overflow-wrap: anywhere; }
+  #ks-scope { color: var(--muted); font-size: .85rem; }
+  #klima-souvislosti .ks-method { padding: clamp(13px,2cqi,24px) 0 clamp(13px,2cqi,24px) clamp(17px,2.8cqi,36px); font-size: .88rem; }
+  #klima-souvislosti .ks-method h4 { margin: 11px 0 3px; font: 700 .87rem/1.3 Arial,sans-serif; }
+  #ks-uncertainty { margin-block: 9px; }
+  #ks-uncertainty summary { color: var(--sea); }
+  #ks-uncertainty p { padding: 5px 0; }
+  #klima-souvislosti .ks-links { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .8rem; }
+  #klima-souvislosti .ks-directory { background: var(--soft); border-block: 1px solid var(--line); padding-block: clamp(21px,3.1cqi,38px); }
+  #klima-souvislosti .ks-directory-head span { color: var(--muted); font: 400 .83rem/1.4 Arial,sans-serif; white-space: nowrap; }
+  #klima-souvislosti .ks-directory-row { display: grid; grid-template-columns: minmax(130px,1fr) minmax(0,3fr); align-items: baseline; gap: 4px 15px; padding: 8px 0; border-top: 1px solid var(--line); }
+  #klima-souvislosti .ks-directory-row h3 { font-size: 1.12rem; }
+  #klima-souvislosti .ks-directory-choices { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 15px; }
+  #klima-souvislosti .ks-directory-choices a { font-size: .82rem; padding: 3px 0; }
+  #klima-souvislosti .ks-purpose { display: grid; grid-template-columns: 1fr 1.5fr; gap: 12px 32px; align-items: baseline; padding-block: clamp(24px,4cqi,54px); }
+  #klima-souvislosti .ks-purpose h2 { font-size: clamp(1.55rem,3cqi,2.12rem); }
+  #klima-souvislosti .ks-purpose p { color: var(--muted); font-size: .93rem; max-width: 66ch; }
+  #klima-souvislosti .ks-footer { border-top: 1px solid var(--line); }
+  #klima-souvislosti .ks-footer &gt; div &gt; a:last-child { font-size: .82rem; }
+  #klima-souvislosti .ks-visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; clip-path: inset(50%); overflow: hidden; white-space: nowrap; }
+  #klima-souvislosti .ks-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+  @container (max-width: 800px) {
+    #klima-souvislosti .ks-head-inner { flex-wrap: wrap; gap: 0; }
+    #klima-souvislosti .ks-menu { display: inline-block; }
+    #ks-nav { display: none; }
+    #ks-nav[data-open=&quot;true&quot;] { display: flex; flex: 1 0 100%; flex-wrap: wrap; padding-top: 12px; gap: 8px 17px; }
+  }
+  @container (max-width: 685px) {
+    #klima-souvislosti .ks-hero-grid { grid-template-columns: 1fr; gap: 22px; }
+    #klima-souvislosti .ks-intro h1 { max-width: 16ch; }
+    #klima-souvislosti .ks-intro p { max-width: 54ch; }
+    #klima-souvislosti .ks-budget { border-inline-start: 0; border-top: 1px solid #536e6a; padding: 15px 0 0; }
+    #klima-souvislosti .ks-budget-center { gap: 18px; }
+    #klima-souvislosti .ks-energy-keys { max-width: 430px; }
+    #klima-souvislosti .ks-directory-row { grid-template-columns: 1fr; gap: 5px; }
+  }
+  @container (max-width: 640px) {
+    #klima-souvislosti .ks-graph[data-layout] { grid-template-columns: minmax(0,1fr); padding: 12px 34px 12px 6px; gap: 22px; }
+    #klima-souvislosti .ks-graph[data-layout] .ks-node:nth-of-type(n) { grid-area: auto; display: grid; grid-template-columns: minmax(68px,.53fr) minmax(0,1.47fr); gap: 12px; align-items: center; padding: 6px; }
+    #klima-souvislosti .ks-drawing { max-width: 127px; }
+    #klima-souvislosti .ks-figure-head { padding-top: 13px; }
+    #klima-souvislosti .ks-data { grid-template-columns: 1fr; }
+    #klima-souvislosti .ks-method { padding: 14px 0; }
+    #klima-souvislosti .ks-purpose { grid-template-columns: 1fr; }
+  }
+  @container (max-width: 464px) {
+    #klima-souvislosti .ks-routes { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4px; }
+    #klima-souvislosti .ks-routes button { padding: 5px 3px; font-size: .78rem; }
+    #klima-souvislosti .ks-evidence-head { display: grid; }
+    #klima-souvislosti .ks-directory-head { flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+    #klima-souvislosti .ks-node-text small { font-size: .8rem; }
+    #ks-observation { font-size: 1rem; }
+  }
+  @media (pointer: coarse) {
+    #klima-souvislosti :is(.ks-routes,.ks-energy-keys) button, #klima-souvislosti :is(.ks-menu,#ks-observation) { min-height: 44px; }
+    #klima-souvislosti .ks-directory-choices a, #ks-nav a { display: inline-flex; align-items: center; min-height: 44px; }
+  }
+&lt;/style&gt;
+&lt;script type=&quot;application/json&quot; id=&quot;ks-observation-data&quot;&gt;
+{
+  &quot;slunecni-zareni&quot;: {&quot;nav&quot;:&quot;Sluneční záření&quot;,&quot;metric&quot;:[&quot;Sluneční záření&quot;,&quot;+0,90 W/m²&quot;,&quot;Nad atmosférou Země&quot;,&quot;rok 2015 oproti roku 2008&quot;],&quot;finding&quot;:&quot;Na metr čtvereční natočený přímo ke Slunci připadalo v roce 2008 průměrně 1 360,78 wattu, v roce 2015 pak 1 361,68 wattu.&quot;,&quot;method&quot;:&quot;Družicový přístroj TIM měřil dopadající záření. Denní hodnoty jsou přepočtené na stejnou vzdálenost Země od Slunce. Z nich lze spočítat oba roční průměry.&quot;,&quot;limit&quot;:&quot;Vybrané roky zachycují rozdílné fáze přibližně jedenáctiletého slunečního cyklu. Rozdíl odpovídá asi 0,066 % hodnoty z roku 2008. Dlouhodobý trend vyžaduje srovnání více cyklů.&quot;,&quot;source&quot;:[&quot;Denní měření SORCE/TIM&quot;,&quot;https://lasp.colorado.edu/sorce/data/tsi-data/&quot;]},
+  &quot;oblaka-a-radiacni-bilance&quot;: {&quot;nav&quot;:&quot;Účinek oblaků&quot;,&quot;metric&quot;:[&quot;Oblaka a energie Země&quot;,&quot;−17,9 W/m²&quot;,&quot;Převážil odraz slunečního světla&quot;,&quot;Celá Země · červenec 2005 – červen 2015&quot;],&quot;finding&quot;:&quot;V průměru přes celou Zemi oblaka odrazila navíc 45,8 W/m² slunečního záření. Zároveň snížila únik tepelného záření o 28,0 W/m². V bilanci převážil ochlazující účinek.&quot;,&quot;method&quot;:&quot;Přístroje CERES měří odražené světlo a vyzářené teplo na horní hranici atmosféry. Tým porovnal toky za skutečné oblačnosti s odhadem pro čistou oblohu.&quot;,&quot;limit&quot;:&quot;NASA uvádí čistý účinek −17,9 wattu na metr čtvereční. Součet zaokrouhlených složek se liší o desetinu wattu. Pro určení, jak se oblaka mění s oteplováním, je třeba sledovat také změny jejich výšky, množství a vlastností.&quot;,&quot;source&quot;:[&quot;NASA CERES · tabulka 6-1&quot;,&quot;https://ceres.larc.nasa.gov/documents/DQ_summaries/CERES_EBAF_Ed4.0_DQS.pdf&quot;],&quot;anchor&quot;:&quot;vysledky&quot;},
+  &quot;stopy-v-oblacich&quot;: {&quot;nav&quot;:&quot;Stopy lodí v oblacích&quot;,&quot;metric&quot;:[&quot;Poloměr kapek nad lodní trasou&quot;,&quot;−0,46 µm&quot;,&quot;Vůči odhadu bez lodí · JV Atlantik&quot;,&quot;září až listopad 2017–2019&quot;],&quot;finding&quot;:&quot;V oblacích nad lodní trasou vyšel poloměr kapek v letech 2017–2019 o 0,46 mikrometru menší než v odhadu bez lodí. V letech 2020–2022 činil rozdíl 0,16 mikrometru.&quot;,&quot;method&quot;:&quot;Z odrazu světla na družicových snímcích lze odhadnout velikost kapek. Autoři z okolních oblaků odhadli, jaké kapky by při podobném počasí byly nad trasou bez emisí lodí.&quot;,&quot;limit&quot;:&quot;Mikrometr je miliontina metru. Výsledek platí pro jednu trasu a stejné tři měsíce v každém roce. Výpočet poloměru dává větší váhu větším kapkám, které silněji ovlivňují odraz světla.&quot;,&quot;source&quot;:[&quot;Družicová studie lodní trasy&quot;,&quot;https://acp.copernicus.org/articles/23/8259/2023/&quot;],&quot;extra&quot;:[&quot;Data použitá ve studii&quot;,&quot;https://doi.org/10.5281/zenodo.7864530&quot;],&quot;anchor&quot;:&quot;vysledky&quot;},
+  &quot;gmst&quot;: {&quot;nav&quot;:&quot;Teplota u povrchu&quot;,&quot;metric&quot;:[&quot;Teplota u povrchu&quot;,&quot;+1,09 °C&quot;,&quot;Globální průměr let 2011–2020&quot;,&quot;oproti letům 1850–1900&quot;],&quot;finding&quot;:&quot;Průměrná teplota u povrchu Země v letech 2011–2020 převyšovala průměr let 1850–1900 o 1,09 °C. Odhadované rozmezí je 0,95 až 1,20 °C.&quot;,&quot;method&quot;:&quot;Na pevnině se měří teplota vzduchu, na moři teplota povrchové vody. Výzkumné týmy spočítají změnu v jednotlivých oblastech a při výpočtu globálního průměru zohlední jejich plochu.&quot;,&quot;limit&quot;:&quot;Jde o rozdíl dvou dlouhodobých průměrů. Pevnina se v tomto srovnání ohřála v průměru o 1,59 °C a oceán o 0,88 °C. V dřívějším období byla síť měření řidší.&quot;,&quot;source&quot;:[&quot;IPCC · oddíl A.1.2&quot;,&quot;https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf#page=5&quot;],&quot;extra&quot;:[&quot;Data HadCRUT5&quot;,&quot;https://www.metoffice.gov.uk/hadobs/hadcrut5/&quot;]},
+  &quot;stratosfericke-ochlazovani&quot;: {&quot;nav&quot;:&quot;Teplota stratosféry&quot;,&quot;metric&quot;:[&quot;Dolní stratosféra&quot;,&quot;−0,25 °C za desetiletí&quot;,&quot;Celá Země ve výšce 13–22 km&quot;,&quot;1979–2018&quot;],&quot;finding&quot;:&quot;Ve vrstvě přibližně 13 až 22 km nad povrchem klesala globální teplota v průměru o 0,25 °C za desetiletí. Ve vyšších vrstvách zjistili autoři ještě rychlejší ochlazování.&quot;,&quot;method&quot;:&quot;Z mikrovlnného záření kyslíku družice odhadují teplotu v široké vrstvě vzduchu. Autoři porovnali navazující družicové řady s teploměry na meteorologických balónech a dalšími měřeními.&quot;,&quot;limit&quot;:&quot;Družicový odhad dolní vrstvy je nejcitlivější kolem výšky 17 km. Nejistota odhadnutého tempa v této řadě je ±0,16 °C za desetiletí.&quot;,&quot;source&quot;:[&quot;Steiner a kol. · porovnání teplotních řad&quot;,&quot;https://eprints.whiterose.ac.uk/id/eprint/163156/&quot;]},
+  &quot;atmosfericka-koncentrace-co2&quot;: {&quot;nav&quot;:&quot;CO₂ ve vzduchu&quot;,&quot;metric&quot;:[&quot;CO₂ v suchém vzduchu&quot;,&quot;337 → 423 ppm&quot;,&quot;Dílů z milionu · globální průměr&quot;,&quot;1979 a 2024&quot;],&quot;finding&quot;:&quot;V roce 1979 připadalo na milion molekul suchého vzduchu v průměru asi 337 molekul CO₂. V roce 2024 jich bylo přibližně 423.&quot;,&quot;method&quot;:&quot;Stanice odebírají vzorky vzduchu a přístroje se porovnávají se směsí o známém složení. NOAA sestavuje globální povrchový průměr z měření na místech vystavených vzduchu nad oceány.&quot;,&quot;limit&quot;:&quot;Hodnoty v původní roční tabulce jsou 336,85 a 422,79 ppm. Jedno ppm znamená jeden díl z milionu. Jednotlivé stanice během roku zachycují také sezónní kolísání.&quot;,&quot;source&quot;:[&quot;NOAA · roční tabulka CO₂&quot;,&quot;https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.txt&quot;]},
+  &quot;narust-vlhkosti&quot;: {&quot;nav&quot;:&quot;Vlhkost vzduchu&quot;,&quot;metric&quot;:[&quot;Vodní pára u povrchu&quot;,&quot;+0,10 g/kg&quot;,&quot;Za desetiletí na měřené pevnině&quot;,&quot;1973–2024&quot;],&quot;finding&quot;:&quot;Na sledované pevnině rostlo množství vodní páry u povrchu v průměru o 0,10 gramu na kilogram vzduchu za desetiletí. Rozmezí odhadu je 0,08 až 0,12 gramu.&quot;,&quot;method&quot;:&quot;Stanice měří teplotu a vlhkost vzduchu. Při známém tlaku z nich lze určit, jakou část hmotnosti vzduchu tvoří vodní pára. Datová sada HadISDH seskupuje měření podle oblastí.&quot;,&quot;limit&quot;:&quot;Číslo vyjadřuje skutečné množství vody ve vzduchu. Relativní vlhkost udává, nakolik se vzduch blíží nasycení při své teplotě. Teplejší vzduch může obsahovat více vody a zároveň být dál od nasycení.&quot;,&quot;source&quot;:[&quot;Met Office · data HadISDH pro pevninu&quot;,&quot;https://www.metoffice.gov.uk/hadobs/hadisdh/onlinematerialLAND.html&quot;]},
+  &quot;srazky-a-privalove-srazky&quot;: {&quot;nav&quot;:&quot;Srážky a přívaly&quot;,&quot;metric&quot;:[&quot;Rostoucí denní maxima srážek&quot;,&quot;64 % stanic&quot;,&quot;Z 8 326 sledovaných po celém světě&quot;,&quot;záznamy z let 1900–2009&quot;],&quot;finding&quot;:&quot;U 64 % sledovaných stanic rostlo množství srážek spadlých během nejvydatnějšího dne roku. Na zbývajících stanicích mělo toto roční maximum klesající trend.&quot;,&quot;method&quot;:&quot;Ze záznamu srážkoměru vědci pro každý rok vybrali nejvyšší denní úhrn. Směr vývoje spočítali pro každou z 8 326 stanic, které měly alespoň třicet let měření.&quot;,&quot;limit&quot;:&quot;Podíl 64 % vyjadřuje podíl stanic ve studii. V některých zemích jsou stanice blízko sebe a jinde zcela chybějí. Roční úhrn srážek i nejsilnější hodinový liják se vyhodnocují zvlášť.&quot;,&quot;source&quot;:[&quot;Westra a kol. · denní maxima srážek&quot;,&quot;https://journals.ametsoc.org/view/journals/clim/26/11/jcli-d-12-00502.1.xml&quot;]},
+  &quot;gmsl&quot;: {&quot;nav&quot;:&quot;Hladina moře&quot;,&quot;metric&quot;:[&quot;Hladina moře&quot;,&quot;+11,1 cm&quot;,&quot;Vzestup hladiny světového oceánu&quot;,&quot;1993–2023&quot;],&quot;finding&quot;:&quot;Od začátku roku 1993 do konce roku 2023 stoupla globální hladina o 11,1 cm. Odhadované tempo se zvýšilo z 2,1 na 4,5 milimetru za rok.&quot;,&quot;method&quot;:&quot;Družice vyšle k moři radarový impuls. Z doby návratu poznáme vzdálenost k hladině. Z výšky dráhy družice pak lze spočítat výšku mořské hladiny a porovnávat opakované přelety.&quot;,&quot;limit&quot;:&quot;Na obou koncích řady má odhad tempa nejistotu přibližně ±1 mm za rok (90% interval). U konkrétního pobřeží hladinu ovlivňují také mořské proudy a pohyb samotné pevniny.&quot;,&quot;source&quot;:[&quot;Hamlington a kol. · družicová řada&quot;,&quot;https://www.nature.com/articles/s43247-024-01761-5&quot;],&quot;extra&quot;:[&quot;Družicová měření NASA&quot;,&quot;https://doi.org/10.5067/GMSLM-TJ151&quot;]},
+  &quot;tepelny-obsah-oceanu&quot;: {&quot;nav&quot;:&quot;Teplo v oceánu&quot;,&quot;metric&quot;:[&quot;Teplo ve světovém oceánu&quot;,&quot;+6,4 ZJ za rok&quot;,&quot;Ve vrstvě od hladiny do 2 km&quot;,&quot;1955–2023&quot;],&quot;finding&quot;:&quot;Horních 700 metrů světového oceánu získávalo průměrně 4,4 zettajoulu tepla za rok. Vrstva mezi 700 a 2 000 metry získávala další 2,0 zettajoulu za rok.&quot;,&quot;method&quot;:&quot;Lodě a později i plováky Argo měří teplotu v různých hloubkách. Vědci z profilů odhadnou změnu teploty v jednotlivých vrstvách a podle množství vody spočítají přírůstek energie.&quot;,&quot;limit&quot;:&quot;V horních dvou kilometrech činí celkový odhad 6,4 ± 0,3 zettajoulu za rok (90% interval). Zettajoule je 10²¹ joulů. Hlubší voda leží mimo tento výpočet a před rozšířením plováků byly profily řidší.&quot;,&quot;source&quot;:[&quot;Teplotní profily a výpočet IAPv4&quot;,&quot;https://essd.copernicus.org/articles/16/3517/2024/&quot;]},
+  &quot;acidifikace-oceanu&quot;: {&quot;nav&quot;:&quot;Okyselování oceánu&quot;,&quot;metric&quot;:[&quot;pH vody u Havaje&quot;,&quot;−0,0019 za rok&quot;,&quot;Povrchová voda na stanici ALOHA&quot;,&quot;1988–2007&quot;],&quot;finding&quot;:&quot;U Havaje klesalo vypočtené pH povrchové mořské vody průměrně o 0,0019 za rok, s nejistotou ±0,0002. Klesající pH znamená, že ve vodě přibývají vodíkové ionty.&quot;,&quot;method&quot;:&quot;Tým analyzoval vzorky vody ze stanice ALOHA. pH vypočítal z množství rozpuštěného anorganického uhlíku a schopnosti vody neutralizovat kyselinu. V části let měřil pH také přímo.&quot;,&quot;limit&quot;:&quot;Oba postupy ukázaly pokles. Číslo platí pro tuto stanici a hloubku. Povrchová mořská voda zůstává mírně zásaditá i při poklesu pH.&quot;,&quot;source&quot;:[&quot;Dore a kol. · původní studie (PDF)&quot;,&quot;https://hahana.soest.hawaii.edu/cmoreserver/summercourse/2015/documents/Bottjer_05-30/Dore_2009_OA_NPSG.pdf&quot;],&quot;extra&quot;:[&quot;Havajská oceánská časová řada&quot;,&quot;https://hahana.soest.hawaii.edu/hot/&quot;]},
+  &quot;ubytek-arktickeho-ledu&quot;: {&quot;nav&quot;:&quot;Arktický mořský led&quot;,&quot;metric&quot;:[&quot;Arktický mořský led&quot;,&quot;−76 100 km² za rok&quot;,&quot;Zářijový rozsah mořského ledu&quot;,&quot;1979–2025&quot;],&quot;finding&quot;:&quot;V září klesal rozsah arktického mořského ledu v průměru o 76 100 km² za rok. V březnu, na konci zimy, činil pokles 38 000 km² za rok.&quot;,&quot;method&quot;:&quot;Družice rozpoznají z mikrovlnného záření, jakou část mořské plochy pokrývá led. Do rozsahu se započítá celá plocha těch částí mapy, v nichž led pokrývá alespoň 15 %.&quot;,&quot;limit&quot;:&quot;Září srovnáváme vždy se zářím, březen s březnem. Jde o průměrné tempo za celé období. Pro výpočet objemu ledu bychom potřebovali znát také jeho tloušťku.&quot;,&quot;source&quot;:[&quot;NOAA · rozsah ledu, tabulka 1&quot;,&quot;https://arctic.noaa.gov/report-card/report-card-2025/sea-ice-2025/&quot;]},
+  &quot;ustup-ledovcu&quot;: {&quot;nav&quot;:&quot;Horské ledovce&quot;,&quot;metric&quot;:[&quot;Horské ledovce&quot;,&quot;−273 miliard tun&quot;,&quot;Průměrný roční úbytek ledu ve světě&quot;,&quot;2000–2023&quot;],&quot;finding&quot;:&quot;V letech 2000–2011 ztrácely ledovce v průměru 231 miliard tun ročně. V letech 2012–2023 už to bylo 314 miliard tun za rok.&quot;,&quot;method&quot;:&quot;Tým GlaMBIE spojil terénní měření s družicovými odhady změn výšky a hmotnosti ledu. Výsledky porovnal napřed v jednotlivých ledovcových oblastech a pak je sečetl.&quot;,&quot;limit&quot;:&quot;Za celé období vychází průměrný roční úbytek na 273 ± 16 miliard tun. Jde o ledovce na celém světě včetně těch na okrajích Grónska a Antarktidy. Hmotnost obou velkých příkrovů vědci sledují odděleně.&quot;,&quot;source&quot;:[&quot;GlaMBIE · výsledky a data&quot;,&quot;https://glambie.org/results/&quot;]},
+  &quot;nestabilita-prikrovu&quot;: {&quot;nav&quot;:&quot;Ledové příkrovy&quot;,&quot;metric&quot;:[&quot;Ledové příkrovy&quot;,&quot;−7 563 miliard tun&quot;,&quot;Grónsko a Antarktida dohromady&quot;,&quot;1992–2020&quot;],&quot;finding&quot;:&quot;Společný úbytek obou ledových příkrovů odpovídá zvýšení hladiny světového oceánu přibližně o 2,1 cm. Větší díl úbytku za toto období připadal na Grónsko.&quot;,&quot;method&quot;:&quot;Tým IMBIE porovnal tři postupy. Dva měří z družic výšku ledu nebo jeho gravitační přitažlivost. Třetí porovnává, kolik hmoty na povrchu přibylo po započtení sněžení a tání a kolik ledu odteklo k moři.&quot;,&quot;limit&quot;:&quot;Autoři uvádějí úbytek 7 563 ± 699 miliard tun. Příspěvek k hladině 2,10 ± 0,19 cm je přepočet téhož množství ledu na celou plochu oceánu.&quot;,&quot;source&quot;:[&quot;IMBIE · porovnání tří metod&quot;,&quot;https://essd.copernicus.org/articles/15/1597/2023/&quot;]},
+  &quot;snehova-pokryvka-a-permafrost&quot;: {&quot;nav&quot;:&quot;Sníh a permafrost&quot;,&quot;metric&quot;:[&quot;Rozsah sněhu v červnu&quot;,&quot;Přibližně −50 %&quot;,&quot;Arktická pevnina bez Grónska&quot;,&quot;trend 1967–2025&quot;],&quot;finding&quot;:&quot;V červnu odpovídá dlouhodobý trend přibližně 50% úbytku zasněžené plochy. Při stejném výpočtu pro květen vychází úbytek asi 15 %.&quot;,&quot;method&quot;:&quot;Z map sněhové pokrývky lze spočítat, kolik pevniny zůstává pod sněhem. Teplotu dlouhodobě zmrzlé půdy měří teploměry ve vrtech v hloubce, kde už během roku málo kolísá.&quot;,&quot;limit&quot;:&quot;Rozsah sněhu a teplota půdy jsou dvě odlišné veličiny. Samostatná světová síť 123 vrtů zaznamenala v letech 2007–2016 oteplování permafrostu v průměru o 0,29 ± 0,12 °C za desetiletí.&quot;,&quot;source&quot;:[&quot;NOAA · mapy a rozsah sněhu&quot;,&quot;https://arctic.noaa.gov/report-card/report-card-2025/terrestrial-snow-cover-2025/&quot;],&quot;extra&quot;:[&quot;Studie 123 vrtů v permafrostu&quot;,&quot;https://www.nature.com/articles/s41467-018-08240-4&quot;]},
+  &quot;fenologicke-posuny&quot;: {&quot;nav&quot;:&quot;Rytmus živé přírody&quot;,&quot;metric&quot;:[&quot;Jaro a léto v přírodě&quot;,&quot;O 2,5 dne dříve&quot;,&quot;Za desetiletí v 21 evropských zemích&quot;,&quot;1971–2000&quot;],&quot;finding&quot;:&quot;Evropské záznamy ukázaly dřívější nástup jarních a letních jevů v průměru o 2,5 dne za desetiletí. U rašení, kvetení a zrání směřovalo k dřívějším termínům 78 % sledovaných řad.&quot;,&quot;method&quot;:&quot;Pozorovatelé zapisují, kdy na témže místě u téhož druhu nastalo třeba první kvetení. Vědci spočítali posun termínu v každé časové řadě a pak porovnali druhy a místa.&quot;,&quot;limit&quot;:&quot;Průměr shrnuje více druhů a životních fází. Jednotlivé druhy reagují různě a u podzimního zbarvení a opadu listů se směry změn více rozcházejí.&quot;,&quot;source&quot;:[&quot;Menzelová a kol. · evropské záznamy&quot;,&quot;https://doi.org/10.1111/j.1365-2486.2006.01193.x&quot;],&quot;extra&quot;:[&quot;Otevřený text studie (PDF)&quot;,&quot;https://mediatum.ub.tum.de/doc/630150/630150.pdf#page=157&quot;]},
+  &quot;vlny-veder&quot;: {&quot;nav&quot;:&quot;Vlny veder&quot;,&quot;metric&quot;:[&quot;Dny ve vlnách veder&quot;,&quot;Alespoň 1 den navíc&quot;,&quot;Za desetiletí ve většině oblastí&quot;,&quot;1950–2017&quot;],&quot;finding&quot;:&quot;Ve většině hodnocených oblastí přibývaly dny ve vlnách veder alespoň o jeden den za desetiletí. V řadě oblastí blízko rovníku přibývaly o tři až pět dnů.&quot;,&quot;method&quot;:&quot;Autoři hledali alespoň tři horké dny za sebou. Denní maximum muselo překročit místní hranici, nad kterou v odpovídající části roku 1961–1990 ležela jen desetina maxim.&quot;,&quot;limit&quot;:&quot;Počet dnů ve vlnách může růst tím, že jsou vlny delší nebo častější. Pro srovnání jejich intenzity je potřeba spočítat ještě to, o kolik teploty překročily místní hranici.&quot;,&quot;source&quot;:[&quot;Perkins-Kirkpatricková a Lewisová · regionální výsledky&quot;,&quot;https://www.nature.com/articles/s41467-020-16970-7&quot;]}
+}
+&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  const root = document.getElementById(&quot;klima-souvislosti&quot;);
+  const one = selector =&gt; root.querySelector(selector);
+  const all = selector =&gt; Array.from(root.querySelectorAll(selector));
+  const svgNS = &quot;http://www.w3.org/2000/svg&quot;;
+  const site = &quot;https://klimatologie.eu&quot;;
+  const observations = JSON.parse(document.getElementById(&quot;ks-observation-data&quot;).textContent);
+  const heat = [
+    {key:&quot;ocean&quot;, label:&quot;Oceán&quot;, share:89, result:&quot;pohltil oceán.&quot;},
+    {key:&quot;soil&quot;, label:&quot;Pevnina&quot;, share:6, result:&quot;připadlo na pevninu.&quot;},
+    {key:&quot;ice&quot;, label:&quot;Tání ledu&quot;, share:4, result:&quot;spotřebovalo tání ledu.&quot;},
+    {key:&quot;air&quot;, label:&quot;Atmosféra&quot;, share:1, result:&quot;připadlo na atmosféru.&quot;}
+  ];
+  const groups = [
+    [&quot;Záření a oblaka&quot;,[&quot;slunecni-zareni&quot;,&quot;oblaka-a-radiacni-bilance&quot;,&quot;stopy-v-oblacich&quot;]],
+    [&quot;Atmosféra&quot;,[&quot;gmst&quot;,&quot;stratosfericke-ochlazovani&quot;,&quot;atmosfericka-koncentrace-co2&quot;,&quot;narust-vlhkosti&quot;]],
+    [&quot;Oceán&quot;,[&quot;gmsl&quot;,&quot;tepelny-obsah-oceanu&quot;,&quot;acidifikace-oceanu&quot;]],
+    [&quot;Led a sníh&quot;,[&quot;ustup-ledovcu&quot;,&quot;nestabilita-prikrovu&quot;,&quot;ubytek-arktickeho-ledu&quot;,&quot;snehova-pokryvka-a-permafrost&quot;]],
+    [&quot;Počasí a živá příroda&quot;,[&quot;srazky-a-privalove-srazky&quot;,&quot;vlny-veder&quot;,&quot;fenologicke-posuny&quot;]]
+  ];
+  const routes = {
+    hladina: {
+      label:&quot;Hladina moře&quot;, title:&quot;Proč stoupá hladina moře?&quot;, mode:&quot;merge&quot;,
+      article:&quot;bilance-globalni-hladiny-more&quot;, focus:&quot;gmsl&quot;,
+      steps:[
+        [&quot;expand&quot;,&quot;Voda se při ohřevu rozpíná&quot;,&quot;Stejné množství mořské vody pak zabírá větší objem.&quot;,&quot;tepelny-obsah-oceanu&quot;],
+        [&quot;glacier&quot;,&quot;Pevninský led ztrácí hmotu&quot;,&quot;Ledovce tají. Voda, která z nich doteče do oceánu, zvětší jeho hmotnost.&quot;,&quot;ustup-ledovcu&quot;],
+        [&quot;gauge&quot;,&quot;Hladina oceánu stoupá&quot;,&quot;Oba příspěvky se sčítají. Výšku hladiny sledují družice.&quot;,&quot;gmsl&quot;]
+      ]
+    },
+    dest: {
+      label:&quot;Prudký déšť&quot;, title:&quot;Co rozhoduje o síle lijáku?&quot;, mode:&quot;merge&quot;,
+      article:&quot;termodynamika-a-dynamika-srazek&quot;,focus:&quot;srazky-a-privalove-srazky&quot;,
+      steps:[
+        [&quot;vapour&quot;,&quot;Přísun vodní páry&quot;,&quot;V teplejším vzduchu může být před nasycením více vodní páry.&quot;,&quot;narust-vlhkosti&quot;],
+        [&quot;updraft&quot;,&quot;Vzduch stoupá a chladne&quot;,&quot;Po dosažení nasycení pára kondenzuje do kapiček.&quot;,&quot;srazky-a-privalove-srazky&quot;],
+        [&quot;rain&quot;,&quot;Může přijít vydatný déšť&quot;,&quot;Množství srážek závisí i na tom, jak dlouho přítok vlhkého vzduchu trvá.&quot;,&quot;srazky-a-privalove-srazky&quot;]
+      ]
+    },
+    uhlik: {
+      label:&quot;pH oceánu&quot;, title:&quot;Proč klesá pH mořské vody?&quot;, mode:&quot;chain&quot;,
+      article:&quot;pohlcovani-co2-oceanem-a-uhlicitanova-chemie&quot;,focus:&quot;acidifikace-oceanu&quot;,
+      steps:[
+        [&quot;co2&quot;,&quot;Ve vzduchu přibývá CO₂&quot;,&quot;Růst koncentrace oxidu uhličitého sledují stanice na celém světě.&quot;,&quot;atmosfericka-koncentrace-co2&quot;],
+        [&quot;exchange&quot;,&quot;Oceán část CO₂ pohltí&quot;,&quot;Plyn se nad hladinou vyměňuje oběma směry. Celkově dnes oceán část přidaného CO₂ přijímá.&quot;,&quot;acidifikace-oceanu&quot;],
+        [&quot;ph&quot;,&quot;pH vody klesá&quot;,&quot;Reakce rozpuštěného CO₂ s vodou zvyšují množství vodíkových iontů. To se projeví nižším pH.&quot;,&quot;acidifikace-oceanu&quot;]
+      ]
+    },
+    led: {
+      label:&quot;Mořský led&quot;, title:&quot;Jak úbytek ledu podporuje další tání?&quot;, mode:&quot;loop&quot;,
+      article:&quot;odrazivost-snehu-a-ledu-jako-zpetna-vazba&quot;,focus:&quot;ubytek-arktickeho-ledu&quot;,
+      steps:[
+        [&quot;floe&quot;,&quot;Mořský led ustoupí&quot;,&quot;Po roztání části ledu se zvětší plocha otevřené vody.&quot;,&quot;ubytek-arktickeho-ledu&quot;],
+        [&quot;dark-water&quot;,&quot;Voda pohltí více světla&quot;,&quot;Osluněná tmavá hladina odráží méně záření než sníh a světlý led.&quot;,&quot;ubytek-arktickeho-ledu&quot;],
+        [&quot;warmwater&quot;,&quot;Povrchová voda se ohřívá&quot;,&quot;Část získaného tepla může roztavit další led. V polární noci sluneční přísun chybí.&quot;,&quot;ubytek-arktickeho-ledu&quot;]
+      ]
+    },
+    jaro: {
+      label:&quot;Jarní kvetení&quot;,title:&quot;Proč některé dřeviny kvetou dříve?&quot;,mode:&quot;chain&quot;,
+      article:&quot;biologicke-mechanismy-fenologickych-zmen&quot;,focus:&quot;fenologicke-posuny&quot;,
+      steps:[
+        [&quot;branch&quot;,&quot;Pupeny projdou zimním klidem&quot;,&quot;U mnoha dřevin pomáhá dostatečně dlouhé období chladu ukončit klid pupenů.&quot;,&quot;fenologicke-posuny&quot;],
+        [&quot;bud&quot;,&quot;Jarní teplo urychlí vývoj&quot;,&quot;Po splnění potřeby chladu se při vyšších teplotách mohou pupeny vyvíjet rychleji.&quot;,&quot;fenologicke-posuny&quot;],
+        [&quot;flower&quot;,&quot;Květy se otevřou dříve&quot;,&quot;Datum prvního kvetení lze každý rok zapsat. Citlivost na teplotu i délku dne se mezi druhy liší.&quot;,&quot;fenologicke-posuny&quot;]
+      ]
+    },
+    oblaka: {
+      label:&quot;Oblaka&quot;,title:&quot;Jak oblaka mění množství energie na Zemi?&quot;,mode:&quot;split&quot;,
+      article:&quot;oblaka-a-jejich-klimaticke-zpetne-vazby&quot;,focus:&quot;oblaka-a-radiacni-bilance&quot;,
+      steps:[
+        [&quot;cloud&quot;,&quot;Nad povrchem je oblak&quot;,&quot;Vodní kapky a ledové krystalky působí na sluneční světlo i na tepelné záření.&quot;,&quot;oblaka-a-radiacni-bilance&quot;],
+        [&quot;reflection&quot;,&quot;Část světla se odrazí&quot;,&quot;Odražené sluneční záření odchází do vesmíru. Země tak přijme méně energie.&quot;,&quot;stopy-v-oblacich&quot;],
+        [&quot;infrared&quot;,&quot;Méně tepla uniká do vesmíru&quot;,&quot;Chladný vrchol oblaku vyzařuje méně tepelného záření, než by ze stejné oblasti unikalo při jasné obloze.&quot;,&quot;oblaka-a-radiacni-bilance&quot;]
+      ]
+    },
+    slunce: {
+      label:&quot;Sluneční cyklus&quot;,title:&quot;Proč Slunce nesvítí stále stejně?&quot;,mode:&quot;chain&quot;,
+      article:&quot;slunecni-promenlivost&quot;,focus:&quot;slunecni-zareni&quot;,more:true,
+      steps:[
+        [&quot;sunspots&quot;,&quot;Na Slunci se mění aktivní oblasti&quot;,&quot;Tmavé skvrny vyzařují méně než okolí. Jasné oblasti v jejich okolí vyzařují více.&quot;,&quot;slunecni-zareni&quot;],
+        [&quot;irradiance&quot;,&quot;Mění se celkové záření&quot;,&quot;V aktivnějších letech slunečního cyklu bývá příspěvek jasných oblastí celkově větší než úbytek ve skvrnách.&quot;,&quot;slunecni-zareni&quot;],
+        [&quot;satellite&quot;,&quot;Změnu zachytí družice&quot;,&quot;Přístroj nad atmosférou změří, kolik sluneční energie dopadá na plochu natočenou ke Slunci.&quot;,&quot;slunecni-zareni&quot;]
+      ]
+    },
+    teplota: {
+      label:&quot;Teplota u povrchu&quot;,title:&quot;Jak skleníkové plyny přispívají k oteplování?&quot;,mode:&quot;chain&quot;,
+      article:&quot;radiacni-pusobeni-sklenikovych-plynu&quot;,focus:&quot;gmst&quot;,more:true,
+      steps:[
+        [&quot;co2&quot;,&quot;Ve vzduchu přibude CO₂&quot;,&quot;Oxid uhličitý pohlcuje tepelné záření jen v určitých částech spektra.&quot;,&quot;atmosfericka-koncentrace-co2&quot;],
+        [&quot;layer&quot;,&quot;Do vesmíru zprvu uniká méně tepla&quot;,&quot;Při stejné teplotě povrchu a atmosféry přidaný CO₂ omezí únik energie.&quot;,&quot;gmst&quot;],
+        [&quot;warmwater&quot;,&quot;Povrch a oceán se ohřívají&quot;,&quot;Když Země více energie přijímá, než vydává, teplo se v ní hromadí.&quot;,&quot;tepelny-obsah-oceanu&quot;]
+      ]
+    },
+    ozon: {
+      label:&quot;Stratosféra&quot;,title:&quot;Proč úbytek ozonu ochlazuje jarní stratosféru nad Antarktidou?&quot;,mode:&quot;chain&quot;,
+      article:&quot;zmeny-ozonu-ve-stratosfere&quot;,focus:&quot;stratosfericke-ochlazovani&quot;,more:true,
+      steps:[
+        [&quot;ozone&quot;,&quot;Nad Antarktidou ubude ozonu&quot;,&quot;Na jižním jaře světlo spouští reakce, při nichž sloučeniny chloru a bromu rozkládají ozon.&quot;,&quot;stratosfericke-ochlazovani&quot;],
+        [&quot;layer&quot;,&quot;Vrstva pohltí méně slunečního záření&quot;,&quot;Ozon zachycuje část ultrafialového záření a ohřívá tak okolní vzduch.&quot;,&quot;stratosfericke-ochlazovani&quot;],
+        [&quot;satellite&quot;,&quot;Slabší ohřev přispěje k ochlazení&quot;,&quot;Tento děj se týká antarktického jara. Družicové měření níže shrnuje dolní stratosféru celé Země.&quot;,&quot;stratosfericke-ochlazovani&quot;]
+      ]
+    },
+    prikrov: {
+      label:&quot;Ledové příkrovy&quot;,title:&quot;Co rozhoduje o hmotnosti ledových příkrovů?&quot;,mode:&quot;merge&quot;,
+      article:&quot;hmotnostni-bilance-a-dynamika-ledovych-prikrovu&quot;,focus:&quot;nestabilita-prikrovu&quot;,more:true,
+      steps:[
+        [&quot;snow&quot;,&quot;Sněžení přidává hmotu&quot;,&quot;Sníh, který na příkrovu přetrvá, se časem stlačí v led.&quot;,&quot;nestabilita-prikrovu&quot;],
+        [&quot;glacier&quot;,&quot;Voda a led odtékají&quot;,&quot;Hmotu odnáší odtok vody z tání i proud ledu přes okraj pevniny do moře.&quot;,&quot;nestabilita-prikrovu&quot;],
+        [&quot;satellite&quot;,&quot;Příkrov může ztrácet hmotu&quot;,&quot;Když úbytek převáží nad přírůstkem, družice zachytí pokles hmotnosti příkrovu.&quot;,&quot;nestabilita-prikrovu&quot;]
+      ]
+    },
+    snih: {
+      label:&quot;Sněhová pokrývka&quot;,title:&quot;Proč sníh na jaře někde přetrvá déle?&quot;,mode:&quot;merge&quot;,
+      article:&quot;vznik-a-zanik-snehove-pokryvky-na-sousi&quot;,focus:&quot;snehova-pokryvka-a-permafrost&quot;,more:true,
+      steps:[
+        [&quot;snow&quot;,&quot;Přes zimu se nahromadí sníh&quot;,&quot;Větší zásoba sněhu obvykle vyžaduje k úplnému roztání více energie.&quot;,&quot;snehova-pokryvka-a-permafrost&quot;],
+        [&quot;snowmelt&quot;,&quot;Sníh získává nebo ztrácí energii&quot;,&quot;Za jarního slunce část světla odrazí. Pohlcená energie a výměna tepla se vzduchem ovlivní tání.&quot;,&quot;snehova-pokryvka-a-permafrost&quot;],
+        [&quot;satellite&quot;,&quot;Sněhová pokrývka ustupuje&quot;,&quot;Jakmile zásoba v místě roztaje, družicová mapa tam zachytí odkrytou půdu.&quot;,&quot;snehova-pokryvka-a-permafrost&quot;]
+      ]
+    },
+    vedro: {
+      label:&quot;Vlny veder&quot;,title:&quot;Co může prodloužit nebo zesílit vlnu veder?&quot;,mode:&quot;merge&quot;,
+      article:&quot;mechanismy-vln-veder&quot;,focus:&quot;vlny-veder&quot;,more:true,
+      steps:[
+        [&quot;pressure&quot;,&quot;Proudění dlouho setrvá na místě&quot;,&quot;Setrvalá tlaková výše může po několik dní udržovat jasné počasí a teplý vzduch.&quot;,&quot;vlny-veder&quot;],
+        [&quot;dry&quot;,&quot;Půda vyschne&quot;,&quot;Na výpar se spotřebuje méně energie. Více jí zbude na ohřívání povrchu a vzduchu.&quot;,&quot;vlny-veder&quot;],
+        [&quot;heatdays&quot;,&quot;Horké dny mohou následovat po sobě&quot;,&quot;Na stanici lze spočítat, kolik dní teplota překračovala místní hranici vedra.&quot;,&quot;vlny-veder&quot;]
+      ]
+    }
+  };
+  const chooser = one(&quot;#ks-observation&quot;);
+  const board = one(&quot;.ks-graph&quot;);
+  const routeBar = one(&quot;.ks-routes&quot;);
+  const otherRoutes = one(&quot;#ks-more .ks-routes&quot;);
+  const nodes = [];
+  let routeKey = &quot;hladina&quot;;
+  let observation = &quot;ustup-ledovcu&quot;;
+  let activeStep = 1;
+  let heatKey = &quot;ocean&quot;;
+  let heatFocused = false;
+  let frame = 0;
+  function element(tag, className, value) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (value) node.textContent = value;
+    return node;
+  }
+  function svgElement(tag, attributes = {}) {
+    const node = document.createElementNS(svgNS, tag);
+    for (const [name,value] of Object.entries(attributes)) node.setAttribute(name,value);
+    return node;
+  }
+  function button(className, label) {
+    const node = element(&quot;button&quot;,className,label);
+    node.type = &quot;button&quot;;
+    return node;
+  }
+  function setExternal(node, label, url) {
+    node.href = url;
+    node.textContent = label;
+  }
+  function save() {
+    window.openai?.setWidgetState?.({
+      modelContent:{selectedObservation:observation,selectedRoute:routeKey},
+      privateContent:{heat:heatKey,heatFocused,step:activeStep}
+    })?.catch(() =&gt; {});
+  }
+  function drawHeat(key, focus) {
+    const part = heat.find(item =&gt; item.key === key);
+    if (!part) return;
+    heatKey = key;
+    heatFocused = focus;
+    one(&quot;#ks-energy-value&quot;).textContent = part.share + &quot; %&quot;;
+    one(&quot;#ks-energy-text&quot;).textContent = part.result;
+    one(&quot;#ks-waffle&quot;).toggleAttribute(&quot;data-focus&quot;,focus);
+    for (const cell of all(&quot;.ks-cell&quot;)) cell.toggleAttribute(&quot;data-lit&quot;,cell.dataset.key === key);
+    for (const keyButton of all(&quot;.ks-energy-keys button&quot;))
+      keyButton.setAttribute(&quot;aria-pressed&quot;, String(keyButton.dataset.key === key));
+  }
+  for (const part of heat) {
+    for (let i=0; i&lt;part.share; i++) {
+      const cell = element(&quot;span&quot;,&quot;ks-cell ks-heat-&quot; + part.key);
+      cell.dataset.key = part.key;
+      cell.setAttribute(&quot;aria-hidden&quot;,&quot;true&quot;);
+      one(&quot;#ks-waffle&quot;).append(cell);
+    }
+    const keyButton = button();
+    keyButton.dataset.key = part.key;
+    keyButton.append(element(&quot;span&quot;,&quot;ks-chip ks-heat-&quot; + part.key),element(&quot;span&quot;,&quot;&quot;,part.label),element(&quot;b&quot;,&quot;&quot;,part.share + &quot; %&quot;));
+    keyButton.addEventListener(&quot;click&quot;,() =&gt; { drawHeat(part.key,true); save(); });
+    one(&quot;.ks-energy-keys&quot;).append(keyButton);
+  }
+  for (const [key,route] of Object.entries(routes)) {
+    const choice = button(&quot;&quot;,route.label);
+    choice.dataset.route = key;
+    choice.addEventListener(&quot;click&quot;,() =&gt; {
+      if (key === routeKey) return;
+      selectRoute(key,route.focus);
+      announce(route.title);
+      save();
+    });
+    (route.more ? otherRoutes : routeBar).append(choice);
+  }
+  for (const [title,slugs] of groups) {
+    const optionGroup = element(&quot;optgroup&quot;);
+    optionGroup.label = title;
+    const row = element(&quot;div&quot;,&quot;ks-directory-row&quot;);
+    const choices = element(&quot;div&quot;,&quot;ks-directory-choices&quot;);
+    row.append(element(&quot;h3&quot;,&quot;&quot;,title),choices);
+    for (const slug of slugs) {
+      const label = observations[slug].nav;
+      const option = element(&quot;option&quot;,&quot;&quot;,label);
+      option.value = slug;
+      optionGroup.append(option);
+      const link = element(&quot;a&quot;,&quot;&quot;,label);
+      link.href = &quot;#ks-mereni&quot;;
+      link.addEventListener(&quot;click&quot;,() =&gt; chooseObservation(slug));
+      choices.append(link);
+    }
+    chooser.append(optionGroup);
+    one(&quot;.ks-directory-list&quot;).append(row);
+  }
+  for (let i=0; i&lt;3; i++) {
+    const node = button(&quot;ks-node&quot;);
+    const art = svgElement(&quot;svg&quot;,{viewBox:&quot;0 0 124 72&quot;,class:&quot;ks-drawing&quot;,&quot;aria-hidden&quot;:&quot;true&quot;,focusable:&quot;false&quot;});
+    const use = svgElement(&quot;use&quot;);
+    art.append(use);
+    const copy = element(&quot;span&quot;,&quot;ks-node-text&quot;), title = element(&quot;strong&quot;), summary = element(&quot;small&quot;);
+    copy.append(title,summary);
+    node.append(art,copy);
+    node.setAttribute(&quot;aria-controls&quot;,&quot;ks-mereni&quot;);
+    node.addEventListener(&quot;click&quot;,() =&gt; {
+      const slug = routes[routeKey].steps[i][3];
+      selectEvidence(slug,i);
+      announce(observations[slug].nav + &quot;. &quot; + observations[slug].finding);
+      save();
+    });
+    nodes.push({node,art,use,title,summary});
+    board.append(node);
+  }
+  function announce(message) { one(&quot;#ks-status&quot;).textContent = message; }
+  function selectEvidence(slug, step) {
+    const item = observations[slug];
+    if (!item) return;
+    const changed = observation !== slug;
+    observation = slug;
+    activeStep = step;
+    chooser.value = slug;
+    nodes.forEach(({node},index) =&gt; node.setAttribute(&quot;aria-pressed&quot;,String(index === step)));
+    one(&quot;#ks-metric&quot;).textContent = item.metric[0];
+    one(&quot;#ks-quantity&quot;).textContent = item.metric[1];
+    one(&quot;#ks-scope&quot;).textContent = item.metric.slice(2).join(&quot; · &quot;);
+    one(&quot;#ks-finding&quot;).textContent = item.finding;
+    one(&quot;#ks-method&quot;).textContent = item.method;
+    one(&quot;#ks-limit&quot;).textContent = item.limit;
+    if (changed) one(&quot;#ks-uncertainty&quot;).open = false;
+    one(&quot;#ks-article&quot;).href = site + &quot;/pozorovani/&quot; + slug + &quot;/#&quot; + (item.anchor || &quot;pozorovani&quot;);
+    setExternal(one(&quot;#ks-source&quot;),item.source[0] + &quot; ↗&quot;,item.source[1]);
+    const extra = one(&quot;#ks-extra&quot;);
+    extra.hidden = !item.extra;
+    if (item.extra) setExternal(extra,item.extra[0] + &quot; ↗&quot;,item.extra[1]);
+    else extra.removeAttribute(&quot;href&quot;);
+  }
+  function selectRoute(key,slug,preferredStep) {
+    const route = routes[key];
+    routeKey = key;
+    board.dataset.layout = route.mode;
+    one(&quot;.ks-return&quot;).hidden = route.mode !== &quot;loop&quot;;
+    one(&quot;#ks-question&quot;).textContent = route.title;
+    one(&quot;#ks-explain&quot;).href = site + &quot;/mechanismy/&quot; + route.article + &quot;/&quot;;
+    if (route.more) one(&quot;#ks-more&quot;).open = true;
+    for (const choice of all(&quot;.ks-routes button&quot;)) choice.setAttribute(&quot;aria-pressed&quot;,String(choice.dataset.route === key));
+    route.steps.forEach(([drawing,title,summary],i) =&gt; {
+      const station = nodes[i];
+      station.use.setAttribute(&quot;href&quot;,&quot;#ks-plate-&quot; + drawing);
+      station.title.textContent = title;
+      station.summary.textContent = summary;
+      station.node.setAttribute(&quot;aria-label&quot;, title + &quot;. &quot; + summary + &quot; Související měření. &quot; + observations[route.steps[i][3]].nav + &quot;.&quot;);
+    });
+    const step = route.steps[preferredStep]?.[3] === slug ? preferredStep : route.steps.findIndex(s =&gt; s[3] === slug);
+    selectEvidence(slug,step);
+    scheduleWires();
+  }
+  function chooseObservation(slug) {
+    const own = routes[routeKey].steps.some(s =&gt; s[3] === slug);
+    const match = own ? routeKey : Object.keys(routes).find(key =&gt; routes[key].steps.some(s =&gt; s[3] === slug));
+    if (match) selectRoute(match,slug);
+    else selectEvidence(slug,-1);
+    announce(observations[slug].nav + &quot;. &quot; + observations[slug].finding);
+    save();
+  }
+  chooser.addEventListener(&quot;change&quot;,() =&gt; chooseObservation(chooser.value));
+  function scheduleWires() {
+    if (frame) cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(() =&gt; { frame = 0; drawWires(); });
+  }
+  function drawWires() {
+    const drawing = one(&quot;.ks-lines&quot;);
+    const outer = board.getBoundingClientRect();
+    if (!outer.width || !outer.height) return;
+    drawing.replaceChildren();
+    const mode = routes[routeKey].mode;
+    const narrow = root.getBoundingClientRect().width &lt;= 640;
+    const rects = nodes.map(({node,art}) =&gt; {
+      const b = node.getBoundingClientRect(), a = art.getBoundingClientRect();
+      return {left:b.left-outer.left,right:b.right-outer.left,top:b.top-outer.top,bottom:b.bottom-outer.top,
+        y:(b.top+b.bottom)/2-outer.top, artY:(a.top+a.bottom)/2-outer.top,
+        artX:(a.left+a.right)/2-outer.left, artLeft:a.left-outer.left,artRight:a.right-outer.left};
+    });
+    function path(d,head) {
+      const line = svgElement(&quot;path&quot;,{d,fill:&quot;none&quot;});
+      if (head) line.setAttribute(&quot;marker-end&quot;,&quot;url(#ks-arrow)&quot;);
+      drawing.append(line);
+    }
+    function junction(x,y) { drawing.append(svgElement(&quot;circle&quot;,{cx:x,cy:y,r:3.1})); }
+    const [a,b,c] = rects;
+    if (mode === &quot;merge&quot; || mode === &quot;split&quot;) {
+      const pair = mode === &quot;merge&quot; ? [a,b] : [b,c];
+      const single = mode === &quot;merge&quot; ? c : a;
+      if (narrow) {
+        const lane = outer.width-13;
+        const incoming = mode === &quot;merge&quot;;
+        const first = Math.min(single.y,...pair.map(p=&gt;p.y));
+        const last = Math.max(single.y,...pair.map(p=&gt;p.y));
+        path(&quot;M&quot;+lane+&quot; &quot;+first+&quot;V&quot;+last,false);
+        for (const box of rects) {
+          const end = box === single ? incoming : !incoming;
+          path(end ? &quot;M&quot;+lane+&quot; &quot;+box.y+&quot;H&quot;+(box.right+3) : &quot;M&quot;+(box.right+3)+&quot; &quot;+box.y+&quot;H&quot;+lane,end);
+        }
+        junction(lane,b.y);
+      } else {
+        const merge = mode === &quot;merge&quot;;
+        const right = merge ? single.left : pair[0].left;
+        const left = merge ? pair[0].right : single.right;
+        const mid = (right+left)/2;
+        path(&quot;M&quot;+mid+&quot; &quot;+pair[0].y+&quot;V&quot;+pair[1].y,false);
+        for (const box of pair) path(merge ? &quot;M&quot;+(box.right+3)+&quot; &quot;+box.y+&quot;H&quot;+mid : &quot;M&quot;+mid+&quot; &quot;+box.y+&quot;H&quot;+(box.left-3),!merge);
+        path(merge ? &quot;M&quot;+mid+&quot; &quot;+single.y+&quot;H&quot;+(single.left-3) : &quot;M&quot;+(single.right+3)+&quot; &quot;+single.y+&quot;H&quot;+mid,merge);
+        junction(mid,single.y);
+      }
+    } else {
+      for (let i=0; i&lt;2; i++) {
+        const from = rects[i], to = rects[i+1];
+        if (narrow) {
+          const turn = (from.bottom+to.top)/2;
+          path(&quot;M&quot;+from.artX+&quot; &quot;+(from.bottom+2)+&quot;V&quot;+turn+&quot;H&quot;+to.artX+&quot;V&quot;+(to.top-2),true);
+        } else {
+          const turn = (from.right+to.left)/2;
+          path(&quot;M&quot;+(from.right+2)+&quot; &quot;+from.artY+&quot;H&quot;+turn+&quot;V&quot;+to.artY+&quot;H&quot;+(to.left-2),true);
+        }
+      }
+      if (mode === &quot;loop&quot;) {
+        if (narrow) {
+          const lane = outer.width-12;
+          path(&quot;M&quot;+(c.right+3)+&quot; &quot;+c.y+&quot;H&quot;+lane+&quot;V&quot;+a.y+&quot;H&quot;+(a.right+3),true);
+        } else {
+          const bottom = outer.height-10;
+          path(&quot;M&quot;+c.artX+&quot; &quot;+(c.bottom+3)+&quot;V&quot;+bottom+&quot;H&quot;+a.artX+&quot;V&quot;+(a.bottom+3),true);
+        }
+      }
+    }
+  }
+  const menu = one(&quot;.ks-menu&quot;), nav = one(&quot;#ks-nav&quot;);
+  function toggleMenu(open) { nav.dataset.open = String(open); menu.setAttribute(&quot;aria-expanded&quot;,String(open)); }
+  menu.addEventListener(&quot;click&quot;,() =&gt; toggleMenu(menu.getAttribute(&quot;aria-expanded&quot;) !== &quot;true&quot;));
+  nav.addEventListener(&quot;click&quot;,() =&gt; toggleMenu(false));
+  root.addEventListener(&quot;keydown&quot;,event =&gt; {
+    if (event.key === &quot;Escape&quot; &amp;&amp; menu.getAttribute(&quot;aria-expanded&quot;) === &quot;true&quot;) { toggleMenu(false); menu.focus(); }
+  });
+  function restore(state) {
+    if (!state || typeof state !== &quot;object&quot;) return;
+    const model = state.modelContent || state, ui = state.privateContent || {};
+    if (Object.hasOwn(observations,model.selectedObservation)) {
+      const compatible = Object.hasOwn(routes,model.selectedRoute) &amp;&amp; routes[model.selectedRoute].steps.some(s =&gt; s[3] === model.selectedObservation);
+      const key = compatible ? model.selectedRoute :
+        Object.keys(routes).find(k =&gt; routes[k].steps.some(s =&gt; s[3] === model.selectedObservation)) || routeKey;
+      selectRoute(key,model.selectedObservation,ui.step);
+    }
+    if (heat.some(part =&gt; part.key === ui.heat)) drawHeat(ui.heat,ui.heatFocused !== false);
+  }
+  selectRoute(routeKey,observation,activeStep);
+  drawHeat(heatKey,false);
+  restore(window.openai?.widgetState);
+  window.addEventListener(&quot;openai:set_globals&quot;,e =&gt; restore(e.detail?.globals?.widgetState));
+  if (&quot;ResizeObserver&quot; in window) new ResizeObserver(scheduleWires).observe(board);
+  else window.addEventListener(&quot;resize&quot;,scheduleWires);
+})();
+&lt;/script&gt;
+
+&lt;script src=&quot;https://unpkg.com/@floating-ui/core@1.7.3/dist/floating-ui.core.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://unpkg.com/@floating-ui/dom@1.7.4/dist/floating-ui.dom.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  if (window.FloatingUIDOM == null) {
+    return;
+  }
+  const { autoUpdate, computePosition, flip, offset, shift, size } =
+    window.FloatingUIDOM;
+  const tooltipPlacements = new Set([&quot;top&quot;, &quot;right&quot;, &quot;bottom&quot;, &quot;left&quot;]);
+  const tooltipId = `codex-visualization-tooltip-${
+    window.crypto?.randomUUID?.() ?? Date.now().toString(36)
+  }`;
+  const tooltipGap = 5;
+  const hoverDelay = 700;
+  const skipDelay = 300;
+  let activeTrigger = null;
+  let pendingTrigger = null;
+  let tooltip = null;
+  let openTimeout = null;
+  let autoUpdateCleanup = null;
+  let positionRequest = 0;
+  let skipDelayUntil = 0;
+  let lastPointerWasTouch = false;
+  let pinnedByTouch = false;
+
+  const getTrigger = (event) =&gt; {
+    for (const target of event.composedPath()) {
+      if (target?.nodeType === Node.ELEMENT_NODE) {
+        const trigger = target.closest(&quot;[data-tooltip]&quot;);
+        if (trigger) return trigger;
+      }
+    }
+    return null;
+  };
+  const containsTarget = (trigger, target) =&gt;
+    target?.nodeType != null &amp;&amp; trigger.contains(target);
+  const getContent = (trigger) =&gt;
+    trigger.getAttribute(&quot;data-tooltip&quot;)?.trim() ?? &quot;&quot;;
+  const getPlacement = (trigger) =&gt; {
+    const placement = trigger.getAttribute(&quot;data-tooltip-placement&quot;);
+    return tooltipPlacements.has(placement) ? placement : &quot;top&quot;;
+  };
+  const getTooltip = () =&gt; {
+    if (tooltip == null) {
+      tooltip = document.createElement(&quot;div&quot;);
+      tooltip.id = tooltipId;
+      tooltip.className = &quot;tooltip&quot;;
+      tooltip.setAttribute(&quot;role&quot;, &quot;tooltip&quot;);
+    }
+    return tooltip;
+  };
+  const setDescribedBy = (trigger, described) =&gt; {
+    const ids = new Set(
+      (trigger.getAttribute(&quot;aria-describedby&quot;) ?? &quot;&quot;)
+        .split(/\s+/)
+        .filter(Boolean),
+    );
+    if (described) {
+      ids.add(tooltipId);
+    } else {
+      ids.delete(tooltipId);
+    }
+    if (ids.size === 0) {
+      trigger.removeAttribute(&quot;aria-describedby&quot;);
+    } else {
+      trigger.setAttribute(&quot;aria-describedby&quot;, [...ids].join(&quot; &quot;));
+    }
+  };
+  const clearOpenTimeout = () =&gt; {
+    if (openTimeout != null) {
+      window.clearTimeout(openTimeout);
+      openTimeout = null;
+    }
+    pendingTrigger = null;
+  };
+  const closeTooltip = (activateSkipDelay = true) =&gt; {
+    clearOpenTimeout();
+    pinnedByTouch = false;
+    positionRequest += 1;
+    autoUpdateCleanup?.();
+    autoUpdateCleanup = null;
+    if (activeTrigger == null) {
+      return;
+    }
+    setDescribedBy(activeTrigger, false);
+    activeTrigger = null;
+    tooltip?.remove();
+    if (activateSkipDelay) {
+      skipDelayUntil = Date.now() + skipDelay;
+    }
+  };
+  const updatePosition = (trigger, floating) =&gt; {
+    const request = ++positionRequest;
+    void computePosition(trigger, floating, {
+      middleware: [
+        offset(tooltipGap),
+        flip({ padding: tooltipGap }),
+        shift({ padding: tooltipGap }),
+        size({
+          padding: tooltipGap,
+          apply({ availableHeight, availableWidth, elements }) {
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-width&quot;,
+              `${Math.max(0, availableWidth)}px`,
+            );
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-height&quot;,
+              `${Math.max(0, availableHeight)}px`,
+            );
+          },
+        }),
+      ],
+      placement: getPlacement(trigger),
+      strategy: &quot;fixed&quot;,
+    })
+      .then(({ x, y }) =&gt; {
+        if (activeTrigger !== trigger || request !== positionRequest) {
+          return;
+        }
+        const scale = window.devicePixelRatio || 1;
+        floating.style.transform = `translate(${Math.round(x * scale) / scale}px, ${Math.round(y * scale) / scale}px)`;
+        floating.style.visibility = &quot;visible&quot;;
+      })
+      .catch(() =&gt; {
+        if (activeTrigger === trigger &amp;&amp; request === positionRequest) {
+          closeTooltip(false);
+        }
+      });
+  };
+  const openTooltip = (trigger) =&gt; {
+    const content = getContent(trigger);
+    if (!trigger.isConnected || content.length === 0) {
+      return;
+    }
+    clearOpenTimeout();
+    if (activeTrigger === trigger) {
+      return;
+    }
+    closeTooltip();
+    const floating = getTooltip();
+    floating.textContent = content;
+    floating.style.visibility = &quot;hidden&quot;;
+    floating.style.transform = &quot;translate(0, 0)&quot;;
+    document.body.appendChild(floating);
+    activeTrigger = trigger;
+    setDescribedBy(trigger, true);
+    autoUpdateCleanup = autoUpdate(trigger, floating, () =&gt; {
+      updatePosition(trigger, floating);
+    });
+  };
+  const requestOpen = (trigger, immediate = false) =&gt; {
+    if (
+      getContent(trigger).length === 0 ||
+      activeTrigger === trigger ||
+      pendingTrigger === trigger
+    ) {
+      return;
+    }
+    clearOpenTimeout();
+    pendingTrigger = trigger;
+    const delay =
+      immediate || activeTrigger != null || Date.now() &lt; skipDelayUntil
+        ? 0
+        : hoverDelay;
+    if (delay === 0) {
+      openTooltip(trigger);
+      return;
+    }
+    openTimeout = window.setTimeout(() =&gt; {
+      openTimeout = null;
+      pendingTrigger = null;
+      openTooltip(trigger);
+    }, delay);
+  };
+  const handlePointerOpen = (event) =&gt; {
+    if (event.pointerType === &quot;touch&quot;) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    requestOpen(trigger);
+  };
+  const handlePointer = (event) =&gt; {
+    lastPointerWasTouch =
+      event.type === &quot;pointerdown&quot; &amp;&amp; event.pointerType === &quot;touch&quot;;
+  };
+  const handleTouchClick = (event) =&gt; {
+    const isTouch = event.pointerType === &quot;touch&quot; || lastPointerWasTouch;
+    lastPointerWasTouch = false;
+    if (!isTouch || event.detail === 0) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (
+      trigger == null ||
+      !trigger.isConnected ||
+      getContent(trigger).length === 0 ||
+      (pinnedByTouch &amp;&amp; activeTrigger === trigger)
+    ) {
+      if (pinnedByTouch) {
+        closeTooltip();
+      }
+      return;
+    }
+    openTooltip(trigger);
+    pinnedByTouch = activeTrigger === trigger;
+    window.setTimeout(() =&gt; {
+      if (activeTrigger === trigger &amp;&amp; !trigger.isConnected) {
+        closeTooltip(false);
+      }
+    }, 0);
+  };
+  const handleLeave = (event) =&gt; {
+    if (pinnedByTouch) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handleFocusIn = (event) =&gt; {
+    const trigger = getTrigger(event);
+    if (trigger?.matches(&quot;:focus-visible&quot;)) {
+      requestOpen(trigger, true);
+    }
+  };
+  const handleKeyDown = (event) =&gt; {
+    if (event.key === &quot;Escape&quot;) {
+      closeTooltip();
+    }
+  };
+  const handleContextMenu = (event) =&gt; {
+    lastPointerWasTouch = false;
+    const trigger = getTrigger(event);
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handlers = {
+    pointerover: handlePointerOpen,
+    pointerdown: handlePointer,
+    pointercancel: handlePointer,
+    click: handleTouchClick,
+    pointerout: handleLeave,
+    focusin: handleFocusIn,
+    focusout: handleLeave,
+    keydown: handleKeyDown,
+    contextmenu: handleContextMenu,
+  };
+  const roots = new Map();
+  const handledEvents = new WeakSet();
+  const handleEvent = (event) =&gt; {
+    if (handledEvents.has(event)) return;
+    handledEvents.add(event);
+    handlers[event.type](event);
+  };
+  const discoverRoots = (node) =&gt; {
+    if (node.shadowRoot) listen(node.shadowRoot);
+    for (const element of node.querySelectorAll(&quot;*&quot;)) {
+      if (element.shadowRoot) listen(element.shadowRoot);
+    }
+  };
+  const listen = (root) =&gt; {
+    if (roots.has(root)) return;
+    for (const type of Object.keys(handlers)) root.addEventListener(type, handleEvent);
+    const observer = new window.MutationObserver((records) =&gt; {
+      for (const { addedNodes } of records) {
+        for (const node of addedNodes) {
+          if (node.nodeType === Node.ELEMENT_NODE) discoverRoots(node);
+        }
+      }
+      for (const [root, cleanup] of roots) {
+        if (root.host &amp;&amp; !root.host.isConnected) {
+          cleanup();
+          roots.delete(root);
+        }
+      }
+      if (activeTrigger &amp;&amp; !activeTrigger.isConnected) closeTooltip(false);
+    });
+    observer.observe(root, { childList: true, subtree: true });
+    roots.set(root, () =&gt; {
+      observer.disconnect();
+      for (const type of Object.keys(handlers)) root.removeEventListener(type, handleEvent);
+    });
+    discoverRoots(root);
+  };
+  const destroy = () =&gt; {
+    closeTooltip(false);
+    lastPointerWasTouch = false;
+    for (const cleanup of roots.values()) cleanup();
+    roots.clear();
+    tooltip = null;
+  };
+
+  // Events between children of one shadow root never reach the document.
+  listen(document);
+  window.addEventListener(&quot;pagehide&quot;, destroy, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-tabs&quot;&gt;
+(() =&gt; {
+  const selector = &#x27;.nav[role=&quot;tablist&quot;] [role=&quot;tab&quot;]&#x27;;
+  const disabled = &#x27;:disabled,[aria-disabled=&quot;true&quot;]&#x27;;
+  const selectTab = (selected) =&gt; {
+    const panelId = selected.getAttribute(&quot;aria-controls&quot;);
+    for (const tab of selected.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;)) {
+      const active = tab === selected;
+      tab.classList.toggle(&quot;active&quot;, active);
+      tab.setAttribute(&quot;aria-selected&quot;, String(active));
+      const id = tab.getAttribute(&quot;aria-controls&quot;);
+      const panel = id &amp;&amp; document.getElementById(id);
+      if (panel != null) {
+        panel.hidden = id !== panelId;
+        if (!panel.hidden &amp;&amp; selected.id) {
+          panel.setAttribute(&quot;aria-labelledby&quot;, selected.id);
+        }
+      }
+    }
+  };
+  const interact = (event) =&gt; {
+    const tab = event.target?.closest?.(selector);
+    if (event.defaultPrevented || tab == null || tab.matches(disabled)) {
+      return;
+    }
+    if (event.type === &quot;click&quot;) {
+      selectTab(tab);
+      return;
+    }
+    const tabs = Array.from(
+      tab.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;),
+    ).filter((candidate) =&gt; !candidate.matches(disabled));
+    const current = tabs.indexOf(tab);
+    let next;
+    if (event.key === &quot;ArrowRight&quot; || event.key === &quot;ArrowDown&quot;) {
+      next = (current + 1) % tabs.length;
+    } else if (event.key === &quot;ArrowLeft&quot; || event.key === &quot;ArrowUp&quot;) {
+      next = (current + tabs.length - 1) % tabs.length;
+    } else if (event.key === &quot;Home&quot;) {
+      next = 0;
+    } else if (event.key === &quot;End&quot;) {
+      next = tabs.length - 1;
+    } else {
+      return;
+    }
+    event.preventDefault();
+    tabs[next].focus();
+    selectTab(tabs[next]);
+  };
+
+  for (const list of document.querySelectorAll(&#x27;.nav[role=&quot;tablist&quot;]&#x27;)) {
+    const selected =
+      list.querySelector(&#x27;[role=&quot;tab&quot;][aria-selected=&quot;true&quot;]&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;].active&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;]&#x27;);
+    if (selected != null) {
+      selectTab(selected);
+    }
+  }
+  document.addEventListener(&quot;click&quot;, interact);
+  document.addEventListener(&quot;keydown&quot;, interact);
+  window.addEventListener(&quot;pagehide&quot;, () =&gt; {
+    document.removeEventListener(&quot;click&quot;, interact);
+    document.removeEventListener(&quot;keydown&quot;, interact);
+  }, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-carousel&quot;&gt;
+  (() =&gt; {
+    for (const root of document.querySelectorAll(&quot;.viz-carousel&quot;)) {
+      const panels = Array.from(
+        root.querySelectorAll(&quot;:scope &gt; [data-variant]&quot;),
+      );
+      if (panels.length === 0) {
+        continue;
+      }
+      root.setAttribute(&quot;role&quot;, &quot;group&quot;);
+      panels.forEach((panel, index) =&gt; {
+        panel.hidden = index !== 0;
+        panel.setAttribute(&quot;role&quot;, &quot;group&quot;);
+        if (!panel.hasAttribute(&quot;aria-label&quot;)) {
+          panel.setAttribute(&quot;aria-label&quot;, panel.dataset.variant);
+        }
+      });
+      root.dataset.activeVariant = panels[0].dataset.variant;
+      if (panels.length === 1) {
+        continue;
+      }
+
+      const controls = document.createElement(&quot;div&quot;);
+      controls.className = &quot;viz-carousel-controls&quot;;
+      // Portable copy of the settings dropdown&#x27;s legacy glyph; no 14px icon-package preset matches it.
+      // https://github.com/openai/openai/blob/master/codex/codex-apps/webview/src/icons/chevron.svg
+      controls.innerHTML = `
+      &lt;button type=&quot;button&quot; class=&quot;viz-carousel-previous cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+      &lt;details class=&quot;viz-carousel-picker&quot;&gt;
+        &lt;summary class=&quot;cursor-interaction&quot;&gt;
+          &lt;span class=&quot;viz-carousel-count tabular-nums&quot;&gt;&lt;/span&gt;
+          &lt;span class=&quot;viz-carousel-name&quot;&gt;&lt;/span&gt;
+          &lt;svg class=&quot;viz-carousel-caret&quot; width=&quot;14&quot; height=&quot;14&quot; viewBox=&quot;0 0 20 21&quot; fill=&quot;none&quot; aria-hidden=&quot;true&quot; focusable=&quot;false&quot;&gt;
+            &lt;path d=&quot;M15.2793 7.71101C15.539 7.45131 15.961 7.45131 16.2207 7.71101C16.4804 7.97071 16.4804 8.39272 16.2207 8.65242L10.4707 14.4024C10.211 14.6621 9.78902 14.6621 9.52932 14.4024L3.77932 8.65242L3.69436 8.54792C3.52385 8.28979 3.55205 7.93828 3.77932 7.71101C4.00659 7.48374 4.3581 7.45554 4.61623 7.62605L4.72073 7.71101L10 12.9903L15.2793 7.71101Z&quot; fill=&quot;currentColor&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;0.6&quot; /&gt;
+          &lt;/svg&gt;
+        &lt;/summary&gt;
+        &lt;div class=&quot;viz-carousel-options&quot;&gt;&lt;/div&gt;
+      &lt;/details&gt;
+      &lt;button type=&quot;button&quot; class=&quot;viz-carousel-next cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;`;
+      const previous = controls.querySelector(&quot;.viz-carousel-previous&quot;);
+      const next = controls.querySelector(&quot;.viz-carousel-next&quot;);
+      const picker = controls.querySelector(&quot;.viz-carousel-picker&quot;);
+      const summary = picker.querySelector(&quot;summary&quot;);
+      const count = controls.querySelector(&quot;.viz-carousel-count&quot;);
+      const name = controls.querySelector(&quot;.viz-carousel-name&quot;);
+      const options = controls.querySelector(&quot;.viz-carousel-options&quot;);
+      const status = document.createElement(&quot;span&quot;);
+      status.className = &quot;sr-only&quot;;
+      status.setAttribute(&quot;role&quot;, &quot;status&quot;);
+      status.setAttribute(&quot;aria-live&quot;, &quot;polite&quot;);
+      status.setAttribute(&quot;aria-atomic&quot;, &quot;true&quot;);
+      previous.setAttribute(
+        &quot;aria-label&quot;,
+        root.dataset.previousLabel ?? &quot;Previous variant&quot;,
+      );
+      next.setAttribute(&quot;aria-label&quot;, root.dataset.nextLabel ?? &quot;Next variant&quot;);
+
+      let active = 0;
+      let mousePointerId = null;
+      let summaryPointerHandled = false;
+      summary.addEventListener(&quot;pointerdown&quot;, (event) =&gt; {
+        summaryPointerHandled =
+          event.pointerType === &quot;mouse&quot; &amp;&amp; event.button === 0 &amp;&amp; !event.ctrlKey;
+        if (!summaryPointerHandled) {
+          return;
+        }
+        event.preventDefault();
+        summary.focus({ preventScroll: true });
+        picker.open = !picker.open;
+        mousePointerId = picker.open ? event.pointerId : null;
+      });
+      summary.addEventListener(&quot;click&quot;, (event) =&gt; {
+        if (summaryPointerHandled &amp;&amp; event.detail &gt; 0) {
+          event.preventDefault();
+        }
+      });
+      const choices = panels.map((panel, index) =&gt; {
+        const choice = document.createElement(&quot;button&quot;);
+        choice.type = &quot;button&quot;;
+        choice.className = &quot;cursor-interaction&quot;;
+        choice.textContent = panel.dataset.variant;
+        choice.addEventListener(&quot;click&quot;, () =&gt; {
+          select(index);
+          summary.focus();
+        });
+        choice.addEventListener(&quot;pointerup&quot;, (event) =&gt; {
+          if (
+            picker.open &amp;&amp;
+            event.pointerType === &quot;mouse&quot; &amp;&amp;
+            event.button === 0 &amp;&amp;
+            event.pointerId === mousePointerId
+          ) {
+            choice.click();
+          }
+        });
+        options.appendChild(choice);
+        return choice;
+      });
+      const select = (index) =&gt; {
+        const changed = active !== index;
+        active = index;
+        panels.forEach((panel, position) =&gt; {
+          panel.hidden = position !== active;
+          choices[position].setAttribute(
+            &quot;aria-current&quot;,
+            String(position === active),
+          );
+        });
+        root.dataset.activeVariant = panels[active].dataset.variant;
+        count.textContent = `${active + 1} / ${panels.length}`;
+        name.textContent = panels[active].dataset.variant;
+        picker.open = false;
+        mousePointerId = null;
+        if (changed) {
+          status.textContent = `${count.textContent}: ${name.textContent}`;
+        }
+      };
+      previous.addEventListener(&quot;click&quot;, () =&gt;
+        select((active + panels.length - 1) % panels.length),
+      );
+      next.addEventListener(&quot;click&quot;, () =&gt;
+        select((active + 1) % panels.length),
+      );
+      picker.addEventListener(&quot;keydown&quot;, (event) =&gt; {
+        if (event.key === &quot;Escape&quot; &amp;&amp; picker.open) {
+          event.preventDefault();
+          picker.open = false;
+          mousePointerId = null;
+          summary.focus();
+          return;
+        }
+        if (event.altKey || event.ctrlKey || event.metaKey) {
+          return;
+        }
+        const index = choices.indexOf(document.activeElement);
+        let nextIndex;
+        if (event.key === &quot;ArrowDown&quot;) {
+          nextIndex = index &lt; 0 ? active : (index + 1) % choices.length;
+        } else if (event.key === &quot;ArrowUp&quot;) {
+          nextIndex = index &lt; 0 ? active : (index + choices.length - 1) % choices.length;
+        } else if (picker.open &amp;&amp; event.key === &quot;Home&quot;) {
+          nextIndex = 0;
+        } else if (picker.open &amp;&amp; event.key === &quot;End&quot;) {
+          nextIndex = choices.length - 1;
+        } else {
+          return;
+        }
+        event.preventDefault();
+        picker.open = true;
+        choices[nextIndex].focus();
+      });
+      picker.addEventListener(&quot;focusout&quot;, (event) =&gt; {
+        if (!picker.contains(event.relatedTarget)) {
+          picker.open = false;
+          mousePointerId = null;
+        }
+      });
+      const dismiss = (event) =&gt; {
+        if (!summary.contains(event.target)) {
+          mousePointerId = null;
+        }
+        if (!picker.contains(event.target)) {
+          picker.open = false;
+        }
+      };
+      const endPointerSelection = () =&gt; {
+        mousePointerId = null;
+      };
+      const sizePicker = () =&gt; {
+        root.style.setProperty(
+          &quot;--viz-carousel-picker-height&quot;,
+          `${picker.open ? options.offsetHeight : 0}px`,
+        );
+      };
+      picker.addEventListener(&quot;toggle&quot;, sizePicker);
+      window.addEventListener(&quot;resize&quot;, sizePicker);
+      document.addEventListener(&quot;pointerdown&quot;, dismiss);
+      document.addEventListener(&quot;pointerup&quot;, endPointerSelection);
+      document.addEventListener(&quot;pointercancel&quot;, endPointerSelection);
+      window.addEventListener(&quot;blur&quot;, endPointerSelection);
+      window.addEventListener(
+        &quot;pagehide&quot;,
+        () =&gt; {
+          document.removeEventListener(&quot;pointerdown&quot;, dismiss);
+          document.removeEventListener(&quot;pointerup&quot;, endPointerSelection);
+          document.removeEventListener(&quot;pointercancel&quot;, endPointerSelection);
+          window.removeEventListener(&quot;blur&quot;, endPointerSelection);
+          window.removeEventListener(&quot;resize&quot;, sizePicker);
+        },
+        { once: true },
+      );
+      root.append(controls, status);
+      select(0);
+    }
+  })();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-lucide&quot; async src=&quot;https://unpkg.com/lucide@1.17.0/dist/umd/lucide.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  const initialize = () =&gt; {
+    globalThis.lucide?.createIcons({ attrs: { width: 16, height: 16 } });
+  };
+  if (globalThis.lucide != null) {
+    initialize();
+    return;
+  }
+  document
+    .getElementById(&quot;codex-visualization-lucide&quot;)
+    ?.addEventListener(&quot;load&quot;, initialize, { once: true });
+})();
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+
+<script>(() => {
+  const frame = document.getElementById("codex-visualization");
+  if (!(frame instanceof HTMLIFrameElement)) {
+    return;
+  }
+  const isShare = document.documentElement.classList.contains(
+    "visualization-share-root",
+  );
+  let viewportHeight = globalThis.innerHeight;
+  let sizeFingerprint = null;
+  let sizeWriteTimeout;
+  let lastSize = null;
+  let pendingSize = null;
+  const storageKey = `codex:visualization-widget-state-v2:${JSON.stringify([
+    globalThis.location.pathname,
+    globalThis.location.search,
+  ])}`;
+  const sizeStorageKey = `${storageKey}:share-size-v1`;
+  const parseState = (serializedState) => {
+    if (
+      typeof serializedState !== "string" ||
+      new TextEncoder().encode(serializedState).length > 16 * 1024
+    ) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    /** @type {unknown} */
+    const state = JSON.parse(serializedState);
+    if (
+      state == null ||
+      typeof state !== "object" ||
+      Array.isArray(state) ||
+      ("imageIds" in state &&
+        (!Array.isArray(state.imageIds) || state.imageIds.length > 0))
+    ) {
+      throw new TypeError("Widget state must be a JSON object");
+    }
+    const storedState = { modelContent: null, privateContent: null, ...state };
+    const canonicalState = JSON.stringify(
+      storedState,
+      (_key, /** @type {unknown} */ value) => {
+        if (typeof value === "number" && !Number.isFinite(value)) {
+          throw new TypeError("Widget state must contain finite numbers");
+        }
+        return value;
+      },
+    );
+    if (new TextEncoder().encode(canonicalState).length > 16 * 1024) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    return storedState;
+  };
+  let storage = null;
+  let state = null;
+  try {
+    const localStorage = globalThis.localStorage;
+    const probeKey = `${storageKey}:probe`;
+    localStorage.setItem(probeKey, "1");
+    localStorage.removeItem(probeKey);
+    storage = localStorage;
+    const savedState = storage.getItem(storageKey);
+    if (savedState != null) {
+      try {
+        state = parseState(savedState);
+      } catch {
+        // Invalid saved state does not disable future writes.
+      }
+    }
+  } catch {
+    storage = null;
+  }
+  const persistSize = () => {
+    globalThis.clearTimeout(sizeWriteTimeout);
+    if (pendingSize == null) {
+      return;
+    }
+    try {
+      storage?.setItem(sizeStorageKey, pendingSize);
+    } catch {
+      // A denied or full cache must not affect the visualization.
+    }
+    pendingSize = null;
+  };
+  if (isShare) {
+    globalThis.addEventListener("pagehide", persistSize);
+  }
+  const initialGlobals = {
+    widgetState: state,
+    statePersistence: storage == null ? "none" : "local",
+  };
+
+  const channel = new MessageChannel();
+  channel.port1.addEventListener("message", (event) => {
+    const data = event.data;
+    if (typeof data !== "object" || data == null) {
+      return;
+    }
+    if (data.type === "widget-state-write") {
+      if (!Number.isSafeInteger(data.id) || data.id <= 0) {
+        return;
+      }
+      let ok = false;
+      try {
+        if (storage != null) {
+          const state = parseState(data.state);
+          storage.setItem(storageKey, JSON.stringify(state));
+          ok = true;
+        }
+      } catch {
+        // Storage denial, quota limits, and invalid state return a failed receipt.
+      }
+      channel.port1.postMessage({
+        type: "widget-state-result",
+        id: data.id,
+        ok,
+      });
+      return;
+    }
+    if (data.type === "height") {
+      const height = data.height;
+      if (
+        typeof height !== "number" ||
+        !Number.isFinite(height) ||
+        height < 0
+      ) {
+        return;
+      }
+      if (height <= 10_000) {
+        const width = isShare && storage != null ? frame.clientWidth : null;
+        frame.style.height = Math.ceil(height) + "px";
+        if (isShare && storage != null) {
+          const size = JSON.stringify({
+            fingerprint: sizeFingerprint,
+            width,
+            viewportHeight: globalThis.innerHeight,
+            dark: globalThis.matchMedia("(prefers-color-scheme: dark)").matches,
+            scale: globalThis.devicePixelRatio,
+            height: Math.ceil(height),
+          });
+          if (size !== lastSize) {
+            lastSize = size;
+            pendingSize = size;
+            globalThis.clearTimeout(sizeWriteTimeout);
+            sizeWriteTimeout = globalThis.setTimeout(persistSize, 100);
+          }
+        }
+      }
+      if (isShare) {
+        // Keep unusually tall content accessible without accepting an unbounded height.
+        if (height > 10_000 && Number.parseFloat(frame.style.height) === 0) {
+          frame.style.removeProperty("height");
+        }
+        frame.scrolling = height > 10_000 ? "auto" : "no";
+        document.documentElement.classList.add("visualization-share-ready");
+      }
+      return;
+    }
+    if (data.type === "scroll-to") {
+      const top = data.top;
+      if (
+        typeof top === "number" &&
+        Number.isFinite(top) &&
+        top >= 0 &&
+        globalThis.navigator.userActivation?.isActive === true
+      ) {
+        globalThis.scrollTo({
+          top: Math.ceil(
+            globalThis.scrollY + frame.getBoundingClientRect().top + top,
+          ),
+        });
+      }
+      return;
+    }
+    if (data.type === "open-external") {
+      const rawHref = data.href;
+      if (typeof rawHref !== "string") {
+        return;
+      }
+      let href;
+      try {
+        const url = new URL(rawHref, document.baseURI);
+        if (url.protocol !== "https:") {
+          return;
+        }
+        href = url.href;
+      } catch {
+        return;
+      }
+      if (globalThis.navigator.userActivation?.isActive === true) {
+        const anchor = document.createElement("a");
+        anchor.href = href;
+        anchor.rel = "noopener noreferrer";
+        anchor.target = "_blank";
+        document.body.appendChild(anchor);
+        anchor.click();
+        anchor.remove();
+      }
+      return;
+    }
+    if (data.type === "follow-up") {
+      const prompt = data.prompt;
+      if (
+        typeof prompt !== "string" ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      const title = data.title;
+      globalThis.prompt(typeof title === "string" ? title : prompt, prompt);
+    }
+  });
+  channel.port1.start();
+  const srcdoc = frame.dataset.srcdoc;
+  if (srcdoc == null) {
+    return;
+  }
+  globalThis.addEventListener("resize", () => {
+    const height = Number.parseFloat(frame.style.height);
+    if (!isShare && (!Number.isFinite(height) || height <= viewportHeight)) {
+      frame.style.removeProperty("height");
+    }
+    viewportHeight = globalThis.innerHeight;
+    channel.port1.postMessage({ type: "measure" });
+  });
+  frame.addEventListener(
+    "load",
+    () => {
+      frame.contentWindow?.postMessage(
+        { type: "codex-visualization-initialize" },
+        "*",
+        [channel.port2],
+      );
+    },
+    { once: true },
+  );
+  // Match the trusted bootstrap element, not the same text in an authored title.
+  const frameHtml = srcdoc.replace(
+    '<script type="application/json" id="codex-visualization-widget-state">__CODEX_VISUALIZATION_WIDGET_STATE__<\/script>',
+    () =>
+      '<script type="application/json" id="codex-visualization-widget-state">' +
+      JSON.stringify(initialGlobals).replaceAll("<", "\\u003c") +
+      "<\/script>",
+  );
+  if (isShare && storage != null) {
+    // Fingerprint the rendered document, including restored widget state, without
+    // storing its content. This is a layout cache, not a security identity.
+    let hash = 5381;
+    for (let index = 0; index < frameHtml.length; index += 1) {
+      hash = (hash * 33 + frameHtml.charCodeAt(index)) % 4_294_967_296;
+    }
+    sizeFingerprint = hash.toString(36);
+    try {
+      const size = JSON.parse(storage.getItem(sizeStorageKey) ?? "null");
+      if (
+        size?.fingerprint === sizeFingerprint &&
+        size.width === frame.clientWidth &&
+        size.viewportHeight === globalThis.innerHeight &&
+        size.dark ===
+          globalThis.matchMedia("(prefers-color-scheme: dark)").matches &&
+        size.scale === globalThis.devicePixelRatio &&
+        typeof size.height === "number" &&
+        Number.isFinite(size.height) &&
+        size.height >= 0 &&
+        size.height <= 10_000
+      ) {
+        frame.style.height = size.height + "px";
+      }
+    } catch {
+      // Ignore missing or invalid cache entries and measure the live frame.
+    }
+  }
+  frame.srcdoc = frameHtml;
+  delete frame.dataset.srcdoc;
+})();
+</script>
+</body>
+</html>
