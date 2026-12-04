@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { AtlanticCirculationProjectionArticle } from "../../components/AtlanticCirculationProjectionArticle";
 import { GlobalWarmingProjectionArticle } from "../../components/GlobalWarmingProjectionArticle";
 import { HotDayFrequencyProjectionArticle } from "../../components/HotDayFrequencyProjectionArticle";
+import { IceSheetProjectionArticle } from "../../components/IceSheetProjectionArticle";
 import { PageLead } from "../../components/PageLead";
 import { SoilMoistureDroughtProjectionArticle } from "../../components/SoilMoistureDroughtProjectionArticle";
 import { SourceLink } from "../../components/SourceLink";
@@ -15,6 +16,7 @@ const articleSlugs = new Set([
   "cetnost-mimoradne-horkych-dnu",
   "sucho-a-pudni-vlhkost",
   "atlanticka-cirkulace",
+  "ledove-prikrovy",
 ]);
 
 type ProjectionPageProps = { params: Promise<{ slug: string }> };
@@ -59,6 +61,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "cetnost-mimoradne-horkych-dnu" && <HotDayFrequencyProjectionArticle />}
       {slug === "sucho-a-pudni-vlhkost" && <SoilMoistureDroughtProjectionArticle />}
       {slug === "atlanticka-cirkulace" && <AtlanticCirculationProjectionArticle />}
+      {slug === "ledove-prikrovy" && <IceSheetProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">
         <h2 id="podklady">Podklady k projekci</h2>
         <ul className="grid gap-2">

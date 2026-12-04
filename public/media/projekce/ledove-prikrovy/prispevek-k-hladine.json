@@ -1,0 +1,22 @@
+{
+  "title": "Příspěvek grónského a antarktického ledového příkrovu k hladině moře v letech 2015–2100 podle srovnání modelů ISMIP6",
+  "unit": "cm průměrné světové hladiny moře",
+  "license": "Čísla převzatá ze dvou studií s licencí CC BY 4.0. Graf Klimatologie.eu, CC BY 4.0.",
+  "note": "Obě studie udávají změnu oproti kontrolnímu výpočtu s neměnným klimatem. Úbytek, ke kterému by došlo i bez dalšího oteplování, v číslech není. Kladná hodnota znamená vzestup hladiny, záporná pokles.",
+  "greenland": {
+    "source": "Goelzer a kol. 2020, The Cryosphere 14, s. 3071–3096, DOI 10.5194/tc-14-3071-2020, abstrakt a oddíl 4.3",
+    "note": "Průměr souboru výpočtů a rozpětí dvou směrodatných odchylek. Studie uvádí hodnoty v milimetrech (90 ± 50 mm a 32 ± 17 mm), zde jsou převedené na centimetry.",
+    "rows": [
+      { "scenario": "RCP2.6", "label": "Nízké emise", "mean": 3.2, "twoSigma": 1.7, "runs": 21 },
+      { "scenario": "RCP8.5", "label": "Velmi vysoké emise", "mean": 9.0, "twoSigma": 5.0, "runs": 144 }
+    ]
+  },
+  "antarctica": {
+    "source": "Seroussi a kol. 2020, The Cryosphere 14, s. 3033–3070, DOI 10.5194/tc-14-3033-2020, abstrakt a oddíl 6",
+    "note": "Nejnižší a nejvyšší výsledek ze všech výpočtů. Průměr celého souboru studie neuvádí. Dolní mez pro RCP8.5 je v abstraktu −7,8 cm, v oddílech 5 a 6 téže studie −7,6 cm.",
+    "rows": [
+      { "scenario": "RCP2.6", "label": "Nízké emise", "low": -1.4, "high": 15.5 },
+      { "scenario": "RCP8.5", "label": "Velmi vysoké emise", "low": -7.8, "high": 30.0 }
+    ]
+  }
+}
