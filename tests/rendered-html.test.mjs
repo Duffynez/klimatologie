@@ -2315,7 +2315,18 @@ test("publishes the wheat heat and drought article with reproducible Ruzyně yie
   const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
-    [...body.matchAll(/<h2 id="([^"]+)">/g)].map(match => match[1]));
+    [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
+  assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)">/g)].map(match => match[1]),
+    ["ruzyne", "ceska-sklizen", "evropa", "kveteni-a-rust-zrna", "souhrn-pokusu", "vliv-oteplovani", "vyhled", "shrnuti"]);
+  const series = body.match(/<table aria-describedby="sklizne-podklady">([\s\S]*?)<\/table>/)?.[1];
+  const years = [...series.matchAll(/<th scope="row">(\d{4})<\/th><td>([\d ]+)<\/td><td>([\d ]+)<\/td><td>([\d,]+)<\/td>/g)]
+    .map(([, year, area, harvest, perHectare]) => [Number(year), Number(area.replace(/\D/g, "")), Number(harvest.replace(/\D/g, "")), Number(perHectare.replace(",", "."))]);
+  assert.equal(years.length, 12);
+  for (const [year, area, harvest, perHectare] of years) assert.equal((harvest / area).toFixed(2), perHectare.toFixed(2), String(year));
+  const meanYield = years.reduce((sum, row) => sum + row[3], 0) / years.length;
+  assert.equal(meanYield.toFixed(2), "6.02");
+  assert.equal(Math.round(100 * (meanYield - 5.46) / meanYield), 9);
+  assert.deepEqual(years.map(row => row[3]).sort((a, b) => a - b).slice(0, 2), [4.34, 5.46]);
   const table = body.match(/<table aria-describedby="ruzyne-podklady">([\s\S]*?)<\/table>/)?.[1];
   assert.ok(table);
   const rows = [...table.matchAll(/<th scope="row">[^<]+<\/th><td>([\d,]+)<\/td><td>([\d,]+)<\/td>/g)]
@@ -2329,7 +2340,9 @@ test("publishes the wheat heat and drought article with reproducible Ruzyně yie
 
   const sourceIds = new Set([...html.matchAll(/href="\/zdroje#([^"]+)"/g)].map(match => match[1]));
   for (const id of ["DOI_10_3390_agronomy12122941", "DATA_CSU_Sklizen_2018", "2010_Talukder_Horko_Kveteni",
-    "DOI_10_1371_journal_pone_0285218", "DOI_10_1016_j_agrformet_2026_111189", "DOI_10_1088_2752_5295_ad53f7"]) {
+    "DOI_10_1371_journal_pone_0285218", "DOI_10_1016_j_agrformet_2026_111189", "DOI_10_1088_2752_5295_ad53f7",
+    "DATA_CSU_Sklizen_2023", "DOI_10_1007_s00704_009_0148_3", "DOI_10_1098_rstb_2019_0510", "DOI_10_1088_1748_9326_abf004",
+    "DOI_10_1073_pnas_1701762114", "DOI_10_1073_pnas_1409606112", "DOI_10_1038_s41467_018_06525_2"]) {
     assert.ok(sourceIds.has(id), id);
   }
   for (const id of sourceIds) assert.ok(catalogue.includes('id="' + id + '"'), id);

@@ -213,7 +213,7 @@ export const consequenceAreas: ConsequenceArea[] = [
             title: "Horko, sucho a výnos pšenice",
             articleHref: "/dusledky/horko-sucho-a-vynos-psenice/",
             question: "Jak závisí výnos pšenice na tom, kdy přijde horko a sucho?",
-            description: "V Praze-Ruzyni dala pšenice bez deště po odkvětu o 41 % méně zrna než na sousedních parcelách. Horký týden navíc může zastihnout jedno pole v květu a jiné při růstu zrna.",
+            description: "V suchém roce 2018 klesl český výnos ozimé pšenice na 5,46 tuny z hektaru. Polní pokusy, české a evropské sklizně a modely ukazují, kolik zrna bere sucho, kolik horko a jak záleží na načasování.",
             observation: { href: "/pozorovani/vlny-veder/#mereni-teploty", label: "Měření nejvyšších a nejnižších denních teplot" },
             mechanism: drySoilAndHeat,
             study: {
