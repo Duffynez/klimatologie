@@ -531,6 +531,8 @@ export function PrecipitationArticle() {
 
         <p>Proč se denní maxima, sezonní úhrny a jednotlivé oblasti vyvíjejí rozdílně, vysvětluje mechanismus <Link href="/mechanismy/termodynamika-a-dynamika-srazek/">změn množství a intenzity srážek</Link>. Propojuje vlhkost, energetickou bilanci a proudění. <Link href="/mechanismy/termodynamika-a-dynamika-srazek/#test-britanie">Rozbor ledna 2014</Link> navazuje na zde uvedený britský záznam.</p>
 
+        <p>V povodí Opavy nad Krnovem napršelo za povodeň v červenci 1997 celkem víc než za povodeň v září 2024. Větší průtok přitom v Krnově nastal v roce 2024. <Link href="/dusledky/povoden-v-krnove/#opava-a-opavice">Srovnání obou povodní v Krnově</Link></p>
+
         <h2>Prameny, data a licence</h2>
         <p>Britský případ: <SourceLink id="DOI_10_1038_s41598_019_39306_y">Oueslatiová, Yiou a Jézéquelová (2019), rozbor ledna 2014</SourceLink>. Plný text a doplněk obsahují porovnání s E-OBS a oběma reanalýzami.</p>
         <p>

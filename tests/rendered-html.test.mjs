@@ -1966,7 +1966,7 @@ test("links each projection topic and consequence to observations, a mechanism a
       "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-ustrice", "ledni-medvedi-na-sousi"],
     },
   };
-  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "jarni-mraz-v-sadech"]);
+  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povoden-v-krnove", "jarni-mraz-v-sadech"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
   const { consequenceAreas } = await import(
@@ -2009,7 +2009,7 @@ test("links each projection topic and consequence to observations, a mechanism a
   const details = [...consequences.matchAll(/<article\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)];
   assert.equal(new Set(tileTargets).size, tileTargets.length);
   assert.deepEqual(details.map(([, id]) => id), tileTargets);
-  const studyIds = [...fullArticles, "povoden-v-krnove", "permafrost-a-stavby", "snih-a-letni-prutoky", "hnizdeni-a-potrava", "ledni-medvedi-na-sousi"];
+  const studyIds = [...fullArticles, "permafrost-a-stavby", "snih-a-letni-prutoky", "hnizdeni-a-potrava", "ledni-medvedi-na-sousi"];
   for (const [, id, detail] of details) {
     assert.ok(detail.includes(`href="#tema-${id}"`), "Missing return link for " + id);
     assert.match(detail, /<h2\b[^>]*>[^<?]+<\/h2><p>[^<]/, id);
@@ -2214,11 +2214,38 @@ test("publishes the harvest article from the existing frost tile with reproducib
   }
 });
 
+test("publishes the Krnov flood map alongside the municipal housing inventory", async () => {
+  const page = "/dusledky/povoden-v-krnove/";
+  const media = "/media/dusledky/povoden-v-krnove/";
+  const [html, sources, geometry, map] = await Promise.all([
+    readFile(new URL("dist/client" + page + "index.html", root), "utf8"),
+    readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
+    readFile(new URL("dist/client" + media + "rozliv.geojson", root), "utf8"),
+    readFile(new URL("dist/client" + media + "rozliv.png", root)),
+  ]);
+  assert.match(html, /<h1>Rozliv povodně v Krnově<\/h1>/);
+  assert.match(html, /<th scope="row">Bytové<\/th><td>81<\/td><td>103<\/td>/);
+  assert.ok(html.includes('href="/dusledky/#tema-povoden-v-krnove"'));
+  for (const file of ["rozliv.png", "rozliv.geojson", "rozliv.py"]) {
+    assert.ok(html.includes('href="' + media + file + '"'), file);
+  }
+  assert.equal(map.readUInt32BE(16), 1800);
+  assert.equal(map.readUInt32BE(20), 1200);
+  const feature = JSON.parse(geometry);
+  assert.ok(["Polygon", "MultiPolygon"].includes(feature.geometry.type));
+  assert.equal(feature.properties.kategorie, 1);
+  assert.doesNotMatch(html, /chybějící zdroj/);
+  for (const id of new Set([...html.matchAll(/href="\/zdroje#([^"]+)"/g)].map(match => match[1]))) {
+    assert.ok(sources.includes('id="' + id + '"'), id);
+  }
+});
+
 test("leaves local consequence fragments to the browser and other routes to the router", async () => {
   for (const [page, marker, fragments] of [
     ["/dusledky/", "tematicke-okruhy", ["#vedra-a-zdravi", "#tema-vedra-a-zdravi", ""]],
     ["/dusledky/vedra-a-zdravi/", "clanek-vedra-a-zdravi", ["#cesko", "#diagnozy", "#prehledove-studie", ""]],
     ["/dusledky/umrti-v-horkych-dnech/", "clanek-umrti-v-horkych-dnech", ["#dve-vlny", "#podil-oteplovani", "#shrnuti", ""]],
+    ["/dusledky/povoden-v-krnove/", "clanek-povoden-v-krnove", ["#mapa-rozlivu", "#opava-a-opavice", "#vliv-oteplovani", "#shrnuti", ""]],
     ["/dusledky/jarni-mraz-v-sadech/", "clanek-jarni-mraz", ["#cesko", "#psenice", "#shrnuti", ""]],
   ]) {
     const html = await readFile(new URL("dist/client" + page + "index.html", root), "utf8");
@@ -2753,7 +2780,7 @@ test("publishes a sourced precipitation article with separate daily and sub-dail
 
   assert.match(evidencePage, /PrecipitationArticle/);
   assert.match(evidencePage, /title="Srážky a přívalové srážky"/);
-  assert.match(evidencePage, /title="Srážky a přívalové srážky"\s+meta="13\. listopadu 2026"/);
+  assert.match(evidencePage, /title="Srážky a přívalové srážky"\s+meta="3\. prosince 2026"/);
   assert.match(article, /Srážkový úhrn udává, jak vysoká vrstva vody dopadla/);
   assert.match(article, /Jak vzniká zveřejněný záznam/);
   assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
@@ -5466,7 +5493,7 @@ test("time changes and extremes publish the full method, reproducible example an
   ]);
   assert.match(html, /<p class="page-lead__meta">2\. prosince 2026<\/p>/);
   assert.match(heat, /<p class="page-lead__meta">2\. prosince 2026<\/p>/);
-  assert.match(rain, /<p class="page-lead__meta">13\. listopadu 2026<\/p>/);
+  assert.match(rain, /<p class="page-lead__meta">3\. prosince 2026<\/p>/);
   for (const observation of [heat, rain]) assert.match(observation, /href="\/metody\/analyza-casovych-zmen-a-extremu\/?(?:#[^"]+)?"/);
   for (const slug of ["vlny-veder", "srazky-a-privalove-srazky"]) assert.ok(hasArticleLink(body, "/pozorovani/" + slug));
   for (const text of ["23 376", "3.35-upd-2026102817", "15,8773", "84 dnů", "−0,09 až +0,25", "nejmenších čtverců", "oboustranný test", "není homogenizován"]) assert.ok(body.includes(text), text);
@@ -6337,7 +6364,7 @@ test("precipitation mechanisms connect distinct scales, six tests, open sources 
   const html = await readFile(new URL("dist/client/mechanismy/" + slug + "/index.html", root), "utf8");
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  assert.match(html, /21\. listopadu 2026/);
+  assert.match(html, /3\. prosince 2026/);
   assert.doesNotMatch(html, /class="mechanism-detail-evidence"/);
   assert.equal((body.match(/<h4\b/g) ?? []).length, 6);
   assert.equal((body.match(/<img\b/g) ?? []).length, 3);
@@ -6362,10 +6389,13 @@ test("precipitation mechanisms connect distinct scales, six tests, open sources 
       assert.equal(original.readUInt32BE(20), 1024);
     }
   }
-  for (const route of ["pozorovani/srazky-a-privalove-srazky", "metody/srazkomery-a-disdrometry", "metody/asimilace-dat-a-reanalyzy"]) {
+  for (const [route, updated] of [
+    ["pozorovani/srazky-a-privalove-srazky", "3. prosince 2026"],
+    ["metody/srazkomery-a-disdrometry", "13. listopadu 2026"],
+    ["metody/asimilace-dat-a-reanalyzy", "2. prosince 2026"],
+  ]) {
     const linked = await readFile(new URL("dist/client/" + route + "/index.html", root), "utf8");
     assert.ok(linked.includes("/mechanismy/" + slug + "/"), "Missing reciprocal link " + route);
-    const updated = route === "metody/asimilace-dat-a-reanalyzy" ? "2. prosince 2026" : "13. listopadu 2026";
     assert.ok(linked.includes('<p class="page-lead__meta">' + updated + '</p>'), "Unexpected date for " + route);
   }
   for (const [,href] of body.matchAll(/href="(\/[^"]+)"/g)) {

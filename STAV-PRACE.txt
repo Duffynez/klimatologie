@@ -1,0 +1,54 @@
+STAV ROZPRACOVANÉHO ČLÁNKU O POVODNI V KRNOVĚ
+Zapsáno 4. prosince 2026
+
+Pracovní kopie
+Větev codex/dusledky-povoden-v-krnove
+Základ větve c18e3e9. Při poslední kontrole byla větev o jeden commit za origin/main, který obsahoval navazující commit ba7a11a.
+
+HOTOVO
+
+- Prošel jsem standard Důsledků, jazykový standard, obsahová pravidla a postup pro přidávání článků.
+- Připravil jsem návrh článku „Rozliv povodně v Krnově“ v app/components/KrnovFloodArticle.tsx a jeho stránku v app/dusledky/povoden-v-krnove/page.tsx. Začíná evidencí městských bytových domů a pokračuje mapou, údaji ČSÚ, záznamy vodočtů, srovnáním se zahraničními studiemi a vlivem oteplení při níži Boris.
+- Připravil jsem mapu Krnova odvozenou z otevřených dat rozlivu VÚV TGM a ČHMÚ a z topografického podkladu ČÚZK. Výřez, GeoJSON a skript pro jeho vytvoření jsou v public/media/dusledky/povoden-v-krnove/.
+- Do app/data/articleSources.ts jsem přidal karty pro místní záznam města, závěrečnou zprávu ČHMÚ, otevřená data ČSÚ, VÚV a ČÚZK, původní zahraniční studie a přehledy.
+- Napojil jsem článek na dlaždici Důsledků, sitemapu a dokumentaci architektury. Doplnil jsem zpětné odkazy z článků o srážkách a mechanismu srážek.
+- V závěrečné zprávě ČHMÚ jsem ověřil vrcholy obou krnovských vodočtů: Opavice 350 cm ve 14:20 SEČ a Opava 595 cm v 15:40 SEČ dne 15. září 2024. Stejná zpráva uvádí vrchol průtoku Opavy 455 m³/s a srovnání s rokem 1997.
+- Ověřil jsem veřejný řádek mapové služby ČSÚ pro obec Krnov. Obsahuje 1 269 rodinných domů, 612 bytových domů a 7 971 obydlených bytů ve vymezeném zasaženém území.
+- Ověřil jsem soupis městských budov z Krnovských listů. Město uvádí 81 ze 103 bytových domů a 58 přímo zatopených bytů. Jde o jiný soubor budov než celoměstský řádek ČSÚ.
+- Ověřil jsem bibliografické údaje a hlavní výsledek studie Miersche a kolegů z roku 2026. Studie porovnává srážky i průtoky v modelových povodích. Její výsledek neudává počet domů navíc zaplavených přímo v Krnově.
+
+NEHOTOVO
+
+- Článek je pracovní návrh. Není začleněný do hlavní větve, commitnutý, pushnutý ani zveřejněný.
+- Je třeba sloučit větev s aktuální origin/main. Větev byla při poslední kontrole o commit pozadu.
+- Je třeba znovu sestavit aktuální podobu po posledních změnách testu. Předchozí produkční build dokončil export 119 tras, ale proběhl ještě před posledními úpravami testů.
+- První běh testů vykázal 153 úspěšných a 3 neúspěšné testy. Všechny tři se týkaly zastaralých očekávaných dat aktualizace u již existujících článků o srážkách a jejich mechanismu. Očekávání jsem upravil podle změněných dat, testy jsem však poté znovu nespustil. Úspěšnost aktuálního stavu není ověřena.
+- Kontrola zdrojových odkazů proběhla před posledními úpravami testů a skončila bez chyb. ESLint byl spuštěn, ale jeho konečný výsledek jsem nezískal.
+- Článek a mapu jsem zatím neprohlédl v prohlížeči při běžné ani mobilní šířce. Ověření na veřejné doméně nebylo provedeno.
+- Je nutné vysvětlit rozdíl mezi dvěma zdroji pro Krnov. Mapová vrstva ČSÚ uvádí 1 269 rodinných a 612 bytových domů. Starostova prezentace v podkladu Dataplán uvádí 1 263 a 620. Pravděpodobně se liší způsob nebo okamžik evidence. Dokud se to neověří, článek používá každou hodnotu pouze s jasně pojmenovaným zdrojem.
+- Při další redakci ověřte, že formulace o průměrných 160 cm vody v městských bytových domech jasně uvádí měření od podlahy sklepa. Nepřevádějte tento údaj na hloubku vody v bytě.
+- Plocha 10,93 km² je plocha rozlivu pouze uvnitř obdélníkového výřezu mapy, nikoli plocha za celé město. V článku je proto výslovně označena jako výsledek pro výřez.
+- Odhad oteplení při níži Boris patří modelům srážek a průtoků ve střední Evropě. Přímý odhad dodatečně zaplavených adres v Krnově nebyl nalezen. Článek tuto mezeru přiznává.
+
+DŮLEŽITÉ SOUBORY
+
+- app/dusledky/povoden-v-krnove/page.tsx
+- app/components/KrnovFloodArticle.tsx
+- app/data/articleSources.ts
+- app/data/consequences.ts
+- public/media/dusledky/povoden-v-krnove/rozliv.png
+- public/media/dusledky/povoden-v-krnove/rozliv.geojson
+- public/media/dusledky/povoden-v-krnove/rozliv.py
+- tests/rendered-html.test.mjs
+
+PŮVODNÍ PODKLADY
+
+- ČHMÚ. Vyhodnocení povodně v září 2024, závěrečná zpráva, tabulky 6.2.1 a 10.2.2, oddíly 2 a 9.
+- Město Krnov. Krnovské listy č. 19/2024, strana 2.
+- ČSÚ. Povodně 2024 očima statistiky, mapová služba a výběr za obec Krnov.
+- VÚV TGM a ČHMÚ. Území zasažené povodní v září 2024, data s licencí CC BY 4.0.
+- Thieken a kol. 2005, škody německých domácností po povodni.
+- Jongman a kol. 2012, srovnání sedmi modelů a dvou evropských povodní.
+- Chinh a kol. 2016, průzkum 858 domácností a provozoven v Cần Thơ.
+- Gerl a kol. 2016 a Merz a kol. 2010, přehledy metod a údajů o povodňových škodách.
+- Athanase a kol. 2024 a Miersch a kol. 2026, vliv oteplování na srážky a průtoky při níži Boris.

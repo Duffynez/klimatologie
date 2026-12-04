@@ -84,16 +84,18 @@ export const consequenceAreas: ConsequenceArea[] = [
           {
             id: "povoden-v-krnove",
             title: "Rozliv povodně v Krnově",
-            question: "Kam v Krnově dosáhla řeka a jak se zjišťují škody na domech?",
-            description: "Mapa rozlivu ukazuje, které území řeka zaplavila. Rozsah škod v domech lze zjistit z prohlídek budov, dobu vystěhování ze záznamů o tom, kdy se obyvatelé mohli vrátit.",
+            articleHref: "/dusledky/povoden-v-krnove/",
+            question: "Kam v září 2024 dosáhla voda a kolik bytů přímo zaplavila?",
+            description: "Mapa zachycuje zaplavené ulice. Krnovský soupis domů ukazuje, kde voda zasáhla společné prostory a kde také byty.",
             observation: { href: "/pozorovani/srazky-a-privalove-srazky/#pozorovani", label: "Měření vydatných srážek" },
             mechanism: { href: "/mechanismy/termodynamika-a-dynamika-srazek/#mechanismus", label: "Co určuje intenzitu deště" },
             study: {
               title: "Povodeň v září 2024",
-              summary: "Hladina Opavy vystoupila v Krnově na 595 cm nad nulou vodočtu. Odborníci zakreslili rozsah záplav podle údajů z terénu a snímků z letadel a družic. Samostatná modelová studie odhadla vliv oteplení na srážky v zasažené části střední Evropy.",
+              summary: "Opava v Krnově dosáhla 595 cm nad nulou vodočtu. Voda z obou řek zasáhla 81 ze 103 městských bytových domů. Přímo zatopených bytů město evidovalo 58.",
               sources: [
                 { id: "WEB_CHMU_Krnov_Opava_271", label: "Vodočet v Krnově" },
                 { id: "DATA_VUV_Rozliv_Povodne_2024", label: "Mapa rozlivu" },
+                { id: "DOC_Krnov_Mestske_Domy_2024", label: "Městský soupis" },
                 { id: "DOI_10_1038_s43247_024_01847_0", label: "Studie srážek při níži Boris" },
               ],
             },
