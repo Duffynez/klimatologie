@@ -73,12 +73,12 @@ export const climateMechanisms: ClimateMechanism[] = [
     slug: "sopecne-aerosoly",
     title: "Proč mohou velké sopečné erupce ochladit Zemi?",
     category: "Záření a složení atmosféry",
-    cardSummary: "Popel, sirné kapky a testy ochlazení po erupci Pinatuba.",
+    cardSummary: "Po erupci Pinatuba se povrch ochladil a vzduch vysoko nad ním se oteplil. Co ukázala měření částic a světla?",
     observations: [
       { href: "/pozorovani/gmst/#pinatubo", label: "Ochlazení povrchu po erupci Pinatuba" },
       { href: "/pozorovani/stratosfericke-ochlazovani/#pinatubo", label: "Oteplení stratosféry po erupci Pinatuba" },
     ],
-    summary: "Proč po erupci Pinatuba klesla teplota u povrchu, zatímco spodní stratosféra se oteplila? Dvě hypotézy a jejich ověření měřením částic, záření a teploty.",
+    summary: "Několik dní po výbuchu Pinatuba už bylo na družicových snímcích těžké rozeznat hlavní oblak popela. Ještě o dva měsíce později se ale od Země odráželo víc slunečního světla než obvykle. Co zůstalo ve vzduchu tak dlouho?",
     distinguishingEvidence: "Časová návaznost mezi erupcí, změnou množství stratosférických částic, průchodem záření a teplotou. Porovnání ochlazení povrchu s oteplením části stratosféry a následným odezněním účinku.",
   },
   {
@@ -164,11 +164,11 @@ export const climateMechanisms: ClimateMechanism[] = [
     slug: "tepelna-roztaznost-morske-vody",
     title: "Proč se objem mořské vody mění s teplotou a slaností?",
     category: "Oceán a hladina moře",
-    cardSummary: "Jak laboratorní měření a oceánské profily ověřují změnu hustoty, objemu a příspěvku k hladině moře.",
+    cardSummary: "Kilogram slanější vody zabere méně místa. Běžná mořská voda se při ohřevu rozpíná. Jak se oba vlivy projeví na výšce hladiny?",
     observations: [
       { href: "/pozorovani/gmsl/#bilance-hladiny", label: "Objemový příspěvek ke změně hladiny moře" },
     ],
-    summary: "Jak se ohřev a změna slanosti promítají do hustoty mořské vody. Od kontrolovaných laboratorních vzorků přes přepočet objemu až k ověření oceánskou hladinou.",
+    summary: "O kolik se zvětší tisíc litrů mořské vody při ohřevu o jeden stupeň? U studené vody vychází v našem příkladu přibližně jeden decilitr, u teplé tři. Známe-li vedle teploty také slanost a tlak, můžeme podobný výpočet udělat pro každou vrstvu oceánu.",
     distinguishingEvidence: "Výpočet objemové změny z profilů teploty a salinity. Porovnání s výškoměry po oddělení hmotnostního příspěvku ověřeného gravimetrií rozlišuje změnu objemu od přibývání vody.",
   },
   {
@@ -257,11 +257,11 @@ export const climateMechanisms: ClimateMechanism[] = [
     slug: "prenos-tepla-do-pudy-a-tani-permafrostu",
     title: "Proč rozmrzá permafrost?",
     category: "Kryosféra",
-    cardSummary: "Šíření tepla do zmrzlé půdy a vliv sněhu, vody a vlastností podloží.",
+    cardSummary: "Teploměry v aljašských vrtech ukazují, odkud se půda ohřívá. Pokus se sněhovým plotem vysvětluje, proč záleží i na zimě.",
     observations: [
       { href: "/pozorovani/snehova-pokryvka-a-permafrost/#teplota-permafrostu", label: "Teplota permafrostu ve vrtech" },
     ],
-    summary: "Co odhalují hluboké vrty a pokus se sněhovým plotem o cestě tepla do půdy? Proč oteplování, tání ledu a sesedání terénu nepostupují stejným tempem?",
+    summary: "Na severu Aljašky vydržela závěj u sněhového plotu o čtyři až osm týdnů déle než sníh na okolní tundře. Přesto pod ní časem začala v létě rozmrzat i půda, která dřív zůstávala zmrzlá. Sníh totiž v zimě zpomaloval únik tepla z půdy.",
     distinguishingEvidence: "Zpoždění a zeslabení teplotních změn s hloubkou, porovnané s přenosem tepla a energií potřebnou k tání. Rozdíly mezi místy ověřují vliv sněhové izolace, vody a vlastností podloží.",
   },
   {

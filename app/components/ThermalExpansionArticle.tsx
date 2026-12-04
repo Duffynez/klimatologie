@@ -25,40 +25,35 @@ const tests = [
 
 export function ThermalExpansionArticle() {
   return <article className="article-layout"><div className="article-prose">
-    <h2 id="co-vysvetlujeme">Jak se změní objem vody, která už v oceánu je</h2>
+    <h2 id="co-vysvetlujeme">Jak může hladina stoupnout, když vody nepřibylo?</h2>
     <p className="article-prose__intro">
-      Globální hladina moře stoupá a část vzestupu odpovídá změně objemu vody při oteplování.
-      Rozbor za roky 1993–2018 určil tento příspěvek na 1,19 mm za rok, s 90% intervalem nejistoty 0,99–1,44 mm za rok.
-      <Link href="/pozorovani/gmsl/#bilance-hladiny"> Pozorovací článek</Link> popisuje měření a vznik tohoto odhadu.
-      Zde vysvětlíme, proč do přepočtu objemu vstupuje teplota i slanost a jak se jeho správnost ověřuje.
+      Při ohřevu se běžná mořská voda roztahuje. Nad stejnou plochou pak stejná hmotnost vody vyplní o něco vyšší vodní sloupec.
+      Thomas Frederikse s kolegy odhadli, že v letech 1993–2018 zvyšovalo tepelné rozpínání globální průměrnou hladinu o 1,19 mm za rok. Jejich 90% interval nejistoty sahá od 0,99 do 1,44 mm za rok.
+      Jak vědci tento příspěvek odhadli, ukazuje <Link href="/pozorovani/gmsl/#bilance-hladiny">rozbor měření hladiny</Link>.
       <SourceLink id="DOI_10_1038_s41586_020_2591_3"> (Frederikse a kol. 2020, tab. 1)</SourceLink>
     </p>
     <p>
-      <strong>Hustota</strong> vyjadřuje hmotnost na jednotku objemu, například kilogramy v jednom metru krychlovém.
-      Když hustota stejného množství vody klesne, voda zabere více místa.
-      Porovnání musí zachovat tlak, protože i stlačení mění hustotu. Věnujeme se kapalné mořské vodě a jejím běžným oceánským teplotám.
-      Přísun další vody z tajícího ledu a pevniny rozebírá <Link href="/mechanismy/bilance-globalni-hladiny-more/">bilance hladiny</Link>.
+      Představme si dva vzorky mořské vody, každý o hmotnosti jednoho kilogramu. Jestliže jeden zabere víc místa, má menší <strong>hustotu</strong>. Ta říká, kolik kilogramů vody připadá na metr krychlový.
+      Abychom zjistili, co s objemem udělá ohřev nebo změna slanosti, porovnáváme vzorky při stejném tlaku. Vyšší tlak by totiž vodu sám stlačil.
+      Jak hladina reaguje, když do oceánu přiteče další voda z pevniny, vysvětluje <Link href="/mechanismy/bilance-globalni-hladiny-more/">bilance hladiny moře</Link>.
       <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíl 2)</SourceLink>
     </p>
 
     <h2 id="hypotezy">Jedno vysvětlení a tři zkoušky</h2>
     <HypothesisDiagram hypotheses={hypotheses} captionId="thermal-expansion-hypothesis-caption"
-      context={<p>Slanost znamená obsah rozpuštěných solí. Hustotu porovnáváme v kg/m³, příspěvek ke změně hladiny v mm za rok. U laboratorních kontrol měníme teplotu nebo slanost a ostatní podmínky držíme stejné.</p>}
-      caption={<>Ohřev a změna slanosti jsou dvě kontrolované varianty změny hustoty. Oceánská zkouška navíc odděluje změnu objemu od přibývání vody. Menší rozptyl laboratorních údajů sám nezaručuje, že neobsahují společný posun.</>} />
+      context={<p>Slanost vyjadřuje, kolik rozpuštěných solí voda obsahuje. V laboratoři můžeme měnit teplotu nebo slanost a měřit hustotu vody v kilogramech na metr krychlový (kg/m³). V oceánu nás zajímá, o kolik milimetrů za rok se kvůli takové změně posune hladina.</p>}
+      caption={<>Jak dobře umíme hustotu vypočítat, ukáže porovnání s měřením nových vzorků. V oceánu můžeme výsledek zkontrolovat i podle výšky hladiny, pokud víme, jak se změnila hmotnost vody.</>} />
 
-    <h2 id="pribehy">Od laboratorní rovnice k měření oceánu</h2>
+    <h2 id="pribehy">Jak vědci ověřili vztah mezi hustotou, teplotou a slaností</h2>
     <HypothesisStory id="zmena-hustoty" number={1} title="Teplota a slanost mění hustotu vody">
       <p>
-        Pro výpočet nestačí vědět, že teplejší voda obvykle zabírá více místa. Potřebujeme určit, o kolik se změní její hustota při dané teplotě, slanosti a tlaku.
-        Frank Millero a Alain Poisson v roce 1981 spojili dvě laboratorní řady do rovnice pro tlak jedné atmosféry.
-        Nové údaje ukazovaly mimo jiné nedostatky předchozího vztahu nad 25 °C.
-        Výsledná rovnice popsala 467 hodnot v rozsahu 0–40 °C. Její souhlas s těmito údaji byl kontrolou proložení, další vzorky mohly ověřit její použitelnost mimo původní soubor.
-        <SourceLink id="DOI_10_1016_0198_0149_81_90122_9"> (Millero a Poisson 1981)</SourceLink>
+        Když mořskou vodu ohřejeme, její molekuly se pohybují rychleji a mění se i jejich vzájemné uspořádání. Při slanosti běžné v oceánu pak stejný vzorek zabere za stejného tlaku víc místa.
+        Na obrázku vlevo je před zahřátím i po něm stejné množství vody i rozpuštěných solí. Rozdíl mezi oběma objemy ukazuje, o kolik se voda při ohřevu roztáhla.
+        <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010)</SourceLink>
       </p>
       <p>
-        Obrázek rozlišuje dva pokusy. Vlevo zahříváme stejný vzorek bez úniku vody a beze změny slanosti.
-        Vpravo porovnáváme stejně těžké vzorky s různým podílem solí při stejné teplotě.
-        Slanější vzorek má větší hustotu, a proto menší objem. Nejde o dosypávání soli do jednoho vzorku, které by změnilo také jeho hmotnost.
+        Na pravé straně obrázku mají oba vzorky stejnou hmotnost, teplotu i tlak. Liší se jen tím, jak velkou část jejich hmotnosti tvoří rozpuštěné soli. Slanější voda má větší hustotu, a tak jí při téže hmotnosti odpovídá menší objem.
+        Kdybychom do jediného vzorku přisypali sůl, vzrostla by i jeho hmotnost. To už by byl jiný pokus.
         <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 2.18–2.19)</SourceLink>
       </p>
       <figure className={`article-figure ${styles.explanatoryFigure}`}>
@@ -76,111 +71,87 @@ export function ThermalExpansionArticle() {
         </figcaption>
       </figure>
 
-      <h4 className={styles.testHeading} id="test-laborator">Zkouška 1. Nová měření proti starší rovnici</h4>
+      <h4 className={styles.testHeading} id="test-laborator">Zkouška 1. Jak dobře rovnice předpoví hustotu dalších vzorků?</h4>
       <p>
-        Millero a Huang v roce 2009 prověřili starší rovnici novými vzorky. Použili standardní mořskou vodu a vodu z Golfského proudu.
-        Ředěním a pomalým odpařováním připravili různé slanosti. Ty určili z elektrické vodivosti přístrojem kalibrovaným standardní mořskou vodou.
-        <strong>Praktická salinita</strong> je údaj z této vodivostní stupnice. Hodnota 35 přibližně odpovídá 35 gramům solí na kilogram mořské vody, přesný převod zohledňuje i jejich složení.
+        Frank Millero a Alain Poisson v roce 1981 spojili dva soubory laboratorních měření. Nová měření ukázala odchylky starší rovnice například při teplotách nad 25 °C. Z celkem 467 naměřených hodnot proto odvodili rovnici, která popisovala hustotu mořské vody při tlaku jedné atmosféry a teplotách od 0 do 40 °C.
+        Rovnici přizpůsobili právě těmto vzorkům. Její schopnost předpovědět hustotu mohlo prověřit až srovnání s dalšími měřeními.
+        <SourceLink id="DOI_10_1016_0198_0149_81_90122_9"> (Millero a Poisson 1981)</SourceLink>
+      </p>
+      <p>
+        Millero a Huang takové srovnání zveřejnili v roce 2009. Ředěním a pomalým odpařováním připravili různě slané vzorky ze standardní mořské vody a z vody odebrané v Golfském proudu.
+        Slanost zjistili podle toho, jak dobře vzorek vede elektrický proud. Přístroj předem seřídili podle standardní mořské vody se známou vodivostí.
+        Výsledkem je <strong>praktická salinita</strong>, číslo bez jednotky. Hodnota 35 odpovídá u běžné mořské vody přibližně 35 gramům rozpuštěných solí na kilogram roztoku. Přesný převod závisí i na tom, které soli vzorek obsahuje.
         <SourceLink id="DOI_10_5194_os_5_91_2009"> (Millero a Huang 2009, oddíl 2)</SourceLink>
       </p>
       <p>
-        Hustotu měřili kmitající trubicí: naplnění hustší kapalinou změní její dobu kmitu. Přístroj kalibrovali čistou vodou a vzduchem a kontrolovali teplotu.
-        Srovnávali rozdíl hustot mořské a čisté vody, aby porovnání nezáviselo na odlišném přiřazení hustoty referenční vodě.
-        U 230 nových hodnot v rozsahu 0–40 °C a praktické salinity do 40 činila směrodatná odchylka rozdílů od rovnice <strong>0,0036 kg/m³</strong>.
-        To popisuje rozptyl odchylek, nikoli záruku absolutní přesnosti každého vzorku.
+        Hustotu měřili v trubici, kterou přístroj rozkmitá. Naplněná hustší vodou potřebuje na jeden kmit delší dobu. Přístroj kalibrovali vzduchem a čistou vodou. Starší rovnice používala pro hustotu čisté vody mírně odlišné hodnoty. Proto u nových měření i u starší rovnice porovnávali, o kolik je mořská voda hustší než čistá voda při téže teplotě.
+        Pro 230 měření mezi 0 a 40 °C a s praktickou salinitou do 40 porovnali tento rozdíl s hodnotou vypočtenou z rovnice z roku 1981. Směrodatná odchylka rozdílů mezi měřením a výpočtem činila <strong>0,0036 kg/m³</strong>, tedy 3,6 gramu na metr krychlový.
+        Tak malý rozptyl ukazuje, jak těsně se výsledky seskupily. Případná stejná chyba ve všech měřeních by se v rozptylu neprojevila.
         <SourceLink id="DOI_10_5194_os_5_91_2009"> (Millero a Huang 2009, obr. 2)</SourceLink>
       </p>
       <p>
-        Nový soubor tak ověřil starší vztah na dalších měřeních. Autoři se částečně překrývali s původním týmem a obě práce používaly návazné standardy slanosti.
-        Úplnou nezávislost všech kalibrací proto předpokládat nemůžeme.
-        Studie navíc sestavila nové rovnice, jejichž koeficienty autoři opravili v roce 2010. Odkazujeme i na tuto opravu, aby čtenář nepřebíral chybnou tabulku.
+        Starší rovnice tak obstála na vzorcích, z nichž ji autoři neodvozovali. Obou prací se ale účastnil Frank Millero a měření slanosti v obou navazovala na stejné standardy.
+        V roce 2009 autoři také odvodili nové rovnice. Pro jejich použití je důležitá oprava vydaná o rok později, která změnila koeficienty v tabulce 2.
         <SourceLink id="DOI_10_5194_os_5_91_2009"> (původní studie)</SourceLink> a
         <SourceLink id="DOI_10_5194_os_6_379_2010"> oprava tabulky 2</SourceLink>
       </p>
 
-      <h4 className={styles.testHeading} id="test-ocean">Zkouška 2. Kontrola oceánskou hladinou</h4>
+      <h4 className={styles.testHeading} id="test-ocean">Zkouška 2. Odpovídá vypočtená změna objemu měřené hladině?</h4>
       <p>
-        V oceánu musíme nejprve zjistit, jak se teplota a slanost mění v jednotlivých hloubkách.
-        Z těchto údajů lze vypočítat změnu hustoty a následně objemu.
-        Objemový příspěvek k výšce hladiny se nazývá <strong>sterický</strong>. Zahrnuje teplotu i slanost.
-        Jeho kontrolu nabízí radarová výška hladiny po oddělení příspěvku změněné hmotnosti oceánu.
+        V oceánu můžeme změnu objemu ověřit dvěma cestami. Změříme-li teplotu a slanost v různých hloubkách, můžeme ze změn hustoty vypočítat, o kolik vodní sloupec zesílil nebo zeslábl.
+        Takto vypočtená změna výšky se nazývá <strong>sterický příspěvek</strong>. Zahrnuje účinek teploty i slanosti. Když k němu připočteme příspěvek změny hmotnosti oceánu, měl by součet odpovídat změně hladiny naměřené z družic.
         <SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019, N17–N20)</SourceLink>
       </p>
       <p>
-        Eric Leuliette a Laury Miller v roce 2009 porovnali plováky Argo, gravitační měření GRACE a výškoměry Jason-1 a Envisat za leden 2004 až prosinec 2007.
-        Použili 242 305 zkontrolovaných teplotních a slanostních profilů. Přepočet omezili na horních 900 metrů, protože větší hloubky neměly dostatečné pokrytí.
-        Z profilů vytvořili měsíční mapy a doplnili mezery mezi nimi.
+        Eric Leuliette a Laury Miller ověřili tento součet pro období od ledna 2004 do prosince 2007. Z plováků Argo získali 242 305 zkontrolovaných profilů, tedy měření teploty a slanosti v jednotlivých hloubkách.
+        Pro každý profil vypočítali, jak se výška vodního sloupce lišila od dlouhodobé hodnoty pro dané místo. Z těchto rozdílů sestavili měsíční mapy. Hodnoty v místech bez měření odhadli z okolních profilů.
+        Výpočet omezili na horních 900 metrů, protože ve větších hloubkách bylo tehdy měření méně.
         <SourceLink id="DOI_10_1029_2008GL036010"> (Leuliette a Miller 2009, oddíl 2)</SourceLink>
       </p>
       <p>
-        Objemový příspěvek vyšel 0,8 ± 0,8 mm za rok. Po započtení hmotnosti činil součet <strong>1,5 ± 1,0 mm za rok</strong>.
-        Výškoměry nezávisle zaznamenaly 2,4 ± 1,1 a 2,7 ± 1,5 mm za rok. Uvedené 95% intervaly odhadů trendu se překrývají.
-        Součet je s celkovou změnou slučitelný, ale široké intervaly připouštějí i nezanedbatelný rozdíl.
-        Tato čtyřletá zkouška ověřuje společnou použitelnost měření a převodu hustoty. Nedává přesné tempo dlouhodobé změny klimatu.
+        Z profilů vyšel růst hladiny o 0,8 ± 0,8 mm za rok. O kolik vody v oceánu přibylo, odhadli vědci ze změn zemské přitažlivosti měřených dvojicí družic GRACE. Tento příspěvek odpovídal 0,8 ± 0,5 mm za rok.
+        Pro obě složky dohromady uvádí studie <strong>1,5 ± 1,0 mm za rok</strong>. Radarový výškoměr na družici Jason-1 naměřil za stejné období vzestup 2,4 ± 1,1 mm za rok, přístroj na Envisatu 2,7 ± 1,5 mm za rok.
+        Autoři uvádějí 95% intervaly spolehlivosti. Pro součet sahá interval od 0,5 do 2,5 mm za rok a překrývá se s intervaly obou družicových výškoměrů. Čtyřletá měření tak připouštějí shodu, ale i rozdíl řádu milimetru za rok.
         <SourceLink id="DOI_10_1029_2008GL036010"> (Leuliette a Miller 2009, tab. 1)</SourceLink>
       </p>
       <p>
-        Výška, gravitace a teplota jsou různé fyzikální signály, ale jejich zpracování sdílí některé opravy a předpoklady.
-        Výsledek platí pro oceán převážně mezi 66° jižní a severní šířky s vyloučením pobřežních a zaledněných oblastí podle jednotlivých přístrojů.
-        <Link href="/pozorovani/gmsl/#objem-2004-2007"> Pozorovací článek</Link> rozvádí výběr profilů, úpravy družicových údajů a výpočet nejistoty.
+        Každý přístroj sledoval jinou veličinu. Radar změřil vzdálenost k hladině, gravitační měření zachytilo přesuny hmoty a plováky zaznamenaly vlastnosti vody.
+        Srovnání se týkalo převážně pásu mezi 66° jižní a 66° severní šířky. Rozsah vynechaných pobřežních a zaledněných oblastí se u jednotlivých přístrojů lišil.
+        Podrobněji popisuje <Link href="/pozorovani/gmsl/#objem-2004-2007">výběr měření a jeho vliv na výsledek</Link> článek o pozorované hladině.
         <SourceLink id="DOI_10_1029_2008GL036010"> (Leuliette a Miller 2009)</SourceLink>
       </p>
 
-      <h4 className={styles.testHeading} id="test-presnost">Zkouška 3. Přesnější kontrola hustoty</h4>
+      <h4 className={styles.testHeading} id="test-presnost">Zkouška 3. Dokáže přesnější měření odhalit chybu rovnice?</h4>
       <p>
-        Hannes Schmidt a kolegové v roce 2018 řešili náročnější otázku: zda lze hustotou kontrolovat dlouhodobou stálost standardní mořské vody používané při kalibraci slanosti.
-        Výsledky porovnávali s TEOS-10, mezinárodní soustavou rovnic pro fyzikální vlastnosti mořské vody.
-        Měřili vzorek a referenční vodu stejným hustotním přístrojem, takže část jeho posunu mohla být odečtena.
-        Zohlednili také složení vody, rozpuštěné plyny a látky uvolněné ze skla při skladování.
-        V rozsahu 5–35 °C při atmosférickém tlaku uvádějí nejistotu měřené hustoty 0,002 kg/m³.
+        Hannes Schmidt a jeho kolegové v roce 2018 zkoumali, zda by hustota mohla pomoci hlídat stálost standardní mořské vody, podle níž se kalibrují přístroje na měření slanosti.
+        Stejnou trubici střídavě plnili mořskou a referenční vodou. Při odečtení obou hodnot se tak část chyby přístroje vyrušila. Opravili také vliv rozpuštěných plynů a látek, které při skladování přešly do vody ze skla.
+        Při teplotách 5–35 °C a atmosférickém tlaku stanovili hustotu s nejistotou 0,002 kg/m³, tedy dva gramy na metr krychlový.
         <SourceLink id="DOI_10_5194_os_14_15_2018"> (Schmidt a kol. 2018, oddíly 2–3)</SourceLink>
       </p>
       <p>
-        Nový vztah dával hustoty až o <strong>0,015 kg/m³ nižší</strong> než soustava TEOS-10.
-        Rozdíl rostl se slaností a při atmosférickém tlaku místy překračoval odhad její nejistoty 0,008 kg/m³.
-        Autoři našli možné zdroje systematické chyby ve starších měřeních.
-        Výsledek upozornil na přeceněnou přesnost absolutní hustoty. Sám o sobě neurčuje chybu změny objemu při ohřevu, která závisí na rozdílu hustot mezi dvěma stavy.
+        Tyto údaje porovnali s mezinárodní soustavou rovnic pro vlastnosti mořské vody. Označuje se TEOS-10 podle anglického názvu Thermodynamic Equation of Seawater 2010. Podle nových měření vycházela hustota za atmosférického tlaku až o <strong>0,015 kg/m³ nižší</strong> než podle TEOS-10.
+        Rozdíl rostl se slaností a místy překročil i nejistotu 0,008 kg/m³, kterou pro hustotu udávala soustava. Autoři dohledali možné zdroje posunu ve starších měřeních.
+        Pro výpočet roztažnosti potřebujeme změnu hustoty mezi dvěma teplotami. Kdyby například rovnice nadhodnocovala hustotu studeného i ohřátého vzorku stejně, posun by v rozdílu hustot zmizel.
         <SourceLink id="DOI_10_5194_os_14_15_2018"> (Schmidt a kol. 2018, oddíl 5 a obr. 11–13)</SourceLink>
-      </p>
-      <p>
-        Zkoušky dohromady podporují změnu hustoty jako vysvětlení změn objemu. Zároveň rozlišují, co už bylo ověřeno a co se dá zpřesnit.
-        Shoda nových vzorků se starší rovnicí a soulad oceánských měření prověřují různé kroky výpočtu.
-        Přesnější laboratoř může odhalit malou chybu, kterou tato porovnání nerozliší.
       </p>
     </HypothesisStory>
 
-    <h2 id="mechanismus">Jak se teplota a slanost promítnou do objemu</h2>
+    <h2 id="mechanismus">Jak velkou změnu objemu můžeme čekat?</h2>
+    <h3 id="ohrev">Proč záleží na výchozí teplotě vody</h3>
     <p>
-      <strong>Ohřev a změna podílu solí mění hustotu mořské vody, a tím objem připadající na stejnou hmotnost.</strong>
-      Tento vztah podpírají laboratorní zkoušky a jeho oceánské použití kontroluje srovnání profilů, gravitace a hladiny.
-      TEOS-10 vztahy sjednocuje pro různé teploty, slanosti a tlaky, přesnost jednotlivých převodů se dál ověřuje.
-      <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010)</SourceLink>,
-      <SourceLink id="DOI_10_1029_2008GL036010"> Leuliette a Miller 2009</SourceLink> a
-      <SourceLink id="DOI_10_5194_os_14_15_2018"> Schmidt a kol. 2018</SourceLink>.
-      Nyní projdeme cestu od změny uspořádání kapaliny přes hustotu k výšce vodního sloupce.
-    </p>
-    <h3 id="ohrev">Ohřev mění pohyb a uspořádání molekul</h3>
-    <p>
-      Molekuly vody se neustále pohybují a vzájemně na sebe působí.
-      Dodané teplo mění jejich pohyb i uspořádání. Při stejném vnějším tlaku se tím mění průměrný prostor, který kapalina zabírá.
-      U běžné mořské vody vede ohřev k většímu objemu.
-      Samotná představa rychlejšího pohybu ale neurčuje velikost ani za všech podmínek znaménko změny.
-      Molekuly vody vytvářejí vodíkové vazby, tedy vzájemná přitažlivá spojení, jejichž uspořádání ovlivňuje hustotu.
-      Proto má například čistá voda při atmosférickém tlaku největší hustotu kolem 4 °C a při ohřevu od 0 °C k této teplotě se smršťuje.
+      Molekuly vody se k sobě přitahují a vytvářejí mezi sebou vodíkové vazby. Ty průběžně vznikají a zanikají. Některá uspořádání molekul zabírají více prostoru než jiná. Na teplotě záleží i proto, že mění zastoupení těchto uspořádání.
+      Zvlášť dobře je to vidět u čisté vody blízko bodu mrazu. Když ji při atmosférickém tlaku zahřejeme z 0 na 4 °C, otevřenější uspořádání ustupují a voda se smršťuje. Největší hustotu má kolem 4 °C. U běžné mořské vody naproti tomu vidíme na grafu rozpínání už při ohřevu z 0 °C.
       <SourceLink id="DOI_10_1038_ncomms9998"> (Nilsson a Pettersson 2015)</SourceLink>
     </p>
     <p>
-      Pro výpočet používáme laboratorně ověřený vztah hustoty k podmínkám.
-      V následující rovnici je V objem v m³, m hmotnost v kg a ρ hustota v kg/m³.
-      Pokud hmotnost zůstane stejná a hustota klesne, podíl m/ρ vzroste.
+      Jak z hustoty zjistíme objem? Známe-li hmotnost vzorku v kilogramech, vydělíme ji počtem kilogramů, které připadají na metr krychlový. Dostaneme objem v metrech krychlových.
+      V rovnici níže značí V objem, m hmotnost a řecké písmeno ρ (ró) hustotu. Chceme-li vypočítat roztažení téhož vzorku, použijeme jeho hmotnost dvakrát. Poprvé ji vydělíme hustotou před zahřátím, podruhé hustotou po něm.
       <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíl 2.7)</SourceLink>
     </p>
     <Equation tex={"V=\\frac{m}{\\rho}"} />
     <p>
-      Graf ukazuje dvě závislosti vypočtené z historické rovnice z roku 1981 při jedné atmosféře.
-      Vlevo měníme teplotu a ponecháváme praktickou salinitu 35. Vpravo měníme salinitu při 15 °C.
-      Například vyznačený bod vlevo říká, že při 5 °C má podle rovnice metr krychlový této vody hmotnost přibližně 1 027,675 kg.
-      Čáry jsou výpočet pro zadané podmínky, nikoli časová řada pozorování. Obě osy hustoty mají stejné měřítko.
+      Obě křivky v grafu vycházejí z rovnice Millera a Poissona pro tlak jedné atmosféry. Na levé straně čteme, jak se s teplotou mění hustota vody při praktické salinitě 35. Vyznačený bod při 5 °C znamená, že jeden metr krychlový takové vody váží přibližně 1 027,675 kg.
+      Vpravo zůstává teplota 15 °C a mění se slanost. Čáry jsou výpočet pro zadané podmínky. Stejné měřítko obou svislých os umožňuje porovnat velikost změn hustoty.
       <SourceLink id="DOI_10_1016_0198_0149_81_90122_9"> (Millero a Poisson 1981, s. 628–629)</SourceLink>
     </p>
     <figure className={`article-figure ${styles.explanatoryFigure}`}>
@@ -196,94 +167,67 @@ export function ThermalExpansionArticle() {
       </figcaption>
     </figure>
     <p>
-      Zakřivení levé čáry znamená, že stejný ohřev nemá všude stejný účinek.
-      V našem početním příkladu se původní 1 m³ vody se salinitou 35 při ohřevu z 5 na 6 °C zvětší asi o <strong>119 mililitrů</strong>.
-      Jiný vzorek, který má původně také 1 m³, se při ohřevu z 25 na 26 °C zvětší asi o <strong>301 mililitrů</strong>.
-      Hmotnost každého vzorku během ohřevu držíme stálou. Čísla pocházejí ze stejné rovnice a podmínek jako graf.
-      <a href={`${media}/priklady.json`}> Mezivýsledky</a> umožňují kontrolu výpočtu.
+      Začněme s jedním metrem krychlovým, tedy s tisícem litrů vody. Při stálém tlaku jedné atmosféry a praktické salinitě 35 vychází pro ohřev z 5 na 6 °C zvětšení objemu o <strong>119 mililitrů</strong>.
+      Vezmeme-li jiný vzorek o počátečním objemu tisíc litrů a stejné slanosti, tentokrát při 25 °C, ohřev na 26 °C přidá k objemu přibližně <strong>301 mililitrů</strong>.
+      V obou případech jsme vodu ohřáli o jediný stupeň. V teplejší vodě však při tomto kroku hustota klesla více, jak ukazuje strmější část levé křivky. Počáteční hmotnosti a oba výsledky obsahují <a href={`${media}/priklady.json`}>podklady k výpočtu</a>.
     </p>
-    <h3 id="slanost">Slanost mění složení kapaliny</h3>
+    <h3 id="slanost">Kolik místa zabere kilogram slanější vody?</h3>
     <p>
-      Sůl je v mořské vodě rozpuštěná převážně jako ionty, elektricky nabité částice.
-      Jejich přítomnost mění hmotnostní složení i vzájemné působení částic kapaliny.
-      Při stejné teplotě a tlaku má slanější mořská voda větší hustotu.
-      Jeden kilogram slanějšího vzorku proto zabírá méně místa než kilogram méně slaného.
-      Velikost rozdílu určuje změřený vztah, nelze ji získat prostým sečtením objemu vody a suché soli.
+      Rozpuštěné soli jsou ve vodě převážně ve formě iontů, elektricky nabitých částic. Ionty na okolní molekuly vody působí a mění jejich uspořádání. Po rozpuštění proto nelze jednoduše sečíst objemy, které měly suchá sůl a voda odděleně.
+      Objem kilogramu mořské vody můžeme spočítat z hodnot hustoty, podle nichž je nakreslená pravá křivka grafu. Při 15 °C a tlaku jedné atmosféry zabere kilogram vody s praktickou salinitou 30 přibližně 978,4 ml. Při salinitě 35 vychází 974,7 ml. Slanější vzorek stejné hmotnosti tedy zabere asi o 3,7 ml méně.
       <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 2.4 a 2.19)</SourceLink>
     </p>
     <p>
-      Při dešti nebo přítoku z řek se mění současně slanost i celková hmotnost vody.
-      Když odděleně počítáme slanostní příspěvek, ptáme se, jak objem ovlivní změněná hustota. Přidanou vodu účtujeme v hmotnostním příspěvku.
-      Podobně při vypařování ubývá voda a zbývající roztok se stává slanějším.
-      Je proto nutné rozlišit porovnání stejně těžkých vzorků na obrázku od skutečného přesunu vody mezi oceánem, atmosférou a pevninou.
+      Když řeka přitéká do moře, dějí se obě věci najednou. Řeka přidává vodu, takže hmotnost oceánu roste. V okolí ústí zároveň klesá slanost, a proto i kilogram výsledné směsi při stejné teplotě a tlaku zabírá o něco víc místa než kilogram původní mořské vody.
+      V bilanci hladiny počítáme zvlášť příspěvek přidané hmotnosti a zvlášť příspěvek změněné hustoty. Při vypařování naopak voda ubývá a soli zůstávají, takže slanost zbývající vody stoupá.
       <SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019, N18–N20)</SourceLink>
     </p>
-    <h3 id="vrstvy">Od hustoty vrstvy k výšce hladiny</h3>
+    <h3 id="vrstvy">Jak změna objemu jednotlivých vrstev posune hladinu</h3>
     <p>
-      Plovák neurčuje změnu objemu celého oceánu jedním údajem. Při výstupu pořizuje profil teploty, elektrické vodivosti a tlaku.
-      Z vodivosti se odvodí salinita, z tlaku poloha vrstvy a z těchto údajů její hustota.
-      Převod vodivosti na slanost a úpravu pro složení vody popisuje <Link href="/metody/konduktometrie/#salinita">konduktometrie</Link>.
-      V hlubší vodě nesmíme použít pouhou povrchovou hustotu, protože tlak kapalinu stlačuje.
+      Plovák Argo při výstupu k hladině měří teplotu, tlak a elektrickou vodivost. Z tlaku určíme hloubku měření. Vodivost spolu s teplotou a tlakem umožní určit praktickou salinitu. Tento postup i převod na obsah solí popisuje článek o <Link href="/metody/konduktometrie/#salinita">měření slanosti z elektrické vodivosti</Link>.
+      Při výpočtu hustoty vrstvy zachováme tlak v místě měření. I při stejné teplotě a slanosti je totiž voda pod vyšším tlakem stlačenější než u hladiny.
       <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 2 a 3.27)</SourceLink>
     </p>
     <p>
-      Když se objem vrstvy zvětší při stejné ploše, vodní sloupec se zvýší.
-      Pro malou změnu hustoty při stejné hmotnosti vrstvy platí přibližný vztah níže.
-      H je její původní tloušťka v metrech, Δh změna tloušťky, ρ původní hustota a Δρ její změna při porovnatelném tlaku.
-      Záporná změna hustoty dává kladnou změnu tloušťky.
-      Předpokládáme stálou vodorovnou plochu sloupce a malou relativní změnu hustoty.
+      Představme si vrstvu vody nad pevně vymezenou plochou. Když při stejné hmotnosti klesne její hustota, zabere voda větší objem a vrstva bude silnější.
+      Pro malou změnu hustoty můžeme tuto změnu tloušťky přibližně vypočítat. V rovnici značí H původní tloušťku vrstvy v metrech, Δh její změnu v metrech, ρ původní hustotu a Δρ změnu hustoty při stejném tlaku. Znaménko minus vyjadřuje, že při poklesu hustoty tloušťka roste.
     </p>
     <Equation tex={"\\Delta h\\approx-H\\,\\frac{\\Delta\\rho}{\\rho}"} />
     <p>
-      Příspěvky vrstev se sečtou. Pro globální průměr se jednotlivé oblasti zváží podle plochy.
-      Chybějící profily vyžadují doplnění mezer a hluboký oceán další měření nebo odhad.
-      Místní hladinu navíc ovlivňuje proudění a přesuny vody. Změnu na jednom pobřeží proto nelze vysvětlit jen ohřevem vody přímo pod ním.
+      Náš chladnější vzorek se při ohřevu o jeden stupeň zvětšil o 119 ml. V nádobě se svislými stěnami a dnem o ploše jednoho metru čtverečního by proto hladina vystoupila přibližně o 0,12 mm. V oceánu se sčítají změny tloušťky všech vrstev nad sebou.
+      Při výpočtu průměru pro celý oceán dostává každá oblast váhu podle své plochy. V místech, kde profily chybějí, musejí vědci změnu odhadnout. U konkrétního pobřeží navíc záleží na tom, kolik vody tam přinesou nebo odnesou mořské proudy.
       <SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019)</SourceLink> a
       <SourceLink id="DOI_10_1017_9781009157896_011"> IPCC 2021, oddíl 9.6.1</SourceLink>
     </p>
 
-    <h2 id="nejistoty">Co zůstává potřeba kontrolovat</h2>
+    <h2 id="nejistoty">Kde je odhad změny objemu nejméně jistý?</h2>
     <p>
-      Směr odezvy běžné mořské vody na ohřev a změnu slanosti je laboratorně doložen.
-      Přesnost oceánského příspěvku omezuje kalibrace, neúplné pokrytí vrstev a složení vody.
-      Nová opakovaná měření hustoty mimo ověřené nejistoty by vyžadovala úpravu převodní rovnice.
-      Přetrvávající rozdíl mezi objemem z profilů a hladinou po odečtení hmotnostního příspěvku by zase ukazoval na problém některého kroku oceánské bilance.
+      V laboratoři můžeme oddělit vliv teploty, slanosti i tlaku. Opakovaná odchylka mezi měřením a výpočtem může ukázat, kde rovnice potřebuje zpřesnit. Příklad přináší studie <SourceLink id="DOI_10_5194_os_14_15_2018"> Schmidt a kol. 2018</SourceLink>.
+      V oceánu bývá méně jisté, co se dělo mezi místy měření a pod nejhlubšími profily. Kdyby se odhad z profilů dlouhodobě rozcházel s tím, co po odečtení příspěvku hmotnosti ukazují výškoměry, bylo by potřeba prověřit také pokrytí oceánu a opravy družicových měření. Takové srovnání popisuje studie <SourceLink id="DOI_10_1029_2008GL036010"> Leuliette a Miller 2009</SourceLink>.
     </p>
-    <details className="article-details"><summary>Podrobnosti k nezávislosti, tlaku a nejistotám</summary>
+    <details className="article-details"><summary>Co ovlivňuje přesnost rovnice a oceánských měření</summary>
       <p>
-        Shoda s daty použitými k sestavení rovnice není totéž jako úspěch na nových vzorcích.
-        Ani nový vzorek však neodstraní společnou chybu standardu, jímž se oba přístroje kalibrovaly.
-        Kontrola z roku 2018 proto zahrnovala mimo jiné složení referenční vody a změny způsobené skladováním.
-        Zjištěný rozdíl absolutní hustoty nelze bez dalšího převést na stejné relativní pochybení tepelné roztažnosti.
+        <strong>Společná chyba měřítka.</strong> K měření slanosti používá řada laboratoří standardní mořskou vodu. Pokud se její složení v lahvi změní, může se stejná chyba slanosti opakovat u různých přístrojů. Porovnání s přesně změřenou hustotou pomáhá takovou změnu standardu odhalit.
         <SourceLink id="DOI_10_5194_os_14_15_2018"> (Schmidt a kol. 2018)</SourceLink>
       </p>
       <p>
-        Povrchový příklad v grafu nezahrnuje tlak hlubokého oceánu.
-        TEOS-10 také rozlišuje teplotu měřenou přímo ve vrstvě od teplotních veličin upravených pro tlakové účinky.
-        Použití nesprávné teplotní nebo salinitní stupnice může zavést chybu i při správně opsané rovnici.
+        <strong>Teplota a tlak v hloubce.</strong> Když se voda dostane z hloubky k hladině, tlak klesne. Přitom se může ochladit, i když si s okolím nevymění žádné teplo. TEOS-10 proto rozlišuje teplotu naměřenou v hloubce a teplotu přepočtenou na zvolený tlak. Pro výpočet záleží na tom, se kterou veličinou daná rovnice pracuje.
         <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 2.4–2.5 a 2.18)</SourceLink>
       </p>
       <p>
-        Srovnání z let 2004–2007 nezachycuje všechen oceán pod 900 metry.
-        Jeho 95% intervaly trendů autoři odvodili z proložení řad s předpokladem nezávislosti jednotlivých vzorků v čase.
-        Nejde o úplnou záruku proti každé společné systematické chybě. Krátký interval navíc výrazně ovlivňuje meziroční proměnlivost.
-        Součet 1,5 mm za rok přebíráme z původní studie, nikoli ze součtu již zaokrouhlených 0,8 a 0,8.
+        <strong>Krátké období oceánské zkoušky.</strong> Pro roky 2004–2007 oddělili autoři pravidelné sezónní kolísání od trendu. Jeho 95% intervaly odvodili za předpokladu, že měření v jednotlivých časech jsou nezávislá. Výškoměry i gravitační měření přitom vyžadují například opravu pomalých pohybů dna po ústupu někdejších ledovců. Chybu takové opravy samotné intervaly nevystihují.
+        Čtyři roky navíc silně ovlivňují meziroční výkyvy. Součet 1,5 mm za rok pochází z původní studie, kde byly oba dílčí příspěvky až při zveřejnění zaokrouhleny na 0,8 mm za rok.
         <SourceLink id="DOI_10_1029_2008GL036010"> (Leuliette a Miller 2009)</SourceLink>
       </p>
       <p>
-        Dlouhodobé změně globálního objemu dominuje tepelný příspěvek, zatímco slanost významně ovlivňuje regionální rozdíly.
-        Samotný tento mechanismus ale neurčuje, proč se oceán otepluje ani kolik vody přiteklo z pevniny.
-        Tyto otázky vyžadují další bilance a důkazy.
+        <strong>Světový průměr a jednotlivá moře.</strong> V dlouhodobém průměru pro celý oceán má na změnu objemu vody hlavní vliv teplota. V jednotlivých oblastech může hrát významnou roli i změna slanosti, například tam, kde přibývá sladká voda. K určení příčiny místního vzestupu hladiny proto potřebujeme znát i přítok a proudění.
         <SourceLink id="DOI_10_1017_9781009157896_011"> (IPCC 2021, oddíl 9.6.1)</SourceLink>
       </p>
     </details>
 
     <div className="article-observation-summary" id="zaver"><p className="eyebrow">Shrnutí mechanismu</p><p>
-      Teplota a rozpuštěné soli mění hustotu mořské vody. Při stejné hmotnosti, slanosti a tlaku zabere ohřátá běžná mořská voda více místa,
-      zatímco slanější vzorek při stejné teplotě a tlaku zabere místa méně.
-      Změny se měří v laboratoři a v oceánu se počítají z teplotních a slanostních profilů po vrstvách.
-      Nezávislé měření hladiny a gravitace kontroluje, zda odhad objemu odpovídá skutečné změně.
-      Velikost účinku závisí na výchozích podmínkách a přesnosti dat, takže k výpočtu nestačí samotná povrchová teplota.
+      Při stejné hmotnosti, slanosti a tlaku zabere běžná mořská voda po zahřátí více místa. O kolik se roztáhne, závisí i na její počáteční teplotě. Porovnáme-li naopak dva kilogramové vzorky při téže teplotě a tlaku, slanější má větší hustotu a menší objem.
+      V oceánu se změny objemu jednotlivých vrstev sčítají, takže hladina může stoupnout i bez přítoku vody. Z údajů plováků o teplotě, slanosti a tlaku lze odhadnout, jak velký tento vzestup byl. Výpočet pak můžeme ověřit podle toho, jak se současně změnily výška hladiny a hmotnost oceánu.
     </p></div>
 
     <h2 id="prameny">Prameny a veřejné podklady</h2>
