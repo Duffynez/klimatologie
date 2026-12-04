@@ -63,13 +63,7 @@ export default function ConsequencesPage() {
     <div className={`page-shell ${styles.page}`}>
       <LocalFragmentNavigation markerId="tematicke-okruhy" />
       <script dangerouslySetInnerHTML={{ __html: legacyScript }} />
-      <PageLead eyebrow="Lidé a příroda" title="Důsledky změny klimatu">
-        <nav className="mechanism-catalog__nav" aria-label="Oblasti důsledků">
-          {consequenceAreas.map(({ id, title }) => (
-            <a className="text-link" href={`#${id}`} key={id}>{title}</a>
-          ))}
-        </nav>
-      </PageLead>
+      <PageLead eyebrow="Lidé a příroda" title="Důsledky změny klimatu" />
 
       {topics.map((topic) => <TopicDetail key={topic.id} topic={topic} />)}
 

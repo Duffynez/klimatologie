@@ -1617,8 +1617,8 @@ test("groups all 23 mechanism topics by their link to observations and preserves
   assert.ok(catalogue.indexOf(mainQuestions) < catalogue.indexOf(otherQuestions));
   assert.match(mainQuestions, /<h2 id="hlavni-otazky">Hlavní otázky<\/h2>/);
   assert.match(otherQuestions, /<h2 id="dalsi-otazky">Další otázky<\/h2>/);
-  assert.ok(catalogue.includes('href="#hlavni-otazky"'));
-  assert.ok(catalogue.includes('href="#dalsi-otazky"'));
+  // Hlavička rozcestníku nemá vysvětlující odstavec ani kotvové odkazy na skupiny.
+  assert.doesNotMatch(catalogue, /class="page-lead__copy"|href="#(?:hlavni|dalsi)-otazky"/);
   const mechanismSlugs = (section) => [...section.matchAll(/href="\/mechanismy\/([^"/]+)\/?"/g)].map(([, slug]) => slug);
   const mainSlugs = mechanismSlugs(mainQuestions);
   const otherSlugs = mechanismSlugs(otherQuestions);
@@ -1980,7 +1980,7 @@ test("links each projection topic and consequence to observations, a mechanism a
   }
   const tileTargets = [];
   for (const [, areaId, area] of consequenceSections) {
-    assert.ok(consequences.includes(`<a class="text-link" href="#${areaId}"`), areaId);
+    assert.ok(!consequences.includes(`<a class="text-link" href="#${areaId}"`), areaId);
     assert.ok(area.includes(`<h2 id="${areaId}"`), areaId);
     // Stejná dlaždice jako na rozcestníku mechanismů. Kotvu skupiny nese štítek její první dlaždice.
     const tiles = [...area.matchAll(/<article class="mechanism-tile" id="tema-([^"]+)"><a (?:class="mechanism-tile__content" href="([^"]+)"|href="([^"]+)" class="mechanism-tile__content")>([\s\S]*?)<\/a><\/article>/g)];
@@ -3521,6 +3521,13 @@ test("keeps catalogue headers compact and gives history a dated introduction", a
   assert.match(history, /<\/PageLead>/);
   for (const page of [evidenceIndex, evidenceFallback, sources]) {
     assert.match(page, /<PageLead[^>]*\/>/);
+  }
+  // Rozcestníky mají v hlavičce jen štítek a nadpis, bez odstavce a kotvových odkazů.
+  const hubs = await Promise.all(["metody/page.tsx", "mechanismy/page.tsx", "projekce/ProjectionDirectory.tsx", "dusledky/page.tsx"]
+    .map(file => readFile(new URL("app/" + file, root), "utf8")));
+  for (const page of hubs) {
+    assert.match(page, /<PageLead[^>]*\/>/);
+    assert.doesNotMatch(page, /<\/PageLead>/);
   }
 });
 

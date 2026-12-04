@@ -68,6 +68,10 @@ Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržovan�
 
 To je nejdůležitější vlastnost současné architektury.
 
+### Hlavička rozcestníků
+
+Rozcestníky Pozorování, Metody, Mechanismy, Projekce, Důsledky a Zdroje mají v hlavičce `PageLead` jen štítek sekce a nadpis. Vysvětlující odstavec ani kotvové odkazy na skupiny vedle nadpisu neuvádíme. `PageLead` bez potomků použije jednosloupcové rozložení `page-lead--single`. Výběr projekcí podle území je samostatný řádek pod hlavičkou. Perex vedle nadpisu patří článkům a datovanému úvodu historické osy.
+
 ### Pozorování
 
 `app/data/evidence.ts` určuje:
