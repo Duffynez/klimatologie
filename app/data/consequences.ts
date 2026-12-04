@@ -69,7 +69,7 @@ export const consequenceAreas: ConsequenceArea[] = [
             id: "umrti-v-horkych-dnech",
             title: "Úmrtí v horkých dnech",
             articleHref: "/dusledky/umrti-v-horkych-dnech/",
-            description: "Od 3. do 15. srpna 2015 zemřelo v Česku 4 351 lidí. Z denních záznamů a měření teploty lze odhadnout, o kolik více lidí umíralo za veder.",
+            description: "Kolik lidí umírá za veder a koho horko ohrožuje nejvíc. České vlny z let 1994 a 2015, Evropa a svět, vliv ochrany, vývoj v Praze, podíl oteplování a výhled do konce století.",
             observation: { href: "/pozorovani/vlny-veder/#hranice-a-trvani", label: "Podle čeho se pozná vlna veder" },
             mechanism: { href: "/mechanismy/mechanismy-vln-veder/#teplotni-posun", label: "Proč může přibýt horkých dnů za sebou" },
             study: {

@@ -2156,7 +2156,23 @@ test("publishes the Czech heat mortality article and the daily counts behind its
   const headings = [...body.matchAll(/<h2 id="([^"]+)">/g)].map(match => match[1]);
   assert.equal(headings[0], "srpen-v-cesku");
   assert.equal(headings.at(-1), "shrnuti");
-  assert.deepEqual([...body.matchAll(/href="#([^"]+)"/g)].map(match => match[1]), headings);
+  assert.deepEqual(headings, ["srpen-v-cesku", "dve-vlny", "ohrozene-skupiny", "evropska-leta", "svet", "vyvoj",
+    "prehledove-studie", "podil-oteplovani", "vyhled", "shrnuti"]);
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(contents);
+  assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
+    [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  for (const id of ["DOI_10_1007_s00484_023_02507_2", "DOI_10_1016_j_uclim_2022_101197", "DOI_10_1093_ije_dym253",
+    "DOI_10_1016_S2542_5196_21_00081_4", "DOI_10_1038_s41558_021_01058_x", "DOI_10_1038_s41591_024_03452_2"]) {
+    assert.ok(body.includes('href="/zdroje#' + id + '"'), id);
+  }
+  const decades = body.match(/<table aria-describedby="praha-desetileti-podklad">([\s\S]*?)<\/table>/)?.[1];
+  assert.deepEqual([...decades.matchAll(/<td>(\d+) \(\d+–\d+\)<\/td>/g)].map(match => Number(match[1])), [61, 43, 53, 86]);
+  const outlook = body.match(/<table aria-describedby="vyhled-cesko-podklad">([\s\S]*?)<\/table>/)?.[1];
+  const net = [...outlook.matchAll(/<td>([−+][\d,]+) [^<]*<\/td>/g)].map(match => Number(match[1].replace("−", "-").replace(",", ".")));
+  assert.equal(net.length, 6);
+  for (const i of [0, 3]) assert.ok(Math.abs(net[i] + net[i + 1] - net[i + 2]) < 0.15);
   for (const match of body.matchAll(/href="\/zdroje#([^"]+)"/g)) {
     assert.ok(sources.includes('id="' + match[1] + '"'), match[1]);
   }
@@ -2373,7 +2389,7 @@ test("leaves local consequence fragments to the browser and other routes to the 
   for (const [page, marker, fragments] of [
     ["/dusledky/", "tematicke-okruhy", ["#vedra-a-zdravi", "#tema-vedra-a-zdravi", ""]],
     ["/dusledky/vedra-a-zdravi/", "clanek-vedra-a-zdravi", ["#cesko", "#diagnozy", "#prehledove-studie", ""]],
-    ["/dusledky/umrti-v-horkych-dnech/", "clanek-umrti-v-horkych-dnech", ["#dve-vlny", "#podil-oteplovani", "#shrnuti", ""]],
+    ["/dusledky/umrti-v-horkych-dnech/", "clanek-umrti-v-horkych-dnech", ["#dve-vlny", "#vyvoj", "#podil-oteplovani", "#vyhled", "#shrnuti", ""]],
     ["/dusledky/povodne/", "clanek-povodne", ["#krnov", "#mapa-rozlivu", "#opava-a-opavice", "#vliv-oteplovani", "#shrnuti", ""]],
     ["/dusledky/jarni-mraz-v-sadech/", "clanek-jarni-mraz", ["#cesko", "#psenice", "#shrnuti", ""]],
     ["/dusledky/horko-sucho-a-vynos-psenice/", "clanek-horko-sucho-psenice", ["#ruzyne", "#teplota-porostu", "#shrnuti", ""]],

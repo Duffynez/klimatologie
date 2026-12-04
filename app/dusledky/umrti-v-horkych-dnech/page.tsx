@@ -6,7 +6,7 @@ import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 
 export const metadata: Metadata = {
   title: "Úmrtí v horkých dnech",
-  description: "Denní počty zemřelých v Česku za veder v srpnu 2015, odhady úmrtí navíc v Evropě i jinde ve světě a podíl lidského oteplování v Praze.",
+  description: "Úmrtí za veder v Česku, Evropě a ve světě. Denní počty ze srpna 2015, rozdíly podle věku a pohlaví, vliv ochrany, vývoj v Praze od roku 1982, podíl lidského oteplování a výhled do konce století.",
 };
 
 export default function HeatMortalityPage() {
@@ -16,7 +16,7 @@ export default function HeatMortalityPage() {
       <PageLead
         eyebrow="Důsledky / Lidské zdraví"
         title="Úmrtí v horkých dnech"
-        meta={<time dateTime="2026-12-02">2. prosince 2026</time>}
+        meta={<time dateTime="2026-12-04">4. prosince 2026</time>}
       >
         <p>
           Od 3. do 15. srpna 2015 zemřelo v Česku 4 351 lidí. Kolik z nich by za mírnějšího počasí
@@ -25,6 +25,11 @@ export default function HeatMortalityPage() {
           v průměru o pětinu více lidí, než odpovídalo tomuto odhadu.{" "}
           <SourceLink id="DATA_UZIS_Denni_Umrti">(denní počty ÚZIS)</SourceLink>{" "}
           <SourceLink id="DOI_10_3390_ijerph14121562">(Urban a kol., tabulka 2)</SourceLink>
+        </p>
+        <p>
+          Stejnou otázku si vědci kladou v Evropě i jinde ve světě. Článek ukazuje, koho horko
+          ohrožuje nejvíc, co dokáže ochrana, jak se riziko v Praze měnilo od roku 1982,
+          jaký podíl má lidské oteplování a co čekat do konce století.
         </p>
       </PageLead>
       <HeatMortalityArticle />
