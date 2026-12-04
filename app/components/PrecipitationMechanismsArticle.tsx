@@ -119,7 +119,7 @@ export function PrecipitationMechanismsArticle() {
       <p>Při podobné relativní vlhkosti obsahuje teplejší vzduch více vodní páry. Když stoupá a ochlazuje se, může z něj za stejnou dobu spadnout víc vody. Celosvětový úhrn roste při oteplování pomaleji než zásoba páry, protože při kondenzaci se uvolňuje teplo a atmosféra ho musí odvést. Přibližných 7 % na 1 °C popisuje růst tlaku nasycené páry. Pro samotný vliv oteplení povrchu na celosvětové srážky odhaduje IPCC přírůstek 2 až 3 % na 1 °C.</p>
       <p>Na konkrétním místě rozhoduje i to, kudy vlhký vzduch proudí, jak rychle stoupá a jak dlouho nad místem prší. Nejsilnější liják roku proto může zesílit, i když mezi dešti přibude suchých dnů a za celý rok spadne vody méně.</p>
     </div>
-    <p>Při tlakové níži Boris v září 2024 vědci vyčíslili také to, jak by se změnou množství deště zeslábly povodňové průtoky. <Link href="/dusledky/povoden-v-krnove/#vliv-oteplovani">Vliv oteplování při krnovské povodni</Link></p>
+    <p>Při tlakové níži Boris v září 2024 vědci vyčíslili také to, jak by se změnou množství deště zeslábly povodňové průtoky. <Link href="/dusledky/povodne/#vliv-oteplovani">Vliv oteplování na povodně</Link></p>
     <h2 id="prameny">Prameny, data a grafiky</h2>
     <ul>
       <li>Vlhkost a globální koloběh: <SourceLink id="DOI_10_1175_JCLI3990_1">Held a Soden 2006</SourceLink>. Extrémy a výstup vzduchu: <SourceLink id="DOI_10_1073_pnas_0907610106">O’Gorman a Schneider 2009</SourceLink>.</li>

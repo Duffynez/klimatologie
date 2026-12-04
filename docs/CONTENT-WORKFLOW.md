@@ -128,6 +128,8 @@ Téma důsledků zařaďte do příslušné oblasti a skupiny v `app/data/conseq
 
 Plný článek zpracujte podle [standardu pro důsledky](../CONSEQUENCES.md). Text uložte do článkové komponenty a připojte ji na stránce `app/dusledky/<id>/page.tsx` s titulkem, datem a perexem. Adresu `/dusledky/<id>/` zapište do pole `articleHref` u tématu a do `public/sitemap.xml`. Dlaždice pak otevře přímo článek. Z původního krátkého vysvětlení na `/dusledky/#<id>` lze přejít na stejný článek. Odkaz zpět z článku vede na dlaždici `/dusledky/#tema-<id>`.
 
+Název a adresa článku pojmenují důsledek, nikoli jednu místní událost. Pravidlo stanovuje [CONSEQUENCES.md, oddíl 1](../CONSEQUENCES.md#1-téma-a-pořadí-výkladu). Když se dříve zveřejněný článek stane podčástí širšího článku, původní adresa zůstane ve statickém exportu jako stránka, která přesměruje na nový článek a zachová kotvu. Vzorem je `app/dusledky/povoden-v-krnove/page.tsx`. Kotvy převzatých oddílů v novém článku zachovejte. Původní ID tématu zapište do `legacyTopicIds` v `app/data/consequences.ts`, aby dál fungovaly odkazy `/dusledky/#id` a `/dusledky/#tema-id`. Přesměrovací adresu do sitemapy nezapisujte.
+
 ## 8. Citace v textu
 
 Pro souvislý odborný výklad používejte:

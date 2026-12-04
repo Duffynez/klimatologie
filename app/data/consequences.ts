@@ -34,6 +34,12 @@ const drySoilAndHeat = {
   label: "Proč vysychání půdy zesiluje vedro",
 };
 
+// Původní ID témat, která se stala součástí širšího článku. Starší odkazy
+// /dusledky/#id a /dusledky/#tema-id vedou na nástupnické téma.
+export const legacyTopicIds: Record<string, string> = {
+  "povoden-v-krnove": "povodne",
+};
+
 export const consequenceAreas: ConsequenceArea[] = [
   {
     id: "zdravi-a-sidla",
@@ -82,21 +88,22 @@ export const consequenceAreas: ConsequenceArea[] = [
         title: "Záplavy",
         topics: [
           {
-            id: "povoden-v-krnove",
-            title: "Rozliv povodně v Krnově",
-            articleHref: "/dusledky/povoden-v-krnove/",
-            question: "Kam v září 2024 dosáhla voda a kolik bytů přímo zaplavila?",
-            description: "Mapa zachycuje zaplavené ulice. Krnovský soupis domů ukazuje, kde voda zasáhla společné prostory a kde také byty.",
+            id: "povodne",
+            title: "Povodně a jejich následky",
+            articleHref: "/dusledky/povodne/",
+            question: "Kolik obětí a škod způsobují povodně a co rozhoduje o jejich velikosti?",
+            description: "V září 2024 zemřelo v Česku při povodni šest lidí a škody dosáhly necelých 68,1 miliardy korun. Článek je srovnává s povodněmi od roku 1997 a s evropskými studiemi obětí, škod a ochrany.",
             observation: { href: "/pozorovani/srazky-a-privalove-srazky/#pozorovani", label: "Měření vydatných srážek" },
             mechanism: { href: "/mechanismy/termodynamika-a-dynamika-srazek/#mechanismus", label: "Co určuje intenzitu deště" },
             study: {
-              title: "Povodeň v září 2024",
+              title: "Krnov v září 2024",
               summary: "Opava v Krnově dosáhla 595 cm nad nulou vodočtu. Voda z obou řek zasáhla 81 ze 103 městských bytových domů. Přímo zatopených bytů město evidovalo 58.",
               sources: [
-                { id: "WEB_CHMU_Krnov_Opava_271", label: "Vodočet v Krnově" },
+                { id: "DOC_MV_Povodne_2024_Vyhodnoceni", label: "Oběti a evakuace v Česku" },
+                { id: "DOC_MMR_Strategie_Obnovy_2024", label: "Odhad škod" },
                 { id: "DATA_VUV_Rozliv_Povodne_2024", label: "Mapa rozlivu" },
-                { id: "DOC_Krnov_Mestske_Domy_2024", label: "Městský soupis" },
-                { id: "DOI_10_1038_s43247_024_01847_0", label: "Studie srážek při níži Boris" },
+                { id: "DOC_Krnov_Mestske_Domy_2024", label: "Krnovský soupis domů" },
+                { id: "DOI_10_1126_sciadv_aef7703", label: "Vliv oteplování na průtoky" },
               ],
             },
           },
