@@ -15,17 +15,15 @@ function CzechOutline() {
 export function ProjectionDirectory({ scope }: { scope?: ProjectionScope }) {
   return (
     <div className="page-shell">
-      <PageLead eyebrow="Projekce" title="Jak se může změnit klima?">
-        <p>Klimatické projekce ukazují, jak se může klima vyvíjet při různých emisích skleníkových plynů. U každé otázky najdete také měření, se kterými výpočty souvisejí.</p>
-        <nav className="mechanism-catalog__nav projection-scope-nav" aria-label="Projekce podle území">
-          <Link className="text-link" href="/projekce/" aria-current={scope === undefined ? "page" : undefined}>Všechna území</Link>
-          {projectionScopes.map(({ slug, label }) => (
-            <Link className="text-link" href={`/projekce/uzemi/${slug}/`} aria-current={scope === slug ? "page" : undefined} key={slug}>
-              {label}
-            </Link>
-          ))}
-        </nav>
-      </PageLead>
+      <PageLead eyebrow="Projekce" title="Jak se může změnit klima?" />
+      <nav className="mechanism-catalog__nav projection-scope-nav" aria-label="Projekce podle území">
+        <Link className="text-link" href="/projekce/" aria-current={scope === undefined ? "page" : undefined}>Všechna území</Link>
+        {projectionScopes.map(({ slug, label }) => (
+          <Link className="text-link" href={`/projekce/uzemi/${slug}/`} aria-current={scope === slug ? "page" : undefined} key={slug}>
+            {label}
+          </Link>
+        ))}
+      </nav>
       <TopicCatalog
         basePath="/projekce"
         categories={projectionCategories}

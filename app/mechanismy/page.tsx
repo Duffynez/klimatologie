@@ -25,14 +25,7 @@ const questionGroups = [
 export default function MechanismsPage() {
   return (
     <div className="page-shell">
-      <PageLead eyebrow="Mechanismy" title="Proč se pozorované změny dějí?">
-        <p>Hlavní otázky navazují přímo na konkrétní výsledky pozorování.</p>
-        <nav className="mechanism-catalog__nav" aria-label="Skupiny otázek">
-          {questionGroups.map(({ id, title }) => (
-            <a className="text-link" href={`#${id}`} key={id}>{title}</a>
-          ))}
-        </nav>
-      </PageLead>
+      <PageLead eyebrow="Mechanismy" title="Proč se pozorované změny dějí?" />
 
       <div className="mechanism-catalog">
         {questionGroups.map(({ id, title, mechanisms }) => (
