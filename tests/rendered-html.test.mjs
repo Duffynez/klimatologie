@@ -1813,6 +1813,48 @@ test("the hot-day projection plots the ten-year threshold and uses the published
   }
 });
 
+test("the soil moisture projection shows the published land fractions and links to existing anchors", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "sucho-a-pudni-vlhkost";
+  const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
+  const [html, json, graphic] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    asset("plocha-vysychani.json"),
+    asset("plocha-vysychani.svg"),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  assert.match(body, /<figure\b[^>]*\bid="graf"/);
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  const data = JSON.parse(json);
+  assert.equal(data.doi, "10.1029/2019EF001461");
+  assert.equal(data.comparison, "2071–2100 oproti 1851–1880");
+  assert.deepEqual(data.rows.map(row => row[2]), [25.1, 58.1, 43.4, 35.5, 32.3]);
+  assert.deepEqual(data.surfaceSoilMoistureByScenario, { "SSP1-2.6": 47.7, "SSP5-8.5": 62.1 });
+  assert.match(graphic, /<title>[^<]+<\/title>/);
+  assert.match(graphic, /<desc>[^<]+<\/desc>/);
+  for (const [, , value] of data.rows) {
+    assert.ok(graphic.includes(`>${value.toFixed(1).replace(".", ",")}</text>`));
+  }
+  assert.ok(body.includes(`src="/media/projekce/${slug}/plocha-vysychani.svg"`));
+  assert.ok(body.includes(`href="/media/projekce/${slug}/plocha-vysychani.json"`));
+  const visibleText = body.replace(/<[^>]+>/g, "");
+  assert.doesNotMatch(visibleText, /;/);
+  for (const id of ["DOI_10_1029_2019EF001461", "DOI_10_1029_2021EF002394", "DOI_10_1038_s41598_020_68872_9",
+    "DOI_10_1073_pnas_1604581113", "DOI_10_3390_atmos12070913", "DOI_10_5194_hess_25_5749_2021"]) {
+    assert.ok(body.includes(`/zdroje#${id}`) || body.includes(`/zdroje/#${id}`), id);
+  }
+  const uncertainty = body.match(/<details class="method-details">([\s\S]*?)<\/details>/)[1].replace(/<[^>]+>/g, " ");
+  assert.ok(uncertainty.trim().split(/\s+/).length <= 600);
+  for (const [, href] of body.matchAll(/href="(\/[^"]+#[-\w]+)"/g)) {
+    if (href.startsWith("/zdroje")) continue;
+    const [path, anchor] = href.slice(1).split("#");
+    const target = await readFile(new URL(path.replace(/\/$/, "") + "/index.html", site), "utf8");
+    assert.ok(target.includes(`id="${anchor}"`), href);
+  }
+});
+
 test("the projection figures use the original reference periods and the station counts can be reproduced", async () => {
   const site = new URL("dist/client/", root);
   const warming = "globalni-otepleni";

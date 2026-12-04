@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="262" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 262" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Jak velká část souše průkazně vysychá podle jednotlivých veličin</title>
+	<desc>Sloupce ukazují podíl souše, kde modely CMIP6 shodně počítají pokles v teplé půlce roku v letech 2071–2100 oproti 1851–1880. Srážek ubývá na 25,1 % souše, vlhkosti svrchních 10 cm půdy na 58,1 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="262"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-262)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="262" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="240" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(9%,22%,23%); stroke:none;" transform="translate(0,480) scale(1,-1)">Podíl souše s průkazným vysycháním, scénář SSP3-7.0</text>
+			<path d="M 196,26 L 196,222 Z" style="stroke: rgb(85%,88%,87%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="185.662" y="10" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(29%,38%,39%); stroke:none;" transform="translate(0,20) scale(1,-1)">0 %</text>
+			<path d="M 264,26 L 264,222 Z" style="stroke: rgb(85%,88%,87%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="250.326" y="10" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(29%,38%,39%); stroke:none;" transform="translate(0,20) scale(1,-1)">20 %</text>
+			<path d="M 332,26 L 332,222 Z" style="stroke: rgb(85%,88%,87%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="318.326" y="10" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(29%,38%,39%); stroke:none;" transform="translate(0,20) scale(1,-1)">40 %</text>
+			<path d="M 400,26 L 400,222 Z" style="stroke: rgb(85%,88%,87%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="386.326" y="10" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(29%,38%,39%); stroke:none;" transform="translate(0,20) scale(1,-1)">60 %</text>
+			<text x="12" y="192" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(9%,22%,23%); stroke:none;" transform="translate(0,384) scale(1,-1)">Srážky</text>
+			<rect x="196.0" y="187" width="85.34000000000003" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(69%,47%,16%); fill-rule: evenodd;"/>
+			<text x="286.34000000000003" y="192" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(9%,22%,23%); stroke:none;" transform="translate(0,384) scale(1,-1)">25,1</text>
+			<text x="12" y="154" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(9%,22%,23%); stroke:none;" transform="translate(0,308) scale(1,-1)">Vlhkost půdy 0–10 cm</text>
+			<rect x="196.0" y="149" width="197.53999999999996" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,44%,50%); fill-rule: evenodd;"/>
+			<text x="398.53999999999996" y="154" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(9%,22%,23%); stroke:none;" transform="translate(0,308) scale(1,-1)">58,1</text>
+			<text x="12" y="116" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(9%,22%,23%); stroke:none;" transform="translate(0,232) scale(1,-1)">Vlhkost celé půdy v modelu</text>
+			<rect x="196.0" y="111" width="147.56" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,44%,50%); fill-rule: evenodd;"/>
+			<text x="348.56" y="116" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(9%,22%,23%); stroke:none;" transform="translate(0,232) scale(1,-1)">43,4</text>
+			<text x="12" y="78" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(9%,22%,23%); stroke:none;" transform="translate(0,156) scale(1,-1)">Povrchový odtok</text>
+			<rect x="196.0" y="73" width="120.69999999999999" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,44%,50%); fill-rule: evenodd;"/>
+			<text x="321.7" y="78" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(9%,22%,23%); stroke:none;" transform="translate(0,156) scale(1,-1)">35,5</text>
+			<text x="12" y="40" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(9%,22%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">Celkový odtok</text>
+			<rect x="196.0" y="35" width="109.82" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,44%,50%); fill-rule: evenodd;"/>
+			<text x="310.82" y="40" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(9%,22%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">32,3</text>
+		</g>
+	</g>
+</svg>
