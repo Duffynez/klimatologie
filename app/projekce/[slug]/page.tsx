@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { GlobalWarmingProjectionArticle } from "../../components/GlobalWarmingProjectionArticle";
 import { HotDayFrequencyProjectionArticle } from "../../components/HotDayFrequencyProjectionArticle";
 import { PageLead } from "../../components/PageLead";
+import { SoilMoistureDroughtProjectionArticle } from "../../components/SoilMoistureDroughtProjectionArticle";
 import { SourceLink } from "../../components/SourceLink";
 import { projectionBySlug, projections } from "../../data/projections";
 
@@ -43,6 +44,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       </PageLead>
       {slug === "globalni-otepleni" && <GlobalWarmingProjectionArticle />}
       {slug === "cetnost-mimoradne-horkych-dnu" && <HotDayFrequencyProjectionArticle />}
+      {slug === "sucho-a-pudni-vlhkost" && <SoilMoistureDroughtProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">
         <h2 id="podklady">Podklady k projekci</h2>
         <ul className="grid gap-2">
