@@ -1,6 +1,20 @@
 import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 
+const fruitHarvest2024 = [
+  ["Jablka", "36 040", "113 882", "32"],
+  ["Hrušky", "5 603", "7 276", "77"],
+  ["Třešně", "254", "1 460", "17"],
+  ["Višně", "1 342", "4 853", "28"],
+  ["Meruňky", "865", "1 364", "63"],
+  ["Broskve", "229", "350", "66"],
+  ["Švestky", "3 270", "8 115", "40"],
+  ["Rybíz bílý a červený", "251", "743", "34"],
+  ["Rybíz černý", "109", "254", "43"],
+  ["Maliny a ostružiny", "95", "146", "65"],
+  ["Celkem včetně angreštu", "48 058", "138 445", "35"],
+];
+
 export function SpringFrostHarvestArticle() {
   return (
     <article className="article-layout">
@@ -9,11 +23,32 @@ export function SpringFrostHarvestArticle() {
           <summary>Obsah článku</summary>
           <nav aria-label="Části článku">
             <ul>
-              <li><a href="#cesko">Česká sklizeň po dubnu 2024</a></li>
+              <li>
+                <a href="#cesko">Česká sklizeň po dubnu 2024</a>
+                <ul>
+                  <li><a href="#jablka">Jablka</a></li>
+                  <li><a href="#ovocne-druhy">Ovocné druhy vedle sebe</a></li>
+                  <li><a href="#vinice">Vinice</a></li>
+                </ul>
+              </li>
               <li><a href="#jednotlive-stromy">Úroda jednotlivých stromů</a></li>
+              <li>
+                <a href="#evropa">Evropské sady a pole</a>
+                <ul>
+                  <li><a href="#styrsko-2016">Štýrsko na jaře 2016</a></li>
+                  <li><a href="#raseni">Cukrovka ve Francii v dubnu 2021</a></li>
+                </ul>
+              </li>
               <li><a href="#psenice">Mráz při kvetení pšenice</a></li>
               <li><a href="#ochrana">Výnos chráněných sadů a vinic</a></li>
-              <li><a href="#raseni">Cukrovka a réva ve Francii</a></li>
+              <li><a href="#vyvoj">Pozdní mrazy v letech 1959 až 2017</a></li>
+              <li>
+                <a href="#vliv-oteplovani">Vliv oteplování a výhled</a>
+                <ul>
+                  <li><a href="#francie-2021">Réva ve střední Francii</a></li>
+                  <li><a href="#vyhled-jablone">Jabloně v Německu a ve Štýrsku</a></li>
+                </ul>
+              </li>
               <li><a href="#shrnuti">Shrnutí</a></li>
             </ul>
           </nav>
@@ -32,6 +67,8 @@ export function SpringFrostHarvestArticle() {
           s otevřenými květy.{" "}
           <SourceLink id="WEB_CHMU_Mraz_Duben_2024">(Němec a Hájková, měření a pozorování z dubna 2024)</SourceLink>
         </p>
+
+        <h3 id="jablka">Jablka</h3>
         <p>
           Velikost úrody zjistil Ústřední kontrolní a zkušební ústav zemědělský z hlášení pěstitelů po
           sklizni. V jeho tabulce na straně 4 stojí v řádku „Jabloně“ vedle sebe 36 040 tun za rok 2024
@@ -42,6 +79,48 @@ export function SpringFrostHarvestArticle() {
           (36 040,29 tuny děleno 4 708,11 hektaru), vyjde výnos 7,65 tuny na hektar.{" "}
           <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(ÚKZÚZ, tabulky sklizně na stranách 2 a 4)</SourceLink>
         </p>
+
+        <h3 id="ovocne-druhy">Ovocné druhy vedle sebe</h3>
+        <p>
+          Stejná tabulka ústavu uvádí i ostatní ovoce z produkčních sadů. U každého druhu
+          stojí sklizeň roku 2024 vedle pětiletého průměru. Druhy kvetou v různou dobu
+          a jejich květy snášejí mráz různě, proto je dubnové noci nezasáhly stejně.{" "}
+          <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(ÚKZÚZ, porovnání s pětiletým průměrem)</SourceLink>
+        </p>
+        <figure className="method-data-output method-data-output--compact">
+          <div className="method-data-output__table-wrap">
+            <table aria-describedby="ovoce-podklady">
+              <caption>Sklizeň ovoce z českých produkčních sadů v roce 2024 a průměr let 2019–2023</caption>
+              <thead>
+                <tr><th scope="col">Ovoce</th><th scope="col">2024 (t)</th><th scope="col">Průměr 2019–2023 (t)</th><th scope="col">Podíl (%)</th></tr>
+              </thead>
+              <tbody>
+                {fruitHarvest2024.map(([fruit, harvest, average, share]) => (
+                  <tr key={fruit}><th scope="row">{fruit}</th><td>{harvest}</td><td>{average}</td><td>{share}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <figcaption id="ovoce-podklady">
+            Podíl je sklizeň roku 2024 dělená pětiletým průměrem. U třešní vychází 254 děleno
+            1 460, tedy 17 %. Ústav uvádí sklizeň k 15. prosinci 2024 zaokrouhlenou na celé
+            tuny a podíly počítá z nezaokrouhlených hodnot. U broskví proto uvádí 66 %,
+            ačkoli ze zaokrouhlených tun vyjde 65 %. Angrešt s průměrem jedné tuny
+            je zahrnut jen v součtu.{" "}
+            <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(původní tabulka ÚKZÚZ)</SourceLink>
+          </figcaption>
+        </figure>
+        <p>
+          Nejhůř dopadly třešně se 17 % průměru, po nich višně s 28 % a jablka s 32 %.
+          Hrušek se sklidilo 77 % průměru a meruněk a broskví asi dvě třetiny. Dohromady
+          daly produkční sady 48 058 tun ovoce, 35 % pětiletého průměru 138 445 tun.
+          Tabulka srovnává rok s průměrem předchozích let. Vedle mrazu se v ní proto
+          projeví i úbytek sadů a další počasí během sezóny. Rozdíly mezi druhy přesto
+          ukazují, že stejné jaro znamenalo pro třešně jinou ztrátu než pro hrušně.{" "}
+          <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(řádky jednotlivých druhů a součet)</SourceLink>
+        </p>
+
+        <h3 id="vinice">Vinice</h3>
         <p>
           Na moravských vinicích réva rašila už koncem března. Dubnové mrazy zasáhly mladé výhony.
           Z vedlejších pupenů pak vyrostly nové, takže poškozené keře vstoupily do květu později. Při vinobraní
@@ -71,6 +150,30 @@ export function SpringFrostHarvestArticle() {
           jablek v jednotlivých jakostních třídách. O horší jakosti tedy v tomto případě svědčí cena jen nepřímo.{" "}
           <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(závěrečné hlášení českých pěstitelů)</SourceLink>{" "}
           <SourceLink id="DOI_10_1038_s41598_020_64806_7">(Dalhaus a kol. 2020, obrázek 2)</SourceLink>
+        </p>
+
+        <h2 id="evropa">Evropské sady a pole</h2>
+        <h3 id="styrsko-2016">Štýrsko na jaře 2016</h3>
+        <p>
+          Podobnou ztrátu jako Česko v roce 2024 zažilo o osm let dříve rakouské Štýrsko.
+          Po jarních mrazech roku 2016 tam selhaly téměř čtyři pětiny úrody jablek.
+          Přímé škody pěstitelů ovoce, vína a zeleniny ve Štýrsku dosáhly 215 milionů eur.
+          Christian Unterberger s kolegy tuto událost vzal jako východisko rozboru,
+          jak se riziko mrazu po rozkvětu jabloní mění s oteplováním.
+          K jeho výsledkům se vracíme <a href="#vyhled-jablone">ve výhledu</a>.{" "}
+          <SourceLink id="DOI_10_1371_journal_pone_0200201">(Unterberger a kol. 2018, úvod)</SourceLink>
+        </p>
+
+        <h3 id="raseni">Cukrovka ve Francii v dubnu 2021</h3>
+        <p>
+          Na polích jižně od Paříže a v kraji Champagne zasáhly dubnové mrazy roku 2021 cukrovku krátce
+          poté, co vzešla. Zemědělci museli znovu osít asi 50 000 hektarů, přibližně osminu francouzské
+          plochy cukrovky. V dalších měsících řepě přály teploty i srážky. Celostátní výnos dosáhl
+          85,7 tuny na hektar, o 4 % víc než v průměru let 2016–2020. U cukrovky tak škodu po mrazu
+          dokládá už plocha, kterou bylo třeba přesít. Výnos při sklizni zahrnuje i řepu z nového výsevu.
+          Jednoletou plodinu lze po jarním mrazu zasít znovu. Strom nebo keř révy tuto možnost
+          nemá, nanejvýš vyraší z náhradních pupenů.{" "}
+          <SourceLink id="DATA_Agreste_Cukrovka_2021">(Agreste, sklizeň cukrovky 2021, strana 1)</SourceLink>
         </p>
 
         <h2 id="psenice">Mráz při kvetení pšenice</h2>
@@ -138,17 +241,38 @@ export function SpringFrostHarvestArticle() {
           <SourceLink id="DATA_Drepper_2022_Vynosy">(údaje z jednotlivých pokusů)</SourceLink>
         </p>
 
-        <h2 id="raseni">Cukrovka a réva ve Francii</h2>
+        <h2 id="vyvoj">Pozdní mrazy v letech 1959 až 2017</h2>
         <p>
-          Na polích jižně od Paříže a v kraji Champagne zasáhly dubnové mrazy roku 2021 cukrovku krátce
-          poté, co vzešla. Zemědělci museli znovu osít asi 50 000 hektarů, přibližně osminu francouzské
-          plochy cukrovky. V dalších měsících řepě přály teploty i srážky. Celostátní výnos dosáhl
-          85,7 tuny na hektar, o 4 % víc než v průměru let 2016–2020. U cukrovky tak škodu po mrazu
-          dokládá už plocha, kterou bylo třeba přesít. Výnos při sklizni zahrnuje i řepu z nového výsevu.{" "}
-          <SourceLink id="DATA_Agreste_Cukrovka_2021">(Agreste, sklizeň cukrovky 2021, strana 1)</SourceLink>
+          Přibývá mrazů, které zastihnou rostliny po vyrašení? Constantin Zohner s kolegy
+          to zkoumal pro dřeviny celé severní polokoule. V denních teplotách z let 1959
+          až 2017 hledal pro každé místo poslední jarní den s mrazem. Zjišťoval, kolik
+          tepla se do té doby od začátku roku nasčítalo. Čím víc tepla před posledním
+          mrazem, tím pravděpodobněji už stromy mají listy. V Severní Americe se tento
+          ukazatel za sledované období snížil. Ve většině Evropy a Asie vzrostl, nejvíc
+          v přímořské a východní Evropě a ve východní Asii.{" "}
+          <SourceLink id="DOI_10_1073_pnas_1920816117">(Zohner a kol. 2020, definice ukazatele a mapy trendů)</SourceLink>
         </p>
         <p>
-          Mezi 6. a 8. dubnem téhož roku mrzlo i na vinicích ve střední Francii. Réva tam po mimořádně
+          Autoři k tomu přidali údaje o době rašení asi 1 500 druhů dřevin a o odolnosti
+          listů vůči mrazu. Odhadli, že pozdní mrazy mohou stále častěji ohrožovat asi
+          35 % plochy evropských lesů mírného pásu, v Severní Americe kolem 10 %. Studie
+          se týká lesních dřevin a pracuje s teplotami v síti po půl stupni zeměpisné
+          šířky a délky. Chladné polohy jednotlivých sadů v ní vidět nejsou. Obdobný
+          rozbor pro české sady, který by spojil dobu kvetení s místními mrazy za několik
+          desetiletí, jsme v otevřených pramenech nenašli.{" "}
+          <SourceLink id="DOI_10_1073_pnas_1920816117">(ohrožená plocha lesů a rozlišení dat)</SourceLink>
+        </p>
+
+        <h2 id="vliv-oteplovani">Vliv oteplování a výhled</h2>
+        <p>
+          Oteplování působí na jarní mrazy dvěma směry. Mrazivé noci jsou mírnější.
+          Rostliny zároveň raší a kvetou dříve, tedy v době, kdy mrazy ještě
+          přicházejí. Který vliv převáží, závisí na místě a plodině a je třeba to spočítat.
+        </p>
+
+        <h3 id="francie-2021">Réva ve střední Francii</h3>
+        <p>
+          Mezi 6. a 8. dubnem 2021 mrzlo na vinicích ve střední Francii. Réva tam po mimořádně
           teplém březnu už vyrašila. Ovlivnilo oteplování pravděpodobnost, že mráz révu zastihne právě
           v tomto období? Robert Vautard s kolegy srovnal měření se 172 simulacemi klimatu. Zkoumali
           nejprve nejchladnější noc v pevném období od dubna do července. V klimatu bez oteplení lidskou
@@ -166,6 +290,38 @@ export function SpringFrostHarvestArticle() {
           K vyčíslení ztráty hroznů bychom ještě potřebovali vědět, kolik keřů tehdy opravdu vyrašilo,
           jak je chlad zasáhl a kolik hroznů později přinesly.{" "}
           <SourceLink id="DOI_10_5194_nhess_23_1045_2023">(výpočet začátku rašení a srovnání s předprůmyslovým klimatem)</SourceLink>
+        </p>
+
+        <h3 id="vyhled-jablone">Jabloně v Německu a ve Štýrsku</h3>
+        <p>
+          Pro německé jabloně počítal výhled Peter Pfleiderer s kolegy. Dvěma modely
+          odhadli z teplot datum rozkvětu a dosadili do nich rozsáhlý soubor klimatických
+          simulací pro současnost a pro svět teplejší o 1,5 a 2 °C oproti předprůmyslové
+          době. Každý scénář pokrývá asi 800 modelových let, takže zachytí i vzácné mrazy.
+          Při oteplení o 2 °C jabloně podle jednoduššího modelu rozkvétají asi o deset dní
+          dříve než v letech 2006 až 2015. Riziko mrazu po rozkvětu roste v částech
+          severního, středního a jižního Německa, podle souhrnu studie až o 10 % proti
+          současnosti. Pro východ a západ země se modely neshodly.{" "}
+          <SourceLink id="DOI_10_1007_s10584_019_02570_y">(Pfleiderer a kol. 2019, výsledky pro 2 °C)</SourceLink>
+        </p>
+        <p>
+          Štýrská studie dosadila do modelu rozkvětu jedenáct regionálních klimatických
+          projekcí. Při středním scénáři emisí se rozkvět posouvá o 1,6 dne za desetiletí
+          k časnějšímu datu. Roční pravděpodobnost škodlivého mrazu po rozkvětu se přitom
+          téměř nemění. Vychází 12,5 % dnes a 14 % v budoucnu s rozmezím 13 až 16 %.
+          Riziko tedy s oteplováním nemizí. V obou pracích časnější kvetení vyrovnává
+          mírnější noci. Výsledky platí pro Německo a Štýrsko a pro použité
+          modely rozkvětu. Výpočet pro české sady v nich není.{" "}
+          <SourceLink id="DOI_10_1371_journal_pone_0200201">(Unterberger a kol. 2018, posun rozkvětu a riziko mrazu)</SourceLink>
+        </p>
+
+        <p>
+          Výsledky v tomto článku mají různou povahu. Česká sklizeň je srovnání roku
+          s průměrem a zahrnuje vše, co se v sezóně stalo. Pokusy s pšenicí oddělují
+          účinek mrazu na malých parcelách. Odhady vlivu oteplování a výhledy stojí
+          na modelech, které dobu rašení a kvetení počítají z teplot.{" "}
+          <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(česká evidence sklizně)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_nhess_23_1045_2023">(modelový odhad pro Francii)</SourceLink>
         </p>
         <details className="method-details">
           <summary>Co omezuje srovnání sklizní a jak ověřit podklady</summary>
@@ -207,6 +363,15 @@ export function SpringFrostHarvestArticle() {
             <SourceLink id="WEB_MZE_Reva_Vinna_2025">(poškození révy a vinobraní)</SourceLink>
           </p>
           <p>
+            Ovocné druhy nedopadly stejně. Třešní se sklidilo 17 % pětiletého průměru,
+            višní 28 % a hrušek 77 %. Všechny druhy dohromady daly 48 058 tun, 35 % průměru.
+            Ve Štýrsku po jarních mrazech roku 2016 selhaly téměř čtyři pětiny úrody jablek.
+            Jedno mrazivé jaro tak může připravit ovocnářskou oblast o většinu roční
+            sklizně.{" "}
+            <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(sklizeň podle druhů)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1371_journal_pone_0200201">(Štýrsko 2016)</SourceLink>
+          </p>
+          <p>
             U kvetoucí pšenice mohou po mrazu chybět celá zrna. U Horshamu v roce 2016 sklidili po dvou
             mrazivých nocích 4 679 kilogramů zrna z hektaru oproti 6 822 kilogramům na kontrolních parcelách.
             Po jedné noci s minimem −2,2 °C zůstal výnos blízký kontrole. Také v západoaustralském
@@ -222,10 +387,17 @@ export function SpringFrostHarvestArticle() {
             Pokud réva vyraší dříve, mohou ji ještě zasáhnout chladnější noci. Pro střední Francii
             odhadli vědci, že mráz tak silný jako v dubnu 2021 přichází po vyrašení révy vlivem oteplování
             přibližně o polovinu častěji než v předprůmyslovém klimatu. Odhadované zvýšení pravděpodobnosti
-            sahá od 10 do 110 %. K vyčíslení podílu oteplování na ztrátě české úrody by bylo třeba
+            sahá od 10 do 110 %. Výhledy pro německé a štýrské jabloně docházejí
+            k podobnému závěru. Rozkvět se posouvá k časnějšímu datu a riziko mrazu
+            po něm neklesá, místy roste až o desetinu. V Evropě a Asii se od roku 1959
+            poslední mrazy posouvaly do teplejší části jara, v Severní Americe naopak.
+            K vyčíslení podílu oteplování na ztrátě české úrody by bylo třeba
             porovnat skutečný průběh jara s tím, jak by proběhlo bez lidského oteplování. K tomu potřebujeme
             pro stejné pozemky spojit místní teploty s dobou rašení či kvetení a s výnosem po mrazu.{" "}
-            <SourceLink id="DOI_10_5194_nhess_23_1045_2023">(Vautard a kol., mráz po rašení ve střední Francii)</SourceLink>
+            <SourceLink id="DOI_10_5194_nhess_23_1045_2023">(Vautard a kol., mráz po rašení ve střední Francii)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1007_s10584_019_02570_y">(německé jabloně)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1371_journal_pone_0200201">(štýrské jabloně)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1073_pnas_1920816117">(pozdní mrazy 1959 až 2017)</SourceLink>
           </p>
         </div>
       </div>

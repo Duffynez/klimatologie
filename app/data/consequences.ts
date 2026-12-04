@@ -199,7 +199,7 @@ export const consequenceAreas: ConsequenceArea[] = [
             id: "jarni-mraz-v-sadech",
             title: "Jarní mráz a úroda",
             articleHref: "/dusledky/jarni-mraz-v-sadech/",
-            description: "V dubnu 2024 pomrzly v Česku květy jabloní i mladé výhony révy. V Austrálii vědci změřili, kolik zrn po mrazu chybělo pšenici. Ve Francii museli pěstitelé znovu zasít cukrovku.",
+            description: "Po mrazech v dubnu 2024 sklidily české sady 35 % obvyklého množství ovoce. Článek sleduje sady, vinice a pole v Česku i jinde, účinek ochrany a to, jak se riziko pozdních mrazů mění s oteplováním.",
             observation: { href: "/pozorovani/fenologicke-posuny/#terenni-pozorovani", label: "Jak se zaznamenává doba kvetení" },
             mechanism: { href: "/mechanismy/biologicke-mechanismy-fenologickych-zmen/#jak-mechanismus-funguje", label: "Co určuje, kdy se pupen otevře" },
             study: {
