@@ -16,7 +16,7 @@ export default function KrnovFloodPage() {
       <PageLead
         eyebrow="Důsledky / Záplavy"
         title="Rozliv povodně v Krnově"
-        meta={<time dateTime="2026-12-03">3. prosince 2026</time>}
+        meta={<time dateTime="2026-12-04">4. prosince 2026</time>}
       >
         <p>
           V září 2024 zaplavily Opava a Opavice v Krnově i centrum města. Ze 103 bytových domů

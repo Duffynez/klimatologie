@@ -37,7 +37,8 @@ export function KrnovFloodArticle() {
           Město v říjnu zveřejnilo soupis vlastních domů. U zatopených bytových domů uvádí
           průměrnou výšku vody 160 centimetrů měřenou od podlahy sklepa. Dům se tedy do soupisu
           dostal, i když voda zůstala pod úrovní nejnižšího bytu. Ve sloupci „Zaplavené“ počítá
-          každý dům jednou bez ohledu na počet bytů.{" "}
+          každý dům jednou bez ohledu na počet bytů. Byty, do kterých voda vnikla, uvádí město
+          zvlášť. Bylo jich 58.{" "}
           <SourceLink id="DOC_Krnov_Mestske_Domy_2024">(způsob měření a počty domů)</SourceLink>
         </p>
         <figure className="method-data-output method-data-output--compact">
@@ -241,9 +242,9 @@ export function KrnovFloodArticle() {
           Peter Miersch a kolegové přivedli srážky ze dvou klimatických modelů do dvou modelů
           odtoku. Bez oteplování způsobeného člověkem by při stejném průběhu tlakové níže vyšly
           srážky o 6 až 9 % nižší a vrcholy průtoků v průměru o 14 až 22 % nižší. Rozpětí
-          vyjadřují rozdíly mezi modelovými výsledky. Jedna sada srážkových výpočtů navazuje
-          na předchozí práci, takže shoda obou studií zčásti vychází ze společných podkladů.
-          Nové je srovnání průtoků. K počtu domů, které v Krnově zasáhla voda navíc, chybí ještě
+          vyjadřují rozdíly mezi modelovými výsledky. Jeden z obou klimatických modelů použila
+          už předchozí práce, takže shoda obou studií ve srážkách zčásti vychází ze společného
+          nástroje. Nové je srovnání průtoků. K počtu domů, které v Krnově zasáhla voda navíc, chybí ještě
           výpočet rozsahu obou záplav v ulicích města.{" "}
           <SourceLink id="DOI_10_1126_sciadv_aef7703">(Miersch a kol., modely srážek a průtoků)</SourceLink>
         </p>
@@ -252,6 +253,12 @@ export function KrnovFloodArticle() {
           Regionální rozdíl v průtoku se proto může v jedné ulici projevit jen vyšší vodou
           v již zaplaveném domě, v jiné ubydou či přibudou celé zasažené domy.{" "}
           <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(modelování proudění v zástavbě, kap. 9)</SourceLink>
+        </p>
+        <p>
+          Hranice rozlivu na mapě je rekonstrukce složená ze snímků, stop v terénu a výpočtu.
+          Vrcholný průtok Opavy je odhad, který ČHMÚ po povodni upřesňoval. Co se stalo
+          v jednotlivém domě, proto dokládá až jeho prohlídka.{" "}
+          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(rekonstrukce rozlivu a oprava průtoku)</SourceLink>
         </p>
         <details className="method-details">
           <summary>Nejistoty měření a odhadů</summary>
@@ -279,8 +286,8 @@ export function KrnovFloodArticle() {
             Dne 15. září 2024 dosáhla Opava v Krnově 595 centimetrů nad nulou vodočtu. Voda
             z Opavy i Opavice se rozlila do městské zástavby. ČSÚ v letecky vymezeném území
             napočítal 7 971 obydlených bytů. Jak daleko voda vystoupila uvnitř domů, dokládá
-            městská evidence. Ze 103 městských bytových domů bylo zaplaveno 81, přímo zasažených
-            bytů v nich město evidovalo 58. Zaplavení sklepa navíc mohlo připravit o technické
+            městská evidence. Ze 103 městských bytových domů bylo zaplaveno 81, přímo zatopených
+            bytů město evidovalo 58. Zaplavení sklepa navíc mohlo připravit o technické
             zázemí i budovu, jejíž vyšší patra zůstala suchá.{" "}
             <SourceLink id="DATA_CSU_Povodne_Krnov_2024">(údaje ČSÚ pro Krnov)</SourceLink>{" "}
             <SourceLink id="DOC_Krnov_Mestske_Domy_2024">(městské domy a byty)</SourceLink>{" "}

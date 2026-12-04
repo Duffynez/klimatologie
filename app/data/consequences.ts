@@ -91,7 +91,7 @@ export const consequenceAreas: ConsequenceArea[] = [
             mechanism: { href: "/mechanismy/termodynamika-a-dynamika-srazek/#mechanismus", label: "Co určuje intenzitu deště" },
             study: {
               title: "Povodeň v září 2024",
-              summary: "Opava v Krnově dosáhla 595 cm nad nulou vodočtu. Voda z obou řek zasáhla 81 ze 103 městských bytových domů. Město v nich evidovalo 58 přímo zatopených bytů.",
+              summary: "Opava v Krnově dosáhla 595 cm nad nulou vodočtu. Voda z obou řek zasáhla 81 ze 103 městských bytových domů. Přímo zatopených bytů město evidovalo 58.",
               sources: [
                 { id: "WEB_CHMU_Krnov_Opava_271", label: "Vodočet v Krnově" },
                 { id: "DATA_VUV_Rozliv_Povodne_2024", label: "Mapa rozlivu" },
