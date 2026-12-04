@@ -1966,7 +1966,7 @@ test("links each projection topic and consequence to observations, a mechanism a
       "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-ustrice", "ledni-medvedi-na-sousi"],
     },
   };
-  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povoden-v-krnove", "jarni-mraz-v-sadech"]);
+  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povoden-v-krnove", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
   const { consequenceAreas } = await import(
@@ -2240,6 +2240,55 @@ test("publishes the Krnov flood map alongside the municipal housing inventory", 
   }
 });
 
+test("publishes the wheat heat and drought article with reproducible Ruzyně yields", async () => {
+  const site = new URL("dist/client/", root);
+  const path = "/dusledky/horko-sucho-a-vynos-psenice/";
+  const [html, directory, catalogue, sitemap] = await Promise.all([
+    readFile(new URL(path.slice(1) + "index.html", site), "utf8"),
+    readFile(new URL("dusledky/index.html", site), "utf8"),
+    readFile(new URL("zdroje/index.html", site), "utf8"),
+    readFile(new URL("sitemap.xml", site), "utf8"),
+  ]);
+  assert.match(html, /<h1>Horko, sucho a výnos pšenice<\/h1>/);
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.ok(html.includes('href="/dusledky/#tema-horko-sucho-a-vynos-psenice"'));
+  const legacy = directory.match(/<article\b[^>]*\bid="horko-sucho-a-vynos-psenice"[^>]*>([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(legacy?.includes('href="' + path + '"'));
+  assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
+
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body && !html.includes("citation--missing"));
+  assert.doesNotMatch(body.replace(/&[a-z#0-9]+;/gi, ""), /;/, "Czech article text must not contain semicolons");
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(contents);
+  assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
+    [...body.matchAll(/<h2 id="([^"]+)">/g)].map(match => match[1]));
+  const table = body.match(/<table aria-describedby="ruzyne-podklady">([\s\S]*?)<\/table>/)?.[1];
+  assert.ok(table);
+  const rows = [...table.matchAll(/<th scope="row">[^<]+<\/th><td>([\d,]+)<\/td><td>([\d,]+)<\/td>/g)]
+    .map(([, yieldTons, canopy]) => [yieldTons, canopy].map(cell => Number(cell.replace(",", "."))));
+  assert.deepEqual(rows, [[4.12, 36.05], [7.03, 32.7], [8.19, 26.9]]);
+  const lossPercent = Math.round(100 * (rows[1][0] - rows[0][0]) / rows[1][0]);
+  assert.equal(lossPercent, 41);
+  assert.ok(body.replace(/\s/g, "").includes(lossPercent + "%"));
+  assert.ok(body.includes("4 227 344") && body.includes("773 678"));
+  assert.equal((4227344 / 773678).toFixed(2), "5.46");
+
+  const sourceIds = new Set([...html.matchAll(/href="\/zdroje#([^"]+)"/g)].map(match => match[1]));
+  for (const id of ["DOI_10_3390_agronomy12122941", "DATA_CSU_Sklizen_2018", "2010_Talukder_Horko_Kveteni",
+    "DOI_10_1371_journal_pone_0285218", "DOI_10_1016_j_agrformet_2026_111189", "DOI_10_1088_2752_5295_ad53f7"]) {
+    assert.ok(sourceIds.has(id), id);
+  }
+  for (const id of sourceIds) assert.ok(catalogue.includes('id="' + id + '"'), id);
+  const related = [...body.matchAll(/href="\/((?:pozorovani|mechanismy)\/[^"]+\/)#([^"]+)"/g)];
+  assert.ok(related.some(([, route]) => route.startsWith("pozorovani/")));
+  assert.ok(related.some(([, route]) => route.startsWith("mechanismy/")));
+  for (const [, route, id] of related) {
+    const target = await readFile(new URL(route + "index.html", site), "utf8");
+    assert.ok(target.includes('id="' + id + '"'), route + "#" + id);
+  }
+});
+
 test("leaves local consequence fragments to the browser and other routes to the router", async () => {
   for (const [page, marker, fragments] of [
     ["/dusledky/", "tematicke-okruhy", ["#vedra-a-zdravi", "#tema-vedra-a-zdravi", ""]],
@@ -2247,6 +2296,7 @@ test("leaves local consequence fragments to the browser and other routes to the 
     ["/dusledky/umrti-v-horkych-dnech/", "clanek-umrti-v-horkych-dnech", ["#dve-vlny", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/povoden-v-krnove/", "clanek-povoden-v-krnove", ["#mapa-rozlivu", "#opava-a-opavice", "#vliv-oteplovani", "#shrnuti", ""]],
     ["/dusledky/jarni-mraz-v-sadech/", "clanek-jarni-mraz", ["#cesko", "#psenice", "#shrnuti", ""]],
+    ["/dusledky/horko-sucho-a-vynos-psenice/", "clanek-horko-sucho-psenice", ["#ruzyne", "#teplota-porostu", "#shrnuti", ""]],
   ]) {
     const html = await readFile(new URL("dist/client" + page + "index.html", root), "utf8");
     const beforeFirstHeading = html.slice(html.indexOf("<main>"), html.indexOf("<h1>"));

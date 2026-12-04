@@ -204,10 +204,16 @@ export const consequenceAreas: ConsequenceArea[] = [
           {
             id: "horko-sucho-a-vynos-psenice",
             title: "Horko, sucho a výnos pšenice",
+            articleHref: "/dusledky/horko-sucho-a-vynos-psenice/",
             question: "Jak závisí výnos pšenice na tom, kdy přijde horko a sucho?",
-            description: "Horký týden může zastihnout jedno pole v květu a jiné při růstu zrna. K porovnání sklizně potřebujeme znát také odrůdu a množství vody v půdě.",
+            description: "V Praze-Ruzyni dala pšenice bez deště po odkvětu o 41 % méně zrna než na sousedních parcelách. Horký týden navíc může zastihnout jedno pole v květu a jiné při růstu zrna.",
             observation: { href: "/pozorovani/vlny-veder/#mereni-teploty", label: "Měření nejvyšších a nejnižších denních teplot" },
             mechanism: drySoilAndHeat,
+            study: {
+              title: "Pšenice Rebel v Praze-Ruzyni",
+              summary: "V roce 2018 sklidili vědci z parcel, kam po odkvětu nedopadl déšť, 4,12 tuny zrna na hektar. Na kontrolních parcelách stejné odrůdy byl výnos 7,03 tuny a se závlahou 8,19 tuny na hektar.",
+              sources: [{ id: "DOI_10_3390_agronomy12122941", label: "Výnosy a teplota porostu jednotlivých variant" }],
+            },
           },
         ],
       },
