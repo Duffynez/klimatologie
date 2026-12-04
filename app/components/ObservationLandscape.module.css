@@ -12,22 +12,6 @@
   color: var(--text);
 }
 
-@media (prefers-color-scheme: dark) {
-  .landscape {
-    color-scheme: dark;
-    --surface: #172829;
-    --text: #f3f0de;
-    --secondary: #bed0cc;
-    --link: #a1d3c4;
-    --rule: #466060;
-    --menu: #203637;
-    --selected: #a2d6c4;
-    --on-selected: #143734;
-    --source-science: #9ed5db;
-    --source-organization: #b7c8ec;
-  }
-}
-
 .inner { padding-block: 0 clamp(28px, 4cqi, 50px); }
 .landscape :is(h1, h2, h3, figure, p) { margin: 0; }
 .landscape :is(h1, h2, h3) { color: var(--text); letter-spacing: -.035em; }
