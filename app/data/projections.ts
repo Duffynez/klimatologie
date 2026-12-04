@@ -135,6 +135,10 @@ export const projections: Projection[] = [
     observation: { href: "/pozorovani/srazky-a-privalove-srazky/#pozorovani", label: "Jak se měnily naměřené úhrny srážek" },
     mechanism: { href: "/mechanismy/termodynamika-a-dynamika-srazek/#oblasti-a-obdobi", label: "Co rozhoduje o ročním množství srážek v dané oblasti" },
     source: { id: "DOI_10_5285_1b91153925dd474387bb696d59adbd15", label: "Světové mapy změn ročních srážek (IPCC, obr. SPM.5c)" },
+    furtherSources: [
+      { id: "DOI_10_5194_esd_12_253_2021", label: "Změny srážek v modelech CMIP6 podle scénářů (Tebaldi a kol. 2021)" },
+      { id: "DOI_10_1029_2019EF001461", label: "Projekce srážek, vlhkosti půdy a odtoku (Cook a kol. 2020)" },
+    ],
   },
   {
     slug: "nejdestivejsi-den",
@@ -194,11 +198,12 @@ export const projections: Projection[] = [
     title: "Jak se může změnit El Niño a proudění nad rovníkovým Pacifikem?",
     category: "Proudění vzduchu a bouře",
     summary: "Jak oteplování ovlivňuje pasáty, které ženou povrchovou vodu Pacifiku na západ, a s nimi výkyvy El Niño a La Niña.",
-    description: "Pasáty ženou teplou povrchovou vodu od Jižní Ameriky na západ. Při El Niño tyto větry na čas slábnou. Většina modelů očekává, že při dalším oteplování pasáty zeslábnou i v dlouhodobém průměru. Na tomto proudění závisí také to, jak se budou střídat výkyvy El Niño a La Niña.",
+    description: "Pasáty ženou teplou povrchovou vodu od Jižní Ameriky na západ. Při El Niño tyto větry na čas slábnou. Většina modelů očekává, že při dalším oteplování pasáty zeslábnou i v dlouhodobém průměru. Na tomto proudění závisí také to, jak se budou střídat výkyvy El Niño a La Niña. Měření z let 1979–2020 se přitom od modelových výpočtů pro stejné období liší víc, než lze vysvětlit náhodným kolísáním.",
     observation: { href: "/pozorovani/tepelny-obsah-oceanu/#enso-pacifik", label: "Co naměřily bóje v Pacifiku" },
     mechanism: { href: "/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/#spolecne-vysvetleni", label: "Jak se nad Pacifikem ovlivňují vítr a oceán" },
     source: { id: "DOI_10_1017_9781009157896_010", label: "Projekce tropického proudění (IPCC, s. 1069)" },
     furtherSources: [
+      { id: "DOI_10_1029_2022GL100011", label: "Kde se modely rozcházejí s měřením nad Pacifikem (Wills a kol. 2022)" },
       { id: "DOI_10_1017_9781009157896_006", label: "Projekce El Niño a La Niña (IPCC, kapitola 4)" },
     ],
   },
@@ -289,6 +294,9 @@ export const projections: Projection[] = [
     observation: { href: "/pozorovani/tepelny-obsah-oceanu/#soucet-tepla", label: "Jak se z teplotních měření počítá obsah tepla oceánu" },
     mechanism: { href: "/mechanismy/energeticka-bilance-zeme/#nerovnovaha-a-teplota", label: "Proč se většina přibývající energie ukládá v oceánu" },
     source: { id: "DOI_10_1017_9781009157896_011", label: "Projekce ohřevu oceánu (IPCC, kapitola 9)" },
+    furtherSources: [
+      { id: "DOI_10_5194_bg_17_3439_2020", label: "Oteplení oceánu u hladiny a v hloubce v modelech CMIP6 (Kwiatkowski a kol. 2020)" },
+    ],
   },
   {
     slug: "atlanticka-cirkulace",
@@ -310,10 +318,13 @@ export const projections: Projection[] = [
     title: "Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?",
     category: "Oceán a hladina moře",
     summary: "Vývoj kyselosti vody u hladiny světového oceánu do konce století při rostoucích a klesajících emisích.",
-    description: "Čím nižší pH, tím je voda kyselejší. Projekce počítají, jak daleko od dnešní hodnoty by se průměrné pH u hladiny dostalo do konce století, kdyby emise dál rostly nebo naopak rychle klesaly.",
+    description: "Čím nižší pH, tím je voda kyselejší. Projekce počítají, jak daleko od dnešní hodnoty by se průměrné pH u hladiny dostalo do konce století, kdyby emise dál rostly nebo naopak rychle klesaly. Ve srovnání modelů CMIP6 kleslo průměrné pH u hladiny do konce století oproti letům 1870–1899 o 0,16 při nízkých emisích a o 0,44 při velmi vysokých.",
     observation: { href: "/pozorovani/acidifikace-oceanu/#globalni-povrch", label: "Dosavadní vývoj pH u hladiny oceánu" },
     mechanism: { href: "/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie/#mechanismus", label: "Proč pohlcený CO₂ mění pH vody" },
     source: { id: "DOI_10_5285_98af2184e13e4b91893ab72f301790db", label: "Křivky pH pro pět scénářů" },
+    furtherSources: [
+      { id: "DOI_10_5194_bg_17_3439_2020", label: "Pokles pH v modelech CMIP6 pro čtyři scénáře (Kwiatkowski a kol. 2020)" },
+    ],
   },
   {
     slug: "podil-co2-v-atmosfere",
@@ -325,6 +336,9 @@ export const projections: Projection[] = [
     observation: { href: "/pozorovani/atmosfericka-koncentrace-co2/#pozorovani", label: "Naměřená koncentrace CO₂ ve vzduchu" },
     mechanism: { href: "/mechanismy/puvod-rustu-atmosferickeho-co2/#mechanismus", label: "Jak uhlík z emisí přechází mezi ovzduším, souší a oceánem" },
     source: { id: "DOI_10_5285_b1ad4c02319b438884a72fea34cb5a18", label: "Bilance uhlíku pro pět scénářů" },
+    furtherSources: [
+      { id: "DOI_10_5194_bg_17_4173_2020", label: "Jak souš a oceán pohlcují uhlík v modelech CMIP6 (Arora a kol. 2020)" },
+    ],
   },
   {
     slug: "zbyvajici-uhlikovy-rozpocet",
