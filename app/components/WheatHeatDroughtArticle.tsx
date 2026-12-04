@@ -1,6 +1,21 @@
 import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 
+const czechWinterWheat = [
+  ["2012", "746 002", "3 234 859", "4,34"],
+  ["2013", "788 422", "4 530 773", "5,75"],
+  ["2014", "790 690", "5 222 695", "6,61"],
+  ["2015", "778 200", "5 054 568", "6,50"],
+  ["2016", "809 111", "5 315 630", "6,57"],
+  ["2017", "785 499", "4 529 524", "5,77"],
+  ["2018", "773 678", "4 227 344", "5,46"],
+  ["2019", "814 517", "4 716 450", "5,79"],
+  ["2020", "774 638", "4 799 253", "6,20"],
+  ["2021", "709 537", "4 589 859", "6,47"],
+  ["2022", "801 578", "4 938 549", "6,16"],
+  ["2023", "778 972", "5 106 909", "6,56"],
+];
+
 export function WheatHeatDroughtArticle() {
   return (
     <article className="article-layout">
@@ -9,12 +24,42 @@ export function WheatHeatDroughtArticle() {
           <summary>Obsah článku</summary>
           <nav aria-label="Části článku">
             <ul>
-              <li><a href="#ruzyne">Pokus v Praze-Ruzyni</a></li>
-              <li><a href="#teplota-porostu">Teplota porostu</a></li>
-              <li><a href="#ceska-sklizen">Česká sklizeň v roce 2018</a></li>
+              <li>
+                <a href="#ruzyne">Pokus v Praze-Ruzyni</a>
+                <ul>
+                  <li><a href="#teplota-porostu">Teplota porostu</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#ceska-sklizen">Česká sklizeň</a>
+                <ul>
+                  <li><a href="#rok-2018">Rok 2018</a></li>
+                  <li><a href="#sklizne-2012-2023">Sklizně 2012 až 2023</a></li>
+                  <li><a href="#sucho-od-roku-1961">Sucho a výnosy od roku 1961</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#evropa">Evropské sklizně</a>
+                <ul>
+                  <li><a href="#evropa-2018">Rok 2018</a></li>
+                  <li><a href="#sucha-a-vedra-1964-2015">Sucha a vedra 1964 až 2015</a></li>
+                </ul>
+              </li>
               <li><a href="#kveteni-a-rust-zrna">Horko při kvetení a při růstu zrna</a></li>
-              <li><a href="#souhrn-pokusu">Souhrn pokusů s horkem a suchem</a></li>
-              <li><a href="#vliv-oteplovani">Vliv oteplování v severním Kazachstánu</a></li>
+              <li>
+                <a href="#souhrn-pokusu">Souhrn pokusů s horkem a suchem</a>
+                <ul>
+                  <li><a href="#stupen-otepleni">Výnos na stupeň oteplení</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#vliv-oteplovani">Vliv oteplování</a>
+                <ul>
+                  <li><a href="#evropske-vynosy">Evropské výnosy 1989 až 2009</a></li>
+                  <li><a href="#kazachstan">Severní Kazachstán</a></li>
+                </ul>
+              </li>
+              <li><a href="#vyhled">Výhled pro Evropu</a></li>
               <li><a href="#shrnuti">Shrnutí</a></li>
             </ul>
           </nav>
@@ -74,7 +119,7 @@ export function WheatHeatDroughtArticle() {
           <SourceLink id="DOI_10_3390_agronomy12122941">(tabulka 3 a oddíl 3.2)</SourceLink>
         </p>
 
-        <h2 id="teplota-porostu">Teplota porostu</h2>
+        <h3 id="teplota-porostu">Teplota porostu</h3>
         <p>
           Poslední sloupec tabulky ukazuje, že voda rozhodovala také o teplotě samotných rostlin.
           Vědci mířili termokamerou na porost z výšky asi půl metru. Měřili mezi dvanáctou
@@ -103,7 +148,15 @@ export function WheatHeatDroughtArticle() {
           <SourceLink id="DOI_10_3390_agronomy12122941">(průměrné teploty a korelace s výnosem, oddíl 3.3)</SourceLink>
         </p>
 
-        <h2 id="ceska-sklizen">Česká sklizeň v roce 2018</h2>
+        <h2 id="ceska-sklizen">Česká sklizeň</h2>
+        <p>
+          Pokus na jednom poli ukazuje, co nedostatek vody udělá se sousedními parcelami.
+          Kolik zrna se sklidilo v celé zemi, zjišťuje statistika. V této části postupujeme
+          od roku ruzyňského pokusu k dvanácti po sobě jdoucím sklizním a potom k rozboru
+          českých výnosů od roku 1961.
+        </p>
+
+        <h3 id="rok-2018">Rok 2018</h3>
         <p>
           Český statistický úřad zveřejňuje konečné údaje o sklizni za celou zemi i podle krajů.
           V roce 2018 se ozimá pšenice sklízela z 773 678 hektarů a sklidilo se 4 227 344 tun zrna. Podíl obou čísel
@@ -120,6 +173,109 @@ export function WheatHeatDroughtArticle() {
           na tuto otázku neodpoví.{" "}
           <SourceLink id="DATA_CSU_Sklizen_2018">(celostátní výnos)</SourceLink>{" "}
           <SourceLink id="DOI_10_3390_agronomy12122941">(stanoviště a půda pokusu, oddíl 2.1)</SourceLink>
+        </p>
+
+        <h3 id="sklizne-2012-2023">Sklizně 2012 až 2023</h3>
+        <p>
+          Zda byl rok 2018 výjimečný, ukáže srovnání s okolními lety. Český statistický
+          úřad zveřejňuje sklizňovou plochu, sklizeň a výnos ozimé pšenice za každý rok
+          ve stejném členění.{" "}
+          <SourceLink id="DATA_CSU_Sklizen_2023">(ČSÚ, tabulka 1, řádek Pšenice setá ozimá)</SourceLink>
+        </p>
+        <figure className="method-data-output method-data-output--compact">
+          <div className="method-data-output__table-wrap">
+            <table aria-describedby="sklizne-podklady">
+              <caption>Ozimá pšenice v Česku v letech 2012 až 2023</caption>
+              <thead>
+                <tr><th scope="col">Rok</th><th scope="col">Plocha (ha)</th><th scope="col">Sklizeň (t)</th><th scope="col">Výnos (t/ha)</th></tr>
+              </thead>
+              <tbody>
+                {czechWinterWheat.map(([year, area, harvest, yieldTons]) => (
+                  <tr key={year}><th scope="row">{year}</th><td>{area}</td><td>{harvest}</td><td>{yieldTons}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <figcaption id="sklizne-podklady">
+            Výnos je podíl sklizně a plochy. Pro rok 2018 vychází 4 227 344 děleno 773 678,
+            tedy 5,46 tuny na hektar. Průměr dvanácti výnosů v tabulce je 6,02 tuny.{" "}
+            <SourceLink id="DATA_CSU_Sklizen_2023">(původní tabulka ČSÚ)</SourceLink>
+          </figcaption>
+        </figure>
+        <p>
+          Výnos 5,46 tuny z roku 2018 je druhý nejnižší v tabulce. Pod průměrem dvanácti
+          let leží o 0,56 tuny, přibližně o 9 %. Níž skončil jen rok 2012 se 4,34 tuny.
+          Nejvyšší výnos, 6,61 tuny, přinesl rok 2014. Mezi nejhorším a nejlepším rokem
+          je tedy rozdíl přes dvě tuny na hektar. Tabulka sama příčiny neuvádí. Zachycuje
+          výsledek počasí, odrůd, hnojení i škůdců dohromady.{" "}
+          <SourceLink id="DATA_CSU_Sklizen_2023">(sloupec hektarových výnosů)</SourceLink>
+        </p>
+        <p>
+          Na stejné tabulce je vidět rozdíl mezi výnosem a sklizní. V roce 2021 oseli
+          zemědělci ozimou pšenicí nejmenší plochu, 709 537 hektarů. Výnos 6,47 tuny patřil
+          k nejvyšším, a přesto se sklidilo 4,59 milionu tun, méně než v roce 2019 s výnosem
+          5,79 tuny. Kdo sleduje jen celkovou sklizeň, připsal by tento pokles počasí
+          neprávem.{" "}
+          <SourceLink id="DATA_CSU_Sklizen_2023">(řádky 2019 a 2021)</SourceLink>
+        </p>
+
+        <h3 id="sucho-od-roku-1961">Sucho a výnosy od roku 1961</h3>
+        <p>
+          Delší období prozkoumala Vera Potopová s kolegy.
+          Výnosy hlavních plodin z let 1961 až 2006, které po krajích eviduje Český statistický
+          úřad, porovnali s ukazateli sucha z 56 meteorologických stanic. Výnosy dlouhodobě
+          rostly. Autoři proto od každého ročního výnosu odečetli dlouhodobý
+          trend a sledovali jen odchylku od něj. Za projev sucha považovali roky, kdy
+          odchylka klesla pod stanovenou mez.{" "}
+          <SourceLink id="DOI_10_1007_s00704_009_0148_3">(Potopová a kol. 2010, data a metody)</SourceLink>
+        </p>
+        <p>
+          Ozimá pšenice podle této práce potřebuje nejvíc vláhy od konce dubna do poloviny
+          června. Sucho v květnu a červnu se na jejích výnosech projevilo zřetelně. Sucho
+          v roce 2007 se s citlivou fází plodin minulo a výnosy výrazně nesnížilo. O ztrátě tak rozhoduje i u celostátní
+          sklizně načasování, stejně jako v pokusech s jednotlivými rostlinami, které popisujeme
+          níže.{" "}
+          <SourceLink id="DOI_10_1007_s00704_009_0148_3">(citlivá období plodin a roky sucha)</SourceLink>
+        </p>
+
+        <h2 id="evropa">Evropské sklizně</h2>
+        <h3 id="evropa-2018">Rok 2018</h3>
+        <p>
+          Sucho a horko roku 2018 zasáhly velkou část Evropy. Damien Beillouin s kolegy
+          shromáždil výnosy devíti plodin z 1 435 okresů a krajů v 17 evropských zemích,
+          celkem přes 82 000 ročních údajů. Každý výnos porovnal s dlouhodobým trendem
+          v téže oblasti. Za mimořádně nízký považoval výnos, který patří mezi desetinu
+          nejhorších odchylek od trendu v dané oblasti.{" "}
+          <SourceLink id="DOI_10_1098_rstb_2019_0510">(Beillouin a kol. 2020, data a metody)</SourceLink>
+        </p>
+        <p>
+          V severní a východní Evropě spadlo v roce 2018 do této nejhorší desetiny téměř
+          40 % ploch ozimé pšenice a ječmene. Autoři to řadí k největším souběžným neúrodám
+          posledních desetiletí. V jižní Evropě naopak po deštivém jaru přes čtvrtinu ploch
+          pšenice, tritikale, ovsa nebo žita dosáhlo výnosů z nejlepší desetiny. Celková
+          evropská produkce obilovin proto klesla jen o 8 % proti průměru předchozích pěti
+          let. Ztráty na severu a východě autoři spojují se souběhem suchého a teplého
+          jara a suchého horkého léta.{" "}
+          <SourceLink id="DOI_10_1098_rstb_2019_0510">(výsledky pro rok 2018 a vliv počasí)</SourceLink>
+        </p>
+
+        <h3 id="sucha-a-vedra-1964-2015">Sucha a vedra 1964 až 2015</h3>
+        <p>
+          Teresa Brásová s kolegy spojila roční statistiky sklizně 28 zemí Evropské unie
+          od Organizace OSN pro výživu a zemědělství s mezinárodní databází katastrof.
+          Pro každé sucho a každou vlnu veder z let 1964 až 2015 srovnala výnos v roce
+          události s výnosy v okolních letech v téže zemi. Výnos obilovin byl v roce se suchem
+          v průměru o 9 % nižší a v roce s vlnou veder o 7,3 % nižší. U pšenice vyšel
+          při suchu a vedru dohromady výnos nižší o 9,6 % a produkce o 11,3 %.{" "}
+          <SourceLink id="DOI_10_1088_1748_9326_abf004">(Brásová a kol. 2021, výsledky pro obiloviny a pšenici)</SourceLink>
+        </p>
+        <p>
+          Ztráty se v čase zvětšovaly. V letech 1964 až 1990 klesla produkce obilovin
+          v roce se suchem nebo vedrem v průměru o 3,6 %, v letech 1991 až 2015 o 9,8 %.
+          Povodně se na výnosech obilovin průkazně neprojevily. Studie pracuje s ročními
+          součty za celé státy. Sucho, které zasáhlo jen část země, se v nich rozředí
+          a seznam událostí závisí na tom, co bylo do databáze katastrof nahlášeno.{" "}
+          <SourceLink id="DOI_10_1088_1748_9326_abf004">(vývoj ztrát a omezení dat)</SourceLink>
         </p>
 
         <h2 id="kveteni-a-rust-zrna">Horko při kvetení a při růstu zrna</h2>
@@ -179,10 +335,56 @@ export function WheatHeatDroughtArticle() {
           <SourceLink id="DOI_10_1016_j_agrformet_2026_111189">(vztah mezi součtem a společnou ztrátou)</SourceLink>
         </p>
 
-        <h2 id="vliv-oteplovani">Vliv oteplování v severním Kazachstánu</h2>
+        <h3 id="stupen-otepleni">Výnos na stupeň oteplení</h3>
         <p>
-          Pokusy ukazují, co horko a sucho s pšenicí udělají. Kolik zrna chybí kvůli oteplování
-          způsobenému člověkem, je jiná otázka. Paula Romanovská s kolegy na ni odpovídala pro tři
+          Jiný souhrn se ptal, jak se světový výnos změní s každým stupněm globálního
+          oteplení. Chuang Zhao s 28 spoluautory porovnal čtyři nezávislé postupy:
+          modely plodin počítané pro celou zeměkouli, modely pro jednotlivá místa,
+          statistické vztahy mezi výnosy a teplotou a polní pokusy s ohříváním porostu.
+          Pro pšenici se odhady pohybovaly od 4,1 do 7,8 % ztráty na jeden stupeň. Společný
+          průměr činí 6,0 % s nejistotou 2,9 procentního bodu. Pro Francii vyšlo stejných
+          6,0 %.{" "}
+          <SourceLink id="DOI_10_1073_pnas_1701762114">(Zhao a kol. 2017, obr. 2 a výsledky pro pšenici)</SourceLink>
+        </p>
+        <p>
+          Tyto odhady platí pro samotnou teplotu. Nepočítají s tím, že vyšší koncentrace
+          oxidu uhličitého podporuje růst rostlin, ani s novými odrůdami a posunem setí.
+          Shoda čtyř různých postupů je důvodem věřit směru a přibližné velikosti účinku.
+          Skutečný vývoj výnosů určí také to, co odhady záměrně vynechávají.{" "}
+          <SourceLink id="DOI_10_1073_pnas_1701762114">(předpoklady odhadu)</SourceLink>
+        </p>
+
+        <h2 id="vliv-oteplovani">Vliv oteplování</h2>
+        <p>
+          Pokusy ukazují, co horko a sucho s pšenicí udělají. Kolik zrna chybí kvůli oteplování,
+          je jiná otázka. Odpověď vyžaduje spojit výnosy s tím, jak se počasí v dané oblasti
+          dlouhodobě změnilo.
+        </p>
+
+        <h3 id="evropske-vynosy">Evropské výnosy 1989 až 2009</h3>
+        <p>
+          Růst výnosů pšenice a ječmene se v Evropě v posledních desetiletích zpomalil.
+          Frances Mooreová a David Lobell zkoumali, jakou roli v tom hrálo klima.
+          Z výnosů evropských regionů za roky 1989 až 2009 odvodili, jak výnos reaguje
+          na teplotu a srážky během růstu. Potom spočítali, jak se v každém regionu
+          teplota a srážky za tu dobu posunuly. Trendy klimatu podle jejich výpočtu snížily
+          celoevropský výnos pšenice o 2,5 % a ječmene o 3,8 %. Kukuřici a cukrové řepě
+          mírně pomohly.{" "}
+          <SourceLink id="DOI_10_1073_pnas_1409606112">(Mooreová a Lobell 2015, výsledky pro čtyři plodiny)</SourceLink>
+        </p>
+        <p>
+          Klima podle autorů vysvětluje přibližně desetinu zpomalení růstu výnosů pšenice
+          a ječmene. Zbytek připisují hlavně změnám zemědělské politiky a tomu, že se výnosy
+          blíží hranici možností. Mezi regiony jsou velké rozdíly. V Itálii se oteplení
+          spojilo s úbytkem srážek a ztráta dosáhla 10 % i více. Ve Spojeném království
+          a Irsku byl vliv malý. Studie popisuje vliv pozorovaných trendů teploty a srážek.
+          Jakou jejich část způsobil člověk, sama neurčuje.{" "}
+          <SourceLink id="DOI_10_1073_pnas_1409606112">(podíl klimatu a regionální rozdíly)</SourceLink>
+        </p>
+
+        <h3 id="kazachstan">Severní Kazachstán</h3>
+        <p>
+          Podíl oteplování způsobeného člověkem vyčíslila Paula Romanovská s kolegy pro tři
           oblasti severního Kazachstánu, kde se pěstuje jarní pšenice. Z úředních
           statistik výnosů za roky 1993 až 2019 odvodili, jak výnos v jednotlivých letech souvisel
           se šesti ukazateli počasí, většinou z období od května do září. Patřily k nim nejvyšší denní teploty, noční
@@ -208,9 +410,32 @@ export function WheatHeatDroughtArticle() {
           a počasím.{" "}
           <SourceLink id="DOI_10_1088_2752_5295_ad53f7">(ověření modelu a omezení studie)</SourceLink>
         </p>
+
+        <h2 id="vyhled">Výhled pro Evropu</h2>
+        <p>
+          Co čeká evropskou pšenici kolem poloviny století, počítal tým Heidi Webberové
+          osmi různými modely růstu pšenice. Modely pokryly zemědělskou půdu 27 zemí
+          Evropské unie v síti po 25 kilometrech. Autoři srovnali období 2040 až 2069
+          s lety 1981 až 2010 při třech scénářích emisí a dnešních odrůdách. Výnos
+          ozimé pšenice vyšel v průměru o 4 % vyšší, pokud modely započítaly příznivý
+          účinek oxidu uhličitého na růst, a o 9 % nižší bez něj. Kukuřici vyšel pokles
+          asi o 20 % v obou případech.{" "}
+          <SourceLink id="DOI_10_1038_s41467_018_06525_2">(Webberová a kol. 2018, hlavní výsledky)</SourceLink>
+        </p>
+        <p>
+          Hlavním klimatickým omezením výnosu zůstává v těchto výpočtech sucho. V nejhorších
+          letech zvyšuje ztrátu u pšenice asi o pět procentních bodů a vyšší koncentrace
+          oxidu uhličitého ji nevyrovná. Modely nepočítají s chorobami ani s poléháním
+          porostu a předpokládají, že zavlažovaná pole mají vody vždy dost.
+          Výsledek je projekce pro průměr Evropské unie. O tom, jak dopadne pšenice
+          v Česku nebo v konkrétním suchém roce, vypovídá jen omezeně.{" "}
+          <SourceLink id="DOI_10_1038_s41467_018_06525_2">(sucho, horko a omezení modelů)</SourceLink>
+        </p>
+
         <p>
           Hlavní nejistoty se u jednotlivých kroků liší. V Ruzyni stojí výsledek na malém počtu
-          parcel v jednom roce a na jednom poli. Souhrn pokusů spojuje velmi rozdílné podmínky.
+          parcel v jednom roce a na jednom poli. Statistiky sklizně zachycují výsledek
+          všech vlivů dohromady. Souhrn pokusů spojuje velmi rozdílné podmínky.
           Kazašský odhad závisí na dvou klimatických modelech a na statistickém vztahu, který část
           kolísání výnosu nevysvětluje. Závěr o tom, že nedostatek vody po odkvětu výnos snižuje,
           se o všechny tři opírá společně. Velikost ztráty platí vždy jen pro dané podmínky.{" "}
@@ -285,13 +510,30 @@ export function WheatHeatDroughtArticle() {
           </p>
           <p>
             V Česku se v roce 2018 sklidilo 4,23 milionu tun ozimé pšenice při průměrném výnosu
-            5,46 tuny na hektar. Jakou část tohoto výsledku ovlivnilo horko a sucho a jakou oteplování
-            způsobené člověkem, zatím doložit neumíme. Pro severní Kazachstán vyšla produkce pšenice
-            za roky 2000 až 2019 vlivem oteplování nižší o 6 až 8 %. Podobný odhad pro Česko
-            by vyžadoval spojit české výnosy s počasím v době kvetení a růstu zrna a porovnat
-            skutečné klima s klimatem bez lidského vlivu.{" "}
-            <SourceLink id="DATA_CSU_Sklizen_2018">(česká sklizeň 2018)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1088_2752_5295_ad53f7">(odhad pro severní Kazachstán)</SourceLink>
+            5,46 tuny na hektar. Byl to druhý nejnižší výnos z let 2012 až 2023 a ležel asi
+            9 % pod jejich průměrem. V severní a východní Evropě patřila téhož roku téměř
+            na 40 % ploch ozimé pšenice a ječmene sklizeň k nejhorší desetině. V zemích
+            Evropské unie byl v letech se suchem výnos obilovin v průměru o 9 % nižší
+            a ztráty se od šedesátých let zvětšily.{" "}
+            <SourceLink id="DATA_CSU_Sklizen_2023">(české sklizně 2012 až 2023)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1098_rstb_2019_0510">(Evropa v roce 2018)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1088_1748_9326_abf004">(sucha a vedra v Evropské unii)</SourceLink>
+          </p>
+          <p>
+            Jakou část českého výsledku způsobilo oteplování, zatím doložit neumíme. Trendy
+            klimatu snížily evropský výnos pšenice za roky 1989 až 2009 podle jednoho odhadu
+            o 2,5 %. Pro severní Kazachstán vyšla produkce pšenice za roky 2000 až 2019 vlivem
+            oteplování způsobeného člověkem nižší o 6 až 8 %. Na každý stupeň globálního
+            oteplení připadá podle čtyř nezávislých postupů ztráta kolem 6 % světového výnosu,
+            pokud se nezapočítá účinek oxidu uhličitého a přizpůsobení pěstitelů. Projekce
+            pro Evropskou unii k polovině století vycházejí od zisku 4 % po ztrátu 9 %
+            právě podle toho, zda tento účinek zahrnou. Odhad pro Česko by vyžadoval spojit
+            české výnosy s počasím v době kvetení a růstu zrna a porovnat skutečné klima
+            s klimatem bez lidského vlivu.{" "}
+            <SourceLink id="DOI_10_1073_pnas_1409606112">(evropské výnosy)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1088_2752_5295_ad53f7">(severní Kazachstán)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1073_pnas_1701762114">(ztráta na stupeň oteplení)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1038_s41467_018_06525_2">(projekce)</SourceLink>
           </p>
         </div>
       </div>

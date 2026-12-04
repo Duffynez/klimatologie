@@ -6,7 +6,7 @@ import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 
 export const metadata: Metadata = {
   title: "Horko, sucho a výnos pšenice",
-  description: "Polní pokus v Praze-Ruzyni, kde pšenice bez deště po odkvětu dala o 41 % méně zrna, pokusy s horkem při kvetení a růstu zrna a odhad vlivu oteplování na sklizeň.",
+  description: "České sklizně pšenice v suchém roce 2018 a v letech 2012 až 2023, polní pokus v Praze-Ruzyni, evropské ztráty při suchu a vedru, pokusy s horkem při kvetení a růstu zrna, vliv oteplování a výhled.",
 };
 
 export default function WheatHeatDroughtPage() {
@@ -19,11 +19,13 @@ export default function WheatHeatDroughtPage() {
         meta={<time dateTime="2026-12-04">4. prosince 2026</time>}
       >
         <p>
-          V roce 2018 pěstovali vědci v Praze-Ruzyni ozimou pšenici Rebel na sousedních parcelách
-          s různým množstvím vody. Parcely odkázané na déšť daly 7,03 tuny zrna z hektaru. Tam,
-          kde po odkvětu déšť zachytil přístřešek, sklidili 4,12 tuny, a se závlahou 8,19 tuny.
-          Suchý porost byl v poledne o devět stupňů teplejší než zavlažovaný. Jiné pokusy ukazují,
-          že o ztrátě rozhoduje také to, zda horko přijde při kvetení, nebo až při růstu zrna.{" "}
+          V suchém a horkém roce 2018 sklidili čeští zemědělci 5,46 tuny ozimé pšenice
+          z hektaru, druhý nejnižší výnos z let 2012 až 2023. Co s výnosem dělá samotný
+          nedostatek vody, změřili téhož roku vědci v Praze-Ruzyni. Parcely odkázané na déšť
+          daly 7,03 tuny zrna z hektaru. Tam, kde po odkvětu déšť zachytil přístřešek,
+          sklidili 4,12 tuny. Článek dál sleduje evropské sklizně při suchu a vedru,
+          pokusy s horkem v různých fázích růstu zrna, vliv oteplování a výhled.{" "}
+          <SourceLink id="DATA_CSU_Sklizen_2023">(české sklizně)</SourceLink>{" "}
           <SourceLink id="DOI_10_3390_agronomy12122941">(polní pokus v Ruzyni)</SourceLink>
         </p>
       </PageLead>
