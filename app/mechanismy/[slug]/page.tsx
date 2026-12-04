@@ -59,9 +59,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
   if (slug === combinedCryosphereSlug) {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Mechanismy / Kryosféra" title="Sníh a mořský led" meta="31. října 2026">
-          <p>Mořskému ledu a sněhu na souši se věnují dvě samostatná témata.</p>
-        </PageLead>
+        <PageLead eyebrow="Mechanismy / Kryosféra" title="Sníh a mořský led" meta="31. října 2026" />
         <section className="mechanism-catalog__group" aria-labelledby="successor-topics">
           <div className="mechanism-catalog__heading"><h2 id="successor-topics">Samostatná témata</h2></div>
           <div className="mechanism-catalog__grid">
@@ -91,7 +89,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "vnitrni-promenlivost-atmosfery-a-oceanu") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026" />
       <InternalVariabilityArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -99,7 +97,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "termodynamika-a-dynamika-srazek") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="3. prosince 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="3. prosince 2026" />
       <PrecipitationMechanismsArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -107,7 +105,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "oblaka-a-jejich-klimaticke-zpetne-vazby") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026" />
       <CloudFeedbackArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -115,7 +113,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "vodni-para-jako-zpetna-vazba") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026" />
       <WaterVapourFeedbackArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -123,7 +121,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "odrazivost-snehu-a-ledu-jako-zpetna-vazba") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026" />
       <AlbedoFeedbackArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -131,7 +129,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "pohlcovani-co2-oceanem-a-uhlicitanova-chemie") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026" />
       <OceanAcidificationMechanismArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -139,7 +137,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "bilance-globalni-hladiny-more") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026" />
       <SeaLevelBudgetArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -147,7 +145,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "tepelna-roztaznost-morske-vody") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026" />
       <ThermalExpansionArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -155,7 +153,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "vznik-tani-a-pohyb-morskeho-ledu") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="20. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="20. listopadu 2026" />
       <SeaIceMechanismsArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -163,7 +161,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "vznik-a-zanik-snehove-pokryvky-na-sousi") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026" />
       <SnowCoverMechanismsArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -171,7 +169,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "hmotnostni-bilance-horskych-ledovcu") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="20. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="20. listopadu 2026" />
       <GlacierMechanismsArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -179,7 +177,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "pohlcovani-a-presun-tepla-oceanem") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="20. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="20. listopadu 2026" />
       <OceanHeatTransportArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -187,7 +185,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "zmeny-ozonu-ve-stratosfere") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="3. prosince 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="3. prosince 2026" />
       <OzoneStratosphereArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -195,7 +193,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "prumyslove-aerosoly-a-oblaka") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="3. prosince 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="3. prosince 2026" />
       <AnthropogenicAerosolsArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -203,7 +201,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "sopecne-aerosoly") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026" />
       <VolcanicAerosolsArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -211,7 +209,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "hmotnostni-bilance-a-dynamika-ledovych-prikrovu") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="20. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="20. listopadu 2026" />
       <IceSheetMechanismsArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -219,7 +217,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "prenos-tepla-do-pudy-a-tani-permafrostu") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026" />
       <PermafrostMechanismsArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -227,7 +225,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "biologicke-mechanismy-fenologickych-zmen") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026" />
       <PhenologyMechanismsArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -235,7 +233,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "mechanismy-vln-veder") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="2. prosince 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="2. prosince 2026" />
       <HeatWaveMechanismsArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -243,7 +241,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "slunecni-promenlivost") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026"><p>{mechanism.summary}</p></PageLead>
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="21. listopadu 2026" />
       <SolarVariabilityArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -252,9 +250,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
   if (slug === "energeticka-bilance-zeme") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow={`Mechanismy / ${mechanism.category}`} title={mechanism.title} meta="3. prosince 2026">
-          <p>Země může získávat více energie i při slabším slunečním příkonu. Rozhoduje také, kolik světla odrazí a kolik energie vyzáří do vesmíru.</p>
-        </PageLead>
+        <PageLead eyebrow={`Mechanismy / ${mechanism.category}`} title={mechanism.title} meta="3. prosince 2026" />
         <EarthEnergyBalanceArticle />
         <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
       </div>
@@ -264,9 +260,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
   if (slug === "puvod-rustu-atmosferickeho-co2") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="3. prosince 2026">
-          <p>{mechanism.summary}</p>
-        </PageLead>
+        <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="3. prosince 2026" />
         <CarbonDioxideOriginArticle />
         <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
       </div>
@@ -276,9 +270,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
   if (slug === "radiacni-pusobeni-sklenikovych-plynu") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow={`Mechanismy / ${mechanism.category}`} title={mechanism.title} meta="21. listopadu 2026">
-          <p>{mechanism.summary}</p>
-        </PageLead>
+        <PageLead eyebrow={`Mechanismy / ${mechanism.category}`} title={mechanism.title} meta="21. listopadu 2026" />
         <GreenhouseRadiationArticle />
         <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
       </div>
@@ -287,9 +279,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   return (
     <div className="page-shell">
-      <PageLead eyebrow={`Mechanismy / ${mechanism.category}`} title={mechanism.title} meta="2. listopadu 2026">
-        <p>{mechanism.summary}</p>
-      </PageLead>
+      <PageLead eyebrow={`Mechanismy / ${mechanism.category}`} title={mechanism.title} meta="2. listopadu 2026" />
 
       <section className="mechanism-detail-evidence" aria-labelledby="distinguishing-evidence">
         <p className="eyebrow">Rozlišující důkazy</p>

@@ -9,6 +9,14 @@ import { SoilMoistureDroughtProjectionArticle } from "../../components/SoilMoist
 import { SourceLink } from "../../components/SourceLink";
 import { projectionBySlug, projections } from "../../data/projections";
 
+// Projekce s vlastním článkem. Ostatní zatím zobrazují jen stručný popis pod hlavičkou.
+const articleSlugs = new Set([
+  "globalni-otepleni",
+  "cetnost-mimoradne-horkych-dnu",
+  "sucho-a-pudni-vlhkost",
+  "atlanticka-cirkulace",
+]);
+
 type ProjectionPageProps = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
@@ -39,10 +47,14 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
               day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
             })}
           </time>
-        )}
-      >
-        <p>{topic.description}{topic.source.citation && <> <SourceLink id={topic.source.id}>{topic.source.citation}</SourceLink></>}</p>
-      </PageLead>
+        )} />
+      {!articleSlugs.has(slug) && (
+        <div className="article-layout">
+          <div className="article-prose">
+            <p>{topic.description}{topic.source.citation && <> <SourceLink id={topic.source.id}>{topic.source.citation}</SourceLink></>}</p>
+          </div>
+        </div>
+      )}
       {slug === "globalni-otepleni" && <GlobalWarmingProjectionArticle />}
       {slug === "cetnost-mimoradne-horkych-dnu" && <HotDayFrequencyProjectionArticle />}
       {slug === "sucho-a-pudni-vlhkost" && <SoilMoistureDroughtProjectionArticle />}

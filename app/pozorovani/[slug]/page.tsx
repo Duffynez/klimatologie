@@ -34,7 +34,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
 
   if (slug === "oblaka-a-radiacni-bilance") {
     return <div className="page-shell">
-      <PageLead eyebrow="Pozorování / Atmosféra" title={topic.title} meta="13. listopadu 2026"><p>Družicové měření odrazu slunečního světla a úniku tepelného záření. Globální součet, změny v čase a vlastnosti oblaků.</p></PageLead>
+      <PageLead eyebrow="Pozorování / Atmosféra" title={topic.title} meta="13. listopadu 2026" />
       <CloudRadiationArticle />
       <Link className="text-link catalog-back-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
     </div>;
@@ -42,7 +42,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
 
   if (slug === "stopy-v-oblacich") {
     return <div className="page-shell">
-      <PageLead eyebrow="Pozorování / Atmosféra" title="Stopy lodí a průmyslu v oblacích" meta="6. listopadu 2026"><p>Jak družicové snímky a letecké průlety zachycují změny kapek, odrazivosti a kapalné vody a co ukazují zveřejněná data z lodního koridoru v Atlantiku.</p></PageLead>
+      <PageLead eyebrow="Pozorování / Atmosféra" title="Stopy lodí a průmyslu v oblacích" meta="6. listopadu 2026" />
       <CloudTracksArticle />
       <Link className="text-link catalog-back-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
     </div>;
@@ -50,7 +50,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
 
   if (slug === "slunecni-zareni") {
     return <div className="page-shell">
-      <PageLead eyebrow="Pozorování / Atmosféra" title="Proměny slunečního záření" meta="6. listopadu 2026"><p>Jak družice měří sluneční příkon nad atmosférou, jak se porovnávají přístroje a co ukazuje graf z veřejných dat SORCE TIM.</p></PageLead>
+      <PageLead eyebrow="Pozorování / Atmosféra" title="Proměny slunečního záření" meta="6. listopadu 2026" />
       <SolarIrradianceArticle />
       <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
     </div>;
@@ -62,13 +62,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Atmosféra"
           title="Globální teplota u povrchu"
-          meta="13. listopadu 2026"
-        >
-          <p>
-            Jak se z měření meteorologických stanic, lodí a bójí počítá globální změna teploty, jak se měření
-            vyvíjela a co ukazují zveřejněná data.
-          </p>
-        </PageLead>
+          meta="13. listopadu 2026" />
         <GmstArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -81,13 +75,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Atmosféra"
           title="Teplota stratosféry"
-          meta="6. listopadu 2026"
-        >
-          <p>
-            Jak se teplota stratosféry měří balóny, družicemi a rádiovými zákryty, jak se měření vyvíjela a co
-            ukazují zveřejněná data.
-          </p>
-        </PageLead>
+          meta="6. listopadu 2026" />
         <StratosphericCoolingArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -100,13 +88,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Atmosféra"
           title="Oxid uhličitý v atmosféře"
-          meta="6. listopadu 2026"
-        >
-          <p>
-            Co přesně znamená údaj v ppm, jak se CO₂ měří na stanicích, v odebraném vzduchu, v ledu a z družic a
-            co ukazují zveřejněná data.
-          </p>
-        </PageLead>
+          meta="6. listopadu 2026" />
         <AtmosphericCo2Article />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -119,13 +101,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Atmosféra"
           title="Vlhkost atmosféry"
-          meta="6. listopadu 2026"
-        >
-          <p>
-            Co přesně vyjadřuje měrná a relativní vlhkost, jak se vodní pára měří u povrchu, ve výšce a v celém
-            sloupci atmosféry a co ukazují zveřejněná data.
-          </p>
-        </PageLead>
+          meta="6. listopadu 2026" />
         <AtmosphericHumidityArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -138,13 +114,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Atmosféra"
           title="Srážky a přívalové srážky"
-          meta="3. prosince 2026"
-        >
-          <p>
-            Jak se měří celkové úhrny, nejvyšší denní a hodinové srážky, jak se z bodových měření vytvářejí mapy a co
-            ukazují zveřejněná data.
-          </p>
-        </PageLead>
+          meta="3. prosince 2026" />
         <PrecipitationArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -157,13 +127,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Oceány"
           title="Obsah tepla v oceánu"
-          meta="13. listopadu 2026"
-        >
-          <p>
-            Jak se z teplot naměřených v různých hloubkách počítá změna obsahu tepla, jak se měření vyvíjela a co
-            ukazují zveřejněná data.
-          </p>
-        </PageLead>
+          meta="13. listopadu 2026" />
         <OceanHeatArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -176,13 +140,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Oceány"
           title="Globální střední hladina moře"
-          meta="13. listopadu 2026"
-        >
-          <p>
-            Jak se výška moře měří na pobřeží a z družic, jak z jednotlivých měření vzniká globální průměr a co ukazují
-            zveřejněná data.
-          </p>
-        </PageLead>
+          meta="13. listopadu 2026" />
         <GlobalMeanSeaLevelArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -195,13 +153,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Oceány"
           title="Acidifikace oceánu"
-          meta="13. listopadu 2026"
-        >
-          <p>
-            Co přesně znamená změna pH mořské vody, jak se měří celý uhličitanový systém, jak vznikají globální
-            rekonstrukce a co ukazují zveřejněná data.
-          </p>
-        </PageLead>
+          meta="13. listopadu 2026" />
         <OceanAcidificationArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -214,13 +166,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Kryosféra"
           title="Arktický mořský led"
-          meta="13. listopadu 2026"
-        >
-          <p>
-            Co přesně znamenají rozsah, plocha, stáří, tloušťka a objem mořského ledu, jak vznikají družicová data a
-            co ukazují zveřejněná měření.
-          </p>
-        </PageLead>
+          meta="13. listopadu 2026" />
         <ArcticSeaIceArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -233,13 +179,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Kryosféra"
           title="Horské ledovce"
-          meta="6. listopadu 2026"
-        >
-          <p>
-            Jak se měří poloha čela, plocha, výška povrchu a změna hmotnosti ledovců, jak se spojují terénní a
-            družicová pozorování a co ukazují zveřejněná data.
-          </p>
-        </PageLead>
+          meta="6. listopadu 2026" />
         <MountainGlaciersArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -252,13 +192,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Kryosféra"
           title="Změna hmotnosti ledových příkrovů"
-          meta="6. listopadu 2026"
-        >
-          <p>
-            Jak se změna hmotnosti Grónska a Antarktidy odvozuje z výšky povrchu, gravitačního pole a toku ledu, jak
-            se tyto postupy porovnávají a co ukazují zveřejněná data.
-          </p>
-        </PageLead>
+          meta="6. listopadu 2026" />
         <IceSheetsArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -271,13 +205,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Kryosféra"
           title="Sněhová pokrývka a permafrost"
-          meta="13. listopadu 2026"
-        >
-          <p>
-            Jak se měří plocha, trvání a vodní hodnota sněhu, jak se ve vrtech sleduje teplota permafrostu a hloubka
-            sezónního rozmrzání a co ukazují zveřejněná data.
-          </p>
-        </PageLead>
+          meta="13. listopadu 2026" />
         <SnowPermafrostArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -290,13 +218,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Živá příroda"
           title="Sezónní jevy v živé přírodě"
-          meta="6. listopadu 2026"
-        >
-          <p>
-            Jak se sleduje rašení, kvetení, tah ptáků a sezóna vegetace v terénu, kamerami a z družic, jak se odlišují
-            jejich výsledky a co ukazují zveřejněná data.
-          </p>
-        </PageLead>
+          meta="6. listopadu 2026" />
         <PhenologyArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -309,13 +231,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Extrémy"
           title="Vlny veder"
-          meta="2. prosince 2026"
-        >
-          <p>
-            Jak se z denních maxim a minim určují vlny veder, proč různé definice dávají různá čísla a co ukazují
-            globální, evropská a česká pozorování.
-          </p>
-        </PageLead>
+          meta="2. prosince 2026" />
         <HeatWavesArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>

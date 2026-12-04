@@ -2135,8 +2135,7 @@ test("publishes the heat and emergency visits article with checkable daily data 
   assert.ok(legacyDetail?.includes('href="' + path + '"'));
   assert.ok(legacyDetail.includes('href="/zdroje#WEB_MZCR_Vedra_Urgentni_Prijmy_2026"'));
   assert.ok(legacyDetail.includes('href="/zdroje#DATA_UZIS_Urgentni_Prijmy_2025"'));
-  const lead = html.match(/<div class="page-lead__copy"><p>([\s\S]*?)<\/p>/)?.[1];
-  assert.ok(lead?.includes("Fakultní nemocnice Ostrava") && lead.includes("Fakultní nemocnice Brno"));
+  assert.ok(html.includes("Fakultní nemocnice Ostrava") && html.includes("Fakultní nemocnice Brno"));
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
 
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
@@ -3585,7 +3584,7 @@ test("gives every heat-wave source public access and preserves corrected measure
   assert.equal((articleHtml.match(/class="article-figure__scroll"/g) ?? []).length, 2);
 });
 
-test("keeps catalogue headers compact and gives history a dated introduction", async () => {
+test("keeps catalogue headers compact and gives history a dated header without a lead", async () => {
   const [evidenceIndex, evidenceFallback, history, sources] = await Promise.all([
     readFile(new URL("app/pozorovani/page.tsx", root), "utf8"),
     readFile(new URL("app/pozorovani/[slug]/page.tsx", root), "utf8"),
@@ -3597,8 +3596,7 @@ test("keeps catalogue headers compact and gives history a dated introduction", a
   assert.doesNotMatch(evidenceFallback, /topic\.status|<PageLead[^>]*>[\s\S]*topic\.summary/);
   assert.doesNotMatch(history, /Tato osa začíná knihovnou/);
   assert.match(history, /meta="[1-9]\d?\. [^"]+ 20\d{2}"/);
-  assert.match(history, /<\/PageLead>/);
-  for (const page of [evidenceIndex, evidenceFallback, sources]) {
+  for (const page of [evidenceIndex, evidenceFallback, history, sources]) {
     assert.match(page, /<PageLead[^>]*\/>/);
   }
   // Rozcestníky mají v hlavičce jen štítek a nadpis, bez odstavce a kotvových odkazů.
@@ -6693,4 +6691,16 @@ test("ENSO connects six causal tests, open sources, observed data and reciprocal
   const details = body.match(/<details class="method-details">([\s\S]*?)<\/details>/)?.[1];
   assert.ok(details && details.replace(/<[^>]+>/g, " ").split(/\s+/).length <= 600);
   assert.doesNotMatch(body.replace(/<[^>]+>/g, " ").replace(/&[^;]+;/g, " "), /;/);
+});
+
+test("hlavička žádné stránky nemá úvodní shrnutí vedle nadpisu", async () => {
+  const dist = new URL("dist/client/", root);
+  const pages = (await readdir(dist, { recursive: true })).filter(file => file.endsWith("index.html"));
+  assert.ok(pages.length > 100);
+  for (const page of pages) {
+    const html = await readFile(new URL(page, dist), "utf8");
+    assert.doesNotMatch(html, /class="page-lead__copy"/, page);
+    const lead = html.match(/<section class="page-lead">([\s\S]*?)<\/section>/)?.[1];
+    if (lead) assert.doesNotMatch(lead.replace(/<p class="(?:eyebrow|page-lead__meta)">[\s\S]*?<\/p>/g, ""), /<p\b/, page);
+  }
 });

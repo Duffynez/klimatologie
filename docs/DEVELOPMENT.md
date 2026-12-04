@@ -96,7 +96,7 @@ Každou uživatelsky viditelnou změnu zkontrolujte v prohlížeči.
 ### Počítač
 
 - hlavička a navigace se vejdou nebo se chovají podle existujícího návrhu;
-- nadpis, perex a první obsah mají správnou hierarchii;
+- nadpis, datum a první obsah mají správnou hierarchii;
 - text a obrázky se nepřekrývají;
 - obrázky mají nenulové přirozené rozměry a nejsou rozbité;
 - odkazy na zdroje vedou na správné karty;
@@ -106,7 +106,7 @@ Každou uživatelsky viditelnou změnu zkontrolujte v prohlížeči.
 
 - nejdelší nadpis se vejde do šířky;
 - navigace zůstává ovladatelná;
-- nadpis, perex a začátek výkladu mají přiměřené rozestupy;
+- nadpis, datum a začátek výkladu mají přiměřené rozestupy;
 - obrázky, popisky, zdrojové karty a tlačítka se vejdou;
 - nevzniká vodorovný posun celé stránky.
 

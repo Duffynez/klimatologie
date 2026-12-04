@@ -11,7 +11,7 @@ Tento dokument popisuje, které soubory je potřeba změnit při přidání nebo
 
 ## 2. Úprava existujícího článku
 
-U pozorování najděte článek v `app/components/*Article.tsx` podle mapování v `app/pozorovani/[slug]/page.tsx`. Hlavička článku, datum a perex jsou v route, nikoliv uvnitř článkové komponenty. Obsah a stavbu pozorovacího článku stanovuje [OBSERVATIONS.md](../OBSERVATIONS.md).
+U pozorování najděte článek v `app/components/*Article.tsx` podle mapování v `app/pozorovani/[slug]/page.tsx`. Hlavička článku a datum jsou v route, nikoliv uvnitř článkové komponenty. Obsah a stavbu pozorovacího článku stanovuje [OBSERVATIONS.md](../OBSERVATIONS.md).
 
 Při změně:
 
@@ -57,7 +57,7 @@ V `app/pozorovani/[slug]/page.tsx`:
 
 1. importujte komponentu.
 2. přidejte větev pro nový slug.
-3. nastavte kategorii, nadpis, datum podle STYLE.md a perex v `PageLead`.
+3. nastavte kategorii, nadpis, datum podle STYLE.md v `PageLead`. Perex vedle nadpisu nepřidávejte, viz [STYLE.md, oddíl 7](../STYLE.md#7-členění-příklady-obrazy-a-podrobnosti).
 4. vložte článkovou komponentu.
 5. zachovejte návratový odkaz na katalog.
 
@@ -74,7 +74,7 @@ V `app/pozorovani/[slug]/page.tsx`:
 2. Připravte zdroje podle `METHODS.md` a `docs/SOURCES-AND-ARCHIVE.md`.
 3. Vytvořte komponentu `app/components/<Nazev>Article.tsx`.
 4. Importujte ji v `app/metody/[slug]/page.tsx` a přidejte větev pro slug.
-5. Doplňte `PageLead` s datem podle STYLE.md a přesným perexem.
+5. Doplňte `PageLead` s datem podle STYLE.md, bez perexu.
 6. Přidejte adresu do sitemap XML.
 7. Přidejte test, který rozlišuje plný článek od obecné katalogové stránky.
 
@@ -120,13 +120,13 @@ Autor, název a rok vydání publikace zůstávají pouze v katalogu zdrojů. Da
 
 Téma projekce přidejte do `app/data/projections.ts`. Kategorie, název otázky a krátký popis se zobrazí ve stejné dlaždici jako u metod. Na stránce tématu se zobrazí delší popis a odkazy na pozorování, mechanismus a zdroj projekce. Adresu `/projekce/[slug]/` doplňte do `public/sitemap.xml`. Slug již publikovaného tématu zachovejte také kvůli odkazům na kotvu dlaždice.
 
-Text článku připojte na stávající stránce podle slugu. V katalogu upravte perex v poli `description` a datum poslední úpravy v poli `updated`. Vlastní podklady ke grafu ukládejte do `public/media/projekce/<slug>/`.
+Text článku připojte na stávající stránce podle slugu. V katalogu upravte popis v poli `description` (u projekce bez článku se zobrazuje pod hlavičkou) a datum poslední úpravy v poli `updated`. Vlastní podklady ke grafu ukládejte do `public/media/projekce/<slug>/`.
 
 Do pole `area` uveďte území, pro které platí výsledek. Celosvětové součty, průměry a mapy patří pod „Celý svět“. U regionální studie uveďte konkrétní oblast a při prvním použití ji přiřaďte v `scopeByArea` k výběru „Regiony světa“. Pro výsledek z českého území zvolte „Česko“. Dlaždice pak automaticky dostane také malý obrys českých hranic. Podkladem obrysu je [mapa státních hranic Natural Earth v měřítku 1 : 50 milionům](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/).
 
 Téma důsledků zařaďte do příslušné oblasti a skupiny v `app/data/consequences.ts`. Krátký název z pole `title` se zobrazí na dlaždici i v nadpisu podrobností. Do pole `description` patří vysvětlení. Dlaždice je stejná jako u mechanismů. Název skupiny tvoří její štítek a pod názvem tématu se zobrazí volitelná otázka z pole `question`, jinak text z pole `description`. Připojte odkazy na konkrétní pozorování a mechanismus, u doloženého příkladu také výsledek a zdroje z katalogu. Zveřejněná ID témat a skupin zachovejte kvůli přímým odkazům.
 
-Plný článek zpracujte podle [standardu pro důsledky](../CONSEQUENCES.md). Text uložte do článkové komponenty a připojte ji na stránce `app/dusledky/<id>/page.tsx` s titulkem, datem a perexem. Adresu `/dusledky/<id>/` zapište do pole `articleHref` u tématu a do `public/sitemap.xml`. Dlaždice pak otevře přímo článek. Z původního krátkého vysvětlení na `/dusledky/#<id>` lze přejít na stejný článek. Odkaz zpět z článku vede na dlaždici `/dusledky/#tema-<id>`.
+Plný článek zpracujte podle [standardu pro důsledky](../CONSEQUENCES.md). Text uložte do článkové komponenty a připojte ji na stránce `app/dusledky/<id>/page.tsx` s titulkem a datem. Adresu `/dusledky/<id>/` zapište do pole `articleHref` u tématu a do `public/sitemap.xml`. Dlaždice pak otevře přímo článek. Z původního krátkého vysvětlení na `/dusledky/#<id>` lze přejít na stejný článek. Odkaz zpět z článku vede na dlaždici `/dusledky/#tema-<id>`.
 
 Název a adresa článku pojmenují důsledek, nikoli jednu místní událost. Pravidlo stanovuje [CONSEQUENCES.md, oddíl 1](../CONSEQUENCES.md#1-téma-a-pořadí-výkladu). Když se dříve zveřejněný článek stane podčástí širšího článku, původní adresa zůstane ve statickém exportu jako stránka, která přesměruje na nový článek a zachová kotvu. Vzorem je `app/dusledky/povoden-v-krnove/page.tsx`. Kotvy převzatých oddílů v novém článku zachovejte. Původní ID tématu zapište do `legacyTopicIds` v `app/data/consequences.ts`, aby dál fungovaly odkazy `/dusledky/#id` a `/dusledky/#tema-id`. Přesměrovací adresu do sitemapy nezapisujte.
 

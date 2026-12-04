@@ -1,8 +1,6 @@
 .page { padding-top: 32px; }
-.page :global(.page-lead) { gap: 32px; padding-bottom: 24px; }
+.page :global(.page-lead) { padding-bottom: 24px; }
 .page :global(.page-lead h1) { font-size: clamp(2rem, 3.2vw, 3rem); line-height: 1.15; }
-.page :global(.page-lead__copy) { font-size: 1rem; }
-.page :global(.page-lead__copy p:last-child) { margin-bottom: 0; }
 
 .timeline {
   --history-accent: var(--sea);
@@ -249,7 +247,7 @@
 
 @media (max-width: 700px) {
   .page { padding-top: 24px; }
-  .page :global(.page-lead) { gap: 18px; padding-bottom: 20px; }
+  .page :global(.page-lead) { padding-bottom: 20px; }
   .page :global(.page-lead h1) { font-size: 2rem; }
   .timeline { margin-top: 20px; }
   .filters { padding: 14px; }

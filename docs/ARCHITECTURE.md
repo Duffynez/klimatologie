@@ -70,7 +70,7 @@ To je nejdůležitější vlastnost současné architektury.
 
 ### Hlavička rozcestníků
 
-Rozcestníky Pozorování, Metody, Mechanismy, Projekce, Důsledky a Zdroje mají v hlavičce `PageLead` jen štítek sekce a nadpis. Vysvětlující odstavec ani kotvové odkazy na skupiny vedle nadpisu neuvádíme. `PageLead` bez potomků použije jednosloupcové rozložení `page-lead--single`. Výběr projekcí podle území je samostatný řádek pod hlavičkou. Perex vedle nadpisu patří článkům a datovanému úvodu historické osy.
+Hlavička `PageLead` na všech stránkách, tedy na rozcestnících, v článcích i na historické ose, obsahuje jen štítek sekce, nadpis a případně datum. Komponenta nepřijímá potomky, takže vysvětlující odstavec ani kotvové odkazy vedle nadpisu nelze přidat. Redakční pravidlo stanovuje [STYLE.md, oddíl 7](../STYLE.md#7-členění-příklady-obrazy-a-podrobnosti). Projekce bez vlastního článku zobrazují katalogový popis `description` jako běžný odstavec pod hlavičkou. Výběr projekcí podle území je samostatný řádek pod hlavičkou.
 
 ### Pozorování
 
@@ -132,7 +132,6 @@ Plné odborné články jsou komponenty `app/components/*Article.tsx`. Route jim
 - nadřazenou kategorii;
 - nadpis stránky;
 - datum poslední úpravy ve formátu podle [STYLE.md](../STYLE.md);
-- úvodní perex;
 - odkaz zpět do katalogu.
 
 Samotná článková komponenta obvykle obsahuje:

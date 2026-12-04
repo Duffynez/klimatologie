@@ -13,7 +13,7 @@ Každý článek má krátký úvod založený na pozorování, příčinný vý
 - **Při porovnání konkurujících vysvětlení** po úvodu zařadíme diagram a příběhy hypotéz. Na jejich výsledky naváže výklad toho, jak podle současných důkazů pozorovaný děj vzniká.
 - **Při výkladu jednoho mechanismu nebo spolupůsobících procesů** spojíme příčinný výklad a jeho ověření do jednoho sledu. Oddíly řadíme podle toho, jak na sebe děje navazují nebo jak se účinek přenáší do jiného měřítka. Přehled zařadíme, pokud usnadní orientaci v jednotlivých krocích nebo zkouškách.
 
-Název článku tvoří konkrétní otázka zakončená otazníkem. Ptá se po příčině pozorované změny nebo po fungování procesu, který ji může vysvětlit. Formulace ponechá příčinu otevřenou do vyhodnocení důkazů. Při změně zaměření sladíme název, perex, katalogový popis a pojmenování navazujících odkazů.
+Název článku tvoří konkrétní otázka zakončená otazníkem. Ptá se po příčině pozorované změny nebo po fungování procesu, který ji může vysvětlit. Formulace ponechá příčinu otevřenou do vyhodnocení důkazů. Při změně zaměření sladíme název, úvod článku, katalogový popis a pojmenování navazujících odkazů.
 
 ### 1. Jak si nyní vysvětlujeme toto pozorování
 
