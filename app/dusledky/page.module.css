@@ -2,152 +2,9 @@
   scroll-behavior: auto;
 }
 
-.page {
-  padding-block: clamp(28px, 4vw, 52px) clamp(44px, 6vw, 76px);
-}
-
-.page :global(.page-lead) {
-  padding-bottom: clamp(24px, 3vw, 38px);
-  border: 0;
-}
-
-.page :global(.page-lead h1) {
-  font-size: clamp(2rem, 3.8vw, 3.15rem);
-  text-wrap: balance;
-}
-
 .directory,
-.page :is(h2, h3, a, article)[id] {
+.page :is(h2, p, article)[id] {
   scroll-margin-top: 106px;
-}
-
-.directory {
-  display: grid;
-  gap: clamp(36px, 5vw, 64px);
-}
-
-.shortcuts {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.directory [data-area] {
-  --accent: var(--sea);
-}
-
-.directory [data-area="zdravi-a-sidla"] { --accent: var(--coral); }
-.directory [data-area="voda-a-zemedelstvi"] { --accent: var(--source-science); }
-
-.shortcuts a {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-content: start;
-  gap: 4px 12px;
-  padding: 18px 20px;
-  border: 1px solid var(--line);
-  border-top: 3px solid var(--accent);
-  border-radius: 7px;
-  background: var(--white);
-  color: var(--ink);
-  text-decoration: none;
-}
-
-.areaTitle {
-  font: 700 clamp(1.15rem, 2vw, 1.4rem)/1.25 Georgia, "Times New Roman", serif;
-}
-
-.areaGroups {
-  grid-column: 1;
-  color: var(--muted);
-  font-size: 0.85rem;
-  line-height: 1.45;
-}
-
-.jumpArrow {
-  grid-area: 1 / 2;
-  color: var(--accent);
-  font-size: 1.2rem;
-  line-height: 1.25;
-}
-
-.shortcuts a:is(:hover, :focus-visible) {
-  border-color: var(--accent);
-}
-
-.shortcuts a:is(:hover, :focus-visible) .areaTitle,
-.tile:is(:hover, :focus-visible) .action {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
-
-.area :global(.method-catalog__heading) {
-  border-color: var(--accent);
-}
-
-.group {
-  display: grid;
-  grid-template-columns: minmax(130px, 0.52fr) minmax(0, 3fr);
-  align-items: start;
-  gap: 22px;
-  margin-top: 20px;
-}
-
-.group + .group {
-  padding-top: 20px;
-  border-top: 1px solid var(--line);
-}
-
-.group h3 {
-  margin: 0;
-  padding-top: 5px;
-  color: var(--ink);
-  font: 700 1rem/1.4 Arial, Helvetica, sans-serif;
-}
-
-.tiles {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
-  gap: 16px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.tiles li {
-  display: grid;
-}
-
-.tiles .tile {
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto 1fr auto;
-  gap: 8px;
-  min-height: 0;
-  padding: clamp(16px, 2vw, 22px);
-}
-
-.tile h4 {
-  margin: 0;
-  font: 700 1.25rem/1.25 Georgia, "Times New Roman", serif;
-  overflow-wrap: anywhere;
-}
-
-.tile p {
-  line-height: 1.5;
-}
-
-.tile .action {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 7px;
-  margin-top: 4px;
-  color: var(--sea);
-  font-size: 0.82rem;
-  font-weight: 700;
-}
-
-.tiles .tile:is(:hover, :focus-visible) {
-  border-color: var(--accent);
 }
 
 .page a:focus-visible {
@@ -165,10 +22,13 @@
   display: block;
 }
 
+.detail:focus {
+  outline: none;
+}
+
 .detail {
   max-width: 720px;
-  padding-top: 16px;
-  border-top: 2px solid var(--sea);
+  padding-top: clamp(24px, 3vw, 38px);
 }
 
 .back {
@@ -235,38 +95,9 @@
   font: 700 0.88rem/1.35 Arial, Helvetica, sans-serif;
 }
 
-@media (max-width: 900px) {
-  .group {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
-}
-
-@media (max-width: 620px) {
-  .shortcuts,
-  .tiles {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
-
-  .shortcuts a {
-    padding: 12px 16px;
-    border-top-width: 1px;
-    border-top-color: var(--line);
-    border-left: 3px solid var(--accent);
-  }
-}
-
 @media (max-width: 480px) {
   .related div {
     grid-template-columns: 1fr;
     gap: 3px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .tiles .tile:is(:hover, :focus-visible) {
-    transition: none;
-    transform: none;
   }
 }

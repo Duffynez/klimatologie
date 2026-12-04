@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageLead } from "../components/PageLead";
+import { QuestionTile } from "../components/QuestionTile";
 import { SourceLink } from "../components/SourceLink";
 import { consequenceAreas, type ConsequenceTopic } from "../data/consequences";
 import { LocalFragmentNavigation } from "./LocalFragmentNavigation";
@@ -54,48 +55,36 @@ export default function ConsequencesPage() {
   return (
     <div className={`page-shell ${styles.page}`}>
       <LocalFragmentNavigation markerId="tematicke-okruhy" />
-      <PageLead eyebrow="Lidé a příroda" title="Důsledky změny klimatu" />
+      <PageLead eyebrow="Lidé a příroda" title="Důsledky změny klimatu">
+        <nav className="mechanism-catalog__nav" aria-label="Oblasti důsledků">
+          {consequenceAreas.map(({ id, title }) => (
+            <a className="text-link" href={`#${id}`} key={id}>{title}</a>
+          ))}
+        </nav>
+      </PageLead>
 
       {topics.map((topic) => <TopicDetail key={topic.id} topic={topic} />)}
 
-      <div id="tematicke-okruhy" className={styles.directory}>
-        <nav className={styles.shortcuts} aria-label="Oblasti důsledků">
-          {consequenceAreas.map((area) => (
-            <a key={area.id} href={`#${area.id}`} data-area={area.id} aria-labelledby={`vyber-${area.id}`}>
-              <span className={styles.areaTitle} id={`vyber-${area.id}`}>{area.title}</span>
-              <span className={styles.areaGroups}>{area.groups.map((group) => group.title).join(" · ")}</span>
-              <span className={styles.jumpArrow} aria-hidden="true">↓</span>
-            </a>
-          ))}
-        </nav>
+      <div id="tematicke-okruhy" className={`mechanism-catalog ${styles.directory}`}>
         {consequenceAreas.map((area) => (
-          <section className={styles.area} aria-labelledby={area.id} data-area={area.id} key={area.id}>
-            <div className="method-catalog__heading">
+          <section className="mechanism-catalog__group" aria-labelledby={area.id} key={area.id}>
+            <div className="mechanism-catalog__heading">
               <h2 id={area.id} tabIndex={-1}>{area.title}</h2>
+              <span>{area.groups.reduce((count, group) => count + group.topics.length, 0)}</span>
             </div>
-            {area.groups.map((group) => (
-              <div className={styles.group} key={group.id}>
-                <h3 id={group.id} tabIndex={-1}>{group.title}</h3>
-                <ul className={styles.tiles} role="list">
-                  {group.topics.map((topic) => (
-                    <li key={topic.id}>
-                      <a
-                        className={`method-tile ${styles.tile}`}
-                        id={`tema-${topic.id}`}
-                        href={topic.articleHref ?? `#${topic.id}`}
-                        aria-labelledby={`karta-${topic.id} akce-${topic.id}`}
-                      >
-                        <h4 id={`karta-${topic.id}`}>{topic.title}</h4>
-                        <p>{topic.question ?? topic.description}</p>
-                        <span className={styles.action} id={`akce-${topic.id}`}>
-                          {topic.articleHref ? "Přečíst článek" : "Otevřít téma"} <span aria-hidden="true">→</span>
-                        </span>
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+            <div className="mechanism-catalog__grid">
+              {area.groups.flatMap((group) => group.topics.map((topic, index) => (
+                <QuestionTile
+                  key={topic.id}
+                  id={`tema-${topic.id}`}
+                  title={topic.title}
+                  summary={topic.question ?? topic.description}
+                  category={group.title}
+                  categoryId={index === 0 ? group.id : undefined}
+                  href={topic.articleHref ?? `#${topic.id}`}
+                />
+              )))}
+            </div>
           </section>
         ))}
       </div>

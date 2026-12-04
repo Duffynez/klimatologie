@@ -1980,33 +1980,37 @@ test("links each projection topic and consequence to observations, a mechanism a
   }
   const tileTargets = [];
   for (const [, areaId, area] of consequenceSections) {
-    assert.ok(consequences.includes(`href="#${areaId}"`), areaId);
-    assert.ok(consequences.includes(`id="vyber-${areaId}"`), areaId);
+    assert.ok(consequences.includes(`<a class="text-link" href="#${areaId}"`), areaId);
     assert.ok(area.includes(`<h2 id="${areaId}"`), areaId);
-    const groups = [...area.matchAll(/<h3 id="([^"]+)"[^>]*>[^<]+<\/h3><ul\b[^>]*>([\s\S]*?)<\/ul>/g)];
-    assert.deepEqual(groups.map(([, id]) => id), Object.keys(areasWithTopics[areaId]));
-    for (const [, groupId, list] of groups) {
-      const tiles = [...list.matchAll(/<li><a\b([^>]*)>([\s\S]*?)<\/a><\/li>/g)];
-      assert.equal(tiles.length, (list.match(/<li>/g) ?? []).length, "The whole tile must be one link");
-      const ids = tiles.map(([, attrs, body]) => {
-        const id = attrs.match(/id="tema-([^"]+)"/)?.[1];
-        const topic = topicsById.get(id);
-        assert.ok(topic, groupId);
-        const href = topic.articleHref ?? `#${id}`;
-        assert.ok(attrs.includes(`href="${href}"`), href);
-        assert.ok(attrs.includes(`aria-labelledby="karta-${id} akce-${id}"`), id);
-        assert.ok(body.includes(`<h4 id="karta-${id}">${topic.title}</h4>`), id);
-        assert.ok(body.includes(`<p>${topic.question ?? topic.description}</p>`), id);
-        assert.ok(body.includes(`id="akce-${id}">${topic.articleHref ? "Přečíst článek" : "Otevřít téma"}`), id);
-        assert.doesNotMatch(body, /<a\b/);
-        return id;
-      });
-      assert.deepEqual(ids, areasWithTopics[areaId][groupId]);
-      tileTargets.push(...ids);
-    }
+    // Stejná dlaždice jako na rozcestníku mechanismů. Kotvu skupiny nese štítek její první dlaždice.
+    const tiles = [...area.matchAll(/<article class="mechanism-tile" id="tema-([^"]+)"><a (?:class="mechanism-tile__content" href="([^"]+)"|href="([^"]+)" class="mechanism-tile__content")>([\s\S]*?)<\/a><\/article>/g)];
+    assert.equal(tiles.length, (area.match(/<article\b/g) ?? []).length, "The whole tile must be one link");
+    assert.ok(area.includes(`<span>${tiles.length}</span>`), areaId);
+    const expected = Object.entries(areasWithTopics[areaId]);
+    const groupIds = [...area.matchAll(/<p class="mechanism-tile__category" id="([^"]+)">/g)].map(([, id]) => id);
+    assert.deepEqual(groupIds, expected.map(([groupId]) => groupId));
+    const ids = tiles.map(([, id, fragmentHref, articleHref, body]) => {
+      const href = fragmentHref ?? articleHref;
+      const topic = topicsById.get(id);
+      assert.ok(topic, id);
+      assert.equal(href, topic.articleHref ?? `#${id}`);
+      const [groupId] = expected.find(([, topicIds]) => topicIds.includes(id)) ?? [];
+      const group = consequenceAreas.flatMap(area => area.groups).find(group => group.id === groupId);
+      assert.ok(group, id);
+      const anchor = group.topics[0].id === id ? ` id="${groupId}"` : "";
+      assert.equal(
+        body,
+        `<p class="mechanism-tile__category"${anchor}>${group.title}</p><h3>${topic.title}</h3><p>${topic.question ?? topic.description}</p>`,
+        id,
+      );
+      return id;
+    });
+    assert.deepEqual(ids, expected.flatMap(([, topicIds]) => topicIds));
+    tileTargets.push(...ids);
   }
 
-  const details = [...consequences.matchAll(/<article\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)];
+  const details = [...consequences.matchAll(/<article\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)]
+    .filter(([, id]) => !id.startsWith("tema-"));
   assert.equal(new Set(tileTargets).size, tileTargets.length);
   assert.deepEqual(details.map(([, id]) => id), tileTargets);
   const studyIds = [...fullArticles, "permafrost-a-stavby", "snih-a-letni-prutoky", "hnizdeni-a-potrava", "ledni-medvedi-na-sousi"];
