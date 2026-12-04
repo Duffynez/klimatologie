@@ -427,6 +427,17 @@ const rawArticleSources: Source[] = [
     topics: ["důsledky", "úroda", "pšenice", "Česko", "veřejná data"],
   },
   {
+    id: "DOI_10_1007_s00704_023_04671_2",
+    title: "Past and present risk of spring frosts for fruit trees in the Czech Republic",
+    author: "Pavel Zahradníček, Rudolf Brázdil, Jan Řehoř, Miroslav Trnka, Lenka Bartošová a kolektiv", year: 2024,
+    publication: "Theoretical and Applied Climatology 155(2), s. 965–984. Denní teploty ze 155 českých stanic za roky 1961–2021, záznamy o kvetení z jižní Moravy a výnosy ovoce.",
+    type: "Původní studie rizika jarních mrazů", category: "science",
+    externalUrl: "https://doi.org/10.1007/s00704-023-04671-2",
+    openAccessUrl: "https://link.springer.com/article/10.1007/s00704-023-04671-2",
+    availability: "open-access", citationLabel: "Zahradníček a kol. 2024",
+    topics: ["důsledky", "mráz", "úroda", "ovocné stromy", "fenologie", "Česko"],
+  },
+  {
     id: "DOI_10_1371_journal_pone_0200201",
     title: "Spring frost risk for regional apple production under a warmer climate",
     author: "Christian Unterberger, Lukas Brunner, Stefan Nabernegg, Karl W. Steininger, Andrea K. Steiner, Edith Stabentheiner, Stephan Monschein a Heimo Truhetz", year: 2018,

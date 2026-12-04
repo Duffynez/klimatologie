@@ -2218,7 +2218,8 @@ test("publishes the harvest article from the existing frost tile with reproducib
   const sourceIds = new Set([...html.matchAll(/href="\/zdroje#([^"]+)"/g)].map(match => match[1]));
   for (const id of ["DATA_UKZUZ_Sklizen_Ovoce_2024", "WEB_MZE_Reva_Vinna_2025", "DOI_10_1111_jac_12319",
     "DOI_10_3390_genes13040578", "DATA_Agreste_Cukrovka_2021", "DATA_Drepper_2022_Vynosy", "DOI_10_5194_nhess_23_1045_2023",
-    "DOI_10_1371_journal_pone_0200201", "DOI_10_1007_s10584_019_02570_y", "DOI_10_1073_pnas_1920816117"]) {
+    "DOI_10_1371_journal_pone_0200201", "DOI_10_1007_s10584_019_02570_y", "DOI_10_1073_pnas_1920816117",
+    "DOI_10_1007_s00704_023_04671_2"]) {
     assert.ok(sourceIds.has(id), id);
   }
   for (const id of sourceIds) assert.ok(catalogue.includes('id="' + id + '"'), id);

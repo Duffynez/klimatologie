@@ -41,7 +41,13 @@ export function SpringFrostHarvestArticle() {
               </li>
               <li><a href="#psenice">Mráz při kvetení pšenice</a></li>
               <li><a href="#ochrana">Výnos chráněných sadů a vinic</a></li>
-              <li><a href="#vyvoj">Pozdní mrazy v letech 1959 až 2017</a></li>
+              <li>
+                <a href="#vyvoj">Vývoj rizika pozdních mrazů</a>
+                <ul>
+                  <li><a href="#ceske-stanice">České stanice 1961 až 2021</a></li>
+                  <li><a href="#severni-polokoule">Severní polokoule 1959 až 2017</a></li>
+                </ul>
+              </li>
               <li>
                 <a href="#vliv-oteplovani">Vliv oteplování a výhled</a>
                 <ul>
@@ -241,10 +247,40 @@ export function SpringFrostHarvestArticle() {
           <SourceLink id="DATA_Drepper_2022_Vynosy">(údaje z jednotlivých pokusů)</SourceLink>
         </p>
 
-        <h2 id="vyvoj">Pozdní mrazy v letech 1959 až 2017</h2>
+        <h2 id="vyvoj">Vývoj rizika pozdních mrazů</h2>
+        <h3 id="ceske-stanice">České stanice 1961 až 2021</h3>
         <p>
-          Přibývá mrazů, které zastihnou rostliny po vyrašení? Constantin Zohner s kolegy
-          to zkoumal pro dřeviny celé severní polokoule. V denních teplotách z let 1959
+          Přibývá mrazů, které zastihnou stromy po rozkvětu? Pro Česko na to odpovídal
+          Pavel Zahradníček s kolegy. Zpracovali denní teploty ze 155 stanic do nadmořské
+          výšky 600 metrů za roky 1961 až 2021. Poslední jarní mráz pod −1,5 °C přichází
+          o jeden až dva dny za desetiletí dříve. Průkazný je tento posun jen ve výškách
+          od 301 do 600 metrů, kde činí 1,18 dne za desetiletí. Dříve ovšem začíná i jaro.
+          Autoři proto počítali dny mezi prvním teplým obdobím roku a posledním mrazem.
+          Za teplé období brali nejméně deset dní po sobě s maximem alespoň 10 °C.{" "}
+          <SourceLink id="DOI_10_1007_s00704_023_04671_2">(Zahradníček a kol. 2024, data a definice)</SourceLink>
+        </p>
+        <p>
+          Takových rizikových dnů bylo v průměru 11,6 ročně na stanicích do 300 metrů
+          a 11,5 na stanicích výše. Jejich počet rostl o 0,69 a 0,30 dne za desetiletí.
+          Oba trendy jsou tak slabé, že je nelze odlišit od náhodného kolísání. Riziko
+          tedy za šedesát let průkazně nevzrostlo, ale ani nekleslo, přestože se oteplilo.
+          Dřívější nástup jara vyrovnal dřívější konec mrazů.{" "}
+          <SourceLink id="DOI_10_1007_s00704_023_04671_2">(počty rizikových dnů a jejich trendy)</SourceLink>
+        </p>
+        <p>
+          Pro jednotlivé druhy měli autoři záznamy o kvetení z Lednice a Lanžhota
+          na jižní Moravě. Mráz po začátku kvetení tam zastihl meruňky ve 42,6 % let,
+          třešně ve 39,0 %, hrušně v Lednici ve 26,0 % a jabloně v 16,0 % let. Pořadí
+          odpovídá tomu, že meruňky a třešně kvetou dříve než jabloně. Mezi roky s velkými
+          škodami práce jmenuje rok 2011 u jablek, který se projevil i v Holovousích.
+          Celostátní výnosy ovoce z let 1996 až 2021 souvisely s mrazy jen slabě. Mráz
+          podle autorů vysvětluje malou část jejich kolísání a spolupůsobí další vlivy.{" "}
+          <SourceLink id="DOI_10_1007_s00704_023_04671_2">(kvetení a mrazy podle druhů, výnosy)</SourceLink>
+        </p>
+
+        <h3 id="severni-polokoule">Severní polokoule 1959 až 2017</h3>
+        <p>
+          Constantin Zohner s kolegy zkoumal stejnou otázku pro dřeviny celé severní polokoule. V denních teplotách z let 1959
           až 2017 hledal pro každé místo poslední jarní den s mrazem. Zjišťoval, kolik
           tepla se do té doby od začátku roku nasčítalo. Čím víc tepla před posledním
           mrazem, tím pravděpodobněji už stromy mají listy. V Severní Americe se tento
@@ -257,9 +293,9 @@ export function SpringFrostHarvestArticle() {
           listů vůči mrazu. Odhadli, že pozdní mrazy mohou stále častěji ohrožovat asi
           35 % plochy evropských lesů mírného pásu, v Severní Americe kolem 10 %. Studie
           se týká lesních dřevin a pracuje s teplotami v síti po půl stupni zeměpisné
-          šířky a délky. Chladné polohy jednotlivých sadů v ní vidět nejsou. Obdobný
-          rozbor pro české sady, který by spojil dobu kvetení s místními mrazy za několik
-          desetiletí, jsme v otevřených pramenech nenašli.{" "}
+          šířky a délky. Chladné polohy jednotlivých sadů v ní vidět nejsou. Její
+          výsledek pro Evropu se s českými stanicemi shoduje v tom, že oteplení riziko
+          pozdních mrazů nesnížilo.{" "}
           <SourceLink id="DOI_10_1073_pnas_1920816117">(ohrožená plocha lesů a rozlišení dat)</SourceLink>
         </p>
 
@@ -391,13 +427,16 @@ export function SpringFrostHarvestArticle() {
             k podobnému závěru. Rozkvět se posouvá k časnějšímu datu a riziko mrazu
             po něm neklesá, místy roste až o desetinu. V Evropě a Asii se od roku 1959
             poslední mrazy posouvaly do teplejší části jara, v Severní Americe naopak.
+            Na českých stanicích se počet rizikových dnů mezi nástupem jara a posledním
+            mrazem od roku 1961 průkazně nezměnil.
             K vyčíslení podílu oteplování na ztrátě české úrody by bylo třeba
             porovnat skutečný průběh jara s tím, jak by proběhlo bez lidského oteplování. K tomu potřebujeme
             pro stejné pozemky spojit místní teploty s dobou rašení či kvetení a s výnosem po mrazu.{" "}
             <SourceLink id="DOI_10_5194_nhess_23_1045_2023">(Vautard a kol., mráz po rašení ve střední Francii)</SourceLink>{" "}
             <SourceLink id="DOI_10_1007_s10584_019_02570_y">(německé jabloně)</SourceLink>{" "}
             <SourceLink id="DOI_10_1371_journal_pone_0200201">(štýrské jabloně)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1073_pnas_1920816117">(pozdní mrazy 1959 až 2017)</SourceLink>
+            <SourceLink id="DOI_10_1073_pnas_1920816117">(pozdní mrazy 1959 až 2017)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1007_s00704_023_04671_2">(české stanice)</SourceLink>
           </p>
         </div>
       </div>
