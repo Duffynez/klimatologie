@@ -2194,7 +2194,19 @@ test("publishes the harvest article from the existing frost tile with reproducib
   const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
-    [...body.matchAll(/<h2 id="([^"]+)">/g)].map(match => match[1]));
+    [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
+  assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)">/g)].map(match => match[1]),
+    ["cesko", "jednotlive-stromy", "evropa", "psenice", "ochrana", "vyvoj", "vliv-oteplovani", "shrnuti"]);
+  const fruit = body.match(/<table aria-describedby="ovoce-podklady">([\s\S]*?)<\/table>/)?.[1];
+  const fruitRows = [...fruit.matchAll(/<th scope="row">([^<]+)<\/th><td>([\d\s]+)<\/td><td>([\d\s]+)<\/td><td>(\d+)<\/td>/g)]
+    .map(([, name, harvest, average, share]) => [name, Number(harvest.replace(/\s/g, "")), Number(average.replace(/\s/g, "")), Number(share)]);
+  assert.equal(fruitRows.length, 11);
+  // ÚKZÚZ počítá podíly z nezaokrouhlených tun, proto se mohou lišit o jeden procentní bod.
+  for (const [name, harvest, average, share] of fruitRows) assert.ok(Math.abs(100 * harvest / average - share) < 1, name);
+  // Součet zahrnuje i angrešt, který má v původní tabulce sklizeň 0 a průměr 1 tunu.
+  const speciesRows = fruitRows.slice(0, -1);
+  assert.ok(Math.abs(speciesRows.reduce((sum, row) => sum + row[1], 0) - fruitRows.at(-1)[1]) <= 2);
+  assert.ok(Math.abs(speciesRows.reduce((sum, row) => sum + row[2], 0) + 1 - fruitRows.at(-1)[2]) <= 3);
   const table = body.match(/<table aria-describedby="psenice-podklady">([\s\S]*?)<\/table>/)?.[1];
   assert.ok(table);
   const rows = [...table.matchAll(/<th scope="row">[^<]+<\/th><td>([\d\s]+)<\/td><td>([\d\s]+)<\/td>/g)]
@@ -2205,7 +2217,9 @@ test("publishes the harvest article from the existing frost tile with reproducib
 
   const sourceIds = new Set([...html.matchAll(/href="\/zdroje#([^"]+)"/g)].map(match => match[1]));
   for (const id of ["DATA_UKZUZ_Sklizen_Ovoce_2024", "WEB_MZE_Reva_Vinna_2025", "DOI_10_1111_jac_12319",
-    "DOI_10_3390_genes13040578", "DATA_Agreste_Cukrovka_2021", "DATA_Drepper_2022_Vynosy", "DOI_10_5194_nhess_23_1045_2023"]) {
+    "DOI_10_3390_genes13040578", "DATA_Agreste_Cukrovka_2021", "DATA_Drepper_2022_Vynosy", "DOI_10_5194_nhess_23_1045_2023",
+    "DOI_10_1371_journal_pone_0200201", "DOI_10_1007_s10584_019_02570_y", "DOI_10_1073_pnas_1920816117",
+    "DOI_10_1007_s00704_023_04671_2"]) {
     assert.ok(sourceIds.has(id), id);
   }
   for (const id of sourceIds) assert.ok(catalogue.includes('id="' + id + '"'), id);
