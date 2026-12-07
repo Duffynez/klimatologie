@@ -2,48 +2,73 @@
 <!DOCTYPE svg
   PUBLIC '-//W3C//DTD SVG 1.0//EN'
   'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
-<svg width="440" height="560" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 560" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="440" height="640" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 640" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
 	<title>Schéma výpočtu prvního září téměř bez mořského ledu</title>
-	<desc>Emisní scénář vstupuje do klimatického modelu, z jeho výstupu se počítá zářijová plocha ledu, ta se zužuje měřením a porovnává s prahem.</desc>
+	<desc>Emisní scénář vstupuje do klimatického modelu, z jeho výstupu se počítá zářijová plocha ledu, ta se zužuje měřením a v každém výpočtu se hledá první rok pod prahem.</desc>
 	<clipPath id="clip">
-		<rect x="0" y="0" width="440" height="560"/>
+		<rect x="0" y="0" width="440" height="640"/>
 	</clipPath>
-	<g id="group" transform="scale(1,-1) translate(0,-560)" style="clip-path: url(#clip)">
+	<g id="group" transform="scale(1,-1) translate(0,-640)" style="clip-path: url(#clip)">
 		<g transform="">
-			<rect x="0" y="0" width="440" height="560" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="14" y="536" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1072) scale(1,-1)">Cesta od scénáře k roku pod prahem</text>
-			<rect x="14" y="452" width="412" height="68" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="24" y="502" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,1004) scale(1,-1)">1. Zadání: emisní scénář</text>
-			<text x="24" y="485" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,970) scale(1,-1)">Předepsané koncentrace skleníkových plynů,</text>
-			<text x="24" y="470" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,940) scale(1,-1)">aerosoly a využití půdy do roku 2100</text>
-			<path d="M 220,452 L 220,438 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.8;"/>
-			<polygon points="215 439, 225 439, 220 432" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
-			<rect x="14" y="348" width="412" height="84" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="24" y="414" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,828) scale(1,-1)">2. Nástroj: klimatický model</text>
-			<text x="24" y="397" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,794) scale(1,-1)">Počítá ovzduší, oceán a led v síti buněk.</text>
-			<text x="24" y="382" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,764) scale(1,-1)">V každé buňce vyjde podíl hladiny krytý ledem.</text>
-			<text x="24" y="367" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,734) scale(1,-1)">Opakované výpočty začínají z jiného počasí.</text>
-			<path d="M 220,348 L 220,334 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.8;"/>
-			<polygon points="215 335, 225 335, 220 328" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
-			<rect x="14" y="260" width="412" height="68" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="24" y="310" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,620) scale(1,-1)">3. Zářijová plocha ledu</text>
-			<text x="24" y="293" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,586) scale(1,-1)">Podíl ledu krát plocha buňky, sečteno přes Arktidu,</text>
-			<text x="24" y="278" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,556) scale(1,-1)">měsíční průměr za září každého roku</text>
-			<path d="M 220,260 L 220,246 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.8;"/>
-			<polygon points="215 247, 225 247, 220 240" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
-			<rect x="14" y="156" width="412" height="84" rx="6" ry="6" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="24" y="222" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,444) scale(1,-1)">4. Zúžení měřením od roku 1979</text>
-			<text x="24" y="205" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,410) scale(1,-1)">Výběr modelů, které odpovídají družicím,</text>
-			<text x="24" y="190" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,380) scale(1,-1)">oprava výchozí plochy a přepočet podle toho,</text>
-			<text x="24" y="175" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,350) scale(1,-1)">jak rychle led ubýval ve skutečnosti</text>
-			<path d="M 220,156 L 220,142 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.8;"/>
-			<polygon points="215 143, 225 143, 220 136" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
-			<rect x="14" y="52" width="412" height="84" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="24" y="118" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,236) scale(1,-1)">5. Výsledek</text>
-			<text x="24" y="101" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,202) scale(1,-1)">První rok se zářijovou plochou pod 1 mil. km²</text>
-			<text x="24" y="86" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,172) scale(1,-1)">v každém výpočtu. Ze souboru výpočtů vznikne</text>
-			<text x="24" y="71" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,142) scale(1,-1)">rozpětí let nebo pravděpodobnost.</text>
-			<text x="14" y="22" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)">Kroky 1 až 3 a 5 jsou výpočet, krok 4 do něj zapojuje měření.</text>
+			<rect x="0" y="0" width="440" height="640" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="616" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1232) scale(1,-1)">Cesta od scénáře k roku pod prahem</text>
+			<rect x="14" y="532" width="412" height="68" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="582" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,1164) scale(1,-1)">1. Zadání: emisní scénář</text>
+			<text x="24" y="565" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1130) scale(1,-1)">Předepsané koncentrace skleníkových plynů,</text>
+			<text x="24" y="550" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1100) scale(1,-1)">aerosoly a využití půdy do roku 2100</text>
+			<path d="M 220,532 L 220,518 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="215 519, 225 519, 220 512" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="428" width="412" height="84" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="494" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,988) scale(1,-1)">2. Nástroj: klimatický model</text>
+			<text x="24" y="477" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,954) scale(1,-1)">Počítá ovzduší, oceán a led v síti buněk.</text>
+			<text x="24" y="462" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,924) scale(1,-1)">V každé buňce vyjde podíl hladiny krytý ledem.</text>
+			<text x="24" y="447" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,894) scale(1,-1)">Opakované výpočty začínají z jiného počasí.</text>
+			<path d="M 220,428 L 220,414 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="215 415, 225 415, 220 408" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="340" width="412" height="68" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="390" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,780) scale(1,-1)">3. Zářijová plocha ledu</text>
+			<text x="24" y="373" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,746) scale(1,-1)">Podíl ledu krát plocha buňky, sečteno přes Arktidu,</text>
+			<text x="24" y="358" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,716) scale(1,-1)">měsíční průměr za září každého roku</text>
+			<path d="M 220,340 L 220,326 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="215 327, 225 327, 220 320" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="236" width="412" height="84" rx="6" ry="6" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="302" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,604) scale(1,-1)">4. Zúžení měřením od roku 1979</text>
+			<text x="24" y="285" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,570) scale(1,-1)">Výběr modelů, které odpovídají družicím,</text>
+			<text x="24" y="270" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,540) scale(1,-1)">oprava výchozí plochy a přepočet podle toho,</text>
+			<text x="24" y="255" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,510) scale(1,-1)">jak rychle led ubýval ve skutečnosti</text>
+			<path d="M 220,236 L 220,222 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="215 223, 225 223, 220 216" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="28" width="412" height="188" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="198" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,396) scale(1,-1)">5. Výsledek: první rok pod prahem v každém výpočtu</text>
+			<path d="M 60,62 L 400,62 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<path d="M 60,62 L 60,186.8 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<path d="M 60,88 L 400,88 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4; stroke-dasharray: 5, 3;"/>
+			<text x="325.26800000000003" y="93" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,186) scale(1,-1)">práh 1 mil. km²</text>
+			<path d="M 70,181.6 L 85,158.2 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 85,158.2 L 100,176.4 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 100,176.4 L 115,153 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 115,153 L 130,137.4 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 130,137.4 L 145,158.2 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 145,158.2 L 160,145.2 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 160,145.2 L 175,124.4 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 175,124.4 L 190,147.8 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 190,147.8 L 205,119.2 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 205,119.2 L 220,127 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 220,127 L 235,98.4 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 235,98.4 L 250,124.4 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 250,124.4 L 265,103.6 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 265,103.6 L 280,90.6 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 280,90.6 L 295,103.6 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 295,103.6 L 310,75 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 310,75 L 325,90.6 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 325,90.6 L 340,75 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 340,75 L 355,77.6 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 310,75 L 310,62 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.2; stroke-dasharray: 3, 3;"/>
+			<circle cx="310" cy="74.99999999999999" r="4.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="253.46" y="48" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,96) scale(1,-1)">první rok pod prahem</text>
+			<text x="66" y="184.8" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,369) scale(1,-1)">zářijová plocha ledu</text>
+			<text x="379.221" y="48" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,96) scale(1,-1)">roky</text>
+			<text x="14" y="8" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)">Křivka v kroku 5 je ilustrační, nejde o data. Krok 4 zapojuje měření.</text>
 		</g>
 	</g>
 </svg>

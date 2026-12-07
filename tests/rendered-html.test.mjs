@@ -1939,7 +1939,7 @@ test("the Arctic September projection follows the projection standard", async ()
   assert.ok(script.includes("data.json"));
   const data = JSON.parse(json);
   assert.deepEqual(data.firstSeptember.bonan2021.rows.map(row => [row.scenario, row.raw, row.constrained, row.range]),
-    [["SSP1-2.6", 2101, 2091, null], ["SSP2-4.5", 2064, 2051, null], ["SSP5-8.5", 2057, 2046, [2036, 2056]]]);
+    [["SSP1-2.6", 2101, 2091, null], ["SSP2-4.5", 2064, 2051, [2040, 2062]], ["SSP5-8.5", 2057, 2046, [2036, 2056]]]);
   assert.deepEqual(data.internalVariability.rows.map(row => [row.runs, row.first, row.last]), [[15, 2043, 2058], [40, 2032, 2053]]);
   assert.deepEqual(data.thresholdConditions.warming.map(row => [row.runs, row.low, row.high]), [[243, 0.9, 3.2], [128, 1.3, 2.9]]);
   assert.deepEqual(data.trends.rows.map(row => [row.observed, row.models]), [[-7.8, -2.5], [-9.1, -4.3], [-17.9, -6.6]]);

@@ -80,54 +80,50 @@ def year_axis(d, x, bottom, top, first=2020, last=2100):
         text(d, x(year), bottom - 16, str(year), 12, MUTED, anchor="middle")
 
 
-def legend(d, y, solid_label, open_label):
-    span(d, 14, 40, y + 4, INK)
-    text(d, 46, y, solid_label, 12, MUTED)
-    span(d, 14, 40, y - 14, INK, False)
-    text(d, 46, y - 18, open_label, 12, MUTED)
+def marker_row(d, x, y, color, constrained, raw, spread, raw_after=False):
+    """Kosočtverec po zúžení měřením s úsečkou přirozeného kolísání a o řádek níž kolečko samotných modelů."""
+    if spread:
+        line(d, x(spread[0]), y, x(spread[1]), y, color, 2.4)
+        for tip in spread:
+            line(d, x(tip), y - 5, x(tip), y + 5, color, 2)
+        text(d, x(spread[0]) - 5, y - 4, str(spread[0]), 11, color, anchor="end")
+        text(d, x(spread[1]) + 5, y - 4, str(spread[1]), 11, color)
+    diamond(d, x(constrained), y, color)
+    text(d, x(constrained), y + 10, str(constrained), 12, color, True, "middle")
+    if raw_after:
+        line(d, x(2090), y - 20, x(2100), y - 20, color, 2, [4, 3])
+        d.add(Polygon([x(2100) + 8, y - 20, x(2100), y - 25, x(2100), y - 15], fillColor=color, strokeColor=None))
+        text(d, x(2088), y - 24, "po roce 2100", 11, color, anchor="end")
+    else:
+        ring(d, x(raw), y - 20, color)
+        text(d, x(raw) + 9, y - 24, str(raw), 11, color)
+
+
+def marker_legend(d, y, color, spread_label):
+    diamond(d, 22, y + 4, color)
+    text(d, 34, y, "po zúžení měřením" + spread_label, 12, MUTED)
+    ring(d, 22, y - 14, color)
+    text(d, 34, y - 18, "samotné modely", 12, MUTED)
 
 
 def first_september():
     study = DATA["firstSeptember"]
-    d = canvas(520, "První září s plochou ledu pod 1 mil. km²")
-    x = lambda year: 162 + 3.1 * (year - 2020)
-    text(d, 14, 472, "Rok, kdy pod práh klesne průměr modelů", 13, bold=True)
-    text(d, 14, 456, "Kim a kol. 2023, deset modelů, přesnost na desetiletí", 12, MUTED)
-    year_axis(d, x, 286, 444)
-    for index, row in enumerate(study["kim2023"]["rows"]):
-        y = 424 - 36 * index
-        color = SCENARIO[row["scenario"]]
-        text(d, 14, y - 8, DATA["scenarios"][row["scenario"]], 12, color, True)
-        if row["raw"]:
-            span(d, x(row["raw"][0]), x(row["raw"][1]), y + 4, color, False)
-        else:
-            text(d, x(2064), y, "do 2100 nenastane", 11, color)
-        span(d, x(row["constrained"][0]), x(row["constrained"][1]), y - 10, color)
-    text(d, 14, 238, "Rok, do kterého nastane s pravděpodobností 66 %", 13, bold=True)
-    text(d, 14, 222, "Bonan a kol. 2021, 29 modelů", 12, MUTED)
-    year_axis(d, x, 90, 210)
+    d = canvas(330, "První září s plochou ledu pod 1 mil. km²")
+    x = lambda year: 150 + 3.2 * (year - 2020)
+    text(d, 14, 288, "Rok, do kterého nastane s pravděpodobností 66 %", 12, MUTED)
+    band = study["kim2023"]["rows"][0]["constrained"]
+    d.add(Rect(x(band[0]), 84, x(band[1]) - x(band[0]), 190, fillColor=HexColor("#e7efe9"), strokeColor=None))
+    year_axis(d, x, 84, 274)
     for index, row in enumerate(study["bonan2021"]["rows"]):
-        y = 186 - 38 * index
+        y = 244 - 58 * index
         color = SCENARIO[row["scenario"]]
         text(d, 14, y - 4, DATA["scenarios"][row["scenario"]], 12, color, True)
-        if row["range"]:
-            line(d, x(row["range"][0]), y, x(row["range"][1]), y, color, 2.4)
-            for tip in row["range"]:
-                line(d, x(tip), y - 5, x(tip), y + 5, color, 2)
-        ring(d, x(min(row["raw"], 2100)), y, color)
-        diamond(d, x(row["constrained"]), y, color)
-        text(d, x(row["constrained"]), y + 10, str(row["constrained"]), 12, color, True, "middle")
-        raw_label = "po 2100" if row["raw"] > 2100 else str(row["raw"])
-        text(d, x(min(row["raw"], 2100)), y - 19, raw_label, 12, color, anchor="end" if row["raw"] > 2100 else "middle")
-    span(d, 14, 40, 52, INK)
-    diamond(d, 52, 52, INK)
-    text(d, 64, 48, "po zúžení měřením", 12, MUTED)
-    span(d, 14, 40, 30, INK, False)
-    ring(d, 52, 30, INK)
-    text(d, 64, 26, "samotné modely", 12, MUTED)
-    text(d, 426, 8, "rok", 12, MUTED, anchor="end")
+        marker_row(d, x, y, color, row["constrained"], row["raw"], row["range"], row["raw"] > 2100)
+    marker_legend(d, 46, INK, ", úsečka: přirozené kolísání")
+    d.add(Rect(14, 4, 16, 12, fillColor=HexColor("#e7efe9"), strokeColor=GRID))
+    text(d, 34, 6, "druhá studie: 30. až 50. léta ve všech scénářích", 12, MUTED)
     save(d, "prvni-zari.svg", "Rok prvního září s plochou arktického mořského ledu pod milion kilometrů čtverečních",
-         "Výsledky dvou studií podle emisních scénářů před zúžením měřením a po něm.")
+         "Výsledky studie Bonan a kol. 2021 podle emisních scénářů před zúžením měřením a po něm a pás desetiletí ze studie Kim a kol. 2023.")
 
 
 def box(d, x, y, w, h, head, rows, color):
@@ -143,125 +139,130 @@ def arrow(d, x, y1, y2, color=MUTED):
 
 
 def calculation():
-    d = canvas(560, "Cesta od scénáře k roku pod prahem")
+    d = canvas(640, "Cesta od scénáře k roku pod prahem")
     teal, rust = HexColor("#096e73"), HexColor("#8f2d1a")
-    box(d, 14, 452, 412, 68, "1. Zadání: emisní scénář",
+    box(d, 14, 532, 412, 68, "1. Zadání: emisní scénář",
         ["Předepsané koncentrace skleníkových plynů,", "aerosoly a využití půdy do roku 2100"], teal)
-    arrow(d, 220, 452, 432)
-    box(d, 14, 348, 412, 84, "2. Nástroj: klimatický model",
+    arrow(d, 220, 532, 512)
+    box(d, 14, 428, 412, 84, "2. Nástroj: klimatický model",
         ["Počítá ovzduší, oceán a led v síti buněk.", "V každé buňce vyjde podíl hladiny krytý ledem.",
          "Opakované výpočty začínají z jiného počasí."], teal)
-    arrow(d, 220, 348, 328)
-    box(d, 14, 260, 412, 68, "3. Zářijová plocha ledu",
+    arrow(d, 220, 428, 408)
+    box(d, 14, 340, 412, 68, "3. Zářijová plocha ledu",
         ["Podíl ledu krát plocha buňky, sečteno přes Arktidu,", "měsíční průměr za září každého roku"], teal)
-    arrow(d, 220, 260, 240)
-    box(d, 14, 156, 412, 84, "4. Zúžení měřením od roku 1979",
+    arrow(d, 220, 340, 320)
+    box(d, 14, 236, 412, 84, "4. Zúžení měřením od roku 1979",
         ["Výběr modelů, které odpovídají družicím,", "oprava výchozí plochy a přepočet podle toho,",
          "jak rychle led ubýval ve skutečnosti"], rust)
-    arrow(d, 220, 156, 136)
-    box(d, 14, 52, 412, 84, "5. Výsledek",
-        ["První rok se zářijovou plochou pod 1 mil. km²", "v každém výpočtu. Ze souboru výpočtů vznikne",
-         "rozpětí let nebo pravděpodobnost."], teal)
-    text(d, 14, 22, "Kroky 1 až 3 a 5 jsou výpočet, krok 4 do něj zapojuje měření.", 12, MUTED)
+    arrow(d, 220, 236, 216)
+    d.add(Rect(14, 28, 412, 188, fillColor=WHITE, strokeColor=teal, strokeWidth=1.6, rx=6, ry=6))
+    text(d, 24, 198, "5. Výsledek: první rok pod prahem v každém výpočtu", 13, teal, True)
+    # Ilustrační průběh jednoho výpočtu. Hodnoty nejsou data, jen ukazují, jak se rok hledá.
+    wiggle = [0.3, -0.4, 0.5, -0.2, -0.6, 0.4, 0.1, -0.5, 0.6, -0.3, 0.2, -0.7, 0.5, -0.1, -0.4, 0.3, -0.6, 0.2, -0.2, 0.1]
+    values = [4.3 - 0.2 * i + wiggle[i] for i in range(len(wiggle))]
+    px = lambda i: 70 + 15 * i
+    py = lambda value: 62 + 26 * value
+    line(d, 60, py(0), 400, py(0), MUTED, 1.2)
+    line(d, 60, py(0), 60, py(4.8), MUTED, 1.2)
+    line(d, 60, py(1), 400, py(1), rust, 1.4, [5, 3])
+    text(d, 398, py(1) + 5, "práh 1 mil. km²", 11, rust, anchor="end")
+    for i in range(len(values) - 1):
+        line(d, px(i), py(values[i]), px(i + 1), py(values[i + 1]), teal, 2)
+    first = next(i for i, value in enumerate(values) if value < 1)
+    line(d, px(first), py(values[first]), px(first), py(0), teal, 1.2, [3, 3])
+    d.add(Circle(px(first), py(values[first]), 4.5, fillColor=teal, strokeColor=None))
+    text(d, px(first), py(0) - 14, "první rok pod prahem", 11, teal, True, "middle")
+    text(d, 66, py(4.8) - 2, "zářijová plocha ledu", 11, MUTED)
+    text(d, 400, py(0) - 14, "roky", 11, MUTED, anchor="end")
+    text(d, 14, 8, "Křivka v kroku 5 je ilustrační, nejde o data. Krok 4 zapojuje měření.", 12, MUTED)
     save(d, "vypocet.svg", "Schéma výpočtu prvního září téměř bez mořského ledu",
-         "Emisní scénář vstupuje do klimatického modelu, z jeho výstupu se počítá zářijová plocha ledu, ta se zužuje měřením a porovnává s prahem.")
+         "Emisní scénář vstupuje do klimatického modelu, z jeho výstupu se počítá zářijová plocha ledu, ta se zužuje měřením a v každém výpočtu se hledá první rok pod prahem.")
+
+
+def range_rows(d, rows, x, top, colors, fmt, open_label=None):
+    for index, row in enumerate(rows):
+        y = top - 46 * index
+        color = colors[index]
+        text(d, 14, y + 2, row["label"], 12, color, True)
+        text(d, 14, y - 13, f"{row['runs']} výpočtů", 12, MUTED)
+        line(d, x(row["low"]), y, x(row["high"]), y, color, 3)
+        line(d, x(row["low"]), y - 6, x(row["low"]), y + 6, color, 2)
+        text(d, x(row["low"]), y + 10, fmt(row["low"]), 12, color, True, "middle")
+        if row.get("openEnded"):
+            d.add(Polygon([x(row["high"]) + 9, y, x(row["high"]), y - 6, x(row["high"]), y + 6], fillColor=color, strokeColor=None))
+            text(d, x(row["high"]) + 6, y + 10, open_label, 12, color, True, "end")
+        else:
+            line(d, x(row["high"]), y - 6, x(row["high"]), y + 6, color, 2)
+            text(d, x(row["high"]), y + 10, fmt(row["high"]), 12, color, True, "middle")
 
 
 def threshold_conditions():
     study = DATA["thresholdConditions"]
-    d = canvas(420, "Za jakých podmínek výpočty klesnou pod práh")
-    teal, rust = HexColor("#096e73"), HexColor("#8f2d1a")
-    text(d, 14, 372, "Globální oteplení oproti předprůmyslové době (°C)", 13, bold=True)
-    x = lambda value: 60 + 100 * value
-    for tick in range(0, 4):
-        line(d, x(tick), 262, x(tick), 356)
-        text(d, x(tick), 246, str(tick), 12, MUTED, anchor="middle")
-    for index, row in enumerate(study["warming"]):
-        y = 332 - 44 * index
-        color = (teal, rust)[index]
-        text(d, 14, y + 12, f"{row['label']} ({row['runs']})", 12, color, True)
-        line(d, x(row["low"]), y - 6, x(row["high"]), y - 6, color, 3)
-        for tip in (row["low"], row["high"]):
-            line(d, x(tip), y - 12, x(tip), y, color, 2)
-        text(d, x(row["low"]) - 6, y - 10, minus(row["low"]), 12, color, True, "end")
-        text(d, x(row["high"]) + 6, y - 10, minus(row["high"]), 12, color, True)
-    text(d, 14, 208, "Další emise CO₂ po roce 2019 (miliardy tun)", 13, bold=True)
-    x = lambda value: 76 + 0.06 * (value + 500)
-    for tick in range(0, 5001, 1000):
-        line(d, x(tick), 66, x(tick), 192, MUTED if tick == 0 else GRID, 1.3 if tick == 0 else 1)
-        text(d, x(tick), 50, thousands(tick), 12, MUTED, anchor="middle")
+    d = canvas(400, "Za jakých podmínek výpočty klesnou pod práh")
+    colors = (HexColor("#096e73"), HexColor("#8f2d1a"))
+    text(d, 14, 352, "Globální oteplení oproti předprůmyslové době (°C)", 13, bold=True)
+    x = lambda value: 150 + 70 * value
+    for tick in range(0, 5):
+        line(d, x(tick), 238, x(tick), 338)
+        text(d, x(tick), 222, str(tick), 12, MUTED, anchor="middle")
+    range_rows(d, study["warming"], x, 306, colors, minus)
+    text(d, 14, 186, "Další emise CO₂ po roce 2019 (miliardy tun)", 13, bold=True)
+    x = lambda value: 172 + 0.047 * value
     low, high = study["combinedEstimate"]
-    d.add(Rect(x(low), 66, x(high) - x(low), 126, fillColor=HexColor("#e7efe9"), strokeColor=None))
-    for index, row in enumerate(study["emissions"]):
-        y = 166 - 44 * index
-        color = (teal, rust)[index]
-        text(d, 14, y + 12, f"{row['label']} ({row['runs']})", 12, color, True)
-        line(d, x(row["low"]), y - 6, x(row["high"]), y - 6, color, 3)
-        line(d, x(row["low"]), y - 12, x(row["low"]), y, color, 2)
-        if row["openEnded"]:
-            d.add(Polygon([x(row["high"]) + 8, y - 6, x(row["high"]), y - 12, x(row["high"]), y], fillColor=color, strokeColor=None))
-        else:
-            line(d, x(row["high"]), y - 12, x(row["high"]), y, color, 2)
-        text(d, x(row["low"]) - 6, y - 10, minus(row["low"]), 12, color, True, "end")
-        label = f"více než {thousands(row['high'])}" if row["openEnded"] else thousands(row["high"])
-        text(d, x(row["high"]) - 4, y - 24, label, 12, color, True, "end")
-    text(d, 14, 22, "Šedý pás: souhrnný odhad studie, 200 až 1 100 miliard tun.", 12, MUTED)
-    text(d, 14, 6, "Úsečky sahají od nejnižšího po nejvyšší výpočet, v závorce počet výpočtů.", 12, MUTED)
+    d.add(Rect(x(low), 66, x(high) - x(low), 106, fillColor=HexColor("#e7efe9"), strokeColor=None))
+    for tick in range(0, 5001, 1000):
+        line(d, x(tick), 66, x(tick), 172, MUTED if tick == 0 else GRID, 1.3 if tick == 0 else 1)
+        text(d, x(tick), 50, thousands(tick), 12, MUTED, anchor="middle")
+    range_rows(d, study["emissions"], x, 140, colors, lambda value: minus(thousands(value)), "více než 5 000")
+    d.add(Rect(14, 22, 16, 12, fillColor=HexColor("#e7efe9"), strokeColor=GRID))
+    text(d, 34, 24, "souhrnný odhad studie, 200 až 1 100 miliard tun", 12, MUTED)
+    text(d, 14, 6, "Úsečky sahají od nejnižšího po nejvyšší výpočet.", 12, MUTED)
     save(d, "otepleni-a-emise.svg", "Oteplení a emise, při kterých zářijová plocha ledu poprvé klesne pod milion kilometrů čtverečních",
          "Rozpětí všech výpočtů CMIP6 a výpočtů modelů vybraných podle shody s měřením.")
 
 
 def months():
     study = DATA["months"]
-    d = canvas(330, "Další měsíce bez ledu při velmi vysokých emisích")
+    d = canvas(350, "Další měsíce bez ledu při velmi vysokých emisích")
     color = SCENARIO["SSP5-8.5"]
-    x = lambda year: 110 + 3.9 * (year - 2020)
-    year_axis(d, x, 84, 286)
+    x = lambda year: 110 + 3.8 * (year - 2020)
+    text(d, 14, 308, "Rok, do kterého nastane s pravděpodobností 66 %", 12, MUTED)
+    year_axis(d, x, 72, 294)
     for index, row in enumerate(study["rows"]):
-        y = 256 - 46 * index
+        y = 268 - 52 * index
         text(d, 14, y - 4, row["month"], 13, INK, True)
-        if row["range"]:
-            line(d, x(row["range"][0]), y, x(row["range"][1]), y, color, 2.4)
-            for tip in row["range"]:
-                line(d, x(tip), y - 5, x(tip), y + 5, color, 2)
-        ring(d, x(row["raw"]), y, color)
-        diamond(d, x(row["constrained"]), y, color)
-        text(d, x(row["constrained"]), y + 10, str(row["constrained"]), 12, color, True, "middle")
-        text(d, x(row["raw"]), y - 19, str(row["raw"]), 12, color, anchor="middle")
-    diamond(d, 22, 44, color)
-    text(d, 34, 40, "po zúžení měřením, úsečka: přirozené kolísání", 12, MUTED)
-    ring(d, 22, 24, color)
-    text(d, 34, 20, "samotné modely", 12, MUTED)
-    text(d, 426, 52, "rok", 12, MUTED, anchor="end")
+        marker_row(d, x, y, color, row["constrained"], row["raw"], row["range"])
+    marker_legend(d, 30, color, ", úsečka: přirozené kolísání")
     save(d, "mesice.svg", "Rok, do kterého plocha ledu v červenci až říjnu pravděpodobně klesne pod milion kilometrů čtverečních",
          "Výsledky studie Bonan a kol. 2021 pro velmi vysoké emise před zúžením měřením a po něm.")
 
 
 def trends():
     study = DATA["trends"]
-    d = canvas(350, "Úbytek zářijového ledu: měření a tehdejší modely")
+    d = canvas(350, "Tempo úbytku zářijového ledu: měření a modely")
     measured, modelled = INK, HexColor("#a56a12")
-    x = lambda value: 120 + 8 * abs(value)
+    x = lambda value: 120 + 9 * value
+    text(d, 14, 308, "Úbytek rozsahu ledu v % za desetiletí", 12, MUTED)
     for tick in range(0, 26, 5):
-        line(d, x(tick), 92, x(tick), 300, MUTED if tick == 0 else GRID, 1.3 if tick == 0 else 1)
-        text(d, x(tick), 76, minus(-tick) if tick else "0", 12, MUTED, anchor="middle")
+        line(d, x(tick), 82, x(tick), 292, MUTED if tick == 0 else GRID, 1.3 if tick == 0 else 1)
+        text(d, x(tick), 66, str(tick), 12, MUTED, anchor="middle")
     for index, row in enumerate(study["rows"]):
-        y = 270 - 66 * index
+        y = 262 - 66 * index
         text(d, 14, y - 16, row["period"], 13, INK, True)
-        for offset, key, color, filled in ((0, "observed", measured, True), (-26, "models", modelled, False)):
+        for offset, key, color, filled in ((0, "observed", measured, True), (-28, "models", modelled, False)):
             value, error = abs(row[key]), row[key + "Error"]
-            d.add(Rect(x(0), y + offset - 8, x(value) - x(0), 16, fillColor=color if filled else WHITE,
+            d.add(Rect(x(0), y + offset - 6, x(value) - x(0), 12, fillColor=color if filled else WHITE,
                        strokeColor=color, strokeWidth=1.8, strokeDashArray=None if filled else [4, 2]))
-            line(d, x(value - error), y + offset, x(value + error), y + offset, HexColor("#8f2d1a"), 2)
+            line(d, x(value - error), y + offset + 11, x(value + error), y + offset + 11, color, 1.6)
             for tip in (value - error, value + error):
-                line(d, x(tip), y + offset - 4, x(tip), y + offset + 4, HexColor("#8f2d1a"), 2)
-            text(d, x(value + error) + 6, y + offset - 4, f"{minus(row[key])} ± {minus(error)}", 12, color, True)
-    d.add(Rect(14, 38, 22, 12, fillColor=measured, strokeColor=measured))
-    text(d, 42, 40, "měření", 12, MUTED)
-    d.add(Rect(110, 38, 22, 12, fillColor=WHITE, strokeColor=modelled, strokeWidth=1.8, strokeDashArray=[4, 2]))
-    text(d, 138, 40, "průměr 13 modelů", 12, MUTED)
-    text(d, 14, 14, "Trend rozsahu ledu v % za desetiletí", 12, MUTED)
-    save(d, "trendy.svg", "Trend zářijového rozsahu arktického mořského ledu podle měření a podle modelů z roku 2007",
+                line(d, x(tip), y + offset + 7, x(tip), y + offset + 15, color, 1.6)
+            text(d, x(max(value, value + error)) + 7, y + offset - 4, f"{minus(value)} ± {minus(error)}", 12, color, True)
+    d.add(Rect(14, 34, 22, 12, fillColor=measured, strokeColor=measured))
+    text(d, 42, 36, "měření", 12, MUTED)
+    d.add(Rect(104, 34, 22, 12, fillColor=WHITE, strokeColor=modelled, strokeWidth=1.8, strokeDashArray=[4, 2]))
+    text(d, 132, 36, "průměr 13 modelů z roku 2007", 12, MUTED)
+    text(d, 14, 12, "Úsečka nad sloupcem: nejistota trendu", 12, MUTED)
+    save(d, "trendy.svg", "Tempo úbytku zářijového rozsahu arktického mořského ledu podle měření a podle modelů z roku 2007",
          "Naměřený úbytek byl ve všech třech obdobích dvakrát až třikrát rychlejší než průměr modelů.")
 
 
@@ -269,9 +270,10 @@ def variability():
     study = DATA["internalVariability"]
     d = canvas(230, "Jeden model, stejné emise, různé roky")
     x = lambda year: 162 + 3.1 * (year - 2020)
-    year_axis(d, x, 62, 186)
+    text(d, 14, 188, "První září s rozsahem ledu pod 1 mil. km², model CESM1", 12, MUTED)
+    year_axis(d, x, 56, 174)
     for index, row in enumerate(study["rows"]):
-        y = 156 - 52 * index
+        y = 146 - 50 * index
         color = SCENARIO[row["scenario"]]
         text(d, 14, y + 2, row["label"], 12, color, True)
         text(d, 14, y - 13, f"{row['runs']} výpočtů", 12, MUTED)
@@ -280,7 +282,7 @@ def variability():
             line(d, x(tip), y - 6, x(tip), y + 6, color, 2)
         text(d, x(row["first"]) - 5, y - 4, str(row["first"]), 12, color, True, "end")
         text(d, x(row["last"]) + 5, y - 4, str(row["last"]), 12, color, True)
-    text(d, 14, 14, "Nejčasnější a nejpozdější rok prvního září pod prahem", 12, MUTED)
+    text(d, 14, 12, "Úsečka: od nejčasnějšího po nejpozdější výpočet", 12, MUTED)
     save(d, "kolisani.svg", "Rozptyl roku prvního září pod prahem v opakovaných výpočtech jednoho modelu",
          "Při velmi vysokých emisích vyšly roky 2032 až 2053, při středních 2043 až 2058.")
 
