@@ -4,7 +4,7 @@ Tento dokument je závazný pro články o klimatických mechanismech na Klimato
 
 **Otázka, rozhodující důkaz a závěr mají stejný rozsah.** Vymezíme sledovanou veličinu a podle potřeby období, oblast a podmínky. U dílčího testu vysvětlíme, co ověřil a jak jeho výsledek pomáhá odpovědět na otázku článku. Rozlišujeme, zda test dokládá existenci procesu, jeho působení v daném případě, nebo jeho příspěvek k celé pozorované změně. Například vysvětlení zrychlení ohřevu v určitém období vyžaduje porovnání tempa ohřevu a důkazy o příčinách jeho změny.
 
-Hlavní cíle projektu stanovuje [AGENTS.md](AGENTS.md). Jazyk a srozumitelné vysvětlování upravuje [STYLE.md](STYLE.md), společná obsahová a citační pravidla [CONTENT.md](CONTENT.md). Datum pod nadpisem uvádíme podle [STYLE.md, oddílu 7](STYLE.md#7-členění-příklady-obrazy-a-podrobnosti).
+Hlavní cíle projektu stanovuje [CLAUDE.md](CLAUDE.md). Jazyk a srozumitelné vysvětlování upravuje [STYLE.md](STYLE.md), společná obsahová a citační pravidla [CONTENT.md](CONTENT.md). Datum pod nadpisem uvádíme podle [STYLE.md, oddílu 7](STYLE.md#7-členění-příklady-obrazy-a-podrobnosti).
 
 ## Závazná stavba článku
 
@@ -102,7 +102,7 @@ Při přípravě a kontrole článku prověříme následující vrstvy důkazů
 | Kvantitativní ověření | Zda proces vysvětluje směr i velikost změny a jakou část pozorovaného výsledku mu lze přisoudit. |
 | Nezávislá kontrola | Zda různé metody, datové soubory a týmy docházejí ke slučitelným výsledkům a které vstupy či postupy mají společné. |
 
-U modelu nebo experimentu vysvětlíme zkoumanou otázku, podstatné procesy a předpoklady. Rozlišíme vstupní pozorování od veličin, které se předpovídají nebo ověřují. Modelový výsledek porovnáme s měřením a uvedeme, zda obstojí také v nezávislých modelech. Příčinný vztah doložíme důkazy o fungování procesu. Samotný statistický vztah dokládá souvislost veličin. Pozorování, metody, mechanismy a politické důsledky rozlišujeme podle [AGENTS.md](AGENTS.md).
+U modelu nebo experimentu vysvětlíme zkoumanou otázku, podstatné procesy a předpoklady. Rozlišíme vstupní pozorování od veličin, které se předpovídají nebo ověřují. Modelový výsledek porovnáme s měřením a uvedeme, zda obstojí také v nezávislých modelech. Příčinný vztah doložíme důkazy o fungování procesu. Samotný statistický vztah dokládá souvislost veličin. Pozorování, metody, mechanismy a politické důsledky rozlišujeme podle [CLAUDE.md](CLAUDE.md).
 
 ## Prameny a redakční kontrola
 

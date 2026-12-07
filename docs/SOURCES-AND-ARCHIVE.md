@@ -1,6 +1,6 @@
 # Zdroje, otevřený přístup a archiv
 
-Tento dokument popisuje technické fungování zdrojové databáze. Odborná pravidla výběru zdrojů jsou závazně stanovena v `AGENTS.md` a `CONTENT.md`.
+Tento dokument popisuje technické fungování zdrojové databáze. Odborná pravidla výběru zdrojů jsou závazně stanovena v `CLAUDE.md` a `CONTENT.md`.
 
 ## 1. Jeden veřejný katalog, více vstupů
 

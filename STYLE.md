@@ -1,6 +1,6 @@
 # Jazyk a srozumitelné vysvětlování
 
-Tento dokument je společným závazným standardem jazyka a srozumitelného vysvětlování. Platí pro všechny texty Klimatologie.eu, včetně nadpisů, katalogových popisů, popisků a shrnutí. Společné obsahové požadavky stanovuje [CONTENT.md](CONTENT.md). Další požadavky mají [pozorování](OBSERVATIONS.md), [metody](METHODS.md), [mechanismy](MECHANISMS.md), [projekce](PROJECTIONS.md) a [důsledky](CONSEQUENCES.md). Výběr podkladů podle úkolu určuje [AGENTS.md](AGENTS.md).
+Tento dokument je společným závazným standardem jazyka a srozumitelného vysvětlování. Platí pro všechny texty Klimatologie.eu, včetně nadpisů, katalogových popisů, popisků a shrnutí. Společné obsahové požadavky stanovuje [CONTENT.md](CONTENT.md). Další požadavky mají [pozorování](OBSERVATIONS.md), [metody](METHODS.md), [mechanismy](MECHANISMS.md), [projekce](PROJECTIONS.md) a [důsledky](CONSEQUENCES.md). Výběr podkladů podle úkolu určuje [CLAUDE.md](CLAUDE.md).
 
 ## 1. Čtenář a účel textu
 
@@ -50,7 +50,7 @@ Rozlišujeme vztah daný definicí, fyzikální vysvětlení, empiricky zjiště
 
 ## 6. Přesnost, předpoklady a zdroje
 
-Z formulace musí být patrné, kterou vrstvu poznání popisujeme podle [AGENTS.md](AGENTS.md). Výslovně označíme přechod mezi jednotlivým případem a souhrnem, místním a širším výsledkem nebo různými obdobími. Změnu předmětu či rozsahu nenecháme čtenáře odvozovat pouze z nových značek.
+Z formulace musí být patrné, kterou vrstvu poznání popisujeme podle [CLAUDE.md](CLAUDE.md). Výslovně označíme přechod mezi jednotlivým případem a souhrnem, místním a širším výsledkem nebo různými obdobími. Změnu předmětu či rozsahu nenecháme čtenáře odvozovat pouze z nových značek.
 
 Předpoklady a podmínky potřebné k pochopení postupu vysvětlíme před jejich použitím nebo přímo při něm, včetně jejich důvodu a úlohy. U podstatných omezení objasníme příčinu a vliv na použití či interpretaci výsledku. U kontroly nebo porovnání vysvětlíme, jakou chybu může odhalit a co výsledky sdílejí. Přesnost, nejistotu a nezávislost vztahujeme ke konkrétnímu uspořádání a důsledku.
 
