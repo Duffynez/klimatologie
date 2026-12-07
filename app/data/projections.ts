@@ -242,7 +242,7 @@ export const projections: Projection[] = [
     title: "Kdy může být Arktida v září poprvé téměř bez mořského ledu?",
     category: "Sníh, led a zmrzlá půda",
     summary: "Kdy zářijová plocha arktického mořského ledu poprvé klesne pod milion kilometrů čtverečních, jak rok závisí na emisích a jak výpočty obstály proti měření.",
-    description: "Zářijová plocha arktického mořského ledu poprvé klesne pod 1 milion km² nejspíše před polovinou století, při nízkých i při velmi vysokých emisích. V modelech CMIP6 se tak stane před rokem 2050 ve zřetelné většině výpočtů každého scénáře a výpočty zúžené družicovým měřením kladou první takové září do 30. až 50. let. Emise rozhodují hlavně o tom, zda zůstane výjimkou, nebo se stane pravidlem.",
+    description: "Zářijová plocha arktického mořského ledu poprvé klesne pod 1 milion km² nejspíše před polovinou století, při nízkých i při velmi vysokých emisích. V modelech CMIP6 se tak stane před rokem 2050 ve zřetelné většině výpočtů každého scénáře a výpočty přepočtené podle družicového měření kladou první takové září do 30. až 50. let. Na emisích závisí hlavně délka období bez ledu.",
     updated: "2026-12-07",
     observation: { href: "/pozorovani/ubytek-arktickeho-ledu/#koncentrace", label: "Jak družice měří plochu arktického ledu" },
     mechanism: { href: "/mechanismy/vznik-tani-a-pohyb-morskeho-ledu/#jak-mechanismus-funguje", label: "Proč arktický led ubývá a tenčí se" },
