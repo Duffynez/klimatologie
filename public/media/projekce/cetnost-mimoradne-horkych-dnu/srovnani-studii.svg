@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="318" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 318" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Násobek četnosti vedra při oteplení o 2 °C podle vzácnosti a studie</title>
+	<desc>Vůči klimatu teplejšímu o 1 °C vychází při oteplení o 2 °C desetileté vedro 3,0krát častější, dvacetileté 4,4krát a padesátileté 5,4krát až 6,2krát. Dvě studie použily různé generace modelů a různý statistický postup.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="318"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-318)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="318" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="294" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,588) scale(1,-1)">Čím vzácnější vedro, tím větší násobek</text>
+			<text x="14" y="276" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,552) scale(1,-1)">Četnost při oteplení o 2 °C vůči klimatu teplejšímu o 1 °C</text>
+			<path d="M 184,70 L 184,262 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="177.16" y="54" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">1×</text>
+			<path d="M 218,70 L 218,262 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="211.16" y="54" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">2×</text>
+			<path d="M 252,70 L 252,262 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="245.16" y="54" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">3×</text>
+			<path d="M 286,70 L 286,262 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="279.16" y="54" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">4×</text>
+			<path d="M 320,70 L 320,262 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="313.16" y="54" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">5×</text>
+			<path d="M 354,70 L 354,262 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="347.16" y="54" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">6×</text>
+			<path d="M 388,70 L 388,262 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="381.16" y="54" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">7×</text>
+			<path d="M 422,70 L 422,262 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="415.16" y="54" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">8×</text>
+			<text x="207.492" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">Násobek četnosti, světová pevnina</text>
+			<text x="14" y="240" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,480) scale(1,-1)">jednou za 10 let</text>
+			<text x="14" y="225" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,450) scale(1,-1)">Li a kol. 2021</text>
+			<path d="M 238.4,238 L 272.4,238 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 238.4,233 L 238.4,243 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 272.4,233 L 272.4,243 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="252.0" cy="238" r="4.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="243.66" y="248" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,496) scale(1,-1)">3,0</text>
+			<text x="14" y="194" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,388) scale(1,-1)">jednou za 20 let</text>
+			<text x="14" y="179" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,358) scale(1,-1)">Kharin a kol. 2018</text>
+			<polygon points="300.62 197.5, 306.12 192, 300.62 186.5, 295.12 192" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="292.28000000000003" y="202" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,404) scale(1,-1)">4,4</text>
+			<text x="14" y="148" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,296) scale(1,-1)">jednou za 50 let</text>
+			<text x="14" y="133" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,266) scale(1,-1)">Li a kol. 2021</text>
+			<path d="M 279.2,146 L 391.4,146 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 279.2,141 L 279.2,151 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 391.4,141 L 391.4,151 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="333.6" cy="146" r="4.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="325.26000000000005" y="156" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,312) scale(1,-1)">5,4</text>
+			<text x="14" y="102" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,204) scale(1,-1)">jednou za 50 let</text>
+			<text x="14" y="87" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,174) scale(1,-1)">Kharin a kol. 2018</text>
+			<polygon points="359.78 105.5, 365.28 100, 359.78 94.5, 354.28 100" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="351.44" y="110" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,220) scale(1,-1)">6,2</text>
+			<circle cx="20" cy="20" r="4.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="30" y="16" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,32) scale(1,-1)">20 modelů CMIP6, úsečka prostředních 90 % odhadů</text>
+			<polygon points="20 11, 25 6, 20 1, 15 6" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="30" y="2" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,4) scale(1,-1)">26 modelů starší generace CMIP5, medián bez rozpětí</text>
+		</g>
+	</g>
+</svg>

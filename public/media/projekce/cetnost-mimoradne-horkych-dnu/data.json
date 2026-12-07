@@ -1,0 +1,186 @@
+{
+  "license": "CC BY 4.0",
+  "note": "Hodnoty grafů článku Jak často se vrátí vedro, které dříve přicházelo jednou za deset let? U každé skupiny je uveden původ. Graf hlavního výsledku čte přímo soubory CSV z archivu CEDA uložené ve stejné složce.",
+  "ipcc": {
+    "authors": "Chao Li, Mathias Hauser (2021)",
+    "doi": "10.5285/93d1b84fbb144901809eaf67b35eb5c4",
+    "source": "https://dap.ceda.ac.uk/badc/ar6_wg1/data/spm/spm_06/v20210809/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "reference": "1850–1900",
+    "area": "světová pevnina, medián přes modely CMIP6",
+    "range": "5.–95. a 17.–83. percentil modelových odhadů",
+    "files": {
+      "frequency10": "TXx_freq_change_10_year_event.csv",
+      "intensity10": "TXx_intens_change_10_year_event.csv",
+      "frequency50": "TXx_freq_change_50_year_event.csv",
+      "intensity50": "TXx_intens_change_50_year_event.csv"
+    },
+    "baselineAnnualProbability": {
+      "10": 0.1,
+      "50": 0.02
+    }
+  },
+  "rarity": {
+    "note": "Poměr četností při globálním oteplení o 2 °C vůči klimatu teplejšímu o 1 °C, medián pro světovou pevninu. Studie se liší generací modelů, statistickým postupem i obdobím, vůči kterému se oteplení počítá. Kharin a kol. uvádějí v tabulce jen mediány, rozpětí modelů ukazují pouze graficky.",
+    "rows": [
+      {
+        "study": "Li a kol. 2021",
+        "doi": "10.1175/JCLI-D-19-1013.1",
+        "models": "CMIP6, 20 modelů",
+        "returnPeriod": 10,
+        "ratio": 3.0,
+        "low": 2.6,
+        "high": 3.6,
+        "range": "prostředních 90 % odhadů",
+        "place": "s. 3455"
+      },
+      {
+        "study": "Kharin a kol. 2018",
+        "doi": "10.1002/2018EF000813",
+        "models": "CMIP5, 26 modelů",
+        "returnPeriod": 20,
+        "ratio": 4.43,
+        "low": null,
+        "high": null,
+        "range": null,
+        "place": "tab. 1"
+      },
+      {
+        "study": "Li a kol. 2021",
+        "doi": "10.1175/JCLI-D-19-1013.1",
+        "models": "CMIP6, 20 modelů",
+        "returnPeriod": 50,
+        "ratio": 5.4,
+        "low": 3.8,
+        "high": 7.1,
+        "range": "prostředních 90 % odhadů",
+        "place": "s. 3452"
+      },
+      {
+        "study": "Kharin a kol. 2018",
+        "doi": "10.1002/2018EF000813",
+        "models": "CMIP5, 26 modelů",
+        "returnPeriod": 50,
+        "ratio": 6.17,
+        "low": null,
+        "high": null,
+        "range": null,
+        "place": "tab. 1"
+      }
+    ]
+  },
+  "westernEurope": {
+    "study": "Vautard a kol. 2023",
+    "doi": "10.1038/s41467-023-42143-3",
+    "region": "5° z. d. až 15° v. d., 45° až 55° s. š., jen pevnina",
+    "period": "1950–2022",
+    "unit": "°C na stupeň globálního oteplení",
+    "observed": {
+      "trend": 3.4,
+      "low": 2.4,
+      "high": 4.3,
+      "range": "± 2 směrodatné chyby",
+      "datasets": "ERA5 a E-OBS"
+    },
+    "total": {
+      "simulations": 273,
+      "models": 36,
+      "aboveObserved": 4
+    },
+    "dynamical": {
+      "observed": [
+        {
+          "dataset": "ERA5",
+          "trend": 0.79,
+          "low": 0.24,
+          "high": 1.35
+        },
+        {
+          "dataset": "E-OBS",
+          "trend": 0.86,
+          "low": 0.29,
+          "high": 1.43
+        }
+      ],
+      "simulations": 170,
+      "aboveObserved": 0
+    }
+  },
+  "timing": {
+    "study": "Wehner 2020",
+    "doi": "10.1016/j.wace.2020.100284",
+    "note": "Průměrný rok, ve kterém 24 modelů CMIP6 dosáhne dané úrovně oteplení vůči letům 1851–1900. Průměr zahrnuje jen modely, které úrovně dosáhnou. U 4 °C při SSP2-4.5 jsou to dva modely.",
+    "rows": [
+      {
+        "scenario": "SSP2-4.5",
+        "1.5": 2031,
+        "2": 2053,
+        "3": 2072,
+        "4": 2086
+      },
+      {
+        "scenario": "SSP3-7.0",
+        "1.5": 2030,
+        "2": 2046,
+        "3": 2069,
+        "4": 2077
+      },
+      {
+        "scenario": "SSP5-8.5",
+        "1.5": 2027,
+        "2": 2040,
+        "3": 2061,
+        "4": 2070
+      }
+    ]
+  },
+  "regions": {
+    "study": "Kharin a kol. 2018",
+    "doi": "10.1002/2018EF000813",
+    "note": "Tabulka 1, poměr četností dvacetiletého a padesátiletého vedra vůči klimatu teplejšímu o 1 °C. Oblasti podle zprávy IPCC SREX. Tabulka uvádí mediány bez rozpětí.",
+    "columns": [
+      "oblast",
+      "20 let při 1,5 °C",
+      "20 let při 2 °C",
+      "50 let při 1,5 °C",
+      "50 let při 2 °C"
+    ],
+    "rows": [
+      [
+        "Pevnina",
+        2.29,
+        4.43,
+        2.77,
+        6.17
+      ],
+      [
+        "Střední Evropa",
+        2.15,
+        3.9,
+        2.58,
+        5.44
+      ],
+      [
+        "Východní Afrika",
+        3.82,
+        9.22,
+        5.24,
+        15.6
+      ],
+      [
+        "Východní Asie",
+        1.86,
+        3.17,
+        2.16,
+        4.13
+      ],
+      [
+        "Oceán",
+        3.06,
+        6.84,
+        3.98,
+        10.7
+      ]
+    ]
+  }
+}
