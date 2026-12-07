@@ -2,7 +2,7 @@
 
 Tento dokument je závazný pro články o měřicích a analytických metodách, přírodních archivech a zpracování dat na Klimatologie.eu. Čtenář má pochopit, jak metoda funguje, jak vzniká její výsledek a co umožňuje zjistit.
 
-Oddíl A určuje povinný obsah, oddíl B jeho uspořádání pro čtenáře. Obsahový seznam není osnovou článku. Společná pravidla vysvětlování stanovuje [STYLE.md](STYLE.md), odborné a citační zásady [CONTENT.md](CONTENT.md). Výběr podkladů pro konkrétní úkol řídí [AGENTS.md](AGENTS.md).
+Oddíl A určuje povinný obsah, oddíl B jeho uspořádání pro čtenáře. Obsahový seznam není osnovou článku. Společná pravidla vysvětlování stanovuje [STYLE.md](STYLE.md), odborné a citační zásady [CONTENT.md](CONTENT.md). Výběr podkladů pro konkrétní úkol řídí [CLAUDE.md](CLAUDE.md).
 
 ## A. Povinný obsah
 

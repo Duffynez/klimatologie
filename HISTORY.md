@@ -1,6 +1,6 @@
 # Standard historické osy
 
-Historie vybírá zásadní kroky v poznání změny klimatu a jejích přirozených i lidských příčin. Sleduje také politickou reakci a společenské vnímání klimatu. Navazuje na tři cíle projektu v [AGENTS.md](AGENTS.md). Jazyk a redakční kontrolu stanovuje [STYLE.md](STYLE.md), dostupnost a citování pramenů [CONTENT.md](CONTENT.md). Technické připojení milníku popisuje [docs/CONTENT-WORKFLOW.md](docs/CONTENT-WORKFLOW.md).
+Historie vybírá zásadní kroky v poznání změny klimatu a jejích přirozených i lidských příčin. Sleduje také politickou reakci a společenské vnímání klimatu. Navazuje na tři cíle projektu v [CLAUDE.md](CLAUDE.md). Jazyk a redakční kontrolu stanovuje [STYLE.md](STYLE.md), dostupnost a citování pramenů [CONTENT.md](CONTENT.md). Technické připojení milníku popisuje [docs/CONTENT-WORKFLOW.md](docs/CONTENT-WORKFLOW.md).
 
 ## 1. Výběr milníků
 
