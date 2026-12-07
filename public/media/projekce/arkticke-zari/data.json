@@ -11,7 +11,7 @@
   "firstSeptember": {
     "kim2023": {
       "source": "Kim a kol. 2023, Nature Communications 14, 3139, DOI 10.1038/s41467-023-38511-8, oddíly Results a Discussion",
-      "note": "Studie uvádí výsledek v textu jen s přesností na desetiletí, pro všechny scénáře stejně. V grafu je proto zakreslen jediný pás 2030 až 2059 pro výpočty přepočtené podle měření. Jde o desetiletí, ve kterých pod práh poprvé klesne průměr deseti modelů CMIP6. Bez přepočtu klesá průměr modelů pod práh kolem 50. až 60. let a při nízkých emisích prahu nedosáhne.",
+      "note": "Studie uvádí výsledek v textu jen s přesností na desetiletí, pro všechny scénáře stejně. V grafu je proto zakreslen jediný pás 2030 až 2059 pro výpočty přepočtené podle měření. Jde o desetiletí, ve kterých pod práh poprvé klesne průměr deseti modelů CMIP6. Bez přepočtu klesá průměr modelů pod práh kolem 50. až 60. let a při nízkých emisích prahu nedosáhne. Hranice 2030, 2059, 2050 a 2069 jsou náš převod desetiletí na roky, studie je takto neuvádí.",
       "rows": [
         {
           "scenario": "SSP1-2.6",
@@ -58,7 +58,7 @@
     },
     "bonan2021": {
       "source": "Bonan a kol. 2021, Geophysical Research Letters 48, e2021GL094309, DOI 10.1029/2021GL094309, abstrakt a oddíl 4.1",
-      "note": "Rok, do kterého první září pod prahem nastane s pravděpodobností nad 66 %. Hodnota „raw“ je výsledek jednoduchého vztahu studie (rovnice 1) s hodnotami z 29 modelů CMIP6 bez zúžení měřením, hodnota „constrained“ po zúžení měřením. Rozpětí u velmi vysokých emisí (oddíl 4.1) vyjadřuje přirozené kolísání odhadnuté z velkého souboru výpočtů jednoho modelu, přibližně ±10 let. Rozpětí u středních emisí uvádí jen abstrakt studie bez dalšího vysvětlení. U nízkých emisí studie rozpětí neuvádí. Hodnota 2101 zastupuje údaj „po roce 2100“.",
+      "note": "Rok, do kterého první září pod prahem nastane s pravděpodobností nad 66 %. Hodnota „raw“ je výsledek jednoduchého vztahu studie (rovnice 1) s hodnotami z 29 modelů CMIP6 bez zúžení měřením, hodnota „constrained“ po zúžení měřením. Rozpětí u velmi vysokých emisí (oddíl 4.1) vyjadřuje přirozené kolísání odhadnuté z padesáti výpočtů modelu CanESM5, přibližně ±10 let. Rozpětí u středních emisí uvádí jen abstrakt studie bez dalšího vysvětlení. U nízkých emisí studie rozpětí neuvádí. Hodnota 2101 zastupuje údaj „po roce 2100“.",
       "rows": [
         {
           "scenario": "SSP1-2.6",
@@ -88,7 +88,7 @@
     }
   },
   "internalVariability": {
-    "source": "Jahn a kol. 2016, Geophysical Research Letters 43, 9113–9120, DOI 10.1002/2016GL070067, oddíl 3.1 a tabulka 1",
+    "source": "Jahn a kol. 2016, Geophysical Research Letters 43, 9113–9120, DOI 10.1002/2016GL070067, oddíl 3.1 a obr. 1c",
     "note": "Nejčasnější a nejpozdější rok prvního září s měsíčním průměrem rozsahu ledu pod 1 milion km² v opakovaných výpočtech jednoho modelu (CESM). Výpočty se liší jen nepatrnou změnou počátečního stavu. Studie používá rozsah ledu, nikoli plochu.",
     "rows": [
       {
