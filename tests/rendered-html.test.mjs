@@ -1923,6 +1923,56 @@ test("the ice sheet projection shows the ISMIP6 ranges for Greenland and Antarct
   }
 });
 
+test("the Arctic September projection follows the projection standard", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "arkticke-zari";
+  const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
+  const figures = ["prvni-zari", "vypocet", "otepleni-a-emise", "mesice", "trendy", "kolisani"];
+  const [html, json, script, ...graphics] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    asset("data.json"), asset("graf.py"), ...figures.map(name => asset(`${name}.svg`)),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  assert.ok(script.includes("data.json"));
+  const data = JSON.parse(json);
+  assert.deepEqual(data.firstSeptember.bonan2021.rows.map(row => [row.scenario, row.raw, row.constrained, row.range]),
+    [["SSP1-2.6", 2101, 2091, null], ["SSP2-4.5", 2064, 2051, null], ["SSP5-8.5", 2057, 2046, [2036, 2056]]]);
+  assert.deepEqual(data.internalVariability.rows.map(row => [row.runs, row.first, row.last]), [[15, 2043, 2058], [40, 2032, 2053]]);
+  assert.deepEqual(data.thresholdConditions.warming.map(row => [row.runs, row.low, row.high]), [[243, 0.9, 3.2], [128, 1.3, 2.9]]);
+  assert.deepEqual(data.trends.rows.map(row => [row.observed, row.models]), [[-7.8, -2.5], [-9.1, -4.3], [-17.9, -6.6]]);
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  for (const value of ["2046", "2051", "2091", "2057", "2064"]) assert.ok(graphics[0].includes(`>${value}</text>`), value);
+  assert.ok(body.includes(`href="/media/projekce/${slug}/data.json"`));
+  assert.ok(body.includes(`href="/media/projekce/${slug}/graf.py"`));
+  const text = fragment => fragment.replace(/<[^>]+>/g, " ").trim().split(/\s+/);
+  const visibleText = body.replace(/<[^>]+>/g, "");
+  assert.doesNotMatch(visibleText, /;/);
+  const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
+  assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
+  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  assert.ok(uncertainty && text(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
+  const total = text(body).length;
+  const main = text(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
+  assert.ok(total >= 4000, `The article has ${total} words, the standard requires 4000`);
+  assert.ok(main >= 3200, `The main text has ${main} words, the standard requires 3200`);
+  const first = body.match(/<p id="odpoved"[^>]*>([\s\S]*?)<\/p>/)?.[1].replace(/<[^>]+>/g, "");
+  for (const phrase of ["pod milion km²", "před rokem 2050", "30. až 50. let", "3,3 milionu"]) assert.ok(first.includes(phrase), phrase);
+  for (const id of ["vychozi-stav", "co-ridi", "vypocet", "kdy", "kolisani", "otepleni", "dalsi-mesice", "cesko", "srovnani-s-merenim", "rozdily-studii", "nejistoty", "shrnuti"]) assert.ok(body.includes(`id="${id}"`), id);
+  assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion">/);
+  for (const [, href] of body.matchAll(/href="(\/[^"]+#[-\w]+)"/g)) {
+    const [path, anchor] = href.slice(1).split("#");
+    const target = await readFile(new URL(path.replace(/\/$/, "") + "/index.html", site), "utf8");
+    assert.ok(target.includes(`id="${anchor}"`), href);
+  }
+});
+
 test("the projection figures use the original reference periods and the station counts can be reproduced", async () => {
   const site = new URL("dist/client/", root);
   const warming = "globalni-otepleni";
