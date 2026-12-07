@@ -1806,6 +1806,42 @@ test("the hot-day projection plots the ten-year threshold and uses the published
     assert.ok(visibleText.includes(`${format(row.median)}${format(row.low)}–${format(row.high)}`));
     assert.ok(graphic.includes(`>${row.median.toFixed(1).replace(".", ",")}</text>`));
   }
+  // Standard článku o projekci: rozsah, stavba, grafy s daty a skriptem, rozbor nejistot.
+  const figures = ["cetnost-vedra", "intenzita", "vzacnost", "vypocet", "srovnani-studii", "zapadni-evropa"];
+  const [script, values, study, ...graphics] = await Promise.all([
+    readFile(asset("graf.py"), "utf8"), readFile(asset("hodnoty.json"), "utf8"), readFile(asset("data.json"), "utf8"),
+    ...figures.map(name => readFile(asset(`${name}.svg`), "utf8")),
+  ]);
+  assert.ok(script.includes("data.json"));
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  const published = JSON.parse(values);
+  assert.deepEqual(published.intensity10.map(row => row.median), [1.15, 1.88, 2.6, 3.91, 5.11]);
+  assert.deepEqual(published.frequency50.map(row => row.median), [4.81, 8.64, 13.92, 27.4, 39.19]);
+  for (const value of ["1,1", "1,9", "2,6", "3,9", "5,1"]) assert.ok(graphics[1].includes(`>${value}</text>`), value);
+  const extra = JSON.parse(study);
+  assert.deepEqual(extra.rarity.rows.map(row => [row.returnPeriod, row.ratio]), [[10, 3], [20, 4.43], [50, 5.4], [50, 6.17]]);
+  assert.deepEqual([extra.westernEurope.total.simulations, extra.westernEurope.total.aboveObserved], [273, 4]);
+  assert.deepEqual(extra.timing.rows.map(row => row["2"]), [2053, 2046, 2040]);
+  assert.ok(body.includes(`href="/media/projekce/${slug}/data.json"`));
+  assert.ok(body.includes(`href="/media/projekce/${slug}/graf.py"`));
+  assert.doesNotMatch(visibleText, /;/);
+  const words = fragment => fragment.replace(/<[^>]+>/g, " ").trim().split(/\s+/);
+  const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
+  assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
+  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  assert.ok(uncertainty && words(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
+  const total = words(body).length;
+  const main = words(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
+  assert.ok(total >= 4000, `The article has ${total} words, the standard requires 4000`);
+  assert.ok(main >= 3200, `The main text has ${main} words, the standard requires 3200`);
+  const first = body.match(/<p id="odpoved"[^>]*>([\s\S]*?)<\/p>/)?.[1].replace(/<[^>]+>/g, "");
+  for (const phrase of ["o 2 °C", "5,6 roku z deseti", "mezi 3,8 a 6,0", "1850–1900"]) assert.ok(first.includes(phrase), phrase);
+  for (const id of ["vychozi-stav", "co-ridi", "vypocet", "cetnost", "kdy", "intenzita", "vzacnejsi", "oblasti", "cesko", "srovnani-s-merenim", "rozdily-studii", "nejistoty", "shrnuti"]) assert.ok(body.includes(`id="${id}"`), id);
+  assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion">/);
   for (const [, href] of body.matchAll(/href="(\/[^"]+#[-\w]+)"/g)) {
     const [path, anchor] = href.slice(1).split("#");
     const target = await readFile(new URL(path.replace(/\/$/, "") + "/index.html", site), "utf8");
