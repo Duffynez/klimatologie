@@ -51,9 +51,9 @@
 			<circle cx="268.4" cy="108" r="4.5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
 			<text x="277.4" y="104" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,208) scale(1,-1)">2057</text>
 			<polygon points="22 55.5, 27.5 50, 22 44.5, 16.5 50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
-			<text x="34" y="46" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)">po zúžení měřením, úsečka: přirozené kolísání</text>
+			<text x="34" y="46" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)">po zúžení měřením, úsečka: rozpětí ze studie</text>
 			<circle cx="22" cy="32" r="4.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="34" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)">samotné modely</text>
+			<text x="34" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)">bez zúžení měřením</text>
 			<rect x="14" y="4" width="16" height="12" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,93%,91%); fill-rule: evenodd;"/>
 			<text x="34" y="6" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,12) scale(1,-1)">druhá studie: 30. až 50. léta ve všech scénářích</text>
 		</g>

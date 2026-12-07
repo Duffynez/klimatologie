@@ -81,7 +81,7 @@ def year_axis(d, x, bottom, top, first=2020, last=2100):
 
 
 def marker_row(d, x, y, color, constrained, raw, spread, raw_after=False):
-    """Kosočtverec po zúžení měřením s úsečkou přirozeného kolísání a o řádek níž kolečko samotných modelů."""
+    """Kosočtverec po zúžení měřením s úsečkou přirozeného kolísání a o řádek níž kolečko výpočtu bez zúžení."""
     if spread:
         line(d, x(spread[0]), y, x(spread[1]), y, color, 2.4)
         for tip in spread:
@@ -103,7 +103,7 @@ def marker_legend(d, y, color, spread_label):
     diamond(d, 22, y + 4, color)
     text(d, 34, y, "po zúžení měřením" + spread_label, 12, MUTED)
     ring(d, 22, y - 14, color)
-    text(d, 34, y - 18, "samotné modely", 12, MUTED)
+    text(d, 34, y - 18, "bez zúžení měřením", 12, MUTED)
 
 
 def first_september():
@@ -119,7 +119,7 @@ def first_september():
         color = SCENARIO[row["scenario"]]
         text(d, 14, y - 4, DATA["scenarios"][row["scenario"]], 12, color, True)
         marker_row(d, x, y, color, row["constrained"], row["raw"], row["range"], row["raw"] > 2100)
-    marker_legend(d, 46, INK, ", úsečka: přirozené kolísání")
+    marker_legend(d, 46, INK, ", úsečka: rozpětí ze studie")
     d.add(Rect(14, 4, 16, 12, fillColor=HexColor("#e7efe9"), strokeColor=GRID))
     text(d, 34, 6, "druhá studie: 30. až 50. léta ve všech scénářích", 12, MUTED)
     save(d, "prvni-zari.svg", "Rok prvního září s plochou arktického mořského ledu pod milion kilometrů čtverečních",
@@ -142,14 +142,14 @@ def calculation():
     d = canvas(640, "Cesta od scénáře k roku pod prahem")
     teal, rust = HexColor("#096e73"), HexColor("#8f2d1a")
     box(d, 14, 532, 412, 68, "1. Zadání: emisní scénář",
-        ["Předepsané koncentrace skleníkových plynů,", "aerosoly a využití půdy do roku 2100"], teal)
+        ["Jeden z možných průběhů emisí", "a využití půdy v 21. století"], teal)
     arrow(d, 220, 532, 512)
     box(d, 14, 428, 412, 84, "2. Nástroj: klimatický model",
-        ["Počítá ovzduší, oceán a led v síti buněk.", "V každé buňce vyjde podíl hladiny krytý ledem.",
-         "Opakované výpočty začínají z jiného počasí."], teal)
+        ["V každé buňce sítě vyjde podíl hladiny", "krytý ledem. Opakované výpočty se liší",
+         "nepatrnou změnou počátečního stavu."], teal)
     arrow(d, 220, 428, 408)
     box(d, 14, 340, 412, 68, "3. Zářijová plocha ledu",
-        ["Podíl ledu krát plocha buňky, sečteno přes Arktidu,", "měsíční průměr za září každého roku"], teal)
+        ["Podíl ledu krát plocha buňky, sečteno přes severní polokouli,", "měsíční průměr za září každého roku"], teal)
     arrow(d, 220, 340, 320)
     box(d, 14, 236, 412, 84, "4. Zúžení měřením od roku 1979",
         ["Výběr modelů, které odpovídají družicím,", "oprava výchozí plochy a přepočet podle toho,",
@@ -215,7 +215,7 @@ def threshold_conditions():
         text(d, x(tick), 50, thousands(tick), 12, MUTED, anchor="middle")
     range_rows(d, study["emissions"], x, 140, colors, lambda value: minus(thousands(value)), "více než 5 000")
     d.add(Rect(14, 22, 16, 12, fillColor=HexColor("#e7efe9"), strokeColor=GRID))
-    text(d, 34, 24, "souhrnný odhad studie, 200 až 1 100 miliard tun", 12, MUTED)
+    text(d, 34, 24, "odhad autorů studie, 200 až 1 100 miliard tun", 12, MUTED)
     text(d, 14, 6, "Úsečky sahají od nejnižšího po nejvyšší výpočet.", 12, MUTED)
     save(d, "otepleni-a-emise.svg", "Oteplení a emise, při kterých zářijová plocha ledu poprvé klesne pod milion kilometrů čtverečních",
          "Rozpětí všech výpočtů CMIP6 a výpočtů modelů vybraných podle shody s měřením.")
@@ -263,14 +263,14 @@ def trends():
     text(d, 132, 36, "průměr 13 modelů z roku 2007", 12, MUTED)
     text(d, 14, 12, "Úsečka nad sloupcem: nejistota trendu", 12, MUTED)
     save(d, "trendy.svg", "Tempo úbytku zářijového rozsahu arktického mořského ledu podle měření a podle modelů z roku 2007",
-         "Naměřený úbytek byl ve všech třech obdobích dvakrát až třikrát rychlejší než průměr modelů.")
+         "Naměřený úbytek byl ve všech třech obdobích zhruba dvakrát až třikrát rychlejší než průměr modelů.")
 
 
 def variability():
     study = DATA["internalVariability"]
     d = canvas(230, "Jeden model, stejné emise, různé roky")
     x = lambda year: 162 + 3.1 * (year - 2020)
-    text(d, 14, 188, "První září s rozsahem ledu pod 1 mil. km², model CESM1", 12, MUTED)
+    text(d, 14, 188, "První září s rozsahem ledu pod 1 mil. km², model CESM", 12, MUTED)
     year_axis(d, x, 56, 174)
     for index, row in enumerate(study["rows"]):
         y = 146 - 50 * index

@@ -66,7 +66,7 @@
 			<path d="M 275.4,88 L 275.4,100 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
 			<text x="260.388" y="104" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,208) scale(1,-1)">2 200</text>
 			<rect x="14" y="22" width="16" height="12" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,93%,91%); fill-rule: evenodd;"/>
-			<text x="34" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">souhrnný odhad studie, 200 až 1 100 miliard tun</text>
+			<text x="34" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">odhad autorů studie, 200 až 1 100 miliard tun</text>
 			<text x="14" y="6" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,12) scale(1,-1)">Úsečky sahají od nejnižšího po nejvyšší výpočet.</text>
 		</g>
 	</g>
