@@ -125,7 +125,7 @@ export function ArcticSeptemberProjectionArticle() {
           kolik ledu mají dnes a jak rychle se v nich Arktida otepluje. Na emisích závisí hlavně délka období
           bez ledu. Podle jedné ze studií klesne plocha při nízkých emisích pod práh pravděpodobně jen v září a až
           koncem století, kdežto při středních emisích po roce 2080 od července do
-          října. <SourceLink id={jahn}>(Jahn a kol. 2016, oddíl 3.1)</SourceLink> <SourceLink id={bonan}>(Bonan a kol. 2021, oddíly 3 a 4.2)</SourceLink>
+          října. <SourceLink id={jahn}>(Jahn a kol. 2016, oddíl 3.1)</SourceLink> <SourceLink id={bonan}>(Bonan a kol. 2021, oddíly 3 a 6)</SourceLink>
         </p>
         <p>
           Výklad začíná tím, kolik ledu v září zbývá a proč jeho plocha závisí na vypuštěném CO₂. Potom ukazuje, jak
@@ -177,7 +177,7 @@ export function ArcticSeptemberProjectionArticle() {
           Letní plocha arktického ledu se v měřeních zmenšuje lineárně s globální teplotou a s tím, kolik CO₂
           lidstvo celkem vypustilo. Pro roky 1979–2014 udává srovnání modelů jako rozmezí slučitelné s měřením
           úbytek 2,73 ± 1,37 m² zářijového ledu na tunu vypuštěného CO₂ a 4,01 ± 1,28 milionu km² na stupeň
-          globálního oteplení. Rozpětí za znaménkem ± zahrnuje přirozené kolísání a nejistotu měření. Jedna tuna
+          globálního oteplení. Rozpětí za znaménkem ± zahrnuje přirozené kolísání a nejistotu měření. U druhé hodnoty studie tiskne jednotku m², z řádu veličiny i ze starší práce stejných autorů ale plyne km². Jedna tuna
           CO₂ tak odpovídá zhruba třem metrům čtverečním letního ledu. Proč teplejší Arktida led ztrácí, vysvětluje
           oddíl <Link className="text-link" href={`${mechanism}/#jak-mechanismus-funguje`}>o tom, jak v teplejší
           Arktidě ubývá ledu</Link>. <SourceLink id={notz}>(Notz a tým SIMIP 2020, oddíly 2 a 3.2)</SourceLink> <SourceLink id={trajectory}>(Notz a Stroeve 2018, oddíly o dosavadním a budoucím vývoji)</SourceLink>
@@ -317,9 +317,9 @@ export function ArcticSeptemberProjectionArticle() {
           Přirozené kolísání tedy samo posouvá první rok pod prahem zhruba o dvě desetiletí a rozdíl mezi středními
           a velmi vysokými emisemi k tomu přidává dalších nejméně pět let. Přesný rok ani desetiletí prvního léta
           bez ledu proto podle autorů nelze s předstihem desítek let předpovědět. Část kolísání souvisí s Tichým
-          oceánem. Ve stejném modelu klesl rozsah ledu pod práh v průměru o sedm let dříve ve výpočtech, které
-          začínaly zápornou fází dlouhodobého kolísání teplot Tichého oceánu, než ve výpočtech začínajících fází
-          kladnou. Autoři to vysvětlují tím, že přechod ke kladné fázi zesiluje přenos tepla a vlhkosti do Arktidy
+          oceánem. Ve stejném modelu klesl jedenáctiletý průměr rozsahu ledu pod práh o sedm let dříve ve
+          výpočtech, které začínaly zápornou fází dlouhodobého kolísání teplot Tichého oceánu, než ve výpočtech
+          začínajících fází kladnou. Tak to uvádí abstrakt a oddíl 3.2 studie, její závěr má fáze zapsané obráceně. Autoři to vysvětlují tím, že přechod ke kladné fázi zesiluje přenos tepla a vlhkosti do Arktidy
           a omezuje přirůstání ledu. Dodávají, že se nejspíše uplatňují i další procesy. <SourceLink id={jahn}>(Jahn a kol. 2016, abstrakt a oddíl 4)</SourceLink> <SourceLink id={screen}>(Screen a Deser 2019, oddíly 3.2 a 3.3)</SourceLink>
         </p>
 
@@ -348,7 +348,7 @@ export function ArcticSeptemberProjectionArticle() {
         <p>
           Tento odhad lze porovnat s odhadem, který sklon vztahu mezi ledem a emisemi bere přímo z měření. Podle
           něj bude Severní ledový oceán v srpnu a září v průměru bez ledu nejvýše po dalších 800 miliardách tun
-          CO₂. S přirozeným kolísáním, které autoři odhadli z modelových výpočtů, vychází rozmezí 500 až 1 100
+          CO₂. S přirozeným kolísáním, které autoři odhadli z měření i z modelových výpočtů, vychází rozmezí 500 až 1 100
           miliard tun. Obě rozmezí se z velké části překrývají. Při dnešních emisích kolem 40 miliard tun ročně
           odpovídá střední hodnota podle našeho přepočtu dvaceti letům. <SourceLink id={trajectory}>(Notz a Stroeve 2018, oddíl o budoucím vývoji)</SourceLink>
         </p>
@@ -427,8 +427,8 @@ export function ArcticSeptemberProjectionArticle() {
         </p>
         <p>
           Všechny modely se shodly na směru změny a zároveň na tom, že je malá. Západní vítr v mírných šířkách
-          v zimě ve všech modelech slábne. Odezva ale činí 30 % nebo méně pozorovaného kolísání mezi jednotlivými
-          roky. Změna zimní teploty v oblasti Eurasie, kterou studie sleduje a která leží východně od Uralu, vyšla
+          v zimě ve všech modelech slábne. Odezva ale činí 30 % nebo méně pozorovaného meziročního kolísání Severoatlantické oscilace
+          a stratosférického polárního víru. Změna zimní teploty v oblasti Eurasie, kterou studie sleduje a která leží východně od Uralu, vyšla
           v různých modelech od −0,2 do +0,4 °C. Autoři upozorňují, že modely podceňují jednu ze zpětných vazeb
           v proudění a skutečná odezva bude nejspíše při horním okraji rozpětí modelů. Střední Evropou se studie
           zvlášť nezabývá. <SourceLink id={smith}>(Smith a kol. 2022, abstrakt a oddíly Results, Discussion a Methods)</SourceLink>
