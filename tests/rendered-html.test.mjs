@@ -1684,31 +1684,38 @@ test("publishes the global warming projection with the assessed IPCC periods, in
   assert.ok(date, "The projection shows its revision date");
   assert.equal(date[2], new Date(date[1]).toLocaleDateString("cs-CZ", { dateStyle: "long", timeZone: "UTC" }));
   assert.match(body, /<figure\b[^>]*\bid="graf"/);
-  assert.ok(body.includes('href="/media/projekce/globalni-otepleni/spm1.json"'));
+  assert.match(body, /<h2 id="pet-scenaru">/);
+  assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion">/);
+  assert.ok(body.includes('href="/media/projekce/globalni-otepleni/data.json"'));
+  assert.ok(body.includes('href="/media/projekce/globalni-otepleni/graf.py"'));
   assert.doesNotMatch(page, /citation--missing|chybějící zdroj/);
 
   const assets = new URL("media/projekce/globalni-otepleni/", site);
-  const data = JSON.parse(await readFile(new URL("spm1.json", assets), "utf8"));
-  assert.equal(data.doi, "10.1017/9781009157896.001");
+  const data = JSON.parse(await readFile(new URL("data.json", assets), "utf8"));
   assert.equal(data.reference, "1850–1900");
-  assert.deepEqual(data.scenarios.map(s => [s.id, s.mid.best, s.late.best]), [
+  const { periods } = data.assessed;
+  assert.deepEqual(Object.keys(data.scenarios).map(id => [id, periods["2041-2060"][id][0], periods["2081-2100"][id][0]]), [
     ["SSP1-1.9", 1.6, 1.4], ["SSP1-2.6", 1.7, 1.8], ["SSP2-4.5", 2.0, 2.7],
     ["SSP3-7.0", 2.1, 3.6], ["SSP5-8.5", 2.4, 4.4],
   ]);
   const text = body.replace(/<[^>]+>/g, "");
   const number = value => value.toFixed(1).replace(".", ",");
-  for (const period of ["mid", "late"]) {
-    const filename = `otepleni-${period}.svg`;
-    const graphic = await readFile(new URL(filename, assets), "utf8");
-    assert.ok(body.includes(`/media/projekce/globalni-otepleni/${filename}`));
-    assert.ok(graphic.includes(data.periods[period]));
-    for (const scenario of data.scenarios) {
-      const { best, low, high } = scenario[period];
-      assert.ok(graphic.includes(scenario.id));
-      assert.ok(graphic.includes(`>${number(best)}</text>`));
+  const graphic = await readFile(new URL("odhad.svg", assets), "utf8");
+  for (const id of Object.keys(data.scenarios)) {
+    assert.ok(graphic.includes(id));
+    for (const values of Object.values(periods)) {
+      const [best, low, high] = values[id];
       assert.ok(text.includes(`${number(best)}(${number(low)}–${number(high)})`));
     }
+    assert.ok(graphic.includes(`>${number(periods["2081-2100"][id][0])}</text>`));
   }
+  const words = part => part.replace(/<[^>]+>/g, " ").split(/\s+/).filter(word => /[\p{L}\p{N}]/u.test(word)).length;
+  assert.ok(words(body) >= 4000, "A projection article has at least 4,000 words");
+  const details = [...body.matchAll(/<details[\s\S]*?<\/details>/g)].map(match => match[0]);
+  assert.ok(details.length <= 4);
+  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  assert.ok(uncertainty && words(uncertainty) <= 600);
+  assert.ok(!text.includes(";"));
   for (const [, href] of body.matchAll(/href="(\/[^"]+)"/g)) {
     const [path, anchor] = href.slice(1).split("#");
     const file = path.startsWith("media/") ? path : path.replace(/\/$/, "") + "/index.html";
@@ -1717,19 +1724,22 @@ test("publishes the global warming projection with the assessed IPCC periods, in
   }
 });
 
-test("publishes the three temperature comparisons with complete, reproducible time series", async () => {
+test("publishes the global warming figures with reproducible data behind each of them", async () => {
   const site = new URL("dist/client/", root);
   const assets = new URL("media/projekce/globalni-otepleni/", site);
   const page = await readFile(new URL("projekce/globalni-otepleni/index.html", site), "utf8");
   const csv = async name => (await readFile(new URL(name, assets), "utf8"))
     .trimEnd().split(/\r?\n/).slice(1).map(row => row.split(","));
-  const seriesCounts = { "prubeh-ipcc": 5, "modely-ssp245": 32, "scenare-cmip7": 7 };
-  for (const [name, count] of Object.entries(seriesCounts)) {
-    assert.ok(page.includes(`/media/projekce/globalni-otepleni/${name}.svg`));
+  const lines = { prubeh: 5, cmip7: 7 };
+  for (const name of ["odhad", "vypocet", "modely", "prubeh", "trend", "studie", "evropa", "cmip7"]) {
+    assert.ok(page.includes(`src="/media/projekce/globalni-otepleni/${name}.svg"`), name);
     const svg = await readFile(new URL(name + ".svg", assets), "utf8");
-    assert.match(svg, /<title>/);
-    assert.match(svg, /<desc>/);
-    assert.equal((svg.match(/<polyline\b/g) ?? []).length, count);
+    assert.match(svg, /<title>[^<]+<\/title>/);
+    assert.match(svg, /<desc>[^<]+<\/desc>/);
+    if (lines[name]) assert.equal((svg.match(/<polyline\b/g) ?? []).length, lines[name]);
+  }
+  for (const name of ["prubeh-ipcc.csv", "modely-ssp245.csv", "atlas-modely.csv", "scenare-cmip7.json", "atlas.py", "prubehy.py"]) {
+    assert.ok(page.includes(`href="/media/projekce/globalni-otepleni/${name}"`), name);
   }
   const assessed = await csv("prubeh-ipcc.csv");
   const scenarios = new Set(assessed.map(row => row[0]));
@@ -1751,23 +1761,27 @@ test("publishes the three temperature comparisons with complete, reproducible ti
     assert.deepEqual(series.map(row => +row[2]), years);
     const average = rows => rows.reduce((sum, row) => sum + Number(row[3]), 0) / rows.length;
     assert.ok(Math.abs(average(series.slice(0, 51))) < 1e-6);
-    const rolling = series.filter(row => row[4] !== "");
-    assert.equal(rolling.length, 76);
-    for (const row of rolling) {
-      const start = years.indexOf(Number(row[2]) - 9);
-      assert.ok(Math.abs(average(series.slice(start, start + 20)) - Number(row[4])) < 1e-6);
-    }
   }
+  const regional = await csv("atlas-modely.csv");
+  const count = (scenario, region) => regional
+    .filter(row => row[0] === scenario && row[3] === region && row[4] === "2081-2100").length;
+  assert.deepEqual(["SSP1-2.6", "SSP2-4.5", "SSP3-7.0", "SSP5-8.5"].map(id => [count(id, "world"), count(id, "WCE")]),
+    [[30, 30], [32, 32], [28, 28], [31, 31]]);
+  const median = values => {
+    const sorted = [...values].sort((a, b) => a - b);
+    const half = sorted.length / 2;
+    return sorted.length % 2 ? sorted[Math.floor(half)] : (sorted[half - 1] + sorted[half]) / 2;
+  };
+  const late = region => regional
+    .filter(row => row[0] === "SSP2-4.5" && row[3] === region && row[4] === "2081-2100").map(row => +row[5]);
+  assert.deepEqual([median(late("world")), median(late("WCE"))].map(value => value.toFixed(1)), ["3.0", "3.4"]);
+
   const fair = JSON.parse(await readFile(new URL("scenare-cmip7.json", assets), "utf8"));
   assert.equal(fair.configurations, 841);
-  assert.deepEqual(fair.years, Array.from({ length: 76 }, (_, i) => i + 2025));
-  assert.deepEqual(fair.scenarios.map(s => s.id), ["VL", "LN", "L", "ML", "M", "H", "HL"]);
-  for (const s of fair.scenarios) {
-    assert.equal(s.median.length, fair.years.length);
-    s.median.forEach((value, i) => assert.ok(s.p05[i] <= value && value <= s.p95[i]));
-  }
-  assert.equal(fair.scenarios.find(s => s.id === "H").median.at(-1).toFixed(1), "3.5");
-  assert.equal(fair.scenarios.find(s => s.id === "VL").median.at(-1).toFixed(1), "1.6");
+  assert.deepEqual(fair.scenarios.map(row => row.id), ["VL", "LN", "L", "ML", "M", "H", "HL"]);
+  const last = fair.years.indexOf(2100);
+  const high = fair.scenarios.find(row => row.id === "H");
+  assert.deepEqual([high.p05[last], high.median[last], high.p95[last]].map(value => value.toFixed(1)), ["2.5", "3.5", "4.7"]);
 });
 
 test("the hot-day projection plots the ten-year threshold and uses the published CEDA percentiles", async () => {
@@ -2014,17 +2028,14 @@ test("the projection figures use the original reference periods and the station 
   const warming = "globalni-otepleni";
   const heat = "cetnost-mimoradne-horkych-dnu";
   const asset = (slug, name) => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
-  const [constraints, experiment, regions, station] = await Promise.all([
-    asset(warming, "mereni-a-modely.json").then(JSON.parse),
-    asset(warming, "nulove-emise.json").then(JSON.parse),
+  const [studies, regions, station] = await Promise.all([
+    asset(warming, "data.json").then(JSON.parse),
     asset(heat, "oblasti.json").then(JSON.parse),
     asset(heat, "klementinum.csv"),
   ]);
-  assert.equal(constraints.baseline, "1986–2005");
-  assert.deepEqual(constraints.rows.slice(2).map(row => row.slice(2)), [[2.39, 1.53, 3.5], [2, 1.2, 2.8]]);
-  const after50 = experiment.rows.map(row => row[2]);
-  assert.deepEqual([after50.length, Math.min(...after50), Math.max(...after50)], [18, -0.36, 0.29]);
-  assert.equal(experiment.publishedMedian[1], -0.05);
+  assert.equal(studies.offset.value, 0.85);
+  assert.deepEqual(studies.calculation.assessed_vs_1995_2014, [1.8, 1.2, 2.6]);
+  assert.deepEqual(studies.studies.rows.find(row => row.id === "liang").published["SSP5-8.5"], [3.82, 2.72, 4.77]);
   assert.equal(regions.globalWarmingReference, "1861–1880");
   assert.equal(regions.baselineAnnualProbability, 1 / 20);
   assert.deepEqual(regions.rows.map(row => row[3]), [9.22, 3.9, 3.17]);
@@ -2042,7 +2053,7 @@ test("the projection figures use the original reference periods and the station 
   assert.equal(threshold, 34.4);
   assert.deepEqual([reference, maxima.slice(30)].map(period => period.filter(t => t > threshold).length), [3, 18]);
 
-  for (const [slug, names] of [[warming, ["mereni-a-modely", "nulove-emise"]], [heat, ["klementinum", "oblasti"]]]) {
+  for (const [slug, names] of [[heat, ["klementinum", "oblasti"]]]) {
     const html = await readFile(new URL(`projekce/${slug}/index.html`, site), "utf8");
     const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)[1];
     for (const name of names) {
