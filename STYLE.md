@@ -1,6 +1,6 @@
 # Jazyk a srozumitelné vysvětlování
 
-Tento dokument je společným závazným standardem jazyka a srozumitelného vysvětlování. Platí pro všechny texty Klimatologie.eu, včetně nadpisů, katalogových popisů, popisků a shrnutí. Společné obsahové požadavky stanovuje [CONTENT.md](CONTENT.md). Další požadavky mají [pozorování](OBSERVATIONS.md), [metody](METHODS.md), [mechanismy](MECHANISMS.md) a [důsledky](CONSEQUENCES.md). Výběr podkladů podle úkolu určuje [AGENTS.md](AGENTS.md).
+Tento dokument je společným závazným standardem jazyka a srozumitelného vysvětlování. Platí pro všechny texty Klimatologie.eu, včetně nadpisů, katalogových popisů, popisků a shrnutí. Společné obsahové požadavky stanovuje [CONTENT.md](CONTENT.md). Další požadavky mají [pozorování](OBSERVATIONS.md), [metody](METHODS.md), [mechanismy](MECHANISMS.md), [projekce](PROJECTIONS.md) a [důsledky](CONSEQUENCES.md). Výběr podkladů podle úkolu určuje [AGENTS.md](AGENTS.md).
 
 ## 1. Čtenář a účel textu
 
@@ -78,7 +78,7 @@ Identifikátory, technické parametry, instrukce a úplné odvození mohou být 
 
 ## 8. Závěry
 
-Závěr odpovídá otázce a druhu článku. Neopakuje celý text a není prázdnou větou. Podobu shrnutí stanovují [standard pro pozorování](OBSERVATIONS.md), [pro metody](METHODS.md), [pro mechanismy](MECHANISMS.md) a [pro důsledky](CONSEQUENCES.md).
+Závěr odpovídá otázce a druhu článku. Neopakuje celý text a není prázdnou větou. Podobu shrnutí stanovují [standard pro pozorování](OBSERVATIONS.md), [pro metody](METHODS.md), [pro mechanismy](MECHANISMS.md), [pro projekce](PROJECTIONS.md) a [pro důsledky](CONSEQUENCES.md).
 
 ## 9. Dvě samostatné redakční kontroly
 
