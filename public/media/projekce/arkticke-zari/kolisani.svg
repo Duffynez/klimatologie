@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="230" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 230" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Rozptyl roku prvního září pod prahem v opakovaných výpočtech jednoho modelu</title>
+	<desc>Při velmi vysokých emisích vyšly roky 2032 až 2053, při středních 2043 až 2058.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="230"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-230)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="230" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="206" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,412) scale(1,-1)">Jeden model, stejné emise, různé roky</text>
+			<path d="M 162,62 L 162,186 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="148.656" y="46" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)">2020</text>
+			<path d="M 224,62 L 224,186 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="210.656" y="46" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)">2040</text>
+			<path d="M 286,62 L 286,186 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="272.656" y="46" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)">2060</text>
+			<path d="M 348,62 L 348,186 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="334.656" y="46" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)">2080</text>
+			<path d="M 410,62 L 410,186 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="396.656" y="46" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)">2100</text>
+			<text x="14" y="158" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,316) scale(1,-1)">Střední emise</text>
+			<text x="14" y="143" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,286) scale(1,-1)">15 výpočtů</text>
+			<path d="M 233.3,156 L 279.8,156 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 233.3,150 L 233.3,162 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 279.8,150 L 279.8,162 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="201.61200000000002" y="152" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,304) scale(1,-1)">2043</text>
+			<text x="284.8" y="152" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,304) scale(1,-1)">2058</text>
+			<text x="14" y="106" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,212) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="91" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,182) scale(1,-1)">40 výpočtů</text>
+			<path d="M 199.2,104 L 264.3,104 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 199.2,98 L 199.2,110 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 264.3,98 L 264.3,110 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="167.512" y="100" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,200) scale(1,-1)">2032</text>
+			<text x="269.3" y="100" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,200) scale(1,-1)">2053</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Nejčasnější a nejpozdější rok prvního září pod prahem</text>
+		</g>
+	</g>
+</svg>
