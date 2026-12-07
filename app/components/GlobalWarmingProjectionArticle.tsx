@@ -170,10 +170,13 @@ export function GlobalWarmingProjectionArticle() {
         <p id="odhad" className="article-prose__intro">
           V průměru let 2081–2100 vychází globální teplota u povrchu Země vyšší než v letech 1850–1900
           o 1,8 °C při nízkých emisích skleníkových plynů, o 2,7 °C při středních a o 4,4 °C při velmi vysokých.
+          Tak výsledky klimatických modelů zúžené měřením souhrnně vyhodnotila šestá hodnoticí zpráva
+          IPCC. <SourceLink id={spm}>(IPCC 2021, tab. SPM.1)</SourceLink> <SourceLink id={chapter4}>(Lee a kol. 2021, oddíl 4.3.4 a tab. 4.5)</SourceLink>
+        </p>
+        <p>
           U středních emisí sahá velmi pravděpodobné rozpětí od 2,1 do 3,5 °C. Kolem poloviny století jsou
-          rozdíly menší, v průměru let 2041–2060 vychází při stejných třech scénářích 1,7, 2,0 a 2,4 °C. Tak
-          výsledky klimatických modelů zúžené měřením souhrnně vyhodnotila zpráva IPCC z roku
-          2021. <SourceLink id={spm}>(IPCC 2021, tab. SPM.1)</SourceLink> <SourceLink id={chapter4}>(Lee a kol. 2021, oddíl 4.3.4 a tab. 4.5)</SourceLink>
+          rozdíly mezi scénáři menší. V průměru let 2041–2060 vychází při nízkých emisích 1,7 °C a při velmi
+          vysokých 2,4 °C. <SourceLink id={spm}>(IPCC 2021, tab. SPM.1)</SourceLink>
         </p>
         <p>
           Odpovědí je rozmezí ze dvou důvodů. Budoucí emise nikdo nezná, a proto se počítá několik možných vývojů
@@ -194,8 +197,7 @@ export function GlobalWarmingProjectionArticle() {
           oceánů. Jak z jednotlivých stanic, lodí a bójí vzniká jedno číslo pro celou planetu, vysvětluje
           oddíl <Link className="text-link" href={`${observation}/#globalni-vypocet`}>o výpočtu globálního
           průměru</Link> v našem článku o pozorování. V průměru let 2016–2025 byla tato teplota o 1,26 °C vyšší
-          než v letech 1850–1900, s velmi pravděpodobným rozpětím 1,13 až 1,36 °C. Téměř celou tuto změnu, 1,24 °C,
-          způsobil podle téže práce člověk. <SourceLink id={forster}>(Forster a kol. 2026, oddíly 7 a 8, tab. 6)</SourceLink>
+          než v letech 1850–1900. Téměř celou tuto změnu, 1,24 °C, způsobil podle téže práce člověk. <SourceLink id={forster}>(Forster a kol. 2026, oddíly 7 a 8, tab. 6)</SourceLink>
         </p>
         <p>
           Jednotlivé roky se od desetiletého průměru znatelně liší. Rok 2024 byl oproti letům 1850–1900 teplejší
@@ -214,10 +216,8 @@ export function GlobalWarmingProjectionArticle() {
         </p>
         <p>
           Oteplování v posledních letech nezpomaluje. Desetiletí 2016–2025 bylo o 0,32 °C teplejší než desetiletí
-          před ním. Oteplení způsobené člověkem rostlo v letech 2016–2025 tempem 0,27 °C za deset let, s pravděpodobným
-          rozpětím 0,2 až 0,4 °C. Budoucí změnu tedy lze měřit tím, co už nastalo. Střední emise přidávají do konce
-          století k dnešnímu stavu zhruba ještě jednou tolik, kolik se oteplilo od 19. století
-          dosud. <SourceLink id={forster}>(Forster a kol. 2026, oddíly 7 a 8, tab. 7)</SourceLink>
+          před ním. Oteplení způsobené člověkem rostlo v témže období tempem 0,27 °C za deset
+          let. <SourceLink id={forster}>(Forster a kol. 2026, oddíly 7 a 8, tab. 7)</SourceLink>
         </p>
 
         <h2 id="co-ridi">Oteplení určuje součet vypuštěného CO₂ a citlivost klimatu</h2>
@@ -241,10 +241,9 @@ export function GlobalWarmingProjectionArticle() {
         <p>
           Jak silně Země na dané množství skleníkových plynů zareaguje, popisují dvě veličiny. Rovnovážná citlivost
           klimatu říká, o kolik by se povrch nakonec oteplil, kdyby se koncentrace CO₂ zdvojnásobila a klima se
-          ustálilo. Přechodná odezva klimatu udává oteplení v okamžiku zdvojnásobení, pokud koncentrace roste
-          o 1 % ročně. Je menší, protože oceán v té době ještě teplo pojímá. V 37 modelech nynější generace
-          vychází rovnovážná citlivost od 1,8 do 5,6 °C s průměrem 3,7 °C a přechodná odezva od 1,3 do 3,0 °C
-          s průměrem 2,0 °C. <SourceLink id={meehl}>(Meehl a kol. 2020, úvod a tab. 2)</SourceLink>
+          ustálilo. Přechodná odezva klimatu udává oteplení v okamžiku zdvojnásobení, pokud koncentrace
+          postupně roste. V 37 modelech nynější generace vychází rovnovážná citlivost od 1,8 do 5,6 °C
+          a přechodná odezva od 1,3 do 3,0 °C. <SourceLink id={meehl}>(Meehl a kol. 2020, úvod a tab. 2)</SourceLink>
         </p>
         <p>
           Tak široké rozpětí citlivosti je největší ze všech generací modelů od 90. let. Autoři srovnání
@@ -298,18 +297,19 @@ export function GlobalWarmingProjectionArticle() {
           Ze surového výstupu vzniká číslo ve třech krocích. Z měsíčních hodnot teploty vzduchu u povrchu se
           spočítá průměr pro celou planetu. Od něj se odečte průměr téhož modelu za roky 1995–2014, což je
           posledních dvacet let, které modely počítaly podle skutečného vývoje ovzduší. Nakonec se výsledky
-          modelů zprůměrují a určí se jejich rozpětí. Studie je udává jako 5. až 95. percentil, tedy meze, pod
-          kterými a nad kterými zůstává vždy dvacetina výsledků. Při středních emisích tak pro roky 2081–2100
-          vychází průměr modelů 2,14 °C s rozpětím 1,27 až 3,00 °C nad průměrem let
-          1995–2014. <SourceLink id={tebaldi}>(Tebaldi a kol. 2021, oddíl 3.1 a tab. A3)</SourceLink>
+          modelů zprůměrují a určí se jejich rozpětí. <SourceLink id={tebaldi}>(Tebaldi a kol. 2021, oddíl 3.1)</SourceLink>
         </p>
         <p>
-          Zpráva IPCC toto rozpětí nepřevzala, protože část modelů se otepluje rychleji, než odpovídá měřením.
+          Rozpětí studie udává mezemi, pod kterými a nad kterými zůstává vždy dvacetina výsledků. Těmto mezím se říká pátý a devadesátý pátý percentil. Při středních emisích tak pro roky 2081–2100 vychází průměr modelů 2,14 °C
+          s rozpětím 1,27 až 3,00 °C nad uvedeným výchozím průměrem. <SourceLink id={tebaldi}>(Tebaldi a kol. 2021, oddíl 3.1 a tab. A3)</SourceLink>
+        </p>
+        <p>
+          Toto rozpětí zpráva IPCC nepřevzala, protože část modelů se otepluje rychleji, než odpovídá měřením.
           Poprvé proto sestavila odhad ze dvou větví. První tvoří tři studie, které výsledky modelů zužují podle
-          naměřeného oteplování. Jejich 5., 50. a 95. percentil zpráva zprůměrovala. Druhou větev tvoří jednoduchý
+          naměřeného oteplování. Jejich střední hodnoty a meze zpráva zprůměrovala. Druhou větev tvoří jednoduchý
           model energetické bilance Země, který teplotu počítá z citlivosti klimatu určené z více druhů důkazů.
-          Zpráva v něm použila rovnovážnou citlivost 3 °C s mezemi 2 a 5 °C a přechodnou odezvu 1,8 °C s mezemi
-          1,2 a 2,4 °C. Obě větve mají ve výsledku poloviční váhu. <SourceLink id={chapter4}>(Lee a kol. 2021, oddíl 4.3.4 a rámeček 4.1)</SourceLink> <SourceLink id={spm}>(IPCC 2021, rámeček SPM.1)</SourceLink>
+          Zpráva v něm použila rovnovážnou citlivost 3 °C s mezemi 2 a 5 °C a přechodnou odezvu 1,8 °C. Obě
+          větve mají ve výsledku poloviční váhu. <SourceLink id={chapter4}>(Lee a kol. 2021, oddíl 4.3.4 a rámeček 4.1)</SourceLink> <SourceLink id={spm}>(IPCC 2021, rámeček SPM.1)</SourceLink>
         </p>
         <p>
           Posledním krokem je převod na výchozí období 1850–1900. K hodnotě vztažené k letům 1995–2014 se přičte
@@ -328,9 +328,9 @@ export function GlobalWarmingProjectionArticle() {
         </Figure>
         <p>
           Výsledné rozpětí označuje zpráva jako velmi pravděpodobné. V jejím názvosloví to znamená, že skutečná
-          hodnota v něm při daném scénáři leží s pravděpodobností nejméně 90 %. Předchozí zpráva z roku 2013
-          přisuzovala rozpětí modelů jen pravděpodobnost nad 66 %. Zapojení měření tedy dovolilo říct o výsledku
-          víc. <SourceLink id={chapter4}>(Lee a kol. 2021, oddíl 4.3.4 a rámeček 4.1)</SourceLink> <SourceLink id={spm}>(IPCC 2021, pozn. 4)</SourceLink>
+          hodnota v něm při daném scénáři leží s pravděpodobností nejméně 90 %. Předchozí zpráva IPCC
+          označovala stejně široké rozpětí modelů jen jako pravděpodobné, což v témže názvosloví znamená nejméně
+          66 %. Vyšší stupeň jistoty platí pro globální teplotu, u které se hodnocení opírá i o měření. <SourceLink id={chapter4}>(Lee a kol. 2021, oddíl 4.3.4 a rámeček 4.1)</SourceLink> <SourceLink id={spm}>(IPCC 2021, pozn. 4)</SourceLink>
         </p>
 
         <p>
@@ -382,8 +382,7 @@ export function GlobalWarmingProjectionArticle() {
           Kolem poloviny století je obraz jiný. Odhady pro roky 2041–2060 leží mezi 1,6 a 2,4 °C a rozpětí
           sousedních scénářů se z velké části překrývají. Při nízkých emisích se teplota mezi polovinou a koncem
           století téměř nemění, vychází 1,7 a 1,8 °C. Při středních emisích za tu dobu přibude sedm desetin
-          stupně a při velmi vysokých dva stupně. Všechny hodnoty včetně období 2021–2040 obsahuje rozbalovací
-          tabulka. <SourceLink id={spm}>(IPCC 2021, tab. SPM.1)</SourceLink>
+          stupně a při velmi vysokých dva stupně. Všechny hodnoty obsahuje rozbalovací tabulka. <SourceLink id={spm}>(IPCC 2021, tab. SPM.1)</SourceLink>
         </p>
         <AssessedTable />
 
@@ -397,8 +396,8 @@ export function GlobalWarmingProjectionArticle() {
         <Figure id="graf-prubeh" file="prubeh" height={380}
           extra={download("prubeh-ipcc.csv", "Stáhnout pět křivek včetně mezí (CSV)")}
           alt="Pět křivek oteplení od roku 2015 do roku 2099. Kolem roku 2030 leží všechny blízko 1,5 °C. Poslední bod má hodnotu 1,4 °C při velmi nízkých emisích, 1,7 °C při nízkých, 2,7 °C při středních, 3,9 °C při vysokých a 4,7 °C při velmi vysokých.">
-          Průběh oteplení oproti průměru let 1850–1900 v pěti scénářích. Každá čára spojuje střední odhad pro
-          jednotlivé roky od 2015 do 2099. Světlé pásy ukazují rozpětí mezi 5. a 95. percentilem u nízkých
+          Průběh oteplení oproti průměru let 1850–1900 v pěti scénářích. Každá čára spojuje střední hodnoty, které datový soubor
+          uvádí k jednotlivým rokům od 2015 do 2099. Světlé pásy ukazují rozpětí mezi 5. a 95. percentilem u nízkých
           a u velmi vysokých emisí, meze ostatních scénářů jsou v datech ke stažení. Celý graf je výpočet,
           měření neobsahuje. Čísla u pravého okraje platí pro poslední bod křivky, a proto se liší od průměrů
           za roky 2081–2100. Graf Klimatologie.eu podle <SourceLink id={ceda}>dat zprávy IPCC k obrázku
@@ -411,10 +410,9 @@ export function GlobalWarmingProjectionArticle() {
           2039 a nízké od velmi nízkých až v roce 2042. <SourceLink id={tebaldi}>(Tebaldi a kol. 2021, oddíl 3.1 a tab. A5)</SourceLink>
         </p>
         <p>
-          Z průběhu plyne také to, kdy dlouhodobý průměr překročí hranice 1,5 a 2 °C, o kterých mluví Pařížská
-          dohoda. Hranici 1,5 °C překročí průměr let 2021–2040 při velmi vysokých emisích velmi pravděpodobně
+          Z průběhu plyne také to, kdy dlouhodobý průměr překročí hranice 1,5 a 2 °C. Nižší z nich překročí průměr let 2021–2040 při velmi vysokých emisích velmi pravděpodobně
           a při středních a vysokých emisích pravděpodobně. Při velmi nízkých emisích se teplota ke konci století
-          spíše vrátí pod 1,5 °C, a to po dočasném překročení nejvýše o desetinu stupně. Hranice 2 °C by během
+          spíše vrátí pod 1,5 °C, a to po dočasném překročení nejvýše o desetinu stupně. Vyšší hranice by během
           století padla při vysokých a velmi vysokých emisích. Při středních emisích je její překročení krajně
           pravděpodobné, při nízkých nepravděpodobné. <SourceLink id={spm}>(IPCC 2021, B.1.2 a B.1.3)</SourceLink>
         </p>
@@ -432,10 +430,13 @@ export function GlobalWarmingProjectionArticle() {
           Velké klimatické modely nové dráhy teprve počítají. Zatím existuje předběžný výpočet jednoduchým modelem
           FaIR, který počítá jedinou teplotu pro celou planetu z emisí, koncentrací plynů a toku energie. Autoři
           z něj uvádějí, že teploty v roce 2100 sahají zhruba od 1,5 do téměř 3,5 °C nad úroveň let 1850–1900,
-          a zdůrazňují, že konečné teploty určí až velké modely. Soubor 841 nastavení modelu FaIR vznikl výběrem
-          z 1,6 milionu kombinací parametrů. Zůstala v něm nastavení, která vystihují naměřený průběh teploty
-          od roku 1850 a odpovídají hodnocené citlivosti klimatu, příjmu tepla oceánem a koncentraci
-          CO₂. <SourceLink id={vanVuuren}>(van Vuuren a kol. 2026, oddíl 2.3)</SourceLink> <SourceLink id={smith}>(Smith a kol. 2024, oddíl 3 a tab. 6)</SourceLink>
+          a zdůrazňují, že konečné teploty určí až velké modely. <SourceLink id={vanVuuren}>(van Vuuren a kol. 2026, oddíl 2.3)</SourceLink>
+        </p>
+        <p>
+          Model FaIR se nepočítá jednou, ale s mnoha kombinacemi parametrů. Soubor 841 nastavení vznikl výběrem
+          z 1,6 milionu kombinací. Zůstala v něm nastavení, která vystihují naměřený průběh teploty a odpovídají
+          hodnocené citlivosti klimatu, příjmu energie Zemí, působení aerosolů a koncentraci
+          CO₂. <SourceLink id={smith}>(Smith a kol. 2024, oddíl 3 a tab. 6)</SourceLink>
         </p>
         <Figure id="graf-cmip7" file="cmip7" height={380}
           extra={download("scenare-cmip7.json", "Stáhnout roční hodnoty sedmi drah (JSON)")}
@@ -449,9 +450,11 @@ export function GlobalWarmingProjectionArticle() {
           Postup výpočtu je ve skriptu <a className="text-link" href={`${media}/prubehy.py`} download>prubehy.py</a>.
         </Figure>
         <p>
-          Ze zveřejněných výstupů jsme pro každou dráhu spočítali medián a rozpětí 841 nastavení. Na nejvyšší
-          dráze vychází v roce 2100 medián 3,5 °C s rozpětím 2,5 až 4,7 °C mezi 5. a 95. percentilem. Na dráze,
-          která sleduje vysoké emise a ve druhé polovině století je prudce sníží, vrcholí medián kolem roku 2082
+          Ze zveřejněných výstupů jsme pro každou dráhu spočítali medián a rozpětí všech nastavení. Na nejvyšší
+          dráze vychází v roce 2100 medián 3,5 °C s rozpětím 2,5 až 4,7 °C. <SourceLink id={fairData}>(Sanderson a kol. 2026, vlastní výpočet z 841 nastavení)</SourceLink>
+        </p>
+        <p>
+          Na dráze, která sleduje vysoké emise a ve druhé polovině století je prudce sníží, vrcholí medián kolem roku 2082
           na 3,0 °C a do konce století klesne na 2,9 °C. Na nejnižší dráze dosahuje medián vrcholu 1,8 °C
           kolem poloviny století. Tato čísla nelze přímo srovnávat s tabulkou IPCC, protože pocházejí z jiného
           nástroje a platí pro jediný rok. <SourceLink id={fairData}>(Sanderson a kol. 2026, vlastní výpočet z 841 nastavení)</SourceLink>
@@ -460,16 +463,16 @@ export function GlobalWarmingProjectionArticle() {
         <h2 id="cesko">Střední Evropa se v modelech otepluje asi o třetinu víc než svět</h2>
         <p>
           Globální průměr zahrnuje oceány, které se oteplují pomaleji než pevnina. V letech 2016–2025 byla
-          pevnina oproti letům 1850–1900 teplejší o 1,81 °C a hladina oceánů o 1,03 °C. Stejný rozdíl dávají
-          modely pro budoucnost. Při středních emisích vychází pro roky 2081–2100 nad pevninou oteplení 2,85 °C
-          a v globálním průměru 2,14 °C, obojí proti letům 1995–2014 a bez zúžení
+          pevnina oproti výchozímu období teplejší o 1,81 °C a hladina oceánů o 1,03 °C. Podobný rozdíl dávají
+          modely pro budoucnost. Při středních emisích vychází pro konec století nad pevninou oteplení 2,85 °C
+          proti letům 1995–2014, tedy asi o třetinu větší než globální průměr týchž modelů bez zúžení
           měřením. <SourceLink id={forster}>(Forster a kol. 2026, oddíl 7)</SourceLink> <SourceLink id={tebaldi}>(Tebaldi a kol. 2021, tab. A3)</SourceLink>
         </p>
         <p>
           Původní studii s projekcí průměrné teploty přímo pro Česko se nám nepodařilo ověřit v otevřeném plném
           textu, a proto ji zde neuvádíme. Spočítali jsme tedy sami, co dávají modely CMIP6 pro oblast západní
-          a střední Evropy, do které Česko patří. Oblast je jednou z referenčních oblastí, na které zpráva IPCC
-          dělí svět, a Atlas IPCC pro ni zveřejňuje měsíční teploty jednotlivých modelů. Použili jsme jeden běh
+          a střední Evropy, do které Česko patří. Oblast patří mezi referenční oblasti pracovní skupiny I IPCC
+          a Atlas IPCC pro ni zveřejňuje měsíční teploty jednotlivých modelů. Použili jsme jeden běh
           každého modelu a stejný postup jako u globální teploty. Evropským oblastem se podrobněji věnuje
           projekce <Link className="text-link" href="/projekce/otepleni-evropy/">oteplení
           Evropy</Link>. <SourceLink id={regions}>(Iturbide a kol. 2020, oddíl 3)</SourceLink> <SourceLink id={atlasPaper}>(Iturbide a kol. 2022)</SourceLink> <SourceLink id={atlas}>(Atlas IPCC, data CMIP6)</SourceLink>
@@ -485,8 +488,8 @@ export function GlobalWarmingProjectionArticle() {
           skriptu <a className="text-link" href={`${media}/atlas.py`} download>atlas.py</a>.
         </Figure>
         <p>
-          Při středních emisích vychází pro západní a střední Evropu medián 32 modelů na 3,4 °C, zatímco pro celý
-          svět dávají tytéž modely 3,0 °C. Jednotlivé modely leží pro Evropu mezi 2,4 a 5,6 °C. Poměr oteplení
+          Při středních emisích vychází pro západní a střední Evropu medián modelů na 3,4 °C, zatímco pro celý
+          svět dávají tytéž modely 3,0 °C. Poměr oteplení
           oblasti k oteplení světa má ve všech čtyřech scénářích medián kolem 1,3. Výsledek má dvě omezení. Oblast
           je mnohem větší než Česko a zahrnuje i pobřeží Atlantiku. A jde o modely bez zúžení měřením, které pro
           svět dávají vyšší oteplení než hodnocení IPCC, tedy 3,0 místo 2,7 °C. <SourceLink id={atlas}>(Atlas IPCC, vlastní výpočet z 28 až 32 modelů)</SourceLink> <SourceLink id={spm}>(IPCC 2021, tab. SPM.1)</SourceLink>
@@ -520,9 +523,14 @@ export function GlobalWarmingProjectionArticle() {
         </Figure>
         <p>
           V našem výpočtu se modely oteplovaly tempem od 0,16 do 0,42 °C za desetiletí s mediánem 0,25 °C.
-          Třináct z 32 modelů leží nad horním okrajem šedého pásu a žádný pod dolním. Rychlejší modely zároveň
+          Třináct z 32 modelů leží nad horním okrajem šedého pásu a žádný pod dolním. Když k naměřenému tempu
+          přičteme opravu na rozdílný způsob určení teploty, kterou uvádí popisek grafu, zůstává nad pásem
+          dvanáct modelů. <SourceLink id={atlas}>(Atlas IPCC, vlastní výpočet z 32 modelů)</SourceLink> <SourceLink id={tokarska}>(Tokarska a kol. 2020, oddíl Materials and Methods)</SourceLink>
+        </p>
+        <p>
+          Rychlejší modely zároveň
           většinou dávají vyšší oteplení na konci století. Korelační koeficient, který měří těsnost takového
-          vztahu na stupnici od nuly do jedné, vychází 0,59. Počítali jsme s jediným během každého modelu, ve
+          vztahu, vychází 0,59. Hodnota 1 by znamenala, že body leží přesně na přímce, hodnota 0 žádný vztah. Počítali jsme s jediným během každého modelu, ve
           kterém se na trendu podílí i přirozené kolísání. <SourceLink id={atlas}>(Atlas IPCC, vlastní výpočet z 32 modelů)</SourceLink>
         </p>
         <p>
@@ -583,9 +591,9 @@ export function GlobalWarmingProjectionArticle() {
         <p>
           Studie se rozcházejí v dolním okraji. Práce, která používá celý záznam od roku 1850, vylučuje
           nejen nejcitlivější, ale i nejméně citlivé modely. Pro přechodnou odezvu klimatu udává rozpětí 1,33 až
-          2,36 °C, kdežto zúžení trendem od roku 1981 dává 0,90 až 2,27 °C. Autoři to vysvětlují domněnkou, že
-          delší záznam pomáhá vyloučit nízké hodnoty. Sami přitom uvádějí, že jejich výchozí rozdělení nemusí
-          pokrývat celou nejistotu, protože vychází z 22 modelů, které nejsou navzájem
+          2,36 °C, kdežto zúžení trendem z posledních desetiletí dává 0,90 až 2,27 °C. Autoři to vysvětlují
+          domněnkou, že delší záznam pomáhá vyloučit nízké hodnoty. Sami přitom uvádějí, že jejich výchozí
+          rozdělení nemusí pokrývat celou nejistotu, protože vychází z malého počtu modelů, které nejsou navzájem
           nezávislé. <SourceLink id={ribes}>(Ribes a kol. 2021, oddíl Discussion)</SourceLink>
         </p>
         <p>
@@ -615,19 +623,19 @@ export function GlobalWarmingProjectionArticle() {
           </p>
           <p>
             <strong>Rozdíly mezi modely.</strong> V mapách desetileté teploty připadá na rozdíly mezi modely
-            CMIP6 v průměru 40 % celkové nejistoty v letech 2015–2024, 65 % v letech 2045–2054 a 45 % v letech
-            2085–2094. Na scénář připadají 2, 26 a 54 %. Podíly platí pro průměr z jednotlivých míst na Zemi.
-            Pro globální průměrnou teplotu je studie udává jen grafem. <SourceLink id={lehner}>(Lehner a kol. 2020, oddíl 3.1)</SourceLink>
+            CMIP6 v průměru 65 % celkové nejistoty ve čtvrtém desetiletí po výchozím období 1995–2014
+            a 45 % v osmém desetiletí. Na scénář připadá v týchž desetiletích 26 a 54 %. Podíly platí pro průměr
+            z jednotlivých míst na Zemi. <SourceLink id={lehner}>(Lehner a kol. 2020, oddíl 3.2)</SourceLink>
           </p>
           <p>
             <strong>Přirozené kolísání.</strong> Teplotu jednoho roku vychyluje zhruba o 0,25 °C na obě strany,
-            dvacetiletý průměr asi o 0,15 °C. Do roku 2030 může teplota v jednotlivém roce překročit 1,5 °C
-            s pravděpodobností 40 až 60 %. <SourceLink id={spm}>(IPCC 2021, pozn. 29)</SourceLink> <SourceLink id={chapter4}>(Lee a kol. 2021, shrnutí kapitoly a oddíl 4.3.4)</SourceLink>
+            dvacetiletý průměr asi o 0,15 °C. Projekce proto neříká, jak teplý bude konkrétní
+            rok. <SourceLink id={spm}>(IPCC 2021, pozn. 29)</SourceLink> <SourceLink id={chapter4}>(Lee a kol. 2021, oddíl 4.3.4)</SourceLink>
           </p>
           <p>
             <strong>Zúžení měřením.</strong> Postupy předpokládají, že model s věrnou minulostí má věrnou
-            i budoucnost. Autoři upozorňují, že nejistota může být podhodnocená, pokud všem modelům chybí
-            stejný děj, a že nejistotu historických emisí aerosolů soubory modelů nepokrývají. Naměřený trend
+            i budoucnost. Autoři jedné ze studií upozorňují, že nejistotu historických emisí aerosolů soubory modelů
+            nepokrývají. Naměřený trend
             je navíc jen jednou z možných veličin. Autoři jmenují jako další obsah tepla
             v oceánu. <SourceLink id={tokarska}>(Tokarska a kol. 2020, oddíl Discussion)</SourceLink> <SourceLink id={ribes}>(Ribes a kol. 2021, oddíl Discussion)</SourceLink> <SourceLink id={liang}>(Liang a kol. 2020, oddíl 4)</SourceLink>
           </p>
@@ -654,12 +662,14 @@ export function GlobalWarmingProjectionArticle() {
         <div className="method-conclusion">
           <p>
             V průměru let 2081–2100 vychází globální teplota oproti letům 1850–1900 vyšší o 1,8 °C při nízkých
-            emisích, o 2,7 °C při středních a o 4,4 °C při velmi vysokých. Velmi pravděpodobná rozpětí činí 1,3
-            až 2,4 °C, 2,1 až 3,5 °C a 3,3 až 5,7 °C. V letech 2041–2060 vychází 1,7, 2,0 a 2,4 °C. Podle měření
-            se do let 2016–2025 oteplilo o 1,26 °C. <SourceLink id={spm}>(IPCC 2021, tab. SPM.1)</SourceLink> <SourceLink id={forster}>(Forster a kol. 2026)</SourceLink>
+            emisích, o 2,7 °C při středních a o 4,4 °C při velmi vysokých. <SourceLink id={spm}>(IPCC 2021, tab. SPM.1)</SourceLink>
           </p>
           <p>
-            Teplota roste se součtem vypuštěného CO₂ a po zastavení emisí zůstává v modelech zhruba na dosažené
+            U středních emisí sahá velmi pravděpodobné rozpětí od 2,1 do 3,5 °C. V letech 2041–2060 vychází při
+            nízkých emisích 1,7 °C a při velmi vysokých 2,4 °C. <SourceLink id={spm}>(IPCC 2021, tab. SPM.1)</SourceLink>
+          </p>
+          <p>
+            Podle měření se do let 2016–2025 oteplilo o 1,26 °C. <SourceLink id={forster}>(Forster a kol. 2026)</SourceLink> Teplota roste se součtem vypuštěného CO₂ a po zastavení emisí zůstává v modelech zhruba na dosažené
             úrovni. Rozpětí u jednoho scénáře plyne hlavně z toho, že se modely liší citlivostí klimatu. Do roku
             2040 se scénáře téměř neliší, od poloviny století rozhoduje o výsledku hlavně vývoj emisí. Scénářům
             přitom nikdo nepřisuzuje pravděpodobnost. <SourceLink id={macdougall}>(MacDougall a kol. 2020)</SourceLink> <SourceLink id={meehl}>(Meehl a kol. 2020)</SourceLink> <SourceLink id={lehner}>(Lehner a kol. 2020)</SourceLink>

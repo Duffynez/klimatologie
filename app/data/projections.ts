@@ -40,7 +40,7 @@ export const projections: Projection[] = [
     title: "O kolik se může Země oteplit do poloviny a konce století?",
     category: "Teplota a vedra",
     summary: "Oteplení v letech 2041–2060 a 2081–2100 podle pěti emisních scénářů, jak se odhad počítá, jak modely obstály proti měření a v čem se studie liší.",
-    description: "V průměru let 2081–2100 vychází globální teplota oproti letům 1850–1900 vyšší o 1,8 °C při nízkých emisích, o 2,7 °C při středních a o 4,4 °C při velmi vysokých. U středních emisí sahá velmi pravděpodobné rozpětí od 2,1 do 3,5 °C. V letech 2041–2060 vychází při stejných scénářích 1,7, 2,0 a 2,4 °C. Jde o výsledky klimatických modelů zúžené měřením.",
+    description: "V průměru let 2081–2100 vychází globální teplota oproti letům 1850–1900 vyšší o 1,8 °C při nízkých emisích, o 2,7 °C při středních a o 4,4 °C při velmi vysokých. U středních emisí sahá velmi pravděpodobné rozpětí od 2,1 do 3,5 °C. Jde o výsledky klimatických modelů zúžené měřením.",
     updated: "2026-12-07",
     observation: { href: "/pozorovani/gmst/#globalni-vypocet", label: "Jak se z měření počítá globální teplota" },
     mechanism: { href: "/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni-princip", label: "Proč se povrch Země otepluje" },
