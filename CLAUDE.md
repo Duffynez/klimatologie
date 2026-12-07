@@ -53,6 +53,6 @@ Dokumentace nenahrazuje prohlédnutí dotčeného kódu. Při rozporu nejprve zj
 
 ## Pokyny pro AI nástroje
 
-Tento soubor je jediný hlavní vstup pro všechny AI nástroje. `GEMINI.md` a `.github/copilot-instructions.md` na něj pouze odkazují a pravidla neopakují. `AGENTS.md` zůstává v repozitáři jako starší neudržovaná kopie, pravidla měníme pouze zde. Nové pravidlo zapíšeme na jeho hlavní místo podle tabulky výše, nikoli do souboru konkrétního nástroje.
+Tento soubor je jediný hlavní vstup pro všechny AI nástroje. `GEMINI.md` a `.github/copilot-instructions.md` na něj pouze odkazují a pravidla neopakují. Nové pravidlo zapíšeme na jeho hlavní místo podle tabulky výše, nikoli do souboru konkrétního nástroje.
 
 Rozpracovanou práci předáváme v pracovní větvi a jejích commitech. Předávací poznámky v kořeni repozitáře po dokončení práce odstraníme, aby nezastaraly a nepletly další nástroje.
