@@ -11,21 +11,79 @@
   "firstSeptember": {
     "kim2023": {
       "source": "Kim a kol. 2023, Nature Communications 14, 3139, DOI 10.1038/s41467-023-38511-8, oddíl Results a obr. 4e–h, oddíl Discussion",
-      "note": "Studie uvádí výsledek v textu s přesností na desetiletí. Úsečka proto pokrývá celá uvedená desetiletí. Jde o rok, ve kterém pod práh klesne průměr deseti modelů CMIP6, před zúžením měřením a po něm. Při nízkých emisích průměr modelů před zúžením pod práh do roku 2100 neklesne.",
+      "note": "Studie uvádí výsledek v textu jen s přesností na desetiletí, pro všechny scénáře stejně. V grafu je proto zakreslen jediný pás 2030 až 2059 pro výpočty zúžené měřením. Jde o desetiletí, ve kterých pod práh klesne průměr deseti modelů CMIP6. Před zúžením klesá průměr modelů pod práh v 50. až 60. letech a při nízkých emisích do roku 2100 vůbec.",
       "rows": [
-        { "scenario": "SSP1-2.6", "raw": null, "constrained": [2030, 2059] },
-        { "scenario": "SSP2-4.5", "raw": [2050, 2069], "constrained": [2030, 2059] },
-        { "scenario": "SSP3-7.0", "raw": [2050, 2069], "constrained": [2030, 2059] },
-        { "scenario": "SSP5-8.5", "raw": [2050, 2069], "constrained": [2030, 2059] }
+        {
+          "scenario": "SSP1-2.6",
+          "raw": null,
+          "constrained": [
+            2030,
+            2059
+          ]
+        },
+        {
+          "scenario": "SSP2-4.5",
+          "raw": [
+            2050,
+            2069
+          ],
+          "constrained": [
+            2030,
+            2059
+          ]
+        },
+        {
+          "scenario": "SSP3-7.0",
+          "raw": [
+            2050,
+            2069
+          ],
+          "constrained": [
+            2030,
+            2059
+          ]
+        },
+        {
+          "scenario": "SSP5-8.5",
+          "raw": [
+            2050,
+            2069
+          ],
+          "constrained": [
+            2030,
+            2059
+          ]
+        }
       ]
     },
     "bonan2021": {
       "source": "Bonan a kol. 2021, Geophysical Research Letters 48, e2021GL094309, DOI 10.1029/2021GL094309, abstrakt a oddíl 4.1",
-      "note": "Rok, do kterého první září pod prahem nastane s pravděpodobností nad 66 %. Pravděpodobnost vychází z rozdělení roků prvního poklesu ve 29 modelech CMIP6. Rozpětí ±10 let u velmi vysokých emisí vyjadřuje přirozené kolísání odhadnuté z 50 výpočtů modelu CanESM5. U ostatních scénářů studie rozpětí v textu neuvádí. Hodnota 2101 zastupuje údaj „po roce 2100“.",
+      "note": "Rok, do kterého první září pod prahem nastane s pravděpodobností nad 66 %. Pravděpodobnost vychází z rozdělení roků prvního poklesu ve 29 modelech CMIP6. Rozpětí vyjadřuje přirozené kolísání odhadnuté z 50 výpočtů modelu CanESM5. U velmi vysokých emisí je z oddílu 4.1, u středních emisí z abstraktu studie. U nízkých emisí studie rozpětí neuvádí. Hodnota 2101 zastupuje údaj „po roce 2100“.",
       "rows": [
-        { "scenario": "SSP1-2.6", "raw": 2101, "constrained": 2091, "range": null },
-        { "scenario": "SSP2-4.5", "raw": 2064, "constrained": 2051, "range": null },
-        { "scenario": "SSP5-8.5", "raw": 2057, "constrained": 2046, "range": [2036, 2056] }
+        {
+          "scenario": "SSP1-2.6",
+          "raw": 2101,
+          "constrained": 2091,
+          "range": null
+        },
+        {
+          "scenario": "SSP2-4.5",
+          "raw": 2064,
+          "constrained": 2051,
+          "range": [
+            2040,
+            2062
+          ]
+        },
+        {
+          "scenario": "SSP5-8.5",
+          "raw": 2057,
+          "constrained": 2046,
+          "range": [
+            2036,
+            2056
+          ]
+        }
       ]
     }
   },
@@ -33,40 +91,126 @@
     "source": "Jahn a kol. 2016, Geophysical Research Letters 43, 9113–9120, DOI 10.1002/2016GL070067, oddíly 3.1 a 3.2",
     "note": "Nejčasnější a nejpozdější rok prvního září s rozsahem ledu pod 1 milion km² v opakovaných výpočtech jednoho modelu (CESM1). Výpočty se liší jen nepatrně odlišným počátečním stavem atmosféry. Studie používá rozsah ledu, nikoli plochu.",
     "rows": [
-      { "scenario": "RCP4.5", "label": "Střední emise", "runs": 15, "first": 2043, "last": 2058 },
-      { "scenario": "RCP8.5", "label": "Velmi vysoké emise", "runs": 40, "first": 2032, "last": 2053 }
+      {
+        "scenario": "RCP4.5",
+        "label": "Střední emise",
+        "runs": 15,
+        "first": 2043,
+        "last": 2058
+      },
+      {
+        "scenario": "RCP8.5",
+        "label": "Velmi vysoké emise",
+        "runs": 40,
+        "first": 2032,
+        "last": 2053
+      }
     ]
   },
   "thresholdConditions": {
     "source": "Notz a tým SIMIP 2020, Geophysical Research Letters 47, e2019GL086749, DOI 10.1029/2019GL086749, oddíl 4 a obr. 3",
     "note": "Nejnižší a nejvyšší hodnota ze všech výpočtů CMIP6 a z výpočtů modelů vybraných podle shody s měřením. Oteplení je vztaženo k předprůmyslovému stavu každého modelu. Emise jsou další emise CO₂ po roce 2019, záporná hodnota znamená, že výpočet klesl pod práh už při nižších emisích, než jaké byly do roku 2019 vypuštěny. Horní mez všech výpočtů studie udává jako „více než 5 000 Gt“.",
     "warming": [
-      { "label": "Všechny výpočty", "runs": 243, "low": 0.9, "high": 3.2 },
-      { "label": "Vybrané modely", "runs": 128, "low": 1.3, "high": 2.9 }
+      {
+        "label": "Všechny výpočty",
+        "runs": 243,
+        "low": 0.9,
+        "high": 3.2
+      },
+      {
+        "label": "Vybrané modely",
+        "runs": 128,
+        "low": 1.3,
+        "high": 2.9
+      }
     ],
     "emissions": [
-      { "label": "Všechny výpočty", "runs": 243, "low": -450, "high": 5000, "openEnded": true, "below1000": 158 },
-      { "label": "Vybrané modely", "runs": 128, "low": -170, "high": 2200, "openEnded": false, "below1000": 101 }
+      {
+        "label": "Všechny výpočty",
+        "runs": 243,
+        "low": -450,
+        "high": 5000,
+        "openEnded": true,
+        "below1000": 158
+      },
+      {
+        "label": "Vybrané modely",
+        "runs": 128,
+        "low": -170,
+        "high": 2200,
+        "openEnded": false,
+        "below1000": 101
+      }
     ],
-    "combinedEstimate": [200, 1100]
+    "combinedEstimate": [
+      200,
+      1100
+    ]
   },
   "months": {
     "source": "Bonan a kol. 2021, DOI 10.1029/2021GL094309, oddíly 4.1 a 4.2",
     "note": "Velmi vysoké emise (SSP5-8.5). Rok, do kterého plocha ledu v daném měsíci poprvé klesne pod 1 milion km² s pravděpodobností nad 66 %, před zúžením měřením a po něm. Rozpětí uvádí studie u července, srpna a září.",
     "rows": [
-      { "month": "Červenec", "raw": 2081, "constrained": 2052, "range": [2045, 2060] },
-      { "month": "Srpen", "raw": 2060, "constrained": 2050, "range": [2041, 2059] },
-      { "month": "Září", "raw": 2057, "constrained": 2046, "range": [2036, 2056] },
-      { "month": "Říjen", "raw": 2070, "constrained": 2059, "range": null }
+      {
+        "month": "Červenec",
+        "raw": 2081,
+        "constrained": 2052,
+        "range": [
+          2045,
+          2060
+        ]
+      },
+      {
+        "month": "Srpen",
+        "raw": 2060,
+        "constrained": 2050,
+        "range": [
+          2041,
+          2059
+        ]
+      },
+      {
+        "month": "Září",
+        "raw": 2057,
+        "constrained": 2046,
+        "range": [
+          2036,
+          2056
+        ]
+      },
+      {
+        "month": "Říjen",
+        "raw": 2070,
+        "constrained": 2059,
+        "range": null
+      }
     ]
   },
   "trends": {
     "source": "Stroeve a kol. 2007, Geophysical Research Letters 34, L09501, DOI 10.1029/2007GL029703, oddíl 3 a tabulka 1",
-    "note": "Lineární trend zářijového rozsahu arktického mořského ledu v procentech za desetiletí. Měření spojují lodní, letecká a družicová pozorování. Modely jsou průměrem 13 modelů připravených pro čtvrtou hodnoticí zprávu IPCC. Nejistota je převzata z tabulky 1 studie.",
+    "note": "Lineární trend zářijového rozsahu arktického mořského ledu v procentech za desetiletí. Záporná hodnota znamená úbytek, graf kreslí velikost úbytku jako kladné číslo. Měření spojují lodní, letecká a družicová pozorování. Modely jsou průměrem 13 modelů připravených pro čtvrtou hodnoticí zprávu IPCC. Nejistota je převzata z tabulky 1 studie.",
     "rows": [
-      { "period": "1953–2006", "observed": -7.8, "observedError": 0.6, "models": -2.5, "modelsError": 0.2 },
-      { "period": "1979–2006", "observed": -9.1, "observedError": 1.5, "models": -4.3, "modelsError": 0.3 },
-      { "period": "1995–2006", "observed": -17.9, "observedError": 5.9, "models": -6.6, "modelsError": 0.6 }
+      {
+        "period": "1953–2006",
+        "observed": -7.8,
+        "observedError": 0.6,
+        "models": -2.5,
+        "modelsError": 0.2
+      },
+      {
+        "period": "1979–2006",
+        "observed": -9.1,
+        "observedError": 1.5,
+        "models": -4.3,
+        "modelsError": 0.3
+      },
+      {
+        "period": "1995–2006",
+        "observed": -17.9,
+        "observedError": 5.9,
+        "models": -6.6,
+        "modelsError": 0.6
+      }
     ]
   }
 }
