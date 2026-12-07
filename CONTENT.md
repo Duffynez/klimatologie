@@ -1,6 +1,6 @@
 # Práce s obsahem
 
-Tento dokument stanovuje obsahové a citační požadavky. Společná pravidla jazyka a vysvětlování obsahuje [STYLE.md](STYLE.md). Potřebné podklady podle druhu úkolu vybíráme podle [AGENTS.md](AGENTS.md).
+Tento dokument stanovuje obsahové a citační požadavky. Společná pravidla jazyka a vysvětlování obsahuje [STYLE.md](STYLE.md). Potřebné podklady podle druhu úkolu vybíráme podle [CLAUDE.md](CLAUDE.md).
 
 ## Primární literatura
 

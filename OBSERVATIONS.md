@@ -2,7 +2,7 @@
 
 Tento dokument je závazný pro psaní a redakci článků v části Pozorování na Klimatologie.eu. Vychází ze společné stavby současných pozorovacích článků. Článek odpovídá na otázku, co se v klimatickém systému děje a z jakých měření a zpracovaných údajů to víme.
 
-Určující jsou tři hlavní cíle v [AGENTS.md](AGENTS.md). Společná pravidla jazyka a vysvětlování stanovuje [STYLE.md](STYLE.md), odborné a citační požadavky [CONTENT.md](CONTENT.md). Výběr podkladů pro konkrétní úkol řídí rozcestník v AGENTS.md.
+Určující jsou tři hlavní cíle v [CLAUDE.md](CLAUDE.md). Společná pravidla jazyka a vysvětlování stanovuje [STYLE.md](STYLE.md), odborné a citační požadavky [CONTENT.md](CONTENT.md). Výběr podkladů pro konkrétní úkol řídí rozcestník v CLAUDE.md.
 
 ## Účel a návaznost na ostatní články
 

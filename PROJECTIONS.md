@@ -10,7 +10,7 @@ Standard vznikl z hodnocení prvních pěti projekcí ze 7. prosince 2026. Hodno
 
 | Podklad | Co pro projekci stanovuje |
 | --- | --- |
-| [AGENTS.md](AGENTS.md) | Tři hlavní cíle webu, pravidla s nejvyšší prioritou a společné zásady. Projekce je jednou z vrstev poznání, které společné zásady ukládají rozlišovat. |
+| [CLAUDE.md](CLAUDE.md) | Tři hlavní cíle webu, pravidla s nejvyšší prioritou a společné zásady. Projekce je jednou z vrstev poznání, které společné zásady ukládají rozlišovat. |
 | [STYLE.md](STYLE.md) | Jazyk, pořadí výkladu, úlohu odstavce, práci s pojmy a veličinami, podobu hlavičky, rozbor nejistot s limitem 600 slov a dvě samostatné redakční kontroly. |
 | [CONTENT.md](CONTENT.md) | Primární literaturu, katalog zdrojů, otevřenou dostupnost plných textů, citování přes `SourceLink` a sazbu rovnic. |
 | [docs/CONTENT-WORKFLOW.md](docs/CONTENT-WORKFLOW.md) | Technické připojení článku, katalogový záznam, ukládání grafů a dokončení změny. |
