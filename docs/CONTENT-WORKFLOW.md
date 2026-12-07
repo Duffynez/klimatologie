@@ -1,10 +1,10 @@
 # Postup práce s obsahem
 
-Tento dokument popisuje, které soubory je potřeba změnit při přidání nebo úpravě obsahu. Výběr odborných a redakčních pravidel podle úkolu určuje [AGENTS.md](../AGENTS.md). Společným standardem jazyka a vysvětlování je [STYLE.md](../STYLE.md).
+Tento dokument popisuje, které soubory je potřeba změnit při přidání nebo úpravě obsahu. Výběr odborných a redakčních pravidel podle úkolu určuje [CLAUDE.md](../CLAUDE.md). Společným standardem jazyka a vysvětlování je [STYLE.md](../STYLE.md).
 
 ## 1. Než začne práce
 
-1. Použijte příslušná pravidla podle rozcestníku v AGENTS.md.
+1. Použijte příslušná pravidla podle rozcestníku v CLAUDE.md.
 2. Ověřte, zda už téma, slug nebo zdrojové ID v repozitáři neexistuje.
 3. Zkontrolujte aktuální stav Gitu a nezasahujte do cizích rozpracovaných změn.
 4. Oddělte rešerši od publikace. Zdroj musí skutečně dokládat tvrzení, ke kterému bude připojen.
