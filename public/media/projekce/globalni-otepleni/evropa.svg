@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="380" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 380" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Oteplení západní a střední Evropy a celého světa v modelech CMIP6</title>
+	<desc>Vlastní výpočet z dat Atlasu IPCC pro čtyři scénáře, medián a krajní modely.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="380"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-380)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="380" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="356" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,712) scale(1,-1)">Svět a západní a střední Evropa</text>
+			<text x="14" y="338" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,676) scale(1,-1)">Oteplení v letech 2081–2100 oproti 1850–1900 (°C), modely</text>
+			<path d="M 118,70 L 118,324 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="114.942" y="55" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">0</text>
+			<path d="M 180,70 L 180,324 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="176.942" y="55" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">2</text>
+			<path d="M 242,70 L 242,324 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="238.942" y="55" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">4</text>
+			<path d="M 304,70 L 304,324 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="300.942" y="55" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">6</text>
+			<path d="M 366,70 L 366,324 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="362.942" y="55" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">8</text>
+			<path d="M 428,70 L 428,324 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="421.884" y="55" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">10</text>
+			<text x="14" y="290" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,580) scale(1,-1)">nízké</text>
+			<text x="14" y="276" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,552) scale(1,-1)">30 modelů</text>
+			<path d="M 155.386,296 L 261.53,296 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 155.386,291 L 155.386,301 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.7999999999999998;"/>
+			<path d="M 261.53,291 L 261.53,301 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.7999999999999998;"/>
+			<polygon points="188.277 301.5, 193.777 296, 188.277 290.5, 182.777 296" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="268.53" y="292" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,584) scale(1,-1)">2,3</text>
+			<path d="M 157.06,274 L 208.768,274 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 157.06,271 L 157.06,277 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 208.768,271 L 208.768,277 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="180.3255" cy="274" r="4" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="215.768" y="270" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,540) scale(1,-1)">2,0</text>
+			<text x="14" y="230" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,460) scale(1,-1)">střední</text>
+			<text x="14" y="216" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,432) scale(1,-1)">32 modelů</text>
+			<path d="M 193.082,236 L 290.639,236 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 193.082,231 L 193.082,241 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.7999999999999998;"/>
+			<path d="M 290.639,231 L 290.639,241 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.7999999999999998;"/>
+			<polygon points="223.772 241.5, 229.272 236, 223.772 230.5, 218.272 236" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<text x="297.639" y="232" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,464) scale(1,-1)">3,4</text>
+			<path d="M 182.945,214 L 247.084,214 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 182.945,211 L 182.945,217 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 247.084,211 L 247.084,217 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="210.33350000000002" cy="214" r="4" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="254.084" y="210" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,420) scale(1,-1)">3,0</text>
+			<text x="14" y="170" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(76%,34%,10%); stroke:none;" transform="translate(0,340) scale(1,-1)">vysoké</text>
+			<text x="14" y="156" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,312) scale(1,-1)">28 modelů</text>
+			<path d="M 225.043,176 L 358.25,176 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 225.043,171 L 225.043,181 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.7999999999999998;"/>
+			<path d="M 358.25,171 L 358.25,181 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.7999999999999998;"/>
+			<polygon points="268.195 181.5, 273.695 176, 268.195 170.5, 262.695 176" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="365.25" y="172" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(76%,34%,10%); stroke:none;" transform="translate(0,344) scale(1,-1)">4,8</text>
+			<path d="M 207.125,154 L 300.528,154 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 207.125,151 L 207.125,157 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 300.528,151 L 300.528,157 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="242.899" cy="154" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="307.528" y="150" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(76%,34%,10%); stroke:none;" transform="translate(0,300) scale(1,-1)">4,0</text>
+			<text x="14" y="110" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,220) scale(1,-1)">velmi vysoké</text>
+			<text x="14" y="96" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,192) scale(1,-1)">31 modelů</text>
+			<path d="M 248.293,116 L 402.952,116 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 248.293,111 L 248.293,121 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.7999999999999998;"/>
+			<path d="M 402.952,111 L 402.952,121 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.7999999999999998;"/>
+			<polygon points="306.48 121.5, 311.98 116, 306.48 110.5, 300.98 116" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="409.952" y="112" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,224) scale(1,-1)">6,1</text>
+			<path d="M 229.786,94 L 333.977,94 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 229.786,91 L 229.786,97 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 333.977,91 L 333.977,97 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="264.444" cy="94" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="340.977" y="90" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,180) scale(1,-1)">4,7</text>
+			<polygon points="22 49.5, 27.5 44, 22 38.5, 16.5 44" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="34" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">západní a střední Evropa: medián modelů</text>
+			<circle cx="22" cy="26" r="4" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="34" y="22" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)">celý svět v týchž modelech: medián modelů</text>
+			<text x="34" y="8" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)">úsečky: nejnižší a nejvyšší model, bez zúžení měřením</text>
+		</g>
+	</g>
+</svg>
