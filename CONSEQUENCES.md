@@ -24,7 +24,7 @@ Každý článek proto pokryje tyto části, pokud k nim existují otevřené po
 4. **Různé podoby důsledku.** Důsledek sledujeme u všech skupin a věcí, které zasahuje. U povodní to jsou například oběti na životech, domy, podniky, silnice a dodávky vody, u úrody různé plodiny a různé fáze jejich růstu.
 5. **Co rozhoduje o velikosti následku.** Vlastnosti jevu, zranitelnost zasažených a ochrana, která následek zmenšila nebo zmenšit mohla. Uvedeme měření, která účinek ochrany dokládají.
 6. **Vývoj v čase.** Zda následků přibývá, a jak velkou část změny vysvětluje počet lidí a hodnota majetku v ohroženém území.
-7. **Přehledové studie, vliv změny klimatu a výhled.** Podle oddílů 6 a 7. Projekci zařadíme, pokud existuje otevřená práce pro Česko nebo Evropu, a označíme její scénář.
+7. **Přehledové studie, vliv změny klimatu a výhled.** Podle oddílů 6 a 7. Projekci zařadíme, pokud existuje otevřená práce pro Česko nebo Evropu, a označíme její scénář. Scénář pojmenujeme podle [PROJECTIONS.md, oddílu 7](PROJECTIONS.md#7-jednotná-čísla).
 
 Chybí-li pro některou část otevřený zdroj, řekneme to u příslušného tématu jednou větou. Část nevynecháme mlčky a nenahradíme ji obecným tvrzením bez dokladu.
 

@@ -120,7 +120,9 @@ Autor, název a rok vydání publikace zůstávají pouze v katalogu zdrojů. Da
 
 Téma projekce přidejte do `app/data/projections.ts`. Kategorie, název otázky a krátký popis se zobrazí ve stejné dlaždici jako u metod. Na stránce tématu se zobrazí delší popis a odkazy na pozorování, mechanismus a zdroj projekce. Adresu `/projekce/[slug]/` doplňte do `public/sitemap.xml`. Slug již publikovaného tématu zachovejte také kvůli odkazům na kotvu dlaždice.
 
-Text článku připojte na stávající stránce podle slugu. V katalogu upravte popis v poli `description` (u projekce bez článku se zobrazuje pod hlavičkou) a datum poslední úpravy v poli `updated`. Vlastní podklady ke grafu ukládejte do `public/media/projekce/<slug>/`.
+Plný článek zpracujte podle [standardu pro projekce](../PROJECTIONS.md). Text článku připojte na stávající stránce podle slugu. V katalogu upravte popis v poli `description` (u projekce bez článku se zobrazuje pod hlavičkou) a datum poslední úpravy v poli `updated`. Popis, odkazy `observation` a `mechanism` i seznam zdrojů v `source`, `dataSource` a `furtherSources` upravte až podle hotového textu, jak žádá [PROJECTIONS.md, oddíl 5.11](../PROJECTIONS.md#511-podklady-a-propojení).
+
+Grafy jsou u projekce povinné podle [PROJECTIONS.md, oddílu 8](../PROJECTIONS.md#8-grafy-a-grafiky-jsou-povinné). Podklady každého vlastního grafu ukládejte do `public/media/projekce/<slug>/`: číselná data s původem každé hodnoty (JSON nebo CSV), skript, který graf vykreslil, a výsledný soubor SVG. Graf vložte přes `ProjectionStudyFigure` nebo značkou `figure` s třídou `article-figure` a v popisku nabídněte stažení dat i skriptu. Shrnutí vysázejte v bloku `method-conclusion` pod nadpisem „Shrnutí“ a rozbor nejistot v bloku `details` s třídou `method-details`.
 
 Do pole `area` uveďte území, pro které platí výsledek. Celosvětové součty, průměry a mapy patří pod „Celý svět“. U regionální studie uveďte konkrétní oblast a při prvním použití ji přiřaďte v `scopeByArea` k výběru „Regiony světa“. Pro výsledek z českého území zvolte „Česko“. Dlaždice pak automaticky dostane také malý obrys českých hranic. Podkladem obrysu je [mapa státních hranic Natural Earth v měřítku 1 : 50 milionům](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/).
 
@@ -155,6 +157,7 @@ Před zveřejněním ověřte:
 - že alternativní text popisuje obsah, nikoliv pouze název souboru.
 - že zdroj a licence odpovídají konkrétní verzi obrázku.
 - že čtenář pozná, zda jde o měření, rekonstrukci, model nebo ilustraci.
+- že graf projekce ukazuje rozpětí výsledků a splňuje další podmínky z [PROJECTIONS.md, oddílu 8](../PROJECTIONS.md#8-grafy-a-grafiky-jsou-povinné).
 - že obrázek není zaměněn za důkaz tvrzení, které ve skutečnosti nezobrazuje.
 - že soubor funguje po statickém exportu a na živé adrese.
 
