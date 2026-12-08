@@ -1905,33 +1905,53 @@ test("the soil moisture projection shows the published land fractions and links 
   }
 });
 
-test("the Atlantic circulation projection shows the RAPID measurements and the constrained CMIP6 decline", async () => {
+test("the Atlantic circulation projection follows the projection standard with the RAPID constraint", async () => {
   const site = new URL("dist/client/", root);
   const slug = "atlanticka-cirkulace";
   const asset = name => new URL(`media/projekce/${slug}/${name}`, site);
-  const [html, json, graphic] = await Promise.all([
+  const figures = ["mereni", "vypocet", "hlavni-vysledek", "po-roce-2100", "cas-zvratu", "srovnani-s-merenim", "zuzeni"];
+  const [html, json, script, ...graphics] = await Promise.all([
     readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
-    readFile(asset("sila-proudeni.json"), "utf8"),
-    readFile(asset("sila-proudeni.svg"), "utf8"),
+    readFile(asset("data.json"), "utf8"),
+    readFile(asset("graf.py"), "utf8"),
+    ...figures.map(name => readFile(asset(`${name}.svg`), "utf8")),
   ]);
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body, "The catalogue entry must display the full projection");
-  assert.match(body, /<figure\b[^>]*\bid="graf"/);
   assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
   assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  assert.ok(script.includes("data.json"));
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
   const data = JSON.parse(json);
-  assert.equal(data.projections.referenceMean, 17.4);
-  assert.deepEqual(data.measurements.rows.map(row => row.mean), [18.8, 15.9, 16.3]);
-  assert.deepEqual(data.projections.rows.map(row => [row.decline, row.declineLow, row.declineHigh, row.percent]), [[6, 2.5, 9, 34], [8, 6, 11, 45]]);
+  assert.equal(data.measurements.rapidReference.mean, 17.4);
+  assert.deepEqual(data.measurements.rapidPeriods.rows.map(row => row.mean), [18.8, 15.9, 16.3]);
+  assert.deepEqual(data.projection.rows.map(row => [row.decline, row.declineLow, row.declineHigh, row.percent]), [[6, 2.5, 9, 34], [8, 6, 11, 45]]);
+  assert.deepEqual(data.after2100.rows.map(row => [row.runs, row.shutdown]), [[9, 2], [14, 2], [5, 0], [9, 9]]);
   assert.equal(data.collapseThreshold.value, 6);
-  for (const value of ["18,8", "15,9", "16,3", "11,4", "9,4"]) assert.ok(graphic.includes(`>${value}</text>`), value);
-  assert.match(graphic, /<title>[^<]+<\/title>/);
-  assert.ok(body.includes(`/media/projekce/${slug}/sila-proudeni.svg`));
-  assert.ok(body.includes(`/media/projekce/${slug}/sila-proudeni.json`));
+  for (const value of ["17,4", "11,4", "9,4", "8,4", "14,9", "6,4"]) assert.ok(graphics[2].includes(`>${value}</text>`), value);
+  assert.ok(body.includes(`href="/media/projekce/${slug}/data.json"`));
+  assert.ok(body.includes(`href="/media/projekce/${slug}/graf.py"`));
   const visibleText = body.replace(/<[^>]+>/g, "");
   assert.doesNotMatch(visibleText, /;/);
-  for (const phrase of ["6 Sv (34 %)", "8 Sv (45 %)", "2,5–9,0 Sv", "6,0–11,0 Sv"]) assert.ok(visibleText.includes(phrase), phrase);
+  const words = fragment => fragment.replace(/<[^>]+>/g, " ").trim().split(/\s+/);
+  const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
+  assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
+  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  assert.ok(uncertainty && words(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
+  const total = words(body).length;
+  const main = words(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
+  assert.ok(total >= 4000, `The article has ${total} words, the standard requires 4000`);
+  assert.ok(main >= 3200, `The main text has ${main} words, the standard requires 3200`);
+  const first = body.match(/<p id="odpoved"[^>]*>([\s\S]*?)<\/p>/)?.[1].replace(/<[^>]+>/g, "");
+  for (const phrase of ["o 6 Sv", "o 8 Sv", "2091–2100", "2005–2014", "od 2,5 do 9 Sv", "od 6 do 11 Sv"]) assert.ok(first.includes(phrase), phrase);
+  for (const id of ["vychozi-stav", "co-ridi", "vypocet", "co-vychazi", "po-roce-2100", "varovne-signaly", "cesko", "srovnani-s-merenim", "rozdily-studii", "nejistoty", "shrnuti"]) assert.ok(body.includes(`id="${id}"`), id);
+  assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion">/);
   for (const [, href] of body.matchAll(/href="(\/[^"]+#[-\w]+)"/g)) {
+    if (href.startsWith("/zdroje")) continue;
     const [path, anchor] = href.slice(1).split("#");
     const target = await readFile(new URL(path.replace(/\/$/, "") + "/index.html", site), "utf8");
     assert.ok(target.includes(`id="${anchor}"`), href);

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="390" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 390" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Schéma svislého průběhu překlápěcí funkce na 26° severní šířky</title>
+	<desc>Součet přenosu na sever od hladiny dolů roste do maxima, které udává sílu AMOC: 17,4 Sv v hloubce 1,03 km podle RAPID a 17,7 Sv v 0,84 km v průměru modelů. Nulou prochází v 4,40 km podle RAPID a v 3,12 km v modelech.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="390"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-390)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="390" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="366" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,732) scale(1,-1)">Jak vzniká číslo síly AMOC</text>
+			<path d="M 70,330 L 300,330 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37.995999999999995" y="326.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,652) scale(1,-1)">0 km</text>
+			<path d="M 70,280.8 L 300,280.8 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37.995999999999995" y="276.8" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,553) scale(1,-1)">1 km</text>
+			<path d="M 70,231.6 L 300,231.6 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37.995999999999995" y="227.6" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,455) scale(1,-1)">2 km</text>
+			<path d="M 70,182.4 L 300,182.4 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37.995999999999995" y="178.4" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,356) scale(1,-1)">3 km</text>
+			<path d="M 70,133.2 L 300,133.2 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37.995999999999995" y="129.2" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,258) scale(1,-1)">4 km</text>
+			<path d="M 70,84 L 300,84 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37.995999999999995" y="80.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">5 km</text>
+			<text x="87.57309090909091" y="68" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">0</text>
+			<text x="188.78254545454544" y="68" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">10</text>
+			<text x="293.328" y="68" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">20</text>
+			<path d="M 90.909091,84 L 90.909091,330 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<text x="126.32399999999998" y="54" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">součet přenosu od hladiny (Sv)</text>
+			<polyline points="90.90909 330, 131.1477 325.9, 151.8995 321.8, 168.6977 317.7, 183.3532 313.6, 196.597 309.5, 208.8146 305.4, 220.2399 301.3, 231.0282 297.2, 241.2887 293.1, 251.102 289, 260.5298 284.9, 269.6204 280.8, 272.2699 276.7, 270.7713 272.6, 268.8319 268.5, 266.5685 264.4, 264.0392 260.3, 261.2807 256.2, 258.3186 252.1, 255.1721 248, 251.8559 243.9, 248.3824 239.8, 244.7615 235.7, 241.0016 231.6, 237.1102 227.5, 233.0936 223.4, 228.9574 219.3, 224.7065 215.2, 220.3455 211.1, 215.8783 207, 211.3086 202.9, 206.6397 198.8, 201.8747 194.7, 197.0165 190.6, 192.0676 186.5, 187.0304 182.4, 181.9073 178.3, 176.7003 174.2, 171.4115 170.1, 166.0426 166, 160.5954 161.9, 155.0716 157.8, 149.4728 153.7, 143.8003 149.6, 138.0557 145.5, 132.2402 141.4, 126.3552 137.3, 120.4018 133.2, 114.3812 129.1, 108.2946 125, 102.1428 120.9, 95.92711 116.8, 90.38636 112.7, 87.77273 108.6, 85.15909 104.5, 82.54545 100.4, 79.93182 96.3, 77.31818 92.2, 75.22727 88.1, 75.22727 84" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2.4; fill: None; fill-rule: evenodd;"/>
+			<circle cx="272.81818181818176" cy="279.324" r="4.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="90.9090909090909" cy="113.51999999999998" r="4.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polyline points="90.90909 330, 137.1687 325.9, 161.0256 321.8, 180.3374 317.7, 197.1858 313.6, 212.4113 309.5, 226.457 305.4, 239.592 301.3, 251.9945 297.2, 263.7902 293.1, 275.072 289, 274.3527 284.9, 271.4677 280.8, 267.8849 276.7, 263.767 272.6, 259.2025 268.5, 254.2492 264.4, 248.9483 260.3, 243.331 256.2, 237.4221 252.1, 231.2417 248, 224.8067 243.9, 218.1313 239.8, 211.2279 235.7, 204.1072 231.6, 196.7788 227.5, 189.2511 223.4, 181.5319 219.3, 173.6278 215.2, 165.5453 211.1, 157.29 207, 148.8672 202.9, 140.2818 198.8, 131.5382 194.7, 122.6406 190.6, 113.593 186.5, 104.399 182.4, 95.06188 178.3, 89.44545 174.2, 86.83182 170.1, 84.21818 166, 81.60455 161.9, 78.99091 157.8, 76.37727 153.7, 75.22727 149.6, 75.22727 145.5, 75.22727 141.4, 75.22727 137.3, 75.22727 133.2, 75.22727 129.1, 75.22727 125, 75.22727 120.9, 75.22727 116.8, 75.22727 112.7, 75.22727 108.6, 75.22727 104.5, 75.22727 100.4, 75.22727 96.3, 75.22727 92.2, 75.22727 88.1, 75.22727 84" style="stroke: rgb(41%,35%,55%); stroke-linecap: butt; stroke-width: 2.4; fill: None; fill-rule: evenodd; stroke-dasharray: 6, 4;"/>
+			<circle cx="275.95454545454544" cy="288.672" r="4.5" style="stroke: rgb(41%,35%,55%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(41%,35%,55%); fill-rule: evenodd;"/>
+			<circle cx="90.9090909090909" cy="176.496" r="4.5" style="stroke: rgb(41%,35%,55%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="306" y="290" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,580) scale(1,-1)">Maximum = síla AMOC</text>
+			<text x="306" y="274" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,548) scale(1,-1)">RAPID 17,4 Sv</text>
+			<text x="306" y="260" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,520) scale(1,-1)">v 1,03 km</text>
+			<text x="306" y="242" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(41%,35%,55%); stroke:none;" transform="translate(0,484) scale(1,-1)">modely 17,7 Sv</text>
+			<text x="306" y="228" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(41%,35%,55%); stroke:none;" transform="translate(0,456) scale(1,-1)">v 0,84 km</text>
+			<text x="306" y="186" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,372) scale(1,-1)">Nula = konec</text>
+			<text x="306" y="172" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,344) scale(1,-1)">hluboké vody</text>
+			<text x="306" y="156" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,312) scale(1,-1)">RAPID 4,40 km</text>
+			<text x="306" y="142" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(41%,35%,55%); stroke:none;" transform="translate(0,284) scale(1,-1)">modely 3,12 km</text>
+			<path d="M 22,30 L 46,30 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<text x="52" y="26" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,52) scale(1,-1)">Měření RAPID</text>
+			<path d="M 22,12 L 46,12 Z" style="stroke: rgb(41%,35%,55%); stroke-linecap: butt; stroke-width: 2.4; stroke-dasharray: 6, 4;"/>
+			<text x="52" y="8" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(41%,35%,55%); stroke:none;" transform="translate(0,16) scale(1,-1)">Průměr 27 modelů. Tvar čar mezi body je schematický.</text>
+		</g>
+	</g>
+</svg>

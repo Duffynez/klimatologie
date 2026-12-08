@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="250" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 250" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Počet prodloužených výpočtů CMIP6, ve kterých se AMOC do roku 2300 zastavila</title>
+	<desc>Velmi vysoké emise: 9 z 9 běhů. Nízké emise: 2 z 9 běhů. Střední emise: 2 ze 14 běhů modelu GISS-E2-1-G a 0 z 5 běhů GISS-E2-2-G.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="250"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-250)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="250" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="226" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,452) scale(1,-1)">Zastavení AMOC do roku 2300</text>
+			<text x="14" y="190" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,380) scale(1,-1)">Nízké emise</text>
+			<text x="14" y="176" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,352) scale(1,-1)">2 z 9 běhů</text>
+			<rect x="220" y="180" width="10" height="10" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<rect x="233" y="180" width="10" height="10" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<rect x="246" y="180" width="10" height="10" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="259" y="180" width="10" height="10" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="272" y="180" width="10" height="10" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="285" y="180" width="10" height="10" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="298" y="180" width="10" height="10" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="311" y="180" width="10" height="10" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="324" y="180" width="10" height="10" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="148" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(69%,46%,10%); stroke:none;" transform="translate(0,296) scale(1,-1)">Střední emise (GISS-E2-1-G)</text>
+			<text x="14" y="134" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,268) scale(1,-1)">2 z 14 běhů</text>
+			<rect x="220" y="138" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(69%,46%,10%); fill-rule: evenodd;"/>
+			<rect x="233" y="138" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(69%,46%,10%); fill-rule: evenodd;"/>
+			<rect x="246" y="138" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="259" y="138" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="272" y="138" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="285" y="138" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="298" y="138" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="311" y="138" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="324" y="138" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="337" y="138" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="350" y="138" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="363" y="138" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="376" y="138" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="389" y="138" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="106" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(69%,46%,10%); stroke:none;" transform="translate(0,212) scale(1,-1)">Střední emise (GISS-E2-2-G)</text>
+			<text x="14" y="92" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,184) scale(1,-1)">0 z 5 běhů</text>
+			<rect x="220" y="96" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="233" y="96" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="246" y="96" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="259" y="96" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="272" y="96" width="10" height="10" style="stroke: rgb(69%,46%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="64" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,128) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="50" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,100) scale(1,-1)">9 z 9 běhů</text>
+			<rect x="220" y="54" width="10" height="10" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="233" y="54" width="10" height="10" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="246" y="54" width="10" height="10" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="259" y="54" width="10" height="10" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="272" y="54" width="10" height="10" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="285" y="54" width="10" height="10" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="298" y="54" width="10" height="10" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="311" y="54" width="10" height="10" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="324" y="54" width="10" height="10" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="14" y="14" width="10" height="10" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="30" y="15" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,30) scale(1,-1)">zastavení</text>
+			<rect x="110" y="14" width="10" height="10" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="126" y="15" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,30) scale(1,-1)">proudění pokračuje</text>
+		</g>
+	</g>
+</svg>

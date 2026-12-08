@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="290" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 290" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Síla AMOC v průměru 27 modelů CMIP6 a podle měření</title>
+	<desc>Na 26° s. š. dává RAPID 17,4 Sv a průměr modelů 17,7 Sv, jednotlivé modely 9,6 až 23,0 Sv. Na 34° j. š. dává SAMBA 14,6 Sv a průměr modelů 16,8 Sv.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="290"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-290)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="290" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="266" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,532) scale(1,-1)">Modely CMIP6 a měření v letech 2005–2014</text>
+			<path d="M 150,40 L 150,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="146.664" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">8</text>
+			<path d="M 217.5,40 L 217.5,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="210.828" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">12</text>
+			<path d="M 285,40 L 285,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="278.328" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">16</text>
+			<path d="M 352.5,40 L 352.5,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="345.828" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">20</text>
+			<path d="M 420,40 L 420,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="413.328" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">24</text>
+			<text x="405.996" y="8" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)">Sv</text>
+			<text x="14" y="218" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,436) scale(1,-1)">26° s. š.</text>
+			<text x="14" y="200" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,400) scale(1,-1)">měření RAPID</text>
+			<text x="14" y="184" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(41%,35%,55%); stroke:none;" transform="translate(0,368) scale(1,-1)">průměr modelů</text>
+			<path d="M 301.875,204 L 315.375,204 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 301.875,199 L 301.875,209 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 315.375,199 L 315.375,209 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="308.625" cy="204" r="4.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="321.37499999999994" y="200" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,400) scale(1,-1)">17,4</text>
+			<path d="M 300.1875,188 L 327.1875,188 Z" style="stroke: rgb(41%,35%,55%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 300.1875,183 L 300.1875,193 Z" style="stroke: rgb(41%,35%,55%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 327.1875,183 L 327.1875,193 Z" style="stroke: rgb(41%,35%,55%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="313.6875 193, 318.6875 188, 313.6875 183, 308.6875 188" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(41%,35%,55%); fill-rule: evenodd;"/>
+			<text x="333.1875" y="184" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(41%,35%,55%); stroke:none;" transform="translate(0,368) scale(1,-1)">17,7</text>
+			<path d="M 177,170 L 403.8,170 Z" style="stroke: rgb(41%,35%,55%); stroke-linecap: butt; stroke-width: 1.2; stroke-dasharray: 3, 3;"/>
+			<text x="177.0" y="156" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(41%,35%,55%); stroke:none;" transform="translate(0,312) scale(1,-1)">jednotlivé modely 9,6–23,0</text>
+			<text x="14" y="122" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,244) scale(1,-1)">34° j. š.</text>
+			<text x="14" y="104" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,208) scale(1,-1)">měření SAMBA</text>
+			<text x="14" y="88" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(41%,35%,55%); stroke:none;" transform="translate(0,176) scale(1,-1)">průměr modelů</text>
+			<path d="M 249.5625,108 L 273.1875,108 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 249.5625,103 L 249.5625,113 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 273.1875,103 L 273.1875,113 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="261.375" cy="108" r="4.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="279.1875" y="104" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,208) scale(1,-1)">14,6</text>
+			<path d="M 286.6875,92 L 310.3125,92 Z" style="stroke: rgb(41%,35%,55%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 286.6875,87 L 286.6875,97 Z" style="stroke: rgb(41%,35%,55%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 310.3125,87 L 310.3125,97 Z" style="stroke: rgb(41%,35%,55%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="298.5 97, 303.5 92, 298.5 87, 293.5 92" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(41%,35%,55%); fill-rule: evenodd;"/>
+			<text x="316.3125" y="88" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(41%,35%,55%); stroke:none;" transform="translate(0,176) scale(1,-1)">16,8</text>
+		</g>
+	</g>
+</svg>
