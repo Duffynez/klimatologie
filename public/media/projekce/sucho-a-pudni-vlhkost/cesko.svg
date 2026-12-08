@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="330" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 330" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Trend plochy suché půdy v Česku do roku 2080</title>
+	<desc>Podíl území Česka, kde zásoba využitelné vody v půdě klesla na polovinu nebo níž, roste v letech 1956–2080 v červenci až září o 0,89 procentního bodu za deset let, při jiné zásobě vody v půdě o 0,72 až 0,83. V dubnu až červnu je trend 0,07 a neprůkazný.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="330"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-330)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="330" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="306" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)">Česko: o kolik roste plocha suché půdy</text>
+			<text x="14" y="288" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,576) scale(1,-1)">Trend 1956–2080, procentní body území za deset let</text>
+			<path d="M 100,60 L 100,262 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="89.3355" y="44" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,88) scale(1,-1)">−0,2</text>
+			<path d="M 150,60 L 150,262 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<text x="142.355" y="44" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,88) scale(1,-1)">0,0</text>
+			<path d="M 200,60 L 200,262 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="192.355" y="44" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,88) scale(1,-1)">0,2</text>
+			<path d="M 250,60 L 250,262 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="242.355" y="44" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,88) scale(1,-1)">0,4</text>
+			<path d="M 300,60 L 300,262 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="292.355" y="44" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,88) scale(1,-1)">0,6</text>
+			<path d="M 350,60 L 350,262 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="342.355" y="44" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,88) scale(1,-1)">0,8</text>
+			<path d="M 400,60 L 400,262 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="392.355" y="44" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,88) scale(1,-1)">1,0</text>
+			<text x="185.962" y="26" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,52) scale(1,-1)">procentní body za 10 let</text>
+			<text x="14" y="244" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,488) scale(1,-1)">Červenec až září</text>
+			<path d="M 330,202 L 372.5,202 Z" style="stroke: rgb(61%,76%,76%); stroke-linecap: butt; stroke-width: 12;"/>
+			<circle cx="372.5" cy="202" r="5.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="14" y="198" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,396) scale(1,-1)">0,89 (průkazný)</text>
+			<text x="14" y="140" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,280) scale(1,-1)">Duben až červen</text>
+			<path d="M 147.5,98 L 200,98 Z" style="stroke: rgb(61%,76%,76%); stroke-linecap: butt; stroke-width: 12;"/>
+			<circle cx="167.5" cy="98" r="5.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="14" y="94" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,188) scale(1,-1)">0,07 (neprůkazný)</text>
+			<text x="14" y="6" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,12) scale(1,-1)">Bod: dnešní půda. Pás: zásoba vody o 40 % nižší až vyšší. Trnka a kol. (2022), obr. 8.</text>
+		</g>
+	</g>
+</svg>

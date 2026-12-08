@@ -1,0 +1,323 @@
+{
+  "note": "Čísla grafů článku Kde bude s oteplováním častěji vysychat půda? Každá hodnota je převzatá ze zveřejněné studie, u každé skupiny je uvedeno přesné místo ve zdroji. Grafy sestavila Klimatologie.eu (CC BY 4.0), vykresluje je skript graf.py.",
+  "scenarios": {
+    "SSP1-2.6": "nízké emise",
+    "SSP2-4.5": "střední emise",
+    "SSP3-7.0": "vysoké emise",
+    "SSP5-8.5": "velmi vysoké emise",
+    "RCP4.5": "střední emise",
+    "RCP8.5": "velmi vysoké emise"
+  },
+  "cook": {
+    "authors": "Benjamin I. Cook a kol. (2020)",
+    "doi": "10.1029/2019EF001461",
+    "comparison": "2071–2100 oproti 1851–1880",
+    "season": "duben až září (AMJJAS)",
+    "robustness": "R ≥ 0,90 podle Knuttiho a Sedláčka (2013) a záporná změna průměru souboru modelů",
+    "area": "souš bez Antarktidy a Grónska",
+    "models": 13,
+    "areaByVariable": {
+      "scenario": "SSP3-7.0",
+      "source": "oddíl 3.6, řádky 318–334 přijatého rukopisu, a obrázek 6",
+      "columns": [
+        "veličina",
+        "proměnná CMIP6",
+        "podíl souše s průkazným vysycháním (%)"
+      ],
+      "rows": [
+        [
+          "Srážky",
+          "pr",
+          25.1
+        ],
+        [
+          "Vlhkost půdy 0–10 cm",
+          "mrsos",
+          58.1
+        ],
+        [
+          "Vlhkost celé půdy v modelu",
+          "mrso",
+          43.4
+        ],
+        [
+          "Povrchový odtok",
+          "mrros",
+          35.5
+        ],
+        [
+          "Celkový odtok",
+          "mrro",
+          32.3
+        ]
+      ]
+    },
+    "surfaceSoilMoistureByScenario": {
+      "source": "oddíl 3.6",
+      "values": {
+        "SSP1-2.6": 47.7,
+        "SSP3-7.0": 58.1,
+        "SSP5-8.5": 62.1
+      },
+      "missing": "Hodnotu pro SSP2-4.5 studie v textu neuvádí, je jen ve sloupcovém grafu obrázku 6."
+    },
+    "medianWarming": {
+      "source": "oddíl 3.1",
+      "unit": "K oproti 1851–1880, medián modelů pro 2071–2100",
+      "values": {
+        "SSP1-2.6": 2.1,
+        "SSP2-4.5": 3.0,
+        "SSP3-7.0": 3.9,
+        "SSP5-8.5": 4.9
+      }
+    },
+    "mediterraneanRunoff": {
+      "source": "oddíl 3.6",
+      "quantity": "pokles povrchového odtoku ve Středomoří, duben až září, % oproti 1851–1880",
+      "rows": [
+        {
+          "scenario": "SSP1-2.6",
+          "low": 10,
+          "high": 20,
+          "text": "between 10–20% in SSP1-2.6"
+        },
+        {
+          "scenario": "SSP3-7.0 a SSP5-8.5",
+          "low": 30,
+          "high": 60,
+          "text": "exceeds 30–60% for much of the region under SSP3-7.0 and SSP5-8.5"
+        }
+      ]
+    },
+    "extremeRisk": {
+      "source": "oddíl 3.7 a obrázek 8",
+      "definition": "rok, kdy veličina klesne na 10. percentil let 1851–1880 nebo níž, výchozí pravděpodobnost 10 %",
+      "rows": [
+        {
+          "scenario": "SSP1-2.6",
+          "factorLow": 2,
+          "factorHigh": null,
+          "regions": "západní Severní Amerika, Amazonie, jižní Afrika, Evropa a Středomoří",
+          "text": "drought risk under SSP1-2.6 increases by over +100% (x2)"
+        },
+        {
+          "scenario": "nejvyšší hodnoty, hlavně SSP3-7.0 a SSP5-8.5",
+          "factorLow": 3,
+          "factorHigh": 4,
+          "regions": "západní Severní Amerika, jižní Afrika, Amazonie, Evropa",
+          "text": "as high as +200-300%, equivalent to a x3 to x4 times increase"
+        }
+      ]
+    }
+  },
+  "rakovec": {
+    "authors": "Oldrich Rakovec a kol. (2022)",
+    "doi": "10.1029/2021EF002394",
+    "definition": "sucho v kořenové zóně, index vlhkosti půdy SMI pod 0,2 vůči rozdělení let 1950–2020",
+    "observed2018to2020": {
+      "source": "abstrakt a oddíl 3",
+      "meanDurationMonths": 12.2,
+      "meanAreaPercent": 35.6,
+      "temperatureAnomalyK": 2.8,
+      "precipitationDeficitPercent": 20,
+      "note": "Výpočet hydrologickým modelem mHM z měřených teplot a srážek, nikoli přímé měření vlhkosti půdy."
+    },
+    "projected2021to2099": {
+      "source": "oddíl 3 a obrázek 4c, 4d",
+      "models": "5 globálních modelů CMIP5 (ISIMIP, korigované), jeden výpočet na model",
+      "eventsLongerThan2018to2020": [
+        {
+          "scenario": "RCP4.5",
+          "meanMonths": 40,
+          "low": 25,
+          "high": 60,
+          "meanText": "approximately 40 months (range: 25–60 months)"
+        },
+        {
+          "scenario": "RCP8.5",
+          "meanMonths": null,
+          "low": 25,
+          "high": 180,
+          "meanText": "nearly double their duration (range: 25–180 months)"
+        }
+      ],
+      "longestEventMonths": {
+        "RCP4.5": 100,
+        "RCP8.5": 300
+      },
+      "meanAreaPercent": {
+        "RCP4.5": 41,
+        "RCP8.5": 43
+      }
+    }
+  },
+  "lindenlaub": {
+    "authors": "Lukas Lindenlaub a kol. (2026)",
+    "doi": "10.5194/esd-17-81-2026",
+    "models": 18,
+    "index": "šestiměsíční SPEI vůči letům 1950–2014, extrémní sucho SPEI ≤ −2 (v referenčním období 2,3 % měsíců)",
+    "evaluation": {
+      "source": "oddíl 4.1 a obrázek 2, období 1980–2014, srovnání s ERA5",
+      "note": "Studie uvádí pásma korelace vzoru pro většinu modelů, nikoli hodnotu pro každý model.",
+      "rows": [
+        {
+          "variable": "teplota, sluneční záření, tlak a výpar referenční plochy",
+          "low": 0.8,
+          "high": 1.0,
+          "text": "high similarity (P > 0.8 for most models)"
+        },
+        {
+          "variable": "srážky",
+          "low": 0.6,
+          "high": 0.8,
+          "text": "Lower pattern correlation (0.6 < P < 0.8)"
+        },
+        {
+          "variable": "vlhkost svrchní vrstvy půdy a vítr",
+          "low": 0.0,
+          "high": 0.6,
+          "text": "correlation coefficients P < 0.6 for most models"
+        }
+      ],
+      "et0Models": {
+        "above08": 12,
+        "total": 18
+      }
+    },
+    "extremeArea": {
+      "source": "abstrakt, oddíl 4.2 (ř. 319) a závěry",
+      "area": "zemědělsky významné oblasti, roky 2080–2100, maximum během roku (podzim severní polokoule)",
+      "rows": [
+        {
+          "scenario": "SSP1-2.6",
+          "warming": 1.8,
+          "low": null,
+          "high": 10,
+          "text": "does not exceed 10 %"
+        },
+        {
+          "scenario": "SSP2-4.5",
+          "warming": 2.7,
+          "low": null,
+          "high": 20,
+          "text": "area fraction of maximum 20 %"
+        },
+        {
+          "scenario": "SSP5-8.5",
+          "warming": 4.4,
+          "low": 20,
+          "high": 40,
+          "text": "between 20 % and 40 %"
+        }
+      ],
+      "baseline": 2.3
+    }
+  },
+  "samaniego": {
+    "authors": "Luis Samaniego a kol. (2018)",
+    "doi": "10.1038/s41558-018-0138-5",
+    "ensemble": "60 výpočtů: 5 globálních modelů CMIP5 × 4 hydrologické modely, tři scénáře RCP, síť 5 km, půda do hloubky 2 m",
+    "definition": "index vlhkosti půdy SMI pod 0,2 vůči rozdělení let 1971–2000 (bez přizpůsobení prahu)",
+    "warmingReference": "úroveň oteplení vůči 1881–1910, mezi 1881–1910 a 1971–2000 studie počítá s 0,46 K",
+    "monthsPerYear": {
+      "source": "tabulka 1, medián souboru",
+      "levels": [
+        "1971–2000",
+        "1,5 K",
+        "2 K",
+        "3 K"
+      ],
+      "rows": {
+        "Atlantic": [
+          2.0,
+          2.7,
+          3.0,
+          3.8
+        ],
+        "Continental": [
+          2.0,
+          2.6,
+          2.8,
+          3.9
+        ],
+        "Mediterranean": [
+          2.1,
+          3.2,
+          3.7,
+          5.6
+        ]
+      },
+      "note": "Studie pro jednotlivé oblasti uvádí jen medián souboru, rozptyl výpočtů je v jejím obrázku 2."
+    },
+    "europe": {
+      "source": "abstrakt a oddíl výsledků",
+      "areaMedian15": 18.7,
+      "areaMedian30": 26.2,
+      "areaIncreasePercent": 40,
+      "areaIncreaseSd": 24,
+      "durationMedian15": 20,
+      "durationMedian30": 55,
+      "populationMoreThan15Percent": 42,
+      "populationSd": 22
+    }
+  },
+  "trnka": {
+    "authors": "Miroslav Trnka a kol. (2022)",
+    "doi": "10.1016/j.agwat.2022.107460",
+    "definition": "podíl území Česka, kde relativní zásoba využitelné vody v půdě do 1 m klesla na 50 % nebo níž",
+    "source": "legendy obrázků 3 a 8, odečteno z obrázku, přesnost na zobrazené desetinné místo",
+    "unit": "procentní body plochy za deset let",
+    "observed1956to2015": {
+      "note": "výpočet modelem SoilClim z dat 268 klimatologických a 787 srážkoměrných stanic",
+      "AWC+0": {
+        "Apr–Jun": [
+          0.57,
+          0.0104
+        ],
+        "Jul–Sep": [
+          1.93,
+          0.1533
+        ]
+      }
+    },
+    "observedAndProjected1956to2080": {
+      "note": "1956–2015 z měření, 2021–2080 z pěti regionálních modelů EURO-CORDEX při středních emisích (RCP4.5)",
+      "rows": [
+        {
+          "awc": "současná půda (AWC +0 %)",
+          "Apr–Jun": [
+            0.07,
+            0.2823
+          ],
+          "Jul–Sep": [
+            0.89,
+            0.0001
+          ]
+        },
+        {
+          "awc": "o 40 % vyšší zásoba vody (AWC +40 %)",
+          "Apr–Jun": [
+            -0.01,
+            0.8128
+          ],
+          "Jul–Sep": [
+            0.72,
+            0.0006
+          ]
+        },
+        {
+          "awc": "o 40 % nižší zásoba vody (AWC −40 %)",
+          "Apr–Jun": [
+            0.2,
+            0.0179
+          ],
+          "Jul–Sep": [
+            0.83,
+            0.0001
+          ]
+        }
+      ],
+      "pair": "[trend, hodnota p]"
+    }
+  }
+}

@@ -1,244 +1,611 @@
+import Image from "next/image";
 import Link from "next/link";
-import { ProjectionStudyFigure } from "./ProjectionStudyFigure";
+import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
+import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/sucho-a-pudni-vlhkost";
+const observation = "/pozorovani/srazky-a-privalove-srazky";
+const mechanism = "/mechanismy/termodynamika-a-dynamika-srazek";
+const heatMechanism = "/mechanismy/mechanismy-vln-veder";
 const cook = "DOI_10_1029_2019EF001461";
+const lindenlaub = "DOI_10_5194_esd_17_81_2026";
+const lu = "DOI_10_1038_s41598_019_41196_z";
 const rakovec = "DOI_10_1029_2021EF002394";
-const hari = "DOI_10_1038_s41598_020_68872_9";
+const samaniego = "DOI_10_1038_s41558_018_0138_5";
+const trnka = "DOI_10_1016_j_agwat_2022_107460";
 const swann = "DOI_10_1073_pnas_1604581113";
-const rehor = "DOI_10_3390_atmos12070913";
-const ismn = "DOI_10_5194_hess_25_5749_2021";
+
+type FigureProps = { id: string; file: string; height: number; alt: string; children: ReactNode };
+
+function Figure({ id, file, height, alt, children }: FigureProps) {
+  return (
+    <figure id={id} className="article-figure max-w-xl">
+      <Image className="article-figure__media h-auto" width={440} height={height} unoptimized src={`${media}/${file}.svg`} alt={alt} />
+      <figcaption>
+        {children}{" "}
+        <a className="text-link" href={`${media}/data.json`} download>Stáhnout data grafů s původem (JSON)</a>
+        {" · "}<a className="text-link" href={`${media}/graf.py`} download>Stáhnout skript grafů (Python)</a>
+      </figcaption>
+    </figure>
+  );
+}
+
+function RegionTable() {
+  return (
+    <div className={styles.tableScroll}>
+      <table className={`${styles.table} ${styles.studyTable}`}>
+        <caption>Kde se studie shodují na vysychání a kde ne</caption>
+        <thead>
+          <tr>
+            <th scope="col">Oblast</th>
+            <th scope="col">Cook a kol. 2020, 13 modelů CMIP6</th>
+            <th scope="col">Lindenlaub a kol. 2026, 18 modelů CMIP6</th>
+            <th scope="col">Lu a kol. 2019, 17 modelů CMIP5</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Středomoří</th>
+            <td>Průkazné vysychání půdy a úbytek odtoku, už při nízkých emisích více než dvojnásobná četnost mimořádně suchého roku</td>
+            <td>Největší posun k suchu ze všech oblastí, medián indexu při velmi vysokých emisích pod hranicí extrémního sucha</td>
+            <td>Mezi oblastmi s největším nárůstem plochy silného sucha, posun silnější než rozdíly mezi modely</td>
+          </tr>
+          <tr>
+            <th scope="row">Střední, západní a východní Evropa</th>
+            <td>Svrchní vrstva vysychá i tam, kde srážek přibývá, při nízkých emisích posun o jednu až dvě směrodatné odchylky v teplé části roku</td>
+            <td>Vysychání slabší než ve Středomoří, ale stále zřetelné</td>
+            <td>Patří do oblasti Evropa a Středomoří s největším nárůstem</td>
+          </tr>
+          <tr>
+            <th scope="row">Západ Severní Ameriky</th>
+            <td>Průkazné vysychání, při nízkých emisích dvoj- až trojnásobná četnost mimořádně suchého roku</td>
+            <td>Studie tuto oblast v textu zvlášť nehodnotí</td>
+            <td>Jihozápad USA mezi oblastmi se silným signálem</td>
+          </tr>
+          <tr>
+            <th scope="row">Amazonie a jih Afriky</th>
+            <td>Riziko mimořádně suchého roku roste až trojnásobně až čtyřnásobně</td>
+            <td>Studie tuto oblast v textu zvlášť nehodnotí</td>
+            <td>Jih Afriky a tropická Jižní Amerika mezi oblastmi s největším nárůstem</td>
+          </tr>
+          <tr>
+            <th scope="row">Vysoké severní šířky</th>
+            <td>Riziko mimořádně suchého roku klesá</td>
+            <td>Šest ze sedmi oblastí s posunem k vlhku</td>
+            <td>Severní Asie mezi oblastmi s nejmenším nárůstem</td>
+          </tr>
+          <tr>
+            <th scope="row">Indie, východní Afrika, Argentina</th>
+            <td>Riziko mimořádně suchého roku klesá</td>
+            <td>Střední Afrika mezi oblastmi s posunem k vlhku</td>
+            <td>Jižní Asie mezi oblastmi s nejmenším nárůstem</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+function StudyTable() {
+  return (
+    <div className={styles.tableScroll}>
+      <table className={`${styles.table} ${styles.studyTable}`}>
+        <caption>Studie použité v článku a jejich definice sucha</caption>
+        <thead>
+          <tr>
+            <th scope="col">Studie</th>
+            <th scope="col">Veličina a definice</th>
+            <th scope="col">Výchozí období</th>
+            <th scope="col">Modely a scénáře</th>
+            <th scope="col">Hlavní výsledek</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Cook a kol. 2020<small>celý svět</small></th>
+            <td>Vlhkost svrchních 10 cm a celé půdy v modelu, změna v násobcích směrodatné odchylky. Mimořádně suchý rok je sušší než nejsušší desetina let výchozího období.</td>
+            <td>1851–1880, kontrola s 1985–2014</td>
+            <td>13 modelů CMIP6, čtyři scénáře SSP, 2071–2100</td>
+            <td>Při vysokých emisích průkazné vysychání svrchní vrstvy na 58,1 % souše v dubnu až září</td>
+          </tr>
+          <tr>
+            <th scope="row">Lindenlaub a kol. 2026<small>celý svět, 42 oblastí</small></th>
+            <td>Šestiměsíční index SPEI ze srážek a výparu referenční plochy, extrémní sucho pod −2</td>
+            <td>1950–2014</td>
+            <td>18 modelů CMIP6, tři scénáře SSP, 2080–2100</td>
+            <td>Extrémní sucho na 20–40 % zemědělských oblastí při velmi vysokých emisích</td>
+          </tr>
+          <tr>
+            <th scope="row">Lu a kol. 2019<small>celý svět, 15 oblastí</small></th>
+            <td>Vlhkost svrchních 10 cm, silné sucho je měsíc pod desátým percentilem</td>
+            <td>Práh z let 1900–2005, srovnání s 1976–2005</td>
+            <td>17 modelů CMIP5, čtyři scénáře RCP, 2071–2100</td>
+            <td>Plocha silného sucha z asi 11 % na 27–33 % souše</td>
+          </tr>
+          <tr>
+            <th scope="row">Samaniego a kol. 2018<small>Evropa</small></th>
+            <td>Vlhkost půdy do 2 m, sucho je index SMI pod 0,2</td>
+            <td>1971–2000</td>
+            <td>5 modelů CMIP5 a 4 hydrologické modely, úrovně oteplení 1,5 až 3 K</td>
+            <td>Plocha sucha z 18,7 % při 1,5 K na 26,2 % při 3 K</td>
+          </tr>
+          <tr>
+            <th scope="row">Rakovec a kol. 2022<small>Evropa</small></th>
+            <td>Sucho v kořenové zóně, index SMI pod 0,2</td>
+            <td>1950–2020</td>
+            <td>5 modelů CMIP5 s hydrologickým modelem mHM, střední a velmi vysoké emise, 2021–2099</td>
+            <td>Sucha delší než 2018–2020 trvají při středních emisích průměrně asi 40 měsíců</td>
+          </tr>
+          <tr>
+            <th scope="row">Trnka a kol. 2022<small>Česko</small></th>
+            <td>Podíl území, kde zásoba využitelné vody v půdě do 1 m klesne na polovinu nebo níž</td>
+            <td>1956–2015</td>
+            <td>5 regionálních modelů EURO-CORDEX a 5 modelů CMIP5, střední emise, 2021–2080</td>
+            <td>Suchá plocha v červenci až září roste o 0,89 procentního bodu za deset let</td>
+          </tr>
+          <tr>
+            <th scope="row">Swann a kol. 2016<small>celý svět</small></th>
+            <td>Index PDSI a rozdíl srážek a výparu</td>
+            <td>Výchozí stav před zvýšením CO₂</td>
+            <td>7 modelů zemského systému, idealizované zvýšení CO₂ na čtyřnásobek</td>
+            <td>Podle PDSI sušší přes 70 % souše, podle srážek a výparu jen 37 %</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  );
+}
 
 export function SoilMoistureDroughtProjectionArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2 id="vlhkost-pudy">Co se měří, když mluvíme o vlhkosti půdy?</h2>
-        <p className="article-prose__intro">
-          Vlhkost půdy je množství vody v pórech mezi zrnky zeminy. Udává se nejčastěji jako objem vody v daném
-          objemu půdy. Říká, kolik vody zůstalo v půdě pro rostliny. Půdu doplňuje déšť a tající sníh. Vodu z ní odebírá výpar z povrchu, rostliny, které ji
-          kořeny nasávají a listy vypouštějí jako páru, a odtok do potoků a podzemní vody. O suchu v půdě tedy
-          rozhoduje rozdíl mezi přísunem a odběrem.
+        <p id="odpoved" className="article-prose__intro">
+          Teplejší vzduch odebírá půdě a rostlinám více vody, takže půda může vysychat i tam, kde srážek neubývá.
+          Ve srovnání 13 klimatických modelů vysychá na konci století při vysokých emisích svrchní vrstva půdy
+          v teplé části roku na 58 % souše. Srážek přitom průkazně ubývá jen na čtvrtině souše. Nejvíc roste riziko
+          mimořádně suchého roku na západě Severní Ameriky, v Amazonii, na jihu Afriky a v Evropě. V Evropě se dříve
+          výjimečně suchý rok stává častějším už při nízkých emisích. <SourceLink id={cook}>(Cook a kol. 2020, oddíly 3.3, 3.6 a 3.7)</SourceLink>
         </p>
         <p>
-          Přímo se vlhkost měří čidly zakopanými v půdě. Mezinárodní síť ISMN v roce 2021 shromažďovala měření
-          z 2 842 stanic v 71 sítích. Každá stanice měří nejméně ve svrchních 10 centimetrech, hlouběji až
-          do dvou metrů jich je mnohem méně. Data procházejí automatickou kontrolou, která podezřelé hodnoty
-          označí, ale nesmaže. <SourceLink id={ismn}>(Dorigo a kol. 2021, oddíly 2 a 4)</SourceLink> Družice vidí
-          vlhkost na celé souši, ale jen v nejsvrchnější vrstvě. Jak se z mikrovlnného záření půdy odvozuje
-          její vlhkost, popisuje náš článek
-          o <Link className="text-link" href="/metody/pasivni-mikrovlnna-radiometrie/#snih">pasivní mikrovlnné radiometrii</Link>.
-        </p>
-        <p>
-          Pro budoucnost žádné měření neexistuje. Klimatické modely proto vodu v půdě počítají. Každý model dělí
-          souš na pole a v každém poli vede účet vody v několika vrstvách půdy. Přičítá srážky a tání sněhu
-          a odečítá výpar, odběr vody rostlinami a odtok. Výsledkem je vlhkost svrchní vrstvy i celé půdy,
-          jak ji model zachycuje. Hloubka a počet vrstev se mezi modely liší. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 2.1)</SourceLink>
+          Článek vysvětluje, co vlastně znamená, že půda „vysychá“, jak se taková projekce počítá a proč se
+          výsledky studií liší podle toho, co měří. Hlavní čísla pocházejí z jedné studie, která pro celý svět
+          porovnala srážky, vlhkost půdy a odtok ve stejných modelech. Druhá a třetí světová studie používají
+          jiný ukazatel sucha a jinou generaci modelů. Pro Evropu a Česko jsme vybrali studie, které vodu
+          v půdě počítají podrobným hydrologickým modelem. Obsah projekce omezuje i to, co dnes dokážeme měřit.
+          Dlouhé souvislé řady měření vlhkosti půdy na celé souši neexistují. <SourceLink id={cook}>(Cook a kol. 2020, závěry)</SourceLink>
         </p>
 
-        <h2 id="vypar">Proč může půda vysychat, i když srážek neubývá?</h2>
+        <h2 id="vychozi-stav">Výchozí stav: suchá půda se dnes většinou počítá, nikoli měří</h2>
         <p>
-          Teplejší vzduch pojme více vodní páry. Čím je vzduch teplejší a sušší, tím více vody by se z mokrého
-          povrchu odpařilo. Toto množství se nazývá potenciální výpar. Skutečný výpar je menší, protože ho
-          omezuje voda, která je v půdě k dispozici, a průduchy v listech, kterými rostliny páru vypouštějí.
-          Když potenciální výpar roste a srážky zůstávají stejné, půda během teplé části roku ztrácí více
-          vody, než jí přibude. <SourceLink id={swann}>(Swann a kol. 2016, úvod a obr. 2)</SourceLink> Jak suchá půda zpětně zesiluje vedro, vysvětluje
-          článek o <Link className="text-link" href="/mechanismy/mechanismy-vln-veder/#energie-a-voda">mechanismech vln veder</Link>.
+          Vlhkost půdy je množství vody v pórech mezi zrnky zeminy. Rozhoduje o tom, kolik vody mají rostliny
+          k dispozici. Měří se čidly zakopanými v půdě a ze satelitu, který však vidí jen několik centimetrů pod
+          povrchem. Měřicí stanice jsou řídké a jejich řady krátké. Studie o dlouhodobých změnách proto vlhkost
+          půdy většinou počítají. Hydrologický model vezme naměřené srážky a teploty a den po dni z nich
+          počítá, kolik vody do půdy přibylo a kolik z ní odešlo. Náš článek o měření vlhkosti půdy zatím chybí.
+          Jak se měří srážky, které do výpočtu vstupují, ukazuje oddíl <Link className="text-link" href={`${observation}/#pozorovani`}>o pozorovaných srážkách</Link>.
         </p>
         <p>
-          Rostliny přitom na vyšší koncentraci CO₂ reagují tím, že průduchy více přivírají. Stejné množství CO₂
-          tak přijmou s menší ztrátou vody. Abigail Swannová a její kolegové v sedmi modelech zemského systému
-          zvlášť spočítali účinek CO₂ na záření a na rostliny. Potenciální výpar s rostoucím CO₂ stoupal, ale
-          skutečný výpar zůstával přibližně stejný. Proto závisí na zvoleném ukazateli, jak velkou část souše
-          označíme za vysychající. Index sucha založený na potenciálním výparu ukazoval vyšší sucho na více
-          než 70 % souše. Rozdíl srážek a skutečného výparu, tedy voda, která zbývá pro půdu a řeky, ubýval
-          asi na 37 % souše. <SourceLink id={swann}>(Swann a kol. 2016, obr. 1, 2 a 4)</SourceLink> Světová projekce
-          v tomto článku proto vychází z vlhkosti půdy a odtoku, které modely počítají včetně odezvy rostlin.
-        </p>
-
-        <h2 id="postup">Jak vznikla světová projekce?</h2>
-        <p>
-          Benjamin Cook a jeho kolegové porovnali výpočty 13 klimatických modelů ze společného projektu CMIP6.
-          Každý model nejprve spočítal klima let 1850–2014 a potom čtyři varianty budoucnosti do roku 2100.
-          Varianty se označují zkratkou SSP a liší se vývojem emisí, od rychlého snižování (SSP1-2.6) po
-          velmi vysoké emise (SSP5-8.5). Autoři převedli všechny modely na stejnou síť polí o straně 1,5°.
-          Výpočty jednoho modelu nejprve zprůměrovali, aby měl každý model ve výsledku stejnou váhu.
-          Porovnávali roky 2071–2100 s obdobím 1851–1880. <SourceLink id={cook}>(Cook a kol. 2020, oddíly 2.1 a 2.2)</SourceLink>
+          Takto vypočítané řady sahají hluboko do minulosti. Oldřich Rakovec a jeho kolegové spočítali vodu
+          v kořenové zóně evropských půd od roku 1766 do roku 2020. Za sucho považovali stav, kdy vlhkost půdy
+          klesla pod pětinu svého obvyklého rozdělení. Sucho let 2018 až 2020 trvalo průměrně 12,2 měsíce
+          a zasáhlo průměrně 35,6 % sledovaného území. Teplota byla v té době o 2,8 K nad průměrem a srážek
+          spadlo asi o 20 % méně. <SourceLink id={rakovec}>(Rakovec a kol. 2022, abstrakt a oddíl 3)</SourceLink>
         </p>
         <p>
-          Jak velké oteplení se za těmito scénáři skrývá? Prostřední model vychází pro roky 2071–2100 na
-          globální oteplení o 2,1 °C při nízkých emisích (SSP1-2.6), o 3,0 °C při středních (SSP2-4.5),
-          o 3,9 °C při vysokých (SSP3-7.0) a o 4,9 °C při velmi vysokých (SSP5-8.5), vždy vůči letům
-          1851–1880. <SourceLink id={cook}>(Cook a kol. 2020, obr. 1)</SourceLink> Kdy by svět jednotlivých teplot
-          dosáhl, ukazuje <Link className="text-link" href="/projekce/globalni-otepleni/#graf">projekce globálního oteplení</Link>.
+          Trvání tohoto sucha je podle výpočtu druhé nejdelší od roku 1766. Delší bylo jen sucho let 1857 až 1860.
+          Výpočet pro starší období stojí na rekonstruovaných teplotách a srážkách, od roku 1950 na staničních
+          datech souboru E-OBS. Ani v jednom případě nejde o přímé měření vlhkosti půdy. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl 3)</SourceLink>
         </p>
         <p>
-          Vlhkost půdy autoři sledovali ve dvou vrstvách: ve svrchních 10 centimetrech a v celé půdě, jak ji
-          každý model zahrnuje. Rok rozdělili na teplou část od dubna do září a chladnou od října do března.
-          Protože modely počítají vlhkost půdy různým způsobem, nevyjadřovali změnu v procentech. Odečetli
-          průměr výchozího období a rozdíl vydělili tím, jak moc vlhkost v tomto období kolísala z roku na rok
-          (směrodatnou odchylkou). Posun o jednu směrodatnou odchylku tedy znamená, že průměrný budoucí rok
-          je sušší o tolik, o kolik se dříve běžně lišil suchý rok od průměrného. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 2.2)</SourceLink>
-        </p>
-        <p>
-          Za průkaznou považovali změnu tam, kde je průměrný posun modelů velký vůči jejich vzájemným rozdílům
-          a vůči přirozenému kolísání. Použili míru shody podle Knuttiho a Sedláčka a hranici 0,90. V místech
-          pod touto hranicí mohou modely ukazovat sušší i vlhčí budoucnost. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 2.2)</SourceLink>
+          Pro Česko spočítali Miroslav Trnka a jeho kolegové vodu v půdě do hloubky jednoho metru z dat 268
+          klimatologických a 787 srážkoměrných stanic. Sledovali podíl území, kde zásoba využitelné vody klesla na
+          polovinu nebo níž. V letech 1956 až 2015 rostl tento podíl v dubnu až červnu o 0,57 procentního bodu
+          za deset let. Trend je statisticky průkazný. V červenci až září vyšel trend vyšší, 1,93 bodu za deset
+          let, ale kvůli velkému kolísání mezi roky průkazný nebyl. <SourceLink id={trnka}>(Trnka a kol. 2022, obr. 3)</SourceLink>
         </p>
 
-        <h2 id="oblasti">Kde půda vysychá?</h2>
+        <h2 id="co-ridi">Co o vysychání rozhoduje: přísun vody a její odběr</h2>
         <p>
-          Na konci století modely průkazně vysušují půdu v teplé části roku v západní části Severní Ameriky,
-          ve Střední Americe, v Evropě a ve Středomoří, v Amazonii, na jihu Afriky, v Číně, v jihovýchodní
-          Asii a v Austrálii. Vysychání se objevuje už při nízkých a středních emisích, při vysokých je
-          mnohem silnější. I při nízkých emisích (SSP1-2.6) se v teplé části roku posouvá průměrná vlhkost
-          půdy v západní Severní Americe a v Evropě o jednu až dvě směrodatné odchylky k suššímu stavu. <SourceLink id={cook}>(Cook a kol. 2020, souhrn a obr. 3)</SourceLink>
+          Půda se chová jako nádrž. Doplňuje ji déšť a tající sníh. Vodu z ní odebírá výpar z povrchu, rostliny,
+          které vodu nasávají kořeny a vypouštějí listy jako páru, a odtok do potoků a podzemní vody. Výpar
+          a odběr vody rostlinami se dohromady nazývají evapotranspirace. Sucho v půdě tedy nevzniká jen
+          nedostatkem srážek. Vzniká i tehdy, když odběr roste rychleji než přísun.
         </p>
         <p>
-          Graf ukazuje, jak velkou část souše zasahuje průkazný úbytek vody podle jednotlivých veličin.
-          Jde o scénář SSP3-7.0 a teplou část roku. Srážek průkazně ubývá na čtvrtině souše. Svrchní vrstva
-          půdy vysychá na 58,1 % souše a celá půda na 43,4 %. Odtok do řek ubývá na zhruba třetině souše.
-          Rozdíl mezi srážkami a půdou je přímým projevem rostoucího výparu z předchozího oddílu. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.6 a obr. 6)</SourceLink>
-        </p>
-        <ProjectionStudyFigure id="graf" src={`${media}/plocha-vysychani.svg`} height={262}
-          alt="Průkazný úbytek srážek zasahuje 25,1 % souše, vlhkosti svrchních 10 cm půdy 58,1 %, vlhkosti celé půdy 43,4 %, povrchového odtoku 35,5 % a celkového odtoku 32,3 %."
-          dataHref={`${media}/plocha-vysychani.json`} dataLabel="Stáhnout čísla grafu s původem (JSON)">
-          Délka sloupce udává podíl souše bez Antarktidy a Grónska, kde modely CMIP6 shodně počítají úbytek
-          v měsících duben až září. Porovnává se období 2071–2100 s lety 1851–1880 ve scénáři SSP3-7.0.
-          Hnědý sloupec jsou srážky, modré sloupce voda v půdě a v řekách. Graf Klimatologie.eu podle čísel
-          z <SourceLink id={cook}>oddílu 3.6 studie Cook a kol. (2020)</SourceLink>. <a className="text-link" href={`${media}/graf.py`} download>Stáhnout postup kreslení (Python)</a>.
-        </ProjectionStudyFigure>
-        <p>
-          Velikost zasažené plochy závisí na emisích. Svrchní vrstva půdy v teplé části roku průkazně
-          vysychá na 47,7 % souše při nízkých emisích a na 62,1 % při velmi vysokých. Celá půda vysychá
-          na menší ploše než její svrchní vrstva. Autoři to vysvětlují tím, že hlubší vrstvy si vodu déle
-          pamatují z předchozích měsíců a více je ovlivňují rostliny, které při vyšší koncentraci CO₂ hospodaří
-          s vodou úsporněji. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.6 a závěry)</SourceLink>
+          Kolik vody může povrch odevzdat vzduchu, popisuje takzvaná potenciální evapotranspirace. Je to výpar
+          z dobře zavlažené referenční plochy, například travního porostu. Závisí na teplotě, slunečním záření,
+          vlhkosti vzduchu a větru. Teplejší vzduch pojme víc vodní páry, a proto z povrchu odebírá víc vody.
+          Lukas Lindenlaub a jeho kolegové ukázali, že v 18 modelech roste potenciální evapotranspirace mnohem
+          víc než srážky. Všech 18 modelů se při středních i velmi vysokých emisích shoduje, že celosvětová
+          bilance mezi srážkami a potenciálním výparem klesá. <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, abstrakt a oddíl 4.2)</SourceLink>
         </p>
         <p>
-          Úbytek vody se projevuje i v řekách. Ve Středomoří klesá povrchový odtok v teplé části roku
-          při nízkých emisích o 10 až 20 %. Při vysokých a velmi vysokých emisích ubývá ve velké části oblasti
-          o více než 30 až 60 %. <SourceLink id={cook}>(Cook a kol. 2020, obr. 4)</SourceLink>
-        </p>
-
-        <h3 id="extremni-sucho">Jak často přijde mimořádně suchý rok?</h3>
-        <p>
-          Průměrný posun ještě neříká, jak často přijde rok, který byl dříve výjimečný. Autoři proto
-          v každém poli určili hranici, pod kterou ležel v letech 1851–1880 jen nejsušší desetina let.
-          Takový rok tedy přicházel s pravděpodobností 10 %. Pak spočítali, jak často modely stejnou hranici
-          podkročí v letech 2071–2100. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 2.2)</SourceLink>
+          Benjamin Cook a jeho kolegové našli v modelech vysychání svrchní vrstvy půdy i v oblastech, kde srážek
+          přibývá. Patří k nim sever a východ Evropy. Jako příčinu uvádějí rostoucí odběr vody výparem a rostlinami.
+          Vysychání svrchní vrstvy je proto rozšířenější a shodnější než úbytek srážek. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.3)</SourceLink>
         </p>
         <p>
-          Při nízkých emisích se riziko takového sucha v západní Severní Americe, v Amazonii, na jihu Afriky,
-          v Evropě a ve Středomoří více než zdvojnásobí. Z 10 % se tedy stane více než 20 %, zhruba každý
-          pátý rok. Při vyšších emisích roste riziko u vlhkosti půdy a odtoku v některých oblastech o 200 až
-          300 %, tedy na trojnásobek až čtyřnásobek. Mimořádně suchý rok by tam připadal na tři až čtyři
-          roky z deseti. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.7 a obr. 7 a 8)</SourceLink>
+          Proti tomu působí jeden děj, který vodu šetří. Při vyšší koncentraci CO₂ rostliny přivírají průduchy
+          na listech, protože potřebný oxid uhličitý získají s menší ztrátou vody. Abigail Swannová a její
+          kolegové porovnali sedm modelů zemského systému, v nichž koncentrace CO₂ stoupala o 1 % ročně až na
+          čtyřnásobek. V průměru modelů se evapotranspirace téměř nezměnila, i když se oteplilo. Úspora vody
+          v listech vyrovnala vyšší nárok teplejšího vzduchu. <SourceLink id={swann}>(Swann a kol. 2016, abstrakt a obr. 2)</SourceLink>
+        </p>
+        <p>
+          Výsledek proto závisí na ukazateli. Index PDSI počítá odběr vody z teploty a s úsporou vody rostlinami
+          nepočítá. Podle něj se v těchto modelech zhoršilo sucho na více než 70 % souše. Rozdíl srážek a výparu
+          přímo z modelu, který úsporu obsahuje, ukázal zhoršení jen na 37 % souše. Obě veličiny se shodly na
+          vysychání jihu Severní Ameriky, severovýchodu Jižní Ameriky a jihu Evropy. <SourceLink id={swann}>(Swann a kol. 2016, obr. 1 a 4)</SourceLink>
+        </p>
+        <p>
+          Odkud se bere menší úhrn srážek v některých oblastech, vysvětluje
+          oddíl <Link className="text-link" href={`${mechanism}/#oblasti-a-obdobi`}>o oblastech a obdobích se srážkami</Link>.
+          Samostatný článek o tom, jak teplota zvyšuje odběr vody z půdy, zatím nemáme. Opačný směr, tedy jak suchá
+          půda zesiluje vedro, popisuje oddíl <Link className="text-link" href={`${heatMechanism}/#energie-a-voda`}>o energii a vodě na povrchu</Link>.
+          Pro projekci sucha jsou podstatné oba směry, protože se navzájem posilují.
         </p>
 
-        <h2 id="evropa">Jak dlouhá mohou být sucha v Evropě?</h2>
+        <h2 id="vypocet">Jak se vysychání půdy počítá v klimatických modelech</h2>
         <p>
-          Jediný suchý rok je jen část obrazu. V letech 2018 až 2020 trvalo sucho v Evropě několik let po sobě.
-          Oldřich Rakovec a jeho kolegové spočítali vlhkost půdy v kořenové zóně pro celou Evropu od roku 1766
-          do roku 2020. Použili hydrologický model mHM a jako vstup rekonstrukce teploty a srážek pro starší
-          období a měřená data pro posledních sedmdesát let. Sucho určili jako stav, kdy vlhkost půdy klesne
-          pod hranici, kterou v daném místě podkročilo jen nejsušších 20 % měsíčních hodnot. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíly 2.1 a 2.4)</SourceLink>
+          Pro budoucnost žádné měření neexistuje. Klimatický model proto rozdělí souš na pole a v každém poli
+          vede účet vody v několika vrstvách půdy. Přičítá srážky a tání sněhu. Odečítá výpar, odběr vody
+          rostlinami a odtok. Výsledkem je vlhkost svrchní vrstvy i celé půdy, jak ji model zachycuje. Hloubka
+          půdy se mezi modely liší, například 3,57 m v modelu BCC a 12 m v modelu CNRM. <SourceLink id={cook}>(Cook a kol. 2020, oddíly 2 a 3.3)</SourceLink>
+        </p>
+        <Figure id="postup" file="vypocet" height={600} alt="Pět kroků od emisního scénáře přes vodní bilanci a změnu v násobcích směrodatné odchylky ke shodě modelů a výsledku">
+          Postup studie Cook a kol. (2020), oddíl 2. Míra shody R pochází z práce Knuttiho a Sedláčka (2013), na
+          kterou studie odkazuje.
+        </Figure>
+        <p>
+          Cook a kolegové použili 13 modelů CMIP6, což je šestá fáze mezinárodního srovnání klimatických modelů.
+          Jedenáct z nich spočítalo všechny čtyři scénáře. Scénáře popisují budoucí vývoj emisí od nízkých
+          (SSP1-2.6) přes střední (SSP2-4.5) a vysoké (SSP3-7.0) po velmi vysoké (SSP5-8.5). Klimatická
+          citlivost modelů, tedy oteplení po zdvojnásobení CO₂, se pohybuje od 2,6 do 5,6 K. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 2 a tab. 1)</SourceLink>
         </p>
         <p>
-          Sucho 2018–2020 zasáhlo v průměru 35,6 % Evropy a v jednotlivých místech trvalo v průměru
-          12,2 měsíce. Patří mezi tři nejrozsáhlejší a nejdelší sucha za 255 let, spolu se suchy 1857–1860
-          a 1920–1922. Odchylka teploty vzduchu od dlouhodobého průměru během něj dosáhla 2,8 °C a srážek
-          spadlo asi o 20 % méně. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl 3 a obr. 1 a 2)</SourceLink>
+          Výchozím obdobím jsou roky 1851 až 1880. Studie porovnává jejich průměr s průměrem let 2071 až 2100.
+          V letech 2071 až 2100 je svět podle mediánu modelů teplejší o 2,1 K při nízkých, 3,0 K při středních,
+          3,9 K při vysokých a 4,9 K při velmi vysokých emisích. Oteplení se mezi modely překrývá, hlavně
+          u dvou vyšších scénářů. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.1)</SourceLink>
         </p>
         <p>
-          Tentýž model autoři spustili s výstupy pěti globálních modelů starší generace CMIP5 pro roky
-          2021–2099. Použili scénář středních emisí RCP4.5 a vysokých RCP8.5. Sucha, která v projekci trvají
-          déle než sucho 2018–2020, trvají v průměru asi 40 měsíců při středních emisích a zhruba dvojnásobek
-          při vysokých. Jejich průměrný rozsah vychází na 41 % a 43 % Evropy. Častější výskyt takových
-          událostí autoři potvrdit nemohli. Ukazuje se hlavně delší trvání. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl 3 a obr. 4)</SourceLink>
-        </p>
-
-        <h3 id="stredni-evropa">Dvě suchá léta po sobě ve střední Evropě</h3>
-        <p>
-          Ve střední Evropě byla zvlášť výjimečná dvě suchá léta 2018 a 2019. Vittal Hari a jeho kolegové
-          posuzovali sucho podle indexu SPEI. Ten porovnává srážky s potenciálním výparem, tedy příjem vody
-          s tím, kolik by jí teplé a suché počasí mohlo odebrat. Vlhkost půdy přímo nepočítá. Za suché
-          považovali léto (červen až srpen), jehož index patří k nejnižší desetině. V obou letech byla suchem
-          zasažena téměř polovina střední Evropy. Takovou dvojici suchých let rekonstrukce od roku 1766
-          neobsahuje. Druhá v pořadí byla léta 1949–1950 s asi třetinou plochy. <SourceLink id={hari}>(Hari a kol. 2020, oddíl Výsledky a obr. 2)</SourceLink>
+          Vlhkost půdy se v modelech udává v různých jednotkách a různých hloubkách. Studie ji proto převádí na
+          násobky směrodatné odchylky. Směrodatná odchylka udává, jak moc se vlhkost obvykle mění mezi roky ve
+          výchozím období. Posun o jednu směrodatnou odchylku k suchu znamená, že průměrný budoucí rok je stejně suchý
+          jako dříve poměrně suchý rok. Každý model má stejnou váhu, i když spočítal víc běhů. Pole modelů
+          se před srovnáním převádějí na společnou síť 1,5°. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 2)</SourceLink>
         </p>
         <p>
-          Autoři pak porovnali výpočty 11 modelů CMIP5 s lidským vlivem a bez něj. V letech 2051–2100 by
-          při vysokých emisích (RCP8.5) dvouletá sucha zasahující nejméně třetinu střední Evropy přicházela
-          sedmkrát častěji než ve výpočtech jen s přírodními vlivy. Při středních emisích (RCP4.5) by jich
-          bylo zhruba o polovinu méně než při vysokých. Při nízkých emisích (RCP2.6) by byla vzácná. <SourceLink id={hari}>(Hari a kol. 2020, obr. 3)</SourceLink>
+          Za průkaznou považuje studie změnu, u které je posun velký vůči rozdílům mezi modely i vůči kolísání
+          mezi roky. Míra shody R musí dosáhnout aspoň 0,90. Hodnoceny jsou dvě poloviny roku, duben až září
+          a říjen až březen. Na severní polokouli je duben až září teplá polovina roku. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 2)</SourceLink>
         </p>
 
-        <h3 id="cesko">Co ukazuje vodní bilance půdy v Česku?</h3>
+        <h2 id="plocha">Svrchní vrstva půdy vysychá na větší ploše, než ubývá srážek</h2>
+        <Figure id="graf" file="plocha-vysychani" height={470} alt="Sloupcový graf podílu souše s průkazným úbytkem srážek, vlhkosti půdy a odtoku v dubnu až září 2071–2100 a vlhkosti svrchní vrstvy podle scénáře">
+          Podíl souše, na které 13 modelů průkazně počítá úbytek, duben až září, 2071–2100 oproti 1851–1880.
+          Cook a kol. (2020), oddíl 3.6.
+        </Figure>
         <p>
-          Dosavadní vývoj v Česku sledovali Jan Řehoř a jeho kolegové modelem SoilClim. Ten z denních údajů
-          stanic o teplotě, srážkách a dalších veličinách počítá vodní bilanci půdy ve čtvercích o straně
-          500 metrů. Za sucho považovali den, kdy nasycení půdy vodou v hloubce do jednoho metru kleslo pod
-          hranici, kterou v daném místě a dni podkročila jen nejsušší desetina let 1961–2010. <SourceLink id={rehor}>(Řehoř a kol. 2021, oddíly 2.2 a 2.3)</SourceLink>
+          Při vysokých emisích ubývá v dubnu až září průkazně srážek na 25,1 % souše. Svrchních 10 cm půdy
+          průkazně vysychá na 58,1 % souše, tedy na více než dvojnásobné ploše. Celá půda v modelu vysychá na
+          43,4 % souše. Povrchový odtok ubývá na 35,5 % a celkový odtok na 32,3 % souše. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.6)</SourceLink>
         </p>
         <p>
-          V letech 1961–2020 se podíl území Česka zasaženého suchem v dubnu až červnu průkazně zvětšoval,
-          podle nastavení modelu asi o 3,5 až více než 4 procentní body za deset let. Ve zbytku roku byl
-          vývoj většinou neprůkazný. Výsledek odpovídá tomu, co projekce očekávají pro Evropu: vysychání se
-          soustřeďuje do teplé části roku. <SourceLink id={rehor}>(Řehoř a kol. 2021, oddíl 3.1 a tab. 1)</SourceLink> Jak
-          sucho v roce 2018 dopadlo na sklizeň, popisuje článek
-          o <Link className="text-link" href="/dusledky/horko-sucho-a-vynos-psenice/#rok-2018">horku, suchu a výnosu pšenice</Link>.
+          Plocha vysychání svrchní vrstvy roste s emisemi. Při nízkých emisích je to 47,7 % souše, při velmi
+          vysokých 62,1 %. Hodnotu pro střední emise studie uvádí jen v obrázku, proto ji graf neobsahuje. Plocha
+          vysychání celé půdy se mezi scénáři prakticky nemění. Silnější emise tedy plochu vysychání celé půdy
+          nerozšiřují. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.6)</SourceLink>
+        </p>
+        <p>
+          Proč celá půda vysychá na menší ploše než svrchní vrstva? Hlubší vrstvy reagují pomaleji a déle si pamatují
+          dřívější srážky. Rostliny při vyšší koncentraci CO₂ šetří vodou a její odběr z hloubky klesá. Studie však
+          upozorňuje, že tato úspora neplatí všude a pro všechny typy vegetace. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.3)</SourceLink>
+        </p>
+        <p>
+          V přepočtu na celý rok jsou úbytky vlhkosti půdy rozšířené na každém kontinentu. Roční odtok ubývá
+          mimo jiné v Evropě. Ubývá ho i proto, že místo sněhu, který by odtekl při jarním tání, padá déšť. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.8)</SourceLink>
         </p>
 
+        <h2 id="intenzita">S emisemi roste hlavně síla vysychání</h2>
         <p>
-          Výsledky projekcí jsou nejisté hlavně v tom, jak rostliny reagují na CO₂ a jak se liší svrchní
-          a hlubší vrstvy půdy. Závisejí také na volbě výchozího období a ukazatele sucha. Směr změny
-          v teplé části roku v Evropě a ve Středomoří se přitom napříč studiemi shoduje.
+          Ani nízké emise vysychání nezastaví. Při nízkých emisích se na velké části západu Severní Ameriky
+          a Evropy posune průměrná vlhkost svrchní vrstvy v teplé části roku o jednu až dvě směrodatné odchylky
+          k suchu. Takový průměrný rok by ve výchozím období patřil k sušším. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.3)</SourceLink>
+        </p>
+        <Figure id="sila" file="intenzita" height={430} alt="Rozpětí úbytku povrchového odtoku ve Středomoří a násobky četnosti mimořádně suchého roku při nízkých a vyšších emisích">
+          A: úbytek povrchového odtoku ve Středomoří v dubnu až září. B: kolikrát častěji nastane rok sušší než
+          nejsušší desetina let 1851–1880. Cook a kol. (2020), oddíly 3.6 a 3.7.
+        </Figure>
+        <p>
+          Rozdíl mezi scénáři se nejlépe ukáže ve Středomoří. Povrchový odtok tam v dubnu až září ubývá při
+          nízkých emisích o 10 až 20 %. Při vysokých a velmi vysokých emisích ubývá o 30 až 60 % i víc. Plocha
+          vysychání se tedy mezi scénáři mění méně než jeho síla. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.6)</SourceLink>
+        </p>
+        <p>
+          Studie počítala i mimořádně suchý rok. Je to rok sušší než nejsušší desetina let ve výchozím období.
+          Ve výchozím klimatu tedy přicházel přibližně jednou za deset let. Na konci století roste jeho četnost
+          v nejvíc postižených oblastech až o 200 až 300 %, tedy na trojnásobek až čtyřnásobek. Patří k nim
+          západ Severní Ameriky, jih Afriky, Amazonie a Evropa. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.7)</SourceLink>
+        </p>
+        <p>
+          Už při nízkých emisích se četnost mimořádně suchého roku zvyšuje o více než 100 %, tedy více než
+          dvojnásobně. Platí to pro části západu Severní Ameriky, Amazonie, jihu Afriky, Evropy a Středomoří.
+          Na západě Severní Ameriky roste při nízkých emisích četnost mimořádného sucha půdy i povrchového odtoku
+          o 100 až 200 %. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.7 a závěry)</SourceLink>
+        </p>
+        <p>
+          Mimořádně suché roky přibývají někdy i tam, kde se průměr posouvá k vlhku. Příkladem je odtok ve
+          východní Africe. Souvisí to s tím, že se v modelech zvětšuje i kolísání mezi roky. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.7)</SourceLink>
+        </p>
+
+        <h2 id="oblasti">Které oblasti vysychají a které ne</h2>
+        <p>
+          Vysychání nepostihne celou souš stejně. Tři světové studie s různými ukazateli a dvěma generacemi modelů
+          se shodují v tom, že Středomoří patří k nejvíc postiženým oblastem. Studie Cooka a Lua navíc shodně
+          řadí mezi nejvíc postižené západ a jihozápad Severní Ameriky, tropickou Jižní Ameriku a jih Afriky.
+          Třetí studie tyto oblasti v textu zvlášť nehodnotí. <SourceLink id={cook}>(Cook a kol. 2020, oddíly 3.3 a 3.7)</SourceLink> <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, oddíl 4.2)</SourceLink> <SourceLink id={lu}>(Lu a kol. 2019, oddíl Results)</SourceLink>
+        </p>
+        <RegionTable />
+        <p>
+          Lindenlaub a kolegové rozdělili souš na 42 oblastí. Ve 32 z nich se klima posouvá k suchu. V sedmi
+          oblastech se posouvá k vlhku a šest z nich leží ve vysokých zeměpisných šířkách. Ve Středomoří klesne
+          medián indexu sucha při velmi vysokých emisích na konci století pod hodnotu −2. Rok, který byl dříve
+          mezi nejsuššími 2,3 %, by se tak stal obvyklým. <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, oddíl 4.2)</SourceLink>
+        </p>
+        <p>
+          Studie zvlášť sledovala 11 oblastí důležitých pro sklizně. Devět z nich se posouvá k suchu. Ve
+          střední a západní Evropě, východní Evropě a západní Sibiři je vysychání slabší než ve Středomoří,
+          ale stále zřetelné. <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, oddíl 4.2 a diskuse)</SourceLink>
+        </p>
+        <p>
+          Kde vysychání nehrozí? Cook a kolegové našli pokles rizika mimořádně suchého roku ve vysokých severních
+          šířkách, v Indii, ve východní Africe a v Argentině. Lu a jeho kolegové našli nejmenší nárůst sucha
+          v jižní a jihovýchodní Asii, severní Asii a střední Africe. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.7)</SourceLink> <SourceLink id={lu}>(Lu a kol. 2019, oddíl Results)</SourceLink>
+        </p>
+
+        <h2 id="extremni-sucho">Nezávislé studie: kolik souše zasáhne silné sucho</h2>
+        <p>
+          Druhá světová studie se ptá jinak. Lindenlaub a kolegové použili index SPEI. Ten porovnává srážky
+          s potenciálním výparem za posledních šest měsíců a výsledek vyjadřuje vůči rozdělení let 1950 až 2014.
+          Hodnota −2 a nižší znamená extrémní sucho. V referenčním období se vyskytovalo ve 2,3 % měsíců. Studie
+          použila 18 modelů CMIP6, z každého vývojového pracoviště jeden. <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, oddíl metod a tab. 1)</SourceLink>
+        </p>
+        <Figure id="druha-studie" file="druha-studie" height={300} alt="Největší podíl plochy zemědělsky významných oblastí s extrémním suchem v letech 2080–2100 podle scénářů">
+          Největší podíl plochy zemědělsky významných oblastí s extrémním suchem během roku, 2080–2100.
+          Lindenlaub a kol. (2026), abstrakt, oddíl 4.2 a závěry.
+        </Figure>
+        <p>
+          V zemědělsky významných oblastech zasáhne extrémní sucho na konci století při velmi vysokých emisích
+          20 až 40 % plochy. Při středních emisích je to nejvýš 20 % a při nízkých nejvýš 10 %. Oteplení je
+          v těchto scénářích 4,4, 2,7 a 1,8 °C. Největší plochu sucho zabírá na podzim severní polokoule. <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, abstrakt a oddíl 4.2)</SourceLink>
+        </p>
+        <p>
+          Třetí studie pochází od J. Lua a jeho kolegů. Použila starší generaci modelů CMIP5 a vlhkost svrchních
+          10 cm půdy. Silné sucho je měsíc, ve kterém vlhkost klesne pod desátý percentil let 1900 až 2005. Takový
+          měsíc tedy dříve přicházel jednou za deset let. Studie porovnává roky 2071 až 2100 s lety 1976 až 2005
+          v 17 modelech. <SourceLink id={lu}>(Lu a kol. 2019, oddíl Methods)</SourceLink>
+        </p>
+        <p>
+          V průměru modelů zasahovalo silné sucho v letech 1976 až 2005 asi 11 % souše. Na konci století to je
+          27 % při nízkých emisích a 33 % při velmi vysokých. Dva prostřední scénáře dávají 29 a 32 %. Rozdíl mezi
+          scénáři je tedy menší než rozdíl proti dnešku. <SourceLink id={lu}>(Lu a kol. 2019, obr. 3)</SourceLink>
+        </p>
+        <p>
+          Lu a kolegové rozložili nejistotu výsledku na části. Po celé století připadá přes 80 % nejistoty na
+          rozdíly mezi modely. Do roku 2030 je druhým zdrojem přirozené kolísání a po něm volba scénáře. U teploty
+          je to naopak, tam na konci století převažuje scénář. Rozptyl mezi 17 modely činí 10,4 % plochy, mezi čtyřmi
+          scénáři jen 4,2 %. <SourceLink id={lu}>(Lu a kol. 2019, oddíl Results)</SourceLink>
+        </p>
+
+        <h2 id="evropa">Evropa: delší sucha a více suchých měsíců</h2>
+        <p>
+          Pro Evropu máme dvě studie, které počítají vodu v půdě podrobným hydrologickým modelem. Klimatické
+          modely dodávají teploty a srážky. Hydrologický model z nich na jemné síti počítá vodu v půdě. Za sucho
+          obě studie považují stav, kdy vlhkost klesne pod pětinu svého obvyklého rozdělení. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl metod)</SourceLink> <SourceLink id={samaniego}>(Samaniego a kol. 2018, oddíl Methods)</SourceLink>
+        </p>
+        <Figure id="evropa-trvani" file="evropa-trvani" height={330} alt="Průměrné trvání sucha 2018–2020 a rozpětí trvání delších suchů v projekcích pro střední a velmi vysoké emise">
+          Trvání sucha v kořenové zóně. Kosočtverec je výpočet z měřených dat za roky 2018–2020, čáry jsou rozpětí
+          projekcí pro roky 2021–2099. Rakovec a kol. (2022), oddíl 3 a obr. 4.
+        </Figure>
+        <p>
+          Rakovec a kolegové hledali v projekcích sucha delší než to v letech 2018 až 2020. Použili pět
+          klimatických modelů CMIP5, z každého jeden běh. Při středních emisích (RCP4.5) trvají taková sucha
+          průměrně asi 40 měsíců, v rozpětí 25 až 60 měsíců. Při velmi vysokých emisích (RCP8.5) se jejich trvání
+          téměř zdvojnásobí, v rozpětí 25 až 180 měsíců. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl 3)</SourceLink>
+        </p>
+        <p>
+          Nejdelší sucho trvá v projekcích až 100 měsíců při středních a až 300 měsíců při velmi vysokých
+          emisích. Při velmi vysokých emisích jsou sucha delší ve všech pěti modelech. Průměrně zasahují 41 %
+          a 43 % území. Vyšší četnost takových suchů studie potvrdit nemohla. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl 3)</SourceLink>
+        </p>
+        <Figure id="evropa-urovne" file="evropa-urovne" height={330} alt="Počet měsíců sucha za rok ve třech evropských oblastech při oteplení o 1,5, 2 a 3 K">
+          Medián 60 výpočtů, práh sucha z let 1971–2000. Samaniego a kol. (2018), tab. 1.
+        </Figure>
+        <p>
+          Luis Samaniego a jeho kolegové kombinovali pět klimatických modelů se čtyřmi hydrologickými modely.
+          Výsledek vztáhli k úrovni globálního oteplení vůči letům 1881 až 1910. Ve Středomoří připadalo v letech
+          1971 až 2000 na rok 2,1 měsíce sucha. Při oteplení o 3 K by to bylo 5,6 měsíce. <SourceLink id={samaniego}>(Samaniego a kol. 2018, tab. 1)</SourceLink>
+        </p>
+        <p>
+          V kontinentální oblasti roste počet měsíců sucha z 2,0 na 3,9 za rok. V atlantské
+          oblasti je to z 2,0 na 3,8. Studie uvádí pro oblasti jen medián, rozptyl výpočtů ukazuje v obrázku. <SourceLink id={samaniego}>(Samaniego a kol. 2018, tab. 1 a obr. 2)</SourceLink>
+        </p>
+        <p>
+          Plocha Evropy zasažená suchem vychází při oteplení o 1,5 K v mediánu 18,7 %. Při 3 K je to 26,2 %, tedy
+          o 40 % víc, se směrodatnou odchylkou 24 %. <SourceLink id={samaniego}>(Samaniego a kol. 2018, abstrakt)</SourceLink>
+        </p>
+
+        <h2 id="cesko">Česko: sucho přibývá hlavně v létě</h2>
+        <p>
+          Trnka a kolegové počítali vodu v půdě modelem SoilClim na síti 500 metrů. Pro roky 2021 až 2080 použili
+          pět dvojic regionálních modelů EURO-CORDEX a pět globálních modelů CMIP5 při středních emisích. Globální
+          modely vybrali ze 40 modelů CMIP5. <SourceLink id={trnka}>(Trnka a kol. 2022, oddíl metod)</SourceLink>
+        </p>
+        <p>
+          Regionální modely dávají pro roky 2021 až 2080 oproti 1981 až 2010 oteplení o 1,5 °C a nárůst ročních
+          srážek asi o 10 %. Letní srážky se v nich většinou nemění. Přesto všechny projekce ukazují delší a plošně
+          rozsáhlejší epizody sucha. Deset nejhorších epizod je téměř dvakrát rozsáhlejších a delších. <SourceLink id={trnka}>(Trnka a kol. 2022, oddíl výsledků)</SourceLink>
+        </p>
+        <Figure id="cesko-trend" file="cesko" height={330} alt="Trend podílu území Česka se suchou půdou v letech 1956–2080 pro duben až červen a červenec až září při různé zásobě vody v půdě">
+          Trend podílu území se zásobou využitelné vody na polovině nebo níž. Řada spojuje výpočet z měření
+          1956–2015 a projekci 2021–2080 z pěti regionálních modelů. Bod je dnešní půda, pás rozpětí půdy
+          s o 40 % nižší až vyšší zásobou vody. Trnka a kol. (2022), obr. 8.
+        </Figure>
+        <p>
+          Spojená řada let 1956 až 2080 ukazuje v červenci až září růst suché plochy o 0,89 procentního bodu
+          za deset let. Tento trend je statisticky průkazný. V dubnu až červnu vychází jen 0,07 bodu a průkazný
+          není. Sucho tedy přibývá hlavně ve druhé polovině vegetačního období. <SourceLink id={trnka}>(Trnka a kol. 2022, obr. 8)</SourceLink>
+        </p>
+        <p>
+          Autoři počítali i s půdou, která udrží více nebo méně vody. Půda, která udrží o 40 % víc vody, zmírní trend
+          na 0,72 bodu za deset let, ale nezastaví ho. Půda s o 40 % menší zásobou vede k trendu 0,83 bodu. Podle
+          závěrů studie ani vyšší zásoba vody v půdě klimatický signál nepřekryje. <SourceLink id={trnka}>(Trnka a kol. 2022, obr. 8 a závěry)</SourceLink>
+        </p>
+        <p>
+          Když autoři použili výstupy globálních modelů přímo, vyšly trendy zhruba dvojnásobné a výrazné
+          i v dubnu až červnu. Výsledek tedy citlivě závisí na tom, které modely a jaký postup převodu se použijí. <SourceLink id={trnka}>(Trnka a kol. 2022, doplňkový obr. 2)</SourceLink>
+        </p>
+
+        <h2 id="srovnani-s-merenim">Jak modely obstojí ve srovnání s měřením</h2>
+        <p>
+          Projekci lze ověřit jen nepřímo. Zkoumá se, zda modely správně vystihují dnešní klima a dosavadní změny.
+          Lindenlaub a kolegové porovnali 18 modelů s reanalýzou ERA5 za roky 1980 až 2014. Reanalýza je
+          rekonstrukce stavu atmosféry z měření pomocí předpovědního modelu. <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, oddíl 4.1)</SourceLink>
+        </p>
+        <Figure id="srovnani" file="srovnani-s-merenim" height={300} alt="Pásma korelace prostorového rozložení veličin mezi modely a reanalýzou ERA5">
+          Korelace prostorového rozložení mezi modely a ERA5, 1980–2014. Hodnota 1 znamená stejný vzor.
+          Lindenlaub a kol. (2026), oddíl 4.1 a obr. 2.
+        </Figure>
+        <p>
+          Teplotu, sluneční záření, tlak a potenciální výpar vystihuje většina modelů velmi dobře, s korelací
+          rozložení nad 0,8. U potenciálního výparu to platí pro 12 z 18 modelů. Srážky jsou slabší, s korelací
+          0,6 až 0,8. Vlhkost svrchní vrstvy půdy a vítr mají u většiny modelů korelaci pod 0,6. <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, oddíl 4.1)</SourceLink>
+        </p>
+        <p>
+          Slabá shoda u vlhkosti půdy nemusí znamenat jen chybu modelů. Satelitní produkt vlhkosti půdy se s ERA5
+          neshodoval lépe než modely. Autoři proto vlhkost půdy v modelech hodnotit nemohli. Navíc se srážkové
+          soubory CRU a ERA5 výrazně liší, a tak studie modely podle srážek neřadila. <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, oddíl 4.1 a závěry)</SourceLink>
+        </p>
+        <p>
+          Cook a kolegové uvádějí, že nová generace modelů není ve srovnání s měřením teploty a srážek zřetelně
+          lepší než předchozí. Chybějí dlouhé řady měření vlhkosti půdy. Výpar, vegetace a srážky jsou měřením
+          omezené jen slabě. Ve středomořských oblastech je však dosavadní pozorovaný úbytek srážek v souladu
+          s modely. <SourceLink id={cook}>(Cook a kol. 2020, závěry)</SourceLink>
+        </p>
+        <p>
+          Pro Evropu ukázali Rakovec a kolegové další slabinu. V historických bězích klimatických modelů nevzniklo
+          žádné sucho tak silné jako sucho let 2018 až 2020. Nelze proto vyloučit, že modely taková sucha
+          podceňují. To je naše interpretace, nikoli závěr studie. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl 3)</SourceLink>
+        </p>
+        <p>
+          Lu a kolegové porovnali změnu s přirozeným kolísáním. Poměr signálu k šumu ukazuje, zda je změna větší než
+          obvyklé výkyvy. Hodnotu pod −1, tedy zřetelné vysychání, dává jen část Středomoří a Evropy, jihozápad USA
+          a jih Afriky. Žádná oblast nedosáhla zřetelného zvlhčení. <SourceLink id={lu}>(Lu a kol. 2019, oddíl Results)</SourceLink>
+        </p>
+
+        <h2 id="rozdily-studii">Proč se výsledky studií liší</h2>
+        <p>
+          Studie se liší hlavně tím, co nazývají suchem. Vlhkost svrchní vrstvy půdy reaguje rychle na výpar.
+          Vlhkost celé půdy reaguje pomaleji. Index SPEI nepopisuje vodu v půdě, ale rozdíl srážek a potenciálního
+          výparu. Proto se nedají čísla jednoduše porovnat. Rozdílná jsou i výchozí období a definice prahu.
+        </p>
+        <StudyTable />
+        <p>
+          Volba výchozího období má velký vliv. Cook a kolegové zopakovali výpočet s výchozím obdobím 1985 až 2014.
+          Úbytek srážek ve Středomoří, Amazonii a Střední Americe pak při nízkých a středních emisích přestal být
+          průkazný. Úbytek vlhkosti půdy a odtoku v budoucnu zůstal průkazný. Podle autorů samo snižování emisí
+          nestačí a je potřeba se přizpůsobit. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.9)</SourceLink>
+        </p>
+        <p>
+          Starší generace modelů dává podobný obraz. Cook a kolegové porovnali výsledky se 17 modely CMIP5 a znaménko
+          změny se většinou shoduje. Rozdíly jsou například v celkové vlhkosti půdy na Aljašce a v odtoku v Amazonii.
+          Srážky ve východní Evropě v teplé části roku se v nové generaci mění v úbytek. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.5)</SourceLink>
+        </p>
+        <p>
+          Nejdůležitější je, co mají výsledky společné. Studie s různými ukazateli, generacemi modelů a výchozími
+          obdobími se shodují v tom, že sucho na souši přibývá, že Středomoří patří k nejpostiženějším oblastem
+          a že s vyššími emisemi je sucho silnější. Shoda nezávislých postupů má větší váhu než opakování jedné studie.
+        </p>
+
+        <h2 id="nejistoty">Na čem spolehlivost odpovědi závisí</h2>
+        <p>
+          Směr změny je doložen několika nezávislými studiemi. Velikost změny je nejistější. Nejvíc ji ovlivňují
+          rozdíly mezi modely, potom volba ukazatele sucha a výchozího období. Vlhkost půdy v modelech nelze
+          dobře ověřit, protože chybějí dlouhé řady měření. <SourceLink id={lu}>(Lu a kol. 2019, oddíl Results)</SourceLink> <SourceLink id={cook}>(Cook a kol. 2020, závěry)</SourceLink>
         </p>
         <details className="method-details">
-          <summary>Nejistoty a meze projekcí</summary>
+          <summary>Rozbor hlavních nejistot</summary>
           <p>
-            Modely CMIP5 a CMIP6 ukazují podobné rozložení vysychání a zvlhčování. To je slučitelné se
-            spolehlivým výsledkem, ale také se společnými slabinami obou generací. Autoři jmenují zachycení
-            vegetace, srážek a toho, zda modely správně reagují na oteplení ve srovnání s měřením. Proti
-            měření zatím CMIP6 nepřinesl zřetelné zlepšení teploty a srážek. <SourceLink id={cook}>(Cook a kol. 2020, obr. 5 a závěry)</SourceLink>
+            <strong>Rozdíly mezi modely.</strong> U plochy silného sucha připadá přes 80 % nejistoty na rozdíly
+            mezi modely, a to po celé století. Modely se liší například hloubkou půdy.
+            Celková vlhkost půdy je nejistější než vlhkost svrchní vrstvy a hydrologie modelů CMIP5 je
+            zjednodušená. <SourceLink id={lu}>(Lu a kol. 2019, oddíly Results a Discussion)</SourceLink> <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.3)</SourceLink>
           </p>
           <p>
-            Volba výchozího období mění hlavně výsledek pro srážky. Když autoři porovnali konec století
-            s lety 1985–2014 místo let 1851–1880, část úbytku srážek ve Střední Americe, v Amazonii a ve
-            Středomoří při nízkých a středních emisích přestala být průkazná. Úbytek vlhkosti půdy a odtoku
-            průkazný zůstal. <SourceLink id={cook}>(Cook a kol. 2020, obr. 11 a 12)</SourceLink>
+            <strong>Odezva rostlin na CO₂.</strong> Jak moc rostliny při vyšší koncentraci CO₂ šetří vodou, je
+            nejisté. Ukazatele, které tuto úsporu neobsahují, mohou vysychání přeceňovat. Index SPEI ji neobsahuje,
+            protože počítá potenciální výpar referenční plochy. <SourceLink id={swann}>(Swann a kol. 2016, abstrakt)</SourceLink> <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, oddíl metod)</SourceLink>
           </p>
           <p>
-            Rozdíl mezi svrchní a hlubší půdou neplatí všude stejně. Pokud modely přeceňují úsporu vody
-            rostlinami při vyšším CO₂, hlubší půda by mohla vysychat více, než ukazují. Pokud ji podceňují,
-            mohou vysychání přeceňovat. Ukazatele, které tuto odezvu nezahrnují, vykazují sucho na větší
-            části souše. <SourceLink id={swann}>(Swann a kol. 2016)</SourceLink>
+            <strong>Ukazatel a výchozí období.</strong> Index SPEI vyjadřuje vzácnost stavu, nikoli fyzikální
+            množství vody v půdě. Ve stejné studii vlhkost půdy klesá v Evropě a Jižní Americe, v suchých oblastech
+            však neklesá. Při jiném výchozím období se mění i průkaznost úbytku srážek. <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, diskuse)</SourceLink> <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.9)</SourceLink>
           </p>
           <p>
-            Evropské a středoevropské výsledky vycházejí ze starší generace modelů CMIP5. Studie Rakovce
-            a kolegů použila jen pět modelů a dva scénáře. Studie Hariho a kolegů nepočítá vlhkost půdy,
-            ale klimatickou vodní bilanci, a výstupy modelů nekorigovala. Jejich index však posuzuje každý
-            model podle jeho vlastního rozdělení hodnot. Protože vychází z potenciálního výparu, nezahrnuje
-            úsporu vody rostlinami a může sucho spíše nadhodnocovat. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl 2.1)</SourceLink> <SourceLink id={hari}>(Hari a kol. 2020, Metody)</SourceLink> <SourceLink id={swann}>(Swann a kol. 2016)</SourceLink>
+            <strong>Malý počet výpočtů pro Evropu.</strong> Projekce vícelých suchů stojí na pěti modelech, z každého
+            jen na jednom běhu. Vícelé sucho je vzácné, takže jeho četnost z tak malého souboru určit nelze. Historické
+            běhy modelů sucho let 2018 až 2020 nevytvoří. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl 3)</SourceLink>
           </p>
           <p>
-            Český výsledek je modelový výpočet z měřených meteorologických dat, nikoli přímé měření vlhkosti
-            půdy. Různá nastavení modelu včetně verze s reanalýzou ERA5-Land vedla ke shodnému směru změny
-            v dubnu až červnu, lišila se však velikostí trendu. <SourceLink id={rehor}>(Řehoř a kol. 2021, oddíly 3.5 a 4.2)</SourceLink>
+            <strong>Česká projekce.</strong> Model SoilClim nepočítá se zpětnou vazbou mezi půdou a atmosférou.
+            Využití krajiny je v něm neměnné podle stavu z roku 2006. Projekce pokrývá jen střední emise
+            a výsledky s globálními modely vycházejí asi dvakrát silnější. <SourceLink id={trnka}>(Trnka a kol. 2022, diskuse a doplňkový obr. 2)</SourceLink>
+          </p>
+          <p>
+            <strong>Nesrovnalosti v jedné studii.</strong> Lindenlaub a kolegové uvádějí pro nízké emise oteplení
+            1,8 °C v metodě a 2 °C v závěrech. Pro ověření modelů uvádějí roky 1980 až 2014 v jednom oddílu
+            a 1950 až 2014 v závěrech. V článku používáme hodnoty z oddílů s metodou. <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, oddíl metod, oddíl 4.1 a závěry)</SourceLink>
+          </p>
+          <p>
+            <strong>Měření.</strong> Srážkové soubory CRU a ERA5 se liší natolik, že studie modely podle srážek
+            neřadila. Satelitní vlhkost půdy se s ERA5 neshodovala lépe než modely. Chybí tedy spolehlivé měřítko,
+            podle kterého by se vlhkost půdy v modelech dala ověřit. <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, oddíl 4.1 a závěry)</SourceLink>
           </p>
         </details>
 
         <h2 id="shrnuti">Shrnutí</h2>
-        <div className="method-conclusion"><p>
-          S oteplením roste výpar, a půda proto vysychá na větší ploše souše, než na jaké ubývá srážek.
-          Ve scénáři vysokých emisí počítají modely CMIP6 na konci století průkazné vysychání svrchní vrstvy
-          půdy v teplé části roku na 58,1 % souše, zatímco úbytek srážek na 25,1 %. Evropa a Středomoří patří
-          k oblastem, kde se dříve výjimečně suchý rok stane častějším už při nízkých emisích. Evropské
-          výpočty navíc ukazují delší vícelá sucha. Čím nižší emise, tím menší plocha a vzácnější
-          mimořádná sucha. <SourceLink id={cook}>(Cook a kol. 2020)</SourceLink> <SourceLink id={rakovec}>(Rakovec a kol. 2022)</SourceLink>
-        </p></div>
+        <div className="method-conclusion">
+          <p>
+            Ve 13 modelech CMIP6 vysychá na konci století při vysokých emisích svrchních 10 cm půdy v dubnu až září
+            průkazně na 58,1 % souše. Srážek přitom průkazně ubývá jen na 25,1 % souše. Půda vysychá i tam, kde
+            srážek přibývá, protože teplejší vzduch odebírá víc vody. <SourceLink id={cook}>(Cook a kol. 2020)</SourceLink>
+          </p>
+          <p>
+            Plocha vysychání svrchní vrstvy roste od 47,7 % souše při nízkých po 62,1 % při velmi vysokých emisích.
+            Ještě víc roste síla vysychání. Ve Středomoří ubývá v teplé části roku povrchový odtok o 10 až 20 % při
+            nízkých a o 30 až 60 % při vysokých emisích. <SourceLink id={cook}>(Cook a kol. 2020)</SourceLink>
+          </p>
+          <p>
+            Mimořádně suchý rok, který dříve přicházel jednou za deset let, je v Evropě a Středomoří už při nízkých
+            emisích více než dvakrát častější. Nejvíc postižené oblasti počítají s trojnásobkem až čtyřnásobkem. <SourceLink id={cook}>(Cook a kol. 2020)</SourceLink>
+          </p>
+          <p>
+            Nezávislé studie s jinými ukazateli a modely dávají stejný směr. Extrémní sucho podle indexu SPEI zasáhne
+            při velmi vysokých emisích 20 až 40 % zemědělských oblastí. Plocha silného sucha svrchní vrstvy roste
+            v modelech CMIP5 z 11 % na 27 až 33 % souše. <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026)</SourceLink> <SourceLink id={lu}>(Lu a kol. 2019)</SourceLink>
+          </p>
+          <p>
+            V Evropě se vícelá sucha prodlužují a přibývá měsíců sucha za rok. V Česku roste suchá plocha hlavně
+            v červenci až září, a to i při půdě s větší zásobou vody. <SourceLink id={rakovec}>(Rakovec a kol. 2022)</SourceLink> <SourceLink id={samaniego}>(Samaniego a kol. 2018)</SourceLink> <SourceLink id={trnka}>(Trnka a kol. 2022)</SourceLink>
+          </p>
+          <p>
+            Velikost změny závisí hlavně na rozdílech mezi modely. Vlhkost půdy nelze v modelech dobře ověřit, protože
+            chybějí dlouhé řady měření. Spolehlivost závěru o směru změny stojí na shodě nezávislých studií. <SourceLink id={lu}>(Lu a kol. 2019)</SourceLink> <SourceLink id={cook}>(Cook a kol. 2020)</SourceLink>
+          </p>
+        </div>
       </div>
     </article>
   );

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="300" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 300" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Plocha extrémního sucha podle druhé studie</title>
+	<desc>Na konci století zasahuje extrémní sucho podle ukazatele SPEI v zemědělsky významných oblastech nejvýše 10 % plochy při nízkých emisích, nejvýše 20 % při středních a 20 až 40 % při velmi vysokých emisích. V referenčním období je to podle definice 2,3 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="300"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-300)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="300" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="276" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,552) scale(1,-1)">Druhá studie: plocha extrémního sucha</text>
+			<text x="14" y="258" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,516) scale(1,-1)">18 modelů, ukazatel SPEI, zemědělské oblasti, 2080–2100</text>
+			<path d="M 170,56 L 170,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="160.5235" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">0 %</text>
+			<path d="M 220,56 L 220,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="207.4655" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">10 %</text>
+			<path d="M 270,56 L 270,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="257.4655" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">20 %</text>
+			<path d="M 320,56 L 320,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="307.4655" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">30 %</text>
+			<path d="M 370,56 L 370,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="357.4655" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">40 %</text>
+			<text x="189.832" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">největší podíl plochy během roku</text>
+			<path d="M 181.5,56 L 181.5,240 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4; stroke-dasharray: 3, 3;"/>
+			<text x="185.5" y="228" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,456) scale(1,-1)">2,3 % podle definice</text>
+			<text x="14" y="198" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,396) scale(1,-1)">Nízké emise</text>
+			<text x="14" y="184" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,368) scale(1,-1)">oteplení 1,8 °C</text>
+			<path d="M 181.5,196 L 220,196 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 9;"/>
+			<text x="228.0" y="192" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,384) scale(1,-1)">nejvýš 10 %</text>
+			<text x="14" y="140" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,280) scale(1,-1)">Střední emise</text>
+			<text x="14" y="126" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,252) scale(1,-1)">oteplení 2,7 °C</text>
+			<path d="M 181.5,138 L 270,138 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 9;"/>
+			<text x="278.0" y="134" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,268) scale(1,-1)">nejvýš 20 %</text>
+			<text x="14" y="82" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,164) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">oteplení 4,4 °C</text>
+			<path d="M 270,80 L 370,80 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 9;"/>
+			<text x="378.0" y="76" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,152) scale(1,-1)">20–40 %</text>
+			<text x="14" y="6" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,12) scale(1,-1)">Lindenlaub a kol. (2026), abstrakt, oddíl 4.2 a závěry.</text>
+		</g>
+	</g>
+</svg>

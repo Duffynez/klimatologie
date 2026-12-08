@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="600" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 600" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Schéma výpočtu projekce vlhkosti půdy</title>
+	<desc>Emisní scénář vstupuje do klimatického modelu, který v každém poli vede účet vody v půdě. Změna vlhkosti se vyjádří v násobcích směrodatné odchylky výchozího období a za průkaznou se považuje jen tam, kde se modely shodují.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="600"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-600)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="600" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="576" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1152) scale(1,-1)">Cesta od modelu k mapě vysychání</text>
+			<rect x="14" y="494" width="412" height="68" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="544" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,1088) scale(1,-1)">1. Zadání: emisní scénář</text>
+			<text x="24" y="527" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1054) scale(1,-1)">Čtyři scénáře SSP pro roky 2015–2100,</text>
+			<text x="24" y="512" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1024) scale(1,-1)">před nimi historický výpočet 1850–2014.</text>
+			<path d="M 220,494 L 220,480 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 474, 215 482, 225 482" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="374" width="412" height="100" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="456" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,912) scale(1,-1)">2. Účet vody v každém poli modelu</text>
+			<text x="24" y="439" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,878) scale(1,-1)">+ srážky a tání sněhu</text>
+			<text x="24" y="424" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,848) scale(1,-1)">− výpar z půdy a z listů rostlin</text>
+			<text x="24" y="409" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,818) scale(1,-1)">− odtok do řek a do hloubky</text>
+			<text x="24" y="394" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,788) scale(1,-1)">= vlhkost svrchních 10 cm a celé půdy</text>
+			<path d="M 220,374 L 220,360 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 354, 215 362, 225 362" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="254" width="412" height="100" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="336" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,672) scale(1,-1)">3. Změna v jednotkách kolísání</text>
+			<text x="24" y="319" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,638) scale(1,-1)">Průměr 2071–2100 minus průměr 1851–1880,</text>
+			<text x="24" y="304" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,608) scale(1,-1)">vydělený směrodatnou odchylkou let</text>
+			<text x="24" y="289" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,578) scale(1,-1)">1851–1880 v témže modelu a poli.</text>
+			<text x="24" y="274" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,548) scale(1,-1)">Model má váhu 1, i když má více výpočtů.</text>
+			<path d="M 220,254 L 220,240 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 234, 215 242, 225 242" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="134" width="412" height="100" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="216" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,432) scale(1,-1)">4. Shoda modelů</text>
+			<text x="24" y="199" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,398) scale(1,-1)">Změna platí za průkaznou, když je posun</text>
+			<text x="24" y="184" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,368) scale(1,-1)">velký vůči rozdílům mezi modely</text>
+			<text x="24" y="169" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,338) scale(1,-1)">i vůči kolísání z roku na rok</text>
+			<text x="24" y="154" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,308) scale(1,-1)">(míra R podle Knuttiho a Sedláčka ≥ 0,90).</text>
+			<path d="M 220,134 L 220,120 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 114, 215 122, 225 122" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="30" width="412" height="84" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="96" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,192) scale(1,-1)">5. Výsledky článku</text>
+			<text x="24" y="79" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,158) scale(1,-1)">mapa průkazného vysychání a podíl souše,</text>
+			<text x="24" y="64" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,128) scale(1,-1)">posun průměru v násobcích odchylky,</text>
+			<text x="24" y="49" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,98) scale(1,-1)">četnost roku suššího než nejsušší desetina 1851–1880</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">Postup podle oddílu 2 studie Cook a kol. (2020).</text>
+		</g>
+	</g>
+</svg>
