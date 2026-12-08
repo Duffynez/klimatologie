@@ -193,6 +193,9 @@ export const projections: Projection[] = [
       { id: "DOI_10_1038_s41558_018_0138_5", label: "Sucho v evropských půdách při oteplení o 1,5 až 3 K (Samaniego a kol. 2018)" },
       { id: "DOI_10_1016_j_agwat_2022_107460", label: "Zemědělské sucho v Česku 1956–2080 (Trnka a kol. 2022)" },
       { id: "DOI_10_1073_pnas_1604581113", label: "Jak odezva rostlin na CO₂ mění odhad sucha (Swann a kol. 2016)" },
+      { id: "DOI_10_1038_s41598_020_68872_9", label: "Dvě suchá léta po sobě ve střední Evropě a jejich četnost v projekcích (Hari a kol. 2020)" },
+      { id: "DOI_10_3390_atmos12070913", label: "Půdní sucho v Česku 1961–2020 v pěti variantách modelu SoilClim (Řehoř a kol. 2021)" },
+      { id: "DOI_10_1017_9781009157896_013", label: "Hodnocení sucha podle oblastí (IPCC 2021, kapitola 11, tabulka 11.18)" },
     ],
   },
   {

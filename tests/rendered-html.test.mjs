@@ -1897,7 +1897,8 @@ test("the soil moisture projection follows the projection standard and shows the
   assert.ok(body.includes(`href="/media/projekce/${slug}/data.json"`));
   assert.ok(body.includes(`href="/media/projekce/${slug}/graf.py"`));
   for (const id of ["DOI_10_1029_2019EF001461", "DOI_10_5194_esd_17_81_2026", "DOI_10_1038_s41598_019_41196_z",
-    "DOI_10_1029_2021EF002394", "DOI_10_1038_s41558_018_0138_5", "DOI_10_1016_j_agwat_2022_107460", "DOI_10_1073_pnas_1604581113"]) {
+    "DOI_10_1029_2021EF002394", "DOI_10_1038_s41558_018_0138_5", "DOI_10_1016_j_agwat_2022_107460", "DOI_10_1073_pnas_1604581113",
+    "DOI_10_1038_s41598_020_68872_9", "DOI_10_3390_atmos12070913"]) {
     assert.ok(body.includes(`/zdroje#${id}`) || body.includes(`/zdroje/#${id}`), id);
   }
   const visibleText = body.replace(/<[^>]+>/g, "");
