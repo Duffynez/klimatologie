@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="420" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 420" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Ztráta ledovců do roku 2100 podle tří prací</title>
+	<desc>Marzeion a kol. 2020: 18 ± 13 % při RCP2.6 a 36 ± 20 % při RCP8.5. Rounce a kol. 2023: 26 a 43 % pro RCP, 28 a 44 % pro SSP. Zekollari a kol. 2024: 25 a 46 % s modelem GloGEM, 29 a 54 % s modelem OGGM.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="420"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-420)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="420" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="396" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,792) scale(1,-1)">Ztráta 2015–2100 v různých pracích (%)</text>
+			<path d="M 205,70 L 205,376" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="201.664" y="55" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">0</text>
+			<path d="M 255,70 L 255,376" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="248.328" y="55" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">20</text>
+			<path d="M 305,70 L 305,376" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="298.328" y="55" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">40</text>
+			<path d="M 355,70 L 355,376" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="348.328" y="55" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">60</text>
+			<path d="M 405,70 L 405,376" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="398.328" y="55" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">80</text>
+			<text x="253.64" y="39" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,78) scale(1,-1)">% ledu z roku 2015</text>
+			<text x="14" y="352" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,704) scale(1,-1)">Marzeion a kol. 2020</text>
+			<text x="14" y="338" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,676) scale(1,-1)">GlacierMIP2, 11 modelů ledovců</text>
+			<path d="M 217.5,356 L 282.5,356" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 217.5,351 L 217.5,361" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 282.5,351 L 282.5,361" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="250 361, 255 356, 250 351, 245 356" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="287.5" y="352" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,704) scale(1,-1)">18</text>
+			<path d="M 245,340 L 345,340" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 245,335 L 245,345" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 345,335 L 345,345" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="295 345, 300 340, 295 335, 290 340" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="350.0" y="336" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,672) scale(1,-1)">36</text>
+			<text x="14" y="292" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,584) scale(1,-1)">Rounce a kol. 2023, scénáře RCP</text>
+			<text x="14" y="278" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,556) scale(1,-1)">PyGEM-OGGM, CMIP5</text>
+			<path d="M 250,296 L 290,296" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 250,291 L 250,301" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 290,291 L 290,301" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="270 301, 275 296, 270 291, 265 296" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="295.0" y="292" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,584) scale(1,-1)">26</text>
+			<path d="M 280,280 L 345,280" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 280,275 L 280,285" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 345,275 L 345,285" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="312.5 285, 317.5 280, 312.5 275, 307.5 280" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="350.0" y="276" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,552) scale(1,-1)">43</text>
+			<text x="14" y="232" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,464) scale(1,-1)">Rounce a kol. 2023, scénáře SSP</text>
+			<text x="14" y="218" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,436) scale(1,-1)">PyGEM-OGGM, CMIP6</text>
+			<path d="M 252.5,236 L 297.5,236" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 252.5,231 L 252.5,241" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 297.5,231 L 297.5,241" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="275 241, 280 236, 275 231, 270 236" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="302.5" y="232" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,464) scale(1,-1)">28</text>
+			<path d="M 265,220 L 365,220" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 265,215 L 265,225" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 365,215 L 365,225" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="315 225, 320 220, 315 215, 310 220" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="370.0" y="216" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,432) scale(1,-1)">44</text>
+			<text x="14" y="172" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,344) scale(1,-1)">Zekollari a kol. 2024, GloGEM</text>
+			<text x="14" y="158" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,316) scale(1,-1)">GloGEM, CMIP6</text>
+			<path d="M 230,176 L 305,176" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 230,171 L 230,181" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 305,171 L 305,181" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="267.5 181, 272.5 176, 267.5 171, 262.5 176" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="310.0" y="172" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,344) scale(1,-1)">25</text>
+			<path d="M 255,160 L 385,160" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 255,155 L 255,165" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 385,155 L 385,165" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="320 165, 325 160, 320 155, 315 160" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="390.0" y="156" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,312) scale(1,-1)">46</text>
+			<text x="14" y="112" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,224) scale(1,-1)">Zekollari a kol. 2024, OGGM</text>
+			<text x="14" y="98" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,196) scale(1,-1)">OGGM, CMIP6</text>
+			<path d="M 242.5,116 L 312.5,116" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 242.5,111 L 242.5,121" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 312.5,111 L 312.5,121" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="277.5 121, 282.5 116, 277.5 111, 272.5 116" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="317.5" y="112" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,224) scale(1,-1)">29</text>
+			<path d="M 267.5,100 L 412.5,100" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 267.5,95 L 267.5,105" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 412.5,95 L 412.5,105" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="340 105, 345 100, 340 95, 335 100" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="417.5" y="96" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,192) scale(1,-1)">54</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Modře nízké emise, červeně velmi vysoké. Čárkovaně 90% interval.</text>
+		</g>
+	</g>
+</svg>
