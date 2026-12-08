@@ -15,6 +15,9 @@ const rakovec = "DOI_10_1029_2021EF002394";
 const samaniego = "DOI_10_1038_s41558_018_0138_5";
 const trnka = "DOI_10_1016_j_agwat_2022_107460";
 const swann = "DOI_10_1073_pnas_1604581113";
+const hari = "DOI_10_1038_s41598_020_68872_9";
+const rehor = "DOI_10_3390_atmos12070913";
+const ipcc = "DOI_10_1017_9781009157896_013";
 
 type FigureProps = { id: string; file: string; height: number; alt: string; children: ReactNode };
 
@@ -145,6 +148,20 @@ function StudyTable() {
             <td>Suchá plocha v červenci až září roste o 0,89 procentního bodu za deset let</td>
           </tr>
           <tr>
+            <th scope="row">Hari a kol. 2020<small>střední Evropa</small></th>
+            <td>Letní index SPEI, dvouleté sucho je dvě léta po sobě se suchem na aspoň třetině území</td>
+            <td>1766–2019 z měření, modely proti běhům jen s přirozenými vlivy</td>
+            <td>11 modelů CMIP5, tři scénáře RCP, 2051–2100</td>
+            <td>Při velmi vysokých emisích sedmkrát víc dvouletých such</td>
+          </tr>
+          <tr>
+            <th scope="row">Řehoř a kol. 2021<small>Česko, minulost</small></th>
+            <td>Vlhkost půdy do 1 m pod desátým percentilem, pět variant modelu SoilClim</td>
+            <td>1961–2010</td>
+            <td>Bez projekce, výpočet z měření 1961–2020</td>
+            <td>Plocha sucha v dubnu až červnu roste o 3,41 až 4,20 % území za deset let</td>
+          </tr>
+          <tr>
             <th scope="row">Swann a kol. 2016<small>celý svět</small></th>
             <td>Index PDSI a rozdíl srážek a výparu</td>
             <td>Výchozí stav před zvýšením CO₂</td>
@@ -204,6 +221,24 @@ export function SoilMoistureDroughtProjectionArticle() {
           polovinu nebo níž. V letech 1956 až 2015 rostl tento podíl v dubnu až červnu o 0,57 procentního bodu
           za deset let. Trend je statisticky průkazný. V červenci až září vyšel trend vyšší, 1,93 bodu za deset
           let, ale kvůli velkému kolísání mezi roky průkazný nebyl. <SourceLink id={trnka}>(Trnka a kol. 2022, obr. 3)</SourceLink>
+        </p>
+        <p>
+          Jaroslav Řehoř a jeho kolegové prověřili, jak výsledek závisí na nastavení modelu. Spočítali sucho v Česku
+          za roky 1961 až 2020 v pěti variantách modelu SoilClim. Lišily se schématem výpočtu, údaji o půdě
+          i meteorologickými vstupy. Za sucho považovali stav, kdy vlhkost půdy do hloubky jednoho metru klesla pod
+          desátý percentil let 1961 až 2010 pro daný den a místo. <SourceLink id={rehor}>(Řehoř a kol. 2021, abstrakt a oddíl 2)</SourceLink>
+        </p>
+        <p>
+          Všechny varianty ukázaly v dubnu až červnu silný a statisticky průkazný nárůst plochy sucha. Ve čtyřech
+          variantách se staničními daty činil 3,41 až 4,20 % území za deset let. V červenci až září byly trendy také
+          kladné, průkazný však jen v jedné variantě. Největší rozsah sucha měla poslední dekáda 2011 až 2020. Rozdíly
+          ve schématu výpočtu ovlivnily výsledek víc než rozdíly v údajích o půdě. <SourceLink id={rehor}>(Řehoř a kol. 2021, tab. 1, oddíl 3 a závěry)</SourceLink>
+        </p>
+        <p>
+          Obě české studie tedy pro minulost ukazují nejzřetelnější nárůst sucha na jaře. Řehoř a kolegové to
+          spojují s průkazným úbytkem srážek v dubnu až červnu, zatímco srážky v červenci až září rostly. Roční
+          průměrná teplota v Česku rostla v letech 1961 až 2020 o 0,36 °C za deset let, roční úhrn srážek se téměř
+          neměnil. <SourceLink id={rehor}>(Řehoř a kol. 2021, diskuse)</SourceLink>
         </p>
 
         <h2 id="co-ridi">Co o vysychání rozhoduje: přísun vody a její odběr</h2>
@@ -421,6 +456,21 @@ export function SoilMoistureDroughtProjectionArticle() {
           emisích. Při velmi vysokých emisích jsou sucha delší ve všech pěti modelech. Průměrně zasahují 41 %
           a 43 % území. Vyšší četnost takových suchů studie potvrdit nemohla. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl 3)</SourceLink>
         </p>
+        <p>
+          Na četnost se zaměřili Vittal Hari a jeho kolegové. Sledovali dvě suchá léta po sobě ve střední Evropě.
+          Nepočítali vodu v půdě, ale index SPEI ze srážek a potenciálního výparu v červnu až srpnu. Léto je suché,
+          když index klesne pod hodnotu, která přichází jednou za deset let. Dvouleté sucho vyžaduje, aby v obou
+          letech zasáhlo aspoň třetinu území. <SourceLink id={hari}>(Hari a kol. 2020, oddíl Methods)</SourceLink>
+        </p>
+        <p>
+          Léta 2018 a 2019 byla takovým dvouletým suchem bez obdoby za posledních 254 let. Suchem bylo zasaženo
+          téměř 50 % území. Druhé největší dvouleté sucho v letech 1949 a 1950 zasáhlo asi 33 %. <SourceLink id={hari}>(Hari a kol. 2020, oddíl Results a obr. 2)</SourceLink>
+        </p>
+        <p>
+          V 11 modelech CMIP5 je dvouletých such v letech 2051 až 2100 při velmi vysokých emisích sedmkrát víc než
+          v bězích jen s přirozenými vlivy. Při středních emisích jich je téměř o polovinu méně než při velmi
+          vysokých. Při nízkých emisích jich je zanedbatelně málo. <SourceLink id={hari}>(Hari a kol. 2020, abstrakt a oddíl Results)</SourceLink>
+        </p>
         <Figure id="evropa-urovne" file="evropa-urovne" height={330} alt="Počet měsíců sucha za rok ve třech evropských oblastech při oteplení o 1,5, 2 a 3 K">
           Medián 60 výpočtů, práh sucha z let 1971–2000. Samaniego a kol. (2018), tab. 1.
         </Figure>
@@ -525,6 +575,18 @@ export function SoilMoistureDroughtProjectionArticle() {
           Srážky ve východní Evropě v teplé části roku se v nové generaci mění v úbytek. <SourceLink id={cook}>(Cook a kol. 2020, oddíl 3.5)</SourceLink>
         </p>
         <p>
+          Zpráva IPCC z roku 2021 tyto i další studie hodnotí souhrnně podle oblastí. Pro západní a střední Evropu,
+          kam Česko patří, uvádí u zemědělského sucha při oteplení o 1,5 °C nízkou jistotu, protože signál je
+          nejednotný. Při 2 °C a 4 °C uvádí střední jistotu nárůstu, hlavně v létě, podle vlhkosti svrchní vrstvy
+          půdy a indexu SPEI. Celková vlhkost půdy v modelech CMIP6 tam dává nejednotné trendy. <SourceLink id={ipcc}>(IPCC 2021, kapitola 11, tab. 11.18)</SourceLink>
+        </p>
+        <p>
+          Pro Středomoří uvádí zpráva při 2 °C vysokou jistotu nárůstu sucha a při 4 °C ho označuje za velmi
+          pravděpodobný. Ve východní a severní Evropě je jistota při všech úrovních oteplení nízká. Zpráva
+          souhrnně uvádí, že nárůst zemědělského sucha v projekcích silně ovlivňuje rostoucí výparný požadavek
+          atmosféry. <SourceLink id={ipcc}>(IPCC 2021, kapitola 11, souhrn oddílu o suchu a tab. 11.18)</SourceLink>
+        </p>
+        <p>
           Nejdůležitější je, co mají výsledky společné. Studie s různými ukazateli, generacemi modelů a výchozími
           obdobími se shodují v tom, že sucho na souši přibývá, že Středomoří patří k nejpostiženějším oblastem
           a že s vyššími emisemi je sucho silnější. Shoda nezávislých postupů má větší váhu než opakování jedné studie.
@@ -598,8 +660,8 @@ export function SoilMoistureDroughtProjectionArticle() {
             v modelech CMIP5 z 11 % na 27 až 33 % souše. <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026)</SourceLink> <SourceLink id={lu}>(Lu a kol. 2019)</SourceLink>
           </p>
           <p>
-            V Evropě se vícelá sucha prodlužují a přibývá měsíců sucha za rok. V Česku roste suchá plocha hlavně
-            v červenci až září, a to i při půdě s větší zásobou vody. <SourceLink id={rakovec}>(Rakovec a kol. 2022)</SourceLink> <SourceLink id={samaniego}>(Samaniego a kol. 2018)</SourceLink> <SourceLink id={trnka}>(Trnka a kol. 2022)</SourceLink>
+            V Evropě se vícelá sucha prodlužují a přibývá měsíců sucha za rok. V Česku dosud sucho přibývalo nejvíc na jaře.
+            V projekci do roku 2080 roste suchá plocha hlavně v červenci až září, a to i při půdě s větší zásobou vody. <SourceLink id={rakovec}>(Rakovec a kol. 2022)</SourceLink> <SourceLink id={samaniego}>(Samaniego a kol. 2018)</SourceLink> <SourceLink id={trnka}>(Trnka a kol. 2022)</SourceLink> <SourceLink id={rehor}>(Řehoř a kol. 2021)</SourceLink>
           </p>
           <p>
             Velikost změny závisí hlavně na rozdílech mezi modely. Vlhkost půdy nelze v modelech dobře ověřit, protože
