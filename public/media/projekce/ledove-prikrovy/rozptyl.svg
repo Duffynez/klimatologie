@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="470" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 470" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Zdroje rozpětí výsledků pro Grónsko a Antarktidu</title>
+	<desc>Grónsko: model ledu 4,0 cm, klimatický model 3,6 cm, citlivost ledovců na oceán 1,9 cm. Antarktida s modelem NorESM1-M: východ −2,5 až −2,0 cm, západ 0 až 15,4 cm, celek −2,6 až 16,6 cm. Průměr s modelem HadGEM2-ES 9,6 cm, s modelem CCSM4 −3,7 cm.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="470"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-470)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="470" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="446" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,892) scale(1,-1)">Co rozhoduje o rozpětí výsledků</text>
+			<text x="14" y="422" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,844) scale(1,-1)">Grónsko, velmi vysoké emise: rozpětí podle zdroje (cm)</text>
+			<text x="14" y="388" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,776) scale(1,-1)">Model ledového příkrovu</text>
+			<rect x="200" y="384" width="184.0" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="390.0" y="388" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,776) scale(1,-1)">4,0</text>
+			<text x="14" y="360" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,720) scale(1,-1)">Klimatický model</text>
+			<rect x="200" y="356" width="165.60000000000002" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="371.6" y="360" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,720) scale(1,-1)">3,6</text>
+			<text x="14" y="332" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,664) scale(1,-1)">Citlivost ledovců na oceán</text>
+			<rect x="200" y="328" width="87.39999999999998" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="293.4" y="332" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,664) scale(1,-1)">1,9</text>
+			<text x="196.942" y="300" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,600) scale(1,-1)">0</text>
+			<text x="242.942" y="300" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,600) scale(1,-1)">1</text>
+			<text x="288.942" y="300" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,600) scale(1,-1)">2</text>
+			<text x="334.942" y="300" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,600) scale(1,-1)">3</text>
+			<text x="380.942" y="300" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,600) scale(1,-1)">4</text>
+			<text x="14" y="266" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,532) scale(1,-1)">Antarktida, velmi vysoké emise (cm)</text>
+			<path d="M 214.5,40 L 214.5,250" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="208.4225" y="26" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,52) scale(1,-1)">−5</text>
+			<path d="M 262,40 L 262,250" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="258.942" y="26" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,52) scale(1,-1)">0</text>
+			<path d="M 309.5,40 L 309.5,250" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="306.442" y="26" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,52) scale(1,-1)">5</text>
+			<path d="M 357,40 L 357,250" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="350.884" y="26" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,52) scale(1,-1)">10</text>
+			<path d="M 404.5,40 L 404.5,250" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="398.384" y="26" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,52) scale(1,-1)">15</text>
+			<path d="M 452,40 L 452,250" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="445.884" y="26" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,52) scale(1,-1)">20</text>
+			<text x="266.466" y="8" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)">cm hladiny, 2015–2100</text>
+			<text x="14" y="236" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,472) scale(1,-1)">Oblast (údaje modelu NorESM1-M):</text>
+			<text x="14" y="208" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,416) scale(1,-1)">Východní</text>
+			<text x="129.61" y="208" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,416) scale(1,-1)">−2,5 až −2,0</text>
+			<path d="M 238.25,212 L 243,212" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 238.25,207 L 238.25,217" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 243,207 L 243,217" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="14" y="184" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,368) scale(1,-1)">Západní</text>
+			<text x="135.572" y="184" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,368) scale(1,-1)">0,0 až 15,4</text>
+			<path d="M 262,188 L 408.3,188" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 262,183 L 262,193" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 408.3,183 L 408.3,193" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="14" y="160" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,320) scale(1,-1)">Celá</text>
+			<text x="129.53300000000002" y="160" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,320) scale(1,-1)">−2,6 až 16,6</text>
+			<path d="M 237.3,164 L 419.7,164" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 237.3,159 L 237.3,169" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 419.7,159 L 419.7,169" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="14" y="128" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,256) scale(1,-1)">Klimatický model (průměr ± 1 sm. odch.):</text>
+			<text x="14" y="100" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,200) scale(1,-1)">HadGEM2-ES</text>
+			<text x="146.88" y="100" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,200) scale(1,-1)">9,6 ± 7,2</text>
+			<path d="M 284.8,104 L 421.6,104" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 284.8,99 L 284.8,109" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 421.6,99 L 421.6,109" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="353.2 109, 358.2 104, 353.2 99, 348.2 104" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="14" y="74" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,148) scale(1,-1)">CCSM4</text>
+			<text x="140.841" y="74" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,148) scale(1,-1)">−3,7 ± 3,4</text>
+			<path d="M 194.55,78 L 259.15,78" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 194.55,73 L 194.55,83" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 259.15,73 L 259.15,83" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="226.85 83, 231.85 78, 226.85 73, 221.85 78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>

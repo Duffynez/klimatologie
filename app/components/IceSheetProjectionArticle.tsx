@@ -1,79 +1,180 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { ReactNode } from "react";
 import study from "../../public/media/projekce/ledove-prikrovy/prispevek-k-hladine.json";
+import data from "../../public/media/projekce/ledove-prikrovy/data.json";
 import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/ledove-prikrovy";
+const observation = "/pozorovani/nestabilita-prikrovu";
 const mechanism = "/mechanismy/hmotnostni-bilance-a-dynamika-ledovych-prikrovu";
 const goelzer = "DOI_10_5194_tc_14_3071_2020";
 const seroussi = "DOI_10_5194_tc_14_3033_2020";
 const payne = "DOI_10_1029_2020GL091741";
+const edwards = "DOI_10_1038_s41586_021_03302_y";
 const seroussi2300 = "DOI_10_1029_2024EF004561";
 const aschwanden = "DOI_10_1126_sciadv_aav9396";
 const roadmap = "DOI_10_5194_tc_15_5705_2021";
 const deconto = "DOI_10_1038_s41586_021_03427_0";
 const morlighem = "DOI_10_1126_sciadv_ado7794";
+const schoof = "DOI_10_1029_2006jf000664";
 const bamber = "DOI_10_1073_pnas_1817205116";
-const imbie = "DOI_10_5194_essd_15_1597_2023";
-const ipcc = "DOI_10_1017_9781009157896_011";
+const imbie2020 = "DOI_10_1038_s41586_019_1855_2";
+const imbie2023 = "DOI_10_5194_essd_15_1597_2023";
+const imbie2026 = "DOI_10_1038_s41597_026_08088_0";
+const larour = "DOI_10_1126_sciadv_1700537";
 const format = new Intl.NumberFormat("cs-CZ", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const cm = (value: number) => format.format(value).replace("-", "−");
+const rate = new Intl.NumberFormat("cs-CZ", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const mm = (value: number) => rate.format(value).replace("-", "−");
 
-function ContributionFigure() {
+type FigureProps = { id: string; file: string; height: number; alt: string; children: ReactNode };
+
+function Figure({ id, file, height, alt, children }: FigureProps) {
   return (
-    <>
-      <figure id="graf" className="article-figure max-w-xl">
-        <Image className="article-figure__media h-auto" width={440} height={360} unoptimized
-          src={`${media}/prispevek-k-hladine.svg`}
-          alt="Grónsko přispěje k hladině moře v letech 2015–2100 průměrně 3,2 cm při nízkých emisích s rozpětím 1,5–4,9 cm a 9,0 cm při velmi vysokých emisích s rozpětím 4,0–14,0 cm. Výsledky pro Antarktidu sahají od −1,4 do 15,5 cm při nízkých emisích a od −7,8 do 30,0 cm při velmi vysokých emisích." />
-        <figcaption>
-          Příspěvek obou ledových příkrovů k průměrné světové hladině moře mezi lety 2015 a 2100 ve srovnání modelů
-          ISMIP6. Kladná hodnota znamená vzestup hladiny, záporná pokles. U Grónska ukazuje kosočtverec průměr všech
-          výpočtů a úsečka rozpětí dvou směrodatných odchylek. U Antarktidy sahá úsečka od nejnižšího po nejvyšší
-          výsledek, protože studie průměr celého souboru neuvádí. Čísla udávají změnu oproti výpočtu s neměnným
-          klimatem. Graf Klimatologie.eu podle čísel z
-          prací <SourceLink id={goelzer}>Goelzer a kol. (2020)</SourceLink> a <SourceLink id={seroussi}>Seroussi a kol. (2020)</SourceLink>,
-          obě CC BY 4.0.
-        </figcaption>
-      </figure>
-      <details className="method-details">
-        <summary>Číselné hodnoty a původ dat</summary>
-        <table className={styles.table}>
-          <caption>Příspěvek k hladině moře v letech 2015–2100 v centimetrech</caption>
-          <thead>
-            <tr>
-              <th scope="col">Příkrov a scénář</th>
-              <th scope="col">Průměr</th>
-              <th scope="col">Rozpětí</th>
+    <figure id={id} className="article-figure max-w-xl">
+      <Image className="article-figure__media h-auto" width={440} height={height} unoptimized src={`${media}/${file}.svg`} alt={alt} />
+      <figcaption>
+        {children}{" "}
+        <a className="text-link" href={`${media}/data.json`} download>Stáhnout data grafů s původem (JSON)</a>
+        {" · "}<a className="text-link" href={`${media}/graf.py`} download>Stáhnout skript grafů (Python)</a>
+      </figcaption>
+    </figure>
+  );
+}
+
+function ValuesTable() {
+  return (
+    <details className="method-details">
+      <summary>Číselné hodnoty hlavního grafu a grafu měření</summary>
+      <table className={styles.table}>
+        <caption>Příspěvek k hladině moře v letech 2015–2100 podle srovnání ISMIP6 v centimetrech</caption>
+        <thead>
+          <tr>
+            <th scope="col">Příkrov a scénář</th>
+            <th scope="col">Průměr</th>
+            <th scope="col">Rozpětí</th>
+          </tr>
+        </thead>
+        <tbody>
+          {study.greenland.rows.map(row => (
+            <tr key={`g-${row.scenario}`}>
+              <th scope="row">Grónsko, {row.label.toLowerCase()}<small>{row.scenario}, {row.runs} výpočtů, průměr ± dvě směrodatné odchylky</small></th>
+              <td>{cm(row.mean)} ± {cm(row.twoSigma)} cm</td>
+              <td>{cm(row.mean - row.twoSigma)} až {cm(row.mean + row.twoSigma)} cm</td>
             </tr>
-          </thead>
-          <tbody>
-            {study.greenland.rows.map(row => (
-              <tr key={`g-${row.scenario}`}>
-                <th scope="row">Grónsko, {row.label.toLowerCase()}<small>{row.scenario}, {row.runs} výpočtů</small></th>
-                <td>{cm(row.mean)} ± {cm(row.twoSigma)} cm</td>
-                <td>{cm(row.mean - row.twoSigma)} až {cm(row.mean + row.twoSigma)} cm</td>
-              </tr>
-            ))}
-            {study.antarctica.rows.map(row => (
-              <tr key={`a-${row.scenario}`}>
-                <th scope="row">Antarktida, {row.label.toLowerCase()}<small>{row.scenario}</small></th>
-                <td>–</td>
-                <td>{cm(row.low)} až {cm(row.high)} cm</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-        <p>
-          Hodnoty pro Grónsko pocházejí z abstraktu a oddílu 4.3 studie Goelzer a kol., která je uvádí
-          v milimetrech (90 ± 50 mm a 32 ± 17 mm). Rozpětí pro Antarktidu jsou z abstraktu a oddílu 6 studie
-          Seroussi a kol. Dolní mez při velmi vysokých emisích udává abstrakt této studie jako −7,8 cm, její
-          oddíly 5 a 6 jako −7,6 cm. <a className="text-link" href={`${media}/prispevek-k-hladine.json`} download>Stáhnout data grafu s původem (JSON)</a>
-          {" · "}<a className="text-link" href={`${media}/graf.py`} download>Stáhnout skript grafu (Python)</a>
-        </p>
-      </details>
-    </>
+          ))}
+          {study.antarctica.rows.map(row => (
+            <tr key={`a-${row.scenario}`}>
+              <th scope="row">Antarktida, {row.label.toLowerCase()}<small>{row.scenario}, nejnižší a nejvyšší výpočet</small></th>
+              <td>neuvádí se</td>
+              <td>{cm(row.low)} až {cm(row.high)} cm</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <table className={styles.table}>
+        <caption>Tempo příspěvku k hladině v milimetrech za rok</caption>
+        <thead>
+          <tr>
+            <th scope="col">Údaj</th>
+            <th scope="col">Hodnota</th>
+            <th scope="col">Původní údaj</th>
+          </tr>
+        </thead>
+        <tbody>
+          {[...data.observations.greenland.map(row => ({ ...row, sheet: "Grónsko" })), ...data.observations.antarctica.map(row => ({ ...row, sheet: "Antarktida" }))].map(row => (
+            <tr key={`${row.sheet}-${row.label}`}>
+              <th scope="row">{row.sheet}, {row.label.charAt(0).toLowerCase() + row.label.slice(1)}<small>{row.source}</small></th>
+              <td>
+                {"value" in row && row.value !== undefined ? mm(row.value) : ""}
+                {"error" in row && row.error !== undefined ? ` ± ${mm(row.error)}` : ""}
+                {"low" in row && row.low !== undefined && "high" in row && row.high !== undefined ? `${"value" in row && row.value !== undefined ? " (" : ""}${mm(row.low)} až ${mm(row.high)}${"value" in row && row.value !== undefined ? ")" : ""}` : ""}
+              </td>
+              <td>{row.original}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p>
+        Hodnoty pro Grónsko pocházejí z abstraktu a oddílu 4.3 práce Goelzer a kol., která je uvádí
+        v milimetrech, rozpětí pro Antarktidu z oddílu 6 práce Seroussi a kol. Dolní mez při velmi vysokých
+        emisích uvádí abstrakt této práce jako −7,8 cm, oddíly 5 a 6 jako −7,6 cm. Naměřené hodnoty v gigatunách
+        za rok jsme převedli poměrem 360 Gt na 1 mm hladiny, který vychází z čísel IMBIE. Průměrné tempo výpočtů
+        je příspěvek za roky 2015–2100 vydělený 86 lety. <a className="text-link" href={`${media}/prispevek-k-hladine.json`} download>Stáhnout data hlavního grafu (JSON)</a>
+      </p>
+    </details>
+  );
+}
+
+function StudyTable() {
+  return (
+    <div className={styles.tableScroll}>
+      <table className={`${styles.table} ${styles.studyTable}`}>
+        <caption>Práce o příspěvku ledových příkrovů k hladině moře do roku 2100 a jejich definice</caption>
+        <thead>
+          <tr>
+            <th scope="col">Práce a postup</th>
+            <th scope="col">Veličina</th>
+            <th scope="col">Výchozí rok</th>
+            <th scope="col">Scénář</th>
+            <th scope="col">Výsledek do roku 2100</th>
+            <th scope="col">Co vyjadřuje rozpětí</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Goelzer a kol. 2020<small>ISMIP6, 21 modelů ledu ze 14 skupin</small></th>
+            <td>Grónsko, změna proti kontrolnímu výpočtu</td>
+            <td>2015</td>
+            <td>Nízké (RCP2.6) a velmi vysoké emise (RCP8.5)</td>
+            <td>3,2 ± 1,7 cm a 9,0 ± 5,0 cm</td>
+            <td>Průměr a dvě směrodatné odchylky</td>
+          </tr>
+          <tr>
+            <th scope="row">Seroussi a kol. 2020<small>ISMIP6, 16 sad výpočtů od 13 skupin</small></th>
+            <td>Antarktida, změna proti kontrolnímu výpočtu</td>
+            <td>2015</td>
+            <td>Nízké (RCP2.6) a velmi vysoké emise (RCP8.5)</td>
+            <td>−1,4 až 15,5 cm a −7,8 až 30,0 cm</td>
+            <td>Nejnižší a nejvyšší výpočet</td>
+          </tr>
+          <tr>
+            <th scope="row">Edwards a kol. 2021<small>statistická náhrada modelů ISMIP6</small></th>
+            <td>Grónsko a Antarktida zvlášť</td>
+            <td>2015</td>
+            <td>Nízké (SSP1-2.6) a velmi vysoké emise (SSP5-8.5)</td>
+            <td>Grónsko 3 a 10 cm, Antarktida 4 cm v obou scénářích, při nepříznivých předpokladech 21 a 22 cm</td>
+            <td>Medián, 5. až 95. percentil je v grafu</td>
+          </tr>
+          <tr>
+            <th scope="row">Aschwanden a kol. 2019<small>jeden model PISM, 500 výpočtů na scénář</small></th>
+            <td>Grónsko</td>
+            <td>2008</td>
+            <td>Nízké (RCP2.6) a velmi vysoké emise (RCP8.5)</td>
+            <td>5 až 19 cm a 14 až 33 cm</td>
+            <td>16. až 84. percentil</td>
+          </tr>
+          <tr>
+            <th scope="row">DeConto a kol. 2021<small>jeden model s bortěním útesů, 109 nastavení</small></th>
+            <td>Antarktida</td>
+            <td>2000</td>
+            <td>Oteplení o 2 °C a velmi vysoké emise (RCP8.5)</td>
+            <td>9 cm (7 až 11) a 34 cm (20 až 53)</td>
+            <td>Medián a 17. až 83. percentil</td>
+          </tr>
+          <tr>
+            <th scope="row">Bamber a kol. 2019<small>vážené odhady 22 odborníků</small></th>
+            <td>Součet obou příkrovů</td>
+            <td>2000</td>
+            <td>Oteplení o 2 °C a o 5 °C</td>
+            <td>26 cm (3 až 81) a 51 cm (7 až 178)</td>
+            <td>Medián a 5. až 95. percentil</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   );
 }
 
@@ -81,309 +182,485 @@ export function IceSheetProjectionArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <p className="article-prose__intro">
-          Ledový příkrov je souvislá vrstva ledu, která pokrývá pevninu o rozloze kontinentu a místy je silná několik
-          kilometrů. Na Zemi jsou dnes dva, grónský a antarktický. Jejich velikost vědci vyjadřují výškou, o kterou
-          by voda z roztátého ledu zvedla průměrnou světovou hladinu moře. Grónský příkrov obsahuje led
-          odpovídající 7,2 metru hladiny, antarktický 57,9 ± 0,9 metru. Družicová měření ukazují, že oba příkrovy
-          dohromady ztratily v letech 1992–2020 led, který hladinu zvedl o 21,0 ± 1,9 milimetru. Tato projekce
-          vysvětluje, jak vědci počítají další vývoj obou příkrovů, kolik ledu mohou ztratit do roku 2100 a
-          v dalších staletích a proč je odhad pro Antarktidu nejistější než pro Grónsko. <SourceLink id={aschwanden}>(Aschwanden a kol. 2019)</SourceLink> <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 4.1)</SourceLink> <SourceLink id={imbie}>(Otosaka a kol. 2023)</SourceLink>
+        <p id="odpoved" className="article-prose__intro">
+          Grónský ledový příkrov zvedne průměrnou světovou hladinu moře do roku 2100 asi o 9 cm, pokud emise
+          skleníkových plynů porostou dál, a asi o 3 cm, pokud se rychle sníží. Přesněji jde o 9,0 ± 5,0 cm při
+          velmi vysokých emisích (RCP8.5) a o 3,2 ± 1,7 cm při nízkých emisích (RCP2.6), kde rozpětí
+          vyjadřuje dvě směrodatné odchylky výsledků společného srovnání modelů ISMIP6. Antarktický příkrov
+          může hladinu při velmi vysokých emisích zvednout až o 30 cm, v části výpočtů ji ale mírně sníží, protože
+          nad kontinentem přibude sněžení. Změna se počítá od roku 2015 a jen ta část, kterou způsobí další
+          oteplování. <SourceLink id={goelzer}>(Goelzer a kol. 2020, abstrakt)</SourceLink> <SourceLink id={seroussi}>(Seroussi a kol. 2020, abstrakt)</SourceLink>
+        </p>
+        <p>
+          Odpověď není jediné číslo ze tří důvodů. Nikdo neví, kolik skleníkových plynů lidstvo vypustí, a proto
+          se počítá několik scénářů. Modely ledu i klimatické modely, které jim dodávají počasí a teplotu oceánu,
+          popisují stejné děje různě. A u Antarktidy působí dva velké děje proti sobě. Teplejší oceán rozpouští
+          okraje příkrovu, zatímco teplejší vzduch přináší více sněhu. Statistická náhrada stejných modelů, která
+          počítá s novějšími scénáři, proto pro Antarktidu vychází se středním odhadem 4 cm bez ohledu na
+          emise. <SourceLink id={edwards}>(Edwards a kol. 2021, abstrakt a tab. 1)</SourceLink> <SourceLink id={payne}>(Payne a kol. 2021, abstrakt)</SourceLink>
+        </p>
+        <p>
+          Dosavadní měření přidávají k odpovědi důležitou výhradu. Grónsko ztrácí led rychleji, než odpovídá
+          většině výpočtů, a obě zmíněná čísla proto spíše podceňují skutečný příspěvek. Výklad postupuje od
+          měření přes děje, které úbytek řídí, a způsob výpočtu k výsledkům pro oba příkrovy. Potom ukazuje vývoj
+          po roce 2100, málo pravděpodobný rychlý rozpad Antarktidy, srovnání výpočtů s měřením a rozdíly mezi
+          studiemi. <SourceLink id={roadmap}>(Aschwanden a kol. 2021, oddíl 1)</SourceLink>
         </p>
 
-        <h2 id="zisk-a-ztrata">Čím příkrov získává a ztrácí led?</h2>
+        <h2 id="vychozi-stav">Oba příkrovy už dnes ztrácejí led a hladinu zvedly o dva centimetry</h2>
         <p>
-          Na povrchu příkrovu přibývá sníh, který se postupně mění v led. Část sněhu a ledu v létě roztaje
-          a voda odteče do moře. Rozdíl mezi přírůstkem a úbytkem na povrchu se nazývá povrchová bilance. Led se
-          zároveň vlastní vahou pomalu pohybuje k pobřeží. Tam se z ledovců, které ústí do moře, odlamují kry,
-          nebo led přechází v plovoucí desky zvané šelfové ledovce. Příkrov ztrácí hmotu, když do moře odteče
-          více vody a ledu, než kolik na povrchu přibude sněhu. Podrobně tyto děje popisuje
-          náš <Link className="text-link" href={`${mechanism}/#bilance`}>článek o tom, proč Grónsko a Antarktida
-          ztrácejí led</Link>. <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíl 1)</SourceLink>
+          Ledový příkrov je souvislá vrstva ledu, která pokrývá pevninu o rozloze kontinentu a místy je silná
+          několik kilometrů. Na Zemi jsou dnes dva, grónský a antarktický. Jejich úbytek se měří z družic třemi
+          nezávislými postupy, změnou výšky povrchu, změnou gravitačního pole a porovnáním sněžení s odtokem
+          ledu do moře. Jak se tyto postupy spojují v jeden výsledek, vysvětluje
+          článek o <Link className="text-link" href={`${observation}/#spojeni-vysledku`}>měření
+          hmotnosti ledových příkrovů</Link>.
         </p>
         <p>
-          Oba příkrovy se liší tím, který děj u nich převažuje. V Grónsku je v létě dost teplo na rozsáhlé tání
-          povrchu. Z úbytku grónského ledu v letech 1992–2018 připadlo podle měření asi 52 % na změny
-          povrchové bilance a 48 % na rychlejší odtok ledu ledovci, které ústí do moře. V Antarktidě je
-          chladněji a o úbytku tam rozhoduje hlavně oceán.
-          Teplejší voda rozpouští šelfové ledovce zespodu. Ztenčený šelf hůře brzdí led, který se na něj tlačí
-          z pevniny, a ten pak odtéká rychleji. <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíl 1)</SourceLink> <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíly 4.3 a 6)</SourceLink>
+          Společné vyhodnocení IMBIE (Ice Sheet Mass Balance Inter-comparison Exercise) spojilo výsledky všech
+          tří postupů. Mezi lety 1992 a 2020 oba příkrovy dohromady ztratily led, který zvedl průměrnou světovou
+          hladinu moře o 21,0 ± 1,9 mm. Hmotnost ledu se na hladinu převádí jednoduchým poměrem. Přibližně
+          360 miliard tun ledu, tedy 360 gigatun, zvedne hladinu o jeden milimetr. Grónsko ztrácelo v průměru
+          169 gigatun ročně, Antarktida přispěla 7,4 milimetru. <SourceLink id={imbie2023}>(Otosaka a kol. 2023, abstrakt a oddíl 4)</SourceLink>
         </p>
         <p>
-          Oteplení působí na příkrov i opačným směrem. Teplejší vzduch obsahuje více vodní páry, a nad
-          Antarktidou proto v modelech přibývá sněžení. Ve východní Antarktidě může tento přírůstek převážit
-          nad ztrátami u pobřeží. Projekce proto musí spočítat oba děje a jejich rozdíl. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 6)</SourceLink> <SourceLink id={payne}>(Payne a kol. 2021, oddíl 5)</SourceLink>
+          Úbytek se během měření zrychlil a z roku na rok výrazně kolísá. V letech 2016 až 2020 ztrácely oba
+          příkrovy dohromady 372 gigatun ročně. Grónsko ztratilo nejvíce ledu v roce 2019, kdy na jeho povrchu
+          mimořádně roztálo. Novější vyhodnocení s revidovanými výpočty uvádí pro Grónsko v letech 2020 až 2023
+          ztrátu 199 ± 29 gigatun ročně. Antarktida ztrácela v těchto letech méně, protože východní část led
+          získávala. <SourceLink id={imbie2023}>(Otosaka a kol. 2023, abstrakt a oddíl 4)</SourceLink> <SourceLink id={imbie2026}>(Otosaka a kol. 2026, oddíl Data overview)</SourceLink>
+        </p>
+        <p>
+          Tato čísla dávají projekci měřítko. Všechny výsledky v článku uvádíme v centimetrech průměrné světové
+          hladiny moře a, pokud nestojí jinak, jako změnu od roku 2015, kdy začínají výpočty srovnání ISMIP6.
+          Za celých 29 let měření oba příkrovy zvedly hladinu asi o 2 cm. Kladná hodnota znamená vzestup
+          hladiny, záporná pokles. <SourceLink id={imbie2023}>(Otosaka a kol. 2023, abstrakt)</SourceLink> <SourceLink id={seroussi}>(Seroussi a kol. 2020, abstrakt)</SourceLink>
         </p>
 
-        <h2 id="vypocet">Jak se počítá budoucí vývoj příkrovu?</h2>
+        <h2 id="co-ridi">O úbytku rozhoduje tání v Grónsku a teplejší oceán u Antarktidy</h2>
         <p>
-          Budoucí teplotu vzduchu, srážky a teplotu oceánu počítají klimatické modely podle scénářů vývoje emisí
-          skleníkových plynů. Ledový příkrov v nich ale většinou není zastoupen jako těleso, které teče
-          a mění tvar. K tomu slouží samostatné modely ledových příkrovů. Rozdělí led na síť buněk a v každé
-          počítají jeho tloušťku, teplotu a rychlost pohybu. Údaje o počasí a oceánu převezmou z klimatického
-          modelu. Výsledkem je změna objemu ledu, který leží na pevnině nad úrovní, při které by plaval. Jen
-          tento led po přechodu do moře zvedne hladinu. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíly 2 a 4.1)</SourceLink>
+          Příkrov ztrácí hmotu, když do moře odteče více vody a ledu, než kolik na povrchu přibude sněhu. Na
+          povrchu sníh přibývá a v létě taje. Rozdíl těchto dvou dějů se nazývá povrchová bilance. Led zároveň
+          vlastní vahou teče k pobřeží, kde se z ledovců ústících do moře odlamují kry nebo kde led přechází
+          v plovoucí desky, šelfové ledovce. Oba děje podrobně vysvětluje
+          článek o <Link className="text-link" href={`${mechanism}/#bilance`}>hmotnostní bilanci ledových
+          příkrovů</Link>.
         </p>
         <p>
-          Modely ledu se mezi sebou liší, a tak je vědci porovnávají ve společném pokusu se stejným zadáním.
-          Nejrozsáhlejší takové srovnání se nazývá ISMIP6 (Ice Sheet Model Intercomparison Project for CMIP6).
-          Pro Grónsko dodalo výsledky 14 výzkumných skupin ve 21 verzích modelů, pro Antarktidu 13 skupin
-          v 16 sadách výpočtů. Všechny počítaly období od ledna 2015 do konce roku 2100. Použily starší
-          generaci scénářů, které se označují RCP (Representative Concentration Pathways, tedy reprezentativní
-          směry vývoje koncentrací skleníkových plynů). Scénář RCP2.6 předpokládá rychlé snižování emisí, RCP8.5
-          jejich další růst. Zhruba jim odpovídají novější scénáře SSP1-2.6 a SSP5-8.5, které
-          představuje <Link className="text-link" href="/projekce/globalni-otepleni/#pet-scenaru">projekce
-          globálního oteplení</Link>. <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíly 2 a 3)</SourceLink> <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 3.2)</SourceLink> <SourceLink id={payne}>(Payne a kol. 2021, oddíl 3)</SourceLink>
+          V Grónsku je v létě dost teplo na rozsáhlé tání povrchu. Z úbytku grónského ledu v letech 1992 až 2018
+          připadlo 52 % na změny povrchové bilance a zbylých 48 % na rychlejší odtok ledovců do moře. Projekce
+          Grónska proto závisí hlavně na tom, jak se oteplí vzduch nad ostrovem. <SourceLink id={imbie2020}>(The IMBIE Team 2020, abstrakt a oddíl Results)</SourceLink>
+        </p>
+        <p>
+          V Antarktidě je na povrchu většinou příliš chladno na tání a o úbytku rozhoduje oceán. Teplejší voda
+          a silnější proudy zvyšují tání šelfových ledovců zespodu. Šelfy brzdí led, který na ně z pevniny tlačí.
+          Když se ztenčí nebo rozpadnou, ledovce za nimi zrychlí a příkrov ztrácí hmotu rychleji. Jak tání šelfu
+          zrychluje led na pevnině, vysvětluje
+          oddíl o <Link className="text-link" href={`${mechanism}/#opora-selfu`}>opoře šelfových ledovců</Link>. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíly 2.3 a 2.4)</SourceLink>
+        </p>
+        <p>
+          Oteplení ale Antarktidě led také přidává. V modelech nad kontinentem v teplejším klimatu přibývá
+          sněžení a při velmi vysokých emisích tento přírůstek ve většině výpočtů převáží nad rychlejším odtokem
+          ledu ve východní Antarktidě. Výsledek pro celý kontinent je tak rozdílem dvou velkých čísel s opačným
+          znaménkem. Malá změna v kterémkoli z nich může změnit i znaménko součtu. <SourceLink id={seroussi}>(Seroussi a kol. 2020, abstrakt)</SourceLink> <SourceLink id={edwards}>(Edwards a kol. 2021, abstrakt)</SourceLink>
+        </p>
+
+        <h2 id="vypocet">Projekce počítají modely ledu, které dostávají počasí a oceán z klimatických modelů</h2>
+        <p>
+          Klimatické modely počítají podle scénáře emisí budoucí teplotu vzduchu, srážky a teplotu oceánu.
+          Ledový příkrov v nich ale většinou není zastoupen jako těleso, které teče a mění tvar. K tomu slouží
+          samostatné modely ledových příkrovů. Rozdělí led na síť buněk a v každé počítají jeho tloušťku,
+          teplotu a rychlost. Výsledkem je změna objemu ledu, který leží na pevnině nad úrovní, při které by
+          plaval. Jen tento led po přesunu do moře zvedne hladinu, protože plovoucí led už vodu vytlačuje. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíly 2 a 4.1)</SourceLink>
+        </p>
+        <p>
+          Modely ledu se mezi sebou liší, a proto je vědci porovnávají ve společném pokusu se shodným zadáním.
+          Nejrozsáhlejší takový pokus se nazývá ISMIP6 (Ice Sheet Model Intercomparison Project for CMIP6). Pro
+          Grónsko dodalo výsledky 14 skupin ve 21 verzích modelů, pro Antarktidu 13 skupin v 16 sadách výpočtů
+          s deseti různými modely ledu. Všechny počítaly období 2015–2100. <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíl 3)</SourceLink> <SourceLink id={seroussi}>(Seroussi a kol. 2020, abstrakt a oddíl 3.2)</SourceLink>
+        </p>
+        <p>
+          Zadání výpočtu tvořily starší scénáře RCP (Representative Concentration Pathways, reprezentativní
+          průběhy koncentrací skleníkových plynů). Nízké emise (RCP2.6) předpokládají rychlé snižování emisí,
+          velmi vysoké emise (RCP8.5) jejich další růst do konce století. Počasí a oceán dodaly klimatické modely
+          generace CMIP5. Pro Grónsko jich bylo šest, pro nízké emise ale jen jeden, model MIROC5. Novější
+          scénáře SSP se stejným číslem nejsou totožné a jak se liší výsledek, ukazuje oddíl o Grónsku. Scénáře
+          SSP představuje <Link className="text-link" href="/projekce/globalni-otepleni/#vypocet">projekce
+          globálního oteplení</Link>. <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíl 4.3)</SourceLink> <SourceLink id={payne}>(Payne a kol. 2021, oddíly 2 a 4)</SourceLink>
         </p>
         <p>
           Děje na okraji příkrovu jsou příliš drobné na to, aby je modely počítaly přímo, a proto je nahrazují
-          zjednodušeným předpisem. V Grónsku modely dostaly předepsáno, kam nejdál může v daném roce sahat
-          čelo každého ledovce ústícího do moře. Ústup vychází ze vztahu odvozeného z pozorování, který závisí
-          na teplotě oceánu a na množství vody odtékající z tajícího povrchu. Autoři ho připravili ve třech
-          variantách s nízkou, střední a vysokou citlivostí. Tání povrchu a sněžení nad Grónskem spočítal
-          z údajů klimatických modelů podrobnější regionální model atmosféry MAR.
+          zjednodušeným předpisem. V Grónsku dostaly modely předepsáno, jak daleko ustoupí čelo ledovců ústících
+          do moře. Ústup závisí na teplotě oceánu a na množství vody, která odteče z tajícího povrchu, a autoři ho
+          připravili ve třech variantách s nízkou, střední a vysokou citlivostí. Tání a sněžení na povrchu Grónska
+          spočítal z údajů klimatických modelů podrobnější regionální model atmosféry MAR. <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíl 2)</SourceLink>
+        </p>
+        <p>
           V Antarktidě se tání na spodní straně šelfových ledovců počítá ze vztahu, ve kterém tání roste
-          s druhou mocninou rozdílu mezi teplotou vody a bodem tání ledu. Sílu tohoto vztahu autoři nastavili
-          dvěma způsoby. První vychází z měření tání kolem celé Antarktidy. Druhý vychází z měření u ledovce
-          Pine Island v západní Antarktidě, kde led taje velmi rychle, a dává proto silnější odezvu na oteplení
-          vody. <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíl 2)</SourceLink> <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 2.3)</SourceLink>
+          s druhou mocninou rozdílu mezi teplotou vody a bodem tání ledu. Tento tvar nejlépe napodobil výsledky
+          podrobných modelů, které počítají led a oceán společně. Sílu vztahu autoři nastavili dvěma způsoby.
+          Nastavení MeanAnt vychází z měření tání kolem celé Antarktidy. Nastavení PIGL vychází z měření
+          u ledovce Pine Island, kde led taje velmi rychle, a dává proto silnější odezvu na teplejší
+          vodu. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 2.3)</SourceLink>
         </p>
         <p>
-          Pro výklad výsledků je důležitý ještě jeden krok. Model příkrovu se i při neměnném klimatu pomalu
-          vyvíjí, protože jeho výchozí stav přesně neodpovídá skutečnému ledu. Každá skupina proto spočítala
-          také kontrolní výpočet s klimatem, které se po roce 2015 nemění, a jeho výsledek od projekce odečetla.
-          Uváděná čísla tak vyjadřují jen vliv dalšího oteplování. Úbytek, ke kterému by došlo, i kdyby klima
-          zůstalo jako dnes, v nich chybí. <SourceLink id={goelzer}>(Goelzer a kol. 2020, abstrakt a oddíl 2)</SourceLink> <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 2.5)</SourceLink>
+          Poslední krok převádí výstup modelu na zveřejněné číslo. Model se i při neměnném klimatu pomalu
+          vyvíjí, protože jeho výchozí stav přesně neodpovídá skutečnému ledu. V kontrolních výpočtech s klimatem
+          roku 2015 se tak grónský příspěvek změnil o −5,0 až 1,5 cm a antarktický o −13,0 až 14,2 cm. Každá
+          skupina proto spočítala kontrolní výpočet a jeho výsledek od projekce odečetla. Uváděná čísla
+          vyjadřují jen vliv dalšího oteplování. Úbytek, který by pokračoval i při dnešním klimatu, v nich
+          chybí. <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíl 4.1)</SourceLink> <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 4.2)</SourceLink>
         </p>
-
-        <h2 id="gronsko">Kolik ledu ztratí Grónsko do roku 2100?</h2>
+        <Figure id="vypocet-schema" file="vypocet" height={430}
+          alt="Schéma šesti kroků: scénář emisí, klimatický model, regionální model atmosféry, model ledového příkrovu, odečtení kontrolního výpočtu a převod na hladinu moře. Pro Grónsko při velmi vysokých emisích vychází 9,0 ± 5,0 cm.">
+          Cesta od scénáře k číslu na příkladu Grónska při velmi vysokých emisích. Modře jsou kroky, které
+          dodávají zadání, zeleně kroky výpočtu ledu. Čísla vpravo ukazují, jak se mění průměrný příspěvek
+          jedné sady výpočtů podle zvolené citlivosti ledovců na teplotu oceánu. Průměr všech 144 výpočtů je
+          90 ± 50 mm. Schéma Klimatologie.eu podle práce <SourceLink id={goelzer}>Goelzer a kol. (2020), oddíly 2 a 4.3</SourceLink>, CC BY 4.0.
+        </Figure>
         <p>
-          Heiko Goelzer a jeho kolegové shrnuli výsledky pro Grónsko. Příkrov ztrácí led v obou scénářích
-          po celé století. Při velmi vysokých emisích (RCP8.5) zvedne do roku 2100 hladinu moře o 90 ± 50 mm,
-          při nízkých (RCP2.6) o 32 ± 17 mm. První číslo je průměr všech výpočtů, druhé udává dvě směrodatné
-          odchylky, tedy rozpětí, do kterého spadá naprostá většina výsledků. Nejvíce ledu ubývá na jihozápadě
-          ostrova, kde o ztrátě rozhoduje tání povrchu. Stejná oblast ztrácí nejvíce ledu i podle dnešních
-          měření. <SourceLink id={goelzer}>(Goelzer a kol. 2020, abstrakt a oddíl 4.3)</SourceLink>
-        </p>
-        <p>
-          Autoři také rozložili, odkud se rozptyl výsledků bere. Při velmi vysokých emisích se výsledky
-          jednotlivých modelů ledu při stejném zadání lišily v rozpětí asi 40 mm. Podobně velký rozdíl, 36 mm,
-          vznikl podle toho, ze kterého ze šesti klimatických modelů pocházely údaje o počasí. Volba citlivosti
-          ledovců na teplotu oceánu přidala 19 mm. Při nízké, střední a vysoké citlivosti vyšel v jedné sadě
-          výpočtů příspěvek 97, 101 a 116 mm. Hlavní příčinou úbytku tedy zůstává tání povrchu, ústup ledovců
-          v moři má menší váhu. <SourceLink id={goelzer}>(Goelzer a kol. 2020, abstrakt a oddíly 4.3 a 4.4)</SourceLink>
-        </p>
-        <p>
-          Srovnání ISMIP6 vycházelo z klimatických modelů starší generace CMIP5. Antony Payne a jeho kolegové
-          výpočty zopakovali se čtyřmi modely novější generace CMIP6. Grónsko v nich ztrácí ledu více. Výsledky
-          s modely CESM2 a UKESM1-0-LL ležely celé nad rozpětím starších výpočtů a u druhého z nich byl příspěvek
-          k hladině téměř dvojnásobný. Autoři to vysvětlují tím, že tyto čtyři modely reagují na skleníkové
-          plyny větším oteplením. Více než 80 % příspěvku Grónska přitom pochází ze změn povrchové bilance,
-          která závisí přímo na teplotě vzduchu. Výběr čtyř modelů je malý a všechny patří k těm
-          s vysokou citlivostí klimatu, takže výsledek ukazuje spíše horní část možností. <SourceLink id={payne}>(Payne a kol. 2021, oddíly 4 a 5)</SourceLink>
-        </p>
-        <p>
-          Nezávislý odhad poskytli Andy Aschwanden a jeho kolegové. Použili jediný model příkrovu se sítí
-          jemnou až 450 metrů, který dobře vystihuje naměřené rychlosti ledovců. Spočítali s ním 500 výpočtů, ve kterých
-          měnili jedenáct nejistých vlastností ledu, povrchu, oceánu a klimatu. Do roku 2100 jim vyšel příspěvek
-          Grónska 5 až 19 cm při nízkých emisích a 14 až 33 cm při velmi vysokých. Rozpětí zde ohraničuje
-          16. a 84. percentil, tedy prostřední dvě třetiny výpočtů. Hodnoty se počítají od roku 2008
-          a jiným postupem než ve srovnání ISMIP6, takže obě sady čísel nelze přímo porovnávat. <SourceLink id={aschwanden}>(Aschwanden a kol. 2019, tab. 1)</SourceLink>
+          Schéma ukazuje, proč má výsledek tolik zdrojů rozptylu. Každý krok obsahuje volbu, kterou lze udělat
+          různě, ať jde o klimatický model, nastavení okraje ledu, nebo samotný model příkrovu. Následující
+          oddíly ukazují, co z výpočtu vychází a která z těchto voleb výsledek mění nejvíce.
         </p>
 
-        <h2 id="antarktida">Kolik ledu ztratí Antarktida do roku 2100?</h2>
+        <h2 id="gronsko">Grónsko přispěje při velmi vysokých emisích asi třikrát víc než při nízkých</h2>
         <p>
-          Výsledky pro Antarktidu shrnula Hélène Seroussiová se spolupracovníky. Při velmi vysokých emisích sahají
-          od poklesu hladiny o 7,8 cm po vzestup o 30,0 cm. Záporná hodnota znamená, že příkrov díky sněžení
-          více ledu získal, než ztratil. Při nízkých emisích je rozpětí užší, od −1,4 do 15,5 cm. Průměr
-          všech výpočtů autoři neuvádějí, protože výsledek silně závisí na tom, který klimatický model
-          dodal údaje o počasí a oceánu. <SourceLink id={seroussi}>(Seroussi a kol. 2020, abstrakt a oddíl 6)</SourceLink>
+          Grónsko ztrácí led v obou scénářích po celé století. Při velmi vysokých emisích zvedne do roku 2100
+          hladinu o 9,0 cm, s rozpětím od 4,0 do 14,0 cm. Číslo je průměrem 144 výpočtů a rozpětí odpovídá
+          dvěma směrodatným odchylkám, tedy oblasti, do které spadá naprostá většina výsledků. Při nízkých
+          emisích vychází 3,2 cm z 21 výpočtů. Nejvíce ledu ubývá na jihozápadě ostrova, kde o ztrátě rozhoduje
+          tání povrchu. <SourceLink id={goelzer}>(Goelzer a kol. 2020, abstrakt a oddíl 4.3)</SourceLink>
+        </p>
+        <Figure id="graf" file="prispevek-k-hladine" height={360}
+          alt="Grónsko přispěje k hladině moře v letech 2015–2100 průměrně 3,2 cm při nízkých emisích s rozpětím 1,5–4,9 cm a 9,0 cm při velmi vysokých emisích s rozpětím 4,0–14,0 cm. Výsledky pro Antarktidu sahají od −1,4 do 15,5 cm při nízkých emisích a od −7,8 do 30,0 cm při velmi vysokých emisích.">
+          Hlavní výsledek srovnání ISMIP6. Modře nízké emise, červeně velmi vysoké. U Grónska ukazuje kosočtverec
+          průměr všech výpočtů a plná úsečka rozpětí dvou směrodatných odchylek. U Antarktidy sahá čárkovaná
+          úsečka od nejnižšího po nejvyšší výsledek, protože studie průměr celého souboru neuvádí. Čísla jsou
+          změnou oproti kontrolnímu výpočtu s klimatem roku 2015. Graf Klimatologie.eu podle
+          prací <SourceLink id={goelzer}>Goelzer a kol. (2020)</SourceLink> a <SourceLink id={seroussi}>Seroussi a kol. (2020)</SourceLink>, obě CC BY 4.0.
+        </Figure>
+        <p>
+          Graf ukazuje, že u Grónska rozhoduje o výsledku hlavně množství emisí. Rozpětí obou scénářů se téměř
+          nepřekrývají. U Antarktidy je rozpětí mnohonásobně širší, zahrnuje i pokles hladiny a oba scénáře se
+          z velké části překrývají. Antarktidě se věnuje další oddíl, nejprve je ale potřeba vysvětlit, odkud se
+          bere rozpětí u Grónska.
+        </p>
+        <p>
+          Autoři rozložili rozptyl výsledků při velmi vysokých emisích podle zdroje. Rozdíly mezi modely ledu
+          při stejném zadání vytvořily rozpětí 4,0 cm. Podobně velké rozpětí, 3,6 cm, vzniklo podle toho, ze
+          kterého klimatického modelu pocházelo počasí. Volba citlivosti ledovců na oceán přidala 1,9 cm.
+          Největší rozdíly mezi modely ledu podle autorů vznikají z jejich odlišného výchozího stavu. Za největší
+          mezeru v poznání považují odlamování ledu na čelech ledovců. <SourceLink id={goelzer}>(Goelzer a kol. 2020, abstrakt a oddíly 4.3 a 5)</SourceLink>
+        </p>
+        <Figure id="graf-rozptyl" file="rozptyl" height={470}
+          alt="Rozptyl výsledků pro Grónsko při velmi vysokých emisích: model ledu 4,0 cm, klimatický model 3,6 cm, citlivost ledovců na oceán 1,9 cm. Antarktida s údaji modelu NorESM1-M: východ −2,5 až −2,0 cm, západ 0 až 15,4 cm, celek −2,6 až 16,6 cm. S modelem HadGEM2-ES průměr 9,6 cm, s modelem CCSM4 −3,7 cm.">
+          Horní část ukazuje u Grónska rozpětí výsledků, které vznikne změnou jediné volby. Tři hodnoty se
+          nesčítají. Dolní část ukazuje u Antarktidy výsledky všech modelů ledu s počasím a oceánem z jednoho
+          klimatického modelu podle oblasti a průměr ± jednu směrodatnou odchylku podle klimatického modelu.
+          Vše při velmi vysokých emisích, změna 2015–2100 proti kontrolnímu výpočtu. Graf Klimatologie.eu podle
+          prací <SourceLink id={goelzer}>Goelzer a kol. (2020), abstrakt</SourceLink> a <SourceLink id={seroussi}>Seroussi a kol. (2020), oddíly 4.3 a 4.4</SourceLink>.
+        </Figure>
+        <p>
+          Novější klimatické modely dávají Grónsku větší úbytek. Antony Payne a jeho kolegové zopakovali výpočty
+          se čtyřmi klimatickými modely generace CMIP6. Výsledky s modely CESM2 a UKESM1-0-LL leží celé nad
+          rozpětím starších výpočtů a s druhým z nich je příspěvek téměř dvojnásobný. Autoři to vysvětlují
+          silnějším oteplením těchto modelů. Více než 80 % grónského příspěvku totiž pochází ze změn povrchové
+          bilance, která závisí přímo na teplotě vzduchu. Výběr čtyř modelů je malý a všechny se oteplují silně,
+          takže výsledek ukazuje spíše horní část možností. <SourceLink id={payne}>(Payne a kol. 2021, oddíly 2, 4 a 5)</SourceLink>
+        </p>
+        <p>
+          Statistická náhrada modelů ISMIP6, kterou sestavila Tamsin Edwardsová se spolupracovníky, umožňuje
+          přepočítat výsledky na novější scénáře SSP. Náhrada se naučí z 256 výpočtů grónského příkrovu, jak
+          příspěvek závisí na globální teplotě a na citlivosti ledovců na oceán, a pak ho odhadne pro libovolný
+          průběh teploty. Při velmi vysokých emisích (SSP5-8.5) vychází střední odhad 10 cm, při nízkých
+          (SSP1-2.6) 3 cm. Obě čísla se shodují s průměry ISMIP6, protože vycházejí ze stejných
+          výpočtů. <SourceLink id={edwards}>(Edwards a kol. 2021, úvod, oddíl Methods a tab. 1)</SourceLink>
+        </p>
+
+        <h2 id="antarktida">U Antarktidy není do roku 2100 jisté ani znaménko příspěvku</h2>
+        <p>
+          Výsledky pro Antarktidu sahají při velmi vysokých emisích od poklesu hladiny o 7,8 cm po vzestup
+          o 30,0 cm. Při nízkých emisích je rozpětí užší, od −1,4 do 15,5 cm. Záporná hodnota znamená, že příkrov
+          díky sněžení led získal. Průměr všech výpočtů autoři neuvádějí. <SourceLink id={seroussi}>(Seroussi a kol. 2020, abstrakt a oddíl 6)</SourceLink>
         </p>
         <p>
           Obě hlavní části kontinentu se chovají odlišně. Západní Antarktida ztrácí led téměř ve všech
-          výpočtech, nejvýše v míře odpovídající 18,0 cm hladiny. Příčinou je teplejší voda, která rozpouští
-          šelfové ledovce. Východní Antarktida v mnoha výpočtech led získává, protože přírůstek sněhu převáží
-          nad odtokem ledu. Její příspěvek sahá od −6,1 do 8,3 cm. Na příkladu klimatického modelu NorESM1-M
-          je tento rozdíl dobře vidět. Ve východní Antarktidě přidalo sněžení led odpovídající 20 až 25 mm
-          hladiny. Západní Antarktida ztratila podle modelu ledu 0 až 154 mm. Celý kontinent tak přispěl
-          k hladině −26 až 166 mm. <SourceLink id={seroussi}>(Seroussi a kol. 2020, abstrakt a oddíl 4.3)</SourceLink>
+          výpočtech, a to nejvýše v míře odpovídající 18,0 cm hladiny. Příčinou je teplejší oceán. Východní
+          Antarktida v mnoha výpočtech led získává a její příspěvek sahá od −6,1 do 8,3 cm. Graf výše to ukazuje
+          na výpočtech s počasím z jednoho klimatického modelu, NorESM1-M. Východní část v nich získala led
+          odpovídající 2,0 až 2,5 cm hladiny, západní ztratila 0 až 15,4 cm. <SourceLink id={seroussi}>(Seroussi a kol. 2020, abstrakt a oddíly 4.3 a 6)</SourceLink>
         </p>
         <p>
-          Velkou roli hraje volba klimatického modelu. S údaji z modelu HadGEM2-ES ztrácela Antarktida
-          v průměru led odpovídající 96 mm hladiny, s údaji z modelu CCSM4 naopak v průměru 37 mm získala.
-          Oba výsledky platí pro stejný scénář velmi vysokých emisí. Liší se tím, jak silně se v daném
-          klimatickém modelu ohřívá oceán u pobřeží a kolik přibývá sněhu. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 4.4)</SourceLink>
+          Volba klimatického modelu mění i znaménko výsledku. S počasím a oceánem z modelu HadGEM2-ES ztrácela
+          Antarktida v průměru led odpovídající 9,6 cm hladiny. S údaji z modelu CCSM4 v průměru 3,7 cm
+          získala. Oba výsledky platí pro velmi vysoké emise a liší se tím, jak silně se v daném klimatickém
+          modelu ohřívá oceán u pobřeží a kolik přibývá sněhu. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 4.4)</SourceLink>
         </p>
         <p>
-          Druhým rozhodujícím vlivem je nastavení tání pod šelfovými ledovci. Když autoři použili nastavení
-          podle měření u ledovce Pine Island, byl průměrný příspěvek k hladině dvanáctkrát větší než při
-          nastavení podle měření kolem celého kontinentu. Právě tyto výpočty daly nejvyšší hodnoty až 30 cm.
-          Samostatný pokus zkoumal, co se stane, když se šelfové ledovce rozpadnou kvůli tání na svém povrchu.
-          Do roku 2100 to přidalo v průměru 28 mm. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíly 4.7 a 4.8)</SourceLink>
+          Druhým rozhodujícím vlivem je nastavení tání pod šelfy. S nastavením PIGL podle ledovce Pine Island byl
+          průměrný příspěvek do roku 2100 dvanáctkrát větší než s nastavením MeanAnt podle měření kolem celého
+          kontinentu. Samostatný pokus zkoumal rozpad šelfových ledovců kvůli tání na jejich povrchu. Do roku 2100
+          přidal v průměru 2,8 cm. Výpočty Payna a kolegů s novějšími modely CMIP6 zůstaly pro Antarktidu uvnitř
+          rozpětí, protože přírůstek sněžení opět vyrovnal větší ztráty způsobené oceánem. <SourceLink id={seroussi}>(Seroussi a kol. 2020, abstrakt a oddíl 4.7)</SourceLink> <SourceLink id={payne}>(Payne a kol. 2021, abstrakt)</SourceLink>
         </p>
-        <ContributionFigure />
         <p>
-          Graf ukazuje, v čem se oba příkrovy liší. U Grónska se rozpětí při nízkých a velmi vysokých emisích
-          téměř nepřekrývají a o výsledku rozhoduje hlavně to, kolik skleníkových plynů lidstvo vypustí.
-          U Antarktidy je rozpětí několikrát širší, zahrnuje i pokles hladiny a při obou scénářích se z velké
-          části překrývá. Výpočty Payna a kolegů s novějšími klimatickými modely CMIP6 zůstaly pro Antarktidu
-          uvnitř tohoto rozpětí. Přírůstek sněhu v nich opět vyrovnal větší ztráty způsobené oceánem. <SourceLink id={payne}>(Payne a kol. 2021, oddíly 4 a 5)</SourceLink>
+          Statistická náhrada modelů vysvětluje, proč u Antarktidy nerozhodují emise. Její střední odhad je ve
+          všech scénářích 4 cm a 90 % výsledků leží mezi −5 a 14 cm. Autoři to přičítají tomu, že ztráty
+          způsobené oceánem a přírůstek sněžení rostou s oteplením společně. Pro uživatele, kteří potřebují
+          počítat s nepříznivým vývojem, sestavili druhý odhad ze čtyř modelů ledu nejcitlivějších na tání
+          zespodu, se čtyřmi klimatickými modely s největším úbytkem, se silným nastavením tání a s rozpadem
+          šelfů. Ten dává při velmi vysokých emisích střední odhad 22 cm. <SourceLink id={edwards}>(Edwards a kol. 2021, abstrakt, s. 11–12 a tab. 1)</SourceLink>
         </p>
 
-        <h2 id="srovnani-s-merenim">Jak výpočty odpovídají dosavadním měřením?</h2>
-        <p>
-          Projekci lze prověřit tím, že stejné modely spočítají nedávnou minulost a výsledek se porovná
-          s měřením. Andy Aschwanden a jeho kolegové takto porovnali výpočty ISMIP6 s úbytkem ledu, který
-          z družicových měření sestavil projekt IMBIE. Jak IMBIE spojuje měření výšky, gravitace a toku ledu,
-          popisuje naše <Link className="text-link" href="/pozorovani/nestabilita-prikrovu/#pozorovani">pozorování
-          ledových příkrovů</Link>. U Grónska výpočty úbytek ledu od roku 2000 soustavně podceňují. Naměřenému
-          průběhu odpovídá až 95. percentil výpočtů, tedy hodnota, pod kterou leží 95 % z nich. U Antarktidy
-          je rozptyl výpočtů mnohem větší než nejistota měření, a mnoho z nich tedy měření neodpovídá. <SourceLink id={roadmap}>(Aschwanden a kol. 2021, oddíl 1 a obr. 1)</SourceLink>
-        </p>
-        <p>
-          Část rozdílu vysvětluje odečtení kontrolního výpočtu, které z výsledků odstraní i úbytek probíhající
-          už dnes. Autoři antarktického srovnání proto zkusili k projekci přičíst úbytek, který by nastal,
-          kdyby Antarktida ztrácela led stejným tempem jako v měřeních IMBIE. To je 38 až 219 gigatun, tedy miliard tun ledu ročně,
-          za roky 2015–2100 tedy 9 až 52 mm hladiny. Rozpětí projekce se tím posune na −6,7 až 35 cm.
-          U Grónska odhadla dřívější práce, kterou Goelzer a kolegové citují, takový úbytek nejméně na 6 mm.
-          Podle Aschwandena a kolegů je to příliš málo na to, aby se tím podcenění u Grónska vysvětlilo.
-          Autoři proto doporučují budoucí projekce vybírat a vážit podle toho, jak dobře modely vystihnou
-          naměřený úbytek. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 5)</SourceLink> <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíl 5)</SourceLink> <SourceLink id={roadmap}>(Aschwanden a kol. 2021, oddíl 4.2)</SourceLink>
-        </p>
-
-        <h2 id="po-roce-2100">Co se stane po roce 2100?</h2>
+        <h2 id="po-roce-2100">Po roce 2100 se rozdíl mezi scénáři rychle zvětšuje</h2>
         <p>
           Ledový příkrov reaguje na oteplení pomalu a jeho ústup pokračuje dlouho poté, co se klima přestane
-          měnit. Rok 2100 proto zachycuje jen začátek odezvy. Seroussiová a kolegové prodloužili antarktické
-          výpočty do roku 2300 s 16 modely ledu. Při velmi vysokých emisích zůstal příspěvek do roku 2100 pod
-          30 cm, potom ale rychle rostl. Do roku 2200 dosáhl nejvýše 1,7 m a do roku 2300 nejvýše 4,4 m.
-          Výsledky pro rok 2300 sahaly od −0,6 do 4,4 m. Ve 30 až 40 % výpočtů se do roku 2300 rozpadly
-          velké části západní Antarktidy. Rozdíl mezi nízkými a velmi vysokými emisemi je v tomto století malý
-          a začíná se projevovat kolem roku 2150. <SourceLink id={seroussi2300}>(Seroussi a kol. 2024, abstrakt a oddíly 4.2 a 5.1)</SourceLink>
+          měnit. Rok 2100 proto zachycuje jen začátek odezvy. Hélène Seroussiová a kolegové prodloužili
+          antarktické výpočty ISMIP6 do roku 2300 s 16 modely ledu. Při velmi vysokých emisích zůstal příspěvek
+          do roku 2100 pod 30 cm, potom ale rychle rostl a do roku 2300 dosáhl nejvýše 4,4 m. Rozdíl mezi
+          scénáři se začíná projevovat kolem roku 2150. <SourceLink id={seroussi2300}>(Seroussi a kol. 2024, abstrakt, úvod a oddíl 5.1)</SourceLink>
         </p>
         <p>
-          Ještě větší rozdíly vznikly ve výpočtech, ve kterých se šelfové ledovce rozpadaly kvůli tání na
-          povrchu. Rozpad přidal do roku 2300 v průměru 1,1 m a nejvyšší příspěvek dosáhl 6,9 m. Polovina
-          těchto výpočtů překročila půl metru už kolem roku 2160, bez rozpadu šelfů asi o sto let později.
-          Hlavním zdrojem nejistoty zůstala volba modelu ledu, na druhém místě byl klimatický model. <SourceLink id={seroussi2300}>(Seroussi a kol. 2024, oddíly 4.4 a 5.1)</SourceLink>
+          V části výpočtů se do roku 2300 rozpadly velké části západní Antarktidy. Výpočty, ve kterých se šelfové
+          ledovce rozpadaly kvůli tání na povrchu, přidaly do roku 2300 v průměru 1,1 m. Polovina z nich
+          překročila půl metru už kolem roku 2160, bez rozpadu šelfů asi o sto let později. Hlavním zdrojem
+          nejistoty zůstala volba modelu ledu, na druhém místě klimatický model. <SourceLink id={seroussi2300}>(Seroussi a kol. 2024, abstrakt, klíčová zjištění a oddíl 5.1)</SourceLink>
         </p>
         <p>
-          Pro Grónsko spočítali Aschwanden a kolegové vývoj na tisíc let. Do roku 2300 vychází příspěvek 17 až
-          55 cm při nízkých emisích a 94 až 374 cm při velmi vysokých. Za tisíc let by Grónsko při nízkých
-          emisích zvedlo hladinu o 0,59 až 1,88 m. Při velmi vysokých emisích o 5,23 až 7,28 m, což odpovídá
-          téměř úplnému zániku příkrovu. V těchto dlouhých výpočtech se klima po roce 2500 už nemění
-          a zůstává teplé. Výsledek tedy ukazuje, kam vede trvale teplé klima, a není předpovědí pro určitý
-          rok. <SourceLink id={aschwanden}>(Aschwanden a kol. 2019, tab. 1 a oddíl Results)</SourceLink>
+          Pro Grónsko spočítali Andy Aschwanden a kolegové vývoj na tisíc let jediným modelem PISM s 500 výpočty
+          pro každý scénář. Při velmi vysokých emisích vychází do roku 2300 příspěvek 0,94 až 3,74 m, při nízkých
+          0,17 až 0,55 m. Rozpětí ohraničuje 16. a 84. percentil, tedy prostřední dvě třetiny výpočtů, a změna
+          se počítá od roku 2008. <SourceLink id={aschwanden}>(Aschwanden a kol. 2019, tab. 1)</SourceLink>
+        </p>
+        <Figure id="graf-po-roce-2100" file="po-roce-2100" height={520}
+          alt="Grónsko při velmi vysokých emisích 0,14–0,33 m v roce 2100, 0,52–1,55 m v roce 2200 a 0,94–3,74 m v roce 2300, při nízkých emisích nejvýše 0,55 m v roce 2300. Antarktida v ISMIP6 nejvýše 0,28 m v roce 2100, 1,7 m v roce 2200 a −0,6 až 4,4 m v roce 2300. Model s bortěním útesů dává při velmi vysokých emisích 0,34 m v roce 2100 a 9,6 m v roce 2300.">
+          Příspěvek do let 2100, 2200 a 2300 v metrech. Vlevo Grónsko podle 500 výpočtů modelu PISM, úsečky
+          ukazují 16. až 84. percentil od roku 2008. Vpravo Antarktida při velmi vysokých emisích. Čárkované úsečky
+          jsou výpočty ISMIP6 od roku 2015. Pro roky 2100 a 2200 uvádí studie jen nejvyšší výsledek, proto úsečka
+          začíná na nule. Pro rok 2300 ukazuje celé rozpětí. Plná úsečka s kosočtvercem je model s bortěním ledových
+          útesů, medián a 17. až 83. percentil od roku 2000. Jeho hodnota 9,6 m v roce 2300 leží mimo graf.
+          Graf Klimatologie.eu podle prací <SourceLink id={aschwanden}>Aschwanden a kol. (2019), tab. 1</SourceLink>, <SourceLink id={seroussi2300}>Seroussi a kol. (2024)</SourceLink> a <SourceLink id={deconto}>DeConto a kol. (2021), tab. 1</SourceLink>.
+        </Figure>
+        <p>
+          Graf ukazuje, že do roku 2100 se výsledky obou příkrovů počítají v desítkách centimetrů, ve 23. století
+          v metrech. Výchozí roky 2000, 2008 a 2015 se liší o příspěvek, který je proti metrům zanedbatelný. Za
+          tisíc let by Grónsko při trvale vysokých emisích podle Aschwandena a kolegů téměř jistě
+          zaniklo. Tabulka jejich práce uvádí pro rok 3000 příspěvek 5,38 až 7,28 m. Klima se v těchto výpočtech
+          po roce 2500 už nemění a zůstává teplé. Výsledek proto ukazuje, kam vede trvale teplé klima, a není
+          předpovědí pro určitý rok. <SourceLink id={aschwanden}>(Aschwanden a kol. 2019, tab. 1, oddíly Results a Methods)</SourceLink>
         </p>
 
-        <h2 id="rychlejsi-rozpad">Může se Antarktida rozpadat rychleji?</h2>
+        <h2 id="rychlejsi-rozpad">Rychlý rozpad Antarktidy je málo pravděpodobný vývoj s velkými následky</h2>
         <p>
-          Velká část západní Antarktidy leží na dně, které je pod úrovní moře a směrem do vnitrozemí se dále
-          prohlubuje. V takovém uspořádání může ústup ledu sám sebe zesilovat. Když se místo, kde led začíná
-          plavat, posune do hlubší vody, odtéká přes ně více ledu a ústup pokračuje. Tento děj se nazývá
-          nestabilita mořského ledového příkrovu a vysvětluje ho
-          náš <Link className="text-link" href={`${mechanism}/#linie-ukotveni`}>článek o mechanismech</Link>.
-          Podle Morlighema a kolegů může postihnout i ledovec Thwaites v západní Antarktidě. <SourceLink id="DOI_10_1029_2006jf000664">(Schoof 2007)</SourceLink> <SourceLink id={morlighem}>(Morlighem a kol. 2024)</SourceLink>
+          Velký příspěvek by Antarktida mohla dát, kdyby se její ústup sám zesiloval. První takový děj se nazývá
+          nestabilita mořského ledového příkrovu. Když se místo, kde led začíná plavat, posune do hlubší vody,
+          odtéká přes ně více ledu a ústup pokračuje. Teorie ukazuje, že na dně, které se směrem do vnitrozemí
+          prohlubuje, nemůže takové místo trvale stát. Ledovec Thwaites leží v hluboké podmořské pánvi západní
+          Antarktidy a tento děj ho může postihnout. Výklad podává
+          oddíl o <Link className="text-link" href={`${mechanism}/#linie-ukotveni`}>ústupu po prohlubujícím se
+          dně</Link>. <SourceLink id={schoof}>(Schoof 2007)</SourceLink> <SourceLink id={morlighem}>(Morlighem a kol. 2024, úvod)</SourceLink>
         </p>
         <p>
           Spornější je druhý navržený děj, nestabilita ledových útesů. Kdyby se šelfový ledovec rychle rozpadl,
-          zůstala by na okraji příkrovu svislá stěna ledu. Pokud je taková stěna příliš vysoká, led její váhu
-          neunese a stěna se bortí. Za ní se odkryje další, ještě vyšší, a ústup se zrychluje. V přírodě
-          tento řetězový děj zatím nikdo přímo nepozoroval. V modelech ledových příkrovů není běžně zastoupen
-          a srovnání ISMIP6 ho povolilo jen v pokusech s rozpadem šelfů. <SourceLink id={morlighem}>(Morlighem a kol. 2024)</SourceLink> <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 3.1)</SourceLink>
+          zůstala by na okraji příkrovu svislá ledová stěna. Pokud je dost vysoká, led její váhu neunese a stěna
+          se zbortí. Za ní se odkryje další, ještě vyšší, a ústup se zrychluje. Tento řetězový děj zatím nikdo
+          přímo nepozoroval a v modelech ledu není běžně zastoupen. <SourceLink id={morlighem}>(Morlighem a kol. 2024, úvod)</SourceLink>
         </p>
         <p>
-          Robert DeConto a jeho kolegové bortění útesů do svého modelu zařadili. Z 196 nastavení modelu vybrali
-          109, která vystihla úbytek antarktického ledu naměřený v letech 1992–2017 a zároveň výšku hladiny
-          moře ve dvou teplých obdobích dávné minulosti. Při oteplení o 1,5 °C a 2 °C vyšel příspěvek Antarktidy
-          do roku 2100 na 8 a 9 cm oproti roku 2000. Při oteplení o 3 °C to bylo 15 cm a při velmi vysokých
-          emisích 34 cm s rozpětím 20 až 53 cm. Hlavní rozdíl nastává později. Do roku 2300 dává výpočet zhruba
-          1 m při dodržení cílů Pařížské dohody a 9,6 m při velmi vysokých emisích. Autoři sami uvádějí, že
-          použili jediný model a že bortění útesů je v něm popsáno vztahem, který fyzikálně není
-          ustálený. <SourceLink id={deconto}>(DeConto a kol. 2021, tab. 1)</SourceLink>
+          Model, který bortění útesů obsahuje, dává při velmi vysokých emisích výrazně vyšší čísla. Robert
+          DeConto a kolegové vybrali ze 196 nastavení svého modelu 109, která vystihla naměřený úbytek ledu
+          v letech 1992–2017 a výšku hladiny ve dvou teplých obdobích dávné minulosti. Při oteplení o 2 °C vyšel
+          příspěvek Antarktidy do roku 2100 na 9 cm, při velmi vysokých emisích na 34 cm. Do roku 2300 dává
+          model při velmi vysokých emisích 9,6 m. Autoři sami upozorňují, že jde o jediný model a že bortění útesů
+          zůstává největší neznámou. <SourceLink id={deconto}>(DeConto a kol. 2021, s. 84–86, 89 a tab. 1)</SourceLink>
         </p>
         <p>
-          Mathieu Morlighem a jeho kolegové tuto možnost prověřili třemi podrobnými modely na ledovci Thwaites,
-          u kterého dřívější studie očekávaly rychlý ústup tímto způsobem. Použili novější vztah pro bortění
-          útesů odvozený z podrobných výpočtů toho, jak se led deformuje a láme. Podle něj je stěna stabilní až do výšky 135 m nad hladinou.
-          V pokusu odstranili celý plovoucí šelf naráz a sledovali dalších sto let. Čelo ledovce zůstalo ve
-          všech třech modelech blízko původní polohy, protože stěna přesáhla 135 m jen na několika místech.
-          Ústup se zastavil i v druhém pokusu, ve kterém šelf zanikl až poté, co se ledovec padesát let
-          stahoval do hlubší vody. K nezastavitelnému ústupu by se led musel odlamovat pětadvacetkrát
-          rychleji. Autoři zdůrazňují, že tím neprokázali stabilitu západní Antarktidy. Nestabilita mořského
-          příkrovu zůstává možná. <SourceLink id={morlighem}>(Morlighem a kol. 2024)</SourceLink>
+          Novější pokus tuto možnost pro 21. století nepotvrdil. Mathieu Morlighem a kolegové odstranili třemi
+          modely ledu celý plovoucí šelf ledovce Thwaites naráz a sledovali dalších sto let. Použili hranici
+          stability útesu 135 m nad hladinou, kterou dřívější podrobné výpočty lámání ledu označily za opatrný
+          odhad. Stěna tuto výšku překročila jen na několika místech a čelo ledovce zůstalo ve všech modelech blízko
+          původní polohy. K ústupu by se led musel odlamovat pětadvacetkrát rychleji. Autoři zdůrazňují, že tím
+          stabilitu západní Antarktidy neprokázali. <SourceLink id={morlighem}>(Morlighem a kol. 2024, výsledky a diskuse)</SourceLink>
         </p>
         <p>
-          Protože se modely v těchto dějích rozcházejí, zkusili Jonathan Bamber a jeho kolegové jiný postup.
-          V roce 2018 se podle pevně daného protokolu dotázali 22 odborníků na odhady příspěvku příkrovů
-          a jejich odpovědím přidělili váhu podle toho, jak přesně odhadli kontrolní veličiny se známou
-          hodnotou. Při oteplení o 2 °C do roku 2100 vyšel střední odhad příspěvku obou příkrovů 26 cm oproti
-          roku 2000, s 90% rozpětím 3 až 81 cm. Při oteplení o 5 °C je střední odhad 51 cm a rozpětí 7 až
-          178 cm. Horní mez je tedy mnohem výše než ve srovnání modelů. Vyjadřuje úsudek odborníků o dějích,
-          které modely nezachycují, a nenahrazuje jejich fyzikální výpočet. <SourceLink id={bamber}>(Bamber a kol. 2019, tab. 1)</SourceLink>
-        </p>
-        <p>
-          Hodnocení Mezivládního panelu pro změnu klimatu (IPCC) z roku 2021 zachází s touto nejistotou podobně.
-          Vedle pravděpodobného rozpětí vzestupu hladiny uvádí zvlášť málo pravděpodobný vývoj s velkými
-          dopady, ve kterém se antarktický led rozpadá rychleji. Jak se příspěvky příkrovů sčítají s ostatními
-          zdroji vzestupu hladiny, shrnuje <Link className="text-link" href="/projekce/vzestup-hladiny/">projekce
-          hladiny moře</Link>. <SourceLink id={ipcc}>(IPCC 2021, kapitola 9)</SourceLink>
+          Protože se modely v těchto dějích rozcházejí, zkusili Jonathan Bamber a kolegové jiný postup. V roce
+          2018 se dotázali 22 odborníků a jejich odhadům přidělili váhu podle toho, jak přesně odhadli kontrolní
+          otázky se známou odpovědí. Pro součet obou příkrovů při oteplení o 5 °C vyšel střední odhad 51 cm od
+          roku 2000 a horní mez 90% rozpětí 178 cm. Horní mez leží mnohem výše než ve srovnání modelů. Vyjadřuje
+          úsudek odborníků o dějích, které modely nezachycují, a nenahrazuje fyzikální výpočet. <SourceLink id={bamber}>(Bamber a kol. 2019, abstrakt, oddíl Methods a tab. 1)</SourceLink>
         </p>
 
-        <h2 id="nejistoty">Na čem závisí spolehlivost projekce?</h2>
+        <h2 id="cesko">Pro Česko projekce neexistuje, příkrovy na něj působí přes vzdálená pobřeží</h2>
+        <p>
+          Projekci, která by vyčíslila, co úbytek ledových příkrovů znamená pro Česko, jsme v původní literatuře
+          nenašli. Česko nemá pobřeží, a hlavní přímý dopad, vzestup hladiny moře, se ho proto týká jen
+          zprostředkovaně, přes evropská pobřeží a přístavy. I tam se příspěvek příkrovů liší od světového
+          průměru. Ubývající příkrov přestává přitahovat okolní vodu svou gravitací a zemská kůra se pod ním deformuje.
+          Hladina proto v blízkosti tajícího příkrovu klesá a ve vzdálených oblastech stoupá více. <SourceLink id={larour}>(Larour a kol. 2017, úvod a výsledky)</SourceLink>
+        </p>
+        <p>
+          Pro severozápadní Evropu tak záleží i na tom, kde přesně led ubývá. Larour a kolegové spočítali citlivost
+          místní hladiny na úbytek ledu v různých částech příkrovů pro 293 přístavů. Hladinu v Londýně podle nich
+          výrazně ovlivňuje, kolik ledu ubude v západní části Grónska. Jak se příspěvky příkrovů skládají
+          s ostatními zdroji vzestupu hladiny, ukazuje <Link className="text-link" href="/projekce/vzestup-hladiny/">projekce
+          hladiny moře</Link>. <SourceLink id={larour}>(Larour a kol. 2017, abstrakt a tab. 1)</SourceLink>
+        </p>
+
+        <h2 id="srovnani-s-merenim">Výpočty dosavadní úbytek grónského ledu podceňují</h2>
+        <p>
+          Projekci lze zkoušet dvěma způsoby. Starší projekci lze porovnat s tím, co se od jejího zveřejnění
+          naměřilo, a nové modely lze nechat spočítat nedávnou minulost. U Grónska vychází z obou zkoušek
+          stejný závěr. Skutečný úbytek ledu odpovídá horní části výpočtů. <SourceLink id={imbie2020}>(The IMBIE Team 2020, abstrakt)</SourceLink> <SourceLink id={roadmap}>(Aschwanden a kol. 2021, oddíl 1)</SourceLink>
+        </p>
+        <p>
+          Hodnoticí zpráva IPCC z roku 2013 obsahovala projekce grónského příspěvku k hladině pro několik
+          scénářů. Společné vyhodnocení IMBIE je později porovnalo s měřením za dvanáct let, v nichž se obě
+          časové řady překrývají, tedy za roky 2007–2018. Naměřené tempo 0,69 mm za rok leželo blízko horního
+          odhadu projekcí, který činil 0,72 mm za rok. Pokud by úbytek dál sledoval horní odhad, přidalo by
+          Grónsko do roku 2100 o 7 až 13 cm více, než předpokládal střední odhad. <SourceLink id={imbie2020}>(The IMBIE Team 2020, abstrakt, oddíl Results a obr. 4)</SourceLink>
+        </p>
+        <p>
+          Výpočty ISMIP6 obstály ve zkoušce nedávnou minulostí podobně. Andy Aschwanden a kolegové je porovnali
+          s úbytkem ledu podle IMBIE. U Grónska výpočty úbytek soustavně podceňují a naměřenému průběhu odpovídá
+          až 95. percentil výpočtů, tedy hodnota, pod kterou leží 95 % z nich. U Antarktidy je rozptyl výpočtů
+          mnohem větší než nejistota měření, takže mnoho výpočtů měření neodpovídá. <SourceLink id={roadmap}>(Aschwanden a kol. 2021, oddíl 1)</SourceLink>
+        </p>
+        <p>
+          Graf níže porovnává tempo, kterým příkrovy zvedají hladinu. Naměřené hodnoty jsme převedli z gigatun
+          na milimetry. Pro výpočty ISMIP6 jsme spočítali průměrné tempo celého období 2015–2100 tak, že jsme
+          příspěvek vydělili 86 lety. Tempo výpočtů s časem roste, takže na začátku období je ještě nižší než
+          tento průměr.
+        </p>
+        <Figure id="graf-mereni" file="mereni" height={500}
+          alt={`Grónsko: měření ${mm(0.5)} mm za rok v letech 1992–2020, ${mm(0.55)} v letech 2020–2023 a ${mm(0.69)} v letech 2007–2018, horní odhad IPCC z roku 2013 ${mm(0.72)}. Výpočty ISMIP6 v průměru 2015–2100 ${mm(0.37)} mm za rok při nízkých a ${mm(1.05)} při velmi vysokých emisích. Antarktida: měření ${mm(0.39)} a ${mm(0.16)} mm za rok, výpočty od ${mm(-0.16)} do ${mm(1.8)} a od ${mm(-0.91)} do ${mm(3.49)} mm za rok.`}>
+          Tempo příspěvku k hladině v milimetrech za rok. Plné body jsou měření IMBIE s nejistotou, prázdný bod
+          horní odhad projekcí IPCC z roku 2013 pro léta 2007–2018. Úsečky jsou průměrné tempo výpočtů ISMIP6
+          v letech 2015–2100, modře nízké a červeně velmi vysoké emise. U Grónska ukazují průměr a dvě směrodatné
+          odchylky, u Antarktidy čárkovaně nejnižší a nejvyšší výpočet. Výpočty neobsahují úbytek, který by
+          pokračoval i při klimatu roku 2015. Vlastní přepočet Klimatologie.eu podle
+          prací <SourceLink id={imbie2026}>Otosaka a kol. (2026)</SourceLink>, <SourceLink id={imbie2020}>The IMBIE Team (2020)</SourceLink>, <SourceLink id={goelzer}>Goelzer a kol. (2020)</SourceLink> a <SourceLink id={seroussi}>Seroussi a kol. (2020)</SourceLink>.
+        </Figure>
+        <p>
+          Grónsko dnes zvedá hladinu tempem asi 0,5 mm za rok. Průměrné tempo výpočtů pro nízké emise je přitom
+          jen 0,37 mm za rok, tedy méně, než se už měří. Hlavní vysvětlení nabízí odečtení kontrolního výpočtu.
+          To z čísel ISMIP6 odstraní i úbytek, který by pokračoval při dnešním klimatu, protože příkrov se se
+          současným oteplením ještě nevyrovnal. Autoři grónského srovnání uvádějí, že tento dnešní úbytek
+          vyčíslit nedokážou, a proto čísla vztahují ke kontrolnímu výpočtu. <SourceLink id={imbie2026}>(Otosaka a kol. 2026, srovnání s předchozím vydáním)</SourceLink> <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíl 5)</SourceLink>
+        </p>
+        <p>
+          U Antarktidy autoři srovnání zkusili k projekci přičíst úbytek, který by nastal, kdyby kontinent dál
+          ztrácel led tempem naměřeným IMBIE. Tempo 38 až 219 gigatun ročně dává za roky 2015–2100 dalších 0,9 až
+          5,2 cm. Rozpětí projekce se tím posune na −6,7 až 35 cm. Model DeConta a kolegů naopak naměřený úbytek
+          použil přímo k výběru nastavení. Z 196 nastavení jich zkouškou měřením let 1992–2017 prošlo 163. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 5)</SourceLink> <SourceLink id={deconto}>(DeConto a kol. 2021, s. 84)</SourceLink>
+        </p>
+        <p>
+          Pro hlavní odpověď z toho plyne, že čísla ISMIP6 pro Grónsko jsou spíše dolním odhadem. Výpočty
+          vynechávají úbytek, který už probíhá, a v nedávné minulosti dávaly méně, než se naměřilo. Aschwanden
+          a kolegové proto doporučují budoucí projekce vybírat a vážit podle toho, jak dobře vystihnou naměřenou
+          změnu hmotnosti. Očekávají, že rozpětí pak bude spíše širší. <SourceLink id={roadmap}>(Aschwanden a kol. 2021, oddíly 4.1 a 4.2)</SourceLink>
+        </p>
+
+        <h2 id="rozdily-studii">Nezávislé postupy se shodují u Grónska, u Antarktidy se rozcházejí</h2>
+        <p>
+          Hlavní čísla stojí na srovnání ISMIP6, a proto je potřeba je porovnat s pracemi, které počítaly jinak.
+          Práce se ale liší výchozím rokem, scénářem i tím, co vyjadřuje rozpětí. Tabulka je proto uvádí v jejich
+          původní podobě a graf pod ní je řadí odděleně podle příkrovu a scénáře.
+        </p>
+        <StudyTable />
+        <Figure id="graf-studie" file="srovnani-studii" height={534}
+          alt="Grónsko při velmi vysokých emisích: ISMIP6 4,0 až 14,0 cm, statistická náhrada 2 až 20 cm, model PISM 14 až 33 cm od roku 2008. Antarktida při velmi vysokých emisích: ISMIP6 −7,8 až 30,0 cm, statistická náhrada −5 až 14 cm, nepříznivé předpoklady 8 až 43 cm, model s bortěním útesů 20 až 53 cm od roku 2000.">
+          Příspěvek do roku 2100 v centimetrech podle jednotlivých prací. Modře nízké, červeně velmi vysoké emise.
+          Kosočtverec označuje střední hodnotu, pokud ji práce uvádí. Úsečky mají různý význam podle tabulky výše
+          a u každé práce je uveden výchozí rok. Rozdíl výchozího roku 2008 proti roku 2015 odpovídá u Grónska
+          zhruba třetině centimetru, rozdíl roku 2000 u Antarktidy méně než centimetru. Graf
+          Klimatologie.eu podle prací uvedených v tabulce.
+        </Figure>
+        <p>
+          U Grónska se shodují postupy, které nesdílejí modely. Jediný model PISM s 500 výpočty dává při velmi
+          vysokých emisích 14 až 33 cm, tedy více než ISMIP6, ale ve stejném řádu. Rozdíl je zčásti dán tím, že
+          počítá od roku 2008 a obsahuje úbytek, který probíhá už dnes. Aschwanden a kolegové navíc ukázali, že
+          nejistota vlastností ledu uvnitř jediného modelu může dosáhnout 12,9 cm. Rozdíly mezi modely ISMIP6 přitom
+          činí jen 3,4 cm. Rozpětí srovnání ISMIP6 je podle nich proto příliš úzké. <SourceLink id={aschwanden}>(Aschwanden a kol. 2019, tab. 1)</SourceLink> <SourceLink id={roadmap}>(Aschwanden a kol. 2021, oddíl 3.1)</SourceLink>
+        </p>
+        <p>
+          Statistická náhrada se s ISMIP6 shoduje, ale nejde o nezávislé potvrzení, protože se naučila na stejných
+          výpočtech. Její přínos je jinde. Přepočítá výsledky na novější scénáře a ukáže, jak výsledek závisí na
+          předpokladech o oceánu. <SourceLink id={edwards}>(Edwards a kol. 2021, úvod a oddíl Methods)</SourceLink>
+        </p>
+        <p>
+          U Antarktidy se nezávislé postupy rozcházejí. Model s bortěním útesů dává při velmi vysokých emisích
+          34 cm, tedy více než nejvyšší výpočet ISMIP6, a jeho rozpětí se s rozpětím ISMIP6 překrývá jen
+          v horní části. Rozpor se týká dějů na okraji příkrovu, které ISMIP6 nezahrnuje. Rozhodlo by ho
+          pozorování bortění vysokých útesů nebo jeho podrobný výpočet, jaký zatím pro ledovec Thwaites ukázal, že
+          se útesy v tomto století pravděpodobně nezbortí. Pro odpověď článku z toho plyne, že horní mez ISMIP6
+          není horní mezí možného vývoje. <SourceLink id={deconto}>(DeConto a kol. 2021, tab. 1)</SourceLink> <SourceLink id={morlighem}>(Morlighem a kol. 2024)</SourceLink>
+        </p>
+        <p>
+          Odhady odborníků jsou jinou veličinou, protože sčítají oba příkrovy. Při oteplení o 2 °C dávají střední
+          odhad 26 cm. Pro oteplení o 5 °C udávají jednotlivě 23 cm pro Grónsko, 18 cm pro západní a 2 cm pro
+          východní Antarktidu. <SourceLink id={bamber}>(Bamber a kol. 2019, tab. 1)</SourceLink>
+        </p>
+
+        <h2 id="nejistoty">Na čem spolehlivost odpovědi závisí</h2>
         <p>
           U Grónska rozhoduje hlavně budoucí oteplení a způsob, jakým modely počítají tání povrchu. Směr změny
-          je ve všech výpočtech stejný a liší se její velikost. U Antarktidy není do roku 2100 jisté ani to,
-          zda příkrov k hladině přispěje, nebo ji mírně sníží. Výsledek závisí na oteplení oceánu u pobřeží,
-          na nastavení tání pod šelfovými ledovci a na přírůstku sněhu. Čísla ze srovnání modelů navíc
-          neobsahují úbytek, který probíhá už dnes, a nezahrnují děje, které by ústup mohly výrazně urychlit.
+          je ve všech výpočtech stejný a liší se jen její velikost, která je ale spíše podhodnocená, jak ukazuje
+          srovnání s měřením. U Antarktidy není do roku 2100 jisté ani znaménko příspěvku. Výsledek závisí na
+          oteplení oceánu u pobřeží, na nastavení tání pod šelfy a na přírůstku sněžení. Modely ISMIP6 navíc
+          neobsahují bortění ledových útesů. Jeho zahrnutí by výsledek mohlo posunout výše, pokud se tento děj
+          v přírodě skutečně uplatní.
         </p>
         <details className="method-details">
           <summary>Rozbor hlavních nejistot</summary>
           <p>
             <strong>Výchozí stav a kontrolní výpočet.</strong> Modely nezačínají ze stavu, který přesně odpovídá
-            skutečnému ledu. V kontrolních výpočtech s neměnným klimatem se objem ledu nad úrovní plavání
-            změnil u Antarktidy o −130 až 142 mm hladiny a u Grónska o −50 až 15 mm. Odečtení kontrolního výpočtu
-            tento posun odstraní, ale spolu s ním i skutečný úbytek, který by pokračoval při dnešním klimatu.
-            Goelzer a kolegové označují výchozí stav za největší zdroj rozdílů mezi modely
-            ledu. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 4.2)</SourceLink> <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíly 4.1 a 5)</SourceLink>
+            skutečnému ledu. Odečtení kontrolního výpočtu odstraní jejich posun, ale spolu s ním i úbytek, který
+            by pokračoval při dnešním klimatu. Výchozí stav je podle Goelzera a kolegů největším zdrojem rozdílů
+            mezi modely ledu. <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíly 4.1 a 5)</SourceLink>
           </p>
           <p>
-            <strong>Klimatické modely.</strong> Údaje o počasí a oceánu pocházejí z několika klimatických
-            modelů, u Grónska ze šesti a při nízkých emisích z jediného. U Antarktidy se podle volby
-            klimatického modelu mění i znaménko výsledku. Novější modely CMIP6 dávají pro Grónsko větší úbytek,
-            vyzkoušeny však byly jen čtyři. <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíl 4.3)</SourceLink> <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 4.4)</SourceLink> <SourceLink id={payne}>(Payne a kol. 2021)</SourceLink>
+            <strong>Klimatické modely.</strong> Pro Grónsko dodalo počasí šest klimatických modelů, pro nízké
+            emise jediný. U Antarktidy mění volba klimatického modelu i znaménko výsledku. Čtyři modely novější
+            generace dávají Grónsku větší úbytek, jsou ale vybrané z modelů se silným
+            oteplením. <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíl 4.3)</SourceLink> <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 4.4)</SourceLink> <SourceLink id={payne}>(Payne a kol. 2021, oddíly 4 a 5)</SourceLink>
           </p>
           <p>
-            <strong>Styk ledu s oceánem.</strong> Tání pod šelfovými ledovci i ústup grónských ledovců v moři
-            nahrazují zjednodušené předpisy. V Antarktidě změna nastavení tání zvětšila průměrný příspěvek
-            dvanáctkrát. Goelzer a kolegové označují popis odlamování ledu za největší mezeru v poznání
-            a svůj předpis ústupu ledovců za hrubý. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 4.7)</SourceLink> <SourceLink id={goelzer}>(Goelzer a kol. 2020, abstrakt a oddíl 5)</SourceLink>
+            <strong>Styk ledu s oceánem.</strong> Tání pod šelfy i ústup grónských ledovců nahrazují zjednodušené
+            předpisy. Změna nastavení tání v Antarktidě zvětšila průměrný příspěvek dvanáctkrát. Popis
+            odlamování ledu považují autoři grónského srovnání za největší mezeru v
+            poznání. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíl 4.7)</SourceLink> <SourceLink id={goelzer}>(Goelzer a kol. 2020, abstrakt)</SourceLink>
           </p>
           <p>
-            <strong>Rozptyl uvnitř jednoho modelu.</strong> Každá skupina dodala nejvýše několik nastavení
-            svého modelu. Rozpětí ISMIP6 proto nezahrnuje nejistotu vlastností ledu a podloží uvnitř
-            jednotlivých modelů. Aschwanden a kolegové odhadují, že u Grónska může být při velmi vysokých
-            emisích tato nejistota až 12,9 cm, zatímco rozdíly mezi modely ISMIP6 činí 3,4 cm. Rozpětí
-            srovnání je podle nich příliš úzké. <SourceLink id={roadmap}>(Aschwanden a kol. 2021, oddíl 3.1)</SourceLink>
+            <strong>Rozptyl uvnitř jednoho modelu.</strong> Každá skupina dodala jen několik nastavení svého
+            modelu. Rozpětí ISMIP6 proto nezahrnuje nejistotu vlastností ledu a podloží uvnitř jednotlivých
+            modelů, která může být u Grónska větší než rozdíly mezi modely. <SourceLink id={roadmap}>(Aschwanden a kol. 2021, oddíl 3.1)</SourceLink>
           </p>
           <p>
-            <strong>Děje mimo modely.</strong> Bortění ledových útesů zahrnuje jen model DeConta a kolegů.
-            Jeho výsledky závisejí na vztahu, který zatím nelze ověřit pozorováním, a pokusy na ledovci
-            Thwaites ho nepotvrdily. Odhady odborníků připouštějí výrazně vyšší příspěvek než modely, opírají
-            se ale o úsudek. <SourceLink id={deconto}>(DeConto a kol. 2021)</SourceLink> <SourceLink id={morlighem}>(Morlighem a kol. 2024)</SourceLink> <SourceLink id={bamber}>(Bamber a kol. 2019)</SourceLink>
+            <strong>Děje mimo modely.</strong> Bortění ledových útesů zahrnuje jen model DeConta a kolegů. Jeho
+            výsledky závisejí na vztahu, který zatím nelze ověřit pozorováním, a pokus na ledovci Thwaites ho
+            pro toto století nepotvrdil. Odhady odborníků připouštějí vyšší příspěvek než modely, opírají se ale
+            o úsudek. <SourceLink id={deconto}>(DeConto a kol. 2021, s. 89)</SourceLink> <SourceLink id={morlighem}>(Morlighem a kol. 2024)</SourceLink> <SourceLink id={bamber}>(Bamber a kol. 2019)</SourceLink>
+          </p>
+          <p>
+            <strong>Měření.</strong> Roční úbytek kolísá a revize IMBIE z roku 2026 zvýšila průměrný antarktický
+            úbytek let 1992–2020 nad meze nejistoty staršího vydání. Krátké období proto o trendu rozhoduje jen
+            omezeně. <SourceLink id={imbie2026}>(Otosaka a kol. 2026, srovnání s předchozím vydáním)</SourceLink>
           </p>
         </details>
+        <ValuesTable />
 
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion"><p>
-          Ve společném srovnání modelů ISMIP6 zvedne grónský příkrov hladinu moře mezi lety 2015 a 2100
-          o 32 ± 17 mm při nízkých emisích a o 90 ± 50 mm při velmi vysokých. Výsledky pro Antarktidu sahají
-          při velmi vysokých emisích od −7,8 do 30,0 cm, protože přírůstek sněhu ve východní části působí proti
-          ztrátám způsobeným oceánem v západní části. Tato čísla neobsahují úbytek probíhající už dnes
-          a výpočty nedávný úbytek grónského ledu podceňují. Po roce 2100 se rozdíl mezi scénáři prudce
-          zvětšuje. Antarktické výpočty dosahují do roku 2300 při velmi vysokých emisích až 4,4 m a Grónsko
-          by při trvale vysokých emisích během tisíce let téměř zaniklo. <SourceLink id={goelzer}>(Goelzer a kol. 2020)</SourceLink> <SourceLink id={seroussi}>(Seroussi a kol. 2020)</SourceLink> <SourceLink id={seroussi2300}>(Seroussi a kol. 2024)</SourceLink> <SourceLink id={aschwanden}>(Aschwanden a kol. 2019)</SourceLink>
+          Grónský příkrov zvedne hladinu moře mezi lety 2015 a 2100 podle srovnání ISMIP6 o 9,0 ± 5,0 cm při
+          velmi vysokých emisích a o 3,2 ± 1,7 cm při nízkých. O výsledku rozhoduje hlavně tání povrchu, a tedy
+          množství emisí. U Antarktidy sahají výsledky při velmi vysokých emisích od −7,8 do 30,0 cm, protože
+          přírůstek sněžení působí proti ztrátám způsobeným teplejším oceánem, a emise o výsledku do roku 2100
+          téměř nerozhodují. Výpočty dosavadní úbytek grónského ledu podceňují a neobsahují úbytek, který už
+          probíhá, takže čísla pro Grónsko jsou spíše dolním odhadem. Nezávislý model Grónska dává vyšší, ale
+          řádově stejný výsledek. Pro Antarktidu dává model s bortěním útesů až 34 cm, tento děj ale zatím nebyl
+          pozorován ani potvrzen. Po roce 2100 se rozdíl mezi scénáři prudce zvětšuje a do roku 2300 dosahují
+          výpočty pro každý z příkrovů při velmi vysokých emisích několika metrů. <SourceLink id={goelzer}>(Goelzer a kol. 2020)</SourceLink> <SourceLink id={seroussi}>(Seroussi a kol. 2020)</SourceLink> <SourceLink id={roadmap}>(Aschwanden a kol. 2021)</SourceLink> <SourceLink id={aschwanden}>(Aschwanden a kol. 2019)</SourceLink> <SourceLink id={deconto}>(DeConto a kol. 2021)</SourceLink> <SourceLink id={seroussi2300}>(Seroussi a kol. 2024)</SourceLink>
         </p></div>
       </div>
     </article>
