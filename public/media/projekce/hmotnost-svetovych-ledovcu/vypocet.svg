@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="450" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 450" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Šest kroků výpočtu projekce světových ledovců</title>
+	<desc>Scénář, klimatický model, kalibrace na měření z let 2000–2019, model jednotlivého ledovce, součet přibližně 215 000 ledovců a převod na procenta hmotnosti roku 2015 a milimetry hladiny moře.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="450"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-450)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="450" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="426" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,852) scale(1,-1)">Jak vzniká jedno číslo projekce</text>
+			<rect x="14" y="364" width="412" height="46" rx="6" ry="6" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="390" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,780) scale(1,-1)">1  Scénář nebo úroveň oteplení</text>
+			<text x="26" y="373" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,746) scale(1,-1)">SSP1-2.6 až SSP5-8.5, 82 klimatických projekcí</text>
+			<path d="M 220,364 L 220,346" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="214 352, 226 352, 220 345" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="300" width="412" height="46" rx="6" ry="6" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="326" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,652) scale(1,-1)">2  Klimatický model</text>
+			<text x="26" y="309" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,618) scale(1,-1)">měsíční teplota a srážky u každého ledovce</text>
+			<path d="M 220,300 L 220,282" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="214 288, 226 288, 220 281" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="236" width="412" height="46" rx="6" ry="6" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="262" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,524) scale(1,-1)">3  Kalibrace na měření 2000–2019</text>
+			<text x="26" y="245" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,490) scale(1,-1)">úbytek každého ledovce z výškových map</text>
+			<path d="M 220,236 L 220,218" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="214 224, 226 224, 220 217" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="172" width="412" height="46" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="198" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,396) scale(1,-1)">4  Model ledovce</text>
+			<text x="26" y="181" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,362) scale(1,-1)">bilance sněhu a tání, tok ledu, telení do moře</text>
+			<path d="M 220,172 L 220,154" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="214 160, 226 160, 220 153" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="108" width="412" height="46" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="134" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,268) scale(1,-1)">5  Součet asi 215 000 ledovců</text>
+			<text x="26" y="117" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,234) scale(1,-1)">hmotnost a objem ledu v každém roce</text>
+			<path d="M 220,108 L 220,90" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="214 96, 226 96, 220 89" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="44" width="412" height="46" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="70" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,140) scale(1,-1)">6  Převod na zveřejněné číslo</text>
+			<text x="26" y="53" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,106) scale(1,-1)">% hmotnosti roku 2015 a mm hladiny moře</text>
+		</g>
+	</g>
+</svg>
