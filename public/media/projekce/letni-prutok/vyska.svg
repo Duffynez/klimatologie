@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Změna letního a zimního průtoku podle nadmořské výšky povodí</title>
+	<desc>Při velmi vysokých emisích klesne letní průtok o 31 % v povodích pod 1 500 m a o 41 % nad 1 500 m, zimní průtok vzroste o 27 a 77 %. Při nízkých emisích klesne letní průtok o 4 a 9 % a zimní vzroste o 5 a 24 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="500"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="500" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="476" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,952) scale(1,-1)">Výše v horách: méně vody v létě, víc v zimě</text>
+			<text x="14" y="458" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,916) scale(1,-1)">Švýcarsko, změna 2070–2099 oproti 1981–2010, průměr povodí</text>
+			<text x="14" y="428" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,856) scale(1,-1)">A. Léto (červen až srpen)</text>
+			<path d="M 190,260 L 190,416 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="174.446" y="246" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,492) scale(1,-1)">−60 %</text>
+			<path d="M 234,260 L 234,416 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="218.446" y="246" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,492) scale(1,-1)">−40 %</text>
+			<path d="M 278,260 L 278,416 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="262.446" y="246" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,492) scale(1,-1)">−20 %</text>
+			<path d="M 322,260 L 322,416 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="312.5235" y="246" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,492) scale(1,-1)">0 %</text>
+			<text x="14" y="396" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,792) scale(1,-1)">Nízké emise</text>
+			<text x="14" y="384" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,768) scale(1,-1)">pod 1 500 m</text>
+			<rect x="313.2" y="388.0" width="8.800000000000011" height="12.0" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="328.0" y="390" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,780) scale(1,-1)">−4 %</text>
+			<text x="14" y="364" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,728) scale(1,-1)">Nízké emise</text>
+			<text x="14" y="352" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,704) scale(1,-1)">nad 1 500 m</text>
+			<rect x="302.2" y="356.0" width="19.80000000000001" height="12.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="328.0" y="358" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,716) scale(1,-1)">−9 %</text>
+			<text x="14" y="322" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,644) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="310" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,620) scale(1,-1)">pod 1 500 m</text>
+			<rect x="253.8" y="314.0" width="68.19999999999999" height="12.0" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="328.0" y="316" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,632) scale(1,-1)">−31 %</text>
+			<text x="14" y="290" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,580) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="278" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,556) scale(1,-1)">nad 1 500 m</text>
+			<rect x="231.8" y="282.0" width="90.19999999999999" height="12.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="328.0" y="284" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,568) scale(1,-1)">−41 %</text>
+			<text x="14" y="220" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,440) scale(1,-1)">B. Zima (prosinec až únor)</text>
+			<path d="M 226.666667,52 L 226.666667,208 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="217.19016666666667" y="38" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">0 %</text>
+			<path d="M 263.333333,52 L 263.333333,208 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="247.58683333333332" y="38" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">+20 %</text>
+			<path d="M 300,52 L 300,208 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="284.2535" y="38" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">+40 %</text>
+			<path d="M 336.666667,52 L 336.666667,208 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="320.9201666666666" y="38" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">+60 %</text>
+			<path d="M 373.333333,52 L 373.333333,208 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="357.58683333333335" y="38" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">+80 %</text>
+			<text x="14" y="188" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,376) scale(1,-1)">Nízké emise</text>
+			<text x="14" y="176" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,352) scale(1,-1)">pod 1 500 m</text>
+			<rect x="226.66666666666666" y="180.0" width="9.166666666666686" height="12.0" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="241.83333333333334" y="182" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,364) scale(1,-1)">+5 %</text>
+			<text x="14" y="156" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,312) scale(1,-1)">Nízké emise</text>
+			<text x="14" y="144" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,288) scale(1,-1)">nad 1 500 m</text>
+			<rect x="226.66666666666666" y="148.0" width="44.00000000000003" height="12.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="276.6666666666667" y="150" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,300) scale(1,-1)">+24 %</text>
+			<text x="14" y="114" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,228) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="102" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,204) scale(1,-1)">pod 1 500 m</text>
+			<rect x="226.66666666666666" y="106.0" width="49.50000000000003" height="12.0" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="282.1666666666667" y="108" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,216) scale(1,-1)">+27 %</text>
+			<text x="14" y="82" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,164) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="70" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,140) scale(1,-1)">nad 1 500 m</text>
+			<rect x="226.66666666666666" y="74.0" width="141.1666666666667" height="12.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="373.83333333333337" y="76" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,152) scale(1,-1)">+77 %</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Obrys: povodí pod 1 500 m, plný sloupec: nad 1 500 m. Muelchi a kol. (2021a).</text>
+		</g>
+	</g>
+</svg>

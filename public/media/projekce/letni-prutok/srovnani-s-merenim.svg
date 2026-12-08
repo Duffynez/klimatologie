@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="440" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 440" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Měřená a vypočtená změna letního minima průtoku ve Švýcarsku</title>
+	<desc>Podle měření klesl nejmenší sedmidenní průtok v létě mezi roky 1961 a 2018 o 28 % ve sněhových povodích, o 32 % ve sněhových povodích předhůří, o 29 % v dešťových povodích a o 28 % v Juře. V ledovcových povodích vzrostl o 65 %. Projekce pro velmi vysoké emise počítá ve vysokohorských povodích do let 2070–2099 s poklesem letního minima o 40 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="440"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-440)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="440" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="416" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,832) scale(1,-1)">Měřené a vypočtené letní minimum průtoku</text>
+			<text x="14" y="398" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,796) scale(1,-1)">Nejmenší sedmidenní průměr průtoku v létě, změna v procentech</text>
+			<path d="M 190,92 L 190,380 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="174.446" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">−60 %</text>
+			<path d="M 237.142857,92 L 237.142857,380 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="221.58885714285714" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">−30 %</text>
+			<path d="M 284.285714,92 L 284.285714,380 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="274.8092142857143" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">0 %</text>
+			<path d="M 331.428571,92 L 331.428571,380 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="315.6820714285714" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">+30 %</text>
+			<path d="M 378.571429,92 L 378.571429,380 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="362.82492857142853" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">+60 %</text>
+			<text x="14" y="364" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,728) scale(1,-1)">A. Změřeno, 1961–2018 (červen až srpen)</text>
+			<text x="14" y="338" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,676) scale(1,-1)">Ledovcová</text>
+			<text x="14" y="326" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,652) scale(1,-1)">povodí</text>
+			<rect x="284.2857142857143" y="330.0" width="102.14285714285717" height="12.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="392.42857142857144" y="332" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,664) scale(1,-1)">+65 %</text>
+			<text x="14" y="306" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)">Sněhová</text>
+			<text x="14" y="294" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,588) scale(1,-1)">povodí</text>
+			<rect x="240.28571428571428" y="298.0" width="44.0" height="12.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="290.2857142857143" y="300" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,600) scale(1,-1)">−28 %</text>
+			<text x="14" y="274" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,548) scale(1,-1)">Sněhová</text>
+			<text x="14" y="262" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,524) scale(1,-1)">v předhůří Alp</text>
+			<rect x="234.0" y="266.0" width="50.28571428571428" height="12.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="290.2857142857143" y="268" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,536) scale(1,-1)">−32 %</text>
+			<text x="14" y="242" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,484) scale(1,-1)">Dešťová</text>
+			<text x="14" y="230" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,460) scale(1,-1)">na plošině</text>
+			<rect x="238.71428571428572" y="234.0" width="45.571428571428555" height="12.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="290.2857142857143" y="236" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,472) scale(1,-1)">−29 %</text>
+			<text x="14" y="210" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,420) scale(1,-1)">Pohoří</text>
+			<text x="14" y="198" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,396) scale(1,-1)">Jura</text>
+			<rect x="240.28571428571428" y="202.0" width="44.0" height="12.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="290.2857142857143" y="204" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,408) scale(1,-1)">−28 %</text>
+			<text x="14" y="158" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,316) scale(1,-1)">B. Vypočteno, 2070–2099, velmi vysoké emise</text>
+			<text x="14" y="126" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,252) scale(1,-1)">Vysokohorská povodí</text>
+			<text x="14" y="114" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,228) scale(1,-1)">květen až říjen</text>
+			<rect x="221.42857142857142" y="118.0" width="62.85714285714286" height="12.0" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="290.2857142857143" y="120" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,240) scale(1,-1)">−40 %</text>
+			<text x="14" y="46" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)">A: hodnota kolem roku 2018 proti hodnotě kolem roku 1961, medián povodí</text>
+			<text x="14" y="32" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,64) scale(1,-1)">daného typu (Weingartner a Schwanbeck 2020). B: průměr povodí proti</text>
+			<text x="14" y="18" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)">1981–2010, nejhlubší pokles v jednom povodí −74 % (Muelchi a kol. 2021b).</text>
+		</g>
+	</g>
+</svg>

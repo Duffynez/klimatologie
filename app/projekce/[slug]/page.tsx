@@ -9,6 +9,7 @@ import { IceSheetProjectionArticle } from "../../components/IceSheetProjectionAr
 import { PageLead } from "../../components/PageLead";
 import { SoilMoistureDroughtProjectionArticle } from "../../components/SoilMoistureDroughtProjectionArticle";
 import { SourceLink } from "../../components/SourceLink";
+import { SummerRunoffProjectionArticle } from "../../components/SummerRunoffProjectionArticle";
 import { projectionBySlug, projections } from "../../data/projections";
 
 // Projekce s vlastním článkem. Ostatní zatím zobrazují jen stručný popis pod hlavičkou.
@@ -19,6 +20,7 @@ const articleSlugs = new Set([
   "atlanticka-cirkulace",
   "ledove-prikrovy",
   "arkticke-zari",
+  "letni-prutok",
 ]);
 
 type ProjectionPageProps = { params: Promise<{ slug: string }> };
@@ -65,6 +67,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "atlanticka-cirkulace" && <AtlanticCirculationProjectionArticle />}
       {slug === "ledove-prikrovy" && <IceSheetProjectionArticle />}
       {slug === "arkticke-zari" && <ArcticSeptemberProjectionArticle />}
+      {slug === "letni-prutok" && <SummerRunoffProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">
         <h2 id="podklady">Podklady k projekci</h2>
         <ul className="grid gap-2">

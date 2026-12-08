@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="450" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 450" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Změna letního průtoku a nízkých průtoků podle úrovně globálního oteplení</title>
+	<desc>Ve Švýcarsku klesne průměrný letní průtok o 7 % při oteplení o 1,5 °C, o 13 % při 2 °C a o 23 % při 3 °C. V evropském srovnání vzroste celoroční nízký průtok Q90 v alpské oblasti o 22,2, 29,6 a 44,8 %, v kontinentální oblasti klesne o 4,1, 4,5 a 19,1 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="450"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-450)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="450" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="426" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,852) scale(1,-1)">Čím větší oteplení, tím větší změna</text>
+			<text x="14" y="408" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,816) scale(1,-1)">Změna podle úrovně globálního oteplení</text>
+			<text x="14" y="378" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,756) scale(1,-1)">A. Švýcarsko: průměrný průtok v červnu až srpnu</text>
+			<text x="14" y="362" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,724) scale(1,-1)">Muelchi a kol. (2021a), 93 povodí, proti 1981–2010</text>
+			<path d="M 190,252 L 190,350 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="174.446" y="238" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,476) scale(1,-1)">−40 %</text>
+			<path d="M 234,252 L 234,350 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="218.446" y="238" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,476) scale(1,-1)">−20 %</text>
+			<path d="M 278,252 L 278,350 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="268.5235" y="238" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,476) scale(1,-1)">0 %</text>
+			<path d="M 322,252 L 322,350 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="306.2535" y="238" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,476) scale(1,-1)">+20 %</text>
+			<path d="M 366,252 L 366,350 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="350.2535" y="238" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,476) scale(1,-1)">+40 %</text>
+			<text x="14" y="330" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,660) scale(1,-1)">Oteplení o 1,5 °C</text>
+			<rect x="262.6" y="328.0" width="15.399999999999977" height="12.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="284.0" y="330" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,660) scale(1,-1)">−7 %</text>
+			<text x="14" y="300" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,600) scale(1,-1)">Oteplení o 2 °C</text>
+			<rect x="249.4" y="298.0" width="28.599999999999994" height="12.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="284.0" y="300" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,600) scale(1,-1)">−13 %</text>
+			<text x="14" y="270" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,540) scale(1,-1)">Oteplení o 3 °C</text>
+			<rect x="227.4" y="268.0" width="50.599999999999994" height="12.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="284.0" y="270" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,540) scale(1,-1)">−23 %</text>
+			<text x="14" y="206" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,412) scale(1,-1)">B. Evropa: průtok překročený v 90 % dní (Q90)</text>
+			<text x="14" y="190" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,380) scale(1,-1)">Marx a kol. (2018), 45 výpočtů, proti 1971–2000</text>
+			<path d="M 190,44 L 190,178 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="174.446" y="30" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,60) scale(1,-1)">−40 %</text>
+			<path d="M 234,44 L 234,178 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="218.446" y="30" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,60) scale(1,-1)">−20 %</text>
+			<path d="M 278,44 L 278,178 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="268.5235" y="30" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,60) scale(1,-1)">0 %</text>
+			<path d="M 322,44 L 322,178 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="306.2535" y="30" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,60) scale(1,-1)">+20 %</text>
+			<path d="M 366,44 L 366,178 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="350.2535" y="30" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,60) scale(1,-1)">+40 %</text>
+			<text x="14" y="156" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,312) scale(1,-1)">Oteplení o 1,5 °C</text>
+			<rect x="278.0" y="161.0" width="48.84000000000003" height="10.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="332.84000000000003" y="162" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,324) scale(1,-1)">+22,2 %</text>
+			<rect x="268.98" y="145.0" width="9.019999999999982" height="10.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<text x="284.0" y="146" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,292) scale(1,-1)">−4,1 %</text>
+			<text x="14" y="112" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,224) scale(1,-1)">Oteplení o 2 °C</text>
+			<rect x="278.0" y="117.0" width="65.12" height="10.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="349.12" y="118" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,236) scale(1,-1)">+29,6 %</text>
+			<rect x="268.1" y="101.0" width="9.899999999999977" height="10.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<text x="284.0" y="102" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,204) scale(1,-1)">−4,5 %</text>
+			<text x="14" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,136) scale(1,-1)">Oteplení o 3 °C</text>
+			<rect x="278.0" y="73.0" width="98.56" height="10.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="382.56" y="74" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,148) scale(1,-1)">+44,8 %</text>
+			<rect x="235.98" y="57.0" width="42.02000000000001" height="10.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<text x="284.0" y="58" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,116) scale(1,-1)">−19,1 %</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">B: modrá = alpská oblast, hnědá = kontinentální oblast (rozdělení IPCC AR5).</text>
+		</g>
+	</g>
+</svg>
