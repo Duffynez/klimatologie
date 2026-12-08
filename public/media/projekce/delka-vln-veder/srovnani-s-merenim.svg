@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="310" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 310" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Naměřený trend délky nejdelší vlny veder a trend podle modelů</title>
+	<desc>V severní Evropě se nejdelší vlna veder v letech 1950–2017 prodlužovala o 0,23 dne za desetiletí, sklon modelů krát naměřené globální oteplení dává 0,62 dne s rozpětím 0,28 až 1,92. Ve Středomoří je naměřený trend 0,61 dne za desetiletí, podle modelů 1,26 dne s rozpětím 0,59 až 2,59.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="310"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-310)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="310" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="286" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,572) scale(1,-1)">Naměřené prodlužování a sklon modelů</text>
+			<text x="14" y="268" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,536) scale(1,-1)">Změna délky nejdelší vlny veder, dny za desetiletí, 1950–2017</text>
+			<path d="M 170,80 L 170,250 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="162.355" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">0,0</text>
+			<path d="M 212.5,80 L 212.5,250 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="204.855" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">0,5</text>
+			<path d="M 255,80 L 255,250 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="247.355" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">1,0</text>
+			<path d="M 297.5,80 L 297.5,250 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="289.855" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">1,5</text>
+			<path d="M 340,80 L 340,250 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="332.355" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">2,0</text>
+			<path d="M 382.5,80 L 382.5,250 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="374.855" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">2,5</text>
+			<text x="14" y="226" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,452) scale(1,-1)">Severní Evropa</text>
+			<text x="14" y="196" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,392) scale(1,-1)">měření (Berkeley Earth)</text>
+			<text x="14" y="212" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,424) scale(1,-1)">modely × oteplení</text>
+			<path d="M 193.85355,216 L 333.2085,216 Z" style="stroke: rgb(76%,85%,90%); stroke-linecap: butt; stroke-width: 9;"/>
+			<circle cx="222.7289" cy="216" r="5" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="341.20849999999996" y="212" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,424) scale(1,-1)">0,62</text>
+			<circle cx="189.55" cy="200" r="5.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="199.55" y="196" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,392) scale(1,-1)">0,23</text>
+			<text x="14" y="146" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,292) scale(1,-1)">Středomoří</text>
+			<text x="14" y="116" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,232) scale(1,-1)">měření (Berkeley Earth)</text>
+			<text x="14" y="132" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,264) scale(1,-1)">modely × oteplení</text>
+			<path d="M 220.218,136 L 389.70375,136 Z" style="stroke: rgb(90%,78%,74%); stroke-linecap: butt; stroke-width: 9;"/>
+			<circle cx="276.71325" cy="136" r="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="397.70375" y="132" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,264) scale(1,-1)">1,26</text>
+			<circle cx="221.85" cy="120" r="5.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="231.85" y="116" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,232) scale(1,-1)">0,61</text>
+			<text x="14" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">Plný bod: naměřený trend. Kroužek a pruh: sklon 27 modelů</text>
+			<text x="14" y="26" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,52) scale(1,-1)">(medián, 1.–99. percentil) krát globální oteplení 0,15 °C za desetiletí</text>
+			<text x="14" y="12" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,24) scale(1,-1)">podle HadCRUT5. Definice vlny shodná, výchozí období hranice různé.</text>
+		</g>
+	</g>
+</svg>
