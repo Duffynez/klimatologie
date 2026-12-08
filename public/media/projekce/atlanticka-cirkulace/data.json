@@ -1,0 +1,122 @@
+{
+  "title": "Atlantická překlápějící cirkulace (AMOC): měření, projekce do konce století a výpočty po roce 2100",
+  "unit": "Sv (sverdrup, 1 Sv = milion m³ vody za sekundu)",
+  "license": "Čísla převzatá z původních prací uvedených u každé položky. Grafy sestavila Klimatologie.eu, CC BY 4.0.",
+  "script": "graf.py",
+  "measurements": {
+    "rapidPeriods": {
+      "source": "Smeed a kol. 2018, Geophysical Research Letters 45, DOI 10.1002/2017GL076350, oddíl 3",
+      "note": "Průměry měření pole RAPID na 26° s. š. za tři období. Roční průměr je podle autorů přesný asi na 0,9 Sv. Pokles o 2,9 Sv mezi prvními dvěma obdobími je významný na hladině 95 %, následný nárůst o 0,4 Sv ne.",
+      "rows": [
+        { "period": "4/2004–3/2008", "start": 2004.25, "end": 2008.25, "mean": 18.8 },
+        { "period": "4/2008–3/2012", "start": 2008.25, "end": 2012.25, "mean": 15.9 },
+        { "period": "4/2012–3/2017", "start": 2012.25, "end": 2017.25, "mean": 16.3 }
+      ]
+    },
+    "rapidReference": {
+      "source": "Weijer a kol. 2020, Geophysical Research Letters 47, DOI 10.1029/2019GL086075, oddíl 2.2",
+      "period": "2005–2014",
+      "mean": 17.4,
+      "standardError": 0.4,
+      "note": "Průměr měření RAPID v letech 2005–2014 se směrodatnou chybou průměru. Vůči němu se počítá zúžená projekce."
+    },
+    "rapidLong": {
+      "source": "Bonan a kol. 2025, Nature Geoscience 18, DOI 10.1038/s41561-025-01709-0, oddíl Methods",
+      "period": "2005–2021",
+      "mean": 16.7,
+      "standardDeviation": 1.4,
+      "note": "Průměr a směrodatná odchylka ročních hodnot RAPID na 26,5° s. š. Směrodatná odchylka vyjadřuje kolísání z roku na rok, nikoli nejistotu průměru."
+    },
+    "rapidTrend": {
+      "source": "Drijfhout a kol. 2025, Environmental Research Letters 20, DOI 10.1088/1748-9326/adfa3b, oddíl 3 a popisek obr. 1",
+      "value": -0.8,
+      "unit": "Sv za desetiletí",
+      "period": "2005–2023",
+      "note": "Autoři trend označují za statisticky nevýznamný nebo jen sotva významný."
+    },
+    "reconstruction": {
+      "source": "Worthington a kol. 2021, Ocean Science 17, s. 285–299, DOI 10.5194/os-17-285-2021, oddíl 4",
+      "note": "Jedenáctileté průměry rekonstrukce ze statistického vztahu mezi hustotou vody na okrajích oceánu a měřením RAPID, použitého na starší lodní měření. Nejistota jednotlivého odhadu je podle autorů asi ±2,5 Sv. Pro srovnání uvádí autoři průměr RAPID za 2004–2014 16,9 Sv.",
+      "uncertainty": 2.5,
+      "rows": [
+        { "period": "1982–1992", "start": 1982, "end": 1993, "mean": 17.8 },
+        { "period": "1993–2003", "start": 1993, "end": 2004, "mean": 17.4 },
+        { "period": "2004–2014", "start": 2004, "end": 2015, "mean": 15.9 }
+      ]
+    }
+  },
+  "projection": {
+    "source": "Weijer a kol. 2020, Geophysical Research Letters 47, DOI 10.1029/2019GL086075, oddíl 4 a obr. 2",
+    "reference": "2005–2014",
+    "target": "2091–2100",
+    "note": "Zeslabení mezi obdobím RAPID (2005–2014) a lety 2091–2100 zúžené podle měření RAPID pro většinovou skupinu modelů (tři čtvrtiny z 16 modelů, které spočítaly scénář SSP5-8.5 i pokus se zčtyřnásobeným CO₂). Rozpětí je 95% předpovědní interval lineárního vztahu. Pro graf jsme zeslabení odečetli od průměru měření v letech 2005–2014 (17,4 Sv). Menší skupina modelů dává zeslabení nejvýše 5 Sv (28 %).",
+    "rows": [
+      { "scenario": "SSP1-2.6", "label": "Nízké emise", "decline": 6, "declineLow": 2.5, "declineHigh": 9, "percent": 34 },
+      { "scenario": "SSP5-8.5", "label": "Velmi vysoké emise", "decline": 8, "declineLow": 6, "declineHigh": 11, "percent": 45 }
+    ],
+    "unconstrained": {
+      "source": "Weijer a kol. 2020, oddíl 4",
+      "reference": "1850–2014",
+      "target": "2081–2100",
+      "note": "Průměrné zeslabení modelů bez zúžení podle měření, v procentech síly v letech 1850–2014. Číselné rozpětí studie neuvádí.",
+      "rows": [
+        { "scenario": "SSP1-2.6", "percent": 24 },
+        { "scenario": "SSP2-4.5", "percent": 29 },
+        { "scenario": "SSP3-7.0", "percent": 32 },
+        { "scenario": "SSP5-8.5", "percent": 39 }
+      ]
+    }
+  },
+  "modelCheck": {
+    "source": "Weijer a kol. 2020, oddíly 2.2 a 3.1",
+    "note": "Průměr 27 modelů CMIP6 za roky 2005–2014 a měření. U průměrů je uvedena směrodatná chyba. Údaje o hloubce popisují svislý průběh cirkulace na 26° s. š.: hloubku, kde je přenos na sever největší, a hloubku, kde se vracející hluboká voda vyrovná.",
+    "rows": [
+      { "latitude": "26° s. š.", "observed": "RAPID", "observedMean": 17.4, "observedError": 0.4, "modelMean": 17.7, "modelError": 0.8, "modelMin": 9.6, "modelMax": 23.04 },
+      { "latitude": "34° j. š.", "observed": "SAMBA", "observedMean": 14.6, "observedError": 0.7, "modelMean": 16.8, "modelError": 0.7 }
+    ],
+    "depth": {
+      "observedMaxDepth": 1.03,
+      "modelMaxDepth": 0.84,
+      "modelMaxDepthError": 0.03,
+      "observedZeroDepth": 4.40,
+      "modelZeroDepth": 3.12,
+      "modelZeroDepthError": 0.14,
+      "unit": "km"
+    }
+  },
+  "secondConstraint": {
+    "source": "Bonan a kol. 2025, Nature Geoscience 18, s. 479–487, DOI 10.1038/s41561-025-01709-0, abstrakt a oddíl Results",
+    "reference": "1981–2010",
+    "target": "2071–2100",
+    "definition": "Největší hodnota překlápějící funkce v Atlantiku severně od 30° j. š. a pod 500 m. V modelech leží mezi 30° a 45° s. š.",
+    "models": 18,
+    "note": "Rozpětí je jedna směrodatná odchylka. Výsledek platí podle autorů pro všechny tři scénáře (SSP1-2.6, SSP2-4.5, SSP5-8.5).",
+    "rows": [
+      { "label": "Modely bez zúžení", "decline": 8, "sd": 3, "min": 2, "max": 15 },
+      { "label": "Zúžení podle ECCO", "decline": 4, "sd": 1.5 },
+      { "label": "Zúžení podle RAPID", "decline": 5, "sd": 2 }
+    ]
+  },
+  "after2100": {
+    "source": "Drijfhout a kol. 2025, Environmental Research Letters 20, DOI 10.1088/1748-9326/adfa3b, oddíly 2–4",
+    "note": "Výpočty CMIP6 prodloužené do roku 2300 nebo 2500. Zastavení znamená, že čistý přenos na sever pod promíchanou vrstvou klesl pod 2,5 Sv a hodnota v hloubce dřívějšího maxima pod 6 Sv. Všechna zastavení nastala po roce 2100.",
+    "rows": [
+      { "scenario": "SSP1-2.6", "label": "Nízké emise", "runs": 9, "shutdown": 2 },
+      { "scenario": "SSP2-4.5", "label": "Střední emise (GISS-E2-1-G)", "runs": 14, "shutdown": 2 },
+      { "scenario": "SSP2-4.5", "label": "Střední emise (GISS-E2-2-G)", "runs": 5, "shutdown": 0 },
+      { "scenario": "SSP5-8.5", "label": "Velmi vysoké emise", "runs": 9, "shutdown": 9 }
+    ]
+  },
+  "tippingTime": {
+    "source": "Ditlevsen a Ditlevsen 2023, Nature Communications 14, 4254, DOI 10.1038/s41467-023-39810-w; Ben-Yami a kol. 2024, Science Advances 10, eadl4841, DOI 10.1126/sciadv.adl4841, oddíly Results a Discussion",
+    "rows": [
+      { "label": "Ditlevsen a Ditlevsen 2023, HadISST", "central": 2057, "low": 2025, "high": 2095, "meaning": "95% interval spolehlivosti" },
+      { "label": "Stejná metoda, nejistota měření", "low": 2050, "high": null, "meaning": "od roku 2050 až po žádný zvrat (Ben-Yami a kol. 2024)" },
+      { "label": "Stejná metoda, různé soubory teploty hladiny", "low": 2000, "high": 3000, "meaning": "od 2000. let (HadISST) po 3000. léta (ERSSTv5) (Ben-Yami a kol. 2024)" }
+    ]
+  },
+  "collapseThreshold": {
+    "value": 6,
+    "source": "Baker a kol. 2025, Nature 638, DOI 10.1038/s41586-024-08544-0, oddíl o budoucím vývoji. Stejnou hodnotu 6 Sv používají Drijfhout a kol. 2025."
+  }
+}

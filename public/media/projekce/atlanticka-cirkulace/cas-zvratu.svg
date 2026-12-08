@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="250" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 250" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Odhady roku zvratu AMOC z teploty hladiny a jejich rozpětí</title>
+	<desc>Ditlevsen a Ditlevsen 2023: rok 2057, 95% interval 2025–2095. Při zahrnutí nejistoty měření vychází od roku 2050 až po žádný zvrat a při jiných souborech teploty hladiny od 2000. let po 3000. léta (Ben-Yami a kol. 2024).</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="250"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-250)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="250" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="226" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,452) scale(1,-1)">Statistické odhady roku zvratu</text>
+			<path d="M 40,40 L 40,180 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="26.656" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">2000</text>
+			<path d="M 105.454545,40 L 105.454545,180 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="92.11054545454544" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">2200</text>
+			<path d="M 170.909091,40 L 170.909091,180 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="157.5650909090909" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">2400</text>
+			<path d="M 236.363636,40 L 236.363636,180 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="223.01963636363635" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">2600</text>
+			<path d="M 301.818182,40 L 301.818182,180 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="288.4741818181818" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">2800</text>
+			<path d="M 367.272727,40 L 367.272727,180 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="353.92872727272726" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">3000</text>
+			<text x="40" y="170" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,340) scale(1,-1)">Ditlevsen a Ditlevsen 2023, HadISST</text>
+			<path d="M 48.181818,160 L 71.090909,160 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 48.181818,156 L 48.181818,164 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 71.090909,156 L 71.090909,164 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<polygon points="58.65455 165, 63.65455 160, 58.65455 155, 53.65455 160" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="40" y="122" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,244) scale(1,-1)">Stejná metoda, nejistota měření</text>
+			<path d="M 56.363636,112 L 400,112 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 56.363636,112 L 56.363636,112 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 400,112 L 400,112 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<polygon points="410 112, 400 117, 400 107" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<text x="40" y="74" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,148) scale(1,-1)">Stejná metoda, různé soubory teploty hladiny</text>
+			<path d="M 40,64 L 367.272727,64 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 40,60 L 40,68 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 367.272727,60 L 367.272727,68 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<text x="66.65454545454546" y="146" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,292) scale(1,-1)">2057 (2025–2095)</text>
+			<text x="308.014" y="122" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,244) scale(1,-1)">zvrat nemusí nastat</text>
+		</g>
+	</g>
+</svg>
