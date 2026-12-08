@@ -974,16 +974,6 @@ const rawArticleSources: Source[] = [
     availability: "open-access", citationLabel: "Perkins-Kirkpatrick a Gibson 2017", topics: ["projekce", "vlny veder", "Evropa"],
   },
   {
-    id: "DOI_10_1038_s41467_022_31432_y",
-    title: "Accelerated western European heatwave trends linked to more-persistent double jets over Eurasia",
-    author: "Efi Rousi, Kai Kornhuber, Goratz Beobide-Arsuaga, Fei Luo a Dim Coumou",
-    year: 2022, category: "science", type: "Původní studie měření a proudění",
-    publication: "Nature Communications 13, článek 3851. Vlny veder v Evropě v letech 1979–2020 podle reanalýzy ERA5 a jejich vazba na rozdělené tryskové proudění. Licence CC BY 4.0.",
-    externalUrl: "https://doi.org/10.1038/s41467-022-31432-y",
-    openAccessUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9253148/",
-    availability: "open-access", citationLabel: "Rousi a kol. 2022", topics: ["pozorování", "vlny veder", "Evropa", "proudění"],
-  },
-  {
     id: "DOI_10_1088_1748_9326_10_12_124003",
     title: "Top ten European heatwaves since 1950 and their occurrence in the coming decades",
     author: "Simone Russo, Jana Sillmann a Erich M. Fischer",
