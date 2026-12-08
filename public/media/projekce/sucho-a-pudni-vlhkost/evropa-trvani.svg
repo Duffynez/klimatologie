@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="330" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 330" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Trvání vícelých such v Evropě</title>
+	<desc>Sucho 2018–2020 trvalo v jednotlivých místech v průměru 12,2 měsíce. Budoucí sucha delší než ono trvají v projekci při středních emisích v průměru asi 40 měsíců s rozpětím 25 až 60 měsíců, při velmi vysokých emisích téměř dvakrát déle s rozpětím 25 až 180 měsíců.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="330"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-330)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="330" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="306" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)">Vícelá sucha v Evropě se prodlužují</text>
+			<text x="14" y="288" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,576) scale(1,-1)">Průměrné trvání sucha v kořenové zóně, měsíce</text>
+			<path d="M 150,70 L 150,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="146.942" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">0</text>
+			<path d="M 193.5,70 L 193.5,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="187.384" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">30</text>
+			<path d="M 237,70 L 237,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="230.884" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">60</text>
+			<path d="M 280.5,70 L 280.5,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="274.384" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">90</text>
+			<path d="M 324,70 L 324,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="314.826" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">120</text>
+			<path d="M 367.5,70 L 367.5,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="358.326" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">150</text>
+			<path d="M 411,70 L 411,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="401.826" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">180</text>
+			<text x="259.932" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">měsíce</text>
+			<polygon points="167.69 244, 173.69 238, 167.69 232, 161.69 238" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="234" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,468) scale(1,-1)">Sucho 2018–2020</text>
+			<text x="177.69" y="234" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,468) scale(1,-1)">12,2 (z měření)</text>
+			<path d="M 186.25,186 L 237,186 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 3; stroke-dasharray: 5, 3;"/>
+			<circle cx="208.0" cy="186" r="5.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="14" y="188" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,376) scale(1,-1)">Střední emise</text>
+			<text x="14" y="174" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,348) scale(1,-1)">(RCP4.5)</text>
+			<text x="245.0" y="182" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,364) scale(1,-1)">asi 40 (25–60)</text>
+			<path d="M 186.25,124 L 411,124 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 3; stroke-dasharray: 5, 3;"/>
+			<text x="14" y="126" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,252) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="112" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,224) scale(1,-1)">(RCP8.5)</text>
+			<text x="174.204" y="134" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,268) scale(1,-1)">25–180, průměr téměř dvojnásobný</text>
+			<text x="14" y="18" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)">Čárkovaně výpočty 5 modelů pro 2021–2099, jen sucha delší než 2018–2020.</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="300" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 300" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Shoda modelů s reanalýzou ERA5</title>
+	<desc>U teploty, slunečního záření, tlaku a výparu referenční plochy dosahuje korelace vzoru u většiny modelů více než 0,8, u srážek 0,6 až 0,8 a u vlhkosti svrchní vrstvy půdy a větru méně než 0,6.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="300"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-300)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="300" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="276" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,552) scale(1,-1)">Jak modely vystihly dnešní rozložení</text>
+			<text x="14" y="258" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,516) scale(1,-1)">Korelace vzoru mezi 18 modely a reanalýzou ERA5, 1980–2014</text>
+			<path d="M 190,56 L 190,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="182.355" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">0,0</text>
+			<path d="M 234,56 L 234,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="226.355" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">0,2</text>
+			<path d="M 278,56 L 278,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="270.355" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">0,4</text>
+			<path d="M 322,56 L 322,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="314.355" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">0,6</text>
+			<path d="M 366,56 L 366,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="358.355" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">0,8</text>
+			<path d="M 410,56 L 410,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="402.355" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">1,0</text>
+			<text x="232.812" y="24" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">korelace (1 = stejný vzor)</text>
+			<text x="14" y="214" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,428) scale(1,-1)">Teplota, záření, tlak,</text>
+			<text x="14" y="200" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,400) scale(1,-1)">výpar referenční plochy</text>
+			<rect x="366.0" y="203" width="44.0" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="14" y="152" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,304) scale(1,-1)">Srážky</text>
+			<rect x="322.0" y="141" width="44.0" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="14" y="90" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,180) scale(1,-1)">Vlhkost půdy</text>
+			<text x="14" y="76" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,152) scale(1,-1)">0–10 cm a vítr</text>
+			<rect x="190.0" y="79" width="132.0" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<text x="14" y="6" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,12) scale(1,-1)">Pásma platí pro většinu modelů. Lindenlaub a kol. (2026), oddíl 4.1.</text>
+		</g>
+	</g>
+</svg>

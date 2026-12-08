@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="330" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 330" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Počet měsíců sucha za rok v evropských oblastech</title>
+	<desc>V kontinentální oblasti připadají v letech 1971–2000 na rok 2,0 měsíce sucha, při oteplení o 1,5 K 2,6, o 2 K 2,8 a o 3 K 3,9 měsíce. Ve Středomoří je to 2,1, 3,2, 3,7 a 5,6 měsíce, v atlantské oblasti 2,0, 2,7, 3,0 a 3,8 měsíce.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="330"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-330)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="330" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="306" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)">Měsíce sucha za rok v Evropě</text>
+			<text x="14" y="288" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,576) scale(1,-1)">Medián 60 výpočtů, půda do 2 m, práh z let 1971–2000</text>
+			<path d="M 60,60 L 320,60 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="43.884" y="56" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,112) scale(1,-1)">0</text>
+			<path d="M 60,96 L 320,96 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="43.884" y="92" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,184) scale(1,-1)">1</text>
+			<path d="M 60,132 L 320,132 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="43.884" y="128" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,256) scale(1,-1)">2</text>
+			<path d="M 60,168 L 320,168 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="43.884" y="164" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,328) scale(1,-1)">3</text>
+			<path d="M 60,204 L 320,204 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="43.884" y="200" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,400) scale(1,-1)">4</text>
+			<path d="M 60,240 L 320,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="43.884" y="236" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,472) scale(1,-1)">5</text>
+			<path d="M 60,276 L 320,276 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="43.884" y="272" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,544) scale(1,-1)">6</text>
+			<text x="42.477999999999994" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">1971–2000</text>
+			<text x="137.1575" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">1,5 K</text>
+			<text x="221.7445" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">2 K</text>
+			<text x="301.7445" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">3 K</text>
+			<text x="99.148" y="22" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)">globální oteplení vůči 1881–1910</text>
+			<path d="M 70,132 L 150,157.2 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 150,157.2 L 230,168 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 230,168 L 310,196.8 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<circle cx="70" cy="132.0" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="150" cy="157.2" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="230" cy="168.0" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="310" cy="196.79999999999998" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="318" y="178.79999999999998" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,357) scale(1,-1)">Atlantská 3,8</text>
+			<path d="M 70,132 L 150,153.6 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 150,153.6 L 230,160.8 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 230,160.8 L 310,200.4 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<circle cx="70" cy="132.0" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<circle cx="150" cy="153.60000000000002" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<circle cx="230" cy="160.8" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<circle cx="310" cy="200.4" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="318" y="200.4" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,400) scale(1,-1)">Kontinentální 3,9</text>
+			<path d="M 70,135.6 L 150,175.2 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 150,175.2 L 230,193.2 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 230,193.2 L 310,261.6 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<circle cx="70" cy="135.60000000000002" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="150" cy="175.2" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="230" cy="193.20000000000002" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="310" cy="261.6" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="318" y="261.6" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,523) scale(1,-1)">Středomoří 5,6</text>
+			<text x="14" y="6" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,12) scale(1,-1)">Samaniego a kol. (2018), tabulka 1. Rozptyl výpočtů studie ukazuje v obrázku 2.</text>
+		</g>
+	</g>
+</svg>

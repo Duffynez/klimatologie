@@ -1863,14 +1863,16 @@ test("the hot-day projection plots the ten-year threshold and uses the published
   }
 });
 
-test("the soil moisture projection shows the published land fractions and links to existing anchors", async () => {
+test("the soil moisture projection follows the projection standard and shows the published land fractions", async () => {
   const site = new URL("dist/client/", root);
   const slug = "sucho-a-pudni-vlhkost";
   const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
-  const [html, json, graphic] = await Promise.all([
+  const figures = ["plocha-vysychani", "vypocet", "intenzita", "druha-studie", "evropa-trvani", "evropa-urovne", "cesko", "srovnani-s-merenim"];
+  const [html, json, script, ...graphics] = await Promise.all([
     readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
-    asset("plocha-vysychani.json"),
-    asset("plocha-vysychani.svg"),
+    asset("data.json"),
+    asset("graf.py"),
+    ...figures.map(name => asset(`${name}.svg`)),
   ]);
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body, "The catalogue entry must display the full projection");
@@ -1878,25 +1880,41 @@ test("the soil moisture projection shows the published land fractions and links 
   assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
   assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
   const data = JSON.parse(json);
-  assert.equal(data.doi, "10.1029/2019EF001461");
-  assert.equal(data.comparison, "2071–2100 oproti 1851–1880");
-  assert.deepEqual(data.rows.map(row => row[2]), [25.1, 58.1, 43.4, 35.5, 32.3]);
-  assert.deepEqual(data.surfaceSoilMoistureByScenario, { "SSP1-2.6": 47.7, "SSP5-8.5": 62.1 });
-  assert.match(graphic, /<title>[^<]+<\/title>/);
-  assert.match(graphic, /<desc>[^<]+<\/desc>/);
-  for (const [, , value] of data.rows) {
-    assert.ok(graphic.includes(`>${value.toFixed(1).replace(".", ",")}</text>`));
+  assert.deepEqual(data.cook.areaByVariable.rows.map(row => row[2]), [25.1, 58.1, 43.4, 35.5, 32.3]);
+  assert.deepEqual(data.cook.surfaceSoilMoistureByScenario.values, { "SSP1-2.6": 47.7, "SSP3-7.0": 58.1, "SSP5-8.5": 62.1 });
+  assert.deepEqual(data.lindenlaub.extremeArea.rows.map(row => row.high), [10, 20, 40]);
+  assert.deepEqual(data.samaniego.monthsPerYear.rows.Mediterranean, [2.1, 3.2, 3.7, 5.6]);
+  assert.deepEqual(data.trnka.observedAndProjected1956to2080.rows.map(row => row["Jul–Sep"][0]), [0.89, 0.72, 0.83]);
+  assert.ok(script.includes("data.json"));
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  for (const [, , value] of data.cook.areaByVariable.rows) {
+    assert.ok(graphics[0].includes(`>${value.toFixed(1).replace(".", ",")}</text>`), String(value));
   }
-  assert.ok(body.includes(`src="/media/projekce/${slug}/plocha-vysychani.svg"`));
-  assert.ok(body.includes(`href="/media/projekce/${slug}/plocha-vysychani.json"`));
-  const visibleText = body.replace(/<[^>]+>/g, "");
-  assert.doesNotMatch(visibleText, /;/);
-  for (const id of ["DOI_10_1029_2019EF001461", "DOI_10_1029_2021EF002394", "DOI_10_1038_s41598_020_68872_9",
-    "DOI_10_1073_pnas_1604581113", "DOI_10_3390_atmos12070913", "DOI_10_5194_hess_25_5749_2021"]) {
+  assert.ok(body.includes(`href="/media/projekce/${slug}/data.json"`));
+  assert.ok(body.includes(`href="/media/projekce/${slug}/graf.py"`));
+  for (const id of ["DOI_10_1029_2019EF001461", "DOI_10_5194_esd_17_81_2026", "DOI_10_1038_s41598_019_41196_z",
+    "DOI_10_1029_2021EF002394", "DOI_10_1038_s41558_018_0138_5", "DOI_10_1016_j_agwat_2022_107460", "DOI_10_1073_pnas_1604581113"]) {
     assert.ok(body.includes(`/zdroje#${id}`) || body.includes(`/zdroje/#${id}`), id);
   }
-  const uncertainty = body.match(/<details class="method-details">([\s\S]*?)<\/details>/)[1].replace(/<[^>]+>/g, " ");
-  assert.ok(uncertainty.trim().split(/\s+/).length <= 600);
+  const visibleText = body.replace(/<[^>]+>/g, "");
+  assert.doesNotMatch(visibleText, /;/);
+  const words = fragment => fragment.replace(/<[^>]+>/g, " ").trim().split(/\s+/);
+  const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
+  assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
+  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  assert.ok(uncertainty && words(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
+  const total = words(body).length;
+  const main = words(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
+  assert.ok(total >= 4000, `The article has ${total} words, the standard requires 4000`);
+  assert.ok(main >= 3200, `The main text has ${main} words, the standard requires 3200`);
+  const first = body.match(/<p id="odpoved"[^>]*>([\s\S]*?)<\/p>/)?.[1].replace(/<[^>]+>/g, "");
+  for (const phrase of ["13 klimatických modelů", "58 % souše", "čtvrtině souše"]) assert.ok(first.includes(phrase), phrase);
+  for (const id of ["vychozi-stav", "co-ridi", "vypocet", "plocha", "intenzita", "oblasti", "extremni-sucho", "evropa", "cesko", "srovnani-s-merenim", "rozdily-studii", "nejistoty", "shrnuti"]) assert.ok(body.includes(`id="${id}"`), id);
+  assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion">/);
   for (const [, href] of body.matchAll(/href="(\/[^"]+#[-\w]+)"/g)) {
     if (href.startsWith("/zdroje")) continue;
     const [path, anchor] = href.slice(1).split("#");
