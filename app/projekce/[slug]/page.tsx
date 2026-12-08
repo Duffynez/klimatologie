@@ -12,6 +12,7 @@ import { PageLead } from "../../components/PageLead";
 import { SoilMoistureDroughtProjectionArticle } from "../../components/SoilMoistureDroughtProjectionArticle";
 import { SourceLink } from "../../components/SourceLink";
 import { SummerRunoffProjectionArticle } from "../../components/SummerRunoffProjectionArticle";
+import { TropicalCycloneIntensityProjectionArticle } from "../../components/TropicalCycloneIntensityProjectionArticle";
 import { projectionBySlug, projections } from "../../data/projections";
 
 // Projekce s vlastním článkem. Ostatní zatím zobrazují jen stručný popis pod hlavičkou.
@@ -25,6 +26,7 @@ const articleSlugs = new Set([
   "letni-prutok",
   "delka-vln-veder",
   "hmotnost-svetovych-ledovcu",
+  "nejsilnejsi-tropicke-cyklony",
 ]);
 
 type ProjectionPageProps = { params: Promise<{ slug: string }> };
@@ -74,6 +76,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "letni-prutok" && <SummerRunoffProjectionArticle />}
       {slug === "delka-vln-veder" && <HeatwaveDurationProjectionArticle />}
       {slug === "hmotnost-svetovych-ledovcu" && <GlacierMassProjectionArticle />}
+      {slug === "nejsilnejsi-tropicke-cyklony" && <TropicalCycloneIntensityProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">
         <h2 id="podklady">Podklady k projekci</h2>
         <ul className="grid gap-2">

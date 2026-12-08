@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="380" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 380" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Počet bouří 4. a 5. kategorie v měření a v modelu</title>
+	<desc>V letech 1980–2008 bylo na světě v průměru 15,3 bouře 4. a 5. kategorie za rok, hurikánový model s mřížkou 6 km jich vytvořil 12,7. Globální model s mřížkou 50 km nevytvořil žádnou.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="380"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-380)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="380" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="356" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,712) scale(1,-1)">Kolik bouří 4. a 5. kategorie model vytvoří</text>
+			<text x="14" y="338" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,676) scale(1,-1)">Průměrný počet za rok, 1980–2008</text>
+			<path d="M 186,50 L 186,320 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="182.942" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">0</text>
+			<path d="M 240,50 L 240,320 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="236.942" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">4</text>
+			<path d="M 294,50 L 294,320 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="290.942" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">8</text>
+			<path d="M 348,50 L 348,320 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="341.884" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">12</text>
+			<path d="M 402,50 L 402,320 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="395.884" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">16</text>
+			<text x="14" y="296" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,592) scale(1,-1)">celý svět</text>
+			<rect x="186.0" y="300" width="206.55" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<rect x="186.0" y="288" width="171.45" height="10" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="396.55" y="301" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,602) scale(1,-1)">15,3</text>
+			<text x="361.45" y="289" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,578) scale(1,-1)">12,7</text>
+			<text x="14" y="258" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,516) scale(1,-1)">severní Atlantik</text>
+			<rect x="186.0" y="262" width="21.599999999999994" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<rect x="186.0" y="250" width="14.849999999999994" height="10" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="211.6" y="263" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,526) scale(1,-1)">1,6</text>
+			<text x="204.85" y="251" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,502) scale(1,-1)">1,1</text>
+			<text x="14" y="220" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,440) scale(1,-1)">severovýchodní Pacifik</text>
+			<rect x="186.0" y="224" width="36.44999999999999" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<rect x="186.0" y="212" width="12.150000000000006" height="10" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="226.45" y="225" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,450) scale(1,-1)">2,7</text>
+			<text x="202.15" y="213" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,426) scale(1,-1)">0,9</text>
+			<text x="14" y="182" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,364) scale(1,-1)">severozápadní Pacifik</text>
+			<rect x="186.0" y="186" width="93.14999999999998" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<rect x="186.0" y="174" width="102.60000000000002" height="10" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="283.15" y="187" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,374) scale(1,-1)">6,9</text>
+			<text x="292.6" y="175" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,350) scale(1,-1)">7,6</text>
+			<text x="14" y="144" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,288) scale(1,-1)">severní Indický oceán</text>
+			<rect x="186.0" y="148" width="5.400000000000006" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<rect x="186.0" y="136" width="6.75" height="10" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="195.4" y="149" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,298) scale(1,-1)">0,4</text>
+			<text x="196.75" y="137" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,274) scale(1,-1)">0,5</text>
+			<text x="14" y="106" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,212) scale(1,-1)">jižní Indický oceán</text>
+			<rect x="186.0" y="110" width="35.099999999999994" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<rect x="186.0" y="98" width="13.5" height="10" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="225.1" y="111" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,222) scale(1,-1)">2,6</text>
+			<text x="203.5" y="99" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,198) scale(1,-1)">1,0</text>
+			<text x="14" y="68" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,136) scale(1,-1)">jihozápadní Pacifik</text>
+			<rect x="186.0" y="72" width="16.19999999999999" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<rect x="186.0" y="60" width="22.94999999999999" height="10" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="206.2" y="73" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,146) scale(1,-1)">1,2</text>
+			<text x="212.95" y="61" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,122) scale(1,-1)">1,7</text>
+			<rect x="14" y="12" width="12" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="30" y="13" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,26) scale(1,-1)">měření</text>
+			<rect x="84" y="12" width="12" height="10" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="100" y="13" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,26) scale(1,-1)">model 6 km (globální model 50 km: 0)</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="360" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 360" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Naměřený podíl silných hurikánů v letech 1979–1997 a 1998–2017</title>
+	<desc>V celém světě vzrostl podíl odhadů síly nad 100 uzly z 0,27 na 0,31. Nejvíc v severním Atlantiku, z 0,18 na 0,34. V severozápadním Pacifiku a severním Indickém oceánu se nezměnil.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="360"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-360)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="360" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="336" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,672) scale(1,-1)">Podíl silných hurikánů podle družic</text>
+			<text x="14" y="318" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,636) scale(1,-1)">Podíl odhadů síly nad 100 uzly mezi odhady nad 65 uzly</text>
+			<path d="M 200,50 L 200,300 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="192.355" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">0,1</text>
+			<path d="M 252,50 L 252,300 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="244.355" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">0,2</text>
+			<path d="M 304,50 L 304,300 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="296.355" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">0,3</text>
+			<path d="M 356,50 L 356,300 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="348.355" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">0,4</text>
+			<text x="14" y="276" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,552) scale(1,-1)">celý svět</text>
+			<path d="M 288.4,280 L 309.2,280 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<circle cx="288.4" cy="280" r="5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="309.2" cy="280" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="14" y="242" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,484) scale(1,-1)">severní Atlantik</text>
+			<path d="M 241.6,246 L 324.8,246 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<circle cx="241.6" cy="246" r="5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="324.8" cy="246" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="14" y="208" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,416) scale(1,-1)">severovýchodní Pacifik</text>
+			<path d="M 278,212 L 288.4,212 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<circle cx="278.0" cy="212" r="5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="288.4" cy="212" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="14" y="174" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,348) scale(1,-1)">severozápadní Pacifik</text>
+			<path d="M 330,178 L 324.8,178 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<circle cx="330.0" cy="178" r="5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="324.8" cy="178" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="14" y="140" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,280) scale(1,-1)">severní Indický oceán</text>
+			<path d="M 231.2,144 L 231.2,144 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<circle cx="231.2" cy="144" r="5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="231.2" cy="144" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="14" y="106" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,212) scale(1,-1)">jižní Indický oceán</text>
+			<path d="M 257.2,110 L 293.6,110 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<circle cx="257.2" cy="110" r="5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="293.6" cy="110" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="14" y="72" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,144) scale(1,-1)">jižní Pacifik</text>
+			<path d="M 272.8,76 L 298.8,76 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<circle cx="272.8" cy="76" r="5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="298.79999999999995" cy="76" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="20" cy="18" r="5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="30" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,28) scale(1,-1)">1979–1997</text>
+			<circle cx="110" cy="18" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="120" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,28) scale(1,-1)">1998–2017</text>
+			<text x="200" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Měření ADT-HURSAT, Kossin a kol. 2020</text>
+		</g>
+	</g>
+</svg>
