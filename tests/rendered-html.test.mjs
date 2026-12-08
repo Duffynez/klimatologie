@@ -2014,6 +2014,54 @@ test("the Atlantic circulation projection follows the projection standard with t
   for (const [, anchor] of body.matchAll(/href="#([-\w]+)"/g)) assert.ok(body.includes(`id="${anchor}"`), anchor);
 });
 
+test("the glacier mass projection follows the projection standard", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "hmotnost-svetovych-ledovcu";
+  const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
+  const figures = ["vypocet", "hlavni-vysledek", "hladina", "tempo", "po-roce-2100", "stredni-evropa", "srovnani-s-merenim", "srovnani-studii"];
+  const [html, json, script, ...graphics] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    asset("data.json"), asset("graf.py"), ...figures.map(name => asset(`${name}.svg`)),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  assert.ok(script.includes("data.json"));
+  const data = JSON.parse(json);
+  assert.deepEqual(data.warmingLevels.rows.map(row => [row.warming, row.seaLevelMm, row.seaLevelMmCI]), [[1.5, 90, 26], [2, 99, 31], [2.7, 115, 40], [3, 125, 39], [4, 154, 44]]);
+  assert.deepEqual(data.scenarios.rows.map(row => [row.scenario, row.global, row.globalCI, row.centralEurope]), [["SSP1-2.6", 28, 9, 86], ["SSP2-4.5", 32, 12, 95], ["SSP5-8.5", 44, 20, 100]]);
+  assert.deepEqual(data.longTerm.rows.map(row => row.loss), [39, 47, 63, 76, 77, 86, 91]);
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  for (const value of ["26 ± 6", "41 ± 11", "28 ± 9", "32 ± 12", "44 ± 20"]) assert.ok(graphics[1].includes(`>${value}</text>`), value);
+  assert.ok(body.includes(`href="/media/projekce/${slug}/data.json"`));
+  assert.ok(body.includes(`href="/media/projekce/${slug}/graf.py"`));
+  const text = fragment => fragment.replace(/<[^>]+>/g, " ").trim().split(/\s+/);
+  const visibleText = body.replace(/<[^>]+>/g, "");
+  assert.doesNotMatch(visibleText, /;/);
+  const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
+  assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
+  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  assert.ok(uncertainty && text(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
+  const total = text(body).length;
+  const mainText = text(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
+  assert.ok(total >= 4000, `The article has ${total} words, the standard requires 4000`);
+  assert.ok(mainText >= 3200, `The main text has ${mainText} words, the standard requires 3200`);
+  const first = body.match(/<p id="odpoved"[^>]*>([\s\S]*?)<\/p>/)?.[1].replace(/<[^>]+>/g, "");
+  for (const phrase of ["26 ± 6 %", "41 ± 11 %", "1,5 °C", "1850–1900", "2015"]) assert.ok(first.includes(phrase), phrase);
+  for (const id of ["vychozi-stav", "co-ridi", "vypocet", "svet", "prubeh", "po-roce-2100", "cesko", "srovnani-s-merenim", "rozdily-studii", "nejistoty", "shrnuti"]) assert.ok(body.includes(`id="${id}"`), id);
+  assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion">/);
+  for (const [, href] of body.matchAll(/href="(\/[^"]+#[-\w]+)"/g)) {
+    const [path, anchor] = href.slice(1).split("#");
+    const target = await readFile(new URL(path.replace(/\/$/, "") + "/index.html", site), "utf8");
+    assert.ok(target.includes(`id="${anchor}"`), href);
+  }
+});
+
 test("the ice sheet projection follows the projection standard", async () => {
   const site = new URL("dist/client/", root);
   const slug = "ledove-prikrovy";
