@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="534" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 534" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Srovnání prací o příspěvku příkrovů do roku 2100</title>
+	<desc>Grónsko při velmi vysokých emisích: ISMIP6 4,0 až 14,0 cm, emulátor 2 až 20 cm, model PISM 14 až 33 cm od roku 2008. Antarktida: ISMIP6 −7,8 až 30,0 cm, emulátor −5 až 14 cm, nepříznivé předpoklady 8 až 43 cm, model s bortěním útesů 20 až 53 cm od roku 2000.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="534"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-534)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="534" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="510" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1020) scale(1,-1)">Příspěvek do roku 2100 podle prací (cm)</text>
+			<text x="14" y="490" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,980) scale(1,-1)">Grónsko</text>
+			<path d="M 239.6,290 L 239.6,480" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="236.542" y="277" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,554) scale(1,-1)">0</text>
+			<path d="M 271.6,290 L 271.6,480" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="265.48400000000004" y="277" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,554) scale(1,-1)">10</text>
+			<path d="M 303.6,290 L 303.6,480" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="297.48400000000004" y="277" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,554) scale(1,-1)">20</text>
+			<path d="M 335.6,290 L 335.6,480" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="329.48400000000004" y="277" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,554) scale(1,-1)">30</text>
+			<path d="M 367.6,290 L 367.6,480" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="361.48400000000004" y="277" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,554) scale(1,-1)">40</text>
+			<path d="M 399.6,290 L 399.6,480" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="393.48400000000004" y="277" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,554) scale(1,-1)">50</text>
+			<text x="14" y="465" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,930) scale(1,-1)">Goelzer a kol. 2020</text>
+			<text x="14" y="453" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,906) scale(1,-1)">RCP8.5, od roku 2015</text>
+			<path d="M 252.4,464 L 284.4,464" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 252.4,459 L 252.4,469" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 284.4,459 L 284.4,469" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="268.4 469, 273.4 464, 268.4 459, 263.4 464" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="289.4" y="460" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,920) scale(1,-1)">14,0</text>
+			<text x="14" y="435" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,870) scale(1,-1)">Edwards a kol. 2021</text>
+			<text x="14" y="423" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,846) scale(1,-1)">SSP5-8.5, od roku 2015</text>
+			<path d="M 246,434 L 303.6,434" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 246,429 L 246,439" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 303.6,429 L 303.6,439" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="271.6 439, 276.6 434, 271.6 429, 266.6 434" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="308.6" y="430" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,860) scale(1,-1)">20,0</text>
+			<text x="14" y="405" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,810) scale(1,-1)">Aschwanden a kol. 2019</text>
+			<text x="14" y="393" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,786) scale(1,-1)">RCP8.5, od roku 2008</text>
+			<path d="M 284.4,404 L 345.2,404" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 284.4,399 L 284.4,409" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 345.2,399 L 345.2,409" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="350.20000000000005" y="400" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,800) scale(1,-1)">33,0</text>
+			<text x="14" y="375" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,750) scale(1,-1)">Goelzer a kol. 2020</text>
+			<text x="14" y="363" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,726) scale(1,-1)">RCP2.6, od roku 2015</text>
+			<path d="M 244.4,374 L 255.28,374" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 244.4,369 L 244.4,379" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 255.28,369 L 255.28,379" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="249.84 379, 254.84 374, 249.84 369, 244.84 374" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="260.28" y="370" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,740) scale(1,-1)">4,9</text>
+			<text x="14" y="345" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,690) scale(1,-1)">Edwards a kol. 2021</text>
+			<text x="14" y="333" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,666) scale(1,-1)">SSP1-2.6, od roku 2015</text>
+			<path d="M 226.8,344 L 278,344" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 226.8,339 L 226.8,349" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 278,339 L 278,349" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="249.2 349, 254.2 344, 249.2 339, 244.2 344" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="283.0" y="340" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,680) scale(1,-1)">12,0</text>
+			<text x="14" y="315" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,630) scale(1,-1)">Aschwanden a kol. 2019</text>
+			<text x="14" y="303" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,606) scale(1,-1)">RCP2.6, od roku 2008</text>
+			<path d="M 255.6,314 L 300.4,314" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 255.6,309 L 255.6,319" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 300.4,309 L 300.4,319" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="305.4" y="310" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,620) scale(1,-1)">19,0</text>
+			<text x="14" y="264" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,528) scale(1,-1)">Antarktida</text>
+			<path d="M 239.6,64 L 239.6,254" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="236.542" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">0</text>
+			<path d="M 271.6,64 L 271.6,254" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="265.48400000000004" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">10</text>
+			<path d="M 303.6,64 L 303.6,254" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="297.48400000000004" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">20</text>
+			<path d="M 335.6,64 L 335.6,254" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="329.48400000000004" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">30</text>
+			<path d="M 367.6,64 L 367.6,254" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="361.48400000000004" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">40</text>
+			<path d="M 399.6,64 L 399.6,254" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="393.48400000000004" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">50</text>
+			<text x="14" y="239" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,478) scale(1,-1)">Seroussi a kol. 2020</text>
+			<text x="14" y="227" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,454) scale(1,-1)">RCP8.5, od roku 2015</text>
+			<path d="M 214.64,238 L 335.6,238" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.4; stroke-dasharray: 5, 3;"/>
+			<path d="M 214.64,233 L 214.64,243" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 335.6,233 L 335.6,243" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="340.6" y="234" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,468) scale(1,-1)">30,0</text>
+			<text x="14" y="209" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,418) scale(1,-1)">Edwards a kol. 2021</text>
+			<text x="14" y="197" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,394) scale(1,-1)">SSP5-8.5, od roku 2015</text>
+			<path d="M 223.6,208 L 284.4,208" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 223.6,203 L 223.6,213" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 284.4,203 L 284.4,213" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="252.4 213, 257.4 208, 252.4 203, 247.4 208" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="289.4" y="204" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,408) scale(1,-1)">14,0</text>
+			<text x="14" y="179" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,358) scale(1,-1)">Edwards, nepříznivé</text>
+			<text x="14" y="167" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,334) scale(1,-1)">SSP5-8.5, od roku 2015</text>
+			<path d="M 265.2,178 L 377.2,178" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 265.2,173 L 265.2,183" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 377.2,173 L 377.2,183" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="310 183, 315 178, 310 173, 305 178" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="382.20000000000005" y="174" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,348) scale(1,-1)">43,0</text>
+			<text x="14" y="149" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,298) scale(1,-1)">DeConto a kol. 2021</text>
+			<text x="14" y="137" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,274) scale(1,-1)">RCP8.5, od roku 2000</text>
+			<path d="M 303.6,148 L 409.2,148" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 303.6,143 L 303.6,153" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 409.2,143 L 409.2,153" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="348.4 153, 353.4 148, 348.4 143, 343.4 148" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="414.20000000000005" y="144" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,288) scale(1,-1)">53,0</text>
+			<text x="14" y="119" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,238) scale(1,-1)">Seroussi a kol. 2020</text>
+			<text x="14" y="107" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,214) scale(1,-1)">RCP2.6, od roku 2015</text>
+			<path d="M 235.12,118 L 289.2,118" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.4; stroke-dasharray: 5, 3;"/>
+			<path d="M 235.12,113 L 235.12,123" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 289.2,113 L 289.2,123" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="294.2" y="114" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,228) scale(1,-1)">15,5</text>
+			<text x="14" y="89" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,178) scale(1,-1)">Edwards a kol. 2021</text>
+			<text x="14" y="77" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,154) scale(1,-1)">SSP1-2.6, od roku 2015</text>
+			<path d="M 223.6,88 L 284.4,88" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 223.6,83 L 223.6,93" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 284.4,83 L 284.4,93" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="252.4 93, 257.4 88, 252.4 83, 247.4 88" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="289.4" y="84" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,168) scale(1,-1)">14,0</text>
+			<text x="14" y="22" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)">Modře nízké, červeně velmi vysoké emise. Kosočtverec: střední hodnota.</text>
+			<text x="14" y="8" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)">Čárkovaně: rozpětí od nejnižšího po nejvyšší výsledek.</text>
+		</g>
+	</g>
+</svg>

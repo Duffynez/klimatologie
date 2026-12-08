@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="430" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 430" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Postup výpočtu příspěvku Grónska v ISMIP6</title>
+	<desc>Šest kroků od scénáře emisí přes klimatický model, model atmosféry MAR a model ledu k odečtení kontrolního výpočtu a převodu na hladinu. Výsledek při velmi vysokých emisích je 9,0 ± 5,0 cm.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="430"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-430)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="430" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="406" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,812) scale(1,-1)">Jak vzniká jedno číslo projekce</text>
+			<rect x="30" y="340" width="300" height="46" rx="6" ry="6" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="42" y="368" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,736) scale(1,-1)">1  Scénář emisí</text>
+			<text x="42" y="350" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,700) scale(1,-1)">RCP8.5: koncentrace plynů do roku 2100</text>
+			<path d="M 180,340 L 180,324" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="175 328, 185 328, 180 322" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="30" y="278" width="300" height="46" rx="6" ry="6" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="42" y="306" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,612) scale(1,-1)">2  Klimatický model (CMIP5)</text>
+			<text x="42" y="288" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,576) scale(1,-1)">teplota vzduchu a oceánu, srážky</text>
+			<path d="M 180,278 L 180,262" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="175 266, 185 266, 180 260" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="30" y="216" width="300" height="46" rx="6" ry="6" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="42" y="244" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,488) scale(1,-1)">3  Regionální model atmosféry MAR</text>
+			<text x="42" y="226" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,452) scale(1,-1)">tání a sněžení na povrchu příkrovu</text>
+			<path d="M 180,216 L 180,200" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="175 204, 185 204, 180 198" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="30" y="154" width="300" height="46" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="42" y="182" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,364) scale(1,-1)">4  Model ledového příkrovu</text>
+			<text x="42" y="164" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,328) scale(1,-1)">tok, tloušťka a čelo ledovců, 2015–2100</text>
+			<path d="M 180,154 L 180,138" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="175 142, 185 142, 180 136" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="30" y="92" width="300" height="46" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="42" y="120" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,240) scale(1,-1)">5  Odečtení kontrolního výpočtu</text>
+			<text x="42" y="102" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,204) scale(1,-1)">stejný model s klimatem roku 2015</text>
+			<path d="M 180,92 L 180,76" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="175 80, 185 80, 180 74" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="30" y="30" width="300" height="46" rx="6" ry="6" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="42" y="58" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,116) scale(1,-1)">6  Převod na hladinu moře</text>
+			<text x="42" y="40" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">jen led nad úrovní plavání</text>
+			<text x="345" y="228" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,456) scale(1,-1)">příklad</text>
+			<text x="345" y="212" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,424) scale(1,-1)">jedné sady:</text>
+			<text x="345" y="190" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,380) scale(1,-1)">97, 101</text>
+			<text x="345" y="174" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,348) scale(1,-1)">a 116 mm</text>
+			<text x="345" y="156" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,312) scale(1,-1)">podle citlivosti</text>
+			<text x="345" y="142" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,284) scale(1,-1)">ledovců</text>
+			<text x="345" y="128" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,256) scale(1,-1)">na oceán</text>
+			<text x="30" y="14" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,28) scale(1,-1)">Průměr všech 144 výpočtů: 90 ± 50 mm, tedy 9,0 ± 5,0 cm</text>
+		</g>
+	</g>
+</svg>

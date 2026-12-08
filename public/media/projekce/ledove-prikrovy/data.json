@@ -1,0 +1,116 @@
+{
+  "title": "Podklady grafů projekce příspěvku grónského a antarktického ledového příkrovu k hladině moře",
+  "license": "Čísla převzatá z původních prací uvedených u každé položky. Grafy a přepočty Klimatologie.eu, CC BY 4.0.",
+  "unit": "cm průměrné světové hladiny moře, pokud položka neuvádí jinak",
+  "conversion": {
+    "gigatonnesPerMillimetre": 360,
+    "note": "Přepočet hmotnosti ledu na hladinu moře. Hodnota 360 Gt na 1 mm vychází z poměru 7 563 Gt a 21,0 mm v práci Otosaka a kol. 2023 (abstrakt a oddíl 4) a z poměru 11 309 Gt a 31,4 mm v práci Otosaka a kol. 2026 (abstrakt).",
+    "ismip6Years": 86,
+    "ismip6YearsNote": "Výpočty ISMIP6 trvají od ledna 2015 do konce roku 2100, tedy 86 let. Stejnou délku používá Seroussi a kol. 2020, oddíl 5, když přepočítává 38–219 Gt za rok na 9–52 mm za roky 2015–2100."
+  },
+  "spread": {
+    "source": "Goelzer a kol. 2020, The Cryosphere 14, s. 3071–3096, DOI 10.5194/tc-14-3071-2020, abstrakt a oddíl 4.3",
+    "note": "Rozptyl výsledků pro Grónsko při velmi vysokých emisích (RCP8.5) v milimetrech rozložený podle zdroje. Hodnoty se nesčítají, každá vyjadřuje rozpětí výsledků při změně jediné volby.",
+    "rows": [
+      { "label": "Model ledového příkrovu", "mm": 40, "quote": "ice sheet model uncertainty explains an ensemble spread of 40 mm" },
+      { "label": "Klimatický model", "mm": 36, "quote": "climate model uncertainty and ocean forcing uncertainty account for a spread of 36 and 19 mm, respectively" },
+      { "label": "Citlivost ledovců na oceán", "mm": 19, "quote": "climate model uncertainty and ocean forcing uncertainty account for a spread of 36 and 19 mm, respectively" }
+    ],
+    "oceanSensitivity": {
+      "source": "Goelzer a kol. 2020, popisek obr. 9 v oddílu 4.3",
+      "quote": "The mean of the total Greenland contribution is 97, 101 and 116 mm for low, medium and high ocean forcing, respectively.",
+      "rows": [ { "label": "nízká", "mm": 97 }, { "label": "střední", "mm": 101 }, { "label": "vysoká", "mm": 116 } ]
+    }
+  },
+  "antarctica": {
+    "regions": {
+      "source": "Seroussi a kol. 2020, The Cryosphere 14, s. 3033–3070, DOI 10.5194/tc-14-3033-2020, oddíl 4.3",
+      "note": "Výpočty všech modelů ledu s údaji klimatického modelu NorESM1-M při velmi vysokých emisích (RCP8.5), změna 2015–2100 oproti kontrolnímu výpočtu. Kladná hodnota je vzestup hladiny. Přírůstek ve východní Antarktidě 20–25 mm je zde zapsán jako −2,5 až −2,0 cm.",
+      "rows": [
+        { "label": "Východní Antarktida", "low": -2.5, "high": -2.0, "quote": "causing between 20 and 25 mm SLE of mass gain relative to ctrl_proj" },
+        { "label": "Západní Antarktida", "low": 0.0, "high": 15.4, "quote": "all models predict a mass loss varying between 0 and 154 mm SLE relative to ctrl_proj" },
+        { "label": "Celá Antarktida", "low": -2.6, "high": 16.6, "quote": "the ice sheet loses a volume above floatation varying between −26 and 166 mm of SLE between 2015 and 2100" }
+      ]
+    },
+    "climateModels": {
+      "source": "Seroussi a kol. 2020, oddíl 4.4",
+      "note": "Průměr a jedna směrodatná odchylka výsledků všech modelů ledu při velmi vysokých emisích (RCP8.5) podle klimatického modelu, který dodal údaje o atmosféře a oceánu.",
+      "rows": [
+        { "label": "HadGEM2-ES", "mean": 9.6, "sd": 7.2, "quote": "a mean ice mass loss of 96 mm SLE (standard deviation: 72 mm SLE)" },
+        { "label": "CCSM4", "mean": -3.7, "sd": 3.4, "quote": "a mean gain of 37 mm SLE (standard deviation: 34 mm SLE)" }
+      ]
+    }
+  },
+  "longTerm": {
+    "greenland": {
+      "source": "Aschwanden a kol. 2019, Science Advances 5, eaav9396, DOI 10.1126/sciadv.aav9396, tab. 1",
+      "note": "Příspěvek Grónska vůči roku 2008, rozpětí 16. až 84. percentilu souboru 500 výpočtů pro každý scénář. Po roce 2500 zůstává klima v těchto výpočtech neměnné.",
+      "rows": [
+        { "scenario": "RCP2.6", "label": "Nízké emise", "2100": [5, 19], "2200": [11, 37], "2300": [17, 55], "3000": [59, 191] },
+        { "scenario": "RCP4.5", "label": "Střední emise", "2100": [8, 23], "2200": [20, 57], "2300": [35, 97], "3000": [197, 416] },
+        { "scenario": "RCP8.5", "label": "Velmi vysoké emise", "2100": [14, 33], "2200": [52, 155], "2300": [94, 374], "3000": [538, 728] }
+      ],
+      "textNote": "Oddíl Results téže práce uvádí pro rok 3000 rozpětí 0,59–1,88 m, 1,86–4,17 m a 5,23–7,28 m. Graf používá hodnoty z tabulky 1."
+    },
+    "antarctica": {
+      "source": "Seroussi a kol. 2024, Earth’s Future 12, e2024EF004561, DOI 10.1029/2024EF004561, abstrakt, oddíly 4.2 a 5.1",
+      "note": "Výpočty 16 modelů ledu při velmi vysokých emisích prodloužené do roku 2300, změna vůči roku 2015. Studie pro roky 2100 a 2200 uvádí jen nejvyšší výsledek, pro rok 2300 celé rozpětí.",
+      "rows": [
+        { "year": 2100, "high": 28, "quote": "up to 0.28 m of SLE by 2100" },
+        { "year": 2200, "high": 170, "quote": "reaching up to 1.7 and 4.4 m SLE by 2200 and 2300, respectively" },
+        { "year": 2300, "low": -60, "high": 440, "quote": "the equivalent of 4.4 m to − 0.6 m of sea level rise" }
+      ]
+    },
+    "deconto": {
+      "source": "DeConto a kol. 2021, Nature 593, s. 83–89, DOI 10.1038/s41586-021-03427-0, tab. 1",
+      "note": "Příspěvek Antarktidy vůči roku 2000, medián a rozpětí 17. až 83. percentilu ze 109 nastavení modelu, která obstála v kalibraci. Model obsahuje bortění ledových útesů.",
+      "rows": [
+        { "label": "+1,5 °C", "2100": [8, 6, 10], "2300": [103, 61, 122] },
+        { "label": "+2 °C", "2100": [9, 7, 11], "2300": [109, 68, 125] },
+        { "label": "+3 °C", "2100": [15, 8, 27], "2300": [154, 104, 203] },
+        { "label": "Velmi vysoké emise (RCP8.5)", "2100": [34, 20, 53], "2300": [957, 687, 1355] }
+      ]
+    }
+  },
+  "observations": {
+    "note": "Rychlost příspěvku k hladině v milimetrech za rok. Naměřené hodnoty jsou převedeny z gigatun za rok poměrem 360 Gt na 1 mm, nejistota stejně. Průměrné tempo výpočtů ISMIP6 je vlastní výpočet: příspěvek za roky 2015–2100 vydělený 86 lety. Výpočty ISMIP6 neobsahují úbytek, který by pokračoval i při neměnném klimatu.",
+    "greenland": [
+      { "label": "Měření IMBIE 1992–2020", "kind": "measured", "value": 0.50, "error": 0.03, "source": "Otosaka a kol. 2026, srovnání s předchozím vydáním", "original": "180 ± 12 Gt za rok" },
+      { "label": "Měření IMBIE 2020–2023", "kind": "measured", "value": 0.55, "error": 0.08, "source": "Otosaka a kol. 2026, oddíl Data overview", "original": "199 ± 29 Gt za rok" },
+      { "label": "Měření IMBIE 2007–2018", "kind": "measured", "value": 0.69, "source": "The IMBIE Team 2020, oddíl Results", "original": "0,69 mm za rok" },
+      { "label": "Horní odhad IPCC 2013 pro 2007–2018", "kind": "older", "value": 0.72, "source": "The IMBIE Team 2020, oddíl Results a popisek obr. 4", "original": "0,72 mm za rok" },
+      { "label": "ISMIP6, nízké emise, průměr 2015–2100", "kind": "model", "value": 0.37, "low": 0.17, "high": 0.57, "source": "Goelzer a kol. 2020, abstrakt", "original": "32 ± 17 mm za 86 let" },
+      { "label": "ISMIP6, velmi vysoké emise, průměr 2015–2100", "kind": "model", "value": 1.05, "low": 0.47, "high": 1.63, "source": "Goelzer a kol. 2020, abstrakt", "original": "90 ± 50 mm za 86 let" }
+    ],
+    "antarctica": [
+      { "label": "Měření IMBIE 1992–2020", "kind": "measured", "value": 0.39, "error": 0.04, "source": "Otosaka a kol. 2026, srovnání s předchozím vydáním", "original": "140 ± 13 Gt za rok" },
+      { "label": "Měření IMBIE 2020–2023", "kind": "measured", "value": 0.16, "error": 0.20, "source": "Otosaka a kol. 2026, tab. 4", "original": "59 ± 73 Gt za rok" },
+      { "label": "ISMIP6, nízké emise, průměr 2015–2100", "kind": "model", "low": -0.16, "high": 1.80, "source": "Seroussi a kol. 2020, oddíl 6", "original": "−1,4 až 15,5 cm za 86 let" },
+      { "label": "ISMIP6, velmi vysoké emise, průměr 2015–2100", "kind": "model", "low": -0.91, "high": 3.49, "source": "Seroussi a kol. 2020, abstrakt", "original": "−7,8 až 30,0 cm za 86 let" }
+    ]
+  },
+  "studies": {
+    "note": "Příspěvek k hladině do roku 2100 v centimetrech podle jednotlivých prací. Práce se liší výchozím rokem, scénářem a významem rozpětí, proto je graf řadí odděleně a u každé uvádí výchozí rok.",
+    "greenland": [
+      { "study": "ISMIP6 (Goelzer a kol. 2020)", "start": 2015, "scenario": "RCP8.5", "centre": 9.0, "low": 4.0, "high": 14.0, "range": "průměr a dvě směrodatné odchylky" },
+      { "study": "Emulátor ISMIP6 (Edwards a kol. 2021)", "start": 2015, "scenario": "SSP5-8.5", "centre": 10, "low": 2, "high": 20, "range": "medián a 5. až 95. percentil", "sourceNote": "autorská verze článku, tab. 1" },
+      { "study": "Model PISM (Aschwanden a kol. 2019)", "start": 2008, "scenario": "RCP8.5", "low": 14, "high": 33, "range": "16. až 84. percentil" },
+      { "study": "ISMIP6 (Goelzer a kol. 2020)", "start": 2015, "scenario": "RCP2.6", "centre": 3.2, "low": 1.5, "high": 4.9, "range": "průměr a dvě směrodatné odchylky" },
+      { "study": "Emulátor ISMIP6 (Edwards a kol. 2021)", "start": 2015, "scenario": "SSP1-2.6", "centre": 3, "low": -4, "high": 12, "range": "medián a 5. až 95. percentil", "sourceNote": "autorská verze článku, tab. 1" },
+      { "study": "Model PISM (Aschwanden a kol. 2019)", "start": 2008, "scenario": "RCP2.6", "low": 5, "high": 19, "range": "16. až 84. percentil" }
+    ],
+    "antarctica": [
+      { "study": "ISMIP6 (Seroussi a kol. 2020)", "start": 2015, "scenario": "RCP8.5", "low": -7.8, "high": 30.0, "range": "nejnižší a nejvyšší výsledek" },
+      { "study": "Emulátor ISMIP6 (Edwards a kol. 2021)", "start": 2015, "scenario": "SSP5-8.5", "centre": 4, "low": -5, "high": 14, "range": "medián a 5. až 95. percentil", "sourceNote": "autorská verze článku, tab. 1" },
+      { "study": "Emulátor, nepříznivé předpoklady (Edwards a kol. 2021)", "start": 2015, "scenario": "SSP5-8.5", "centre": 22, "low": 8, "high": 43, "range": "medián a 5. až 95. percentil", "sourceNote": "autorská verze článku, tab. 1" },
+      { "study": "Model s bortěním útesů (DeConto a kol. 2021)", "start": 2000, "scenario": "RCP8.5", "centre": 34, "low": 20, "high": 53, "range": "medián a 17. až 83. percentil" },
+      { "study": "ISMIP6 (Seroussi a kol. 2020)", "start": 2015, "scenario": "RCP2.6", "low": -1.4, "high": 15.5, "range": "nejnižší a nejvyšší výsledek" },
+      { "study": "Emulátor ISMIP6 (Edwards a kol. 2021)", "start": 2015, "scenario": "SSP1-2.6", "centre": 4, "low": -5, "high": 14, "range": "medián a 5. až 95. percentil", "sourceNote": "autorská verze článku, tab. 1" }
+    ],
+    "experts": {
+      "source": "Bamber a kol. 2019, PNAS 116, s. 11195–11200, DOI 10.1073/pnas.1817205116, tab. 1",
+      "note": "Součet obou příkrovů vůči roku 2000, medián a 5. až 95. percentil vážených odhadů 22 odborníků. Jiná veličina než u modelových prací, proto je jen v tabulce článku.",
+      "rows": [ { "label": "+2 °C", "centre": 26, "low": 3, "high": 81 }, { "label": "+5 °C", "centre": 51, "low": 7, "high": 178 } ]
+    }
+  }
+}
