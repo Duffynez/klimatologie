@@ -1,0 +1,84 @@
+{
+  "license": "Data vlastních výpočtů CC BY-SA 4.0 (odvozeno z cmip_indices_regional), převzaté hodnoty podle licencí původních prací",
+  "note": "Hodnoty grafů článku Kolik může ve střední Evropě napršet za nejdeštivější den roku? Modelové výsledky pro jednotlivé modely čte graf.py ze souborů rx1day-modely.csv a srazky-prumer.csv ve stejné složce. Zde jsou čísla převzatá ze studií, u každého je uvedeno místo v původní práci.",
+  "cmip6": {
+    "rx1day": {
+      "file": "rx1day-modely.csv",
+      "source": "Mathias Hauser, cmip_indices_regional, https://github.com/mathause/cmip_indices_regional, DOI 10.5281/zenodo.4603427, CC BY-SA 4.0",
+      "definition": "Rx1day, nejvyšší denní úhrn srážek v roce. Počítá se v každé buňce modelu, potom se zprůměruje přes oblast. Změna v % vůči průměru 1850–1900, průměr 20 let kolem prvního dosažení úrovně oteplení.",
+      "region": "WCE, západní a střední Evropa podle referenčních oblastí IPCC AR6: 10° z. d. až 40° v. d., od 45° s. š. k šikmé hranici z 48° s. š. (10° z. d.) do 61,3° s. š. (40° v. d.)",
+      "publishedMedianWCE": {"1.5": 7.48, "2.0": 9.51, "3.0": 13.76, "4.0": 18.37, "place": "indices_multi_model_median/csv/cmip_indices_multi_model_median_regional_Rx1day.csv"}
+    },
+    "meanPrecipitation": {
+      "file": "srazky-prumer.csv",
+      "script": "atlas_srazky.py",
+      "source": "Atlas IPCC, datasets-aggregated-regionally, revize ed29da33d38ae767d19caafd4cde06042cbe00f4, Iturbide a kol. 2022, CC BY 4.0",
+      "definition": "Průměrné roční srážky nad pevninou oblasti WCE, změna v % vůči 1850–1900 ve stejných 20letých obdobích úrovní oteplení, vlastní výpočet Klimatologie.eu."
+    }
+  },
+  "scenarios": {
+    "ssp119": "velmi nízké emise",
+    "ssp126": "nízké emise",
+    "ssp245": "střední emise",
+    "ssp370": "vysoké emise",
+    "ssp585": "velmi vysoké emise"
+  },
+  "kharin2018": {
+    "study": "Kharin a kol. 2018",
+    "doi": "10.1002/2018EF000813",
+    "place": "tabulka 1c",
+    "models": "CMIP5, 26 modelů pro RCP4.5 a RCP8.5, 18 pro RCP2.6, jeden běh na model",
+    "quantity": "Poměr četností ročního maxima denních srážek, které ve světě teplejším o 1 °C než 1861–1880 přichází jednou za 20 nebo 50 let",
+    "reference": "svět teplejší o 1 °C",
+    "rows": [
+      {"region": "Střední Evropa (SREX 12)", "r20_15": 1.18, "r20_20": 1.37, "r50_15": 1.20, "r50_20": 1.44},
+      {"region": "Severní Evropa (SREX 11)", "r20_15": 1.21, "r20_20": 1.45, "r50_15": 1.23, "r50_20": 1.51},
+      {"region": "Jižní Evropa a Středomoří (SREX 13)", "r20_15": 1.10, "r20_20": 1.21, "r50_15": 1.13, "r50_20": 1.28},
+      {"region": "Pevnina celého světa", "r20_15": 1.17, "r20_20": 1.36, "r50_15": 1.20, "r50_20": 1.43}
+    ]
+  },
+  "li2021": {
+    "study": "Li a kol. 2021",
+    "doi": "10.1175/JCLI-D-19-1013.1",
+    "models": "CMIP6, 20 modelů",
+    "area": "pevnina celého světa, medián a prostředních 90 % modelových odhadů",
+    "reference": "svět teplejší o 1 °C",
+    "intensity50_percent": {
+      "1.5": {"median": 3.7, "low": 2.2, "high": 4.3},
+      "2.0": {"median": 7.2, "low": 5.7, "high": 9.1},
+      "4.0": {"median": 22.8, "low": 18.2, "high": 30.3},
+      "place": "oddíl 3b a závěry"
+    },
+    "frequency50_ratio": {
+      "1.5": {"median": 1.3, "low": 1.2, "high": 1.4},
+      "2.0": {"median": 1.6, "low": 1.3, "high": 1.7},
+      "4.0": {"median": 3.1, "low": 2.4, "high": 4.5},
+      "place": "oddíl 3d, obr. 10"
+    },
+    "frequency10_ratio_2C": {"median": 1.4, "low": 1.2, "high": 1.5, "place": "oddíl 3d, obr. 10"}
+  },
+  "observedScaling": {
+    "unit": "% změny Rx1day na 1 °C globálního nebo severopolokoulového oteplení",
+    "rows": [
+      {"study": "Zeder a Fischer 2020", "doi": "10.1016/j.wace.2020.100266", "area": "940 stanic v Německu, Švýcarsku, Rakousku a Nizozemsku", "period": "1901–2013", "temperature": "severní polokoule, HadCRUT4.6", "value": 6.2, "low": null, "high": null, "range": "studie interval neuvádí, průkaznost testuje zvlášť", "place": "oddíl 4.2"},
+      {"study": "Sun a kol. 2021", "doi": "10.1175/JCLI-D-19-0892.1", "area": "3 510 stanic v Evropě", "period": "1950–2018", "temperature": "celá Země", "value": 7.0, "low": null, "high": null, "approximate": true, "range": "studie uvádí jen „blízko 7 %“", "place": "oddíl 3a(3), obr. 5"},
+      {"study": "Sun a kol. 2021", "doi": "10.1175/JCLI-D-19-0892.1", "area": "stanice celého světa", "period": "1950–2018", "temperature": "celá Země", "value": 6.6, "low": 5.1, "high": 8.2, "range": "5–95% interval spolehlivosti", "place": "oddíl 3a(2)"},
+      {"study": "Westra a kol. 2013", "doi": "10.1175/JCLI-D-12-00502.1", "area": "8 326 stanic celého světa", "period": "1900–2009", "temperature": "celá Země", "value": null, "low": 5.9, "high": 7.7, "range": "rozdíly mezi variantami výpočtu", "place": "tabulka 1"}
+    ],
+    "clausiusClapeyron": 7
+  },
+  "observedTrends": {
+    "zeder2020": {"positiveShare": 65.9, "significantPositive": 13.5, "stations": 940, "period": "1901–2013", "place": "oddíl 4.1"},
+    "sun2021Europe": {"positiveShare": 70, "significantPositive": 10.6, "stations": 3510, "period": "1950–2018", "place": "oddíl 3a(3)"}
+  },
+  "gaal2014": {
+    "study": "Gaál a kol. 2014",
+    "doi": "10.1155/2014/943487",
+    "area": "Karpatská kotlina, 17–28° v. d., 44,5–50,5° s. š., včetně nejvýchodnější části Česka",
+    "models": "12 regionálních modelů ENSEMBLES, scénář SRES A1B",
+    "period": "2070–2099 oproti 1961–1990",
+    "winterMean1dayMax": {"mean": 9.8, "q25": 4.1, "q75": 15.1},
+    "winter50yr1day": {"mean": 24.7, "q25": 9.5, "q75": 37.8},
+    "place": "tabulka 4, oddíl 3.3"
+  }
+}

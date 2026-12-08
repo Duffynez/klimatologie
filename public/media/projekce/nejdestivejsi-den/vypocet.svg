@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="700" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 700" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Schéma výpočtu změny nejdeštivějšího dne roku</title>
+	<desc>Emisní scénář řídí globální klimatický model. Z jeho denních srážek se v každém roce vybere nejvyšší denní úhrn, zprůměruje se přes západní a střední Evropu a porovná se dvacetiletý průměr kolem dosažení úrovně oteplení s průměrem let 1850–1900. U modelu MPI-ESM1-2-LR při středních emisích vychází při 2 °C +8,95 %. Nakonec se spočítá medián a percentily přes všechny modely.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="700"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-700)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="700" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="676" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1352) scale(1,-1)">Jak vznikne jedno číslo projekce</text>
+			<rect x="14" y="598" width="412" height="64" rx="6" ry="6" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="644" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,1288) scale(1,-1)">1. Zadání: emisní scénář</text>
+			<text x="24" y="627" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1254) scale(1,-1)">Například střední emise (SSP2-4.5).</text>
+			<text x="24" y="612" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1224) scale(1,-1)">Scénář předepíše vývoj plynů a aerosolů do 2100.</text>
+			<path d="M 220,598 L 220,584 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 578, 215 586, 225 586" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="498" width="412" height="80" rx="6" ry="6" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="560" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,1120) scale(1,-1)">2. Globální klimatický model</text>
+			<text x="24" y="543" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1086) scale(1,-1)">Počítá počasí den po dni v síti buněk</text>
+			<text x="24" y="528" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1056) scale(1,-1)">pokrývající celou Zemi.</text>
+			<text x="24" y="513" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1026) scale(1,-1)">Příklad: model MPI-ESM1-2-LR.</text>
+			<path d="M 220,498 L 220,484 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 478, 215 486, 225 486" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="398" width="412" height="80" rx="6" ry="6" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="460" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,920) scale(1,-1)">3. Nejdeštivější den každého roku</text>
+			<text x="24" y="443" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,886) scale(1,-1)">V každé buňce se z 365 denních úhrnů vybere</text>
+			<text x="24" y="428" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,856) scale(1,-1)">nejvyšší. Hodnoty buněk se zprůměrují</text>
+			<text x="24" y="413" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,826) scale(1,-1)">přes západní a střední Evropu.</text>
+			<path d="M 220,398 L 220,384 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 378, 215 386, 225 386" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="284" width="412" height="94" rx="6" ry="6" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="360" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,720) scale(1,-1)">4. Kdy model dosáhne úrovně oteplení</text>
+			<text x="24" y="343" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,686) scale(1,-1)">Prvních 20 let, jejichž průměrná teplota Země</text>
+			<text x="24" y="328" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,656) scale(1,-1)">přesáhne 1850–1900 o 2 °C.</text>
+			<text x="24" y="313" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,626) scale(1,-1)">V příkladu zhruba roky 2048–2067</text>
+			<text x="24" y="298" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,596) scale(1,-1)">(náš přepočet z teploty v Atlasu IPCC).</text>
+			<path d="M 220,284 L 220,270 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 264, 215 272, 225 272" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="170" width="412" height="94" rx="6" ry="6" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="246" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,492) scale(1,-1)">5. Změna v procentech</text>
+			<text x="24" y="229" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,458) scale(1,-1)">Průměr 20 let se porovná s průměrem 1850–1900.</text>
+			<text x="24" y="214" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,428) scale(1,-1)">V příkladu: +8,95 % u nejdeštivějšího dne,</text>
+			<text x="24" y="199" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,398) scale(1,-1)">+1,45 % u průměrných ročních srážek.</text>
+			<text x="24" y="184" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,368) scale(1,-1)">Totéž se spočítá pro každý model a scénář.</text>
+			<path d="M 220,170 L 220,156 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 150, 215 158, 225 158" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="52" width="412" height="98" rx="6" ry="6" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="132" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,264) scale(1,-1)">6. Souhrn přes modely</text>
+			<text x="24" y="115" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,230) scale(1,-1)">Při 2 °C vznikne 112 čísel z 35 modelů.</text>
+			<text x="24" y="100" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,200) scale(1,-1)">Medián je prostřední hodnota, percentily</text>
+			<text x="24" y="85" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,170) scale(1,-1)">ukazují rozptyl mezi modely.</text>
+			<text x="24" y="70" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,140) scale(1,-1)">Nejde o pravděpodobnost budoucího vývoje.</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Postup podle IPCC-WG1/Chapter-11 a cmip_warming_levels (Hauser a kol.).</text>
+		</g>
+	</g>
+</svg>
