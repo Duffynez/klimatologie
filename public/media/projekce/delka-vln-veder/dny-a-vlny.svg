@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="330" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 330" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Násobek dnů ve vlnách veder a počtu vln při oteplení o 2 °C</title>
+	<desc>Při globálním oteplení o 2,0 °C je dnů ve vlnách veder v severní Evropě třikrát až čtyřikrát více než v letech 1977–1996, ve východní Evropě asi pětkrát a v jihovýchodní Evropě více než šestkrát. Počet samostatných vln se v celé Evropě zhruba ztrojnásobí.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="330"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-330)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="330" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="306" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)">Dnů ve vlnách přibývá rychleji než vln</text>
+			<text x="14" y="288" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,576) scale(1,-1)">Násobek hodnoty z let 1977–1996 při oteplení o 2,0 °C</text>
+			<path d="M 170,70 L 170,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="163.73" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">0×</text>
+			<path d="M 204,70 L 204,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="197.73" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">1×</text>
+			<path d="M 238,70 L 238,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="231.73" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">2×</text>
+			<path d="M 272,70 L 272,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="265.73" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">3×</text>
+			<path d="M 306,70 L 306,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="299.73" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">4×</text>
+			<path d="M 340,70 L 340,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="333.73" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">5×</text>
+			<path d="M 374,70 L 374,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="367.73" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">6×</text>
+			<path d="M 408,70 L 408,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="401.73" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">7×</text>
+			<path d="M 204,70 L 204,270 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4; stroke-dasharray: 3, 3;"/>
+			<text x="14" y="240" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,480) scale(1,-1)">Severní Evropa</text>
+			<text x="14" y="226" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,452) scale(1,-1)">dny ve vlnách</text>
+			<path d="M 272,235 L 306,235 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 9;"/>
+			<text x="314" y="231" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,462) scale(1,-1)">3–4×</text>
+			<text x="14" y="190" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,380) scale(1,-1)">Východní Evropa</text>
+			<text x="14" y="176" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,352) scale(1,-1)">dny ve vlnách</text>
+			<path d="M 337,185 L 343,185 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 9;"/>
+			<text x="350" y="181" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,362) scale(1,-1)">asi 5×</text>
+			<text x="14" y="140" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,280) scale(1,-1)">Jihovýchodní Evropa</text>
+			<text x="14" y="126" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,252) scale(1,-1)">dny ve vlnách</text>
+			<path d="M 374,135 L 418.2,135 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 9;"/>
+			<polygon points="418.2 142, 428.4 135, 418.2 128" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="304.29200000000003" y="131" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,262) scale(1,-1)">více než 6×</text>
+			<text x="14" y="90" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,180) scale(1,-1)">Celá Evropa</text>
+			<text x="14" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">počet vln</text>
+			<path d="M 269,85 L 275,85 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 9;"/>
+			<text x="282" y="81" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,162) scale(1,-1)">asi 3×</text>
+			<text x="14" y="30" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,60) scale(1,-1)">25 modelů CMIP6, střední emise (SSP2-4.5).</text>
+			<text x="14" y="16" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,32) scale(1,-1)">Ruosteenoja a Jylhä (2023), abstrakt a oddíly 3.1 a 5.2.</text>
+		</g>
+	</g>
+</svg>

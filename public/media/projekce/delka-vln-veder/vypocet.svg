@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="560" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 560" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Schéma určení délky vlny veder</title>
+	<desc>Ilustrační řada dvaceti denních maxim. Dny nad místní hranicí tvoří vlnu veder, jen když jdou nejméně tři po sobě. Ukázka má dvě vlny, nejdelší trvá šest dní. Ze všech let a modelů se pak spočítá, o kolik se délka nejdelší vlny mění na jeden stupeň globálního oteplení.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="560"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-560)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="560" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="536" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1072) scale(1,-1)">Jak se z denních teplot určí délka vlny</text>
+			<text x="14" y="518" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1036) scale(1,-1)">A. Ilustrační léto v jednom poli modelu (vymyšlená čísla)</text>
+			<path d="M 32,408 L 409,408 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4; stroke-dasharray: 4, 3;"/>
+			<text x="274" y="427" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,854) scale(1,-1)">hranice:</text>
+			<text x="274" y="414" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,828) scale(1,-1)">90. percentil</text>
+			<rect x="146" y="300" width="111" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<rect x="336" y="300" width="54" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,85%,90%); fill-rule: evenodd;"/>
+			<path d="M 40,310 L 40,354 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="40" cy="354" r="3.6" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 59,310 L 59,390 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="59" cy="390" r="3.6" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 78,310 L 78,426 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="78" cy="426" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<path d="M 97,310 L 97,444 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="97" cy="444" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<path d="M 116,310 L 116,408 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="116" cy="408" r="3.6" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 135,310 L 135,372 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="135" cy="372" r="3.6" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 154,310 L 154,426 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="154" cy="426" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<path d="M 173,310 L 173,462 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="173" cy="462" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<path d="M 192,310 L 192,480 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="192" cy="480" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<path d="M 211,310 L 211,462 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="211" cy="462" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<path d="M 230,310 L 230,444 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="230" cy="444" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<path d="M 249,310 L 249,426 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="249" cy="426" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<path d="M 268,310 L 268,390 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="268" cy="390" r="3.6" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 287,310 L 287,354 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="287" cy="354" r="3.6" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 306,310 L 306,336 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="306" cy="336" r="3.6" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 325,310 L 325,372 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="325" cy="372" r="3.6" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 344,310 L 344,426 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="344" cy="426" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<path d="M 363,310 L 363,444 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="363" cy="444" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<path d="M 382,310 L 382,426 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="382" cy="426" r="4.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<path d="M 401,310 L 401,372 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="401" cy="372" r="3.6" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="280" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,560) scale(1,-1)">Den 1 až 20. Plné body jsou nad hranicí. Proužek dole označuje vlnu veder.</text>
+			<text x="14" y="266" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,532) scale(1,-1)">Úsek 3.–4. dne má jen dva dny, vlnou veder není.</text>
+			<text x="14" y="252" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,504) scale(1,-1)">Vlny: 7.–12. den (6 dní, nejdelší, tmavě) a 17.–19. den (3 dny).</text>
+			<rect x="14" y="112" width="412" height="104" rx="6" ry="6" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="198" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,396) scale(1,-1)">B. Od jednoho léta k číslu v článku</text>
+			<text x="24" y="181" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,362) scale(1,-1)">1. Hranice z let 1861–1890 v témže modelu a poli.</text>
+			<text x="24" y="166" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,332) scale(1,-1)">2. Každé léto: délka nejdelší vlny (dny).</text>
+			<text x="24" y="151" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,302) scale(1,-1)">3. Průměr přes pole oblasti a přes roky úrovně oteplení.</text>
+			<text x="24" y="136" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,272) scale(1,-1)">4. Sklon: změna délky na 1 °C globálního oteplení.</text>
+			<rect x="14" y="20" width="412" height="80" rx="6" ry="6" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="82" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,164) scale(1,-1)">C. Článek</text>
+			<text x="24" y="65" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,130) scale(1,-1)">Sklon krát úroveň oteplení = prodloužení proti</text>
+			<text x="24" y="50" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,100) scale(1,-1)">klimatu let 1861–1890 (náš přepočet).</text>
+		</g>
+	</g>
+</svg>
