@@ -1,0 +1,310 @@
+{
+  "description": "Čísla grafů článku Kolik ledu mohou do roku 2100 ztratit světové ledovce? Všechny hodnoty jsou převzaty z uvedených prací, pokud u nich není uveden vlastní přepočet Klimatologie.eu.",
+  "warmingLevels": {
+    "source": "Rounce a kol. 2023, Science 379, abstrakt a oddíl Projections of policy-relevant scenarios. DOI 10.1126/science.abo1324",
+    "quantity": "Ztráta hmotnosti ledovců mezi lety 2015 a 2100 v procentech hmotnosti roku 2015 a příspěvek k hladině moře v milimetrech",
+    "range": "Medián souboru výpočtů ± 95% interval spolehlivosti",
+    "definition": "Oteplení je průměr let 2081–2100 vůči předprůmyslovému období 1850–1900, s tolerancí ±0,25 °C pro +1,5 °C a ±0,5 °C pro ostatní úrovně (doplňkové materiály)",
+    "rows": [
+      {
+        "warming": 1.5,
+        "massLossPercent": 26,
+        "massLossPercentCI": 6,
+        "seaLevelMm": 90,
+        "seaLevelMmCI": 26,
+        "glaciersLostPercent": 49,
+        "glaciersLostPercentCI": 9
+      },
+      {
+        "warming": 2.0,
+        "seaLevelMm": 99,
+        "seaLevelMmCI": 31
+      },
+      {
+        "warming": 2.7,
+        "seaLevelMm": 115,
+        "seaLevelMmCI": 40,
+        "note": "Úroveň oteplení podle závazků z konference COP26"
+      },
+      {
+        "warming": 3.0,
+        "seaLevelMm": 125,
+        "seaLevelMmCI": 39
+      },
+      {
+        "warming": 4.0,
+        "massLossPercent": 41,
+        "massLossPercentCI": 11,
+        "seaLevelMm": 154,
+        "seaLevelMmCI": 44,
+        "glaciersLostPercent": 83,
+        "glaciersLostPercentCI": 7
+      }
+    ]
+  },
+  "scenarios": {
+    "source": "Rounce a kol. 2023, tabulka 1 (svět) a doplňkové tabulky S1 a S5 (střední Evropa)",
+    "quantity": "Ztráta hmotnosti mezi lety 2015 a 2100 v procentech hmotnosti roku 2015",
+    "range": "Medián souboru výpočtů ± 95% interval spolehlivosti",
+    "rows": [
+      {
+        "scenario": "SSP1-2.6",
+        "label": "Nízké emise",
+        "global": 28,
+        "globalCI": 9,
+        "centralEurope": 86,
+        "centralEuropeCI": 8,
+        "seaLevelMm": 98,
+        "seaLevelMmCI": 38
+      },
+      {
+        "scenario": "SSP2-4.5",
+        "label": "Střední emise",
+        "global": 32,
+        "globalCI": 12,
+        "centralEurope": 95,
+        "centralEuropeCI": 4,
+        "seaLevelMm": 116,
+        "seaLevelMmCI": 51
+      },
+      {
+        "scenario": "SSP5-8.5",
+        "label": "Velmi vysoké emise",
+        "global": 44,
+        "globalCI": 20,
+        "centralEurope": 100,
+        "centralEuropeCI": 1,
+        "seaLevelMm": 166,
+        "seaLevelMmCI": 83
+      }
+    ]
+  },
+  "rates": {
+    "unit": "mm hladiny moře za rok",
+    "measured": {
+      "source": "GlaMBIE Team 2025, Nature 639, abstrakt a oddíl o časovém průběhu. DOI 10.1038/s41586-024-08545-z",
+      "conversion": "Gigatuny za rok jsme převedli na milimetry dělením 362,5 Gt na 1 mm (plocha oceánu 362,5 milionu km², oddíl Methods práce GlaMBIE). Převod 2000–2011 a 2012–2023 je vlastní výpočet Klimatologie.eu.",
+      "rows": [
+        {
+          "label": "2000–2011",
+          "gigatonnesPerYear": 231,
+          "gigatonnesPerYearError": 23,
+          "value": 0.64,
+          "error": 0.06
+        },
+        {
+          "label": "2012–2023",
+          "gigatonnesPerYear": 314,
+          "gigatonnesPerYearError": 23,
+          "value": 0.87,
+          "error": 0.06
+        },
+        {
+          "label": "Rok 2023",
+          "gigatonnesPerYear": 548,
+          "gigatonnesPerYearError": 120,
+          "value": 1.51,
+          "error": 0.33,
+          "note": "Hodnotu v mm uvádí sama práce"
+        }
+      ]
+    },
+    "projected": {
+      "source": "Rounce a kol. 2023, oddíl Projections of policy-relevant scenarios",
+      "range": "Medián ± 95% interval spolehlivosti",
+      "rows": [
+        {
+          "label": "Vrchol kolem roku 2035, oteplení o 1,5 °C",
+          "value": 1.29,
+          "error": 0.59
+        },
+        {
+          "label": "Konec století, nejnižší úroveň oteplení",
+          "value": 0.7,
+          "error": 0.45
+        },
+        {
+          "label": "Konec století, nejvyšší úroveň oteplení",
+          "value": 2.23,
+          "error": 1.08
+        }
+      ]
+    }
+  },
+  "longTerm": {
+    "source": "Zekollari, Schuster a kol. 2025, Science 388, abstrakt, hlavní text a doplňková tabulka S1. DOI 10.1126/science.adu4675",
+    "quantity": "Ztráta hmotnosti ledovců po dosažení rovnováhy při stálé teplotě, v procentech hmotnosti roku 2020",
+    "range": "Medián, v závorce 17. a 83. percentil výsledků osmi modelů ledovců s různými klimatickými modely",
+    "rows": [
+      {
+        "warming": 1.2,
+        "label": "Dnešní teplota",
+        "loss": 39,
+        "low": 15,
+        "high": 55
+      },
+      {
+        "warming": 1.5,
+        "loss": 47,
+        "low": 20,
+        "high": 64
+      },
+      {
+        "warming": 2.0,
+        "loss": 63,
+        "low": 43,
+        "high": 76
+      },
+      {
+        "warming": 2.7,
+        "loss": 76,
+        "low": 54,
+        "high": 82
+      },
+      {
+        "warming": 3.0,
+        "loss": 77,
+        "low": 60,
+        "high": 85
+      },
+      {
+        "warming": 4.0,
+        "loss": 86,
+        "low": 74,
+        "high": 93
+      },
+      {
+        "warming": 5.0,
+        "loss": 91,
+        "low": 82,
+        "high": 96
+      }
+    ]
+  },
+  "observations": {
+    "source": "GlaMBIE Team 2025, oddíl Comparison with IPCC estimates and outlook a rozšířený obrázek 5",
+    "unit": "mm hladiny moře od roku 2000",
+    "measured": [
+      {
+        "year": 2000,
+        "value": 0
+      },
+      {
+        "year": 2012,
+        "value": 7.6,
+        "note": "Vlastní výpočet: 12 let × 231 Gt za rok děleno 362,5 Gt na mm"
+      },
+      {
+        "year": 2024,
+        "value": 18.1,
+        "error": 0.9,
+        "note": "Stav na konci roku 2023 podle práce GlaMBIE"
+      }
+    ],
+    "projected2040": [
+      {
+        "label": "Soubor GlacierMIP2 použitý v šesté zprávě IPCC",
+        "median": 40,
+        "low": 8,
+        "high": 97,
+        "range": "Medián přibližně 40 mm, 95% rozpětí souboru"
+      },
+      {
+        "label": "Novější výpočty s modely CMIP6 kalibrované na výškových mapách",
+        "low": 32,
+        "high": 67,
+        "range": "95% rozpětí, medián práce neuvádí"
+      }
+    ]
+  },
+  "studies": {
+    "quantity": "Ztráta hmotnosti nebo objemu ledovců mezi lety 2015 a 2100 v procentech stavu roku 2015",
+    "rows": [
+      {
+        "study": "Marzeion a kol. 2020",
+        "detail": "GlacierMIP2, 11 modelů ledovců, 10 klimatických modelů CMIP5",
+        "low": {
+          "scenario": "RCP2.6",
+          "value": 18,
+          "ci": 13
+        },
+        "high": {
+          "scenario": "RCP8.5",
+          "value": 36,
+          "ci": 20
+        },
+        "range": "Medián ± 90% interval spolehlivosti",
+        "source": "Tabulka 2. DOI 10.1029/2019EF001470",
+        "short": "GlacierMIP2, 11 modelů ledovců"
+      },
+      {
+        "study": "Rounce a kol. 2023, scénáře RCP",
+        "detail": "PyGEM-OGGM, 10 klimatických modelů CMIP5",
+        "low": {
+          "scenario": "RCP2.6",
+          "value": 26,
+          "ci": 8
+        },
+        "high": {
+          "scenario": "RCP8.5",
+          "value": 43,
+          "ci": 13
+        },
+        "range": "Medián ± 95% interval spolehlivosti",
+        "source": "Tabulka 1",
+        "short": "PyGEM-OGGM, CMIP5"
+      },
+      {
+        "study": "Rounce a kol. 2023, scénáře SSP",
+        "detail": "PyGEM-OGGM, 12 klimatických modelů CMIP6",
+        "low": {
+          "scenario": "SSP1-2.6",
+          "value": 28,
+          "ci": 9
+        },
+        "high": {
+          "scenario": "SSP5-8.5",
+          "value": 44,
+          "ci": 20
+        },
+        "range": "Medián ± 95% interval spolehlivosti",
+        "source": "Tabulka 1",
+        "short": "PyGEM-OGGM, CMIP6"
+      },
+      {
+        "study": "Zekollari a kol. 2024, GloGEM",
+        "detail": "12 klimatických modelů CMIP6, ztráta objemu",
+        "low": {
+          "scenario": "SSP1-2.6",
+          "value": 25,
+          "ci": 15
+        },
+        "high": {
+          "scenario": "SSP5-8.5",
+          "value": 46,
+          "ci": 26
+        },
+        "range": "Medián ± 95% interval spolehlivosti",
+        "source": "Abstrakt. DOI 10.5194/tc-18-5045-2024",
+        "short": "GloGEM, CMIP6"
+      },
+      {
+        "study": "Zekollari a kol. 2024, OGGM",
+        "detail": "12 klimatických modelů CMIP6, ztráta objemu",
+        "low": {
+          "scenario": "SSP1-2.6",
+          "value": 29,
+          "ci": 14
+        },
+        "high": {
+          "scenario": "SSP5-8.5",
+          "value": 54,
+          "ci": 29
+        },
+        "range": "Medián ± 95% interval spolehlivosti",
+        "source": "Abstrakt",
+        "short": "OGGM, CMIP6"
+      }
+    ]
+  }
+}

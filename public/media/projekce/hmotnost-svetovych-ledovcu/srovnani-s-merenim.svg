@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="340" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Naměřený úbytek ledovců proti projekcím k roku 2040</title>
+	<desc>Ledovce zvedly hladinu od roku 2000 do konce roku 2023 o 18,1 ± 0,9 mm. Soubor modelů použitý v šesté zprávě IPCC dával k roku 2040 medián přibližně 40 mm s rozpětím 8 až 97 mm, novější výpočty CMIP6 32 až 67 mm.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="340"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-340)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="340" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="316" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,632) scale(1,-1)">Úbytek od roku 2000: měření a projekce (mm)</text>
+			<path d="M 60,56 L 420,56" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="47.328" y="52.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,104) scale(1,-1)">0</text>
+			<path d="M 60,116 L 420,116" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="40.656" y="112.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,224) scale(1,-1)">25</text>
+			<path d="M 60,176 L 420,176" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="40.656" y="172.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,344) scale(1,-1)">50</text>
+			<path d="M 60,236 L 420,236" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="40.656" y="232.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,464) scale(1,-1)">75</text>
+			<path d="M 60,296 L 420,296" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="33.984" y="292.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,584) scale(1,-1)">100</text>
+			<text x="358.656" y="302.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,604) scale(1,-1)">mm hladiny</text>
+			<text x="46.656" y="40" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">2000</text>
+			<text x="134.656" y="40" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">2010</text>
+			<text x="222.656" y="40" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">2020</text>
+			<text x="310.656" y="40" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">2030</text>
+			<text x="398.656" y="40" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">2040</text>
+			<polyline points="60 56, 165.6 74.24, 271.2 99.44" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 3; fill: None; fill-rule: evenodd;"/>
+			<circle cx="271.20000000000005" cy="99.44" r="4.5" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="192.24000000000004" y="109.44" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,218) scale(1,-1)">měření 18,1</text>
+			<path d="M 390,75.2 L 390,288.8" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 3; stroke-dasharray: 5, 3;"/>
+			<path d="M 385,75.2 L 395,75.2" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 385,288.8 L 395,288.8" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="390 157, 395 152, 390 147, 385 152" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="303.14099999999996" y="284.79999999999995" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,569) scale(1,-1)">IPCC AR6 8–97</text>
+			<path d="M 410,132.8 L 410,216.8" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 3; stroke-dasharray: 5, 3;"/>
+			<path d="M 405,132.8 L 415,132.8" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 405,216.8 L 415,216.8" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="314.746" y="212.79999999999998" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,425) scale(1,-1)">CMIP6 32–67</text>
+		</g>
+	</g>
+</svg>

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArcticSeptemberProjectionArticle } from "../../components/ArcticSeptemberProjectionArticle";
 import { AtlanticCirculationProjectionArticle } from "../../components/AtlanticCirculationProjectionArticle";
+import { GlacierMassProjectionArticle } from "../../components/GlacierMassProjectionArticle";
 import { GlobalWarmingProjectionArticle } from "../../components/GlobalWarmingProjectionArticle";
 import { HotDayFrequencyProjectionArticle } from "../../components/HotDayFrequencyProjectionArticle";
 import { IceSheetProjectionArticle } from "../../components/IceSheetProjectionArticle";
@@ -19,6 +20,7 @@ const articleSlugs = new Set([
   "atlanticka-cirkulace",
   "ledove-prikrovy",
   "arkticke-zari",
+  "hmotnost-svetovych-ledovcu",
 ]);
 
 type ProjectionPageProps = { params: Promise<{ slug: string }> };
@@ -65,6 +67,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "atlanticka-cirkulace" && <AtlanticCirculationProjectionArticle />}
       {slug === "ledove-prikrovy" && <IceSheetProjectionArticle />}
       {slug === "arkticke-zari" && <ArcticSeptemberProjectionArticle />}
+      {slug === "hmotnost-svetovych-ledovcu" && <GlacierMassProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">
         <h2 id="podklady">Podklady k projekci</h2>
         <ul className="grid gap-2">

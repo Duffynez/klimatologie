@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="340" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Úbytek ledovců ve střední Evropě a na celém světě</title>
+	<desc>Ledovce střední Evropy ztratí do roku 2100 86 ± 8 % hmotnosti při nízkých emisích, 95 ± 4 % při středních a 100 ± 1 % při velmi vysokých. Ledovce celého světa 28, 32 a 44 %. Rounce a kol. 2023.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="340"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-340)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="340" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="316" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,632) scale(1,-1)">Střední Evropa a svět: ztráta 2015–2100 (%)</text>
+			<path d="M 170,48 L 170,296" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="166.664" y="33" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">0</text>
+			<path d="M 227.5,48 L 227.5,296" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="220.828" y="33" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">25</text>
+			<path d="M 285,48 L 285,296" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="278.328" y="33" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">50</text>
+			<path d="M 342.5,48 L 342.5,296" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="335.828" y="33" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">75</text>
+			<path d="M 400,48 L 400,296" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="389.992" y="33" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">100</text>
+			<text x="195.396" y="17" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,34) scale(1,-1)">% hmotnosti ledovců z roku 2015</text>
+			<text x="14" y="272" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,544) scale(1,-1)">Nízké emise</text>
+			<text x="14" y="258" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,516) scale(1,-1)">SSP1-2.6</text>
+			<path d="M 213.7,282 L 255.1,282" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 213.7,277 L 213.7,287" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 255.1,277 L 255.1,287" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="234.4 287, 239.4 282, 234.4 277, 229.4 282" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="260.1" y="278" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,556) scale(1,-1)">svět 28</text>
+			<path d="M 349.4,258 L 386.2,258" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<circle cx="367.79999999999995" cy="258" r="4.5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="267.554" y="254" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,508) scale(1,-1)">stř. Evropa 86</text>
+			<text x="14" y="196" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,392) scale(1,-1)">Střední emise</text>
+			<text x="14" y="182" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,364) scale(1,-1)">SSP2-4.5</text>
+			<path d="M 216,206 L 271.2,206" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 216,201 L 216,211" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 271.2,201 L 271.2,211" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="243.6 211, 248.6 206, 243.6 201, 238.6 206" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="276.2" y="202" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,404) scale(1,-1)">svět 32</text>
+			<path d="M 379.3,182 L 397.7,182" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<circle cx="388.5" cy="182" r="4.5" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="297.45399999999995" y="178" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,356) scale(1,-1)">stř. Evropa 95</text>
+			<text x="14" y="120" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,240) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="106" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,212) scale(1,-1)">SSP5-8.5</text>
+			<path d="M 225.2,130 L 317.2,130" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 225.2,125 L 225.2,135" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 317.2,125 L 317.2,135" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="271.2 135, 276.2 130, 271.2 125, 266.2 130" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="322.2" y="126" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,252) scale(1,-1)">svět 44</text>
+			<path d="M 397.7,106 L 400,106" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<circle cx="400.0" cy="106" r="4.5" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="309.738" y="102" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,204) scale(1,-1)">stř. Evropa 100</text>
+		</g>
+	</g>
+</svg>
