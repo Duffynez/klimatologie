@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="230" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 230" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Bouře o síle hurikánu u západní Evropy v současném a budoucím klimatu modelu</title>
+	<desc>V 30 simulovaných sezónách současného klimatu vznikly u západní Evropy 2 bouře o síle hurikánu, v budoucím klimatu 13. Budoucí bouře jsou téměř všechny tropického původu.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="230"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-230)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="230" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="206" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,412) scale(1,-1)">Bouře o síle hurikánu u západní Evropy</text>
+			<text x="14" y="188" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,376) scale(1,-1)">Počet za 30 simulovaných sezón srpen až říjen</text>
+			<path d="M 150,70 L 150,170 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="146.942" y="56" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,112) scale(1,-1)">0</text>
+			<path d="M 186,70 L 186,170 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="182.942" y="56" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,112) scale(1,-1)">2</text>
+			<path d="M 222,70 L 222,170 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="218.942" y="56" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,112) scale(1,-1)">4</text>
+			<path d="M 258,70 L 258,170 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="254.942" y="56" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,112) scale(1,-1)">6</text>
+			<path d="M 294,70 L 294,170 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="290.942" y="56" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,112) scale(1,-1)">8</text>
+			<path d="M 330,70 L 330,170 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="323.884" y="56" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,112) scale(1,-1)">10</text>
+			<path d="M 366,70 L 366,170 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="359.884" y="56" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,112) scale(1,-1)">12</text>
+			<path d="M 402,70 L 402,170 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="395.884" y="56" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,112) scale(1,-1)">14</text>
+			<text x="14" y="140" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,280) scale(1,-1)">2002–2006</text>
+			<rect x="150" y="134" width="36" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,84%,83%); fill-rule: evenodd;"/>
+			<text x="192" y="140" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,280) scale(1,-1)">2</text>
+			<text x="14" y="96" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,192) scale(1,-1)">2094–2098</text>
+			<rect x="150" y="90" width="234" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="390" y="96" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,192) scale(1,-1)">13</text>
+			<text x="14" y="32" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,64) scale(1,-1)">Norsko, Severní moře a Biskajský záliv, vítr nad 32,6 m/s.</text>
+			<text x="14" y="18" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)">Model EC-Earth 25 km, konec století. Haarsma a kol. 2013. Výpočet.</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,357 @@
+{
+  "about": "Čísla grafů článku Jaká část tropických cyklon dosáhne v teplejším světě nejvyšších kategorií? (Klimatologie.eu). U každé hodnoty je uvedeno místo v původní práci. Hodnoty označené jako náš výpočet spočítal skript graf.py ze zde uvedených čísel.",
+  "saffirSimpson": {
+    "source": "NOAA Hurricane Research Division, TCFAQ D1 How are Atlantic hurricanes ranked?; vítr zprůměrovaný za 1 minutu ve výšce 10 m podle Emanuel 2013, oddíl Methods",
+    "columns": [
+      "kategorie",
+      "od (m/s)",
+      "do (m/s)",
+      "od (uzly)",
+      "do (uzly)"
+    ],
+    "rows": [
+      [
+        1,
+        33,
+        42,
+        64,
+        82
+      ],
+      [
+        2,
+        43,
+        49,
+        83,
+        95
+      ],
+      [
+        3,
+        50,
+        58,
+        96,
+        112
+      ],
+      [
+        4,
+        59,
+        69,
+        113,
+        136
+      ],
+      [
+        5,
+        70,
+        null,
+        137,
+        null
+      ]
+    ]
+  },
+  "knutson2020": {
+    "authors": "Knutson a kol. (2020), Bulletin of the American Meteorological Society 101, E303–E322",
+    "doi": "10.1175/BAMS-D-18-0194.1",
+    "kind": "hodnocení 11 autorů, výsledky studií přepočtené na globální oteplení o 2 °C proti letům 1986–2005",
+    "baseline": "1986–2005, 2 °C dosáhnou modely CMIP5 průměrně kolem roku 2055 při scénáři RCP8.5",
+    "proportionCat45": {
+      "median": 13,
+      "source": "text u obr. 2c a shrnutí, s. E309 a E318",
+      "range": "v textu neuvedeno, téměř všechny projekce s mřížkou do 60 km dávají nárůst"
+    },
+    "tcFrequency": {
+      "median": -14,
+      "low": -28,
+      "high": 22,
+      "rangeMeaning": "rozsah všech odhadů v obr. 1",
+      "source": "s. E306–E307"
+    },
+    "lifetimeMaxIntensity": {
+      "median": 5,
+      "low": 1,
+      "high": 10,
+      "n": 15,
+      "source": "s. E310"
+    },
+    "rainRate": {
+      "median": 14,
+      "low": 6,
+      "high": 22,
+      "n": 16,
+      "source": "s. E312"
+    },
+    "confidenceCat45Proportion": "3 autoři vysoká, 8 autorů střední až vysoká důvěra (tab. 1)"
+  },
+  "knutson2015": {
+    "authors": "Knutson a kol. (2015), Journal of Climate 28, 7203–7224",
+    "doi": "10.1175/JCLI-D-15-0129.1",
+    "design": "globální model HiRAM (50 km) a pro každou bouři hurikánový model GFDL (6 km, spojený s oceánem). Změna mořské hladiny podle průměru 13 modelů CMIP5, střední emise (RCP4.5), roky 2081–2100 proti 2001–2020, každé období 20 let",
+    "future": {
+      "source": "tab. 3, globální řádek, a text oddílu 4 (244 a 313 bouří kategorie 4–5)",
+      "allTcPercent": -16.4,
+      "cat45Percent": 28.3,
+      "cat45StormsControl": 244,
+      "cat45StormsFuture": 313,
+      "cat45DaysPercent": 34.5,
+      "maxWindAllTcPercent": 3.6,
+      "rainRateAllTcPercent": 14.3
+    },
+    "present": {
+      "source": "tab. 2, roky 1980–2008 s naměřenou teplotou moře (popisek tabulky uvádí 1980–2006). Měření HURDAT a JTWC",
+      "columns": [
+        "oblast",
+        "naměřeno",
+        "hurikánový model 6 km",
+        "globální model HiRAM 50 km"
+      ],
+      "allTcGlobal": [
+        86.7,
+        104.1,
+        105.5
+      ],
+      "cat45": [
+        [
+          "celý svět",
+          15.3,
+          12.7,
+          0.0
+        ],
+        [
+          "severní Atlantik",
+          1.6,
+          1.1,
+          0.0
+        ],
+        [
+          "severovýchodní Pacifik",
+          2.7,
+          0.9,
+          0.0
+        ],
+        [
+          "severozápadní Pacifik",
+          6.9,
+          7.6,
+          0.0
+        ],
+        [
+          "severní Indický oceán",
+          0.4,
+          0.5,
+          0.0
+        ],
+        [
+          "jižní Indický oceán",
+          2.6,
+          1.0,
+          0.0
+        ],
+        [
+          "jihozápadní Pacifik",
+          1.2,
+          1.7,
+          0.0
+        ]
+      ]
+    }
+  },
+  "yoshida2017": {
+    "authors": "Yoshida a kol. (2017), Geophysical Research Letters 44, 9910–9917",
+    "doi": "10.1002/2017GL075058",
+    "design": "model atmosféry MRI-AGCM3.2H s mřížkou 60 km (databáze d4PDF). Současnost 100 výpočtů let 1951–2010, budoucnost 90 výpočtů se šesti vzory oteplení moře z modelů CMIP5 při oteplení o 4 K proti předindustriálnímu stavu. Rozebráno posledních 32 let každého výpočtu",
+    "source": "oddíly 2.1, 3.1, 3.2 a 4",
+    "allTcPercent": -33,
+    "cat45Percent": -13,
+    "cat45ProportionPercent": 30,
+    "cat45Definition": "nejvyšší vítr u povrchu nad 59 m/s po statistické opravě podle měření"
+  },
+  "wehner2018": {
+    "authors": "Wehner a kol. (2018), Earth System Dynamics 9, 187–195, CC BY 4.0",
+    "doi": "10.5194/esd-9-187-2018",
+    "design": "model CAM5.3 s mřížkou asi 28 km, pokus HAPPI. Historické období s teplotou moře let 1996–2015, 96 simulovaných let. Ustálené oteplení o 1,5 a 2,0 °C proti předindustriálnímu stavu, po 60 simulovaných letech",
+    "source": "tab. 1 a oddíl 3",
+    "totals": {
+      "columns": [
+        "období",
+        "bouří za rok",
+        "střední chyba"
+      ],
+      "rows": [
+        [
+          "historické",
+          73.4,
+          0.91
+        ],
+        [
+          "1,5 °C",
+          72.5,
+          1.2
+        ],
+        [
+          "2,0 °C",
+          67.5,
+          1.3
+        ]
+      ]
+    },
+    "differences": {
+      "columns": [
+        "kategorie",
+        "1,5 °C minus historické",
+        "průkazné na 1 %",
+        "2,0 °C minus historické",
+        "průkazné na 1 %"
+      ],
+      "rows": [
+        [
+          "0",
+          -4.5,
+          false,
+          -7.2,
+          true
+        ],
+        [
+          "1",
+          -0.4,
+          false,
+          -1.0,
+          false
+        ],
+        [
+          "2",
+          0.2,
+          false,
+          -0.4,
+          false
+        ],
+        [
+          "3",
+          0.6,
+          false,
+          -0.1,
+          false
+        ],
+        [
+          "4",
+          2.1,
+          true,
+          1.4,
+          true
+        ],
+        [
+          "5",
+          1.2,
+          true,
+          1.2,
+          true
+        ]
+      ],
+      "note": "Změna u 1. kategorie při 2,0 °C je průkazná jen na hladině 10 %. Rozdíly mezi 1,5 a 2,0 °C u kategorií 4 a 5 průkazné nejsou."
+    }
+  },
+  "bhatia2018": {
+    "authors": "Bhatia a kol. (2018), Journal of Climate 31, 8281–8303",
+    "doi": "10.1175/JCLI-D-17-0898.1",
+    "design": "spojený model HiFLOR s mřížkou atmosféry 25 km, teplota moře přitahována k průměru 17 modelů CMIP5 při středních emisích (RCP4.5), 70 let v každém pokusu, roky 2081–2100 proti 1986–2005",
+    "source": "tab. 1, globální řádek",
+    "allTcPercent": 9.1,
+    "majorPercent": 20.3,
+    "cat4Percent": 27.7,
+    "cat5Percent": 85.3,
+    "note": "Text oddílu 4a uvádí pro celkový počet bouří 19,1 %, tabulka 9,1 %. Článek používá hodnotu z tabulky."
+  },
+  "emanuel2013": {
+    "authors": "Emanuel (2013), PNAS 110, 12219–12224",
+    "doi": "10.1073/pnas.1301293110",
+    "design": "statisticko-dynamické zjemnění pěti modelů CMIP5, 600 bouří na rok, roky 1950–2100, velmi vysoké emise (RCP8.5)",
+    "source": "abstrakt a oddíl Results",
+    "allTcPercentRange": [
+      10,
+      40
+    ],
+    "cat3plusPercent": 40
+  },
+  "kossin2020": {
+    "authors": "Kossin a kol. (2020), PNAS 117, 11975–11980",
+    "doi": "10.1073/pnas.1920849117",
+    "quantity": "podíl šestihodinových odhadů síly s větrem nejméně 100 uzlů (kategorie 3 až 5) mezi všemi odhady nad 65 uzly (síla hurikánu), záznam ADT-HURSAT",
+    "source": "tab. 1 a oddíl Results",
+    "columns": [
+      "oblast",
+      "1979–1997",
+      "1998–2017",
+      "změna za desetiletí (%)",
+      "průkaznost"
+    ],
+    "rows": [
+      [
+        "celý svět",
+        0.27,
+        0.31,
+        8,
+        "95% interval 2 až 15 %"
+      ],
+      [
+        "severní Atlantik",
+        0.18,
+        0.34,
+        49,
+        "nad 99 %"
+      ],
+      [
+        "severovýchodní Pacifik",
+        0.25,
+        0.27,
+        4,
+        "pod 90 %"
+      ],
+      [
+        "severozápadní Pacifik",
+        0.35,
+        0.34,
+        -1,
+        "pod 90 %"
+      ],
+      [
+        "severní Indický oceán",
+        0.16,
+        0.16,
+        0,
+        "pod 90 %"
+      ],
+      [
+        "jižní Indický oceán",
+        0.21,
+        0.28,
+        18,
+        "nad 90 %"
+      ],
+      [
+        "jižní Pacifik",
+        0.24,
+        0.29,
+        8,
+        "pod 90 %"
+      ]
+    ],
+    "bestTrackTrendPerDecade": 17
+  },
+  "haarsma2013": {
+    "authors": "Haarsma a kol. (2013), Geophysical Research Letters 40, 1783–1788",
+    "doi": "10.1002/grl.50360",
+    "design": "model EC-Earth s mřížkou asi 25 km, předepsaná teplota moře, 2002–2006 a 2094–2098 (RCP4.5), každé období 6 × 5 let",
+    "source": "abstrakt a oddíl 3",
+    "hurricaneForceStormsAugOct": {
+      "present": 2,
+      "future": 13,
+      "area": "Norsko, Severní moře a Biskajský záliv",
+      "threshold": "vítr nad 32,6 m/s (12. stupeň Beaufortovy stupnice)"
+    }
+  },
+  "hadcrut5": {
+    "source": "HadCRUT.5.2.0.0, globální roční anomálie, soubor public/data/methods/uncertainty/summary-original.csv, náš výpočet",
+    "offsets": {
+      "1986–2005": 0.71,
+      "2016–2025": 1.29
+    },
+    "note": "Průměry období minus průměr let 1850–1900"
+  }
+}
