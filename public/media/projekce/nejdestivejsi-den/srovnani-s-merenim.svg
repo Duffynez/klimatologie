@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="440" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 440" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Citlivost nejdeštivějšího dne na oteplení v modelech a v měření</title>
+	<desc>V modelech CMIP6 roste nejdeštivější den v západní a střední Evropě v mediánu o 4,8 % na 1 °C globálního oteplení, prostředních 90 % výpočtů od 2,0 do 7,3 %. Stanice střední Evropy ukazují za léta 1901–2013 6,2 % na 1 °C, evropské stanice za léta 1950–2018 přibližně 7 % a stanice celého světa 6,6 % s intervalem 5,1 až 8,2 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="440"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-440)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="440" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="416" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,832) scale(1,-1)">Stanice ukazují rychlejší růst než modely</text>
+			<text x="14" y="396" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,792) scale(1,-1)">Změna nejdeštivějšího dne na 1 °C oteplení, v procentech</text>
+			<path d="M 190,92 L 190,380 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="180.5235" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">0 %</text>
+			<path d="M 236,92 L 236,380 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="226.5235" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">2 %</text>
+			<path d="M 282,92 L 282,380 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="272.5235" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">4 %</text>
+			<path d="M 328,92 L 328,380 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="318.5235" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">6 %</text>
+			<path d="M 374,92 L 374,380 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="364.5235" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">8 %</text>
+			<path d="M 420,92 L 420,380 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="407.4655" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">10 %</text>
+			<path d="M 351,92 L 351,380 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4; stroke-dasharray: 4, 3;"/>
+			<text x="307.735" y="58" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,116) scale(1,-1)">růst nasycené páry</text>
+			<text x="14" y="350" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,700) scale(1,-1)">Modely CMIP6, západní</text>
+			<text x="14" y="336" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,672) scale(1,-1)">a střední Evropa, při 2 °C</text>
+			<path d="M 235.241,346 L 358.0265,346 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 235.241,341 L 235.241,351 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 358.0265,341 L 358.0265,351 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 2;"/>
+			<rect x="267.0615" y="340.0" width="63.217799999999954" height="12.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<path d="M 299.3075,338 L 299.3075,354 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="285.244" y="358" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,716) scale(1,-1)">4,8 %</text>
+			<text x="14" y="290" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,580) scale(1,-1)">Stanice střední Evropy</text>
+			<text x="14" y="276" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,552) scale(1,-1)">1901–2013, Zeder a Fischer</text>
+			<circle cx="332.6" cy="286" r="5.5" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="294.473" y="298" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(54%,35%,16%); stroke:none;" transform="translate(0,596) scale(1,-1)">6,2 %</text>
+			<text x="14" y="238" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,476) scale(1,-1)">Stanice Evropy</text>
+			<text x="14" y="224" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,448) scale(1,-1)">1950–2018, Sun a kol., přibližně</text>
+			<circle cx="351.0" cy="234" r="5.5" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="312.873" y="246" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(54%,35%,16%); stroke:none;" transform="translate(0,492) scale(1,-1)">7,0 %</text>
+			<text x="14" y="186" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,372) scale(1,-1)">Stanice celého světa</text>
+			<text x="14" y="172" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,344) scale(1,-1)">1950–2018, Sun a kol.</text>
+			<path d="M 307.3,182 L 378.6,182 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 307.3,177 L 307.3,187 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 378.6,177 L 378.6,187 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="341.8" cy="182" r="5.5" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="303.673" y="194" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(54%,35%,16%); stroke:none;" transform="translate(0,388) scale(1,-1)">6,6 %</text>
+			<text x="14" y="134" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,268) scale(1,-1)">Stanice celého světa</text>
+			<text x="14" y="120" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,240) scale(1,-1)">1900–2009, Westra a kol.</text>
+			<path d="M 325.7,130 L 367.1,130 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2; stroke-dasharray: 5, 3;"/>
+			<path d="M 325.7,125 L 325.7,135 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 367.1,125 L 367.1,135 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="268.167" y="126" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(54%,35%,16%); stroke:none;" transform="translate(0,252) scale(1,-1)">5,9–7,7 %</text>
+			<text x="14" y="38" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">Modře výpočet: medián, 17.–83. a 5.–95. percentil ze 112 výpočtů.</text>
+			<text x="14" y="24" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">Hnědě měření: kroužek odhad, čára interval nebo rozdíl variant (čárkovaně).</text>
+			<text x="14" y="8" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)">Měření vůči teplotě Země nebo severní polokoule, modely vůči teplotě Země.</text>
+		</g>
+	</g>
+</svg>
