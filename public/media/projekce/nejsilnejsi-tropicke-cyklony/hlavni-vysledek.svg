@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="330" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 330" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Změna podílu tropických cyklon 4. a 5. kategorie ve třech výpočtech</title>
+	<desc>Hodnocení Knutson a kol. 2020 uvádí pro oteplení o 2 °C proti letům 1986–2005 medián +13 %. Model s mřížkou 60 km dává při oteplení o 4 °C +30 %. Model s mřížkou 6 km dává při středních emisích na konci století +53 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="330"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-330)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="330" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="306" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)">Podíl bouří 4. a 5. kategorie roste</text>
+			<text x="14" y="288" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,576) scale(1,-1)">Změna podílu mezi všemi tropickými cyklonami, %</text>
+			<path d="M 30,70 L 30,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="26.942" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">0</text>
+			<path d="M 94,70 L 94,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="84.672" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">+10</text>
+			<path d="M 158,70 L 158,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="148.672" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">+20</text>
+			<path d="M 222,70 L 222,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="212.672" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">+30</text>
+			<path d="M 286,70 L 286,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="276.672" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">+40</text>
+			<path d="M 350,70 L 350,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="340.672" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">+50</text>
+			<path d="M 414,70 L 414,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="404.672" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">+60</text>
+			<path d="M 30,70 L 30,270 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="34.0" y="252" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,504) scale(1,-1)">Hodnocení 11 autorů (Knutson a kol. 2020)</text>
+			<text x="34.0" y="212" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,424) scale(1,-1)">medián studií, oteplení o 2 °C proti 1986–2005</text>
+			<rect x="30.0" y="229" width="83.2" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="119.2" y="232" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,464) scale(1,-1)">+13 %</text>
+			<text x="34.0" y="188" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,376) scale(1,-1)">Yoshida a kol. 2017, model 60 km</text>
+			<text x="34.0" y="148" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,296) scale(1,-1)">oteplení o 4 °C proti předindustriálnímu stavu</text>
+			<rect x="30.0" y="165" width="192.0" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="228.0" y="168" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,336) scale(1,-1)">+30 %</text>
+			<text x="34.0" y="124" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,248) scale(1,-1)">Knutson a kol. 2015, model 6 km</text>
+			<text x="34.0" y="84" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,168) scale(1,-1)">střední emise, 2081–2100 proti 2001–2020</text>
+			<rect x="30.0" y="101" width="342.2009569377988" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="378.2009569377988" y="104" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,208) scale(1,-1)">+53 %</text>
+			<text x="14" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">Každá hodnota platí jen za uvedené podmínky. Výpočty modelů, ne měření.</text>
+			<text x="14" y="20" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,40) scale(1,-1)">Hodnota pro Knutson a kol. 2015 je náš přepočet z počtu bouří (tab. 3).</text>
+		</g>
+	</g>
+</svg>

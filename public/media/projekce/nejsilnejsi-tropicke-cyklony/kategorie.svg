@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="380" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 380" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Změna ročního počtu bouří podle kategorie při oteplení o 1,5 a 2,0 °C</title>
+	<desc>Při oteplení o 2,0 °C ubude za rok 7,2 tropické bouře nultého stupně a přibude 1,4 bouře 4. kategorie a 1,2 bouře 5. kategorie. Při 1,5 °C přibude 2,1 bouře 4. a 1,2 bouře 5. kategorie.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="380"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-380)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="380" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="356" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,712) scale(1,-1)">Slabších bouří ubývá, silných přibývá</text>
+			<text x="14" y="338" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,676) scale(1,-1)">Změna počtu bouří za rok proti letům 1996–2015, podle kategorie</text>
+			<path d="M 50,96 L 430,96 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="31.845" y="92" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,184) scale(1,-1)">−8</text>
+			<path d="M 50,122 L 430,122 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="31.845" y="118" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,236) scale(1,-1)">−6</text>
+			<path d="M 50,148 L 430,148 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="31.845" y="144" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,288) scale(1,-1)">−4</text>
+			<path d="M 50,174 L 430,174 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="31.845" y="170" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,340) scale(1,-1)">−2</text>
+			<path d="M 50,200 L 430,200 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37.884" y="196" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,392) scale(1,-1)">0</text>
+			<path d="M 50,226 L 430,226 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="31.46" y="222" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,444) scale(1,-1)">+2</text>
+			<path d="M 50,252 L 430,252 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="31.46" y="248" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,496) scale(1,-1)">+4</text>
+			<path d="M 50,200 L 430,200 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<rect x="66" y="141.5" width="17" height="58.5" style="stroke: rgb(78%,54%,11%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="86" y="106.39999999999999" width="17" height="93.60000000000001" style="stroke: rgb(41%,24%,56%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(41%,24%,56%); fill-rule: evenodd;"/>
+			<text x="80.386" y="76" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,152) scale(1,-1)">0</text>
+			<rect x="126" y="194.8" width="17" height="5.199999999999989" style="stroke: rgb(78%,54%,11%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="146" y="187.0" width="17" height="13.0" style="stroke: rgb(41%,24%,56%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="140.386" y="76" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,152) scale(1,-1)">1</text>
+			<rect x="186" y="200" width="17" height="2.5999999999999943" style="stroke: rgb(78%,54%,11%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="206" y="194.8" width="17" height="5.199999999999989" style="stroke: rgb(41%,24%,56%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="200.386" y="76" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,152) scale(1,-1)">2</text>
+			<rect x="246" y="200" width="17" height="7.800000000000011" style="stroke: rgb(78%,54%,11%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="266" y="198.7" width="17" height="1.3000000000000114" style="stroke: rgb(41%,24%,56%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="260.386" y="76" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,152) scale(1,-1)">3</text>
+			<rect x="306" y="200" width="17" height="27.30000000000001" style="stroke: rgb(78%,54%,11%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(78%,54%,11%); fill-rule: evenodd;"/>
+			<rect x="326" y="200" width="17" height="18.19999999999999" style="stroke: rgb(41%,24%,56%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(41%,24%,56%); fill-rule: evenodd;"/>
+			<text x="320.386" y="76" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,152) scale(1,-1)">4</text>
+			<rect x="366" y="200" width="17" height="15.599999999999994" style="stroke: rgb(78%,54%,11%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(78%,54%,11%); fill-rule: evenodd;"/>
+			<rect x="386" y="200" width="17" height="15.599999999999994" style="stroke: rgb(41%,24%,56%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(41%,24%,56%); fill-rule: evenodd;"/>
+			<text x="380.386" y="76" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,152) scale(1,-1)">5</text>
+			<text x="240" y="56" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,112) scale(1,-1)">Kategorie bouře, 0 = tropická bouře bez kategorie</text>
+			<rect x="60" y="304" width="12" height="12" style="stroke: rgb(78%,54%,11%); stroke-linecap: butt; stroke-width: 1; fill: rgb(78%,54%,11%); fill-rule: evenodd;"/>
+			<text x="78" y="305" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,610) scale(1,-1)">oteplení o 1,5 °C</text>
+			<rect x="230" y="304" width="12" height="12" style="stroke: rgb(41%,24%,56%); stroke-linecap: butt; stroke-width: 1; fill: rgb(41%,24%,56%); fill-rule: evenodd;"/>
+			<text x="248" y="305" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,610) scale(1,-1)">oteplení o 2,0 °C</text>
+			<rect x="60" y="284" width="12" height="12" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="78" y="285" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,570) scale(1,-1)">prázdný sloupec: změna není průkazná na hladině 1 %</text>
+			<text x="14" y="32" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,64) scale(1,-1)">Model CAM5 s mřížkou 28 km, pokus HAPPI, 60 let pro každou úroveň oteplení.</text>
+			<text x="14" y="18" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)">Výpočet, ne měření. Oteplení je vztaženo k předindustriálnímu stavu.</text>
+		</g>
+	</g>
+</svg>

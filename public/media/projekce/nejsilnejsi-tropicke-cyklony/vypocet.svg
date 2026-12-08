@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="560" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 560" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Postup výpočtu a příklad změny podílu silných bouří</title>
+	<desc>Pět kroků od zadání teploty moře po podíl bouří 4. a 5. kategorie. V příkladu ubude všech bouří o 33 % a bouří 4. a 5. kategorie o 13 %, takže jejich podíl vzroste asi o 30 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="560"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-560)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="560" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="536" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1072) scale(1,-1)">Jak vzniká změna podílu silných bouří</text>
+			<rect x="14" y="474" width="412" height="34" rx="5" ry="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="490" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,980) scale(1,-1)">1. Zadání</text>
+			<text x="24" y="478" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,956) scale(1,-1)">teplota moře a skleníkové plyny pro současnost a budoucnost</text>
+			<rect x="14" y="430" width="412" height="34" rx="5" ry="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="446" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,892) scale(1,-1)">2. Model atmosféry</text>
+			<text x="24" y="434" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,868) scale(1,-1)">spočítá počasí na mřížce, zde 60 km, po desítky let</text>
+			<rect x="14" y="386" width="412" height="34" rx="5" ry="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="402" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,804) scale(1,-1)">3. Hledání bouří</text>
+			<text x="24" y="390" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,780) scale(1,-1)">program najde víry s teplým jádrem a sleduje jejich dráhu</text>
+			<rect x="14" y="342" width="412" height="34" rx="5" ry="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="358" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,716) scale(1,-1)">4. Kategorie bouře</text>
+			<text x="24" y="346" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,692) scale(1,-1)">nejvyšší vítr za celý život bouře, po opravě podle měření</text>
+			<rect x="14" y="298" width="412" height="34" rx="5" ry="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="314" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,628) scale(1,-1)">5. Podíl</text>
+			<text x="24" y="302" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,604) scale(1,-1)">bouře 4. a 5. kategorie dělené počtem všech bouří</text>
+			<text x="14" y="248" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,496) scale(1,-1)">Příklad: Yoshida a kol. 2017, oteplení o 4 °C</text>
+			<rect x="40" y="74" width="44" height="140.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,78%,74%); fill-rule: evenodd;"/>
+			<rect x="94" y="74" width="44" height="93.80000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="51.992000000000004" y="220.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,440) scale(1,-1)">100</text>
+			<text x="109.328" y="173.8" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,347) scale(1,-1)">67</text>
+			<text x="46.412" y="58" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,116) scale(1,-1)">Všechny bouře</text>
+			<text x="51.16" y="80" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,160) scale(1,-1)">dnes</text>
+			<text x="103.3" y="80" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,160) scale(1,-1)">+4 °C</text>
+			<rect x="230" y="74" width="44" height="140.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,78%,74%); fill-rule: evenodd;"/>
+			<rect x="284" y="74" width="44" height="121.80000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="241.992" y="220.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,440) scale(1,-1)">100</text>
+			<text x="299.328" y="201.8" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,403) scale(1,-1)">87</text>
+			<text x="230.736" y="58" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,116) scale(1,-1)">Bouře 4. a 5. kat.</text>
+			<text x="241.16" y="80" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,160) scale(1,-1)">dnes</text>
+			<text x="293.3" y="80" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,160) scale(1,-1)">+4 °C</text>
+			<text x="14" y="34" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,68) scale(1,-1)">Podíl: 87 / 67 = 1,30, tedy o 30 % vyšší než dnes,</text>
+			<text x="14" y="18" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)">přestože bouří 4. a 5. kategorie ubude. Počty jsou převedeny na index, dnes = 100.</text>
+		</g>
+	</g>
+</svg>

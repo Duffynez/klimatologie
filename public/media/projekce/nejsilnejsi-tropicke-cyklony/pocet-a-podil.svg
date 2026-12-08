@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="430" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 430" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Změna počtu všech bouří, počtu bouří 4. a 5. kategorie a jejich podílu</title>
+	<desc>Ve všech třech výpočtech celkový počet bouří klesá a podíl bouří 4. a 5. kategorie roste. U Knutsona a kol. 2015 přibude bouří 4. a 5. kategorie o 28 %, u Yoshidy a kol. 2017 jich o 13 % ubude, a jejich podíl přesto vzroste o 30 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="430"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-430)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="430" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="406" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,812) scale(1,-1)">Počet silných bouří a jejich podíl</text>
+			<text x="14" y="388" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,776) scale(1,-1)">Změna proti výchozímu klimatu dané práce, %</text>
+			<path d="M 50,94 L 430,94 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.729" y="90.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,180) scale(1,-1)">−40</text>
+			<path d="M 50,142 L 430,142 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.729" y="138.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,276) scale(1,-1)">−20</text>
+			<path d="M 50,190 L 430,190 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37.884" y="186.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,372) scale(1,-1)">0</text>
+			<path d="M 50,238 L 430,238 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.344" y="234.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,468) scale(1,-1)">+20</text>
+			<path d="M 50,286 L 430,286 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.344" y="282.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,564) scale(1,-1)">+40</text>
+			<path d="M 50,334 L 430,334 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.344" y="330.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,660) scale(1,-1)">+60</text>
+			<path d="M 50,190 L 430,190 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="55.648" y="36" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,72) scale(1,-1)">Knutson a kol. 2015</text>
+			<rect x="64" y="150.64000000000001" width="26" height="39.359999999999985" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(76%,85%,90%); fill-rule: evenodd;"/>
+			<text x="68.695" y="136.64000000000001" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,273) scale(1,-1)">−16</text>
+			<rect x="98" y="190.0" width="26" height="67.92000000000002" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="102.52" y="262.92" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,525) scale(1,-1)">+28</text>
+			<rect x="132" y="190.0" width="26" height="128.32535885167454" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="136.52" y="323.32535885167454" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,646) scale(1,-1)">+53</text>
+			<text x="182.638" y="36" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,72) scale(1,-1)">Yoshida a kol. 2017</text>
+			<rect x="190" y="110.8" width="26" height="79.2" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(90%,78%,74%); fill-rule: evenodd;"/>
+			<text x="194.695" y="96.8" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,193) scale(1,-1)">−33</text>
+			<rect x="224" y="158.8" width="26" height="31.19999999999999" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="228.695" y="144.8" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,289) scale(1,-1)">−13</text>
+			<rect x="258" y="190.0" width="26" height="72.0" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="262.52" y="267.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,534) scale(1,-1)">+30</text>
+			<text x="314.422" y="36" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,72) scale(1,-1)">Hodnocení, +2 °C</text>
+			<rect x="316" y="156.4" width="26" height="33.599999999999994" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(78%,82%,83%); fill-rule: evenodd;"/>
+			<text x="320.695" y="108.8" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,217) scale(1,-1)">−14</text>
+			<path d="M 329,122.8 L 329,242.8 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 323,122.8 L 335,122.8 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 323,242.8 L 335,242.8 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="351.993" y="196.0" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,392) scale(1,-1)">neuv.</text>
+			<rect x="384" y="190.0" width="26" height="31.19999999999999" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="388.52" y="226.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,452) scale(1,-1)">+13</text>
+			<rect x="60" y="360" width="12" height="12" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(76%,85%,90%); fill-rule: evenodd;"/>
+			<text x="78" y="361" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,722) scale(1,-1)">všechny bouře</text>
+			<rect x="190" y="360" width="12" height="12" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="208" y="361" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,722) scale(1,-1)">počet 4. a 5. kat.</text>
+			<rect x="320" y="360" width="12" height="12" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="338" y="361" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,722) scale(1,-1)">podíl 4. a 5. kat.</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Úsečka: rozsah odhadů počtu všech bouří v hodnocení (−28 až +22 %).</text>
+		</g>
+	</g>
+</svg>
