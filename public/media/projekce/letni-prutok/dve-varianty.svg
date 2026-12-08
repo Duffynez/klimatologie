@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="430" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 430" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Zásoba sněhu a srážky teplé části roku ve dvou suchých variantách budoucího klimatu</title>
+	<desc>Ve variantě chudé na sníh klesne největší zásoba vody ve sněhu ze 147 na 35 mm a srážky v květnu až říjnu z 612 na 556 mm. Ve variantě bohaté na sníh klesne zásoba ze 176 na 153 mm a srážky z 612 na 574 mm.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="430"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-430)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="430" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="406" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,812) scale(1,-1)">Dvě suché varianty: méně sněhu, nebo méně deště</text>
+			<text x="14" y="388" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,776) scale(1,-1)">Česká horská povodí, 1980–2005 a 2070–2099</text>
+			<text x="14" y="358" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,716) scale(1,-1)">A. Největší zásoba vody ve sněhu</text>
+			<path d="M 190,230 L 190,346 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="186.942" y="216" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,432) scale(1,-1)">0</text>
+			<path d="M 245,230 L 245,346 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="238.884" y="216" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,432) scale(1,-1)">50</text>
+			<path d="M 300,230 L 300,346 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="290.826" y="216" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,432) scale(1,-1)">100</text>
+			<path d="M 355,230 L 355,346 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="345.826" y="216" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,432) scale(1,-1)">150</text>
+			<path d="M 410,230 L 410,346 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="400.826" y="216" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,432) scale(1,-1)">200</text>
+			<text x="14" y="324" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,648) scale(1,-1)">Varianta</text>
+			<text x="14" y="312" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,624) scale(1,-1)">chudá na sníh</text>
+			<rect x="190.0" y="324.0" width="161.7" height="10.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(86%,89%,88%); fill-rule: evenodd;"/>
+			<rect x="190.0" y="310.0" width="38.5" height="10.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="357.7" y="325" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,650) scale(1,-1)">147 mm</text>
+			<text x="234.5" y="311" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,622) scale(1,-1)">35 mm</text>
+			<text x="14" y="274" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,548) scale(1,-1)">Varianta</text>
+			<text x="14" y="262" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,524) scale(1,-1)">bohatá na sníh</text>
+			<rect x="190.0" y="274.0" width="193.60000000000002" height="10.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(86%,89%,88%); fill-rule: evenodd;"/>
+			<rect x="190.0" y="260.0" width="168.3" height="10.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="389.6" y="275" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,550) scale(1,-1)">176 mm</text>
+			<text x="364.3" y="261" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,522) scale(1,-1)">153 mm</text>
+			<text x="14" y="178" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,356) scale(1,-1)">B. Srážky v květnu až říjnu</text>
+			<path d="M 190,50 L 190,166 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="186.942" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">0</text>
+			<path d="M 221.428571,50 L 221.428571,166 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="212.2545714285714" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">100</text>
+			<path d="M 252.857143,50 L 252.857143,166 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="243.68314285714285" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">200</text>
+			<path d="M 284.285714,50 L 284.285714,166 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="275.1117142857143" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">300</text>
+			<path d="M 315.714286,50 L 315.714286,166 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="306.54028571428574" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">400</text>
+			<path d="M 347.142857,50 L 347.142857,166 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="337.96885714285713" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">500</text>
+			<path d="M 378.571429,50 L 378.571429,166 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="369.3974285714286" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">600</text>
+			<path d="M 410,50 L 410,166 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="400.826" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">700</text>
+			<text x="14" y="144" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,288) scale(1,-1)">Varianta</text>
+			<text x="14" y="132" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,264) scale(1,-1)">chudá na sníh</text>
+			<rect x="190.0" y="144.0" width="192.34285714285716" height="10.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(86%,89%,88%); fill-rule: evenodd;"/>
+			<rect x="190.0" y="130.0" width="174.74285714285713" height="10.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<text x="388.34285714285716" y="145" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,290) scale(1,-1)">612 mm</text>
+			<text x="370.74285714285713" y="131" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,262) scale(1,-1)">556 mm</text>
+			<text x="14" y="94" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,188) scale(1,-1)">Varianta</text>
+			<text x="14" y="82" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,164) scale(1,-1)">bohatá na sníh</text>
+			<rect x="190.0" y="94.0" width="192.34285714285716" height="10.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(86%,89%,88%); fill-rule: evenodd;"/>
+			<rect x="190.0" y="80.0" width="180.39999999999998" height="10.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<text x="388.34285714285716" y="95" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,190) scale(1,-1)">612 mm</text>
+			<text x="376.4" y="81" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,162) scale(1,-1)">574 mm</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Šedě 1980–2005, barevně 2070–2099. Jeníček a kol. (2021), tabulka 4.</text>
+		</g>
+	</g>
+</svg>

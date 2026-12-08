@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="520" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 520" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Úbytek sněhu v Česku a změna letního průtoku ve Švýcarsku podle scénáře</title>
+	<desc>V 59 českých horských povodích se do let 2070–2099 zmenší největší zásoba vody ve sněhu o 29 % při nízkých a o 68 % při velmi vysokých emisích, mezi klimatickými řetězci o 13 až 76 %. V 93 švýcarských povodích klesne průměrný průtok v červnu až srpnu o 6 % při nízkých emisích (v jednotlivých povodích od −26 do +4 %) a o 35 % při velmi vysokých emisích (od −59 do −16 %).</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="520"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-520)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="520" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="496" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,992) scale(1,-1)">Sněhu ubude výrazně, letní průtok méně</text>
+			<text x="14" y="476" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,952) scale(1,-1)">Změna 2070–2099 oproti výchozímu období, v procentech</text>
+			<text x="14" y="446" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,892) scale(1,-1)">A. Česko, 59 horských povodí</text>
+			<text x="14" y="430" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,860) scale(1,-1)">Největší zásoba vody ve sněhu, oproti 1980–2005</text>
+			<path d="M 170,300 L 170,418 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="154.446" y="286" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)">−80 %</text>
+			<path d="M 220,300 L 220,418 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="204.446" y="286" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)">−60 %</text>
+			<path d="M 270,300 L 270,418 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="254.446" y="286" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)">−40 %</text>
+			<path d="M 320,300 L 320,418 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="304.446" y="286" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)">−20 %</text>
+			<path d="M 370,300 L 370,418 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="360.5235" y="286" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)">0 %</text>
+			<path d="M 180,400 L 337.5,400 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 9;"/>
+			<text x="14" y="402" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,804) scale(1,-1)">Rozpětí řetězců</text>
+			<text x="14" y="389" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,778) scale(1,-1)">−76 až −13 %</text>
+			<text x="14" y="368" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,736) scale(1,-1)">Nízké emise</text>
+			<text x="14" y="354" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,708) scale(1,-1)">1 řetězec</text>
+			<rect x="297.5" y="358.0" width="72.5" height="16.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="376.0" y="362" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,724) scale(1,-1)">−29 %</text>
+			<text x="14" y="332" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,664) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="318" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,636) scale(1,-1)">6 řetězců</text>
+			<rect x="200.0" y="322.0" width="170.0" height="16.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="376.0" y="326" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,652) scale(1,-1)">−68 %</text>
+			<text x="14" y="262" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,524) scale(1,-1)">Střední emise: studie číslo uvádí jen v obrázku.</text>
+			<text x="14" y="228" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,456) scale(1,-1)">B. Švýcarsko, 93 povodí</text>
+			<text x="14" y="212" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,424) scale(1,-1)">Průměrný průtok v červnu až srpnu, oproti 1981–2010</text>
+			<path d="M 170,92 L 170,200 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="154.446" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">−80 %</text>
+			<path d="M 220,92 L 220,200 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="204.446" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">−60 %</text>
+			<path d="M 270,92 L 270,200 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="254.446" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">−40 %</text>
+			<path d="M 320,92 L 320,200 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="304.446" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">−20 %</text>
+			<path d="M 370,92 L 370,200 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="360.5235" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">0 %</text>
+			<text x="14" y="178" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,356) scale(1,-1)">Nízké emise</text>
+			<text x="14" y="164" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,328) scale(1,-1)">8 řetězců</text>
+			<path d="M 305,162 L 380,162 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 305,158 L 305,166 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 380,158 L 380,166 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<rect x="355.0" y="169.0" width="15.0" height="14.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="376.0" y="172" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,344) scale(1,-1)">−6 %</text>
+			<text x="14" y="134" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,268) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="120" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,240) scale(1,-1)">20 řetězců</text>
+			<path d="M 222.5,118 L 330,118 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 222.5,114 L 222.5,122 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 330,114 L 330,122 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<rect x="282.5" y="125.0" width="87.5" height="14.0" style="stroke: none; stroke-linecap: butt; stroke-width: 2; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="376.0" y="128" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,256) scale(1,-1)">−35 %</text>
+			<text x="14" y="46" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)">Sloupec: průměr přes povodí. Tenká čára: rozpětí mezi povodími</text>
+			<text x="14" y="32" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,64) scale(1,-1)">(−26 až +4 % a −59 až −16 %).</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Jeníček a kol. (2021), oddíl 3.1. Muelchi a kol. (2021a), oddíl 4.1.</text>
+		</g>
+	</g>
+</svg>

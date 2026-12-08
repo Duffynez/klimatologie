@@ -1,0 +1,119 @@
+{
+  "about": "Hodnoty grafů článku Jak se do konce století změní letní průtok řek napájených sněhem? (Klimatologie.eu, prosinec 2026). U každé hodnoty je uvedeno místo v původní práci. Všechna čísla jsou převzata z textu a tabulek studií, žádné nebylo odečteno z obrázku. Licence CC BY 4.0.",
+  "scenarios": {
+    "RCP2.6": "nízké emise",
+    "RCP4.5": "střední emise",
+    "RCP8.5": "velmi vysoké emise"
+  },
+  "jenicek2021": {
+    "citation": "Jeníček M., Hnilica J., Nedělčev O., Šípek V. (2021): Future changes in snowpack will impact seasonal runoff and low flows in Czechia. Journal of Hydrology: Regional Studies 37, 100899. https://doi.org/10.1016/j.ejrh.2021.100899",
+    "setup": {
+      "catchments": 59,
+      "meanElevationRange_m": [491, 1297],
+      "areaRange_km2": [1.8, 383.4],
+      "model": "HBV-light, 100 kalibrací, použita mediánová simulace",
+      "calibration": "1980–1997",
+      "validation": "1998–2014",
+      "climateChains": 17,
+      "chainsByScenario": { "RCP2.6": 1, "RCP4.5": 10, "RCP8.5": 6 },
+      "referencePeriod": "1980–2005",
+      "futurePeriods": ["2020–2049", "2045–2074", "2070–2099"],
+      "source": "oddíly 2.1–2.3 a tabulka 2"
+    },
+    "snowByScenario2070to2099": {
+      "note": "Průměr přes povodí a klimatické řetězce daného scénáře, 2070–2099 proti 1980–2005. Pro střední emise studie v textu číslo neuvádí.",
+      "source": "oddíl 3.1",
+      "SWEmaxChange_percent": { "RCP2.6": -29, "RCP8.5": -68 },
+      "meltOutEarlier_days": { "RCP2.6": 17, "RCP8.5": 38 },
+      "snowCoverShorter_days": { "RCP2.6": 22, "RCP8.5": 82 }
+    },
+    "snowChainRange2070to2099": {
+      "note": "Průměrný úbytek největší zásoby vody ve sněhu v nejbohatším a nejchudším klimatickém řetězci (všechny scénáře).",
+      "source": "oddíl 3.1",
+      "mostSnowRichChain_percent": -13,
+      "mostSnowPoorChain_percent": -76
+    },
+    "temperatureRCP85_K": { "value": 3.7, "source": "oddíl 3.1, konec století proti 1980–2005" },
+    "boundaryChainsTable4": {
+      "source": "tabulka 4, referenční období a 2070–2099",
+      "snowPoorDry": { "SWEmax_mm": [147, 35], "warmSeasonPrecip_mm": [612, 556], "warmSeasonTemp_C": [11.7, 15.8] },
+      "snowRichDry": { "SWEmax_mm": [176, 153], "warmSeasonPrecip_mm": [612, 574], "warmSeasonTemp_C": [11.6, 13.4] }
+    }
+  },
+  "jenicekLedvinka2020": {
+    "citation": "Jeníček M., Ledvinka O. (2020): Importance of snowmelt contribution to seasonal runoff and summer low flows in Czechia. Hydrology and Earth System Sciences 24, 3475–3491. https://doi.org/10.5194/hess-24-3475-2020",
+    "period": "1980–2014",
+    "snowmeltShareOfRunoff_percent": { "min": 17, "max": 42, "mean": 26, "source": "abstrakt" },
+    "snowfallShareOfPrecip_percent": { "mean": 20, "min": 12, "max": 37, "source": "oddíl 3.2" },
+    "catchmentCounts": {
+      "total": 59,
+      "source": "oddíly 3.2 a 3.3, obrázky 5, 7 a 8",
+      "rows": [
+        { "label": "Nižší letní základní odtok po zimě chudé na sníh", "count": 42 },
+        { "label": "Větší letní nedostatek vody po zimě chudé na sníh", "count": 47 },
+        { "label": "Podprůměrný základní odtok při podprůměrné zásobě sněhu", "count": 40 },
+        { "label": "Podprůměrný základní odtok při podprůměrných letních srážkách", "count": 58 },
+        { "label": "Větší letní nedostatek vody, když místo sněhu prší", "count": 34 }
+      ]
+    }
+  },
+  "jenicek2016": {
+    "citation": "Jeníček M., Seibert J., Zappa M., Staudinger M., Jonas T. (2016): Importance of maximum snow accumulation for summer low flows in humid catchments. Hydrology and Earth System Sciences 20, 859–874. https://doi.org/10.5194/hess-20-859-2016",
+    "catchments": 14,
+    "period": "1971–2012",
+    "julyMinimumFlowDecreasePer10PercentLessSWE_percent": {
+      "above2000m": [6, 9],
+      "middleAndLower": [2, 5],
+      "source": "abstrakt a oddíl 4"
+    },
+    "julyMinimumInSnowPoorYears_percentOfNormal": { "range": [70, 90], "source": "abstrakt" }
+  },
+  "muelchi2021regime": {
+    "citation": "Muelchi R., Rössler O., Schwanbeck J., Weingartner R., Martius O. (2021): River runoff in Switzerland in a changing climate – runoff regime changes and their time of emergence. Hydrology and Earth System Sciences 25, 3071–3086. https://doi.org/10.5194/hess-25-3071-2021",
+    "setup": { "catchments": 93, "model": "PREVAH", "chains": { "RCP2.6": 8, "RCP4.5": 16, "RCP8.5": 20 }, "referencePeriod": "1981–2010", "futurePeriod": "2070–2099", "summer": "červen–srpen", "source": "oddíl 2 a tabulka 1" },
+    "summerChangeAllCatchments": {
+      "note": "Průměr přes 93 povodí, rozpětí mezi povodími.",
+      "source": "oddíl 4.1",
+      "RCP2.6": { "mean": -6, "min": -26, "max": 4 },
+      "RCP8.5": { "mean": -35, "min": -59, "max": -16 }
+    },
+    "byElevation": {
+      "source": "oddíl 4.1.6",
+      "summer": { "RCP2.6": { "below1500": -4, "above1500": -9 }, "RCP8.5": { "below1500": -31, "above1500": -41 } },
+      "winter": { "RCP2.6": { "below1500": 5, "above1500": 24 }, "RCP8.5": { "below1500": 27, "above1500": 77 } }
+    },
+    "annualChange": { "RCP2.6": { "mean": -2, "min": -13, "max": 11 }, "RCP8.5": { "mean": -8, "min": -23, "max": 4 }, "source": "oddíl 4.1" },
+    "warmingLevels": { "summerMean_percent": { "1.5": -7, "2": -13, "3": -23 }, "winterMean_percent": { "1.5": 17, "2": 23, "3": 35 }, "source": "oddíl 4.4" }
+  },
+  "muelchi2021lowflow": {
+    "citation": "Muelchi R., Rössler O., Schwanbeck J., Weingartner R., Martius O. (2021): River runoff in Switzerland in a changing climate – changes in moderate extremes and their seasonality. Hydrology and Earth System Sciences 25, 3577–3594. https://doi.org/10.5194/hess-25-3577-2021",
+    "indicator": "nejmenší sedmidenní průměr průtoku v letním pololetí (květen–říjen)",
+    "scenario": "RCP8.5, 2070–2099 proti 1981–2010",
+    "alpineSummerHalfYearChange_percent": { "mean": -40, "maxDecrease": -74, "source": "oddíl 4.1" }
+  },
+  "weingartnerSchwanbeck2020": {
+    "citation": "Weingartner R., Schwanbeck J. (2020): Veränderung der Niedrigwasserabflüsse und der kleinsten saisonalen Abflüsse in der Schweiz im Zeitraum 1961–2018. Zpráva pro Spolkový úřad pro životní prostředí (BAFU).",
+    "indicator": "nejmenší sedmidenní průměr průtoku v létě (červen–srpen), měření stanic BAFU",
+    "summerRatio2018to1961": {
+      "note": "Hodnota kolem roku 2018 jako podíl hodnoty kolem roku 1961, medián povodí daného typu.",
+      "source": "oddíl s výsledky podle typu režimu",
+      "rows": [
+        { "regime": "ledovcový", "ratio": 1.65 },
+        { "regime": "sněhový", "ratio": 0.72 },
+        { "regime": "sněhový v předhůří Alp", "ratio": 0.68 },
+        { "regime": "dešťový ve švýcarské plošině", "ratio": 0.71 },
+        { "regime": "Jura", "ratio": 0.72 }
+      ]
+    }
+  },
+  "marx2018": {
+    "citation": "Marx A., Kumar R., Thober S., Rakovec O., Wanders N., Zink M., Wood E. F., Pan M., Sheffield J., Samaniego L. (2018): Climate change alters low flows in Europe under global warming of 1.5, 2, and 3 °C. Hydrology and Earth System Sciences 22, 1017–1032. https://doi.org/10.5194/hess-22-1017-2018",
+    "indicator": "průtok překročený v 90 % dní roku (Q90), změna proti 1971–2000",
+    "ensemble": "45 výpočtů: 5 globálních modelů CMIP5, 3 hydrologické modely, 3 scénáře RCP",
+    "source": "tabulka 2",
+    "rows": {
+      "Alpine": { "1.5": 22.2, "2": 29.6, "3": 44.8 },
+      "Continental": { "1.5": -4.1, "2": -4.5, "3": -19.1 }
+    }
+  }
+}

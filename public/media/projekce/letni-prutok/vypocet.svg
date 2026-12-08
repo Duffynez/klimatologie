@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="640" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 640" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Schéma výpočtu projekce sněhu a průtoku</title>
+	<desc>Emisní scénář řídí globální a regionální klimatický model. Jejich denní srážky a teploty se opraví podle měření stanic v letech 1980–2005 a vstoupí do hydrologického modelu HBV-light, který počítá sníh, vodu v půdě a průtok. Výsledkem je rozdíl ukazatelů mezi lety 2070–2099 a 1980–2005.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="640"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-640)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="640" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="616" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1232) scale(1,-1)">Cesta od emisí k průtoku v jednom povodí</text>
+			<rect x="14" y="538" width="412" height="64" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="584" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,1168) scale(1,-1)">1. Zadání: emisní scénář</text>
+			<text x="24" y="567" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1134) scale(1,-1)">Nízké, střední a velmi vysoké emise (RCP2.6,</text>
+			<text x="24" y="552" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1104) scale(1,-1)">RCP4.5, RCP8.5) do roku 2100.</text>
+			<path d="M 220,538 L 220,524 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 518, 215 526, 225 526" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="424" width="412" height="94" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="500" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,1000) scale(1,-1)">2. Klimatické modely</text>
+			<text x="24" y="483" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,966) scale(1,-1)">4 globální modely předají okrajové podmínky</text>
+			<text x="24" y="468" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,936) scale(1,-1)">6 regionálním modelům EURO-CORDEX.</text>
+			<text x="24" y="453" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,906) scale(1,-1)">Vznikne 17 řetězců: 1 + 10 + 6 podle scénáře.</text>
+			<text x="24" y="438" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,876) scale(1,-1)">Výstup: denní srážky a teplota.</text>
+			<path d="M 220,424 L 220,410 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 404, 215 412, 225 412" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="324" width="412" height="80" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="386" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,772) scale(1,-1)">3. Oprava podle měření</text>
+			<text x="24" y="369" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,738) scale(1,-1)">Denní srážky a teploty modelů se statisticky</text>
+			<text x="24" y="354" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,708) scale(1,-1)">opraví podle měření stanic ČHMÚ,</text>
+			<text x="24" y="339" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,678) scale(1,-1)">zvlášť pro teplou a chladnou část roku.</text>
+			<path d="M 220,324 L 220,310 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 304, 215 312, 225 312" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="194" width="412" height="110" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="286" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,572) scale(1,-1)">4. Hydrologický model HBV-light</text>
+			<text x="24" y="269" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,538) scale(1,-1)">Každý den: srážky → sníh nebo déšť,</text>
+			<text x="24" y="254" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,508) scale(1,-1)">tání podle teploty, voda v půdě,</text>
+			<text x="24" y="239" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,478) scale(1,-1)">zásobník podzemní vody → průtok.</text>
+			<text x="24" y="224" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,448) scale(1,-1)">Nastaven na měření 1980–1997,</text>
+			<text x="24" y="209" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,418) scale(1,-1)">ověřen na letech 1998–2014, 100 nastavení.</text>
+			<path d="M 220,194 L 220,180 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 174, 215 182, 225 182" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="40" width="412" height="134" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="156" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,312) scale(1,-1)">5. Ukazatele a rozdíl období</text>
+			<text x="24" y="139" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,278) scale(1,-1)">největší zásoba vody ve sněhu, den odtání,</text>
+			<text x="24" y="124" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,248) scale(1,-1)">průtok v červnu až srpnu,</text>
+			<text x="24" y="109" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,218) scale(1,-1)">základní odtok z podzemní vody,</text>
+			<text x="24" y="94" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,188) scale(1,-1)">nedostatek vody pod letní hranicí.</text>
+			<text x="24" y="79" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,158) scale(1,-1)">Průměr 2070–2099 minus průměr 1980–2005,</text>
+			<text x="24" y="64" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,128) scale(1,-1)">vyjádřený v procentech výchozího stavu.</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Postup podle oddílu 2 studie Jeníček a kol. (2021).</text>
+		</g>
+	</g>
+</svg>

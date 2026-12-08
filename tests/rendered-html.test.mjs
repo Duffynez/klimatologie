@@ -1863,6 +1863,42 @@ test("the hot-day projection plots the ten-year threshold and uses the published
   }
 });
 
+test("the summer runoff projection follows the projection standard and shows the published values", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "letni-prutok";
+  const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
+  const figures = ["hlavni-vysledek", "vypocet", "snih-a-dest", "dve-varianty", "vyska", "urovne-otepleni", "srovnani-s-merenim"];
+  const [html, json, script, ...graphics] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    asset("data.json"),
+    asset("graf.py"),
+    ...figures.map(name => asset(`${name}.svg`)),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  assert.match(body, /<figure\b[^>]*\bid="graf"/);
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/);
+  const data = JSON.parse(json);
+  assert.deepEqual(data.jenicek2021.snowByScenario2070to2099.SWEmaxChange_percent, { "RCP2.6": -29, "RCP8.5": -68 });
+  assert.deepEqual(data.jenicek2021.setup.chainsByScenario, { "RCP2.6": 1, "RCP4.5": 10, "RCP8.5": 6 });
+  assert.deepEqual(data.muelchi2021regime.summerChangeAllCatchments["RCP8.5"], { mean: -35, min: -59, max: -16 });
+  assert.deepEqual(data.marx2018.rows.Alpine, { "1.5": 22.2, "2": 29.6, "3": 44.8 });
+  assert.ok(script.includes("data.json"));
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  for (const value of ["−29 %", "−68 %", "−6 %", "−35 %"]) assert.ok(graphics[0].includes(`>${value}</text>`), value);
+  for (const id of ["DOI_10_1016_j_ejrh_2021_100899", "DOI_10_5194_hess_24_3475_2020", "DOI_10_5194_hess_20_859_2016",
+    "DOI_10_3390_w12123575", "DOI_10_5194_hess_25_3071_2021", "DOI_10_5194_hess_25_3577_2021",
+    "DOC_Weingartner_Schwanbeck_2020_Niedrigwasser", "DOI_10_5194_hess_22_1017_2018"]) {
+    assert.ok(body.includes(id), id);
+  }
+});
+
 test("the soil moisture projection follows the projection standard and shows the published land fractions", async () => {
   const site = new URL("dist/client/", root);
   const slug = "sucho-a-pudni-vlhkost";
