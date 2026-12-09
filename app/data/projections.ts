@@ -488,6 +488,22 @@ export const projections: Projection[] = [
 
 export const projectionCategories = [...new Set(projections.map((topic) => topic.category))];
 
+// Projekce s vlastním článkem podle PROJECTIONS.md. Ostatní zatím zobrazují jen stručný popis
+// pod hlavičkou. Rozcestník hotové články označuje zeleným puntíkem.
+export const projectionArticleSlugs: ReadonlySet<string> = new Set([
+  "globalni-otepleni",
+  "cetnost-mimoradne-horkych-dnu",
+  "sucho-a-pudni-vlhkost",
+  "atlanticka-cirkulace",
+  "ledove-prikrovy",
+  "arkticke-zari",
+  "letni-prutok",
+  "delka-vln-veder",
+  "hmotnost-svetovych-ledovcu",
+  "nejdestivejsi-den",
+  "nejsilnejsi-tropicke-cyklony",
+]);
+
 export function projectionBySlug(slug: string) {
   return projections.find((topic) => topic.slug === slug);
 }

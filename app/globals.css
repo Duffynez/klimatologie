@@ -11,6 +11,7 @@
   --sky: #c9e2e4;
   --coral: #b85c43;
   --sun: #e6bb4b;
+  --done: #2e9950;
   --source-science: #176d78;
   --source-book: #9a6d19;
   --source-politics: #b85c43;
@@ -478,6 +479,27 @@ h3 {
   color: var(--sea);
   font-size: 0.78rem;
   font-weight: 700;
+}
+
+.projection-done {
+  flex: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--done);
+}
+
+.projection-area .projection-done {
+  margin-left: auto;
+}
+
+.projection-legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
 }
 
 .mechanism-catalog__heading h2 {

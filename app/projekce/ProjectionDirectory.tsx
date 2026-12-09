@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { PageLead } from "../components/PageLead";
 import { TopicCatalog } from "../components/TopicCatalog";
-import { projectionCategories, projectionScopes, projections, scopeByArea, type ProjectionScope } from "../data/projections";
+import { projectionArticleSlugs, projectionCategories, projectionScopes, projections, scopeByArea, type ProjectionScope } from "../data/projections";
 
 function CzechOutline() {
   // Natural Earth, 1:50m Admin 0 Countries (public domain), simplified at icon size.
@@ -24,15 +24,17 @@ export function ProjectionDirectory({ scope }: { scope?: ProjectionScope }) {
           </Link>
         ))}
       </nav>
+      <p className="projection-legend"><span className="projection-done" aria-hidden="true" /> Hotový článek</p>
       <TopicCatalog
         basePath="/projekce"
         categories={projectionCategories}
         topics={projections}
         isVisible={(topic) => scope === undefined || scopeByArea[topic.area] === scope}
-        renderLabel={({ area }) => (
+        renderLabel={({ area, slug }) => (
           <span className="projection-area">
             {area === "Česko" && <CzechOutline />}
             {area}
+            {projectionArticleSlugs.has(slug) && <span className="projection-done" role="img" aria-label="Hotový článek" title="Hotový článek" />}
           </span>
         )}
       />
