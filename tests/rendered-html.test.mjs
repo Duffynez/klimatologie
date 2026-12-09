@@ -2265,6 +2265,11 @@ test("links each projection topic and consequence to observations, a mechanism a
   const topics = [];
   const tilePattern = /<a\b([^>]*class="method-tile"[^>]*)><span>(\d+)<\/span><div><span class="projection-area">([\s\S]*?)<\/span><h3>([^<]+\?)<\/h3><p>[^<]+<\/p><\/div><\/a>/g;
   const areas = new Map();
+  const doneProjections = new Set([
+    "globalni-otepleni", "cetnost-mimoradne-horkych-dnu", "delka-vln-veder", "nejdestivejsi-den",
+    "letni-prutok", "sucho-a-pudni-vlhkost", "nejsilnejsi-tropicke-cyklony", "hmotnost-svetovych-ledovcu",
+    "arkticke-zari", "ledove-prikrovy", "atlanticka-cirkulace",
+  ]);
   for (const [, name, count, group] of projectionGroups) {
     const tiles = [...group.matchAll(tilePattern)];
     assert.equal(tiles.length, Number(count), name);
@@ -2276,6 +2281,7 @@ test("links each projection topic and consequence to observations, a mechanism a
       assert.equal(areaMarkup.includes('class="projection-area__map"'), area === "Česko", slug);
       if (area === "Česko") assert.match(areaMarkup, /<svg\b[^>]*aria-hidden="true"[^>]*><path\b/);
       areas.set(slug, { area, number });
+      assert.equal(areaMarkup.includes('class="projection-done"'), doneProjections.has(slug), "Done marker " + slug);
       assert.ok(attributes.includes(`id="${slug}"`), "Missing original topic anchor " + slug);
       assert.equal(number, String(topics.length + 1).padStart(2, "0"));
       const html = await readFile(new URL(`dist/client/projekce/${slug}/index.html`, root), "utf8");

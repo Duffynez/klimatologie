@@ -14,22 +14,7 @@ import { SoilMoistureDroughtProjectionArticle } from "../../components/SoilMoist
 import { SourceLink } from "../../components/SourceLink";
 import { SummerRunoffProjectionArticle } from "../../components/SummerRunoffProjectionArticle";
 import { TropicalCycloneIntensityProjectionArticle } from "../../components/TropicalCycloneIntensityProjectionArticle";
-import { projectionBySlug, projections } from "../../data/projections";
-
-// Projekce s vlastním článkem. Ostatní zatím zobrazují jen stručný popis pod hlavičkou.
-const articleSlugs = new Set([
-  "globalni-otepleni",
-  "cetnost-mimoradne-horkych-dnu",
-  "sucho-a-pudni-vlhkost",
-  "atlanticka-cirkulace",
-  "ledove-prikrovy",
-  "arkticke-zari",
-  "letni-prutok",
-  "delka-vln-veder",
-  "hmotnost-svetovych-ledovcu",
-  "nejdestivejsi-den",
-  "nejsilnejsi-tropicke-cyklony",
-]);
+import { projectionArticleSlugs, projectionBySlug, projections } from "../../data/projections";
 
 type ProjectionPageProps = { params: Promise<{ slug: string }> };
 
@@ -62,7 +47,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
             })}
           </time>
         )} />
-      {!articleSlugs.has(slug) && (
+      {!projectionArticleSlugs.has(slug) && (
         <div className="article-layout">
           <div className="article-prose">
             <p>{topic.description}{topic.source.citation && <> <SourceLink id={topic.source.id}>{topic.source.citation}</SourceLink></>}</p>
