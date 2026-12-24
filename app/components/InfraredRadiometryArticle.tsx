@@ -113,10 +113,11 @@ export function InfraredRadiometryArticle() {
           Zář vyjadřuje, jak silné záření přichází z určitého směru. Aby údaje
           nezávisely na velikosti dalekohledu a šířce jeho záběru, vztahujeme je
           k jednotce plochy a jednotce prostorového úhlu. Prostorový úhel popisuje
-          velikost sledovaného kužele směrů a měří se ve steradiánech.
+          velikost sledovaného kužele směrů a měří se ve steradiánech.{" "}
+          <SourceLink id="2019_USGS_Landsat8_Handbook">(USGS: jednotky spektrální záře, oddíly 5.1 a 5.3)</SourceLink>{" "}
           TIRS navíc vybírá jen určité pásmo vlnových délek, takže používáme
           spektrální zář průměrovanou podle citlivosti tohoto pásma.{" "}
-          <SourceLink id="2019_USGS_Landsat8_Handbook">(USGS: radiometrické veličiny, oddíl 5.3)</SourceLink>
+          <SourceLink id="DOI_10_3390_rs6098803">(Montanaro a kol. 2014, oddíl 2.3)</SourceLink>
         </p>
         <p>
           Výsledná jednotka je W/(m²·sr·µm). Watt znamená energii přenesenou
@@ -213,7 +214,7 @@ export function InfraredRadiometryArticle() {
           a <InlineMath tex="K_2" /> jednotku kelvin. Jejich hodnoty patří konkrétnímu
           přístroji a pásmu. Stupně Celsia získáme odečtením 273,15 od teploty
           v kelvinech.{" "}
-          <SourceLink id="2019_USGS_Landsat8_Handbook">(USGS: teplotní převod, oddíl 5.3.3)</SourceLink>
+          <SourceLink id="2019_USGS_Landsat8_Handbook">(USGS: teplotní převod, oddíl 5.3, s. 55)</SourceLink>
         </p>
         <p>
           Teplotním údajem můžeme vyjádřit i původní zář zachycenou u družice.
@@ -224,13 +225,15 @@ export function InfraredRadiometryArticle() {
         </p>
         <p>
           Provedením celého postupu na jednotlivých místech vznikne mapa teploty
-          povrchu v okamžiku přeletu. Nad vegetací se týká viditelných částí porostu,
-          nad holou půdou jejího povrchu a nad vodou tenké povrchové vrstvy,
-          ze které infračervené záření uniká. Teplota vzduchu několik metrů nad zemí
-          je jiná veličina a získává se jiným měřením. Pro rozlišení těchto údajů
-          je užitečný článek o <Link href="/pozorovani/gmst/#mereni-oceanu">globální teplotě u povrchu</Link>.{" "}
+          povrchu v okamžiku přeletu.{" "}
           <SourceLink id="WEB_USGS_C2_Surface_Temperature">(USGS: význam produktu)</SourceLink>{" "}
-          a <SourceLink id="DOI_10_1038_s41597_019_0236_x">(Merchant a kol. 2019: teplota povrchové vrstvy oceánu)</SourceLink>
+          Nad hustým porostem se týká hlavně jeho horní části, nad holou půdou jejího
+          povrchu. Teplota vzduchu asi dva metry nad zemí je jiná veličina
+          a získává se jiným měřením.{" "}
+          <SourceLink id="DOI_10_1088_1748_9326_5_4_044004">(Jin a Dickinson 2010, oddíly 2, 4.6 a 6)</SourceLink>{" "}
+          Nad vodou údaj patří tenké povrchové vrstvě, ze které infračervené záření uniká.{" "}
+          <SourceLink id="DOI_10_1038_s41597_019_0236_x">(Merchant a kol. 2019: teplota povrchové vrstvy oceánu)</SourceLink>{" "}
+          Pro rozlišení těchto údajů je užitečný článek o <Link href="/pozorovani/gmst/#mereni-oceanu">globální teplotě u povrchu</Link>.
         </p>
         <p>
           Opakované teplotní mapy ukazují prostorové rozdíly v ohřívání krajiny
@@ -276,10 +279,12 @@ export function InfraredRadiometryArticle() {
           k různým výškovým vrstvám. Z jejich společného vyhodnocení lze odvodit
           průběh teploty s výškou. Systém CLIMCAPS, určený ke společnému vyhodnocování
           infračervených a mikrovlnných měření pro klimatické účely, takto vytváří
-          teplotní profily. Neprůhledná oblaka zase poskytují záření ze své
-          horní části. Výběrem pásma a způsobu zpracování tedy určujeme,
-          kterou část systému povrch–atmosféra chceme poznat.{" "}
-          <SourceLink id="WEB_NASA_CLIMCAPS_Temperature">(NASA/JPL: teplotní sondování)</SourceLink>
+          teplotní profily.{" "}
+          <SourceLink id="WEB_NASA_CLIMCAPS_Temperature">(NASA/JPL: teplotní sondování)</SourceLink>{" "}
+          Neprůhledná oblaka záření zdola pohlcují a sama vyzařují ze své horní části.{" "}
+          <SourceLink id="DOI_10_1038_s41597_019_0236_x">(Merchant a kol. 2019, rozpoznávání oblaků)</SourceLink>{" "}
+          Výběrem pásma a způsobu zpracování tedy určujeme,
+          kterou část systému povrch–atmosféra chceme poznat.
         </p>
         <p>
           Historický přístroj SSU (Stratospheric Sounding Unit, jednotka
@@ -455,8 +460,9 @@ export function InfraredRadiometryArticle() {
           <p>
             Produkt má identifikátor LC08_L2SP_195028_20230820_20230826_02_T1.
             Data jsme získali 27. října 2026 z distribuce Microsoft Planetary Computer.
-            Metadata uvádějí zpracování LPGS 16.3.0 a teplotní algoritmus st_1.5.0.
-            Atmosférický stav pro tento snímek poskytl systém NASA GEOS FP-IT.
+            <a href="/data/methods/optical-imaging/source-MTL.txt">Původní metadata snímku (MTL)</a> uvádějí
+            zpracování LPGS 16.3.0 a teplotní algoritmus st_1.5.0. Atmosférický stav
+            pro tento snímek poskytl podle nich systém NASA GEOS FP-IT.
             Bod C leží na 46,38256209° severní šířky a 8,05288608° východní délky.
             V původním rastru jde o řádek 2717 a sloupec 5609, počítané od nuly.
             Výběr navazuje na interpretaci optického snímku a nepředstavuje

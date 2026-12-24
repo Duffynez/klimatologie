@@ -34,7 +34,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
 
   if (slug === "oblaka-a-radiacni-bilance") {
     return <div className="page-shell">
-      <PageLead eyebrow="Pozorování / Atmosféra" title={topic.title} meta="13. listopadu 2026" />
+      <PageLead eyebrow="Pozorování / Atmosféra" title={topic.title} meta="24. prosince 2026" />
       <CloudRadiationArticle />
       <Link className="text-link catalog-back-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
     </div>;
@@ -42,7 +42,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
 
   if (slug === "stopy-v-oblacich") {
     return <div className="page-shell">
-      <PageLead eyebrow="Pozorování / Atmosféra" title="Stopy lodí a průmyslu v oblacích" meta="6. listopadu 2026" />
+      <PageLead eyebrow="Pozorování / Atmosféra" title="Stopy lodí a průmyslu v oblacích" meta="24. prosince 2026" />
       <CloudTracksArticle />
       <Link className="text-link catalog-back-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
     </div>;
@@ -62,7 +62,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Atmosféra"
           title="Globální teplota u povrchu"
-          meta="13. listopadu 2026" />
+          meta="24. prosince 2026" />
         <GmstArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -75,7 +75,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Atmosféra"
           title="Teplota stratosféry"
-          meta="6. listopadu 2026" />
+          meta="24. prosince 2026" />
         <StratosphericCoolingArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -88,7 +88,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Atmosféra"
           title="Oxid uhličitý v atmosféře"
-          meta="6. listopadu 2026" />
+          meta="24. prosince 2026" />
         <AtmosphericCo2Article />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -101,7 +101,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Atmosféra"
           title="Vlhkost atmosféry"
-          meta="6. listopadu 2026" />
+          meta="24. prosince 2026" />
         <AtmosphericHumidityArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -114,7 +114,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Atmosféra"
           title="Srážky a přívalové srážky"
-          meta="3. prosince 2026" />
+          meta="24. prosince 2026" />
         <PrecipitationArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -127,7 +127,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Oceány"
           title="Obsah tepla v oceánu"
-          meta="13. listopadu 2026" />
+          meta="24. prosince 2026" />
         <OceanHeatArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -140,7 +140,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Oceány"
           title="Globální střední hladina moře"
-          meta="13. listopadu 2026" />
+          meta="24. prosince 2026" />
         <GlobalMeanSeaLevelArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -153,7 +153,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Oceány"
           title="Acidifikace oceánu"
-          meta="13. listopadu 2026" />
+          meta="24. prosince 2026" />
         <OceanAcidificationArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -166,7 +166,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Kryosféra"
           title="Arktický mořský led"
-          meta="13. listopadu 2026" />
+          meta="24. prosince 2026" />
         <ArcticSeaIceArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -179,7 +179,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Kryosféra"
           title="Horské ledovce"
-          meta="6. listopadu 2026" />
+          meta="24. prosince 2026" />
         <MountainGlaciersArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -192,7 +192,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Kryosféra"
           title="Změna hmotnosti ledových příkrovů"
-          meta="6. listopadu 2026" />
+          meta="24. prosince 2026" />
         <IceSheetsArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -205,7 +205,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Kryosféra"
           title="Sněhová pokrývka a permafrost"
-          meta="13. listopadu 2026" />
+          meta="24. prosince 2026" />
         <SnowPermafrostArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -218,7 +218,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Živá příroda"
           title="Sezónní jevy v živé přírodě"
-          meta="6. listopadu 2026" />
+          meta="24. prosince 2026" />
         <PhenologyArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>
@@ -231,7 +231,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow="Pozorování / Extrémy"
           title="Vlny veder"
-          meta="2. prosince 2026" />
+          meta="24. prosince 2026" />
         <HeatWavesArticle />
         <Link className="text-link" href="/pozorovani">&larr; Zpět na všechna pozorování</Link>
       </div>

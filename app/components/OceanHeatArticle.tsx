@@ -74,6 +74,10 @@ export function OceanHeatArticle() {
           předpokládané rychlosti klesání. XBT byl hlavním zdrojem podpovrchových teplot přibližně do roku 2002.{" "}
           <SourceLink id="WEB_elischolar_library_yale_edu_A_bathythermograph_d06b1b5c">
             Spilhaus, 1938
+          </SourceLink>
+          ,{" "}
+          <SourceLink id="WEB_NOAA_XBT_Corrections_in_the_World_Ocean_Database_6adbe6ee">
+            NOAA/NCEI: výpočet hloubky XBT z času pádu
           </SourceLink>{" "}
           a{" "}
           <SourceLink id="WEB_NOAA_Global_Ocean_Heat_Content_CDR_f355b1a3">
@@ -305,7 +309,9 @@ export function OceanHeatArticle() {
             </p>
             <p>
               Pro kontrolu globálních hodnot je dostupná také <SourceLink id="DATA_IAP_v42_Monthly_OHC_2026">textová
-              měsíční tabulka IAPv4.2</SourceLink>, aktualizovaná v lednu 2026. Používá jednotku 10²² J a referenční
+              měsíční tabulka IAPv4.2</SourceLink>, aktualizovaná v lednu 2026. Původní adresa
+              ústavu se při kontrole 24. prosince 2026 čtenářům neotevřela, proto nabízíme i shodnou kopii
+              v Internet Archive. Tabulka používá jednotku 10²² J a referenční
               období 2006–2015. Graf níže přebírá výpočet ze studie Pan a kol., 2026, s referencí 1981–2010.
               Tabulka je samostatně aktualizovaný soubor a její hodnoty se od grafu liší i po sjednocení reference.
             </p>
@@ -324,10 +330,11 @@ export function OceanHeatArticle() {
         </p>
 
         <p>
-          Současná práce Pan a kol. porovnává tři druhy výpočtu pro horních 2 000 metrů. Institut fyziky atmosféry
-          Čínské akademie věd, v grafu označený IAP/CAS, vytváří prostorovou mapu z pozorovaných profilů. Italský
-          Institut mořských věd a služba Copernicus Marine používají oceánskou reanalýzu, tedy spojení měření s
-          numerickým modelem. Všechny tři výsledky ukazují pokračující přírůstek mezi roky 2024 a 2025, jejich
+          Současná práce Pan a kol. porovnává několik výpočtů pro horních 2 000 metrů. Zde uvádíme tři
+          z nich. Institut fyziky atmosféry Čínské akademie věd, v grafu označený IAP/CAS, vytváří prostorovou mapu z pozorovaných profilů. Italský
+          Institut mořských věd používá oceánskou reanalýzu, tedy spojení měření s numerickým modelem. Služba
+          Copernicus Marine počítá obsah tepla přímo z profilů plováků Argo, které v jednotlivých buňkách
+          zprůměruje s různou vahou. Všechny tři výsledky ukazují pokračující přírůstek mezi roky 2024 a 2025, jejich
           absolutní hodnoty však nelze položit přes sebe bez sjednocení referenčního stavu a metodiky.{" "}
           <SourceLink id="DOI_10_1007_s00376_026_5876_0">Pan et al., 2026</SourceLink>{" "}
           Spojení oceánského modelu s měřenými profily vysvětluje <Link href="/metody/asimilace-dat-a-reanalyzy/#ocean">oddíl o oceánských reanalýzách</Link>.
@@ -539,7 +546,7 @@ export function OceanHeatArticle() {
           tato hodnota tedy říká, jak rychle energie přibývala na metr
           čtvereční celé planety.{' '}
           <SourceLink id="DOI_10_5194_essd_15_1675_2023">(von Schuckmannová a kol. 2023, oddíl 6)</SourceLink>{' '}
-          <SourceLink id="DATA_GCOS_EHI_1960_2020">Veřejná data inventury</SourceLink>.
+          <SourceLink id="DATA_GCOS_EHI_1960_2020">Veřejný popis dat inventury</SourceLink>, stažení vyžaduje registraci.
         </p>
 
         <h3 id="porovnani-se-zarenim">Porovnání oceánského ohřevu a záření</h3>
@@ -575,7 +582,7 @@ export function OceanHeatArticle() {
           Současně rostlo odcházející tepelné záření, ale pomaleji než
           pohlcená sluneční energie. Čistý příjem energie proto rostl.{' '}
           <SourceLink id="DOI_10_1029_2021GL093047">(Loeb a kol. 2021, oddíl 3.2)</SourceLink>{' '}
-          <SourceLink id="DATA_CERES_PRP_2021">Data k rozboru radiačních změn</SourceLink>.
+          <SourceLink id="DATA_CERES_PRP_2021">Data k rozboru radiačních změn</SourceLink>, soubor má asi 6,5 GB.
         </p>
 
         <p>
@@ -691,7 +698,7 @@ export function OceanHeatArticle() {
                 </SourceLink>
                 .
               </li>
-              <li><SourceLink id="DOI_10_5194_essd_15_1675_2023">Von Schuckmannová a kol. 2023</SourceLink>: inventura energie Země a <SourceLink id="DATA_GCOS_EHI_1960_2020">její veřejná data</SourceLink>.</li>
+              <li><SourceLink id="DOI_10_5194_essd_15_1675_2023">Von Schuckmannová a kol. 2023</SourceLink>: inventura energie Země a <SourceLink id="DATA_GCOS_EHI_1960_2020">popis jejích dat</SourceLink>, stažení po registraci.</li>
               <li><SourceLink id="DOI_10_1038_s41467_021_24544_4">Raghuraman a kol. 2021</SourceLink>: družicové trendy v letech 2001–2020. Oddíly Data availability a Code availability odkazují na veřejné podklady a výpočetní kód.</li>
               <li><SourceLink id="DOI_10_1029_2021GL093047">Loeb a kol. 2021</SourceLink>: porovnání oceánu a družic, <SourceLink id="DATA_CERES_PRP_2021">data k rozboru radiačních změn</SourceLink>.</li>
               <li><SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">Loeb a kol. 2018</SourceLink>: dokumentace a kalibrace produktu CERES EBAF.</li>
@@ -769,8 +776,12 @@ export function OceanHeatArticle() {
                 : aktuální hodnoty pro vrstvu 0–2 000 metrů a textový soubor ke stažení.
               </li>
               <li>
-                <SourceLink id="DOI_10_12157_iocas_20240117_001">IAPv4 OHC</SourceLink>: mřížková
-                data a globální součty.
+                <SourceLink id="DOI_10_12157_iocas_20240117_001">IAPv4 OHC</SourceLink>: měsíční
+                mřížková data po hloubkových vrstvách.
+              </li>
+              <li>
+                <SourceLink id="DATA_IAP_v42_Monthly_OHC_2026">IAPv4.2, tabulka z ledna 2026</SourceLink>: měsíční
+                globální součty, veřejná kopie v Internet Archive.
               </li>
               <li>
                 <SourceLink id="DOI_10_57760_sciencedb_35026">

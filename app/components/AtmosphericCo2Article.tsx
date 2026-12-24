@@ -31,13 +31,17 @@ export function AtmosphericCo2Article() {
 
         <p>
           Jedna stanice zachycuje změnu v čase na jednom místě. Síť stanic navíc ukazuje prostorové rozdíly. NOAA
-          proto odebírá vzduch na ostrovech, pobřežích, lodích, vysokých věžích i v letadlech a u každého výsledku
-          zveřejňuje místo, čas, použitou stupnici a příznaky kvality. Andrews a kol. podrobně popsali jednu část
+          proto odebírá vzduch na ostrovech, pobřežích, lodích, vysokých věžích i v letadlech. K výsledkům z baněk
+          zveřejňuje místo a dobu odběru, použitou stupnici a příznaky kvality. Andrews a kol. podrobně popsali jednu část
           této sítě, měření na vysokých věžích, včetně přístrojů, kalibrace a rozpočtu nejistoty. Způsob výběru a
           zpracování globálního produktu NOAA je veřejný spolu s výslednými tabulkami.{" "}
           <SourceLink id="WEB_NOAA_CCGG_Reference_Network">
             NOAA Global Greenhouse Gas Reference Network
           </SourceLink>,{" "}
+          <SourceLink id="WEB_NOAA_Carbon_Cycle_Greenhouse_Gases_NOAA_Global_Monito_611ed2c8">
+            NOAA: odběry včetně lodí
+          </SourceLink>,{" "}
+          <SourceLink id="DOI_10_15138_wkgj_f215">NOAA: popis dat z baněk</SourceLink>,{" "}
           <SourceLink id="DOI_10_5194_amt_7_647_2014">Andrews et al., 2014</SourceLink> a{" "}
           <SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_ff9ec92f">
             NOAA: globální zpracování a data
@@ -70,6 +74,10 @@ export function AtmosphericCo2Article() {
           dnešní přístroje a výsledek citlivě závisel na místě odběru, počasí i čistotě laboratorního postupu.{" "}
           <SourceLink id="WEB_biodiversitylibrary_org_Digitalizovany_puvodni_svazek_6958270a">
             Reiset, 1880, původní svazek
+          </SourceLink>{" "}
+          a{" "}
+          <SourceLink id="DOI_10_3402_tellusb_v38i2_15083">
+            From &amp; Keeling, 1986, k místu a letům odběru
           </SourceLink>
         </p>
 
@@ -89,7 +97,12 @@ export function AtmosphericCo2Article() {
           Zásadní změnu přineslo spojení nedisperzního infračerveného analyzátoru s referenčními plyny, jejichž
           obsah CO₂ Keeling určoval manometricky. Přístroj mohl vzduch měřit opakovaně během dne a referenční plyn
           odhaloval posun jeho odezvy. Pravidelná měření začala na jižním pólu v roce 1957 a na Mauna Loa v březnu
-          1958. Keeling a kol. později popsali výběr stabilního okolního vzduchu, kalibraci a výsledky z Mauna Loa
+          1958.{" "}
+          <SourceLink id="DOI_10_1111_j_2153_3490_1960_tb01300_x">(Keeling, 1960, tabulka 1)</SourceLink>{" "}
+          <SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_8f52d95b">
+            (NOAA: data z Mauna Loa)
+          </SourceLink>{" "}
+          Keeling a kol. později popsali výběr stabilního okolního vzduchu, kalibraci a výsledky z Mauna Loa
           za roky 1964–1971.{" "}
           <SourceLink id="DOI_10_1111_j_2153_3490_1976_tb00701_x">
             Keeling et al., 1976
@@ -110,7 +123,8 @@ export function AtmosphericCo2Article() {
             Observatoř Mauna Loa v roce 1958, kdy zde začalo pravidelné měření atmosférického CO₂. Stanice leží
             přibližně 3 400 metrů nad mořem. Nad okolní inverzní vrstvou často zachytává vzduch přenášený přes
             rozsáhlou část Tichého oceánu. Fotografie: NOAA Global Monitoring Laboratory, galerie observatoře
-            Mauna Loa. Dílo federální vlády USA.
+            Mauna Loa. Dílo federální vlády USA.{" "}
+            <SourceLink id="WEB_NOAA_Mauna_Loa_Observatory_NOAA_Global_Monitoring_Lab_fe0040dc">Původ fotografie</SourceLink>
           </figcaption>
         </figure>
 
@@ -137,8 +151,9 @@ export function AtmosphericCo2Article() {
         </p>
 
         <p>
-          Od roku 2009 přibyla pravidelná družicová pozorování XCO₂ z japonské mise GOSAT a od září 2014 z mise
-          NASA OCO-2. Družice výrazně rozšířily počet míst, nad nimiž lze CO₂ sledovat, současně však přinesly jiný
+          Od roku 2009 přibyla pravidelná družicová pozorování XCO₂ z japonské mise GOSAT{" "}
+          <SourceLink id="DOI_10_5194_amt_10_549_2017">(Eldering et al., 2017, úvod)</SourceLink> a od září 2014
+          z mise NASA OCO-2. Družice výrazně rozšířily počet míst, nad nimiž lze CO₂ sledovat, současně však přinesly jiný
           typ výsledku: průměr přes výšku atmosféry získaný z naměřeného spektra. Měření zakrytá oblačností nebo
           silně ovlivněná aerosoly neprojdou kontrolou kvality, a proto družicová mapa nemá v každém průletu hodnotu
           pro každé místo.{" "}
@@ -192,7 +207,10 @@ export function AtmosphericCo2Article() {
           Z ledového jádra se oddělí přesně zvážený kus ledu, jeho bubliny se otevřou drcením nebo tavením ve
           vakuové aparatuře a uvolněný vzduch se analyzuje proti standardům. Stáří vzduchu je mladší než okolní
           led, protože sníh zůstává před uzavřením bublinek po určitou dobu propustný. Jediný vzorek navíc obsahuje
-          směs vzduchu uzavřeného během určitého časového rozmezí. Bereiter a kol. ukázali podrobně celý suchý
+          směs vzduchu uzavřeného během určitého časového rozmezí.{" "}
+          <SourceLink id="DOI_10_5194_essd_11_473_2019_supplement">(Rubino et al., 2019, doplněk S1)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_cp_16_503_2020">(Fourteau et al., 2020, oddíl 1)</SourceLink>{" "}
+          Bereiter a kol. ukázali podrobně celý suchý
           postup: vzorek se v chlazené vakuové komoře rozmělní, uvolněný vzduch se převede do analyzátoru a výsledek
           se porovná se standardním plynem.{" "}
           <SourceLink id="DOI_10_5194_amt_6_251_2013">Bereiter et al., 2013</SourceLink>
@@ -221,7 +239,9 @@ export function AtmosphericCo2Article() {
           <Link href="/metody/absorpcni-spektroskopie/#druzicove-spektrum">OCO-2 měří sluneční světlo ve třech úzkých částech spektra</Link>: v jednom pásmu kyslíku a ve dvou pásmech
           CO₂. Z hloubky absorpčních čar, tlaku, vodní páry, oblačnosti, aerosolů a odrazivosti povrchu výpočet
           odvodí množství CO₂ ve sloupci vzduchu. Kyslíkové pásmo pomáhá určit celkové množství suchého vzduchu,
-          vůči němuž se CO₂ vyjádří. Výstupem jednoho úspěšného výpočtu je XCO₂ pro úzkou stopu družice.{" "}
+          vůči němuž se CO₂ vyjádří.{" "}
+          <SourceLink id="DOI_10_5194_amt_5_99_2012">(O&apos;Dell et al., 2012)</SourceLink>{" "}
+          Výstupem jednoho úspěšného výpočtu je XCO₂ pro úzkou stopu družice.{" "}
           <SourceLink id="DOI_10_5194_amt_10_549_2017">Eldering et al., 2017</SourceLink>
         </p>
 
@@ -336,8 +356,8 @@ export function AtmosphericCo2Article() {
             <h3>Jednotlivé stanice a ObsPack</h3>
             <p>
               NOAA zpřístupňuje jednotlivé baňky, průběžná měření observatoří, letadla a vysoké věže. ObsPack
-              spojuje data mnoha institucí do jednotného formátu a zachovává původ, použitou stupnici i příznaky
-              kvality každého záznamu.
+              spojuje data mnoha institucí do jednotného formátu. K datovým souborům připojuje údaje o původu,
+              kalibrační stupnici a způsobu výběru měření. Úplnou dokumentaci uchovávají poskytovatelé dat.
             </p>
             <p className="article-data-item__links">
               <SourceLink id="WEB_NOAA_Carbon_Cycle_Greenhouse_Gases_NOAA_Global_Monito_f7a76e45">
@@ -345,6 +365,8 @@ export function AtmosphericCo2Article() {
               </SourceLink>
               {" · "}
               <SourceLink id="WEB_NOAA_ObsPack_NOAA_Global_Monitoring_Laboratory_ae6fb64e">ObsPack</SourceLink>
+              {" · "}
+              <SourceLink id="DOI_10_5194_essd_6_375_2014">Popis formátu, Masarie et al., 2014</SourceLink>
             </p>
           </section>
 
@@ -388,7 +410,8 @@ export function AtmosphericCo2Article() {
               NASA zveřejňuje jednotlivé úspěšné výpočty XCO₂ i zjednodušené soubory Lite. Datové centrum nyní
               nabízí zpětně zpracovaný referenční produkt XCO₂ ve verzi 11.3r. Starší 11.2r zůstává součástí
               dokumentovaného záznamu. Kvalitativní příznak odděluje doporučená měření od výsledků ovlivněných
-              oblačností, aerosoly nebo povrchem.
+              oblačností, aerosoly nebo povrchem.{" "}
+              <SourceLink id="DOI_10_5194_amt_10_549_2017">Eldering et al., 2017, oddíl 4.3</SourceLink>
             </p>
             <p className="article-data-item__links">
               <SourceLink id="WEB_NASA_OCO_2_Data_Center_bd5da22f">
@@ -432,8 +455,9 @@ export function AtmosphericCo2Article() {
           </div>
           <figcaption>
             Atmosférický CO₂ na Mauna Loa od roku 1958. Graf spojuje měření Scripps Institution of Oceanography a
-            NOAA Global Monitoring Laboratory. Verze grafu: 6. července 2026. Zdroj: NOAA GML, převzato beze
-            změny. Dílo federální vlády USA.
+            NOAA Global Monitoring Laboratory. Verze grafu: 6. července 2026. Zdroj:{" "}
+            <SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_f1c52261">NOAA GML</SourceLink>,
+            převzato beze změny. Dílo federální vlády USA.
           </figcaption>
         </figure>
 
@@ -466,7 +490,9 @@ export function AtmosphericCo2Article() {
           </div>
           <figcaption>
             Globální měsíční průměr CO₂ vypočtený NOAA z povrchových míst sledujících mořské pozadí. Poslední rok
-            je předběžný. Verze grafu: 6. července 2026. Zdroj: NOAA GML, datová citace Lan, Tans a Thoning,
+            je předběžný. Verze grafu: 6. července 2026. Zdroj:{" "}
+            <SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_f1c52261">NOAA GML</SourceLink>,
+            datová citace Lan, Tans a Thoning,
             DOI 10.15138/9N0H-ZH07. Převzato beze změny.
           </figcaption>
         </figure>
@@ -485,7 +511,10 @@ export function AtmosphericCo2Article() {
         <h2 id="pozorovani">Pozorování</h2>
         <p>
           Číselné údaje z přímých měření v tomto oddílu vycházejí z tabulek NOAA vytvořených 9. října 2026,
-          které jsme ověřili 2. listopadu 2026.
+          které jsme ověřili 2. listopadu 2026. NOAA soubory průběžně přepočítává, a novější verze se proto může
+          mírně lišit. Použité globální tabulky zůstávají dostupné v archivních kopiích:{" "}
+          <SourceLink id="DATA_NOAA_GL_CO2_Annual_2026_10">roční hodnoty</SourceLink> a{" "}
+          <SourceLink id="DATA_NOAA_GL_CO2_Monthly_2026_10">měsíční hodnoty</SourceLink>.
         </p>
         <p>
           Souvislé měření na Mauna Loa i globální výpočet z více povrchových stanic zaznamenávají v celém svém
@@ -521,8 +550,15 @@ export function AtmosphericCo2Article() {
 
         <p>
           Ledová jádra prodlužují pozorování do období před přístroji. Složený antarktický záznam použitý v grafu
-          NOAA se během posledních 800 000 let pohybuje přibližně mezi 170 a 300 ppm. Samostatně vyznačený moderní
-          roční průměr pro rok 2024 je 422,8 ppm. Bod pro rok 2024 pochází z přímého měření, zatímco fialová křivka pochází ze vzduchu uzavřeného v ledu. Graf tedy porovnává dvě metody a dvě velmi odlišná časová rozlišení.
+          NOAA se během posledních 800 000 let pohybuje přibližně mezi 170 a 300 ppm.{" "}
+          <SourceLink id="WEB_NOAA_NOAA_WDS_Paleoclimatology_Antarctic_Ice_Cores_Re_1183d28b">
+            (NOAA/NCEI: složený záznam)
+          </SourceLink>{" "}
+          Samostatně vyznačený moderní roční průměr pro rok 2024 je 422,8 ppm.{" "}
+          <SourceLink id="WEB_NOAA_ClimateDashboard_atmospheric_carbon_dioxide_imag_5eb9863d">
+            (NOAA Climate.gov)
+          </SourceLink>{" "}
+          Bod pro rok 2024 pochází z přímého měření, zatímco fialová křivka pochází ze vzduchu uzavřeného v ledu. Graf tedy porovnává dvě metody a dvě velmi odlišná časová rozlišení.
         </p>
 
         <p>
@@ -801,6 +837,12 @@ export function AtmosphericCo2Article() {
                   Wunch et al.
                 </SourceLink>
               </li>
+              <li>
+                O&apos;Dell, C. W. et al. (2012): výpočet XCO₂ z pásem CO₂ a kyslíku.{" "}
+                <SourceLink id="DOI_10_5194_amt_5_99_2012">
+                  DOI 10.5194/amt-5-99-2012
+                </SourceLink>
+              </li>
             </ul>
           </section>
 
@@ -811,8 +853,12 @@ export function AtmosphericCo2Article() {
               <li>
                 NOAA GML: globální měsíční a roční CO₂, verze 2026-10, soubory vytvořené 9. října 2026.{" "}
                 <SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_ff9ec92f">
-                  Tabulky a metodika
+                  Aktuální tabulky a metodika
                 </SourceLink>
+                {" · "}
+                <SourceLink id="DATA_NOAA_GL_CO2_Annual_2026_10">Použité roční hodnoty (archiv)</SourceLink>
+                {" · "}
+                <SourceLink id="DATA_NOAA_GL_CO2_Monthly_2026_10">Použité měsíční hodnoty (archiv)</SourceLink>
                 {" · "}
                 <SourceLink id="DOI_10_15138_9n0h_zh07">Datová citace</SourceLink>
               </li>

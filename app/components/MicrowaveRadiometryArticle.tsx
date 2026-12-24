@@ -37,7 +37,7 @@ export function MicrowaveRadiometryArticle() {
           v kelvinech, na teplotní stupnici začínající absolutní nulou. Číslo je tedy
           způsobem, jak vyjádřit záření přicházející do přístroje. Se stejným pojmem
           pracuje také <Link href="/metody/pasivni-infracervena-radiometrie">infračervená radiometrie</Link>.{" "}
-          <SourceLink id="WEB_NASA_SSMI_SWG_1984">(NASA 1984, oddíl 3.1)</SourceLink>
+          <SourceLink id="WEB_RSS_AMSR_Ocean_ATBD_2000">(Wentz a Meissner 2000, oddíl 2.2)</SourceLink>
         </p>
         <p>
           Skutečný povrch zpravidla vyzařuje méně než stejně teplé černé těleso.
@@ -185,7 +185,7 @@ export function MicrowaveRadiometryArticle() {
           lze popsat těmito referenčními povrchy a jejich příspěvky sčítat podle
           zastoupení ve sledované ploše. Se třemi kanály přitom zachází jako
           s pozorováním stejné směsi.{" "}
-          <SourceLink id="WEB_NASA_SSMI_SWG_1984">(NASA 1984, oddíl 3.2.2)</SourceLink>
+          <SourceLink id="WEB_NASA_SSMI_SWG_1984">(NASA 1984, oddíl 3.2, rovnice 3 a 4)</SourceLink>
         </p>
         <figure className="article-figure">
           <Image className="article-figure__media" src="/media/microwave-radiometry/mixing.svg"
@@ -317,13 +317,15 @@ export function MicrowaveRadiometryArticle() {
           RSS spojuje několik radiometrů do měsíčního záznamu od ledna 1988
           na mřížce 1° × 1°. Jeho použití a porovnání s pozemními měřeními
           rozebírá článek o <Link href="/pozorovani/narust-vlhkosti/#mikrovlnna-mereni">vlhkosti atmosféry</Link>.{" "}
-          <SourceLink id="WEB_Remote_Sensing_Systems_Remote_Sensing_Systems_e8e6fee6">(RSS TPW, konstrukce společného souboru)</SourceLink>
+          <SourceLink id="WEB_Remote_Sensing_Systems_Remote_Sensing_Systems_e8e6fee6">(RSS TPW, popis souboru)</SourceLink>{" "}
+          a <SourceLink id="DOI_10_1002_2018ea000363">(Mears a kol. 2018, konstrukce společného záznamu)</SourceLink>
         </p>
 
         <h3 id="srazky">Srážky z mikrovlnných měření</h3>
         <p>
           Déšť a sněžení mění záření jiným způsobem než samotná vodní pára.
-          Kapky záření pohlcují a vydávají, ledové částice jej také rozptylují.
+          Kapky záření pohlcují a vydávají, ledové částice a velké dešťové kapky jej také rozptylují.{" "}
+          <SourceLink id="WEB_RSS_AMSR_Ocean_ATBD_2000">(Wentz a Meissner 2000, oddíly 2.2 a 2.3)</SourceLink>{" "}
           Pro odhad srážek proto potřebujeme vztah mezi signálem radiometru
           a rozložením kapalné vody a ledu v oblaku.{" "}
           <SourceLink id="WEB_NASA_GPROF2021_ATBD_2022">(GPROF2021, princip a databáze profilů)</SourceLink>
@@ -494,7 +496,9 @@ export function MicrowaveRadiometryArticle() {
             a <SourceLink id="WEB_NOAA_RSS_CDR_Use">(podmínky otevřeného užití)</SourceLink>
           </p>
           <p>
-            RSS v7 je pozdější překalibrování původních měření. Reference z roku
+            RSS v7 je pozdější překalibrování původních měření. Citovaná dokumentace kalibrace
+            popisuje novější verzi 8 na přístroji F18. Pro náš soubor proto dokládá princip,
+            nikoli přesné hodnoty koeficientů. Reference z roku
             1997 vznikly pro tehdejší zpracování a zde je znovu nenastavujeme.
             Ukázka proto opakuje matematické jádro metody, nikoli oficiální
             denní mapu NSIDC. Neprovádíme převod na denní mřížku, pobřežní opravu

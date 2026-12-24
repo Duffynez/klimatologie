@@ -173,7 +173,7 @@ export function ThawDepthArticle() {
           uvnitř. Voda v ní v zimě zamrzne. Při letním odtávání ledu shora klesá malá skleněná
           kulička a zůstává na rozhraní vody a ledu. Při opětovném zamrznutí uvázne v ledu
           v nejnižší dosažené poloze. Tím uchová údaj i po skončení léta.{" "}
-          <SourceLink id="DOI_10_4095_202802">(Nixon a kol., s. 102–104, obr. 4)</SourceLink>
+          <SourceLink id="DOI_10_4095_202802">(Nixon a kol., s. 102–104, obr. 4, v PDF svazku od s. 110)</SourceLink>
         </p>
         <p>
           <SourceLink id="DOI_10_4095_202802">Nixon a spoluautoři (1995)</SourceLink>{" "}
@@ -261,17 +261,19 @@ export function ThawDepthArticle() {
           <h3>Jiné přístroje a jiná vymezení hranice</h3>
           <p>
             U správně instalované a udržované mrazové trubice uvádí WMO přesnost kolem 2 cm.
-            Odečet může být po milimetrech. Trubice může měnit tok tepla v půdě a při nedostatečném
+            Výsledky se zaokrouhlují na celé centimetry. Trubice může měnit tok tepla v půdě a při nedostatečném
             ukotvení může mráz přístroj zdvihnout.
             U teplotních čidel záleží na kalibraci, skutečné hloubce, četnosti záznamu a interpolaci.{" "}
-            <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíly 4.3.5.2 a 4.3.5.3)</SourceLink>
+            <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíly 4.3.5.2, 4.3.5.3 a 4.3.6)</SourceLink>
           </p>
           <p>
             Teplota 0 °C a mechanicky pevná hranice nemusejí ležet ve stejné hloubce.
-            Rozpuštěné soli snižují teplotu mrznutí a část vody v jemných pórech zůstává kapalná i pod nulou.
-            Během tání se teplo spotřebovává na změnu ledu ve vodu, takže teplota dlouho zůstává téměř
-            stejná. Přesnou polohu hranice pak z teplotního profilu určujeme obtížně.{" "}
-            <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíly 4.1 a 4.3.6)</SourceLink>
+            Rozpuštěné soli snižují teplotu mrznutí a část vody v jemných pórech zůstává kapalná i pod nulou.{" "}
+            <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíly 4.1.2 a 4.3.1.1)</SourceLink>{" "}
+            Během tání se část tepla spotřebovává na změnu ledu ve vodu, takže na ohřev půdy zbývá méně
+            a její teplota se blízko nuly mění pomalu.{" "}
+            <SourceLink id="DOI_10_1038_s43017_021_00240_1">(Smith a kol. 2022, s. 14)</SourceLink>{" "}
+            Přesnou polohu hranice pak z teplotního profilu určujeme obtížně.
           </p>
           <p>
             Pokud půda nad permafrostem v zimě nezamrzne úplně, zůstane mezi ním a sezónně promrzající
@@ -283,7 +285,9 @@ export function ThawDepthArticle() {
           <h3>Pokrytí plochy a sezóny</h3>
           <p>
             Stejný kalendářní termín nezaručuje zachycení maxima, jehož načasování ovlivňuje počasí,
-            sníh a půda.{" "}
+            sníh a půda. Přesný den nejhlubšího rozmrznutí nelze předem určit.{" "}
+            <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíl 4.3.4.2)</SourceLink>{" "}
+            Program CALM proto měří jednou za léto, a to co nejpozději.{" "}
             <SourceLink id="WEB_CALM_Active_Layer_Protocol">(CALM: termín měření)</SourceLink>
           </p>
           <p>
@@ -370,7 +374,8 @@ export function ThawDepthArticle() {
             Pro výpočet používáme <a href={`${dataPath}/barrow-gtnp.zip`}>export GTN-P ze 4. října 2026</a>.
             Archiv obsahuje CSV s hloubkami a JSON s tehdejším popisem lokality.
             <SourceLink id="WEB_GTN_P_Barrow_ALT_dataset_14"> Aktuální export GTN-P</SourceLink>{" "}
-            měl při kontrole 6. listopadu 2026 shodné CSV s hloubkami a aktualizovaná metadata.
+            měl při kontrole 24. prosince 2026 všechny hloubky shodné. Změnily se jen texty příznaků
+            u čtyř záznamů z let 2004, 2012, 2013 a 2025 a popis lokality.
             <a href={`${dataPath}/barrow-1996.csv`}> Výběr 121 záznamů pro rok 1996</a>{" "}
             zachovává hodnoty a příznaky, pouze je řadí podle souřadnic. CSV používá desetinnou tečku
             a čárku jako oddělovač. Chybějící měření leží na souřadnicích 1 000 a 100 m

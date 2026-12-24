@@ -22,11 +22,15 @@ export function SpectrophotometryArticle() {
           Vodíkový iont je kladně nabitá podoba vodíku, která ve vodě přechází mezi molekulami.
           Na celkové stupnici pHₜ znamená pokles o jednotku desetinásobek množství vodíkových
           iontů započítaných na kilogram roztoku. Co do tohoto součtu patří, vysvětlíme při
-          kalibraci. Mořská voda přitom může mít stále pH vyšší než sedm
-          a zároveň postupně okyselovat. Pro sledování této změny potřebujeme zachytit i malé
+          kalibraci.{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kap. 2 a SOP 6b, oddíl 1)</SourceLink>{" "}
+          Mořská voda přitom může mít stále pH vyšší než sedm
+          a zároveň se postupně okyselovat. Průměrné pH povrchu oceánu kleslo za 250 let
+          z 8,2 na 8,1.{" "}
+          <SourceLink id="DOI_10_1073_pnas_0906044106">(Dore a kol. 2009)</SourceLink>{" "}
+          Pro sledování této změny potřebujeme zachytit i malé
           rozdíly mezi jednotlivými odběry. Souvislosti vysvětluje článek o{" "}
-          <Link href="/pozorovani/acidifikace-oceanu/#mereni-ph">acidifikaci oceánu</Link>.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kap. 2)</SourceLink>
+          <Link href="/pozorovani/acidifikace-oceanu/#mereni-ph">acidifikaci oceánu</Link>.
         </p>
 
         <h3>Proč barvivo reaguje na pH</h3>
@@ -108,7 +112,8 @@ export function SpectrophotometryArticle() {
           nanometrech. Při stejném pH zvýší více barviva obě absorbance stejným násobkem,
           který se při dělení vykrátí. Změna zastoupení jeho chemických podob naopak mění
           obě absorbance různě. Poměr tak zachovává informaci potřebnou k určení pH.{" "}
-          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, oddíl 10.2)</SourceLink>
+          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, oddíl 10.2: sčítání absorbancí)</SourceLink>{" "}
+          <SourceLink id="DOI_10_3389_fmars_2018_00177">(Müller a Rehder 2018: poměr absorbancí a pH)</SourceLink>
         </p>
         <Equation tex={String.raw`R=\frac{A_{578}}{A_{434}}`} />
         <p>

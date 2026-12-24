@@ -23,7 +23,7 @@
     "CPcor": -9.57e-8
   },
   "signalEquation": "C = (g + h*f^2 + i*f^3 + j*f^4) / (10*(1+CTcor*t+CPcor*p))",
-  "equationSource": "Sea-Bird GmbH, protokol C3679 z 16. ledna 2024, strana 1. Vytištěná rovnice obsahuje faktor 10 ve jmenovateli. Frekvence jsou v kHz, znovu je nedělíme tisícem. Původní protokol veřejně zpřístupňuje University of Maine, Misclab, archiv Tara Europa.",
+  "equationSource": "Sea-Bird GmbH, protokol C3679 z 16. ledna 2024, strana 1. Vytištěná rovnice obsahuje faktor 10 ve jmenovateli. Frekvence jsou v kHz, znovu je nedělíme tisícem. Protokol je uložen v archivu Tara Europa, University of Maine, Misclab. Při kontrole 24. prosince 2026 server vyžadoval jméno a heslo, protokol tedy není veřejně dostupný.",
   "selection": "První řádek s nulovou referenční vodivostí uchováváme, ale nepočítáme z něj salinitu. Protokol jeho měřicí prostředí nepopisuje. Zbývajících šest bodů používáme všechny, bez prokladu nebo dodatečné opravy.",
   "salinityAlgorithm": "PSS-78, TEOS-10 Appendix E, E.2.3 až E.2.6. Teplota t68 = 1.00024*t90, R = C / 4.2914 S/m. Omezeno na 2 < SP < 42, -2 <= t68 <= 35 °C a 0 <= p <= 10000 dbar. Bez rozšíření Hill pro nízké salinity.",
   "algorithmUrl": "https://www.teos-10.org/pubs/gsw/pdf/SP_from_C.pdf",

@@ -35,9 +35,12 @@ export function IceSheetsArticle() {
         <p>
           Zveřejněné číslo je změna vůči zvolenému počátku, nikoli zvážení celé zásoby ledu. Družice například
           zjistí, že se od dubna 2002 změnilo rozložení hmoty v Grónsku. Z této změny lze vypočítat úbytek v
-          gigatunách, aniž by bylo nutné znát absolutní hmotnost každého kusu ledu. Počáteční bod grafu proto bývá
-          nastaven na nulu nebo na průměr vybraného období. Posunutí této nuly nemění rychlost úbytku.{" "}
-          <SourceLink id="DOI_10_1038_s41558_019_0456_2">Tapley et al., 2019</SourceLink>
+          gigatunách, aniž by bylo nutné znát absolutní hmotnost každého kusu ledu.{" "}
+          <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley et al., 2019)</SourceLink>{" "}
+          Počáteční bod grafu proto bývá nastaven na nulu nebo na průměr vybraného období. Například gravitační
+          data laboratoře JPL udávají odchylky od časového průměru.{" "}
+          <SourceLink id="DOI_10_5067_temsc_3jc634">(JPL, popis dat RL06.3Mv04)</SourceLink>{" "}
+          Posunutí této nuly nemění rychlost úbytku, protože se od všech hodnot odečte totéž číslo.
         </p>
 
         <p>
@@ -88,8 +91,8 @@ export function IceSheetsArticle() {
           družice ERS-1. Navázaly ERS-2, Envisat, laserový ICESat, CryoSat-2 a ICESat-2. Jejich měření se v čase
           částečně překrývají, což umožňuje určit a opravit rozdíly mezi přístroji. Spojení těchto šesti misí pro
           Grónsko popsali <SourceLink id="DOI_10_5194_essd_18_1729_2026">Nilsson a Gardner, 2026</SourceLink>.
-          Starší měření měla menší pokrytí, zejména na strmých okrajích příkrovů.{" "}
-          <SourceLink id="DOI_10_1007_s10712_023_09795_8">Otosaka et al., 2023, metodický přehled</SourceLink>
+          Starší výškoměry nesahaly tak blízko k pólům a na strmých okrajích příkrovů měřily méně přesně.{" "}
+          <SourceLink id="DOI_10_1007_s10712_023_09795_8">Otosaka et al., 2023, metodický přehled, oddíl 3.2</SourceLink>
         </p>
 
         <p>
@@ -102,10 +105,12 @@ export function IceSheetsArticle() {
         <p>
           Třetí postup umožnila dvojice družic GRACE vypuštěná v roce 2002. Název označuje experiment zaměřený na
           gravitační pole a klima. Isabella Velicogna a John Wahr zpracovali v roce 2006 celou Antarktidu z 34
-          měsíčních gravitačních map pořízených mezi dubnem 2002 a srpnem 2005. Původní GRACE měřila do roku 2017.
+          měsíčních gravitačních map pořízených mezi dubnem 2002 a srpnem 2005.{" "}
+          <SourceLink id="DOI_10_1126_science_1123785">(Velicogna a Wahr, 2006)</SourceLink>{" "}
+          Původní GRACE měřila do roku 2017.{" "}
+          <SourceLink id="WEB_NASA_Overview_Mission_GRACE_FO_7d1519d7">(NASA/JPL: přehled misí)</SourceLink>{" "}
           Pokračující mise GRACE-FO poskytuje data od června 2018.{" "}
-          <SourceLink id="DOI_10_1126_science_1123785">Velicogna a Wahr, 2006</SourceLink> a{" "}
-          <SourceLink id="WEB_NASA_Overview_Mission_GRACE_FO_7d1519d7">NASA/JPL: přehled misí</SourceLink>
+          <SourceLink id="DOI_10_1029_2020GL088306">(Landerer et al., 2020, úvod)</SourceLink>
         </p>
 
         <p>
@@ -143,9 +148,10 @@ export function IceSheetsArticle() {
           firnu, která vznikla stlačením nebo rozpínáním vzduchových mezer. Zbývající objem ledu se násobí jeho
           hustotou. Právě model firnu rozhoduje, zda pozorované snížení povrchu znamená úbytek ledu, nebo zhutnění sněhu
           bez stejného úbytku hmotnosti. Místní údaje o horních vrstvách poskytuje
-          <Link href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/#pouziti"> měření výšky a hustoty sněhu</Link>.
-          Model doplňuje vývoj hlubšího firnu v prostoru a čase.
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125"> (WMO, 2024, kapitoly 2 a 3)</SourceLink>{" "}
+          <Link href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/#pouziti"> měření výšky a hustoty sněhu</Link>.{" "}
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, 2024, kapitoly 2 a 3)</SourceLink>{" "}
+          Model doplňuje vývoj hlubšího firnu v prostoru a čase.{" "}
+          <SourceLink id="DOI_10_1007_s10712_023_09795_8">(Otosaka et al., 2023, metodický přehled, oddíl 3.2)</SourceLink>{" "}
           Grónský soubor Nilssona a Gardnera používá dva různé modely firnu
           a jejich rozdíl započítává do nejistoty. <SourceLink id="DOI_10_5194_essd_18_1729_2026">Nilsson a Gardner, 2026</SourceLink>
         </p>
@@ -162,7 +168,8 @@ export function IceSheetsArticle() {
           GRACE a GRACE-FO tvoří vždy dvě družice letící po téměř stejné dráze přibližně 220 kilometrů za sebou. Když
           první přeletí nad oblastí s větší hmotností, nepatrně zrychlí a vzdálenost mezi družicemi se změní. Přístroje
           opakovaně měří tuto vzdálenost s mikrometrovou přesností. Z měsíce přeletů pak vznikne globální mapa změny
-          gravitačního pole a z ní mapa přesunu hmoty. Podrobný postup od měření vzdálenosti k hmotnostní bilanci vysvětluje článek o <Link href="/metody/druzicova-gravimetrie/#mapa-hmotnosti">družicové gravimetrii</Link>. <SourceLink id="WEB_NASA_How_GRACE_FO_Measures_Gravity_GRACE_FO_3fe022bf">NASA/JPL: jak GRACE-FO měří gravitaci</SourceLink>
+          gravitačního pole a z ní mapa přesunu hmoty. Podrobný postup od měření vzdálenosti k hmotnostní bilanci vysvětluje článek o <Link href="/metody/druzicova-gravimetrie/#mapa-hmotnosti">družicové gravimetrii</Link>. <SourceLink id="WEB_NASA_How_GRACE_FO_Measures_Gravity_GRACE_FO_3fe022bf">NASA/JPL: jak GRACE-FO měří gravitaci</SourceLink> a{" "}
+          <SourceLink id="DOI_10_1038_s41558_019_0456_2">Tapley et al., 2019, rámeček 1</SourceLink>
         </p>
 
         <figure className="article-figure">
@@ -185,8 +192,12 @@ export function IceSheetsArticle() {
         </figure>
 
         <p>
-          Gravitační mapa zachytí všechny přesuny hmoty, nejen led. Z výpočtu se proto odstraňuje známý vliv atmosféry,
-          oceánu a vody na pevnině. Zvlášť důležitá je pomalá odezva zemského pláště na dávné zatížení ledem, označovaná
+          Gravitační mapa zachytí všechny přesuny hmoty, nejen led. Už při výpočtu gravitačního pole se proto odstraňuje
+          známý vliv atmosféry a proudění oceánu.{" "}
+          <SourceLink id="DOI_10_1007_s10712_023_09795_8">(Otosaka et al., 2023, metodický přehled, oddíl 3.3)</SourceLink>{" "}
+          Při určování bilance ledu se opravuje také vliv změn množství vody v okolním oceánu a na pevnině.{" "}
+          <SourceLink id="DOI_10_5194_essd_15_1597_2023">(Otosaka et al., 2023, vyhodnocení IMBIE, oddíl 2.1)</SourceLink>{" "}
+          Zvlášť důležitá je pomalá odezva zemského pláště na dávné zatížení ledem, označovaná
           jako glaciálně izostatické vyrovnávání. Její velikost se počítá modely a v Antarktidě patří k hlavním zdrojům
           nejistoty. Přístroje měřící zrychlení současně pomáhají odečíst odpor řídké atmosféry a další síly,
           které nejsou gravitační. <SourceLink id="DOI_10_1038_s41558_019_0456_2">Tapley et al., 2019</SourceLink>
@@ -269,9 +280,10 @@ export function IceSheetsArticle() {
             <p>
               Dvanáct tabulek CSV, textových souborů s oddělenými sloupci, obsahuje roční změnu hmotnosti, její
               nejistotu, kumulovaný součet a jeho nejistotu v
-              gigatunách i milimetrech. Hodnoty jsou zapsány v měsíčních časových bodech. Samostatné soubory jsou pro oba příkrovy dohromady, Grónsko, celou Antarktidu,
-              západní a východní Antarktidu a Antarktický poloostrov. Vydání spojuje 50 odhadů ze 14 družicových misí a
-              končí 31. prosince 2020. Tabulka pro oba příkrovy dohromady na konci tohoto období uvádí po zaokrouhlení
+              gigatunách i milimetrech. Hodnoty jsou zapsány v měsíčních časových bodech. V tabulkách v milimetrech mají
+              nejistoty záporné znaménko. Při použití je potřeba vzít jejich absolutní hodnotu. Samostatné soubory jsou pro oba příkrovy dohromady, Grónsko, celou Antarktidu,
+              západní a východní Antarktidu a Antarktický poloostrov. Podle metodické studie vydání spojuje 50 odhadů
+              ze 14 družicových misí, datový záznam jich uvádí 46. Záznam končí 31. prosince 2020. Tabulka pro oba příkrovy dohromady na konci tohoto období uvádí po zaokrouhlení
               změnu −7 563 Gt, shodnou s výsledkem metodické studie.
             </p>
             <p className="article-data-item__links">
@@ -285,7 +297,7 @@ export function IceSheetsArticle() {
             <p className="eyebrow">Aktualizované společné vyhodnocení</p>
             <h3>IMBIE 2026: záznam od 70. let do roku 2023</h3>
             <p>
-              Nové vydání spojuje 42 odhadů ze 27 družicových misí. Deset tabulek CSV obsahuje celkovou bilanci
+              Nové vydání podle studie spojuje 42 odhadů z 27 družicových misí, datový záznam jich uvádí 45. Deset tabulek CSV obsahuje celkovou bilanci
               i její rozdělení na změny na povrchu a odtok ledu.
               Výsledky jsou pro Grónsko, Antarktidu a její tři oblasti, vždy v gigatunách a v milimetrech hladiny.
               Záznam dat uvádí začátek 1. července 1971 pro Grónsko. Roční výsledky studie začínají rokem 1972.
@@ -353,8 +365,9 @@ export function IceSheetsArticle() {
             <h3>ITS_LIVE Greenland 1992–2023</h3>
             <p>
               Soubor spojuje šest radarových a laserových družic do měsíčních map změny výšky Grónska s rozlišením
-              přibližně 1,9 km. Zvlášť rozlišuje vlastní příkrov a okrajové ledovce. Autoři zveřejnili mapy, model výšky,
-              odhad hmotnosti, nejistoty i přesný postup převodu pomocí dvou modelů firnu. Název ITS_LIVE označuje
+              přibližně 1,9 km. Zvlášť rozlišuje vlastní příkrov a okrajové ledovce. Soubor obsahuje mapy, model výšky,
+              odhad chyby a změny obsahu vzduchu ve firnu podle dvou modelů. Hotové změny hmotnosti v něm nejsou,
+              výsledky i postup převodu uvádí studie. Název ITS_LIVE označuje
               projekt NASA spojující měření rychlosti a výšky pevninského ledu napříč misemi. DOI tohoto vydání vede
               přímo na velký soubor NetCDF o velikosti přibližně 1,85 GB, dostupný bez přihlášení.
             </p>
@@ -371,9 +384,11 @@ export function IceSheetsArticle() {
           Tři postupy nezačínají stejnou veličinou. Výškoměr zaznamenává polohu povrchu, gravitační dvojice přesun
           hmoty a metoda vstup–výstup množství přidaného a odvedeného ledu. Jejich pomocná data a hlavní chyby se proto
           liší. Sdílejí však část pomocných podkladů: model firnu používá meteorologická data podobně jako výpočet
-          povrchové bilance a výškové i gravitační odhady potřebují korekci pohybu podloží. Shoda těchto postupů je
-          proto cennou kontrolou, ale nelze ji vydávat za tři zcela nezávislé experimenty.{" "}
-          <SourceLink id="DOI_10_1007_s10712_023_09795_8">Otosaka et al., 2023, oddíl 3</SourceLink>
+          povrchové bilance a výškové i gravitační odhady potřebují korekci pohybu podloží. Metodický přehled
+          označuje postupy za nezávislé.{" "}
+          <SourceLink id="DOI_10_1007_s10712_023_09795_8">(Otosaka et al., 2023, oddíl 3)</SourceLink>{" "}
+          Kvůli společným podkladům však jejich nezávislost nepovažujeme za úplnou. Shoda výsledků je i tak
+          cennou kontrolou.
         </p>
 
         <p>
@@ -526,7 +541,7 @@ export function IceSheetsArticle() {
           23 ± 5 Gt za rok. Pro porovnání s gravitací používají stejné území včetně okolních ledovců a stejné roky
           2002–2023: výškoměry dávají úbytek 246 ± 23 Gt za rok, gravitační měření 267 ± 20 Gt za rok. Rozdíl leží
           v uvedených nejistotách. Takové srovnání je výstižnější než vedle sebe položit součty za odlišná období.{" "}
-          <SourceLink id="DOI_10_5194_essd_18_1729_2026">Nilsson a Gardner, 2026, oddíl 5.2 a tabulka 3</SourceLink>
+          <SourceLink id="DOI_10_5194_essd_18_1729_2026">Nilsson a Gardner, 2026, oddíl 5 a tabulka 3</SourceLink>
         </p>
 
         <h2 id="mistni-zmeny">Místní měření tání, pohybu a ztenčování</h2>
@@ -609,7 +624,7 @@ export function IceSheetsArticle() {
                 <SourceLink id="DOI_10_1594_pangaea_775984"> Veřejná data k této studii</SourceLink>.</li>
               <li>
                 <SourceLink id="DOI_10_1038_274539a0">Brooks et al., 1978</SourceLink>:
-                první mapa části grónského příkrovu z družicového výškoměru GEOS-3.
+                mapa jižního Grónska z družicového výškoměru GEOS-3, podle autorů tehdy nejpřesnější.
               </li>
               <li>
                 <SourceLink id="DOI_10_1126_science_1073888">Rignot a Thomas, 2002</SourceLink>:
@@ -693,7 +708,8 @@ export function IceSheetsArticle() {
               </li>
               <li>
                 <SourceLink id="DOI_10_5067_icfvi7dkhzjv">ITS_LIVE Greenland 1992–2023</SourceLink>:
-                měsíční výškové mapy, výškový model a odvozené změny hmotnosti.
+                měsíční výškové mapy, výškový model a údaje o firnu potřebné k převodu na hmotnost. Výsledné změny
+                hmotnosti uvádí <SourceLink id="DOI_10_5194_essd_18_1729_2026">studie k datům</SourceLink>.
               </li>
             </ul>
           </section>

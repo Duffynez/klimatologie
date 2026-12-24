@@ -15,7 +15,8 @@ export function RadarArticle() {
           vrátila. Meteorologický radar tak mapuje déšť, zatímco radar zaměřený
           do ledovce může rozpoznat vrstvy pod jeho povrchem. Nejprve si vysvětlíme
           měření deště pozemním meteorologickým radarem.{" "}
-          <SourceLink id="WEB_NOAA_How_Radar_Works">(NOAA: princip radaru)</SourceLink>{" "}
+          <SourceLink id="WEB_NOAA_How_Radar_Works">(NOAA: princip radaru)</SourceLink>,{" "}
+          <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, úvod)</SourceLink>{" "}
           a <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015)</SourceLink>
         </p>
 
@@ -28,8 +29,9 @@ export function RadarArticle() {
           elektrické náboje v jejich vodě do kmitání. Kapky tím samy vyšlou záření
           do různých směrů. Část se vrátí k radaru jako echo. Tomuto přesměrování
           záření říkáme rozptyl.{" "}
-          <SourceLink id="WEB_NOAA_How_Radar_Works">(NOAA: vysílání a příjem)</SourceLink>{" "}
-          a <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, oddíl 2)</SourceLink>
+          <SourceLink id="WEB_NOAA_How_Radar_Works">(NOAA: vysílání a příjem)</SourceLink>,{" "}
+          <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, oddíl 2c)</SourceLink>{" "}
+          a <SourceLink id="2005_FMH11_Part_B">(FMH-11, část B, oddíl A.1.1)</SourceLink>
         </p>
         <p>
           Echo z blízkých kapek dorazí dříve než echo ze vzdálených. Radar měří
@@ -86,8 +88,9 @@ export function RadarArticle() {
           Z více pulzů se určí průměrný přijatý výkon, tedy kolik energie
           přijímač zachytí za jednotku času. Právě tento výkon je vstupem
           pro výpočet odrazivosti.{" "}
-          <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998, oddíl 2)</SourceLink>{" "}
-          a <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014)</SourceLink>
+          <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998, oddíl 2)</SourceLink>,{" "}
+          <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014)</SourceLink>{" "}
+          a <SourceLink id="2005_FMH11_Part_B">(FMH-11, část B, oddíl A.4.1)</SourceLink>
         </p>
         <figure className="article-figure">
           <Image className="article-figure__media" src="/media/radar/wsr88d-antenna.jpg"
@@ -139,7 +142,8 @@ export function RadarArticle() {
           odhad tohoto zeslabení.
           Výsledkem převodu je ekvivalentní radarový faktor odrazivosti,
           kterému zde budeme stručně říkat odrazivost a značit jej <InlineMath tex="Z" />.{" "}
-          <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014, radarová rovnice)</SourceLink>
+          <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014, radarová rovnice)</SourceLink>{" "}
+          a <SourceLink id="WMO_2024_Guide_Volume_III">(WMO 2024, svazek III, oddíly 7.2.3 a 7.3)</SourceLink>
         </p>
         <p>
           Význam této veličiny dobře ukazuje déšť tvořený kapkami mnohem menšími,

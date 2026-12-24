@@ -72,11 +72,14 @@ export function GlobalMeanSeaLevelArticle() {
         </p>
 
         <p>
-          Zásadní změnu přinesl samopisný vodočet. Zařízení spuštěné v Sheernessu v září 1831 převádělo pohyb plováku na
-          souvislou čáru na papíru. Zachytilo celý průběh hladiny, nikoli jen několik ručních odečtů. Z denního záznamu tak
-          bylo možné vypočítat průměr a současně dohledat mezery nebo neobvyklé výkyvy. Historické souvislosti, konstrukci
-          raných přístrojů a digitalizaci dochovaných měření v ústí Temže podrobně popisují Inayatillah a kol.{" "}
-          <SourceLink id="DOI_10_1038_s41597_022_01223_7">Inayatillah et al., 2022</SourceLink>
+          Zásadní změnu přinesl samopisný vodočet. Zařízení uvedené do provozu v Sheernessu nejpozději v září 1831
+          zapisovalo hladinu jako souvislou čáru na papír. Pracovalo na podobném principu jako přístroj, který téhož roku popsal
+          inženýr Henry Palmer: pohyb plováku v šachtě spojené s řekou se přenášel na zapisovací ústrojí. Záznam zachytil celý
+          průběh hladiny, nikoli jen několik ručních odečtů. Z denního záznamu tak bylo možné vypočítat
+          průměr a současně dohledat mezery nebo neobvyklé výkyvy. Historické souvislosti,
+          konstrukci raných přístrojů a digitalizaci dochovaných měření v ústí Temže podrobně popisují Inayatillah a kol.{" "}
+          <SourceLink id="DOI_10_1038_s41597_022_01223_7">Inayatillah et al., 2022</SourceLink> a{" "}
+          <SourceLink id="DOI_10_1098_rstl_1831_0013">Palmer, 1831</SourceLink>
         </p>
 
         <p>
@@ -94,8 +97,9 @@ export function GlobalMeanSeaLevelArticle() {
           může sledovat povrch oceánu z oběžné dráhy, jeho mise však trvala jen 105 dní. Přesný a dlouhodobý globální
           záznam začal až misí TOPEX/Poseidon, vypuštěnou 10. srpna 1992. Pravidelná měření použitá v dnešních globálních
           souborech začínají na počátku roku 1993.{" "}
-          <SourceLink id="WEB_NASA_NASA_JPL_Seasat_b80d8dde">NASA/JPL: Seasat</SourceLink> a{" "}
-          <SourceLink id="WEB_NASA_TOPEX_POSEIDON_PO_DAAC_JPL_NASA_b5a07e8b">NASA: TOPEX/Poseidon</SourceLink>
+          <SourceLink id="WEB_NASA_NASA_JPL_Seasat_b80d8dde">NASA/JPL: Seasat</SourceLink>,{" "}
+          <SourceLink id="WEB_NASA_TOPEX_POSEIDON_PO_DAAC_JPL_NASA_b5a07e8b">NASA: TOPEX/Poseidon</SourceLink> a{" "}
+          <SourceLink id="DOI_10_5194_essd_11_1189_2019">Ablain et al., 2019: záznam od ledna 1993</SourceLink>
         </p>
 
         <p>
@@ -130,10 +134,13 @@ export function GlobalMeanSeaLevelArticle() {
         <h3 id="pobrezni-mereni">Pobřežní stanice</h3>
         <p>
           Klasický přístroj vedl vodu úzkým otvorem do šachty, kde vlny zeslábly a plovák sledoval pomalejší pohyb hladiny.
-          Dnešní stanice obvykle měří dobu návratu zvukového nebo mikrovlnného impulzu. Z jednotlivých odečtů se po
-          odstranění zjevně chybných hodnot počítají minutové, hodinové, denní a měsíční průměry. Příliv se tím nemaže z
+          Dnešní stanice obvykle měří dobu návratu zvukového nebo mikrovlnného impulzu.{" "}
+          <SourceLink id="WEB_NOAA_What_is_a_tide_gauge_ecb1078b">NOAA: jak pracuje pobřežní vodočet</SourceLink>{" "}
+          Na stanicích NOAA se odečty pořízené po sekundách zprůměrují za několik minut a odlehlé hodnoty se vyřadí.
+          Z hodinových výšek se potom počítá střední hladina za měsíc nebo delší období. Příliv se tím nemaže z
           původních dat. Jeho střídání se při dostatečně dlouhém průměrování z velké části vyrovná.{" "}
-          <SourceLink id="WEB_NOAA_What_is_a_tide_gauge_ecb1078b">NOAA: jak pracuje pobřežní vodočet</SourceLink>
+          <SourceLink id="2025_NOAA_Water_Level_Specifications">NOAA: zpracování odečtů</SourceLink> a{" "}
+          <SourceLink id="2026_NOAA_Tidal_Datums">NOAA: výpočet střední hladiny</SourceLink>
         </p>
 
         <p>
@@ -144,7 +151,10 @@ export function GlobalMeanSeaLevelArticle() {
         <p>
           Čidlo samo nestačí. Technik pravidelně přenáší jeho nulu geodetickým měřením na několik stabilních bodů v okolí.
           Když bouře, stavba mola nebo výměna zařízení posune přístroj, lze změnu odhalit a starou a novou část správně
-          navázat. PSMSL tuto historii používá pro soubor RLR, jehož název znamená <em>Revised Local Reference</em>, česky
+          navázat. Připojení k více bodům zároveň ukáže, zda se některý z nich sám nepohnul.{" "}
+          <SourceLink id="2013_NOAA_Radar_Installation">NOAA: výškové připojení čidla</SourceLink> a{" "}
+          <SourceLink id="2026_NOAA_Tidal_Datums">NOAA: připojení k více bodům</SourceLink>{" "}
+          PSMSL historii místní nuly používá pro soubor RLR, jehož název znamená <em>Revised Local Reference</em>, česky
           revidovaná místní reference. Pouze stanice s doloženou návazností místní nuly jsou vhodné pro dlouhodobé
           porovnání.{" "}
           <SourceLink id="WEB_Permanent_Service_for_Mean_S_Revised_Local_Reference_RLR_Definition_25cc4b55">PSMSL: definice RLR</SourceLink>
@@ -170,9 +180,12 @@ export function GlobalMeanSeaLevelArticle() {
         <p>
           Radarový výškoměr vyšle k oceánu krátký mikrovlnný impulz a změří dobu, za kterou se odraz vrátí. Z této doby
           vznikne vzdálenost mezi anténou a mořskou hladinou. Současně musí být velmi přesně určena poloha družice vůči
-          Zemi. Výška moře se vypočte jako výška družice nad referenčním povrchem Země minus změřená vzdálenost k oceánu.
-          Jeden výsledek má přesnost řádově centimetrů. Globální průměr je přesnější díky velkému počtu opakovaných měření.{" "}
+          Zemi. Výška moře se vypočte jako výška družice nad referenčním povrchem Země minus změřená vzdálenost k oceánu.{" "}
           <SourceLink id="WEB_NASA_How_do_satellites_measure_sea_level_change_NASA_702bb114">NASA Sea Level: družicová altimetrie</SourceLink>{" "}
+          Výsledek za jednu sekundu měření má přesnost lepší než ±4 centimetry. Globální průměr je přesnější díky
+          velkému počtu opakovaných měření. Složky jeho nejistoty se proto uvádějí v milimetrech.{" "}
+          <SourceLink id="DOI_10_5194_os_19_431_2023">Guérou et al., 2023, úvod</SourceLink> a{" "}
+          <SourceLink id="DOI_10_5194_essd_11_1189_2019">Ablain et al., 2019, tab. 1</SourceLink>{" "}
           Podrobný postup včetně skutečného výpočtu z dat Jasonu-3 vysvětluje
           <Link href="/metody/radarova-a-laserova-altimetrie/#vyska-hladiny"> radarová a laserová altimetrie</Link>.
         </p>
@@ -214,9 +227,9 @@ export function GlobalMeanSeaLevelArticle() {
 
         <p>
           Jednotlivé metody vedou k mírně odlišným hodnotám, zejména v první polovině 20. století. Church a White použili
-          prostorové vzory z měření a oceánských modelů. Dangendorf a kol. znovu posoudili výběr stanic a zacházení s
-          jejich nerovnoměrným rozmístěním. Frederikse a kol. vytvořili 5 000 možných průběhů odpovídajících dostupným
-          stanicím a zveřejnili jejich rozptyl. Rozdíl mezi metodami je součástí nejistoty historického globálního
+          prostorové vzory odvozené z družicových měření. Dangendorf a kol. spojili dvě metody. Pomalé změny převzali
+          z jedné, rychlejší výkyvy z druhé, každou tedy použili v časovém měřítku, kde funguje nejlépe. Frederikse
+          a kol. vytvořili 5 000 možných průběhů odpovídajících dostupným stanicím a zveřejnili jejich rozptyl. Rozdíl mezi metodami je součástí nejistoty historického globálního
           výsledku, ne důvodem vybrat jedinou křivku bez srovnání.{" "}
           <SourceLink id="DOI_10_1007_s10712_011_9119_1">Church &amp; White, 2011</SourceLink>,{" "}
           <SourceLink id="DOI_10_1038_s41558_019_0531_8">Dangendorf et al., 2019</SourceLink> a{" "}
@@ -235,8 +248,9 @@ export function GlobalMeanSeaLevelArticle() {
         <p>
           Na přechodu mezi misemi se nejprve změří jejich vzájemný rozdíl a záznamy se navážou. Zvláštní pozornost vyžaduje
           první přístroj TOPEX/Poseidon. Po letech se ukázalo, že jedna jeho provozní větev vykazovala pomalý posun.
-          Beckley a kol. v roce 2017 zveřejnili opravu odvozenou z interního kalibračního režimu a porovnání s pobřežními
-          stanicemi. Některé současné produkty první roky opravují, jiné je při výpočtu zrychlení raději vynechávají. Tato
+          Beckley a kol. v roce 2017 porovnáním s pobřežními stanicemi ukázali, že posun pravděpodobně způsobovala oprava
+          z interního kalibračního režimu přístroje. Když ji vypustili, většina posunu zmizela. Některé současné
+          produkty první roky opravují, jiné je při výpočtu zrychlení raději vynechávají. Tato
           volba musí být uvedena u výsledku.{" "}
           <SourceLink id="DOI_10_1002_2017jc013090">Beckley et al., 2017</SourceLink> a{" "}
           <SourceLink id="WEB_Copernicus_Sea_level_Copernicus_b943a537">Copernicus: popis ukazatele</SourceLink>
@@ -285,7 +299,8 @@ export function GlobalMeanSeaLevelArticle() {
             v čase mění. Rámeček uvádí průměrný sklon 3,3 ± 0,3 mm za rok, změnu tempa 0,077 ± 0,061 mm za rok za rok a
             odhad sklonu 2,1 ± 1,0 mm za rok na začátku oproti 4,5 ± 1,0 mm za rok na konci. Intervaly jsou 90%. Obrázek 1
             z práce <SourceLink id="DOI_10_1038_s43247_024_01761_5">Hamlington et al., 2024</SourceLink>,{" "}
-            licence <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">CC BY 4.0</SourceLink>.
+            převzato beze změny,{" "}
+            licence <SourceLink id="WEB_Creative_Commons_BY_NC_ND_4_0">CC BY-NC-ND 4.0</SourceLink>.
           </figcaption>
         </figure>
 
@@ -318,9 +333,9 @@ export function GlobalMeanSeaLevelArticle() {
         <p>
           Zkratka SSH znamená anglické <em>sea-surface height</em>, tedy výšku mořské hladiny. NASA zveřejňuje textový
           soubor vytvořený z jednoduchých mřížkových map této výšky. Obsahuje datum, globální průměr a doplňující varianty
-          zpracování. Datový portál uvádí verzi, datum aktualizace i trvalý identifikátor 10.5067/NSIND-GMSV1. Tento produkt
-          zachovává sezónní kolísání a neobsahuje opravu GIA. Přesná čísla se proto mohou lišit od grafu v primární studii,
-          která tuto opravu přidala.{" "}
+          zpracování. Datový portál uvádí verzi, datum aktualizace i trvalý identifikátor 10.5067/NSIND-GMSV1. Popis produktu
+          neuvádí odstranění sezónního kolísání a výslovně upozorňuje, že chybí oprava GIA. Přesná čísla se proto
+          mohou lišit od grafu v primární studii, která tuto opravu přidala.{" "}
           <SourceLink id="DOI_10_5067_nsind_gmsv1">Otevřít data NASA SSH</SourceLink>{" "}
           Katalog a dokumentace jsou veřejné, stažení souborů z archivu vyžaduje bezplatný účet Earthdata.
         </p>
@@ -354,9 +369,9 @@ export function GlobalMeanSeaLevelArticle() {
 
         <p>
           Ani družicové skupiny nezpracovávají data úplně stejně. Ablain a kol. porovnali šest tehdejších globálních
-          produktů. Jejich měsíční hodnoty se při krátkých výkyvech lišily zhruba o 1 až 2 mm a odhady dlouhodobého sklonu
-          přibližně o 0,15 mm za rok. Část chyb je však společná všem produktům, protože používají stejné dráhy a podobné
-          atmosférické opravy. Malý rozptyl mezi křivkami proto není úplnou mírou nejistoty.{" "}
+          produktů. Na meziročních měřítkách, tedy v rozmezí jednoho až pěti let, se lišily o 1 až 2 mm. Odhady
+          dlouhodobého sklonu se pohybovaly v rozmezí ±0,15 mm za rok. Část chyb je však společná všem produktům,
+          protože používají stejné dráhy a podobné atmosférické opravy. Malý rozptyl mezi křivkami proto není úplnou mírou nejistoty.{" "}
           <SourceLink id="DOI_10_5194_essd_11_1189_2019">Ablain et al., 2019</SourceLink>
         </p>
 
@@ -420,9 +435,10 @@ export function GlobalMeanSeaLevelArticle() {
           Leuliette a Miller porovnali za leden 2004 až prosinec 2007 teplotní a slanostní profily Argo,
           gravitační měření GRACE a radarové výškoměry Jason-1 a Envisat.
           Vyřadili profily s chybným tlakem a dalšími příznaky špatné kvality.
-          Po kontrole zůstalo 242 305 profilů. Změnu objemu přepočítali z hustoty v horních 900 metrech,
-          kde bylo pokrytí dostatečné i v tropech. Rozdíly vůči dlouhodobé prostorové mapě seskupili do buněk 5° × 5°
-          a mezery doplnili podle prostorové souvislosti údajů. Výsledkem byla měsíční řada.{" "}
+          Změnu objemu přepočítali z hustoty v horních 900 metrech, kde bylo pokrytí dostatečné i v tropech.
+          Rozdíly vůči dlouhodobé prostorové mapě rozdělili do buněk 5° × 5° a vyřadili hodnoty vzdálené od průměru
+          buňky více než tři směrodatné odchylky. Po kontrole zůstalo 242 305 profilů. Měsíční mapy pak vytvořili
+          interpolací, která mezery doplnila podle prostorové souvislosti údajů.{" "}
           <SourceLink id="DOI_10_1029_2008GL036010">(Leuliette a Miller 2009, oddíl 2.2)</SourceLink>
         </p>
         <p>
@@ -460,9 +476,9 @@ export function GlobalMeanSeaLevelArticle() {
         <p>
           Družice poskytují téměř globální a pravidelně opakované měření od roku 1993. Po uzavření roku 2025 byla globální
           střední hladina podle vyhodnocení NASA přibližně o deset centimetrů výše než na počátku družicového záznamu.
-          Průběžný datový soubor NASA SSH zveřejňuje přesnější hodnoty po jednotlivých týdnech, zachovává sezónní kolísání
-          a při novém zpracování se může o několik milimetrů změnit i ve starší části. Proto zde celkovou změnu uvádíme
-          za uzavřený rok a zaokrouhlenou na centimetry.{" "}
+          Průběžný datový soubor NASA SSH zveřejňuje přesnější hodnoty po jednotlivých týdnech, může obsahovat
+          i sezónní kolísání a při novém zpracování se může o několik milimetrů změnit i ve starší
+          části. Proto zde celkovou změnu uvádíme za uzavřený rok a zaokrouhlenou na centimetry.{" "}
           <SourceLink id="WEB_NASA_NASA_Analysis_Shows_La_Nina_Limited_Sea_Level_Ri_3e8936b8">NASA: roční změna 2025</SourceLink> a{" "}
           <SourceLink id="DOI_10_5067_nsind_gmsv1">NASA SSH, verze 1</SourceLink>
         </p>
@@ -504,7 +520,9 @@ export function GlobalMeanSeaLevelArticle() {
         <p>
           Globální průměr současně nepopisuje všechny části oceánu. Mapa Copernicus pro únor 1999 až květen 2025 obsahuje
           rozsáhlé oblasti se sklonem o několik milimetrů za rok vyšším i nižším než globální hodnota. Místy se rozdíl
-          blíží ±5 mm za rok. Pobřežní výsledek navíc mění svislý pohyb souše. Pro konkrétní město je proto nutný místní
+          blíží ±5 mm za rok.{" "}
+          <SourceLink id="WEB_Copernicus_Sea_level_Copernicus_b943a537">Copernicus: ukazatel hladiny moře</SourceLink>{" "}
+          Pobřežní výsledek navíc mění svislý pohyb souše. Pro konkrétní město je proto nutný místní
           vodočet a místní pohyb pevniny, zatímco globální střední hladina odpovídá na otázku, jak se mění oceán jako celek.
         </p>
 
@@ -542,19 +560,19 @@ export function GlobalMeanSeaLevelArticle() {
               <li><SourceLink id="DOI_10_1029_2012gl053055">Boening a kol. (2012): pokles hladiny během La Niña</SourceLink> – veřejná konečná publikovaná verze, přístroje a zpracování v oddílu 2, porovnání na obrázcích 2–3.</li>
               <li><SourceLink id="DOI_10_1007_s10712_019_09525_z">Gregory et al. (2019): terminologie místní a globální hladiny</SourceLink> – otevřený článek a PDF.</li>
               <li><SourceLink id="DOI_10_1007_s10712_011_9119_1">Church &amp; White (2011): globální rekonstrukce od konce 19. století</SourceLink> – otevřený článek a PDF.</li>
-              <li><SourceLink id="DOI_10_1038_s41558_019_0531_8">Dangendorf et al. (2019): rekonstrukce globální hladiny od roku 1960</SourceLink> – veřejný plný text v institucionálním repozitáři.</li>
+              <li><SourceLink id="DOI_10_1038_s41558_019_0531_8">Dangendorf et al. (2019): rekonstrukce globální hladiny 1900–2015 a její zrychlení od 60. let</SourceLink> – veřejný plný text v institucionálním repozitáři.</li>
               <li><SourceLink id="DOI_10_1038_s41586_020_2591_3">Frederikse et al. (2020): globální hladina od roku 1900</SourceLink> – článek, data a kód jsou dostupné samostatně.</li>
-              <li><SourceLink id="DOI_10_1038_s43247_024_01761_5">Hamlington et al. (2024): tempo a jeho změna v družicovém období</SourceLink> – otevřený článek, PDF a obrázky CC BY 4.0.</li>
+              <li><SourceLink id="DOI_10_1038_s43247_024_01761_5">Hamlington et al. (2024): tempo a jeho změna v družicovém období</SourceLink> – otevřený článek a PDF, text i obrázky pod licencí <SourceLink id="WEB_Creative_Commons_BY_NC_ND_4_0">CC BY-NC-ND 4.0</SourceLink>.</li>
             </ul>
           </section>
 
           <section>
             <h3>Historie měření</h3>
             <ul>
-              <li><SourceLink id="WEB_Permanent_Service_for_Mean_S_PSMSL_amsterdamska_mereni_od_roku_1682_a5054f03">PSMSL: amsterdamská měření od roku 1682</SourceLink> – tabulky, popis oprav a odkazy na původní práce.</li>
+              <li><SourceLink id="WEB_Permanent_Service_for_Mean_S_PSMSL_amsterdamska_mereni_od_roku_1682_a5054f03">Spencer, Woodworth a Pugh (1988), PSMSL: doplňkové dlouhé záznamy hladiny</SourceLink> – tabulky včetně amsterdamských měření od roku 1682, popis oprav a odkazy na původní práce.</li>
               <li><SourceLink id="DOI_10_1038_s41597_022_01223_7">Inayatillah et al. (2022): digitalizace historických měření v ústí Temže</SourceLink> – otevřený článek, PDF a data.</li>
               <li><SourceLink id="WEB_Permanent_Service_for_Mean_S_About_PSMSL_7904d751">PSMSL: mezinárodní služba založená v roce 1933</SourceLink>.</li>
-              <li><SourceLink id="WEB_NASA_TOPEX_POSEIDON_PO_DAAC_JPL_NASA_b5a07e8b">NASA: mise TOPEX/Poseidon</SourceLink> – popis mise a její historie.</li>
+              <li><SourceLink id="WEB_NASA_TOPEX_POSEIDON_PO_DAAC_JPL_NASA_b5a07e8b">NASA: mise TOPEX/Poseidon</SourceLink> – stručná karta mise.</li>
             </ul>
           </section>
 
@@ -562,7 +580,7 @@ export function GlobalMeanSeaLevelArticle() {
             <h3>Měření, návaznost a nejistota</h3>
             <ul>
               <li><SourceLink id="DOI_10_1007_s10712_016_9389_8">Ablain et al. (2017): družicová altimetrie v globálním a regionálním měřítku</SourceLink>.</li>
-              <li><SourceLink id="DOI_10_1002_2017jc013090">Beckley et al. (2017): oprava posunu TOPEX/Poseidon</SourceLink> – otevřený článek.</li>
+              <li><SourceLink id="DOI_10_1002_2017jc013090">Beckley et al. (2017): posun měření TOPEX/Poseidon a jeho příčina</SourceLink> – článek volně čitelný u vydavatele.</li>
               <li><SourceLink id="DOI_10_5194_essd_11_1189_2019">Ablain et al. (2019): úplný rozpočet nejistot</SourceLink> – otevřený článek, PDF a data.</li>
               <li><SourceLink id="DOI_10_5194_os_19_431_2023">Guérou et al. (2023): aktualizovaný družicový výsledek a nejistoty</SourceLink> – otevřený článek a PDF.</li>
               <li><SourceLink id="DOI_10_1002_2015rg000502">Wöppelmann &amp; Marcos (2016): svislý pohyb pevniny</SourceLink>.</li>
@@ -587,7 +605,7 @@ export function GlobalMeanSeaLevelArticle() {
             <ul>
               <li>Graf 1993–2025: <SourceLink id="WEB_NASA_NASA_Scientific_Visualization_Studio_Global_Mean_def00bc2">NASA Scientific Visualization Studio</SourceLink>, použití podle pravidel NASA.</li>
               <li>Pobřežní stanice: <SourceLink id="WEB_NOAA_What_is_a_tide_gauge_ecb1078b">NOAA Ocean Service</SourceLink>, veřejná doména USA.</li>
-              <li>Graf tempa: obrázek 1 v <SourceLink id="DOI_10_1038_s43247_024_01761_5">Hamlington et al. (2024)</SourceLink>, licence CC BY 4.0.</li>
+              <li>Graf tempa: obrázek 1 v <SourceLink id="DOI_10_1038_s43247_024_01761_5">Hamlington et al. (2024)</SourceLink>, převzato beze změny, licence <SourceLink id="WEB_Creative_Commons_BY_NC_ND_4_0">CC BY-NC-ND 4.0</SourceLink>.</li>
               <li>Regionální mapa: <SourceLink id="WEB_Copernicus_Sea_level_Copernicus_b943a537">C3S/ECMWF/CMEMS</SourceLink>, licence Copernicus s uvedeným kreditem a vyloučením odpovědnosti.</li>
             </ul>
           </section>

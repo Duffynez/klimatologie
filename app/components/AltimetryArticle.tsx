@@ -89,7 +89,8 @@ export function AltimetryArticle() {
           Poloha její náběžné části v čase určuje vzdálenost,
           zatímco její roztažení pomáhá určit výšku vln.
           Tomuto zpřesnění polohy ozvěny se říká retracking.{" "}
-          <SourceLink id="WEB_Jason3_Handbook_2018">(příručka Jasonu-3, oddíly 3.3 a 5.2)</SourceLink>
+          <SourceLink id="DOI_10_3390_rs11070881">(Quartly a kol. 2019, oddíly 2.1 a 3)</SourceLink>{" "}
+          a <SourceLink id="WEB_Jason3_Handbook_2018">(příručka Jasonu-3, oddíly 3.1 a 5.2)</SourceLink>
         </p>
         <p>
           Aby bylo možné čas vztáhnout ke vzdálenosti, přístroj provádí
@@ -280,7 +281,8 @@ export function AltimetryArticle() {
           Radar CryoSat-2 se v zimě vyhodnocuje s předpokladem odrazu
           na rozhraní sněhu a ledu a s opravou zpomalení vlny ve sněhu.{" "}
           <SourceLink id="DOI_10_1029_2019JC015486">(Kwok a kol. 2019)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1002_grl_50193">(Laxon a kol. 2013, oddíl 2)</SourceLink>
+          <SourceLink id="DOI_10_1002_grl_50193">(Laxon a kol. 2013, oddíl 2)</SourceLink>{" "}
+          a <SourceLink id="DOI_10_3390_rs11070881">(Quartly a kol. 2019, oddíl 4.2.2)</SourceLink>
         </p>
         <p>
           Plovoucí kra vytlačuje vodu, jejíž hmotnost vyrovnává hmotnost ledu
@@ -320,13 +322,15 @@ export function AltimetryArticle() {
           Radarové a laserové měření se doplňují rozdílným prostorovým
           záběrem a interakcí se sněhem a atmosférou. Radar lze používat
           i přes oblačnost, zatímco laser poskytuje úzkou stopu a podrobné
-          výškové profily. Principy příbuzných měření vysvětlují články o{" "}
+          výškové profily.{" "}
+          <SourceLink id="DOI_10_1007_s10712_023_09795_8">(Otosaka a kol. 2023)</SourceLink>{" "}
+          a <SourceLink id="DOI_10_1016_j_rse_2019_111352">(Smith a kol. 2019)</SourceLink>{" "}
+          Principy příbuzných měření vysvětlují články o{" "}
           <Link href="/metody/aktivni-radarove-mereni">radaru pro srážky a vrstvy ledu</Link>{" "}
           a <Link href="/metody/lidar-a-laserove-mereni-vzdalenosti">lidaru pro atmosféru a vegetaci</Link>.
           Pro altimetrii je rozhodujícím výstupem výška povrchu ve společné
           souřadnicové soustavě.{" "}
-          <SourceLink id="WEB_Jason3_Handbook_2018">(příručka Jasonu-3)</SourceLink>{" "}
-          a <SourceLink id="DOI_10_1016_j_rse_2019_111352">(Smith a kol. 2019)</SourceLink>
+          <SourceLink id="WEB_Jason3_Handbook_2018">(příručka Jasonu-3, oddíl 1.4.1.1)</SourceLink>
         </p>
 
         <h2>Nejistoty a ověření</h2>
@@ -338,10 +342,9 @@ export function AltimetryArticle() {
           a <SourceLink id="DOI_10_1016_j_rse_2019_111352">(Smith a kol. 2019)</SourceLink>{" "}
           Konkrétní kontrola
           produktu ATL06 v plochém vnitrozemí Antarktidy zjistila oproti
-          pozemnímu měření průměrné rozdíly jednotlivých paprsků
-          od −2,8 do +2,7 centimetru. Jednotlivé rozdíly se kolem těchto
-          průměrů rozptylovaly se směrodatnou odchylkou přibližně
-          8–9 centimetrů. Tento údaj vyjadřuje šířku jejich rozložení.
+          pozemnímu měření mediány rozdílů jednotlivých paprsků
+          od −2,8 do +2,7 centimetru. Jednotlivé rozdíly se rozptylovaly
+          se směrodatnou odchylkou 7,6–8,9 centimetru. Tento údaj vyjadřuje šířku jejich rozložení.
           Výsledek se vztahuje
           k těmto podmínkám a rané verzi produktu.{" "}
           <SourceLink id="DOI_10_1029_2019GL084886">(Brunt a kol. 2019, tabulka 1)</SourceLink>
@@ -396,7 +399,7 @@ export function AltimetryArticle() {
             mezi nimiž je třeba plošné změny dopočítat.
             Rozestup výstupních bodů není nejistotou výšky.
             Zvlášť se posuzuje i nejistota modelu firnu.{" "}
-            <SourceLink id="WEB_Jason3_Handbook_2018">(příručka Jasonu-3, oddíl 4.1)</SourceLink>,{" "}
+            <SourceLink id="WEB_Jason3_Handbook_2018">(příručka Jasonu-3, oddíly 1.4.1.2 a 3.2.7)</SourceLink>,{" "}
             <SourceLink id="DOI_10_5194_os_19_431_2023">(Guérou a kol. 2023)</SourceLink>{" "}
             a <SourceLink id="DOI_10_1126_science_aaz5845">(Smith a kol. 2020)</SourceLink>
           </p>

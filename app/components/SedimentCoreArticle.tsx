@@ -48,13 +48,15 @@ export function SedimentCoreArticle() {
         </p>
         <p>
           Měkký sediment lze odebrat pístovým odběračem. Do dna proniká trubice
-          s vnitřním plastovým obalem, do kterého vstupuje sloupec usazenin.
+          s vnitřní vložkou, do které vstupuje sloupec usazenin. U Kullenberga
+          byla mosazná, novější odběrače mívají plastovou.
           Uvnitř je těsnící píst, který zůstává vůči dnu přibližně na místě.
           Při pohybu trubice dolů klesá tlak mezi pístem a vrškem přijímaného
           vzorku. Vnější tlak pak pomáhá vtlačovat sediment do trubice
           a překonávat tření o její stěnu. Tím se omezuje stlačování vrstev
           při odběru.{" "}
-          <SourceLink id="1947_Kullenberg_Piston">(Kullenberg 1947, popis principu)</SourceLink>
+          <SourceLink id="1947_Kullenberg_Piston">(Kullenberg 1947, popis principu)</SourceLink>{" "}
+          <SourceLink id="WEB_IODP_APC_2012">(IODP: plastová vložka APC)</SourceLink>
         </p>
         <p>
           Na lodi <em>JOIDES Resolution</em> se používal hydraulický systém APC,
@@ -127,6 +129,7 @@ export function SedimentCoreArticle() {
           porovnat s vnitřkem jádra ze sousedního vrtu.
           V naměřených průbězích hledáme shodnou posloupnost změn.
           Přiřazování odpovídajících vrstev se nazývá stratigrafická korelace.{" "}
+          <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">(Abrantesová a kol. 2024, oddíl 8)</SourceLink>{" "}
           <SourceLink id="DOI_10_5194_sd_16_13_2013">(Hodell a kol. 2013)</SourceLink>
         </p>
         <p>
@@ -184,7 +187,7 @@ export function SedimentCoreArticle() {
           <SourceLink id="DOI_10_1093_climsys_dzx002">(Ahn a kol. 2017)</SourceLink>
         </p>
         <p>
-          Časovou osu použité reference určuje stupnice LR04. Její autoři
+          Časová osa použité reference vychází ze stupnice LR04. Její autoři
           vyšli z vypočtených změn letního oslunění daných proměnami oběžné
           dráhy Země a sklonu její osy. Jednoduchým modelem odhadli,
           jak by na ně reagoval objem ledu. Porovnáním tohoto průběhu
@@ -262,10 +265,12 @@ export function SedimentCoreArticle() {
           V jezerech se obdobně odebírají sloupce usazenin, často s vyšším
           tempem ukládání. Některá jezera zachovávají i pravidelný sezónní
           sled tenkých vrstviček. Jeho roční soubor se nazývá varva
-          a po ověření ročního rytmu umožňuje počítat jednotlivé roky.
-          Jinde se stáří opírá například o rozpad radioaktivních prvků
-          v datovatelném materiálu. Způsob datování se tak volí podle
-          zachovaných složek a stáří záznamu.{" "}
+          a umožňuje počítat jednotlivé roky. Počítání se obvykle doplňuje
+          dalším datováním, například podle rozpadu radioaktivních prvků nebo
+          podle popela ze známé sopečné erupce.{" "}
+          <SourceLink id="DOI_10_5194_essd_12_2311_2020">(Ramisch a kol. 2020, oddíl 2.2.3)</SourceLink>{" "}
+          V jezerech bez ročních vrstviček se stáří opírá hlavně o rozpad
+          radioaktivních prvků v datovatelném materiálu.{" "}
           <SourceLink id="WEB_NCAR_Lake_Sediment_Guide">(Broadmanová a Laroccová, Climate Data Guide)</SourceLink>{" "}
           Zachovaný pyl v těchto vrstvách umožňuje sledovat někdejší vegetaci.
           Jeho rozbor vysvětluje článek o{" "}
@@ -301,8 +306,10 @@ export function SedimentCoreArticle() {
           <p>
             Vztah hloubky a stáří závisí na počtu opěrných bodů i jejich
             přiřazení k referenci. Prob-stack zahrnuje rozptyl izotopových
-            hodnot a nejistotu jejich vzájemného přiřazení, ale jeho časová
-            osa nadále přebírá chronologii LR04. Shoda s touto referencí,
+            hodnot a nejistotu jejich vzájemného přiřazení. Jeho časová osa
+            vychází z chronologie LR04 a při zarovnávání záznamů se od ní může
+            odchýlit. Určuje vzájemné stáří záznamů, nikoli nezávislé
+            kalendářní stáří. Shoda s touto referencí,
             použitou k datování, proto sama nepotvrzuje správnost stáří
             nezávislým měřením. Podobně společně datované vrty neslouží
             jako nezávislé hodiny.{" "}
@@ -327,7 +334,12 @@ export function SedimentCoreArticle() {
           pod horním úsekem odebraným pístem. Vstupem jsou už přiřazené
           hloubky a stáří na stupnici LR04. Budeme z nich počítat
           průměrné tempo ukládání, nikoli znovu určovat stáří.{" "}
-          <SourceLink id="DOI_10_14379_iodp_proc_397_204supp_2026">(Hodell a kol. 2026, tabulka 11)</SourceLink>
+          <SourceLink id="DOI_10_14379_iodp_proc_397_204supp_2026">(Hodell a kol. 2026, tabulka 11)</SourceLink>{" "}
+          Mezi oběma úrovněmi, v hloubce 179,88 metru, končí jedno jádro
+          a začíná druhé. Autoři je navázali bez překryvu, takže zde nelze
+          vyloučit chybějící vrstvu. Pokud chybí, bylo skutečné tempo
+          ukládání vyšší.{" "}
+          <SourceLink id="DOI_10_14379_iodp_proc_397_204supp_2026">(tabulka 2)</SourceLink>
         </p>
         <div className="method-data-output method-data-output--compact">
           <div className="method-data-output__table-wrap">

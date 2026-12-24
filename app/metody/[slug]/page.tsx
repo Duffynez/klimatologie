@@ -236,7 +236,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "dendrochronologie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Přírodní archivy" title="Dendrochronologie" meta="2. prosince 2026" />
+        <PageLead eyebrow="Metody / Přírodní archivy" title="Dendrochronologie" meta="24. prosince 2026" />
         <DendrochronologyArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -246,7 +246,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "sedimentarni-jadra-a-stratigrafie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Přírodní archivy" title="Sedimentární jádra a stratigrafie" meta="13. listopadu 2026" />
+        <PageLead eyebrow="Metody / Přírodní archivy" title="Sedimentární jádra a stratigrafie" meta="24. prosince 2026" />
         <SedimentCoreArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -256,7 +256,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "ledova-jadra-a-analyza-uzavreneho-vzduchu") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Přírodní archivy" title="Ledová jádra a analýza uzavřeného vzduchu" meta="13. listopadu 2026" />
+        <PageLead eyebrow="Metody / Přírodní archivy" title="Ledová jádra a analýza uzavřeného vzduchu" meta="24. prosince 2026" />
         <IceCoreArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -266,7 +266,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "pozemni-mereni-vodni-pary-pomoci-gnss") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Dálkový průzkum" title="Pozemní měření vodní páry pomocí GNSS" meta="13. listopadu 2026" />
+        <PageLead eyebrow="Metody / Dálkový průzkum" title="Pozemní měření vodní páry pomocí GNSS" meta="24. prosince 2026" />
         <GnssWaterVaporArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -276,7 +276,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "radiove-zakryty-gnss") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Dálkový průzkum" title="Rádiové zákryty GNSS" meta="13. listopadu 2026" />
+        <PageLead eyebrow="Metody / Dálkový průzkum" title="Rádiové zákryty GNSS" meta="24. prosince 2026" />
         <RadioOccultationArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -286,7 +286,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "druzicova-gravimetrie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Dálkový průzkum" title="Družicová gravimetrie" meta="13. listopadu 2026" />
+        <PageLead eyebrow="Metody / Dálkový průzkum" title="Družicová gravimetrie" meta="24. prosince 2026" />
         <GravimetryArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -296,7 +296,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "radarova-interferometrie-a-sledovani-pohybu-povrchu") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Dálkový průzkum" title="Radarová interferometrie a sledování pohybu povrchu" meta="13. listopadu 2026" />
+        <PageLead eyebrow="Metody / Dálkový průzkum" title="Radarová interferometrie a sledování pohybu povrchu" meta="24. prosince 2026" />
         <InterferometryArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -306,7 +306,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "radarova-a-laserova-altimetrie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Dálkový průzkum" title="Radarová a laserová altimetrie" meta="13. listopadu 2026" />
+        <PageLead eyebrow="Metody / Dálkový průzkum" title="Radarová a laserová altimetrie" meta="24. prosince 2026" />
         <AltimetryArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -316,7 +316,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "lidar-a-laserove-mereni-vzdalenosti") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Dálkový průzkum" title="Lidarové měření atmosféry a vegetace" meta="13. listopadu 2026" />
+        <PageLead eyebrow="Metody / Dálkový průzkum" title="Lidarové měření atmosféry a vegetace" meta="24. prosince 2026" />
         <LidarArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -326,7 +326,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "aktivni-radarove-mereni") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Dálkový průzkum" title="Radarové měření srážek a struktury sněhu a ledu" meta="13. listopadu 2026" />
+        <PageLead eyebrow="Metody / Dálkový průzkum" title="Radarové měření srážek a struktury sněhu a ledu" meta="24. prosince 2026" />
         <RadarArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -336,7 +336,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "pasivni-mikrovlnna-radiometrie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Dálkový průzkum" title="Pasivní mikrovlnná radiometrie" meta="13. listopadu 2026" />
+        <PageLead eyebrow="Metody / Dálkový průzkum" title="Pasivní mikrovlnná radiometrie" meta="24. prosince 2026" />
         <MicrowaveRadiometryArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -346,7 +346,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "pasivni-infracervena-radiometrie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Dálkový průzkum" title="Pasivní infračervená radiometrie" meta="13. listopadu 2026" />
+        <PageLead eyebrow="Metody / Dálkový průzkum" title="Pasivní infračervená radiometrie" meta="24. prosince 2026" />
         <InfraredRadiometryArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -356,7 +356,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "mereni-radiacnich-toku") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Dálkový průzkum" title="Měření radiačních toků" meta="13. listopadu 2026" />
+        <PageLead eyebrow="Metody / Dálkový průzkum" title="Měření radiačních toků" meta="24. prosince 2026" />
         <RadiativeFluxArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -366,7 +366,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "fotogrammetrie-a-porovnavani-vyskovych-modelu") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Dálkový průzkum" title="Fotogrammetrie a porovnávání výškových modelů" meta="6. listopadu 2026" />
+        <PageLead eyebrow="Metody / Dálkový průzkum" title="Fotogrammetrie a porovnávání výškových modelů" meta="24. prosince 2026" />
         <PhotogrammetryArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -376,7 +376,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "opticke-a-multispektralni-snimkovani") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Dálkový průzkum" title="Optické a multispektrální snímkování" meta="6. listopadu 2026" />
+        <PageLead eyebrow="Metody / Dálkový průzkum" title="Optické a multispektrální snímkování" meta="24. prosince 2026" />
         <OpticalImagingArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -386,7 +386,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "coulometrie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Laboratorní analýza" title="Coulometrie" meta="6. listopadu 2026" />
+        <PageLead eyebrow="Metody / Laboratorní analýza" title="Coulometrie" meta="24. prosince 2026" />
         <CoulometryArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -396,7 +396,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "titrace") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Laboratorní analýza" title="Titrace" meta="6. listopadu 2026" />
+        <PageLead eyebrow="Metody / Laboratorní analýza" title="Titrace" meta="24. prosince 2026" />
         <TitrationArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -406,7 +406,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "potenciometrie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Laboratorní analýza" title="Potenciometrie" meta="6. listopadu 2026" />
+        <PageLead eyebrow="Metody / Laboratorní analýza" title="Potenciometrie" meta="24. prosince 2026" />
         <PotentiometryArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -416,7 +416,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "spektrofotometrie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Laboratorní analýza" title="Spektrofotometrie roztoků" meta="13. listopadu 2026" />
+        <PageLead eyebrow="Metody / Laboratorní analýza" title="Spektrofotometrie roztoků" meta="24. prosince 2026" />
         <SpectrophotometryArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -426,7 +426,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "hmotnostni-a-izotopova-spektrometrie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Laboratorní analýza" title="Hmotnostní a izotopová spektrometrie" meta="6. listopadu 2026" />
+        <PageLead eyebrow="Metody / Laboratorní analýza" title="Hmotnostní a izotopová spektrometrie" meta="24. prosince 2026" />
         <IsotopeMassSpectrometryArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -436,7 +436,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "absorpcni-spektroskopie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Laboratorní analýza" title="Absorpční spektroskopie plynů" meta="6. listopadu 2026" />
+        <PageLead eyebrow="Metody / Laboratorní analýza" title="Absorpční spektroskopie plynů" meta="24. prosince 2026" />
         <AbsorptionSpectroscopyArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -446,7 +446,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "plynova-chromatografie") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Laboratorní analýza" title="Plynová chromatografie" meta="6. listopadu 2026" />
+        <PageLead eyebrow="Metody / Laboratorní analýza" title="Plynová chromatografie" meta="24. prosince 2026" />
         <GasChromatographyArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -456,7 +456,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
   if (slug === "standardizovane-fenologicke-pozorovani") {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Metody / Přímá měření" title="Standardizované fenologické pozorování" meta="6. listopadu 2026" />
+        <PageLead eyebrow="Metody / Přímá měření" title="Standardizované fenologické pozorování" meta="24. prosince 2026" />
         <PhenologyMonitoringArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -469,7 +469,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
         <PageLead
           eyebrow="Metody / Přímá měření"
           title="Měření hloubky sezónního rozmrzání"
-          meta="6. listopadu 2026" />
+          meta="24. prosince 2026" />
         <ThawDepthArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -482,7 +482,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
         <PageLead
           eyebrow="Metody / Přímá měření"
           title="Terénní měření bilance ledovců"
-          meta="6. listopadu 2026" />
+          meta="24. prosince 2026" />
         <GlacierBalanceArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -495,7 +495,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
         <PageLead
           eyebrow="Metody / Přímá měření"
           title="Měření výšky, hustoty a vodní hodnoty sněhu"
-          meta="6. listopadu 2026" />
+          meta="24. prosince 2026" />
         <SnowMeasurementArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -508,7 +508,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
         <PageLead
           eyebrow="Metody / Přímá měření"
           title="Pobřežní měření hladiny a výšková reference"
-          meta="5. listopadu 2026" />
+          meta="24. prosince 2026" />
         <TideGaugeArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -521,7 +521,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
         <PageLead
           eyebrow="Metody / Přímá měření"
           title="Srážkoměry a disdrometry"
-          meta="13. listopadu 2026" />
+          meta="24. prosince 2026" />
         <RainGaugeArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -534,7 +534,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
         <PageLead
           eyebrow="Metody / Přímá měření"
           title="Konduktometrie"
-          meta="13. listopadu 2026" />
+          meta="24. prosince 2026" />
         <ConductometryArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -547,7 +547,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
         <PageLead
           eyebrow="Metody / Přímá měření"
           title="Měření tlaku a hydrostatické výšky"
-          meta="5. listopadu 2026" />
+          meta="24. prosince 2026" />
         <PressureHeightArticle />
         <Link className="text-link" href="/metody">
           &larr; Zpět na všechny metody
@@ -562,7 +562,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
         <PageLead
           eyebrow="Metody / Přímá měření"
           title="Odporová termometrie a termistory"
-          meta="13. listopadu 2026" />
+          meta="24. prosince 2026" />
         <ResistanceThermometryArticle />
         <Link className="text-link" href="/metody">
           &larr; Zpět na všechny metody
@@ -577,7 +577,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
         <PageLead
           eyebrow="Metody / Přímá měření"
           title="Hygrometrie"
-          meta="6. listopadu 2026" />
+          meta="24. prosince 2026" />
         <HygrometryArticle />
         <Link className="text-link" href="/metody">
           &larr; Zpět na všechny metody
@@ -592,7 +592,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
         <PageLead
           eyebrow="Metody / Přímá měření"
           title="Radiosondáž"
-          meta="6. listopadu 2026" />
+          meta="24. prosince 2026" />
         <RadiosoundingArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>

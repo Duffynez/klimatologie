@@ -26,11 +26,11 @@ export function GmstArticle() {
         </p>
 
         <p>
-          Tuto definici používají i současné práce vzniklé nezávisle v několika výzkumných skupinách. Hansen a
+          Tuto definici používají i současné práce vzniklé nezávisle v několika výzkumných skupinách. Lenssen a
           kol. ji popsali pro výpočet NASA, Rohde a Hausfather pro Berkeley Earth, Morice a kol. pro HadCRUT5 a
           Yin a kol. pro NOAAGlobalTemp. Metody se liší v podrobnostech, ale všechny tyto produkty spojují
           pozemní teplotu vzduchu s oceánskou teplotou vody u hladiny.{" "}
-          <SourceLink id="DOI_10_1029_2010rg000345">Hansen et al., 2010</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1029_2018JD029522">Lenssen et al., 2019</SourceLink>,{" "}
           <SourceLink id="DOI_10_5194_essd_12_3469_2020">
             Rohde &amp; Hausfather, 2020
           </SourceLink>
@@ -70,7 +70,7 @@ export function GmstArticle() {
         </p>
 
         <p>
-          Hansen a Lebedeff v roce 1987 zkoumali, jak dobře se měsíční změny na jedné stanici podobají změnám na
+          Hansen a Lebedeff v roce 1987 zkoumali, jak dobře se roční teplotní změny na jedné stanici podobají změnám na
           okolních stanicích. Na tomto základě skládali pozemní měření do oblastí a odhadovali chybu způsobenou
           nepravidelným rozmístěním stanic. Práce zároveň zveřejnila regionální i globální výsledky a vysvětlila,
           proč lze dlouhodobou změnu odhadnout i ze sítě, která nepokrývá celý povrch rovnoměrně. Patří tak k
@@ -148,8 +148,13 @@ export function GmstArticle() {
 
         <p>
           Od konce 20. století poskytují stále větší podíl přímých oceánských pozorování zakotvené a volně
-          unášené bóje. Teploměr driftující bóje je umístěn několik centimetrů pod rozhraním vody a vzduchu a
-          hodnotu odesílá družicí. Lodní a bójová měření se shromažďují v archivu ICOADS, který zachovává typ
+          unášené bóje.{" "}
+          <SourceLink id="DOI_10_1175_JCLI_D_16_0836_1">Huang et al., 2017</SourceLink>{" "}
+          Teploměr driftující bóje měří přibližně 20 centimetrů pod hladinou.{" "}
+          <SourceLink id="DOI_10_1029_2019jd032361">Morice et al., 2021</SourceLink>{" "}
+          Naměřenou hodnotu bóje odesílá družicí.{" "}
+          <SourceLink id="WEB_NOAA_raquo_NOAA_s_Array_of_Drifting_Ocean_Buoys_90005d3e">NOAA/AOML, 2014</SourceLink>{" "}
+          Lodní a bójová měření se shromažďují v archivu ICOADS, který zachovává typ
           platformy, polohu, čas a dostupné údaje o způsobu měření.{" "}
           <SourceLink id="DOI_10_1002_joc_4775">Freeman et al., 2017</SourceLink>
         </p>
@@ -164,8 +169,8 @@ export function GmstArticle() {
             unoptimized
           />
           <figcaption>
-            Vypouštění driftující bóje z lodi Bark Europa u Jižní Afriky. Bóje měří teplotu vody několik
-            centimetrů pod hladinou a data odesílá družicí. Foto: NOAA/AOML, nezměněný materiál NOAA.{" "}
+            Vypouštění driftující bóje z lodi Bark Europa u Jižní Afriky. Bóje měří teplotu vody těsně
+            pod hladinou a data odesílá družicí. Foto: NOAA/AOML, nezměněný materiál NOAA.{" "}
             <SourceLink id="WEB_NOAA_raquo_NOAA_s_Array_of_Drifting_Ocean_Buoys_90005d3e">
               Fotografie a údaje o původu
             </SourceLink>
@@ -183,7 +188,10 @@ export function GmstArticle() {
           produkty popsané v tomto článku stojí nad oceánem na přímých měřeních z lodí a bójí. GISTEMP v4
           například používá oceánský produkt ERSST v5, HadCRUT5 používá HadSST4 a NOAAGlobalTemp v6.1.0 používá
           ERSST v6. Každý z nich začíná jednotlivými pozorováními z mezinárodních námořních archivů a následně
-          řeší mezery a změny měřicích metod vlastním postupem.
+          řeší mezery a změny měřicích metod vlastním postupem.{" "}
+          <SourceLink id="DOI_10_1029_2018JD029522">Lenssen et al., 2019</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1029_2019jd032361">Morice et al., 2021</SourceLink> a{" "}
+          <SourceLink id="WEB_NOAA_NOAAGlobalTemp_0f2189d0">NOAA: popis verze 6.1.0</SourceLink>
         </p>
 
         <h2 id="globalni-vypocet">Jak vzniká globální výpočet</h2>
@@ -223,9 +231,9 @@ export function GmstArticle() {
         <p>
           Pro každou stanici nebo oceánskou buňku se určí obvyklá teplota jednotlivých kalendářních měsíců v
           referenčním období. Od každého měsíčního měření se odečte odpovídající dlouhodobý průměr. Výsledek říká,
-          o kolik byl daný měsíc na daném místě teplejší nebo chladnější než jeho vlastní základ. Tento místní
-          rozdíl se může podobat hodnotám v širokém okolí mnohem více než samotná teplota, což umožňuje spojovat
-          nepravidelně rozmístěná pozorování.{" "}
+          o kolik byl daný měsíc na daném místě teplejší nebo chladnější než jeho vlastní základ. Teplotní změny
+          stanic vzdálených méně než asi 1 000 kilometrů jsou si ve středních a vysokých zeměpisných šířkách velmi
+          podobné. V tropech je shoda slabší. Tato podobnost umožňuje spojovat nepravidelně rozmístěná pozorování.{" "}
           <SourceLink id="DOI_10_1029_jd092id11p13345">
             Hansen &amp; Lebedeff, 1987
           </SourceLink>
@@ -247,8 +255,10 @@ export function GmstArticle() {
           Earth používá vlastní statistický prostorový výpočet. NOAAGlobalTemp v6 využívá neuronovou síť pro
           pozemní oblasti a Arktidu. Verze 6.1.0 přidala stejně založenou oceánskou rekonstrukci ERSST v6.{" "}
           <SourceLink id="DOI_10_1029_2019jd032361">Morice et al., 2021</SourceLink>,{" "}
-          <SourceLink id="DOI_10_1029_2010rg000345">Hansen et al., 2010</SourceLink> a{" "}
-          <SourceLink id="DOI_10_1175_bams_d_24_0012_1">Yin et al., 2024</SourceLink>
+          <SourceLink id="DOI_10_1029_2018JD029522">Lenssen et al., 2019</SourceLink>,{" "}
+          <SourceLink id="DOI_10_5194_essd_12_3469_2020">Rohde &amp; Hausfather, 2020</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1175_bams_d_24_0012_1">Yin et al., 2024</SourceLink> a{" "}
+          <SourceLink id="WEB_NOAA_NOAAGlobalTemp_0f2189d0">NOAA: popis verze 6.1.0</SourceLink>
         </p>
 
         <h3 id="plosne-vazeni">6. Buňky se váží podle plochy</h3>
@@ -295,7 +305,7 @@ export function GmstArticle() {
 
         <div className="article-data-list">
           <section className="article-data-item">
-            <h3>HadCRUT.5.1.0.0</h3>
+            <h3>HadCRUT.5.2.0.0</h3>
             <p>
               Společný produkt Met Office Hadley Centre a Climatic Research Unit při University of East Anglia.
               Spojuje pozemní CRUTEM5 a oceánský HadSST4 od ledna 1850. Nabízí měsíční mapy 5° × 5°, globální a
@@ -304,7 +314,7 @@ export function GmstArticle() {
             </p>
             <p>
               <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_2d3e1c4c">
-                CSV a NetCDF ke stažení
+                popis verze, CSV a NetCDF ke stažení
               </SourceLink>{" "}
               · <SourceLink id="DOI_10_1029_2019jd032361">metodická studie</SourceLink>
             </p>
@@ -320,13 +330,14 @@ export function GmstArticle() {
             </p>
             <p>
               <SourceLink id="WEB_NASA_Data_GISS_GISS_Surface_Temperature_Analysis_GIST_4f73fdd3">
-                Tabulky, CSV a NetCDF ke stažení
+                Tabulky, popis verze, CSV a NetCDF ke stažení
               </SourceLink>{" "}
               ·{" "}
               <SourceLink id="WEB_NASA_Data_GISS_GISTEMP_Uncertainty_Analysis_Observati_77ee7299">
                 data a kód nejistoty
               </SourceLink>{" "}
-              · <SourceLink id="DOI_10_1029_2010rg000345">metodická studie</SourceLink>
+              · <SourceLink id="DOI_10_1029_2018JD029522">metodická studie verze 4</SourceLink> ·{" "}
+              <SourceLink id="DOI_10_1029_2010rg000345">popis starší verze</SourceLink>
             </p>
           </section>
 
@@ -360,13 +371,17 @@ export function GmstArticle() {
               Nevládní výzkumná organizace Berkeley Earth spojuje vlastní pozemní výpočet s upraveným HadSST4.
               Globální měsíční hodnoty začínají rokem 1850 a jsou uváděny vůči letům 1951–1980. Portál současně
               nabízí novou globální mřížku 0,25° × 0,25° jako předběžnou verzi. Její výsledky mohou být před
-              konečným vydáním změněny. Původní metodická práce z roku 2020 popisuje standardní globální produkt.
+              konečným vydáním změněny. Starší produkt s mřížkou 1° × 1° se od druhého čtvrtletí roku 2025
+              neaktualizuje. Popisuje jej metodická práce z roku 2020, která ještě vycházela z oceánského
+              podkladu HadSST3.
             </p>
             <p>
               <SourceLink id="WEB_berkeleyearth_org_Data_Overview_Berkeley_Earth_b889a1aa">Datový portál a soubory ke stažení</SourceLink>{" "}
               ·{" "}
+              <SourceLink id="DATA_Berkeley_Earth_HR_Global_TAVG_Monthly">měsíční hodnoty a popis vstupů</SourceLink>{" "}
+              ·{" "}
               <SourceLink id="DOI_10_5194_essd_12_3469_2020">
-                metodická studie
+                metodická studie z roku 2020
               </SourceLink>
             </p>
           </section>
@@ -577,7 +592,7 @@ export function GmstArticle() {
                 <SourceLink id="DOI_10_1029_2010rg000345">
                   Global Surface Temperature Change
                 </SourceLink>
-                .
+                {" "}(popis starší verze výpočtu NASA).
               </li>
               <li>
                 Freeman, E. et al. (2017):{" "}
@@ -597,6 +612,13 @@ export function GmstArticle() {
                 Kennedy, J. J. et al. (2019):{" "}
                 <SourceLink id="DOI_10_1029_2018jd029867">
                   An Ensemble Data Set of Sea-Surface Temperature Change From 1850
+                </SourceLink>
+                .
+              </li>
+              <li>
+                Lenssen, N. J. L. et al. (2019):{" "}
+                <SourceLink id="DOI_10_1029_2018JD029522">
+                  Improvements in the GISTEMP Uncertainty Model
                 </SourceLink>
                 .
               </li>
@@ -646,7 +668,7 @@ export function GmstArticle() {
               </li>
               <li>
                 <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_2d3e1c4c">
-                  HadCRUT.5.1.0.0
+                  HadCRUT.5.2.0.0
                 </SourceLink>
                 : globální tabulky, mřížková data a 200 realizací.
               </li>

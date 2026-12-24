@@ -33,7 +33,7 @@ export function TideGaugeArticle() {
           vln, které se vzduchem šíří rychlostí blízkou rychlosti světla.
           Anténa míří svisle dolů. Část záření se od vody odrazí a vrátí se k přístroji.
           Přijímač zachytí odraz a elektronika změří dobu mezi vysláním a návratem impulzu.{" "}
-          <SourceLink id="2011_NOAA_Radar_Evaluation">(NOAA, popis mikrovlnných snímačů)</SourceLink>
+          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA, instalační příručka, oddíl 1.1)</SourceLink>
         </p>
         <p>
           Rychlost šíření vynásobená dobou letu udává délku uražené cesty.
@@ -46,8 +46,9 @@ export function TideGaugeArticle() {
           v metrech za sekundu a Δt doba letu tam a zpět v sekundách. Značka Δt
           označuje časový rozdíl mezi vysláním a přijetím. Při svislém zaměření
           tak dostáváme svislou vzdálenost mezi měřicím počátkem radaru a vodou.
-          Měřicí počátek je místo, od kterého přístroj vzdálenosti počítá.{" "}
-          <SourceLink id="2011_NOAA_Radar_Evaluation">(NOAA, princip měření vzdálenosti)</SourceLink>
+          Měřicí počátek je místo, od kterého přístroj vzdálenosti počítá.
+          Rovnice je naším zápisem principu, který slovně popisuje{" "}
+          <SourceLink id="2013_NOAA_Radar_Installation">instalační příručka NOAA, oddíl 1.1</SourceLink>.
         </p>
         <p>
           Radar osvětluje určitou plochu vody. Jeho záření se rozbíhá do svazku,
@@ -101,8 +102,10 @@ export function TideGaugeArticle() {
           stabilních staveb. Měření výškových rozdílů mezi nimi se nazývá
           <strong> nivelace</strong>. Nivelační přístroj vodorovně zaměřuje svislé měřicí latě
           postavené na jednotlivých bodech. Rozdíl odečtů určí, o kolik leží jeden
-          bod výše než druhý. Stejným postupem lze připojit i bod na držáku vodočtu.{" "}
-          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA, nivelační připojení)</SourceLink>
+          bod výše než druhý.{" "}
+          <SourceLink id="2006_IOC_Sea_Level_Manual_IV">(IOC, 2006, oddíly 4.1 a 4.2)</SourceLink>{" "}
+          Stejným postupem lze připojit i bod na držáku vodočtu.{" "}
+          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA, nivelační připojení, oddíl 3.2)</SourceLink>
         </p>
         <p>
           U popsaného radaru stojí lať na označeném místě montážního límce,
@@ -133,7 +136,8 @@ export function TideGaugeArticle() {
           Všechny tři veličiny jsou v metrech. H popisuje polohu měřicího počátku
           radaru, r vzdálenost od něj k vodě a h polohu vody. Když voda stoupá,
           vzdálenost r se zkracuje. Odečítáme tedy menší číslo a výsledná výška h roste.{" "}
-          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA, výpočet výšky hladiny)</SourceLink>
+          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA, vstupy výpočtu, tabulka 3-2)</SourceLink>{" "}
+          a <SourceLink id="2011_NOAA_Radar_Evaluation">(NOAA, převod vzdálenosti na výšku, oddíl 2.2.1)</SourceLink>
         </p>
         <p>
           Při výměně přístroje změříme výšku nového čidla vůči stejným pobřežním
@@ -253,7 +257,7 @@ export function TideGaugeArticle() {
           popisuje polohu vody vůči souši, na které je měření ukotveno.
           Klesající pobřeží se od vodního povrchu vzdaluje směrem dolů, a voda
           proto vůči němu stoupá. Do dlouhodobého záznamu se tak promítá jak pohyb
-          moře, tak pohyb pevniny. Jejich vztah rozebírají
+          moře, tak pohyb pevniny. Jejich vztah rozebírají v přehledové práci
           <SourceLink id="DOI_10_1002_2015rg000502"> Wöppelmann a Marcos</SourceLink>.
         </p>
         <p>
@@ -329,13 +333,13 @@ export function TideGaugeArticle() {
           Podle konstrukce také odečítáme atmosférický tlak, aby zůstal tlak
           způsobený vodou. Postup vysvětluje <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky">měření
           tlaku a hydrostatické výšky</Link>.{" "}
-          <SourceLink id="2011_NOAA_Radar_Evaluation">(NOAA, tlakové referenční měření)</SourceLink>
+          <SourceLink id="2006_IOC_Sea_Level_Manual_IV">(IOC, 2006, oddíl 3.3)</SourceLink>
         </p>
         <p>
           Akustický vodočet měří dobu návratu zvuku v trubici. Převod na vzdálenost
           vychází z rychlosti zvuku ve vzduchu, která se mění s teplotou.
           Měření teploty proto umožňuje převod průběžně upravovat.
-          Tlakové a akustické přístroje s radarem porovnává
+          Akustické a plovákové přístroje s radarem porovnává
           <SourceLink id="2011_NOAA_Radar_Evaluation"> validační zpráva NOAA</SourceLink>.
         </p>
 

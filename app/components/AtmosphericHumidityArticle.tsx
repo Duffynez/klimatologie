@@ -100,13 +100,20 @@ export function AtmosphericHumidityArticle() {
         </p>
 
         <p>
-          V první polovině 19. století se rozšířil psychrometr se dvěma teploměry. Baňka jednoho zůstává suchá, druhou
-          obaluje navlhčený knot. Odpařování ochlazuje vlhký teploměr a z rozdílu obou teplot se společně s tlakem
-          vypočte vlhkost. Tento princip se stal základem velké části historických staničních i lodních měření a WMO
-          jej dodnes popisuje jako jednu z referenčních měřicích metod.{" "}
+          V první polovině 19. století se vyvinul psychrometr se dvěma teploměry. James Ivory v roce 1822 sestavil
+          rovnici pro výpočet vlhkosti z jejich údajů. Ernst Ferdinand August ji od roku 1825 dále rozpracoval a rozšířil
+          i název přístroje.{" "}
+          <SourceLink id="DOI_10_1098_rsnr_2024_0030">Werritty, 2025</SourceLink>{" "}
+          Baňka jednoho teploměru zůstává suchá, druhou obaluje navlhčený knot. Odpařování ochlazuje vlhký teploměr
+          a z rozdílu obou teplot se společně s tlakem vypočte vlhkost. WMO tento princip dodnes popisuje a uvádí
+          i referenční psychrometr.{" "}
           <SourceLink id="WEB_World_Meteorological_Organiz_Guide_to_Instruments_and_Methods_of_Observation_93c4c4a4">
             WMO, kapitola o měření vlhkosti
-          </SourceLink>
+          </SourceLink>{" "}
+          Z psychrometrů pochází pravděpodobně většina staničních údajů v souboru HadISDH a převážná část jeho lodních
+          měření, u nichž je typ přístroje znám.{" "}
+          <SourceLink id="DOI_10_5194_cp_10_1983_2014">Willett et al., 2014</SourceLink> a{" "}
+          <SourceLink id="DOI_10_5194_essd_12_2853_2020">Willett et al., 2020</SourceLink>
         </p>
 
         <p>
@@ -195,8 +202,10 @@ export function AtmosphericHumidityArticle() {
 
         <p>
           Vlhkostní čidlo radiosondy reaguje pomaleji v chladném vzduchu a za dne jej ovlivňuje sluneční záření.
-          Jednotlivé typy sond mají odlišnou kalibraci a v minulosti se velmi nízké hodnoty někdy vůbec nehlásily.
-          Referenční síť GRUAN proto ke každému profilu připojuje korekce i nejistotu závislou na výšce. Dirksen a kol.
+          Přesnost údajů se mezi typy čidel liší a relativní vlhkost pod přibližně 20 % se dříve do hlášení často
+          vůbec neuváděla. V síti USA to platilo v letech 1973–1992.{" "}
+          <SourceLink id="DOI_10_5194_essd_11_603_2019">Ferreira et al., 2019</SourceLink>{" "}
+          Referenční síť GRUAN ke každému profilu připojuje korekce i nejistotu závislou na výšce. Dirksen a kol.
           u sondy Vaisala RS92 popsali například opravu suchého zkreslení způsobeného zářením a porovnání s
           přesnějšími mrazovými vlhkoměry.{" "}
           <SourceLink id="DOI_10_5194_amt_7_4463_2014">Dirksen et al., 2014</SourceLink>
@@ -217,6 +226,7 @@ export function AtmosphericHumidityArticle() {
           zvolených frekvenčních pásmech, z nichž některá jsou citlivá na vodní páru. Výpočet hledá takové množství
           vodní páry, při kterém modelované záření nejlépe odpovídá měření. Nad nezamrzlým oceánem lze zároveň odhadnout
           vliv kapalné vody v oblacích, větru a teploty mořské hladiny.{" "}
+          <SourceLink id="WEB_RSS_AMSR_Ocean_ATBD_2000">Wentz a Meissner, 2000</SourceLink> a{" "}
           <SourceLink id="DOI_10_1002_2018ea000363">Mears et al., 2018</SourceLink>
         </p>
         <p>
@@ -269,9 +279,10 @@ export function AtmosphericHumidityArticle() {
         <h3 id="homogenizace">3. Změny přístroje a stanice se hledají v sousedních záznamech</h3>
         <p>
           Přestěhování stanice, změna denní doby odečtu nebo výměna psychrometru za elektronické čidlo mohou vytvořit
-          skok, který nepatří skutečné změně okolního vzduchu. HadISDH hledá takové zlomy porovnáním stanice s okolními
-          místy a používá údaje o známých změnách provozu. U lodí se samostatně opravuje výška měření a nedostatečné
-          proudění vzduchu kolem některých přístrojů.{" "}
+          skok, který nepatří skutečné změně okolního vzduchu. U pevninských stanic HadISDH hledá takové zlomy
+          statisticky, porovnáním stanice s okolními místy. Úplný digitální archiv o změnách provozu stanic totiž
+          neexistuje. U lodí se samostatně opravuje výška měření a nedostatečné proudění vzduchu kolem některých
+          přístrojů. Využívají se přitom dostupné záznamy o typu, umístění a výšce přístroje.{" "}
           <SourceLink id="DOI_10_5194_cp_10_1983_2014">Pevnina</SourceLink> a{" "}
           <SourceLink id="DOI_10_5194_essd_12_2853_2020">oceán</SourceLink>
         </p>
@@ -296,10 +307,11 @@ export function AtmosphericHumidityArticle() {
         <h3>5. Družicová měření se nejprve sjednotí mezi přístroji</h3>
         <p>
           Radiometry se liší oběžnou dráhou, frekvencemi i dobou místního přeletu. RSS porovnává současně pracující
-          přístroje, opravuje vzájemné posuny a z výsledků vytváří mapy se stejnou mřížkou. Měření nad pevninou, mořským
-          ledem a při silném dešti jsou z klimatického souboru mikrovlnné vodní páry vynechána, protože odezvu povrchu
-          a kapalné vody nelze stejným postupem spolehlivě oddělit.{" "}
-          <SourceLink id="DOI_10_1002_2018ea000363">Mears et al., 2018</SourceLink>
+          přístroje, opravuje vzájemné posuny a z výsledků vytváří mapy se stejnou mřížkou. Soubor vynechává místa
+          s mořským ledem a měření při středně silném a silném dešti, který přesné určení vodní páry znemožňuje.{" "}
+          <SourceLink id="DOI_10_1002_2018ea000363">Mears et al., 2018</SourceLink>{" "}
+          Výpočet je sestaven pro oceán. Měření zasažená silným tepelným zářením pevniny se proto vyřazují.{" "}
+          <SourceLink id="WEB_RSS_AMSR_Ocean_ATBD_2000">Wentz a Meissner, 2000, oddíl 4.3</SourceLink>
         </p>
 
         <h3 id="nejistota">6. Nejistota se počítá pro měření i pro nepozorovaná místa</h3>
@@ -338,6 +350,10 @@ export function AtmosphericHumidityArticle() {
               <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_fa0e4d55">
                 Grafy a textové tabulky
               </SourceLink>
+              {" · "}
+              <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_c9cc26f3">
+                Popis souboru a počet stanic
+              </SourceLink>
             </p>
           </section>
 
@@ -356,6 +372,12 @@ export function AtmosphericHumidityArticle() {
               <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_9e8f60ef">
                 Spojená data
               </SourceLink>
+              {" · "}
+              <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_c9cc26f3">
+                Období konečné verze
+              </SourceLink>
+              {" · "}
+              <SourceLink id="DOI_10_5194_essd_12_2853_2020">Pokrytí oceánů</SourceLink>
             </p>
           </section>
 
@@ -421,26 +443,36 @@ export function AtmosphericHumidityArticle() {
         <p>
           HadISDH sleduje vzduch přibližně ve dvou metrech nad pevninou a kolem deseti metrů nad oceánem. Družicové a
           GNSS soubory sčítají vodní páru v celé výšce atmosféry. Radiosonda mezi těmito pohledy ukazuje, ve kterých
-          výškách se vodní pára nacházela. Shodný směr změny těchto výsledků je vzájemně podpůrný, jejich číselné trendy
-          se však přímo odečítat nebo průměrovat nesmějí.{" "}
-          <SourceLink id="DOI_10_1029_2022jd036728">Allan et al., 2022</SourceLink>
+          výškách se vodní pára nacházela.{" "}
+          <SourceLink id="WEB_NOAA_State_of_the_Climate_in_2024_tabulka_2_8_4784f00d">State of the Climate in 2024, obr. 2.25</SourceLink>{" "}
+          Každý z těchto údajů popisuje jinou část vzduchu. Shodný směr změny se proto vzájemně podporuje, číselné
+          trendy však přímo neodečítáme ani neprůměrujeme.
+        </p>
+
+        <p>
+          Shoda přitom není úplná. Allan a kol. zjistili, že v letech 1988–2014 množství vodní páry v celém sloupci
+          rostlo o 1,02 ± 0,07 % za desetiletí. Měrná vlhkost u povrchu ze souboru HadISDH doplněného reanalýzou ERA5
+          se ve stejném období průkazně neměnila, trend činil −0,04 ± 0,05 % za desetiletí. Interval zde vyjadřuje jednu
+          směrodatnou chybu proložené přímky. Sloupcový údaj spojuje družicová měření nad oceány s ERA5.{" "}
+          <SourceLink id="DOI_10_1029_2022jd036728">Allan et al., 2022, oddíl 3.1 a tabulka 2</SourceLink>
         </p>
 
         <p id="srovnani-s-reanalyzou">
           Pozorovací soubor ponechává nepozorovaná místa prázdná. <Link href="/metody/asimilace-dat-a-reanalyzy/#era5">Reanalýza</Link> kombinuje rozmanitá měření s
           výpočtovým modelem a vytváří souvislou mapu. Allan a kol. ukázali, že změna zeměpisného pokrytí může ovlivnit
-          globální průměr HadISDH. Proto vedle čistě pozorovaných buněk porovnávali i variantu doplněnou reanalýzou.
-          Zpráva za rok 2024 z téhož důvodu ukazuje ERA5 jak na celé ploše, tak pouze v místech pokrytých HadISDH.{" "}
-          <SourceLink id="DOI_10_1029_2022jd036728">Allan et al., 2022</SourceLink>
+          globální průměr HadISDH. Proto vedle čistě pozorovaných buněk porovnávali i variantu doplněnou reanalýzou.{" "}
+          <SourceLink id="DOI_10_1029_2022jd036728">Allan et al., 2022</SourceLink>{" "}
+          Zpráva za rok 2024 ukazuje ERA5 jak na celé ploše, tak pouze v místech pokrytých HadISDH.{" "}
+          <SourceLink id="WEB_NOAA_State_of_the_Climate_in_2024_tabulka_2_8_4784f00d">State of the Climate in 2024, obr. 2.25</SourceLink>
         </p>
 
         <p>
           Relativní vlhkost nad oceánem je nejobtížnější součást srovnání. Lodní přístroje pracovaly v různých výškách
           a s různým prouděním vzduchu, pokrytí jižních oceánů je řídké a jednotlivé reanalýzy se v meziročním průběhu
-          rozcházejí. Zpráva <em>State of the Climate in 2024</em> proto u oceánské relativní vlhkosti neuvádí
-          dlouhodobý rekord a výslovně označuje její nejistotu za velkou.{" "}
+          rozcházejí. Zpráva <em>State of the Climate in 2024</em> proto označuje nejistotu oceánské relativní
+          vlhkosti za velkou a upozorňuje, že její dlouhodobý trend není spolehlivě určen.{" "}
           <SourceLink id="WEB_NOAA_State_of_the_Climate_in_2024_tabulka_2_8_4784f00d">
-            State of the Climate in 2024
+            Willett et al., 2025, s. S55 a tabulka 2.6
           </SourceLink>
         </p>
 
@@ -581,10 +613,12 @@ export function AtmosphericHumidityArticle() {
         <p>
           Relativní vlhkost nad pevninou zůstala v roce 2024 u všech produktů kromě MERRA-2 pod průměrem let
           1991–2020. HadISDH uvádí odchylku <strong>−0,13 procentního bodu</strong>. Nad oceánem měla v témže souboru
-          hodnotu +0,71 procentního bodu, zatímco ERA5 uváděla +0,03. Tento rozdíl je konkrétním příkladem nejistoty,
-          kvůli které nelze oceánskou relativní vlhkost shrnout jediným jistým dlouhodobým číslem.{" "}
+          hodnotu +0,71 procentního bodu, zatímco ERA5 uváděla +0,03. Nejvyšší oceánskou relativní vlhkost za celý
+          svůj záznam měl rok 2024 ve dvou souborech: v HadISDH a v japonské reanalýze JRA-3Q, kde odchylka činila
+          +0,33 procentního bodu. U reanalýz ERA5 a MERRA-2 zpráva rekord neuvádí. Průběh oceánské relativní vlhkosti
+          se mezi soubory v čase shoduje jen málo, a proto rekord ve dvou z nich sám nedokládá dlouhodobý růst.{" "}
           <SourceLink id="WEB_NOAA_State_of_the_Climate_in_2024_tabulka_2_8_4784f00d">
-            Willett et al., 2025, tabulka 2.6
+            Willett et al., 2025, s. S55 a tabulka 2.6
           </SourceLink>
         </p>
 
@@ -715,13 +749,18 @@ export function AtmosphericHumidityArticle() {
                 </SourceLink>
               </li>
               <li>
+                Werritty, A. (2025): dějiny měření vlhkosti dvěma teploměry a vznik psychrometru.{" "}
+                <SourceLink id="DOI_10_1098_rsnr_2024_0030">DOI 10.1098/rsnr.2024.0030</SourceLink>
+              </li>
+              <li>
                 Bevis, M. et al. (1992): určení integrované vodní páry z GPS.{" "}
                 <SourceLink id="DOI_10_1029_92jd01517">
                   DOI 10.1029/92JD01517
                 </SourceLink>
               </li>
               <li>
-                Dai, A. (2006): globální klimatologie a trendy povrchové vlhkosti v letech 1975–2005.{" "}
+                Dai, A. (2006): globální klimatologie povrchové vlhkosti z dat od prosince 1975 do jara 2005, trendy
+                za roky 1976–2004.{" "}
                 <SourceLink id="DOI_10_1175_jcli3816_1">DOI 10.1175/JCLI3816.1</SourceLink>
               </li>
               <li>
@@ -790,6 +829,15 @@ export function AtmosphericHumidityArticle() {
                 </SourceLink>
               </li>
               <li>
+                Wentz, F. J. a Meissner, T. (2000): výpočet vodní páry, oblačné vody, větru a teploty hladiny
+                z mikrovlnného záření nad oceánem.{" "}
+                <SourceLink id="WEB_RSS_AMSR_Ocean_ATBD_2000">Popis algoritmu AMSR</SourceLink>
+              </li>
+              <li>
+                Ferreira, A. P. et al. (2019): úplnost radiosondážních měření vlhkosti a změny čidel i způsobu hlášení.{" "}
+                <SourceLink id="DOI_10_5194_essd_11_603_2019">DOI 10.5194/essd-11-603-2019</SourceLink>
+              </li>
+              <li>
                 Dirksen, R. J. et al. (2014): korekce a nejistota referenčních radiosondáží GRUAN.{" "}
                 <SourceLink id="DOI_10_5194_amt_7_4463_2014">
                   DOI 10.5194/amt-7-4463-2014
@@ -824,6 +872,8 @@ export function AtmosphericHumidityArticle() {
               <li>
                 GRUAN: referenční profily tlaku, teploty, vlhkosti a větru s nejistotami.{" "}
                 <SourceLink id="WEB_gruan_org_GRUAN_Homepage_Data_products_a7fb1534">Datové produkty</SourceLink>
+                {" · "}
+                <SourceLink id="DOI_10_5194_amt_7_4463_2014">Popis veličin a nejistot</SourceLink>
               </li>
               <li>
                 Remote Sensing Systems: Total Precipitable Water, Version 7 Release 1.{" "}

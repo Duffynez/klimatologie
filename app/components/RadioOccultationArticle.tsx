@@ -122,11 +122,12 @@ export function RadioOccultationArticle() {
         <p>
           Signál prochází také ionosférou, vysokou částí atmosféry s volnými
           elektrony. Jejich působení závisí na rádiové frekvenci. Přístroj
-          proto přijímá dvě frekvence stejné navigační družice. Kombinací
+          proto přijímá dvě frekvence stejné navigační družice.{" "}
+          <SourceLink id="DOI_10_3390_atmos13091409">(Weiss a kol. 2022, oddíl 2.2)</SourceLink>{" "}
+          Kombinací
           obou záznamů se potlačí hlavní příspěvek ionosféry a získá se ohyb
           působený převážně níže ležícím vzduchem.{" "}
-          <SourceLink id="DOI_10_1029_97JD01569">(Kursinski a kol. 1997, oddíl 3.7)</SourceLink>{" "}
-          <SourceLink id="DOI_10_3390_atmos13091409">(Weiss a kol. 2022, oddíl 2.4)</SourceLink>
+          <SourceLink id="DOI_10_1029_97JD01569">(Kursinski a kol. 1997, oddíl 3.7)</SourceLink>
         </p>
 
         <h3 id="teplotni-profil">Jak se vypočítá teplota jednotlivých vrstev</h3>
@@ -272,7 +273,7 @@ export function RadioOccultationArticle() {
             Vodorovné změny vzduchu zase narušují předpoklad vrstev
             používaný při Abelově inverzi. Jemný krok tabulky sám o sobě
             neudává skutečné rozlišení ani nejistotu teploty.{" "}
-            <SourceLink id="DOI_10_1029_97JD01569">(Kursinski a kol. 1997, oddíly 3.2–3.3 a 3.10)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1029_97JD01569">(Kursinski a kol. 1997, oddíly 3.2–3.3, 3.10 a 3.11)</SourceLink>{" "}
             <SourceLink id="DOI_10_1038_s41612_022_00229_7">(Gleisner a kol. 2022, Methods)</SourceLink>
           </p>
           <p>

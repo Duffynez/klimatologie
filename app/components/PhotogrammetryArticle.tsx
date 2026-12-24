@@ -26,9 +26,12 @@ export function PhotogrammetryArticle() {
           odezvy vytvoří číselný obraz. Každý jeho drobný prvek, pixel, popisuje
           jas v určité části snímku. Tento vznik obrazu podrobněji vysvětluje
           článek o <Link href="/metody/opticke-a-multispektralni-snimkovani">optickém snímkování</Link>.
+          Podobně pracuje i snímač družice Landsat 8, v němž světlo uvolní elektrony
+          a elektronika převede jejich signál na čísla.{" "}
+          <SourceLink id="DOI_10_3390_rs61110286">(Knight a Kvaran 2014, oddíl 2.1)</SourceLink>{" "}
           Při fotogrammetrii zjišťujeme především to, na kterém místě obrazu se
           určitý bod povrchu objevil.{" "}
-          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, geometrie kamery a snímků)</SourceLink>
+          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Intrinsic Geometry“)</SourceLink>
         </p>
         <p>
           Známe-li polohu a natočení fotoaparátu i jeho vnitřní geometrii,
@@ -38,8 +41,11 @@ export function PhotogrammetryArticle() {
           vzdálenost ještě neurčí. Druhý fotoaparát na jiném místě však vidí
           stejný bod v jiném směru. Obě přímky se setkávají v hledaném bodě.
           Jeho prostorovou polohu tak získáme z geometrie dvou pohledů.
-          Tento postup se nazývá triangulace.{" "}
-          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Extrinsic Geometry: Camera Location in Space“)</SourceLink>
+          Tento postup se nazývá triangulace. V praxi se měří paralaxa, tedy
+          zdánlivý posun bodu mezi oběma snímky. Známe-li polohy a natočení
+          kamer, převedeme ji na výšku.{" "}
+          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Base-to-Height Ratio“)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_tc_5_271_2011">(Nuth a Kääb 2011, oddíl 3.1)</SourceLink>
         </p>
         <figure className="article-figure">
           <Image src="/media/photogrammetry/two-views.svg" width={560} height={560} unoptimized style={{ maxWidth: "35rem", width: "100%", height: "auto", marginInline: "auto" }}
@@ -56,8 +62,10 @@ export function PhotogrammetryArticle() {
         <p>
           Oba pohledy může pořídit jediná kamera, která se mezi snímky přesune.
           Potřebujeme přitom zachytit tentýž povrch dříve, než se znatelně změní.
-          Dron proto letí v navazujících pásech a fotografuje tak často, aby se
-          snímky výrazně překrývaly. Jedno místo vidíme na několika fotografiích
+          Dron letí v navazujících pásech a fotografuje tak často, aby se
+          snímky výrazně překrývaly.{" "}
+          <SourceLink id="DOI_10_3390_rs9020186">(Gindraux a kol. 2017, oddíl 2)</SourceLink>{" "}
+          Jedno místo vidíme na několika fotografiích
           a z více poloh. V počítači potom hledáme stejné podrobnosti povrchu
           napříč snímky.{" "}
           <SourceLink id="DOI_10_1029_2011JF002289">(James a Robson 2012, oddíl 2)</SourceLink>
@@ -90,7 +98,8 @@ export function PhotogrammetryArticle() {
           pak označíme také ve fotografiích. Počítač tím dostává vazbu mezi
           místem na snímku a skutečně zaměřeným místem v krajině.
           Takovým bodům říkáme vlícovací body.{" "}
-          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Georeferencing“)</SourceLink>
+          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Georeferencing“)</SourceLink>{" "}
+          <SourceLink id="DOI_10_3390_rs9020186">(Gindraux a kol. 2017, oddíly 2 a 3.1)</SourceLink>
         </p>
 
         <h3>Jak počítač najde polohy kamery a povrchu</h3>
@@ -154,7 +163,7 @@ export function PhotogrammetryArticle() {
           Pokud mají modely různě rozmístěné buňky, převedeme je do společné
           sítě a výšky v jejích bodech dopočítáme z okolních hodnot.
           Teprve pak mají dvě čísla v jedné buňce význam výšek téhož místa.{" "}
-          <SourceLink id="DOI_10_5194_tc_5_271_2011">(Nuth a Kääb 2011, oddíly 2–3)</SourceLink>
+          <SourceLink id="DOI_10_5194_tc_5_271_2011">(Nuth a Kääb 2011, oddíl 4)</SourceLink>
         </p>
         <p>
           Zbylý vzájemný posun zjistíme na okolním terénu, který považujeme
@@ -164,7 +173,7 @@ export function PhotogrammetryArticle() {
           posunutí pak použijeme i nad ledovcem. Tomuto prostorovému
           zarovnání se říká koregistrace. Ledovec sám k hledání posunu
           nepoužíváme, protože právě jeho změnu chceme zachovat a změřit.{" "}
-          <SourceLink id="DOI_10_5194_tc_5_271_2011">(Nuth a Kääb 2011, oddíl 3.1)</SourceLink>
+          <SourceLink id="DOI_10_5194_tc_5_271_2011">(Nuth a Kääb 2011, oddíl 4.1)</SourceLink>
         </p>
 
         <h3>Jak změna výšky určuje změnu objemu</h3>
@@ -210,7 +219,9 @@ export function PhotogrammetryArticle() {
           Měřicí tyče a sněhové sondy zachycují přírůstky a úbytky na vybraných
           místech, výškové modely poskytují prostorový obraz změny.
           Led zároveň proudí, a tak se výška na jednom místě mění také tím,
-          kolik ledu přiteče a odteče. Výškový rozdíl v malé části ledovce proto
+          kolik ledu přiteče a odteče.{" "}
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">(Cogley a kol. 2011, heslo „Continuity equation“)</SourceLink>{" "}
+          Výškový rozdíl v malé části ledovce proto
           čteme jako změnu místního objemu. K celkové bilanci přejdeme
           zahrnutím celého ledovce a převodem objemu na hmotnost.{" "}
           <SourceLink id="DOI_10_5194_tc_7_877_2013">(Huss 2013, oddíl 1)</SourceLink>
@@ -290,7 +301,7 @@ export function PhotogrammetryArticle() {
             vedle posunů zkoumají závislost odchylek na nadmořské výšce
             a na způsobu snímkování. Samotná malá průměrná odchylka nestačí
             k potvrzení správnosti každé části mapy.{" "}
-            <SourceLink id="DOI_10_5194_tc_5_271_2011">(2011, oddíly 3.2–3.3)</SourceLink>
+            <SourceLink id="DOI_10_5194_tc_5_271_2011">(2011, oddíly 4.2–4.3)</SourceLink>
           </p>
           <p>
             Chyby sousedních buněk spolu často souvisejí. Nejistotu
