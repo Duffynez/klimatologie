@@ -29,7 +29,9 @@ export function RadiometricDatingArticle() {
           Jeho jádro se samovolně mění na jádro dusíku. Ve velkém souboru atomů
           probíhá tato přeměna pravidelným tempem: za přibližně 5 730 let
           se přemění polovina původního množství ¹⁴C. Tuto dobu nazýváme poločas přeměny.{" "}
-          <SourceLink id="DOI_10_1017_S0033822200011504">(Libby 1980, princip radiouhlíkového datování)</SourceLink>
+          <SourceLink id="DOI_10_1029_2019GB006170">(Graven a kol. 2020, stabilní izotopy a radiouhlík)</SourceLink>{" "}
+          <SourceLink id="1960_Libby_Nobel_Lecture">(Libby 1960, přeměna na dusík)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1017_S0033822200011504">(Libby 1980, poločas 5 730 let)</SourceLink>
         </p>
         <p>
           Radiouhlík průběžně vzniká v atmosféře. Částice přilétající z vesmíru
@@ -37,7 +39,8 @@ export function RadiometricDatingArticle() {
           vzniká ¹⁴C. Ten se stává součástí oxidu uhličitého a při fotosyntéze
           vstupuje do rostlin. Strom tak při vytváření nového dřeva zabudovává
           také malé množství radioaktivního uhlíku.{" "}
-          <SourceLink id="DOI_10_1017_S0033822200011504">(Libby 1980)</SourceLink>
+          <SourceLink id="1960_Libby_Nobel_Lecture">(Libby 1960, vznik radiouhlíku)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1029_2019GB006170">(Graven a kol. 2020, příjem uhlíku fotosyntézou)</SourceLink>
         </p>
         <p>
           Jakmile se uhlík v určité části dřeva přestane vyměňovat s okolím,
@@ -46,7 +49,7 @@ export function RadiometricDatingArticle() {
           a po třech osmina výchozího množství. Měření tohoto úbytku nám umožní
           určit dobu, která od uzavření uhlíku uplynula. Pro datování dřeva je tak
           podstatná doba vzniku odebraných letokruhů.{" "}
-          <SourceLink id="DOI_10_1017_S0033822200011504">(Libby 1980)</SourceLink>{" "}
+          <SourceLink id="1960_Libby_Nobel_Lecture">(Libby 1960, princip datování)</SourceLink>{" "}
           <SourceLink id="DOI_10_1191_0959683606hl964rp">(Joerin a kol. 2006, výběr letokruhů)</SourceLink>
         </p>
 
@@ -76,6 +79,7 @@ export function RadiometricDatingArticle() {
           do přístroje. Tím jsme připravili uhlík do podoby vhodné pro počítání
           jeho izotopů. Toto provedení používá například oceánografická
           laboratoř NOSAMS ve Woods Hole.{" "}
+          <SourceLink id="WEB_NOSAMS_Sample_Preparation">(NOSAMS, spalování vzorků)</SourceLink>{" "}
           <SourceLink id="WEB_NOSAMS_14C_Procedures_2023">(NOSAMS, laboratorní postup z roku 2023)</SourceLink>
         </p>
 
@@ -161,7 +165,8 @@ export function RadiometricDatingArticle() {
           se vzorkem lépe slučitelné. Z něj vymezíme časový interval
           s uvedenou pravděpodobností. Tento převod potřebujeme i u velmi přesného
           laboratorního měření.{" "}
-          <SourceLink id="DOI_10_1017_RDC_2020_41">(Reimerová a kol. 2020, kalibrace dat)</SourceLink>
+          <SourceLink id="DOI_10_1017_RDC_2020_41">(Reimerová a kol. 2020, tvar křivky)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1017_S0033822200033865">(Bronk Ramsey 2009, výpočet kalibrace)</SourceLink>
         </p>
         <figure className="article-figure">
           <Image src="/media/radiometric-dating/radiocarbon-path.svg" width={760} height={880}
@@ -197,8 +202,11 @@ export function RadiometricDatingArticle() {
         </p>
         <p>
           Pro datování ledovcové morény, tedy valu materiálu uloženého ledovcem,
-          vybíráme stabilní balvany s odkrytým povrchem. Odebereme vzorek
-          jeho svrchní části. Změříme polohu, nadmořskou výšku, tloušťku vzorku
+          vybíráme velké balvany, které zřetelně vyčnívají nad okolí.
+          U nich je menší pravděpodobnost, že je odnos okolní zeminy odkryl
+          až dlouho po uložení. Z povrchu balvanu odebereme tenký vzorek.{" "}
+          <SourceLink id="DOI_10_5194_gchron_4_311_2022">(Goehring a kol. 2022, výběr balvanů)</SourceLink>{" "}
+          Změříme polohu, nadmořskou výšku, tloušťku vzorku
           a zakrytí oblohy okolními svahy. Tyto údaje určují, kolik kosmického
           záření k odebranému materiálu proniká. Stejné množství ¹⁰Be totiž
           při rychlejší tvorbě vznikne za kratší dobu než při pomalejší.{" "}
@@ -206,11 +214,11 @@ export function RadiometricDatingArticle() {
         </p>
         <figure className="article-figure">
           <Image src="/media/radiometric-dating/moraine-sampling.jpg" width={4320} height={3240}
-            alt="Dva lidé na velkém balvanu ledovcové morény, stojící pracovnice měří úhel okolního horizontu přístrojem přiloženým k oku."
+            alt="Dva lidé na velkém balvanu ledovcové morény, stojící osoba měří úhel okolního horizontu přístrojem přiloženým k oku."
             className="article-figure__media" unoptimized />
           <figcaption>
             Balvan ledovcové morény v jižní části pohoří Sawatch v Coloradu.
-            Stojící pracovnice měří sklonoměrem úhel okolního horizontu,
+            Stojící osoba měří sklonoměrem úhel okolního horizontu,
             potřebný k určení stínění kosmického záření. Vlastní obsah ¹⁰Be
             se měří později v laboratoři. Foto Andrew Cyr, USGS,
             zveřejněno 16. července 2015. Public domain, převzato beze změny.{" "}
@@ -230,7 +238,9 @@ export function RadiometricDatingArticle() {
         <p>
           Zbývá stanovit rychlost, jakou ¹⁰Be v daném místě vzniká.
           Opíráme se o povrchy se stářím známým z jiného datování a o popis
-          průchodu kosmického záření atmosférou a horninou. Poločas ¹⁰Be činí přibližně 1 400 000 let, takže za mnohem kratší
+          průchodu kosmického záření atmosférou a horninou.{" "}
+          <SourceLink id="DOI_10_1016_j_quageo_2007_12_001">(Balco a kol. 2008, kalibrace rychlosti tvorby)</SourceLink>{" "}
+          Poločas ¹⁰Be činí přibližně 1 400 000 let, takže za mnohem kratší
           dobu se rozpadne jen malá část vytvořených atomů.{" "}
           <SourceLink id="DOI_10_1016_j_quageo_2016_02_001">(Corbettová a kol. 2016)</SourceLink>{" "}
           Pro takovou dobu můžeme princip vyjádřit jednoduše. Je-li rychlost tvorby stálá, povrch neubývá erozí a na začátku
@@ -246,7 +256,8 @@ export function RadiometricDatingArticle() {
           rychlosti tvorby v čase. Jeho výsledkem je doba vystavení povrchu
           záření. U skály obnažené ústupem ledovce ji spojujeme s odledněním,
           u morény s uložením a odkrytím balvanů.{" "}
-          <SourceLink id="DOI_10_1016_j_quageo_2007_12_001">(Balco a kol. 2008, výpočet expozičního stáří)</SourceLink>
+          <SourceLink id="DOI_10_1016_j_quageo_2007_12_001">(Balco a kol. 2008, výpočet expozičního stáří)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1016_j_quascirev_2020_106493">(Braumann a kol. 2020, datování skály i morén)</SourceLink>
         </p>
 
         <h3>Další varianty a vývoj metody</h3>
@@ -267,7 +278,8 @@ export function RadiometricDatingArticle() {
           dané vrstvy. U vhodně zachovaného materiálu sahá tato metoda přibližně
           do 600 000 let. Její využití rozvádí článek o{" "}
           <Link href="/metody/krapniky-a-jeskynni-sedimenty">krápnících a jeskynních sedimentech</Link>.{" "}
-          <SourceLink id="DOI_10_3285_eg_57_1_2_3">(Scholz a Hoffmann 2008)</SourceLink>
+          <SourceLink id="DOI_10_3285_eg_57_1_2_3">(Scholz a Hoffmann 2008, princip)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_gchron_7_335_2025">(Pollard a kol. 2025, datování krápníků starých až přes 600 000 let)</SourceLink>
         </p>
         <p>
           Radiouhlíkové datování rozvinuli na konci čtyřicátých let Willard Libby,
@@ -293,13 +305,15 @@ export function RadiometricDatingArticle() {
           o 20 až 30 let. Porovnání tak doložilo dosažitelnou shodu a současně
           odhalilo podhodnocené nejistoty části měření.{" "}
           <SourceLink id="DOI_10_1017_RDC_2020_49">(Wacker a kol. 2020)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1016_j_quageo_2007_12_001">(Balco a kol. 2008)</SourceLink>
+          <SourceLink id="DOI_10_1016_j_quageo_2007_12_001">(Balco a kol. 2008, rychlost tvorby)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_gmd_3_293_2010">(Applegate a kol. 2010, historie odkrytí)</SourceLink>
         </p>
         <details className="article-details">
           <summary>Co ovlivňuje stáří a jak se kontroluje</summary>
           <p>
             <strong>Materiál a měření.</strong> Příměs mladšího uhlíku může starý
-            vzorek omladit, příměs starého uhlíku ho může posunout opačně.
+            vzorek omladit, příměs starého uhlíku ho může posunout opačně.{" "}
+            <SourceLink id="WEB_NOSAMS_Sample_Preparation">(NOSAMS, znečištění vzorku)</SourceLink>{" "}
             Slepé vzorky zachycují příspěvek laboratorní přípravy, opakovaná
             měření a kontrolní materiály odhalují rozptyl a posun přístroje.
             NOSAMS zahrnuje do vykázané chyby počítání iontů, opakovatelnost,
@@ -336,7 +350,9 @@ export function RadiometricDatingArticle() {
             <strong>Historie horninového povrchu.</strong> Dřívější odkrytí může
             zanechat zděděné ¹⁰Be a zvýšit zdánlivé stáří. Pozdější zakrytí,
             převrácení balvanu nebo odnos povrchu naopak omezí zachovaný záznam.
-            Proto se porovnává více balvanů i jejich poloha v terénu.
+            Proto se porovnává více balvanů i jejich poloha v terénu.{" "}
+            <SourceLink id="DOI_10_5194_gmd_3_293_2010">(Applegate a kol. 2010, modely vlivu na stáří)</SourceLink>{" "}
+            <SourceLink id="DOI_10_5194_gchron_4_311_2022">(Goehring a kol. 2022, porovnání balvanů)</SourceLink>{" "}
             Nejistota expozičního stáří zahrnuje měření koncentrace a odhad
             rychlosti tvorby. Povrchy použité k nastavení této rychlosti jsou
             kalibračními podklady. Pokud jejich stáří pochází z radiouhlíku,
@@ -467,7 +483,7 @@ export function RadiometricDatingArticle() {
             před rokem 1950, uran-thoriové datování vhodných uhličitanů sahá
             přibližně do 600 000 let.{" "}
             <SourceLink id="DOI_10_1017_RDC_2020_41">(IntCal20)</SourceLink>{" "}
-            <SourceLink id="DOI_10_3285_eg_57_1_2_3">(uran-thoriové datování)</SourceLink>
+            <SourceLink id="DOI_10_5194_gchron_7_335_2025">(uran-thoriové datování)</SourceLink>
           </p>
         </div>
       </div>

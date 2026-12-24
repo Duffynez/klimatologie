@@ -115,10 +115,10 @@ export function SpatialAveragesArticle() {
           celé buňky úměrná kosinu zeměpisné šířky jejího středu. Kosinus je zde
           geometrický faktor, který vyjadřuje zmenšování buněk směrem k pólům.
           Místo ploch v km² tedy stačí použít tyto bezrozměrné váhy, protože
-          společný převodní faktor by se v podílu vykrátil. Pro nepravidelné buňky
+          společný převodní faktor by se v podílu vykrátil.{" "}
+          <SourceLink id="WEB_NCAR_Area_Weighted_Average">(plošné a kosinové váhy)</SourceLink> Pro nepravidelné buňky
           nebo výběr oříznutý hranicí území použijeme plochy skutečně zahrnutých
-          částí.{" "}
-          <SourceLink id="WEB_NCAR_Area_Weighted_Average">(plošné a kosinové váhy)</SourceLink>
+          částí, aby každý kilometr čtvereční dál přispíval stejně.
         </p>
 
         <h3>Co výsledná mapa a průměr znamenají</h3>
@@ -261,8 +261,9 @@ export function SpatialAveragesArticle() {
           měřených ledovců. Váhy odvozují ze vzdálenosti a z toho, jak spolu
           změny na různě vzdálených ledovcích souvisejí. Takto vzniklý průběh
           upraví podle dlouhodobé změny z výškových map.
-          Místní bilanci na jednotku plochy pak násobí plochou příslušného
-          ledovce. Součet dává změnu hmotnosti oblasti a následně celého světa.
+          Z místních bilancí na jednotku plochy pak spočtou průměr oblasti
+          vážený plochou ledovců a vynásobí ho celkovou zaledněnou plochou oblasti.
+          Součet oblastí dává změnu hmotnosti ledovců celého světa.
           Použití tohoto postupu sleduje pozorování
           <Link href="/pozorovani/ustup-ledovcu/#globalni-soucet"> horských ledovců</Link>.{" "}
           <SourceLink id="DOI_10_5194_essd_17_1977_2025">(Dussaillant a kol. 2025, oddíl 2.2)</SourceLink>

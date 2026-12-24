@@ -10,7 +10,7 @@ const hypotheses: readonly MechanismHypothesis[] = [
     id: "nasyceni",
     name: "Účinek CO₂ je už téměř nasycený",
     prediction: "Pokud už CO₂ pohlcuje téměř vše, co může, jeho další přírůstek změní záření v jeho pásmu jen nepatrně.",
-    test: "V trubici ubereme třetinu CO₂ a změříme, kolik záření projde. Na dvou stanicích porovnáme záření oblohy s výpočtem, v němž CO₂ nepřibývá.",
+    test: "V trubici ubereme třetinu CO₂ a zjistíme, jak se změní pohlcený podíl záření. Na dvou stanicích porovnáme záření oblohy s výpočtem, v němž CO₂ nepřibývá.",
     observation: "V trubici se pohlcený podíl změnil nejvýše o 0,4 procentního bodu. V letech 2000–2010 rostl na obou stanicích příspěvek CO₂ k záření k povrchu přibližně o 0,20 W/m² za deset let.",
     verdict: "Závěr z trubice pro celou atmosféru nestačí",
     explanation: "Některými částmi pásma projde velmi málo původního záření. Záření samotné atmosféry se přesto mění.",
@@ -20,8 +20,8 @@ const hypotheses: readonly MechanismHypothesis[] = [
     id: "promena-prenosu",
     name: "Další CO₂ mění přenos záření",
     prediction: "Při stejných teplotách má v části pásma zesílit záření teplého vzduchu k povrchu. Do vesmíru ho má odcházet méně tam, kde začne přicházet z vyššího, chladnějšího vzduchu.",
-    test: "Pozemní měření porovnáme s výpočtem při skutečném růstu CO₂. Pro srovnání s družicí zahrneme také pozorované změny teploty, vlhkosti a oblaků.",
-    observation: "Výpočet vystihl zesílení záření oblohy na obou stanicích. Družice zachytila úbytek záření v části pásma CO₂ a růst v průhlednějších částech spektra.",
+    test: "Pozemní měření porovnáme s výpočtem, v němž CO₂ přibývá. Pro srovnání s družicí zahrneme také pozorované změny teploty, vlhkosti a oblaků.",
+    observation: "Výpočet vystihl, na kterých vlnových délkách záření oblohy na obou stanicích zesílilo, a přibližně i o kolik. Družice zachytila úbytek záření v části pásma CO₂ a růst v průhlednějších částech spektra.",
     verdict: "Vysvětluje pozemní i družicová měření",
     explanation: "Při výpočtu rozhoduje, kolik záření vrstva pohltí, kolik ho při své teplotě vyšle a kolik ho od ní dojde k přístroji.",
     state: "supported",
@@ -69,7 +69,7 @@ export function GreenhouseRadiationArticle() {
             Knut Ångström o čtyři roky později zpochybnil velikost tohoto účinku. Kdyby už přítomný CO₂ pohltil téměř
             všechno záření, které pohltit dokáže, změnilo by přidání nebo ubrání plynu energetickou bilanci Země jen málo.{' '}
             <SourceLink id="1896_Arrhenius">(Arrhenius 1896)</SourceLink>{' '}
-            <SourceLink id="DOI_10_1002_andp_19003081208">(Ångström 1900, s. 723–725)</SourceLink>
+            <SourceLink id="DOI_10_1002_andp_19003081208">(Ångström 1900, s. 723–724 a 730–732)</SourceLink>
           </p>
           <p>
             Pro svazek záření jedné vlnové délky má tato úvaha jednoduchý důvod. Každá další vrstva plynu může pohltit jen to,
@@ -110,15 +110,15 @@ export function GreenhouseRadiationArticle() {
 
           <h4 id="nasyceni-laboratorni-test" className={styles.testHeading}>První test · Kolik záření projde při menším množství CO₂?</h4>
           <p>
-            J. Koch, jehož pokus Ångström popsal, nechal záření zdroje o teplotě 100 °C procházet vrstvou CO₂ dlouhou 30 centimetrů.
-            Z rozdílu mezi dopadajícím a prošlým zářením určil, kolik ho plyn pohltil. Při tlaku 780 milimetrů rtuťového sloupce (mmHg),
-            přibližně odpovídajícím atmosférickému tlaku, to bylo asi 10 % veškerého dopadajícího záření. Poté tlak snížil na dvě třetiny,
+            J. Koch, jehož pokus Ångström popsal, zkoumal, kolik záření zdroje o teplotě 100 °C pohltí vrstva CO₂ dlouhá 30 centimetrů.
+            Při tlaku 780 milimetrů rtuťového sloupce (mmHg), přibližně odpovídajícím atmosférickému tlaku,
+            to bylo asi 10 % veškerého dopadajícího záření. Poté tlak snížil na dvě třetiny,
             tedy na 520 mmHg. Při stejném objemu a teplotě tím z dráhy záření ubyla třetina molekul CO₂.{' '}
             <SourceLink id="DOI_10_1002_andp_19003081208">(Ångström 1900, s. 724)</SourceLink>
           </p>
           <p>
             Při nižším tlaku se pohlcený podíl od původních přibližně 10 % lišil nejvýše o <strong>0,4 procentního bodu</strong>.
-            Detektor sčítal záření napříč vlnovými délkami. V některých částech pásma proto mohl plyn pohltit téměř vše,
+            Oba údaje se vztahují k záření sečtenému přes všechny vlnové délky. V některých částech pásma proto mohl plyn pohltit téměř vše,
             i když z veškerého záření zdroje pohltil jen desetinu.
             Ångström z malé změny usoudil, že také změny množství CO₂ jen málo ovlivní pohlcování zemského záření.
             V atmosféře přitom záření prochází vrstvami s různým tlakem, teplotou a vlhkostí, které navíc samy vyzařují.{' '}
@@ -160,7 +160,7 @@ export function GreenhouseRadiationArticle() {
             znovu vyrovnaly. Počítal tuto rovnováhu pro různé zeměpisné šířky i roční období. Při vyšší koncentraci CO₂ mu vyšel teplejší
             povrch, při nižší chladnější. O velikost této změny se pak vedl spor o nasycení.{' '}
             <SourceLink id="1896_Arrhenius">(Arrhenius 1896, výpočty a tabulky)</SourceLink>{' '}
-            <SourceLink id="DOI_10_1002_andp_19003081208">(Ångström 1900, s. 723–725)</SourceLink>
+            <SourceLink id="DOI_10_1002_andp_19003081208">(Ångström 1900, s. 723–724 a 730–732)</SourceLink>
           </p>
 
           <h4 className={styles.subheading}>Co propouštějí jednotlivé vrstvy vzduchu</h4>
@@ -190,7 +190,8 @@ export function GreenhouseRadiationArticle() {
           <p>
             Oba sloupce vzduchu v horní části obrázku mají v každé výšce shodnou teplotu. Liší se množstvím CO₂.
             Tam, kde přidaný plyn zvýší pohlcování, může vrstva při téže teplotě také více vyzařovat.
-            U povrchu tak lze čekat silnější záření z teplých spodních vrstev.
+            U povrchu tak lze čekat silnější záření z teplých spodních vrstev.{' '}
+            <SourceLink id="DOI_10_1038_nature14240">(Feldman a kol. 2015, s. 339)</SourceLink>{' '}
             Do vesmíru se současně dostane méně záření zespodu a větší podíl toho, které unikne, bude pocházet z vyšších vrstev.
             Ve spodní části atmosféry, troposféře, teplota zpravidla s výškou klesá. Tam, kde se původ záření posune do chladnějšího vzduchu,
             očekáváme slabší vyzařování do vesmíru.{' '}
@@ -233,14 +234,15 @@ export function GreenhouseRadiationArticle() {
           <p>
             V <a href="#nasyceni-atmosfericky-test">porovnání se stálým CO₂</a> se rozdíl mezi měřením a výpočtem postupně zvětšoval.
             Feldmanův tým proto výpočet zopakoval pro tatáž měření z Oklahomy a severu Aljašky. Teplotu a vlhkost v každé výšce zadal stejně,
-            tentokrát však nechal CO₂ přibývat podle naměřené koncentrace. Vodní pára, teplota a CO₂ ovlivňují odlišné části spektra různou měrou.
+            tentokrát však nechal CO₂ přibývat podle systému CarbonTracker. Ten spojuje měření koncentrace s výpočtem,
+            kolik plynu se uvolňuje a jak se šíří atmosférou. Vodní pára, teplota a CO₂ ovlivňují odlišné části spektra různou měrou.
             Pokud rozdíl opravdu souvisel s CO₂, mělo tak jít předpovědět, o kolik záření zesílí a na kterých vlnových délkách.{' '}
             <SourceLink id="DOI_10_1038_nature14240">(Feldman a kol. 2015, obr. 2–3)</SourceLink>{' '}
             <SourceLink id="DOI_10_1063_1_3653855">(Pierrehumbert 2011, obr. 2–3)</SourceLink>
           </p>
           <p>
-            Výpočet s rostoucím CO₂ vystihl na obou stanicích velikost přírůstku za jasné oblohy i jeho rozložení ve spektru.
-            Přidání naměřeného růstu CO₂ tak vysvětlilo právě tu změnu, která ve výpočtu se stálou koncentrací chyběla.
+            Výpočet s rostoucím CO₂ vystihl na obou stanicích rozložení přírůstku ve spektru za jasné oblohy a přibližně i jeho velikost.
+            Přidání růstu CO₂ odhadnutého systémem CarbonTracker tak vysvětlilo právě tu změnu, která ve výpočtu se stálou koncentrací chyběla.
             Jak lze rozeznat plyn podle vlnových délek, na nichž pohlcuje záření, vysvětluje{' '}
             <Link href="/metody/absorpcni-spektroskopie/">absorpční spektroskopie</Link>.{' '}
             <SourceLink id="DOI_10_1038_nature14240">(Feldman a kol. 2015, obr. 2–4)</SourceLink>
@@ -283,7 +285,7 @@ export function GreenhouseRadiationArticle() {
           V obou směrech záleží na tom, co molekuly vzduchu pohltí a co při své teplotě samy vyzáří.{' '}
           <SourceLink id="DOI_10_1038_nature14240">(Feldman a kol. 2015)</SourceLink>{' '}
           <SourceLink id="DOI_10_1029_2023GL103947">(Raghuraman a kol. 2023)</SourceLink>{' '}
-          <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, oddíl 7.3.2.1)</SourceLink>
+          <SourceLink id="DOI_10_1063_1_3653855">(Pierrehumbert 2011, s. 234–235)</SourceLink>
         </p>
         <h3 id="molekuly">Jak si CO₂ vyměňuje energii se vzduchem a se zářením</h3>
         <p>
@@ -328,7 +330,8 @@ export function GreenhouseRadiationArticle() {
           V pásmu CO₂ nastávají oba případy vedle sebe. Uprostřed silné čáry už k další vrstvě téměř nic z původního svazku nedorazí.
           Na jejích okrajích nebo ve slabších čarách zbývá k pohlcení větší část. S přibývajícím plynem se tak zvětšuje rozsah
           vlnových délek, na nichž atmosféra původní záření silně zeslabí.{' '}
-          <SourceLink id="1956_Plass">(Plass 1956, s. 142)</SourceLink>
+          <SourceLink id="DOI_10_1063_1_3653855">(Pierrehumbert 2011, obr. 2 a s. 241–242)</SourceLink>{' '}
+          <SourceLink id="1956_Plass">(Plass 1956, s. 142, vliv slabších čar)</SourceLink>
         </p>
 
         <h3 id="zareni-k-povrchu">Proč pozemní přístroj zachytí víc záření</h3>
@@ -339,7 +342,8 @@ export function GreenhouseRadiationArticle() {
           <SourceLink id="DOI_10_1063_1_3653855">(Pierrehumbert 2011, s. 234–235, Kirchhoffův zákon)</SourceLink>
         </p>
         <p>
-          Záření ze vzdálenějších vrstev přitom cestou dolů více zeslábne. Větší díl celku pak může pocházet ze vzduchu v menší výšce.
+          Princip, kterým se popisuje průchod záření vrstvami vzhůru, platí i pro cestu dolů.
+          Záření ze vzdálenějších vrstev při ní více zeslábne. Větší díl celku pak může pocházet ze vzduchu v menší výšce.
           Pokud je tento vzduch teplejší než vrstvy nad ním, přijde k povrchu více energie i při stejném průběhu teplot s výškou.
           Proto se v pozemním měření projeví i samotný růst koncentrace CO₂.{' '}
           <SourceLink id="DOI_10_1063_1_3653855">(Pierrehumbert 2011, přenos po vrstvách)</SourceLink>{' '}
@@ -375,6 +379,7 @@ export function GreenhouseRadiationArticle() {
           Pokud příjem energie ze Slunce zůstane stejný, začne se na Zemi energie hromadit. Změnu rozdílu mezi příjmem a výdejem
           vyvolanou přidáním plynu označujeme jako jeho <strong>radiační působení</strong>. Kladné znaménko znamená, že se bilance mění
           ve prospěch příjmu energie.{' '}
+          <SourceLink id="DOI_10_5194_acp_20_9591_2020">(Smith a kol. 2020, s. 9592)</SourceLink>{' '}
           <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, oddíly 7.3.1–7.3.2)</SourceLink>
         </p>
         <p>
@@ -385,8 +390,19 @@ export function GreenhouseRadiationArticle() {
           <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, oddíl 7.3.2.1)</SourceLink>
         </p>
         <p>
+          Odhad IPCC se opírá o výpočty, v nichž Etminan a kolegové sledovali přenos záření zvlášť pro jednotlivé spektrální čáry
+          a započítali i oblaka a ochlazení stratosféry. Účinné působení lze určit také v klimatických modelech, v nichž
+          se teplota povrchu moře drží stálá a sleduje se změna bilance po přidání CO₂. Sedmnáct modelů takto počítalo
+          se čtyřnásobkem CO₂. Po přepočtu na zdvojnásobení vyšlo v průměru <strong>3,81 ± 0,18 W/m²</strong>, kde druhé číslo
+          vyjadřuje rozptyl mezi modely. K přepočtu posloužil vztah Etminana a kolegů, oba odhady proto nejsou zcela nezávislé.{' '}
+          <SourceLink id="DOI_10_1002_2016GL071930">(Etminan a kol. 2016, oddíl 2)</SourceLink>{' '}
+          <SourceLink id="DOI_10_5194_acp_20_9591_2020">(Smith a kol. 2020, oddíly 3 a 5.1)</SourceLink>
+        </p>
+        <p>
           Jak se povrch a spodní atmosféra postupně oteplují, vyzařují více energie. Tím se původní přebytek příjmu zmenšuje.
-          Velikost oteplení závisí i na tom, jak se přitom změní vlhkost a oblačnost. Souvislost mezi ukládáním energie a teplotou
+          Velikost oteplení závisí i na tom, jak se přitom změní vlhkost a oblačnost.{' '}
+          <SourceLink id="DOI_10_1175_2007JCLI2110_1">(Soden a kol. 2008, s. 3515–3516)</SourceLink>{' '}
+          Souvislost mezi ukládáním energie a teplotou
           rozebírá článek o <Link href="/mechanismy/energeticka-bilance-zeme/#nerovnovaha-a-teplota">energetické bilanci Země</Link>.
           Příjem a výdej energie lze sledovat <Link href="/metody/mereni-radiacnich-toku/#druzicova-bilance">měřením radiačních toků</Link>.{' '}
           <SourceLink id="WEB_NASA_Earth_Energy_Budget">(NASA: energetická bilance)</SourceLink>
@@ -396,16 +412,20 @@ export function GreenhouseRadiationArticle() {
           V jejich modelu se teploty ustalovaly působením záření a přenosem tepla stoupajícím a klesajícím vzduchem, tedy konvekcí.
           V jedné variantě ponechali množství vodní páry stálé. Ve druhé zachovali relativní vlhkost, tedy míru nasycení vzduchu vodní párou při dané teplotě.
           Teplejší vzduch pak obsahoval více páry, která sama pohlcuje infračervené záření a oteplení zesiluje.
-          Právě v této variantě vyšlo po zdvojnásobení CO₂ oteplení povrchu asi o 2 °C a ochlazení stratosféry.{' '}
-          <SourceLink id="1967_Manabe_Wetherald">(Manabe a Wetherald 1967, oddíl 5)</SourceLink>
+          Právě v této variantě vyšlo po zdvojnásobení CO₂ oteplení povrchu asi o 2,3 °C a ochlazení stratosféry.{' '}
+          <SourceLink id="1967_Manabe_Wetherald">(Manabe a Wetherald 1967, oddíly 4c a 5)</SourceLink>
         </p>
 
         <h3 id="nejistoty">Jak přesně známe velikost změny</h3>
         <p>
           Pozemní přístroj sleduje tok k povrchu na konkrétním místě za jasné oblohy. Družice zachytí záření odcházející do vesmíru
-          při různých teplotách a oblačnosti. Pro každé z měření proto počítáme tok v odpovídajícím směru a za podmínek měření.
+          při různých teplotách a oblačnosti. Pro každé z měření proto počítáme tok v odpovídajícím směru a za podmínek měření.{' '}
+          <SourceLink id="DOI_10_1038_nature14240">(Feldman a kol. 2015)</SourceLink>{' '}
+          <SourceLink id="DOI_10_1029_2023GL103947">(Raghuraman a kol. 2023, oddíl 2)</SourceLink>{' '}
           Přesnost odhadu účinku CO₂ závisí i na tom, jak dobře známe teplotu, vlhkost a změny oblaků.{' '}
-          <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, oddíly 7.3–7.4)</SourceLink>
+          <SourceLink id="DOI_10_1002_2016GL071930">(Etminan a kol. 2016, oddíl 3.4)</SourceLink>{' '}
+          <SourceLink id="DOI_10_5194_acp_20_9591_2020">(Smith a kol. 2020, oddíl 5.1)</SourceLink>{' '}
+          <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, oddíl 7.3.2.1 a tabulka 7.4)</SourceLink>
         </p>
         <details className="method-details">
           <summary>Podrobnosti nejistot a dalších testů</summary>
@@ -419,7 +439,7 @@ export function GreenhouseRadiationArticle() {
             U družice lze s pozorováním srovnat výslednou změnu spektra. Podíl přibývajících plynů, teploty a ostatních vlivů od sebe
             oddělují výpočty. Navíc se v datovém produktu AIRS statisticky doplňují části spektra, které přístroj nepokrývá.
             Uvedený úsek mezi 13,89 a 14,08 mikrometru leží v měřeném rozsahu.{' '}
-            <SourceLink id="DATA_AIRS_SPECTRAL_OLR">(NASA, spektrální toky AIRS)</SourceLink>{' '}
+            <SourceLink id="WEB_NASA_AIRS_Spectral_OLR_ATBD_2019">(Huang a Chen 2019, oddíl 3.3)</SourceLink>{' '}
             <SourceLink id="DOI_10_1029_2023GL103947">(Raghuraman a kol. 2023, oddíly 2–3)</SourceLink>
           </p>
           <p>
@@ -439,7 +459,7 @@ export function GreenhouseRadiationArticle() {
           </p>
           <p>
             Směrem k povrchu mohou naopak více zářit teplé spodní vrstvy. Na dvou stanicích za jasné oblohy výpočet s přibývajícím CO₂
-            vystihl, na kterých vlnových délkách záření zesílilo i o kolik. Z družice bylo v části pásma CO₂ vidět menší výdej do vesmíru
+            vystihl, na kterých vlnových délkách záření zesílilo, a přibližně i o kolik. Z družice bylo v části pásma CO₂ vidět menší výdej do vesmíru
             a v průhlednějších částech silnější vyzařování oteplujícího se povrchu a spodní atmosféry.
           </p>
         </div>
@@ -468,14 +488,18 @@ export function GreenhouseRadiationArticle() {
               <li><SourceLink id="DOI_10_1029_2023GL103947">Raghuraman a kol. 2023</SourceLink>: družicový test za roky 2003–2021.</li>
               <li><SourceLink id="DOI_10_1063_1_3653855">Pierrehumbert 2011</SourceLink>: molekulární děje a přenos záření mezi vrstvami.</li>
               <li><SourceLink id="DOI_10_1017_9781009157896_009">IPCC AR6, kapitola 7</SourceLink>: současné hodnocení radiačního působení a zpětných vazeb.</li>
-              <li><SourceLink id="2016_Harvey_Analytical_Chemistry">Harvey, Analytical Chemistry 2.1</SourceLink>: vztah pro vlastní číselnou ilustraci, oddíl 10.2. Pro dvě vrstvy je celkový pohlcený podíl jedna minus součin jejich propustností.</li>
-              <li><SourceLink id="2016_OpenStax_University_Physics_2">University Physics 2</SourceLink>, oddíl 1.6, a <SourceLink id="WEB_NASA_Earth_Energy_Budget">NASA: energetická bilance</SourceLink>: tepelné vyzařování a energetická bilance Země.</li>
+              <li><SourceLink id="2016_Harvey_Analytical_Chemistry">Harvey, Analytical Chemistry 2.1</SourceLink>: vztah pro vlastní číselnou ilustraci. V obsahu učebnice jde o kapitolu 10, oddíl 10.2 „Spectroscopy Based on Absorption“. Pro dvě vrstvy je celkový pohlcený podíl jedna minus součin jejich propustností.</li>
+              <li><SourceLink id="2016_OpenStax_University_Physics_2">University Physics 2</SourceLink>, v obsahu kapitola 1, oddíl 1.6 „Mechanisms of Heat Transfer“, a <SourceLink id="WEB_NASA_Earth_Energy_Budget">NASA: energetická bilance</SourceLink>: tepelné vyzařování a energetická bilance Země.</li>
+              <li><SourceLink id="DOI_10_1002_2016GL071930">Etminan a kol. 2016</SourceLink>: podrobný výpočet radiačního působení CO₂ a jeho nejistoty.</li>
+              <li><SourceLink id="DOI_10_5194_acp_20_9591_2020">Smith a kol. 2020</SourceLink>: účinné radiační působení CO₂ v klimatických modelech.</li>
+              <li><SourceLink id="DOI_10_1175_2007JCLI2110_1">Soden a kol. 2008</SourceLink>: vliv změn vodní páry a oblačnosti na energetickou bilanci v modelech.</li>
             </ul>
           </section>
           <section>
             <h3>Data k družicovému testu</h3>
             <ul>
               <li><SourceLink id="DATA_AIRS_SPECTRAL_OLR">Spektrální toky AIRS</SourceLink>: veřejný produkt NASA. Stažení může vyžadovat bezplatný účet Earthdata.</li>
+              <li><SourceLink id="WEB_NASA_AIRS_Spectral_OLR_ATBD_2019">Popis výpočtu spektrálních toků AIRS</SourceLink>: metodika produktu, doplňování neměřených částí spektra v oddílu 3.3.</li>
               <li><SourceLink id="DATA_RAGHURAMAN_2023_SPECTRAL">Výstupy modelových experimentů</SourceLink>: samostatný archiv Zenodo k práci z roku 2023.</li>
             </ul>
           </section>

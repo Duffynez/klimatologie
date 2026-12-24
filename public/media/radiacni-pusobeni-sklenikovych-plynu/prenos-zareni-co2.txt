@@ -31,6 +31,10 @@ Jde o růst příspěvku CO₂ k tepelnému záření směřujícímu k povrchu.
 Nejistoty jsou převzaté z publikace, nejsou přeznačeny na 95% interval.
 Stejná pozorování používá grafika první hypotézy.
 Zde se zdůrazňuje shoda s výpočtem, který zahrnuje růst CO₂.
+Koncentrace CO₂ pro tento výpočet pochází ze systému CarbonTracker 2011,
+který spojuje měření s výpočtem emisí a šíření plynu. V grafice je označena
+jako pozorovaný růst CO₂. Shoda se týká rozložení změny ve spektru
+a přibližně i její velikosti. Číselné vyjádření shody studie neuvádí.
 Nejde o další nezávislý soubor pozemních měření.
 CSV přepisuje souhrnné výsledky, nereprodukuje zpracování jednotlivých spekter.
 

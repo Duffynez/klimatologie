@@ -172,7 +172,8 @@ export function TimeExtremesArticle() {
           jde o <strong>oboustranný test</strong>. Použití 95% intervalu
           odpovídá přibližné 5% hladině testu: při splnění předpokladů by test
           asi v 5 % opakování označil trend za průkazný i při skutečně nulovém sklonu.{" "}
-          <SourceLink id="DOI_10_3386_t0055">(testování koeficientů)</SourceLink>
+          <SourceLink id="WEB_NIST_Test_Confidence_Interval">(příručka NIST, vztah testu a intervalu)</SourceLink>{" "}
+          <SourceLink id="DOI_10_3386_t0055">(Newey a West 1986, odhad potřebný pro test)</SourceLink>
         </p>
 
         <h3 id="extremy">Extrém potřebuje vlastní definici</h3>
@@ -195,7 +196,8 @@ export function TimeExtremesArticle() {
           Pro hodnocení trvání se navíc sledují po sobě jdoucí dny,
           jak podrobně vysvětluje pozorování{" "}
           <Link href="/pozorovani/vlny-veder/#hranice-a-trvani">vln veder</Link>.{" "}
-          <SourceLink id="WEB_Met_Office_uzivatelska_prirucka_HadEX3_6eb86927">(percentilové ukazatele)</SourceLink>
+          <SourceLink id="WEB_Met_Office_uzivatelska_prirucka_HadEX3_6eb86927">(percentilové ukazatele)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1175_jcli3366_1">(Zhang a kol. 2005, hranice pro jednotlivé dny roku)</SourceLink>
         </p>
         <p>
           Po výpočtu ukazatele pro každý rok získáme další časový záznam.
@@ -255,8 +257,10 @@ export function TimeExtremesArticle() {
         <h2>Nejistoty a ověření</h2>
         <p>
           Výsledek závisí na délce a výběru období, úplnosti měření a vhodnosti
-          časového modelu. Změna přístroje či stanoviště může přidat dlouhodobý
-          posun. V našem příkladu statistický interval popisuje kolísání kolem
+          časového modelu. Změna přístroje či stanoviště může přidat umělý
+          posun.{" "}
+          <SourceLink id="DOI_10_1029_2005jd006290">(Alexander a kol. 2006, odstavec 10)</SourceLink>{" "}
+          V našem příkladu statistický interval popisuje kolísání kolem
           trendu, nezahrnuje takové možné posuny stanice. Porovnání HadEX3
           s reanalýzami ukázalo dobrou shodu časových změn teplotních ukazatelů,
           u srážkových ukazatelů byla shoda slabší.{" "}
@@ -267,7 +271,9 @@ export function TimeExtremesArticle() {
           <summary>Co ověřujeme u trendu a ukazatelů extrémů</summary>
           <p>
             Krátké období může zachytit jen část delšího výkyvu. Volba začátku
-            a konce proto ovlivňuje sklon. Přímku kontrolujeme také pomocí
+            a konce proto ovlivňuje sklon.{" "}
+            <SourceLink id="DOI_10_1088_1748_9326_aa6825">(Rahmstorf a kol. 2017, výběr období)</SourceLink>{" "}
+            Přímku kontrolujeme také pomocí
             reziduí: dlouhý oblouk nebo náhlý skok upozorní, že jeden stálý
             sklon nepopisuje celý průběh dobře. Zjištěný trend je popisem
             vymezeného období. Určování jeho příčin vyžaduje další důkazy.{" "}
@@ -296,7 +302,9 @@ export function TimeExtremesArticle() {
             U percentilových ukazatelů záleží na referenčním období i způsobu
             určení hranice. HadEX3 proto zveřejňuje dvě referenční varianty
             a používá zavedené postupy pro výpočty uvnitř a vně referenčního
-            období. Při porovnávání produktů musíme nejprve sjednotit definici
+            období.{" "}
+            <SourceLink id="DOI_10_1175_jcli3366_1">(Zhang a kol. 2005, výpočet uvnitř a vně období)</SourceLink>{" "}
+            Při porovnávání produktů musíme nejprve sjednotit definici
             ukazatele, období a zastoupené území.{" "}
             <SourceLink id="WEB_Met_Office_uzivatelska_prirucka_HadEX3_6eb86927">(definice a reference)</SourceLink>
           </p>

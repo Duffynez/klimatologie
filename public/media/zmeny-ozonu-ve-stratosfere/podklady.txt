@@ -15,6 +15,9 @@ Molekulární schéma: CO2 pohlcuje i vyzařuje infračervené záření. Sráž
 Manabe a Wetherald (1967), s. 250–251
 DOI: 10.1175/1520-0469(1967)024<0241:TEOTAW>2.0.CO;2
 https://www.gfdl.noaa.gov/bibliography/related_files/sm6701.pdf
+Goessling a Bathiany (2016), oddíly 1 a 6
+DOI: 10.5194/esd-7-697-2016
+https://esd.copernicus.org/articles/7/697/2016/esd-7-697-2016.pdf
 Shine a kol. (2003), oddíl 3b
 DOI: 10.1256/qj.02.186
 https://acomstaff.acom.ucar.edu/randel/Shine.pdf
@@ -44,7 +47,7 @@ https://acomstaff.acom.ucar.edu/randel/JCli_99.pdf
 Překryv největších výškových změn přibližně 12–21 km.
 Teplotní rozdíl obrázku 5: průměr vybraných antarktických stanic, 1986–1995 minus 1970–1979.
 Ozonový profil obrázku 15 pochází z let 1992–1993. Nejde o totožně časově vymezené vzorky.
-V doplněné tabulce pozorování uvádíme zaokrouhlené shrnutí studie pro hladinu 100 hPa. Nerozlišenou zimní změnu neoznačujeme číselnou nulou.
+Zaokrouhlené shrnutí studie pro hladinu 100 hPa uvádí tabulka v pozorovacím článku /pozorovani/stratosfericke-ochlazovani/. Nerozlišenou zimní změnu neoznačujeme číselnou nulou.
 
 Test 2:
 Keeble a kol. (2014), oddíly 2, 3.2 a 4, obrázky 3 a 7
