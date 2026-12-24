@@ -369,7 +369,7 @@ export function CoulometryArticle() {
         <p>
           Nyní oddělíme příspěvky, které nepatří uhlíku ze vzorku.
           Odečteme příspěvek pozadí za deset minut,
-          0,02901885 µmol, a drobný příspěvek elektroniky, 0,001660714 µmol.
+          0,02901885 µmol, a drobný příspěvek elektroniky, 0,001660794 µmol.
           Elektrická kalibrace dále určila, že odečet roste oproti referenci
           v poměru 1,000046. Tímto koeficientem proto dělíme. Zbývá
           62,38455 µmol.
@@ -421,7 +421,7 @@ export function CoulometryArticle() {
           </p>
           <p>
             Pozadí ve výpisu činí 0,002901885 µmol/min. Násobíme je deseti minutami
-            měření. Elektrický příspěvek 0,0004151785 µmol/min se násobí čtyřmi
+            měření. Elektrický příspěvek 0,0004151985 µmol/min se násobí čtyřmi
             minutami významného průchodu proudu uvedenými ve výpisu.
             Po obou odečtech dělíme koeficientem 1,000046 a následně násobíme
             plynovým koeficientem 1,002843. Předchozí odečty proplachu soustavy

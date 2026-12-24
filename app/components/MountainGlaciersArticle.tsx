@@ -27,10 +27,13 @@ export function MountainGlaciersArticle() {
 
         <p>
           Délka, plocha a hmotnost se nemusejí měnit stejným tempem. Poloha čela reaguje také na rychlost proudění ledu
-          a na tvar údolí. Čelo některého ledovce se proto může dočasně posunout dopředu, i když ledovec jako celek
-          ztrácí hmotnost. Hmotnostní bilance naproti tomu porovnává množství ledu a sněhu na začátku a na konci přesně
-          vymezeného období. Při čtení výsledku je tedy vždy nutné uvést veličinu, oblast a období měření. Tento rozdíl
-          podrobně vymezuje <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">glosář UNESCO a WGMS</SourceLink>.
+          a na sklon a tvar ledovce. Na změnu podnebí odpovídá se zpožděním, které se mezi ledovci liší. Čelo některého
+          ledovce se proto může dočasně posunout dopředu, i když sousední ledovce ustupují.{" "}
+          <SourceLink id="DOI_10_3189_2015jog15j017">Zemp et al., 2015, oddíly 4.1, 4.2 a 4.4</SourceLink>{" "}
+          Samotný krátkodobý postup čela tedy neurčuje, zda ledovec jako celek získává hmotnost.
+          Hmotnostní bilance naproti tomu porovnává množství ledu a sněhu na začátku a na konci přesně
+          vymezeného období. Při čtení výsledku je tedy vždy nutné uvést veličinu, oblast a období měření. Použité pojmy
+          vymezuje <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">glosář UNESCO a WGMS</SourceLink>.
         </p>
 
         <figure className="article-figure">
@@ -75,11 +78,11 @@ export function MountainGlaciersArticle() {
 
         <p>
           Letecké snímkování a přesné mapování přidaly možnost porovnat výšku celého povrchu. Od sedmdesátých let se
-          postupně připojily družice. Přístroj ASTER na družici Terra od roku 2000 pořizuje snímky téhož místa ze dvou
+          postupně připojily družice. Přístroj ASTER na družici Terra od roku 2000 pořizoval snímky téhož místa ze dvou
           úhlů. Z rozdílné polohy bodů na dvojici snímků lze vypočítat výšku povrchu, podobně jako prostorový obraz
-          vzniká při pohledu dvěma očima. Hugonnet a kol. z tohoto archivu vypočítali stejným postupem změny výšky pro
-          roky 2000–2019. Jejich výsledek už nevycházel jen z několika dobře dostupných ledovců, ale z družicového
-          pokrytí celého světa. <SourceLink id="DOI_10_1038_s41586_021_03436_z">Hugonnet et al., 2021</SourceLink>
+          vzniká při pohledu dvěma očima. Hugonnet a kol. vypočítali stejným postupem změny výšky pro roky 2000–2019
+          převážně z tohoto archivu, který doplnili výškovými modely ArcticDEM a REMA z polárních oblastí.
+          Jejich výsledek už nevycházel jen z několika dobře dostupných ledovců, ale z družicového pokrytí celého světa. <SourceLink id="DOI_10_1038_s41586_021_03436_z">Hugonnet et al., 2021</SourceLink>
         </p>
 
         <p>
@@ -317,8 +320,8 @@ export function MountainGlaciersArticle() {
               WGMS zveřejňuje roční změnu hmotnosti pro jednotlivé ledovce, mřížku po 0,5°, 19 oblastí i celý svět.
               Aktuální vydání končí glaciologickým rokem 2025 a vzniká spojením terénního ročního průběhu s
               dlouhodobými geodetickými změnami. Vydání WGMS z 10. února 2026 lze stáhnout jako tabulky CSV a
-              prostorové soubory NetCDF. Katalog Copernicus Climate Data Store (CDS) k datu kontroly tohoto článku
-              uvádí starší pokrytí 1975/76–2023/24. Pro rok 2025 je tedy nutné použít odkaz na aktuální vydání WGMS.
+              prostorové soubory NetCDF. Katalog Copernicus Climate Data Store (CDS) nabízí mřížkovou verzi
+              s pokrytím 1975/76–2024/25.
             </p>
             <p className="article-data-item__links">
               <SourceLink id="DOI_10_5904_wgms_amce_2026_02_10">WGMS AMCE 2026</SourceLink>{" "}
@@ -345,9 +348,9 @@ export function MountainGlaciersArticle() {
             <p>
               Theia/SEDOO nabízí i podrobnější výsledky. Přímý odkaz na kartě stáhne balíček regionálních tabulek
               CSV s časově proměnnou plochou ledovců. Je zabalený ve formátu TAR a má přibližně 14,8 MB.
-              V portálu otevřeném přes DOI lze po volbě <em>Download</em> a <em>Times series</em> vybrat také
-              tabulky jednotlivých ledovců. Samostatná záložka <em>Elevation change maps</em> nabízí výškové mapy
-              podle oblasti a období. Data jsou dostupná bez přihlášení pod licencí CC BY 4.0.
+              Datová sada obsahuje také tabulky jednotlivých ledovců a výškové mapy podle oblasti a období. Ty zpřístupňuje
+              portál otevřený přes DOI. Při kontrole 24. prosince 2026 se portál nenačetl, protože neodpovídal jeho
+              přihlašovací server. Přímé stažení balíčku TAR fungovalo bez přihlášení. Licence dat je CC BY 4.0.
             </p>
             <p className="article-data-item__links">
               <SourceLink id="DOI_10_5904_wgms_glambie_2024_07">Data GlaMBIE</SourceLink>{" "}
@@ -459,8 +462,8 @@ export function MountainGlaciersArticle() {
         <p>
           Pelto a Hedlund sestavili historii 38 ledovců v americkém státě Washington od konce 19. století do 90. let 20. století.
           Spojili mapy, letecké a pozemní fotografie a měření v terénu. Některá čela po ústupu přešla v polovině 20. století do postupu,
-          jiná přibližně stála a další ustupovala dál. Tabulky 1–2 studie uchovávají posuny i roky změny směru.
-          Při porovnávání dvojic fotografií autoři vyřadili případy, v nichž se odhady dvou pozorovatelů lišily o více než 20 metrů.
+          jiná přibližně stála a další ustupovala dál. Posuny čel uvádí tabulka 3 studie, roky změny směru tabulka 2.
+          Dva ledovce, u nichž se měření v terénu a měření z fotografií lišila o více než 20 metrů, autoři vyřadili.
           Pozorované rozdíly v poloze čel je nutné odlišit od modelových odhadů doby přizpůsobení celého ledovce.
           <SourceLink id="DOI_10_3189_172756501781832098"> (Pelto a Hedlund 2001)</SourceLink>
         </p>
@@ -486,14 +489,20 @@ export function MountainGlaciersArticle() {
           vody. Úbytek 408 Gt v roce 2025 tedy odpovídá asi 408 km³ vody rozložené mezi ledovce světa. Kumulovaných
           9 583 Gt odpovídá 26,4 ± 3,3 mm globální střední hladiny moře. Roční hodnota 2025 odpovídá 1,1 ± 0,4 mm. Tento
           přepočet popisuje tentýž hmotnostní úbytek v jiné jednotce, nikoli samostatné měření hladiny.{" "}
-          <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network, 2026</SourceLink>
+          <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network, 2026</SourceLink>{" "}
+          Zveřejněná data WGMS uvádějí pro rok 2025 hodnotu 1,126 mm.{" "}
+          <SourceLink id="DOI_10_5904_wgms_amce_2026_02_10">WGMS AMCE 2026</SourceLink>{" "}
+          Přehledová stránka Copernicus uvádí pro týž rok 1,7 mm. Tato vyšší hodnota úbytku 408 Gt v datech WGMS
+          neodpovídá.{" "}
+          <SourceLink id="WEB_Copernicus_Glaciers_Copernicus_5ae74590">Copernicus: Glaciers</SourceLink>
         </p>
 
         <p>
           Globální zpracování družicových výškových map zjistilo pro roky 2000–2019 průměrný úbytek 267 ± 16
           Gt za rok. Autoři současně vyčíslili, že tempo úbytku se během těchto dvou desetiletí zvyšovalo o 48 ± 16 Gt za
-          rok za desetiletí. Tento výsledek vznikl z opakovaných stereoskopických snímků ASTER a byl ověřován vůči
-          laserovým měřením z družice ICESat, leteckému měření a přesnějším regionálním výškovým mapám.{" "}
+          rok za desetiletí. Tento výsledek vznikl převážně z opakovaných stereoskopických snímků ASTER, doplněných
+          výškovými modely ArcticDEM a REMA. Autoři jej ověřovali vůči laserovým měřením z družice
+          ICESat, leteckému měření a přesnějším regionálním výškovým mapám.{" "}
           <SourceLink id="DOI_10_1038_s41586_021_03436_z">Hugonnet et al., 2021</SourceLink>
         </p>
 
@@ -536,7 +545,9 @@ export function MountainGlaciersArticle() {
             Kumulovaná globální změna hmotnosti od začátku glaciologického roku 1976. Křivka sčítá kladné a záporné
             roční hodnoty. Světle modré pole vyjadřuje zveřejněnou nejistotu. Grafická verze Copernicus popisuje koncový
             součet jako −9 581 Gt, zatímco související recenzovaná práce WGMS uvádí −9 583 ± 1 211 Gt.
-            Rozdíl činí 2 Gt. Podklady jej nevysvětlují, proto jej nepřisuzujeme automaticky zaokrouhlení.
+            Součet −9 583 Gt obsahují i{" "}
+            <SourceLink id="DOI_10_5904_wgms_amce_2026_02_10">zveřejněná data WGMS</SourceLink>. Příčinu rozdílu 2 Gt
+            podklady nevysvětlují, proto jej nepřisuzujeme automaticky zaokrouhlení.
             V textu používáme údaj z práce. Data: WGMS. Graf: C3S/ECMWF/WGMS, 2026. Zdroj:{" "}
             <SourceLink id="WEB_Copernicus_Glaciers_Copernicus_5ae74590">Copernicus Climate Indicator: Glaciers, obr. 4</SourceLink>.
           </figcaption>
@@ -564,7 +575,8 @@ export function MountainGlaciersArticle() {
         <h2>Prameny a data</h2>
         <p>
           Karty zdrojů oddělují trvalý identifikátor DOI od veřejného plného textu nebo dat. U Hugonneta a kol.
-          (2021) a WGMS (2026) je dostupný recenzovaný autorský rukopis v institucionálním repozitáři. Další
+          (2021) je dostupný recenzovaný autorský rukopis v institucionálním repozitáři. Práci WGMS (2026) ve vydané
+          podobě zveřejňuje repozitář Victoria University of Wellington. Další
           plné texty jsou u vydavatelů nebo v institucionálních a autorských archivech. U rozsáhlých datových souborů vede odkaz nejprve na katalog
           s dokumentací a možnostmi stažení.
         </p>

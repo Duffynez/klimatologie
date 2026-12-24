@@ -86,7 +86,8 @@ export function RadiosoundingArticle() {
           <strong> kalibraci</strong>. V laboratoři vystavíme čidlo známým podmínkám a jeho odečty
           porovnáme s referenčními přístroji. Z těchto porovnání stanovíme vztah, podle kterého
           pak převádíme odečet při letu na měřenou veličinu.{" "}
-          <SourceLink id="2017_Vaisala_RS41">(Vaisala, kapitoly 2–4)</SourceLink>
+          <SourceLink id="2017_Vaisala_RS41">(Vaisala, kapitoly 2 a 3)</SourceLink>{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíly 3.2.1 a 5.3)</SourceLink>
         </p>
         <p>
           Referenční teploměry a vlhkoměry výrobce mají doložený řetězec porovnání až k jednotkám
@@ -128,12 +129,14 @@ export function RadiosoundingArticle() {
         </p>
         <p>
           Vlhkostní prvek RS41 se za letu vyhřívá, aby na něm voda nekondenzovala a nenamrzala.
-          Je proto teplejší než okolní vzduch a má vlastní teplotní čidlo. Software z jeho teploty
+          Je proto teplejší než okolní vzduch a má vlastní teplotní čidlo.{" "}
+          <SourceLink id="2017_Vaisala_RS41">(Vaisala, kapitola 3)</SourceLink>{" "}
+          Software z jeho teploty
           a relativní vlhkosti určí tlak vodní páry. Ten potom porovná s tlakem při nasycení
           za teploty okolního vzduchu, kterou dodá platinový teploměr. Tak získá relativní
           vlhkost procházené vrstvy. Z týchž údajů lze dopočítat rosný bod, tedy teplotu,
           při níž by ochlazovaný vzduch za stejného tlaku a obsahu páry dosáhl nasycení.
-          Tento převod popisuje <SourceLink id="2017_Vaisala_RS41">kapitola 3 dokumentace RS41</SourceLink>.
+          Převod relativní vlhkosti popisuje <SourceLink id="2023_GRUAN_RS41_TD8">dokumentace GRUAN v oddílu 2.1.3.2, rovnice 2.2–2.4</SourceLink>.
         </p>
         <p>
           Tlakové čidlo varianty RS41-SGP má tenkou křemíkovou membránu nad uzavřenou dutinou.
@@ -150,7 +153,7 @@ export function RadiosoundingArticle() {
           Do systému se zadá poloha
           stanice a výšky referenčních přístrojů, aby pozemní a letová měření používala společný
           výškový základ. Průběh přípravy uvádí
-          <SourceLink id="2023_GRUAN_RS41_TD8"> oddíl 3.2 dokumentace</SourceLink>.
+          <SourceLink id="2023_GRUAN_RS41_TD8"> dokumentace v oddílech 3.1.1 a 3.2</SourceLink>.
         </p>
 
         <h3>Kde sonda měří a jak určuje vítr</h3>
@@ -159,7 +162,7 @@ export function RadiosoundingArticle() {
           anglicky <em>Global Positioning System</em>, sleduje časování signálů několika družic.
           Z doby jejich cesty a známých poloh družic určuje polohu sondy. Opakovaná určení polohy
           poskytují zeměpisnou šířku, délku a výšku podél celé dráhy letu.{" "}
-          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, příloha D.1)</SourceLink>
+          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíl 2.1.3.4 a příloha D.2)</SourceLink>
         </p>
         <p>
           Výška z GPS se nejprve vztahuje k referenčnímu elipsoidu, hladké ploše, která matematicky
@@ -178,7 +181,7 @@ export function RadiosoundingArticle() {
           plynulý pohyb soupravy od kývání sondy na závěsu a od drobných výkyvů navigačních údajů.
           Svislý pohyb má jiný význam: výstup zajišťuje i vlastní vztlak balonu, takže rychlost
           stoupání není přímo rychlostí svislého proudění vzduchu.{" "}
-          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíl 4.4.3)</SourceLink>
+          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíly 4.4.3 a 4.4.4)</SourceLink>
         </p>
         <p>
           Konkrétní výpočet větru se liší podle zpracování. Software výrobce využívá spolu
@@ -227,11 +230,12 @@ export function RadiosoundingArticle() {
         </p>
         <p>
           Místo výšky může svislou polohu určovat tlak. <strong>Tlaková hladina</strong> je
-          úroveň se zvoleným tlakem vzduchu. Její výška se mění podle stavu atmosféry,
-          takže umožňuje porovnávat měření při stejném tlaku i tehdy, když se nacházejí
+          úroveň se zvoleným tlakem vzduchu. Její výška se mění podle teploty vzduchu pod ní.{" "}
+          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO č. 8, svazek I, oddíl 12.5.4.1)</SourceLink>{" "}
+          Tlaková hladina proto umožňuje porovnávat měření při stejném tlaku i tehdy, když se nacházejí
           v různých nadmořských výškách. Převody vysvětluje
-          <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky"> měření tlaku a hydrostatické výšky</Link>.{" "}
-          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíl 4.4.2)</SourceLink>
+          <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky"> měření tlaku a hydrostatické výšky</Link>,
+          výpočet tlaku z výšky sondy <SourceLink id="2023_GRUAN_RS41_TD8">dokumentace GRUAN v oddílu 4.4.2</SourceLink>.
         </p>
 
         <h3>Využití opakovaných sondáží</h3>
@@ -309,8 +313,10 @@ export function RadiosoundingArticle() {
           T<sub>v</sub> je virtuální teplota v kelvinech. Teplotu v kelvinech získáme přičtením
           273,15 k údaji ve stupních Celsia.
           Značka exp označuje exponenciální funkci. Záporný výraz v jejím argumentu zajistí,
-          že při postupu vzhůru dostaneme menší tlak.{" "}
-          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíl 4.4.2)</SourceLink>
+          že při postupu vzhůru dostaneme menší tlak. Tvar s geopotenciální výškou
+          a standardním tíhovým zrychlením uvádí{" "}
+          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">příručka WMO č. 8, svazek I, oddíl 12.5.5.2</SourceLink>, konstantu R<sub>d</sub>{" "}
+          a virtuální teplotu <SourceLink id="2023_GRUAN_RS41_TD8">GRUAN, oddíl 4.4.2</SourceLink>.
         </p>
         <p>
           Vypočtený tlak na horní hranici se stane výchozím tlakem pro další vrstvu.
@@ -359,7 +365,7 @@ export function RadiosoundingArticle() {
             a řídkém vzduchu ověřují laboratorní zkoušky a skutečné lety.
           </p>
           <p>
-            <SourceLink id="DOI_10_5194_amt_9_3115_2016">Jensen a spoluautoři, oddíl 4.1 a obrázek 8</SourceLink>, porovnávali
+            <SourceLink id="DOI_10_5194_amt_9_3115_2016">Jensen a spoluautoři, oddíl 4 a obrázek 8</SourceLink>, porovnávali
             sondy v Oklahomě 3.–8. června 2014. Vedle teploty zjistili, že přes 90 % vlhkostních
             údajů pod 28 km se lišilo nejvýše o dva procentní body RH. Větší rozdíly po průletu
             oblaky s kapalnými kapkami spojili s ochlazováním navlhlého čidla odpařováním.
@@ -509,8 +515,9 @@ export function RadiosoundingArticle() {
           </p>
           <p>
             Radiosondáž umožňuje měřit teplotu, vlhkost, tlak a vítr od země až do
-            stratosféry. Běžné výstupy dosahují výšek kolem 35 km a mohou vystoupat i
-            výše. Poskytují podklady pro předpověď počasí a při dlouhodobém opakování
+            stratosféry. Balony obvykle praskají ve výšce 30–35 km, některé vystoupají i výše.{" "}
+            <SourceLink id="2025_CHMU_Radiosonde_Format">(ČHMÚ: popis radiosondážních dat)</SourceLink>{" "}
+            Měření poskytují podklady pro předpověď počasí a při dlouhodobém opakování
             ukazují změny teploty a vlhkosti jednotlivých vrstev atmosféry.{" "}
             <SourceLink id="WEB_NOAA_Radiosonde_Observation_27e1f005">(NOAA: radiosondová pozorování)</SourceLink>
           </p>

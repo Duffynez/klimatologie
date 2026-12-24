@@ -24,6 +24,7 @@ export function GnssWaterVaporArticle() {
           Jeden milimetr odpovídá jednomu kilogramu vody nad čtverečním metrem.
           Tato veličina popisuje zásobu vodní páry v atmosféře. Vlhkoměr u země
           naproti tomu zjišťuje vlhkost vzduchu v místě svého čidla.{" "}
+          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992, s. 15 788 a obr. 1)</SourceLink>{" "}
           <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, úvod)</SourceLink>
         </p>
 
@@ -31,10 +32,12 @@ export function GnssWaterVaporArticle() {
         <p>
           Rádiový signál je elektromagnetická vlna. Její elektrické pole působí
           na náboje v molekulách vzduchu a odezva molekul mění rychlost jejího šíření.
+          Velikost této změny vyjadřuje index lomu. Pro rádiové vlny závisí
+          na tlaku, teplotě a množství vodní páry.
           V neutrální atmosféře, tedy ve vzduchu podstatně neovlivněném volnými
           elektrony, se signál šíří o něco pomaleji než ve vakuu. K přijímači
           proto dorazí později, než by odpovídalo samotné vzdálenosti družice.{" "}
-          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>
+          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992, s. 15 790)</SourceLink>
         </p>
         <p>
           Vodní pára se na této odezvě podílí zvlášť výrazně. Molekula vody má
@@ -78,10 +81,12 @@ export function GnssWaterVaporArticle() {
         <p>
           Přijímač sleduje časové značky zakódované v signálu a také jeho fázi,
           tedy okamžitou polohu v pravidelně se opakujícím kmitu rádiové vlny.
-          Změny fáze umožňují velmi jemně sledovat změny délky cesty signálu.
+          Změny fáze umožňují velmi jemně sledovat změny délky cesty signálu.{" "}
+          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>{" "}
           Samotná fáze ovšem nerozlišuje celé opakované kmity. Jejich počáteční
-          neznámý počet se proto určuje společně s dalšími parametry měření.{" "}
-          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>
+          neznámý počet se proto určuje společně se zpožděním v atmosféře
+          a s odchylkou hodin přijímače.{" "}
+          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíl 3.1.1)</SourceLink>
         </p>
         <p>
           K oddělení atmosférického příspěvku potřebujeme vědět, kde družice byla
@@ -99,7 +104,7 @@ export function GnssWaterVaporArticle() {
           ji při zpracování opravit. Používá se tabulka pro příslušný typ antény
           a případného krytu. Z rozdílů mezi směry tak odstraníme známou
           odezvu antény ještě před určením atmosférického zpoždění.{" "}
-          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíly 3.1.4 a 3.2)</SourceLink>
+          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíl 3.1.4)</SourceLink>
         </p>
 
         <h3>Proč se měření převádí na svislý směr</h3>
@@ -114,11 +119,13 @@ export function GnssWaterVaporArticle() {
         <p>
           Výpočet proto používá převodní vztahy, označované jako mapovací funkce.
           Ty vyjadřují, kolikrát je atmosférické zpoždění v daném šikmém směru
-          větší než ve směru svislém. Vycházejí z uspořádání atmosféry a počítají
-          i se zakřivením Země a dráhy signálu. Z mnoha pozorovaných směrů
+          větší než ve směru svislém. Mohou při tom využívat údaje o tlaku,
+          teplotě a vlhkosti. Často používané funkce VMF1 vycházejí z dat
+          předpovědního modelu počasí. Z mnoha pozorovaných směrů
           se pak společně odhaduje zpoždění pro pomyslný signál přicházející
           kolmo shora. Nazývá se zenitové, protože zenit je bod na obloze
           přímo nad pozorovatelem.{" "}
+          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992, s. 15 790–15 791)</SourceLink>{" "}
           <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíl 3.1.5)</SourceLink>
         </p>
         <p>
@@ -135,11 +142,14 @@ export function GnssWaterVaporArticle() {
         <p>
           Celkové zpoždění rozdělujeme na hydrostatickou a mokrou složku.
           Hydrostatická složka je svázána s celkovou hmotností vzduchu nad stanicí.
-          Tato hmotnost vytváří přízemní tlak. Z tlaku proto lze vypočítat její
-          příspěvek ke zpoždění, s drobnou opravou podle zeměpisné šířky a výšky
-          stanice, které ovlivňují tíži. Počítá se s tlakem ve výšce antény.
-          Je-li tlakoměr níže, tlak se nejprve přepočítá do této výšky.
-          Jeho odezvu určuje kalibrace vůči referenčnímu tlakoměru, která
+          Tíha tohoto vzduchu vytváří přízemní tlak. Z tlaku proto lze vypočítat
+          hydrostatický příspěvek ke zpoždění, s drobnou opravou podle zeměpisné
+          šířky a výšky stanice, které ovlivňují tíži.{" "}
+          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992, s. 15 790)</SourceLink>{" "}
+          Počítá se s tlakem ve výšce antény. Je-li tlakoměr v jiné výšce,
+          tlak se nejprve přepočítá.{" "}
+          <SourceLink id="DOI_10_5194_amt_10_3117_2017">(Alshawaf a kol. 2017, oddíl 2)</SourceLink>{" "}
+          Odezvu tlakoměru určuje kalibrace vůči referenčnímu přístroji, která
           propojuje údaj čidla se známými hodnotami tlaku.{" "}
           <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíl 3.2)</SourceLink>
         </p>
@@ -300,7 +310,9 @@ export function GnssWaterVaporArticle() {
             <strong>Nezávislost kontroly.</strong> GNSS a radiosonda mají
             odlišné měřené signály. Převod GNSS však v tomto datovém souboru
             využívá váženou teplotu z reanalýzy, která sama zpracovává
-            meteorologická pozorování včetně radiosond. Úplná nezávislost
+            meteorologická pozorování včetně radiosond.{" "}
+            <SourceLink id="DOI_Kalnay_1996_NCEP_NCAR_Reanalysis">(Kalnay a kol. 1996)</SourceLink>{" "}
+            Úplná nezávislost
             všech vstupů proto není zaručena. Studie přidává porovnání
             s mikrovlnnými radiometry na třech místech. Jejich signálem
             je tepelné záření atmosféry. Náš příklad níže kontroluje
@@ -312,7 +324,8 @@ export function GnssWaterVaporArticle() {
 
         <h2>Příklad: voda nad stanicí Pecný</h2>
         <p>
-          Použijeme stanici GOPE na Pecném v Česku a záznam pro
+          Použijeme stanici GOPE na observatoři Pecný u Ondřejova, kterou evropská
+          síť EPN uvádí pod názvem Ondřejov, a záznam pro
           1. července 2012 v 09:00 UTC, tedy v 11 hodin tehdejšího českého
           letního času. Vezmeme jej z veřejného dvouhodinového souboru NCAR.
           Začínáme již zpracovaným zenitovým zpožděním a zopakujeme jeho
@@ -391,9 +404,10 @@ export function GnssWaterVaporArticle() {
           </p>
           <Equation tex={String.raw`\Pi=\frac{10^6}{\rho_{\mathrm w}R_{\mathrm v}(k'_2+k_3/T_{\mathrm m})}`} />
           <p>
-            Hustota kapalné vody <InlineMath tex={String.raw`\rho_{\mathrm w}`} /> je
-            1 000 kg/m³, měrná plynová konstanta páry{" "}
-            <InlineMath tex={String.raw`R_{\mathrm v}`} /> je 461,5 J/(kg·K).
+            Za hustotu kapalné vody <InlineMath tex={String.raw`\rho_{\mathrm w}`} />{" "}
+            dosazujeme zaokrouhlených 1 000 kg/m³. Měrná plynová konstanta páry{" "}
+            <InlineMath tex={String.raw`R_{\mathrm v}`} /> je 461,5 J/(kg·K).{" "}
+            <SourceLink id="DOI_10_5194_amt_10_3117_2017">(Alshawaf a kol. 2017, oddíl 2)</SourceLink>{" "}
             Konstanty odezvy vlhkého vzduchu jsou{" "}
             <InlineMath tex={String.raw`k'_2=0{,}221\ \mathrm{K/Pa}`} /> a{" "}
             <InlineMath tex={String.raw`k_3=3\,739\ \mathrm{K^2/Pa}`} />.
@@ -432,10 +446,11 @@ export function GnssWaterVaporArticle() {
           </p>
           <p>
             Pozemní GNSS umožňuje měřit celkovou zásobu vodní páry ve sloupci vzduchu
-            nad místem měření. Zachycuje přísun vlhkosti před srážkami, denní a sezónní
-            chod i dlouhodobé změny. Podle způsobu zpracování lze získávat hodnoty v
-            časovém kroku 5 minut až 2 hodiny, a to i za oblačnosti.{" "}
-            <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol., 2007)</SourceLink>
+            nad místem měření. Zachycuje její denní a sezónní chod a z mnohaletých
+            záznamů lze odhadovat i dlouhodobé změny. Podle způsobu zpracování lze
+            získávat hodnoty v časovém kroku 5 minut až 2 hodiny, a to i za oblačnosti.{" "}
+            <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol., 2007)</SourceLink>{" "}
+            <SourceLink id="DOI_10_5194_amt_10_3117_2017">(Alshawaf a kol., 2017)</SourceLink>
           </p>
         </div>
       </div>

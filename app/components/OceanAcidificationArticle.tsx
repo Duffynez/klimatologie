@@ -70,16 +70,21 @@ export function OceanAcidificationArticle() {
             rekonstruované mapy celého hodnoceného oceánu. Tyrkysový pás je 68% interval nejistoty ročních hodnot.
             Číslo ±0,019 v rámečku zdroj definuje jako směrodatnou odchylku zbytků kolem přímky, nikoli jako standardní
             nejistotu jejího sklonu. Zdroj a kredit: E.U. Copernicus Marine Service Information, produkt{" "}
-            <SourceLink id="DOI_10_48670_moi_00224">GLOBAL_OMI_HEALTH_carbon_ph_area_averaged</SourceLink>.
+            <SourceLink id="DOI_10_48670_moi_00224">OMI_HEALTH_PH_GLOBAL_<wbr />carbon_ph_area_<wbr />averaged_mean</SourceLink>.
           </figcaption>
         </figure>
 
         <h2>Historie měření</h2>
         <p>
           Stupnice pH vznikla na začátku 20. století. Dánský chemik Søren P. L. Sørensen ji zavedl v roce 1909
-          při práci s roztoky. Měření mořské vody později vyžadovalo vlastní kalibrace: obsah solí i teplota
-          ovlivňují odezvu přístroje a při přesném porovnávání záleží na definici použité stupnice. Tento vývoj
-          přibližuje <SourceLink id="WEB_nist_gov_How_Do_You_Measure_the_Acidity_pH_of_the_Ocean_N_3a09e72c">americký Národní institut pro standardy a technologie (NIST)</SourceLink>.
+          při práci s roztoky.{" "}
+          <SourceLink id="DOI_10_1021_ed081p21">(Jensen, 2004)</SourceLink>{" "}
+          Měření mořské vody později vyžadovalo vlastní kalibrace. Kalibrační roztoky se připravují v umělé
+          mořské vodě s podobným obsahem solí a měří se při stejné teplotě jako vzorek. Při přesném porovnávání
+          záleží také na definici použité stupnice.{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., 2007, postup SOP 6a)</SourceLink>{" "}
+          Proč se přístroje pro měření pH v oceánu musí kalibrovat, přibližuje{" "}
+          <SourceLink id="WEB_nist_gov_How_Do_You_Measure_the_Acidity_pH_of_the_Ocean_N_3a09e72c">americký Národní institut pro standardy a technologie (NIST)</SourceLink>.
         </p>
         <p>
           Oceánografické výpravy postupně rozšířily měření od povrchu do hlubokého oceánu. Program GEOSECS,
@@ -169,7 +174,9 @@ export function OceanAcidificationArticle() {
           rychlý a opakovaný odečet přímo ve vodě. Krátkodobá přesnost Durafetu v pokusech Martze a kol. při atmosférickém tlaku dosahovala
           ±0,0005 pH a stabilita během týdnů až měsíců byla lepší než 0,005 pH. Dlouhodobý oceánský profil však ovlivňuje
           tlak, stárnutí referenční elektrody a posun kalibrace. Plovák proto neposílá „hotové“ číslo bez další kontroly:
-          surový potenciál se převádí pomocí laboratorní kalibrace a později se porovnává s nezávislými lodními daty.{" "}
+          surový potenciál se převádí pomocí laboratorní kalibrace. Výsledné pH se později v hloubce 1 000–2 000 metrů
+          porovná s referenčním odhadem, který z dalších vlastností vody počítají empirické modely. Z rozdílu se odvodí
+          oprava pro celý profil.{" "}
           <SourceLink id="DOI_10_4319_lom_2010_8_172">Martz a kol., 2010</SourceLink> a{" "}
           <SourceLink id="DOI_10_13155_97828">BGC-Argo: postup kontroly pH</SourceLink>.{" "}
           Princip elektrod a převod napětí na pH vysvětluje článek o{" "}
@@ -182,7 +189,9 @@ export function OceanAcidificationArticle() {
           uhlíku na CO₂. Nosný plyn jej odvede do coulometru. Tam se množství CO₂ stanoví pomocí elektrického
           náboje spotřebovaného při navazující reakci. Výsledný náboj se po odečtení pozadí a kalibraci převede
           na množství uhlíku v kilogramu původní vody. Laboratoř tedy změří společný součet, nikoli každou
-          rozpuštěnou formu zvlášť. Svůj postup a laboratorní přesnost i správnost přibližně ±0,05 % uvádí{" "}
+          rozpuštěnou formu zvlášť.{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., 2007, postup SOP 2)</SourceLink>{" "}
+          Svůj postup a laboratorní přesnost i správnost přibližně ±0,05 % uvádí{" "}
           <SourceLink id="WEB_NOAA_Laboratory_Analysis_1a101421">laboratoř NOAA PMEL</SourceLink>.{" "}
           Vznik měřicího signálu a převod náboje na množství uhlíku vysvětluje{" "}
           <Link href="/metody/coulometrie/#princip">článek o coulometrii</Link>.
@@ -237,7 +246,8 @@ export function OceanAcidificationArticle() {
           a stupnice mořské vody také vazbu s fluoridy. Výsledek má stejný název „pH“, jeho číselná hodnota
           však závisí na zvolené definici. Převody mezi stupnicemi a jejich použití ve výpočtu vysvětlují{" "}
           <SourceLink id="DOI_10_5194_gmd_15_15_2022">Humphreys a kol. (2022)</SourceLink>. Proto musí údaj
-          o stupnici zůstat součástí zveřejněných dat. Vzor takových metadat připravili{" "}
+          o stupnici zůstat součástí zveřejněných dat. Šablonu metadat, která vysvětluje běžné stupnice pH
+          a požaduje popis metody výpočtu, připravili{" "}
           <SourceLink id="DOI_10_5194_essd_7_117_2015">Jiang a kol. (2015)</SourceLink>.
         </p>
 
@@ -326,8 +336,10 @@ export function OceanAcidificationArticle() {
         <p>
           Nejhustší globální základ tvoří SOCAT, atlas povrchového fCO₂. Výzkumné a obchodní lodě měří podél svých tras,
           takže některé severoatlantické tratě obsahují mnoho opakování a jižní oceány zůstávají řidší. Statistický model
-          se učí vztah mezi dostupným fCO₂ a současně známou teplotou, salinitou, obsahem chlorofylu (zeleného barviva), hloubkou promíchané vrstvy,
-          polohou a měsícem. Potom odhadne fCO₂ i v buňkách bez lodě. Jde o rekonstrukci založenou na pozorováních, nikoli
+          se učí vztah mezi dostupným fCO₂ a současně známými vlastnostmi oceánu a ovzduší. Patří k nim teplota, salinita,
+          výška hladiny, obsah chlorofylu (zeleného barviva), hloubka promíchané vrstvy a podíl CO₂ ve vzduchu. Dalšími
+          vstupy jsou obvyklá hodnota fCO₂ v daném místě a zeměpisná poloha. Pro každý měsíc se model učí zvlášť z dat
+          v tříměsíčním okně. Potom odhadne fCO₂ i v buňkách bez lodě. Jde o rekonstrukci založenou na pozorováních, nikoli
           o přímé změření každé buňky. Konkrétní řetězec vstupů a výpočtů zveřejňují{" "}
           <SourceLink id="DOI_10_5194_essd_16_121_2024">Chau a kol. (2024)</SourceLink>.{" "}
           Jak se taková rekonstrukce liší od samotného plošného vážení, vysvětluje <Link href="/metody/prostorove-zpracovani-a-plosne-prumery/#chemie-oceanu">metoda prostorového zpracování</Link>.
@@ -339,7 +351,8 @@ export function OceanAcidificationArticle() {
           několik statistických rekonstrukcí povrchového pCO₂.
           Celkovou alkalinitu odhaduje z dalších pozorovaných vlastností vody a z těchto dvou veličin počítá pomocí CO2SYS
           pH, DIC a stavy nasycení. Měsíční mapy se převedou na roční průměry a každá buňka dostane váhu podle své plochy.
-          Rozptyl mezi členy výpočtu a porovnání s nezávislými vzorky určují nejistotu. Chau a kol. zveřejnili postup,
+          Nejistotu pCO₂ určuje rozptyl mezi členy výpočtu. U alkality, pH, DIC a stavů nasycení se nejistoty vstupů
+          přenášejí celým výpočtem. Porovnání s nezávislými vzorky slouží jako kontrola. Chau a kol. zveřejnili postup,
           mapy odchylek od kontrolních měření i data, takže globální křivku lze znovu spočítat.{" "}
           <SourceLink id="DOI_10_5194_essd_16_121_2024">Chau a kol., 2024</SourceLink>
         </p>
@@ -356,9 +369,14 @@ export function OceanAcidificationArticle() {
 
         <p>
           U dlouhého pozorování je důležitá návaznost mezi přístroji a odběry. Sezónní výkyv pH může být větší než změna
-          za několik let, takže nestejné zastoupení zimy a léta posune sklon. Pobřežní voda se navíc může během jediného
-          dne výrazně měnit. Časové a prostorové měřítko těchto rozdílů popisují{" "}
-          <SourceLink id="DOI_10_5194_essd_18_1405_2026">Jiang a kol. (2026)</SourceLink>. Výsledek z otevřeného oceánu proto nelze použít jako
+          za několik let, takže nestejné zastoupení zimy a léta posune sklon. U Bermud klesá pH přibližně z 8,2 v zimě
+          na 8,1 v létě, zatímco dlouhodobý pokles činí asi 0,018 za desetiletí.{" "}
+          <SourceLink id="DOI_10_3389_fmars_2023_1289931">(Bates a Johnson, 2023)</SourceLink>{" "}
+          Pobřežní voda se navíc může výrazně měnit i během jediného dne. Na korálových útesech Hofmann a kol. naměřili
+          denní změny o 0,1 až 0,25 pH, zatímco na stanici v otevřeném oceánu kolísalo pH za celých 30 dní jen
+          o 0,024.{" "}
+          <SourceLink id="DOI_10_1371_journal_pone_0028983">(Hofmann a kol., 2011)</SourceLink>{" "}
+          Výsledek z otevřeného oceánu proto nelze použít jako
           hodnotu pro konkrétní zátoku. Správná otázka zní, pro jakou oblast, hloubku a časové rozlišení byl sklon
           vypočten.
         </p>
@@ -428,8 +446,11 @@ export function OceanAcidificationArticle() {
         <p>
           BGC-Argo poskytuje jednotlivé profily pH na celkové stupnici při teplotě a tlaku přímo v oceánu. Soubor
           rozlišuje okamžitě odeslaná data od později kontrolovaných hodnot a ke každému bodu připojuje značku kvality.
-          Plováky obvykle měří od povrchu do přibližně 2 000 metrů a opakují profil v několikadenním cyklu. Uživatel má
-          stahovat upravenou proměnnou a současně kontrolovat stav následného zpracování. Práce Zhang a kol. z roku 2026
+          Plováky obvykle měří od povrchu do přibližně 2 000 metrů a opakují profil zhruba po deseti dnech.{" "}
+          <SourceLink id="WEB_International_Argo_Program_How_do_floats_work_a29220d7">(Argo: popis měřicího cyklu)</SourceLink>{" "}
+          Uživatel má stahovat upravenou proměnnou a současně kontrolovat značku kvality i stav následného zpracování.{" "}
+          <SourceLink id="DOI_10_13155_97828">(BGC-Argo: postup kontroly pH)</SourceLink>{" "}
+          Práce Zhang a kol. z roku 2026
           ukazuje, že ani označení následně zkontrolovaných dat samo nezaručuje odstranění všech regionálních systematických chyb.{" "}
           <SourceLink id="WEB_International_Argo_Program_Biogeochemical_Argo_cf88bda9">BGC-Argo: přístup k datům</SourceLink>
         </p>
@@ -518,7 +539,7 @@ export function OceanAcidificationArticle() {
             křížkování označuje oblasti s nejvyšší odhadovanou nejistotou, které produkt z hodnocení vylučuje. Mapa má
             rozlišení 0,25° × 0,25° a vznikla ze statisticky rekonstruovaných měsíčních polí, nikoli z přímého pH čidla v
             každé buňce. Zdroj a kredit: E.U. Copernicus Marine Service Information, produkt{" "}
-            <SourceLink id="DOI_10_48670_moi_00277">GLOBAL_OMI_HEALTH_carbon_ph_trend</SourceLink>.
+            <SourceLink id="DOI_10_48670_moi_00277">OMI_HEALTH_PH_GLOBAL_<wbr />carbon_ph_trend</SourceLink>.
           </figcaption>
         </figure>
 
@@ -655,6 +676,8 @@ export function OceanAcidificationArticle() {
             <h3>Měření, kalibrace a nejistoty</h3>
             <ul>
               <li><SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">Dickson a kol. (2007): měřicí příručka</SourceLink> – veřejné PDF s postupy odběru a analýz.</li>
+              <li><SourceLink id="DOI_10_1021_ed081p21">Jensen (2004): původ symbolu pH</SourceLink> – veřejná kopie historického přehledu na stránkách autora.</li>
+              <li><SourceLink id="DOI_10_1371_journal_pone_0028983">Hofmann a kol. (2011): krátkodobé změny pH</SourceLink> – otevřená studie z pobřeží i otevřeného oceánu.</li>
               <li><SourceLink id="DOI_10_5670_oceanog_2010_22">Dickson (2010): referenční materiály</SourceLink> – historie a ověření popsané jejich tvůrcem.</li>
               <li><SourceLink id="DOI_10_5194_os_7_597_2011">Aßmann a kol. (2011): spektrofotometrie</SourceLink> – otevřený popis přístroje a kontrol.</li>
               <li><SourceLink id="DOI_10_4319_lom_2010_8_172">Martz a kol. (2010): čidlo Durafet</SourceLink> – veřejná původní studie.</li>
@@ -694,7 +717,7 @@ export function OceanAcidificationArticle() {
           <section>
             <h3>Obrázky a licence</h3>
             <ul>
-              <li>Globální graf a mapa: <SourceLink id="DOI_10_48670_moi_00224">E.U. Copernicus Marine Service Information</SourceLink>. Zachován kredit poskytovatele. Obrázky zobrazují aktualizaci do roku 2024.</li>
+              <li>Globální <SourceLink id="DOI_10_48670_moi_00224">graf</SourceLink> a <SourceLink id="DOI_10_48670_moi_00277">mapa</SourceLink>: E.U. Copernicus Marine Service Information. Zachován kredit poskytovatele. Obrázky zobrazují aktualizaci do roku 2024.</li>
               <li>Odběrová růžice: <SourceLink id="WEB_NOAA_Day_1_Images_from_the_field_NOAA_Ocean_Acidifica_0193e647">NOAA, WCOA 2026</SourceLink>, podle uvedeného kreditu federální dílo USA.</li>
               <li>Graf BATS: obrázek 7 z práce <SourceLink id="DOI_10_3389_fmars_2023_1289931">Batese a Johnsona (2023)</SourceLink>, licence <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">CC BY 4.0</SourceLink>.</li>
               <li>Pravidla pro použití materiálů: <SourceLink id="WEB_NOAA_NOAA_s_National_Ocean_Service_About_Us_4ba21b52">NOAA Ocean Service</SourceLink>.</li>

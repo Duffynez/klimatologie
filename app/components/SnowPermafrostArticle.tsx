@@ -51,20 +51,26 @@ export function SnowPermafrostArticle() {
           <Image
             className="article-figure__media"
             src="/media/snow-permafrost/usgs-snow-core-measurement.jpg"
-            alt="Odběr svislého válce sněhu kovovou měřicí trubicí na ledovci Sperry v Montaně"
+            alt="Pracovník měří skládacím metrem vyjmutý sněhový válec na ledovci Sperry v Montaně, vpravo stojí jádrový vrták"
             width={1000}
             height={667}
             sizes="(max-width: 900px) 100vw, 900px"
             unoptimized
           />
           <figcaption>
-            Měření sněhu na ledovci Sperry v americké Montaně. Kovová trubice odebírá válec přes celou sněhovou vrstvu.
-            Délka sloupce poskytne výšku sněhu, jeho zvážení množství vody. Jedno místo nereprezentuje celou krajinu.
-            Sněhový profil se proto opakuje na předem určených bodech trasy. Zdroj:{" "}
+            Měření sněhu na ledovci Sperry v americké Montaně. Pracovník měří délku sněhového válce vyjmutého ze sněhu,
+            vpravo stojí jádrový vrták. Z délky, průřezu a hmotnosti válce se určí hustota sněhu a množství vody.
+            Zdroj fotografie:{" "}
             <SourceLink id="WEB_U_S_Geological_Survey_Snow_core_measurement_04ddf039">USGS</SourceLink>, fotografie
             vlády USA, volné dílo.
           </figcaption>
         </figure>
+
+        <p>
+          Jedno místo nereprezentuje celou krajinu. Na sněhoměrné trase se proto odběr opakuje v předem určených
+          a označených bodech.{" "}
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, 2024, svazek II, oddíl 2.4.1.2)</SourceLink>
+        </p>
 
         <p>
           Odběr vzorku, výpočet množství vody a kontrolu výsledku podrobně vysvětluje metoda
@@ -75,21 +81,26 @@ export function SnowPermafrostArticle() {
         <p>
           Padající sníh lze zachytit také do
           <Link href="/metody/srazkomery-a-disdrometry/#pouziti"> srážkoměru</Link>.
-          Ten určí vodu přinesenou srážkami za daný interval.
-          Sněhová pokrývka naproti tomu představuje zásobu, která v krajině
-          zůstala po sněžení, tání, odtoku a přenosu větrem.
-          Oba údaje proto při sledování sněhu odpovídají na odlišné otázky.{" "}
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, 2024, kapitola 2)</SourceLink>
+          Ten určí vodu přinesenou srážkami za daný interval.{" "}
+          <SourceLink id="WEB_World_Meteorological_Organiz_Guide_to_Instruments_and_Methods_of_Observation_93c4c4a4">(WMO, 2024, svazek I, oddíl 6.1.1)</SourceLink>{" "}
+          Vodní hodnota sněhové pokrývky naproti tomu udává vodu, která je ve sněhu na zemi uložená v okamžiku měření.{" "}
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, 2024, svazek II, kapitola 2)</SourceLink>{" "}
+          Tato zásoba závisí kromě sněžení také na tání, odtoku a přenosu větrem.
+          Oba údaje proto při sledování sněhu odpovídají na odlišné otázky.
         </p>
 
         <h3>Permafrost: teplota a sezónní rozmrzání</h3>
         <p>
           Permafrost je půda nebo hornina, jejíž teplota zůstává nejméně dva roky po sobě na 0 °C nebo níže.
           Může být ve zmrzlé rašelině, štěrku i pevné skále a
-          může obsahovat mnoho ledu, málo ledu nebo žádný viditelný led. Ve vrtu se proto uvádí teplota v přesné
-          hloubce. Pro porovnání více let se často volí hloubka, kde už je roční kolísání menší než přibližně 0,1 °C.
-          Tato hloubka se nazývá hloubka nulového ročního kolísání. V mělkém vrtu se naopak sleduje celý průběh
-          zamrzání a rozmrzání. <SourceLink id="DOI_10_1038_s41467_018_08240_4">Biskaborn et al., 2019</SourceLink>
+          může obsahovat mnoho ledu, málo ledu nebo žádný viditelný led.{" "}
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, 2024, svazek II, oddíly 4.1.2 a 4.1.3)</SourceLink>{" "}
+          Ve vrtu se proto uvádí teplota v přesné
+          hloubce. Pro porovnání více let se často volí hloubka, kde už roční kolísání nepřesahuje přibližně 0,1 °C.
+          Tato hloubka se nazývá hloubka nulového ročního kolísání.{" "}
+          <SourceLink id="DOI_10_1038_s41467_018_08240_4">Biskaborn et al., 2019</SourceLink>{" "}
+          Čidla v menších hloubkách naopak zachycují, jak se teplota během roku mění a kam až sahá letní tání.{" "}
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, 2024, svazek II, oddíl 4.2.1.1)</SourceLink>
         </p>
 
         <p>
@@ -129,7 +140,7 @@ export function SnowPermafrostArticle() {
           Množství vody ve sněhu začaly nad kontinenty soustavně mapovat pasivní mikrovlnné radiometry. Záznam
           GlobSnow využívá mikrovlnná měření družice Nimbus-7 od roku 1979 a měření navazujících družic. Družicový
           signál se v něm spojuje s výškou sněhu naměřenou stanicemi. Tím vznikají mapy SWE pro nezaledněnou pevninu
-          severně od 40° s výjimkou horských oblastí. Starší družice měřila obden, od podzimu 1987 jsou podklady
+          od 35° severní šířky s výjimkou horských oblastí. Starší družice měřila obden, od podzimu 1987 jsou podklady
           denní. Verzi 3 a celý výpočet popsali{" "}
           <SourceLink id="DOI_10_1038_s41597_021_00939_2">Luojus et al., 2021</SourceLink>.
         </p>
@@ -147,7 +158,8 @@ export function SnowPermafrostArticle() {
 
         <p>
           Mezinárodně srovnatelné sledování aktivní vrstvy začalo vznikat v roce 1991 jako program CALM. Jeho smyslem
-          bylo měřit každoročně stejné body stejným postupem a uchovat i údaje o vegetaci, půdě a poloze. Druhou část
+          bylo dlouhodobě a jednotným postupem sledovat, jak aktivní vrstva reaguje na klima. Údaje o vegetaci, krajině
+          a půdě získávaly větší váhu až v pozdějších fázích programu. Druhou část
           systému tvoří vrty s teplotními čidly. Obě větve byly spojeny v síti Global Terrestrial Network for Permafrost,
           která spravuje údaje o teplotě permafrostu a tloušťce aktivní vrstvy. Vývoj sítě shrnují{" "}
           <SourceLink id="DOI_10_5194_essd_7_245_2015">Biskaborn et al., 2015</SourceLink> a{" "}
@@ -170,9 +182,10 @@ export function SnowPermafrostArticle() {
           Princip měření a porovnání pásem podrobněji vysvětluje metoda{" "}
           <Link href="/metody/opticke-a-multispektralni-snimkovani/#spektralni-indexy">optického a multispektrálního snímkování</Link>.
           Novější systém IMS dává analytikovi vedle několika družic také mikrovlnná data, hlášení stanic a předchozí
-          mapu. Analytik označí buňky se sněhem a ledem a výslednou mapu zkontroluje vůči sousedním dnům. Denní produkt
+          mapu. Analytik vychází z mapy předchozího dne a označí buňky se sněhem a ledem. Ke kontrole má k dispozici
+          pozemní údaje. Denní produkt
           je od roku 1997 dostupný v rozlišení přibližně 24 km, od roku 2004 také 4 km a od roku 2014 také 1 km.{" "}
-          <SourceLink id="DOI_10_7265_n52r3pmc">U.S. National Ice Center: IMS</SourceLink>.
+          <SourceLink id="WEB_NSIDC_IMS_User_Guide_G02156">(U.S. National Ice Center: příručka k datům IMS)</SourceLink>{" "}
           Data uchovává Národní středisko pro data o sněhu a ledu (NSIDC).
         </p>
 
@@ -217,7 +230,9 @@ export function SnowPermafrostArticle() {
         <p>
           Měsíční produkt navíc obsahuje variantu opravenou podle sněhoměrných tras. Tyto trasy pak už nemohou
           současně sloužit jako nezávislý důkaz přesnosti téže opravy. Oprava je pro daný kalendářní měsíc stejná
-          ve všech letech a je dostupná pro leden až květen. Čísla z ověření denních map proto nelze vydávat za
+          ve všech letech a je{" "}
+          <SourceLink id="DOI_10_1594_pangaea_911944">v archivu PANGAEA</SourceLink> dostupná pro únor až květen.
+          Čísla z ověření denních map proto nelze vydávat za
           nezávislé ověření opravené měsíční hmotnosti. Omezení výslovně rozebírají{" "}
           <SourceLink id="DOI_10_1038_s41597_021_00939_2">Luojus et al., 2021, oddíly Technical Validation a Usage Notes</SourceLink>.
         </p>
@@ -271,8 +286,11 @@ export function SnowPermafrostArticle() {
         <p>
           Mechanická sonda se na konci období tání zatlačí svisle do půdy, dokud nenarazí na zmrzlé rozhraní. Odečtená
           vzdálenost se zapíše v každém bodu sítě a z bodů se vypočítá průměr i rozpětí. Pokud tání pokračuje po dni
-          návštěvy, jednorázové měření může roční maximum podhodnotit. Teplotní čidla nebo mrazové trubice naopak
-          umožňují určit okamžik a hloubku maxima během celé sezóny, ale nemusí měřit přesně stejný objem půdy jako
+          návštěvy, jednorázové měření může roční maximum podhodnotit. Teplotní čidla s průběžným záznamem
+          umožňují odhadnout hloubku i okamžik maxima. Mrazová trubice je naplněná vodou a uchová značku největší hloubky,
+          nikoli její datum.{" "}
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, 2024, svazek II, oddíly 4.3.5 a 4.3.6)</SourceLink>{" "}
+          Obě metody nemusí měřit přesně stejný objem půdy jako
           sonda. V běžné síti 100 × 100 metrů se měří 121 bodů a v každém se vpich dvakrát až třikrát opakuje.
           Přesnost jednotlivého měření sondou je přibližně 2 cm. Průměrování více bodů omezuje náhodné rozdíly,
           neodstraní však společnou chybu způsobenou například příliš časnou návštěvou.{" "}
@@ -289,9 +307,12 @@ export function SnowPermafrostArticle() {
 
         <p>
           Místa se výrazně liší půdou, sněhem, vegetací, vodou i ledem v podloží. Změna průměru vybrané sítě vrtů nebo
-          sond proto popisuje tato monitorovací místa, nikoli každý metr arktické pevniny. Síť CALM uchovává jednotlivé
-          body i souhrnné hodnoty, aby bylo možné rozdíl mezi prostorovou proměnlivostí a změnou v čase znovu
-          zkontrolovat. <SourceLink id="WEB_International_Permafrost_Ass_Circumpolar_Active_Layer_Monitoring_Network_CALM_34543ac5">International Permafrost Association: CALM</SourceLink>
+          sond proto popisuje tato monitorovací místa, nikoli každý metr arktické pevniny. Program CALM
+          zveřejňuje{" "}
+          <SourceLink id="WEB_GWU_CALM_North_Summary_Table">souhrnnou tabulku</SourceLink> s ročními hodnotami
+          jednotlivých míst. U sítě U1 v Utqiaġviku (dříve Barrow) jsou veřejné také{" "}
+          <SourceLink id="WEB_GTN_P_Barrow_ALT_dataset_14">hloubky v jednotlivých bodech</SourceLink>.
+          Na takových datech lze rozdíl mezi prostorovou proměnlivostí a změnou v čase znovu zkontrolovat.
         </p>
 
         <h2>Zveřejňovaná data</h2>
@@ -299,14 +320,16 @@ export function SnowPermafrostArticle() {
           <section className="article-data-item">
             <h3>NOAA Climate Data Record of Northern Hemisphere Snow Cover Extent</h3>
             <p>
-              Týdenní mapy od 4. října 1966 a z nich odvozené měsíční hodnoty. Starší část vychází z ručně
-              interpretovaných družicových map, novější z pondělních analýz IMS. V letech 1968, 1969 a 1971
-              dohromady chybí devět měsíců. Název CDR označuje dlouhodobý klimatický datový záznam.
-              Data, dokumentace i verze jsou veřejné.
+              Týdenní mapy od 4. října 1966. Starší část vychází z ručně interpretovaných družicových map,
+              novější z pondělních analýz IMS. Název CDR označuje dlouhodobý klimatický datový záznam.
+              Data, dokumentace i verze jsou veřejné. Měsíční hodnoty soubor neobsahuje. Dopočítává je z týdenních map
+              Rutgers Global Snow Lab a zveřejňuje je v samostatné tabulce. V letech 1968, 1969 a 1971
+              v ní dohromady chybí devět měsíců.
             </p>
             <p>
               <SourceLink id="WEB_NOAA_Snow_Cover_Extent_Northern_Hemisphere_CDR_85362472">Popis produktu</SourceLink>{" · "}
-              <SourceLink id="DOI_10_7289_v5n014g9">Data ke stažení a trvalý identifikátor</SourceLink>
+              <SourceLink id="DOI_10_7289_v5n014g9">Týdenní mapy ke stažení a trvalý identifikátor</SourceLink>{" · "}
+              <SourceLink id="WEB_Rutgers_Monthly_NH_Snow_Extent">Měsíční hodnoty Rutgers</SourceLink>
             </p>
           </section>
 
@@ -325,14 +348,15 @@ export function SnowPermafrostArticle() {
           <section className="article-data-item">
             <h3>GlobSnow v3</h3>
             <p>
-              Produkt popsaný studií pokrývá roky 1979–2018 na nezaledněné pevnině severně od 40° mimo
-              horské oblasti. Odkazovaný archiv PANGAEA poskytuje měsíční mapy pro roky 1980–2018 a jejich
-              opravenou variantu pro leden až květen. Denní mapy jsou odlišný výstup. Jejich archiv odkazuje
+              Produkt popsaný studií pokrývá roky 1979–2018 na nezaledněné pevnině od 35° severní šířky mimo
+              horské oblasti. Souhrnná hmotnost sněhu se z něj počítá jen pro území severně od 40°.
+              Odkazovaný archiv PANGAEA poskytuje měsíční mapy v souborech z let 1979–2018 a jejich
+              opravenou variantu pro únor až květen. Denní mapy jsou odlišný výstup. Jejich archiv odkazuje
               metodická studie Luojuse et al.
             </p>
             <p>
               <SourceLink id="DOI_10_1594_pangaea_911944">Data v úložišti PANGAEA</SourceLink>{" · "}
-              <SourceLink id="WEB_GitHub_GitHub_fmidev_GlobSnow3_0_1859ddbe">Zdrojový kód zpracování</SourceLink>
+              <SourceLink id="WEB_GitHub_GitHub_fmidev_GlobSnow3_0_1859ddbe">Zdrojový kód interpolace a výpočtu hmotnosti a trendů</SourceLink>
             </p>
           </section>
 
@@ -342,8 +366,11 @@ export function SnowPermafrostArticle() {
               Klimatická datová iniciativa (Climate Change Initiative, CCI) Evropské kosmické agentury (ESA)
               poskytuje mapy vodní hodnoty sněhu od ledna 1979 do května 2022 vytvořené z pasivních mikrovlnných měření a
               staniční výšky sněhu. Před podzimem 1987 vznikají obden, potom denně, převážně v zimní části roku.
-              Na rozdíl od GlobSnow v3 používá verze 3.1 hustotu proměnlivou v prostoru i čase.
-              Jde o jeden z podkladů dlouhodobého porovnání v Arctic Report Card 2025, nikoli o měření roku 2025.
+              Verze 3.1 používá hustotu proměnlivou v prostoru i čase, zatímco GlobSnow v3 počítal se stálou hodnotou{" "}
+              <SourceLink id="DOI_10_1038_s41597_021_00939_2">(Luojus et al., 2021)</SourceLink>.
+              Jde o jeden z podkladů dlouhodobého porovnání v Arctic Report Card 2025{" "}
+              <SourceLink id="DOI_10_25923_cfhv_c239">(Mudryk et al., 2025, oddíl Methods and data)</SourceLink>,
+              nikoli o měření roku 2025.
             </p>
             <p>
               <SourceLink id="DOI_10_5285_9d9bfc488ec54b1297eca2c9662f9c81">Data ke stažení z CEDA Archive</SourceLink>
@@ -355,11 +382,13 @@ export function SnowPermafrostArticle() {
             <p>
               Mezinárodní databáze teploty permafrostu a tloušťky aktivní vrstvy. Portál umožňuje vybrat stanici,
               zobrazit její metadata a stáhnout dostupná pozorování. Pokrytí a délka záznamu se mezi místy liší.
+              Starší archiv metadat má záznam v úložišti PANGAEA. Samotné soubory však leží mimo něj
+              a odkaz na ně 24. prosince 2026 nefungoval. Metadata stanic proto hledejte přímo v portálu GTN-P.
             </p>
             <p>
               <SourceLink id="WEB_International_Permafrost_Ass_Global_Terrestrial_Network_for_Permafrost_GTN_P_f5ca4a29">Datový portál GTN-P</SourceLink>{" · "}
               <SourceLink id="DOI_10_1594_pangaea_884711">Vrty použité v globálním vyhodnocení 2007–2016</SourceLink>{" · "}
-              <SourceLink id="DOI_10_1594_pangaea_842821">Archiv metadat GTN-P</SourceLink>
+              <SourceLink id="DOI_10_1594_pangaea_842821">Záznam archivu metadat v PANGAEA</SourceLink>
             </p>
           </section>
 
@@ -424,12 +453,15 @@ export function SnowPermafrostArticle() {
         </p>
 
         <p>
-          Vrty nejsou rozmístěny rovnoměrně. V databázi z roku 2015 bylo 73 % vrtů mělčích než 25 metrů a velké části
-          Sibiře, vysokých hor i Antarktidy měly řídké pokrytí. Některé vrty navíc začínají pozdě nebo mají mezery.
-          Globální průměr Biskaborna et al. proto používá prostorové vážení a uvádí nejistotu. Novější regionální
+          Vrty nejsou rozmístěny rovnoměrně. V databázi z roku 2015 bylo 73 % vrtů mělčích než 25 metrů.{" "}
+          <SourceLink id="DOI_10_5194_essd_7_245_2015">Biskaborn et al., 2015</SourceLink>{" "}
+          Sibiř, střední Kanada, Antarktida, Himálaj a Andy mají řídké pokrytí a v některých záznamech jsou mezery
+          způsobené obtížemi při práci v terénu.
+          Globální průměr Biskaborna et al. proto používá prostorové vážení a uvádí nejistotu.{" "}
+          <SourceLink id="DOI_10_1038_s41467_018_08240_4">Biskaborn et al., 2019, diskuse a metody</SourceLink>{" "}
+          Novější regionální
           měření, například z Aljašky do roku 2024, lze přidat jako aktuální stav regionu, nikoli jako prodloužení
-          stejného globálního průměru za rok 2016.{" "}
-          <SourceLink id="DOI_10_5194_essd_7_245_2015">Biskaborn et al., 2015</SourceLink>
+          stejného globálního průměru za rok 2016.
         </p>
 
         <h2 id="pozorovani">Pozorování</h2>
@@ -440,7 +472,7 @@ export function SnowPermafrostArticle() {
           a červnového o 50 %, tedy −8,7 % za desetiletí. Jde o shrnutí dlouhodobého trendu,
           nikoli prosté odečtení dvou krajních let. Graf pod textem nezobrazuje tato procenta přímo:
           každý měsíc převádí na standardizovanou odchylku vůči období 1991–2020.{" "}
-          <SourceLink id="WEB_NOAA_Terrestrial_Snow_Cover_NOAA_Arctic_33ece5d4">NOAA Arctic Report Card 2025</SourceLink>
+          <SourceLink id="DOI_10_25923_cfhv_c239">NOAA Arctic Report Card 2025</SourceLink>
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
@@ -461,7 +493,7 @@ export function SnowPermafrostArticle() {
             (směrodatné odchylce), nikoli plochu v km². Černá patří
             severoamerické a červená euroasijské části Arktidy. Kolečka jsou jednotlivé roky, silné čáry pětileté
             klouzavé průměry a plný bod rok 2025. Zdroj:{" "}
-            <SourceLink id="WEB_NOAA_Terrestrial_Snow_Cover_NOAA_Arctic_33ece5d4">Mudryk et al., NOAA Arctic Report Card 2025, obr. 1</SourceLink>.
+            <SourceLink id="DOI_10_25923_cfhv_c239">Mudryk et al., NOAA Arctic Report Card 2025, obr. 1</SourceLink>.
             Převzato bez úprav podle <SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínek použití obsahu NOAA</SourceLink>.
           </figcaption>
         </figure>
@@ -484,11 +516,11 @@ export function SnowPermafrostArticle() {
 
         <p>
           Zpráva porovnává čtyři datové produkty: Snow CCI, meteorologické rekonstrukce MERRA-2 a ERA5-Land
-          a sněhový model Crocus řízený údaji ERA5. Jejich shoda není shodou čtyř zcela nezávislých měření:
-          některé sdílejí meteorologické vstupy a liší se i délkou dostupného záznamu. Snow CCI v3.1 například
-          končí rokem 2022. Rozpětí dostupných produktů ukazuje rozdíly postupů, ale nezachytí chybu společnou
-          jejich vstupům.{" "}
-          <SourceLink id="DOI_10_25923_cfhv_c239">Mudryk et al., 2025, oddíl Methods and data</SourceLink>
+          a sněhový model Crocus řízený údaji ERA5. Snow CCI v3.1 končí rokem 2022.
+          Zpráva tyto produkty označuje za nezávislé.{" "}
+          <SourceLink id="DOI_10_25923_cfhv_c239">Mudryk et al., 2025, popisek obr. 5 a oddíl Methods and data</SourceLink>{" "}
+          ERA5-Land i Crocus však vycházejí z téže rekonstrukce ERA5. Shodu produktů proto nečteme jako shodu čtyř zcela
+          nezávislých měření. Jejich rozpětí ukazuje rozdíly postupů, ale nezachytí chybu společnou jejich vstupům.
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
@@ -509,7 +541,7 @@ export function SnowPermafrostArticle() {
             grafu. Kolečka jsou roční hodnoty, silné čáry pětileté průměry a barevná pásma rozpětí dostupných
             datových produktů, nikoli úplný interval nejistoty. Plný bod označuje rok 2025. Graf ukazuje
             duben. Květnová a červnová procenta v textu pocházejí z odděleného měsíčního vyhodnocení stejné zprávy.
-            Zdroj: <SourceLink id="WEB_NOAA_Terrestrial_Snow_Cover_NOAA_Arctic_33ece5d4">Mudryk et al., NOAA Arctic Report Card 2025, obr. 4</SourceLink>.
+            Zdroj: <SourceLink id="DOI_10_25923_cfhv_c239">Mudryk et al., NOAA Arctic Report Card 2025, obr. 4</SourceLink>.
             Převzato bez úprav podle <SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínek NOAA</SourceLink>.
           </figcaption>
         </figure>
@@ -522,8 +554,11 @@ export function SnowPermafrostArticle() {
           1 128 ± 31 Gt a na Eurasii 1 934 ± 35 Gt. V březnu klesala severoamerická hmotnost tempem −46 ± 42 Gt za
           desetiletí, zatímco euroasijská změna byla vzhledem k nejistotě zanedbatelná. Značka ± zachovává nejistoty
           uvedené autory. Výsledky opraveného měsíčního produktu nezahrnují hory a popisují jiné území a období než
-          Arctic Report Card.{" "}
-          <SourceLink id="DOI_10_1038_s41597_021_00939_2">Luojus et al., 2021</SourceLink>
+          Arctic Report Card. Čísla uvádí{" "}
+          <SourceLink id="DOI_10_1038_s41597_021_00939_2">Luojus et al., 2021</SourceLink>. Přebírají je z původního
+          rozboru Pulliainena a kolegů z roku 2020 v časopise Nature, jehož plné znění není volně dostupné. Mapy,
+          ze kterých rozbor vychází, jsou{" "}
+          <SourceLink id="DOI_10_1594_pangaea_911944">veřejné v archivu PANGAEA</SourceLink>.
         </p>
 
         <h3 id="horske-snehove-zasoby">Horská zásoba vody na západě Severní Ameriky</h3>
@@ -555,7 +590,10 @@ export function SnowPermafrostArticle() {
           Pro každou stanici rozdělili záznamy do teplotních pásem širokých 1 °C a spočítali podíl sněhových hlášení.
           Proložená křivka dovolila u 6 883 stanic určit teplotu stejně častého deště a sněhu.
           Průměr činil 1,0 °C a 95 % stanic mělo hodnotu od −0,4 do 2,4 °C. Rozpětí vyjadřuje prostorové rozdíly.
-          V <SourceLink id="DOI_10_5061_dryad_c9h35">Dryadu</SourceLink> obsahuje soubor označený file2 zpracovaná hlášení,
+          Data jsou uložena v archivu <SourceLink id="DOI_10_5061_dryad_c9h35">Dryad</SourceLink>, který pro stažení
+          vyžaduje přihlášení. Stejné soubory lze bez přihlášení stáhnout z{" "}
+          <SourceLink id="WEB_Zenodo_5012332_Jennings_Data">kopie na Zenodo</SourceLink>.
+          Soubor označený file2 obsahuje zpracovaná hlášení,
           file3 staniční prahy a file6 kód jejich výpočtu v R. Hodnota NA označuje stanici s nedostatkem dat pro proložení.
           Čtenář tak může začít malou tabulkou prahů, nebo zopakovat jejich výpočet z přibližně 1,21 GB hlášení.
         </p>
@@ -586,8 +624,10 @@ export function SnowPermafrostArticle() {
         </p>
         <p>
           Zpracování rozlišuje původní sněhové produkty, rekonstrukci zásoby z počasí a odhad příčin změny.
-          Medián chyby při kontrole na vynechaných stanicích činil přibližně 22 % průměrné zásoby dané stanice.
-          Jde o odmocninu průměru čtverců odchylek, nikoli o nejistotu jednoho hemisférického trendu.
+          Medián chyby při kontrole na vynechaných stanicích činil přibližně 22 %. Podle{" "}
+          <SourceLink id="DOI_10_5281_zenodo_10035276">zveřejněného kódu autorů</SourceLink> jde o podíl z rozpětí
+          mezi nejvyšší a nejnižší březnovou zásobou dané stanice.
+          Chyba je zde odmocninou průměru čtverců odchylek, nikoli nejistotou jednoho hemisférického trendu.
           Plný text nabízí pod obrázky soubory Source Data a v oddílu Data availability odkazy na vstupní databáze.
           Při samostatné kontrole je nutné zachovat uvedené období, masku území a verze produktů.
           <SourceLink id="DOI_10_1038_s41586_023_06794_y"> (Gottlieb a Mankin 2024)</SourceLink>
@@ -699,7 +739,15 @@ export function SnowPermafrostArticle() {
           posledních čtyřech desetiletích zvyšovala o 0,3 až 0,7 °C za desetiletí. V teplejším permafrostu vnitrozemí se zvyšovala o
           0,02 až 0,3 °C za desetiletí. Jde o regionální měření v hloubce 20 metrů na severu a 15 metrů ve vnitrozemí,
           nikoli o novou globální hodnotu.{" "}
-          <SourceLink id="WEB_NOAA_Arctic_Terrestrial_Carbon_Cycling_NOAA_Arctic_4138f338">NOAA Arctic Report Card 2024</SourceLink>
+          <SourceLink id="WEB_NOAA_Arctic_Terrestrial_Carbon_Cycling_NOAA_Arctic_4138f338">Natali et al., NOAA Arctic Report Card 2024</SourceLink>
+        </p>
+
+        <p>
+          Arctic Report Card původ vrtných dat podrobně nepopisuje. Tempa po skupinách pojmenovaných vrtů uvádí
+          tabulka 5.2 v ročním přehledu{" "}
+          <SourceLink id="DOI_10_1175_BAMS_D_24_0101_1">Smith et al., 2024</SourceLink>, který také odkazuje na databázi
+          GTN-P a na přehled míst Aljašské univerzity. Do roku 2023 v něm vychází 0,4 až 0,8 °C za desetiletí
+          na severu Aljašky a 0,1 až 0,3 °C za desetiletí ve vnitrozemí a na jižním úpatí Brooksova pohoří.
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
@@ -718,7 +766,8 @@ export function SnowPermafrostArticle() {
             Nahoře jsou polohy dlouhodobých vrtů na Aljašce: žluté trojúhelníky označují sever, oranžové vnitrozemí.
             Barvy podkladu rozlišují, jak souvisle je permafrost v krajině zastoupen. Horní část grafu pod mapou
             ukazuje průměrnou roční teplotu v hloubce 15 m ve vnitrozemí (Interior), dolní část v hloubce 20 m
-            na severu (North Slope). Každá barva křivky patří jednomu vrtu. Vodorovná osa
+            na severu (North Slope). V každé z obou částí patří jedna barva jednomu vrtu. Ve druhé části se tytéž
+            barvy opakují pro jiné vrty. Vodorovná osa
             zachycuje roky přibližně 1978–2024 a svislá teplotu ve °C. Zápornější hodnota znamená chladnější půdu. Různý
             začátek křivek ukazuje, že vrty nemají shodně dlouhý záznam. Zdroj:{" "}
             <SourceLink id="WEB_NOAA_Arctic_Terrestrial_Carbon_Cycling_NOAA_Arctic_4138f338">NOAA Arctic Report Card 2024</SourceLink>.
@@ -795,16 +844,18 @@ export function SnowPermafrostArticle() {
               <li><SourceLink id="DOI_10_1657_Hinkel_Hurd_2006">Hinkel a Hurd, 2006: Permafrost Destabilization and Thermokarst Following Snow Fence Installation</SourceLink></li>
               <li><SourceLink id="DOI_10_1080_1088937x_2021_1988001">Nelson et al., 2021: Cool, CALM, collected: the Circumpolar Active Layer Monitoring program and network</SourceLink></li>
               <li><SourceLink id="DOI_10_1002_ppp_2088">Strand et al., 2021: Active layer thickening and controls on interannual variability in the Nordic Arctic compared to the circum-Arctic</SourceLink></li>
-              <li><SourceLink id="DOI_10_5194_essd_6_201_2014">Clow, 2014: Temperature data from deep boreholes in arctic Alaska</SourceLink></li>
+              <li><SourceLink id="DOI_10_5194_essd_6_201_2014">Clow, 2014: Temperature data acquired from the DOI/GTN-P Deep Borehole Array on the Arctic Slope of Alaska, 1973–2013</SourceLink></li>
               <li><SourceLink id="DOI_10_1038_s43247_026_03824_1">Streletskiy et al., 2026: Long-term monitoring of active layer thickness confirms global permafrost degradation</SourceLink></li>
-              <li><SourceLink id="WEB_NOAA_Arctic_Terrestrial_Carbon_Cycling_NOAA_Arctic_4138f338">NOAA Arctic Report Card 2024: permafrost observations in Alaska</SourceLink></li>
+              <li><SourceLink id="WEB_NOAA_Arctic_Terrestrial_Carbon_Cycling_NOAA_Arctic_4138f338">Natali et al., 2024: Arctic Terrestrial Carbon Cycling, NOAA Arctic Report Card</SourceLink></li>
+              <li><SourceLink id="DOI_10_1175_BAMS_D_24_0101_1">Smith et al., 2024: Permafrost, State of the Climate in 2023</SourceLink></li>
             </ul>
           </section>
 
           <section>
             <h3>Datové portály</h3>
             <ul>
-              <li><SourceLink id="DOI_10_7289_v5n014g9">NOAA/Rutgers Snow Cover Extent CDR</SourceLink></li>
+              <li><SourceLink id="DOI_10_7289_v5n014g9">NOAA/Rutgers Snow Cover Extent CDR, týdenní mapy</SourceLink></li>
+              <li><SourceLink id="WEB_Rutgers_Monthly_NH_Snow_Extent">Rutgers Global Snow Lab: měsíční rozsah sněhu</SourceLink></li>
               <li><SourceLink id="DOI_10_1594_pangaea_911944">GlobSnow v3 SWE</SourceLink></li>
               <li><SourceLink id="DOI_10_5285_9d9bfc488ec54b1297eca2c9662f9c81">ESA Snow CCI v3.1 SWE</SourceLink></li>
               <li><SourceLink id="DOI_10_5061_dryad_c9h35">Jennings a kol., 2019: staniční údaje a výpočetní postup v Dryadu</SourceLink></li>

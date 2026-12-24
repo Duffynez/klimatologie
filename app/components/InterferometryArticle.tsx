@@ -52,7 +52,7 @@ export function InterferometryArticle() {
           aperturou, anglicky Synthetic Aperture Radar, zkráceně SAR. Syntetická
           apertura zde znamená, že účinek dlouhé antény vytváří společné zpracování
           měření podél části dráhy družice.{" "}
-          <SourceLink id="WEB_ESA_InSAR_TM19_2007">(ESA, část A, oddíl 1.3)</SourceLink>
+          <SourceLink id="DOI_10_1109_MGRS_2013_2248301">(Moreira a kol. 2013, oddíl II)</SourceLink>
         </p>
         <p>
           Pro interferometrii se používají snímky, v nichž každý obrazový bod
@@ -269,7 +269,7 @@ export function InterferometryArticle() {
           mnoha přeletů nad dlouhodobě stálými odrážejícími místy.
           Tyto varianty využívají rozdílné vlastnosti sledovaného povrchu.{" "}
           <SourceLink id="DOI_10_3189_S0022143000003543">(Joughin a kol. 1996)</SourceLink>{" "}
-          <SourceLink id="WEB_ESA_InSAR_TM19_2007">(ESA, část C, kapitola 6)</SourceLink>{" "}
+          <SourceLink id="WEB_ESA_InSAR_TM19_2007">(ESA, část C, oddíl 4.3)</SourceLink>{" "}
           <SourceLink id="DOI_10_5194_tc_19_3517_2025">(Gardner a kol. 2025)</SourceLink>
         </p>
 
@@ -334,11 +334,14 @@ export function InterferometryArticle() {
           <p>
             Jediný směr pohledu určuje pouze jednu složku posunu. Při odvození
             vodorovného proudění záleží na sklonu povrchu a předpokládané
-            svislé složce pohybu. Samostatné zvedání plovoucího ledu přílivem
-            se proto musí posuzovat zvlášť. Rychlost povrchu také sama
+            svislé složce pohybu.{" "}
+            <SourceLink id="DOI_10_3189_S0022143000003543">(Joughin a kol. 1996)</SourceLink>{" "}
+            Samostatné zvedání plovoucího ledu přílivem
+            se proto musí posuzovat zvlášť.{" "}
+            <SourceLink id="WEB_ESA_InSAR_TM19_2007">(ESA, část B, oddíl 4.2)</SourceLink>{" "}
+            Rychlost povrchu také sama
             neurčuje hmotnostní bilanci. Ta přebírá další nejistoty z tloušťky
             ledu, jeho proudění v hloubce a z bilance sněhu a tání.{" "}
-            <SourceLink id="DOI_10_3189_S0022143000003543">(Joughin a kol. 1996)</SourceLink>{" "}
             <SourceLink id="DOI_10_1073_pnas_1904242116">(Mouginot a kol. 2019)</SourceLink>
           </p>
         </details>

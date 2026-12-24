@@ -16,7 +16,7 @@ export function HygrometryArticle() {
           používá k měření vlhkosti vzduchu u země i ve vyšších vrstvách atmosféry. Vlhkoměr může
           vyjadřovat výsledek jako relativní vlhkost v procentech, rosný bod ve stupních Celsia nebo
           jinou vlhkostní veličinu. Každá popisuje přítomnost vodní páry jiným způsobem.{" "}
-          <SourceLink id="2013_NPL_Humidity">(NPL, oddíl 2.1)</SourceLink>
+          <SourceLink id="2013_NPL_Humidity">(NPL, oddíly 1.1 a 2.2)</SourceLink>
         </p>
         <p>
           Podrobně zde vysvětlíme kapacitní vlhkoměr, který převádí změnu elektrické vlastnosti
@@ -70,7 +70,7 @@ export function HygrometryArticle() {
           molekulárními řetězci. Tato vrstva přijímá vodu z okolního vzduchu a při vysychání ji zase
           uvolňuje. Po ustálení odpovídá obsah vody ve vrstvě vlhkosti jejího okolí. Abychom tuto změnu
           mohli měřit elektricky, je vrstva umístěna mezi dvěma vodivými elektrodami.{" "}
-          <SourceLink id="2013_NPL_Humidity">(NPL, oddíl 3.1)</SourceLink>
+          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO, svazek I, oddíl 4.2.2)</SourceLink>
         </p>
         <p>
           Elektrody oddělené izolační vrstvou tvoří <strong>kondenzátor</strong>, součástku schopnou
@@ -131,9 +131,11 @@ export function HygrometryArticle() {
         <p>
           Vlhkostní sonda USCRN je umístěna vedle teploměru v krytu, jehož plášť omezuje sluneční
           ohřev. Ventilátor krytem protahuje okolní vzduch. Čidla tak měří vzduch, který soustavně
-          přichází zvenčí. Teplotní sondy jsou zpravidla 1,5 metru nad zemí a vlhkoměr je v prvním
-          ze tří teplotních krytů. Uspořádání popisuje
+          přichází zvenčí. Vlhkoměr je v prvním ze tří teplotních krytů. Uspořádání popisuje
           <SourceLink id="2026_USCRN_Measurements"> dokumentace měření USCRN</SourceLink>.
+          Teplotní sondy jsou podle
+          <SourceLink id="2026_USCRN_Instruments"> seznamu přístrojů</SourceLink> zpravidla
+          1,5 metru nad zemí.
         </p>
         <figure className="article-figure article-figure--portrait">
           <Image className="article-figure__media"
@@ -179,17 +181,22 @@ export function HygrometryArticle() {
           Relativní vlhkost říká, jak blízko je vzduch nasycení při své současné teplotě.
           Se znalostí teploty ji můžeme přepočítat na tlak vodní páry: z úvodního vztahu
           plyne, že RH vydělíme stem a vynásobíme tlakem při nasycení. Pro získaný tlak páry
-          pak hledáme teplotu, při níž by právě nastalo nasycení. Tato teplota je
-          <strong>rosný bod</strong>. Vyjadřuje, na kolik by se vzduch musel ochladit při
+          pak hledáme teplotu, při níž by právě nastalo nasycení. Tato teplota je{" "}
+          <strong>rosný bod</strong>.{" "}
+          <SourceLink id="2013_NPL_Humidity">(NPL, oddíly 2.2 a 10.2)</SourceLink>{" "}
+          Vyjadřuje, na kolik by se vzduch musel ochladit při
           nezměněném tlaku a obsahu páry, aby dosáhl nasycení vůči kapalné vodě.{" "}
-          <SourceLink id="2013_NPL_Humidity">(NPL, oddíl 2.1)</SourceLink>
+          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO, svazek I, příloha 4.A)</SourceLink>
         </p>
         <p>
           Pro sledování množství páry se používá také <strong>měrná vlhkost</strong>.
           Udává hmotnost vodní páry připadající na kilogram vlhkého vzduchu, obvykle v gramech
           na kilogram. K jejímu určení z RH potřebujeme vedle teploty i celkový tlak.
-          Tyto převody popisuje <SourceLink id="2021_NIST_Humidity_Calibration">metodika NIST</SourceLink>.
-          Umožňují sledovat změny obsahu vody i tehdy, když se současně mění teplota a s ní relativní vlhkost.
+          Měrnou vlhkost a její vztah k tlaku páry vymezuje
+          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04"> příručka WMO, svazek I, příloha 4.A</SourceLink>.
+          Vztah relativní vlhkosti, tlaku a poměru hmotnosti vody a suchého vzduchu popisuje také
+          <SourceLink id="2021_NIST_Humidity_Calibration"> metodika NIST, oddíl 3</SourceLink>.
+          Tyto převody umožňují sledovat změny obsahu vody i tehdy, když se současně mění teplota a s ní relativní vlhkost.
         </p>
         <p>
           Dlouhodobé záznamy z mnoha stanic pak umožňují porovnávat vlhkost mezi oblastmi a obdobími.
@@ -295,7 +302,9 @@ export function HygrometryArticle() {
         <p>
           Rosnému bodu odpovídá určitý tlak nasycené páry. Tím získáme tlak páry v měřeném vzduchu
           a společně s teplotou vzduchu z něj vypočteme RH. Pod nulou se může na zrcátku vytvořit
-          kapalná voda i led. Nad ledem nastává rovnováha při jiném tlaku páry než nad vodou
+          kapalná voda i led.{" "}
+          <SourceLink id="2013_NPL_Humidity">(NPL, kapitola 12, heslo Dew point)</SourceLink>{" "}
+          Nad ledem nastává rovnováha při jiném tlaku páry než nad vodou
           stejné teploty. Teplotu rovnováhy s ledem označujeme jako <strong>bod ojínění</strong>
           a při převodu používáme vztah pro nasycení nad ledem.{" "}
           <SourceLink id="2021_NIST_Humidity_Calibration">(NIST, oddíl 3)</SourceLink>
@@ -331,17 +340,22 @@ export function HygrometryArticle() {
             současně údaj vlhkoměru i sousedního teploměru. USCRN má v sestavě jediný vlhkoměr,
             zatímco <Link href="/metody/odporova-termometrie-a-termistory">teplotu</Link> měří třemi
             čidly. Tuto odlišnost popisuje <SourceLink id="2026_USCRN_Measurements">dokumentace sítě</SourceLink>.
-            Znečištění polymeru může změnit příjem vody a po orosení může sonda zůstávat vlhká
-            déle než okolí. U psychrometru vysychající knot zmenšuje ochlazení a vede k příliš vysoké RH.
-            U zrcátka prach a soli ovlivňují tvorbu a optické rozpoznání kondenzátu.{" "}
-            <SourceLink id="2013_NPL_Humidity">(NPL, oddíly 3 a 4)</SourceLink>
+            Znečištění polymeru může snížit jeho citlivost. Vysoká vlhkost nebo orosení bývají
+            u některých čidel spojeny s dlouhodobým posunem údaje.{" "}
+            <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO, svazek I, oddíly 4.2.4 a 4.2.5)</SourceLink>{" "}
+            U psychrometru znečištěný knot přivádí méně vody, teploměr se méně ochlazuje a RH vychází
+            příliš vysoká. U zrcátka mohou nesprávný údaj způsobit usazeniny prachu a mořské soli.{" "}
+            <SourceLink id="DOI_10_1175_jtech_d_12_00232_1">(Ingleby a kol., oddíly 2b, 2c a 4)</SourceLink>
           </p>
           <h3>Kalibrace a stálost odezvy</h3>
           <p>
-            Kalibrační reference přispívá svou nejistotou k výsledku. V komoře se proto podle
-            <SourceLink id="2021_NIST_Humidity_Calibration"> metodiky NIST</SourceLink> kontrolují
-            teplotní rozdíly, ustálení, netěsnosti a voda v přívodech. Průchod od suchých podmínek
-            k vlhkým a zpět odhaluje hysterezi, tedy závislost údaje na předchozím stavu.
+            Kalibrační reference přispívá svou nejistotou k výsledku. Podle
+            <SourceLink id="2021_NIST_Humidity_Calibration"> metodiky NIST, oddílu 10</SourceLink>, se proto
+            čidlo v komoře umisťuje blízko referenčního teploměru, přívody se při vysoké vlhkosti ohřívají
+            a odečítá se až po ustálení. Údaj může záviset i na tom, zda bylo čidlo předtím ve vlhčím,
+            nebo sušším vzduchu. Tato závislost se nazývá hystereze.{" "}
+            <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO, svazek I, oddíl 4.2.5)</SourceLink>{" "}
+            Odhalit ji může průchod od suchých podmínek k vlhkým a zpět.
             Další měření po nastavení převodu ověřují jeho použitelnost mimo body použité k nastavení.
           </p>
           <p>
@@ -369,8 +383,9 @@ export function HygrometryArticle() {
             V chladu se odezva zpomaluje. Rychlé výkyvy tlumí čidlo i následné průměrování.
           </p>
           <p>
-            Rozlišení veřejných údajů USCRN je jeden procentní bod. Popisuje jemnost zápisu,
-            nikoli celkovou nejistotu měření. Datový soubor neobsahuje úplné vyčíslení vlivů
+            Rozlišení veřejných údajů USCRN je jeden procentní bod. Plyne z toho, že
+            <SourceLink id="2025_USCRN_Blue_Hill_Subhourly"> soubor pětiminutových dat</SourceLink> uvádí
+            vlhkost jen v celých procentech. Popisuje jemnost zápisu, nikoli celkovou nejistotu měření. Datový soubor neobsahuje úplné vyčíslení vlivů
             konkrétní sondy, takže z něj interval nejistoty jednotlivé hodiny neurčíme.
             Průměrování může omezit rychlé kolísání, trvalý posun kalibrace však zachová.
             Rozptyl naměřených hodnot navíc obsahuje skutečné změny vlhkosti.{" "}

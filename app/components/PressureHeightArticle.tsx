@@ -65,11 +65,15 @@ export function PressureHeightArticle() {
         </p>
         <p>
           Základní jednotkou tlaku je pascal, značka Pa. Jeden pascal odpovídá síle jednoho
-          newtonu rozložené na metr čtvereční. V oceánografii se používá větší jednotka
-          <strong> decibar</strong>, značená dbar, která odpovídá 10 000 Pa. V meteorologii
-          se běžně setkáme s hektopascalem, hPa, rovným 100 Pa.
-          Jednotka říká, jak tlak číselně vyjadřujeme, tlaková reference určuje, vůči čemu jej měříme.{" "}
-          <SourceLink id="DOI_10_3133_twri08a3">(USGS, jednotky tlaku)</SourceLink>
+          newtonu rozložené na metr čtvereční.{" "}
+          <SourceLink id="DOI_10_3133_twri08a3">(USGS, jednotky tlaku)</SourceLink>{" "}
+          V oceánografii se používá větší jednotka
+          <strong> decibar</strong>, značená dbar, která odpovídá 10 000 Pa.{" "}
+          <SourceLink id="TEOS10_MANUAL_2010">(TEOS-10, tabulka A.2.1)</SourceLink>{" "}
+          V meteorologii se běžně setkáme s hektopascalem, hPa. Předpona hekto znamená sto,
+          jeden hektopascal je tedy 100 Pa.{" "}
+          <SourceLink id="2019_BIPM_SI_Brochure">(příručka SI, tabulky 4 a 7)</SourceLink>{" "}
+          Jednotka říká, jak tlak číselně vyjadřujeme, tlaková reference určuje, vůči čemu jej měříme.
         </p>
 
         <h3>Křemenný tlakoměr</h3>
@@ -120,11 +124,13 @@ export function PressureHeightArticle() {
         <h3>Kalibrace a převod na tlak</h3>
         <p>
           Vztah mezi frekvencí, vnitřní teplotou a tlakem získáme <strong>kalibrací</strong>.
-          Snímač vystavujeme známým tlakům a zaznamenáváme jeho odezvu. Známý tlak lze vytvořit
+          Snímač vystavujeme známým tlakům a zaznamenáváme jeho odezvu.{" "}
+          <SourceLink id="2010_SeaBird_9plus_Manual">(Sea-Bird, s. 31–32)</SourceLink>{" "}
+          Známý tlak lze vytvořit
           závažím působícím na píst o známé účinné ploše. Síla, kterou závaží zatěžuje píst,
           dělená touto plochou určuje tlak. Takový přístroj slouží jako tlakový etalon,
           tedy referenční měřidlo pro porovnání.{" "}
-          <SourceLink id="2010_SeaBird_9plus_Manual">(Sea-Bird, s. 31–32)</SourceLink>
+          <SourceLink id="2025_EURAMET_Pressure_Balances">(EURAMET, oddíl 3)</SourceLink>
         </p>
         <p>
           Kalibrace pokrývá více tlaků a teplot, aby popisovala chování snímače v celém
@@ -138,12 +144,14 @@ export function PressureHeightArticle() {
         <p>
           Aby byla reference dohledatelná, potřebujeme znát hmotnost závaží, účinnou plochu
           pístu i místní tíhové zrychlení, které spolu s hmotností určuje tíhu závaží.
-          Zohledníme také korekce použité při měření. Doložený řetězec porovnání
-          těchto veličin, včetně jejich nejistot, zajišťuje metrologickou návaznost.
+          Zohledníme také korekce použité při měření, například na vztlak vzduchu a teplotu pístu.{" "}
+          <SourceLink id="2025_EURAMET_Pressure_Balances">(EURAMET, oddíl 3.7)</SourceLink>{" "}
+          Doložený nepřerušený řetězec kalibrací, včetně jejich nejistot, zajišťuje
+          metrologickou návaznost.{" "}
+          <SourceLink id="2012_VIM_Traceability">(VIM, heslo 2.41)</SourceLink>{" "}
           Kalibrace tím určuje vztah mezi odečtem a referenční hodnotou. Seřízení je naopak
           zásah, který odezvu přístroje upravuje. Rozdíl vymezuje
-          <SourceLink id="2012_VIM_Calibration"> mezinárodní metrologický slovník VIM</SourceLink>.{" "}
-          <SourceLink id="DOI_10_3133_twri08a3">(USGS, kalibrace tlakoměrů)</SourceLink>
+          <SourceLink id="2012_VIM_Calibration"> mezinárodní metrologický slovník VIM</SourceLink>.
         </p>
         <p>
           Při přípravě měření lze počátek tlakové stupnice porovnat s barometrem,
@@ -167,8 +175,8 @@ export function PressureHeightArticle() {
           <InlineMath tex={String.raw`p_0`} /> tlak vzduchu nad hladinou, oba v pascalech.
           Řecké písmeno <InlineMath tex={String.raw`\rho`} /> označuje hustotu vody
           v kilogramech na metr krychlový. <em>g</em> je místní tíhové zrychlení v m/s²,
-          které určuje tíhu jednotky hmotnosti.{" "}
-          <SourceLink id="DOI_10_3133_twri08a3">(USGS, oddíl Physics of Pressure)</SourceLink>
+          které určuje tíhu jednotky hmotnosti. Stejný vztah uvádí pro tlakové vodočty{" "}
+          <SourceLink id="2006_IOC_Sea_Level_Manual_IV">příručka IOC o měření mořské hladiny, oddíl 3.3.1</SourceLink>.
         </p>
         <p>
           V tomto tvaru předpokládáme hydrostatickou rovnováhu a přibližně stálou hustotu
@@ -176,7 +184,8 @@ export function PressureHeightArticle() {
           odpovídá dvojnásobné hloubce. Při stejném rozdílu tlaků naopak vyjde menší
           hloubka pro hustší vodu, protože každý metr jejího sloupce přispívá větší tíhou.
           Vztah i jeho použití u ponorných čidel rozebírá
-          <SourceLink id="DOI_10_3133_twri08a3"> příručka USGS</SourceLink>.
+          <SourceLink id="DOI_10_3133_twri08a3"> příručka USGS</SourceLink>. Místo součinu
+          hustoty a tíhového zrychlení v něm píše jediné písmeno γ.
         </p>
         <p>
           V oceánu se hustota s hloubkou mění. Ovlivňují ji teplota, obsah rozpuštěných solí
@@ -208,12 +217,16 @@ export function PressureHeightArticle() {
         </p>
         <p>
           Při použití jednoduchého vzorce pro hloubku proto nejprve zjistíme, jaký tlak
-          soubor obsahuje. Pokud už software odečetl pevnou referenční atmosféru,
-          jejím přičtením obnovíme absolutní tlak. Teprve od něj odečteme současný tlak
+          soubor obsahuje, zda absolutní, nebo vyjádřený vůči atmosféře.{" "}
+          <SourceLink id="DOI_10_3133_twri08a3">(USGS, absolutní a relativní tlak)</SourceLink>{" "}
+          Pokud už software odečetl pevnou referenční atmosféru,
+          jejím přičtením obnovíme absolutní tlak.{" "}
+          <SourceLink id="2010_SeaBird_9plus_Manual">(Sea-Bird, příklad na s. 32)</SourceLink>{" "}
+          Teprve od něj odečteme současný tlak
           vzduchu nad hladinou. U výpočtu podle TEOS-10 naopak předáváme tlak v konvenci,
-          kterou tento postup vyžaduje. Význam sloupce určuje dokumentace přístroje
-          a použitého zpracování.{" "}
-          <SourceLink id="DOI_10_3133_twri08a3">(USGS, absolutní a relativní tlak)</SourceLink>
+          kterou tento postup vyžaduje.{" "}
+          <SourceLink id="2021_TEOS10_Height_From_Pressure">(TEOS-10, gsw_z_from_p)</SourceLink>{" "}
+          Význam sloupce určuje dokumentace přístroje a použitého zpracování.
         </p>
 
         <h3>Výsledek a použití v klimatologii</h3>
@@ -232,11 +245,16 @@ export function PressureHeightArticle() {
           obsahu tepla v oceánu</Link>. Potřebujeme při něm vědět, jaká teplota patří ke které
           vrstvě a kolik vody tato vrstva obsahuje. Teplotní údaje dodává
           <Link href="/metody/odporova-termometrie-a-termistory"> termometrie</Link>.
-          Hustota závisí také na salinitě, která vyjadřuje obsah solí a odvozuje se
+          Hustota závisí také na salinitě, která vyjadřuje obsah solí.{" "}
+          <SourceLink id="TEOS10_MANUAL_2010">(TEOS-10, oddíl 2.8)</SourceLink>{" "}
+          Salinita se odvozuje
           <Link href="/metody/konduktometrie"> z elektrické vodivosti</Link> spolu s teplotou
-          a tlakem. Lodní soupravy CTD i samostatně se pohybující plováky programu Argo
-          tak propojují několik měřicích metod.{" "}
-          <SourceLink id="DOI_10_1175_2011jtecho831_1">(Barker a kol., úvod a metody)</SourceLink>
+          a tlakem.{" "}
+          <SourceLink id="2015_TEOS10_SP_From_C">(TEOS-10, gsw_SP_from_C)</SourceLink>{" "}
+          Lodní soupravy CTD i samostatně se pohybující plováky programu Argo
+          tak propojují několik měřicích metod. Výpočet obsahu tepla je přitom velmi citlivý
+          na chyby teploty i hloubky.{" "}
+          <SourceLink id="DOI_10_1175_2011jtecho831_1">(Barker a kol., oddíl 1)</SourceLink>
         </p>
         <p>
           Význam tlakové souřadnice doložili
@@ -246,15 +264,21 @@ export function PressureHeightArticle() {
           posunu tlakové stupnice. U části plováků mohli posun opravit i v ponořených
           profilech za předpokladu, že je stejný v celém měřeném rozsahu.
           Přepočet změnil odhady oceánského oteplování a příspěvku teplotní
-          roztažnosti vody ke změnám hladiny. Práce ukazuje, proč při sledování teplotních
-          změn potřebujeme také správné přiřazení hloubky.
+          roztažnosti vody ke změnám hladiny. Rozdíly byly výrazné hlavně v jednotlivých oblastech.
+          V globálním průměru se chyby převážně vyrušily a příspěvek roztažnosti vypočtený
+          bez opravy zůstal v mezích nejistoty opraveného odhadu. Práce ukazuje, proč při
+          sledování teplotních změn potřebujeme také správné přiřazení hloubky.
         </p>
         <p>
           Při výzkumu <Link href="/pozorovani/acidifikace-oceanu/#odber-a-podminky">acidifikace oceánu</Link>
-          {" "}tlak pomáhá určit, ze které vrstvy pochází odebraný vzorek. Zároveň patří
-          k podmínkám potřebným pro přepočty chemických veličin. Údaje o chemickém složení
-          dodávají další metody, tlak je spojuje s místem odběru a podmínkami ve vodě.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kapitola 2 a SOP 1)</SourceLink>
+          {" "}tlak pomáhá určit, ze které vrstvy pochází odebraný vzorek. Souprava SBE 9plus
+          s přídavným modulem například podle změřeného tlaku uzavírá při výstupu jednotlivé
+          odběrové láhve v předem zadaných hodnotách.{" "}
+          <SourceLink id="2010_SeaBird_9plus_Manual">(Sea-Bird, s. 9)</SourceLink>{" "}
+          Tlak zároveň patří k podmínkám potřebným pro přepočty chemických veličin.{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kapitola 2)</SourceLink>{" "}
+          Údaje o chemickém složení
+          dodávají další metody, tlak je spojuje s místem odběru a podmínkami ve vodě.
         </p>
 
         <h3 id="dalsi-pouziti">Vývoj přístrojů a další použití</h3>
@@ -290,12 +314,14 @@ export function PressureHeightArticle() {
         <p id="hladina">
           U pevně upevněného snímače změna hloubky ponoření ukazuje, o kolik se nad ním
           zvedla nebo klesla hladina. Pro výšku vody vůči pobřeží ještě potřebujeme znát
-          polohu čidla vůči pevnému výškovému bodu. Tuto návaznost rozvíjí
+          polohu čidla vůči pevnému výškovému bodu.{" "}
+          <SourceLink id="DOI_10_3133_twri08a3">(USGS, instalace a výšková reference)</SourceLink>{" "}
+          Tuto návaznost rozvíjí
           <Link href="/metody/pobrezni-mereni-hladiny-a-vyskova-reference"> pobřežní měření
           hladiny a výšková reference</Link>. Tak vzniká místní záznam využitelný při
           sledování <Link href="/pozorovani/gmsl/#pobrezni-mereni">změn výšky mořské hladiny</Link>.
           Globální průměr pak vyžaduje spojení měření z více míst a další prostorové zpracování.{" "}
-          <SourceLink id="DOI_10_3133_twri08a3">(USGS, instalace a výšková reference)</SourceLink>
+          <SourceLink id="DOI_10_1007_s10712_011_9119_1">(Church a White 2011, oddíl 1)</SourceLink>
         </p>
         <p id="tlak-v-atmosfere">
           Hydrostatický vztah platí také v atmosféře. Směrem vzhůru tlak klesá, protože
@@ -344,18 +370,22 @@ export function PressureHeightArticle() {
             V provozu se může pomalu posouvat odezva čidla, což označujeme jako drift.
             Porovnání s barometrem kontroluje počátek absolutní tlakové stupnice,
             porovnání v celém rozsahu prověří i další změny převodu. Ruční odečet hladiny
-            vůči pevnému bodu kontroluje také instalaci. Pravidelné kontroly, záznam zásahů a souběžná
-            měření při výměně přístroje doporučuje
-            <SourceLink id="DOI_10_3133_twri08a3"> USGS</SourceLink>.
+            vůči pevnému bodu kontroluje také instalaci. Pravidelné kontroly a záznam zásahů doporučuje
+            <SourceLink id="DOI_10_3133_twri08a3"> USGS</SourceLink>. Při obnově americké pobřežní sítě
+            běžely nové přístroje na mnoha stanicích nejméně rok souběžně se starými, aby na sebe záznamy
+            navázaly.{" "}
+            <SourceLink id="2006_IOC_Sea_Level_Manual_IV">(IOC 2006, oddíl 3.4.1)</SourceLink>{" "}
             Shoda dvou záznamníků sdílejících chybný barometr tuto společnou chybu neodhalí.
           </p>
           <p>
             Posun upevnění nebo podloží mění hloubku ponoření stejně jako pohyb hladiny.
             U odvětraného čidla může přenos atmosférického tlaku narušit ucpaná či zavlhlá
-            trubička. Rychlé proudění, vlny a svislé zrychlení přidávají k hydrostatickému
-            tlaku účinky pohybu. Měření proto zahrnuje vhodné umístění a ochranu tlakového
-            vstupu i časové průměrování.{" "}
-            <SourceLink id="DOI_10_3133_twri08a3">(USGS, instalace a provoz)</SourceLink>
+            trubička. Rychlé proudění přidává k hydrostatickému tlaku účinek pohybu. Zmírníme ho
+            vhodným umístěním a ochranou tlakového vstupu.{" "}
+            <SourceLink id="DOI_10_3133_twri08a3">(USGS, instalace a provoz)</SourceLink>{" "}
+            Vlny mění tlak během několika sekund. U vodočtů se proto odečty obvykle průměrují,
+            například za 1, 6 nebo 15 minut.{" "}
+            <SourceLink id="2006_IOC_Sea_Level_Manual_IV">(IOC 2006, oddíl 3.3.2)</SourceLink>
           </p>
           <p>
             Nejistota převodu závisí také na hustotě a tíhovém zrychlení. U jednoduchého
@@ -390,14 +420,20 @@ export function PressureHeightArticle() {
           z 9. února 2024</SourceLink> si ukážeme, jak vyhodnotit rozdíly mezi tlakoměrem
           a laboratorní referencí. Dokument patří soupravě <strong>SBE 9plus číslo 0954</strong>
           {" "}s tlakovým snímačem 114729 a rozsahem 10 000 psia.
-          Veřejné PDF uchovává univerzita v Maine v archivu laboratoře Marine In Situ Sound &amp; Color Lab
+          PDF uchovává univerzita v Maine v archivu laboratoře Marine In Situ Sound &amp; Color Lab
           mezi kalibračními podklady expedice Tara Europa.
+        </p>
+        <p>
+          Protokol jsme z archivu převzali 5. listopadu 2026, kdy byl volně přístupný.
+          Při kontrole 24. prosince 2026 už server žádal přihlášení. Čtenář si proto nyní může
+          zopakovat náš výpočet z přepsaných hodnot, samotný přepis však s originálem
+          bez přístupu do archivu neporovná.
         </p>
         <p>
           Laboratoř tlak nejprve zvyšovala a potom snižovala. Protokol obsahuje jedenáct
           záznamů v tomto pořadí. U každého uvádí referenční tlak, odečtenou frekvenci,
           vnitřní teplotu a tlak přístroje před opravou i po ní. Přepočet začneme
-          u těchto zveřejněných tlaků. Od údaje přístroje odečteme referenci, takže
+          u těchto vytištěných tlaků. Od údaje přístroje odečteme referenci, takže
           kladný rozdíl znamená, že přístroj ukazoval více.{" "}
           <SourceLink id="2024_SeaBird_P0954_Calibration">(Sea-Bird: původní protokol)</SourceLink>
         </p>
@@ -420,7 +456,7 @@ export function PressureHeightArticle() {
             </table>
           </div>
           <figcaption>
-            Vlastní výpočet ze všech řádků <SourceLink id="2024_SeaBird_P0954_Calibration">protokolu</SourceLink>{" "}
+            Vlastní výpočet z přepisu všech řádků <SourceLink id="2024_SeaBird_P0954_Calibration">protokolu</SourceLink>{" "}
             v původním pořadí. Rozdíl je údaj přístroje minus reference. Kladné číslo znamená,
             že přístroj ukazuje více. Původní jednotky psi jsme převedli na dbar násobením 0,689476
             podle manuálu Sea-Bird.
@@ -510,8 +546,9 @@ export function PressureHeightArticle() {
           <p>
             Metadata obsahují datum přístupu 5. listopadu 2026 a kontrolní součty SHA-256 přepisu
             i původního PDF. Ty pomáhají rozpoznat změnu souboru, samy však nepotvrzují správnost
-            přepisu. Číselné hodnoty lze porovnat s
-            <SourceLink id="2024_SeaBird_P0954_Calibration"> veřejným originálem v univerzitním archivu</SourceLink>.
+            přepisu. Tu by ověřilo porovnání s
+            <SourceLink id="2024_SeaBird_P0954_Calibration"> originálem v univerzitním archivu</SourceLink>,
+            který však 24. prosince 2026 vyžadoval přihlášení.
             Datum kalibrace i čísla přístroje a tlakového snímače přebíráme z dokumentu.
           </p>
         </details>

@@ -47,8 +47,9 @@ export function PhenologyMonitoringArticle() {
           a každému sledovanému jedinci přidělíme trvalé označení. Díky němu spojujeme jednotlivé
           návštěvy do záznamu o téže rostlině. Výběr přizpůsobíme otázce výzkumu. Chceme-li poznat
           vývoj v určitém porostu, sledujeme v něm více jedinců. Chceme-li porovnat různá prostředí,
-          zařadíme rostliny z míst, která tato prostředí zastupují.{" "}
-          <SourceLink id="DOI_10_3133_ofr20181060">(USGS, výběr míst a rostlin)</SourceLink>
+          zařadíme rostliny z míst, která tato prostředí zastupují, a každé z nich vedeme jako samostatné místo.{" "}
+          <SourceLink id="2010_USANPN_How_to_Observe">(USA-NPN, výběr míst a rostlin, s. 4–12)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1007_s00484_014_0789_5">(Denny a kol., s. 598)</SourceLink>
         </p>
         <p>
           Pro vybraný druh použijeme společný popis sledované fáze. U javoru červeného
@@ -75,7 +76,8 @@ export function PhenologyMonitoringArticle() {
             Fenologické pozorování v národním parku Great Smoky Mountains.
             Pracovníci NPS a členové AmeriCorps prohlížejí rostliny a zaznamenávají údaje do formuláře.
             Foto <SourceLink id="2021_NPS_Phenology_Field_Photo">National Park Service</SourceLink>,
-            zveřejněno v únoru 2021. Volné dílo (Public Domain), datum pořízení neuvedeno.
+            zveřejněno v únoru 2021, datum pořízení neuvedeno. Snímky vytvořené NPS jsou podle{" "}
+            <SourceLink id="WEB_NPS_Public_Domain">podmínek NPS</SourceLink> zpravidla volným dílem.
           </figcaption>
         </figure>
 
@@ -265,16 +267,20 @@ export function PhenologyMonitoringArticle() {
             Studie zároveň porovnávala hlášená data s modelem, který sloužil k načasování
             připomínek. To je společná reference, nikoli nezávislé terénní určení skutečného
             data nástupu. Uváděné délky rozmezí proto nepřevádíme na obecnou chybu metody.{" "}
-            <SourceLink id="DOI_10_5334_cstp_464">(Crimmins a kol., obr. 2a)</SourceLink>
+            <SourceLink id="DOI_10_5334_cstp_464">(Crimmins a Posthumus, obr. 2a)</SourceLink>
           </p>
           <h3>Výběr míst a změny v čase</h3>
           <p>
-            Rostliny na osluněném okraji lesa mohou mít jiný průběh vývoje než rostliny uvnitř.
-            Proměna výběru míst nebo četnosti návštěv tak může posunout souhrnný výsledek.
-            Dlouhodobé srovnání proto prověřuje stálost výběru, definic a způsobu pozorování.
-            U živočichů navíc nezjištěný výskyt závisí na délce hledání, počasí a možnosti
-            zvíře zahlédnout nebo slyšet. Samotný první záznam druhu nemusí být jeho skutečným příchodem.{" "}
-            <SourceLink id="DOI_10_1007_s00484_014_0789_5">(Denny a kol., výběr a sledování organismů)</SourceLink>
+            Průběh vývoje se může lišit i uvnitř jednoho lesa. V Harvard Forest rašily javory cukrové
+            v podrostu dříve než vzrostlé stromy téhož druhu, u buku tomu bylo naopak.{" "}
+            <SourceLink id="2009_Richardson_OKeefe_Understory">(Richardson a O’Keefe 2009, obr. 6)</SourceLink>{" "}
+            Proměna výběru rostlin nebo četnosti návštěv tak může posunout souhrnný výsledek.
+            Dlouhodobé srovnání proto prověřuje stálost výběru, definic a způsobu pozorování.{" "}
+            <SourceLink id="DOI_10_1007_s00484_014_0789_5">(Denny a kol., s. 592)</SourceLink>{" "}
+            U tažných ptáků datum prvního záznamu závisí také na početnosti druhu, úsilí pozorovatelů
+            a na tom, jak snadno lze ptáka zjistit. Pozorování může znemožnit i špatné počasí.
+            Samotný první záznam druhu proto nemusí být jeho skutečným příchodem.{" "}
+            <SourceLink id="2011_Linden_First_Arrival_Dates">(Lindén 2011)</SourceLink>
           </p>
           <p>
             Určení klimatické příčiny vyžaduje další analýzu. Načasování ovlivňuje také délka dne,
@@ -392,8 +398,7 @@ export function PhenologyMonitoringArticle() {
             Fenologické pozorování umožňuje určovat začátek, konec a trvání rašení,
             kvetení, dozrávání, opadu listů i sezónních projevů živočichů. Při
             každodenní návštěvě lze nástup zachycené fáze vymezit intervalem 1 dne, při
-            týdenní intervalem 7 dní. Dlouhé řady ukazují posuny biologického kalendáře
-            a délky vegetační sezóny.{" "}
+            týdenní intervalem 7 dní. Dlouhodobé záznamy ukazují posuny biologického kalendáře.{" "}
             <SourceLink id="DOI_10_1007_s00484_014_0789_5">(Denny a kol., 2014)</SourceLink>
           </p>
         </div>

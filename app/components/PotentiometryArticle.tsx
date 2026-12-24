@@ -161,7 +161,9 @@ export function PotentiometryArticle() {
           Laboratorní údaj při 25 °C umožňuje srovnávat vzorky za stejných podmínek.
           Pro pH vody při její původní teplotě v oceánu potřebujeme další chemický přepočet,
           nebo měření přímo v moři. Teplotní kompenzace pH-metru upravuje sklon odezvy
-          elektrody. Samotnou změnu chemických rovnováh ve vodě tím nepočítá. Rozlišení
+          elektrody. Samotnou změnu chemických rovnováh ve vodě tím nepočítá.{" "}
+          <SourceLink id="2008_USGS_pH_Field_Manual">(USGS, oddíl 6.4.1 a poznámka o vlivu teploty)</SourceLink>{" "}
+          Rozlišení
           stupnic a laboratorní postup vysvětluje{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">příručka pro měření oceánského CO₂</SourceLink>.
         </p>
@@ -170,10 +172,13 @@ export function PotentiometryArticle() {
           Opakovaná měření pH ukazují, jak se mění kyselost vody v čase nebo s hloubkou.
           Pro výzkum <Link href="/pozorovani/acidifikace-oceanu/#mereni-ph">acidifikace oceánu</Link> potřebujeme
           dlouhodobý vývoj zasadit do denních a sezonních změn. Přístroj ponechaný ve vodě
-          může zachytit i kolísání mezi jednotlivými odběry. Taková měření pomáhají popsat
-          prostředí, kterému jsou vystaveny mořské organismy, a volit podmínky laboratorních
-          experimentů s okyselováním.{" "}
-          <SourceLink id="DOI_10_4319_lom_2010_8_172">(Martz a kol., 2010, úvod a terénní zkoušky)</SourceLink>
+          může zachytit i kolísání mezi jednotlivými odběry. Čidlo na kotvené bóji v zálivu Monterey
+          tak zaznamenalo denní cyklus pH.{" "}
+          <SourceLink id="DOI_10_4319_lom_2010_8_172">(Martz a kol., 2010, terénní zkoušky)</SourceLink>{" "}
+          Srovnávací studie z roku 2011 použila záznamy z patnácti míst, od otevřeného oceánu po korálové útesy.
+          Proměnlivost pH se mezi nimi výrazně lišila. Taková měření pomáhají popsat prostředí,
+          kterému jsou vystaveny mořské organismy, a volit podmínky laboratorních experimentů s okyselováním.{" "}
+          <SourceLink id="DOI_10_1371_journal_pone_0028983">(Hofmann a kol., 2011)</SourceLink>
         </p>
         <p>
           Skleněné rozhraní zkoumali již <SourceLink id="DOI_10_1515_zpch_1909_6720">Haber a Klemensiewicz (1909)</SourceLink>.
@@ -256,7 +261,7 @@ export function PotentiometryArticle() {
             V testech <SourceLink id="DOI_10_4319_lom_2010_8_172">Martze a kolegů</SourceLink>{" "}
             vykazoval Durafet při atmosférickém tlaku stabilitu lepší než 0,005 pH v průběhu týdnů až měsíců.
             Autoři porovnávali čidla také se spektrofotometrickými rozbory odebraných vzorků.
-            Tyto rozbory ovšem sloužily i k přiřazení kalibračního posunu, takže shoda
+            Stejným druhem rozboru ovšem určovali i pH kalibračních roztoků, takže shoda
             neznamená nezávislé ověření absolutní stupnice. Dlouhodobá stabilita závisí
             na konkrétním čidle a prostředí. Zpráva <SourceLink id="2019_NOC_Discovery_103">Discovery 103, s. 63</SourceLink>{" "}
             například u vyfotografovaného SeaFETu popisuje dlouhé ustalování a závadu uznanou

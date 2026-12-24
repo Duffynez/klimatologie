@@ -53,20 +53,24 @@ export function GlacierBalanceArticle() {
           </figcaption>
         </figure>
         <p>
-          Při každé návštěvě změříme vzdálenost od stejné značky na tyči k povrchu ledu. Několik odečtů
-          z různých stran popíše jeho nerovné okolí. Měřicí pásmo přitom porovnáváme se známou referenční
-          délkou. Tato kalibrace určuje vztah mezi údajem stupnice a skutečnou délkou včetně nejistoty.
-          Navazující kalibrace referencí propojují měření s jednotkou metr.
-          <SourceLink id="2012_VIM_Calibration"> VIM, 2012</SourceLink>{" "}
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíl 3.8)</SourceLink>
+          Při každé návštěvě změříme vzdálenost od stejné značky na tyči k povrchu ledu.
+          Je-li led kolem tyče nerovný, položíme na něj lať kolmo na směr jeho toku a měříme k její spodní
+          hraně. <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíl 3.8.3)</SourceLink>{" "}
+          Měřicí pásmo porovnáváme se známou referenční délkou. Tato kalibrace určuje vztah mezi údajem
+          stupnice a skutečnou délkou včetně nejistoty.{" "}
+          <SourceLink id="2012_VIM_Calibration">(VIM, heslo 2.39)</SourceLink>{" "}
+          Navazující kalibrace referencí propojují měření s jednotkou metr.{" "}
+          <SourceLink id="2012_VIM_Traceability">(VIM, heslo 2.41)</SourceLink>
         </p>
         <p>
           Tyč se pohybuje spolu s ledem, ve kterém drží. Při odečtu nás zajímá právě změna povrchu vůči
           tomuto ledu. Nadmořská výška povrchu se může měnit také tím, že do místa přitéká led z vyšších
           částí ledovce a dále se deformuje a odtéká. Odečet u tyče odděluje úbytek povrchové vrstvy od
-          tohoto pohybu celého tělesa. Polohu tyčí proto průběžně zaměřujeme a jejich rozmístění
-          obnovujeme podle pohybu ledovce.
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79"> Cogley et al., 2011</SourceLink>
+          tohoto pohybu celého tělesa.
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79"> Cogley et al., 2011</SourceLink>{" "}
+          Aby se pohyb ledu vyrovnal, umisťují se tyče každý rok znovu na stejné místo, které se zaměřuje
+          pomocí GPS.{" "}
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíl 3.8.1)</SourceLink>
         </p>
 
         <h3 id="vodni-ekvivalent">Tloušťku ledu převedeme na hmotnost</h3>
@@ -116,11 +120,13 @@ export function GlacierBalanceArticle() {
           <SourceLink id="DOI_10_5194_essd_14_3293_2022"> Geibel a kol., 2022, oddíl 2.3.5</SourceLink>
         </p>
         <p>
-          Váhu kalibrujeme pomocí referenčních závaží a samostatně ověřujeme objem odběráku.
-          Závaží mají doloženou návaznost na jednotku kilogram. Kalibrace popisuje vztah mezi údajem
-          váhy a hmotností, zatímco případné seřízení mění její odezvu.
-          <SourceLink id="2012_VIM_Calibration"> VIM, 2012</SourceLink>{" "}
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíl 2.4.1.2)</SourceLink>
+          Váhu kalibrujeme pomocí referenčních závaží.{" "}
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíl 2.4.1.2)</SourceLink>{" "}
+          Závaží mají doloženou návaznost na jednotku kilogram.{" "}
+          <SourceLink id="2012_VIM_Traceability">(VIM, heslo 2.41)</SourceLink>{" "}
+          Kalibrace popisuje vztah mezi údajem váhy a hmotností, zatímco případné seřízení mění její odezvu.{" "}
+          <SourceLink id="2012_VIM_Calibration">(VIM, heslo 2.39)</SourceLink>{" "}
+          Samostatně ověřujeme také objem odběráku, protože jeho chyba se přenese přímo do vypočtené hustoty.
         </p>
         <p>
           Hustotu každé vrstvy násobíme její tloušťkou. Tím dostaneme hmotnost sněhu nad jednotkou
@@ -153,10 +159,11 @@ export function GlacierBalanceArticle() {
         <h3 id="plosna-bilance">Bilanci určíme pro celou plochu</h3>
         <p>
           Dosud máme změnu hmotnosti v jednotlivých místech. Pro celý ledovec potřebujeme zjistit,
-          jakou plochu jejich hodnoty zastupují. Tyče a sněhová měření se proto rozmísťují do různých
-          nadmořských výšek, na různě orientované svahy i do míst s odlišným ukládáním sněhu.
+          jakou plochu jejich hodnoty zastupují. Tyče se proto rozmísťují podél ledovce i napříč,
+          pokud možno v pravidelných výškových odstupech. Tloušťka sněhu se kvůli terénu a větru mění
+          i na krátkou vzdálenost, takže se sonduje na více místech kolem tyčí i mezi nimi.
           Takto sestavená síť poskytne podklady také pro odhad v plochách mezi měřicími body.{" "}
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíl 3.9)</SourceLink>
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíly 3.7.1 a 3.8.1)</SourceLink>
         </p>
         <p>
           Jednou z možností je rozdělit ledovec na výšková pásma a určit průměrnou bilanci každého
@@ -234,8 +241,10 @@ export function GlacierBalanceArticle() {
         <p>
           Tyto záznamy jsou jedním z podkladů pozorování <Link href="/pozorovani/ustup-ledovcu/#terenni-bilance">horských ledovců</Link>.
           Stejný princip terénních odečtů se uplatňuje také při sledování povrchu
-          <Link href="/pozorovani/nestabilita-prikrovu/#povrchova-bilance"> ledových příkrovů</Link>.{" "}
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, kapitola 3)</SourceLink>
+          <Link href="/pozorovani/nestabilita-prikrovu/#povrchova-bilance"> ledových příkrovů</Link>.
+          Na profilu K-transect v západním Grónsku se bilance měřila pomocí tyčí na osmi místech, zveřejněný
+          záznam pokrývá roky 1990–2011.{" "}
+          <SourceLink id="DOI_10_5194_essd_4_31_2012">(van de Wal a kol., 2012)</SourceLink>
         </p>
 
         <h3>Historie měření a provedení tyčí</h3>
@@ -248,11 +257,16 @@ export function GlacierBalanceArticle() {
         </p>
         <p>
           Pro měření ledu se používají například hliníkové tyče dlouhé 4–6 m, plastové trubky nebo
-          spojované bambusové díly. Délku volíme podle očekávaného tání. Při velkém úbytku se tyč
-          znovu zavrtá hlouběji a odečty před přesazením a po něm se propojí, aby záznam pokračoval
-          od stejného stavu povrchu. Pro úbytky 8–12 m ledu za sezonu uvádí WMO také ocelové dráty
+          spojované bambusové díly. Délku volíme podle očekávaného tání.
+          Kde se čeká tání silné, zapustí se tyč tak, že její horní konec leží na jaře i několik metrů pod
+          povrchem. Pro úbytky 8–12 m ledu za sezonu uvádí WMO také ocelové dráty
           v hlubších vrtech. Jde o různé podoby téhož principu měření.
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125"> WMO, 2024, oddíl 3.8</SourceLink>
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125"> WMO, 2024, oddíly 3.8.1 a 3.8.3</SourceLink>{" "}
+          Při dlouhém sledování se tyče musí do ledu znovu zavrtávat. Na grónském profilu K-transect
+          se to dělá při každoroční návštěvě.{" "}
+          <SourceLink id="DOI_10_5194_essd_4_31_2012">(van de Wal a kol., 2012, oddíl 2)</SourceLink>{" "}
+          Tyč je přitom potřeba odečíst před přesazením i po něm, aby záznam pokračoval od stejného
+          stavu povrchu.
         </p>
 
         <h2>Nejistoty a kontrola výsledku</h2>
@@ -269,8 +283,10 @@ export function GlacierBalanceArticle() {
           <h3>Odečet, hustota a prostorové pokrytí</h3>
           <p>
             Odečet ovlivní nerovný povrch, naklonění, uvolnění nebo propadnutí tyče ve firnu.
-            Sněhovou sondu může před loňským povrchem zastavit mladší ledová krusta. Pomáhají odečty
-            z více stran, okolní sondáže a prohlídka vrstev v jámě. Kontrola známé délky a závaží
+            Sněhovou sondu může před loňským povrchem zastavit mladší ledová krusta. Pomáhají odečet
+            k lati položené na nerovný led, okolní sondáže a prohlídka vrstev v jámě.{" "}
+            <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíly 3.7.1 a 3.8.3)</SourceLink>{" "}
+            Kontrola známé délky a závaží
             před sezonou a po ní odhaluje změny měřidel. Neobvyklý údaj se ověřuje opakováním
             a kontrolou zápisu. Geibel et al. popisují označování ztracených tyčí, odhadnutých dat
             a převzatých hustot kódy kvality. Termín návštěvy také nemusí zachytit přesné maximum
@@ -291,9 +307,12 @@ export function GlacierBalanceArticle() {
           <h3>Co ověří porovnání s mapami</h3>
           <p>
             Geodetické měření má jiné zdroje chyb než tyče. Před porovnáním se sjednotí období
-            a plocha a posoudí změny uvnitř ledovce a u podloží. Obě metody však mohou sdílet obrys,
-            mapu výšek či opravy na společná data, takže jsou nezávislé jen částečně.{" "}
-            <SourceLink id="DOI_10_5194_tc_7_1227_2013">(Zemp a kol., sjednocení porovnávaných bilancí)</SourceLink>
+            a plocha a posoudí změny uvnitř ledovce a u podloží.{" "}
+            <SourceLink id="DOI_10_5194_tc_7_1227_2013">(Zemp a kol., oddíl 2.4)</SourceLink>{" "}
+            Zemp a spoluautoři při výpočtu předpokládají, že náhodné nejistoty obou metod spolu nesouvisejí.{" "}
+            <SourceLink id="DOI_10_5194_tc_7_1227_2013">(oddíl 3.4)</SourceLink>{" "}
+            Pokud však obě metody použijí stejný obrys nebo stejnou mapu výšek, promítne se chyba tohoto
+            podkladu do obou výsledků a porovnání ji nemusí odhalit.
           </p>
           <p>
             Zemp et al. použili test s pětiprocentní hladinou významnosti. Rozdíl se považuje za

@@ -60,7 +60,7 @@ export function GasChromatographyArticle() {
           a dopravit do laboratoře. Při laboratorní analýze otevře soustava ventilů cestu
           od vybrané baňky k přístroji. Proud vzduchu nejprve propláchne přívodní vedení.
           Tím nahradí plyn, který v něm zůstal po předchozím vzorku, právě analyzovaným vzduchem.{" "}
-          <SourceLink id="2015_NOAA_CH4_Analysis">(NOAA, oddíl 5.1)</SourceLink>
+          <SourceLink id="WEB_NOAA_Aircraft_Analysis">(NOAA: analýza vzorků z baněk)</SourceLink>
         </p>
         <p>
           Před měřením se vzduch vysuší. Například analytický systém NOAA pro vzorky z letadel
@@ -102,7 +102,9 @@ export function GasChromatographyArticle() {
           částice, tedy ionty. Elektrické pole je zachytává na elektrodách a vznikající proud
           zaznamenává elektronika. Když přichází více metanu, odezva detektoru zesílí.
           Odtud název <strong>plamenový ionizační detektor</strong>, často zkracovaný anglickými
-          písmeny FID. Jeho úlohu v analýze metanu popisuje{" "}
+          písmeny FID. Vznik iontů a měření proudu vysvětluje{" "}
+          <SourceLink id="WEB_Harvey_Gas_Chromatography_12_4">Harvey v oddílu 12.4</SourceLink>,
+          použití detektoru pro metan popisuje{" "}
           <SourceLink id="WEB_NOAA_Gas_Analyzers">NOAA</SourceLink>.
         </p>
         <p>
@@ -152,7 +154,9 @@ export function GasChromatographyArticle() {
             Čtyři kroky jedné analýzy. Šipky sledují cestu vzorku a následné zpracování
             signálu. Referenční směsi procházejí stejnou dávkovací smyčkou, kolonami a detektorem
             jako neznámý vzorek. Schéma shrnuje popsané uspořádání, nezobrazuje časový průběh měření.{" "}
-            <SourceLink id="2015_NOAA_CH4_Analysis">(NOAA, oddíly 5–6)</SourceLink>
+            <SourceLink id="2015_NOAA_CH4_Analysis">(NOAA, oddíly 5–6: dávkování a kalibrace)</SourceLink>,{" "}
+            <SourceLink id="WEB_NOAA_Aircraft_Analysis">(NOAA: sušení vzorku)</SourceLink>,{" "}
+            <SourceLink id="1994_Lang_NOAA_Methane_Network">(Lang a kol. 1994: dvě kolony)</SourceLink>
           </figcaption>
         </figure>
 
@@ -170,9 +174,10 @@ export function GasChromatographyArticle() {
           jaký podíl všech molekul suchého vzduchu tvoří molekuly metanu.
           Jednotka <strong>ppb</strong> znamená počet na miliardu. Hodnota 1 850 ppb tedy
           odpovídá 1 850 molekulám metanu na miliardu molekul suchého vzduchu.
-          V odborných datech najdeme i zápis nmol/mol, který má pro tuto veličinu stejný význam.
+          V odborných datech najdeme i zápis nmol/mol, který má pro tuto veličinu stejný význam.{" "}
+          <SourceLink id="WEB_NOAA_Aircraft_Analysis">(NOAA: jednotky)</SourceLink>{" "}
           Propojovat takto vyjádřená měření umožňuje společná kalibrační stupnice.{" "}
-          <SourceLink id="2015_NOAA_CH4_Analysis">(NOAA, oddíl 4)</SourceLink>
+          <SourceLink id="2015_NOAA_CH4_Analysis">(NOAA, oddíly 2 a 4)</SourceLink>
         </p>
         <p>
           NOAA udržuje pro metan stupnici <strong>WMO X2004A</strong>. WMO je Světová meteorologická
@@ -336,10 +341,13 @@ export function GasChromatographyArticle() {
           <h3>Porovnání na stanici Mace Head</h3>
           <p>
             Směrodatná odchylka popisuje rozptýlení jednotlivých rozdílů kolem průměru,
-            nikoli nejistotu tohoto průměru. Přístroje využívaly různé principy měření,
-            ale oba navazovaly na kalibrační stupnici NOAA.
-            Porovnání proto zahrnuje nezávislou detekci, nikoli nezávislý původ celé stupnice.
-            <SourceLink id="DOI_10_5194_amt_9_4737_2016"> Studie</SourceLink> výslovně porovnává
+            nikoli nejistotu tohoto průměru. Přístroje využívaly různé principy měření.
+            Cestovní optický přístroj navazoval na stupnici WMO X2004, stupnici staničního
+            chromatografu studie neuvádí. Síť AGAGE, ke které stanice patří, vyjadřuje metan
+            na stupnici Univerzity Tohoku. Její hodnoty se od stupnice NOAA lišily v průměru jen
+            o 0,01 %, s odchylkou 0,07 %.
+            <SourceLink id="DOI_10_5194_essd_10_985_2018"> (Prinn a kol. 2018, tabulka 5)</SourceLink>{" "}
+            <SourceLink id="DOI_10_5194_amt_9_4737_2016"> Zellweger a kolegové</SourceLink> výslovně porovnávají
             jednotlivé dávky chromatografu se souběžnými minutovými údaji optického přístroje.
             Chromatograf měřil okolní vzduch jen dvakrát za hodinu. Průměr těchto dvou odběrů
             tak může zastupovat proměnlivý vzduch jinak než souvislé měření celé hodiny.
@@ -448,6 +456,8 @@ export function GasChromatographyArticle() {
             X2004A v rozsahu 300–5 000 ppb, na kterou navazuje chromatografický postup
             NOAA.{" "}
             <SourceLink id="WEB_NOAA_Gas_Analyzers">(NOAA: analyzátory plynů)</SourceLink>,{" "}
+            <SourceLink id="WEB_NOAA_Aircraft_Analysis">(NOAA: halogenované plyny)</SourceLink>,{" "}
+            <SourceLink id="1994_Lang_NOAA_Methane_Network">(Lang a kol. 1994: zdroje metanu)</SourceLink>,{" "}
             <SourceLink id="2015_NOAA_CH4_Analysis">(NOAA: analýza metanu)</SourceLink>,{" "}
             <SourceLink id="2015_NOAA_CH4_Scale">(NOAA: stupnice metanu)</SourceLink>
           </p>

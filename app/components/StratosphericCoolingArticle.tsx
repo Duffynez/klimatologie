@@ -15,7 +15,7 @@ export function StratosphericCoolingArticle() {
 
         <p>
           Stratosféra nezačíná všude ve stejné výšce. Tropopauza leží v průměru přibližně 6 kilometrů nad póly,
-          kolem 9–12 kilometrů ve středních zeměpisných šířkách a až 18–20 kilometrů nad tropy. Horní hranice,
+          kolem 9 kilometrů na 50. rovnoběžce a až 18–20 kilometrů nad rovníkem. Horní hranice,
           stratopauza, leží přibližně ve výšce 50 kilometrů. Proto může hladina 100 hPa představovat dolní
           stratosféru v jedné oblasti a blízkost tropopauzy v jiné.{" "}
           <SourceLink id="WEB_NOAA_Layers_of_the_Atmosphere_29f17d10">
@@ -78,6 +78,8 @@ export function StratosphericCoolingArticle() {
           oblasti. Richard Assmann zveřejnil o několik dní později obdobný výsledek z německých měření. Dobová
           zpráva uvádí 540 balónových výstupů z Trappes, z nichž 268 překročilo 11 kilometrů. Pozorovaná změna
           svislého průběhu teploty se stala základem rozdělení atmosféry na troposféru a stratosféru.{" "}
+          <SourceLink id="1902_Teisserenc_de_Bort">Teisserenc de Bort, 1902</SourceLink>,{" "}
+          <SourceLink id="1902_Assmann">Assmann, 1902</SourceLink>,{" "}
           <SourceLink id="WEB_journals_ametsoc_org_The_International_Aeronautical_Congress_at_Berli_8cb3a239">
             Monthly Weather Review, 1902
           </SourceLink>
@@ -90,11 +92,16 @@ export function StratosphericCoolingArticle() {
         <p>
           Starší registrační balón po přistání teprve vydal papírový nebo fotografický záznam. Robert Bureau ve
           Francii v roce 1929 vypustil přístroj, který teplotu během letu vysílal rádiem, a zavedl označení
-          radiosonda. Ve třicátých letech vznikly praktické konstrukce v Sovětském svazu, Finsku, Německu a
-          Spojených státech. Pravidelné provozní sítě se rozšířily před druhou světovou válkou a během ní.{" "}
+          radiosonda. Ve stejné době o podobný přístroj usilovali také němečtí a sovětští vědci. Sovětská
+          radiosonda Pavla Molčanova vzlétla 30. ledna 1930, první finská v prosinci 1931. Ve Spojených státech
+          vznikly vlastní konstrukce v polovině třicátých let a tamní meteorologická služba měří radiosondami
+          od konce téhož desetiletí.{" "}
           <SourceLink id="WEB_nist_gov_Tuning_into_Weather_Forecasting_NIST_be922613">
             NIST: vývoj radiosond
-          </SourceLink>{" "}
+          </SourceLink>
+          , <SourceLink id="2015_Roshydromet_Radiosonde">Rosgidromet, 2015</SourceLink>,{" "}
+          <SourceLink id="WEB_Vaisala_First_Finnish_Radiosonde_2017">Vaisala, 2017</SourceLink>,{" "}
+          <SourceLink id="1938_Diamond_Radiometeorography">Diamond, Hinman a Dunmore, 1938</SourceLink>{" "}
           a <SourceLink id="WEB_NOAA_Radiosonde_Observation_27e1f005">NOAA/NWS: historie měření</SourceLink>
         </p>
 
@@ -102,14 +109,15 @@ export function StratosphericCoolingArticle() {
           <Image
             className="article-figure__media"
             src="/media/stratosphere/noaa-radiosonde-balloon-1944.jpg"
-            alt="Příprava meteorologického balónu s radiosondou ve Spojených státech v roce 1944."
+            alt="Příprava meteorologického balónu s radiosondou na základně Meeks Field na Islandu v roce 1944."
             width={341}
             height={309}
             unoptimized
           />
           <figcaption>
-            Příprava meteorologického balónu s radiosondou v roce 1944. Fotografie: U.S. Army Air Forces /
-            NOAA Photo Library, nezměněný materiál veřejné domény.{" "}
+            Příprava meteorologického balónu s radiosondou na základně Meeks Field na Islandu v roce 1944. Místo
+            a rok uvádí název obrazového souboru NOAA. Fotografie: U.S. Army Air Forces / NOAA Photo Library,
+            nezměněný materiál veřejné domény.{" "}
             <SourceLink id="WEB_NOAA_Radiosonde_Atmospheric_Temperature_Products_for_960a4f75">
               NOAA: radiosondová teplotní data
             </SourceLink>
@@ -134,12 +142,13 @@ export function StratosphericCoolingArticle() {
           Microwave Sounder (ATMS) umožnily pokračovat i po skončení původních MSU a SSU. Souvislé globální
           družicové záznamy proto začínají na konci roku 1978.{" "}
           <SourceLink id="WEB_NOAA_NASA_NOAA_prehled_druzic_a566a73a">
-            NASA/NOAA: přehled družic
-          </SourceLink>{" "}
-          a{" "}
+            NASA/NOAA: brožura k družici NOAA-N
+          </SourceLink>
+          , <SourceLink id="DOI_10_1175_jtech_d_16_0018_1">Zou &amp; Qian, 2016</SourceLink>,{" "}
           <SourceLink id="WEB_University_Corporation_for_A_Stratospheric_Temperature_Satellite_Datasets_Use_394cf021">
             NCAR Climate Data Guide
-          </SourceLink>
+          </SourceLink>{" "}
+          a <SourceLink id="DOI_10_25921_tn91_wv50">NOAA TLS v5.0 (napojení ATMS)</SourceLink>
         </p>
 
         <p>
@@ -174,22 +183,38 @@ export function StratosphericCoolingArticle() {
 
         <p>
           Jediný let vytvoří svislý profil podél dráhy balónu. Balón při výstupu zároveň unáší vítr, takže
-          nejvyšší část profilu může ležet stovky kilometrů od místa vypuštění. Pro mezinárodní výměnu se z
-          podrobného profilu ukládají také hodnoty na standardních tlakových hladinách, například 100, 70, 50 a
-          30 hPa. Celosvětová síť má přibližně tisíc stanic a běžně dosahuje 30 kilometrů nebo výše. Horní
-          stratosféru kolem 45–50 kilometrů tato provozní síť pokrývá jen omezeně.{" "}
+          nejvyšší část profilu může ležet stovky kilometrů od místa vypuštění.{" "}
+          <SourceLink id="WEB_NOAA_Radiosonde_Observation_27e1f005">NOAA/NWS</SourceLink>{" "}
+          uvádí snos i přes 300 kilometrů. Z podrobného profilu se ukládají také hodnoty na standardních
+          tlakových hladinách, například 100, 70, 50 a 30 hPa. Z nich vycházejí i klimatické soubory, například{" "}
+          <SourceLink id="DOI_10_1175_1520_0442_2003_016_0224_thomrt_2_0_co_2">
+            Lanzante et al., 2003
+          </SourceLink>.
+        </p>
+
+        <p>
+          Celosvětová síť má přibližně tisíc stanic a její radiosondy dosahují 30 kilometrů nebo výše.{" "}
           <SourceLink id="WEB_World_Meteorological_Organiz_Global_Observing_System_GOS_cd0817f4">
             WMO Global Observing System
+          </SourceLink>{" "}
+          Pravidelná měření sahají asi do 35 kilometrů, mnoho výstupů však končí kolem 25 kilometrů. Horní
+          stratosféra ve výšce 45–50 kilometrů proto leží nad běžným dosahem této sítě.{" "}
+          <SourceLink id="WEB_World_Meteorological_Organiz_Guide_to_Instruments_and_Methods_of_Observation_93c4c4a4">
+            WMO 2024, svazek I, oddíl 12.1.3.3
           </SourceLink>
         </p>
 
         <p>
           Sluneční záření může čidlo během dne ohřát a v řídkém vzduchu se jeho vliv zvětšuje. Výrobci a
           meteorologické služby proto používají stínění, malé rychle reagující snímače a korekce závislé na typu
-          přístroje, výšce a osvětlení. Přesný postup se mezi generacemi radiosond měnil. Klimatické zpracování
-          musí znát datum těchto změn, protože výměna čidla může v místním záznamu vytvořit skok.{" "}
+          přístroje, výšce a osvětlení.{" "}
           <SourceLink id="WEB_World_Meteorological_Organiz_Guide_to_Instruments_and_Methods_of_Observation_93c4c4a4">
             WMO 2024, svazek I, kapitola 12
+          </SourceLink>{" "}
+          Přístroje i postupy se během desetiletí měnily. Klimatické zpracování proto hledá, kdy ke změnám došlo,
+          protože výměna čidla může v místním záznamu vytvořit umělý skok.{" "}
+          <SourceLink id="DOI_10_1175_1520_0442_2003_016_0224_thomrt_2_0_co_2">
+            Lanzante et al., 2003
           </SourceLink>
         </p>
 
@@ -206,11 +231,15 @@ export function StratosphericCoolingArticle() {
           část signálu. Kanál označovaný TLS, z anglického <em>temperature lower stratosphere</em>, je
           nejcitlivější přibližně v 17 kilometrech a zastupuje dolní stratosféru zhruba mezi 13 a 22 kilometry.
           Původní SSU měřil infračervené záření oxidu uhličitého ve třech ještě širších kanálech. Jejich maxima
-          leží přibližně ve 30, 38 a 45 kilometrech.{" "}
+          leží podle výpočtu přibližně ve 28–30, 36–38 a 45 kilometrech. Nižší hodnoty uvádějí Zou a Qian, vyšší
+          odpovídají grafu NCAR níže.{" "}
           <SourceLink id="DOI_10_1175_2008jtecha1176_1">
             Mears &amp; Wentz, 2009
-          </SourceLink>{" "}
-          a <SourceLink id="DOI_10_1175_jtech_d_16_0018_1">Zou &amp; Qian, 2016</SourceLink>
+          </SourceLink>
+          , <SourceLink id="DOI_10_1175_jtech_d_16_0018_1">Zou &amp; Qian, 2016</SourceLink> a{" "}
+          <SourceLink id="WEB_University_Corporation_for_A_Stratospheric_Temperature_Satellite_Datasets_Use_394cf021">
+            NCAR Climate Data Guide
+          </SourceLink>
         </p>
         <p>
           Proč různé kanály zachycují různé vrstvy, vysvětlují oddíly o <Link href="/metody/pasivni-mikrovlnna-radiometrie/#teplota-atmosfery">mikrovlnném měření teploty atmosféry</Link> a <Link href="/metody/pasivni-infracervena-radiometrie/#teplota-atmosfery">infračerveném sondování</Link>.
@@ -286,10 +315,15 @@ export function StratosphericCoolingArticle() {
         <p>
           U radiosond se kontrolují souřadnice, čas, tlak, výška a fyzikálně možné změny mezi sousedními body.
           Archiv Integrated Global Radiosonde Archive (IGRA) zachovává podrobná měření i standardní tlakové
-          hladiny a přidává značky kvality. U družicových dat začíná kontrola u radiance každého záběru. U
-          rádiových zákrytů se vyřadí profily, které nesplní kontrolu přesnosti dráhy, signálu a odvozených
-          veličin. Tyto archivy tvoří vstup pro měsíční klimatické produkty.{" "}
-          <SourceLink id="DOI_10_1175_jtech_d_17_0223_1">Durre et al., 2018</SourceLink>
+          hladiny. Hodnoty, které kontrola označí za chybné, odstraňuje.{" "}
+          <SourceLink id="DOI_10_1175_jtech_d_17_0223_1">Durre et al., 2018, oddíl 3c</SourceLink>{" "}
+          U družicových mikrovlnných měření kontrola ošetřuje chybějící kalibrační údaje, poruchy přístroje a
+          vadné řádky snímání.{" "}
+          <SourceLink id="DOI_10_1029_2011jd016205">Zou &amp; Wang, 2011</SourceLink>{" "}
+          U rádiových zákrytů se vyřadí profily, které pokrývají jen malou část výšek, obsahují příliš mnoho šumu
+          nebo se výrazně odchylují od meteorologické reanalýzy.{" "}
+          <SourceLink id="DOI_10_5194_amt_13_3081_2020">Gleisner et al., 2020, oddíl 3.3</SourceLink>{" "}
+          Zkontrolovaná měření tvoří vstup pro měsíční klimatické produkty.
         </p>
 
         <h3 id="homogenizace">2. Radiosondy se porovnají v čase</h3>
@@ -332,8 +366,10 @@ export function StratosphericCoolingArticle() {
 
         <h3>5. Překrývající se družice se spojí</h3>
         <p>
-          Žádná jednotlivá družice neměřila od roku 1978 dodnes. Klimatický záznam vzniká ze šestnácti nebo více
-          přístrojů, které se po určitou dobu překrývají. Během překryvu lze určit jejich rozdíl. Zpracování také
+          Žádná jednotlivá družice neměřila od roku 1978 dodnes. Klimatický záznam proto spojuje mnoho přístrojů,
+          které se po určitou dobu překrývají. Například{" "}
+          <SourceLink id="DOI_10_25921_tn91_wv50">NOAA TLS v5.0</SourceLink>{" "}
+          využívá šestnáct polárních družic. Během překryvu lze určit jejich rozdíl. Zpracování také
           koriguje posun místního času přeletu, protože dráha družice se postupně mění a stejnou oblast může po
           letech pozorovat v jinou denní dobu. Právě volba kalibrace, překryvů a korekce dráhy tvoří hlavní
           rozdíl mezi produkty NOAA, RSS a UAH.{" "}
@@ -345,7 +381,9 @@ export function StratosphericCoolingArticle() {
         <h3>6. Staré a nové kanály dostanou stejnou výškovou citlivost</h3>
         <p>
           Původní MSU, novější AMSU-A a dnešní ATMS nemají zcela stejné kanály. Pro dolní stratosféru se spojuje
-          MSU kanál 4, AMSU-A kanál 9 a ATMS kanál 10. Ve střední a horní stratosféře se několik užších kanálů
+          MSU kanál 4 a AMSU-A kanál 9, záznam{" "}
+          <SourceLink id="DOI_10_25921_tn91_wv50">NOAA TLS v5.0</SourceLink>{" "}
+          k nim připojuje také ATMS kanál 10. Ve střední a horní stratosféře se několik užších kanálů
           AMSU-A matematicky složí tak, aby napodobily široké váhové funkce SSU1, SSU2 a SSU3. Druhý nezávislý
           postup aplikuje tytéž funkce na podrobnější profily přístroje MLS. Obě pokračování původního SSU pak lze
           přímo porovnat.{" "}
@@ -405,12 +443,16 @@ export function StratosphericCoolingArticle() {
             <p>
               Měsíční a mřížkové teploty dolní stratosféry od konce roku 1978. Remote Sensing Systems spojuje
               měření MSU a AMSU-A vlastním postupem kalibrace, korekce dráhy a výběru překryvů. Název organizace
-              se v grafech zkracuje na RSS. Produkt zastupuje přibližně 13–22 kilometrů.
+              se v grafech zkracuje na RSS. Produkt zastupuje přibližně 13–22 kilometrů. Verzi 4.0 uvádějí názvy
+              souborů v datovém adresáři RSS i přehled NCAR. Text popisné stránky RSS se ještě vztahuje k verzi
+              3.3 a odkázaná metodická práce popisuje verzi 3.2.
             </p>
             <p className="article-data-item__links">
               <SourceLink id="WEB_Remote_Sensing_Systems_Remote_Sensing_Systems_25160e34">Data RSS</SourceLink>
               {" · "}
-              <SourceLink id="DOI_10_1175_2008jtecha1176_1">Metoda</SourceLink>
+              <SourceLink id="DOI_10_1175_2008jtecha1176_1">Metoda (popis verze 3.2)</SourceLink>
+              {" · "}
+              <SourceLink id="WEB_University_Corporation_for_A_Stratospheric_Temperature_Satellite_Datasets_Use_394cf021">Přehled verzí NCAR</SourceLink>
               {" · "}
               <SourceLink id="DOI_10_1029_2010jd014954">Nejistota</SourceLink>
             </p>
@@ -621,12 +663,19 @@ export function StratosphericCoolingArticle() {
           </SourceLink>
         </p>
 
+        <p>
+          Pro dolní stratosféru lze malé zvýšení ověřit přímo v datech. V souboru RSS TLS v4.0 vychází průměr
+          dvanácti měsíčních odchylek pro rok 2023 na −0,53 °C a pro rok 2024 na −0,46 °C. Soubor pokrývá oblast
+          mezi 82,5° jižní a 82,5° severní šířky.{" "}
+          <SourceLink id="WEB_Remote_Sensing_Systems_Remote_Sensing_Systems_25160e34">RSS TLS v4.0, vlastní přepočet</SourceLink>
+        </p>
+
                 <h3 id="pinatubo">Teplý vrchol po červnu 1991</h3>
         <p>Měsíční záznam UAH TLS v6.1 ukazuje po červnu 1991 rychlý vzestup teploty spodní stratosféry. V říjnu dosáhl globální průměr přibližně 1,44 °C nad průměrem let 1988–1990. Teplá odchylka potom slábla. Společný <Link href="/pozorovani/gmst/#pinatubo">graf povrchu a stratosféry</Link> ukazuje, že oba výškové záznamy měly odlišný směr i načasování výkyvu. Změna vztažného období pouze posouvá nulu, nemění průběh křivky. <SourceLink id="WEB_nsstc_uah_edu_Index_of_data_msu_9b9f4900">(UAH TLS v6.1, vlastní přepočet)</SourceLink></p>
         <p>Li a kolegové v roce 2026 zkoumali šest širokých výškových vrstev v družicovém záznamu 1986–2024. Po oddělení dlouhodobého vývoje, slunečního cyklu a hlavních přirozených výkyvů byl po Pinatubu patrný souběh oteplení stratosféry a ochlazení troposféry. Obě odchylky bylo možné odlišit od běžného kolísání, jehož velikost odhadovali z měření i modelových simulací. <SourceLink id="DOI_10_1073_pnas_2525500123">(Li a kol. 2026, obrázky 1–3)</SourceLink></p>
 
         <h3 id="slunecni-cyklus">Sluneční cyklus uvnitř dlouhodobé změny</h3>
-        <p>Randel a kolegové v záznamu 1979–2015 oddělili složku teploty, která kolísá společně se sluneční aktivitou. Tato složka byla oteplující a její velikost rostla směrem do horní stratosféry. Nejzřetelněji se projevovala v tropických a přilehlých oblastech. Podobný výškový obraz vyšel při napojení původního SSU na přístroje MLS, SABER i AMSU. Napojení sdílejí starší měření, takže nejsou třemi zcela nezávislými záznamy. Dlouhodobý pokles a menší opakovaný sluneční výkyv jsou dvě oddělitelné složky téhož teplotního průběhu. <SourceLink id="DOI_10_1175_jcli_d_15_0629_1">(Randel a kol. 2016, oddíl 5d a obrázek 15)</SourceLink></p>
+        <p>Randel a kolegové v záznamu 1979–2015 oddělili složku teploty, která kolísá společně se sluneční aktivitou. Tato složka byla oteplující a její velikost rostla směrem do horní stratosféry. Nejzřetelněji se projevovala v tropických a přilehlých oblastech. Podobný výškový obraz vyšel při napojení původního SSU na přístroje MLS, SABER i AMSU. Napojení sdílejí starší měření, takže nejsou třemi zcela nezávislými záznamy. Dlouhodobý pokles a menší opakovaný sluneční výkyv jsou dvě oddělitelné složky téhož teplotního průběhu. <SourceLink id="DOI_10_1175_jcli_d_15_0629_1">(Randel a kol. 2016, oddíl 3d a obrázek 15)</SourceLink></p>
 
         <h3 id="vyskovy-obraz">Současná změna ve spodní atmosféře</h3>
         <p>
@@ -781,7 +830,7 @@ export function StratosphericCoolingArticle() {
               <li>
                 Mears, C. A. &amp; Wentz, F. J. (2009):{" "}
                 <SourceLink id="DOI_10_1175_2008jtecha1176_1">
-                  Construction of the RSS Atmospheric Temperature Records from the MSU and AMSU Microwave Sounders
+                  Construction of the Remote Sensing Systems V3.2 Atmospheric Temperature Records from the MSU and AMSU Microwave Sounders
                 </SourceLink>
                 .
               </li>
@@ -807,7 +856,7 @@ export function StratosphericCoolingArticle() {
                 .
               </li>
               <li>
-                NOAA/NASA (2017):{" "}
+                Christy, J. R., NOAA Climate Data Record Program (2017):{" "}
                 <SourceLink id="WEB_NASA_UAH_Mean_Layer_Temperature_ATBD_2017">
                   Mean Layer Temperature – UAH: Climate Algorithm Theoretical Basis Document
                 </SourceLink>
@@ -890,7 +939,7 @@ export function StratosphericCoolingArticle() {
               </li>
               <li>
                 <SourceLink id="WEB_Remote_Sensing_Systems_Remote_Sensing_Systems_25160e34">RSS TLS v4.0</SourceLink>: měsíční
-                globální, regionální a mřížková data dolní stratosféry.
+                globální, regionální a mřížková data dolní stratosféry. Verzi uvádějí názvy souborů v datovém adresáři.
               </li>
               <li>
                 <SourceLink id="WEB_NOAA_Mean_Layer_Temperature_NOAA_CDR_743b717d">

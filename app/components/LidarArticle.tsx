@@ -17,7 +17,8 @@ export function LidarArticle() {
           korun a jejich výšku nad půdou. Název pochází z anglického
           Light Detection and Ranging, detekce světlem a měření vzdálenosti.{" "}
           <SourceLink id="WEB_CALIPSO_Final_Report_2026">(Trepte 2026)</SourceLink>{" "}
-          a <SourceLink id="DOI_10_1016_j_srs_2020_100002">(Dubayah a kol. 2020)</SourceLink>
+          a <SourceLink id="DOI_10_1016_j_srs_2020_100002">(Dubayah a kol. 2020)</SourceLink>,
+          název rozepisuje <SourceLink id="WEB_NASA_GEDI_Receiver_Photo_2019">NASA</SourceLink>.
         </p>
 
         <h3>Co prozradí čas návratu světla</h3>
@@ -107,7 +108,8 @@ export function LidarArticle() {
 
         <h3>Jak číst atmosférický profil</h3>
         <p>
-          Základním výstupem je profil zeslabeného zpětného rozptylu.
+          Základním výstupem je profil zeslabeného zpětného rozptylu.{" "}
+          <SourceLink id="DOI_10_5194_amt_11_1459_2018">(Kar a kol. 2018, oddíl 1)</SourceLink>{" "}
           Profil znamená řadu hodnot seřazených podle výšky.
           Zpětný rozptyl popisuje, jak silně prostředí posílá světlo zpět k lidaru.
           Slovo „zeslabený“ připomíná, že část světla se ztratila z paprsku cestou
@@ -139,7 +141,7 @@ export function LidarArticle() {
           <SourceLink id="DOI_10_5194_acp_13_3345_2013">(Winker a kol. 2013)</SourceLink>
         </p>
         <p>
-          Winker a kolegové spojili šest let měření do měsíčních prostorových
+          Winker a kolegové spojili měření od června 2006 do prosince 2011 do měsíčních prostorových
           přehledů. Před průměrováním vyřadili nevhodná měření podle příznaků
           kvality a odlišili oblaky, aerosol a části profilu, kam světlo
           neproniklo. Takto získali obraz výškového rozložení aerosolu a jeho
@@ -329,6 +331,9 @@ export function LidarArticle() {
             High Spectral Resolution Lidar, v letech 2006–2014, převážně mezi
             30. a 40. stupněm severní šířky. HSRL odděluje molekulární
             a částicový příspěvek podle jemných rozdílů ve spektru světla.
+            Rozptyl na molekulách má širší spektrum než rozptyl na částicích
+            a úzkopásmový filtr s jodovými parami je od sebe oddělí.{" "}
+            <SourceLink id="DOI_10_5194_amt_5_73_2012">(Burton a kol. 2012, oddíl 2)</SourceLink>{" "}
             CALIOP ve verzi 4 poskytoval v průměru o 1,6 procenta nižší
             zeslabený zpětný rozptyl. Autoři uvádějí také váženou směrodatnou
             odchylku 2,4 procenta. Jde o souhrn rozdílů v tomto porovnání,

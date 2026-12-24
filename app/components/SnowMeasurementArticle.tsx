@@ -38,7 +38,9 @@ export function SnowMeasurementArticle() {
           <SourceLink id="2009_Fierz_Snow_Classification">(Klasifikace sněhu, hustota a obsah vody)</SourceLink>
         </p>
         <p>
-          Při sesedání se zrna přeskupují a pokrývka zaujímá menší objem.
+          Sníh postupně sesedá. Tíha horních vrstev a přeměna zrn zmenšují
+          objem pokrývky.{" "}
+          <SourceLink id="2009_Fierz_Snow_Classification">(Klasifikace sněhu, příloha E, heslo Settlement)</SourceLink>{" "}
           Pokud se její hmotnost nezmění, hustota přitom roste. Sníh tedy může
           být nižší a stále obsahovat stejnou zásobu vody. Společné měření výšky
           a hustoty umožňuje sledovat tuto zásobu i během zhutňování.{" "}
@@ -241,7 +243,7 @@ export function SnowMeasurementArticle() {
           Měření proto navazuje na <Link href="/metody/srazkomery-a-disdrometry">srážkoměry
           a disdrometry</Link>. Dlouhodobé výsledky shrnuje článek
           o <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#vodni-hodnota">sněhové pokrývce a permafrostu</Link>.{" "}
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, kapitola 2)</SourceLink>
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, kapitola 2 a oddíl 3.6.1)</SourceLink>
         </p>
         <p>
           Terénní údaje pomáhají také vytvářet a kontrolovat družicové odhady.
@@ -257,19 +259,23 @@ export function SnowMeasurementArticle() {
         <p>
           Na <Link href="/pozorovani/ubytek-arktickeho-ledu/#tloustka">arktickém mořském ledu</Link>{" "}
           sněhový profil určuje, jaká hmotnost led zatěžuje. Tento údaj pomáhá
-          vykládat družicová měření jeho výšky. Na <Link href="/pozorovani/ustup-ledovcu/#terenni-bilance">horských
+          vykládat družicová měření jeho výšky.{" "}
+          <SourceLink id="DOI_10_1002_grl_50193">(Laxon a kol. 2013)</SourceLink>{" "}
+          Na <Link href="/pozorovani/ustup-ledovcu/#terenni-bilance">horských
           ledovcích</Link> se výška zimního sněhu pomocí hustoty převádí na
           přírůstek hmotnosti. Na něj navazuje <Link href="/metody/terenni-mereni-bilance-ledovcu">terénní
           měření bilance ledovců</Link>, které zahrnuje i úbytek sněhu a ledu během roku.{" "}
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, kapitoly 2 a 3)</SourceLink>
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, kapitola 3)</SourceLink>
         </p>
         <p>
           Na <Link href="/pozorovani/nestabilita-prikrovu/#vyska">ledovcových příkrovech</Link>{" "}
           se sníh postupně zhutňuje do firnu. Firn je starší zrnitý materiál,
-          mezistupeň mezi sněhem a kompaktním ledem. Převod změny výšky povrchu
+          mezistupeň mezi sněhem a kompaktním ledem.{" "}
+          <SourceLink id="2009_Fierz_Snow_Classification">(Klasifikace sněhu, příloha E)</SourceLink>{" "}
+          Převod změny výšky povrchu
           na změnu hmotnosti zde potřebuje také údaje o zhutňování této hlubší
-          vrstvy. Souvislosti rozebírá <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">WMO,
-          kapitoly 2 a 3</SourceLink>.
+          vrstvy. Její stlačení totiž sníží povrch, aniž ubude hmotnost.{" "}
+          <SourceLink id="DOI_10_5194_essd_18_1729_2026">(Nilsson a Gardner 2026)</SourceLink>
         </p>
 
         <h3>Celý sněhový sloupec a vývoj měřidel</h3>
@@ -358,7 +364,8 @@ export function SnowMeasurementArticle() {
           vyčíslilo u krabičkového odběráku celkovou velikost rozdílů na 7 %
           průměrné referenční hustoty. Použitá míra rozdíly nejprve umocňuje,
           takže se kladné a záporné odchylky navzájem nevyruší.
-          Výsledek platí pro podmínky daného porovnání v Davosu.
+          Výsledek platí pro podmínky terénního porovnání ve Svatém Mořici
+          v březnu 2014.
         </p>
         <details className="method-details">
           <summary>Podrobněji o nejistotách a ověření</summary>

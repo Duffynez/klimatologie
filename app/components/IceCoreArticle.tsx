@@ -34,10 +34,11 @@ export function IceCoreArticle() {
           dál vyměňuje s atmosférou, zatímco sníh, který ho obklopuje, už stárne.
           Teprve při dalším zhutnění se spojení mezi póry přeruší a vzniknou
           uzavřené bublinky.{" "}
-          <SourceLink id="DOI_10_5194_acp_13_1485_2013">(Trudinger a kol. 2013, oddíl 2)</SourceLink>
+          <SourceLink id="DOI_10_5194_acp_13_1485_2013">(Trudinger a kol. 2013, oddíl 1)</SourceLink>
         </p>
         <p>
-          <strong>Vzduch je proto mladší než led, ve kterém se nachází.</strong>
+          <strong>Vzduch je proto mladší než led, ve kterém se nachází.</strong>{" "}
+          <SourceLink id="1990_CDIAC_Vostok">(Barnola a kol. 1990, tabulka stáří ledu a vzduchu)</SourceLink>{" "}
           Navíc se všechny póry neuzavřou současně a už před uzavřením obsahují
           směs vzduchu různého stáří. Jednomu vzorku tedy přiřazujeme reprezentativní
           datum vzduchu a časové rozpětí, které vzorek zachycuje.
@@ -73,10 +74,13 @@ export function IceCoreArticle() {
           Vrták odebírá jádro postupně po kratších úsecích. Po každém záběru se
           vytáhne na povrch, ledový válec se vyjme a vrtání pokračuje hlouběji.
           Hloubka každého úseku zachová jeho místo v původním sledu vrstev.
-          Jádro se rozděluje mezi jednotlivé analýzy a část zůstává v archivu.
+          Jádro se rozděluje mezi jednotlivé analýzy a úseky se zabalí a označí.
+          Například jádro WAIS Divide je uložené v mrazicím archivu Národní
+          laboratoře ledových jader v USA.
           Do laboratoře putuje zmrazené, aby se zachoval led i uzavřený vzduch.{" "}
           <SourceLink id="WEB_AAD_Ice_Cores">(Australian Antarctic Program)</SourceLink>{" "}
-          <SourceLink id="1988_Stauffer_Ice_Core_Processing">(Stauffer a kol. 1988)</SourceLink>
+          <SourceLink id="1988_Stauffer_Ice_Core_Processing">(Stauffer a kol. 1988)</SourceLink>{" "}
+          <SourceLink id="WEB_WAIS_Core_Drill_Photo">(WAIS Divide: uložení jádra)</SourceLink>
         </p>
         <figure className="article-figure article-figure--instrument">
           <Image className="article-figure__media" src="/media/ice-cores/core-and-drill.jpg"
@@ -218,9 +222,11 @@ export function IceCoreArticle() {
           Jde o nepřímý ukazatel, jehož převod vyžaduje vlastní vztah k teplotě.
           U bublinek naproti tomu analyzujeme zachovaný vzorek vzduchu.
           Při vzájemném porovnání těchto záznamů proto používáme jejich příslušná
-          data, datum ledu pro vodu a datum plynu pro složení atmosféry.{" "}
+          data, datum ledu pro vodu a datum plynu pro složení atmosféry.
+          Obě stáří uvádí pro každou hloubku vedle sebe například tabulka z jádra Vostok.{" "}
           <SourceLink id="WEB_AAD_Ice_Cores">(Australian Antarctic Program)</SourceLink>{" "}
-          <SourceLink id="DOI_10_5194_cp_16_503_2020">(Fourteau a kol. 2020)</SourceLink>
+          <SourceLink id="1990_CDIAC_Vostok">(Barnola a kol. 1990)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_essd_11_473_2019_supplement">(Rubino a kol. 2019, doplněk)</SourceLink>
         </p>
 
         <p>
@@ -389,9 +395,11 @@ export function IceCoreArticle() {
           <p>
             Ledová jádra umožňují měřit minulé koncentrace CO₂, metanu a oxidu dusného a
             rekonstruovat teplotu, sněžení, prašnost i sopečné události. Souvislé
-            antarktické řady koncentrace CO₂ sahají 800 000 let nazpět. Mladší, rychleji
-            přibývající led zachycuje také podrobnější změny během jednotlivých let.{" "}
-            <SourceLink id="WEB_AAD_Ice_Cores">(Australian Antarctic Program: ledová jádra)</SourceLink>,{" "}
+            antarktické řady koncentrace CO₂ sahají 800 000 let nazpět. Led z míst
+            s vydatným sněžením zachycuje změny podrobněji.{" "}
+            <SourceLink id="WEB_AAD_Ice_Cores">(Australian Antarctic Program: teplota, prach a sopky)</SourceLink>,{" "}
+            <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019: plyny a podrobnost záznamu)</SourceLink>,{" "}
+            <SourceLink id="1993_Alley">(Alley a kol. 1993: přírůstky sněhu)</SourceLink>,{" "}
             <SourceLink id="WEB_NOAA_NOAA_WDS_Paleoclimatology_Antarctic_Ice_Cores_Re_1183d28b">(NOAA: řada CO₂ za 800 000 let)</SourceLink>
           </p>
         </div>

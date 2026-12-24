@@ -45,7 +45,8 @@ export function OpticalImagingArticle() {
           kde led silně pohlcuje. Přístroj proto nemusí hledat pouze světlá místa.
           Může hledat místa, která jsou světlá v jednom pásmu a tmavá v druhém.
           Právě rozdíl mezi pásmy pomáhá oddělit sníh a led od okolního terénu.{" "}
-          <SourceLink id="DOI_10_1016_0034_4257_95_00137_P">(Hall a kol. 1995, oddíl „Snow-Mapping Algorithm“)</SourceLink>
+          <SourceLink id="DOI_10_3390_rs8070575">(Paul a kol. 2016, oddíl 1)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1016_0034_4257_95_00137_P">(Hall a kol. 1995, oddíl „Description of the SNOMAP Algorithm for Mapping Snow Cover“)</SourceLink>
         </p>
         <p>
           Rozsahu vlnových délek, který měříme společně, říkáme spektrální pásmo.
@@ -79,20 +80,21 @@ export function OpticalImagingArticle() {
           <SourceLink id="DOI_10_3390_rs61110286">(Knight a Kvaran 2014, oddíl 2.1)</SourceLink>
         </p>
         <p>
-          Dopadající světlo vytváří v polovodičovém detektoru elektrický náboj.
-          Po stanovenou dobu se náboj shromažďuje a elektronika jej převede
-          na číselný údaj. Při stejné době sběru odpovídá silnějšímu osvětlení
-          větší signál. Řada detektorů zabírá pás území napříč směrem letu.
+          Dopadající světlo vytváří v polovodičovém detektoru elektrický náboj
+          a elektronika jej převede na číselný údaj.{" "}
+          <SourceLink id="DOI_10_3390_rs61110286">(Knight a Kvaran 2014, oddíl 2.1)</SourceLink>{" "}
+          Náboj se shromažďuje po nastavenou dobu. Při stejné době sběru odpovídá
+          silnějšímu osvětlení větší signál. Řada detektorů zabírá pás území napříč směrem letu.
           Pohyb družice přináší do zorného pole další území, takže za sebou
           vznikají řádky obrazu.{" "}
-          <SourceLink id="2019_USGS_Landsat8_Handbook">(USGS, oddíl 2.2.1)</SourceLink>
+          <SourceLink id="2019_USGS_Landsat8_Handbook">(USGS, oddíl 2.2)</SourceLink>
         </p>
         <figure className="article-figure">
           <Image src="/media/optical-imaging/oli-before-flight.jpg" width={1430} height={639} unoptimized
             alt="Dvě fotografie přístroje OLI před letem. Vlevo je odkrytá konstrukce s chladičem a kalibračními panely, vpravo přístroj zakrytý bílou tepelnou izolací." />
           <figcaption>
             OLI před instalací na družici Landsat 8. Na levém snímku je u levého
-            okraje chladič a uprostřed zadní strany jsou panely pro sluneční
+            okraje chladič a uprostřed jsou vidět zadní strany panelů pro sluneční
             kalibraci. Detektory jsou uvnitř přístroje. Pravý snímek
             ukazuje stejný přístroj s tepelnou izolací.
             Převzato beze změny z{" "}
@@ -134,10 +136,11 @@ export function OpticalImagingArticle() {
           Level 1. Jeho hodnoty popisují záření, které dorazilo k družici nad
           atmosférou. Pro porovnání samotných povrchů potřebujeme ještě zohlednit
           osvětlení a cestu světla vzduchem. Molekuly plynů a drobné částice
-          v atmosféře část záření pohltí nebo rozptýlí. Do zorného pole přístroje
-          se zároveň rozptyluje světlo z jiných směrů.{" "}
+          v atmosféře část záření pohltí nebo rozptýlí.{" "}
           <SourceLink id="2019_USGS_Landsat8_Handbook">(USGS, oddíl 5.2)</SourceLink>{" "}
-          <SourceLink id="2024_USGS_Landsat_C2_L2_Guide">(příručka Level 2, oddíl 1.1.1)</SourceLink>
+          <SourceLink id="2024_USGS_Landsat_C2_L2_Guide">(příručka Level 2, oddíl 7.1)</SourceLink>{" "}
+          Atmosféra také sama rozptyluje část slunečního světla přímo k přístroji.{" "}
+          <SourceLink id="DOI_10_1016_j_rse_2016_04_008">(Vermote a kol. 2016, rovnice 1)</SourceLink>
         </p>
         <p>
           Atmosférická korekce tyto děje vyčísluje pomocí modelu šíření záření.
@@ -222,6 +225,7 @@ export function OpticalImagingArticle() {
           odrazivost, takže poskytují vysokou kladnou hodnotu. Index tak
           soustředí jejich charakteristický rozdíl mezi pásmy do jednoho čísla.{" "}
           <SourceLink id="2026_USGS_Landsat_NDSI">(definice USGS)</SourceLink>{" "}
+          <SourceLink id="DOI_10_3390_rs8070575">(Paul a kol. 2016, oddíl 1)</SourceLink>{" "}
           <SourceLink id="DOI_10_1016_0034_4257_95_00137_P">(Hall a kol. 1995)</SourceLink>
         </p>
         <p>
@@ -246,7 +250,8 @@ export function OpticalImagingArticle() {
           Produkt MCD12Q2 z přístrojů MODIS používá dvoupásmový vylepšený
           vegetační index, označovaný EVI2.
           Ten stejně jako NDVI vychází z červeného a blízkého infračerveného
-          pásma, ale kombinuje jejich odrazivosti jiným vztahem.
+          pásma, ale kombinuje jejich odrazivosti jiným vztahem.{" "}
+          <SourceLink id="2015_MODIS_VI_User_Guide">(příručka vegetačních indexů MODIS, oddíl 1.2.3)</SourceLink>{" "}
           Zpracování potlačí vliv nekvalitních měření a proloží časovou řadu
           hladkou křivkou. Na ní vyhledá vzestupnou a sestupnou část sezónního cyklu.{" "}
           <SourceLink id="WEB_U_S_Geological_Survey_Prirucka_MCD12Q2_v6_1_dbceb14f">(příručka MCD12Q2 v6.1, oddíl 2)</SourceLink>
@@ -272,6 +277,7 @@ export function OpticalImagingArticle() {
           <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#rozsah-snehu">sněhové pokrývce</Link>{" "}
           a <Link href="/pozorovani/fenologicke-posuny/#druzice">sezónních jevech v přírodě</Link>.{" "}
           <SourceLink id="DOI_10_1016_0034_4257_95_00137_P">(Hall a kol. 1995)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_essd_12_1805_2020">(Paul a kol. 2020, změny ledovců)</SourceLink>{" "}
           <SourceLink id="1974_Rouse_ERTS_Vegetation">(Rouse a kol. 1974)</SourceLink>
         </p>
         <p>
@@ -348,12 +354,12 @@ export function OpticalImagingArticle() {
           </p>
           <p>
             Tato ověření využívají jiné přístroje a pozorování než palubní
-            kalibrace. Část referencí je však společná, například metrologická
-            návaznost a modely slunečního záření. Shoda několika kontrol
-            proto není souborem zcela nezávislých důkazů. Uvedené odhady
+            kalibrace. Část vazeb je však společná. Letové rozptylné panely
+            i část pozemních kontrol měřila Arizonská univerzita. Podle našeho
+            posouzení proto nejde o zcela nezávislé důkazy. Uvedené odhady
             charakterizují tehdejší kalibraci OLI, ne všechny optické přístroje
             ani celou délku provozu Landsatu 8.{" "}
-            <SourceLink id="DOI_10_3390_rs61212275">(oddíly 5, 9–10)</SourceLink>
+            <SourceLink id="DOI_10_3390_rs61212275">(oddíly 4 a 9–10)</SourceLink>
           </p>
           <p>
             U porovnání ledovců autoři neměli současně změřené celé hranice
@@ -376,30 +382,37 @@ export function OpticalImagingArticle() {
           </p>
           <p>
             Mraky zakrývají povrch a vytvářejí mezery v čase. V horách záleží
-            na stínu a nasvícení svahů. Jasný sníh může ztížit odhad aerosolu
+            na stínu a nasvícení svahů.{" "}
+            <SourceLink id="DOI_10_3390_rs8070575">(Paul a kol. 2016, oddíly 5.1 a 5.3)</SourceLink>{" "}
+            Jasný sníh může ztížit odhad aerosolu
             a atmosférickou korekci. Proto se při výběru dat čtou i příznaky
             kvality, které označují mraky, jejich stíny, přesycení detektoru
             a podmínky korekce. Jejich projití samo o sobě nezaručuje správnost
             každého pixelu.{" "}
-            <SourceLink id="2024_USGS_Landsat_C2_L2_Guide">(oddíly 3.1 a 6.1)</SourceLink>
+            <SourceLink id="2024_USGS_Landsat_C2_L2_Guide">(příručka Level 2, oddíly 3.1 a 6.1)</SourceLink>
           </p>
           <p>
             Odrazivostní faktor pro jeden směr pohledu není celkovým podílem
             odražené energie. Pro něj bychom museli zahrnout odraz do všech
-            směrů a příslušný rozsah vlnových délek. Tak získáváme albedo,
-            které se používá při výpočtech energetické bilance povrchu.{" "}
-            <SourceLink id="DOI_10_1016_j_rse_2006_03_002">(Schaepman-Strub a kol., oddíl 2)</SourceLink>
+            směrů.{" "}
+            <SourceLink id="DOI_10_1016_j_rse_2006_03_002">(Schaepman-Strub a kol., oddíl 2)</SourceLink>{" "}
+            Po zahrnutí celého rozsahu vlnových délek slunečního záření získáme
+            širokopásmové albedo, které se používá při výpočtech energetické
+            bilance povrchu.{" "}
+            <SourceLink id="DOI_10_5194_tc_16_3431_2022">(Vérin a kol. 2022, oddíl 2.5)</SourceLink>
           </p>
           <p>
             NDVI závisí také na půdě viditelné mezi rostlinami a při hustém
-            porostu už na další přírůstek listů reaguje slabě. Vysoké NDSI
-            není procentem plochy pokryté sněhem ani samo nerozliší sníh od
-            čistého ledu. Velikost pixelu je měřítkem prostorového rozlišení,
+            porostu už na další přírůstek listů reaguje slabě.{" "}
+            <SourceLink id="1999_MODIS_VI_ATBD">(Huete a kol. 1999, oddíly 2.2.7 a 2.2.8)</SourceLink>{" "}
+            Vysoké NDSI není procentem plochy pokryté sněhem{" "}
+            <SourceLink id="DOI_10_3390_rs12182904">(Gascoin a kol. 2020)</SourceLink>{" "}
+            ani samo nerozliší sníh od čistého ledu.{" "}
+            <SourceLink id="DOI_10_3390_rs8070575">(Paul a kol. 2016, oddíly 3.4 a 5.3)</SourceLink>{" "}
+            Velikost pixelu je měřítkem prostorového rozlišení,
             ne přesností polohy hranice. Nejistotu konkrétní mapy je proto
             potřeba vyhodnotit pro její území a použitá pravidla.{" "}
-            <SourceLink id="2000_NASA_Measuring_Vegetation">(NASA: vegetační indexy)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1016_0034_4257_95_00137_P">(Hall a kol., diskuse)</SourceLink>{" "}
-            <SourceLink id="DOI_10_3390_rs8070575">(Paul a kol., oddíl 5)</SourceLink>
+            <SourceLink id="DOI_10_1016_0034_4257_95_00137_P">(Hall a kol. 1995, oddíl „Errors“)</SourceLink>
           </p>
         </details>
 
@@ -552,9 +565,15 @@ export function OpticalImagingArticle() {
           <p>
             Optické snímkování umožňuje mapovat rozsah sněhu a ledovců, změny krajinného
             pokryvu i sezónní aktivitu vegetace. Multispektrální snímky Landsatu 8 mají
-            buňky 30 × 30 m. Opakované snímkování tak ukazuje ústup ledu, tání sněhu a
-            změny zeleně na úrovni jednotlivých částí krajiny.{" "}
-            <SourceLink id="2019_USGS_Landsat8_Handbook">(USGS, 2019: Landsat 8)</SourceLink>
+            buňky 30 × 30 m.{" "}
+            <SourceLink id="2019_USGS_Landsat8_Handbook">(USGS, 2019: Landsat 8)</SourceLink>{" "}
+            Opakované snímkování tak ukazuje ústup ledu,{" "}
+            <SourceLink id="DOI_10_5194_essd_12_1805_2020">(Paul a kol. 2020)</SourceLink>{" "}
+            tání sněhu{" "}
+            <SourceLink id="DOI_10_1016_0034_4257_95_00137_P">(Hall a kol. 1995)</SourceLink>{" "}
+            a změny zeleně{" "}
+            <SourceLink id="1974_Rouse_ERTS_Vegetation">(Rouse a kol. 1974)</SourceLink>{" "}
+            na úrovni jednotlivých částí krajiny.
           </p>
         </div>
       </div>

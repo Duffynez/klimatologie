@@ -94,25 +94,28 @@ export function RainGaugeArticle() {
         </figure>
         <p>
           Uvnitř každého snímače je napnutá kovová struna. Přibývající voda zvětšuje
-          zatížení, a tím i napnutí struny. Napjatější struna kmitá rychleji.
-          Elektronický impulz ji rozkmitá a elektronika změří její frekvenci, tedy
+          zatížení, a tím i napnutí struny. Napjatější struna kmitá rychleji.{" "}
+          <SourceLink id="2016_Geonor_T200B_Manual">(Geonor, popis váhového snímače)</SourceLink>{" "}
+          Elektrický impulz ji rozkmitá a elektronika změří její frekvenci, tedy
           počet kmitů za sekundu. Jednotkou je hertz, značka Hz. Změnu hmotnosti tak
           přístroj nejprve zaznamená jako změnu frekvence.{" "}
-          <SourceLink id="2016_Geonor_T200B_Manual">(Geonor, popis váhového snímače)</SourceLink>
+          <SourceLink id="2026_NOAA_Geonor_Description">(NOAA, technický popis)</SourceLink>
         </p>
         <p>
-          Abychom z frekvence zjistili množství vody, potřebujeme kalibraci. Při ní
+          Abychom z frekvence zjistili množství vody, potřebujeme kalibraci. Při ní obecně
           porovnáváme odezvu snímače se známým zatížením. Známou hmotnost můžeme podle
           plochy otvoru vyjádřit rovnou v milimetrech vody. Získáme tak dvojice hodnot:
           frekvenci a odpovídající obsah nádoby. Kalibrační vztah potom umožní převádět
-          i hodnoty mezi těmito body.{" "}
-          <SourceLink id="2016_Geonor_T200B_Manual">(Geonor, oddíl 7.2)</SourceLink>
+          i hodnoty mezi těmito body. U přístroje Geonor jeho konstanty uvádí kalibrační list.
+          Správnost lze zkontrolovat s prázdnou nádobou a s jedním kilogramem vody,
+          který odpovídá 50 mm srážek.{" "}
+          <SourceLink id="2016_Geonor_T200B_Manual">(Geonor, oddíly 7.2 a 8.3)</SourceLink>
         </p>
         <p>
           Známé zatížení při kalibraci se opírá o doložený sled porovnání
           s referencemi pro měření hmotnosti. Tím se i odečet srážkoměru propojuje
           s referenčními měřeními. Tomuto propojení říkáme metrologická návaznost.{" "}
-          <SourceLink id="2012_VIM_Calibration">(VIM, heslo 2.39 a poznámka 1)</SourceLink>
+          <SourceLink id="2012_VIM_Traceability">(VIM, heslo 2.41)</SourceLink>
         </p>
         <p>
           Převod pro Geonor začíná odečtením frekvence prázdné nádoby od právě měřené
@@ -284,20 +287,34 @@ export function RainGaugeArticle() {
         </p>
         <p>
           Rovnice ukazuje geometrický základ převodu kapalného deště. Konkrétní
-          zpracování přístroje k němu přidává svá pravidla pro okraje pásu, třídění
-          a filtrování. U sněhu potřebujeme navíc vztah mezi rozměrem a hmotností
-          vločky. Teprve hmotnost umožní určit vodní hodnotu sněžení.{" "}
-          <SourceLink id="2024_OTT_Parsivel2_Manual">(Parsivel², měření kapalných a pevných částic)</SourceLink>
+          zpracování k němu přidává svá pravidla. Přístroj částice třídí podle velikosti
+          a rychlosti.{" "}
+          <SourceLink id="2024_OTT_Parsivel2_Manual">(Parsivel², příloha C)</SourceLink>{" "}
+          Účinná plocha zohledňuje částice, které pás zachytil jen zčásti,
+          a podezřelé záznamy se z výpočtu vyřazují.{" "}
+          <SourceLink id="DOI_10_1175_jtech_d_13_00174_1">(Tokay a kol., oddíl 2)</SourceLink>
+        </p>
+        <p>
+          U sněhu potřebujeme navíc vztah mezi rozměrem a hmotností vločky.
+          Teprve hmotnost umožní určit vodní hodnotu sněžení. Tiira a kolegové tento vztah
+          odvodili ve Finsku ze snímků padajících vloček a z údajů váhového srážkoměru.
+          Souvislost mezi velikostí vloček a hustotou sněhu se přitom mezi dvěma zimami
+          lišila.{" "}
+          <SourceLink id="DOI_10_5194_amt_9_4825_2016">(Tiira a kol. 2016, oddíly 3.2 a 4.3)</SourceLink>
         </p>
 
         <h3 id="pouziti">Využití měření v klimatologii</h3>
         <p>
           Srážkoměr poskytuje místní úhrn a při častém odečítání i časový průběh deště.
           Disdrometr k němu přidává rozdělení velikostí a rychlostí částic.
-          Tato měření slouží také ke kontrole <Link href="/metody/aktivni-radarove-mereni">radarových
-          odhadů srážek</Link>. Radar sleduje odraz vyslaného záření od částic ve vzduchu,
-          zatímco pozemní přístroje zachycují srážky dopadající na měřicí místo.{" "}
-          <SourceLink id="DOI_10_1175_jtech_d_13_00174_1">(Tokay a kol., úvod)</SourceLink>
+          Srážkoměrná měření slouží také ke kontrole <Link href="/metody/aktivni-radarove-mereni">radarových
+          odhadů srážek</Link>.{" "}
+          <SourceLink id="DOI_10_5194_hess_21_1973_2017">(Kochendorfer a kol., úvod)</SourceLink>{" "}
+          Radar sleduje odraz vyslaného záření od částic ve vzduchu,
+          zatímco pozemní přístroje zachycují srážky dopadající na měřicí místo.
+          Údaje disdrometru pomáhají posoudit, jak se s velikostí kapek mění vztah
+          mezi odrazem radaru a intenzitou deště.{" "}
+          <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, oddíl 4)</SourceLink>
         </p>
         <p>
           Pro klimatologii spojujeme místní měření do dlouhých řad a porovnáváme je

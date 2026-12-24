@@ -223,13 +223,13 @@ export function TitrationArticle() {
         </p>
         <h3>Co výsledek říká o oceánu</h3>
         <p>
-          Alkalinita vztažená ke kilogramu vyjadřuje složení vzorku bez závislosti
-          na jeho tepelné roztažnosti. V kombinaci s celkovým rozpuštěným anorganickým
+          Hmotnost vzorku se na rozdíl od objemu s teplotou nemění. Alkalinita vztažená
+          ke kilogramu proto nezávisí na tepelné roztažnosti vody. V kombinaci s celkovým rozpuštěným anorganickým
           uhlíkem, tedy součtem uhlíku v CO₂, hydrogenuhličitanech a uhličitanech,
           poskytuje podklad pro výpočet jejich vzájemného zastoupení i pH.
           Chemické rovnováhy při něm počítáme pro teplotu, salinitu a tlak vody,
           kterou chceme popsat.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kap. 2)</SourceLink>
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kap. 2, oddíl 4.4)</SourceLink>
         </p>
         <p>
           Takto využívá alkalinitu program Hawaii Ocean Time-series na stanici
@@ -317,12 +317,15 @@ export function TitrationArticle() {
           <p>
             Výpočet otevřené titrace předpokládá odstranění většiny CO₂ a používá
             kyselou část křivky. Nedostatečné odplynění zanechá ve vzorku další
-            reagující uhlík. Neobvyklé složení vody nebo významný příspěvek
+            reagující uhlík. Ověření postupu popisují{" "}
+            <SourceLink id="DOI_10_1016_S0304_4203_02_00133_0">oddíly 3–5 původní studie</SourceLink>,
+            výpočet a jeho předpoklady{" "}
+            <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">SOP 3b, oddíl 7</SourceLink>.
+            Neobvyklé složení vody nebo významný příspěvek
             organických kyselin může vyžadovat jiný chemický popis.
-            Úplné ověření i jeho hranice obsahují{" "}
-            <SourceLink id="DOI_10_1016_S0304_4203_02_00133_0">oddíly 3–5 původní studie</SourceLink>{" "}
-            a{" "}
-            <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">SOP 3b, oddíly 7–8</SourceLink>.
+            V 15 říčních soustavách Nové Anglie a Nového Brunšviku tvořila
+            neuhličitanová část 21 až 100 % celkové alkalinity.{" "}
+            <SourceLink id="DOI_10_5194_bg_8_3069_2011">(Hunt a kol. 2011)</SourceLink>
           </p>
         </details>
 

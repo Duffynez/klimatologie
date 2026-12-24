@@ -99,7 +99,7 @@ export function ResistanceThermometryArticle() {
           a <em>I</em> proud v ampérech (A).
           Elektronický převodník převede měřené napětí na číselný údaj.
           Jeho vydělením známým proudem přístroj získá hodnotu odporu pro další výpočet.{" "}
-          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíly 3.3 a 4.4)</SourceLink>
+          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíl 4.4)</SourceLink>
         </p>
         <p>
           Abychom určili odpor samotného čidla, potřebujeme snímat napětí přímo mezi jeho konci.
@@ -131,13 +131,15 @@ export function ResistanceThermometryArticle() {
           Oba přístroje dostatečně ponoříme a lázeň necháme ustálit.
           Míchání pomáhá udržovat rovnoměrnou teplotu kapaliny, takže oba přístroje porovnáváme
           při stejné teplotě.{" "}
-          <SourceLink id="2025_NIST_Thermometer_Calibrations">(NIST: porovnávací kalibrace)</SourceLink>
+          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíly 4.2, 5.1 a 5.3.2)</SourceLink>
         </p>
         <p>
           Společně odečteme teplotu reference a odpor sondy.
           Potom teplotu lázně změníme, znovu vyčkáme na ustálení a oba odečty zopakujeme.
           Tak postupně získáme dvojice teploty a odporu napříč rozsahem, ve kterém budeme
-          teploměr používat. Takto provádí porovnávací kalibrace například{" "}
+          teploměr používat.{" "}
+          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíl 5.1)</SourceLink>{" "}
+          Porovnání s referenčním teploměrem v míchaných lázních využívá například{" "}
           <SourceLink id="2025_NIST_Thermometer_Calibrations">americký Národní institut
           pro standardy a technologie (NIST)</SourceLink>.
         </p>
@@ -197,10 +199,11 @@ export function ResistanceThermometryArticle() {
           Zápis <InlineMath tex={String.raw`R(t)`} /> znamená odpor při této teplotě
           a <InlineMath tex={String.raw`R_0`} /> odpor při 0 °C. Oba odpory vyjadřujeme v ohmech.
           Právě podle odporu při 0 °C se pojmenovávají běžná platinová čidla.
-          Typ Pt100 má při této teplotě jmenovitě 100 Ω.
-          Jmenovitá hodnota je předepsaná pro daný typ, skutečný vztah jednotlivého kusu
-          zjišťujeme kalibrací.{" "}
-          <SourceLink id="2003_OIML_R84">(OIML R 84, příloha A)</SourceLink>
+          Typ Pt100 má při této teplotě jmenovitě 100 Ω.{" "}
+          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíl 2.4)</SourceLink>{" "}
+          Tato hodnota patří mezi doporučené jmenovité odpory.{" "}
+          <SourceLink id="2003_OIML_R84">(OIML R 84, oddíl 4.1)</SourceLink>{" "}
+          Skutečný vztah jednotlivého kusu zjišťujeme kalibrací.
         </p>
         <p>
           Čísla <em>A</em> a <em>B</em> jsou koeficienty určující tvar křivky.
@@ -315,8 +318,9 @@ export function ResistanceThermometryArticle() {
           Přízemní stanice poskytují vstupy pro výpočet{" "}
           <Link href="/pozorovani/gmst/#globalni-vypocet">globální teploty u povrchu</Link> a denní teplotní
           charakteristiky pro sledování <Link href="/pozorovani/vlny-veder/#mereni-teploty">vln veder</Link>.
-          K oblastnímu výsledku se dostaneme spojením více stanic. Každé měření při něm přispívá
-          podle toho, jakou část území zastupuje.{" "}
+          K oblastnímu výsledku se dostaneme spojením více stanic. Jejich odchylky od dlouhodobého
+          průměru se nejprve zprůměrují v jednotlivých polích zeměpisné sítě a oblastní průměr
+          se počítá až z těchto polí.{" "}
           <SourceLink id="DOI_10_1029_2019jd032361">(Morice a kol., metody)</SourceLink>
           <SourceLink id="DOI_10_1175_jtech_d_11_00103_1">(Menne a kol.: denní teplotní data)</SourceLink>
         </p>
@@ -593,7 +597,7 @@ export function ResistanceThermometryArticle() {
           </p>
           <p>
             Oblastní teplotu získáváme{" "}
-            <Link href="/pozorovani/gmst/#plosne-vazeni">propojením více stanic podle zastoupené plochy</Link>.
+            <Link href="/pozorovani/gmst/#plosne-vazeni">propojením více stanic přes pole zeměpisné sítě</Link>.
             Změny přístrojů či okolí mohou vytvořit skok v dlouhodobém záznamu.
             Jeho rozpoznání a úpravě se věnuje{" "}
             <Link href="/metody/kontrola-kvality-a-homogenizace">kontrola kvality a homogenizace</Link>.{" "}

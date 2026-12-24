@@ -41,7 +41,8 @@ export function ArcticSeaIceArticle() {
           několikadenní údaj. Zářijový průměr vyjadřuje celý měsíc. NSIDC, americké Národní centrum dat o sněhu a
           ledu, při oznamování minim a maxim používá průměr daného dne a čtyř předchozích dnů. Zářijový průměr,
           minimum tohoto vyhlazeného záznamu a nejnižší nevyhlazený denní údaj se proto mohou lišit.{" "}
-          <SourceLink id="WEB_National_Snow_and_Ice_Data_C_uzivatelske_prirucce_Sea_Ice_Index_v4_48d7d043">Příručka Sea Ice Index v4</SourceLink>
+          <SourceLink id="WEB_National_Snow_and_Ice_Data_C_uzivatelske_prirucce_Sea_Ice_Index_v4_48d7d043">Příručka Sea Ice Index v4, oddíl 3.3.4</SourceLink> a{" "}
+          <SourceLink id="WEB_National_Snow_and_Ice_Data_C_2025_Arctic_sea_ice_minimum_squeezes_into_the_te_15e854cc">NSIDC, minimum 2025</SourceLink>
         </p>
 
         <figure className="article-figure">
@@ -115,19 +116,21 @@ export function ArcticSeaIceArticle() {
           Při přechodu na AMSR2 autoři upravili prostorové vyhlazení jeho jemnějších vstupů tak, aby se přiblížily
           staršímu přístroji SSMIS, a porovnali výsledné rozsahy během překryvu. Rozdíly tím nezmizely úplně.
           Verze 4 ponechává období před rokem 2025 shodné s verzí 3, takže jde o spojení přístrojů, které musí být
-          doloženo srovnáním. Postup a rozdíly rozsahu i plochy ukazuje technická zpráva{" "}
+          doloženo srovnáním. Postup a rozdíly rozsahu ukazuje technická zpráva{" "}
           <SourceLink id="WEB_NSIDC_Sea_Ice_Index_v4_Analysis_2025">Sea Ice Index Version 4 Analysis</SourceLink>.
         </p>
 
         <p>
           Tloušťka má jinou historii. Vrty a elektromagnetické sondy poskytují místní profily. Sonar obrácený vzhůru z
           ponorky nebo zakotveného přístroje měří, jak hluboko led zasahuje pod hladinu. Uvolněné americké ponorkové
-          profily sahají do roku 1958, ale pokrývají vybrané trasy a roky. Družice ICESat měřila výšku povrchu ledu v
-          letech 2003–2009, CryoSat-2 měří radarem od roku 2010 a ICESat-2 laserem od roku 2018. Teprve tyto přístroje
+          profily sahají do roku 1958, ale pokrývají vybrané trasy a roky. Z družice ICESat vycházejí odhady tloušťky
+          z deseti měřicích kampaní v letech 2003–2008. CryoSat-2 měří radarem od roku 2010 a ICESat-2 laserem od
+          roku 2018. Teprve tyto přístroje
           přinesly opakované mapy velké části oceánu, převážně pro období od podzimu do jara.{" "}
           <SourceLink id="DOI_10_1029_2009gl039035">Kwok &amp; Rothrock, 2009</SourceLink>,{" "}
-          <SourceLink id="DOI_10_1002_grl_50193">Laxon et al., 2013</SourceLink> a{" "}
-          <SourceLink id="DOI_10_1088_1748_9326_aae3ec">Kwok, 2018</SourceLink>
+          <SourceLink id="DOI_10_1002_grl_50193">Laxon et al., 2013</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1088_1748_9326_aae3ec">Kwok, 2018</SourceLink> a{" "}
+          <SourceLink id="DOI_10_1029_2019jc016008">Kwok et al., 2020</SourceLink>
         </p>
 
         <h2>Jak vzniká zveřejněný záznam</h2>
@@ -137,9 +140,11 @@ export function ArcticSeaIceArticle() {
           jako jasovou teplotu: teplotu ideálního zářiče, který by vysílal stejně silný signál. To je měřítko záření,
           nikoli přímý údaj o teplotě ledu. Přístroj měří v několika frekvencích a polarizacích, tedy při různých
           rychlostech kmitání a směrech elektrické složky záření. Otevřená voda a mořský led vysílají mikrovlny odlišně,
-          takže z kombinace kanálů lze odhadnout, jaká část sledované plochy je pokryta ledem. Metoda NASA Team používá
-          typické hodnoty pro otevřenou vodu, jednoletý led a víceletý led a z jejich poměrů vypočte koncentraci. Její
-          vstupy, kontrolu a propojení přístrojů popisuje původní příručka tvůrců souboru.{" "}
+          takže z kombinace kanálů lze odhadnout, jaká část sledované plochy je pokryta ledem. Metoda NASA Team vypočte
+          z naměřených kanálů dva poměry a porovná je s typickými hodnotami pro otevřenou vodu, jednoletý led a víceletý
+          led. Tak získá koncentraci.{" "}
+          <SourceLink id="WEB_NASA_SSMI_Validation_1992">Cavalieri (ed.), 1992, oddíl 4.1</SourceLink>.
+          Vstupy, kontrolu a propojení přístrojů popisuje původní příručka tvůrců souboru.{" "}
           <SourceLink id="WEB_NASA_Cavalieri_1997_Sea_Ice_User_Guide">Cavalieri et al., 1997</SourceLink>
         </p>
 
@@ -270,11 +275,11 @@ export function ArcticSeaIceArticle() {
           <Link href="/metody/asimilace-dat-a-reanalyzy/#piomas">PIOMAS</Link>{" "}
           od roku 1979, systém modelování arktického oceánu a ledu, do něhož se průběžně vkládají měření.
           Jeho výsledek je modelový odhad omezený pozorováními, nikoli samostatné družicové měření
-          objemu. Model a jeho nejistotu popisují{" "}
+          objemu. Model ledu, z něhož PIOMAS vychází, popsali{" "}
           <SourceLink id="DOI_10_1175_1520_0493_2003_131_0845_mgsiwa_2_0_co_2">
             Zhang &amp; Rothrock, 2003
-          </SourceLink>{" "}
-          a{" "}
+          </SourceLink>
+          . Vkládání měření a nejistotu výsledného objemu rozebírají{" "}
           <SourceLink id="DOI_10_1029_2011jc007084">Schweiger et al., 2011</SourceLink>.
         </p>
 
@@ -365,8 +370,8 @@ export function ArcticSeaIceArticle() {
               ICESat-2 L4 v4 obsahuje měsíční zimní tloušťku, volný bok a použité vlastnosti sněhu na mřížce 25 km od
               listopadu 2018 do dubna 2026. CryoSat-2 L4 v1 zveřejňuje třicetidenní odhady od září 2010 do května
               2025 pro období září až květen. Označení L4 znamená zpracovaný výsledek v pravidelné mapové mřížce.
-              Stažení dat vyžaduje bezplatný účet NASA Earthdata. Soubory obsahují také nejistoty nebo jejich
-              vstupní složky. Uvedené časové rozsahy odpovídají katalogům při kontrole 2. listopadu 2026.
+              Stažení dat vyžaduje bezplatný účet NASA Earthdata. Soubory ICESat-2 obsahují také odhad nejistoty
+              tloušťky. V souborech CryoSat-2 L4 samostatný údaj o nejistotě není, zdroje chyb popisuje příručka. Uvedené časové rozsahy odpovídají katalogům při kontrole 2. listopadu 2026.
             </p>
             <p className="article-data-item__links">
               <SourceLink id="DOI_10_5067_txdhdj1jt0cg">ICESat-2 v4</SourceLink>{" "}·{" "}
@@ -413,14 +418,15 @@ export function ArcticSeaIceArticle() {
           družicové mikrovlnné vstupy. Jejich shoda proto kontroluje hlavně postup výpočtu. Nepředstavuje dvě
           zcela nezávislá měření. Liší se převodem jasových teplot na koncentraci, filtry
           počasí, pobřežními maskami, rozlišením vstupů a zpracováním okraje. Rozdíl je nejviditelnější u absolutního
-          rozsahu. V září 2025 uvádí NSIDC měsíční průměr 4,75 milionu km², zatímco OSI SAF 5,20 milionu km². U denního
+          rozsahu. V září 2025 uvádí NSIDC měsíční průměr 4,75 milionu km², zatímco OSI SAF 5,2 milionu km². U denního
           minima je to 4,60 milionu km² dne 10. září proti 5,07 milionu km² dne 7. září. Rozdíl sám o sobě neříká,
           který odhad je blíže skutečnému rozsahu. Ten není pro celou Arktidu přesně znám. Ke každému číslu proto
           patří název produktu a způsob výpočtu.{" "}
           <SourceLink id="DOI_10_25923_mmxf_0r86">
             NOAA Arctic Report Card 2025
-          </SourceLink>{" "}
-          a{" "}
+          </SourceLink>
+          ,{" "}
+          <SourceLink id="WEB_National_Snow_and_Ice_Data_C_2025_Arctic_sea_ice_minimum_squeezes_into_the_te_15e854cc">NSIDC, minimum 2025</SourceLink> a{" "}
           <SourceLink id="WEB_Copernicus_Sea_ice_cover_for_September_2025_Copernicus_88c9834a">
             Copernicus, září 2025
           </SourceLink>
@@ -444,7 +450,9 @@ export function ArcticSeaIceArticle() {
           rok a zářijový o −76 100 km² za rok. Jde o lineární sklon celého období, ne o tvrzení, že každý jednotlivý rok
           ztratil právě tuto plochu. Meziroční kolísání je zřetelné a velikost změny závisí na zvoleném počátečním a
           konečném roce. Čísla i přesné období uvádí tabulka 1 v{" "}
-          <SourceLink id="DOI_10_25923_mmxf_0r86">Arctic Report Card 2025</SourceLink>.
+          <SourceLink id="DOI_10_25923_mmxf_0r86">Arctic Report Card 2025</SourceLink>. Oba sklony jsme 24. prosince 2026
+          ověřili proložením přímky veřejnými měsíčními hodnotami{" "}
+          <SourceLink id="DOI_10_7265_a98x_0f50">Sea Ice Index v4</SourceLink>. Po zaokrouhlení vyšly stejně.
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
@@ -488,7 +496,8 @@ export function ArcticSeaIceArticle() {
           Rekordem zůstává minimum 3,39 milionu km² ze 17. září 2012. Pro kratší úsek 2007–2025 NSIDC ve zprávě
           za rok 2025 nezjistil statisticky významný další lineární pokles minim. To je slučitelné s poklesem
           za celé období od roku 1979: pozdější roky leží níže než starší část záznamu, zatímco uvnitř kratšího
-          úseku výrazně kolísají. Hodnocení statistické významnosti pro roky 2007–2025 zde neprodlužujeme o rok 2026.{" "}
+          úseku výrazně kolísají. Použitý statistický test zpráva nepopisuje a příčiny zpomalení označuje za předmět
+          odborné diskuse. Hodnocení statistické významnosti pro roky 2007–2025 zde neprodlužujeme o rok 2026.{" "}
           <SourceLink id="WEB_National_Snow_and_Ice_Data_C_2025_Arctic_sea_ice_minimum_squeezes_into_the_te_15e854cc">
             NSIDC, minimum 2025
           </SourceLink>
@@ -535,7 +544,7 @@ export function ArcticSeaIceArticle() {
         <p>
           Mapa stáří ukazuje přesun od pokryvu s velkým podílem víceletého ledu k pokryvu, v němž převládá led mladší
           než jeden rok. V týdnu minima 2025 zůstával víceletý led převážně u severního pobřeží Grónska a Kanadského
-          arktického souostroví. Jeho plocha byla o 47 % menší než v roce 2005. Led starší než čtyři roky zabíral 95 000
+          arktického souostroví. Jeho plocha byla podle výroční zprávy Arctic Report Card o 47 % menší než v roce 2005. Led starší než čtyři roky zabíral 95 000
           km². To je o 72 % méně než průměr let 2005–2024 a o 95 % méně než průměr 1,72 milionu km² z let 1985–2004.
           Údaj je výsledkem sledování pohybu a přežití ker, nikoli přímou mapou tloušťky.{" "}
           <SourceLink id="DOI_10_25923_mmxf_0r86">
@@ -705,7 +714,7 @@ export function ArcticSeaIceArticle() {
         <h2>Prameny a data</h2>
         <p>
           Všechny zde použité odborné práce a metodické dokumenty mají veřejně dostupný plný text. U studií vede
-          DOI na bibliografický záznam a samostatný odkaz v katalogu na celý text. Datové portály uvádějí verzi,
+          DOI na stránku vydavatele, která někdy obsahuje přímo celý text. Jinak na něj vede samostatný odkaz v katalogu. Datové portály uvádějí verzi,
           pokrytí a podmínky stažení. Některá data NASA vyžadují bezplatné přihlášení Earthdata. Kontrola proběhla
           u doplněných podkladů vývozu a bójí 6. listopadu 2026. Zdroje tohoto článku nepoužívají archivní kopie na Google Drive.
         </p>
@@ -788,9 +797,12 @@ export function ArcticSeaIceArticle() {
                 týdenní stáří od roku 1984.
               </li>
               <li>
-                <SourceLink id="DOI_10_5067_txdhdj1jt0cg">ICESat-2 v4</SourceLink> a{" "}
-                <SourceLink id="DOI_10_5067_96jo0kifdas8">CryoSat-2 L4</SourceLink>: zimní
-                tloušťka, volný bok, sníh a nejistoty.
+                <SourceLink id="DOI_10_5067_txdhdj1jt0cg">ICESat-2 v4</SourceLink>: zimní
+                tloušťka, volný bok, sníh a nejistoty tloušťky.
+              </li>
+              <li>
+                <SourceLink id="DOI_10_5067_96jo0kifdas8">CryoSat-2 L4</SourceLink>: tloušťka,
+                volný bok, sníh, drsnost povrchu a koncentrace ledu.
               </li>
               <li>
                 <SourceLink id="DOI_10_7265_n56d5qxc">DMI 1893–1956</SourceLink>,{" "}

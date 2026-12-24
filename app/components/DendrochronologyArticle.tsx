@@ -47,10 +47,11 @@ export function DendrochronologyArticle() {
           Pro záznam letních teplot jsou vhodné například modříny poblíž
           arktické hranice lesa. Odebírá se více stromů, aby bylo možné
           rozpoznat společný průběh růstu. Z jednoho kmene se zpravidla získají
-          dva vývrty z různých směrů. Jejich porovnání pomáhá zachytit letokruh
-          i tam, kde je na jedné straně kmene velmi úzký.{" "}
+          dva vývrty. Jejich porovnání usnadňuje přesné datování. Letokruh totiž
+          nemusí vzniknout po celém obvodu kmene, takže může být v jednom vývrtu
+          vidět a ve druhém chybět.{" "}
           <SourceLink id="WEB_NCEI_Tree_Ring_Methods">(NOAA: odběr vzorků)</SourceLink>{" "}
-          <SourceLink id="2003_GrissinoMayer_IncrementBorer">(Grissino-Mayer 2003)</SourceLink>
+          <SourceLink id="1985_Phipps_Increment_Cores">(Phipps 1985, s. 36)</SourceLink>
         </p>
         <p>
           K odběru slouží přírůstový nebozez, nazývaný také Presslerův nebozez.
@@ -129,7 +130,9 @@ export function DendrochronologyArticle() {
         <p>
           Šířku měříme podél směru růstu mezi sousedními rozhraními letokruhů.
           Použít lze posuvný měřicí stolek pod mikroskopem nebo digitální obraz
-          vzorku. U obrazu potřebujeme převést obrazové body, tedy pixely,
+          vzorku.{" "}
+          <SourceLink id="DOI_10_1016_j_dendro_2017_10_005">(Maes a kol. 2017, úvod a oddíl 2.4)</SourceLink>{" "}
+          U obrazu potřebujeme převést obrazové body, tedy pixely,
           na skutečnou délku. Označíme na něm vzdálenost známou z délkové
           reference a zadáme její velikost v milimetrech. Tím vznikne měřítko,
           podle něhož program přepočte vzdálenosti mezi označenými rozhraními.
@@ -139,7 +142,9 @@ export function DendrochronologyArticle() {
         </p>
         <p>
           Naměřené průběhy můžeme vykreslit nad sebe a jejich shodu také
-          vyčíslit. Používá se k tomu Pearsonův korelační koeficient,
+          vyčíslit pomocí korelace.{" "}
+          <SourceLink id="1983_Holmes_Crossdating">(Holmes 1983, s. 71)</SourceLink>{" "}
+          Běžnou mírou je Pearsonův korelační koeficient,
           označovaný <InlineMath tex="r" />. Ten
           porovnává, jak se hodnoty obou záznamů společně odchylují od svých
           průměrů. Nabývá hodnot od −1 do 1 a nemá jednotku.
@@ -147,8 +152,7 @@ export function DendrochronologyArticle() {
           Hodnota blízká 1 znamená, že nadprůměrné i podprůměrné hodnoty
           nastávají společně v těsné lineární souvislosti. Hodnota blízká nule
           znamená slabou lineární shodu. Při záporné hodnotě vyšším hodnotám
-          jednoho záznamu obvykle odpovídají nižší hodnoty druhého.{" "}
-          <SourceLink id="1983_Holmes_Crossdating">(Holmes 1983)</SourceLink>
+          jednoho záznamu obvykle odpovídají nižší hodnoty druhého.
         </p>
         <p>
           Pro datování porovnáváme záznamy také s různými časovými posuny.
@@ -208,9 +212,11 @@ export function DendrochronologyArticle() {
           Pro každý rok je zprůměrujeme napříč stromy.
           Vzniká společný roční průběh růstu, označovaný jako letokruhová
           chronologie. U každého roku známe také počet stromů, které jej
-          dokládají. Chronologie zachycuje společné změny lépe než jednotlivý
+          dokládají.{" "}
+          <SourceLink id="WEB_Briffa_2013_Chronology_Methods">(Briffa a kol. 2013, doplněk SM1)</SourceLink>{" "}
+          Chronologie má zachytit společné změny lépe než jednotlivý
           strom, jehož růst výrazněji ovlivňují místní okolnosti.{" "}
-          <SourceLink id="WEB_Briffa_2013_Chronology_Methods">(Briffa a kol. 2013, doplněk SM1)</SourceLink>
+          <SourceLink id="DOI_10_1016_j_quascirev_2013_04_008">(Briffa a kol. 2013, oddíl 3)</SourceLink>
         </p>
 
         <h3>Jak růst souvisí s minulými teplotami</h3>
@@ -237,7 +243,7 @@ export function DendrochronologyArticle() {
         <p>
           Spojení živých a zachovaných mrtvých stromů umožnilo v této studii
           rekonstruovat červnové a červencové teploty Jamalu pro období
-          od roku 96 př. n. l. do roku 2005.
+          přibližně od roku 96 př. n. l. do roku 2005.
           Jde o regionální sezónní záznam. Navazuje na přístrojová měření,
           jejichž vznik a prostorové skládání vysvětluje článek o{" "}
           <Link href="/pozorovani/gmst/#mereni-vzduchu">globální teplotě u povrchu</Link>.

@@ -95,20 +95,24 @@ export function IsotopeMassSpectrometryArticle() {
           elektronů uvolňovaných z rozžhaveného vlákna. Elektron nese záporný náboj.
           Když náraz jeden elektron z neutrální molekuly vyrazí, zůstane v ní převaha
           kladného náboje a vznikne <strong>iont CO₂⁺</strong>. Elektrické pole tyto ionty
-          urychlí a soustava elektrod z nich vytvoří úzký svazek. Vnitřek přístroje se čerpá
-          na vysoké vakuum, aby ionty mohly prolétnout bez častých srážek s okolním plynem.{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, oddíl 6.1)</SourceLink>
+          urychlí a soustava elektrod z nich vytvoří úzký svazek.{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, oddíl 6.1)</SourceLink>{" "}
+          Vnitřek přístroje se čerpá na vysoké vakuum, aby ionty mohly prolétnout bez častých srážek
+          s okolním plynem.{" "}
+          <SourceLink id="WEB_LibreTexts_How_the_Mass_Spectrometer_Works">(Clark, LibreTexts, oddíl o vakuu)</SourceLink>
         </p>
         <p>
           Svazek vstoupí do magnetického pole, které zakřiví jeho dráhu. U iontů se stejným
-          nábojem urychlených stejným napětím má dráha těžšího iontu větší poloměr.
+          nábojem urychlených stejným napětím má dráha těžšího iontu větší poloměr,
+          protože jej magnetické pole vychýlí méně.{" "}
+          <SourceLink id="WEB_LibreTexts_How_the_Mass_Spectrometer_Works">(Clark, LibreTexts, oddíl o vychýlení iontů)</SourceLink>{" "}
           Různě těžké ionty se proto rozestoupí a dopadnou na různá místa.
           Tím vzniká rozlišení podle <InlineMath tex={String.raw`m/z`} />:{" "}
           <InlineMath tex={String.raw`m`} /> je hmotnost vyjádřená v atomových hmotnostních
           jednotkách a <InlineMath tex={String.raw`z`} /> počet elementárních nábojů iontu.
           Atomová hmotnostní jednotka přibližně odpovídá hmotnosti jednoho protonu nebo neutronu.
           Zde sledujeme kladné ionty s jedním nábojem, takže <InlineMath tex={String.raw`z=1`} />.{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, oddíl 6.1)</SourceLink>
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, slovníček na s. 5 a oddíl 6.1)</SourceLink>
         </p>
         <p>
           Většina molekul CO₂ obsahuje jeden uhlík ¹²C a dva kyslíky ¹⁶O. Součet těchto
@@ -140,10 +144,12 @@ export function IsotopeMassSpectrometryArticle() {
           Převod na poměr atomů kyslíku zahrnuje ještě složení jednotlivých svazků.
           Do svazku 46 totiž přispívají i vzácné molekuly s kyslíkem ¹⁷O a uhlíkem ¹³C.
           Výpočet jejich podíl odečítá s využitím signálů 45 a 46 a přijatého vztahu
-          mezi zastoupením kyslíku ¹⁷O a ¹⁸O. Zohledňuje také rozdílné zesílení detektorů.
-          Tyto korekce a měření vůči pracovnímu plynu popisují{" "}
-          <SourceLink id="DOI_10_3133_tm10C2">USGS</SourceLink> a{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">FIRMS</SourceLink>.
+          mezi zastoupením kyslíku ¹⁷O a ¹⁸O.{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, oddíl 10.4.1)</SourceLink>{" "}
+          Zohledňuje se také rozdílné zesílení detektorů.{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, oddíl 6.1)</SourceLink>{" "}
+          Měření vůči pracovnímu plynu popisuje{" "}
+          <SourceLink id="DOI_10_3133_tm10C2">metodika USGS</SourceLink>.
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile">
@@ -207,7 +213,7 @@ export function IsotopeMassSpectrometryArticle() {
         <p>
           <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">Dansgaardova studie z roku 1964</SourceLink>{" "}
           zpracovala měření světové sítě Mezinárodní agentury pro atomovou energii
-          a Světové meteorologické organizace z let 1961–1962. Ukázala souvislosti
+          a Světové meteorologické organizace převážně z let 1961–1962. Ukázala souvislosti
           izotopového složení s teplotou, množstvím srážek a polohou stanice.
           K <Link href="/pozorovani/srazky-a-privalove-srazky/#srazkomery">záznamům srážkových úhrnů</Link>{" "}
           tak přibývá informace o cestě vody atmosférou. Izotopové měření a měření množství

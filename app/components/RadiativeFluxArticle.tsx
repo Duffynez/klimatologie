@@ -61,7 +61,8 @@ export function RadiativeFluxArticle() {
           odvádí do těla přístroje. Při silnějším ozáření tak vzniká větší rozdíl
           teplot mezi přijímací plochou a tělem. Kopulka propouští měřené sluneční
           záření a chrání přijímač před počasím.{" "}
-          <SourceLink id="WEB_NOAA_Radiation_Instruments">(NOAA: pyranometr Eppley PSP)</SourceLink>
+          <SourceLink id="WEB_NOAA_Radiation_Instruments">(NOAA: pyranometr Eppley PSP)</SourceLink>{" "}
+          a <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, oddíl 8.1.6)</SourceLink>
         </p>
         <p>
           Rozdíl teplot snímá termočlánek, tvořený spojenými vodiči z různých
@@ -101,7 +102,8 @@ export function RadiativeFluxArticle() {
           daná kalibrace. Kalibrace může popisovat také změnu citlivosti s teplotou
           přístroje nebo směrem dopadu záření. Při zpracování se potom použije
           citlivost odpovídající těmto podmínkám.{" "}
-          <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, oddíly 8.1.2.4 a 8.3.2)</SourceLink>
+          <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, převod napětí v oddílech 8.1.2.4 a 8.3.2, směr dopadu v oddílech 5.3.4 a 8.1.4)</SourceLink>{" "}
+          a <SourceLink id="WEB_NOAA_Radiation_Instruments">(NOAA: teplotní závislost pyranometru PSP)</SourceLink>
         </p>
 
         <h3>Přímé slunce a světlo rozptýlené oblohou</h3>
@@ -157,10 +159,12 @@ export function RadiativeFluxArticle() {
           proudem o známém výkonu. Tím navážeme měření záření na měření elektrického
           výkonu. K přímé složce převedené na vodorovnou plochu přidáme difuzní
           složku z referenčního pyranometru. Tak vznikne hodnota, se kterou
-          porovnáme napětí kalibrovaného přístroje. Referenční přístroje sítě
-          SURFRAD jsou navázány na světovou radiační referenci v Davosu.{" "}
+          porovnáme napětí kalibrovaného přístroje.{" "}
           <SourceLink id="WEB_NOAA_Radiation_Instruments">(NOAA: dutinový radiometr)</SourceLink>{" "}
-          a <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, oddíl 8.3)</SourceLink>
+          a <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, oddíl 8.3)</SourceLink>{" "}
+          Referenční přístroje sítě
+          SURFRAD jsou navázány na světovou radiační referenci v Davosu.{" "}
+          <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA: kalibrace sítě SURFRAD)</SourceLink>
         </p>
 
         <h3>Proč při měření tepelného záření měříme také teplotu čidla</h3>
@@ -193,7 +197,7 @@ export function RadiativeFluxArticle() {
           centru v Davosu. Porovnání probíhá pod skutečnou oblohou za různých
           podmínek, aby zahrnulo různé teploty i hodnoty záření. Konečným výstupem
           je opět tok ve W/m².{" "}
-          <SourceLink id="DOI_10_5194_amt_19_983_2026">(Michalsky a kol. 2026, oddíly 2–3)</SourceLink>
+          <SourceLink id="DOI_10_5194_amt_19_983_2026">(Michalsky a kol. 2026, oddíl 3)</SourceLink>
         </p>
 
         <h3>Radiační bilance povrchu</h3>
@@ -202,7 +206,7 @@ export function RadiativeFluxArticle() {
           přicházející k povrchu. Druhou dvojici obrátíme dolů. Pyranometr potom
           přijímá sluneční záření odražené povrchem a pyrgeometr jeho dlouhovlnné
           záření. V síti SURFRAD jsou dolů hledící přístroje na rameni věže
-          přibližně deset metrů nad zemí, aby viděly větší plochu okolního terénu.
+          přibližně deset metrů nad zemí.
           Sestava se rozmísťuje tak, aby věž nestínila čidla sledující oblohu.{" "}
           <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA: uspořádání stanice)</SourceLink>
         </p>
@@ -299,7 +303,7 @@ export function RadiativeFluxArticle() {
           prostorové a časové změny. Získání toků přímo u povrchu navíc vyžaduje
           výpočet průchodu záření atmosférou. Tyto výpočty můžeme porovnat
           s pozemními radiometry.{" "}
-          <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">(Loeb a kol. 2018, oddíl 3)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">(Loeb a kol. 2018, oddíl 2b)</SourceLink>{" "}
           a <SourceLink id="DOI_10_1029_2020EA001224">(Hinkelman a Marchand 2020)</SourceLink>
         </p>
         <p>
@@ -331,8 +335,10 @@ export function RadiativeFluxArticle() {
             Pyranometr musí správně vážit záření dopadající pod různými úhly.
             Při nízkém Slunci nabývá na významu jeho odchylka od ideální úhlové
             odezvy i malé naklonění. Nečistoty, námraza a zastínění mění množství
-            záření procházejícího k přijímači. Kontrola zahrnuje čištění,
-            vodorovnost a porovnávání přímé, difuzní a celkové složky. Tato
+            záření procházejícího k přijímači. Kontrola zahrnuje čištění
+            a vodorovnost{" "}
+            <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, oddíly 5.2.4, 5.2.6 a 8.4.3 a příloha B)</SourceLink>{" "}
+            i porovnávání přímé, difuzní a celkové složky. Tato
             měření mají odlišné přístrojové chyby, ale sdílejí kalibrační
             návaznost. Jejich shoda proto neodhalí každou společnou odchylku.{" "}
             <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA: kontrola a kalibrace)</SourceLink>

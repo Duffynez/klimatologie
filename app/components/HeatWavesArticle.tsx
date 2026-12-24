@@ -28,7 +28,9 @@ export function HeatWavesArticle() {
           Pevná hranice má v každém místě stejnou hodnotu. V české klimatologii je například tropický den dnem, kdy
           denní maximum dosáhne alespoň 30 °C. Počet tropických dnů je přímo srozumitelný, ale jednotlivý tropický den
           ještě nevytváří vícedenní událost. Pro vlnu veder musí být navíc určeno, kolik takových dnů má následovat bez
-          přerušení. Přehled českých definic a měření zveřejňuje{" "}
+          přerušení. Českou definici tropického dne uvádí{" "}
+          <SourceLink id="WEB_CMeS_Slovnik_Tropicky_Den">Elektronický meteorologický slovník</SourceLink>. Počty
+          tropických dnů v České republice shrnuje{" "}
           <SourceLink id="WEB_Cesky_hydrometeorologicky_us_Vlny_veder_v_historii_a_dnes_27ba4cfb">Český hydrometeorologický ústav</SourceLink>.
         </p>
 
@@ -173,10 +175,13 @@ export function HeatWavesArticle() {
           U percentilové definice se nejprve pro každou stanici a kalendářní den vytvoří místní hranice. Okolní dny
           se spojují do pohyblivého okna, aby výpočet nestál jen na třiceti hodnotách stejného data. Pro 15. červenec
           tak pětidenní okno zahrne 13.–17. červenec každého referenčního roku: při úplných třiceti letech až
-          150 měření. Z jejich rozdělení se určí hranice. Velikost okna patří k definici ukazatele. Potom algoritmus
+          150 měření. Z jejich rozdělení se určí hranice. Velikost okna patří k definici ukazatele.{" "}
+          <SourceLink id="DOI_10_1175_jcli3366_1">Zhang et al., 2005</SourceLink>{" "}
+          Potom algoritmus
           prochází den po dni a označí úseky, v nichž je hranice překročena požadovaný počet dnů bez přerušení. Z těchto
-          úseků se spočítají události, dny, délka a zvolená míra intenzity.{" "}
-          <SourceLink id="DOI_10_1029_2005jd006290">Alexander et al., 2006</SourceLink>
+          úseků se spočítají události, dny, délka a zvolená míra intenzity. Ukazatel WSDI s percentilovou hranicí
+          použili pro celosvětový staniční soubor například{" "}
+          <SourceLink id="DOI_10_1029_2005jd006290">Alexander et al., 2006</SourceLink>.
         </p>
 
         <p>
@@ -288,7 +293,9 @@ export function HeatWavesArticle() {
               světová souš s prázdnými místy tam, kde chybějí vhodné stanice. <strong>Verze:</strong> 3.0.4,
               původní ukazatele z ledna 2022 a rozšíření z března 2024. Percentilové ukazatele mají varianty pro
               referenční období 1961–1990 a 1981–2010. <strong>Stažení:</strong>{" "}
-              <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_dd07bd35">Met Office HadEX3</SourceLink>.{" "}
+              <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_dd07bd35">Met Office HadEX3</SourceLink>.
+              Data obou vydání uvádí{" "}
+              <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_b4e2ac85">domovská stránka HadEX3</SourceLink>.{" "}
               <strong>Metoda:</strong> <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink> a{" "}
               <SourceLink id="DOI_10_1029_2023ea003279">Dunn et al., 2024</SourceLink>.
             </p>
@@ -368,7 +375,7 @@ export function HeatWavesArticle() {
             společného pokrytí zachycují vzestup od konce 20. století, jednotlivé roky i velikost odchylky se liší.
             Starší části s řídkým pokrytím nereprezentují stejnou plochu jako novější roky.
             Zdroj: <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_b4e2ac85">Met Office HadEX3</SourceLink>,
-            původní graf beze změny, © Crown copyright, Met Office, Open Government Licence v3.0.
+            původní graf beze změny, © Crown copyright, Met Office, Open Government Licence.
           </figcaption>
         </figure>
 
@@ -382,8 +389,10 @@ export function HeatWavesArticle() {
 
         <p>
           Shodu lze posuzovat i mezi rozdílnými výpočty, pokud je přesně řečeno, co se srovnává. Perkins a Alexander
-          zjistili, že výsledky z denních maxim, denních minim a ukazatele nadměrného tepla se v mnoha oblastech
-          shodují ve směru dlouhodobých změn, avšak liší se v počtu nalezených dnů a v zeměpisném rozložení. GHWR
+          zjistili pro Austrálii v letech 1951–2008, že výsledky z denních maxim, denních minim a ukazatele
+          nadměrného tepla se v mnoha částech světadílu shodují ve směru dlouhodobých změn, avšak liší se v počtu
+          nalezených dnů a v zeměpisném rozložení. Na jiné části světa autoři tento výsledek bez ověření
+          nepřenášejí. GHWR
           ukazuje totéž systematicky: změna délky nebo hranice mění události, které do souboru vstoupí.{" "}
           <SourceLink id="DOI_10_1175_jcli_d_12_00383_1">Perkins a Alexander, 2013</SourceLink>,{" "}
           <SourceLink id="DOI_10_1038_sdata_2018_206">Raei et al., 2018</SourceLink>
@@ -404,8 +413,11 @@ export function HeatWavesArticle() {
           které patří do alespoň šestidenních období nad místním 90. percentilem denního maxima. Globální křivky
           HadEX3, HadEX2, HadEX a GHCNDEX se liší použitými stanicemi a pokrytím, ale ve společných desetiletích
           zachycují stejný pozdní vzestup WSDI. Mapa HadEX3 pro období označené v grafu jako 1950–2018 ukazuje kladné
-          sklony ve většině dostupných buněk Evropy, Asie, Střední a Jižní Ameriky a Austrálie.{" "}
-          <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink>
+          sklony ve většině dostupných buněk Evropy, Asie, Střední a Jižní Ameriky a Austrálie. Křivky i mapu
+          zveřejňuje{" "}
+          <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_dd07bd35">Met Office mezi grafy HadEX3</SourceLink>,
+          vznik souboru popisují{" "}
+          <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink>.
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile">
@@ -427,7 +439,7 @@ export function HeatWavesArticle() {
             dostatečné staniční pokrytí: pro mapu je potřeba alespoň 66 % ročních hodnot a poslední platný rok nejdříve
             2009. Prázdná oblast proto neznamená nulovou změnu. Zdroj:{" "}
             <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_b4e2ac85">Met Office HadEX3</SourceLink>, původní
-            graf beze změny, © Crown copyright, Met Office, Open Government Licence v3.0.
+            graf beze změny, © Crown copyright, Met Office, Open Government Licence.
           </figcaption>
         </figure>
 
@@ -648,7 +660,7 @@ export function HeatWavesArticle() {
                 Oba grafy pocházejí z{" "}
                 <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_b4e2ac85">oficiální stránky HadEX3</SourceLink>{" "}
                 a zobrazují ukazatel WSDI z verze 3.0.4. Met Office je zpřístupňuje pod{" "}
-                <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_cdb0d8ce">Open Government Licence v3.0</SourceLink>.
+                <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_cdb0d8ce">Open Government Licence</SourceLink>.
                 Soubory jsou převzaty beze změny. České vysvětlení barev, výběru buněk a omezení je doplněno v
                 popiscích této stránky.
               </li>

@@ -19,8 +19,8 @@ export function PrecipitationArticle() {
           časový krok a způsob, jakým se bodová měření převádějí do mapy, základní měřenou veličinou však zůstává výška
           vody za přesně určený interval. <SourceLink id="WEB_World_Meteorological_Organiz_Guide_to_Instruments_and_Methods_of_Observation_93c4c4a4">WMO Guide No. 8</SourceLink>,{" "}
           <SourceLink id="WEB_NOAA_Global_Historical_Climatology_Network_daily_GHCN_14491e06">GHCN-Daily</SourceLink>,{" "}
-          <SourceLink id="WEB_Deutscher_Wetterdienst_Download_GPCC_Products_7b2ee25a">GPCC</SourceLink>,{" "}
-          <SourceLink id="WEB_NOAA_Precipitation_GPCP_Monthly_CDR_9894ca66">GPCP</SourceLink> a{" "}
+          <SourceLink id="DOI_10_5194_essd_5_71_2013">Becker et al., 2013</SourceLink>,{" "}
+          <SourceLink id="DOI_10_3390_atmos9040138">Adler et al., 2018</SourceLink> a{" "}
           <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink>
         </p>
 
@@ -50,7 +50,8 @@ export function PrecipitationArticle() {
           <figcaption>
             Automatický překlápěcí srážkoměr. Voda protéká nálevkou do malé dvoudílné nádoby. Po naplnění jedné části se
             mechanismus překlopí a elektricky zaznamená známý přírůstek. Součet překlopení dává úhrn a jejich časové
-            rozestupy umožňují určit intenzitu. Fotografie a popis: <SourceLink id="WEB_NOAA_Tipping_Bucket_46c6ad8b">NOAA/National Weather Service</SourceLink>. Dílo federální vlády USA.
+            rozestupy umožňují určit intenzitu. Princip popisuje <SourceLink id="WEB_World_Meteorological_Organiz_Guide_to_Instruments_and_Methods_of_Observation_93c4c4a4">WMO, svazek I, oddíl 6.2.3</SourceLink>. Fotografie:{" "}
+            <SourceLink id="WEB_NOAA_Tipping_Bucket_46c6ad8b">NOAA/National Weather Service</SourceLink>. Dílo federální vlády USA.
           </figcaption>
         </figure>
 
@@ -72,8 +73,10 @@ export function PrecipitationArticle() {
         <p>
           Ve 20. století se národní sítě rozrostly na tisíce stanic a přibylo měření radarem. Od roku 1979 poskytují
           družice souvislejší pohled také nad oceány. GPCP od roku 1979 spojuje družicové odhady se srážkoměry do měsíčních
-          globálních map. IMERG od června 2000 zveřejňuje odhady po půlhodině na mřížce 0,1°. <SourceLink id="DOI_10_3390_atmos9040138">Adler et al., 2018</SourceLink> a{" "}
-          <SourceLink id="WEB_NASA_IMERG_Integrated_Multi_satellitE_Retrievals_for_6df632f1">NASA IMERG</SourceLink>
+          globálních map. IMERG skládá družicová měření do půlhodinových odhadů. Jeho verze V07 má mřížku 0,1° a sahá do ledna
+          1998. <SourceLink id="DOI_10_3390_atmos9040138">Adler et al., 2018</SourceLink>,{" "}
+          <SourceLink id="WEB_NASA_IMERG_Integrated_Multi_satellitE_Retrievals_for_6df632f1">NASA IMERG</SourceLink> a{" "}
+          <SourceLink id="DOI_10_5067_gpm_imerg_3b_hh_07">katalog IMERG Final V07</SourceLink>
         </p>
 
         <h2>Jak se srážky měří</h2>
@@ -140,9 +143,13 @@ export function PrecipitationArticle() {
 
         <p>
           Převod závisí na velikosti a skupenství částic. Terén může paprsek zakrýt, s rostoucí vzdáleností radar sleduje
-          vyšší vrstvu atmosféry a při silné srážce se signál zeslabuje. Pro klimatický záznam se proto radarové odhady
-          obvykle upravují podle srážkoměrů. Radar výborně popisuje prostor konkrétní události, jeho dlouhodobý záznam je
-          však kratší a změny zařízení mohou vytvářet skoky. <SourceLink id="WMO_2024_Guide_Volume_III">WMO Guide No. 8, svazek III, kapitola 7</SourceLink>
+          vyšší vrstvu atmosféry a při silné srážce se signál zeslabuje. <SourceLink id="WMO_2024_Guide_Volume_III">WMO Guide No. 8, svazek III, kapitola 7</SourceLink>
+        </p>
+
+        <p>
+          Německá meteorologická služba proto radarové odhady upravuje podle srážkoměrů. Radar podrobně popisuje prostor
+          konkrétní události, jeho dlouhodobý záznam je však kratší. Německý zpětně přepočtený soubor začíná až rokem 2001.
+          V průběžně vytvářeném souboru jsou navíc patrné změny radarů i způsobu zpracování. <SourceLink id="DOI_10_3390_atmos11020217">Kreklow et al., 2020</SourceLink>
         </p>
 
         <h3 id="druzice">Družice</h3>
@@ -156,10 +163,13 @@ export function PrecipitationArticle() {
         </p>
 
         <p>
-          GPCP vytváří měsíční mapy od roku 1979 a používá pozemní srážkoměry ke zpřesnění odhadu nad pevninou. IMERG
-          skládá měření několika družic do půlhodinových polí. Konečná výzkumná verze se dodatečně přizpůsobuje měsíčnímu
-          staničnímu souboru. Družice doplňují oceány a řídce osídlená území, krátkou lokální průtrž však mohou mezi
-          přelety minout nebo prostorově rozmazat. <SourceLink id="WEB_NASA_Algorithm_Theoretical_Basis_Document_79780237">IMERG V07, popis algoritmu</SourceLink>
+          GPCP vytváří měsíční mapy od roku 1979 a používá pozemní srážkoměry ke zpřesnění odhadu nad pevninou.{" "}
+          <SourceLink id="DOI_10_3390_atmos9040138">Adler et al., 2018</SourceLink>{" "}
+          IMERG skládá měření několika družic do půlhodinových polí. Konečná výzkumná verze se dodatečně přizpůsobuje měsíčnímu
+          staničnímu souboru. Jedna družice na nízké dráze měří dané místo jen občas. IMERG proto spojuje více družic a posun
+          srážek mezi přelety dopočítává. <SourceLink id="WEB_NASA_Algorithm_Theoretical_Basis_Document_79780237">IMERG V07, popis algoritmu</SourceLink>{" "}
+          Družice tak doplňují oceány a řídce osídlená území. Krátká místní průtrž, která proběhne mezi přelety, však může
+          v odhadu chybět nebo být zachycená nepřesně.
         </p>
 
         <h2>Jak vzniká zveřejněný záznam</h2>
@@ -175,9 +185,9 @@ export function PrecipitationArticle() {
         <h3 id="kontrola-dat">2. Kontroly označí chybné a podezřelé hodnoty</h3>
         <p>
           Automatické testy hledají nemožná čísla, dlouhé opakování stejné nenulové hodnoty, kopie jiného období,
-          osamocené extrémy a nesoulad se sousedními stanicemi. GHCN-Daily hodnotu s vadnou kontrolou označí příznakem a
-          při některých chybách ji vyřadí. GSDR používá pro hodinová data 25 testů a 11 pravidel pro odstranění vadných
-          záznamů, po nichž následuje ruční kontrola nejvyšších hodnot. <SourceLink id="DOI_10_1175_2010jamc2375_1">Durre et al., 2010</SourceLink> a{" "}
+          osamocené extrémy a nesoulad se sousedními stanicemi. GHCN-Daily hodnotu, která kontrolou neprojde,
+          označí příznakem. GSDR používá pro hodinová data 25 testů a 11 pravidel pro odstranění vadných záznamů.
+          Závěrečná ruční kontrola pak vyřadí stanice, jejichž záznam je celkově nekvalitní. <SourceLink id="DOI_10_1175_2010jamc2375_1">Durre et al., 2010</SourceLink> a{" "}
           <SourceLink id="DOI_10_1038_s41597_023_02238_4">Pritchard et al., 2023</SourceLink>
         </p>
         <p>
@@ -276,6 +286,7 @@ export function PrecipitationArticle() {
             <h3>E-OBS 33.0e</h3>
             <p>
               Denní evropské mapy srážek od roku 1950 do konce roku 2025. Verze 33.0e byla vydána v květnu 2026.
+              Novější verze 34.0e z října 2026 pokračuje do června 2026.
               Samostatně jsou dostupné i odvozené ukazatele extrémů. Veřejně lze stáhnout střední odhad a šířku
               90% rozmezí možných hodnot, které zachycuje nejistotu doplnění údajů mezi stanicemi. Jednotlivé
               realizace souboru možných polí poskytují autoři na vyžádání. <SourceLink id="DOI_10_1029_2017jd028200">Cornes et al., 2018</SourceLink>{" "}
@@ -305,9 +316,10 @@ export function PrecipitationArticle() {
             <h3>GPCP a IMERG</h3>
             <p>
               GPCP spojuje družice a srážkoměry do měsíčních globálních map od ledna 1979. IMERG V07 poskytuje
-              půlhodinové odhady na mřížce 0,1° od června 2000 a je vhodný pro prostorový průběh jednotlivých událostí.{" "}
-              <SourceLink id="DOI_10_3390_atmos9040138">Adler et al., 2018</SourceLink> a{" "}
-              <SourceLink id="WEB_NASA_Algorithm_Theoretical_Basis_Document_79780237">Huffman et al., 2023</SourceLink>
+              půlhodinové odhady na mřížce 0,1° od ledna 1998 a je vhodný pro prostorový průběh jednotlivých událostí.{" "}
+              <SourceLink id="DOI_10_3390_atmos9040138">Adler et al., 2018</SourceLink>,{" "}
+              <SourceLink id="WEB_NASA_Algorithm_Theoretical_Basis_Document_79780237">Huffman et al., 2023</SourceLink> a{" "}
+              <SourceLink id="DOI_10_5067_gpm_imerg_3b_hh_07">období podle katalogu NASA</SourceLink>
             </p>
             <p className="article-data-item__links">
               <SourceLink id="WEB_NOAA_Precipitation_GPCP_Monthly_CDR_9894ca66">GPCP Monthly</SourceLink>{" "}
@@ -348,9 +360,9 @@ export function PrecipitationArticle() {
         <p>
           Globální průměr zakrývá protichůdné změny. Mapa pro roky 1950–2018 ukazuje nárůst v rozsáhlých částech severní
           Eurasie, severní a východní části Severní Ameriky a v některých oblastech jižní a jihovýchodní Asie. Pokles je
-          patrný například kolem Středomoří, v části západní Afriky, Chile a jihozápadní Austrálie. Šedé a bílé oblasti
+          patrný například kolem Středomoří, v části západní Afriky, v Chile a ve východní a jihovýchodní Austrálii. Šedé a bílé oblasti
           nemají dostatečná data pro zobrazení. Jde o prostorové rozložení změn v HadEX3, nikoli o předpověď ani o
-          rovnoměrný vývoj všech míst. <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink>
+          rovnoměrný vývoj všech míst. <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_cd3aac80">Met Office: mapa PRCPTOT, HadEX3</SourceLink>
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile">
@@ -446,8 +458,8 @@ export function PrecipitationArticle() {
           </div>
           <figcaption>
             Nahoře jsou stanice GSDR-I obarvené podle účinné délky záznamu. Dole je počet stanic s méně než 20 % mezer v
-            jednotlivých letech. Maximum 7 150 současně dostupných stanic připadá na rok 2008. Pokles na konci neznamená
-            zánik světové sítě, ale hlavně rozdílný konec dodaných archivů. Obrázek 2 z <SourceLink id="DOI_10_1038_s41597_023_02238_4">Pritchard et al., 2023</SourceLink>, licence CC BY 4.0.
+            jednotlivých letech. Maximum 7 150 současně dostupných stanic připadá na rok 2008. Počet stanic se
+            mění zčásti kvůli proměnám měřicích sítí a zčásti proto, že se aktuální záznamy obtížně získávají. Obrázek 2 z <SourceLink id="DOI_10_1038_s41597_023_02238_4">Pritchard et al., 2023</SourceLink>, licence CC BY 4.0.
           </figcaption>
         </figure>
 
@@ -581,6 +593,10 @@ export function PrecipitationArticle() {
                 WMO (2024): <em>Guide to Instruments and Methods of Observation</em>.{" "}
                 <SourceLink id="WEB_World_Meteorological_Organiz_Guide_to_Instruments_and_Methods_of_Observation_93c4c4a4">Svazek I, kapitola 6 o měření srážek</SourceLink> a{" "}
                 <SourceLink id="WMO_2024_Guide_Volume_III">svazek III, kapitola 7 o radaru</SourceLink>.
+              </li>
+              <li>
+                Kreklow, J. et al. (2020): dlouhodobé radarové záznamy srážek v Německu.{" "}
+                <SourceLink id="DOI_10_3390_atmos11020217">DOI 10.3390/atmos11020217</SourceLink>
               </li>
               <li>
                 Menne, M. J. et al. (2012): vznik a struktura GHCN-Daily. <SourceLink id="DOI_10_1175_jtech_d_11_00103_1">DOI 10.1175/JTECH-D-11-00103.1</SourceLink>

@@ -73,8 +73,9 @@ export function PhenologyArticle() {
           Nejstarší údaje často nevznikaly jako součást dnešní pozorovací sítě. V Kjótu lze dobu plného kvetení
           okrasných třešní odvozovat z datovaných dvorských deníků, kronik a záznamů o slavnostech. Nejstarší použitý
           záznam pochází z roku 812, mezi jednotlivými staletími však zůstávají mezery a měnil se význam i přesnost
-          zápisu. Od devatenáctého století se uplatňují přímá pozorování a od dvacátého století také údaje
-          meteorologické služby. Datované údaje a popis použitých pramenů zpřístupňuje{" "}
+          zápisu. Od osmdesátých let devatenáctého století pocházejí údaje hlavně z novinových zpráv a z inzerátů
+          železnic, které zvaly návštěvníky na kvetoucí třešně v Arašijamě na západním okraji Kjóta.{" "}
+          <SourceLink id="DOI_10_1002_joc_1594">Aono a Kazui, 2008, oddíl 2.1</SourceLink>. Datované údaje a popis použitých pramenů zpřístupňuje{" "}
           <SourceLink id="DOI_10_25921_1xy4_ht08">autorský datový archiv v NOAA/WDS</SourceLink>.
         </p>
 
@@ -121,8 +122,10 @@ export function PhenologyArticle() {
           Pro srovnání druhů a sítí se původní názvy fází převádějí na společný slovník. BBCH je název dvoumístné
           stupnice vývoje rostlin, odvozený od názvů institucí, které se podílely na jejím vzniku. První číslice
           rozděluje vývoj rostlin do hlavních skupin: 0 klíčení či rašení, 1 vývoj listů, 5 vznik květenství, 6
-          kvetení, 8 zrání plodů a 9 stárnutí nebo nástup klidu. Databáze PEP725 uchovává původní druh, fázi, místo,
-          rok a den roku a převádí záznamy partnerských sítí na odpovídající kódy BBCH. Druhá číslice upřesňuje fázi:
+          kvetení, 8 zrání plodů a 9 stárnutí nebo nástup klidu. Databáze PEP725 převádí záznamy partnerských
+          sítí na společné kódy, které z velké části odpovídají stupnici BBCH. U každého záznamu uvádí druh, kód
+          fáze, stanici, rok a den roku, jak ukazuje její{" "}
+          <SourceLink id="WEB_pep725_eu_Dataset_PEP725_5a0c6dbb">ukázkový soubor s popisem sloupců</SourceLink>. Druhá číslice upřesňuje fázi:
           například v obecné stupnici 61 znamená 10 % otevřených květů a 65 plné kvetení. Podrobnou definici je potřeba číst pro danou
           skupinu rostlin. Samotné shodné číslo neodstraní rozdíly starších pozorovacích pokynů.{" "}
           <SourceLink id="WEB_openagrar_de_Meier_2001_stupnice_BBCH_f90d8917">Meier, 2001</SourceLink>,{" "}
@@ -248,7 +251,7 @@ export function PhenologyArticle() {
           desetimetrové mapy od roku 2017, ale i zde jde o vlastnost povrchu. Vyšší rozlišení zmenšuje mísení různých
           porostů. Nepřevádí družicový výsledek na datum prvního listu konkrétní rostliny.{" "}
           <SourceLink id="DOI_10_1016_j_rse_2018_06_047">Zhang et al., 2018</SourceLink>,{" "}
-          <SourceLink id="DOI_10_2909_5ae0f2a2_7ad8_4f7c_878d_f1b09d78d7a1">Copernicus HR-VPP</SourceLink>
+          <SourceLink id="WEB_Copernicus_HR_VPP_User_Manual_2025">Uživatelská příručka HR-VPP</SourceLink>
         </p>
 
         <h2>Zveřejňovaná data</h2>
@@ -265,7 +268,8 @@ export function PhenologyArticle() {
             <p>
               Veřejná tabulka autorů v NOAA/WDS obsahuje roky 801–2010, datum plného kvetení vyjádřené dnem roku
               a dokumentaci pramenů. Roky bez údaje zůstávají označené, první zaznamenané kvetení je z roku 812.
-              Starší část vychází z historických zpráv, novější z přímých pozorování. Jde o archivní vydání
+              Starší část vychází z deníků a kronik, novější hlavně z novinových zpráv a inzerátů železnic o kvetení
+              v Arašijamě. Jde o archivní vydání
               zveřejněné v roce 2019, nikoli průběžně aktualizovaný současný záznam.
             </p>
             <p><SourceLink id="DOI_10_25921_1xy4_ht08">Úplná tabulka a dokumentace NOAA/WDS</SourceLink></p>
@@ -275,9 +279,10 @@ export function PhenologyArticle() {
             <h3>PEP725</h3>
             <p>
               Přibližně 16 milionů evropských pozorování rostlin. Nejstarší jednotlivé údaje sahají do konce
-              osmnáctého století, soustavné sítě převážně k roku 1950. Podle portálu při kontrole 5. listopadu 2026
+              osmnáctého století, soustavné sítě převážně k roku 1950. Podle portálu při kontrole 24. prosince 2026
               pochází asi 14 milionů záznamů z německé meteorologické služby DWD. Ukázkový soubor je dostupný
-              přímo. Úplný výběr vyžaduje registraci, souhlas s podmínkami a uvedení účelu použití. Licence se
+              přímo. Úplný výběr nyní stáhnout nelze. Žádá se o něj e-mailem s uvedením účelu použití a souhlasem
+              s podmínkami, nové žádosti však portál odkládá na rok 2027. Licence se
               liší podle poskytovatele, celý archiv proto nelze označit jedinou licencí CC BY.
             </p>
             <p>
@@ -324,7 +329,10 @@ export function PhenologyArticle() {
             <h3>UK Nature&apos;s Calendar</h3>
             <p>
               Historická a dobrovolnická pozorování rostlin a živočichů ve Spojeném království. Úplný provozní archiv
-              spravuje Woodland Trust, který vyřizuje žádosti o výzkumná data. Studie prvního kvetení 406 druhů
+              spravuje Woodland Trust. Výzkumníci jej mohou{" "}
+              <SourceLink id="WEB_Woodland_Trust_Using_Our_Sites_and_Data_2026">žádat o přístup k datům</SourceLink>. Při kontrole
+              24. prosince 2026 však portál uváděl, že kvůli technickým úpravám databáze{" "}
+              <SourceLink id="WEB_Natures_Calendar_Current_Research_2026">data dočasně neposkytuje</SourceLink>. Studie prvního kvetení 406 druhů
               v letech 1753–2019 odkazuje na tento archiv. Její veřejný doplněk obsahuje pět doplňujících
               obrázků s popisky. Není to soubor všech 419 354 původních pozorování.
             </p>
@@ -366,7 +374,8 @@ export function PhenologyArticle() {
             <p>
               Kontrolovaná verze snímků a odvozených hodnot z 738 stanovišť za roky 2000–2023. Jednotlivá místa lze
               prohlížet a stahovat v portálu. Datový archiv laboratoře Oak Ridge vyžaduje bezplatný účet NASA Earthdata. Průběžná data jsou
-              novější, ale neprošla stejnou závěrečnou kontrolou jako verze 3.
+              novější, ale neprošla stejnou závěrečnou kontrolou jako verze 3.{" "}
+              <SourceLink id="DOI_10_5194_essd_17_6531_2025">Young et al., 2025, oddíl 2.5</SourceLink>
             </p>
             <p>
               <SourceLink id="DOI_10_3334_ornldaac_2364">Původní snímky</SourceLink>{" · "}
@@ -395,14 +404,15 @@ export function PhenologyArticle() {
             <h3>Copernicus HR-VPP</h3>
             <p>
               Každoroční desetimetrové mapy evropské vegetace od roku 2017. Pro nejvýše dvě sezóny poskytují datum
-              začátku a konce, délku, vrchol a ukazatele produktivity spolu s příznakem kvality. Data jsou volná a
-              stahují se podle území a roku.
+              začátku a konce, délku, vrchol a ukazatele produktivity spolu s příznakem kvality. Data lze volně
+              používat, před stažením z portálu WEkEO je nutná registrace.{" "}
+              <SourceLink id="WEB_Copernicus_HR_VPP_User_Manual_2025">Uživatelská příručka HR-VPP, oddíly 4.4, 4.5 a 7</SourceLink>
             </p>
             <p>
               <SourceLink id="WEB_Copernicus_Seasonal_Productivity_2017_present_raster_10_m_E_9528f67a">
-                Prohlížení a stažení
+                Vrstva sezónní produktivity: prohlížení a stažení
               </SourceLink>{" · "}
-              <SourceLink id="DOI_10_2909_5ae0f2a2_7ad8_4f7c_878d_f1b09d78d7a1">Trvalý identifikátor</SourceLink>
+              <SourceLink id="DOI_10_2909_5ae0f2a2_7ad8_4f7c_878d_f1b09d78d7a1">Trvalý identifikátor vrstvy sezónní produktivity</SourceLink>
             </p>
           </section>
         </div>
@@ -587,6 +597,7 @@ export function PhenologyArticle() {
             <h3>Historické prameny</h3>
             <ul>
               <li><SourceLink id="WEB_db_huntbot_org_Original_Linnaean_Dissertations_Hunt_Institute_f_b8827d4c">Berger a Linnaeus, 1756: Calendarium Florae, původní tisk a PDF</SourceLink></li>
+              <li><SourceLink id="DOI_10_1002_joc_1594">Aono a Kazui, 2008: původ údajů o kvetení třešní v Kjótu a rekonstrukce jarních teplot</SourceLink></li>
               <li><SourceLink id="DOI_10_25921_1xy4_ht08">Aono, Saito a Kazui, 2019: veřejná tabulka kvetení třešní v Kjótu a dokumentace pramenů</SourceLink></li>
               <li><SourceLink id="DOI_10_1007_s00484_021_02185_y">Renner a Chmielewski, 2021: historie Mezinárodních fenologických zahrad</SourceLink></li>
             </ul>
@@ -615,7 +626,8 @@ export function PhenologyArticle() {
               <li><SourceLink id="DOI_10_1016_j_agrformet_2018_03_003">Zhang et al., 2018: porovnání přechodových dat VIIRS a PhenoCam</SourceLink></li>
               <li><SourceLink id="DOI_10_5067_modis_mcd12q2_061">MODIS MCD12Q2 v6.1</SourceLink> a{" "}
                 <SourceLink id="DOI_10_5067_viirs_vnp22q2_002">VIIRS VNP22Q2 v2</SourceLink>: globální data ke stažení.</li>
-              <li><SourceLink id="DOI_10_2909_5ae0f2a2_7ad8_4f7c_878d_f1b09d78d7a1">Copernicus HR-VPP</SourceLink>: desetimetrová evropská data od roku 2017.</li>
+              <li><SourceLink id="WEB_Copernicus_HR_VPP_User_Manual_2025">Smets et al., 2025: uživatelská příručka Copernicus HR-VPP</SourceLink> a{" "}
+                <SourceLink id="DOI_10_2909_5ae0f2a2_7ad8_4f7c_878d_f1b09d78d7a1">vrstva sezónní produktivity</SourceLink>: desetimetrová evropská data od roku 2017.</li>
             </ul>
           </section>
 
