@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="400" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 400" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Počet dnů s hladinou aspoň 80 a 110 cm v Benátkách v letech 2050 a 2100</title>
+	<desc>V letech 1986–2005 to bylo 50 a 3 dny za rok. V roce 2050 vychází 256 a 31 dnů při nízkých emisích, 290 a 50 při velmi vysokých. V roce 2100 351 a 168, respektive 365 a 358 dnů.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="400"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-400)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="400" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="376" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,752) scale(1,-1)">Benátky: kolik dnů přinese vyšší hladina</text>
+			<text x="14" y="357" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,714) scale(1,-1)">Dny za rok, výpočet pro přílivy na moři bez bariér</text>
+			<text x="14" y="334" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,668) scale(1,-1)">Aspoň 80 cm: voda na náměstí svatého Marka</text>
+			<path d="M 142,230 L 142,324 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="138.942" y="215" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,430) scale(1,-1)">0</text>
+			<path d="M 215.424658,230 L 215.424658,324 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="206.25065753424659" y="215" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,430) scale(1,-1)">100</text>
+			<path d="M 288.849315,230 L 288.849315,324 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="279.6753150684932" y="215" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,430) scale(1,-1)">200</text>
+			<path d="M 362.273973,230 L 362.273973,324 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="353.09997260273974" y="215" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,430) scale(1,-1)">300</text>
+			<path d="M 410,230 L 410,324 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="400.826" y="215" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,430) scale(1,-1)">365</text>
+			<polyline points="178.7858 230, 178.7858 324" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 4;"/>
+			<text x="183.78575342465754" y="313" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,626) scale(1,-1)">1986–2005: 50</text>
+			<text x="44.51849999999999" y="296" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,592) scale(1,-1)">2050 nízké emise</text>
+			<path d="M 286.352877,300 L 359.263562,300 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 286.352877,295 L 286.352877,305 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 359.263562,295 L 359.263562,305 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="330.26082191780824" cy="300" r="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="39.41250000000001" y="277" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,554) scale(1,-1)">2050 velmi vysoké</text>
+			<path d="M 307.132055,281 L 387.972603,281 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 307.132055,276 L 307.132055,286 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 387.972603,276 L 387.972603,286 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="354.63780821917805" cy="281" r="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="44.51849999999999" y="258" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,516) scale(1,-1)">2100 nízké emise</text>
+			<path d="M 359.263562,262 L 409.118904,262 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 359.263562,257 L 359.263562,267 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 409.118904,257 L 409.118904,267 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="400.01424657534244" cy="262" r="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="39.41250000000001" y="239" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,478) scale(1,-1)">2100 velmi vysoké</text>
+			<path d="M 408.678356,243 L 410.146849,243 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 408.678356,238 L 408.678356,248 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 410.146849,238 L 410.146849,248 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="410.1468493150685" cy="243" r="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="190" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,380) scale(1,-1)">Aspoň 110 cm: zvedají se bariéry</text>
+			<path d="M 142,86 L 142,180 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="138.942" y="71" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,142) scale(1,-1)">0</text>
+			<path d="M 215.424658,86 L 215.424658,180 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="206.25065753424659" y="71" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,142) scale(1,-1)">100</text>
+			<path d="M 288.849315,86 L 288.849315,180 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="279.6753150684932" y="71" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,142) scale(1,-1)">200</text>
+			<path d="M 362.273973,86 L 362.273973,180 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="353.09997260273974" y="71" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,142) scale(1,-1)">300</text>
+			<path d="M 410,86 L 410,180 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="400.826" y="71" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,142) scale(1,-1)">365</text>
+			<polyline points="144.423 86, 144.423 180" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 4;"/>
+			<text x="149.42301369863014" y="169" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,338) scale(1,-1)">1986–2005: 3</text>
+			<text x="44.51849999999999" y="152" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,304) scale(1,-1)">2050 nízké emise</text>
+			<path d="M 156.02411,156 L 182.089863,156 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 156.02411,151 L 156.02411,161 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 182.089863,151 L 182.089863,161 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="164.3945205479452" cy="156" r="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="39.41250000000001" y="133" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,266) scale(1,-1)">2050 velmi vysoké</text>
+			<path d="M 158.961096,137 L 222.473425,137 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 158.961096,132 L 158.961096,142 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 222.473425,132 L 222.473425,142 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="178.78575342465754" cy="137" r="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="44.51849999999999" y="114" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,228) scale(1,-1)">2100 nízké emise</text>
+			<path d="M 182.089863,118 L 367.266849,118 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 182.089863,113 L 182.089863,123 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 367.266849,113 L 367.266849,123 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="264.986301369863" cy="118" r="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="39.41250000000001" y="95" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,190) scale(1,-1)">2100 velmi vysoké</text>
+			<path d="M 346.928219,99 L 410.146849,99 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 346.928219,94 L 346.928219,104 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 410.146849,94 L 410.146849,104 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="405.0071232876712" cy="99" r="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="38" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">Čárkovaně: měření. Prázdné body a úsečky: náš výpočet z výhledu hladiny,</text>
+			<text x="14" y="24" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">střed a pravděpodobné rozpětí. Přílivy a počasí bereme z let 1986–2005.</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">Hodnoty platí za podmínky daného scénáře, nejsou to předpovědi.</text>
+		</g>
+	</g>
+</svg>

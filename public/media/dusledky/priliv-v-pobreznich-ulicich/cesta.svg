@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="486" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 486" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Cesta od vyšší hladiny moře k zaplavené ulici</title>
+	<desc>Příliv dosáhne výš než nejnižší místo ulice a voda vystoupí dešťovou kanalizací. K průměrné hladině se přičítá příliv, vítr, tlak vzduchu a déšť.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="486"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-486)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="486" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="462" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,924) scale(1,-1)">Proč moře vystoupí v ulici</text>
+			<text x="14" y="443" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,886) scale(1,-1)">Řez pobřežím, výšky nejsou v měřítku</text>
+			<rect x="14" y="226" width="136" height="102" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(87%,91%,93%); fill-rule: evenodd;"/>
+			<polygon points="150 226, 426 226, 426 374, 372 374, 338 352, 286 336, 236 352, 200 366, 150 366" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(95%,92%,89%); fill-rule: evenodd;"/>
+			<polyline points="150 262, 286 262, 286 336" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 9; fill: None; fill-rule: evenodd;"/>
+			<polyline points="148 262, 286 262, 286 337" style="stroke: rgb(61%,72%,78%); stroke-linecap: butt; stroke-width: 5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="258 345, 314 345, 286 336" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<polyline points="14 328, 150 328" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd; stroke-dasharray: 6, 4;"/>
+			<path d="M 14,345 L 150,345 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<text x="18" y="350" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,700) scale(1,-1)">příliv dnes</text>
+			<text x="18" y="313" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,626) scale(1,-1)">příliv dříve</text>
+			<text x="18" y="240" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,480) scale(1,-1)">moře</text>
+			<text x="206" y="244" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,488) scale(1,-1)">dešťová kanalizace</text>
+			<text x="172" y="350" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(54%,35%,16%); stroke:none;" transform="translate(0,700) scale(1,-1)">nábřeží</text>
+			<text x="230.98000000000002" y="396" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,792) scale(1,-1)">nejnižší místo ulice</text>
+			<path d="M 286,392 L 286,347 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<rect x="14" y="168" width="412" height="38" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="126.9125" y="190" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,380) scale(1,-1)">Základ zvedá průměrná hladina</text>
+			<text x="120.61125" y="175" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,350) scale(1,-1)">oteplené moře, tající led a pokles země</text>
+			<path d="M 220,167 L 220,156 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="220 156, 215 164, 225 164" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="117" width="412" height="38" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="146.70625" y="139" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,278) scale(1,-1)">K základu se přičte příliv</text>
+			<text x="145.22125" y="124" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,248) scale(1,-1)">nejvyšší kolem novu a úplňku</text>
+			<path d="M 220,116 L 220,105 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="220 105, 215 113, 225 113" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="66" width="412" height="38" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="109.19375000000001" y="88" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,176) scale(1,-1)">Další centimetry přidá vítr, tlak a déšť</text>
+			<text x="96.31175" y="73" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,146) scale(1,-1)">voda se hromadí u břehu nebo nemá kam odtéct</text>
+			<path d="M 220,65 L 220,54 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="220 54, 215 62, 225 62" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="15" width="412" height="38" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,92%,89%); fill-rule: evenodd;"/>
+			<text x="100.51249999999999" y="37" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,74) scale(1,-1)">Zaplavená ulice na jednu až čtyři hodiny</text>
+			<text x="87.36474999999999" y="22" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,44) scale(1,-1)">objížďky, zavřené obchody, slaná a znečištěná voda</text>
+		</g>
+	</g>
+</svg>
