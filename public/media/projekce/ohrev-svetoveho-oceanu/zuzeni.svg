@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="372" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 372" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Vztah mezi plochou ledu u Antarktidy a budoucím ohřevem oceánu ve 28 modelech</title>
+	<desc>Modely s větší letní plochou ledu u Antarktidy pohltí v letech 2024 až 2100 více tepla, korelace je 0,88. Při naměřené ploše 4,41 milionu km² leží přímka na hodnotě 2 633 ZJ, polovina modelů má ledu méně než 2,5 milionu km².</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="372"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-372)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="372" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<text x="14" y="348" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,696) scale(1,-1)">Led u Antarktidy a budoucí ohřev oceánu</text>
+			<rect x="205.22" y="62" width="84.00000000000003" height="246.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,89%,92%); fill-rule: nonzero;"/>
+			<path d="M 62,91 L 420,91" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.976" y="87.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,174) scale(1,-1)">1 800</text>
+			<path d="M 62,149 L 420,149" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.976" y="145.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,290) scale(1,-1)">2 200</text>
+			<path d="M 62,207 L 420,207" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.976" y="203.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,406) scale(1,-1)">2 600</text>
+			<path d="M 62,265 L 420,265" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.976" y="261.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,522) scale(1,-1)">3 000</text>
+			<text x="14" y="277.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,554) scale(1,-1)">ZJ, 2024–2100, velmi vysoké emise</text>
+			<text x="58.664" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)">0</text>
+			<text x="142.664" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)">2</text>
+			<text x="226.664" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)">4</text>
+			<text x="310.664" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)">6</text>
+			<text x="394.664" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)">8</text>
+			<text x="107.94" y="27" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,54) scale(1,-1)">plocha ledu v lednu a únoru 1980–2020 (mil. km²)</text>
+			<path d="M 247.22,62 L 247.22,308.5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="252.22" y="70" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,140) scale(1,-1)">družicové měření</text>
+			<polyline points="62 128.2215, 406.4 283.5049" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: None; fill-rule: nonzero; stroke-dasharray: 5, 3;"/>
+			<circle cx="158.6" cy="225.70499999999998" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="254.78" cy="202.94" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="256.03999999999996" cy="247.74499999999998" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="281.24" cy="245.28" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="172.88" cy="148.855" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="180.01999999999998" cy="163.5" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="198.5" cy="182.64" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="167.42" cy="200.765" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="145.16" cy="152.915" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="391.28" cy="290.085" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="393.8" cy="282.54499999999996" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="98.96000000000001" cy="147.83999999999997" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="72.08" cy="152.915" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="95.6" cy="153.64" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="86.78" cy="156.39499999999998" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="157.76" cy="166.98" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="140.95999999999998" cy="111.735" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="150.2" cy="163.79" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="258.14" cy="212.36499999999998" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="239.23999999999998" cy="218.74499999999998" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="226.64" cy="174.23" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="65.36" cy="152.19" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="119.12" cy="139.285" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="96.86" cy="160.89" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="316.52" cy="254.70499999999998" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="157.34" cy="142.32999999999998" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="164.9" cy="145.08499999999998" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<circle cx="345.08" cy="241.79999999999998" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<path d="M 62,211.785 L 247.22,211.785" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="247.22 218.785, 254.22 211.785, 247.22 204.785, 240.22 211.785" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: nonzero;"/>
+			<text x="68" y="217.785" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,435) scale(1,-1)">zúžený odhad</text>
+		</g>
+	</g>
+</svg>
