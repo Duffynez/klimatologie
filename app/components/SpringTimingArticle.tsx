@@ -103,7 +103,7 @@ export function SpringTimingArticle() {
               <li>
                 <a href="#ochrana">Co škodu zmenší</a>
                 <ul>
-                  <li><a href="#zdrave-duby">Zdravé duby a pestrý les</a></li>
+                  <li><a href="#zdrave-duby">Zdravé duby a pestřejší potrava</a></li>
                   <li><a href="#clenita-krajina">Stráně s různým sluncem</a></li>
                 </ul>
               </li>
@@ -149,15 +149,14 @@ export function SpringTimingArticle() {
           zastíní zemi. Sasanka hajní proto vyrůstá, kvete a ukládá zásoby hned zjara. Co zkrácení světlého
           období znamená, spočítali badatelé pro šest severoamerických bylin, u nichž změřili tvorbu cukrů při
           různém světle. V okolí amerického Concordu byl jejich jarní zisk uhlíku v polovině 19. století o 12 až
-          26 % vyšší než dnes, kdy tam stromy předbíhají byliny víc než dřív.{" "}
+          26 % vyšší než dnes, protože se tam stromy olisťují s menším zpožděním za bylinami.{" "}
           <SourceLink id={heberling}>(Heberling a kol. 2019)</SourceLink>
         </p>
         <p>
-          Jaro 2018 přineslo do Česka zimu a léto těsně za sebou. Březen měl na 39 stanicích průměr 0,5 °C,
-          zatímco v letech 2014–2025 to bylo průměrně 4,3 °C. Duben naopak dosáhl 12,7 °C místo obvyklých 8,4
-          °C. Rozdíl byl znát i v jednotlivých dnech. První březnový den měl průměr celé země kolem −10 °C,
-          zatímco kolem 20. dubna bylo tepleji než v průměrném květnu.{" "}
-          <SourceLink id={chmuT}>(denní teploty ČHMÚ)</SourceLink>{" "}
+          Jaro 2018 přineslo do Česka zimu a léto těsně za sebou. Březen měl v průměru stanic 0,5 °C, zatímco v
+          letech 2014–2025 to bylo průměrně 4,3 °C. Duben naopak dosáhl 12,7 °C místo obvyklých 8,4 °C. Rozdíl
+          byl znát i v jednotlivých dnech. První březnový den mrzlo kolem −10 °C, zatímco kolem 20. dubna bylo
+          tepleji než v průměrném květnu. <SourceLink id={chmuT}>(denní teploty ČHMÚ)</SourceLink>{" "}
           <SourceLink id={own}>(vlastní výpočet)</SourceLink>
         </p>
         <p>
@@ -197,15 +196,18 @@ export function SpringTimingArticle() {
           Výpočet si čtenář může zopakovat v dvou otevřených tabulkách. V souboru Sasanka_hajni.csv najde řádek
           stanice B1SIDO31, což je Sidonie v Bílých Karpatech, rok 2018 a fázi PK50. Stojí u něj 106. den roku,
           tedy 16. duben. V souboru Buk_lesni.csv má táž stanice a rok ve fázi PL50 hodnotu 115, tedy 25. duben.
-          Rozdíl je 9 dní. Průměr takových rozdílů ze všech 27 míst je 9,4 dne, na jednotlivých místech vyšlo 1
-          až 22 dní. Připravené dvojice jsou v{" "}
+          Rozdíl je 9 dní. <SourceLink id={chmuFen}>(fenologická data ČHMÚ)</SourceLink>
+        </p>
+        <p>
+          Stejným odečtením vznikne výsledek pro celou zemi. Průměr takových rozdílů ze všech 27 míst je 9,4
+          dne, na jednotlivých místech vyšlo 1 až 22 dní. Připravené dvojice jsou v{" "}
           <a className="text-link" href={`${media}/ceska-fenologie.csv`} download>tabulce ke stažení</a>.{" "}
           <SourceLink id={chmuFen}>(fenologická data ČHMÚ)</SourceLink>
         </p>
         <p>
-          Takto krátké období se v otevřených datech už nikde jinde neobjevilo. Na 19 z 27 míst s bukem a na 23
-          z 26 míst s dubem bylo okno v roce 2018 nejkratší nebo se nejkratšímu roku vyrovnalo. Další rok s
-          podobným průběhem v datech od roku 2014 není. <SourceLink id={own}>(vlastní výpočet)</SourceLink>
+          Rok 2018 byl v otevřených datech výjimečný. Na 19 z 27 míst s bukem a na 23 z 26 míst s dubem bylo
+          okno v roce 2018 nejkratší nebo se nejkratšímu roku vyrovnalo. Druhý nejkratší rok, 2015, měl v
+          průměru pod buky dvojnásobek dní. <SourceLink id={own}>(vlastní výpočet)</SourceLink>
         </p>
         <SpringFigure
           id="graf-svetla-obdobi"
@@ -396,7 +398,7 @@ export function SpringTimingArticle() {
         <p>
           Zajíci měniví narážejí na jiný druh nesouladu. Srst mění podle délky dne a na kratší zimu čekají v
           bílém. Mezi 186 zajíci s vysílačkami v Montaně přežilo v odpovídající barvě týden 96 % zvířat, bez
-          sněhu a v bílém 89 %. Týdenní rozdíl vypadá malý, během podzimu a jara se ale opakuje.{" "}
+          sněhu a v bílém 89 %. Zatím to na jednoho zajíce vychází v průměru na necelý týden za rok.{" "}
           <SourceLink id={zimova}>(Zimova a kol. 2016)</SourceLink>
         </p>
 
@@ -543,7 +545,7 @@ export function SpringTimingArticle() {
           místa s různými podmínkami a ukazují, co má smysl chránit.
         </p>
 
-        <h3 id="zdrave-duby">Zdravé duby a pestrý les</h3>
+        <h3 id="zdrave-duby">Zdravé duby a pestřejší potrava</h3>
         <p>
           Sýkory lépe drží krok s jarem v okolí zdravých dubů. Ve Wythamu badatelé ohodnotili stav korun kolem
           hnízdních budek. U zdravých stromů se snáška od roku 1961 uspíšila asi o 20 dní, u dubů v nejhorším
@@ -552,10 +554,11 @@ export function SpringTimingArticle() {
           chybí, a proto příčina jistá není. <SourceLink id={cole}>(Cole a kol. 2021)</SourceLink>
         </p>
         <p>
-          Smíšený les nabízí víc druhů kořisti. V devíti evropských oblastech tvořily housenky v dubových lesích
-          38 % potravy mladých lejsků a jejich podíl během sezóny prudce klesal. V jehličnatých a březových
-          lesích to bylo 24 % a pokles tam badatelé nezjistili. Náhrada má ovšem svou cenu, protože mláďata s
-          větším podílem housenek vylétala těžší. <SourceLink id={burger}>(Burger a kol. 2012)</SourceLink>
+          Kde potrava nestojí hlavně na dubových housenkách, záleží na přesném načasování zřejmě méně. V devíti
+          evropských oblastech tvořily housenky v dubových lesích 38 % potravy mladých lejsků a jejich podíl
+          během sezóny prudce klesal. V jehličnatých a březových lesích to bylo 24 % a pokles tam badatelé
+          nezjistili. Náhrada má ovšem svou cenu, protože mláďata s větším podílem housenek vylétala těžší.{" "}
+          <SourceLink id={burger}>(Burger a kol. 2012)</SourceLink>
         </p>
 
         <h3 id="clenita-krajina">Stráně s různým sluncem</h3>
@@ -572,10 +575,10 @@ export function SpringTimingArticle() {
         <h2 id="vyvoj">Vývoj od 80. let</h2>
         <p>
           Nesoulad v Hoge Veluwe nejprve rostl a potom se zmenšil. V letech 1985–1994 činil v průměru 3 dny, v
-          dalších dvou desetiletích 8 dní a v letech 2011–2020 klesl na 6 dní. Sýkory snášely stále dřív, ale
-          vrchol housenek se během posledních dvaceti let posouvat přestal. Autoři to vysvětlují přirozeným
-          kolísáním podnebí, kvůli kterému se období rozhodující pro housenky na čas neoteplovalo.{" "}
-          <SourceLink id={visser}>(Visser a kol. 2021)</SourceLink>{" "}
+          letech 1995–2014 asi 8 dní a v období 2011–2020, které se s předchozím zčásti překrývá, 6 dní. Sýkory
+          snášely stále dřív, ale vrchol housenek se během posledních dvaceti let posouvat přestal. Autoři to
+          vysvětlují přirozeným kolísáním podnebí, kvůli kterému se období rozhodující pro housenky na čas
+          neoteplovalo. <SourceLink id={visser}>(Visser a kol. 2021)</SourceLink>{" "}
           <SourceLink id={own}>(vlastní výpočet)</SourceLink>
         </p>
         <SpringFigure
@@ -593,9 +596,8 @@ export function SpringTimingArticle() {
         </SpringFigure>
         <p>
           Českých koňader od roku 1982 přibývalo v průměru o 0,7 ± 0,1 % za rok. Čísla vznikla sčítáním ptáků,
-          při kterém se dobrovolníci každé jaro vracejí na stejná místa. O vlivu načasování samy nevypovídají,
-          protože koňadrám mohly pomoci také mírnější zimy, krmítka nebo stárnoucí lesy. Vylučují jen to, že by
-          rozcházení s housenkami tento běžný druh v Česku dosud hromadně zmenšovalo.{" "}
+          při kterém se dobrovolníci každé jaro vracejí na stejná místa. Hromadný úbytek tohoto běžného druhu
+          tedy neukazují. Jestli by jich bez rozcházení s housenkami přibylo víc, ze sčítání zjistit nelze.{" "}
           <SourceLink id={birdsPaper}>(Vermouzek a kol. 2026)</SourceLink>{" "}
           <SourceLink id={birds}>(početnost českých ptáků)</SourceLink>
         </p>
@@ -624,9 +626,10 @@ export function SpringTimingArticle() {
         </p>
         <p>
           Rozdíl mezi Hoge Veluwe, Wythamem a Dyjí lze vysvětlit místními podmínkami. Autoři z Wythamu ukazují
-          na stav stromů, nizozemští na to, že se oteplují jiné části jara. Rozhodlo by souběžné měření
-          housenek, listí a hnízd stejným postupem ve více zemích. Pro odpověď článku z toho plyne, že velikost
-          nesouladu nelze z jednoho lesa přenášet na jiný. <SourceLink id={cole}>(Cole a kol. 2021)</SourceLink>{" "}
+          na stav stromů, nizozemští na to, že se období důležité pro housenky neoteplovalo stejně jako začátek
+          jara. Rozhodlo by souběžné měření housenek, listí a hnízd stejným postupem ve více zemích. Pro odpověď
+          článku z toho plyne, že velikost nesouladu nelze z jednoho lesa přenášet na jiný.{" "}
+          <SourceLink id={cole}>(Cole a kol. 2021)</SourceLink>{" "}
           <SourceLink id={visser}>(Visser a kol. 2021)</SourceLink>
         </p>
 
@@ -677,15 +680,17 @@ export function SpringTimingArticle() {
         <p>
           Doložená cesta tedy končí u načasování. Vyčíslená je teplota a posun jarních dat, chybí výpočet mláďat
           a semen v klimatu bez lidského vlivu. Tím méně lze oteplování připsat určitý úbytek ptáků nebo srn.
-          Některé druhy navíc z dřívějšího jara těží a u jiných se potrava i spotřebitel posouvají společně.
+          Malým ptákům, kteří hnízdí vícekrát do roka, se navíc při oteplování dařilo spíš lépe a jinde se
+          potrava i spotřebitel posouvají společně. <SourceLink id={halupka}>(Halupka a kol. 2023)</SourceLink>{" "}
+          <SourceLink id={cole}>(Cole a kol. 2021)</SourceLink>
         </p>
 
         <h2 id="vyhled">Výhled do konce století</h2>
         <p>
           V Hoge Veluwe se bude nesoulad znovu zvětšovat, pokud oteplování nezpomalí. Při velmi vysokých emisích
-          (RCP8.5) vychází pro rok 2095 průměrně 14,6 dne, skoro tolik jako v rekordním roce 2007. Když se
-          oteplení Země zastaví na 1,5 °C, ustálí se nesoulad po polovině století kolem 8 dní. Při středních
-          emisích (RCP4.5) výpočet končí rokem 2075 s hodnotou 10 dní.{" "}
+          (RCP8.5) vychází pro rok 2095 průměrně 14,6 dne, což se blíží rekordnímu roku 2007. Když se oteplení
+          Země zastaví na 1,5 °C, ustálí se nesoulad po polovině století kolem 8 dní. Při středních emisích
+          (RCP4.5) výpočet končí rokem 2075 s hodnotou 10 dní.{" "}
           <SourceLink id={visser}>(Visser a kol. 2021)</SourceLink>
         </p>
         <SpringFigure
@@ -815,8 +820,8 @@ export function SpringTimingArticle() {
             Celé populace takovou ztrátu často vyrovnají, protože zbylá mláďata mají méně soupeřů. Ve Wythamu
             drží sýkory s housenkami krok a českých koňader od roku 1982 přibylo. Ohroženější jsou druhy s
             krátkou sezónou potravy a daleko zimující ptáci, například lejsek černohlavý v nizozemských lesích.
-            Pomáhají zdravé duby, smíšený les a stráně s různým sluncem, pokus před zásahem a po něm ale chybí.
-            Úplný řetěz od teploty po početnost je doložený jen u dvou druhů.{" "}
+            Pomáhají zdravé duby, pestřejší potrava a stráně s různým sluncem, pokus před zásahem a po něm ale
+            chybí. Úplný řetěz od teploty po početnost je doložený jen u dvou druhů.{" "}
             <SourceLink id={reed}>(Reed a kol. 2013)</SourceLink>{" "}
             <SourceLink id={cole}>(Cole a kol. 2021)</SourceLink>{" "}
             <SourceLink id={birds}>(početnost českých ptáků)</SourceLink>{" "}
@@ -825,11 +830,12 @@ export function SpringTimingArticle() {
             <SourceLink id={samplonius}>(Samplonius a kol. 2021)</SourceLink>
           </p>
           <p>
-            Nesoulad v Hoge Veluwe vzrostl od 80. let ze 3 na 8 dní a v posledním desetiletí klesl na 6. Lidský
-            vliv k němu podle našeho výpočtu přidal asi 2 dny s rozpětím od nuly po 3,7. Do konce století
-            vychází 8 dní při oteplení o 1,5 °C a 14,6 při velmi vysokých emisích. Na české ptáky tato čísla
-            přenést nelze. Chybí k tomu současné měření housenek, listí a hnízd na jednom českém místě a výpočet
-            počtu mláďat v klimatu bez lidského vlivu. <SourceLink id={visser}>(Visser a kol. 2021)</SourceLink>{" "}
+            Nesoulad v Hoge Veluwe od 80. let vzrostl a v posledním desetiletí se zmenšil. V letech 2001–2020
+            činil 7 dní a lidský vliv k němu podle našeho výpočtu přidal asi 2 dny s rozpětím od nuly téměř po
+            4. Do konce století by při velmi vysokých emisích dosáhl 14,6 dne, při oteplení o 1,5 °C by zůstal
+            kolem 8 dní. Na české ptáky tato čísla přenést nelze. Chybí k tomu současné měření housenek, listí a
+            hnízd na jednom českém místě a výpočet počtu mláďat v klimatu bez lidského vlivu.{" "}
+            <SourceLink id={visser}>(Visser a kol. 2021)</SourceLink>{" "}
             <SourceLink id={own}>(vlastní výpočet)</SourceLink>
           </p>
         </div>

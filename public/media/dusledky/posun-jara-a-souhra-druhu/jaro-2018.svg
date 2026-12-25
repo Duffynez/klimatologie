@@ -22,9 +22,11 @@
 			<path d="M 40,374 L 426,374" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="34" y="370" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,740) scale(1,-1)" text-anchor="end">20</text>
 			<text x="103.62637362637363" y="202" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,404) scale(1,-1)" text-anchor="middle">březen</text>
-			<path d="M 171.494505,58 L 171.494505,380" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 171.494505,58 L 171.494505,160" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 171.494505,224 L 171.494505,380" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="235.12087912087912" y="202" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,404) scale(1,-1)" text-anchor="middle">duben</text>
-			<path d="M 298.747253,58 L 298.747253,380" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 298.747253,58 L 298.747253,160" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 298.747253,224 L 298.747253,380" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="362.3736263736264" y="202" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,404) scale(1,-1)" text-anchor="middle">květen</text>
 			<path d="M 40,280.25 L 44.241758,284.7" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
 			<path d="M 44.241758,284.7 L 48.483516,285.45" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>

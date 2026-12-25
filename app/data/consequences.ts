@@ -39,6 +39,7 @@ const drySoilAndHeat = {
 export const legacyTopicIds: Record<string, string> = {
   "povoden-v-krnove": "povodne",
   "nizka-voda-a-plavba-na-labi": "nizka-voda-a-ricni-plavba",
+  "hnizdeni-a-potrava": "posun-jara-a-souhra-druhu",
 };
 
 export const consequenceAreas: ConsequenceArea[] = [
@@ -294,18 +295,21 @@ export const consequenceAreas: ConsequenceArea[] = [
             },
           },
           {
-            id: "hnizdeni-a-potrava",
-            title: "Hnízdění sýkor a dostupnost housenek",
-            question: "Kdy mají časně hnízdící sýkory výhodu?",
-            description: "Při dlouhodobém sledování hnízd lze zjistit, kolik potomků z časných a pozdních snůšek se do oblasti vrátí a samo tam zahnízdí.",
+            id: "posun-jara-a-souhra-druhu",
+            title: "Posun jara a souhra druhů",
+            articleHref: "/dusledky/posun-jara-a-souhra-druhu/",
+            question: "Co se stane, když se jaro rostlin a zvířat posune různě?",
+            description: "Na jaře 2018 měly sasanky pod českými buky jen devět dní na světle místo obvyklých třiadvaceti. Podobně se rozcházejí sýkory a housenky. Opožděná mláďata na to doplácejí, početnost celých druhů se ale většinou drží.",
             observation: { href: "/pozorovani/fenologicke-posuny/#pozorovani", label: "Posuny sezónních jevů u rostlin a ptáků" },
             mechanism: { href: "/mechanismy/biologicke-mechanismy-fenologickych-zmen/#jak-mechanismus-funguje", label: "Jak prostředí mění načasování sezónních jevů" },
             study: {
-              title: "Sýkory koňadry v nizozemském parku Hoge Veluwe",
-              summary: "Vědci sledovali hnízdění sýkor a množství housenek. Časné hnízdění přinášelo větší výhodu v letech, kdy housenek bylo nejvíc už před obdobím největší potřeby potravy mláďat. Výhodu posoudili podle počtu potomků, kteří později ve sledované populaci sami hnízdili.",
+              title: "Sýkory koňadry v parku Hoge Veluwe",
+              summary: "V letech 2001 až 2020 potřebovala mláďata nejvíc potravy průměrně sedm dní po vrcholu housenek. Hnízda opožděná o 15 až 20 dní měla asi polovinu obvyklého počtu potomků, kteří později sami zahnízdili. Počet sýkor přitom kvůli nesouladu neklesal.",
               sources: [
                 { id: "DOI_10_1098_rspb_2021_1337", label: "Studie hnízdění a potravy" },
                 { id: "DOI_10_5061_dryad_f1vhhmgx6", label: "Data z Hoge Veluwe" },
+                { id: "DOI_10_1126_science_1232870", label: "Nesoulad a růst populace" },
+                { id: "DATA_CHMU_Fenologie", label: "Česká fenologická data" },
               ],
             },
           },

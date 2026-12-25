@@ -111,7 +111,8 @@ def spring_2018():
         text(d, 34, py(v) - 4, cz(v, 0), 12, MUTED, anchor="end")
     for month, name in ((3, "březen"), (4, "duben"), (5, "květen")):
         if month > 3:
-            line(d, px(date(2018, month, 1)), 58, px(date(2018, month, 1)), 380)
+            for low, high in ((58, 160), (224, 380)):
+                line(d, px(date(2018, month, 1)), low, px(date(2018, month, 1)), high)
         text(d, px(date(2018, month, 16)), 202, name, 12.5, MUTED, anchor="middle")
     rows = table("ceske-teploty.csv")
     for column, color, width in (("prumer2014_2025_c", MUTED, 1.6), ("rok2018_c", NEED, 2.4)):
@@ -263,7 +264,7 @@ def shifts():
         dot(d, b, y, BIRD, 7)
         right = food > eater
         text(d, a, y + (11 if right else -21), r["potrava"], 12, FOOD, bold=True, anchor="middle" if food < 7 else "end")
-        text(d, b, y + (-21 if right else 11), r["spotrebitel"], 12, BIRD, bold=True, anchor="middle" if eater else "start")
+        text(d, b if eater else b + 6, y + (-21 if right else 11), r["spotrebitel"], 12, BIRD, bold=True, anchor="middle" if eater else "start")
     dot(d, 22, 14, FOOD, 6)
     text(d, 33, 10, "potrava nebo její ukazatel", 12.5)
     dot(d, 218, 14, BIRD, 6)

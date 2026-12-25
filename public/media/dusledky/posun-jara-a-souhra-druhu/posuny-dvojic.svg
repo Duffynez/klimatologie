@@ -51,14 +51,14 @@
 			<circle cx="352.0" cy="137" r="7" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(18%,49%,30%); fill-rule: evenodd;"/>
 			<circle cx="190" cy="137" r="7" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
 			<text x="352.0" y="148" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(18%,49%,30%); stroke:none;" transform="translate(0,296) scale(1,-1)" text-anchor="middle">květ révy</text>
-			<text x="190" y="116" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,232) scale(1,-1)" text-anchor="start">srnčata</text>
+			<text x="196" y="116" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,232) scale(1,-1)" text-anchor="start">srnčata</text>
 			<text x="14" y="87" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,174) scale(1,-1)" text-anchor="start">Jezero Washington</text>
 			<text x="14" y="71" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,142) scale(1,-1)" text-anchor="start">1977–2002</text>
 			<path d="M 406,84 L 190,84" style="stroke: rgb(76%,81%,79%); stroke-linecap: butt; stroke-width: 4;"/>
 			<circle cx="406.0" cy="84" r="7" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(18%,49%,30%); fill-rule: evenodd;"/>
 			<circle cx="190" cy="84" r="7" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
 			<text x="406.0" y="95" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(18%,49%,30%); stroke:none;" transform="translate(0,190) scale(1,-1)" text-anchor="end">řasy</text>
-			<text x="190" y="63" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,126) scale(1,-1)" text-anchor="start">perloočky</text>
+			<text x="196" y="63" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,126) scale(1,-1)" text-anchor="start">perloočky</text>
 			<circle cx="22" cy="14" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(18%,49%,30%); fill-rule: evenodd;"/>
 			<text x="33" y="10" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,20) scale(1,-1)" text-anchor="start">potrava nebo její ukazatel</text>
 			<circle cx="218" cy="14" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
