@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="320" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 320" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Roční produkce ústřice velké ve francouzských chovech v letech 2008–2024</title>
+	<desc>Sloupcový graf podle Eurostatu. Produkce klesla ze 104 tisíc tun v roce 2008 na 80 tisíc v roce 2010 a 64 tisíc v roce 2015. V roce 2018 byla 92 tisíc a v roce 2024 80 tisíc tun. V letech 2018, 2023 a 2024 se měnil způsob sběru dat.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="320"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-320)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="320" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="296" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,592) scale(1,-1)">Ústřice z francouzských chovů</text>
+			<text x="14" y="277" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,554) scale(1,-1)">Tisíce tun za rok, ústřice velká</text>
+			<path d="M 46,74 L 428,74 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="33.884" y="70.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,140) scale(1,-1)">0</text>
+			<path d="M 46,114 L 428,114 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.768" y="110.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,220) scale(1,-1)">25</text>
+			<path d="M 46,154 L 428,154 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.768" y="150.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,300) scale(1,-1)">50</text>
+			<path d="M 46,194 L 428,194 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.768" y="190.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,380) scale(1,-1)">75</text>
+			<path d="M 46,234 L 428,234 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="21.652" y="230.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,460) scale(1,-1)">100</text>
+			<rect x="54.0" y="74.0" width="16.0" height="166.0784" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="51.992000000000004" y="246.0784" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,492) scale(1,-1)">104</text>
+			<text x="49.768" y="57" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,114) scale(1,-1)">2008</text>
+			<rect x="75.875" y="74.0" width="16.0" height="154.42880000000002" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="97.75" y="74.0" width="16.0" height="127.42080000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="99.078" y="207.4208" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,414) scale(1,-1)">80</text>
+			<rect x="119.625" y="74.0" width="16.0" height="124.6096" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="141.5" y="74.0" width="16.0" height="126.75200000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="137.268" y="57" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,114) scale(1,-1)">2012</text>
+			<rect x="163.375" y="74.0" width="16.0" height="121.6128" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="185.25" y="74.0" width="16.0" height="117.6128" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="207.125" y="74.0" width="16.0" height="102.68799999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="208.453" y="182.688" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,365) scale(1,-1)">64</text>
+			<rect x="229.0" y="74.0" width="16.0" height="120.00319999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="224.768" y="57" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,114) scale(1,-1)">2016</text>
+			<rect x="250.875" y="74.0" width="16.0" height="128.2704" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="272.75" y="74.0" width="16.0" height="147.55999999999997" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<polyline points="269.75 74, 269.75 250" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<text x="274.078" y="227.55999999999997" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,455) scale(1,-1)">92</text>
+			<rect x="294.625" y="74.0" width="16.0" height="135.616" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="316.5" y="74.0" width="16.0" height="127.20479999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="312.268" y="57" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,114) scale(1,-1)">2020</text>
+			<rect x="338.375" y="74.0" width="16.0" height="127.57280000000003" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="360.25" y="74.0" width="16.0" height="128.1504" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="382.125" y="74.0" width="16.0" height="142.91679999999997" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<polyline points="379.125 74, 379.125 250" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<rect x="404.0" y="74.0" width="16.0" height="128.2064" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<polyline points="401 74, 401 250" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<text x="405.328" y="208.2064" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,416) scale(1,-1)">80</text>
+			<text x="399.768" y="57" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,114) scale(1,-1)">2024</text>
+			<rect x="14" y="30" width="10" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="30" y="31" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,62) scale(1,-1)">první roky po vlně virových úhynů mladých ústřic</text>
+			<polyline points="14 14, 26 14" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<text x="30" y="10" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,20) scale(1,-1)">změna způsobu sběru dat</text>
+		</g>
+	</g>
+</svg>

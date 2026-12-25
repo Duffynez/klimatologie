@@ -541,7 +541,7 @@ export function OceanAcidificationProjectionArticle() {
         </p>
         <p>
           Jak nižší pH působí na živočichy se schránkami, sleduje část{" "}
-          <Link className="text-link" href="/dusledky/#okyselovani-more-a-ustrice">Okyselování moře a schránky ústřic</Link>{" "}
+          <Link className="text-link" href="/dusledky/okyselovani-more-a-schranky/">Okyselování moře a život se schránkami</Link>{" "}
           mezi důsledky. Tento článek zůstává u samotné vody.
         </p>
 

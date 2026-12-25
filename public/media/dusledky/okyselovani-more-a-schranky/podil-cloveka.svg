@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Schránky a larvy v předprůmyslové a dnešní vodě</title>
+	<desc>Panel A, výpočet: u pobřeží 39 a 58 % v roce 2011, 36 a 56 % v roce 2013, dál od břehu 8 a 34 %, 12 a 37 %. Panel B, pokus: Mercenaria mercenaria 40 a 20 %, Argopecten irradians 74 a 43 % přeživších larev při 250 a 390 ppm CO₂.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="500"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="500" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="476" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,952) scale(1,-1)">Co přidal lidský oxid uhličitý</text>
+			<text x="14" y="457" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,914) scale(1,-1)">Před průmyslovou dobou a dnes</text>
+			<text x="14" y="434" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,868) scale(1,-1)">A. Plovoucí plži s vážně rozpuštěnou schránkou (%)</text>
+			<path d="M 46,294 L 428,294 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="33.884" y="290.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,580) scale(1,-1)">0</text>
+			<path d="M 46,330.571429 L 428,330.571429 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.768" y="326.57142857142856" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,653) scale(1,-1)">20</text>
+			<path d="M 46,367.142857 L 428,367.142857 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.768" y="363.1428571428571" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,726) scale(1,-1)">40</text>
+			<path d="M 46,403.714286 L 428,403.714286 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.768" y="399.7142857142857" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,799) scale(1,-1)">60</text>
+			<rect x="67" y="294.0" width="28" height="71.31428571428569" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="74.328" y="370.3142857142857" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,740) scale(1,-1)">39</text>
+			<rect x="101" y="294.0" width="28" height="106.05714285714288" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="108.328" y="405.0571428571429" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,810) scale(1,-1)">58</text>
+			<text x="72.7165" y="278" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,556) scale(1,-1)">u pobřeží</text>
+			<text x="85.768" y="264" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,528) scale(1,-1)">2011</text>
+			<rect x="159" y="294.0" width="28" height="65.82857142857142" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="166.328" y="364.8285714285714" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,729) scale(1,-1)">36</text>
+			<rect x="193" y="294.0" width="28" height="102.39999999999998" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="200.328" y="401.4" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,802) scale(1,-1)">56</text>
+			<text x="164.7165" y="278" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,556) scale(1,-1)">u pobřeží</text>
+			<text x="177.768" y="264" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,528) scale(1,-1)">2013</text>
+			<rect x="259" y="294.0" width="28" height="14.628571428571433" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="269.664" y="313.62857142857143" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,627) scale(1,-1)">8</text>
+			<rect x="293" y="294.0" width="28" height="62.17142857142858" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="300.328" y="361.1714285714286" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,722) scale(1,-1)">34</text>
+			<text x="257.0715" y="278" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,556) scale(1,-1)">dál od břehu</text>
+			<text x="277.768" y="264" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,528) scale(1,-1)">2011</text>
+			<rect x="351" y="294.0" width="28" height="21.94285714285712" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="358.328" y="320.9428571428571" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,641) scale(1,-1)">12</text>
+			<rect x="385" y="294.0" width="28" height="67.65714285714284" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="392.328" y="366.65714285714284" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,733) scale(1,-1)">37</text>
+			<text x="349.0715" y="278" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,556) scale(1,-1)">dál od břehu</text>
+			<text x="369.768" y="264" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,528) scale(1,-1)">2013</text>
+			<text x="14" y="228" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,456) scale(1,-1)">B. Larvy, které v pokusu přežily (%)</text>
+			<path d="M 46,88 L 428,88 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="33.884" y="84.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,168) scale(1,-1)">0</text>
+			<path d="M 46,118.117647 L 428,118.117647 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.768" y="114.11764705882354" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,228) scale(1,-1)">20</text>
+			<path d="M 46,148.235294 L 428,148.235294 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.768" y="144.23529411764707" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,288) scale(1,-1)">40</text>
+			<path d="M 46,178.352941 L 428,178.352941 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.768" y="174.3529411764706" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,348) scale(1,-1)">60</text>
+			<path d="M 46,208.470588 L 428,208.470588 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.768" y="204.47058823529412" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,408) scale(1,-1)">80</text>
+			<rect x="88" y="88.0" width="48" height="60.23529411764707" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<text x="105.328" y="153.23529411764707" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,306) scale(1,-1)">40</text>
+			<rect x="152" y="88.0" width="48" height="30.117647058823536" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="169.328" y="123.11764705882354" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,246) scale(1,-1)">20</text>
+			<text x="87.46000000000001" y="72" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,144) scale(1,-1)">Mercenaria mercenaria</text>
+			<rect x="280" y="88.0" width="48" height="111.43529411764706" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<text x="297.328" y="204.43529411764706" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,408) scale(1,-1)">74</text>
+			<rect x="344" y="88.0" width="48" height="64.75294117647059" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="361.328" y="157.75294117647059" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,315) scale(1,-1)">43</text>
+			<text x="285.257" y="72" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,144) scale(1,-1)">Argopecten irradians</text>
+			<rect x="14" y="40" width="10" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<text x="30" y="41" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,82) scale(1,-1)">předprůmyslová voda</text>
+			<rect x="176" y="40" width="10" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="192" y="41" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,82) scale(1,-1)">voda z doby studie</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Prázdné sloupce jsou výpočet z křivky, plné výsledek pokusu.</text>
+		</g>
+	</g>
+</svg>

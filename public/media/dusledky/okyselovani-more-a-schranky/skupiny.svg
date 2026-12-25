@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="490" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 490" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Přežití larev mlžů při dnešním a vysokém CO₂ a rozdíl mezi slávkami ze dvou moří</title>
+	<desc>Panel A: Mercenaria mercenaria 20 a 6 %, Argopecten irradians 43 a 5,4 %, hřebenatka velká v prvním pokusu 45 a 12 %, ve druhém 18,2 a 3,1 %. Panel B: první schránka slávky z Kielského fjordu se zkrátí o 24 %, ze Severního moře o 38 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="490"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-490)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="490" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="466" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,932) scale(1,-1)">Kdo okyselení snáší hůř</text>
+			<text x="14" y="447" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,894) scale(1,-1)">Pokusy s larvami mlžů</text>
+			<text x="14" y="424" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,848) scale(1,-1)">A. Larvy, které přežily pokus (%)</text>
+			<path d="M 190,206 L 190,412 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="186.942" y="191" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,382) scale(1,-1)">0</text>
+			<path d="M 232.8,206 L 232.8,412 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="226.684" y="191" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,382) scale(1,-1)">10</text>
+			<path d="M 275.6,206 L 275.6,412 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="269.48400000000004" y="191" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,382) scale(1,-1)">20</text>
+			<path d="M 318.4,206 L 318.4,412 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="312.284" y="191" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,382) scale(1,-1)">30</text>
+			<path d="M 361.2,206 L 361.2,412 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="355.084" y="191" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,382) scale(1,-1)">40</text>
+			<path d="M 404,206 L 404,412 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="397.884" y="191" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,382) scale(1,-1)">50</text>
+			<text x="14" y="386" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,772) scale(1,-1)">mlž</text>
+			<text x="14" y="371" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,742) scale(1,-1)">Mercenaria mercenaria</text>
+			<text x="14" y="357" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,714) scale(1,-1)">36 dní</text>
+			<rect x="190.0" y="380" width="85.60000000000002" height="16" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="281.6" y="384" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,768) scale(1,-1)">20</text>
+			<rect x="190.0" y="360" width="25.680000000000007" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="221.68" y="364" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,728) scale(1,-1)">6</text>
+			<text x="14" y="336" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,672) scale(1,-1)">hřebenatka</text>
+			<text x="14" y="321" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,642) scale(1,-1)">Argopecten irradians</text>
+			<text x="14" y="307" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,614) scale(1,-1)">38 dní</text>
+			<rect x="190.0" y="330" width="184.03999999999996" height="16" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="380.03999999999996" y="334" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,668) scale(1,-1)">43</text>
+			<rect x="190.0" y="310" width="23.111999999999995" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="219.112" y="314" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,628) scale(1,-1)">5,4</text>
+			<text x="14" y="286" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,572) scale(1,-1)">hřebenatka</text>
+			<text x="14" y="271" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,542) scale(1,-1)">velká, pokus 1</text>
+			<text x="14" y="257" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,514) scale(1,-1)">7 dní</text>
+			<rect x="190.0" y="280" width="192.60000000000002" height="16" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="388.6" y="284" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,568) scale(1,-1)">45</text>
+			<rect x="190.0" y="260" width="51.360000000000014" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="247.36" y="264" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,528) scale(1,-1)">12</text>
+			<text x="14" y="236" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,472) scale(1,-1)">hřebenatka</text>
+			<text x="14" y="221" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,442) scale(1,-1)">velká, pokus 2</text>
+			<text x="14" y="207" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,414) scale(1,-1)">14 dní</text>
+			<rect x="190.0" y="230" width="77.89600000000002" height="16" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="273.896" y="234" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,468) scale(1,-1)">18,2</text>
+			<rect x="190.0" y="210" width="13.268" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="209.268" y="214" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,428) scale(1,-1)">3,1</text>
+			<rect x="14" y="168" width="12" height="10" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="32" y="169" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,338) scale(1,-1)">CO₂ blízké dnešku (390–469)</text>
+			<rect x="216" y="168" width="12" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="234" y="169" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,338) scale(1,-1)">vysoký CO₂ (1 294–1 599)</text>
+			<text x="14" y="134" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,268) scale(1,-1)">B. O kolik je menší první schránka slávky jedlé (%)</text>
+			<path d="M 190,46 L 190,122 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="186.942" y="31" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,62) scale(1,-1)">0</text>
+			<path d="M 232.8,46 L 232.8,122 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="223.6645" y="31" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,62) scale(1,-1)">−10</text>
+			<path d="M 275.6,46 L 275.6,122 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="266.46450000000004" y="31" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,62) scale(1,-1)">−20</text>
+			<path d="M 318.4,46 L 318.4,122 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="309.2645" y="31" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,62) scale(1,-1)">−30</text>
+			<path d="M 361.2,46 L 361.2,122 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="352.0645" y="31" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,62) scale(1,-1)">−40</text>
+			<path d="M 404,46 L 404,122 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="394.8645" y="31" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,62) scale(1,-1)">−50</text>
+			<rect x="190.0" y="90" width="102.72000000000003" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="298.72" y="96" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,192) scale(1,-1)">−24</text>
+			<text x="14" y="101" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,202) scale(1,-1)">Kielský fjord</text>
+			<text x="14" y="87" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,174) scale(1,-1)">voda často bohatá na CO₂</text>
+			<rect x="190.0" y="54" width="162.64" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="358.64" y="60" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,120) scale(1,-1)">−38</text>
+			<text x="14" y="65" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,130) scale(1,-1)">Severní moře, Sylt</text>
+			<text x="14" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">voda s vyšším pH</text>
+			<text x="14" y="8" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)">Panel B srovnává vodu s 2 400 a 390 µatm CO₂.</text>
+		</g>
+	</g>
+</svg>

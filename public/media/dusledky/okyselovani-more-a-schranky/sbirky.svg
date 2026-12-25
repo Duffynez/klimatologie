@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="330" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 330" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Změna tloušťky nebo hmotnosti schránek proti starším sbírkám</title>
+	<desc>Belgické slávky mají proti roku 1904 o 57 % více schránky. Slávky z ostrova Tatoosh jsou o 24 % tenčí než v 60. a 70. letech a o 22 % tenčí než v letech 663–1008. Schránky dírkonošců ze Středozemního moře jsou o 7 až 35 % lehčí, v rovníkovém Pacifiku o 10 až 76 % tenčí.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="330"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-330)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="330" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="306" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)">Schránky ze sbírek a dnešní schránky</text>
+			<text x="14" y="287" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,574) scale(1,-1)">Změna tloušťky nebo hmotnosti schránky (%)</text>
+			<path d="M 191.5,48 L 191.5,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="182.3645" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">−80</text>
+			<path d="M 253.5,48 L 253.5,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="244.3645" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">−40</text>
+			<path d="M 315.5,48 L 315.5,268 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="312.442" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">0</text>
+			<path d="M 377.5,48 L 377.5,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="368.172" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">+40</text>
+			<text x="14" y="247" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,494) scale(1,-1)">Slávka jedlá</text>
+			<text x="14" y="233" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,466) scale(1,-1)">Belgie, 1904 až 2016</text>
+			<circle cx="403.85" cy="244" r="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 0; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="394.52200000000005" y="255" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,510) scale(1,-1)">+57</text>
+			<text x="14" y="203" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,406) scale(1,-1)">Slávka kalifornská</text>
+			<text x="14" y="189" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,378) scale(1,-1)">Tatoosh, od 60. a 70. let</text>
+			<circle cx="277.68" cy="200" r="6" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="268.5445" y="211" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,422) scale(1,-1)">−24</text>
+			<text x="14" y="159" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,318) scale(1,-1)">Slávka kalifornská</text>
+			<text x="14" y="145" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,290) scale(1,-1)">Tatoosh, od let 663–1008</text>
+			<circle cx="282.02" cy="156" r="6" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="272.8845" y="167" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,334) scale(1,-1)">−22</text>
+			<text x="14" y="115" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,230) scale(1,-1)">Dírkonošci</text>
+			<text x="14" y="101" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,202) scale(1,-1)">Středozemní moře, 20. století</text>
+			<path d="M 261.25,112 L 304.65,112 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="248.1145" y="121" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,242) scale(1,-1)">−35</text>
+			<text x="300.5725" y="121" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,242) scale(1,-1)">−7</text>
+			<text x="14" y="71" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,142) scale(1,-1)">Dírkonošci</text>
+			<text x="14" y="57" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,114) scale(1,-1)">Pacifik, od 70. let 19. století</text>
+			<path d="M 197.39,68 L 299.69,68 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="184.25449999999998" y="77" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,154) scale(1,-1)">−76</text>
+			<text x="292.5545" y="77" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,154) scale(1,-1)">−10</text>
+			<text x="14" y="8" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)">Pruh spojuje nejmenší a největší výsledek podle druhu a vzorku.</text>
+		</g>
+	</g>
+</svg>

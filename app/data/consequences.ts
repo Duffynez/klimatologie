@@ -39,6 +39,7 @@ const drySoilAndHeat = {
 export const legacyTopicIds: Record<string, string> = {
   "povoden-v-krnove": "povodne",
   "nizka-voda-a-plavba-na-labi": "nizka-voda-a-ricni-plavba",
+  "okyselovani-more-a-ustrice": "okyselovani-more-a-schranky",
 };
 
 export const consequenceAreas: ConsequenceArea[] = [
@@ -332,12 +333,21 @@ export const consequenceAreas: ConsequenceArea[] = [
             },
           },
           {
-            id: "okyselovani-more-a-ustrice",
-            title: "Okyselování moře a schránky ústřic",
-            question: "Jak okyselování mořské vody ovlivňuje tvorbu schránek mladých ústřic?",
-            description: "V pokusu s larvami ústřic lze při stejné teplotě sledovat růst první schránky ve vodě s různou koncentrací rozpuštěného oxidu uhličitého.",
+            id: "okyselovani-more-a-schranky",
+            title: "Okyselování moře a život se schránkami",
+            articleHref: "/dusledky/okyselovani-more-a-schranky/",
+            question: "Komu kyselejší mořská voda poškodí schránku a jak se tomu brání chovy?",
+            description: "Líheň v Oregonu vyrobila v roce 2008 jen čtvrtinu obvyklého počtu ústřičích larev, když do ní přitékala voda chudá na uhličitany. Článek sleduje ústřice, slávky, plovoucí plže i kraby, moře nejblíž Česku, ochranu líhní, podíl lidských emisí a výhled.",
             observation: { href: "/pozorovani/acidifikace-oceanu/#casovy-zaznam", label: "Dlouhodobá měření kyselosti mořské vody" },
             mechanism: { href: "/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie/#mechanismus", label: "Co se ve vodě mění s přibývajícím oxidem uhličitým" },
+            study: {
+              title: "Larvy v 64 směsích vody",
+              summary: "Američtí vědci chovali larvy ústřic a slávek dva dny ve vodě s různým obsahem oxidu uhličitého a uhličitanů. V nejchudší vodě se normálně vyvinula čtvrtina ústřičích larev, v dobře nasycené přes devět desetin.",
+              sources: [
+                { id: "DOI_10_1594_PANGAEA_934173", label: "Data ze všech 64 pokusů" },
+                { id: "DOI_10_5670_oceanog_2015_38", label: "Úhyn larev v oregonské líhni" },
+              ],
+            },
           },
           {
             id: "ledni-medvedi-na-sousi",

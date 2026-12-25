@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="196" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 196" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Výroba ústřičích larev v líhni Whiskey Creek v roce 2008 a v obvyklé sezoně</title>
+	<desc>Vodorovné pruhy. V roce 2008 líheň vyrobila asi 2,5 miliardy larev, tedy čtvrtinu obvyklé sezony. Té odpovídá přibližně 10 miliard.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="196"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-196)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="196" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="172" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,344) scale(1,-1)">Larvy z líhně Whiskey Creek v roce 2008</text>
+			<text x="14" y="153" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,306) scale(1,-1)">Miliardy ústřičích larev za sezonu</text>
+			<path d="M 128,52 L 128,140 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="124.942" y="37" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)">0</text>
+			<path d="M 179.2,52 L 179.2,140 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="176.142" y="37" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)">2</text>
+			<path d="M 230.4,52 L 230.4,140 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="227.342" y="37" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)">4</text>
+			<path d="M 281.6,52 L 281.6,140 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="278.54200000000003" y="37" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)">6</text>
+			<path d="M 332.8,52 L 332.8,140 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="329.742" y="37" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)">8</text>
+			<path d="M 384,52 L 384,140 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="377.884" y="37" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)">10</text>
+			<rect x="128.0" y="104" width="64.0" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="69.304" y="113" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,226) scale(1,-1)">rok 2008</text>
+			<text x="200.0" y="113" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,226) scale(1,-1)">2,5</text>
+			<rect x="128.0" y="62" width="256.0" height="26" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="35.29599999999999" y="71" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,142) scale(1,-1)">obvyklá sezona</text>
+			<text x="392.0" y="71" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,142) scale(1,-1)">asi 10</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">Plný pruh je údaj z provozu líhně, prázdný dopočet z podílu 25 %.</text>
+		</g>
+	</g>
+</svg>

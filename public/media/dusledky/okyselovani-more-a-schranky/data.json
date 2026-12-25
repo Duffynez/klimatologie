@@ -1,0 +1,850 @@
+{
+ "popis": "Hodnoty grafů a výpočtů v článku Okyselování moře a život se schránkami na webu Klimatologie.eu. Každý blok uvádí původ čísel. Převzaté hodnoty zůstávají pod licencemi původních zdrojů, vlastní uspořádání je CC BY 4.0. Vlastní výpočty jsou v souboru vypocty.json.",
+ "lihen_2008": {
+  "zdroj": "Barton a kol. 2015, Oceanography 28(2), s. 149, 10.5670/oceanog.2015.38",
+  "jednotka": "miliardy larev připravených k usazení",
+  "vyroba_2008": 2.5,
+  "podil_obvykle_sezony_pct": 25,
+  "poznamka": "Obvyklou sezonu studie číslem neuvádí. Plyne z podílu asi 25 %."
+ },
+ "nadrz_2009": {
+  "zdroj": "Barton a kol. 2012, Limnology and Oceanography 57(3), s. 698–710, 10.4319/lo.2012.57.3.0698",
+  "smernice": 1.22,
+  "smernice_chyba": 0.29,
+  "prusecik": -2.13,
+  "prusecik_chyba": 0.44,
+  "p": 0.0008,
+  "r2_upravene": 0.53,
+  "poznamka": "Relativní výroba = směrnice × nasycení aragonitem při vytření + průsečík. Nula znamená, že skupina larev nepřibrala žádnou hmotu."
+ },
+ "ctyri_skupiny": {
+  "zdroj": "Gimenez, Waldbusser a Hales 2018, Elementa 6, 51, tab. 3, 10.1525/elementa.306, CC BY 4.0",
+  "jednotka": "% zárodků přeživších 48 hodin, průměr a střední chyba",
+  "skupiny": [
+   {
+    "datum": "2014-08-05",
+    "nasyceni": [
+     2.25,
+     4.93
+    ],
+    "preziti": [
+     7.6,
+     88.6
+    ],
+    "chyba": [
+     8.6,
+     7.8
+    ]
+   },
+   {
+    "datum": "2014-08-12",
+    "nasyceni": [
+     1.34,
+     5.4
+    ],
+    "preziti": [
+     38.5,
+     53.7
+    ],
+    "chyba": [
+     13.5,
+     4.4
+    ]
+   },
+   {
+    "datum": "2015-05-28",
+    "nasyceni": [
+     3.22,
+     4.92
+    ],
+    "preziti": [
+     81.5,
+     79.3
+    ],
+    "chyba": [
+     7.5,
+     6.1
+    ]
+   },
+   {
+    "datum": "2015-06-05",
+    "nasyceni": [
+     1.87,
+     5.96
+    ],
+    "preziti": [
+     85.5,
+     96.0
+    ],
+    "chyba": [
+     15.3,
+     6.9
+    ]
+   }
+  ],
+  "poznamka": "První číslo dvojice je voda ze zátoky bez úpravy, druhé voda upravená sodou. Přiřazení dat ke skupinám odpovídá pořadí ve studii."
+ },
+ "nasyceni_a_larvy": {
+  "zdroj": "Waldbusser a kol. 2015, PANGAEA, 10.1594/PANGAEA.934173, CC BY 4.0",
+  "jednotka": "podíl normálně vyvinutých larev po 48 hodinách",
+  "ustrice_velka": [
+   {
+    "pokus": 1,
+    "nasyceni": 0.39,
+    "co2_uatm": 589,
+    "podil_normalnich": 0.36,
+    "smerodatna_odchylka": 0.07
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 0.4,
+    "co2_uatm": 815,
+    "podil_normalnich": 0.17,
+    "smerodatna_odchylka": 0.03
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 0.45,
+    "co2_uatm": 1240,
+    "podil_normalnich": 0.06,
+    "smerodatna_odchylka": 0.01
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 0.53,
+    "co2_uatm": 265,
+    "podil_normalnich": 0.45,
+    "smerodatna_odchylka": 0.13
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 0.57,
+    "co2_uatm": 2599,
+    "podil_normalnich": 0.08,
+    "smerodatna_odchylka": 0.04
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 0.67,
+    "co2_uatm": 418,
+    "podil_normalnich": 0.33,
+    "smerodatna_odchylka": 0.13
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 0.75,
+    "co2_uatm": 809,
+    "podil_normalnich": 0.83,
+    "smerodatna_odchylka": 0.04
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 0.77,
+    "co2_uatm": 743,
+    "podil_normalnich": 0.45,
+    "smerodatna_odchylka": 0.16
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 0.78,
+    "co2_uatm": 1361,
+    "podil_normalnich": 0.76,
+    "smerodatna_odchylka": 0.02
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 0.81,
+    "co2_uatm": 477,
+    "podil_normalnich": 0.82,
+    "smerodatna_odchylka": 0.02
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 0.92,
+    "co2_uatm": 1891,
+    "podil_normalnich": 0.57,
+    "smerodatna_odchylka": 0.04
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 1.04,
+    "co2_uatm": 2767,
+    "podil_normalnich": 0.8,
+    "smerodatna_odchylka": 0.03
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 1.14,
+    "co2_uatm": 246,
+    "podil_normalnich": 0.91,
+    "smerodatna_odchylka": 0.06
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 1.31,
+    "co2_uatm": 412,
+    "podil_normalnich": 0.86,
+    "smerodatna_odchylka": 0.03
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 1.47,
+    "co2_uatm": 433,
+    "podil_normalnich": 0.86,
+    "smerodatna_odchylka": 0.03
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 1.5,
+    "co2_uatm": 715,
+    "podil_normalnich": 0.82,
+    "smerodatna_odchylka": 0.05
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 1.58,
+    "co2_uatm": 685,
+    "podil_normalnich": 0.87,
+    "smerodatna_odchylka": 0.0
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 1.61,
+    "co2_uatm": 1256,
+    "podil_normalnich": 0.9,
+    "smerodatna_odchylka": 0.03
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 1.67,
+    "co2_uatm": 2045,
+    "podil_normalnich": 0.84,
+    "smerodatna_odchylka": 0.05
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 1.77,
+    "co2_uatm": 3191,
+    "podil_normalnich": 0.91,
+    "smerodatna_odchylka": 0.03
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 2.38,
+    "co2_uatm": 235,
+    "podil_normalnich": 0.98,
+    "smerodatna_odchylka": 0.04
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 2.61,
+    "co2_uatm": 417,
+    "podil_normalnich": 0.95,
+    "smerodatna_odchylka": 0.02
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 2.85,
+    "co2_uatm": 756,
+    "podil_normalnich": 0.9,
+    "smerodatna_odchylka": 0.03
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 3.02,
+    "co2_uatm": 1352,
+    "podil_normalnich": 0.96,
+    "smerodatna_odchylka": 0.01
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 3.25,
+    "co2_uatm": 369,
+    "podil_normalnich": 0.91,
+    "smerodatna_odchylka": 0.03
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 3.32,
+    "co2_uatm": 653,
+    "podil_normalnich": 0.89,
+    "smerodatna_odchylka": 0.04
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 3.35,
+    "co2_uatm": 3334,
+    "podil_normalnich": 0.88,
+    "smerodatna_odchylka": 0.04
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 3.49,
+    "co2_uatm": 1905,
+    "podil_normalnich": 0.89,
+    "smerodatna_odchylka": 0.02
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 4.89,
+    "co2_uatm": 226,
+    "podil_normalnich": 1.0,
+    "smerodatna_odchylka": 0.01
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 5.09,
+    "co2_uatm": 419,
+    "podil_normalnich": 0.96,
+    "smerodatna_odchylka": 0.07
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 5.33,
+    "co2_uatm": 815,
+    "podil_normalnich": 1.0,
+    "smerodatna_odchylka": 0.01
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 6.43,
+    "co2_uatm": 2013,
+    "podil_normalnich": 0.93,
+    "smerodatna_odchylka": 0.03
+   }
+  ],
+  "slavka_stredomorska": [
+   {
+    "pokus": 1,
+    "nasyceni": 0.28,
+    "co2_uatm": 2671,
+    "podil_normalnich": 0.0,
+    "smerodatna_odchylka": 0.0
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 0.29,
+    "co2_uatm": 1393,
+    "podil_normalnich": 0.0,
+    "smerodatna_odchylka": 0.0
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 0.31,
+    "co2_uatm": 719,
+    "podil_normalnich": 0.0,
+    "smerodatna_odchylka": 0.0
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 0.35,
+    "co2_uatm": 1392,
+    "podil_normalnich": 0.0,
+    "smerodatna_odchylka": 0.0
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 0.39,
+    "co2_uatm": 430,
+    "podil_normalnich": 0.06,
+    "smerodatna_odchylka": 0.02
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 0.43,
+    "co2_uatm": 1869,
+    "podil_normalnich": 0.03,
+    "smerodatna_odchylka": 0.01
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 0.46,
+    "co2_uatm": 3214,
+    "podil_normalnich": 0.0,
+    "smerodatna_odchylka": 0.0
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 0.46,
+    "co2_uatm": 684,
+    "podil_normalnich": 0.02,
+    "smerodatna_odchylka": 0.01
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 0.51,
+    "co2_uatm": 2781,
+    "podil_normalnich": 0.0,
+    "smerodatna_odchylka": 0.0
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 0.52,
+    "co2_uatm": 817,
+    "podil_normalnich": 0.03,
+    "smerodatna_odchylka": 0.02
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 0.61,
+    "co2_uatm": 401,
+    "podil_normalnich": 0.17,
+    "smerodatna_odchylka": 0.05
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 0.64,
+    "co2_uatm": 811,
+    "podil_normalnich": 0.11,
+    "smerodatna_odchylka": 0.02
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 0.64,
+    "co2_uatm": 1548,
+    "podil_normalnich": 0.01,
+    "smerodatna_odchylka": 0.01
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 0.75,
+    "co2_uatm": 208,
+    "podil_normalnich": 0.12,
+    "smerodatna_odchylka": 0.07
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 0.79,
+    "co2_uatm": 420,
+    "podil_normalnich": 0.52,
+    "smerodatna_odchylka": 0.06
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 0.87,
+    "co2_uatm": 3444,
+    "podil_normalnich": 0.41,
+    "smerodatna_odchylka": 0.02
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 0.93,
+    "co2_uatm": 3003,
+    "podil_normalnich": 0.23,
+    "smerodatna_odchylka": 0.03
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 1.02,
+    "co2_uatm": 851,
+    "podil_normalnich": 0.68,
+    "smerodatna_odchylka": 0.08
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 1.06,
+    "co2_uatm": 1441,
+    "podil_normalnich": 0.6,
+    "smerodatna_odchylka": 0.09
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 1.07,
+    "co2_uatm": 436,
+    "podil_normalnich": 0.64,
+    "smerodatna_odchylka": 0.08
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 1.21,
+    "co2_uatm": 1664,
+    "podil_normalnich": 0.81,
+    "smerodatna_odchylka": 0.05
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 1.4,
+    "co2_uatm": 775,
+    "podil_normalnich": 0.78,
+    "smerodatna_odchylka": 0.09
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 1.44,
+    "co2_uatm": 390,
+    "podil_normalnich": 0.57,
+    "smerodatna_odchylka": 0.04
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 1.86,
+    "co2_uatm": 2946,
+    "podil_normalnich": 0.91,
+    "smerodatna_odchylka": 0.03
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 1.94,
+    "co2_uatm": 1657,
+    "podil_normalnich": 0.78,
+    "smerodatna_odchylka": 0.03
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 1.96,
+    "co2_uatm": 3060,
+    "podil_normalnich": 0.89,
+    "smerodatna_odchylka": 0.21
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 2.03,
+    "co2_uatm": 837,
+    "podil_normalnich": 0.73,
+    "smerodatna_odchylka": 0.03
+   },
+   {
+    "pokus": 1,
+    "nasyceni": 2.25,
+    "co2_uatm": 414,
+    "podil_normalnich": 0.97,
+    "smerodatna_odchylka": 0.14
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 2.62,
+    "co2_uatm": 1558,
+    "podil_normalnich": 1.0,
+    "smerodatna_odchylka": 0.01
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 2.77,
+    "co2_uatm": 781,
+    "podil_normalnich": 0.92,
+    "smerodatna_odchylka": 0.06
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 3.09,
+    "co2_uatm": 371,
+    "podil_normalnich": 0.93,
+    "smerodatna_odchylka": 0.07
+   },
+   {
+    "pokus": 2,
+    "nasyceni": 3.86,
+    "co2_uatm": 2813,
+    "podil_normalnich": 0.95,
+    "smerodatna_odchylka": 0.02
+   }
+  ]
+ },
+ "larvy_a_co2": {
+  "zdroj": "Talmage a Gobler 2010 (10.1073/pnas.0913804107), Andersen a kol. 2013 (10.5194/bg-10-6161-2013), Andersen a kol. 2017 (10.5194/bg-14-529-2017)",
+  "jednotka": "% přeživších larev",
+  "rady": [
+   {
+    "nazev": "mlž Mercenaria mercenaria",
+    "dny": 36,
+    "co2": [
+     390,
+     1500
+    ],
+    "preziti": [
+     20,
+     6
+    ],
+    "studie": "Talmage a Gobler 2010"
+   },
+   {
+    "nazev": "hřebenatka Argopecten irradians",
+    "dny": 38,
+    "co2": [
+     390,
+     1500
+    ],
+    "preziti": [
+     43,
+     5.4
+    ],
+    "studie": "Talmage a Gobler 2010"
+   },
+   {
+    "nazev": "hřebenatka velká, pokus 1",
+    "dny": 7,
+    "co2": [
+     469,
+     1599
+    ],
+    "preziti": [
+     45,
+     12
+    ],
+    "studie": "Andersen a kol. 2013"
+   },
+   {
+    "nazev": "hřebenatka velká, pokus 2",
+    "dny": 14,
+    "co2": [
+     465,
+     1294
+    ],
+    "preziti": [
+     18.2,
+     3.1
+    ],
+    "studie": "Andersen a kol. 2017"
+   }
+  ]
+ },
+ "slavky_dve_more": {
+  "zdroj": "Thomsen a kol. 2017, Science Advances 3, e1602411, 10.1126/sciadv.1602411",
+  "jednotka": "zkrácení první schránky při 2 400 proti 390 µatm CO2 (%)",
+  "kielsky_fjord": -24,
+  "sylt": -38
+ },
+ "minulost_a_dnesek": {
+  "zdroj": "Talmage a Gobler 2010, 10.1073/pnas.0913804107",
+  "jednotka": "% přeživších larev při 250, 390 a 1500 ppm CO2",
+  "mlz_mercenaria": [
+   40,
+   20,
+   6
+  ],
+  "hrebenatka": [
+   74,
+   43,
+   5.4
+  ]
+ },
+ "plovouci_plzi": {
+  "zdroj": "Feely a kol. 2016, Estuarine, Coastal and Shelf Science 183, tab. 2, 10.1016/j.ecss.2016.08.043",
+  "jednotka": "% schránek s vážným rozpouštěním",
+  "rovnice": "podíl = −66,29 × ln(nasycení) + 61,21",
+  "koeficienty": [
+   -66.29,
+   61.21
+  ],
+  "radky": [
+   {
+    "misto": "u pobřeží",
+    "rok": 2011,
+    "nasyceni": [
+     1.39,
+     1.05
+    ],
+    "podil": [
+     39,
+     58
+    ]
+   },
+   {
+    "misto": "u pobřeží",
+    "rok": 2013,
+    "nasyceni": [
+     1.46,
+     1.08
+    ],
+    "podil": [
+     36,
+     56
+    ]
+   },
+   {
+    "misto": "dál od břehu",
+    "rok": 2011,
+    "nasyceni": [
+     2.21,
+     1.51
+    ],
+    "podil": [
+     8,
+     34
+    ]
+   },
+   {
+    "misto": "dál od břehu",
+    "rok": 2013,
+    "nasyceni": [
+     2.09,
+     1.43
+    ],
+    "podil": [
+     12,
+     37
+    ]
+   }
+  ],
+  "poznamka": "První číslo dvojice je předprůmyslová doba, druhé rok plavby. Obě procenta autoři spočítali ze stejné křivky."
+ },
+ "zatoka_netarts": {
+  "zdroj": "Fairchild a Hales 2021, Frontiers in Marine Science 7, 590236, 10.3389/fmars.2020.590236, CC BY 4.0",
+  "podil_hodin_pod_1_7_pct": 58,
+  "podil_hodin_pod_1_4_pct": 31,
+  "podil_hodin_pod_1_0_pct": 6,
+  "zmena_nasyceni_od_1850": -0.3,
+  "zmena_ph_od_1850": -0.1,
+  "narust_cetnosti_pod_1_5_pct": 240
+ },
+ "schranky_v_case": {
+  "zdroj": "Pfister a kol. 2016 (10.1098/rspb.2016.0392), Telesca a kol. 2021 (10.1111/gcb.15417), Fox a kol. 2020 (10.1038/s41598-020-58501-w), Pallacks a kol. 2023 (10.1038/s43247-023-00947-7)",
+  "jednotka": "změna tloušťky nebo hmotnosti schránky (%)",
+  "rady": [
+   {
+    "nazev": "slávka kalifornská, Tatoosh",
+    "obdobi": "60. a 70. léta → 2009–2011",
+    "starsi_silnejsi_o_pct": 32.2
+   },
+   {
+    "nazev": "slávka kalifornská, Tatoosh",
+    "obdobi": "663–1008 → 2009–2011",
+    "starsi_silnejsi_o_pct": 27.6
+   },
+   {
+    "nazev": "slávka jedlá, Belgie",
+    "obdobi": "1904 → 2016",
+    "zmena_pct": [
+     57,
+     57
+    ]
+   },
+   {
+    "nazev": "dírkonošci, Středozemní moře",
+    "obdobi": "20. století",
+    "zmena_pct": [
+     -35,
+     -7
+    ]
+   },
+   {
+    "nazev": "dírkonošci, rovníkový Pacifik",
+    "obdobi": "70. léta 19. st. → 2011",
+    "tloustka_um": [
+     [
+      28.6,
+      14.94
+     ],
+     [
+      24.99,
+      5.96
+     ],
+     [
+      16.34,
+      11.74
+     ],
+     [
+      15.55,
+      13.96
+     ]
+    ]
+   }
+  ],
+  "poznamka": "U slávek z ostrova Tatoosh studie udává, o kolik byly starší schránky silnější než dnešní. Pokles proti minulosti dopočítává vypocet.py."
+ },
+ "francie_ustrice": {
+  "zdroj": "Eurostat, tabulka fish_aq2a, ústřice velká, https://ec.europa.eu/eurostat/databrowser/view/fish_aq2a/default/table, aktualizace 26. října 2026",
+  "jednotka": "tuny živé hmotnosti",
+  "zmena_metodiky": [
+   2018,
+   2023,
+   2024
+  ],
+  "roky": {
+   "2008": 103799,
+   "2009": 96518,
+   "2010": 79638,
+   "2011": 77881,
+   "2012": 79220,
+   "2013": 76008,
+   "2014": 73508,
+   "2015": 64180,
+   "2016": 75002,
+   "2017": 80169,
+   "2018": 92225,
+   "2019": 84760,
+   "2020": 79503,
+   "2021": 79733,
+   "2022": 80094,
+   "2023": 89323,
+   "2024": 80129
+  }
+ },
+ "cesko_dovoz": {
+  "zdroj": "Eurostat Comext, DS-045409, zboží 030711, ústřice živé, čerstvé nebo chlazené",
+  "rok": 2025,
+  "tuny": 112.156,
+  "eur": 814892,
+  "z_francie_t": 54.3,
+  "z_nizozemska_t": 56.512
+ },
+ "vyhled_ph": {
+  "zdroj": "Klimatologie.eu, projekce Okyselování oceánu, https://klimatologie.eu/projekce/okyselovani-oceanu/",
+  "jednotka": "změna pH hladiny světového oceánu 2080–2099 proti 1870–1899",
+  "dnes_2015_2024": -0.11,
+  "scenare": {
+   "nízké emise": [
+    -0.164,
+    -0.16,
+    -0.158
+   ],
+   "střední emise": [
+    -0.259,
+    -0.26,
+    -0.251
+   ],
+   "vysoké emise": [
+    -0.361,
+    -0.36,
+    -0.349
+   ],
+   "velmi vysoké emise": [
+    -0.451,
+    -0.44,
+    -0.435
+   ]
+  }
+ },
+ "vyhled_thau": {
+  "zdroj": "Pernet a kol. 2025, Earth's Future, 10.1029/2025EF005992, CC BY 4.0",
+  "jednotka": "% přeživších za 14 měsíců",
+  "podminky": [
+   "dnes",
+   "2050",
+   "2075",
+   "2100"
+  ],
+  "teplota_navic": [
+   0,
+   0.75,
+   1.63,
+   2.46
+  ],
+  "ph_zmena": [
+   0,
+   -0.1,
+   -0.19,
+   -0.26
+  ],
+  "ustrice": [
+   84,
+   84,
+   84,
+   77
+  ],
+  "slavky": [
+   60.8,
+   0,
+   0,
+   0
+  ],
+  "poznamka": "U slávek v budoucích podmínkách studie píše o téměř úplném úhynu, graf ho kreslí jako nulu."
+ },
+ "pokusy_s_mekkysi": {
+  "zdroj": "Kroeker a kol. 2013, Global Change Biology 19, 10.1111/gcb.12179",
+  "jednotka": "% proti dnešní vodě, pokles pH nejvýš o 0,5",
+  "tvorba_schranky": -40,
+  "vyvoj_larev": -25,
+  "rust": -17
+ }
+}
