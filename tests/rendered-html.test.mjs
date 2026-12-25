@@ -2426,7 +2426,7 @@ test("links each projection topic and consequence to observations, a mechanism a
   const doneProjections = new Set([
     "globalni-otepleni", "cetnost-mimoradne-horkych-dnu", "delka-vln-veder", "nejdestivejsi-den",
     "letni-prutok", "sucho-a-pudni-vlhkost", "nejsilnejsi-tropicke-cyklony", "hmotnost-svetovych-ledovcu",
-    "arkticke-zari", "ledove-prikrovy", "atlanticka-cirkulace", "okyselovani-oceanu", "permafrost-a-uhlik",
+    "arkticke-zari", "ledove-prikrovy", "atlanticka-cirkulace", "okyselovani-oceanu", "permafrost-a-uhlik", "ohrev-svetoveho-oceanu",
   ]);
   for (const [, name, count, group] of projectionGroups) {
     const tiles = [...group.matchAll(tilePattern)];

@@ -393,7 +393,7 @@ export function OceanHeatProjectionArticle() {
 
         <h2 id="po-roce-2100">Oceán se ohřívá ještě staletí po snížení emisí</h2>
         <p>
-          Konec století není konec ohřevu. Několik týmů pokračovalo ve výpočtech do roku 2300, a to podle prodloužených
+          Ohřev s koncem století neskončí. Několik týmů pokračovalo ve výpočtech do roku 2300, a to podle prodloužených
           scénářů. Také ve scénáři s velmi vysokými emisemi v nich vypouštění po roce 2100 postupně klesá. Pro
           nízké emise jsou v použitých datech tři takové výpočty, pro velmi vysoké čtyři. Každý pochází z jiného modelu. Tak malý
           počet nestačí na pravděpodobné rozpětí, a proto ukazujeme každý výpočet zvlášť. <SourceLink id={vogtData}>(data Vogt a kol. 2025)</SourceLink> <SourceLink id={oneill}>(O’Neill a kol. 2016)</SourceLink>
@@ -438,8 +438,7 @@ export function OceanHeatProjectionArticle() {
           podle práce <SourceLink id={soto}>Soto-Navarro a kol. (2020), tabulka 4</SourceLink>.
         </Figure>
         <p>
-          Při velmi vysokých emisích se do hloubky 600 metrů oteplí Středozemní moře o více než dva stupně. Hlubší
-          voda se zatím téměř nemění, protože se k ní teplo do konce století nedostane. Pro počasí je
+          Při velmi vysokých emisích se do hloubky 600 metrů oteplí Středozemní moře o více než dva stupně. Hlubší voda se do konce století téměř nemění, protože se k ní teplo nestačí dostat. Pro počasí je
           rozhodující hladina, ze které se voda vypařuje. <SourceLink id={soto}>(Soto-Navarro a kol. 2020, tabulka 4)</SourceLink>
         </p>
         <p>
@@ -492,7 +491,7 @@ export function OceanHeatProjectionArticle() {
         <p>
           Druhý nezávislý odhad pochází z mnohem jednoduššího nástroje. Dvouvrstvý model nahrazuje oceán dvěma
           zásobníky tepla, tenkou horní vrstvou a hlubokým oceánem pod ní, a počítá jen výměnu tepla mezi nimi. Autoři
-          zprávy IPCC jej nastavili tak, aby citlivost klimatu odpovídala více druhům důkazů, včetně měření a dávných období. Citlivost klimatu říká, o kolik se Země nakonec oteplí při zdvojnásobení množství CO₂ v ovzduší. Jeho výsledek proto nezávisí na tom, které klimatické modely se
+          zprávy IPCC jej nastavili tak, aby citlivost klimatu odpovídala více druhům důkazů, včetně měření a dávných období. Citlivost klimatu říká, o kolik se Země nakonec oteplí při zdvojnásobení množství CO₂ v ovzduší. Výsledek dvouvrstvého modelu proto nezávisí na tom, které klimatické modely se
           náhodou sešly v souboru. <SourceLink id={ipcc}>(IPCC 2021, oddíl 9.2.2.1)</SourceLink>
         </p>
         <p>
@@ -546,7 +545,7 @@ export function OceanHeatProjectionArticle() {
           <h3>Budoucí emise</h3>
           <p>
             Scénáře jsou předpoklady bez přiřazené pravděpodobnosti. Rozdíl mezi nízkými a velmi vysokými emisemi
-            činí v zúženém odhadu asi 1 350 ZJ. To je několikanásobek rozpětí uvnitř kteréhokoli scénáře. Do roku 2040
+            činí v zúženém odhadu asi 1 350 ZJ. To je více než dvojnásobek šířky nejširšího rozpětí uvnitř jednoho scénáře. Do roku 2040
             je ale vliv emisí malý, jak ukazuje graf průběhu. <SourceLink id={vogt}>(Vogt a kol. 2025, tabulka A2)</SourceLink>
           </p>
           <h3>Rozdíly mezi modely</h3>
