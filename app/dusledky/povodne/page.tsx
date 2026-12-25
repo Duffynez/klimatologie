@@ -5,7 +5,7 @@ import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 
 export const metadata: Metadata = {
   title: "Povodně a jejich následky",
-  description: "Oběti, škody a zaplavené domy při povodni v září 2024 v Česku a v Krnově, srovnání s povodněmi od roku 1997, evropské studie obětí, škod a ochrany, vliv oteplování a výhled.",
+  description: "Kolik lidí a majetku zasáhla povodeň v září 2024 v Česku a v Krnově, srovnání s povodněmi od roku 1997 ve stejných cenách, co následky zmenšuje, jak se v Evropě vyvíjejí, vliv oteplování a výhled.",
 };
 
 export default function FloodConsequencesPage() {

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="404" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 404" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Vlivy, které od roku 1950 změnily počet obětí evropských povodní</title>
+	<desc>Více obyvatel +15,3 %, Změny krajiny a nádrže +7,5 %, Změna klimatu +1,1 %, Hráze a další stavby −20,7 %, Menší zranitelnost −51,7 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="404"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-404)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="404" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="380" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,760) scale(1,-1)" text-anchor="start">Co od roku 1950 změnilo počet</text>
+			<text x="14" y="361" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,722) scale(1,-1)" text-anchor="start">obětí evropských povodní</text>
+			<text x="14" y="342" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,684) scale(1,-1)" text-anchor="start">Rozdíl v % proti výpočtu se stavem roku 1950</text>
+			<text x="14" y="306" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)" text-anchor="start">Více obyvatel</text>
+			<rect x="262" y="280" width="58.139999999999986" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 262,280 L 262,280" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 270,280 L 262,288" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 278,280 L 262,296" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 286,280 L 268,298" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 294,280 L 276,298" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 302,280 L 284,298" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 310,280 L 292,298" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 318,280 L 300,298" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 320.14,285.86 L 308,298" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 320.14,293.86 L 316,298" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="262" y="280" width="58.139999999999986" height="18" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<text x="328.14" y="284" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,568) scale(1,-1)" text-anchor="start">+15,3</text>
+			<text x="14" y="250" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,500) scale(1,-1)" text-anchor="start">Změny krajiny a nádrže</text>
+			<rect x="262" y="224" width="28.5" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 262,224 L 262,224" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 270,224 L 262,232" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 278,224 L 262,240" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 286,224 L 268,242" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 290.5,227.5 L 276,242" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 290.5,235.5 L 284,242" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="262" y="224" width="28.5" height="18" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<text x="298.5" y="228" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,456) scale(1,-1)" text-anchor="start">+7,5</text>
+			<text x="14" y="194" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,388) scale(1,-1)" text-anchor="start">Změna klimatu</text>
+			<rect x="262" y="168" width="4.180000000000007" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 262,168 L 262,168" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 266.18,171.82 L 262,176" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 266.18,179.82 L 262,184" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="262" y="168" width="4.180000000000007" height="18" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<text x="274.18" y="172" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,344) scale(1,-1)" text-anchor="start">+1,1</text>
+			<text x="14" y="138" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,276) scale(1,-1)" text-anchor="start">Hráze a další stavby</text>
+			<rect x="183.34" y="112" width="78.66" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 183.34,112 L 183.34,112" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 191.34,112 L 183.34,120" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 199.34,112 L 183.34,128" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 207.34,112 L 189.34,130" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 215.34,112 L 197.34,130" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 223.34,112 L 205.34,130" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 231.34,112 L 213.34,130" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 239.34,112 L 221.34,130" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 247.34,112 L 229.34,130" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 255.34,112 L 237.34,130" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 262,113.34 L 245.34,130" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 262,121.34 L 253.34,130" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="183.34" y="112" width="78.66" height="18" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<text x="175.34" y="116" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,232) scale(1,-1)" text-anchor="end">−20,7</text>
+			<text x="14" y="82" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,164) scale(1,-1)" text-anchor="start">Menší zranitelnost</text>
+			<rect x="65.53999999999999" y="56" width="196.46" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 65.54,56 L 65.54,56" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 73.54,56 L 65.54,64" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 81.54,56 L 65.54,72" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 89.54,56 L 71.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 97.54,56 L 79.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 105.54,56 L 87.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 113.54,56 L 95.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 121.54,56 L 103.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 129.54,56 L 111.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 137.54,56 L 119.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 145.54,56 L 127.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 153.54,56 L 135.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 161.54,56 L 143.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 169.54,56 L 151.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 177.54,56 L 159.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 185.54,56 L 167.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 193.54,56 L 175.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 201.54,56 L 183.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 209.54,56 L 191.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 217.54,56 L 199.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 225.54,56 L 207.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 233.54,56 L 215.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 241.54,56 L 223.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 249.54,56 L 231.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 257.54,56 L 239.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 262,59.54 L 247.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 262,67.54 L 255.54,74" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="65.53999999999999" y="56" width="196.46" height="18" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<text x="57.53999999999999" y="60" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,120) scale(1,-1)" text-anchor="end">−51,7</text>
+			<path d="M 262,44 L 262,326" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)" text-anchor="start">Šrafování značí výpočet modelu, nikoli záznam.</text>
+		</g>
+	</g>
+</svg>

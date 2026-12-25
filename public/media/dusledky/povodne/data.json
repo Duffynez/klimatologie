@@ -1,0 +1,509 @@
+{
+  "popis": "Hodnoty grafů článku Povodně a jejich následky převzaté z původních prací a úředních evidencí. Vlastní výpočty z veřejných dat jsou v souboru vypocty.json.",
+  "ceskePovodne": {
+    "vysvetleni": "Zemřelí a odhad škod při velkých povodních, škody v miliardách korun v cenách roku povodně. Rok 2010 sčítá květnovou až červnovou a srpnovou povodeň.",
+    "zdroj": "Punčochář 2015, tabulka 1 (řádky 1997 až 2013). Rok 2024: škody Strategie obnovy území MMR, kapitola 1, zemřelí Ministerstvo vnitra (šest) a sedmá oběť potvrzená policií 25. srpna 2025 podle ČTK.",
+    "hodnoty": [
+      {
+        "rok": 1997,
+        "zemreli": 60,
+        "skodaMldKc": 62.6
+      },
+      {
+        "rok": 2002,
+        "zemreli": 16,
+        "skodaMldKc": 75.1
+      },
+      {
+        "rok": 2006,
+        "zemreli": 9,
+        "skodaMldKc": 6.2
+      },
+      {
+        "rok": 2009,
+        "zemreli": 15,
+        "skodaMldKc": 8.5
+      },
+      {
+        "rok": 2010,
+        "zemreli": 8,
+        "skodaMldKc": 15.2
+      },
+      {
+        "rok": 2013,
+        "zemreli": 15,
+        "skodaMldKc": 15.4
+      },
+      {
+        "rok": 2024,
+        "zemreli": 7,
+        "skodaMldKc": 68.1
+      }
+    ]
+  },
+  "kraje2002a2013": {
+    "vysvetleni": "Odhad škod v milionech korun v cenách roku povodně, srpen 2002 a červen 2013.",
+    "zdroj": "VÚV TGM, Vyhodnocení povodní v červnu 2013, Ekonomické dopady, tabulka 5.1",
+    "hodnoty": [
+      [
+        "Praha",
+        26914,
+        3841
+      ],
+      [
+        "Středočeský kraj",
+        14283,
+        4092
+      ],
+      [
+        "Jihočeský kraj",
+        15721,
+        2013
+      ],
+      [
+        "Ústecký kraj",
+        11765,
+        3523
+      ],
+      [
+        "Celé Česko",
+        73143,
+        15387
+      ]
+    ]
+  },
+  "skodyPodleVlastnika2024": {
+    "vysvetleni": "Odhad škod po povodni v září 2024 v miliardách korun.",
+    "zdroj": "Strategie obnovy území po povodních v září 2024, MMR, kapitola 1",
+    "hodnoty": [
+      [
+        "Stát",
+        25.7
+      ],
+      [
+        "Podnikatelé",
+        14.1
+      ],
+      [
+        "Obce",
+        12.8
+      ],
+      [
+        "Domácnosti",
+        10.9
+      ],
+      [
+        "Kraje",
+        3.8
+      ],
+      [
+        "Spolky a jiné organizace",
+        0.7
+      ]
+    ]
+  },
+  "krnovStupne": {
+    "vysvetleni": "Hladiny stupňů povodňové aktivity na vodočtu Opava v Krnově v centimetrech. Čtvrtá hodnota je hranice extrémní povodně.",
+    "zdroj": "ČHMÚ, evidenční list stanice 263000 a metadata otevřených hydrologických dat",
+    "hodnoty": [
+      220,
+      300,
+      320,
+      437
+    ],
+    "vrchol2024": {
+      "hladinaCm": 595,
+      "prutok": 455,
+      "cas": "2024-09-15 17:40"
+    },
+    "vrchol1997": {
+      "prutok": 375
+    },
+    "zdrojVrcholu": "ČHMÚ, závěrečná zpráva o povodni v září 2024, tabulky 6.2.1 a 10.2.2"
+  },
+  "kdeLideZemreli": {
+    "vysvetleni": "Počty obětí podle místa úmrtí nebo jeho okolností.",
+    "hodnoty": [
+      {
+        "soubor": "Devět území Evropy a Středomoří, 1980–2018",
+        "venku": 823,
+        "uvnitr": 447,
+        "celkem": 1270,
+        "uvnitrProcent": 35,
+        "venkuProcent": 65,
+        "poznamka": "úmrtí se známým místem, u dalších 1 196 místo známé není. Procenta dopočítala Klimatologie.eu.",
+        "zdroj": "Petrucci a kol. 2019, tabulky A1 až A5, https://doi.org/10.3390/w11081682"
+      },
+      {
+        "soubor": "Povodí Ahru, červenec 2021",
+        "uvnitrProcent": 65,
+        "venkuProcent": 35,
+        "celkem": 109,
+        "poznamka": "109 ze 134 obětí, u nichž je místo nehody známé",
+        "zdroj": "Rhein a Kreibich 2025, https://doi.org/10.5194/nhess-25-581-2025"
+      }
+    ]
+  },
+  "dusevniZdravi": {
+    "vysvetleni": "Podíl dotázaných v % s pravděpodobnou poruchou podle dotazníku přibližně rok po povodni v zimě 2013/2014 v jižní Anglii.",
+    "zdroj": "Waite a kol. 2017, https://doi.org/10.1186/s12889-016-4000-2, CC BY 4.0",
+    "skupiny": [
+      "bez zásahu",
+      "narušený provoz",
+      "voda v domě"
+    ],
+    "hodnoty": {
+      "Deprese": [
+        5.8,
+        9.6,
+        20.1
+      ],
+      "Úzkost": [
+        6.5,
+        10.7,
+        28.3
+      ],
+      "Posttraumatická stresová porucha": [
+        7.9,
+        15.2,
+        36.2
+      ]
+    }
+  },
+  "opatreniDomacnosti": {
+    "vysvetleni": "Průměrné snížení škody v eurech na jednu domácnost podle srovnání podobných domácností s opatřením a bez něj, Německo, povodně 2002, 2005 a 2006.",
+    "poznamka": "Pět výpočtů s různým způsobem párování domácností, u každého odhad snížení škody a jeho směrodatná chyba v závorce. Záporná hodnota znamená vyšší škodu. Cenovou úroveň tabulky studie neuvádějí.",
+    "zdroj": "Hudson a kol. 2014, tabulky výsledků párování, https://doi.org/10.5194/nhess-14-1731-2014",
+    "hodnoty": [
+      {
+        "opatreni": "Méně cenné využití spodních pater",
+        "budova": {
+          "prumer": 14385,
+          "odhady": [
+            [
+              13943,
+              6694
+            ],
+            [
+              13574,
+              4853
+            ],
+            [
+              16042,
+              5519
+            ],
+            [
+              16035,
+              4469
+            ],
+            [
+              14793,
+              4644
+            ]
+          ]
+        },
+        "vybaveni": {
+          "prumer": 6732,
+          "odhady": [
+            [
+              6386,
+              2364
+            ],
+            [
+              6923,
+              2059
+            ],
+            [
+              6649,
+              1660
+            ],
+            [
+              7092,
+              1599
+            ],
+            [
+              6608,
+              1581
+            ]
+          ]
+        }
+      },
+      {
+        "opatreni": "Vodě odolné vybavení interiéru",
+        "budova": {
+          "prumer": 11302,
+          "odhady": [
+            [
+              10276,
+              6030
+            ],
+            [
+              10660,
+              4237
+            ],
+            [
+              11478,
+              3354
+            ],
+            [
+              12630,
+              3347
+            ],
+            [
+              11466,
+              3659
+            ]
+          ]
+        },
+        "vybaveni": {
+          "prumer": 5202,
+          "odhady": [
+            [
+              5255,
+              3099
+            ],
+            [
+              4536,
+              1919
+            ],
+            [
+              5217,
+              1889
+            ],
+            [
+              5830,
+              1814
+            ],
+            [
+              5170,
+              1598
+            ]
+          ]
+        }
+      },
+      {
+        "opatreni": "Zábrany proti vodě",
+        "budova": {
+          "prumer": 8551,
+          "odhady": [
+            [
+              8543,
+              6675
+            ],
+            [
+              8404,
+              4465
+            ],
+            [
+              8263,
+              4987
+            ],
+            [
+              9438,
+              4402
+            ],
+            [
+              8108,
+              4373
+            ]
+          ]
+        },
+        "vybaveni": {
+          "prumer": -4098,
+          "odhady": [
+            [
+              -4099,
+              4162
+            ],
+            [
+              -4837,
+              2964
+            ],
+            [
+              -4034,
+              2760
+            ],
+            [
+              -3408,
+              2749
+            ],
+            [
+              -4110,
+              2800
+            ]
+          ]
+        }
+      },
+      {
+        "opatreni": "Stavební úprava budovy",
+        "budova": {
+          "prumer": 2976,
+          "odhady": [
+            [
+              1032,
+              9036
+            ],
+            [
+              2281,
+              6236
+            ],
+            [
+              3856,
+              5828
+            ],
+            [
+              5235,
+              5577
+            ],
+            [
+              2478,
+              5726
+            ]
+          ]
+        },
+        "vybaveni": {
+          "prumer": 1713,
+          "odhady": [
+            [
+              2608,
+              3470
+            ],
+            [
+              1521,
+              2629
+            ],
+            [
+              1211,
+              3078
+            ],
+            [
+              1885,
+              2653
+            ],
+            [
+              1339,
+              2670
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "borisModely": {
+    "vysvetleni": "Změna proti skutečnému klimatu v %, kdyby chybělo oteplování způsobené člověkem.",
+    "zdroj": "Miersch a kol. 2026, https://doi.org/10.1126/sciadv.aef7703, CC BY 4.0",
+    "srazky": {
+      "CESM2": -9.3,
+      "AWI-CM1": -6.4
+    },
+    "vrcholy": {
+      "CESM2": [
+        -19.7,
+        -14.4
+      ],
+      "AWI-CM1": [
+        -22.4,
+        -17.6
+      ]
+    },
+    "poznamka": "Dvojice hodnot u vrcholů patří dvěma modelům odtoku, EARLS a mHM."
+  },
+  "houston": {
+    "vysvetleni": "Zaplavené pozemky s domy v Harris County při hurikánu Harvey v srpnu 2017 a podíl, který by bez změny klimatu zůstal suchý, podle předpokládaného podílu změny klimatu na dešti.",
+    "zdroj": "Smiley a kol. 2022, https://doi.org/10.1038/s41467-022-31056-2",
+    "hodnoty": [
+      [
+        20,
+        31.9
+      ],
+      [
+        38,
+        50.6
+      ]
+    ]
+  },
+  "vyhledCesko": {
+    "vysvetleni": "Průměrná roční škoda z říčních povodní v milionech eur v cenách roku 2015 a průměrný počet zasažených lidí v tisících za rok. Střední hodnota, dolní a horní čtvrtina výpočtů. Hospodářství a obyvatelstvo podle projekce Evropské komise do roku 2100, bez nových opatření.",
+    "zdroj": "Dottori a kol. 2023, doplňkové tabulky S3 a S4, https://doi.org/10.1038/s41558-022-01540-0",
+    "cesko": {
+      "skody": {
+        "1981–2010": [
+          418,
+          277,
+          668
+        ],
+        "1,5 °C": [
+          1045,
+          699,
+          1635
+        ],
+        "2 °C": [
+          1324,
+          843,
+          2043
+        ],
+        "3 °C": [
+          1883,
+          1002,
+          3197
+        ]
+      },
+      "lide": {
+        "1981–2010": [
+          6.9,
+          4.8,
+          10.4
+        ],
+        "1,5 °C": [
+          9.8,
+          7.6,
+          17.6
+        ],
+        "2 °C": [
+          12.4,
+          9.1,
+          18.7
+        ],
+        "3 °C": [
+          18.6,
+          11.8,
+          29.1
+        ]
+      }
+    },
+    "evropskaUnieASpojeneKralovstvi": {
+      "skody": [
+        7645,
+        23005,
+        30999,
+        43609
+      ],
+      "lide": [
+        166,
+        258,
+        365,
+        491
+      ]
+    },
+    "ochranaCesko3C": {
+      "rozlivové plochy": [
+        87,
+        77,
+        93
+      ],
+      "hráze": [
+        72,
+        54,
+        85
+      ],
+      "úpravy budov": [
+        1.7,
+        0.3,
+        49.9
+      ],
+      "přesídlení": [
+        0.1
+      ]
+    }
+  }
+}
