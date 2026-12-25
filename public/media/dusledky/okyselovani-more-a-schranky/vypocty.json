@@ -1,0 +1,138 @@
+{
+ "popis": "Výsledky skriptu vypocet.py. CC BY 4.0.",
+ "obvykla_sezona_mld_larev": 10.0,
+ "nasyceni_pri_nulove_vyrobe": 1.75,
+ "larvy_podle_nasyceni": {
+  "ustrice_velka": {
+   "pod_0_7": {
+    "pocet": 6,
+    "prumer_pct": 24.2,
+    "nejmene_pct": 6,
+    "nejvice_pct": 45
+   },
+   "0_7_az_1_4": {
+    "pocet": 8,
+    "prumer_pct": 75.0,
+    "nejmene_pct": 45,
+    "nejvice_pct": 91
+   },
+   "1_4_a_vic": {
+    "pocet": 18,
+    "prumer_pct": 91.4,
+    "nejmene_pct": 82,
+    "nejvice_pct": 100
+   },
+   "pri_nasyceni_1_4_a_vic": {
+    "co2_pod_1000_uatm_pct": 92.2,
+    "co2_nad_1000_uatm_pct": 90.1
+   }
+  },
+  "slavka_stredomorska": {
+   "pod_0_7": {
+    "pocet": 13,
+    "prumer_pct": 3.3,
+    "nejmene_pct": 0,
+    "nejvice_pct": 17
+   },
+   "0_7_az_1_4": {
+    "pocet": 8,
+    "prumer_pct": 50.1,
+    "nejmene_pct": 12,
+    "nejvice_pct": 81
+   },
+   "1_4_a_vic": {
+    "pocet": 11,
+    "prumer_pct": 85.7,
+    "nejmene_pct": 57,
+    "nejvice_pct": 100
+   },
+   "pri_nasyceni_1_4_a_vic": {
+    "co2_pod_1000_uatm_pct": 81.7,
+    "co2_nad_1000_uatm_pct": 90.6
+   }
+  }
+ },
+ "schranky_v_case": {
+  "slavky_tatoosh_zmena_pct": {
+   "60. a 70. léta → 2009–2011": -24.4,
+   "663–1008 → 2009–2011": -21.6
+  },
+  "dirkonosci_pacifik_zmena_pct": [
+   -47.8,
+   -76.2,
+   -28.2,
+   -10.2
+  ]
+ },
+ "plovouci_plzi": [
+  {
+   "misto": "u pobřeží",
+   "rok": 2011,
+   "nasyceni": [
+    1.39,
+    1.05
+   ],
+   "podil": [
+    39,
+    58
+   ],
+   "podil_vypocet": [
+    39.4,
+    58.0
+   ]
+  },
+  {
+   "misto": "u pobřeží",
+   "rok": 2013,
+   "nasyceni": [
+    1.46,
+    1.08
+   ],
+   "podil": [
+    36,
+    56
+   ],
+   "podil_vypocet": [
+    36.1,
+    56.1
+   ]
+  },
+  {
+   "misto": "dál od břehu",
+   "rok": 2011,
+   "nasyceni": [
+    2.21,
+    1.51
+   ],
+   "podil": [
+    8,
+    34
+   ],
+   "podil_vypocet": [
+    8.6,
+    33.9
+   ]
+  },
+  {
+   "misto": "dál od břehu",
+   "rok": 2013,
+   "nasyceni": [
+    2.09,
+    1.43
+   ],
+   "podil": [
+    12,
+    37
+   ],
+   "podil_vypocet": [
+    12.3,
+    37.5
+   ]
+  }
+ ],
+ "francie_prumer_t": {
+  "2008_2009": 100158,
+  "2010_2017": 75701,
+  "2018_2024": 83681
+ }
+}

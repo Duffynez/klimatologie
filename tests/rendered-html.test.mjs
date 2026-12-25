@@ -2937,10 +2937,10 @@ test("links each projection topic and consequence to observations, a mechanism a
     },
     "ziva-priroda": {
       "lesy-a-volne-zijici-zivocichove": ["sucho-a-odumirani-smrku", "hnizdeni-a-potrava"],
-      "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-ustrice", "ledni-medvedi-na-sousi"],
+      "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-schranky", "ledni-medvedi-na-sousi"],
     },
   };
-  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "snih-a-letni-prutoky", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu", "vytapeni-a-chlazeni-domu", "nizka-voda-a-ricni-plavba"]);
+  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "snih-a-letni-prutoky", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu", "vytapeni-a-chlazeni-domu", "nizka-voda-a-ricni-plavba", "okyselovani-more-a-schranky"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
   const { consequenceAreas } = await import(
@@ -3366,6 +3366,48 @@ test("publishes the low water article with counts that follow from the published
   assert.equal(own.nizka_voda.usti_dny_stav_nejvys_160_cm[2018], 213);
 });
 
+test("publishes the shell acidification article with larval shares that follow from the published data", async () => {
+  const path = "/dusledky/okyselovani-more-a-schranky/";
+  const assets = "/media/dusledky/okyselovani-more-a-schranky/";
+  const [html, data, own, sources, sitemap, projection] = await Promise.all([
+    readFile(new URL("dist/client" + path + "index.html", root), "utf8"),
+    readFile(new URL("dist/client" + assets + "data.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
+    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/projekce/okyselovani-oceanu/index.html", root), "utf8"),
+  ]);
+  assert.ok(html.includes("<h1>Okyselování moře a život se schránkami</h1>"));
+  assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
+  assert.ok(projection.includes('href="' + path + '"'));
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body);
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(contents);
+  assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
+    [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
+  for (const match of body.matchAll(/href="\/zdroje#([^"]+)"/g)) {
+    assert.ok(sources.includes('id="' + match[1] + '"'), match[1]);
+  }
+  const graphs = ["lihen-2008", "ctyri-skupiny", "cesta", "nasyceni", "skupiny", "sbirky", "francie", "podil-cloveka", "vyhled"];
+  for (const file of [...graphs.map(name => name + ".svg"), "data.json", "vypocty.json", "vypocet.py", "graf.py"]) {
+    assert.ok(body.includes(assets + file), file);
+  }
+  // Podíly v textu musí vyjít z 64 zveřejněných pokusů a ze vzorce, který si čtenář může dosadit.
+  const oysters = data.nasyceni_a_larvy.ustrice_velka;
+  assert.equal(oysters.length + data.nasyceni_a_larvy.slavka_stredomorska.length, 64);
+  const share = keep => {
+    const values = oysters.filter(keep).map(row => row.podil_normalnich * 100);
+    return Math.round(values.reduce((sum, value) => sum + value, 0) / values.length);
+  };
+  assert.equal(share(row => row.nasyceni < 0.7), 24);
+  assert.equal(share(row => row.nasyceni >= 1.4), 91);
+  assert.equal(share(row => row.nasyceni >= 1.4 && row.co2_uatm > 1000), 90);
+  assert.equal(own.nasyceni_pri_nulove_vyrobe, 1.75);
+  const [slope, intercept] = data.plovouci_plzi.koeficienty;
+  assert.equal(Math.round(slope * Math.log(1.05) + intercept), 58);
+});
+
 test("publishes the harvest article from the existing frost tile with reproducible wheat yields", async () => {
   const site = new URL("dist/client/", root);
   const path = "/dusledky/jarni-mraz-v-sadech/";
@@ -3645,6 +3687,7 @@ test("leaves local consequence fragments to the browser and other routes to the 
     ["/dusledky/snih-a-letni-prutoky/", "clanek-snih-a-letni-prutoky", ["#vydra-2025", "#nadrze", "#podil-cloveka", "#shrnuti", ""]],
     ["/dusledky/sucho-a-voda-ve-studnich/", "clanek-sucho-a-voda-ve-studnich", ["#slatiny", "#kalifornie", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/sucho-a-odumirani-smrku/", "clanek-sucho-a-odumirani-smrku", ["#krajina", "#smiseny-les", "#podil-oteplovani", "#shrnuti", ""]],
+    ["/dusledky/okyselovani-more-a-schranky/", "clanek-okyselovani-more-a-schranky", ["#lihen", "#balt", "#podil-cloveka", "#shrnuti", ""]],
     ["/dusledky/nizka-voda-a-ricni-plavba/", "clanek-nizka-voda-a-ricni-plavba", ["#labe-2018", "#prehrady", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/vytapeni-a-chlazeni-domu/", "clanek-vytapeni-a-chlazeni-domu", ["#vypocet", "#zatepleni", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/beleni-a-obnova-koralu/", "clanek-beleni-koralu", ["#velky-utes", "#one-tree", "#doba-obnovy", "#podil-oteplovani", "#shrnuti", ""]],
