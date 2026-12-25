@@ -25,9 +25,9 @@
   "antarctica": {
     "regions": {
       "source": "Seroussi a kol. 2020, The Cryosphere 14, s. 3033–3070, DOI 10.5194/tc-14-3033-2020, oddíl 4.3",
-      "note": "Výpočty všech modelů ledu s údaji klimatického modelu NorESM1-M při velmi vysokých emisích (RCP8.5), změna 2015–2100 oproti kontrolnímu výpočtu. Kladná hodnota je vzestup hladiny. Přírůstek ve východní Antarktidě 20–25 mm je zde zapsán jako −2,5 až −2,0 cm.",
+      "note": "Výpočty všech modelů ledu s údaji klimatického modelu NorESM1-M při velmi vysokých emisích (RCP8.5), změna 2015–2100 oproti kontrolnímu výpočtu. Kladná hodnota je vzestup hladiny. Hodnota pro východní Antarktidu je celková změna, tedy přírůstek sněžení o 20–25 mm zmenšený nebo převážený rychlejším odtokem ledovců.",
       "rows": [
-        { "label": "Východní Antarktida", "low": -2.5, "high": -2.0, "quote": "causing between 20 and 25 mm SLE of mass gain relative to ctrl_proj" },
+        { "label": "Východní Antarktida", "low": -2.4, "high": 3.8, "quote": "a total volume change varying between a 24 mm SLE mass gain and 38 mm SLE mass loss" },
         { "label": "Západní Antarktida", "low": 0.0, "high": 15.4, "quote": "all models predict a mass loss varying between 0 and 154 mm SLE relative to ctrl_proj" },
         { "label": "Celá Antarktida", "low": -2.6, "high": 16.6, "quote": "the ice sheet loses a volume above floatation varying between −26 and 166 mm of SLE between 2015 and 2100" }
       ]
@@ -53,8 +53,8 @@
       "textNote": "Oddíl Results téže práce uvádí pro rok 3000 rozpětí 0,59–1,88 m, 1,86–4,17 m a 5,23–7,28 m. Graf používá hodnoty z tabulky 1."
     },
     "antarctica": {
-      "source": "Seroussi a kol. 2024, Earth’s Future 12, e2024EF004561, DOI 10.1029/2024EF004561, abstrakt, oddíly 4.2 a 5.1",
-      "note": "Výpočty 16 modelů ledu při velmi vysokých emisích prodloužené do roku 2300, změna vůči roku 2015. Studie pro roky 2100 a 2200 uvádí jen nejvyšší výsledek, pro rok 2300 celé rozpětí.",
+      "source": "Seroussi a kol. 2024, Earth’s Future 12, e2024EF004561, DOI 10.1029/2024EF004561, abstrakt, oddíly 4 a 5.1",
+      "note": "Výpočty 16 modelů ledu při velmi vysokých emisích prodloužené do roku 2300, změna vůči roku 2015 bez odečtení kontrolního výpočtu. Studie pro roky 2100 a 2200 uvádí jen nejvyšší výsledek, pro rok 2300 celé rozpětí.",
       "rows": [
         { "year": 2100, "high": 28, "quote": "up to 0.28 m of SLE by 2100" },
         { "year": 2200, "high": 170, "quote": "reaching up to 1.7 and 4.4 m SLE by 2200 and 2300, respectively" },

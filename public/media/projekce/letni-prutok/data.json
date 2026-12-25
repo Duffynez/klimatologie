@@ -29,7 +29,7 @@
     },
     "snowChainRange2070to2099": {
       "note": "Průměrný úbytek největší zásoby vody ve sněhu v nejbohatším a nejchudším klimatickém řetězci (všechny scénáře).",
-      "source": "oddíl 3.1",
+      "source": "oddíl 5 (Conclusions)",
       "mostSnowRichChain_percent": -13,
       "mostSnowPoorChain_percent": -76
     },
@@ -89,14 +89,14 @@
     "citation": "Muelchi R., Rössler O., Schwanbeck J., Weingartner R., Martius O. (2021): River runoff in Switzerland in a changing climate – changes in moderate extremes and their seasonality. Hydrology and Earth System Sciences 25, 3577–3594. https://doi.org/10.5194/hess-25-3577-2021",
     "indicator": "nejmenší sedmidenní průměr průtoku v letním pololetí (květen–říjen)",
     "scenario": "RCP8.5, 2070–2099 proti 1981–2010",
-    "alpineSummerHalfYearChange_percent": { "mean": -40, "maxDecrease": -74, "source": "oddíl 4.1" }
+    "summerHalfYearChange_percent": { "note": "Průměr švýcarských povodí. Ve třech vysokohorských povodích nejmenší průtok letního pololetí roste.", "mean": -40, "maxDecrease": -74, "source": "oddíl 4.1" }
   },
   "weingartnerSchwanbeck2020": {
     "citation": "Weingartner R., Schwanbeck J. (2020): Veränderung der Niedrigwasserabflüsse und der kleinsten saisonalen Abflüsse in der Schweiz im Zeitraum 1961–2018. Zpráva pro Spolkový úřad pro životní prostředí (BAFU).",
     "indicator": "nejmenší sedmidenní průměr průtoku v létě (červen–srpen), měření stanic BAFU",
     "summerRatio2018to1961": {
-      "note": "Hodnota kolem roku 2018 jako podíl hodnoty kolem roku 1961, medián povodí daného typu.",
-      "source": "oddíl s výsledky podle typu režimu",
+      "note": "Hodnota kolem roku 2018 jako podíl hodnoty kolem roku 1961. Zpráva ji udává jako medián, podle prvního výskytu (oddíl 4.2.2) z povodí s výrazným nebo průkazným trendem. U letní hodnoty 1,65 pro ledovcová povodí způsob výpočtu neuvádí. Výsledky podle typů stojí na 37 povodích do 1 000 km².",
+      "source": "oddíly 4.2.2, 4.3.2, 4.4.2, 4.5.2 a 4.6.2",
       "rows": [
         { "regime": "ledovcový", "ratio": 1.65 },
         { "regime": "sněhový", "ratio": 0.72 },

@@ -17,7 +17,7 @@ const emanuel13 = "DOI_10_1073_pnas_1301293110";
 const emanuel99 = "DOI_10_1038_44326";
 const kossin = "DOI_10_1073_pnas_1920849117";
 const haarsma = "DOI_10_1002_grl_50360";
-const scale = "WEB_NOAA_AOML_TCFAQ_D1";
+const scale = "WEB_NOAA_NHC_SSHWS";
 const hadcrut = "DATA_HadCRUT_5_2_0_0_Annual_Ensemble";
 
 type FigureProps = { id: string; file: string; height: number; alt: string; children: ReactNode };
@@ -37,11 +37,11 @@ function Figure({ id, file, height, alt, children }: FigureProps) {
 
 function ScaleTable() {
   const rows = [
-    ["1", "33–42", "64–82"],
-    ["2", "43–49", "83–95"],
-    ["3", "50–58", "96–112"],
-    ["4", "59–69", "113–136"],
-    ["5", "70 a více", "137 a více"],
+    ["1", "119–153", "64–82"],
+    ["2", "154–177", "83–95"],
+    ["3", "178–208", "96–112"],
+    ["4", "209–251", "113–136"],
+    ["5", "252 a více", "137 a více"],
   ];
   return (
     <div className={styles.tableScroll}>
@@ -50,15 +50,15 @@ function ScaleTable() {
         <thead>
           <tr>
             <th scope="col">Kategorie</th>
-            <th scope="col">Metry za sekundu</th>
+            <th scope="col">Kilometry za hodinu</th>
             <th scope="col">Uzly</th>
           </tr>
         </thead>
         <tbody>
-          {rows.map(([category, ms, kt]) => (
+          {rows.map(([category, kmh, kt]) => (
             <tr key={category}>
               <th scope="row">{category}</th>
-              <td>{ms}</td>
+              <td>{kmh}</td>
               <td>{kt}</td>
             </tr>
           ))}
@@ -187,15 +187,15 @@ export function TropicalCycloneIntensityProjectionArticle() {
           Tropická cyklona je rotující bouře, která vzniká nad teplým tropickým mořem. V Atlantiku a ve východním
           Pacifiku se jí říká hurikán, v západním Pacifiku tajfun. Sílu bouře udává nejvyšší trvalá rychlost větru,
           tedy rychlost zprůměrovaná za jednu minutu ve výšce 10 metrů nad hladinou. Podle ní se bouře řadí do pěti
-          kategorií Saffirovy–Simpsonovy stupnice. <SourceLink id={emanuel13}>(Emanuel 2013, oddíl Methods)</SourceLink> <SourceLink id={scale}>(NOAA AOML, TCFAQ D1)</SourceLink>
+          kategorií Saffirovy–Simpsonovy stupnice. <SourceLink id={emanuel13}>(Emanuel 2013, oddíl Technique and Models)</SourceLink> <SourceLink id={scale}>(NOAA, Národní středisko pro hurikány)</SourceLink>
         </p>
         <ScaleTable />
         <p>
-          Bouře, jejichž vítr nedosáhne 33 metrů za sekundu, se označují jako tropické bouře a v tomto článku jim
-          patří nultá kategorie. Čtvrtá kategorie začíná na 59 metrech za sekundu, tedy přibližně 210 kilometrech
-          za hodinu. Kategorie se přiřazuje podle nejvyšší síly, které bouře za celý život dosáhne. Bouře, která
+          Bouře, jejichž vítr nedosáhne 119 kilometrů za hodinu, se označují jako tropické bouře a v tomto článku
+          jim patří nultá kategorie. Čtvrtá kategorie začíná na 209 kilometrech za hodinu, tedy přibližně 58 metrech
+          za sekundu. Projekce zařazují bouři podle nejvyšší síly, které za celý život dosáhne. Bouře, která
           jediný den překročí hranici čtvrté kategorie, se tak počítá mezi bouře 4. a 5. kategorie, i když většinu
-          života byla slabší. <SourceLink id={scale}>(NOAA AOML, TCFAQ D1)</SourceLink> <SourceLink id={yoshida}>(Yoshida a kol. 2017, oddíl 3.2)</SourceLink>
+          života byla slabší. <SourceLink id={scale}>(NOAA, Národní středisko pro hurikány)</SourceLink> <SourceLink id={yoshida}>(Yoshida a kol. 2017, oddíl 4)</SourceLink>
         </p>
         <p>
           Na webu zatím chybí článek v Pozorování, který by měření síly bouří vykládal, a proto jej stručně
@@ -236,9 +236,9 @@ export function TropicalCycloneIntensityProjectionArticle() {
         </Figure>
         <p>
           Nárůst není rovnoměrný. Největší je v severním Atlantiku, kde se podíl zvýšil z 0,18 na 0,34. V severozápadním
-          Pacifiku, kde vzniká nejvíc silných bouří, se téměř nezměnil. Velkou část atlantického nárůstu spojují
-          autoři s přirozeným kolísáním, které v Atlantiku probíhá v cyklech několika desetiletí. Přínos lidské
-          činnosti přesně vyčíslit nedokázali. <SourceLink id={kossin}>(Kossin a kol. 2020, tab. 1 a oddíl Discussion)</SourceLink>
+          Pacifiku, kde vzniká nejvíc silných bouří, se téměř nezměnil. Velký atlantický nárůst spojují autoři
+          s kolísáním během několika desetiletí, na kterém se mohou podílet přirozené děje i lidské aerosoly
+          a skleníkové plyny. Jejich podíly nevyčíslili. <SourceLink id={kossin}>(Kossin a kol. 2020, tab. 1 a oddíl Discussion)</SourceLink>
         </p>
         <p>
           Měřený podíl se ale liší od veličiny, na kterou se ptá tento článek. Projekce počítají podíl bouří, které
@@ -315,10 +315,10 @@ export function TropicalCycloneIntensityProjectionArticle() {
         </p>
         <p>
           Třetí postup je statisticko-dynamický. Do prostředí spočítaného klimatickým modelem se náhodně vkládají
-          zárodky bouří, každý rok 600 po celém světě. Zárodky se pohybují s okolním prouděním a jednoduchý model
-          bouře spočítá, zda zesílí, nebo zaniknou. Četnost zárodků se nastaví tak, aby v průměru let 1950–2005 vycházelo
+          zárodky bouří. Zárodky se pohybují s okolním prouděním a jednoduchý model bouře spočítá, zda zesílí, nebo
+          zaniknou. Zaniklé se vyřadí a pro každý rok tak vznikne 600 umělých bouří po celém světě. Četnost zárodků se nastaví tak, aby v průměru let 1950–2005 vycházelo
           80 bouří ročně s větrem nad 40 uzlů. Stejná četnost se pak použije pro všechny roky, takže počet bouří,
-          které zesílí, určuje jen proměnlivé prostředí. <SourceLink id={emanuel13}>(Emanuel 2013, oddíl Methods)</SourceLink>
+          které zesílí, určuje jen proměnlivé prostředí. <SourceLink id={emanuel13}>(Emanuel 2013, oddíl Technique and Models)</SourceLink>
         </p>
         <p>
           Všechny tři postupy potřebují zadání budoucího klimatu. Jemné modely atmosféry nepočítají oceán samy.
@@ -412,8 +412,8 @@ export function TropicalCycloneIntensityProjectionArticle() {
         <p>
           Celkový počet bouří ve výpočtech většinou klesá. Při oteplení o 2 °C vychází medián všech odhadů o 14 %
           nižší, ale jednotlivé odhady sahají od poklesu o 28 % po nárůst o 22 %. Pokles dává velká většina studií.
-          Graf proto u počtu bouří ukazuje široké rozpětí, zatímco podíl silných bouří roste ve všech výpočtech.
-          {" "}<SourceLink id={knutson20}>(Knutson a kol. 2020, s. E306–E307)</SourceLink>
+          Graf proto u počtu bouří ukazuje široké rozpětí, zatímco podíl silných bouří roste téměř ve všech výpočtech.
+          {" "}<SourceLink id={knutson20}>(Knutson a kol. 2020, s. E306, E307 a E309)</SourceLink>
         </p>
         <p>
           U počtu silných bouří se výsledky rozcházejí podle mřížky modelu. Hrubší modely s mřížkou kolem 50 až
@@ -469,8 +469,8 @@ export function TropicalCycloneIntensityProjectionArticle() {
         </p>
         <p>
           Při velmi vysokých emisích dosáhnou modely CMIP5 oteplení o 2 °C proti letům 1986–2005 průměrně kolem
-          roku 2055. Pro nižší emise hodnocení rok neuvádí. Rok se v takovém případě posouvá dál do budoucnosti
-          a výsledek platí, až svět oteplení dosáhne. <SourceLink id={knutson20}>(Knutson a kol. 2020, s. E306)</SourceLink>
+          roku 2055. Pro střední emise hodnocení rok neuvádí. Při nízkých emisích (RCP2.6) podle něj oteplení
+          v tomto století zůstane pod 2 °C. Výsledek pak platí jen pro svět, který této úrovně dosáhne. <SourceLink id={knutson20}>(Knutson a kol. 2020, s. E306)</SourceLink>
         </p>
 
         <h2 id="evropa">Česko a Evropa</h2>
@@ -555,9 +555,10 @@ export function TropicalCycloneIntensityProjectionArticle() {
           trend leží mimo rozsah přirozeného kolísání v modelu s předindustriálním působením. <SourceLink id={bhatia19}>(Bhatia a kol. 2019, oddíl Results)</SourceLink>
         </p>
         <p>
-          Stejný model se skutečným historickým vývojem skleníkových plynů a částic dává častější rychlé zesilování.
-          Pro celý svět však trend v jednotném družicovém záznamu za přirozené kolísání nevybočuje. Autoři proto
-          nárůst nepřipisují lidské činnosti s jistotou. <SourceLink id={bhatia19}>(Bhatia a kol. 2019, oddíly Results a Discussion)</SourceLink>
+          Stejný model s působením skleníkových plynů a částic ustáleným na úrovni let 1940, 1990 a 2015 dává
+          častější rychlé zesilování než s úrovní roku 1860. Pro celý svět však trend v jednotném družicovém záznamu
+          za přirozené kolísání nevybočuje a pokusy s postupným vývojem v letech 1982–2009 autorům chyběly. Nárůst
+          proto nepřipisují lidské činnosti s jistotou. <SourceLink id={bhatia19}>(Bhatia a kol. 2019, oddíly Results a Discussion)</SourceLink>
         </p>
         <p>
           Pro hlavní odpověď z toho plynou dvě věci. Jemný hurikánový model vytváří silné bouře v počtu blízkém
@@ -589,10 +590,11 @@ export function TropicalCycloneIntensityProjectionArticle() {
         </p>
         <p>
           Druhý rozdíl se týká velikosti nárůstu. Jemný dvoustupňový výpočet dává při středních emisích větší
-          nárůst než model s mřížkou 60 km při oteplení o 4 °C, přestože počítá s menším oteplením. Jedním
+          nárůst než model s mřížkou 60 km při oteplení o 4 °C, přestože počítá s menším oteplením. Možným
           vysvětlením je mřížka. Hurikánový model s mřížkou 6 km zachytí oko bouře a nejsilnější vítr lépe než
-          model s mřížkou 60 km, jehož vítr se opravuje statisticky. Druhým je vzor oteplení moře. U modelu s mřížkou
-          60 km byl hlavním zdrojem nejistoty právě rozdíl mezi šesti vzory. <SourceLink id={yoshida}>(Yoshida a kol. 2017, oddíl 4)</SourceLink> <SourceLink id={knutson15}>(Knutson a kol. 2015, abstrakt)</SourceLink>
+          model s mřížkou 60 km, jehož vítr se opravuje statisticky. Studie se liší i zadaným oteplením moře. U modelu
+          s mřížkou 60 km byl rozdíl mezi šesti vzory oteplení hlavním zdrojem nejistoty v jednotlivých oceánech.
+          Zda vysvětluje i rozdíl světových čísel, studie neuvádí. <SourceLink id={yoshida}>(Yoshida a kol. 2017, oddíl 4)</SourceLink> <SourceLink id={knutson15}>(Knutson a kol. 2015, abstrakt)</SourceLink>
         </p>
         <p>
           Nezávislost prací je jen částečná. Všechny jemné výpočty přebírají budoucí teplotu moře z modelů stejné
@@ -629,7 +631,8 @@ export function TropicalCycloneIntensityProjectionArticle() {
             a ochlazení pod bouří počítají jen některé, například hurikánový model s mřížkou 6 km. Pomalejší oteplení
             vody pod hladinou než na hladině zmenšilo ve výpočtech citovaných v hodnocení nárůst síly bouří asi
             o 10 až 15 %.
-            Vzor budoucího oteplení moře se mezi modely liší a je hlavním zdrojem nejistoty modelu s mřížkou 60 km.
+            Vzor budoucího oteplení moře se mezi modely liší a u modelu s mřížkou 60 km je hlavním zdrojem
+            nejistoty v jednotlivých oceánech.
             {" "}<SourceLink id={knutson20}>(Knutson a kol. 2020, s. E310–E311)</SourceLink> <SourceLink id={yoshida}>(Yoshida a kol. 2017, oddíl 4)</SourceLink>
           </p>
           <p>
@@ -641,8 +644,8 @@ export function TropicalCycloneIntensityProjectionArticle() {
           <p>
             <strong>Měření pro zkoušku.</strong> Spojený archiv meteorologických služeb obsahuje umělé trendy ze změn
             techniky. Jednotný družicový záznam je odstraňuje, ale měří podíl šestihodinových odhadů 3. a vyšší
-            kategorie, ne podíl bouří 4. a 5. kategorie. Velkou část atlantického nárůstu autoři připisují
-            přirozenému kolísání. <SourceLink id={kossin}>(Kossin a kol. 2020, oddíly Results a Discussion)</SourceLink>
+            kategorie, ne podíl bouří 4. a 5. kategorie. Atlantický nárůst autoři spojují s mnohaletým
+            kolísáním, které může mít přirozené i lidské příčiny. <SourceLink id={kossin}>(Kossin a kol. 2020, oddíly Results a Discussion)</SourceLink>
           </p>
           <p>
             <strong>Evropa.</strong> Výsledek pro bouře tropického původu u západní Evropy stojí na jednom modelu,
@@ -675,7 +678,7 @@ export function TropicalCycloneIntensityProjectionArticle() {
           <p>
             Na směr odpovědi se lze spolehnout. Dokládá jej teorie, shodují se na něm modely s různými postupy
             a hodnotitelé mu přisoudili střední až vysokou důvěru. Na velikost nárůstu méně, protože závisí na
-            mřížce modelu a na vzoru oteplení moře a měření ji zatím neověřila. Počet silných bouří je nejistější
+            mřížce modelu a na zadaném oteplení moře a měření ji zatím neověřila. Počet silných bouří je nejistější
             než jejich podíl.
           </p>
         </div>

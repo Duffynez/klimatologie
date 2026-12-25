@@ -184,7 +184,7 @@ def range_rows(d, rows, x, top, colors, fmt, open_label=None):
         y = top - 46 * index
         color = colors[index]
         text(d, 14, y + 2, row["label"], 12, color, True)
-        text(d, 14, y - 13, f"{row['runs']} výpočtů", 12, MUTED)
+        text(d, 14, y - 13, f"{row['reached']} {'ze' if str(row['runs']).startswith('1') else 'z'} {row['runs']} výpočtů", 12, MUTED)
         line(d, x(row["low"]), y, x(row["high"]), y, color, 3)
         line(d, x(row["low"]), y - 6, x(row["low"]), y + 6, color, 2)
         text(d, x(row["low"]), y + 10, fmt(row["low"]), 12, color, True, "middle")
@@ -216,9 +216,9 @@ def threshold_conditions():
     range_rows(d, study["emissions"], x, 140, colors, lambda value: minus(thousands(value)), "více než 5 000")
     d.add(Rect(14, 22, 16, 12, fillColor=HexColor("#e7efe9"), strokeColor=GRID))
     text(d, 34, 24, "odhad autorů studie, 200 až 1 100 miliard tun", 12, MUTED)
-    text(d, 14, 6, "Úsečky sahají od nejnižšího po nejvyšší výpočet.", 12, MUTED)
+    text(d, 14, 6, "Úsečky zahrnují výpočty, které do roku 2100 klesly pod práh.", 12, MUTED)
     save(d, "otepleni-a-emise.svg", "Oteplení a emise, při kterých zářijová plocha ledu poprvé klesne pod milion kilometrů čtverečních",
-         "Rozpětí všech výpočtů CMIP6 a výpočtů modelů vybraných podle shody s měřením.")
+         "Rozpětí výpočtů CMIP6, které do roku 2100 klesly pod práh, a to v celém souboru a u modelů vybraných podle shody s měřením.")
 
 
 def months():

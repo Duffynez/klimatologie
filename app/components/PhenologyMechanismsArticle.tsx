@@ -71,12 +71,17 @@ export function PhenologyMechanismsArticle() {
       <p>
         Prodlužování dne začíná už v zimě. Rostlina tak může podle světla poznat, že se mění roční období, ještě než se trvale oteplí.
         V pokusech amerických botaniků Wightmana Garnera a Harryho Allarda některé rostliny začaly tvořit květy, když se den prodloužil. Jiné přecházely ke kvetení při krátkém dni.{" "}
-        <SourceLink id="DOI_10_1104_pp_8_3_347">(Garner 1933, s. 347–348)</SourceLink>
+        <SourceLink id="1920_Garner_Allard">(Garner a Allard 1920, s. 603)</SourceLink> <SourceLink id="DOI_10_1104_pp_8_3_347">(Garner 1933, s. 347–348)</SourceLink>
       </p>
       <p>
         Pták může rytmus ročních období udržovat i bez střídání dlouhých a krátkých dnů. V pokusech Eberharda Gwinnera v 60. letech 20. století se budníčkům za stálých podmínek opakovaně vracela období tahové aktivity.
         Časem se však s kalendářním rokem rozešla. Jak vysvětlují Barbara Helm a Miriam Liedvogel, ptáci mají <strong>vnitřní roční rytmus</strong>, který v přírodě pomáhají seřizovat změny délky dne.{" "}
         <SourceLink id="DOI_10_1007_s00359_023_01688_w">(Helm a Liedvogel 2024)</SourceLink>
+      </p>
+      <p>
+        Pro vnitřní rytmus svědčí i pozdější pokus s bramborníčky z rovníkové Afriky. Devět jich žilo rok a půl při stále stejné délce dne, a přesto se u nich opakovala období noční aktivity.
+        Další bramborníčky vystavili vědci délce dne, která se měnila jako v Evropě. U nich tato období připadala na jaro a podzim.{" "}
+        <SourceLink id="DOI_10_1371_journal_pbio_0040110">(Helm a Gwinner 2006)</SourceLink>
       </p>
       <p>
         Kdyby o termínu rozhodovaly pouze délka dne a vnitřní rytmus, měly by se při stejném osvětlení a stejně seřízeném rytmu první květy otevírat a ptáci odlétat přibližně ve stejnou dobu jako loni.
@@ -87,7 +92,7 @@ export function PhenologyMechanismsArticle() {
           { title: "Test 1 · Změna délky dne", prediction: "Prodloužení dne má podpořit sezónní přípravu ptáků.", test: "Čížci mají buď stále 10 hodin světla, nebo přirozeně se prodlužující den.", result: "Prodlužující se den podpořil tělesnou přípravu a noční aktivitu." },
           { title: "Test 2 · Stejná místa v dalších letech", prediction: "Neměnný kalendář sám nevytvoří soustavný posun termínů.", test: "Porovnáme dlouhé řady stejných druhů a fází na stejných lokalitách.", result: "Termíny se mění i bez odpovídající změny délky dne." },
         ]}>
-        Úloha světla podle <SourceLink id="DOI_10_1104_pp_8_3_347">Garnera (1933)</SourceLink> a <SourceLink id="DOI_10_1098_rsos_180876">Robartové a kol. (2018)</SourceLink>, terénní porovnání podle <SourceLink id="DOI_10_1111_j_1365_2486_2006_01193_x">Menzelové a kol. (2006)</SourceLink>.
+        Úloha světla podle <SourceLink id="1920_Garner_Allard">Garnera a Allarda (1920)</SourceLink> a <SourceLink id="DOI_10_1098_rsos_180876">Robartové a kol. (2018)</SourceLink>, terénní porovnání podle <SourceLink id="DOI_10_1111_j_1365_2486_2006_01193_x">Menzelové a kol. (2006)</SourceLink>.
       </Graphic>
 
       <h4 id="test-delka-dne" className={styles.testHeading}>Test 1 · Změna délky dne</h4>
@@ -130,8 +135,16 @@ export function PhenologyMechanismsArticle() {
       </p>
       <p>
         Záleží i na tom, kdy větev uřízneme. U mnoha dřevin je pupen na začátku zimy ve <strong>vývojovém klidu</strong> a může zůstat zavřený i v teplé místnosti.
-        Po dostatečně dlouhém období chladu vývojový klid odezní a pupen na teplo reaguje rychlejším růstem. Také u ptáka záleží na tom, v jaké fázi ročního cyklu ho změna počasí zastihne a kolik už má zásob na cestu.{" "}
-        <SourceLink id="DOI_10_1093_aob_mcv032">(Primack a kol. 2015)</SourceLink> <SourceLink id="DOI_10_1007_s00359_023_01688_w">(Helm a Liedvogel 2024)</SourceLink>
+        Po dostatečně dlouhém období chladu vývojový klid odezní a pupen na teplo reaguje rychlejším růstem.{" "}
+        <SourceLink id="DOI_10_1093_aob_mcv032">(Primack a kol. 2015)</SourceLink>
+      </p>
+      <p>
+        Ve španělské Zaragoze to vědci sledovali na třešních. Od konce listopadu přenášeli každý týden větve ze sadu do komory vyhřáté na 22 °C. Květní pupeny v ní začaly za týden zřetelně přibývat na hmotnosti, až když stromy předtím venku nasbíraly dost chladu.{" "}
+        <SourceLink id="DOI_10_3389_fpls_2018_00171">(Fadón a kol. 2018, metody a obr. 4)</SourceLink>
+      </p>
+      <p>
+        Také u ptáka záleží na tom, v jaké fázi ročního cyklu ho změna počasí zastihne a kolik už má zásob na cestu.{" "}
+        <SourceLink id="DOI_10_1007_s00359_023_01688_w">(Helm a Liedvogel 2024)</SourceLink>
       </p>
       <p>
         Při stejné délce dne by se měly květy na připravených větvích otevřít v teple dříve než v chladu.
@@ -161,14 +174,14 @@ export function PhenologyMechanismsArticle() {
       </p>
       <p>
         Teplotu a osvětlení v komoře mohli vědci nastavit nezávisle na sobě. Naproti tomu délka chladu venku souvisela s datem odběru. Později uříznuté větve měly za sebou také jiný průběh počasí a délky dne.
-        Podobné pokusy v Evropě a Severní Americe potvrzují, že ke kvetení mnoha dřevin přispívá zimní chlad i následné teplo. Jednotlivé druhy se ale liší v tom, kolik chladu a tepla potřebují.{" "}
-        <SourceLink id="DOI_10_1093_aob_mcv032">(Primack a kol. 2015)</SourceLink>
+        Podobné pokusy v Evropě a Severní Americe sledovaly hlavně rašení listů. Uspíšilo ho následné teplo a u většiny zkoumaných druhů k němu přispěl i zimní chlad. Jednotlivé druhy se ale liší v tom, kolik chladu a tepla potřebují.{" "}
+        <SourceLink id="DOI_10_1093_aob_mcv032">(souhrn: Primack a kol. 2015)</SourceLink>
       </p>
 
       <h4 id="test-teplota-ptaci" className={styles.testHeading}>Test 2 · Teplota během tahové zastávky</h4>
       <p>
         Co udělá změna teploty s ptákem, který už je na cestě? Thomas Klinner a Heiko Schmaljohann na ostrově Helgoland v roce 2018 dočasně odchytili táhnoucí červenky obecné a bělořity šedé.
-        Po třech nocích při 5 nebo 25 °C přemístili ptáky z chladu do tepla nebo z tepla do chladu. Přitom zachovali stejný světelný režim. Během prvních deseti hodin třetí a čtvrté noci spočítali minuty, v nichž čidlo zaznamenalo pohyb.
+        Po třech nocích při 5 nebo 25 °C přemístili ptáky z chladu do tepla nebo z tepla do chladu. Přitom zachovali stejný světelný režim. Během prvních deseti hodin třetí a čtvrté noci na jaře a prvních sedmi hodin na podzim spočítali minuty, v nichž čidlo zaznamenalo pohyb.
         U každého ptáka tak mohli porovnat aktivitu před změnou teploty a po ní. Při výpočtu zohlednili také datum odchytu a zásoby energie na cestu.{" "}
         <SourceLink id="DOI_10_1098_rspb_2020_1650">(Klinner a Schmaljohann 2020)</SourceLink>
       </p>
@@ -207,7 +220,8 @@ export function PhenologyMechanismsArticle() {
 
     <h3>Od založení květu k jeho otevření</h3>
     <p>
-      U mnoha na jaře kvetoucích dřevin najdeme základy budoucích květů v pupenech už před zimou. Když se pupen na jaře otevře, vidíme výsledek vývoje, který začal v předchozí sezóně.
+      U mnoha na jaře kvetoucích dřevin najdeme základy budoucích květů v pupenech už před zimou. Třeba u třešně se začínají vyvíjet koncem léta a koncem října se jejich vývoj zastaví.{" "}
+      <SourceLink id="DOI_10_3389_fpls_2018_00171">(Fadón a kol. 2018, obr. 2 a 3)</SourceLink> Když se pupen na jaře otevře, vidíme výsledek vývoje, který začal v předchozí sezóně.
       Během zimy chlad pomáhá ukončit vývojový klid. Jakmile je pupen připravený pokračovat v růstu, může teplo výrazně zkrátit dobu, která zbývá do rozkvětu.{" "}
       <SourceLink id="DOI_10_1093_aob_mcv032">(Primack a kol. 2015)</SourceLink>
     </p>
@@ -225,7 +239,8 @@ export function PhenologyMechanismsArticle() {
     <h3>Za kolik teplých dnů se pupen otevře</h3>
     <p>
       V jednoduchém modelu počítáme za každý den jen tu část průměrné teploty, která převyšuje zvolenou mez. Zvolíme-li hranici 5 °C, pak den s průměrem 12 °C přidá sedm <strong>stupňodnů</strong>.
-      Den s průměrem 5 °C nebo nižším přidá nulu. Takto sečtené stupňodny vyjadřují, jak dlouho a o kolik byla teplota nad zvolenou mezí. Kde tato hranice leží a jaký součet odpovídá rozkvětu, vědci ověřují pro jednotlivé druhy a fáze vývoje.{" "}
+      Den s průměrem 5 °C nebo nižším přidá nulu. Stejnou mez použil pro pekingské větve Wangův tým.{" "}
+      <SourceLink id="DOI_10_3389_fpls_2020_00443">(Wang a kol. 2020, metody, rovnice 2)</SourceLink> Takto sečtené stupňodny vyjadřují, jak dlouho a o kolik byla teplota nad zvolenou mezí. Kde tato hranice leží a jaký součet odpovídá rozkvětu, vědci ověřují pro jednotlivé druhy a fáze vývoje.{" "}
       <SourceLink id="DOI_10_1093_aob_mcv032">(Primack a kol. 2015)</SourceLink>
     </p>
     <p>
@@ -241,18 +256,26 @@ export function PhenologyMechanismsArticle() {
     <h3>Co určuje datum příletu na hnízdiště</h3>
     <p>
       Délka dne pomáhá ptákům seřídit vnitřní roční rytmus. Díky němu se v době přípravy na tah mění chování i tělo ptáka.
-      Pták přijímá potravu, ukládá tuk a připravuje si svalstvo na let. V roce s nedostatkem potravy mu může získání potřebných zásob trvat déle.{" "}
-      <SourceLink id="DOI_10_1007_s00359_023_01688_w">(Helm a Liedvogel 2024)</SourceLink>
+      Pták přijímá víc potravy a ukládá tuk.{" "}
+      <SourceLink id="DOI_10_1007_s00359_023_01688_w">(Helm a Liedvogel 2024)</SourceLink> Čížkům se při prodlužujícím se dni zvětšily také prsní svaly.{" "}
+      <SourceLink id="DOI_10_1098_rsos_180876">(Robart a kol. 2018)</SourceLink> V roce s nedostatkem potravy může získání potřebných zásob trvat déle a pták pak odlétá později.{" "}
+      <SourceLink id="DOI_10_1098_rspb_2011_0332">(Studds a Marra 2011)</SourceLink>
     </p>
     <p>
       Po odletu ze zimoviště se střídají úseky letu se zastávkami, kde pták odpočívá a znovu doplňuje zásoby. Kdy dorazí na hnízdiště, závisí i na podmínkách podél trasy.
-      Pokud na hnízdiště přiletí dříve než loni, mohl letos dřív odletět, strávit méně času na zastávkách nebo obojí. K rozlišení těchto možností potřebujeme údaje i z cesty.{" "}
+      Pokud na hnízdiště přiletí dříve než loni, mohl letos dřív odletět nebo strávit méně času na zastávkách. Mohl také zimovat blíž a letět kratší trasou. K rozlišení těchto možností potřebujeme údaje i z cesty.{" "}
       <SourceLink id="DOI_10_1007_s00359_023_01688_w">(Helm a Liedvogel 2024)</SourceLink>
     </p>
     <p>
       Jednotlivý pták může načasování tahu přizpůsobovat podmínkám během svého života, jak ilustrují odlety z Jamajky. Biologové takovou schopnost označují jako <strong>fenotypovou plasticitu</strong>.
-      U celé populace se navíc mezi generacemi mohou měnit dědičné předpoklady k časnějšímu či pozdějšímu tahu. Chceme-li určit podíl této změny, potřebujeme vedle termínů příletu znát také příbuznost ptáků a porovnat jejich chování za srovnatelných podmínek.{" "}
+      U celé populace se navíc mezi generacemi mohou měnit dědičné předpoklady k časnějšímu či pozdějšímu tahu. Podíl této změny pomáhá odhadnout porovnání ptáků z různých let, kteří vyrostli za stejných podmínek.{" "}
       <SourceLink id="DOI_10_1007_s00359_023_01688_w">(Helm a Liedvogel 2024)</SourceLink>
+    </p>
+    <p>
+      Takový pokus proběhl s lejsky černohlavými. Vědci odebrali mláďata ze stejného místa v Německu v letech 1981 a 2002 a odchovali je při stejném světle a teplotě.
+      U ptáků z roku 2002 nastávaly jarní události, například konec zimního pelichání a začátek tahového neklidu, v průměru <strong>o devět dnů dříve</strong> (95% interval 3 až 16 dnů).
+      Podle autorů to ukazuje na dědičnou změnu.{" "}
+      <SourceLink id="DOI_10_1016_j_cub_2019_08_072">(Helm a kol. 2019)</SourceLink>
     </p>
 
     <h3>Co ještě potřebujeme zjistit</h3>
@@ -289,13 +312,17 @@ export function PhenologyMechanismsArticle() {
     <h2 id="prameny">Prameny a veřejná data</h2>
     <h3>Vývoj vysvětlení a biologické řízení</h3>
     <ul>
+      <li><SourceLink id="1920_Garner_Allard">Garner a Allard (1920)</SourceLink> — původní pokusy s délkou dne, veřejný sken.</li>
       <li><SourceLink id="DOI_10_1104_pp_8_3_347">Garner (1933)</SourceLink> — historický výklad reakce kvetení na délku dne, veřejný sken.</li>
       <li><SourceLink id="DOI_10_1093_pcp_pcn154">Notaguchi a kol. (2008)</SourceLink> — roubovací test přenosu bílkoviny FT.</li>
       <li><SourceLink id="DOI_10_1093_aob_mcv032">Primack a kol. (2015)</SourceLink> — syntéza pokusů s větvemi, jejich možností a omezení.</li>
+      <li><SourceLink id="DOI_10_3389_fpls_2018_00171">Fadón a kol. (2018)</SourceLink> — vývoj a zimní klid květních pupenů třešně.</li>
       <li><SourceLink id="DOI_10_1007_s00359_023_01688_w">Helm a Liedvogel (2024)</SourceLink> — syntéza řízení ptačí migrace a historie pokusů s vnitřním rytmem.</li>
     </ul>
     <h3>Pokusy a terénní zkoušky</h3>
     <ul>
+      <li><SourceLink id="DOI_10_1371_journal_pbio_0040110">Helm a Gwinner (2006)</SourceLink> — noční aktivita bramborníčků při stálé a proměnlivé délce dne.</li>
+      <li><SourceLink id="DOI_10_1016_j_cub_2019_08_072">Helm a kol. (2019)</SourceLink> — lejsci odchovaní za stejných podmínek v letech 1981 a 2002, přijatý rukopis.</li>
       <li><SourceLink id="DOI_10_1098_rsos_180876">Robart a kol. (2018)</SourceLink> — osvětlení a tahová příprava čížků. Článek odkazuje také na datový archiv autorů.</li>
       <li><SourceLink id="DOI_10_3389_fpls_2020_00443">Wang a kol. (2020)</SourceLink> — teplota, chlad a délka dne při otevírání květů. <SourceLink id="DATA_Wang_2020_Flowering">Veřejná původní data XLSX</SourceLink>.</li>
       <li><SourceLink id="DOI_10_1098_rspb_2020_1650">Klinner a Schmaljohann (2020)</SourceLink> — teplotní pokus s červenkami a bělořity, v přílohách plného textu také data XLSX.</li>

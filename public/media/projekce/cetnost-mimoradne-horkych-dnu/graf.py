@@ -204,7 +204,7 @@ def arrow(d, x, top, bottom):
 def calculation():
     d = canvas(650, "Cesta od výpočtu modelu k četnosti vedra")
     box(d, 14, 544, 412, 68, "1. Zadání: čtyři emisní scénáře",
-        ["Stejný průběh emisí dostane každý z 20 klimatických modelů.", "Výpočty pokrývají roky 1851–2100."], TEAL)
+        ["Použilo se 20 klimatických modelů, všechny čtyři scénáře", "jich mělo osm. Výpočty pokrývají roky 1851–2100."], TEAL)
     arrow(d, 220, 544, 524)
     box(d, 14, 440, 412, 84, "2. Nástroj: klimatický model",
         ["Pro každé pole sítě vyjde denní maximum teploty.", "Z každého roku se vezme nejvyšší hodnota,",

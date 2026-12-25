@@ -106,12 +106,14 @@ export function FloodConsequencesArticle() {
           Jak na déšť odpověděly řeky, sledují hydrologové ve vodoměrných profilech. To jsou
           místa na toku, kde se pravidelně měří výška hladiny. Každý profil má stanovené tři
           stupně povodňové aktivity. Třetí a nejvyšší znamená, že voda ohrožuje okolí.
-          Z 366 profilů na mapě předběžné zprávy jej hladina dosáhla nebo překročila ve 180.
-          Ve 42 z nich hydrologové zaznamenali extrémní povodeň. Nejsilněji odpověděly přítoky
+          Z 366 profilů hlásné služby jej hladina překročila ve 186. Ve 46 z nich
+          hydrologové zaznamenali extrémní povodeň.{" "}
+          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(závěrečná zpráva, oddíl 2.6)</SourceLink>{" "}
+          Nejsilněji odpověděly přítoky
           Kladské Nisy Bělá a Vidnávka, povodí Opavy a horní tok Moravy. Průtoky tam zřetelně
           překročily stoletou povodeň, tedy hodnotu, které řeka v daném místě dosáhne v průměru
           jednou za sto let.{" "}
-          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Predbezna">(oddíl 2.2 a body 2 a 4 shrnutí)</SourceLink>
+          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Predbezna">(předběžná zpráva, oddíl 2.2 a body 2 a 4 shrnutí)</SourceLink>
         </p>
         <p>
           Následky pro lidi shrnulo v červnu 2025 Ministerstvo vnitra. Policie evidovala šest
@@ -126,8 +128,8 @@ export function FloodConsequencesArticle() {
         <h3 id="skody-2024">Sečtené škody</h3>
         <p>
           Peněžní škody po povodni v Česku sčítají kraje. Údaje sbírají od obcí a dalších
-          postižených a odhadují z nich náklady na obnovu majetku. Součet tedy říká, kolik by
-          stálo vrátit poškozené věci do původního stavu. Kraje takto nahlásily 57,1 miliardy
+          postižených a odhadují z nich náklady na obnovu majetku. Součet zahrnuje náklady
+          potřebné k obnovení základních funkcí území, ne všechny vzniklé škody. Kraje takto nahlásily 57,1 miliardy
           korun. Ministerstvo financí zvlášť sečetlo škody na státním majetku a došlo
           k částce asi o 11 miliard vyšší. S ní vychází celková škoda na necelých
           68,1 miliardy korun.{" "}
@@ -359,8 +361,9 @@ export function FloodConsequencesArticle() {
             </table>
           </div>
           <figcaption id="ceske-povodne-podklady">
-            Škody jsou v cenách roku, kdy povodeň nastala. Původní tabulka je uvádí v milionech
-            korun, například 62 600 pro rok 1997. Vynechali jsme menší povodňové situace
+            Původní tabulka uvádí škody v milionech korun, například 62 600 pro rok 1997.
+            Cenovou úroveň neuvádí a o přepočtu na jednotné ceny se nezmiňuje. Částky proto
+            bereme jako ceny roku, kdy povodeň nastala. Vynechali jsme menší povodňové situace
             z let 1998, 2000 a 2001. U roku 2024 není započteno pět pohřešovaných.{" "}
             <SourceLink id="DOC_Puncochar_2015_Prevence_Povodni">(řádky 1997 až 2013)</SourceLink>{" "}
             <SourceLink id="DOC_MV_Povodne_2024_Vyhodnoceni">(řádek 2024)</SourceLink>
@@ -389,10 +392,11 @@ export function FloodConsequencesArticle() {
           Ani počet obětí není údaj bez nejistoty. Pro srpen 2002 uvádí Punčochářova tabulka
           16 zemřelých a škodu 75,1 miliardy korun. Zpráva Výzkumného ústavu vodohospodářského
           T. G. Masaryka (VÚV TGM) o povodni v roce 2013 uvádí pro tutéž událost 19 zemřelých
-          a 73,1 miliardy. Rozdíl vzniká tím, která úmrtí evidence k povodni přiřadí a ke kterému
-          datu se odhad škod uzavřel. Při srovnávání povodní je proto třeba držet se jednoho
+          a 73,1 miliardy. Počítá 17 lidí, kteří zahynuli během povodně, a dva, kteří
+          zemřeli na její přímé následky. Rozdíl v počtu obětí tak může plynout z toho, která
+          úmrtí evidence zahrne. Příčinu rozdílu ve škodách zdroje neuvádějí. Při srovnávání povodní je proto třeba držet se jednoho
           zdroje, nebo rozdíl mezi zdroji přiznat.{" "}
-          <SourceLink id="DOC_VUV_Povodne_2013_Ekonomicke_Dopady">(VÚV TGM, tabulka 5.1)</SourceLink>
+          <SourceLink id="DOC_VUV_Povodne_2013_Ekonomicke_Dopady">(VÚV TGM, oddíl 5.1 a tabulka 5.1)</SourceLink>
         </p>
 
         <h3 id="srpen-2002-a-cerven-2013">Srpen 2002 a červen 2013</h3>
@@ -451,19 +455,26 @@ export function FloodConsequencesArticle() {
         <p>
           Za celý rok 2024 překročila hranici vysokého povodňového průtoku asi třetina
           evropské říční sítě a hranici závažné povodně 12 %. Povodně a bouře podle odhadů
-          ve zprávě zasáhly asi 413 000 lidí a nejméně 335 jich připravily o život. Většina
-          obětí připadá na jedinou událost. Na konci října zahynulo při přívalové povodni
-          ve španělské provincii Valencie nejméně 232 lidí. Jedna prudká povodeň v hustě
+          ve zprávě zasáhly asi 413 000 lidí a nejméně 335 jich připravily o život. Kapitola
+          o povodních neuvádí, z jakých hlášení oba součty vznikly.{" "}
+          <SourceLink id="WEB_C3S_ESOTC_2024_Flooding">(souhrnné údaje za rok 2024)</SourceLink>
+        </p>
+        <p>
+          Většina obětí připadá na jedinou událost. Na konci října 2024 zasáhla přívalová povodeň
+          španělskou provincii Valencie. Tamní ústav soudního lékařství, který oběti
+          identifikoval, jich ve své zprávě o zásahu uvádí 224. Jedna prudká povodeň v hustě
           osídleném území tak může v roční bilanci převážit nad rozsáhlou povodní,
           která postupovala několik dnů.{" "}
-          <SourceLink id="WEB_C3S_ESOTC_2024_Flooding">(souhrnné údaje a oddíl o Valencii)</SourceLink>
+          <SourceLink id="DOI_10_1016_j_remle_2025_500459">(Colorado a kol. 2025, úvod)</SourceLink>
         </p>
 
         <h3 id="nemecko-2021">Varování v Německu v červenci 2021</h3>
         <p>
           Jak rozhodující je doba mezi varováním a příchodem vody, ukázal červenec 2021
           v západním Německu. Po prudkých deštích se rozvodnily menší řeky, mezi nimi
-          Ahr a Erft. V celém Německu zemřelo 189 lidí, z toho 135 ve spolkové
+          Ahr a Erft.{" "}
+          <SourceLink id="DOI_10_1007_s10584_023_03502_7">(Tradowsky a kol. 2023, oddíl 1)</SourceLink>{" "}
+          V celém Německu zemřelo 189 lidí, z toho 135 ve spolkové
           zemi Porýní-Falc a 49 v Severním Porýní-Vestfálsku. Škody dosáhly asi 33 miliard eur.{" "}
           <SourceLink id="DOI_10_5194_nhess_23_973_2023">(Thiekenová a kol. 2023, úvod)</SourceLink>
         </p>
@@ -500,7 +511,7 @@ export function FloodConsequencesArticle() {
           zemřelo 823 lidí, uvnitř budov 447. V autě zastihla povodeň 393 obětí, téměř
           každou šestou. Pohlaví uvádějí záznamy u 1 936 zemřelých a 1 157 z nich byli muži,
           přibližně 60 %. Tento podíl jsme dopočítali z počtů v tabulce.{" "}
-          <SourceLink id="DOI_10_3390_w11081682">(tabulky A1 až A3 a oddíl 3.2)</SourceLink>
+          <SourceLink id="DOI_10_3390_w11081682">(tabulky A1 až A3 a A5 a oddíl 3.2)</SourceLink>
         </p>
         <p>
           Velká část obětí tedy nezemřela v zaplaveném domě. Voda je zastihla venku,
@@ -524,9 +535,10 @@ export function FloodConsequencesArticle() {
           kolegové 1 697 telefonických rozhovorů v zasažených domácnostech. Zvlášť zjišťovali
           škodu na stavbě a na vybavení. Když porovnali domácnosti ze čtvrtiny s nejmenšími
           a ze čtvrtiny s největšími škodami, odlišovala je především výška vody, doba zaplavení
-          a znečištění vody. Například topný olej, který pronikne do omítky, znamená další práci
-          i po vysušení domu.{" "}
-          <SourceLink id="DOI_10_1029_2005WR004177">(Thiekenová a kol., šetření po povodni)</SourceLink>
+          a znečištění vody. U domů zasažených vodou s olejem byl medián poměrné škody
+          na stavbě, tedy škody vztažené k hodnotě domu, asi pětkrát vyšší než u domů
+          bez znečištění.{" "}
+          <SourceLink id="DOI_10_1029_2005WR004177">(Thiekenová a kol. 2005, oddíl 3.1)</SourceLink>
         </p>
         <p>
           V saském Eilenburgu po povodni v roce 2002 a v anglickém Carlisle po povodni v roce
@@ -591,22 +603,23 @@ export function FloodConsequencesArticle() {
           <SourceLink id="DOI_10_1038_s41467_018_04253_1">(Paprotny a kol. 2018, metody)</SourceLink>
         </p>
         <p>
-          Zaplavená plocha po těchto úpravách od roku 1870 rostla. Počet obětí naopak
-          klesal, od roku 1870 v průměru o 1,4 % ročně a od roku 1950 o 4,3 % ročně.
-          Peněžní ztráty vztažené k bohatství zasažených oblastí v posledních desetiletích
+          Zaplavená plocha po těchto úpravách od roku 1870 rostla. Zaznamenaný počet obětí
+          naopak od roku 1950 klesal v průměru o 3,3 % ročně. Po přepočtu na stejný počet
+          ohrožených lidí vychází pokles ještě rychlejší, 4,6 % ročně. Peněžní ztráty vztažené k bohatství zasažených oblastí v posledních desetiletích
           také klesaly. Pro období 1950 až 2016 uvádí tabulka studie pokles o 2,3 % ročně.
           Evropa tedy při povodních ztrácí menší díl toho, co v záplavových územích má.{" "}
-          <SourceLink id="DOI_10_1038_s41467_018_04253_1">(Paprotny a kol. 2018, tabulka 1 a diskuse)</SourceLink>
+          <SourceLink id="DOI_10_1038_s41467_018_04253_1">(Paprotny a kol. 2018, tabulka 1)</SourceLink>
         </p>
         <p>
           Novější práce stejného autora rozebrala 1 729 povodní z let 1950 až 2020. Pro
           každou z nich tým vypočítal, jaké by měla následky, kdyby se jeden z vlivů
           zastavil na úrovni roku 1950. Růst počtu obyvatel podle tohoto výpočtu zvýšil
           počet obětí o 15 % a počet zasažených lidí o 22 %. Lepší hráze a další stavby
-          snížily všechny sledované následky o 14 až 21 %. Největší váhu měl pokles
-          zranitelnosti, tedy to, jak velkou škodu a kolik obětí způsobí stejně velká
-          voda. Bez něj by následky byly o 39 až 63 % větší.{" "}
-          <SourceLink id="DOI_10_1126_sciadv_adt7068">(Paprotny a kol. 2025, obr. 3 a diskuse)</SourceLink>
+          snížily všechny sledované následky o 14 až 21 %. Pokles
+          zranitelnosti, tedy toho, jak velkou škodu a kolik obětí způsobí stejně velká
+          voda, snížil následky o 39 až 63 %. U počtu obětí a zasažených lidí měl ze všech
+          vlivů největší váhu. U hospodářských ztrát silněji působil růst hospodářství.{" "}
+          <SourceLink id="DOI_10_1126_sciadv_adt7068">(Paprotny a kol. 2025, výsledky, obr. 3 a diskuse)</SourceLink>
         </p>
         <p>
           Obě práce vycházejí ze stejné databáze historických povodní a sdílejí hlavního
@@ -628,20 +641,25 @@ export function FloodConsequencesArticle() {
           <SourceLink id="DOI_10_1371_journal_pone_0159791">(Gerlová a kol., výběr modelů a jejich ověření)</SourceLink>
         </p>
         <p>
-          Přehled Bruna Merze a kolegů ukazuje, proč je takové ověření obtížné. Pojišťovna zná
-          přiznané plnění klientům, dotazník zachytí škody hlášené lidmi, kteří odpověděli.
-          Každý způsob sběru tak zahrne jiné domácnosti a jinou část jejich ztráty.
+          Přehled Bruna Merze a kolegů ukazuje, proč je takové ověření obtížné. Výše
+          škody podle něj závisí i na účelu sběru, například zda ji zjišťuje pojišťovna, nebo
+          státní fond pomoci. Údaje k ověření navíc často chybějí.{" "}
+          <SourceLink id="DOI_10_5194_nhess_10_1697_2010">(Merz a kol., oddíly 6.1 a 6.3)</SourceLink>
+        </p>
+        <p>
           V Krnově lze dosah vody porovnat s městskými zprávami z konkrétních budov. K ověření
           peněžního odhadu pro celé město by bylo třeba znát také náklady vlastníků a přesně
-          vymezit, které opravy součet pokrývá.{" "}
-          <SourceLink id="DOI_10_5194_nhess_10_1697_2010">(Merz a kol., přehled zdrojů dat o škodách)</SourceLink>
+          vymezit, které opravy součet pokrývá.
         </p>
 
         <h2 id="vliv-oteplovani">Vliv oteplování</h2>
         <p>
           Teplejší vzduch pojme více vodní páry, a při stejném proudění z něj proto může
-          spadnout více srážek. Kolik vody navíc přinesla konkrétní tlaková níže, zjišťují
-          vědci srovnáním dvou modelových světů, dnešního a chladnějšího bez lidského vlivu.
+          spadnout více srážek.{" "}
+          <SourceLink id="DOI_10_1175_JCLI3990_1">(Held a Soden 2006, úvod a rovnice 1)</SourceLink>{" "}
+          Kolik vody navíc přinesla konkrétní tlaková níže, zjišťují
+          vědci srovnáním dvou modelových světů, dnešního a chladnějšího bez lidského vlivu.{" "}
+          <SourceLink id="DOI_10_1038_s43247_024_01847_0">(Athanaseová a kol., úvod a metody)</SourceLink>{" "}
           Výsledek platí nejprve pro srážky. K průtoku, rozlivu a škodě vede od deště
           několik dalších kroků a každý potřebuje vlastní výpočet.{" "}
           <Link href="/mechanismy/termodynamika-a-dynamika-srazek/#mechanismus">Vodní pára, proudění a intenzita deště</Link>
@@ -669,10 +687,11 @@ export function FloodConsequencesArticle() {
           <SourceLink id="DOI_10_1126_sciadv_aef7703">(Miersch a kol., modely srážek a průtoků)</SourceLink>
         </p>
         <p>
-          Pro krnovský dům je rozhodující také práh dveří, poloha sklepa nebo přípojky elektřiny.
-          Regionální rozdíl v průtoku se proto může v jedné ulici projevit jen vyšší vodou
-          v již zaplaveném domě, v jiné ubydou či přibudou celé zasažené domy.{" "}
-          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(modelování proudění v zástavbě, kap. 9)</SourceLink>
+          Zástavba ovlivňuje průběh a rozsah povodně, proto modely Krnova zahrnuly i budovy.{" "}
+          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(modelování proudění v zástavbě, kap. 9)</SourceLink>{" "}
+          Podle naší úvahy bude u jednotlivého domu záležet také na prahu dveří, poloze sklepa
+          nebo přípojkách elektřiny. Regionální rozdíl v průtoku se tak může v jedné ulici projevit
+          jen vyšší vodou v již zaplaveném domě, v jiné ubydou či přibudou celé zasažené domy.
         </p>
 
         <h3 id="zapadni-evropa-2021">Západní Evropa v červenci 2021</h3>
@@ -683,9 +702,9 @@ export function FloodConsequencesArticle() {
           mění nejsilnější deště. Autoři proto vyhodnotili širší oblast západní Evropy. Vyšlo jim,
           že oteplení o 1,2 °C zvýšilo v této oblasti intenzitu nejsilnějšího jednodenního
           letního deště o 3 až 19 %. Pravděpodobnost takové události vzrostla 1,2krát
-          až 9krát. Široká rozmezí odrážejí rozdíly mezi použitými modely a krátké záznamy
-          měření.{" "}
-          <SourceLink id="DOI_10_1007_s10584_023_03502_7">(Tradowsky a kol. 2023, abstrakt)</SourceLink>
+          až 9krát. Přesnější určení podle autorů ztěžují krátké záznamy měření, velká přirozená
+          proměnlivost srážek a to, že modely takové události obtížně napodobují.{" "}
+          <SourceLink id="DOI_10_1007_s10584_023_03502_7">(Tradowsky a kol. 2023, abstrakt a oddíl 1)</SourceLink>
         </p>
 
         <h3 id="podil-na-ztratach">Podíl na evropských ztrátách</h3>
@@ -719,9 +738,9 @@ export function FloodConsequencesArticle() {
           Zvyšování hrází by škodu snížilo o 70 %. Úpravy jednotlivých budov vyšly
           na 16 % a přesídlení z nejohroženějších míst na méně než jedno procento.
           Jde o projekci pro jeden scénář oteplení a jeden předpoklad vývoje hospodářství.
-          Česko autoři jmenují mezi zeměmi, kde úpravy budov snižují škodu víc než
-          jinde.{" "}
-          <SourceLink id="DOI_10_1038_s41558_022_01540_0">(srovnání čtyř strategií)</SourceLink>
+          U Česka vychází střední odhad snížení škody úpravami budov jen 1,7 %. V části
+          výpočtů ale přesahuje 10 %.{" "}
+          <SourceLink id="DOI_10_1038_s41558_022_01540_0">(srovnání čtyř strategií, tabulka 1)</SourceLink>
         </p>
 
         <p>
@@ -753,18 +772,21 @@ export function FloodConsequencesArticle() {
           <p>
             České součty škod jsou odhady nákladů na obnovu, které kraje sestavují podle
             vyhlášky Ministerstva financí. Nezahrnují ušlý výdělek ani dlouhodobé zdravotní
-            následky. Tabulka povodní od roku 1997 uvádí částky v cenách příslušného roku.
+            následky. Tabulka povodní od roku 1997 cenovou úroveň neuvádí a přepočet na jednotné
+            ceny nezmiňuje.
             Přepočet na dnešní ceny by vyžadoval zvolit cenový index a žádný z citovaných
             zdrojů jej neprovádí.{" "}
             <SourceLink id="DOC_MMR_Strategie_Obnovy_2024">(postup odhadu škod)</SourceLink>{" "}
-            <SourceLink id="DOC_Puncochar_2015_Prevence_Povodni">(tabulka v původních cenách)</SourceLink>
+            <SourceLink id="DOC_Puncochar_2015_Prevence_Povodni">(tabulka 1)</SourceLink>
           </p>
           <p>
-            Údaje za září 2024 o srážkách a vodoměrných profilech přebíráme z předběžné
-            zprávy, kterou hydrologové později upřesňovali. Vodní stavy a průtoky v Krnově
-            pocházejí ze závěrečného vyhodnocení. Evropské součty zasažených lidí a obětí
-            označuje Copernicus za odhady a u Valencie i u celku uvádí dolní mez.{" "}
-            <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Predbezna">(předběžná zpráva)</SourceLink>{" "}
+            Úhrny srážek ze Švýcárny uvádí předběžná i závěrečná zpráva o září 2024 stejně.
+            U vodoměrných profilů hydrologové počty upřesnili. Předběžná zpráva měla 180 profilů
+            s třetím stupněm a 42 s extrémní povodní, článek používá závěrečné údaje. Z nich
+            pocházejí i vodní stavy a průtoky v Krnově. Evropské součty zasažených lidí a obětí
+            označuje Copernicus za odhady a u obětí uvádí dolní mez.{" "}
+            <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Predbezna">(předběžná zpráva, oddíl 2.2)</SourceLink>{" "}
+            <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(závěrečná zpráva, shrnutí a oddíl 2.6)</SourceLink>{" "}
             <SourceLink id="WEB_C3S_ESOTC_2024_Flooding">(evropské odhady)</SourceLink>
           </p>
         </details>
@@ -786,8 +808,9 @@ export function FloodConsequencesArticle() {
           </p>
           <p>
             Škodou se září 2024 blíží povodním z let 1997 a 2002, obětí bylo desetkrát méně
-            než v roce 1997. V Evropě počet obětí povodní od roku 1950 klesal v průměru
-            o 4,3 % ročně, přestože v záplavových územích přibylo lidí i majetku.
+            než v roce 1997. V Evropě zaznamenaný počet obětí povodní od roku 1950 klesal
+            v průměru o 3,3 % ročně, přestože v záplavových územích přibylo lidí i majetku.
+            Po přepočtu na stejný počet ohrožených lidí je pokles ještě rychlejší.
             Kde stejné místo zasáhly dvě povodně po sobě, snížilo škody hlavně lepší
             varování a příprava. Německo v červenci 2021 ukázalo opak. Varování nedostala
             asi třetina dotázaných a zemřelo 189 lidí. Evropská databáze úmrtí navíc
@@ -799,16 +822,18 @@ export function FloodConsequencesArticle() {
             <SourceLink id="DOI_10_3390_w11081682">(okolnosti úmrtí)</SourceLink>
           </p>
           <p>
-            Oteplování způsobené člověkem zesílilo déšť při níži Boris přibližně o 6 až 9 %
-            a vrcholy průtoků podle modelů o 14 až 22 %. Pro evropské povodně z let 1950
-            až 2020 vychází podíl změny klimatu na hospodářských ztrátách na 8 %. Otevřené
+            Bez oteplování způsobeného člověkem by byl déšť při níži Boris přibližně o 6 až 9 %
+            slabší a vrcholy průtoků by byly podle modelů v průměru o 14 až 22 % nižší.
+            Pozorované dlouhodobé změny klimatu od roku 1950 zvýšily hospodářské ztráty
+            z evropských povodní let 1950 až 2020 o 8 %. Kolik z toho připadá na vliv člověka,
+            studie neurčuje. Otevřené
             zůstává, kolik domů v Krnově nebo jinde v Česku by při stejné níži v chladnějším
             klimatu zůstalo suchých. Odpověď vyžaduje propojit obě vypočtené povodňové
             vlny s místním terénem a zástavbou. Bez dalších opatření by při oteplení
             o 3 °C roční škody z říčních povodní v Evropské unii a Spojeném království
             vzrostly podle projekce ze 7,6 na 44 miliard eur.{" "}
             <SourceLink id="DOI_10_1126_sciadv_aef7703">(srážky a průtoky při níži Boris)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1126_sciadv_adt7068">(podíl na evropských ztrátách)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1126_sciadv_adt7068">(vliv klimatu na evropské ztráty)</SourceLink>{" "}
             <SourceLink id="DOI_10_1038_s41558_022_01540_0">(projekce)</SourceLink>
           </p>
         </div>

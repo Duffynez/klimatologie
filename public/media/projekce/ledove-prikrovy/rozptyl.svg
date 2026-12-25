@@ -4,7 +4,7 @@
   'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
 <svg width="440" height="470" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 470" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
 	<title>Zdroje rozpětí výsledků pro Grónsko a Antarktidu</title>
-	<desc>Grónsko: model ledu 4,0 cm, klimatický model 3,6 cm, citlivost ledovců na oceán 1,9 cm. Antarktida s modelem NorESM1-M: východ −2,5 až −2,0 cm, západ 0 až 15,4 cm, celek −2,6 až 16,6 cm. Průměr s modelem HadGEM2-ES 9,6 cm, s modelem CCSM4 −3,7 cm.</desc>
+	<desc>Grónsko: model ledu 4,0 cm, klimatický model 3,6 cm, citlivost ledovců na oceán 1,9 cm. Antarktida s modelem NorESM1-M: východ −2,4 až 3,8 cm, západ 0 až 15,4 cm, celek −2,6 až 16,6 cm. Průměr s modelem HadGEM2-ES 9,6 cm, s modelem CCSM4 −3,7 cm.</desc>
 	<clipPath id="clip">
 		<rect x="0" y="0" width="440" height="470"/>
 	</clipPath>
@@ -43,10 +43,10 @@
 			<text x="266.466" y="8" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)">cm hladiny, 2015–2100</text>
 			<text x="14" y="236" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,472) scale(1,-1)">Oblast (údaje modelu NorESM1-M):</text>
 			<text x="14" y="208" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,416) scale(1,-1)">Východní</text>
-			<text x="129.61" y="208" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,416) scale(1,-1)">−2,5 až −2,0</text>
-			<path d="M 238.25,212 L 243,212" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
-			<path d="M 238.25,207 L 238.25,217" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
-			<path d="M 243,207 L 243,217" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="135.649" y="208" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,416) scale(1,-1)">−2,4 až 3,8</text>
+			<path d="M 239.2,212 L 298.1,212" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 239.2,207 L 239.2,217" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 298.1,207 L 298.1,217" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
 			<text x="14" y="184" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,368) scale(1,-1)">Západní</text>
 			<text x="135.572" y="184" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,368) scale(1,-1)">0,0 až 15,4</text>
 			<path d="M 262,188 L 408.3,188" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>

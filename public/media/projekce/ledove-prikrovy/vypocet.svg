@@ -34,7 +34,7 @@
 			<polygon points="175 142, 185 142, 180 136" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
 			<rect x="30" y="92" width="300" height="46" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
 			<text x="42" y="120" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,240) scale(1,-1)">5  Odečtení kontrolního výpočtu</text>
-			<text x="42" y="102" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,204) scale(1,-1)">stejný model s klimatem roku 2015</text>
+			<text x="42" y="102" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,204) scale(1,-1)">stejný model bez změny klimatu</text>
 			<path d="M 180,92 L 180,76" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
 			<polygon points="175 80, 185 80, 180 74" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
 			<rect x="30" y="30" width="300" height="46" rx="6" ry="6" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>

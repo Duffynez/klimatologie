@@ -116,8 +116,9 @@ export function HeatMortalityArticle() {
           Z dlouhodobého průběhu úmrtnosti, ročního období a dne v týdnu vědci odhadli pro každý
           den očekávaný počet bez vlny veder. Odečetli jej od počtu ve skutečných vedrech a denní
           rozdíly sečetli. Za třináct dnů v roce 2015 tak vyšlo 847 úmrtí navíc na deset milionů
-          obyvatel s uvedenou věkovou skladbou. Do výsledku vstupuje nejistota v tom, kolik lidí by
-          zemřelo i za mírnějšího počasí. Pro tento rozdíl vyšlo 95% rozmezí od 711 do 988.{" "}
+          obyvatel s uvedenou věkovou skladbou. Uvedené 95% rozmezí od 711 do 988 vyjadřuje náhodné
+          kolísání počtu úmrtí. Nejistotu v tom, kolik lidí by zemřelo i bez vlny veder,
+          nezahrnuje.{" "}
           <SourceLink id="DOI_10_3390_ijerph14121562">(výpočet očekávané úmrtnosti a tabulka 2)</SourceLink>
         </p>
         <figure className="method-data-output method-data-output--compact">
@@ -158,8 +159,17 @@ export function HeatMortalityArticle() {
         <h2 id="ohrozene-skupiny">Koho horko v Česku ohrožuje nejvíc</h2>
         <h3 id="telo-v-horku">Co horko dělá s tělem</h3>
         <p>
-          Člověk se v horku ochlazuje odpařováním potu. Při pocení ztrácí vodu a snaha těla
-          odvést teplo zatěžuje srdce i ledviny. U člověka se srdečním onemocněním může horko
+          Člověk se v horku ochlazuje odpařováním potu, při pocení ztrácí vodu a srdce mu bije
+          rychleji. Tým Roberta Meada to změřil u šestnácti lidí ve věku 66 až 78 let bez
+          chronických nemocí, které citlivost na horko zvyšují. Každý z nich strávil převážně
+          vsedě osm hodin v místnosti s teplotou 22 °C a jindy v místnosti s 36 °C. V horku se
+          účastníci potili asi čtyřikrát víc. Na konci měli tělesnou teplotu vyšší o 0,9 °C
+          (95% rozmezí 0,8–1,1 °C) a srdce jim tlouklo o 13 tepů za minutu rychleji (10–16).
+          Krevní tlak jim naopak klesl.{" "}
+          <SourceLink id="DOI_10_1289_EHP13159">(Meade a kol., oddíl Results, tabulky 3 a 5)</SourceLink>
+        </p>
+        <p>
+          Snaha těla odvést teplo zatěžuje srdce i ledviny. U člověka se srdečním onemocněním může horko
           přispět ke zhoršení nemoci, na kterou pak zemře. Proto vědci sledují také úmrtí
           na nemoci srdce a úmrtí ze všech příčin. Další horký den může zátěž prodloužit.
           V teplejším klimatu může teplotní hranici překročit i den těsně před začátkem
@@ -207,8 +217,8 @@ export function HeatMortalityArticle() {
         <p>
           Největší rozdíl našli u lidí od 85 let. U žen tohoto věku vyšlo riziko vyšší o 42 %
           (34–50 %), u mužů o 18 % (7–30 %). Mezi zemřelými od 85 let nežilo v manželství
-          96 % žen, ale jen 59 % mužů. Autoři proto uvažují, že část rozdílu souvisí s tím,
-          že staré ženy častěji žijí samy a v horku jim nemá kdo pomoci. Úmrtní záznam ovšem
+          96 % žen, ale jen 59 % mužů. Autoři proto uvažují, že část rozdílu může souviset
+          s častějším osaměním starých žen, s jejich nižší kvalitou života a horším zdravím. Úmrtní záznam ovšem
           uvádí rodinný stav, nikoli to, s kým člověk bydlel. Toto vysvětlení tedy data přímo
           neověřují.{" "}
           <SourceLink id="DOI_10_1007_s00484_023_02507_2">(věk, rodinný stav a diskuse)</SourceLink>
@@ -241,7 +251,7 @@ export function HeatMortalityArticle() {
           úmrtnosti. Od roku 2004 má země národní plán pro vedra s výstražným systémem.
           Tým Anne Fouillet pak zkoumal další velkou vlnu veder, která trvala od 11. do
           28. července 2006.{" "}
-          <SourceLink id="DOI_10_1093_ije_dym253">(Fouillet a kol., úvod)</SourceLink>
+          <SourceLink id="DOI_10_1093_ije_dym253">(Fouillet a kol., úvod a diskuse)</SourceLink>
         </p>
         <p>
           Vztah mezi teplotou a denní úmrtností odhadl tým z let 1975–2003. Podle něj
@@ -299,7 +309,7 @@ export function HeatMortalityArticle() {
           andských městech se odhadované riziko měnilo jen málo, zatímco v pobřežním Mexiku
           či na jihu Brazílie rostlo riziko s teplotou strměji. Jihoafrických 6 % a zdejších
           5,7 % jsou si číselně blízké, každý výsledek se však vztahuje k jinému rozdílu teplot.{" "}
-          <SourceLink id="DOI_10_1038_s41591_022_01872_6">(Kephart a kol., mapa na obrázku 2)</SourceLink>
+          <SourceLink id="DOI_10_1038_s41591_022_01872_6">(Kephart a kol., mapa na obrázku 3)</SourceLink>
         </p>
 
         <h3 id="horko-a-chlad">Horko a chlad v celosvětovém odhadu</h3>
@@ -450,9 +460,9 @@ export function HeatMortalityArticle() {
           V teplejším klimatu přibude horkých dnů a ubude mrazivých. Tým Pierra Masselota
           proto pro 854 evropských měst ve 30 zemích spočítal obě strany bilance až do roku
           2099. Zahrnul města nad 50 000 obyvatel a lidi od 20 let. Počítal se stárnutím
-          obyvatel a se třemi scénáři emisí. Ve všech scénářích přibylo úmrtí z horka víc,
-          než kolik ubylo úmrtí z chladu.{" "}
-          <SourceLink id="DOI_10_1038_s41591_024_03452_2">(Masselot a kol., metody)</SourceLink>
+          obyvatel a se třemi scénáři emisí. Bez přizpůsobení horku přibylo
+          ve všech scénářích úmrtí z horka víc, než kolik ubylo úmrtí z chladu.{" "}
+          <SourceLink id="DOI_10_1038_s41591_024_03452_2">(Masselot a kol., abstrakt, výsledky a metody)</SourceLink>
         </p>
         <p>
           Ve scénáři s vysokými emisemi (SSP3-7.0) a bez přizpůsobení horku vychází pro roky
@@ -529,7 +539,7 @@ export function HeatMortalityArticle() {
           <p>
             Velikost dopadu není daná jen teplotou. V Česku vychází při stejném horku vyšší
             riziko u žen než u mužů, nejvíc ve věku od 85 let. Ve Francii zemřelo za veder
-            roku 2006 asi o 4 400 lidí méně, než odpovídalo zkušenosti před rokem 2003.
+            roku 2006 asi o 4 400 lidí méně, než odpovídalo zkušenosti z let 1975–2003.
             V Praze naopak riziko po poklesu v 90. letech znovu vzrostlo a v letech
             2010–2019 připadalo na horko 1,75 % úmrtí teplé části roku.{" "}
             <SourceLink id="DOI_10_1007_s00484_023_02507_2">(ženy a muži)</SourceLink>{" "}
@@ -548,10 +558,10 @@ export function HeatMortalityArticle() {
           </p>
           <p>
             V souboru 732 míst ve 43 zemích připsali vědci lidskému oteplování v průměru
-            37 % úmrtí z horka v letech 1991–2018. Do konce století má v evropských městech
-            přibýt úmrtí z horka víc, než ubude úmrtí z chladu. Jak velký rozdíl to bude,
-            závisí na emisích a na přizpůsobení. Pro česká města vychází při vysokých emisích
-            na konci století přírůstek, jeho rozmezí však zahrnuje i nulu.{" "}
+            37 % úmrtí z horka v letech 1991–2018. Pokud se lidé horku nepřizpůsobí, má do
+            konce století v evropských městech přibýt úmrtí z horka víc, než ubude úmrtí z chladu.
+            Zda k tomu dojde a jak velký rozdíl to bude, závisí na emisích a na přizpůsobení. Pro
+            česká města vychází při vysokých emisích a bez přizpůsobení na konci století přírůstek, jeho rozmezí však zahrnuje i nulu.{" "}
             <SourceLink id="DOI_10_1038_s41558_021_01058_x">(podíl oteplování ve světě)</SourceLink>{" "}
             <SourceLink id="DOI_10_1038_s41591_024_03452_2">(výhled pro evropská města)</SourceLink>
           </p>

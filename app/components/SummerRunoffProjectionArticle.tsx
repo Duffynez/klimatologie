@@ -80,12 +80,12 @@ function StudyTable() {
             <td>Průměr povodí, rozpětí v textu neuvedeno</td>
           </tr>
           <tr>
-            <th scope="row">Muelchi a kol. 2021b<small>vysokohorská povodí Švýcarska</small></th>
+            <th scope="row">Muelchi a kol. 2021b<small>93 povodí ve Švýcarsku</small></th>
             <td>Nejmenší sedmidenní průtok v květnu až říjnu</td>
             <td>1981–2010</td>
             <td>Velmi vysoké emise, 2070–2099</td>
             <td>−40 %</td>
-            <td>Nejhlubší pokles v jednom povodí −74 %</td>
+            <td>Průměr povodí, nejhlubší pokles −74 %, ve třech vysokohorských povodích růst</td>
           </tr>
           <tr>
             <th scope="row">Marx a kol. 2018<small>Evropa, řeky nad 1 000 km²</small></th>
@@ -288,13 +288,13 @@ export function SummerRunoffProjectionArticle() {
           nejbohatším a nejchudším řetězcem ze všech 17. Panel B: průměrný průtok v červnu až srpnu ve 93 švýcarských
           povodích oproti letům 1981–2010, tenká čára ukazuje rozdíly mezi povodími. Pro střední emise uvádějí obě
           studie čísla jen v obrázcích. Graf sestavila Klimatologie.eu z čísel studií{" "}
-          <SourceLink id={jenicek2021}>Jeníček a kol. 2021 (oddíl 3.1)</SourceLink> a{" "}
+          <SourceLink id={jenicek2021}>Jeníček a kol. 2021 (oddíly 3.1 a 5)</SourceLink> a{" "}
           <SourceLink id={muelchiRegime}>Muelchi a kol. 2021a (oddíl 4.1, CC BY 4.0)</SourceLink>.
         </Figure>
         <p>
           Rozdíly mezi řetězci jsou velké. Úbytek zásoby sahá od 13 % v řetězci nejbohatším na sníh po 76 %
           v nejchudším. Podíl srážek, které padají jako sníh, klesne při velmi vysokých emisích asi o 60 %.{" "}
-          <SourceLink id={jenicek2021}>(Jeníček a kol. 2021, oddíl 3.1)</SourceLink>
+          <SourceLink id={jenicek2021}>(Jeníček a kol. 2021, oddíly 3.1 a 5)</SourceLink>
         </p>
         <p>
           Sníh zmizí dřív. Při nízkých emisích roztaje v průměru o 17 dní dřív, při velmi vysokých o 38 dní.
@@ -341,8 +341,8 @@ export function SummerRunoffProjectionArticle() {
           Seřazení všech řetězců podle sněhu a letních srážek dává stejný obraz. Při stejně nízkých letních srážkách
           vycházel menší nedostatek vody tam, kde zůstalo víc sněhu. Autoři z toho vyvozují, že sníh může letní nízké
           průtoky zčásti zvýšit, ale letní srážky jsou zřetelně důležitější. Česká odpověď proto závisí hlavně na
-          tom, jak deštivá budou léta. Právě ve srážkách se řetězce výrazně rozcházejí, roční srážky se mezi nimi
-          liší od úbytku o 12 % po přírůstek o 28 %.{" "}
+          tom, jak deštivá budou léta. Právě ve srážkách se výpočty výrazně rozcházejí. Jejich změna se mezi
+          řetězci a povodími liší od úbytku o 12 % po přírůstek o 28 %.{" "}
           <SourceLink id={jenicek2021}>(Jeníček a kol. 2021, oddíly 3.3 a 4.4, obr. 8)</SourceLink>
         </p>
         <p>
@@ -419,20 +419,23 @@ export function SummerRunoffProjectionArticle() {
           Ve Švýcarsku lze projekci postavit vedle dlouhého záznamu měření. Rolf Weingartner a Jan Schwanbeck
           prošli pro Spolkový úřad pro životní prostředí průtoky na 53 státních stanicích z let 1961 až 2018.
           Ve sněhových povodích dosahoval nejmenší sedmidenní průtok v létě kolem roku 2018 jen 72 % hodnoty kolem
-          roku 1961. V ledovcových povodích naopak vzrostl.{" "}
-          <SourceLink id={weingartner}>(Weingartner a Schwanbeck 2020, výsledky podle typu povodí)</SourceLink>
+          roku 1961. V ledovcových povodích naopak vzrostl. Výsledky podle typu povodí stojí na 37 z těchto stanic,
+          jejichž povodí má plochu do 1 000 km².{" "}
+          <SourceLink id={weingartner}>(Weingartner a Schwanbeck 2020, oddíly 4.1 až 4.6)</SourceLink>
         </p>
-        <Figure id="srovnani" file="srovnani-s-merenim" height={440} alt="Měření 1961–2018: letní minimum průtoku vzrostlo o 65 % v ledovcových povodích a kleslo o 28 až 32 % ve sněhových a dešťových povodích a v Juře. Projekce pro velmi vysoké emise: pokles o 40 % ve vysokohorských povodích do let 2070–2099">
+        <Figure id="srovnani" file="srovnani-s-merenim" height={440} alt="Měření 1961–2018: letní minimum průtoku vzrostlo o 65 % v ledovcových povodích a kleslo o 28 až 32 % ve sněhových a dešťových povodích a v Juře. Projekce pro velmi vysoké emise: pokles ve švýcarských povodích v průměru o 40 % do let 2070–2099">
           Panel A ukazuje měření, panel B výpočet. Měřený údaj porovnává hodnotu kolem roku 2018 s hodnotou kolem
-          roku 1961 jako medián povodí daného typu v červnu až srpnu. Výpočet porovnává léta 2070–2099 s léty
+          roku 1961 v červnu až srpnu. Zpráva ho udává jako medián, jen u ledovcových povodí způsob výpočtu neuvádí.
+          Výpočet je průměr švýcarských povodí a porovnává léta 2070–2099 s léty
           1981–2010 v květnu až říjnu, a obě čísla proto nejsou totožná veličina. Graf sestavila Klimatologie.eu
           z čísel prací <SourceLink id={weingartner}>Weingartner a Schwanbeck 2020</SourceLink> a{" "}
           <SourceLink id={muelchiLow}>Muelchi a kol. 2021b (oddíl 4.1, CC BY 4.0)</SourceLink>.
         </Figure>
         <p>
-          Projekce pro velmi vysoké emise počítá ve vysokohorských povodích s poklesem nejmenšího průtoku letního
-          pololetí v průměru o 40 %. Autoři projekce sami uvádějí, že tento pokles odpovídá směru měřených změn
-          a změnu klimatu dál zesiluje. Na obou pracích se podíleli stejní hydrologové. Měření a výpočet ale stojí
+          Projekce pro velmi vysoké emise počítá ve švýcarských povodích s poklesem nejmenšího průtoku letního
+          pololetí v průměru o 40 %. Ve třech vysokohorských povodích ale tento průtok roste, protože v květnu přibude
+          vody. U níže položených povodí autoři uvádějí, že pokles odpovídá měřeným změnám a změna klimatu ho dál
+          zesiluje. Na obou pracích se podíleli stejní hydrologové. Měření a výpočet ale stojí
           na odlišných datech, takže jejich shoda ve směru změny je skutečnou kontrolou.{" "}
           <SourceLink id={muelchiLow}>(Muelchi a kol. 2021b, oddíly 4.1 a 5.1)</SourceLink>
         </p>
@@ -490,16 +493,18 @@ export function SummerRunoffProjectionArticle() {
           Úbytek sněhu a dřívější tání plynou z teploty a vycházejí ve všech řetězcích. Letní průtok v českých horách
           závisí hlavně na letních srážkách, v nichž se modely shodují nejméně. Nejistotu dále zvyšuje jednoduchý
           výpočet výparu, který podle autorů může budoucí letní úbytek podhodnocovat. Scénář nízkých emisí stojí
-          v české studii na jediném řetězci. V Alpách je směr letního poklesu jistější a měření ho potvrzují.{" "}
+          v české studii na jediném řetězci. Ve Švýcarsku je směr letního poklesu jistější. V níže položených povodích
+          odpovídá podle autorů projekce měření. V ledovcových povodích naopak naměřená letní minima dosud rostla.{" "}
           <SourceLink id={jenicek2021}>(Jeníček a kol. 2021, oddíly 4.2 a 4.4)</SourceLink>{" "}
-          <SourceLink id={muelchiLow}>(Muelchi a kol. 2021b, oddíl 5.1)</SourceLink>
+          <SourceLink id={muelchiLow}>(Muelchi a kol. 2021b, oddíl 5.1)</SourceLink>{" "}
+          <SourceLink id={weingartner}>(Weingartner a Schwanbeck 2020, oddíl 4.2.2)</SourceLink>
         </p>
         <details className="method-details">
           <summary>Rozbor nejistot</summary>
           <p>
             <strong>Klimatické řetězce.</strong> Česká studie má 17 řetězců, ale rozdělené nerovnoměrně. Rozdíl
-            mezi nízkými a velmi vysokými emisemi proto zčásti odráží i výběr modelů. Roční srážky se mezi řetězci
-            liší od −12 do +28 %, a právě srážky rozhodují o letním průtoku. Švýcarská studie má pro každý scénář
+            mezi nízkými a velmi vysokými emisemi proto zčásti odráží i výběr modelů. Změna srážek se mezi řetězci
+            a povodími liší od −12 do +28 %, a právě srážky rozhodují o letním průtoku. Švýcarská studie má pro každý scénář
             víc řetězců a rozdíly mezi nimi ukazuje u měsíčních průtoků.{" "}
             <SourceLink id={jenicek2021}>(Jeníček a kol. 2021, tabulka 2 a oddíl 4.4)</SourceLink>{" "}
             <SourceLink id={muelchiRegime}>(Muelchi a kol. 2021a, oddíl 3.2)</SourceLink>
@@ -527,10 +532,12 @@ export function SummerRunoffProjectionArticle() {
           </p>
           <p>
             <strong>Měřené trendy.</strong> Švýcarská zpráva hodnotí trendy testem Mann-Kendall a jako průkazné bere
-            změny s hladinou významnosti do 5 %. Změnu mezi lety 1961 a 2018 udává jako medián povodí daného typu.
+            změny s hladinou významnosti do 5 %. Změnu mezi lety 1961 a 2018 udává jako medián, a to podle prvního výskytu
+            ve zprávě z povodí s výrazným nebo průkazným trendem. U letního růstu v ledovcových povodích způsob výpočtu
+            neuvádí.
             Česká měření ze 15 povodí ukazují průkazný pokles letních minim jen v pěti z nich. Krátké záznamy
             a kolísání mezi roky ztěžují rozlišení trendu.{" "}
-            <SourceLink id={weingartner}>(Weingartner a Schwanbeck 2020, metody)</SourceLink>{" "}
+            <SourceLink id={weingartner}>(Weingartner a Schwanbeck 2020, oddíly 3.1 a 4.2.2)</SourceLink>{" "}
             <SourceLink id={vlach}>(Vlach a kol. 2020, tabulka 5)</SourceLink>
           </p>
           <p>

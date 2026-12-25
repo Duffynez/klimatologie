@@ -25,6 +25,8 @@ const gaal = "DOI_10_1155_2014_943487";
 const ritzhaupt = "DOI_10_1029_2022JD037845";
 const seneviratne = "DOI_10_1029_2019EF001474";
 const svoboda = "DOI_10_5194_hess_21_963_2017";
+const svobodaProjection = "DOI_10_1515_johh_2016_0036";
+const tebaldi = "DOI_10_5194_esd_12_253_2021";
 
 type FigureProps = { id: string; file: string; height: number; alt: string; children: ReactNode };
 
@@ -91,12 +93,20 @@ function StudyTable() {
             <td>Mezi dolním a horním kvartilem modelů +4,1 až +15,1 %</td>
           </tr>
           <tr>
+            <th scope="row">Svoboda a kol. 2016<small>30 výpočtů regionálních modelů ENSEMBLES a EURO-CORDEX</small></th>
+            <td>Úhrn jednoho vydatného deště od května do září, Česko</td>
+            <td>1981–2000</td>
+            <td>Scénáře A1B, RCP2.6, RCP4.5 a RCP8.5, roky 2070–2099</td>
+            <td>Růst alespoň o 10 % ve více než třetině výpočtů</td>
+            <td>Podíl výpočtů, další hodnoty jsou jen v obrázcích</td>
+          </tr>
+          <tr>
             <th scope="row">Ritzhaupt a Maraun 2023<small>6 souborů modelů od CMIP3 po EURO-CORDEX</small></th>
             <td>Dvacetiletá sezonní hodnota denního úhrnu, osm evropských oblastí</td>
             <td>Podle souboru, nejčastěji 1971–2000</td>
-            <td>Velmi vysoké nebo podobné emise, změna na 1 °C evropského oteplení</td>
+            <td>Velmi vysoké emise (RCP8.5, SSP5-8.5), u souborů CMIP3 a ENSEMBLES scénář A1B, změna na 1 °C evropského oteplení</td>
             <td>Soubory se shodují ve velkém rozložení změn, čísla jen v obrázcích</td>
-            <td>Shoda alespoň 80 % modelů ve směru změny</td>
+            <td>Shoda alespoň 80 % modelů ve směru změny, u souboru HighresMIP 75 %</td>
           </tr>
         </tbody>
       </table>
@@ -203,7 +213,7 @@ export function HeaviestDayProjectionArticle() {
         </p>
         <p>
           Kdyby se nad Evropou změnila jen teplota a proudění zůstalo stejné, rostly by nejsilnější srážky všude
-          podobně rychle. Tuto složku změny vědci nazývají termodynamickou. V modelech CMIP5 vychází mezi 4 a 8 %
+          podobně rychle. Tuto složku změny vědci nazývají termodynamickou. V modelech CMIP5 vychází většinou mezi 4 a 8 %
           na 1 °C globálního oteplení a po zeměkouli je rozložena poměrně rovnoměrně. Mimo tropy rostou nejsilnější
           denní srážky o něco pomaleji než zásoba páry, protože záleží i na tom, jak se vystupující vzduch ochladí.{" "}
           <SourceLink id={pfahl}>(Pfahl a kol. 2017, obr. 3a)</SourceLink>{" "}
@@ -289,16 +299,21 @@ export function HeaviestDayProjectionArticle() {
           Změna nejvyššího denního úhrnu roku, průměr přes západní a střední Evropu, oproti letům 1850–1900.
           Bílá čárka je medián, sloupec 17. až 83. percentil a tenká čára 5. až 95. percentil všech dvojic model
           a scénář. Šedé tečky jsou jednotlivé výpočty. Úrovně 1,5, 2 a 3 °C dosáhlo 35 modelů, úrovně 4 °C jen
-          22, protože ji modely dosáhnou jen při vysokých emisích. Graf sestavila Klimatologie.eu z dat{" "}
+          22, protože ji většina modelů dosáhne jen při vysokých nebo velmi vysokých emisích. Graf sestavila Klimatologie.eu z dat{" "}
           <SourceLink id={hauser}>Hauser, cmip_indices_regional (CC BY-SA 4.0)</SourceLink>.
         </Figure>
         <p>
           Medián roste s oteplením téměř přímočaře. Při 1,5 °C je nejdeštivější den vydatnější o 7,5 %, při 3 °C
           o 13,8 % a při 4 °C o 18,4 %. Na jeden stupeň globálního oteplení tak připadá v mediánu 4,8 %. To je méně,
-          než kolik roste zásoba páry. Podle rozboru modelů CMIP5 k tomu přispívá slabší výstup vzduchu v létě
-          nad Evropou.{" "}
-          <SourceLink id={hauser}>(Hauser, cmip_indices_regional)</SourceLink>{" "}
-          <SourceLink id={pfahl}>(Pfahl a kol. 2017)</SourceLink>
+          než kolik roste zásoba páry.{" "}
+          <SourceLink id={hauser}>(Hauser, cmip_indices_regional)</SourceLink>
+        </p>
+        <p>
+          Takové tempo odpovídá tomu, co by způsobilo samo oteplení bez změny proudění. Termodynamická složka
+          vychází v modelech CMIP5 většinou mezi 4 a 8 % na 1 °C a na pevnině středních a vyšších severních šířek
+          vystihuje velkou část změny. U nejdeštivějšího letního dne růst nad Evropou tlumí slabší výstup
+          vzduchu.{" "}
+          <SourceLink id={pfahl}>(Pfahl a kol. 2017, s. 3 a 4)</SourceLink>
         </p>
         <p>
           Směr změny je jistější než její velikost. Při oteplení o 2 °C vychází růst ve všech 112 výpočtech,
@@ -329,9 +344,11 @@ export function HeaviestDayProjectionArticle() {
         <p>
           Jaké oteplení přinese který scénář do konce století, vykládá{" "}
           <Link className="text-link" href="/projekce/globalni-otepleni/">projekce globálního oteplení</Link>.
-          Při středních emisích vychází pro roky 2081–2100 oteplení o 2,7 °C. Nejdeštivější den by pak v západní
+          Při středních emisích vychází pro roky 2081–2100 oteplení o 2,7 °C. Tento odhad IPCC už bere ohled na
+          měření, samotné modely CMIP6 dávají v průměru asi 3,0 °C. Nejdeštivější den by pak v západní
           a střední Evropě ležel mezi výsledky pro 2 a 3 °C, tedy zhruba o 9 až 14 % nad výchozím stavem.{" "}
           <SourceLink id="DOI_10_1017_9781009157896_001">(IPCC 2021, tab. SPM.1)</SourceLink>{" "}
+          <SourceLink id={tebaldi}>(Tebaldi a kol. 2021, oddíl 3.1 a tab. A3)</SourceLink>{" "}
           <SourceLink id={hauser}>(Hauser, cmip_indices_regional)</SourceLink>
         </p>
 
@@ -343,7 +360,7 @@ export function HeaviestDayProjectionArticle() {
           <SourceLink id={atlas}>(Iturbide a kol. 2022)</SourceLink>{" "}
           <SourceLink id={ownData}>(vlastní výpočet Klimatologie.eu)</SourceLink>
         </p>
-        <Figure id="prumer-graf" file="prumer-a-extrem" height={460} alt="Změna průměrných ročních srážek a nejdeštivějšího dne v západní a střední Evropě ve stejných výpočtech: při oteplení o 1,5 °C +3,5 % a +7,4 %, při 2 °C +3,4 % a +9,5 %, při 3 °C +4,4 % a +13,8 %, při 4 °C +4,4 % a +17,6 %. Průměrný úhrn v části modelů klesá, nejdeštivější den ve všech roste.">
+        <Figure id="prumer-graf" file="prumer-a-extrem" height={460} alt="Změna průměrných ročních srážek a nejdeštivějšího dne v západní a střední Evropě ve stejných výpočtech: při oteplení o 1,5 °C +3,5 % a +7,4 %, při 2 °C +3,4 % a +9,5 %, při 3 °C +4,4 % a +13,8 %, při 4 °C +4,4 % a +17,6 %. Průměrný úhrn v části výpočtů klesá, nejdeštivější den roste při oteplení o 2 °C a víc ve všech, při 1,5 °C ve všech kromě jednoho.">
           Šedě změna průměrných ročních srážek nad pevninou oblasti, modře změna nejdeštivějšího dne, obojí
           oproti 1850–1900 a ve stejných dvojicích model a scénář. Medián nejdeštivějšího dne se proto mírně liší
           od hlavního grafu, kde jsou i modely bez dat v Atlasu. Průměrné srážky spočítala Klimatologie.eu
@@ -418,11 +435,12 @@ export function HeaviestDayProjectionArticle() {
         </p>
         <p>
           Výsledek se liší také podle ročního období. Na stanicích střední Evropy rostl s oteplením nejrychleji
-          nejdeštivější zimní den, odhad dosahuje až zhruba 20 % na 1 °C. U letních maxim vyšel vůči místní letní
+          nejdeštivější zimní den, zhruba o 17 % na 1 °C oteplení severní polokoule. V Rakousku ale zimní maxima
+          s oteplením klesala. U letních maxim vyšel vůči místní letní
           teplotě u velké části skupin stanic záporný vztah. V modelech slábne výstup vzduchu v létě nad Evropou. Regionální modely
           pro Karpatskou kotlinu, která zahrnuje i nejvýchodnější část Česka, počítají se zesílením zimních
           denních maxim zhruba o desetinu.{" "}
-          <SourceLink id={zeder}>(Zeder a Fischer 2020, oddíly 4.2 a 4.3)</SourceLink>{" "}
+          <SourceLink id={zeder}>(Zeder a Fischer 2020, tabulka 1 a oddíly 4.2 a 4.3)</SourceLink>{" "}
           <SourceLink id={pfahl}>(Pfahl a kol. 2017)</SourceLink>{" "}
           <SourceLink id={gaal}>(Gaál a kol. 2014, tabulka 4)</SourceLink>
         </p>
@@ -436,10 +454,24 @@ export function HeaviestDayProjectionArticle() {
         </p>
         <p>
           Otevřeně dostupnou projekci nejdeštivějšího dne roku vypočtenou přímo pro české území jsme nenašli.
-          Česká studie s regionálními modely, kterou jsme našli, se zabývala hodinovými srážkovými událostmi
-          a porovnávala modely s měřením za roky 1981–2000, bez výpočtu pro budoucnost. Nejbližší regionální projekcí je
-          zmíněná studie Karpatské kotliny, jejíž okraj zasahuje na východ Česka.{" "}
-          <SourceLink id={svoboda}>(Svoboda a kol. 2017, oddíly 2.3 a 3)</SourceLink>{" "}
+          Práce o letních a zimních jednodenních extrémech v Česku existují a počítají s jejich růstem. Jejich
+          plný text ale není volně dostupný, a čísla z nich proto neuvádíme.{" "}
+          <SourceLink id={svobodaProjection}>(Svoboda a kol. 2016, přehled v úvodu)</SourceLink>
+        </p>
+        <p>
+          Nejbližší otevřená česká projekce sleduje vydatné deště od května do září ve 30 výpočtech regionálních
+          modelů. Koncem století jich v modelech většinou ubývá, jednotlivý déšť je však prudší a většinou přinese
+          víc vody. Více než třetina výpočtů dává úhrn jednoho deště alespoň o desetinu vyšší než v letech
+          1981–2000. Takový déšť může trvat kratší i delší dobu než jeden den, a s hlavním číslem článku se proto
+          výsledek přímo nesrovnává.{" "}
+          <SourceLink id={svobodaProjection}>(Svoboda a kol. 2016, metody a shrnutí)</SourceLink>
+        </p>
+        <p>
+          Regionální modely mají při výpočtu českých dešťů známé slabiny. Srovnání s měřením za roky 1981–2000
+          ukázalo, že úhrn vydatného deště odpovídá plošnému průměru měření poměrně dobře, jeho prudkost ale modely výrazně
+          podceňují. Pro samotný denní úhrn je nejbližší regionální projekcí zmíněná studie Karpatské kotliny,
+          jejíž okraj zasahuje na východ Česka.{" "}
+          <SourceLink id={svoboda}>(Svoboda a kol. 2017, abstrakt)</SourceLink>{" "}
           <SourceLink id={gaal}>(Gaál a kol. 2014, oddíl 2.1)</SourceLink>
         </p>
         <p>
@@ -450,10 +482,12 @@ export function HeaviestDayProjectionArticle() {
           <SourceLink id={ownData}>(vlastní přepočet Klimatologie.eu)</SourceLink>
         </p>
         <p>
-          Střední Evropa má nejdelší a nejhustší staniční záznamy na světě, takže se zde projekce dá dobře
+          Střední Evropa má hustou síť stanic s dlouhými záznamy, takže se zde projekce dá dobře
           kontrolovat měřením. Rozbor stanic, který jsme uvedli na začátku, zahrnuje Německo a Rakousko, tedy
-          sousedy Česka. Měřený růst nejdeštivějšího dne tam převažoval stejně jako v modelech.{" "}
-          <SourceLink id={zeder}>(Zeder a Fischer 2020, oddíl 2.1 a 4.1)</SourceLink>
+          sousedy Česka. V celém souboru čtyř zemí růst nejdeštivějšího dne převažoval stejně jako v modelech.
+          Ve východních Alpách ale značná část stanic ukázala pokles a pro samotné Rakousko není vztah ročních
+          maxim k oteplení průkazný.{" "}
+          <SourceLink id={zeder}>(Zeder a Fischer 2020, oddíly 2.1, 4.1 a 4.2)</SourceLink>
         </p>
 
         <h2 id="srovnani-s-merenim">Jak výpočty obstály proti měření</h2>
@@ -540,9 +574,9 @@ export function HeaviestDayProjectionArticle() {
 
         <h2 id="nejistoty">Na čem spolehlivost odpovědi závisí</h2>
         <p>
-          Že nejdeštivější den ve střední Evropě zesílí, vychází ve všech modelech a souhlasí s fyzikou i s měřením.
-          Velikost změny se mezi modely liší téměř čtyřnásobně. Nejvíc ji ovlivňuje to, jak modely mění proudění, zvlášť
-          v létě. Modely počítají bouřky zjednodušeně a krátké lijáky nepopisují. Měření naznačují,
+          Že nejdeštivější den ve střední Evropě zesílí, vychází při oteplení o 2 °C a víc ve všech modelech a souhlasí s fyzikou i s měřením.
+          Velikost změny se mezi modely liší téměř čtyřnásobně. Nejvíc ji ovlivňuje to, jak modely mění proudění.
+          Modely počítají bouřky zjednodušeně a krátké lijáky nepopisují. Měření naznačují,
           že skutečný růst může být rychlejší než medián modelů.{" "}
           <SourceLink id={pfahl}>(Pfahl a kol. 2017)</SourceLink>{" "}
           <SourceLink id={myhre}>(Myhre a kol. 2019)</SourceLink>
@@ -570,8 +604,8 @@ export function HeaviestDayProjectionArticle() {
             <SourceLink id={svoboda}>(Svoboda a kol. 2017)</SourceLink>
           </p>
           <p>
-            <strong>Úroveň oteplení.</strong> Výsledek pro 4 °C stojí jen na 22 modelech, které při vysokých
-            emisích tak velkého oteplení dosáhnou. Roky dosažení úrovní jsme přepočítali z teploty v Atlasu IPCC.
+            <strong>Úroveň oteplení.</strong> Výsledek pro 4 °C stojí jen na 22 modelech. Většina z nich tak
+            velkého oteplení dosáhne jen při vysokých nebo velmi vysokých emisích, dva i při středních. Roky dosažení úrovní jsme přepočítali z teploty v Atlasu IPCC.
             Proti souboru cmip_warming_levels se mohou o několik let lišit, na procentní změnu to vliv nemá.{" "}
             <SourceLink id={warmingLevels}>(cmip_warming_levels)</SourceLink>{" "}
             <SourceLink id={atlas}>(Iturbide a kol. 2022)</SourceLink>
@@ -585,7 +619,7 @@ export function HeaviestDayProjectionArticle() {
           </p>
           <p>
             <strong>Území.</strong> Oblast západní a střední Evropy sahá od Francie po Ukrajinu. Česko v ní tvoří
-            malou část a vlastní projekce pro české území chybí. Hory mohou mít jinou změnu než průměr oblasti.{" "}
+            malou část a otevřeně dostupnou projekci nejdeštivějšího dne přímo pro české území jsme nenašli. Hory mohou mít jinou změnu než průměr oblasti.{" "}
             <SourceLink id={regions}>(Iturbide a kol. 2020)</SourceLink>
           </p>
         </details>
@@ -614,8 +648,8 @@ export function HeaviestDayProjectionArticle() {
           <p>
             Srážkoměry ve střední Evropě zaznamenaly růst nejdeštivějšího dne na dvou třetinách stanic a citlivost
             kolem 6 až 7 % na 1 °C, tedy nad mediánem modelů. Směr změny je proto spolehlivý. Velikost je nejistá
-            hlavně kvůli proudění a podle měření může být spíše větší než menší. Projekce přímo pro české území
-            zatím chybí.{" "}
+            hlavně kvůli proudění a podle měření může být spíše větší než menší. Otevřeně dostupnou projekci
+            nejdeštivějšího dne přímo pro české území jsme nenašli.{" "}
             <SourceLink id={zeder}>(Zeder a Fischer 2020)</SourceLink>{" "}
             <SourceLink id={sun}>(Sun a kol. 2021)</SourceLink>{" "}
             <SourceLink id={myhre}>(Myhre a kol. 2019)</SourceLink>

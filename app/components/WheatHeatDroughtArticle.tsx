@@ -98,7 +98,7 @@ export function WheatHeatDroughtArticle() {
                 <tr><th scope="col">Voda od kvetení</th><th scope="col">Výnos (t/ha)</th><th scope="col">Teplota porostu (°C)</th></tr>
               </thead>
               <tbody>
-                <tr><th scope="row">Déšť zachycený přístřeškem</th><td>4,12</td><td>36,05</td></tr>
+                <tr><th scope="row">Vydatnější déšť zachycený přístřeškem</th><td>4,12</td><td>36,05</td></tr>
                 <tr><th scope="row">Jen déšť</th><td>7,03</td><td>32,70</td></tr>
                 <tr><th scope="row">Déšť a závlaha</th><td>8,19</td><td>26,90</td></tr>
               </tbody>
@@ -111,7 +111,8 @@ export function WheatHeatDroughtArticle() {
           </figcaption>
         </figure>
         <p>
-          Pšenice bez deště po odkvětu dala 4,12 tuny z hektaru. Oproti 7,03 tuny na kontrolních parcelách
+          Pšenice, kterou od kvetení chránil před vydatnějším deštěm přístřešek, dala 4,12 tuny
+          z hektaru. Oproti 7,03 tuny na kontrolních parcelách
           chybělo 2,91 tuny, tedy 41 %. Závlaha přidala ke kontrolnímu výnosu 1,16 tuny, přibližně 17 %.
           I pšenice odkázaná na déšť tedy v roce 2018 trpěla nedostatkem vody. Podobně dopadla druhá
           odrůda Ponticus s výnosy 3,85, 7,01 a 7,50 tuny. V průměru všech čtyř let sklidili vědci
@@ -198,7 +199,7 @@ export function WheatHeatDroughtArticle() {
           </div>
           <figcaption id="sklizne-podklady">
             Výnos je podíl sklizně a plochy. Pro rok 2018 vychází 4 227 344 děleno 773 678,
-            tedy 5,46 tuny na hektar. Průměr dvanácti výnosů v tabulce je 6,02 tuny.{" "}
+            tedy 5,46 tuny na hektar. Průměr dvanácti zaokrouhlených výnosů v tabulce je 6,02 tuny.{" "}
             <SourceLink id="DATA_CSU_Sklizen_2023">(původní tabulka ČSÚ)</SourceLink>
           </figcaption>
         </figure>
@@ -280,14 +281,14 @@ export function WheatHeatDroughtArticle() {
 
         <h2 id="kveteni-a-rust-zrna">Horko při kvetení a při růstu zrna</h2>
         <p>
-          Abychom poznali účinek samotného horka, musí pokus ohřát rostliny, které mají dost vody.
-          V australském Adelaide postavili Hasim Talukder a jeho kolegové v roce 2009 nad části
+          Účinek samotného horka zkoumají pokusy, v nichž vědci ohřejí jen část porostu
+          a sklizeň porovnají s neohřátou částí. V australském Adelaide postavili Hasim Talukder a jeho kolegové v roce 2009 nad části
           polního porostu průhledné komory. Teplotu v nich na jediný den postupně zvýšili až na 35 °C,
           tři hodiny ji udrželi a potom nechali klesnout. Jedny parcely takto ohřáli těsně před
           kvetením, jiné sedm až deset dní po něm. U čtyř odrůd pak porovnali sklizeň s neohřátými
           parcelami. Po horku před kvetením byl výnos podle odrůdy nižší o 18 až 35 %, po horku
           na začátku růstu zrna o 19 až 30 %. Zrna byla lehčí a v části květů se zrno
-          vůbec nezaložilo.{" "}
+          vůbec nezaložilo. Kolik vody bylo při pokusu v půdě, autoři neuvádějí.{" "}
           <SourceLink id="2010_Talukder_Horko_Kveteni">(Talukder a kol. 2010, souhrn výsledků)</SourceLink>
         </p>
         <p>
@@ -376,7 +377,8 @@ export function WheatHeatDroughtArticle() {
           Klima podle autorů vysvětluje přibližně desetinu zpomalení růstu výnosů pšenice
           a ječmene. Zbytek připisují hlavně změnám zemědělské politiky a tomu, že se výnosy
           blíží hranici možností. Mezi regiony jsou velké rozdíly. V Itálii se oteplení
-          spojilo s úbytkem srážek a ztráta dosáhla 10 % i více. Ve Spojeném království
+          spojilo s úbytkem srážek. Ztrátu tam autoři v diskusi uvádějí jako nejméně 5 %, v závěru
+          jako nejméně 10 %. Ve Spojeném království
           a Irsku byl vliv malý. Studie popisuje vliv pozorovaných trendů teploty a srážek.
           Jakou jejich část způsobil člověk, sama neurčuje.{" "}
           <SourceLink id="DOI_10_1073_pnas_1409606112">(podíl klimatu a regionální rozdíly)</SourceLink>
@@ -388,7 +390,7 @@ export function WheatHeatDroughtArticle() {
           oblasti severního Kazachstánu, kde se pěstuje jarní pšenice. Z úředních
           statistik výnosů za roky 1993 až 2019 odvodili, jak výnos v jednotlivých letech souvisel
           se šesti ukazateli počasí, většinou z období od května do září. Patřily k nim nejvyšší denní teploty, noční
-          minima v době kvetení a zrání, srážky a délka období beze srážek.{" "}
+          minima v době kvetení a zrání, srážky a počet patnáctidenních suchých období v první fázi růstu.{" "}
           <SourceLink id="DOI_10_1088_2752_5295_ad53f7">(Romanovská a kol. 2024, data a statistický model)</SourceLink>
         </p>
         <p>
@@ -438,7 +440,7 @@ export function WheatHeatDroughtArticle() {
           všech vlivů dohromady. Souhrn pokusů spojuje velmi rozdílné podmínky.
           Kazašský odhad závisí na dvou klimatických modelech a na statistickém vztahu, který část
           kolísání výnosu nevysvětluje. Závěr o tom, že nedostatek vody po odkvětu výnos snižuje,
-          se o všechny tři opírá společně. Velikost ztráty platí vždy jen pro dané podmínky.{" "}
+          se opírá hlavně o ruzyňský pokus. Souhrn pokusů dokládá účinek sucha obecně. Velikost ztráty platí vždy jen pro dané podmínky.{" "}
           <SourceLink id="DOI_10_3390_agronomy12122941">(počet opakování)</SourceLink>{" "}
           <SourceLink id="DOI_10_1016_j_agrformet_2026_111189">(rozdíly mezi pokusy)</SourceLink>{" "}
           <SourceLink id="DOI_10_1088_2752_5295_ad53f7">(omezení odhadu)</SourceLink>
@@ -477,12 +479,12 @@ export function WheatHeatDroughtArticle() {
             <SourceLink id="DOI_10_1016_j_agrformet_2026_111189">(omezení zařazených pokusů)</SourceLink>
           </p>
           <p>
-            Z adelaidského pokusu je veřejně dostupný souhrn s výsledky pro jednotlivé odrůdy.
-            Jde o příspěvek z konference a jeden rok měření. V kazašské studii má jeden z klimatických
-            modelů citlivost na skleníkové plyny při horním okraji uznávaného rozmezí a druhý
-            při dolním. Autoři proto uvádějí oba výsledky vedle sebe.{" "}
-            <SourceLink id="2010_Talukder_Horko_Kveteni">(záznam příspěvku)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1088_2752_5295_ad53f7">(volba klimatických modelů)</SourceLink>
+            Adelaidský pokus popisuje krátký příspěvek z konference a zachycuje jediný rok měření.{" "}
+            <SourceLink id="2010_Talukder_Horko_Kveteni">(text příspěvku)</SourceLink>{" "}
+            V kazašské studii má jeden z klimatických modelů podle autorů příliš vysokou citlivost
+            na skleníkové plyny, takže může ztrátu nadhodnocovat. Druhý ji má při dolním okraji
+            pravděpodobného rozmezí. Autoři uvádějí oba výsledky vedle sebe.{" "}
+            <SourceLink id="DOI_10_1088_2752_5295_ad53f7">(volba klimatických modelů, oddíl 4)</SourceLink>
           </p>
         </details>
 
@@ -490,17 +492,17 @@ export function WheatHeatDroughtArticle() {
         <div className="method-conclusion">
           <p>
             V Praze-Ruzyni dala v roce 2018 ozimá pšenice Rebel 7,03 tuny zrna z hektaru, když měla
-            jen déšť. Na sousedních parcelách, kam po odkvětu déšť nedopadl, to bylo 4,12 tuny,
-            o 41 % méně. Se závlahou výnos vzrostl na 8,19 tuny. Suchý porost byl v poledne
+            jen déšť. Na sousedních parcelách, které od kvetení chránil před vydatnějším deštěm
+            přístřešek, to bylo 4,12 tuny, o 41 % méně. Se závlahou výnos vzrostl na 8,19 tuny. Suchý porost byl v poledne
             o devět stupňů teplejší než zavlažovaný, protože se neochlazoval výparem. Pokus tak
             ukazuje účinek vody. Teplota rostlin se měnila spolu s ní a její samostatný podíl
             z něj nevyčteme.{" "}
             <SourceLink id="DOI_10_3390_agronomy12122941">(pokus v Ruzyni, tabulky 3 a 4)</SourceLink>
           </p>
           <p>
-            Samotné horko snížilo výnos i u pšenice s dostatkem vody. V Adelaide stačil jediný den
-            s teplotou do 35 °C kolem kvetení a výnos čtyř odrůd klesl o 18 až 35 %. Ve Francii
-            zrno sneslo čtyři horké dny krátce po odkvětu bez průkazné ztráty hmotnosti, stejné horko
+            Samotné horko snížilo sklizeň také v pokusech, kde vědci ohřívali jen část porostu.
+            V Adelaide stačil jediný den s teplotou do 35 °C kolem kvetení a výnos čtyř odrůd klesl
+            o 18 až 35 %. Ve Francii zrno pšenice s dostatkem vody sneslo čtyři horké dny krátce po odkvětu bez průkazné ztráty hmotnosti, stejné horko
             při plnění zrna ji snížilo o 15 %. Souhrn 36 prací udává průměrný pokles o 22 % při suchu,
             o 27 % při horku a o 49 % při obojím. Tato čísla závisejí na zařazených pokusech
             a v polních podmínkách vycházela nižší.{" "}

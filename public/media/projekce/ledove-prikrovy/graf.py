@@ -119,7 +119,7 @@ def calculation():
         ("2  Klimatický model (CMIP5)", "teplota vzduchu a oceánu, srážky"),
         ("3  Regionální model atmosféry MAR", "tání a sněžení na povrchu příkrovu"),
         ("4  Model ledového příkrovu", "tok, tloušťka a čelo ledovců, 2015–2100"),
-        ("5  Odečtení kontrolního výpočtu", "stejný model s klimatem roku 2015"),
+        ("5  Odečtení kontrolního výpočtu", "stejný model bez změny klimatu"),
         ("6  Převod na hladinu moře", "jen led nad úrovní plavání"),
     ]
     top = 380
@@ -177,7 +177,7 @@ def spread():
         bar(d, a, y, row["mean"] - row["sd"], row["mean"] + row["sd"], RUST, row["mean"], labels=False)
     save(d, "rozptyl.svg", "Zdroje rozpětí výsledků pro Grónsko a Antarktidu",
          "Grónsko: model ledu 4,0 cm, klimatický model 3,6 cm, citlivost ledovců na oceán 1,9 cm. "
-         "Antarktida s modelem NorESM1-M: východ −2,5 až −2,0 cm, západ 0 až 15,4 cm, celek −2,6 až 16,6 cm. "
+         "Antarktida s modelem NorESM1-M: východ −2,4 až 3,8 cm, západ 0 až 15,4 cm, celek −2,6 až 16,6 cm. "
          "Průměr s modelem HadGEM2-ES 9,6 cm, s modelem CCSM4 −3,7 cm.")
 
 

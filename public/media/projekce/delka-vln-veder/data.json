@@ -7,16 +7,31 @@
   "perkinsGibson2017": {
     "authors": "Sarah E. Perkins-Kirkpatrick a Peter B. Gibson (2017)",
     "doi": "10.1038/s41598-017-12520-2",
-    "source": "Tabulka 1 a oddíl Methods",
+    "source": "Obrázek 2, tabulka 1 a oddíl Methods",
     "models": "27 modelů CMIP5, z každého první výpočet, historický výpočet 1861–2005 a scénář RCP8.5 2006–2100",
     "definition": "Vlna veder: nejméně 3 dny po sobě s denním maximem teploty nad 90. percentilem pro daný kalendářní den, percentil z let 1861–1890 v témže modelu (okno 15 dnů). Sezóna květen až září. Délka = délka nejdelší vlny sezóny.",
-    "warming": "Globální oteplení vůči letům 1861–1890. Úroveň platí, když trvá nejméně 5 let po sobě. Sklon je regrese charakteristiky na úrovně oteplení po 0,5 °C.",
-    "range": "1. až 99. percentil souboru modelů",
+    "warming": "Globální oteplení vůči letům 1861–1890. Úroveň platí, když trvá nejméně 5 let po sobě. Charakteristika vlny je průměr za těchto 5 let.",
+    "range": "1. až 99. percentil souboru modelů, uveden jen u sklonů v tabulce 1. Rozpětí změn při jednotlivých úrovních práce kvůli délce článku neuvádí (oddíl Methods).",
     "regions": {
       "MED": "Středomoří, 30–48° s. š., 10° z. d. – 40° v. d.",
       "NEU": "severní Evropa, 48–75° s. š., 10° z. d. – 40° v. d. (zahrnuje Česko)"
     },
+    "changeAtLevel": {
+      "source": "Obrázek 2c (délka nejdelší vlny) a 2a (dny ve vlnách veder), medián 27 modelů, změna proti letům 1861–1890",
+      "method": "Odečet Klimatologie.eu z křivek obrázku ve vydavatelském PDF. Křivky jsou v PDF uložené jako úsečky, jejich vrcholy leží na úrovních oteplení. Svislá poloha je přepočtena přímkou podle popsaných dílků osy (20 až 80 dní v obr. 2c, 20 až 120 dní v obr. 2a). Oblast je určena barvou podle legendy. Odchylka dílků od přímky je nejvýš 0,03 dne. Hodnoty jsou zaokrouhlené na desetinu, v článku na celé dny.",
+      "levels": [0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5],
+      "longestWave": {
+        "MED": [1.4, 3.6, 5.7, 7.1, 12.6, 16.5, 22.8, 29.6, 41.0, 51.6],
+        "NEU": [1.0, 2.5, 3.1, 6.0, 6.1, 9.7, 13.5, 14.3, 20.3, 33.1]
+      },
+      "heatwaveDays": {
+        "MED": [6.3, 16.2, 26.9, 34.7, 50.6, 64.7, 75.6, 92.8, 103.1, 110.9],
+        "NEU": [4.3, 10.3, 14.5, 25.0, 28.8, 40.5, 46.7, 51.6, 66.5, 91.9]
+      }
+    },
     "perDegree": {
+      "source": "Tabulka 1",
+      "method": "Sklon přímky proložené metodou nejmenších čtverců úrovněmi oteplení od 0,5 do 5 °C, pro každý model zvlášť. Udává průměrné tempo přes celý rozsah. Prodloužení při jedné úrovni z něj násobením nevychází, protože délka nejdelší vlny roste zrychleně.",
       "columns": [
         "veličina",
         "oblast",
@@ -108,7 +123,9 @@
     "source": "HadCRUT.5.2.0.0, globální roční anomálie, soubor public/data/methods/uncertainty/summary-original.csv",
     "period": "1950–2017",
     "method": "sklon přímky metodou nejmenších čtverců, 68 ročních hodnot",
-    "trendPerDecade": 0.1477
+    "trendPerDecade": 0.1477,
+    "note": "Stejná přímka vychází z 0,05 °C v roce 1950 a končí na 1,04 °C v roce 2017 vůči průměru let 1861–1890. Pro srovnání s měřením proto platí část křivky obrázku 2 mezi 0 a 1 °C.",
+    "comparison": "Tempo modelů = prodloužení při 1 °C (obr. 2c) krát trend globální teploty. Při 0 °C je změna nulová. Rozpětí v grafu je totéž počítané zvlášť pro první a druhou polovinu stupně, nejde o rozpětí modelů."
   },
   "ruosteenojaJylha2023": {
     "authors": "Kimmo Ruosteenoja a Kirsti Jylhä (2023)",

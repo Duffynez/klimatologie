@@ -20,6 +20,9 @@ https://doi.org/10.1126/science.1178176
 Mechanická opora šelfu, odpor bočních stěn a kontakty se dnem:
 Thomas (1973).
 https://doi.org/10.3189/S002214300002270X
+Přenos odporu na led na pevnině a vliv ztráty opory:
+Schoof (2007), oddíly 4.2 a 4.3.1.
+https://doi.org/10.1029/2006JF000664
 Změny rychlosti po rozpadu Larsen B:
 Scambos a kol. (2004), obr. 1–3.
 https://doi.org/10.1029/2004GL020670
@@ -28,6 +31,7 @@ Pritchard a kol. (2012), obr. 1–4.
 https://doi.org/10.1038/nature10968
 Veřejná data k této studii:
 https://doi.org/10.1594/PANGAEA.775984
+Soubor s modelovými změnami firnu (PANGAEA.775983) nešel 25. prosince 2026 stáhnout.
 
 ČÍSELNÁ TABULKA
 tabulka-4.csv je doslovný přepis čísel čtyř řádků tabulky 4 studie:

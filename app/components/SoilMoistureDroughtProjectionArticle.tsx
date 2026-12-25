@@ -52,7 +52,7 @@ function RegionTable() {
             <th scope="row">Středomoří</th>
             <td>Průkazné vysychání půdy a úbytek odtoku, už při nízkých emisích více než dvojnásobná četnost mimořádně suchého roku</td>
             <td>Největší posun k suchu ze všech oblastí, medián indexu při velmi vysokých emisích pod hranicí extrémního sucha</td>
-            <td>Mezi oblastmi s největším nárůstem plochy silného sucha, posun silnější než rozdíly mezi modely</td>
+            <td>Mezi oblastmi s největším nárůstem plochy silného sucha, změna vlhkosti půdy však převyšuje celkovou nejistotu výpočtů jen v malé části oblasti</td>
           </tr>
           <tr>
             <th scope="row">Střední, západní a východní Evropa</th>
@@ -64,7 +64,7 @@ function RegionTable() {
             <th scope="row">Západ Severní Ameriky</th>
             <td>Průkazné vysychání, při nízkých emisích dvoj- až trojnásobná četnost mimořádně suchého roku</td>
             <td>Studie tuto oblast v textu zvlášť nehodnotí</td>
-            <td>Jihozápad USA mezi oblastmi se silným signálem</td>
+            <td>Na jihozápadě USA vysychání místy převyšuje celkovou nejistotu výpočtů, mezi oblasti s největším nárůstem sucha ale západ Severní Ameriky nepatří</td>
           </tr>
           <tr>
             <th scope="row">Amazonie a jih Afriky</th>
@@ -131,7 +131,7 @@ function StudyTable() {
             <td>Vlhkost půdy do 2 m, sucho je index SMI pod 0,2</td>
             <td>1971–2000</td>
             <td>5 modelů CMIP5 a 4 hydrologické modely, úrovně oteplení 1,5 až 3 K</td>
-            <td>Plocha sucha z 18,7 % při 1,5 K na 26,2 % při 3 K</td>
+            <td>Největší sucho za třicet let zasáhne 18,7 % Evropy při 1,5 K a 26,2 % při 3 K</td>
           </tr>
           <tr>
             <th scope="row">Rakovec a kol. 2022<small>Evropa</small></th>
@@ -165,7 +165,7 @@ function StudyTable() {
             <th scope="row">Swann a kol. 2016<small>celý svět</small></th>
             <td>Index PDSI a rozdíl srážek a výparu</td>
             <td>Výchozí stav před zvýšením CO₂</td>
-            <td>7 modelů zemského systému, idealizované zvýšení CO₂ na čtyřnásobek</td>
+            <td>7 modelů zemského systému, idealizované zvýšení CO₂ na čtyřnásobek, v jednom modelu na dvojnásobek</td>
             <td>Podle PDSI sušší přes 70 % souše, podle srážek a výparu jen 37 %</td>
           </tr>
         </tbody>
@@ -225,13 +225,16 @@ export function SoilMoistureDroughtProjectionArticle() {
         <p>
           Jaroslav Řehoř a jeho kolegové prověřili, jak výsledek závisí na nastavení modelu. Spočítali sucho v Česku
           za roky 1961 až 2020 v pěti variantách modelu SoilClim. Lišily se schématem výpočtu, údaji o půdě
-          i meteorologickými vstupy. Za sucho považovali stav, kdy vlhkost půdy do hloubky jednoho metru klesla pod
+          i meteorologickými vstupy. Pátá varianta stojí na reanalýze ERA5-Land, tedy na rekonstrukci počasí z
+          měření pomocí modelu, a pokrývá až roky od 1981. Za sucho považovali stav, kdy vlhkost půdy do hloubky
+          jednoho metru klesla pod
           desátý percentil let 1961 až 2010 pro daný den a místo. <SourceLink id={rehor}>(Řehoř a kol. 2021, abstrakt a oddíl 2)</SourceLink>
         </p>
         <p>
           Všechny varianty ukázaly v dubnu až červnu silný a statisticky průkazný nárůst plochy sucha. Ve čtyřech
           variantách se staničními daty činil 3,41 až 4,20 % území za deset let. V červenci až září byly trendy také
-          kladné, průkazný však jen v jedné variantě. Největší rozsah sucha měla poslední dekáda 2011 až 2020. Rozdíly
+          kladné, průkazný však jen v jedné variantě. Největší rozsah sucha měla poslední dekáda 2011 až 2020, s výjimkou
+          října až prosince. Rozdíly
           ve schématu výpočtu ovlivnily výsledek víc než rozdíly v údajích o půdě. <SourceLink id={rehor}>(Řehoř a kol. 2021, tab. 1, oddíl 3 a závěry)</SourceLink>
         </p>
         <p>
@@ -265,14 +268,15 @@ export function SoilMoistureDroughtProjectionArticle() {
           Proti tomu působí jeden děj, který vodu šetří. Při vyšší koncentraci CO₂ rostliny přivírají průduchy
           na listech, protože potřebný oxid uhličitý získají s menší ztrátou vody. Abigail Swannová a její
           kolegové porovnali sedm modelů zemského systému, v nichž koncentrace CO₂ stoupala o 1 % ročně až na
-          čtyřnásobek. V průměru modelů se evapotranspirace téměř nezměnila, i když se oteplilo. Úspora vody
-          v listech vyrovnala vyšší nárok teplejšího vzduchu. <SourceLink id={swann}>(Swann a kol. 2016, abstrakt a obr. 2)</SourceLink>
+          čtyřnásobek. V jednom z nich se růst zastavil už na dvojnásobku. V průměru modelů se evapotranspirace
+          téměř nezměnila, i když se oteplilo. Úspora vody
+          v listech vyrovnala vyšší nárok teplejšího vzduchu. <SourceLink id={swann}>(Swann a kol. 2016, abstrakt, obr. 2 a metody)</SourceLink>
         </p>
         <p>
-          Výsledek proto závisí na ukazateli. Index PDSI počítá odběr vody z teploty a s úsporou vody rostlinami
-          nepočítá. Podle něj se v těchto modelech zhoršilo sucho na více než 70 % souše. Rozdíl srážek a výparu
+          Výsledek proto závisí na ukazateli. Index PDSI tu počítá odběr vody z teploty, energie, vlhkosti vzduchu
+          a větru a s úsporou vody rostlinami nepočítá. Podle něj se v těchto modelech zhoršilo sucho na více než 70 % souše. Rozdíl srážek a výparu
           přímo z modelu, který úsporu obsahuje, ukázal zhoršení jen na 37 % souše. Obě veličiny se shodly na
-          vysychání jihu Severní Ameriky, severovýchodu Jižní Ameriky a jihu Evropy. <SourceLink id={swann}>(Swann a kol. 2016, obr. 1 a 4)</SourceLink>
+          vysychání jihu Severní Ameriky, severovýchodu Jižní Ameriky a jihu Evropy. <SourceLink id={swann}>(Swann a kol. 2016, obr. 1 a 4 a metody)</SourceLink>
         </p>
         <p>
           Odkud se bere menší úhrn srážek v některých oblastech, vysvětluje
@@ -287,7 +291,8 @@ export function SoilMoistureDroughtProjectionArticle() {
           Pro budoucnost žádné měření neexistuje. Klimatický model proto rozdělí souš na pole a v každém poli
           vede účet vody v několika vrstvách půdy. Přičítá srážky a tání sněhu. Odečítá výpar, odběr vody
           rostlinami a odtok. Výsledkem je vlhkost svrchní vrstvy i celé půdy, jak ji model zachycuje. Hloubka
-          půdy se mezi modely liší, například 3,57 m v modelu BCC a 12 m v modelu CNRM. <SourceLink id={cook}>(Cook a kol. 2020, oddíly 2 a 3.3)</SourceLink>
+          půdy se mezi modely liší, například 3,57 m v modelu BCC a 12 m v modelu CNRM, kde se
+          ale voda pohybuje jen do hloubky 8 m. <SourceLink id={cook}>(Cook a kol. 2020, oddíly 2 a 3.3)</SourceLink>
         </p>
         <Figure id="postup" file="vypocet" height={600} alt="Pět kroků od emisního scénáře přes vodní bilanci a změnu v násobcích směrodatné odchylky ke shodě modelů a výsledku">
           Postup studie Cook a kol. (2020), oddíl 2. Míra shody R pochází z práce Knuttiho a Sedláčka (2013), na
@@ -380,8 +385,9 @@ export function SoilMoistureDroughtProjectionArticle() {
         <p>
           Vysychání nepostihne celou souš stejně. Tři světové studie s různými ukazateli a dvěma generacemi modelů
           se shodují v tom, že Středomoří patří k nejvíc postiženým oblastem. Studie Cooka a Lua navíc shodně
-          řadí mezi nejvíc postižené západ a jihozápad Severní Ameriky, tropickou Jižní Ameriku a jih Afriky.
-          Třetí studie tyto oblasti v textu zvlášť nehodnotí. <SourceLink id={cook}>(Cook a kol. 2020, oddíly 3.3 a 3.7)</SourceLink> <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, oddíl 4.2)</SourceLink> <SourceLink id={lu}>(Lu a kol. 2019, oddíl Results)</SourceLink>
+          řadí mezi nejvíc postižené tropickou Jižní Ameriku a jih Afriky. Západ Severní Ameriky k nim přidává jen
+          Cook. Lu nachází zřetelné vysychání místy na jihozápadě USA. Třetí studie tyto oblasti v textu zvlášť
+          nehodnotí. <SourceLink id={cook}>(Cook a kol. 2020, oddíly 3.3 a 3.7)</SourceLink> <SourceLink id={lindenlaub}>(Lindenlaub a kol. 2026, oddíl 4.2)</SourceLink> <SourceLink id={lu}>(Lu a kol. 2019, oddíl Results)</SourceLink>
         </p>
         <RegionTable />
         <p>
@@ -431,8 +437,8 @@ export function SoilMoistureDroughtProjectionArticle() {
         <p>
           Lu a kolegové rozložili nejistotu výsledku na části. Po celé století připadá přes 80 % nejistoty na
           rozdíly mezi modely. Do roku 2030 je druhým zdrojem přirozené kolísání a po něm volba scénáře. U teploty
-          je to naopak, tam na konci století převažuje scénář. Rozptyl mezi 17 modely činí 10,4 % plochy, mezi čtyřmi
-          scénáři jen 4,2 %. <SourceLink id={lu}>(Lu a kol. 2019, oddíl Results)</SourceLink>
+          je to naopak, tam na konci století převažuje scénář. Směrodatná odchylka mezi 17 modely činí 10,4 %
+          plochy, mezi čtyřmi scénáři jen 4,2 %. <SourceLink id={lu}>(Lu a kol. 2019, oddíl Results)</SourceLink>
         </p>
 
         <h2 id="evropa">Evropa: delší sucha a více suchých měsíců</h2>
@@ -454,7 +460,8 @@ export function SoilMoistureDroughtProjectionArticle() {
         <p>
           Nejdelší sucho trvá v projekcích až 100 měsíců při středních a až 300 měsíců při velmi vysokých
           emisích. Při velmi vysokých emisích jsou sucha delší ve všech pěti modelech. Průměrně zasahují 41 %
-          a 43 % území. Vyšší četnost takových suchů studie potvrdit nemohla. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl 3)</SourceLink>
+          a 43 % území. Vyšší četnost takových suchů studie potvrdit nemohla, protože výpočty
+          končí rokem 2100. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl 3)</SourceLink>
         </p>
         <p>
           Na četnost se zaměřili Vittal Hari a jeho kolegové. Sledovali dvě suchá léta po sobě ve střední Evropě.
@@ -481,11 +488,12 @@ export function SoilMoistureDroughtProjectionArticle() {
         </p>
         <p>
           V kontinentální oblasti roste počet měsíců sucha z 2,0 na 3,9 za rok. V atlantské
-          oblasti je to z 2,0 na 3,8. Studie uvádí pro oblasti jen medián, rozptyl výpočtů ukazuje v obrázku. <SourceLink id={samaniego}>(Samaniego a kol. 2018, tab. 1 a obr. 2)</SourceLink>
+          oblasti je to z 2,0 na 3,8. Studie uvádí pro počet měsíců v oblastech jen medián. Rozdělení
+          jednotlivých výpočtů ukazuje pouze pro plochu a trvání sucha v celé Evropě. <SourceLink id={samaniego}>(Samaniego a kol. 2018, tab. 1 a obr. 1)</SourceLink>
         </p>
         <p>
-          Plocha Evropy zasažená suchem vychází při oteplení o 1,5 K v mediánu 18,7 %. Při 3 K je to 26,2 %, tedy
-          o 40 % víc, se směrodatnou odchylkou 24 %. <SourceLink id={samaniego}>(Samaniego a kol. 2018, abstrakt)</SourceLink>
+          Největší sucho za třicet let zasáhne při oteplení o 1,5 K v mediánu 18,7 % území Evropy. Při 3 K je to
+          26,2 %, tedy o 40 % víc. Nejistotu tohoto nárůstu studie udává jako ±24 %. <SourceLink id={samaniego}>(Samaniego a kol. 2018, abstrakt a obr. 1)</SourceLink>
         </p>
 
         <h2 id="cesko">Česko: sucho přibývá hlavně v létě</h2>
@@ -551,9 +559,11 @@ export function SoilMoistureDroughtProjectionArticle() {
           podceňují. To je naše interpretace, nikoli závěr studie. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl 3)</SourceLink>
         </p>
         <p>
-          Lu a kolegové porovnali změnu s přirozeným kolísáním. Poměr signálu k šumu ukazuje, zda je změna větší než
-          obvyklé výkyvy. Hodnotu pod −1, tedy zřetelné vysychání, dává jen část Středomoří a Evropy, jihozápad USA
-          a jih Afriky. Žádná oblast nedosáhla zřetelného zvlhčení. <SourceLink id={lu}>(Lu a kol. 2019, oddíl Results)</SourceLink>
+          Lu a kolegové porovnali změnu vlhkosti půdy s celkovou nejistotou výpočtů. Ta spojuje přirozené kolísání,
+          rozdíly mezi modely a rozdíly mezi scénáři. Poměr signálu k šumu je velikost změny dělená odmocninou
+          z této nejistoty. Hodnota pod −1 znamená, že vysychání nejistotu převyšuje. Na konci století to platí jen
+          ve velmi malé části Středomoří a Evropy, na jihozápadě USA a na jihu Afriky. Žádná oblast nedosáhla
+          zřetelného zvlhčení. <SourceLink id={lu}>(Lu a kol. 2019, oddíl Results)</SourceLink>
         </p>
 
         <h2 id="rozdily-studii">Proč se výsledky studií liší</h2>
@@ -618,8 +628,8 @@ export function SoilMoistureDroughtProjectionArticle() {
           </p>
           <p>
             <strong>Malý počet výpočtů pro Evropu.</strong> Projekce vícelých suchů stojí na pěti modelech, z každého
-            jen na jednom běhu. Vícelé sucho je vzácné, takže jeho četnost z tak malého souboru určit nelze. Historické
-            běhy modelů sucho let 2018 až 2020 nevytvoří. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl 3)</SourceLink>
+            jen na jednom běhu. Vyšší četnost studie potvrdit nemohla, protože výpočty končí rokem 2100 a sucha v nich
+            trvají dlouho. V historických bězích nebylo žádné sucho tak intenzivní jako v letech 2018 až 2020. <SourceLink id={rakovec}>(Rakovec a kol. 2022, oddíl 3)</SourceLink>
           </p>
           <p>
             <strong>Česká projekce.</strong> Model SoilClim nepočítá se zpětnou vazbou mezi půdou a atmosférou.

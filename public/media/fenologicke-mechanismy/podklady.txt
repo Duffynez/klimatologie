@@ -13,6 +13,8 @@ Rostlinný a ptačí vývoj mají odlišné biologické řízení. Společný ob
 
 1. kalendar.svg
 Roční průběh délky dne poskytuje opakující se sezónní informaci.
+Garner a Allard 1920, s. 553–606: původní pokusy s délkou dne, závěry na s. 603–604.
+https://archive.org/details/journalofagricul18unit/page/553
 Garner 1933, s. 347–348: rozdílné reakce rostlin na délku dne, neexistence jediné hranice platné pro všechny rostliny.
 https://doi.org/10.1104/pp.8.3.347
 Veřejný plný text: https://pmc.ncbi.nlm.nih.gov/articles/PMC439034/
@@ -29,6 +31,8 @@ https://doi.org/10.1111/j.1365-2486.2006.01193.x
 Primack a kol. 2015: zimní klid, předchozí chlad, následné teplo, meze laboratorních větví.
 https://doi.org/10.1093/aob/mcv032
 Veřejný plný text: https://pmc.ncbi.nlm.nih.gov/articles/PMC4640118/
+Fadón a kol. 2018: založení květů třešně koncem léta, zimní klid květních pupenů a potřeba chladu.
+https://doi.org/10.3389/fpls.2018.00171
 Wang a kol. 2020: otevření prvního květu (BBCH 60), šest druhů dřevin, teploty 12/15/18 °C, osvětlení 10/14 hodin.
 Chladové skupiny vznikly různými termíny odběru po 3/38/59 dnech s denním průměrem pod 5 °C. Nešlo o izolované náhodné přidělení délky chladu.
 https://doi.org/10.3389/fpls.2020.00443
