@@ -3233,7 +3233,7 @@ test("publishes the Czech heat mortality article with results that follow from t
   const decades = body.match(/<table aria-describedby="praha-desetileti-podklad">([\s\S]*?)<\/table>/)?.[1];
   assert.deepEqual([...decades.matchAll(/<td>(\d+) \(\d+–\d+\)<\/td>/g)].map(match => Number(match[1])), data.praha.hodnoty.map(row => row.umrti[0]));
   const outlook = body.match(/<table aria-describedby="vyhled-cesko-podklad">([\s\S]*?)<\/table>/)?.[1];
-  const cells = [...outlook.matchAll(/<td>([−+]?[\d ]+) \([^<]*\)<\/td>/g)].map(match => Number(match[1].replace("−", "-").replace(/ /g, "")));
+  const cells = [...outlook.matchAll(/<td>([−+]?[\d\s]+) \([^<]*\)<\/td>/g)].map(match => Number(match[1].replace("−", "-").replace(/\s/g, "")));
   assert.equal(cells.length, 15);
   for (let i = 0; i < 15; i += 3) assert.ok(Math.abs(cells[i] + cells[i + 1] - cells[i + 2]) <= 10, String(cells[i]));
 });

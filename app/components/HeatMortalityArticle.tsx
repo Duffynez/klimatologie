@@ -55,7 +55,7 @@ const definitions = [
   ["Česko, srpen 2015", "Vlna veder: nejméně tři dny s průměrem od 21,2 °C, jednou nad 23,2 °C", "Úmrtí z přirozených příčin v týž den", "Očekávaný počet pro stejný den bez vlny", "+20,4 % denně, celkem 85 na milion (71–99)", urban2017, "Urban a kol. 2017"],
   ["Česko, 1995–2019", "Den teplejší než 99 % dnů sezóny (25,5 °C)", "Všechna úmrtí do 14 dnů", "Teplota s nejnižší úmrtností", "Ženy +25 % (21–30), muži +16 % (11–20)", vesier, "Vésier a Urban 2023"],
   ["Česko, 1987–2019", "Každý den nad 18,1 °C, průměr v kraji", "Všechna úmrtí do 21 dnů", "Teplota s nejnižší úmrtností", "406 úmrtí za rok, z toho 253 (203–304) v mimořádném horku", janos2023, "Janoš a kol. 2023"],
-  ["Česko, 2005–2026", "Teplo nad 18,1 °C, průměr týdne", "Všechna úmrtí v týž týden a ve dvou dalších", "Stejný týden téhož roku bez tepla", "840 úmrtí za rok (620–1 055)", own, "vlastní výpočet"],
+  ["Česko, 2005–2026", "Teplo nad 18,1 °C, průměr týdne", "Všechna úmrtí v týž týden a ve dvou dalších", "Stejný týden téhož roku bez tepla", "840 úmrtí za rok (620–1 055)", own, "vlastní výpočet"],
   ["Praha, 2010–2019", "Den teplejší než 99 % dnů sezóny", "Všechna úmrtí od května do září", "Prostřední teplota desetiletí", "+50 % (33–69)", prague, "Urban a kol. 2022"],
   ["Ahmadábád, květen 2010", "Celý měsíc s mimořádným vedrem", "Všechna úmrtí v městské evidenci", "Průměr května 2009 a 2011", "+43 %, rozmezí studie neuvádí", azhar, "Azhar a kol. 2014"],
   ["Jižní Afrika, 1997–2013", "Den teplejší než 99 % dnů, podle denního maxima", "Všechna úmrtí do 21 dnů", "Teplota s nejnižší úmrtností", "+6 % (3–9)", scovronick, "Scovronick a kol. 2018"],
@@ -63,11 +63,11 @@ const definitions = [
 ];
 
 const balance = [
-  ["Celé Česko, 1994–2005", "výchozí stav", "20 (10–40)", "800 (590–1 000)", "820 (600–1 030)", naz, "Naz a kol. 2026"],
+  ["Celé Česko, 1994–2005", "výchozí stav", "20 (10–40)", "800 (590–1 000)", "820 (600–1 030)", naz, "Naz a kol. 2026"],
   ["Celé Česko, 2085–2096", "velmi vysoké emise, obyvatelstvo beze změny", "90 (30–160)", "580 (430–740)", "680 (490–860)", naz, "Naz a kol. 2026"],
-  ["Celé Česko, 2085–2096", "velmi vysoké emise, stárnoucí obyvatelstvo", "200 (90–300)", "1 050 (770–1 320)", "1 240 (930–1 560)", naz, "Naz a kol. 2026"],
+  ["Celé Česko, 2085–2096", "velmi vysoké emise, stárnoucí obyvatelstvo", "200 (90–300)", "1 050 (770–1 320)", "1 240 (930–1 560)", naz, "Naz a kol. 2026"],
   ["Česká města, 2050–2054", "vysoké emise, změna způsobená oteplením", "+205 (20–566)", "−226 (−482 až −63)", "−21 (−228 až +304)", masselot, "Masselot a kol. 2025"],
-  ["Česká města, 2095–2099", "vysoké emise, změna způsobená oteplením", "+741 (180–1 779)", "−427 (−688 až −211)", "+315 (−225 až +1 269)", masselot, "Masselot a kol. 2025"],
+  ["Česká města, 2095–2099", "vysoké emise, změna způsobená oteplením", "+741 (180–1 779)", "−427 (−688 až −211)", "+315 (−225 až +1 269)", masselot, "Masselot a kol. 2025"],
 ];
 
 type HeatFigureProps = { id: string; file: string; height: number; alt: string; children: ReactNode };
