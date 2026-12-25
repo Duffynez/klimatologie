@@ -1,0 +1,52 @@
+{
+ "popis": "Hodnoty grafů článku Horko, sucho a výnos pšenice převzaté z původních prací a úředních evidencí. Vlastní výpočty jsou v souborech vypocty.json, roky.csv a ruzyne-2018.csv.",
+ "ceskeVynosy": {
+  "vysvetleni": "Průměrný výnos pšenice celkem (ozimé i jarní) v tunách na hektar je v souboru vynosy-csu.csv. Výnosy v oblastech v letech 2007–2018, podíl sklizně a plochy, jsou v souboru vynosy-oblasti.csv.",
+  "zdroje": ["1961–2024: ČSÚ, České zemědělství očima statistiky 1918–2024, tabulka 5.1, https://csu.gov.cz/produkty/ceske-zemedelstvi-ocima-statistiky-1918-2024", "2025, odhad 2026 a oblasti: Eurostat, tabulky apro_cpnh1 a apro_cpnhr, plodina C1110, https://ec.europa.eu/eurostat/databrowser/view/apro_cpnh1/default/table, staženo 25. 12. 2026"]
+ },
+ "ruzyne": {
+  "vysvetleni": "Výnos ozimé pšenice v tunách na hektar, průměr a směrodatná odchylka opakovaných parcel.",
+  "zdroj": "10.3390/agronomy12122941, tabulka 3",
+  "hodnoty": [
+   { "rok": 2018, "odruda": "Rebel", "bezDeste": [4.12, 0.11], "jenDest": [7.03, 0.16], "zavlaha": [8.19, 0.05] },
+   { "rok": 2018, "odruda": "Ponticus", "bezDeste": [3.85, 0.07], "jenDest": [7.01, 0.32], "zavlaha": [7.50, 0.22] },
+   { "rok": 2019, "odruda": "Rebel", "bezDeste": [3.57, 0.19], "jenDest": [5.33, 0.39], "zavlaha": [7.39, 0.17] },
+   { "rok": 2019, "odruda": "Ponticus", "bezDeste": [3.72, 0.23], "jenDest": [5.98, 0.29], "zavlaha": [7.12, 0.01] }
+  ]
+ },
+ "dobaHorka": {
+  "vysvetleni": "Změna výnosu nebo hmotnosti zrna po krátkém horku oproti neohřáté pšenici v procentech. Talukder: rozpětí čtyř odrůd. Girousseová: jedna odrůda, hmotnost zrna 42,6, 40,8 a 36,1 mg.",
+  "hodnoty": [
+   { "doba": "těsně před kvetením", "pokus": "35 °C, 3 hodiny", "velicina": "výnos", "od": -35, "do": -18, "zdroj": "Talukder a kol. 2010" },
+   { "doba": "7 až 10 dní po kvetení", "pokus": "35 °C, 3 hodiny", "velicina": "výnos", "od": -30, "do": -19, "zdroj": "Talukder a kol. 2010" },
+   { "doba": "5 dní po odkvětu", "pokus": "38 °C, čtyřikrát 4 hodiny", "velicina": "hmotnost zrna", "od": -4.2, "do": -4.2, "zdroj": "10.1371/journal.pone.0285218, tabulka 1, rozdíl není statisticky průkazný" },
+   { "doba": "23 dní po odkvětu", "pokus": "38 °C, čtyřikrát 4 hodiny", "velicina": "hmotnost zrna", "od": -15.3, "do": -15.3, "zdroj": "10.1371/journal.pone.0285218, tabulka 1" }
+  ]
+ },
+ "podilCloveka": {
+  "vysvetleni": "Změna výnosu nebo produkce pšenice, kterou studie připisují lidskému vlivu na klima, v procentech. Německo: průměr a rozpětí 95 % výsledků 23 klimatických modelů. Kazachstán: dva klimatické modely.",
+  "hodnoty": [
+   { "misto": "Německo 2018–2020", "plodina": "ozimá pšenice", "stred": -0.39, "od": -0.72, "do": -0.07, "zdroj": "10.1088/2752-5295/ae541a" },
+   { "misto": "Severní Kazachstán 2000–2019", "plodina": "jarní pšenice, model MIROC6", "stred": -6.2, "zdroj": "10.1088/2752-5295/ad53f7" },
+   { "misto": "Severní Kazachstán 2000–2019", "plodina": "jarní pšenice, model CanESM5", "stred": -8.2, "zdroj": "10.1088/2752-5295/ad53f7" }
+  ]
+ },
+ "vyhled": {
+  "sucho": {
+   "vysvetleni": "Podíl světové plochy pšenice s velmi vážným nedostatkem vody během tří let, v procentech. Průměr a směrodatná odchylka 27 klimatických modelů. Pro nízké emise uvádí práce na konci století jen přibližné zdvojnásobení.",
+   "zdroj": "10.1126/sciadv.aau2406, oddíl Present and expected SWS extent",
+   "hodnoty": [
+    { "obdobi": "1961–1990", "scenar": "výchozí klima", "stred": 11.8, "odchylka": 4.4 },
+    { "obdobi": "2011–2040", "scenar": "nízké emise (RCP2.6)", "stred": 26.8, "odchylka": 10.6 },
+    { "obdobi": "2011–2040", "scenar": "velmi vysoké emise (RCP8.5)", "stred": 28.5, "odchylka": 11.7 },
+    { "obdobi": "konec století", "scenar": "střední emise (RCP4.5)", "stred": 44.5, "odchylka": 12.3 },
+    { "obdobi": "konec století", "scenar": "velmi vysoké emise (RCP8.5)", "stred": 62.3, "odchylka": 13.7 }
+   ]
+  },
+  "vynos": {
+   "vysvetleni": "Změna průměrného výnosu ozimé pšenice v Evropské unii v letech 2040–2069 oproti letům 1981–2010 v procentech, střed osmi modelů růstu a tří scénářů RCP2.6, RCP4.5 a RCP8.5.",
+   "zdroj": "10.1038/s41467-018-06525-2",
+   "hodnoty": [["s účinkem CO₂ na růst", 4], ["bez účinku CO₂", -9]]
+  }
+ }
+}

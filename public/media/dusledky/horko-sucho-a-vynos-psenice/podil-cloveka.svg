@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="478" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 478" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Lidský vliv na teplotu května a června v Česku a na výnos pšenice v Německu a Kazachstánu</title>
+	<desc>Patnáct klimatických modelů: květen a červen 2001 až 2020 v Česku jsou s lidským vlivem v průměru o 0,7 °C teplejší, rozpětí −0,2 až 1,7 °C. Výnos ozimé pšenice v Německu 2018 až 2020 −0,4 %, rozpětí −0,7 až −0,1 %. Severní Kazachstán 2000 až 2019 −6,2 a −8,2 % podle dvou modelů.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="478"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-478)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="478" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="454" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,908) scale(1,-1)" text-anchor="start">Kolik přidal lidský vliv na klima</text>
+			<text x="14" y="434" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,868) scale(1,-1)" text-anchor="start">Květen a červen v Česku 2001–2020, rozdíl ve °C</text>
+			<path d="M 100,336 L 100,418" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="100" y="318" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,636) scale(1,-1)" text-anchor="middle">0,0</text>
+			<path d="M 185,336 L 185,418" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="185.0" y="318" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,636) scale(1,-1)" text-anchor="middle">0,5</text>
+			<path d="M 270,336 L 270,418" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="270" y="318" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,636) scale(1,-1)" text-anchor="middle">1,0</text>
+			<path d="M 355,336 L 355,418" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="355.0" y="318" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,636) scale(1,-1)" text-anchor="middle">1,5</text>
+			<path d="M 66,370 L 389,370" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="220.7" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="268.3" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="93.2" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="156.1" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="195.2" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="295.5" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="266.6" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="280.20000000000005" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="67.7" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="385.59999999999997" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="287.0" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="281.9" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="147.6" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="198.6" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="139.1" cy="370" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 219,356 L 219,384" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="219.0" y="394" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,788) scale(1,-1)" text-anchor="middle">průměr +0,7 °C</text>
+			<path d="M 14,296 L 426,296" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="14" y="272" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,544) scale(1,-1)" text-anchor="start">Změna výnosu nebo produkce pšenice v %</text>
+			<path d="M 214,70 L 214,256" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="214" y="52" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,104) scale(1,-1)" text-anchor="middle">−10</text>
+			<path d="M 256,70 L 256,256" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="256" y="52" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,104) scale(1,-1)" text-anchor="middle">−8</text>
+			<path d="M 298,70 L 298,256" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="298" y="52" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,104) scale(1,-1)" text-anchor="middle">−6</text>
+			<path d="M 340,70 L 340,256" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="340" y="52" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,104) scale(1,-1)" text-anchor="middle">−4</text>
+			<path d="M 382,70 L 382,256" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="382" y="52" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,104) scale(1,-1)" text-anchor="middle">−2</text>
+			<path d="M 424,70 L 424,256" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="424" y="52" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,104) scale(1,-1)" text-anchor="middle">0</text>
+			<text x="14" y="232" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="start">Německo 2018–2020</text>
+			<text x="14" y="216" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,432) scale(1,-1)" text-anchor="start">ozimá pšenice</text>
+			<path d="M 408.88,224 L 422.53,224" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 408.88,219 L 408.88,229" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 422.53,219 L 422.53,229" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="415.81" cy="224" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="397.81" y="219" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,438) scale(1,-1)" text-anchor="end">−0,4 %</text>
+			<text x="14" y="172" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,344) scale(1,-1)" text-anchor="start">Kazachstán 2000–2019</text>
+			<text x="14" y="156" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,312) scale(1,-1)" text-anchor="start">model MIROC6</text>
+			<circle cx="293.79999999999995" cy="164" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="281.79999999999995" y="159" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,318) scale(1,-1)" text-anchor="end">−6,2 %</text>
+			<text x="14" y="112" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,224) scale(1,-1)" text-anchor="start">Kazachstán 2000–2019</text>
+			<text x="14" y="96" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,192) scale(1,-1)" text-anchor="start">model CanESM5</text>
+			<circle cx="251.8" cy="104" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="239.8" y="99" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,198) scale(1,-1)" text-anchor="end">−8,2 %</text>
+			<circle cx="22" cy="20" r="5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="33" y="16" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,32) scale(1,-1)" text-anchor="start">jeden klimatický model</text>
+			<circle cx="212" cy="20" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="224" y="16" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,32) scale(1,-1)" text-anchor="start">výsledek studie výnosů</text>
+		</g>
+	</g>
+</svg>

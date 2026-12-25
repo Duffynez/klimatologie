@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="366" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 366" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Účinek krátkého horka na pšenici podle vývojové fáze</title>
+	<desc>Výnos čtyř odrůd po jednom dni s 35 °C: těsně před kvetením −35 až −18 %, 7 až 10 dní po kvetení −30 až −19 %. Hmotnost zrna po čtyřech dnech s 38 °C: 5 dní po odkvětu −4 %, neprůkazně, 23 dní po odkvětu −15 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="366"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-366)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="366" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="342" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,684) scale(1,-1)" text-anchor="start">Stejné horko v různé době</text>
+			<text x="14" y="322" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,644) scale(1,-1)" text-anchor="start">Změna proti neohřáté pšenici v %</text>
+			<path d="M 208,56 L 208,306" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="208.0" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">−40</text>
+			<path d="M 262,56 L 262,306" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="262.0" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">−30</text>
+			<path d="M 316,56 L 316,306" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="316.0" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">−20</text>
+			<path d="M 370,56 L 370,306" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="370.0" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">−10</text>
+			<path d="M 424,56 L 424,306" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="424.0" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">0</text>
+			<text x="14" y="286" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,572) scale(1,-1)" text-anchor="start">těsně před kvetením</text>
+			<text x="14" y="270" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,540) scale(1,-1)" text-anchor="start">35 °C, 3 hodiny</text>
+			<rect x="235.0" y="270" width="91.80000000000001" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="333.8" y="273" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,546) scale(1,-1)" text-anchor="start">−35 až −18 %</text>
+			<text x="14" y="224" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,448) scale(1,-1)" text-anchor="start">7 až 10 dní po kvetení</text>
+			<text x="14" y="208" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,416) scale(1,-1)" text-anchor="start">35 °C, 3 hodiny</text>
+			<rect x="262.0" y="208" width="59.39999999999998" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="328.4" y="211" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,422) scale(1,-1)" text-anchor="start">−30 až −19 %</text>
+			<text x="14" y="162" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,324) scale(1,-1)" text-anchor="start">5 dní po odkvětu</text>
+			<text x="14" y="146" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,292) scale(1,-1)" text-anchor="start">38 °C, čtyřikrát 4 hodiny</text>
+			<circle cx="401.32" cy="154" r="7" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="389.32" y="149" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,298) scale(1,-1)" text-anchor="end">−4 %</text>
+			<text x="14" y="100" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,200) scale(1,-1)" text-anchor="start">23 dní po odkvětu</text>
+			<text x="14" y="84" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,168) scale(1,-1)" text-anchor="start">38 °C, čtyřikrát 4 hodiny</text>
+			<circle cx="341.38" cy="92" r="7" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="329.38" y="87" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,174) scale(1,-1)" text-anchor="end">−15 %</text>
+			<rect x="14" y="8" width="16" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="36" y="9" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,18) scale(1,-1)" text-anchor="start">výnos čtyř odrůd</text>
+			<circle cx="166" cy="14" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="178" y="9" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,18) scale(1,-1)" text-anchor="start">hmotnost zrna jedné odrůdy</text>
+		</g>
+	</g>
+</svg>
