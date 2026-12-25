@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Změna počtu dní se sněhem do konce století podle emisního scénáře</title>
+	<desc>V 59 horských povodích Česka ubude do let 2070–2099 při nízkých emisích 22 dní se sněhem a při velmi vysokých 82 dní, dva krajní výpočty dávají 11 a 92 dní. Ve vrchovinách jižně od české hranice ubude při nízkých emisích 14 dní s rozpětím 4 až 29 a při velmi vysokých 47 dní s rozpětím 31 až 57.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="500"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="500" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="476" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,952) scale(1,-1)">O kolik dní se sněhem přijdeme</text>
+			<text x="14" y="456" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,912) scale(1,-1)">Změna počtu dní se sněhem do konce století</text>
+			<text x="14" y="426" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,852) scale(1,-1)">A. Horská povodí v Česku</text>
+			<text x="14" y="410" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,820) scale(1,-1)">59 povodí, 2070–2099 proti 1980–2005</text>
+			<path d="M 160,274 L 160,398 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="147.8065" y="260" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,520) scale(1,-1)">−100</text>
+			<path d="M 211.2,274 L 211.2,398 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="202.06449999999998" y="260" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,520) scale(1,-1)">−80</text>
+			<path d="M 262.4,274 L 262.4,398 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="253.26449999999997" y="260" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,520) scale(1,-1)">−60</text>
+			<path d="M 313.6,274 L 313.6,398 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="304.46450000000004" y="260" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,520) scale(1,-1)">−40</text>
+			<path d="M 364.8,274 L 364.8,398 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="355.66450000000003" y="260" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,520) scale(1,-1)">−20</text>
+			<path d="M 416,274 L 416,398 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="412.942" y="260" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,520) scale(1,-1)">0</text>
+			<text x="14" y="380" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,760) scale(1,-1)">Nízké emise</text>
+			<text x="14" y="366" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,732) scale(1,-1)">1 výpočet</text>
+			<rect x="359.68" y="369.0" width="56.31999999999999" height="18.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="332.087" y="374" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,748) scale(1,-1)">−22</text>
+			<text x="14" y="340" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,680) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="326" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,652) scale(1,-1)">6 výpočtů</text>
+			<rect x="206.07999999999998" y="329.0" width="209.92000000000002" height="18.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="214.07999999999998" y="334" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,668) scale(1,-1)">−82</text>
+			<text x="14" y="302" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,604) scale(1,-1)">Dva krajní výpočty</text>
+			<text x="14" y="288" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,576) scale(1,-1)">studie</text>
+			<path d="M 180.48,296 L 387.84,296 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 180.48,291 L 180.48,301 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 387.84,291 L 387.84,301 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="182.48" y="304" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,608) scale(1,-1)">−92</text>
+			<text x="367.569" y="304" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,608) scale(1,-1)">−11</text>
+			<text x="14" y="226" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,452) scale(1,-1)">B. Vrchoviny jižně od české hranice</text>
+			<text x="14" y="210" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,420) scale(1,-1)">600–1 000 m, 2071–2100 proti 2001–2020</text>
+			<path d="M 160,92 L 160,198 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="147.8065" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">−100</text>
+			<path d="M 211.2,92 L 211.2,198 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="202.06449999999998" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">−80</text>
+			<path d="M 262.4,92 L 262.4,198 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="253.26449999999997" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">−60</text>
+			<path d="M 313.6,92 L 313.6,198 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="304.46450000000004" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">−40</text>
+			<path d="M 364.8,92 L 364.8,198 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="355.66450000000003" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">−20</text>
+			<path d="M 416,92 L 416,198 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="412.942" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">0</text>
+			<text x="14" y="178" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,356) scale(1,-1)">Nízké emise</text>
+			<text x="14" y="164" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,328) scale(1,-1)">4 výpočty</text>
+			<rect x="380.15999999999997" y="167.0" width="35.84000000000003" height="18.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 341.76,160 L 405.76,160 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 341.76,155 L 341.76,165 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 405.76,155 L 405.76,165 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="352.56699999999995" y="172" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,344) scale(1,-1)">−14</text>
+			<text x="287.602" y="156" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,312) scale(1,-1)">−29 až −4</text>
+			<text x="14" y="128" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,256) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="114" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,228) scale(1,-1)">23 výpočtů</text>
+			<rect x="295.68" y="117.0" width="120.32" height="18.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<path d="M 270.08,110 L 336.64,110 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 270.08,105 L 270.08,115 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 336.64,105 L 336.64,115 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="268.087" y="122" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,244) scale(1,-1)">−47</text>
+			<text x="209.80599999999998" y="106" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,212) scale(1,-1)">−57 až −31</text>
+			<text x="14" y="48" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,96) scale(1,-1)">Sloupec: průměr. Tenká čára: nejnižší a nejvyšší výpočet.</text>
+			<text x="14" y="32" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,64) scale(1,-1)">Panely se liší výchozím obdobím i definicí dne se sněhem.</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">A: Jeníček a kol. (2021). B: vlastní výpočet z dat Matiu a Hanzer (2022).</text>
+		</g>
+	</g>
+</svg>
