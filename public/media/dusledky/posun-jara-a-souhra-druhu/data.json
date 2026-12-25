@@ -1,0 +1,32 @@
+{
+ "popis": "Hodnoty grafů článku Posun jara a souhra druhů převzaté z původních prací. Vlastní výpočty z veřejných dat jsou v souboru vypocty.json.",
+ "posuny": {
+  "vysvetleni": "Posun jarního jevu ve dnech za desetiletí, kladné číslo znamená dřívější datum. U Veluwe jde o vlastní výpočet z dat Visser et al. 2021.",
+  "hodnoty": [
+   { "misto": "Lužní les na Dyji", "obdobi": "1961–2021", "zdroj": "10.3390/atmos13060978", "potrava": "rašení dubu", "potravaPosun": 2.0, "spotrebitel": "sýkory", "spotrebitelPosun": 1.4 },
+   { "misto": "Wytham u Oxfordu", "obdobi": "1961–2020", "zdroj": "10.1038/s41558-021-01140-4", "potrava": "housenky", "potravaPosun": 2.5, "spotrebitel": "sýkory", "spotrebitelPosun": 2.7 },
+   { "misto": "Hoge Veluwe", "obdobi": "1985–2020", "zdroj": "vypocty.json", "potrava": "housenky", "potravaPosun": null, "spotrebitel": "sýkory", "spotrebitelPosun": null },
+   { "misto": "Champagne", "obdobi": "1985–2011", "zdroj": "10.1371/journal.pbio.1001828", "potrava": "květ révy", "potravaPosun": 6.0, "spotrebitel": "srnčata", "spotrebitelPosun": 0, "poznamka": "U data porodů nebyl zjištěn žádný časový posun, v grafu je nula." },
+   { "misto": "Jezero Washington", "obdobi": "1977–2002", "zdroj": "10.1890/04-0151", "potrava": "řasy", "potravaPosun": 8.0, "spotrebitel": "perloočky", "spotrebitelPosun": 0, "poznamka": "Řasy 20 dní za 25 let. U perlooček nebyl zjištěn žádný časový posun, v grafu je nula." }
+  ]
+ },
+ "uspech": {
+  "vysvetleni": "Podíl jedinců nebo semen v procentech při souhře a při velkém rozdílu v načasování.",
+  "hodnoty": [
+   { "druh": "Píďalka podzimní", "vysledek": "housenky přežily první dny", "souhra": 60, "popisSouhra": "po vyrašení dubu", "nesoulad": 1.6, "popisNesoulad": "4 dny před ním", "zdroj": "10.1098/rspb.2023.0414", "poznamka": "Nesoulad: 2 housenky ze 126." },
+   { "druh": "Srnčata v Champagni", "vysledek": "přežila do 8 měsíců", "souhra": 50, "popisSouhra": "do 12. května", "nesoulad": 24, "popisNesoulad": "31. května", "zdroj": "10.1371/journal.pbio.1001828" },
+   { "druh": "Dymnivka v Japonsku", "vysledek": "květy vytvořily semena", "souhra": 60, "popisSouhra": "s čmeláky", "nesoulad": 30, "popisNesoulad": "7 dní před nimi", "zdroj": "10.1098/rspb.2019.0573" },
+   { "druh": "Zajíc měnivý v Montaně", "vysledek": "přežil týden", "souhra": 96, "popisSouhra": "srst ladí", "nesoulad": 89, "popisNesoulad": "bílý bez sněhu", "zdroj": "10.1111/ele.12568" }
+  ]
+ },
+ "vyhled": {
+  "zdroj": "10.1098/rspb.2021.1337",
+  "vysvetleni": "Vypočtený nesoulad v Hoge Veluwe ve dnech, střed a 90% interval, tabulka 4 studie. Scénáře 1.5degNE, 2.0degNE, RCP4.5 a RCP8.5.",
+  "hodnoty": [
+   { "scenar": "Oteplení o 1,5 °C", "rok": 2095, "stred": 8.0, "od": 7.55, "do": 8.44 },
+   { "scenar": "Oteplení o 2 °C", "rok": 2095, "stred": 8.68, "od": 8.31, "do": 9.05 },
+   { "scenar": "Střední emise (RCP4.5)", "rok": 2075, "stred": 9.99, "od": 9.57, "do": 10.41 },
+   { "scenar": "Velmi vysoké (RCP8.5)", "rok": 2095, "stred": 14.63, "od": 14.37, "do": 14.9 }
+  ]
+ }
+}

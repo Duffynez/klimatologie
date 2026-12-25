@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="400" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 400" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Úspěch čtyř druhů při dobrém a špatném načasování</title>
+	<desc>Housenky píďalky: 60 % přežilo při vylíhnutí po vyrašení dubu, 2 % při vylíhnutí čtyři dny před ním. Srnčata: 50 % a 24 %. Semena dymnivky: 60 % a 30 %. Týdenní přežití zajíce měnivého: 96 % a 89 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="400"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-400)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="400" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="376" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,752) scale(1,-1)" text-anchor="start">Souhra a nesoulad u čtyř druhů</text>
+			<text x="14" y="356" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,712) scale(1,-1)" text-anchor="start">Podíl jedinců nebo květů, které uspěly, v procentech</text>
+			<path d="M 190,54 L 190,344" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="190.0" y="37" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 247.5,54 L 247.5,344" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="247.5" y="37" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)" text-anchor="middle">25</text>
+			<path d="M 305,54 L 305,344" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="305.0" y="37" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)" text-anchor="middle">50</text>
+			<path d="M 362.5,54 L 362.5,344" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="362.5" y="37" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)" text-anchor="middle">75</text>
+			<path d="M 420,54 L 420,344" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="420.0" y="37" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)" text-anchor="middle">100</text>
+			<text x="14" y="328" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,656) scale(1,-1)" text-anchor="start">Píďalka podzimní</text>
+			<text x="182" y="308" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,616) scale(1,-1)" text-anchor="end">po vyrašení dubu</text>
+			<rect x="190" y="302" width="138.0" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,49%,30%); fill-rule: evenodd;"/>
+			<text x="322.0" y="307" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,614) scale(1,-1)" text-anchor="end">60</text>
+			<text x="182" y="286" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,572) scale(1,-1)" text-anchor="end">4 dny před ním</text>
+			<rect x="190" y="280" width="3.680000000000007" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="199.68" y="285" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,570) scale(1,-1)" text-anchor="start">2</text>
+			<text x="194" y="328" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,656) scale(1,-1)" text-anchor="start">housenky přežily první dny</text>
+			<text x="14" y="256" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,512) scale(1,-1)" text-anchor="start">Srnčata v Champagni</text>
+			<text x="182" y="236" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,472) scale(1,-1)" text-anchor="end">do 12. května</text>
+			<rect x="190" y="230" width="115.0" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,49%,30%); fill-rule: evenodd;"/>
+			<text x="299.0" y="235" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,470) scale(1,-1)" text-anchor="end">50</text>
+			<text x="182" y="214" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,428) scale(1,-1)" text-anchor="end">31. května</text>
+			<rect x="190" y="208" width="55.19999999999999" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="239.2" y="213" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,426) scale(1,-1)" text-anchor="end">24</text>
+			<text x="194" y="256" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,512) scale(1,-1)" text-anchor="start">přežila do 8 měsíců</text>
+			<text x="14" y="184" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,368) scale(1,-1)" text-anchor="start">Dymnivka v Japonsku</text>
+			<text x="182" y="164" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,328) scale(1,-1)" text-anchor="end">s čmeláky</text>
+			<rect x="190" y="158" width="138.0" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,49%,30%); fill-rule: evenodd;"/>
+			<text x="322.0" y="163" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,326) scale(1,-1)" text-anchor="end">60</text>
+			<text x="182" y="142" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,284) scale(1,-1)" text-anchor="end">7 dní před nimi</text>
+			<rect x="190" y="136" width="69.0" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="253.0" y="141" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,282) scale(1,-1)" text-anchor="end">30</text>
+			<text x="194" y="184" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,368) scale(1,-1)" text-anchor="start">květy vytvořily semena</text>
+			<text x="14" y="112" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,224) scale(1,-1)" text-anchor="start">Zajíc měnivý v Montaně</text>
+			<text x="182" y="92" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,184) scale(1,-1)" text-anchor="end">srst ladí</text>
+			<rect x="190" y="86" width="220.79999999999995" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,49%,30%); fill-rule: evenodd;"/>
+			<text x="404.79999999999995" y="91" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,182) scale(1,-1)" text-anchor="end">96</text>
+			<text x="182" y="70" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,140) scale(1,-1)" text-anchor="end">bílý bez sněhu</text>
+			<rect x="190" y="64" width="204.7" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="388.7" y="69" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,138) scale(1,-1)" text-anchor="end">89</text>
+			<text x="194" y="112" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,224) scale(1,-1)" text-anchor="start">přežil týden</text>
+			<rect x="14" y="9" width="13" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,49%,30%); fill-rule: evenodd;"/>
+			<text x="33" y="10" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,20) scale(1,-1)" text-anchor="start">dobré načasování</text>
+			<rect x="170" y="9" width="13" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="189" y="10" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,20) scale(1,-1)" text-anchor="start">špatné načasování</text>
+		</g>
+	</g>
+</svg>

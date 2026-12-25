@@ -1,0 +1,551 @@
+{
+ "ceskeTeploty": {
+  "stanice2014_2025": 39,
+  "brezen": {
+   "2014": 6.37,
+   "2015": 3.98,
+   "2016": 3.07,
+   "2017": 5.82,
+   "2018": 0.52,
+   "2019": 5.43,
+   "2020": 3.75,
+   "2021": 2.66,
+   "2022": 3.35,
+   "2023": 4.44,
+   "2024": 6.82,
+   "2025": 5.29
+  },
+  "duben": {
+   "2014": 9.84,
+   "2015": 7.76,
+   "2016": 7.55,
+   "2017": 6.55,
+   "2018": 12.7,
+   "2019": 9.31,
+   "2020": 9.49,
+   "2021": 5.12,
+   "2022": 6.18,
+   "2023": 6.21,
+   "2024": 9.93,
+   "2025": 10.26
+  },
+  "prumerBrezen": 4.29,
+  "prumerDuben": 8.41,
+  "stanice1961_2025": 20,
+  "brezenDuben1961_1990": 4.29,
+  "brezenDuben1996_2025": 5.71
+ },
+ "okno": {
+  "buk": {
+   "dvojic": 295,
+   "lokalit": 27,
+   "rocne": {
+    "2014": 27.3,
+    "2015": 18.7,
+    "2016": 21.1,
+    "2017": 30.0,
+    "2018": 9.4,
+    "2019": 19.4,
+    "2020": 23.3,
+    "2021": 27.7,
+    "2022": 26.2,
+    "2023": 26.3,
+    "2024": 26.8,
+    "2025": 20.1
+   },
+   "prumerLet": 23.0,
+   "prumerBez2018": 24.3,
+   "sasanka2018": 103.0,
+   "strom2018": 112.4,
+   "sasankaPrumer": 96.0,
+   "stromPrumer": 119.1,
+   "lokalit2018": 27,
+   "nejmene2018": 1,
+   "nejvice2018": 22,
+   "nejkratsi2018": 19,
+   "zavislostBrezenDuben": {
+    "smernice": [
+     1.87,
+     -1.651
+    ],
+    "chyba": [
+     0.463,
+     0.375
+    ],
+    "r2": 0.805
+   },
+   "zavislostPrumer": {
+    "smernice": [
+     -0.537
+    ],
+    "chyba": [
+     1.259
+    ],
+    "r2": 0.018
+   }
+  },
+  "dub": {
+   "dvojic": 276,
+   "lokalit": 26,
+   "rocne": {
+    "2014": 35.7,
+    "2015": 28.0,
+    "2016": 33.8,
+    "2017": 39.0,
+    "2018": 14.3,
+    "2019": 30.3,
+    "2020": 32.5,
+    "2021": 37.5,
+    "2022": 35.9,
+    "2023": 35.7,
+    "2024": 32.8,
+    "2025": 28.4
+   },
+   "prumerLet": 32.0,
+   "prumerBez2018": 33.6,
+   "sasanka2018": 102.1,
+   "strom2018": 116.4,
+   "sasankaPrumer": 94.2,
+   "stromPrumer": 126.2,
+   "lokalit2018": 26,
+   "nejmene2018": 7,
+   "nejvice2018": 23,
+   "nejkratsi2018": 23,
+   "zavislostBrezenDuben": {
+    "smernice": [
+     1.927,
+     -2.222
+    ],
+    "chyba": [
+     0.423,
+     0.342
+    ],
+    "r2": 0.878
+   },
+   "zavislostPrumer": {
+    "smernice": [
+     -1.187
+    ],
+    "chyba": [
+     1.424
+    ],
+    "r2": 0.065
+   }
+  },
+  "habr": {
+   "dvojic": 230,
+   "lokalit": 21,
+   "rocne": {
+    "2014": 18.8,
+    "2015": 16.8,
+    "2016": 15.9,
+    "2017": 17.4,
+    "2018": 6.2,
+    "2019": 10.3,
+    "2020": 18.9,
+    "2021": 24.1,
+    "2022": 22.0,
+    "2023": 18.9,
+    "2024": 15.0,
+    "2025": 14.6
+   },
+   "prumerLet": 16.6,
+   "prumerBez2018": 17.5,
+   "sasanka2018": 102.0,
+   "strom2018": 108.2,
+   "sasankaPrumer": 93.2,
+   "stromPrumer": 109.8,
+   "lokalit2018": 21,
+   "nejmene2018": -10,
+   "nejvice2018": 16,
+   "nejkratsi2018": 13,
+   "zavislostBrezenDuben": {
+    "smernice": [
+     0.511,
+     -1.68
+    ],
+    "chyba": [
+     0.494,
+     0.4
+    ],
+    "r2": 0.679
+   },
+   "zavislostPrumer": {
+    "smernice": [
+     -1.64
+    ],
+    "chyba": [
+     0.923
+    ],
+    "r2": 0.24
+   }
+  }
+ },
+ "cestiPtaci": {
+  "sýkora koňadra": {
+   "zmenaZaRokProcent": 0.7,
+   "chybaProcent": 0.12
+  },
+  "lejsek bělokrký": {
+   "zmenaZaRokProcent": 1.15,
+   "chybaProcent": 0.3
+  },
+  "lejsek černohlavý": {
+   "zmenaZaRokProcent": 0.05,
+   "chybaProcent": 0.69
+  }
+ },
+ "hogeVeluwe": {
+  "hnizd": 4363,
+  "potomkuNaHnizdo": 0.42,
+  "asponJeden": 0.28,
+  "snaskaNaStupen": {
+   "smernice": [
+    -3.224,
+    -0.096
+   ],
+   "chyba": [
+    0.381,
+    0.039
+   ],
+   "r2": 0.74
+  },
+  "housenkyNaStupen": {
+   "smernice": [
+    -6.036,
+    -0.21
+   ],
+   "chyba": [
+    0.528,
+    0.055
+   ],
+   "r2": 0.858
+  },
+  "nesoulad": {
+   "1985": -0.8,
+   "1986": 0.9,
+   "1987": -4.3,
+   "1988": 10.6,
+   "1989": 6.0,
+   "1990": 0.6,
+   "1992": -6.7,
+   "1993": 14.0,
+   "1994": 7.3,
+   "1995": 10.9,
+   "1996": 0.5,
+   "1997": 1.6,
+   "1998": 10.5,
+   "1999": 10.1,
+   "2000": 10.3,
+   "2001": 12.1,
+   "2002": 4.6,
+   "2003": 9.6,
+   "2004": 8.4,
+   "2005": 5.8,
+   "2006": 13.1,
+   "2007": 17.6,
+   "2008": 9.7,
+   "2009": 10.7,
+   "2010": -5.7,
+   "2011": 12.8,
+   "2012": -0.8,
+   "2013": 8.4,
+   "2014": 11.2,
+   "2015": 9.9,
+   "2016": 6.7,
+   "2017": -12.5,
+   "2018": 13.7,
+   "2019": -3.1,
+   "2020": 9.8
+  },
+  "prumer": 6.1,
+  "prumer2001_2020": 7.1,
+  "let": 35,
+  "letPotrebaPozdeji": 28,
+  "desetileti": {
+   "1985–1994": 3.1,
+   "1995–2004": 7.9,
+   "2005–2014": 8.3,
+   "2011–2020": 5.6
+  },
+  "posunZaDesetileti1985_2020": {
+   "potreba": {
+    "smernice": [
+     -3.22
+    ],
+    "chyba": [
+     0.851
+    ],
+    "r2": 0.303
+   },
+   "housenky": {
+    "smernice": [
+     -4.093
+    ],
+    "chyba": [
+     1.15
+    ],
+    "r2": 0.277
+   }
+  },
+  "rok2007": {
+   "snaska": 14.1,
+   "hnizd": 92.0,
+   "potreba": 47.1,
+   "housenky": 29.5,
+   "nesoulad": 17.6,
+   "teplota11_3az20_4": 9.9,
+   "teplota6_3az14_5": 11.4
+  }
+ },
+ "potomci": {
+  "hnizd": 3087,
+  "let": 35,
+  "tridy": [
+   {
+    "od": -99,
+    "do": -10,
+    "hnizd": 151,
+    "pomer": 0.91,
+    "dolni": 0.47,
+    "horni": 1.22
+   },
+   {
+    "od": -10,
+    "do": -5,
+    "hnizd": 195,
+    "pomer": 1.08,
+    "dolni": 0.78,
+    "horni": 1.4
+   },
+   {
+    "od": -5,
+    "do": 0,
+    "hnizd": 338,
+    "pomer": 1.22,
+    "dolni": 1.04,
+    "horni": 1.52
+   },
+   {
+    "od": 0,
+    "do": 5,
+    "hnizd": 369,
+    "pomer": 1.28,
+    "dolni": 0.96,
+    "horni": 1.59
+   },
+   {
+    "od": 5,
+    "do": 10,
+    "hnizd": 876,
+    "pomer": 1.14,
+    "dolni": 0.95,
+    "horni": 1.34
+   },
+   {
+    "od": 10,
+    "do": 15,
+    "hnizd": 746,
+    "pomer": 0.9,
+    "dolni": 0.66,
+    "horni": 1.09
+   },
+   {
+    "od": 15,
+    "do": 20,
+    "hnizd": 310,
+    "pomer": 0.51,
+    "dolni": 0.35,
+    "horni": 0.69
+   },
+   {
+    "od": 20,
+    "do": 25,
+    "hnizd": 73,
+    "pomer": 0.35,
+    "dolni": 0.13,
+    "horni": 0.7
+   },
+   {
+    "od": 25,
+    "do": 99,
+    "hnizd": 29,
+    "pomer": 0.05,
+    "dolni": 0.0,
+    "horni": 0.18
+   }
+  ]
+ },
+ "casneApozdni": {
+  "nesouladAspon8": {
+   "let": 19,
+   "pomer": 2.13,
+   "dolni": 1.56,
+   "horni": 3.2
+  },
+  "nesouladPod4": {
+   "let": 11,
+   "pomer": 1.8,
+   "dolni": 1.22,
+   "horni": 2.54
+  }
+ },
+ "podilCloveka": {
+  "modelu": 15,
+  "obdobi": "2001–2020",
+  "modely": {
+   "ACCESS-CM2": {
+    "oteplení snůška": 0.97,
+    "oteplení housenky": 0.86,
+    "snůška dřív": 3.2,
+    "housenky dřív": 5.19,
+    "oteplení Česko 3–4": 1.01,
+    "nesoulad navíc": 1.99
+   },
+   "ACCESS-ESM1-5": {
+    "oteplení snůška": 0.66,
+    "oteplení housenky": 0.7,
+    "snůška dřív": 2.19,
+    "housenky dřív": 4.19,
+    "oteplení Česko 3–4": 0.5,
+    "nesoulad navíc": 2.0
+   },
+   "BCC-CSM2-MR": {
+    "oteplení snůška": 0.84,
+    "oteplení housenky": 0.7,
+    "snůška dřív": 2.8,
+    "housenky dřív": 4.24,
+    "oteplení Česko 3–4": 1.12,
+    "nesoulad navíc": 1.44
+   },
+   "CESM2": {
+    "oteplení snůška": 0.47,
+    "oteplení housenky": 0.35,
+    "snůška dřív": 1.56,
+    "housenky dřív": 2.11,
+    "oteplení Česko 3–4": 0.53,
+    "nesoulad navíc": 0.55
+   },
+   "CNRM-CM6-1": {
+    "oteplení snůška": 0.38,
+    "oteplení housenky": 0.48,
+    "snůška dřív": 1.25,
+    "housenky dřív": 2.88,
+    "oteplení Česko 3–4": 0.45,
+    "nesoulad navíc": 1.63
+   },
+   "CanESM5": {
+    "oteplení snůška": 1.38,
+    "oteplení housenky": 1.29,
+    "snůška dřív": 4.57,
+    "housenky dřív": 7.77,
+    "oteplení Česko 3–4": 1.99,
+    "nesoulad navíc": 3.2
+   },
+   "FGOALS-g3": {
+    "oteplení snůška": 0.91,
+    "oteplení housenky": 0.93,
+    "snůška dřív": 3.02,
+    "housenky dřív": 5.6,
+    "oteplení Česko 3–4": 1.07,
+    "nesoulad navíc": 2.58
+   },
+   "GFDL-CM4": {
+    "oteplení snůška": 1.05,
+    "oteplení housenky": 0.96,
+    "snůška dřív": 3.49,
+    "housenky dřív": 5.8,
+    "oteplení Česko 3–4": 0.88,
+    "nesoulad navíc": 2.31
+   },
+   "GFDL-ESM4": {
+    "oteplení snůška": 0.21,
+    "oteplení housenky": 0.16,
+    "snůška dřív": 0.71,
+    "housenky dřív": 0.94,
+    "oteplení Česko 3–4": 0.17,
+    "nesoulad navíc": 0.23
+   },
+   "GISS-E2-1-G": {
+    "oteplení snůška": 1.3,
+    "oteplení housenky": 1.31,
+    "snůška dřív": 4.29,
+    "housenky dřív": 7.88,
+    "oteplení Česko 3–4": 1.43,
+    "nesoulad navíc": 3.59
+   },
+   "HadGEM3-GC31-LL": {
+    "oteplení snůška": 1.17,
+    "oteplení housenky": 1.15,
+    "snůška dřív": 3.87,
+    "housenky dřív": 6.92,
+    "oteplení Česko 3–4": 1.37,
+    "nesoulad navíc": 3.04
+   },
+   "IPSL-CM6A-LR": {
+    "oteplení snůška": 1.43,
+    "oteplení housenky": 1.39,
+    "snůška dřív": 4.74,
+    "housenky dřív": 8.39,
+    "oteplení Česko 3–4": 1.37,
+    "nesoulad navíc": 3.66
+   },
+   "MIROC6": {
+    "oteplení snůška": 0.61,
+    "oteplení housenky": 0.54,
+    "snůška dřív": 2.03,
+    "housenky dřív": 3.27,
+    "oteplení Česko 3–4": 0.68,
+    "nesoulad navíc": 1.24
+   },
+   "MRI-ESM2-0": {
+    "oteplení snůška": 0.75,
+    "oteplení housenky": 0.7,
+    "snůška dřív": 2.49,
+    "housenky dřív": 4.25,
+    "oteplení Česko 3–4": 0.83,
+    "nesoulad navíc": 1.76
+   },
+   "NorESM2-LM": {
+    "oteplení snůška": 0.11,
+    "oteplení housenky": 0.05,
+    "snůška dřív": 0.36,
+    "housenky dřív": 0.3,
+    "oteplení Česko 3–4": 0.47,
+    "nesoulad navíc": -0.07
+   }
+  },
+  "souhrn": {
+   "oteplení snůška": {
+    "median": 0.8,
+    "nejmene": 0.1,
+    "nejvice": 1.4
+   },
+   "oteplení housenky": {
+    "median": 0.7,
+    "nejmene": 0.0,
+    "nejvice": 1.4
+   },
+   "snůška dřív": {
+    "median": 2.8,
+    "nejmene": 0.4,
+    "nejvice": 4.7
+   },
+   "housenky dřív": {
+    "median": 4.2,
+    "nejmene": 0.3,
+    "nejvice": 8.4
+   },
+   "oteplení Česko 3–4": {
+    "median": 0.9,
+    "nejmene": 0.2,
+    "nejvice": 2.0
+   },
+   "nesoulad navíc": {
+    "median": 2.0,
+    "nejmene": -0.1,
+    "nejvice": 3.7
+   }
+  }
+ }
+}

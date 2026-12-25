@@ -2936,11 +2936,11 @@ test("links each projection topic and consequence to observations, a mechanism a
       "uroda-a-potraviny": ["jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice"],
     },
     "ziva-priroda": {
-      "lesy-a-volne-zijici-zivocichove": ["sucho-a-odumirani-smrku", "hnizdeni-a-potrava"],
+      "lesy-a-volne-zijici-zivocichove": ["sucho-a-odumirani-smrku", "posun-jara-a-souhra-druhu"],
       "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-schranky", "ledni-medvedi-na-sousi"],
     },
   };
-  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "snih-a-letni-prutoky", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu", "vytapeni-a-chlazeni-domu", "nizka-voda-a-ricni-plavba", "priliv-v-pobreznich-ulicich", "okyselovani-more-a-schranky"]);
+  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "snih-a-letni-prutoky", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu", "vytapeni-a-chlazeni-domu", "nizka-voda-a-ricni-plavba", "priliv-v-pobreznich-ulicich", "okyselovani-more-a-schranky", "posun-jara-a-souhra-druhu"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
   const { consequenceAreas } = await import(
@@ -2987,7 +2987,7 @@ test("links each projection topic and consequence to observations, a mechanism a
     .filter(([, id]) => !id.startsWith("tema-"));
   assert.equal(new Set(tileTargets).size, tileTargets.length);
   assert.deepEqual(details.map(([, id]) => id), tileTargets);
-  const studyIds = [...fullArticles, "permafrost-a-stavby", "snih-a-letni-prutoky", "hnizdeni-a-potrava", "ledni-medvedi-na-sousi"];
+  const studyIds = [...fullArticles, "permafrost-a-stavby", "snih-a-letni-prutoky", "ledni-medvedi-na-sousi"];
   for (const [, id, detail] of details) {
     assert.ok(detail.includes(`href="#tema-${id}"`), "Missing return link for " + id);
     assert.match(detail, /<h2\b[^>]*>[^<?]+<\/h2><p>[^<]/, id);
@@ -3367,6 +3367,51 @@ test("publishes the high tide flooding article with day counts that readers can 
   }
 });
 
+test("publishes the spring timing article with results that follow from the published data", async () => {
+  const path = "/dusledky/posun-jara-a-souhra-druhu/";
+  const assets = "/media/dusledky/posun-jara-a-souhra-druhu/";
+  const [html, own, phenology, sources, sitemap] = await Promise.all([
+    readFile(new URL("dist/client" + path + "index.html", root), "utf8"),
+    readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client" + assets + "ceska-fenologie.csv", root), "utf8"),
+    readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
+    readFile(new URL("public/sitemap.xml", root), "utf8"),
+  ]);
+  assert.ok(html.includes("<h1>Posun jara a souhra druhů</h1>"));
+  assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body);
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(contents);
+  assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
+    [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
+  for (const match of body.matchAll(/href="\/zdroje#([^"]+)"/g)) {
+    assert.ok(sources.includes('id="' + match[1] + '"'), match[1]);
+  }
+  const graphs = ["jaro-2018", "svetla-obdobi", "cesta", "potomci-sykor", "ctyri-druhy", "posuny-dvojic", "vyvoj", "podil-oteplovani", "vyhled"];
+  for (const file of [...graphs.map(name => name + ".svg"), "data.json", "vypocty.json", "graf.py", "ceska-fenologie.csv"]) {
+    assert.ok(body.includes(assets + file), file);
+    await access(new URL("dist/client" + assets + file, root));
+  }
+  const uncertainty = body.match(/<summary>Rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  assert.ok(uncertainty && uncertainty.replace(/<[^>]+>/g, " ").trim().split(/\s+/).length <= 600);
+  // Čtenář si podle článku spočítá světlé období pod buky v roce 2018 ze stažené tabulky.
+  const beech = phenology.trim().split(/\r?\n/).slice(1).map(row => row.split(",")).filter(([tree, , year]) => tree === "buk" && year === "2018");
+  const days = beech.map(([, , , flower, leaf]) => leaf - flower);
+  const mean = (days.reduce((sum, value) => sum + value, 0) / days.length).toFixed(1);
+  assert.equal(days.length, 27);
+  assert.equal(Number(mean), own.okno.buk.rocne["2018"]);
+  assert.ok(body.includes("je " + mean.replace(".", ",") + " dne, na jednotlivých místech vyšlo " + Math.min(...days) + " až " + Math.max(...days) + " dní"));
+  const late = own.potomci.tridy.find(group => group.od === 15);
+  for (const value of [late.pomer, late.dolni, late.horni]) {
+    assert.ok(body.includes(value.toFixed(2).replace(".", ",")), String(value));
+  }
+  for (const { median, nejvice } of [own.podilCloveka.souhrn["nesoulad navíc"]]) {
+    assert.ok(body.includes("Nesoulad se zvětšil o " + median.toFixed(1).replace(".", ",") + " dne"));
+    assert.ok(body.includes(nejvice.toFixed(1).replace(".", ",") + " dne"));
+  }
+});
+
 test("publishes the low water article with counts that follow from the published data", async () => {
   const path = "/dusledky/nizka-voda-a-ricni-plavba/";
   const assets = "/media/dusledky/nizka-voda-a-ricni-plavba/";
@@ -3721,6 +3766,7 @@ test("leaves local consequence fragments to the browser and other routes to the 
     ["/dusledky/vedra-a-zdravi/", "clanek-vedra-a-zdravi", ["#cesko", "#diagnozy", "#prehledove-studie", ""]],
     ["/dusledky/umrti-v-horkych-dnech/", "clanek-umrti-v-horkych-dnech", ["#dve-vlny", "#vyvoj", "#podil-oteplovani", "#vyhled", "#shrnuti", ""]],
     ["/dusledky/priliv-v-pobreznich-ulicich/", "clanek-priliv-v-pobreznich-ulicich", ["#pocet-dnu", "#bariery", "#podil-oteplovani", "#shrnuti", ""]],
+    ["/dusledky/posun-jara-a-souhra-druhu/", "clanek-posun-jara-a-souhra-druhu", ["#jaro-2018", "#sykory", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/povodne/", "clanek-povodne", ["#krnov", "#mapa-rozlivu", "#opava-a-opavice", "#vliv-oteplovani", "#shrnuti", ""]],
     ["/dusledky/jarni-mraz-v-sadech/", "clanek-jarni-mraz", ["#cesko", "#psenice", "#shrnuti", ""]],
     ["/dusledky/horko-sucho-a-vynos-psenice/", "clanek-horko-sucho-psenice", ["#ruzyne", "#teplota-porostu", "#shrnuti", ""]],

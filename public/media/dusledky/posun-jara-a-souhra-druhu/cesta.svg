@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="560" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 560" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Jak se teplejší jaro dostane k mláďatům</title>
+	<desc>Oteplení jara o 1 °C uspíší v parku Hoge Veluwe vrchol housenek asi o 6 dní a hnízdění sýkor asi o 3 dny. Porody srn se neposunou, protože je řídí hlavně délka dne. Potrava pak vrcholí dřív, než je jí nejvíc třeba, a z opožděných mláďat přežije méně. Počet zvířat se přesto udrží, když zbylá mláďata mají méně soupeřů. Klesá, když chybí náhradní potrava nebo druhá snůška.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="560"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-560)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="560" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="536" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1072) scale(1,-1)" text-anchor="start">Cesta od teplejšího jara k mláďatům</text>
+			<rect x="90" y="474" width="260" height="42" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="220" y="490" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,980) scale(1,-1)" text-anchor="middle">Jaro se oteplí o 1 °C</text>
+			<path d="M 156.55,473 L 79,439" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="79 439, 87.93289 438.5489, 84.72064 445.8756" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="344" width="130" height="92" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="79" y="416" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,832) scale(1,-1)" text-anchor="middle">Stromy a housenky</text>
+			<text x="79" y="398" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,796) scale(1,-1)" text-anchor="middle">řídí je teplota</text>
+			<text x="79" y="383" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,766) scale(1,-1)" text-anchor="middle">až do května</text>
+			<text x="79" y="357" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(18%,49%,30%); stroke:none;" transform="translate(0,714) scale(1,-1)" text-anchor="middle">asi o 6 dní dřív</text>
+			<path d="M 79,343 L 156.55,315" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="156.55 315, 150.3838 321.4791, 147.667 313.9545" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 220,473 L 220,439" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 439, 224 447, 216 447" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="155" y="344" width="130" height="92" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="220" y="416" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,832) scale(1,-1)" text-anchor="middle">Hnízdění sýkor</text>
+			<text x="220" y="398" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,796) scale(1,-1)" text-anchor="middle">teplota do dubna</text>
+			<text x="220" y="383" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,766) scale(1,-1)" text-anchor="middle">a délka dne</text>
+			<text x="220" y="357" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,714) scale(1,-1)" text-anchor="middle">asi o 3 dny dřív</text>
+			<path d="M 220,343 L 220,315" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 315, 224 323, 216 323" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 283.45,473 L 361,439" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="361 439, 355.2794 445.8756, 352.0671 438.5489" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="296" y="344" width="130" height="92" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="361" y="416" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,832) scale(1,-1)" text-anchor="middle">Porody srn</text>
+			<text x="361" y="398" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,796) scale(1,-1)" text-anchor="middle">řídí je hlavně</text>
+			<text x="361" y="383" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,766) scale(1,-1)" text-anchor="middle">délka dne</text>
+			<text x="361" y="357" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,714) scale(1,-1)" text-anchor="middle">beze změny</text>
+			<path d="M 361,343 L 283.45,315" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="283.45 315, 292.333 313.9545, 289.6162 321.4791" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="60" y="260" width="320" height="52" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="220" y="290" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,580) scale(1,-1)" text-anchor="middle">Potrava vrcholí dřív, než je jí nejvíc třeba</text>
+			<text x="220" y="271" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,542) scale(1,-1)" text-anchor="middle">mláďata mají méně potravy nebo horší pastvu</text>
+			<path d="M 220,259 L 220,235" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 235, 224 243, 216 243" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="60" y="190" width="320" height="42" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="220" y="206" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,412) scale(1,-1)" text-anchor="middle">Z opožděných mláďat přežije méně</text>
+			<path d="M 150,189 L 112,159" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="112 159, 120.7576 160.8176, 115.8005 167.0967" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 290,189 L 328,159" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="328 159, 324.1995 167.0967, 319.2424 160.8176" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="84" width="194" height="72" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="111" y="135" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,270) scale(1,-1)" text-anchor="middle">Počet zvířat se drží</text>
+			<text x="111" y="116" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,232) scale(1,-1)" text-anchor="middle">zbylá mláďata mají</text>
+			<text x="111" y="100" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,200) scale(1,-1)" text-anchor="middle">méně soupeřů</text>
+			<rect x="232" y="84" width="194" height="72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="329" y="135" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,270) scale(1,-1)" text-anchor="middle">Zvířat ubývá</text>
+			<text x="329" y="116" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,232) scale(1,-1)" text-anchor="middle">chybí náhradní potrava</text>
+			<text x="329" y="100" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,200) scale(1,-1)" text-anchor="middle">nebo druhá snůška</text>
+			<text x="14" y="50" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,100) scale(1,-1)" text-anchor="start">Posuny o 6 a 3 dny platí pro nizozemský park Hoge Veluwe.</text>
+			<text x="14" y="32" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,64) scale(1,-1)" text-anchor="start">Jinde se citlivost liší a potrava může růst souběžně s potřebou.</text>
+		</g>
+	</g>
+</svg>
