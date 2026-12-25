@@ -12,6 +12,7 @@ import { HeaviestDayProjectionArticle } from "../../components/HeaviestDayProjec
 import { OceanAcidificationProjectionArticle } from "../../components/OceanAcidificationProjectionArticle";
 import { HotDayFrequencyProjectionArticle } from "../../components/HotDayFrequencyProjectionArticle";
 import { IceSheetProjectionArticle } from "../../components/IceSheetProjectionArticle";
+import { OceanHeatProjectionArticle } from "../../components/OceanHeatProjectionArticle";
 import { PageLead } from "../../components/PageLead";
 import { SeaLevelProjectionArticle } from "../../components/SeaLevelProjectionArticle";
 import { PrecipitationPatternProjectionArticle } from "../../components/PrecipitationPatternProjectionArticle";
@@ -75,6 +76,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "vzestup-hladiny" && <SeaLevelProjectionArticle />}
       {slug === "okyselovani-oceanu" && <OceanAcidificationProjectionArticle />}
       {slug === "nejsilnejsi-tropicke-cyklony" && <TropicalCycloneIntensityProjectionArticle />}
+      {slug === "ohrev-svetoveho-oceanu" && <OceanHeatProjectionArticle />}
       {slug === "zbyvajici-uhlikovy-rozpocet" && <CarbonBudgetProjectionArticle />}
       {slug === "rozlozeni-srazek" && <PrecipitationPatternProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">
