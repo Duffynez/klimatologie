@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="330" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 330" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Rozdíly mezi modely při předepsané koncentraci a při předepsaných emisích CO₂</title>
+	<desc>Sedm modelů s předepsanou koncentrací dává změnu pH od −0,451 do −0,435. Stejné modely s předepsanými emisemi dávají od −0,462 do −0,386.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="330"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-330)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="330" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="306" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)">Když si modely CO₂ počítají samy, rozejdou se víc</text>
+			<text x="14" y="286" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)">Velmi vysoké emise, změna pH 2080–2099 oproti 1870–1899</text>
+			<path d="M 40,96 L 40,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="26.2775" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">−0,48</text>
+			<path d="M 163.333333,96 L 163.333333,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="149.61083333333326" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">−0,44</text>
+			<path d="M 286.666667,96 L 286.666667,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="272.9441666666665" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">−0,40</text>
+			<path d="M 410,96 L 410,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="396.2775" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">−0,36</text>
+			<text x="14" y="244" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,488) scale(1,-1)">Předepsaná koncentrace CO₂</text>
+			<text x="14" y="110" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,220) scale(1,-1)">Předepsané emise CO₂</text>
+			<path d="M 170.030847,216 L 162.818931,136 Z" style="stroke: rgb(72%,81%,81%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 144.261889,216 L 243.385917,136 Z" style="stroke: rgb(72%,81%,81%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 179.396986,216 L 147.738347,136 Z" style="stroke: rgb(72%,81%,81%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 130.003014,216 L 258.661778,136 Z" style="stroke: rgb(72%,81%,81%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 129.560042,216 L 147.089306,136 Z" style="stroke: rgb(72%,81%,81%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 150.030806,216 L 330.779917,136 Z" style="stroke: rgb(72%,81%,81%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 156.882486,216 L 96.228694,136 Z" style="stroke: rgb(72%,81%,81%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="170.03084722222192" cy="216" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="144.26188888889197" cy="216" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="179.39698611111095" cy="216" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="130.0030138888857" cy="216" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="129.56004166666727" cy="216" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="150.03080555555437" cy="216" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="156.88248611111052" cy="216" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="261.01599999999996" y="244" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,488) scale(1,-1)">rozdíl krajních modelů 0,016</text>
+			<circle cx="162.81893055555497" cy="136" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="243.385916666668" cy="136" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="147.7383472222224" cy="136" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="258.66177777777557" cy="136" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="147.089305555554" cy="136" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="330.7799166666644" cy="136" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="96.22869444444297" cy="136" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="261.01599999999996" y="110" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,220) scale(1,-1)">rozdíl krajních modelů 0,076</text>
+			<text x="14" y="52" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,104) scale(1,-1)">Bod je jeden model, šedá čára spojuje oba výpočty téhož modelu. Osa začíná u −0,48.</text>
+			<text x="14" y="38" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">Sedm modelů, které zveřejnily oba výpočty. U MPI-ESM1-2-LR chybí v druhém poslední rok.</text>
+			<text x="14" y="24" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">Výpočet z výstupů CMIP6 (ssp585, esm-ssp585) a graf: Klimatologie.eu.</text>
+		</g>
+	</g>
+</svg>

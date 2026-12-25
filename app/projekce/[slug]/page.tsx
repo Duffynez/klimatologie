@@ -7,6 +7,7 @@ import { GlacierMassProjectionArticle } from "../../components/GlacierMassProjec
 import { GlobalWarmingProjectionArticle } from "../../components/GlobalWarmingProjectionArticle";
 import { HeatwaveDurationProjectionArticle } from "../../components/HeatwaveDurationProjectionArticle";
 import { HeaviestDayProjectionArticle } from "../../components/HeaviestDayProjectionArticle";
+import { OceanAcidificationProjectionArticle } from "../../components/OceanAcidificationProjectionArticle";
 import { HotDayFrequencyProjectionArticle } from "../../components/HotDayFrequencyProjectionArticle";
 import { IceSheetProjectionArticle } from "../../components/IceSheetProjectionArticle";
 import { PageLead } from "../../components/PageLead";
@@ -64,6 +65,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "delka-vln-veder" && <HeatwaveDurationProjectionArticle />}
       {slug === "hmotnost-svetovych-ledovcu" && <GlacierMassProjectionArticle />}
       {slug === "nejdestivejsi-den" && <HeaviestDayProjectionArticle />}
+      {slug === "okyselovani-oceanu" && <OceanAcidificationProjectionArticle />}
       {slug === "nejsilnejsi-tropicke-cyklony" && <TropicalCycloneIntensityProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">
         <h2 id="podklady">Podklady k projekci</h2>
