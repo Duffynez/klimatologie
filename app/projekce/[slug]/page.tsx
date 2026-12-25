@@ -4,9 +4,11 @@ import { notFound } from "next/navigation";
 import { ArcticSeptemberProjectionArticle } from "../../components/ArcticSeptemberProjectionArticle";
 import { AtlanticCirculationProjectionArticle } from "../../components/AtlanticCirculationProjectionArticle";
 import { GlacierMassProjectionArticle } from "../../components/GlacierMassProjectionArticle";
+import { PermafrostCarbonProjectionArticle } from "../../components/PermafrostCarbonProjectionArticle";
 import { GlobalWarmingProjectionArticle } from "../../components/GlobalWarmingProjectionArticle";
 import { HeatwaveDurationProjectionArticle } from "../../components/HeatwaveDurationProjectionArticle";
 import { HeaviestDayProjectionArticle } from "../../components/HeaviestDayProjectionArticle";
+import { OceanAcidificationProjectionArticle } from "../../components/OceanAcidificationProjectionArticle";
 import { HotDayFrequencyProjectionArticle } from "../../components/HotDayFrequencyProjectionArticle";
 import { IceSheetProjectionArticle } from "../../components/IceSheetProjectionArticle";
 import { PageLead } from "../../components/PageLead";
@@ -64,7 +66,9 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "letni-prutok" && <SummerRunoffProjectionArticle />}
       {slug === "delka-vln-veder" && <HeatwaveDurationProjectionArticle />}
       {slug === "hmotnost-svetovych-ledovcu" && <GlacierMassProjectionArticle />}
+      {slug === "permafrost-a-uhlik" && <PermafrostCarbonProjectionArticle />}
       {slug === "nejdestivejsi-den" && <HeaviestDayProjectionArticle />}
+      {slug === "okyselovani-oceanu" && <OceanAcidificationProjectionArticle />}
       {slug === "nejsilnejsi-tropicke-cyklony" && <TropicalCycloneIntensityProjectionArticle />}
       {slug === "rozlozeni-srazek" && <PrecipitationPatternProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">

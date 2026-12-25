@@ -1,0 +1,187 @@
+{
+  "popis": "Hodnoty převzaté ze studií a předpoklady výpočtu rovnováhy. Vlastní výsledky modelů jsou v souborech CSV.",
+  "reference": "1870–1899",
+  "obdobi": "2080–2099",
+  "licence": "CC BY-SA 4.0",
+  "scenare": {
+    "ssp119": "velmi nízké emise",
+    "ssp126": "nízké emise",
+    "ssp245": "střední emise",
+    "ssp370": "vysoké emise",
+    "ssp585": "velmi vysoké emise"
+  },
+  "kwiatkowski2020": {
+    "zdroj": "DOI 10.5194/bg-17-3439-2020, tabulka 4",
+    "vyznam": "průměr modelů ± mezimodelová směrodatná odchylka, 2080–2099 oproti 1870–1899",
+    "CMIP6": {
+      "ssp126": [
+        -0.16,
+        0.002
+      ],
+      "ssp245": [
+        -0.26,
+        0.003
+      ],
+      "ssp370": [
+        -0.35,
+        0.003
+      ],
+      "ssp585": [
+        -0.44,
+        0.005
+      ]
+    },
+    "CMIP5": {
+      "rcp26": [
+        -0.14,
+        0.001
+      ],
+      "rcp45": [
+        -0.21,
+        0.002
+      ],
+      "rcp85": [
+        -0.38,
+        0.005
+      ]
+    },
+    "trend1991az2011": {
+      "zdroj": "tabulka 3",
+      "CMIP6": [
+        -0.016,
+        0.0003
+      ],
+      "mereni": -0.018
+    },
+    "co2v2100_ppm": {
+      "zdroj": "oddíl 3.2",
+      "ssp126": 445.6,
+      "ssp245": 602.8,
+      "ssp585": 1135.2,
+      "rcp26": 421,
+      "rcp45": 538,
+      "rcp85": 936
+    }
+  },
+  "jiang2023": {
+    "zdroj": "DOI 10.1029/2022MS003563, oddíl 3.3.3",
+    "pH": {
+      "1750": 8.19,
+      "2010": 8.07,
+      "2100_ssp119": 8.06,
+      "2100_ssp585": 7.68
+    }
+  },
+  "mcneil2006": {
+    "zdroj": "DOI 10.1186/1750-0680-1-2, oddíl Results and discussion",
+    "pH": {
+      "1880": 8.17,
+      "2100": 7.91,
+      "rovnovaha2100": 7.82
+    },
+    "scenar": "IS92a",
+    "stavVodyProRovnovahu": {
+      "alkalinita_umol_kg": 2270,
+      "teplota_C": 18,
+      "slanost": 34.7
+    },
+    "pH_misto": "text a obrázek 2"
+  },
+  "cao2007": {
+    "zdroj": "DOI 10.1029/2006GL028605, tabulka 1",
+    "predepsanaKoncentrace2100": {
+      "citlivost0": -0.31,
+      "citlivost2_5": -0.3,
+      "citlivost4_5": -0.3
+    },
+    "reference": 1765
+  },
+  "stanice": {
+    "zdroj": "Bates a kol. 2014, DOI 10.5670/oceanog.2014.16, tabulka 2, přepočteno z roku na desetiletí, ± standardní chyba",
+    "poznamka": "Tabulka 2 neuvádí konec období. Modelový trend počítáme od začátku měření do roku 2012.",
+    "trend": {
+      "Islandské moře": [
+        -0.014,
+        0.005
+      ],
+      "Irmingerovo moře": [
+        -0.026,
+        0.006
+      ],
+      "Bermudy (BATS)": [
+        -0.017,
+        0.001
+      ],
+      "Kanárské ostrovy (ESTOC)": [
+        -0.018,
+        0.002
+      ],
+      "Havaj (HOT)": [
+        -0.016,
+        0.001
+      ],
+      "Karibik (CARIACO)": [
+        -0.025,
+        0.004
+      ],
+      "Nový Zéland (Munida)": [
+        -0.013,
+        0.003
+      ]
+    }
+  },
+  "globalniTrendy": {
+    "lauvset2015": {
+      "zdroj": "DOI 10.5194/bg-12-1285-2015",
+      "od": 1991,
+      "do": 2011,
+      "trend": -0.018,
+      "nejistota": 0.004
+    },
+    "ma2023": {
+      "zdroj": "DOI 10.1029/2023GB007765, tabulka 1",
+      "od": 1982,
+      "do": 2021,
+      "trend": -0.0166,
+      "nejistota": 0.001
+    },
+    "chau2024": {
+      "zdroj": "DOI 10.5194/essd-16-121-2024",
+      "od": 1985,
+      "do": 2021,
+      "trend": -0.017,
+      "nejistota": 0.004
+    }
+  },
+  "copernicus": {
+    "zdroj": "DOI 10.48670/moi-00224, roční průměry 1985–2024 odečtené z grafu",
+    "presnostOdectu_pH": 0.0003,
+    "nejistotaRocnihoPrumeru_pH": 0.014
+  },
+  "co2": {
+    "zdroj": "Meinshausen a kol. 2020, DOI 10.5194/gmd-13-3571-2020, roční hodnoty ze souboru RCMIP 5.1.0",
+    "namereno2024_ppm": 422.79,
+    "namereno2024_zdroj": "NOAA GML, globální roční průměr, verze 2026-10"
+  },
+  "friedlingstein2014": {
+    "zdroj": "DOI 10.1175/JCLI-D-12-00579.1, tabulka 3",
+    "scenar": "RCP8.5 s předepsanými emisemi",
+    "modelu": 11,
+    "co2v2100_ppm": {
+      "prumer": 985,
+      "smerodatnaOdchylka": 97,
+      "min": 794,
+      "max": 1149
+    }
+  },
+  "souboryCSV": {
+    "ph-modely.csv": "roční průměry pH světového oceánu, vypocet_ph.py",
+    "oblasti.csv": "změna v pásmech a mořích, vypocet_ph.py. Baltské moře světové modely nezachycují použitelně",
+    "stanice-modely.csv": "trendy v buňkách u stanic, vypocet_ph.py",
+    "mapa.csv": "pole 2° × 2°, vypocet_ph.py. Sloupce s příponou min a max jsou krajní modely, u pobřeží je ovlivňuje rozdílný tvar pevniny",
+    "kolisani-ipsl.csv": "jedenáct výpočtů jednoho modelu, vypocet_ph.py",
+    "vstupy-cmip6.csv": "adresy použitých polí v úložišti Google Cloud, výstupy CMIP6",
+    "co2-scenare.csv": "předepsané koncentrace CO₂, Meinshausen a kol. 2020, soubor RCMIP 5.1.0",
+    "rekonstrukce-copernicus.csv": "odečteno z grafu Copernicus Marine Service"
+  }
+}
