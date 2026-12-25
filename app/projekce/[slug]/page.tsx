@@ -15,6 +15,7 @@ import { HotDayFrequencyProjectionArticle } from "../../components/HotDayFrequen
 import { IceSheetProjectionArticle } from "../../components/IceSheetProjectionArticle";
 import { OceanHeatProjectionArticle } from "../../components/OceanHeatProjectionArticle";
 import { PageLead } from "../../components/PageLead";
+import { SeaLevelProjectionArticle } from "../../components/SeaLevelProjectionArticle";
 import { PrecipitationPatternProjectionArticle } from "../../components/PrecipitationPatternProjectionArticle";
 import { SoilMoistureDroughtProjectionArticle } from "../../components/SoilMoistureDroughtProjectionArticle";
 import { SourceLink } from "../../components/SourceLink";
@@ -76,6 +77,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "hmotnost-svetovych-ledovcu" && <GlacierMassProjectionArticle />}
       {slug === "permafrost-a-uhlik" && <PermafrostCarbonProjectionArticle />}
       {slug === "nejdestivejsi-den" && <HeaviestDayProjectionArticle />}
+      {slug === "vzestup-hladiny" && <SeaLevelProjectionArticle />}
       {slug === "okyselovani-oceanu" && <OceanAcidificationProjectionArticle />}
       {slug === "nejsilnejsi-tropicke-cyklony" && <TropicalCycloneIntensityProjectionArticle />}
       {slug === "ohrev-svetoveho-oceanu" && <OceanHeatProjectionArticle />}
