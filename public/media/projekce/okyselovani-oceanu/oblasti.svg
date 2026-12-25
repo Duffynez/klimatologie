@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="470" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 470" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Změna pH povrchového oceánu podle zeměpisné šířky a scénáře</title>
+	<desc>Arktida nad 70° severní šířky: nízké emise −0,23, střední −0,34, velmi vysoké −0,55. Tropy: −0,15, −0,23 a −0,41. Rozpětí modelů je v Arktidě několikrát širší.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="470"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-470)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="470" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="446" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,892) scale(1,-1)">Arktida klesá nejrychleji a nejméně jistě</text>
+			<text x="14" y="426" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,852) scale(1,-1)">Změna pH u hladiny, 2080–2099 oproti 1870–1899</text>
+			<path d="M 180.307692,80 L 180.307692,408 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="169.64319230769232" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">−0,6</text>
+			<path d="M 261.538462,80 L 261.538462,408 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="250.87396153846154" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">−0,4</text>
+			<path d="M 342.769231,80 L 342.769231,408 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="332.10473076923074" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">−0,2</text>
+			<path d="M 424,80 L 424,408 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="416.355" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">0,0</text>
+			<text x="14" y="380" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,760) scale(1,-1)">Arktida (nad 70° s. š.)</text>
+			<path d="M 316.612923,384 L 345.856,384 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="318.03996153846157" y="393" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,786) scale(1,-1)">−0,23</text>
+			<path d="M 271.123692,384 L 301.544615,384 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="272.9626868131868" y="393" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,786) scale(1,-1)">−0,34</text>
+			<path d="M 177.830154,384 L 218.323692,384 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="185.74114835164838" y="393" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,786) scale(1,-1)">−0,55</text>
+			<text x="14" y="326" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,652) scale(1,-1)">45–70° s. š.</text>
+			<path d="M 342.444308,330 L 351.785846,330 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="333.1895" y="339" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,678) scale(1,-1)">−0,19</text>
+			<path d="M 299.595077,330 L 310.520615,330 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="291.08585164835165" y="339" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,678) scale(1,-1)">−0,29</text>
+			<path d="M 215.236923,330 L 231.361231,330 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="207.53710439560442" y="339" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,678) scale(1,-1)">−0,50</text>
+			<text x="14" y="272" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,544) scale(1,-1)">20–45° s. š.</text>
+			<path d="M 354.953846,276 L 359.827692,276 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="342.82695054945054" y="285" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,570) scale(1,-1)">−0,17</text>
+			<path d="M 316.166154,276 L 322.096,276 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="304.5643571428571" y="285" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,570) scale(1,-1)">−0,26</text>
+			<path d="M 237.981538,276 L 246.876308,276 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="227.67653296703295" y="285" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,570) scale(1,-1)">−0,45</text>
+			<text x="14" y="218" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,436) scale(1,-1)">20° j. š. až 20° s. š.</text>
+			<path d="M 362.345846,222 L 365.635692,222 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="349.8156978021978" y="231" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,462) scale(1,-1)">−0,15</text>
+			<path d="M 327.132308,222 L 331.518769,222 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="315.0982472527472" y="231" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,462) scale(1,-1)">−0,23</text>
+			<path d="M 253.577846,222 L 261.010462,222 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="243.2119175824176" y="231" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,462) scale(1,-1)">−0,41</text>
+			<text x="14" y="164" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,328) scale(1,-1)">20–45° j. š.</text>
+			<path d="M 355.522462,168 L 357.553231,168 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="342.62677472527474" y="177" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,354) scale(1,-1)">−0,17</text>
+			<path d="M 316.328615,168 L 318.887385,168 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="303.66211538461533" y="177" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,354) scale(1,-1)">−0,26</text>
+			<path d="M 237.453538,168 L 244.764308,168 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="225.77341208791208" y="177" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,354) scale(1,-1)">−0,45</text>
+			<text x="14" y="110" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,220) scale(1,-1)">Pod 45° j. š.</text>
+			<path d="M 355.806769,114 L 362.914462,114 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="344.56470879120883" y="123" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,246) scale(1,-1)">−0,16</text>
+			<path d="M 314.988308,114 L 324.370462,114 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="304.67749999999995" y="123" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,246) scale(1,-1)">−0,26</text>
+			<path d="M 232.092308,114 L 243.099077,114 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="222.91873076923076" y="123" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,246) scale(1,-1)">−0,46</text>
+			<path d="M 14,42 L 34,42 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="40" y="38" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,76) scale(1,-1)">nízké emise</text>
+			<path d="M 154,42 L 174,42 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="180" y="38" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,76) scale(1,-1)">střední emise</text>
+			<path d="M 294,42 L 314,42 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="320" y="38" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,76) scale(1,-1)">velmi vysoké emise</text>
+			<text x="14" y="22" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)">Pruh sahá od nejnižšího k nejvyššímu ze 14 modelů, číslo je průměr.</text>
+			<text x="14" y="8" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)">Výpočet z výstupů CMIP6 a graf: Klimatologie.eu.</text>
+		</g>
+	</g>
+</svg>
