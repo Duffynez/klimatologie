@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AirborneFractionProjectionArticle } from "../../components/AirborneFractionProjectionArticle";
 import { ArcticSeptemberProjectionArticle } from "../../components/ArcticSeptemberProjectionArticle";
 import { AtlanticCirculationProjectionArticle } from "../../components/AtlanticCirculationProjectionArticle";
 import { CarbonBudgetProjectionArticle } from "../../components/CarbonBudgetProjectionArticle";
 import { GlacierMassProjectionArticle } from "../../components/GlacierMassProjectionArticle";
+import { EuropeWarmingProjectionArticle } from "../../components/EuropeWarmingProjectionArticle";
 import { PermafrostCarbonProjectionArticle } from "../../components/PermafrostCarbonProjectionArticle";
 import { GlobalWarmingProjectionArticle } from "../../components/GlobalWarmingProjectionArticle";
 import { HeatwaveDurationProjectionArticle } from "../../components/HeatwaveDurationProjectionArticle";
@@ -13,10 +15,13 @@ import { HeaviestDayProjectionArticle } from "../../components/HeaviestDayProjec
 import { OceanAcidificationProjectionArticle } from "../../components/OceanAcidificationProjectionArticle";
 import { HotDayFrequencyProjectionArticle } from "../../components/HotDayFrequencyProjectionArticle";
 import { IceSheetProjectionArticle } from "../../components/IceSheetProjectionArticle";
+import { OceanHeatProjectionArticle } from "../../components/OceanHeatProjectionArticle";
 import { PageLead } from "../../components/PageLead";
+import { SeaLevelProjectionArticle } from "../../components/SeaLevelProjectionArticle";
 import { PrecipitationPatternProjectionArticle } from "../../components/PrecipitationPatternProjectionArticle";
 import { SoilMoistureDroughtProjectionArticle } from "../../components/SoilMoistureDroughtProjectionArticle";
 import { SourceLink } from "../../components/SourceLink";
+import { SnowSeasonProjectionArticle } from "../../components/SnowSeasonProjectionArticle";
 import { SummerRunoffProjectionArticle } from "../../components/SummerRunoffProjectionArticle";
 import { TropicalCycloneIntensityProjectionArticle } from "../../components/TropicalCycloneIntensityProjectionArticle";
 import { ZeroEmissionsTemperatureProjectionArticle } from "../../components/ZeroEmissionsTemperatureProjectionArticle";
@@ -61,6 +66,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
         </div>
       )}
       {slug === "globalni-otepleni" && <GlobalWarmingProjectionArticle />}
+      {slug === "otepleni-evropy" && <EuropeWarmingProjectionArticle />}
       {slug === "teplota-po-zastaveni-emisi-co2" && <ZeroEmissionsTemperatureProjectionArticle />}
       {slug === "cetnost-mimoradne-horkych-dnu" && <HotDayFrequencyProjectionArticle />}
       {slug === "sucho-a-pudni-vlhkost" && <SoilMoistureDroughtProjectionArticle />}
@@ -68,13 +74,17 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "ledove-prikrovy" && <IceSheetProjectionArticle />}
       {slug === "arkticke-zari" && <ArcticSeptemberProjectionArticle />}
       {slug === "letni-prutok" && <SummerRunoffProjectionArticle />}
+      {slug === "snih-v-ceskych-horach" && <SnowSeasonProjectionArticle />}
       {slug === "delka-vln-veder" && <HeatwaveDurationProjectionArticle />}
       {slug === "hmotnost-svetovych-ledovcu" && <GlacierMassProjectionArticle />}
       {slug === "permafrost-a-uhlik" && <PermafrostCarbonProjectionArticle />}
       {slug === "pacificke-pasaty" && <TropicalPacificProjectionArticle />}
       {slug === "nejdestivejsi-den" && <HeaviestDayProjectionArticle />}
+      {slug === "podil-co2-v-atmosfere" && <AirborneFractionProjectionArticle />}
+      {slug === "vzestup-hladiny" && <SeaLevelProjectionArticle />}
       {slug === "okyselovani-oceanu" && <OceanAcidificationProjectionArticle />}
       {slug === "nejsilnejsi-tropicke-cyklony" && <TropicalCycloneIntensityProjectionArticle />}
+      {slug === "ohrev-svetoveho-oceanu" && <OceanHeatProjectionArticle />}
       {slug === "zbyvajici-uhlikovy-rozpocet" && <CarbonBudgetProjectionArticle />}
       {slug === "rozlozeni-srazek" && <PrecipitationPatternProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">

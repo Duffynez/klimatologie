@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="444" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 444" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Hladina moře v roce 2150 podle čtyř způsobů výpočtu Antarktidy</title>
+	<desc>Nízké emise: Postup A: pátá zpráva IPCC 61 cm (46 až 76), Postup B: odezva 16 modelů ledu 76 cm (59 až 101), Model s bortěním ledových útesů 74 cm (62 až 91), Odhady odborníků 84 cm (56 až 134). Velmi vysoké emise: Postup A: pátá zpráva IPCC 119 cm (98 až 141), Postup B: odezva 16 modelů ledu 148 cm (120 až 189), Model s bortěním ledových útesů 348 cm (257 až 483), Odhady odborníků 180 cm (122 až 294).</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="444"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-444)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="444" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="420" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,840) scale(1,-1)">Čtyři způsoby výpočtu Antarktidy</text>
+			<text x="14" y="401" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,802) scale(1,-1)">Celková hladina v roce 2150, centimetry</text>
+			<text x="14" y="370" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,740) scale(1,-1)">Nízké emise (SSP1-2.6)</text>
+			<path d="M 20,240 L 20,364 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="16.942" y="226" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,452) scale(1,-1)">0</text>
+			<path d="M 92.727273,240 L 92.727273,364 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="83.55327272727274" y="226" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,452) scale(1,-1)">100</text>
+			<path d="M 165.454545,240 L 165.454545,364 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="156.28054545454546" y="226" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,452) scale(1,-1)">200</text>
+			<path d="M 238.181818,240 L 238.181818,364 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="229.00781818181818" y="226" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,452) scale(1,-1)">300</text>
+			<path d="M 310.909091,240 L 310.909091,364 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="301.73509090909096" y="226" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,452) scale(1,-1)">400</text>
+			<path d="M 383.636364,240 L 383.636364,364 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="374.46236363636365" y="226" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,452) scale(1,-1)">500</text>
+			<text x="25.0" y="352" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,704) scale(1,-1)">Postup A: pátá zpráva IPCC</text>
+			<text x="336.235" y="352" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,704) scale(1,-1)">61 cm (46 až 76)</text>
+			<path d="M 47.345455,341 L 82.036364,341 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 47.345455,337 L 47.345455,345 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 82.036364,337 L 82.036364,345 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="53.67272727272727" y="336.5" width="21.454545454545453" height="9.0" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 64.436364,334.5 L 64.436364,347.5 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="322" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,644) scale(1,-1)">Postup B: odezva 16 modelů ledu</text>
+			<text x="330.119" y="322" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,644) scale(1,-1)">76 cm (59 až 101)</text>
+			<path d="M 56.727273,311 L 112.8,311 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 56.727273,307 L 56.727273,315 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 112.8,307 L 112.8,315 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="63.127272727272725" y="306.5" width="30.618181818181824" height="9.0" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 75.127273,304.5 L 75.127273,317.5 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="292" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,584) scale(1,-1)">Model s bortěním ledových útesů</text>
+			<text x="336.235" y="292" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,584) scale(1,-1)">74 cm (62 až 91)</text>
+			<path d="M 59.854545,281 L 96.436364,281 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 59.854545,277 L 59.854545,285 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 96.436364,277 L 96.436364,285 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="65.16363636363636" y="276.5" width="21.16363636363637" height="9.0" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-dasharray: 4, 2;"/>
+			<path d="M 74.036364,274.5 L 74.036364,287.5 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="262" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,524) scale(1,-1)">Odhady odborníků</text>
+			<text x="330.119" y="262" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,524) scale(1,-1)">84 cm (56 až 134)</text>
+			<path d="M 48,251 L 156,251 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 48,247 L 48,255 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 156,247 L 156,255 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="60.872727272727275" y="246.5" width="56.872727272727275" height="9.0" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-dasharray: 4, 2;"/>
+			<path d="M 81.381818,244.5 L 81.381818,257.5 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="14" y="212" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,424) scale(1,-1)">Velmi vysoké emise (SSP5-8.5)</text>
+			<path d="M 20,82 L 20,206 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="16.942" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">0</text>
+			<path d="M 92.727273,82 L 92.727273,206 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="83.55327272727274" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">100</text>
+			<path d="M 165.454545,82 L 165.454545,206 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="156.28054545454546" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">200</text>
+			<path d="M 238.181818,82 L 238.181818,206 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="229.00781818181818" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">300</text>
+			<path d="M 310.909091,82 L 310.909091,206 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="301.73509090909096" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">400</text>
+			<path d="M 383.636364,82 L 383.636364,206 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="374.46236363636365" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">500</text>
+			<text x="25.0" y="194" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,388) scale(1,-1)">Postup A: pátá zpráva IPCC</text>
+			<text x="324.003" y="194" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,388) scale(1,-1)">119 cm (98 až 141)</text>
+			<path d="M 81.6,183 L 136.727273,183 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 81.6,179 L 81.6,187 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 136.727273,179 L 136.727273,187 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="91.56363636363636" y="178.5" width="31.12727272727271" height="9.0" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<path d="M 106.4,176.5 L 106.4,189.5 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="164" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,328) scale(1,-1)">Postup B: odezva 16 modelů ledu</text>
+			<text x="317.887" y="164" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,328) scale(1,-1)">148 cm (120 až 189)</text>
+			<path d="M 95.418182,153 L 190.036364,153 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 95.418182,149 L 95.418182,157 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 190.036364,149 L 190.036364,157 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="107.2" y="148.5" width="50.47272727272728" height="9.0" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<path d="M 127.418182,146.5 L 127.418182,159.5 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="134" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,268) scale(1,-1)">Model s bortěním ledových útesů</text>
+			<text x="317.887" y="134" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,268) scale(1,-1)">348 cm (257 až 483)</text>
+			<path d="M 181.309091,123 L 415.781818,123 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 181.309091,119 L 181.309091,127 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 415.781818,119 L 415.781818,127 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="206.9818181818182" y="118.5" width="164.14545454545453" height="9.0" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-dasharray: 4, 2;"/>
+			<path d="M 273.018182,116.5 L 273.018182,129.5 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="104" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,208) scale(1,-1)">Odhady odborníků</text>
+			<text x="317.887" y="104" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,208) scale(1,-1)">180 cm (122 až 294)</text>
+			<path d="M 85.309091,93 L 412.945455,93 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 85.309091,89 L 85.309091,97 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 412.945455,89 L 412.945455,97 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="109.01818181818182" y="88.5" width="124.94545454545455" height="9.0" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-dasharray: 4, 2;"/>
+			<path d="M 150.981818,86.5 L 150.981818,99.5 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">Data: Garner a kol. 2021 (CC BY 4.0). Graf: Klimatologie.eu.</text>
+			<text x="14" y="24" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">postup s nízkou spolehlivostí. Sloupec 17. až 83. percentil, čára 5. až 95. percentil.</text>
+			<text x="14" y="38" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">Plný sloupec: postup, ze kterého vychází hlavní výsledek. Prázdný čárkovaný sloupec:</text>
+		</g>
+	</g>
+</svg>

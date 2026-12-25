@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="624" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 624" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Projekce hladiny moře pro rok 2150 v různých studiích</title>
+	<desc>Nízké emise: Garner a kol. 68 cm (46 až 101), Kopp a kol. 70 cm (50 až 110), Nauels a kol. 59 cm (28 až 152), mediány šesti samostatných emulátorů 44 až 72 cm. Střední emise: Garner a kol. 93 cm (66 až 133), Kopp a kol. 90 cm (60 až 130), Nauels a kol. 96 cm (47 až 302), mediány šesti samostatných emulátorů 70 až 134 cm. Velmi vysoké emise: Garner a kol. 133 cm (98 až 189), Kopp a kol. 130 cm (100 až 180), Nauels a kol. 189 cm (84 až 466), mediány šesti samostatných emulátorů 123 až 263 cm.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="624"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-624)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="624" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="600" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1200) scale(1,-1)">Různé výpočty hladiny pro rok 2150</text>
+			<text x="14" y="581" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,1162) scale(1,-1)">Centimetry, světový průměr</text>
+			<text x="14" y="548" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,1096) scale(1,-1)">Nízké emise</text>
+			<path d="M 20,420 L 20,542 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="16.942" y="406" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,812) scale(1,-1)">0</text>
+			<path d="M 103.333333,420 L 103.333333,542 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="94.15933333333334" y="406" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,812) scale(1,-1)">100</text>
+			<path d="M 186.666667,420 L 186.666667,542 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="177.49266666666665" y="406" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,812) scale(1,-1)">200</text>
+			<path d="M 270,420 L 270,542 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="260.826" y="406" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,812) scale(1,-1)">300</text>
+			<path d="M 353.333333,420 L 353.333333,542 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="344.15933333333334" y="406" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,812) scale(1,-1)">400</text>
+			<text x="25.0" y="530" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1060) scale(1,-1)">Garner a kol. 2021, hlavní výsledek</text>
+			<text x="330.119" y="530" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1060) scale(1,-1)">68 cm (46 až 101)</text>
+			<rect x="58.583333333333336" y="514.5" width="45.916666666666664" height="9.0" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 77,512.5 L 77,525.5 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="501" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1002) scale(1,-1)">Kopp a kol. 2014</text>
+			<text x="330.119" y="501" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1002) scale(1,-1)">70 cm (50 až 110)</text>
+			<rect x="61.666666666666664" y="485.5" width="50.00000000000001" height="9.0" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 78.333333,483.5 L 78.333333,496.5 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="472" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,944) scale(1,-1)">Nauels a kol. 2026, celý soubor</text>
+			<text x="330.119" y="472" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,944) scale(1,-1)">59 cm (28 až 152)</text>
+			<rect x="43.33333333333333" y="456.5" width="103.33333333333336" height="9.0" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-dasharray: 4, 2;"/>
+			<path d="M 69.166667,454.5 L 69.166667,467.5 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="443" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,886) scale(1,-1)">Šest samostatných emulátorů, mediány</text>
+			<text x="358.851" y="443" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,886) scale(1,-1)">44 až 72 cm</text>
+			<polygon points="61.58333 437.5, 67.08333 432, 61.58333 426.5, 56.08333 432" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="63.41667 437.5, 68.91667 432, 63.41667 426.5, 57.91667 432" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="57.91667 437.5, 63.41667 432, 57.91667 426.5, 52.41667 432" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="79.83333 437.5, 85.33333 432, 79.83333 426.5, 74.33333 432" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="56.83333 437.5, 62.33333 432, 56.83333 426.5, 51.33333 432" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<polygon points="79.75 437.5, 85.25 432, 79.75 426.5, 74.25 432" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="14" y="384" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,768) scale(1,-1)">Střední emise</text>
+			<path d="M 20,256 L 20,378 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="16.942" y="242" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,484) scale(1,-1)">0</text>
+			<path d="M 103.333333,256 L 103.333333,378 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="94.15933333333334" y="242" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,484) scale(1,-1)">100</text>
+			<path d="M 186.666667,256 L 186.666667,378 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="177.49266666666665" y="242" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,484) scale(1,-1)">200</text>
+			<path d="M 270,256 L 270,378 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="260.826" y="242" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,484) scale(1,-1)">300</text>
+			<path d="M 353.333333,256 L 353.333333,378 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="344.15933333333334" y="242" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,484) scale(1,-1)">400</text>
+			<text x="25.0" y="366" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,732) scale(1,-1)">Garner a kol. 2021, hlavní výsledek</text>
+			<text x="330.119" y="366" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,732) scale(1,-1)">93 cm (66 až 133)</text>
+			<rect x="75.33333333333334" y="350.5" width="55.66666666666666" height="9.0" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<path d="M 97.25,348.5 L 97.25,361.5 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="337" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,674) scale(1,-1)">Kopp a kol. 2014</text>
+			<text x="330.119" y="337" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,674) scale(1,-1)">90 cm (60 až 130)</text>
+			<rect x="70.0" y="321.5" width="58.333333333333314" height="9.0" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<path d="M 95,319.5 L 95,332.5 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="308" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,616) scale(1,-1)">Nauels a kol. 2026, celý soubor</text>
+			<text x="330.119" y="308" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,616) scale(1,-1)">96 cm (47 až 302)</text>
+			<rect x="59.166666666666664" y="292.5" width="212.49999999999997" height="9.0" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-dasharray: 4, 2;"/>
+			<path d="M 100,290.5 L 100,303.5 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="279" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,558) scale(1,-1)">Šest samostatných emulátorů, mediány</text>
+			<text x="352.735" y="279" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,558) scale(1,-1)">70 až 134 cm</text>
+			<polygon points="131.75 273.5, 137.25 268, 131.75 262.5, 126.25 268" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<polygon points="88.33333 273.5, 93.83333 268, 88.33333 262.5, 82.83333 268" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<polygon points="93.58333 273.5, 99.08333 268, 93.58333 262.5, 88.08333 268" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<polygon points="109.25 273.5, 114.75 268, 109.25 262.5, 103.75 268" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<polygon points="78.16667 273.5, 83.66667 268, 78.16667 262.5, 72.66667 268" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<polygon points="104.9167 273.5, 110.4167 268, 104.9167 262.5, 99.41667 268" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<text x="14" y="220" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,440) scale(1,-1)">Velmi vysoké emise</text>
+			<path d="M 20,92 L 20,214 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="16.942" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">0</text>
+			<path d="M 103.333333,92 L 103.333333,214 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="94.15933333333334" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">100</text>
+			<path d="M 186.666667,92 L 186.666667,214 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="177.49266666666665" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">200</text>
+			<path d="M 270,92 L 270,214 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="260.826" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">300</text>
+			<path d="M 353.333333,92 L 353.333333,214 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="344.15933333333334" y="78" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">400</text>
+			<text x="25.0" y="202" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,404) scale(1,-1)">Garner a kol. 2021, hlavní výsledek</text>
+			<text x="324.003" y="202" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,404) scale(1,-1)">133 cm (98 až 189)</text>
+			<rect x="102.0" y="186.5" width="75.75" height="9.0" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<path d="M 131,184.5 L 131,197.5 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="173" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,346) scale(1,-1)">Kopp a kol. 2014</text>
+			<text x="317.887" y="173" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,346) scale(1,-1)">130 cm (100 až 180)</text>
+			<rect x="103.33333333333333" y="157.5" width="66.66666666666667" height="9.0" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<path d="M 128.333333,155.5 L 128.333333,168.5 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="144" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,288) scale(1,-1)">Nauels a kol. 2026, celý soubor</text>
+			<text x="324.003" y="144" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,288) scale(1,-1)">189 cm (84 až 466)</text>
+			<rect x="90.0" y="128.5" width="318.3333333333333" height="9.0" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-dasharray: 4, 2;"/>
+			<path d="M 177.5,126.5 L 177.5,139.5 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="115" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,230) scale(1,-1)">Šest samostatných emulátorů, mediány</text>
+			<text x="346.619" y="115" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,230) scale(1,-1)">123 až 263 cm</text>
+			<polygon points="188.0833 109.5, 193.5833 104, 188.0833 98.5, 182.5833 104" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<polygon points="168.25 109.5, 173.75 104, 168.25 98.5, 162.75 104" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<polygon points="239.1667 109.5, 244.6667 104, 239.1667 98.5, 233.6667 104" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<polygon points="207.8333 109.5, 213.3333 104, 207.8333 98.5, 202.3333 104" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<polygon points="122.75 109.5, 128.25 104, 122.75 98.5, 117.25 104" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<polygon points="153.8333 109.5, 159.3333 104, 153.8333 98.5, 148.3333 104" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">Kopp a kol. 2014. Graf: Klimatologie.eu.</text>
+			<text x="14" y="24" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">Data: Garner a kol. 2021 (CC BY 4.0), Nauels a kol. 2026 (CC BY 4.0), hodnoty z tabulky</text>
+			<text x="14" y="38" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">Čárkovaný sloupec: nejnižší 17. a nejvyšší 83. percentil. Kosočtverec: jeden emulátor.</text>
+			<text x="14" y="52" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,104) scale(1,-1)">Sloupec: 17. až 83. percentil. Čárka: medián, u celého souboru Nauels a kol. průměr mediánů.</text>
+		</g>
+	</g>
+</svg>

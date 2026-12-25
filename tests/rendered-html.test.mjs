@@ -1899,6 +1899,48 @@ test("the summer runoff projection follows the projection standard and shows the
   }
 });
 
+test("the snow season projection follows the projection standard and shows published and computed values", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "snih-v-ceskych-horach";
+  const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
+  const figures = ["hlavni-vysledek", "vypocet", "mereni", "mesice", "vyska", "prubeh", "srovnani-s-merenim", "srovnani-studii"];
+  const [html, json, computed, script, calculation, ...graphics] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    asset("data.json"),
+    asset("vypocty.json"),
+    asset("graf.py"),
+    asset("vypocet.py"),
+    ...figures.map(name => asset(`${name}.svg`)),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  assert.match(body, /<figure\b[^>]*\bid="graf"/);
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/);
+  const data = JSON.parse(json);
+  assert.deepEqual(data.jenicek2021.snowDaysChange, { "RCP2.6": -22, "RCP8.5": -82, source: "oddíl 3.1" });
+  assert.deepEqual(data.jenicek2021.boundaryChains.snowPoorDry.snowDays, [131, 39]);
+  const own = JSON.parse(computed);
+  assert.deepEqual(own.dny.borderUplands["600-1000"].rcp85["2071to2100"].change_days, { mean: -47, min: -57, max: -31, n: 23 });
+  assert.equal(own.stanice.average.trend.perDecade, -5.8);
+  assert.equal(own.crocus.change_percent.RCP85["2070to2099"].all.mean, -67);
+  assert.ok(script.includes("data.json") && script.includes("vypocty.json") && calculation.includes("10.5281/zenodo.6489002"));
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  for (const value of ["−22", "−82", "−14", "−47"]) assert.ok(graphics[0].includes(`>${value}</text>`), value);
+  for (const id of ["DOI_10_1016_j_ejrh_2021_100899", "DATA_Projekce_Snehova_Sezona_2026", "DOI_10_5281_zenodo_5109574",
+    "DOI_10_5194_tc_15_1343_2021", "DOC_Nedelcev_2026_Disertace", "DOI_10_1007_s00704_019_02770_7",
+    "DOI_10_1007_s10584_016_1806_y", "DOI_10_1038_s41467_018_03629_7", "DOI_10_5194_hess_26_3037_2022",
+    "DOI_10_5281_zenodo_6489002", "DOI_10_5194_tc_17_567_2023", "DOI_10_1016_j_cliser_2021_100215",
+    "DOI_10_5281_zenodo_15190216", "DOI_10_5194_tc_17_3617_2023", "DOI_10_3390_atmos11010046", "DOI_10_5194_tc_11_517_2017"]) {
+    assert.ok(body.includes(id), id);
+  }
+});
+
 test("the heaviest day projection follows the projection standard and shows the CMIP6 values", async () => {
   const site = new URL("dist/client/", root);
   const slug = "nejdestivejsi-den";
@@ -2134,6 +2176,68 @@ test("the zero emissions projection follows the projection standard and shows th
   assert.deepEqual([...cited].sort(), [...listed].sort());
 });
 
+test("the airborne fraction projection follows the projection standard and shows the computed scenario shares", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "podil-co2-v-atmosfere";
+  const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
+  const figures = ["hlavni-vysledek", "mereni", "jednorazovy-prisun", "vypocet", "souse-a-ocean", "prubeh", "budouci-emise",
+    "po-roce-2100", "ceske-lesy", "srovnani-s-merenim", "starsi-projekce", "srovnani-studii"];
+  const [html, json, computed, series, scenarios, script, ...graphics] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    ...["data.json", "podil.json", "modely-rocne.csv", "scenare.csv", "graf.py"].map(asset),
+    ...figures.map(name => asset(`${name}.svg`)),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  const text = markup => markup.replace(/<[^>]*>/g, " ").replace(/&[^;\s]+;/g, " ");
+  const words = markup => text(markup).split(/\s+/).filter(word => /[\p{L}\p{N}]/u.test(word)).length;
+  assert.match(body, /<figure\b[^>]*\bid="graf"/);
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  assert.doesNotMatch(text(body), /;/);
+  assert.ok(words(body) >= 4000, String(words(body)));
+  assert.ok(words(body.replace(/<details[\s\S]*?<\/details>/g, "").replace(/<(figure|table)[\s\S]*?<\/\1>/g, "")) >= 3200);
+  const uncertainty = body.match(/<details class="method-details"><summary>Rozbor hlavních nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  assert.ok(uncertainty && words(uncertainty) <= 600, String(uncertainty && words(uncertainty)));
+  const lead = text(body.match(/<p id="odpoved"[\s\S]*?<\/p>/)[0]).replace(/\s+/g, " ");
+  for (const value of ["1850", "2100", "35 %", "47 %", "63 %", "šest procentních bodů"]) assert.ok(lead.includes(value), value);
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  for (const value of ["30 %", "35 %", "47 %", "56 %", "63 %"]) assert.ok(graphics[0].includes(`>${value}</text>`), value);
+  for (const name of ["data.json", "podil.json", "graf.py", "modely.py", "vstupy.py", "podil.py", "modely-rocne.csv", "scenare.csv", "mereni.csv"]) {
+    assert.ok(body.includes(`href="/media/projekce/${slug}/${name}"`), name);
+  }
+  assert.ok(script.includes("data.json") && script.includes("podil.json"));
+  // Hlavní čísla článku musí vyjít přímo ze zveřejněných dat.
+  const published = JSON.parse(json).allocation2100.rows;
+  const result = JSON.parse(computed).scenare;
+  const rows = series.trim().split("\n").slice(1).map(line => line.split(","));
+  const inputs = scenarios.trim().split("\n").slice(1).map(line => line.split(","));
+  const sum = values => values.reduce((total, value) => total + value, 0);
+  for (const [scenario, code, mean] of [["ssp126", "SSP1-2.6", 36.3], ["ssp245", "SSP2-4.5", 47.9], ["ssp370", "SSP3-7.0", 57.8], ["ssp585", "SSP5-8.5", 64.0]]) {
+    const forcing = inputs.filter(([name]) => name === scenario);
+    const landUse = sum(forcing.map(row => +row[3]));
+    const air = 2.124 * (+forcing.find(row => row[1] === "2100")[4] - 284.317);
+    const names = [...new Set(rows.filter(row => row[1] === scenario && row[2] === "oceán").map(row => row[0]))];
+    const shares = names.map(model => {
+      const uptake = sink => {
+        const flux = rows.filter(row => row[0] === model && row[2] === sink);
+        const control = flux.filter(row => row[1] === "piControl").map(row => +row[4]);
+        const years = flux.filter(row => row[1] === "historical" || row[1] === scenario).map(row => +row[4]);
+        return sum(years) - years.length * sum(control) / control.length;
+      };
+      return 100 * air / (air + uptake("oceán") + uptake("souš") + landUse);
+    });
+    assert.ok(Math.abs(sum(shares) / shares.length - mean) < 0.1, `${scenario}: ${sum(shares) / shares.length}`);
+    assert.equal(result[scenario].souhrn["1850-2100"].ovzdusi.mean, mean);
+    const reference = published.find(row => row.scenario === code).atmosphere;
+    assert.ok(shares.every(share => Math.abs(share - reference) <= (code === "SSP3-7.0" ? 7 : 6)), code);
+  }
+});
+
 test("the soil moisture projection follows the projection standard and shows the published land fractions", async () => {
   const site = new URL("dist/client/", root);
   const slug = "sucho-a-pudni-vlhkost";
@@ -2222,7 +2326,7 @@ test("the Atlantic circulation projection follows the projection standard with t
   assert.deepEqual(data.projection.rows.map(row => [row.decline, row.declineLow, row.declineHigh, row.percent]), [[6, 2.5, 9, 34], [8, 6, 11, 45]]);
   assert.deepEqual(data.after2100.rows.map(row => [row.runs, row.shutdown]), [[9, 2], [14, 2], [5, 0], [9, 9]]);
   assert.equal(data.collapseThreshold.value, 6);
-  for (const value of ["17,4", "11,4", "9,4", "8,4", "14,9", "6,4"]) assert.ok(graphics[2].includes(`>${value}</text>`), value);
+  for (const value of ["17,4", "11,4", "9,4", "8,4", "14,9", "6,4"]) assert.ok(graphics[2].replaceAll("\u00a0", " ").includes(`>${value}</text>`), value);
   assert.ok(body.includes(`href="/media/projekce/${slug}/data.json"`));
   assert.ok(body.includes(`href="/media/projekce/${slug}/graf.py"`));
   const visibleText = body.replace(/<[^>]+>/g, "");
@@ -2247,6 +2351,59 @@ test("the Atlantic circulation projection follows the projection standard with t
     assert.ok(target.includes(`id="${anchor}"`), href);
   }
   for (const [, anchor] of body.matchAll(/href="#([-\w]+)"/g)) assert.ok(body.includes(`id="${anchor}"`), anchor);
+});
+
+test("the ocean heat projection follows the projection standard and shows the published scenario values", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "ohrev-svetoveho-oceanu";
+  const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
+  const figures = ["vypocet", "zuzeni", "hlavni-vysledek", "prubeh", "mapa", "po-roce-2100", "stredozemni-more", "srovnani-s-merenim", "srovnani-studii"];
+  const [html, json, own, script, ...graphics] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    asset("data.json"), asset("souhrn.json"), asset("graf.py"), ...figures.map(name => asset(`${name}.svg`)),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  assert.ok(script.includes("data.json"));
+  const data = JSON.parse(json);
+  assert.deepEqual(data.projection.rows.map(row => [row.scenario, row.constrained, row.constrainedCI, row.prior, row.priorCI]), [
+    ["SSP1-2.6", 1244, 141, 1205, 163], ["SSP2-4.5", 1678, 129, 1528, 178], ["SSP3-7.0", 2193, 270, 1981, 308], ["SSP5-8.5", 2595, 208, 2273, 314],
+  ]);
+  const summary = JSON.parse(own);
+  for (const [index, key] of ["ssp126", "ssp245", "ssp370", "ssp585"].entries()) {
+    const { prior } = data.projection.rows[index];
+    assert.ok(Math.abs(summary.scenarios[key].total2024_2100.median / prior - 1) < 0.03, `The recomputed ${key} median must agree with the published one`);
+  }
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  for (const value of ["1 244 ± 141", "1 678 ± 129", "2 193 ± 270", "2 595 ± 208", "396"]) assert.ok(graphics[2].includes(`>${value}</text>`), value);
+  assert.ok(body.includes(`href="/media/projekce/${slug}/data.json"`));
+  for (const file of ["graf.py", "vypocet.py", "modely.csv", "prubeh.csv", "prodlouzeni.csv", "mereni.csv", "mapa.csv", "souhrn.json"]) assert.ok(body.includes(`href="/media/projekce/${slug}/${file}"`), file);
+  const text = fragment => fragment.replace(/<[^>]+>/g, " ").trim().split(/\s+/);
+  const visibleText = body.replace(/<[^>]+>/g, "");
+  assert.doesNotMatch(visibleText, /;/);
+  const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
+  assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
+  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  assert.ok(uncertainty && text(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
+  const total = text(body).length;
+  const mainText = text(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
+  assert.ok(total >= 4000, `The article has ${total} words, the standard requires 4000`);
+  assert.ok(mainText >= 3200, `The main text has ${mainText} words, the standard requires 3200`);
+  const first = body.match(/<p id="odpoved"[^>]*>([\s\S]*?)<\/p>/)?.[1].replace(/<[^>]+>/g, "").replaceAll("\u00a0", " ");
+  for (const phrase of ["1 244 ± 141", "2 595 ± 208", "2024 až 2100", "1971 a 2018", "66 %"]) assert.ok(first.includes(phrase), phrase);
+  for (const id of ["vychozi-stav", "co-ridi", "vypocet", "zuzeni", "co-vychazi", "prubeh", "kde", "po-roce-2100", "cesko", "srovnani-s-merenim", "rozdily-studii", "nejistoty", "shrnuti"]) assert.ok(body.includes(`id="${id}"`), id);
+  assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion">/);
+  for (const [, href] of body.matchAll(/href="(\/[^"]+#[-\w]+)"/g)) {
+    const [path, anchor] = href.slice(1).split("#");
+    const target = await readFile(new URL(path.replace(/\/$/, "") + "/index.html", site), "utf8");
+    assert.ok(target.includes(`id="${anchor}"`), href);
+  }
 });
 
 test("the glacier mass projection follows the projection standard", async () => {
@@ -2289,6 +2446,63 @@ test("the glacier mass projection follows the projection standard", async () => 
   const first = body.match(/<p id="odpoved"[^>]*>([\s\S]*?)<\/p>/)?.[1].replace(/<[^>]+>/g, "");
   for (const phrase of ["26 ± 6 %", "41 ± 11 %", "1,5 °C", "1850–1900", "2015"]) assert.ok(first.includes(phrase), phrase);
   for (const id of ["vychozi-stav", "co-ridi", "vypocet", "svet", "prubeh", "po-roce-2100", "cesko", "srovnani-s-merenim", "rozdily-studii", "nejistoty", "shrnuti"]) assert.ok(body.includes(`id="${id}"`), id);
+  assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion">/);
+  for (const [, href] of body.matchAll(/href="(\/[^"]+#[-\w]+)"/g)) {
+    const [path, anchor] = href.slice(1).split("#");
+    const target = await readFile(new URL(path.replace(/\/$/, "") + "/index.html", site), "utf8");
+    assert.ok(target.includes(`id="${anchor}"`), href);
+  }
+});
+
+test("the sea level projection follows the projection standard", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "vzestup-hladiny";
+  const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
+  const figures = ["hlavni-vysledek", "vypocet", "prubeh", "slozky", "zpusoby-vypoctu", "po-roce-2150", "pristavy", "srovnani-s-merenim", "srovnani-studii"];
+  const [html, json, script, ...graphics] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    asset("data.json"), asset("graf.py"), ...figures.map(name => asset(`${name}.svg`)),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  assert.ok(script.includes("data.json"));
+  const data = JSON.parse(json);
+  const in2150 = scenario => {
+    const { p17, p50, p83 } = data.ar6.mediumConfidence[scenario].at(-1);
+    return [p17, p50, p83];
+  };
+  assert.deepEqual(["ssp126", "ssp245", "ssp585"].map(in2150), [[46.3, 68.4, 101.4], [66.4, 92.7, 133.2], [98.4, 133.2, 189.3]]);
+  for (const scenario of ["ssp126", "ssp245", "ssp585"]) {
+    const [low, middle, high] = in2150(scenario);
+    const { "1f": a, "2f": b } = data.workflows2150[scenario];
+    assert.equal(Math.min(a.p17, b.p17), low, scenario);
+    assert.equal(Math.max(a.p83, b.p83), high, scenario);
+    assert.ok(Math.abs((a.p50 + b.p50) / 2 - middle) <= 0.1, scenario);
+  }
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  for (const value of ["68 cm (46 až 101)", "93 cm (66 až 133)", "133 cm (98 až 189)"]) assert.ok(graphics[0].includes(`>${value}</text>`), value);
+  assert.ok(body.includes(`href="/media/projekce/${slug}/data.json"`));
+  assert.ok(body.includes(`href="/media/projekce/${slug}/graf.py"`));
+  const text = fragment => fragment.replace(/<[^>]+>/g, " ").trim().split(/\s+/);
+  const visibleText = body.replace(/<[^>]+>/g, "");
+  assert.doesNotMatch(visibleText, /;/);
+  const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
+  assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
+  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  assert.ok(uncertainty && text(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
+  const total = text(body).length;
+  const mainText = text(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
+  assert.ok(total >= 4000, `The article has ${total} words, the standard requires 4000`);
+  assert.ok(mainText >= 3200, `The main text has ${mainText} words, the standard requires 3200`);
+  const first = body.match(/<p id="odpoved"[^>]*>([\s\S]*?)<\/p>/)?.[1].replace(/<[^>]+>/g, "");
+  for (const phrase of ["68 cm", "46 až 101 cm", "133 cm", "98 až 189 cm", "1995–2014", "2150"]) assert.ok(first.includes(phrase), phrase);
+  for (const id of ["vychozi-stav", "co-ridi", "vypocet", "svet", "prubeh", "slozky", "antarktida", "po-roce-2150", "cesko", "srovnani-s-merenim", "rozdily-studii", "nejistoty", "shrnuti"]) assert.ok(body.includes(`id="${id}"`), id);
   assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion">/);
   for (const [, href] of body.matchAll(/href="(\/[^"]+#[-\w]+)"/g)) {
     const [path, anchor] = href.slice(1).split("#");
@@ -2462,6 +2676,56 @@ test("the carbon budget projection follows the projection standard", async () =>
   }
 });
 
+test("the European warming projection follows the projection standard", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "otepleni-evropy";
+  const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
+  const figures = ["vypocet", "odhad", "prubeh", "mapa", "oblasti", "cesko", "mereni", "studie"];
+  const [html, json, script, ...graphics] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    asset("odhad.json"), asset("graf.py"), ...figures.map(name => asset(`${name}.svg`)),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  assert.ok(script.includes("odhad.json"));
+  const { warming, ratio, measured, global_since_1995_2014: world } = JSON.parse(json);
+  assert.deepEqual(["SSP1-2.6", "SSP2-4.5", "SSP3-7.0", "SSP5-8.5"].map(id => warming[`evropa rok ${id} 2081-2100`]),
+    [[2.6, 1.9, 3.7], [3.7, 2.8, 4.9], [5, 3.8, 6.4], [5.9, 4.4, 7.8]]);
+  const byHand = measured["evropa rok"]["1995-2014"] + ratio["evropa rok SSP2-4.5 2081-2100"][0] * world["2081-2100"]["SSP2-4.5"][1];
+  assert.ok(Math.abs(byHand - warming["evropa rok SSP2-4.5 2081-2100"][0]) < 0.1, "The medium estimate must match the hand calculation");
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  for (const value of ["2,6", "3,7", "5,0", "5,9"]) assert.ok(graphics[1].includes(`>${value}</text>`), value);
+  for (const file of ["odhad.json", "graf.py", "vypocet.py", "modely.py", "oblasti.py", "mereni.csv", "mapa.csv", "oblasti.csv", "modely-obdobi.csv"]) {
+    assert.ok(body.includes(`href="/media/projekce/${slug}/${file}"`), file);
+  }
+  const text = fragment => fragment.replace(/<[^>]+>/g, " ").trim().split(/\s+/);
+  const visibleText = body.replace(/<[^>]+>/g, "");
+  assert.doesNotMatch(visibleText, /;/);
+  const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
+  assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
+  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  assert.ok(uncertainty && text(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
+  const total = text(body).length;
+  const mainText = text(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
+  assert.ok(total >= 4000, `The article has ${total} words, the standard requires 4000`);
+  assert.ok(mainText >= 3200, `The main text has ${mainText} words, the standard requires 3200`);
+  const first = body.match(/<p id="odpoved"[^>]*>([\s\S]*?)<\/p>/)?.[1].replace(/<[^>]+>/g, "");
+  for (const phrase of ["3,7 °C", "2,8 a 4,9 °C", "2081–2100", "1850–1900", "středních emisích"]) assert.ok(first.includes(phrase), phrase);
+  for (const id of ["vychozi-stav", "co-ridi", "vypocet", "co-vychazi", "prubeh", "kde", "rocni-doby", "amoc", "cesko", "srovnani-s-merenim", "rozdily-studii", "nejistoty", "shrnuti"]) assert.ok(body.includes(`id="${id}"`), id);
+  assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion">/);
+  for (const [, href] of body.matchAll(/href="(\/[^"]+#[-\w]+)"/g)) {
+    const [path, anchor] = href.slice(1).split("#");
+    const target = await readFile(new URL(path.replace(/\/$/, "") + "/index.html", site), "utf8");
+    assert.ok(target.includes(`id="${anchor}"`), href);
+  }
+});
+
 test("the Arctic September projection follows the projection standard", async () => {
   const site = new URL("dist/client/", root);
   const slug = "arkticke-zari";
@@ -2579,10 +2843,14 @@ test("links each projection topic and consequence to observations, a mechanism a
   const tilePattern = /<a\b([^>]*class="method-tile"[^>]*)><span>(\d+)<\/span><div><span class="projection-area">([\s\S]*?)<\/span><h3>([^<]+\?)<\/h3><p>[^<]+<\/p><\/div><\/a>/g;
   const areas = new Map();
   const doneProjections = new Set([
-    "globalni-otepleni", "teplota-po-zastaveni-emisi-co2", "cetnost-mimoradne-horkych-dnu", "delka-vln-veder", "nejdestivejsi-den",
+    "globalni-otepleni", "otepleni-evropy", "teplota-po-zastaveni-emisi-co2", "cetnost-mimoradne-horkych-dnu", "delka-vln-veder", "nejdestivejsi-den",
     "letni-prutok", "sucho-a-pudni-vlhkost", "nejsilnejsi-tropicke-cyklony", "hmotnost-svetovych-ledovcu",
     "arkticke-zari", "ledove-prikrovy", "atlanticka-cirkulace", "okyselovani-oceanu", "permafrost-a-uhlik", "rozlozeni-srazek",
-    "zbyvajici-uhlikovy-rozpocet", "pacificke-pasaty",
+    "zbyvajici-uhlikovy-rozpocet", "snih-v-ceskych-horach",
+    "ohrev-svetoveho-oceanu",
+    "podil-co2-v-atmosfere",
+    "vzestup-hladiny",
+    "pacificke-pasaty",
   ]);
   for (const [, name, count, group] of projectionGroups) {
     const tiles = [...group.matchAll(tilePattern)];

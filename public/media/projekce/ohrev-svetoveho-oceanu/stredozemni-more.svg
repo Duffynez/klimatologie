@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="312" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 312" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Oteplení Středozemního moře podle hloubky do konce století</title>
+	<desc>U hladiny 1,2 ± 0,3 °C při středních a 2,7 ± 0,5 °C při velmi vysokých emisích, v hloubce 150 až 600 m 1,4 ± 0,3 a 2,2 ± 0,4 °C, pod 600 m asi 0,1 °C při obou scénářích.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="312"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-312)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="312" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: nonzero;"/>
+			<text x="14" y="288" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,576) scale(1,-1)">Oteplení Středozemního moře podle hloubky (°C)</text>
+			<path d="M 128,66 L 128,270" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="124.664" y="51" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">0</text>
+			<path d="M 214,66 L 214,270" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="210.664" y="51" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">1</text>
+			<path d="M 300,66 L 300,270" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="296.664" y="51" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">2</text>
+			<path d="M 386,66 L 386,270" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="382.664" y="51" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">3</text>
+			<text x="125.69" y="34" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">změna teploty vody, 2075–2100 proti 1980–2005</text>
+			<text x="14" y="238" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,476) scale(1,-1)">Hladina</text>
+			<path d="M 207.12,246 L 260.44,246" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 207.12,241 L 207.12,251" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 260.44,241 L 260.44,251" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="233.78 251, 238.78 246, 233.78 241, 228.78 246" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: nonzero;"/>
+			<text x="268.44" y="242" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,484) scale(1,-1)">1,2</text>
+			<path d="M 320.64,230 L 401.48,230" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 320.64,225 L 320.64,235" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 401.48,225 L 401.48,235" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="361.06 235, 366.06 230, 361.06 225, 356.06 230" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: nonzero;"/>
+			<text x="409.47999999999996" y="226" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,452) scale(1,-1)">2,7</text>
+			<text x="14" y="190" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,380) scale(1,-1)">0–150 m</text>
+			<path d="M 220.02,198 L 256.14,198" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 220.02,193 L 220.02,203" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 256.14,193 L 256.14,203" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="238.08 203, 243.08 198, 238.08 193, 233.08 198" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: nonzero;"/>
+			<text x="264.14" y="194" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,388) scale(1,-1)">1,3</text>
+			<path d="M 312.9,182 L 393.74,182" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 312.9,177 L 312.9,187" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 393.74,177 L 393.74,187" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="353.32 187, 358.32 182, 353.32 177, 348.32 182" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: nonzero;"/>
+			<text x="401.74" y="178" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,356) scale(1,-1)">2,6</text>
+			<text x="14" y="142" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,284) scale(1,-1)">150–600 m</text>
+			<path d="M 226.04,150 L 272.48,150" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 226.04,145 L 226.04,155" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 272.48,145 L 272.48,155" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="249.26 155, 254.26 150, 249.26 145, 244.26 150" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: nonzero;"/>
+			<text x="280.48" y="146" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,292) scale(1,-1)">1,4</text>
+			<path d="M 285.38,134 L 347.3,134" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 285.38,129 L 285.38,139" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 347.3,129 L 347.3,139" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="316.34 139, 321.34 134, 316.34 129, 311.34 134" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: nonzero;"/>
+			<text x="355.29999999999995" y="130" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,260) scale(1,-1)">2,2</text>
+			<text x="14" y="94" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,188) scale(1,-1)">600 m až dno</text>
+			<path d="M 138.32,102 L 141.76,102" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 138.32,97 L 138.32,107" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 141.76,97 L 141.76,107" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="140.04 107, 145.04 102, 140.04 97, 135.04 102" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: nonzero;"/>
+			<text x="149.76" y="98" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,196) scale(1,-1)">0,1</text>
+			<path d="M 132.3,86 L 144.34,86" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 132.3,81 L 132.3,91" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 144.34,81 L 144.34,91" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="138.32 91, 143.32 86, 138.32 81, 133.32 86" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: nonzero;"/>
+			<text x="152.34" y="82" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,164) scale(1,-1)">0,1</text>
+			<text x="14" y="12" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,24) scale(1,-1)">střední emise (RCP4.5)</text>
+			<text x="200" y="12" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,24) scale(1,-1)">velmi vysoké emise (RCP8.5)</text>
+		</g>
+	</g>
+</svg>

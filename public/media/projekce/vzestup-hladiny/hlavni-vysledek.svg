@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="566" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 566" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Vzestup průměrné světové hladiny moře do let 2100 a 2150</title>
+	<desc>Proti letům 1995–2014 vychází do roku 2150 při nízkých emisích 68 cm (46 až 101), při velmi vysokých 133 cm (98 až 189). Do roku 2100 jde o 44 cm (32 až 61) a 77 cm (63 až 102).</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="566"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-566)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="566" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="542" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1084) scale(1,-1)">O kolik centimetrů hladina stoupne</text>
+			<text x="14" y="523" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,1046) scale(1,-1)">Světový průměr proti letům 1995–2014 podle scénáře emisí</text>
+			<text x="14" y="494" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,988) scale(1,-1)">Rok 2100</text>
+			<path d="M 20,300 L 20,486 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="16.942" y="286" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)">0</text>
+			<path d="M 86.666667,300 L 86.666667,486 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="80.55066666666667" y="286" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)">40</text>
+			<path d="M 153.333333,300 L 153.333333,486 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="147.21733333333333" y="286" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)">80</text>
+			<path d="M 220,300 L 220,486 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="210.826" y="286" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)">120</text>
+			<path d="M 286.666667,300 L 286.666667,486 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="277.4926666666667" y="286" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)">160</text>
+			<path d="M 353.333333,300 L 353.333333,486 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="344.15933333333334" y="286" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)">200</text>
+			<path d="M 420,300 L 420,486 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="410.826" y="286" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)">240</text>
+			<text x="25.0" y="470" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,940) scale(1,-1)">Velmi nízké emise</text>
+			<text x="332.4275" y="470" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,940) scale(1,-1)">38 cm (28 až 55)</text>
+			<path d="M 55.333333,457 L 136,457 Z" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 55.333333,453 L 55.333333,461 Z" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 136,453 L 136,461 Z" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="65.83333333333334" y="452.0" width="45.83333333333333" height="10.0" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(18%,43%,65%); fill-rule: evenodd;"/>
+			<path d="M 84,450 L 84,464 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="433" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,866) scale(1,-1)">Nízké emise</text>
+			<text x="332.4275" y="433" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,866) scale(1,-1)">44 cm (32 až 61)</text>
+			<path d="M 64.166667,420 L 149.166667,420 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 64.166667,416 L 64.166667,424 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 149.166667,416 L 149.166667,424 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="74.0" y="415.0" width="48.33333333333333" height="10.0" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 92.833333,413 L 92.833333,427 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="396" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,792) scale(1,-1)">Střední emise</text>
+			<text x="332.4275" y="396" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,792) scale(1,-1)">56 cm (44 až 76)</text>
+			<path d="M 81.833333,383 L 177.666667,383 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 81.833333,379 L 81.833333,387 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 177.666667,379 L 177.666667,387 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="92.5" y="378.0" width="54.333333333333314" height="10.0" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<path d="M 112.666667,376 L 112.666667,390 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="359" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(76%,34%,10%); stroke:none;" transform="translate(0,718) scale(1,-1)">Vysoké emise</text>
+			<text x="332.4275" y="359" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,718) scale(1,-1)">68 cm (55 až 90)</text>
+			<path d="M 100,346 L 204.166667,346 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 100,342 L 100,350 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 204.166667,342 L 204.166667,350 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="111.33333333333333" y="341.0" width="58.33333333333333" height="10.0" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<path d="M 133,339 L 133,353 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="322" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,644) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="326.0335" y="322" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,644) scale(1,-1)">77 cm (63 až 102)</text>
+			<path d="M 112.5,309 L 228.666667,309 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 112.5,305 L 112.5,313 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 228.666667,305 L 228.666667,313 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="124.16666666666667" y="304.0" width="65.49999999999999" height="10.0" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<path d="M 147.666667,302 L 147.666667,316 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="14" y="268" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,536) scale(1,-1)">Rok 2150</text>
+			<path d="M 20,74 L 20,260 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="16.942" y="60" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,120) scale(1,-1)">0</text>
+			<path d="M 86.666667,74 L 86.666667,260 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="80.55066666666667" y="60" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,120) scale(1,-1)">40</text>
+			<path d="M 153.333333,74 L 153.333333,260 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="147.21733333333333" y="60" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,120) scale(1,-1)">80</text>
+			<path d="M 220,74 L 220,260 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="210.826" y="60" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,120) scale(1,-1)">120</text>
+			<path d="M 286.666667,74 L 286.666667,260 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="277.4926666666667" y="60" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,120) scale(1,-1)">160</text>
+			<path d="M 353.333333,74 L 353.333333,260 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="344.15933333333334" y="60" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,120) scale(1,-1)">200</text>
+			<path d="M 420,74 L 420,260 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="410.826" y="60" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,120) scale(1,-1)">240</text>
+			<text x="25.0" y="244" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,488) scale(1,-1)">Velmi nízké emise</text>
+			<text x="332.4275" y="244" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,488) scale(1,-1)">58 cm (37 až 86)</text>
+			<path d="M 69,231 L 202.5,231 Z" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 69,227 L 69,235 Z" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 202.5,227 L 202.5,235 Z" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="82.33333333333334" y="226.0" width="81.16666666666666" height="10.0" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(18%,43%,65%); fill-rule: evenodd;"/>
+			<path d="M 116,224 L 116,238 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="207" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,414) scale(1,-1)">Nízké emise</text>
+			<text x="326.0335" y="207" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,414) scale(1,-1)">68 cm (46 až 101)</text>
+			<path d="M 82.666667,194 L 232.666667,194 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 82.666667,190 L 82.666667,198 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 232.666667,190 L 232.666667,198 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="97.16666666666667" y="189.0" width="91.83333333333333" height="10.0" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 134,187 L 134,201 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="170" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,340) scale(1,-1)">Střední emise</text>
+			<text x="326.0335" y="170" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,340) scale(1,-1)">93 cm (66 až 133)</text>
+			<path d="M 113.333333,157 L 293.833333,157 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 113.333333,153 L 113.333333,161 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 293.833333,153 L 293.833333,161 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="130.66666666666669" y="152.0" width="111.33333333333329" height="10.0" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<path d="M 174.5,150 L 174.5,164 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="133" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(76%,34%,10%); stroke:none;" transform="translate(0,266) scale(1,-1)">Vysoké emise</text>
+			<text x="319.6395" y="133" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,266) scale(1,-1)">120 cm (89 až 164)</text>
+			<path d="M 148.833333,120 L 355.166667,120 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 148.833333,116 L 148.833333,124 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 355.166667,116 L 355.166667,124 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="168.83333333333334" y="115.0" width="124.99999999999997" height="10.0" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<path d="M 219.333333,113 L 219.333333,127 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="25.0" y="96" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,192) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="319.6395" y="96" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,192) scale(1,-1)">133 cm (98 až 189)</text>
+			<path d="M 161.166667,83 L 409.666667,83 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 161.166667,79 L 161.166667,87 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 409.666667,79 L 409.666667,87 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="184.0" y="78.0" width="151.5" height="10.0" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<path d="M 242,76 L 242,90 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">Data: Garner a kol. 2021 (CC BY 4.0). Graf: Klimatologie.eu.</text>
+			<text x="14" y="24" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">V závorce je rozpětí sloupce. Osa je v centimetrech.</text>
+			<text x="14" y="38" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">Sloupec: 17. až 83. percentil. Tenká čára: 5. až 95. percentil. Bílá čárka: medián.</text>
+		</g>
+	</g>
+</svg>

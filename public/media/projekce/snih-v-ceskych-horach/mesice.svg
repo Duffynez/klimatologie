@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="420" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 420" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Dny se sněhem v jednotlivých měsících dnes a na konci století</title>
+	<desc>Při velmi vysokých emisích ubude nejvíc dní v lednu (13), únoru (11) a prosinci (10), v březnu 7 a v listopadu 3.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="420"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-420)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="420" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="396" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,792) scale(1,-1)">Nejvíc dní se sněhem zmizí uprostřed zimy</text>
+			<text x="14" y="378" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,756) scale(1,-1)">Dny se sněhem v měsíci, vrchoviny jižně od české hranice, 600–1 000 m</text>
+			<path d="M 40,96 L 426,96 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.884" y="92.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,184) scale(1,-1)">0</text>
+			<path d="M 40,139.333333 L 426,139.333333 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.884" y="135.33333333333334" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,270) scale(1,-1)">4</text>
+			<path d="M 40,182.666667 L 426,182.666667 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.884" y="178.66666666666669" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,357) scale(1,-1)">8</text>
+			<path d="M 40,226 L 426,226 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="21.768" y="222.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,444) scale(1,-1)">12</text>
+			<path d="M 40,269.333333 L 426,269.333333 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="21.768" y="265.33333333333337" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,530) scale(1,-1)">16</text>
+			<path d="M 40,312.666667 L 426,312.666667 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="21.768" y="308.66666666666663" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,617) scale(1,-1)">20</text>
+			<path d="M 40,356 L 426,356 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="21.768" y="352.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,704) scale(1,-1)">24</text>
+			<rect x="46" y="96.0" width="13" height="1.0833333333333286" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="61" y="96.0" width="13" height="1.0833333333333286" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<rect x="76" y="96.0" width="13" height="0.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="53.948499999999996" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">říjen</text>
+			<rect x="101" y="96.0" width="13" height="47.66666666666666" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="116" y="96.0" width="13" height="41.16666666666666" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 122.5,124.166667 L 122.5,153.416667 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<rect x="131" y="96.0" width="13" height="13.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<path d="M 137.5,99.25 L 137.5,122 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="103.047" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">listopad</text>
+			<rect x="156" y="96.0" width="13" height="144.08333333333334" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="171" y="96.0" width="13" height="121.33333333333331" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 177.5,154.5 L 177.5,275.833333 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<rect x="186" y="96.0" width="13" height="40.08333333333334" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<path d="M 192.5,109 L 192.5,182.666667 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="156.2155" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">prosinec</text>
+			<rect x="211" y="96.0" width="13" height="213.41666666666663" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="226" y="96.0" width="13" height="171.16666666666663" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 232.5,215.166667 L 232.5,297.5 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<rect x="241" y="96.0" width="13" height="73.66666666666669" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<path d="M 247.5,129.583333 L 247.5,213 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="218.547" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">leden</text>
+			<rect x="266" y="96.0" width="13" height="183.08333333333337" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="281" y="96.0" width="13" height="150.58333333333334" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 287.5,230.333333 L 287.5,272.583333 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<rect x="296" y="96.0" width="13" height="62.83333333333334" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<path d="M 302.5,117.666667 L 302.5,239 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="275.9945" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">únor</text>
+			<rect x="321" y="96.0" width="13" height="106.16666666666669" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="336" y="96.0" width="13" height="70.41666666666669" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 342.5,149.083333 L 342.5,218.416667 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<rect x="351" y="96.0" width="13" height="28.16666666666667" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<path d="M 357.5,104.666667 L 357.5,145.833333 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="322.8325" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">březen</text>
+			<rect x="376" y="96.0" width="13" height="3.25" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="391" y="96.0" width="13" height="3.25" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<rect x="406" y="96.0" width="13" height="1.0833333333333286" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="381.71" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">duben</text>
+			<rect x="14" y="50" width="11" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="30" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,102) scale(1,-1)">2001–2020</text>
+			<rect x="108" y="50" width="11" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="124" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,102) scale(1,-1)">nízké emise</text>
+			<rect x="212" y="50" width="11" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="228" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,102) scale(1,-1)">velmi vysoké emise</text>
+			<text x="350" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">(2071–2100)</text>
+			<text x="14" y="32" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,64) scale(1,-1)">Svislá čára: nejnižší a nejvyšší výpočet (4 pro nízké, 23 pro velmi vysoké emise).</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Vlastní výpočet z dat Matiu a Hanzer (2022).</text>
+		</g>
+	</g>
+</svg>
