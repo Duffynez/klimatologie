@@ -2937,10 +2937,10 @@ test("links each projection topic and consequence to observations, a mechanism a
     },
     "ziva-priroda": {
       "lesy-a-volne-zijici-zivocichove": ["sucho-a-odumirani-smrku", "posun-jara-a-souhra-druhu"],
-      "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-schranky", "ledni-medvedi-na-sousi"],
+      "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-schranky", "zvirata-bez-morskeho-ledu"],
     },
   };
-  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "snih-a-letni-prutoky", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu", "vytapeni-a-chlazeni-domu", "nizka-voda-a-ricni-plavba", "priliv-v-pobreznich-ulicich", "okyselovani-more-a-schranky", "posun-jara-a-souhra-druhu", "permafrost-a-stavby"]);
+  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "snih-a-letni-prutoky", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu", "vytapeni-a-chlazeni-domu", "nizka-voda-a-ricni-plavba", "priliv-v-pobreznich-ulicich", "okyselovani-more-a-schranky", "posun-jara-a-souhra-druhu", "permafrost-a-stavby", "zvirata-bez-morskeho-ledu"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
   const { consequenceAreas } = await import(
@@ -2987,7 +2987,7 @@ test("links each projection topic and consequence to observations, a mechanism a
     .filter(([, id]) => !id.startsWith("tema-"));
   assert.equal(new Set(tileTargets).size, tileTargets.length);
   assert.deepEqual(details.map(([, id]) => id), tileTargets);
-  const studyIds = [...fullArticles, "snih-a-letni-prutoky", "ledni-medvedi-na-sousi"];
+  const studyIds = [...fullArticles];
   for (const [, id, detail] of details) {
     assert.ok(detail.includes(`href="#tema-${id}"`), "Missing return link for " + id);
     assert.match(detail, /<h2\b[^>]*>[^<?]+<\/h2><p>[^<]/, id);
@@ -3463,6 +3463,60 @@ test("publishes the permafrost buildings article with shares that follow from th
   assert.equal(Number(differences[7].toFixed(1)), own.vlivCloveka.mista["Point Lay"].teplota_c.rozdil[1]);
 });
 
+test("publishes the sea ice animals article with results that follow from the published data", async () => {
+  const path = "/dusledky/zvirata-bez-morskeho-ledu/";
+  const assets = "/media/dusledky/zvirata-bez-morskeho-ledu/";
+  const [html, own, data, ice, sources, sitemap] = await Promise.all([
+    readFile(new URL("dist/client" + path + "index.html", root), "utf8"),
+    readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client" + assets + "data.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client" + assets + "led-hudsonuv-zaliv.csv", root), "utf8"),
+    readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
+    readFile(new URL("public/sitemap.xml", root), "utf8"),
+  ]);
+  assert.ok(html.includes("<h1>Lední medvědi a další zvířata bez mořského ledu</h1>"));
+  assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body);
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(contents);
+  assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
+    [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
+  for (const match of body.matchAll(/href="\/zdroje#([^"]+)"/g)) {
+    assert.ok(sources.includes('id="' + match[1] + '"'), match[1]);
+  }
+  const graphs = ["hmotnost", "leto-2021", "doba-bez-ledu", "cesta", "mladata-tulenu", "tucnaci", "populace", "zaveje", "vliv-cloveka", "vyhled"];
+  for (const file of [...graphs.map(name => name + ".svg"), "data.json", "vypocty.json", "vypocet.py", "graf.py", "led.py", "led-hudsonuv-zaliv.csv", "modely.py", "modely-led.csv"]) {
+    assert.ok(body.includes(assets + file), file);
+    await access(new URL("dist/client" + assets + file, root));
+  }
+  const uncertainty = body.match(/<summary>Rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  assert.ok(uncertainty && uncertainty.replace(/<[^>]+>/g, " ").trim().split(/\s+/).length <= 600);
+  const text = body.replace(/<!-- -->/g, "");
+  // Průměr devatenácti medvědů, kteří zhubli, si čtenář spočítá z tabulky hmotností.
+  const rates = data.medvedi.hodnoty.map(bear => (bear.druheKg - bear.prvniKg) / bear.dni);
+  const losses = rates.filter(rate => rate < 0);
+  assert.equal(rates.length, 20);
+  assert.equal(losses.length, 19);
+  assert.equal((losses.reduce((sum, rate) => sum + rate, 0) / losses.length).toFixed(1), "-1.0");
+  assert.ok(text.includes("dává průměr 1,0 kilogramu denně"));
+  // Období bez ledu v roce 2021 z denních hodnot vyhlazených pětidenním průměrem.
+  const [head, ...rows] = ice.trim().split(/\r?\n/).map(row => row.split(","));
+  const column = head.indexOf("2021");
+  const cover = rows.filter(([day]) => day !== "02-29").map(row => Number(row[column]));
+  const days = cover.filter((_, day) => {
+    const window = cover.slice(Math.max(0, day - 2), day + 3);
+    return window.reduce((sum, value) => sum + value, 0) / window.length < own.led.mezProcent;
+  }).length;
+  assert.equal(days, own.led.rok2021.dni);
+  assert.ok(text.includes("skoro žádný po " + days + " dní"));
+  const { "1981-1989": before, "2017-2026": now } = own.led.prumery;
+  assert.ok(text.includes("plochy průměrně " + Math.round(before) + " dní, v letech 2017 až 2026 už " + Math.round(now) + " dní"));
+  const influence = Object.values(own.vlivCloveka).map(model => Math.round(model.rozdil)).sort((a, b) => a - b);
+  assert.deepEqual(influence, [9, 20, 28]);
+  assert.ok(text.includes("o 9, 20 nebo 28 dní"));
+});
+
 test("publishes the low water article with counts that follow from the published data", async () => {
   const path = "/dusledky/nizka-voda-a-ricni-plavba/";
   const assets = "/media/dusledky/nizka-voda-a-ricni-plavba/";
@@ -3865,6 +3919,7 @@ test("leaves local consequence fragments to the browser and other routes to the 
     ["/dusledky/priliv-v-pobreznich-ulicich/", "clanek-priliv-v-pobreznich-ulicich", ["#pocet-dnu", "#bariery", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/posun-jara-a-souhra-druhu/", "clanek-posun-jara-a-souhra-druhu", ["#jaro-2018", "#sykory", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/permafrost-a-stavby/", "clanek-permafrost-a-stavby", ["#mapa-propadu", "#ochrana", "#podil-oteplovani", "#shrnuti", ""]],
+    ["/dusledky/zvirata-bez-morskeho-ledu/", "clanek-zvirata-bez-morskeho-ledu", ["#leto-2021", "#svalbard", "#podil-cloveka", "#shrnuti", ""]],
     ["/dusledky/povodne/", "clanek-povodne", ["#krnov", "#mapa-rozlivu", "#opava-a-opavice", "#vliv-oteplovani", "#shrnuti", ""]],
     ["/dusledky/jarni-mraz-v-sadech/", "clanek-jarni-mraz", ["#cesko", "#psenice", "#shrnuti", ""]],
     ["/dusledky/horko-sucho-a-vynos-psenice/", "clanek-horko-sucho-psenice", ["#ruzyne", "#teplota-porostu", "#shrnuti", ""]],

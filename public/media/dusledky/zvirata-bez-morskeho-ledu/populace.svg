@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="430" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 430" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Úbytek dní s ledem a stav medvědů v pěti oblastech</title>
+	<desc>V Barentsově moři ubývalo 41 dní s ledem za desetiletí a medvědi nezhubli. V jižním Beaufortově moři 17,5 dne a medvědů ubylo. V Baffinově zálivu 12,7 dne a medvědi zhubli. V Čukotském moři 8,9 dne a nezhubli. Na západě Hudsonova zálivu 8,6 dne, medvědi zhubli a ubylo jich.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="430"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-430)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="430" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="406" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,812) scale(1,-1)" text-anchor="start">O kolik dní ubylo ledu</text>
+			<text x="14" y="387" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,774) scale(1,-1)" text-anchor="start">a co se stalo s medvědy</text>
+			<text x="14" y="364" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,728) scale(1,-1)" text-anchor="start">Úbytek dní s ledem za desetiletí, 1979–2014</text>
+			<text x="14" y="334" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,668) scale(1,-1)" text-anchor="start">Barentsovo moře</text>
+			<text x="426" y="334" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,668) scale(1,-1)" text-anchor="end">medvědi nezhubli</text>
+			<rect x="14" y="308" width="352.59999999999997" height="18" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="374.59999999999997" y="312" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,624) scale(1,-1)" text-anchor="start">41,0</text>
+			<text x="14" y="276" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,552) scale(1,-1)" text-anchor="start">Jižní Beaufortovo moře</text>
+			<text x="426" y="276" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,552) scale(1,-1)" text-anchor="end">medvědů ubylo</text>
+			<rect x="14" y="250" width="150.5" height="18" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="172.5" y="254" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,508) scale(1,-1)" text-anchor="start">17,5</text>
+			<text x="14" y="218" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,436) scale(1,-1)" text-anchor="start">Baffinův záliv</text>
+			<text x="426" y="218" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,436) scale(1,-1)" text-anchor="end">medvědi zhubli</text>
+			<rect x="14" y="192" width="109.21999999999998" height="18" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="131.21999999999997" y="196" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,392) scale(1,-1)" text-anchor="start">12,7</text>
+			<text x="14" y="160" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,320) scale(1,-1)" text-anchor="start">Čukotské moře</text>
+			<text x="426" y="160" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,320) scale(1,-1)" text-anchor="end">medvědi nezhubli</text>
+			<rect x="14" y="134" width="76.54" height="18" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="98.54" y="138" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,276) scale(1,-1)" text-anchor="start">8,9</text>
+			<text x="14" y="102" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,204) scale(1,-1)" text-anchor="start">Západ Hudsonova zálivu</text>
+			<text x="426" y="102" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,204) scale(1,-1)" text-anchor="end">zhubli a ubylo jich</text>
+			<rect x="14" y="76" width="73.96" height="18" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="95.96" y="80" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,160) scale(1,-1)" text-anchor="start">8,6</text>
+			<rect x="14" y="32" width="13" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="33" y="34" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,68) scale(1,-1)" text-anchor="start">stav medvědů se zhoršil</text>
+			<rect x="214" y="32" width="13" height="13" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="233" y="34" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,68) scale(1,-1)" text-anchor="start">zhoršení se nezjistilo</text>
+			<text x="14" y="12" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,24) scale(1,-1)" text-anchor="start">Délku sloupce měří družice, stav medvědů odchyty a sčítání.</text>
+		</g>
+	</g>
+</svg>
