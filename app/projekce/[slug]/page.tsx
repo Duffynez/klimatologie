@@ -17,6 +17,7 @@ import { SoilMoistureDroughtProjectionArticle } from "../../components/SoilMoist
 import { SourceLink } from "../../components/SourceLink";
 import { SummerRunoffProjectionArticle } from "../../components/SummerRunoffProjectionArticle";
 import { TropicalCycloneIntensityProjectionArticle } from "../../components/TropicalCycloneIntensityProjectionArticle";
+import { ZeroEmissionsTemperatureProjectionArticle } from "../../components/ZeroEmissionsTemperatureProjectionArticle";
 import { projectionArticleSlugs, projectionBySlug, projections } from "../../data/projections";
 
 type ProjectionPageProps = { params: Promise<{ slug: string }> };
@@ -58,6 +59,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
         </div>
       )}
       {slug === "globalni-otepleni" && <GlobalWarmingProjectionArticle />}
+      {slug === "teplota-po-zastaveni-emisi-co2" && <ZeroEmissionsTemperatureProjectionArticle />}
       {slug === "cetnost-mimoradne-horkych-dnu" && <HotDayFrequencyProjectionArticle />}
       {slug === "sucho-a-pudni-vlhkost" && <SoilMoistureDroughtProjectionArticle />}
       {slug === "atlanticka-cirkulace" && <AtlanticCirculationProjectionArticle />}

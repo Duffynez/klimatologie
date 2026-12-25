@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="510" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 510" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Srovnání modelů s naměřeným oteplením a s evidencí fosilních emisí</title>
+	<desc>Naměřené oteplení v letech 2016–2025 je 1,26 °C s rozpětím 1,13 až 1,36 °C. Devět modelů má průměr 1,20 °C a leží mezi 0,88 °C (NorESM2-LM) a 1,85 °C (CanESM5). Fosilní emise slučitelné s vývojem CO₂ vycházejí v modelech na 394 ± 59 miliard tun uhlíku, evidence udává 400 ± 20.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="510"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-510)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="510" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="486" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,972) scale(1,-1)">Modely proti měření do dneška</text>
+			<text x="14" y="462" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,924) scale(1,-1)">A. Oteplení v letech 2016–2025 oproti 1850–1900 (°C)</text>
+			<path d="M 130,196 L 130,448 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="122.355" y="180" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,360) scale(1,-1)">0,6</text>
+			<path d="M 171.428571,196 L 171.428571,448 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="163.78357142857143" y="180" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,360) scale(1,-1)">0,8</text>
+			<path d="M 212.857143,196 L 212.857143,448 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="205.21214285714285" y="180" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,360) scale(1,-1)">1,0</text>
+			<path d="M 254.285714,196 L 254.285714,448 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="246.64071428571427" y="180" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,360) scale(1,-1)">1,2</text>
+			<path d="M 295.714286,196 L 295.714286,448 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="288.0692857142857" y="180" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,360) scale(1,-1)">1,4</text>
+			<path d="M 337.142857,196 L 337.142857,448 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="329.4978571428572" y="180" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,360) scale(1,-1)">1,6</text>
+			<path d="M 378.571429,196 L 378.571429,448 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="370.9264285714287" y="180" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,360) scale(1,-1)">1,8</text>
+			<path d="M 420,196 L 420,448 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="412.355" y="180" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,360) scale(1,-1)">2,0</text>
+			<rect x="239.78571428571428" y="196" width="47.64285714285717" height="252" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,90%,85%); fill-rule: evenodd;"/>
+			<text x="14" y="430" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,860) scale(1,-1)">Měření</text>
+			<path d="M 239.785714,434 L 287.428571,434 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 239.785714,429 L 239.785714,439 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 287.428571,429 L 287.428571,439 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<circle cx="266.7142857142857" cy="434" r="5.5" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="296.42857142857144" y="430" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,860) scale(1,-1)">1,26</text>
+			<text x="14" y="404" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,808) scale(1,-1)">CanESM5</text>
+			<circle cx="389.55" cy="408" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="398.55" y="404" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,808) scale(1,-1)">1,85</text>
+			<text x="14" y="380" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,760) scale(1,-1)">UKESM1-0-LL</text>
+			<circle cx="283.28571428571433" cy="384" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="292.28571428571433" y="380" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,760) scale(1,-1)">1,34</text>
+			<text x="14" y="356" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,712) scale(1,-1)">CESM2</text>
+			<circle cx="254.28571428571428" cy="360" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="263.2857142857143" y="356" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,712) scale(1,-1)">1,20</text>
+			<text x="14" y="332" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,664) scale(1,-1)">MPI-ESM1-2-LR</text>
+			<circle cx="244.75714285714284" cy="336" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="253.75714285714284" y="332" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,664) scale(1,-1)">1,15</text>
+			<text x="14" y="308" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,616) scale(1,-1)">ACCESS-ESM1-5</text>
+			<circle cx="238.54285714285717" cy="312" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="247.54285714285717" y="308" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,616) scale(1,-1)">1,12</text>
+			<text x="14" y="284" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,568) scale(1,-1)">CNRM-ESM2-1</text>
+			<circle cx="236.67857142857144" cy="288" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="245.67857142857144" y="284" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,568) scale(1,-1)">1,11</text>
+			<text x="14" y="260" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,520) scale(1,-1)">GFDL-ESM4</text>
+			<circle cx="234.60714285714286" cy="264" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="243.60714285714286" y="260" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,520) scale(1,-1)">1,10</text>
+			<text x="14" y="236" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,472) scale(1,-1)">MIROC-ES2L</text>
+			<circle cx="221.9714285714286" cy="240" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="230.9714285714286" y="236" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,472) scale(1,-1)">1,04</text>
+			<text x="14" y="212" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,424) scale(1,-1)">NorESM2-LM</text>
+			<circle cx="187.17142857142858" cy="216" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="196.17142857142858" y="212" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,424) scale(1,-1)">0,88</text>
+			<text x="14" y="148" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,296) scale(1,-1)">B. Fosilní emise 1850–2014 (miliardy tun uhlíku)</text>
+			<path d="M 130,80 L 130,136 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="120.826" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">300</text>
+			<path d="M 202.5,80 L 202.5,136 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="193.326" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">350</text>
+			<path d="M 275,80 L 275,136 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="265.826" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">400</text>
+			<path d="M 347.5,80 L 347.5,136 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="338.326" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">450</text>
+			<path d="M 420,80 L 420,136 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="410.826" y="64" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">500</text>
+			<text x="14" y="116" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,232) scale(1,-1)">Evidence emisí</text>
+			<path d="M 246,120 L 304,120 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 246,115 L 246,125 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 304,115 L 304,125 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="275.0" cy="120" r="5.5" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="311.0" y="116" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,232) scale(1,-1)">400</text>
+			<text x="14" y="91" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,182) scale(1,-1)">9 modelů</text>
+			<path d="M 180.75,95 L 351.85,95 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 180.75,90 L 180.75,100 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 351.85,90 L 351.85,100 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="266.3" cy="95" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="358.85" y="91" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,182) scale(1,-1)">394</text>
+			<text x="14" y="42" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)">Hnědý kroužek: měření nebo evidence. A: velmi pravděpodobné rozpětí měření.</text>
+			<text x="14" y="28" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)">B: jedna směrodatná odchylka. Modrý bod: jeden běh modelu, v části B průměr.</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">Data: Forster 2026, Iturbide 2022, Liddicoat 2021. Graf: Klimatologie.eu.</text>
+		</g>
+	</g>
+</svg>

@@ -2038,6 +2038,47 @@ test("the ocean pH projection follows the projection standard and shows the comp
   }
 });
 
+test("the zero emissions projection follows the projection standard and shows the published model results", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "teplota-po-zastaveni-emisi-co2";
+  const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
+  const figures = ["co2-a-teplo", "vypocet", "hlavni-vysledek", "prubeh", "mnozstvi", "staleti", "vsechny-emise",
+    "stredni-evropa", "srovnani-s-merenim", "srovnani-studii"];
+  const [html, json, script, calculation, europe, ...graphics] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    ...["data.json", "graf.py", "vypocet.py", "evropa.py"].map(asset),
+    ...figures.map(name => asset(`${name}.svg`)),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  assert.match(body, /<figure\b[^>]*\bid="graf"/);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/);
+  const { zecmip, flat10mip, fair } = JSON.parse(json);
+  const published = zecmip["1000"].models.map(model => model.table5_zec50);
+  assert.equal(published.length, 18);
+  assert.equal(Math.min(...published), -0.36);
+  assert.equal(Math.max(...published), 0.29);
+  assert.equal((published.reduce((sum, value) => sum + value, 0) / 18).toFixed(2), "-0.07");
+  // Vlastní přepočet z časových průběhů musí souhlasit s publikovanou tabulkou.
+  for (const model of zecmip["1000"].models) assert.ok(Math.abs(model.zec50 - model.table5_zec50) < 0.03, model.model);
+  assert.equal(flat10mip.models.length, 10);
+  assert.equal(fair.configs, 841);
+  assert.ok(script.includes("data.json") && calculation.includes("evropa.json") && europe.includes("evropa.json"));
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  for (const value of ["+0,29", "+0,28", "−0,33", "−0,36"]) assert.ok(graphics[2].includes(`>${value}</text>`), value);
+  const cited = new Set([...body.matchAll(/href="\/zdroje\/?#([^"]+)"/g)].map(match => match[1]));
+  const evidence = html.match(/<section\b[^>]*aria-labelledby="podklady"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+  assert.ok(evidence);
+  const listed = new Set([...evidence.matchAll(/href="\/zdroje\/?#([^"]+)"/g)].map(match => match[1]));
+  assert.ok(cited.size > 15);
+  assert.deepEqual([...cited].sort(), [...listed].sort());
+});
+
 test("the soil moisture projection follows the projection standard and shows the published land fractions", async () => {
   const site = new URL("dist/client/", root);
   const slug = "sucho-a-pudni-vlhkost";
@@ -2423,7 +2464,7 @@ test("links each projection topic and consequence to observations, a mechanism a
   const tilePattern = /<a\b([^>]*class="method-tile"[^>]*)><span>(\d+)<\/span><div><span class="projection-area">([\s\S]*?)<\/span><h3>([^<]+\?)<\/h3><p>[^<]+<\/p><\/div><\/a>/g;
   const areas = new Map();
   const doneProjections = new Set([
-    "globalni-otepleni", "cetnost-mimoradne-horkych-dnu", "delka-vln-veder", "nejdestivejsi-den",
+    "globalni-otepleni", "teplota-po-zastaveni-emisi-co2", "cetnost-mimoradne-horkych-dnu", "delka-vln-veder", "nejdestivejsi-den",
     "letni-prutok", "sucho-a-pudni-vlhkost", "nejsilnejsi-tropicke-cyklony", "hmotnost-svetovych-ledovcu",
     "arkticke-zari", "ledove-prikrovy", "atlanticka-cirkulace", "okyselovani-oceanu", "permafrost-a-uhlik", "rozlozeni-srazek",
   ]);
