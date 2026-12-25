@@ -1,35 +1,108 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { ReactNode } from "react";
+import { ProjectionStudyFigure } from "./ProjectionStudyFigure";
 import { SourceLink } from "./SourceLink";
 
-const media = "/media/dusledky/povoden-v-krnove";
+const mapMedia = "/media/dusledky/povoden-v-krnove";
+const media = "/media/dusledky/povodne";
 
-const damageByOwner = [
-  ["Stát", "25,7"],
-  ["Kraje", "3,8"],
-  ["Obce", "12,8"],
-  ["Podnikatelé", "14,1"],
-  ["Nepodnikající fyzické osoby", "10,9"],
-  ["Nepodnikající právnické osoby", "0,7"],
-];
+const own = "DATA_Dusledky_Povodne_2026";
+const chmuFinal = "DOC_CHMU_Povoden_Zari_2024_Zaver";
+const chmuEarly = "DOC_CHMU_Povoden_Zari_2024_Predbezna";
+const chmuHydro = "DATA_CHMU_Hydrologie_Historicka";
+const chmuRain = "DATA_CHMU_Denni_Srazky";
+const sercl = "DOI_10_59984_mz_2025_06_02";
+const mv = "DOC_MV_Povodne_2024_Vyhodnoceni";
+const mmr = "DOC_MMR_Strategie_Obnovy_2024";
+const seventh = "WEB_CNN_Prima_Sedma_Obet_2025";
+const krnovHouses = "DOC_Krnov_Mestske_Domy_2024";
+const csu = "DATA_CSU_Povodne_Krnov_2024";
+const extent = "DATA_VUV_Rozliv_Povodne_2024";
+const puncochar = "DOC_Puncochar_2015_Prevence_Povodni";
+const parliament = "DOC_PSP_Povodne_1997";
+const vuv2013 = "DOC_VUV_Povodne_2013_Ekonomicke_Dopady";
+const eurostat = "DATA_Eurostat_HICP_HDP_Povodne";
+const petrucci = "DOI_10_3390_w11081682";
+const petrucciReview = "DOI_10_5194_nhess_22_71_2022";
+const brazdil2022 = "DOI_10_3390_atmos13050688";
+const brazdil2021 = "DOI_10_5194_nhess_21_1355_2021";
+const rhein = "DOI_10_5194_nhess_25_581_2025";
+const warning = "DOI_10_5194_nhess_23_973_2023";
+const waite = "DOI_10_1186_s12889_016_4000_2";
+const golitaleb = "DOI_10_3389_fpsyt_2022_890671";
+const yang = "DOI_10_1136_bmj_2023_075081";
+const jongman2015 = "DOI_10_1073_pnas_1414439112";
+const jongman2012 = "DOI_10_5194_nhess_12_3733_2012";
+const thieken2005 = "DOI_10_1029_2005WR004177";
+const chinh = "DOI_10_3390_w8010006";
+const hudson = "DOI_10_5194_nhess_14_1731_2014";
+const kreibich2005 = "DOI_10_5194_nhess_5_117_2005";
+const pairs2017 = "DOI_10_1002_2017EF000606";
+const pairs2022 = "DOI_10_1038_s41586_022_04917_5";
+const podri = "WEB_Povodi_Odry_Nadrze_2024";
+const hanze = "DOI_10_5194_essd_16_5145_2024";
+const paprotny2018 = "DOI_10_1038_s41467_018_04253_1";
+const paprotny2025 = "DOI_10_1126_sciadv_adt7068";
+const barredo = "DOI_10_5194_nhess_9_97_2009";
+const gerl = "DOI_10_1371_journal_pone_0159791";
+const merz = "DOI_10_5194_nhess_10_1697_2010";
+const miersch = "DOI_10_1126_sciadv_aef7703";
+const athanase = "DOI_10_1038_s43247_024_01847_0";
+const tradowsky = "DOI_10_1007_s10584_023_03502_7";
+const smiley = "DOI_10_1038_s41467_022_31056_2";
+const dottori = "DOI_10_1038_s41558_022_01540_0";
+const valencia = "DOI_10_1016_j_remle_2025_500459";
 
 const czechFloods = [
-  ["1997", "60", "62,6"],
-  ["2002", "16", "75,1"],
-  ["2006", "9", "6,2"],
-  ["2009", "15", "8,5"],
-  ["2010", "8", "15,2"],
-  ["2013", "15", "15,4"],
-  ["2024", "6", "68,1"],
+  ["Červenec 1997", "60", "62,6", "150", "3,2"],
+  ["Srpen 2002", "16", "75,1", "146", "2,8"],
+  ["Jaro 2006", "9", "6,2", "11", "0,2"],
+  ["Léto 2009", "15", "8,5", "14", "0,2"],
+  ["Květen až srpen 2010", "8", "15,2", "25", "0,4"],
+  ["Červen 2013", "15", "15,4", "24", "0,4"],
+  ["Září 2024", "7", "68,1", "68", "0,8"],
 ];
 
 const regions2002and2013 = [
-  ["Praha", "26 914", "3 841"],
-  ["Středočeský kraj", "14 283", "4 092"],
-  ["Jihočeský kraj", "15 721", "2 013"],
-  ["Ústecký kraj", "11 765", "3 523"],
-  ["Celé Česko", "73 143", "15 387"],
+  ["Praha", "34,2", "3,8"],
+  ["Jihočeský kraj", "20,0", "2,0"],
+  ["Středočeský kraj", "18,1", "4,1"],
+  ["Ústecký kraj", "14,9", "3,5"],
+  ["Celé Česko", "92,9", "15,4"],
 ];
+
+const floodDefinitions = [
+  ["Česko, 1997–2024", "Sedm velkých povodní podle úředního přehledu", "Škody v cenách roku 2024", "Září 2024 proti červenci 1997", "68 proti 150 mld. Kč (140 až 177 podle cenového indexu)", own, "vlastní přepočet"],
+  ["Česko, 2000–2019", "Povodně popsané v novinách", "Zemřelí", "Vývoj v čase", "112 zemřelých, pokles není průkazný", brazdil2021, "Brázdil a kol. 2021"],
+  ["Devět území Evropy a Středomoří, 1980–2018", "Povodně s alespoň jedním úmrtím", "Zemřelí", "Vývoj v čase", "Bez vzestupu i poklesu", petrucci, "Petrucci a kol. 2019"],
+  ["Evropa, 37 zemí a území, 1950–2016", "Povodně z databáze HANZE", "Škody vztažené k majetku v zaplaveném území", "Změna za rok", "Pokles o 2,3 %, od roku 1970 neprůkazný", paprotny2018, "Paprotny a kol. 2018"],
+  ["Evropa, 31 zemí, 1970–2006", "Povodně z databází EM-DAT a NATHAN", "Škody vztažené k počtu obyvatel a bohatství země", "Vývoj v čase", "Bez zjistitelného trendu", barredo, "Barredo 2009"],
+  ["Evropa, 1950–2020", "1 729 povodní z databáze HANZE a modelu", "Škody", "Skutečné klima proti klimatu roku 1950", "O 8 % vyšší", paprotny2025, "Paprotny a kol. 2025"],
+  ["Střední Evropa, září 2024", "Vrchol průtoku, jaký přichází nejvýš jednou za 25 let", "Vrchol průtoku", "Klima bez vlivu člověka proti skutečnému", "O 14 až 22 % nižší podle modelu", miersch, "Miersch a kol. 2026"],
+  ["Houston, srpen 2017", "Voda na pozemku podle modelu záplavy", "Zaplavené pozemky s domy", "Klima bez vlivu člověka proti skutečnému", "O 32 až 51 % méně", smiley, "Smiley a kol. 2022"],
+  ["35 zemí, 2000–2019", "Povodně ze světového registru velkých povodní", "Úmrtí ze všech příčin do 60 dnů", "Dny po povodni proti ostatním dnům", "O 2,1 % vyšší (0,6 až 3,6 %)", yang, "Yang a kol. 2023"],
+  ["Česko, konec 21. století", "Říční povodně podle modelu", "Průměrná roční škoda v cenách roku 2015", "Oteplení o 3 °C proti letům 1981–2010", "1,9 proti 0,4 mld. eur (1,0 až 3,2 proti 0,3 až 0,7)", dottori, "Dottori a kol. 2023"],
+];
+
+type FloodFigureProps = { id: string; file: string; height: number; alt: string; children: ReactNode };
+
+function FloodFigure({ id, file, height, alt, children }: FloodFigureProps) {
+  return (
+    <ProjectionStudyFigure
+      id={id}
+      src={`${media}/${file}.svg`}
+      height={height}
+      alt={alt}
+      dataHref={`${media}/data.json`}
+      dataLabel="převzatá data s původem (JSON)"
+    >
+      {children} Obrázek sestavila Klimatologie.eu. Ke stažení:{" "}
+      <a className="text-link" href={`${media}/graf.py`} download>skript grafu (Python)</a>,{" "}
+      <a className="text-link" href={`${media}/vypocty.json`} download>vlastní výpočty (JSON)</a> a
+    </ProjectionStudyFigure>
+  );
+}
 
 export function FloodConsequencesArticle() {
   return (
@@ -42,19 +115,20 @@ export function FloodConsequencesArticle() {
               <li>
                 <a href="#zari-2024">Září 2024 v Česku</a>
                 <ul>
-                  <li><a href="#skody-2024">Sečtené škody</a></li>
-                  <li><a href="#domacnosti-a-site">Domácnosti, sítě a mosty</a></li>
+                  <li><a href="#skody-2024">Komu škoda vznikla</a></li>
+                  <li><a href="#domacnosti-a-site">Domy, elektřina a voda</a></li>
                 </ul>
               </li>
               <li>
                 <a href="#krnov">Krnov v září 2024</a>
                 <ul>
-                  <li><a href="#mestske-domy">Městské domy a byty</a></li>
+                  <li><a href="#opava-a-opavice">Hladiny Opavy a Opavice</a></li>
                   <li><a href="#mapa-rozlivu">Mapa rozlivu</a></li>
                   <li><a href="#domy-v-zaplavenem-uzemi">Domy v zaplaveném území</a></li>
-                  <li><a href="#opava-a-opavice">Hladiny Opavy a Opavice</a></li>
+                  <li><a href="#mestske-domy">Městské domy a byty</a></li>
                 </ul>
               </li>
+              <li><a href="#cesta">Cesta od deště ke škodě</a></li>
               <li>
                 <a href="#ceske-povodne">České povodně od roku 1997</a>
                 <ul>
@@ -62,149 +136,284 @@ export function FloodConsequencesArticle() {
                 </ul>
               </li>
               <li>
-                <a href="#evropa">Evropa v letech 2021 a 2024</a>
+                <a href="#skupiny">Koho a co povodeň zasáhne</a>
                 <ul>
-                  <li><a href="#evropa-2024">Rok 2024</a></li>
-                  <li><a href="#nemecko-2021">Varování v Německu v červenci 2021</a></li>
+                  <li><a href="#obeti">Kde lidé umírají</a></li>
+                  <li><a href="#dusevni-zdravi">Zdraví po povodni</a></li>
                 </ul>
               </li>
-              <li><a href="#obeti">Oběti povodní</a></li>
               <li>
-                <a href="#vyse-skod">Výše škod</a>
+                <a href="#evropa">Evropa a svět</a>
                 <ul>
-                  <li><a href="#skody-v-zahranici">Škody v Německu, Anglii a Vietnamu</a></li>
+                  <li><a href="#evropa-2024">Valencie v říjnu 2024</a></li>
+                  <li><a href="#nemecko-2021">Varování v Německu v červenci 2021</a></li>
+                  <li><a href="#svet">Bohaté a chudé země</a></li>
+                  <li><a href="#srovnani-definic">Jak různé práce povodeň vymezují</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#velikost-skod">Co rozhoduje o velikosti následků</a>
+                <ul>
+                  <li><a href="#vyse-skod">Voda v domě</a></li>
+                  <li><a href="#ochrana">Co následky zmenší</a></li>
                   <li><a href="#dvojice-povodni">Dvě povodně na stejném místě</a></li>
                 </ul>
               </li>
-              <li><a href="#vyvoj">Vývoj v Evropě od roku 1870</a></li>
-              <li><a href="#prehledove-studie">Přehledové studie</a></li>
+              <li><a href="#vyvoj">Vývoj od roku 1950</a></li>
+              <li><a href="#prehledove-studie">Přehledové studie a rozdíly výsledků</a></li>
               <li>
                 <a href="#vliv-oteplovani">Vliv oteplování</a>
                 <ul>
-                  <li><a href="#nize-boris">Níže Boris v září 2024</a></li>
+                  <li><a href="#nize-boris">Déšť a řeky v září 2024</a></li>
                   <li><a href="#zapadni-evropa-2021">Západní Evropa v červenci 2021</a></li>
+                  <li><a href="#houston-2017">Zaplavené domy v Houstonu</a></li>
                   <li><a href="#podil-na-ztratach">Podíl na evropských ztrátách</a></li>
                 </ul>
               </li>
-              <li><a href="#vyhled">Výhled pro Evropu</a></li>
+              <li><a href="#vyhled">Výhled pro Česko</a></li>
+              <li><a href="#nejistoty">Nejistoty</a></li>
               <li><a href="#shrnuti">Shrnutí</a></li>
             </ul>
           </nav>
         </details>
 
+        <p>
+          Povodeň v září 2024 připravila v Česku o život nejméně sedm lidí a způsobila škodu
+          za 68 miliard korun. Od roku 1997, kdy začíná souvislý úřední přehled, byly dražší
+          jen dvě povodně. Škody z července 1997 odpovídají v cenách roku 2024 přibližně
+          150 miliardám a škody ze srpna 2002 asi 146 miliardám korun. V červenci 1997 navíc
+          zemřelo 60 lidí.{" "}
+          <SourceLink id={mmr}>(škody v roce 2024, kapitola 1)</SourceLink>{" "}
+          <SourceLink id={seventh}>(sedmá oběť potvrzená v srpnu 2025)</SourceLink>{" "}
+          <SourceLink id={puncochar}>(starší povodně, tabulka 1)</SourceLink>{" "}
+          <SourceLink id={own}>(přepočet na ceny roku 2024)</SourceLink>
+        </p>
+        <p>
+          Kolik lidí a majetku povodeň zasáhne, záleží na množství vody, na tom, co jí stojí
+          v cestě, a na připravenosti lidí. Právě připravenost a ochrana v Evropě následky
+          zmenšily nejvíc. Při povodních z řek a přívalových dešťů tam v letech 1985 až 2019
+          zemřelo o necelou třetinu méně lidí než v letech 1950 až 1984, přestože v ohroženém
+          území přibylo obyvatel i majetku. Oteplování způsobené člověkem působí opačným směrem. Bez něj by vrcholy
+          řek v září 2024 vyšly podle modelů v průměru o 14 až 22 % nižší. O kolik víc domů
+          kvůli tomu voda v Česku zaplavila, vyčíslené není.{" "}
+          <SourceLink id={hanze}>(databáze evropských povodní)</SourceLink>{" "}
+          <SourceLink id={paprotny2025}>(příčiny změn od roku 1950)</SourceLink>{" "}
+          <SourceLink id={miersch}>(průtoky bez vlivu člověka)</SourceLink>
+        </p>
+        <p>
+          Výklad začíná českou povodní ze září 2024 a jejím průběhem v Krnově. Pak ukáže,
+          jak se z deště stává škoda, koho povodeň zasahuje, co následky zmenšuje, jak se
+          vyvíjejí a jaký díl z nich připadá na oteplování.
+        </p>
+
         <h2 id="zari-2024">Září 2024 v Česku</h2>
         <p>
-          Od 11. do 16. září 2024 přinesla tlaková níže Boris nad Jeseníky déšť, jaký tam
-          meteorologové dosud nezměřili. Stanice Švýcárna u Loučné nad Desnou zaznamenala
-          za šest dnů 704,2 mm srážek. Jeden milimetr znamená litr vody na metr čtvereční.
-          Jen 14. září tam spadlo 385,6 mm. Dosavadní nejvyšší denní úhrn z českého území,
-          345,1 mm, vydržel od roku 1897.{" "}
-          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Predbezna">(předběžná zpráva, oddíl 1.3.2)</SourceLink>{" "}
+          Povodeň začala deštěm, jaký v Česku dosud nikdo nezměřil. Tlaková níže Boris
+          přinášela srážky do Jeseníků od 11. do 16. září. Stanice Švýcárna u Loučné nad Desnou
+          jen 14. září zaznamenala 385,6 mm. Jeden milimetr znamená litr vody na metr
+          čtvereční. Předchozí český rekord, 345,1 mm za den, vydržel od roku 1897.{" "}
+          <SourceLink id={chmuEarly}>(předběžná zpráva, oddíl 1.3.2)</SourceLink>{" "}
           <Link href="/pozorovani/srazky-a-privalove-srazky/#pozorovani">Měření a mapování srážek</Link>
         </p>
         <p>
-          Jak na déšť odpověděly řeky, sledují hydrologové ve vodoměrných profilech. To jsou
-          místa na toku, kde se pravidelně měří výška hladiny. Každý profil má stanovené tři
-          stupně povodňové aktivity. Třetí a nejvyšší znamená, že voda ohrožuje okolí.
-          Z 366 profilů hlásné služby jej hladina překročila ve 186. Ve 46 z nich
-          hydrologové zaznamenali extrémní povodeň.{" "}
-          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(závěrečná zpráva, oddíl 2.6)</SourceLink>{" "}
-          Nejsilněji odpověděly přítoky
-          Kladské Nisy Bělá a Vidnávka, povodí Opavy a horní tok Moravy. Průtoky tam zřetelně
-          překročily stoletou povodeň, tedy hodnotu, které řeka v daném místě dosáhne v průměru
-          jednou za sto let.{" "}
-          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Predbezna">(předběžná zpráva, oddíl 2.2 a body 2 a 4 shrnutí)</SourceLink>
+          Řeky na déšť odpověděly na velké části Moravy a Slezska. Hydrologové je sledují
+          ve vodoměrných profilech, tedy v místech, kde se pravidelně měří výška hladiny.
+          Každý profil má tři stupně povodňové aktivity a třetí znamená, že voda ohrožuje
+          okolí. Z 366 profilů hlásné služby jej hladina překročila ve 186. Na přítocích Kladské
+          Nisy, v povodí Opavy a na horní Moravě byly průtoky zřetelně vyšší než při stoleté
+          povodni. Tak se označuje průtok, kterého řeka v daném místě dosáhne v průměru jednou
+          za sto let.{" "}
+          <SourceLink id={chmuFinal}>(závěrečná zpráva, oddíl 2.6)</SourceLink>{" "}
+          <SourceLink id={chmuEarly}>(předběžná zpráva, oddíl 2.2)</SourceLink>
         </p>
         <p>
-          Následky pro lidi shrnulo v červnu 2025 Ministerstvo vnitra. Policie evidovala šest
-          zemřelých a dalších pět pohřešovaných. Od 13. do 27. září bylo evakuováno 19 173 lidí
-          a 1 516 jich záchranáři museli zachránit. Každý z těchto údajů měří něco jiného.
-          Evakuovaný člověk opustil dům včas, zachráněného už voda ohrožovala. Počet obětí
-          vychází z policejní evidence a pohřešované k němu nelze přičíst, dokud jejich osud
-          není známý.{" "}
-          <SourceLink id="DOC_MV_Povodne_2024_Vyhodnoceni">(Ministerstvo vnitra, s. 5 a 6)</SourceLink>
+          O život přišlo nejméně sedm lidí. Ministerstvo vnitra v červnu 2025 evidovalo šest
+          zemřelých a pět pohřešovaných. V srpnu 2025 policie podle rozboru DNA oznámila, že
+          tělo nalezené v Polsku patří jednomu z pohřešovaných. Muže strhla voda v autě v Lipové-lázních
+          už 14. září. Podrobnější úřední zpráva o sedmé oběti zveřejněná není, a proto ji
+          dokládáme sdělením policie v tisku. Zbývající pohřešované k počtu nepřičítáme.{" "}
+          <SourceLink id={mv}>(Ministerstvo vnitra, s. 5 a 6)</SourceLink>{" "}
+          <SourceLink id={seventh}>(sdělení policie, ČTK)</SourceLink>
         </p>
-
-        <h3 id="skody-2024">Sečtené škody</h3>
         <p>
-          Peněžní škody po povodni v Česku sčítají kraje. Údaje sbírají od obcí a dalších
-          postižených a odhadují z nich náklady na obnovu majetku. Součet zahrnuje náklady
-          potřebné k obnovení základních funkcí území, ne všechny vzniklé škody. Kraje takto nahlásily 57,1 miliardy
-          korun. Ministerstvo financí zvlášť sečetlo škody na státním majetku a došlo
-          k částce asi o 11 miliard vyšší. S ní vychází celková škoda na necelých
-          68,1 miliardy korun.{" "}
-          <SourceLink id="DOC_MMR_Strategie_Obnovy_2024">(Strategie obnovy území, kapitola 1)</SourceLink>
-        </p>
-        <figure className="method-data-output method-data-output--compact">
-          <div className="method-data-output__table-wrap">
-            <table aria-describedby="skody-2024-podklady">
-              <caption>Odhad škod po povodni v září 2024 podle vlastníka majetku</caption>
-              <thead><tr><th scope="col">Vlastník</th><th scope="col">Škoda (mld. Kč)</th></tr></thead>
-              <tbody>
-                {damageByOwner.map(([owner, damage]) => (
-                  <tr key={owner}><th scope="row">{owner}</th><td>{damage}</td></tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <figcaption id="skody-2024-podklady">
-            Součet řádků dává 68,0 miliardy korun. Od uváděného celku se liší zaokrouhlením
-            jednotlivých položek. Mezi podnikatele zpráva řadí fyzické i právnické osoby.{" "}
-            <SourceLink id="DOC_MMR_Strategie_Obnovy_2024">(rozdělení škod v kapitole 1)</SourceLink>
-          </figcaption>
-        </figure>
-        <p>
-          Na domácnosti, tedy nepodnikající fyzické osoby, připadá 10,9 miliardy korun.
-          Škody na bydlení bez ohledu na vlastníka zpráva vyčísluje na 9,3 miliardy. Větší
-          díl účtu tvoří silnice, mosty, vodohospodářské stavby a koryta řek. Autoři strategie
-          sami upozorňují, že kraje nepostupovaly při odhadu jednotně a část škod zůstala
-          v nerozepsané položce „ostatní“. Členění podle druhu majetku je proto méně spolehlivé
-          než celkový součet.{" "}
-          <SourceLink id="DOC_MMR_Strategie_Obnovy_2024">(metodické výhrady v kapitole 1)</SourceLink>
+          Mnohem víc lidí voda ohrozila, aniž zemřeli. Do 27. září bylo evakuováno 19 173 lidí.
+          Dalších 1 516 museli záchranáři z ohrožení vyprostit. Oba údaje popisují jinou
+          situaci. Evakuovaný člověk opustil dům včas, zachráněného už voda obklopila.{" "}
+          <SourceLink id={mv}>(Ministerstvo vnitra, s. 6)</SourceLink>
         </p>
 
-        <h3 id="domacnosti-a-site">Domácnosti, sítě a mosty</h3>
+        <h3 id="skody-2024">Komu škoda vznikla</h3>
         <p>
-          Povodeň zasáhne i domy, do kterých voda nevnikla. Podle vyhodnocení Ministerstva
-          vnitra postihl výpadek elektřiny 260 000 domácností. Bez dodávky vody jich bylo
-          28 340, bez kanalizace 17 780 a bez plynu 8 310. Poškozeno bylo 132 mostů
-          a stovky kilometrů silnic. Statici určili k demolici 131 domů.{" "}
-          <SourceLink id="DOC_MV_Povodne_2024_Vyhodnoceni">(Ministerstvo vnitra, s. 14)</SourceLink>
+          Největší díl účtu za povodeň připadl státu, podnikům a obcím. Na domácnosti zbyla
+          přibližně šestina. Částku 68 miliard korun tvoří 57,1 miliardy, které
+          nahlásily kraje, a asi 11 miliard, které přidal zvláštní součet škod na státním majetku
+          od Ministerstva financí. Graf ji rozděluje podle vlastníka zničeného nebo poškozeného
+          majetku.{" "}
+          <SourceLink id={mmr}>(Strategie obnovy území, kapitola 1)</SourceLink>
+        </p>
+        <FloodFigure
+          id="graf-vlastnici"
+          file="vlastnici"
+          height={322}
+          alt="Vodorovné sloupce se škodami v miliardách korun. Stát 25,7, podnikatelé 14,1, obce 12,8, domácnosti 10,9, kraje 3,8, spolky a jiné organizace 0,7."
+        >
+          Délka sloupce ukazuje odhad škody v miliardách korun v cenách roku 2024. Tmavý sloupec
+          patří domácnostem, které úřední tabulka nazývá nepodnikající fyzické osoby. Součet
+          položek dává 68,0 miliardy, od celku 68,1 miliardy se liší zaokrouhlením.{" "}
+          <SourceLink id={mmr}>(rozdělení škod v kapitole 1)</SourceLink>
+        </FloodFigure>
+        <p>
+          Součet je odhad nákladů na obnovu, nikoli sečtené účty. Obce a další postižení hlásí
+          krajům, kolik bude stát oprava, a jeden majetek má být v součtu jen jednou podle
+          svého vlastníka. Nezahrnuje ušlý výdělek, léčbu ani práci dobrovolníků. Mimo státní
+          majetek vyšly nejdráž silnice a mosty za 11,5 miliardy, vodní stavby za 11,1 miliardy
+          a bydlení za 9,3 miliardy korun. Kraje přitom nepostupovaly jednotně, a proto je celkový
+          součet spolehlivější než jeho členění.{" "}
+          <SourceLink id={mmr}>(postup a výhrady v kapitole 1, druhy majetku v kapitole 5)</SourceLink>
+        </p>
+
+        <h3 id="domacnosti-a-site">Domy, elektřina a voda</h3>
+        <p>
+          Následky pocítili i lidé, kterým voda do domu nevnikla. Bez elektřiny zůstalo až
+          260 tisíc odběrných míst, bez dodávky pitné vody 28 340 domácností. Poškozeno bylo
+          132 mostů. Na druhém konci stupnice stojí 131 domů, které statici určili
+          k demolici.{" "}
+          <SourceLink id={mv}>(Ministerstvo vnitra, s. 14)</SourceLink>
         </p>
         <p>
-          Kolik domácností nemohlo ve svém domě zůstat, státní součty neuvádějí. Dílčí
-          odpověď dává šetření organizace Člověk v tísni, jejíž pracovníci navštívili
-          3 752 zasažených domácností. Jako zcela neobyvatelné jich označili 1 169, tedy
-          necelou třetinu. Jde o domácnosti, které organizace při pomoci vyhledala. Podíl
-          proto nelze přenést na všechny zaplavené domy v zemi.{" "}
-          <SourceLink id="DOC_MMR_Strategie_Obnovy_2024">(šetření citované v kapitole 8)</SourceLink>
+          Kolik domácností muselo svůj dům opustit na delší dobu, celostátní součty neuvádějí.
+          Částečnou odpověď dává šetření organizace Člověk v tísni. Její pracovníci navštívili
+          3 752 zasažených domácností a 1 169 z nich, necelou třetinu, označili za zcela
+          neobyvatelné. Vybírali domácnosti, které potřebovaly pomoc. Podíl proto nelze přenést
+          na všechny zaplavené domy.{" "}
+          <SourceLink id={mmr}>(šetření v kapitole 8)</SourceLink>
         </p>
 
         <h2 id="krnov">Krnov v září 2024</h2>
         <p>
-          Celostátní součty neukážou, jak povodeň vypadala v jednom městě. Krnov leží
-          v povodí Opavy, které patřilo k nejhůře zasaženým. Město navíc po povodni
-          zveřejnilo vlastní soupis domů. Dá se na něm sledovat rozdíl mezi domem v zaplaveném
-          území, domem se zatopeným sklepem a bytem, do něhož vnikla voda.{" "}
-          <SourceLink id="DOC_Krnov_Mestske_Domy_2024">(Krnovské listy, strana 2)</SourceLink>
+          Jak se z deště stala škoda v jednom městě, lze sledovat v Krnově. Řeky Opava a Opavice
+          se tam stékají a město po povodni zveřejnilo vlastní soupis domů. K dispozici jsou
+          také hodinová měření hladiny a mapa zaplaveného území. Každý z těchto záznamů pořídil
+          někdo jiný, takže se navzájem doplňují.{" "}
+          <SourceLink id={krnovHouses}>(Krnovské listy, strana 2)</SourceLink>{" "}
+          <SourceLink id={chmuHydro}>(hodinová data ČHMÚ)</SourceLink>
         </p>
+
+        <h3 id="opava-a-opavice">Hladiny Opavy a Opavice</h3>
+        <p>
+          O povodni v Krnově rozhodl déšť v horách nad městem. V Heřmanovicích pod Pradědem spadlo
+          od 12. do 16. září 512 mm, v samotném Krnově 208 mm. Graf klade denní srážky a hladinu
+          Opavy na společnou časovou osu, aby bylo vidět, jak rychle voda dorazila.{" "}
+          <SourceLink id={chmuRain}>(denní srážky ČHMÚ)</SourceLink>{" "}
+          <SourceLink id={own}>(součty za pět dnů)</SourceLink>
+        </p>
+        <FloodFigure
+          id="graf-krnov"
+          file="krnov"
+          height={520}
+          alt="Nahoře denní srážky, v Heřmanovicích postupně 48, 136, 283 a 42 milimetrů, v Krnově nejvýše 94. Dole hladina Opavy v Krnově, která stoupla ze 104 centimetrů 12. září na 595 centimetrů 15. září odpoledne a zůstala nad třetím stupněm do 16. září."
+        >
+          Sloupce ukazují srážky od osmi hodin ráno do osmi hodin následujícího dne. Tmavé
+          patří Heřmanovicím, světlé Krnovu. Křivka dole je hodinová hladina Opavy na vodočtu
+          v Krnově v centimetrech nad jeho nulou. Čárkované čáry označují třetí stupeň povodňové
+          aktivity a hranici extrémní povodně. Hodnoty jsou naměřené, čas je letní středoevropský.
+          Data ČHMÚ, CC BY 4.0.{" "}
+          <SourceLink id={chmuHydro}>(hladina)</SourceLink>{" "}
+          <SourceLink id={chmuRain}>(srážky)</SourceLink>{" "}
+          <a className="text-link" href={`${media}/krnov-hladina.csv`} download>hodinová hladina (CSV)</a>{" "}
+          <a className="text-link" href={`${media}/krnov-srazky.csv`} download>denní srážky (CSV)</a>
+        </FloodFigure>
+        <p>
+          Hladina začala prudce stoupat v noci na 14. září a vrcholu dosáhla 15. září
+          v 17.40 hodin. Vodočet tehdy ukazoval 595 cm, tedy 158 cm nad hranicí extrémní
+          povodně. Opavice kulminovala o hodinu a dvacet minut dříve na 350 cm. Každý vodočet má
+          vlastní nulu, a proto se obě čísla nedají porovnat mezi sebou ani s výškou vody
+          v domě.{" "}
+          <SourceLink id={chmuFinal}>(tabulka 6.2.1, řádky 265000 a 263000)</SourceLink>{" "}
+          <SourceLink id="WEB_CHMU_Krnov_Opava_271">(vodočet na Opavě)</SourceLink>{" "}
+          <SourceLink id="WEB_CHMU_Krnov_Opavice_272">(vodočet na Opavici)</SourceLink>
+        </p>
+        <p>
+          Povodeň byla větší než v roce 1997, přestože v průměru přes povodí spadlo méně vody.
+          Ukazuje to průtok, tedy objem vody, který místem proteče za sekundu. ČHMÚ odhadl jeho
+          vrchol na 455 metrů krychlových za sekundu, v červenci 1997 na 375. Srážky nad Krnovem
+          přitom činily 284 mm oproti dřívějším 329 mm. V roce 1997 zůstal průtok vysoký déle.
+          V září 2024 déšť v závěru zesílil a velká část vody dorazila najednou.{" "}
+          <SourceLink id={chmuFinal}>(tabulka 10.2.2 a obr. 10.2.1)</SourceLink>
+        </p>
+
+        <h3 id="mapa-rozlivu">Mapa rozlivu</h3>
+        <p>
+          Vysoká hladina sama neříká, kam voda došla. V Krnově se úzké pruhy zaplaveného údolí
+          podél obou řek spojily v zástavbě v širokou souvislou plochu. Mapa zachycuje nejzazší
+          rozsah vody během celé povodně, takže jednotlivé čtvrti mohly být pod vodou v různou
+          dobu.{" "}
+          <SourceLink id={extent}>(vrstva skutečného rozlivu)</SourceLink>{" "}
+          <SourceLink id={chmuFinal}>(závěrečná zpráva, obr. 9.15)</SourceLink>
+        </p>
+        <figure className="article-figure">
+          <a href={mapMedia + "/rozliv.png"} aria-label="Otevřít mapu rozlivu v Krnově v plné velikosti">
+            <Image className="article-figure__media" src={mapMedia + "/rozliv.png"} width={1800} height={1200}
+              sizes="(max-width: 900px) 100vw, 780px" unoptimized
+              alt="Modře vyznačené území se táhne podél Opavy a Opavice a pokrývá velkou souvislou část centra Krnova. Dva body označují vodočty před soutokem." />
+          </a>
+          <figcaption>
+            Modrá výplň ukazuje zmapovaný rozliv na české straně hranice, body polohu obou vodočtů.
+            Výřez zahrnuje centrum města a část obou údolí. Podklad © ČÚZK jsme převedli do odstínů
+            šedi a překryli daty VÚV TGM a ČHMÚ.{" "}
+            <SourceLink id="DATA_CUZK_ZTM10">(topografická mapa)</SourceLink>{" "}
+            <SourceLink id={extent}>(původní rozliv)</SourceLink>{" "}
+            <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">(licence CC BY 4.0)</SourceLink>
+          </figcaption>
+        </figure>
+        <p>
+          Hranici vody hydrologové složili z několika stop. Po povodni zaměřili místa, kam voda
+          vystoupila, a využili snímky z letadel a družic. Snímek pořízený při poklesu hladiny
+          však ukáže užší pruh vody než ve chvíli vrcholu. V Krnově proto rozliv také vypočítali
+          podle terénu, koryt a polohy budov a výsledek porovnali se stopami v terénu.{" "}
+          <SourceLink id={chmuFinal}>(kapitola 9)</SourceLink>{" "}
+          <SourceLink id={extent}>(kategorie přesnosti)</SourceLink>
+        </p>
+        <details className="method-details">
+          <summary>Podklady k mapě</summary>
+          <p>
+            V původní vrstvě VÚV TGM vyberte výřez v souřadnicové soustavě S-JTSK
+            (EPSG:5514) podle mezí uvedených ve skriptu. Obdélník na mapě měří 7,2 krát
+            4,8 kilometru. Když v něm oříznete zaplavenou plochu a změříte ji, vyjde přibližně
+            10,93 km². Toto číslo závisí na okrajích obrázku. Pro součet za obec by bylo třeba
+            vést ořez po správní hranici Krnova.{" "}
+            <a href={mapMedia + "/rozliv.geojson"}>Hranice rozlivu ve výřezu (GeoJSON)</a>{" "}
+            <a href={mapMedia + "/rozliv.py"}>Postup pro ořez a vykreslení</a>
+          </p>
+        </details>
+
+        <h3 id="domy-v-zaplavenem-uzemi">Domy v zaplaveném území</h3>
+        <p>
+          V zaplavené ploše stálo 1 881 krnovských domů. Český statistický úřad k tomu překryl
+          hranici vody z leteckých snímků údaji o poloze a využití staveb. Napočítal 1 269
+          rodinných a 612 bytových domů. Bytů s obyvateli v nich je 7 971, včetně bytů
+          ve vyšších patrech, kam voda nedosáhla.{" "}
+          <SourceLink id={csu}>(ČSÚ, postup a krnovský datový řádek)</SourceLink>
+        </p>
+        <details className="method-details">
+          <summary>Krnovský řádek ve veřejných datech</summary>
+          <p>
+            V mapové službě ČSÚ otevřete vrstvu 2 „Rozsah povodní dle leteckého měřického
+            snímkování“ a vyberte obec Krnov (kód 597520). Sloupce <code>POC_RD</code> a{" "}
+            <code>POC_BYTD</code> počítají rodinné a bytové domy. Ve sloupci <code>P_OBYBYT</code>{" "}
+            je počet obydlených bytů v zahrnutých stavbách. Na kartě zdroje lze otevřít přímo
+            tento řádek bez instalace mapového programu.{" "}
+            <SourceLink id={csu}>(přímý výběr pro Krnov)</SourceLink>
+          </p>
+        </details>
 
         <h3 id="mestske-domy">Městské domy a byty</h3>
         <p>
-          V domově pro seniory v Rooseveltově ulici voda zničila technické zázemí v suterénu.
-          Na náměstí Minoritů statik rozhodl o odstranění objektu, kde býval zverimex. Hasiči jej
-          zbourali 21. října. U obou budov by v mapě stačila značka „zaplaveno“. O rozsahu oprav
-          vypovídá až to, kam voda uvnitř vystoupila, jaké zařízení zasáhla a v jakém stavu
-          zůstala stavba po jejím opadnutí.{" "}
-          <SourceLink id="DOC_Krnov_Mestske_Domy_2024">(zpráva městského odboru v Krnovských listech)</SourceLink>
-        </p>
-        <p>
-          Město v říjnu zveřejnilo soupis vlastních domů. U zatopených bytových domů uvádí
-          průměrnou výšku vody 160 centimetrů měřenou od podlahy sklepa. Dům se tedy do soupisu
-          dostal, i když voda zůstala pod úrovní nejnižšího bytu. Ve sloupci „Zaplavené“ počítá
-          každý dům jednou bez ohledu na počet bytů. Byty, do kterých voda vnikla, uvádí město
-          zvlášť. Bylo jich 58.{" "}
-          <SourceLink id="DOC_Krnov_Mestske_Domy_2024">(způsob měření a počty domů)</SourceLink>
+          Poloha domu v zaplaveném území ještě neznamená zatopený byt. Ukazuje to soupis domů,
+          které vlastní město. Voda zasáhla 81 ze 103 jeho bytových domů, přímo do bytů však
+          vnikla jen v 58 případech. Zaplavený dům se v soupisu počítá jednou bez ohledu na počet
+          bytů. Výšku vody město měřilo od podlahy sklepa a v průměru činila 160 cm.{" "}
+          <SourceLink id={krnovHouses}>(způsob měření a počty domů)</SourceLink>
         </p>
         <figure className="method-data-output method-data-output--compact">
           <div className="method-data-output__table-wrap">
@@ -220,196 +429,131 @@ export function FloodConsequencesArticle() {
             </table>
           </div>
           <figcaption id="soupis-domu">
-            Do kategorie „ostatní“ město řadí také školy a sportoviště. Součet prvních tří řádků
-            dává 160 zaplavených domů ze 188 městských, po zaokrouhlení 85 %. Jen mezi bytovými
-            domy vychází 81 ze 103, přibližně 79 %.{" "}
-            <SourceLink id="DOC_Krnov_Mestske_Domy_2024">(původní soupis, str. 2)</SourceLink>
+            Do kategorie „ostatní“ město řadí také školy a sportoviště. Zaplaveno bylo 160
+            ze 188 městských domů, po zaokrouhlení 85 %. Soukromé domy soupis neobsahuje.{" "}
+            <SourceLink id={krnovHouses}>(původní soupis, str. 2)</SourceLink>
           </figcaption>
         </figure>
         <p>
-          Město po povodni urychleně opravilo 53 dosud volných bytů. Přidělovalo je jak nájemníkům
-          ze zaplavených městských bytů, tak lidem z okolních obcí, kteří přišli o domov.
-          Z počtu opravených bytů proto nelze dopočítat, kolik krnovských rodin se vystěhovalo
-          ani jak dlouho čekaly na návrat.{" "}
-          <SourceLink id="DOC_Krnov_Mestske_Domy_2024">(přidělování náhradního bydlení)</SourceLink>
+          Také dům se suchými byty mohl přestat sloužit. V domově pro seniory v Rooseveltově ulici
+          voda zničila technické zázemí v suterénu. Zaplavila i obě městská prameniště, takže
+          pitná voda podle vodárenské společnosti tekla znovu až 27. září. O tom, co voda v domě
+          způsobí, tedy rozhoduje i to, zda jsou sklep, kotel a rozvody pod úrovní hladiny.{" "}
+          <SourceLink id={krnovHouses}>(zprávy města a vodáren na téže straně)</SourceLink>
         </p>
 
-        <h3 id="mapa-rozlivu">Mapa rozlivu</h3>
+        <h2 id="cesta">Cesta od deště ke škodě</h2>
         <p>
-          Do Krnova přitéká Opava od západu a Opavice od severozápadu. Na mapě je podél každé řeky
-          patrný úzký pás zaplaveného údolí. V městské zástavbě se pásy spojují v širokou
-          souvislou plochu. Mapa zachycuje nejzazší rozsah vody během povodně. Jedna část města
-          mohla být pod vodou dříve než druhá.{" "}
-          <SourceLink id="DATA_VUV_Rozliv_Povodne_2024">(vrstva skutečného rozlivu)</SourceLink>{" "}
-          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(závěrečná zpráva, obr. 9.15)</SourceLink>
+          Krnovské záznamy ukazují jednotlivé články řetězu, který spojuje počasí se škodou.
+          Déšť se nejprve mění na odtok. Dokud půda přijímá vodu, část srážek se vsákne. Když
+          je nasycená nebo prší rychleji, než voda stačí vsakovat, zbytek stéká po povrchu.
+          Vrchol povodně pak závisí i na tom, zda se přítoky sejdou ve stejnou chvíli.{" "}
+          <SourceLink id={chmuFinal}>(srážky a odtok v povodí Opavy, kapitola 10)</SourceLink>{" "}
+          <SourceLink id={sercl}>(hydrologické vyhodnocení povodně)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <a href={media + "/rozliv.png"} aria-label="Otevřít mapu rozlivu v Krnově v plné velikosti">
-            <Image className="article-figure__media" src={media + "/rozliv.png"} width={1800} height={1200}
-              sizes="(max-width: 900px) 100vw, 780px" unoptimized
-              alt="Modře vyznačené území se táhne podél Opavy a Opavice a pokrývá velkou souvislou část centra Krnova. Dva body označují vodočty před soutokem." />
-          </a>
-          <figcaption>
-            Modrá výplň ukazuje zmapovaný rozliv na české straně hranice, body polohu obou vodočtů.
-            Výřez zahrnuje centrum města a část obou údolí. Podklad © ČÚZK jsme převedli do odstínů
-            šedi a překryli daty VÚV TGM a ČHMÚ.{" "}
-            <SourceLink id="DATA_CUZK_ZTM10">(topografická mapa)</SourceLink>{" "}
-            <SourceLink id="DATA_VUV_Rozliv_Povodne_2024">(původní rozliv)</SourceLink>{" "}
-            <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">(licence CC BY 4.0)</SourceLink>
-          </figcaption>
-        </figure>
+        <FloodFigure
+          id="graf-cesta"
+          file="cesta"
+          height={556}
+          alt="Schéma šesti kroků pod sebou. Déšť v povodí, odtok, průtok a hladina, rozliv, domy, silnice a lidé v dosahu, škoda a oběti. U každého kroku stojí, co o něm rozhoduje a jaký záznam jej zachycuje."
+        >
+          Kroky následují shora dolů. Modré popisují vodu, oranžové to, co v jejím dosahu leží.
+          Druhý řádek uvádí, co o kroku rozhoduje, třetí jaký záznam jej zachycuje. Čísla patří
+          Krnovu v září 2024.{" "}
+          <SourceLink id={chmuFinal}>(hladina)</SourceLink>{" "}
+          <SourceLink id={csu}>(počet domů)</SourceLink>
+        </FloodFigure>
         <p>
-          Kudy přesně vedla hranice vody, hydrologové skládali z několika stop. Po povodni zaměřili
-          místa, kam voda vystoupila. K dispozici měli také snímky z letadel a družic. Snímek
-          pořízený při poklesu hladiny ukáže užší pruh vody. V Krnově proto využili i výpočet
-          proudění podle terénu, koryt a polohy budov. Výsledek porovnali s povodňovými stopami
-          v terénu. Celý modrý výřez patří v původních datech do kategorie s vyšší přesností.{" "}
-          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(kapitola 9, podklady a rekonstrukce)</SourceLink>{" "}
-          <SourceLink id="DATA_VUV_Rozliv_Povodne_2024">(definice obou kategorií přesnosti)</SourceLink>
-        </p>
-        <details className="method-details">
-          <summary>Podklady k mapě</summary>
-          <p>
-            V původní vrstvě VÚV TGM vyberte výřez v souřadnicové soustavě S-JTSK
-            (EPSG:5514) podle mezí uvedených ve skriptu. Obdélník na mapě měří 7,2 krát
-            4,8 kilometru. Když v něm oříznete zaplavenou plochu a změříte ji, vyjde přibližně
-            10,93 km². Toto číslo závisí na okrajích obrázku. Pro součet za obec by bylo třeba
-            vést ořez po správní hranici Krnova.{" "}
-            <a href={media + "/rozliv.geojson"}>Hranice rozlivu ve výřezu (GeoJSON)</a>{" "}
-            <a href={media + "/rozliv.py"}>Postup pro ořez a vykreslení</a>
-          </p>
-        </details>
-
-        <h3 id="domy-v-zaplavenem-uzemi">Domy v zaplaveném území</h3>
-        <p>
-          Městský soupis vynechává domy soukromých vlastníků. Český statistický úřad proto nabízí
-          jiný pohled na celou obec. Hranice vody z leteckého snímkování vojenskými geografy
-          překryl údaji o polohách a využití staveb. V jeho veřejné mapové vrstvě připadá na Krnov
-          1 269 rodinných a 612 bytových domů v zasaženém území. U budov v této oblasti statistici
-          evidují celkem 7 971 obydlených bytů, včetně bytů ve vyšších patrech.{" "}
-          <SourceLink id="DATA_CSU_Povodne_Krnov_2024">(ČSÚ, postup a krnovský datový řádek)</SourceLink>
-        </p>
-        <p>
-          Údaj o 7 971 bytech zachycuje, kolik bydlení se soustřeďuje v zaplavené části města.
-          Přímé zatopení bytu je užší otázka. Na tu umí za svůj majetek odpovědět město
-          zmíněnými 58 byty. Také dům se suchými byty mohl přijít o elektřinu či vodu.
-          V Krnově voda zaplavila obě prameniště a vodárenská společnost oznámila obnovení
-          dodávky pitné vody až 27. září.{" "}
-          <SourceLink id="DATA_CSU_Povodne_Krnov_2024">(obydlené byty v mapě)</SourceLink>{" "}
-          <SourceLink id="DOC_Krnov_Mestske_Domy_2024">(soupis bytů a zpráva vodáren na stejné straně)</SourceLink>
-        </p>
-        <details className="method-details">
-          <summary>Krnovský řádek ve veřejných datech</summary>
-          <p>
-            V mapové službě ČSÚ otevřete vrstvu 2 „Rozsah povodní dle leteckého měřického
-            snímkování“ a vyberte obec Krnov (kód 597520). Sloupce <code>POC_RD</code> a{" "}
-            <code>POC_BYTD</code> počítají rodinné a bytové domy. Ve sloupci <code>P_OBYBYT</code>{" "}
-            je počet obydlených bytů v zahrnutých stavbách. Na kartě zdroje lze otevřít přímo
-            tento řádek bez instalace mapového programu.{" "}
-            <SourceLink id="DATA_CSU_Povodne_Krnov_2024">(přímý výběr pro Krnov)</SourceLink>
-          </p>
-        </details>
-
-        <h3 id="opava-a-opavice">Hladiny Opavy a Opavice</h3>
-        <p>
-          Obě řeky dosáhly v Krnově maxima v neděli 15. září 2024. Na Opavici uvádí závěrečná
-          zpráva Českého hydrometeorologického ústavu (ČHMÚ) 350 cm, o hodinu a dvacet minut
-          později na Opavě 595 cm. Každý vodočet má vlastní pevný výškový bod, od nějž se
-          hladina odečítá. Údaj 595 cm tak platí pro stupnici na Opavě. Výšku vody v domě město
-          vztahovalo k podlaze.{" "}
-          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(tabulka 6.2.1, řádky 265000 a 263000)</SourceLink>{" "}
-          <SourceLink id="WEB_CHMU_Krnov_Opavice_272">(vodočet na Opavici)</SourceLink>{" "}
-          <SourceLink id="WEB_CHMU_Krnov_Opava_271">(vodočet na Opavě)</SourceLink>
-        </p>
-        <p>
-          O množství vody protékající řekou vypovídá průtok, tedy objem vody, který místem
-          proteče za sekundu. ČHMÚ odhadl vrchol průtoku na Opavě v Krnově na 455 metrů
-          krychlových za sekundu. V červenci 1997 to bylo 375. Přitom nad krnovským vodočtem
-          tehdy za celou povodňovou epizodu napršelo v průměru přes povodí více vody,
-          329 mm oproti 284 mm v roce 2024. V roce 1997 zůstal průtok vysoký déle.
-          V září 2024 déšť v závěru prudce zesílil a velká část vody přitekla během kratší doby.{" "}
-          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(tabulka 10.2.2 a průběh povodně na obr. 10.2.1)</SourceLink>
-        </p>
-        <p>
-          Průměrný úhrn srážek pro celé povodí vyžaduje odhad i mezi srážkoměry. Voda se pak po svazích a přítoky sbíhá k řece. Pro výšku
-          povodňové vlny záleží také na tom, kolik vody půda ještě pojme a kdy se sejdou
-          přítoky z různých míst. Měření deště, vzestup hladiny i rozliv proto popisují každý
-          jinou část téže události.{" "}
-          <Link href="/pozorovani/srazky-a-privalove-srazky/#pozorovani">Měření a mapování srážek</Link>{" "}
-          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(srážky a odtok v povodí Opavy)</SourceLink>
+          Velikost změny se cestou mění. Když je půda plná vody, může o něco vydatnější déšť zvýšit
+          průtok výrazně víc než o stejný podíl. V rovném zastavěném údolí pak několik
+          decimetrů hladiny rozhoduje o celých ulicích, v sevřeném údolí se voda prohloubí
+          a dalších domů zasáhne málo. Podíl zjištěný pro déšť proto neplatí pro
+          průtok a podíl zjištěný pro průtok neplatí pro domy.{" "}
+          <SourceLink id={miersch}>(srovnání změny srážek a průtoků)</SourceLink>{" "}
+          <Link href="/mechanismy/termodynamika-a-dynamika-srazek/#mechanismus">Vodní pára, proudění a intenzita deště</Link>
         </p>
 
         <h2 id="ceske-povodne">České povodně od roku 1997</h2>
         <p>
-          Září 2024 lze zařadit mezi velké povodně posledních desetiletí podle dvou údajů,
-          které se po každé z nich sčítají. Jsou to ztráty na životech a odhad škod.
-          Přehled do roku 2013 sestavil Pavel Punčochář z Ministerstva zemědělství.
-          Poslední řádek tabulky doplňujeme z vyhodnocení Ministerstva vnitra.{" "}
-          <SourceLink id="DOC_Puncochar_2015_Prevence_Povodni">(Punčochář 2015, tabulka 1)</SourceLink>{" "}
-          <SourceLink id="DOC_MV_Povodne_2024_Vyhodnoceni">(Ministerstvo vnitra, s. 5 a 15)</SourceLink>
+          Září 2024 bylo podle škod třetí nejhorší českou povodní za 28 let. Porovnat jednotlivé
+          události dovoluje až přepočet na stejné ceny, protože za korunu se v roce 1997 dalo
+          pořídit víc než dnes. Přepočetli jsme je indexem spotřebitelských cen, který
+          sleduje, jak zdražuje běžný nákup domácností. V roce 1997 měl hodnotu 63,6 a v roce 2024
+          hodnotu 151,9. Škoda 62,6 miliardy korun z roku 1997 se tedy vynásobí podílem obou
+          hodnot.{" "}
+          <SourceLink id={puncochar}>(Punčochář 2015, tabulka 1)</SourceLink>{" "}
+          <SourceLink id={eurostat}>(cenový index Eurostatu)</SourceLink>{" "}
+          <SourceLink id={own}>(výpočet)</SourceLink>
+        </p>
+        <FloodFigure
+          id="graf-skody"
+          file="skody"
+          height={400}
+          alt="Sloupce škod v miliardách korun v cenách roku 2024. Rok 1997 150, rok 2002 146, rok 2006 11, rok 2009 14, rok 2010 25, rok 2013 24 a rok 2024 68. Pod roky stojí počty zemřelých 60, 16, 9, 15, 8, 15 a 7. Průměr na jeden rok období je 15,6 miliardy."
+        >
+          Výška sloupce je odhad škody v miliardách korun přepočtený na ceny roku 2024. Modrá
+          čísla udávají počet zemřelých. Čárkovaná čára rozpočítává součet všech sedmi povodní
+          na 28 let období a slouží jako obvyklá úroveň, se kterou lze jednotlivé roky
+          porovnat.{" "}
+          <SourceLink id={puncochar}>(roky 1997 až 2013)</SourceLink>{" "}
+          <SourceLink id={mmr}>(rok 2024)</SourceLink>{" "}
+          <SourceLink id={own}>(přepočet cen)</SourceLink>
+        </FloodFigure>
+        <p>
+          Škoda ze září 2024 byla přibližně poloviční proti rokům 1997 a 2002. Pořadí nezávisí na tom, jaký index
+          cen zvolíme. Ceny stavebních prací rostly rychleji než ceny běžného
+          nákupu a škodu z roku 1997 zvyšují na 177 miliard. Širší ukazatel cen v celém hospodářství ji
+          naopak snižuje na 140 miliard. Rozdíl se ještě zvětší, když škodu porovnáme s výkonem
+          tehdejšího hospodářství. V roce 1997 odpovídala 3,2 % hrubého domácího produktu, v roce
+          2024 jen 0,8 %.{" "}
+          <SourceLink id={own}>(vlastní přepočty třemi indexy)</SourceLink>{" "}
+          <SourceLink id={eurostat}>(indexy a hrubý domácí produkt)</SourceLink>
         </p>
         <figure className="method-data-output method-data-output--compact">
           <div className="method-data-output__table-wrap">
             <table aria-describedby="ceske-povodne-podklady">
-              <caption>Ztráty na životech a škody při velkých povodních v Česku</caption>
-              <thead><tr><th scope="col">Rok</th><th scope="col">Zemřelí</th><th scope="col">Škody (mld. Kč)</th></tr></thead>
+              <caption>Zemřelí a škody při velkých povodních v Česku</caption>
+              <thead><tr><th scope="col">Povodeň</th><th scope="col">Zemřelí</th><th scope="col">Škoda v tehdejších cenách (mld. Kč)</th><th scope="col">V cenách roku 2024 (mld. Kč)</th><th scope="col">Podíl na HDP (%)</th></tr></thead>
               <tbody>
-                {czechFloods.map(([year, deaths, damage]) => (
-                  <tr key={year}><th scope="row">{year}</th><td>{deaths}</td><td>{damage}</td></tr>
+                {czechFloods.map(([flood, deaths, nominal, real, share]) => (
+                  <tr key={flood}><th scope="row">{flood}</th><td>{deaths}</td><td>{nominal}</td><td>{real}</td><td>{share}</td></tr>
                 ))}
               </tbody>
             </table>
           </div>
           <figcaption id="ceske-povodne-podklady">
-            Původní tabulka uvádí škody v milionech korun, například 62 600 pro rok 1997.
-            Cenovou úroveň neuvádí a o přepočtu na jednotné ceny se nezmiňuje. Částky proto
-            bereme jako ceny roku, kdy povodeň nastala. Vynechali jsme menší povodňové situace
-            z let 1998, 2000 a 2001. U roku 2024 není započteno pět pohřešovaných.{" "}
-            <SourceLink id="DOC_Puncochar_2015_Prevence_Povodni">(řádky 1997 až 2013)</SourceLink>{" "}
-            <SourceLink id="DOC_MV_Povodne_2024_Vyhodnoceni">(řádek 2024)</SourceLink>
+            Původní tabulka cenovou úroveň neuvádí a částky bereme jako ceny roku, kdy povodeň
+            nastala. Vynechává menší povodně, například z let 1998 a 2000. Rok 2010 spojuje dvě
+            povodně. HDP je hrubý domácí produkt daného roku.{" "}
+            <SourceLink id={puncochar}>(řádky 1997 až 2013)</SourceLink>{" "}
+            <SourceLink id={mmr}>(škoda 2024)</SourceLink>{" "}
+            <SourceLink id={seventh}>(zemřelí 2024)</SourceLink>{" "}
+            <SourceLink id={own}>(poslední dva sloupce)</SourceLink>
           </figcaption>
         </figure>
         <p>
-          Nejvíc lidí zemřelo při povodni na Moravě a ve Slezsku v červenci 1997, nejvyšší
-          škodu v korunách tabulka uvádí pro srpen 2002. Září 2024 se škodou blíží oběma
-          povodním, obětí však bylo desetkrát méně než v roce 1997. Koruny z různých let
-          přitom nemají stejnou hodnotu. Za 62,6 miliardy se v roce 1997 dalo opravit víc
-          domů a silnic než za stejnou částku dnes. Pořadí povodní podle škod proto z tabulky
-          spolehlivě vyčíst nejde.{" "}
-          <SourceLink id="DOC_Puncochar_2015_Prevence_Povodni">(Punčochář 2015, tabulka 1)</SourceLink>
-        </p>
-        <p>
-          Ministerstvo vnitra hodnotí srážky a rozsah zasaženého území v září 2024 jako
-          srovnatelné s rokem 1997. Podle předběžné zprávy hydrologů tentokrát předpovědi
-          s předstihem upozornily na mimořádné nebezpečí. Správci přehrad předem uvolnili
-          místo v nádržích a ty pak v některých případech snížily vrchol průtoku až o 80 %.
-          Zprávy tyto okolnosti zmiňují spolu s rychlým nasazením vrtulníků. Výpočet,
-          kolik životů zachránilo varování a kolik přehrady, v nich není.{" "}
-          <SourceLink id="DOC_MV_Povodne_2024_Vyhodnoceni">(Ministerstvo vnitra, s. 14)</SourceLink>{" "}
-          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Predbezna">(body 6 a 7 shrnutí)</SourceLink>
-        </p>
-        <p>
-          Ani počet obětí není údaj bez nejistoty. Pro srpen 2002 uvádí Punčochářova tabulka
-          16 zemřelých a škodu 75,1 miliardy korun. Zpráva Výzkumného ústavu vodohospodářského
-          T. G. Masaryka (VÚV TGM) o povodni v roce 2013 uvádí pro tutéž událost 19 zemřelých
-          a 73,1 miliardy. Počítá 17 lidí, kteří zahynuli během povodně, a dva, kteří
-          zemřeli na její přímé následky. Rozdíl v počtu obětí tak může plynout z toho, která
-          úmrtí evidence zahrne. Příčinu rozdílu ve škodách zdroje neuvádějí. Při srovnávání povodní je proto třeba držet se jednoho
-          zdroje, nebo rozdíl mezi zdroji přiznat.{" "}
-          <SourceLink id="DOC_VUV_Povodne_2013_Ekonomicke_Dopady">(VÚV TGM, oddíl 5.1 a tabulka 5.1)</SourceLink>
+          V počtu obětí byl výjimečný červenec 1997. Ministr životního prostředí tehdy Poslanecké
+          sněmovně oznámil 50 lidí, kteří zahynuli přímo při povodni, a deset dalších, kteří
+          zemřeli na její následky. Přes dva tisíce bytů voda zničila. Od té doby si žádná česká
+          povodeň nevyžádala víc než šestnáct obětí. Počty v různých pramenech se však o jednotky
+          liší podle toho, zda zahrnují i pozdější úmrtí.{" "}
+          <SourceLink id={parliament}>(stenozáznam ze 4. září 1997)</SourceLink>{" "}
+          <SourceLink id={puncochar}>(tabulka 1)</SourceLink>{" "}
+          <SourceLink id={vuv2013}>(jiný součet pro rok 2002, oddíl 5.1)</SourceLink>
         </p>
 
         <h3 id="srpen-2002-a-cerven-2013">Srpen 2002 a červen 2013</h3>
         <p>
-          Obě povodně zasáhly hlavně Čechy a povodí Vltavy a Labe. Dají se proto porovnat
-          kraj po kraji. Tabulka VÚV TGM uvádí odhad škod v milionech korun pro každý
-          z nich. Vybíráme čtyři kraje s nejvyšší škodou v roce 2002.{" "}
-          <SourceLink id="DOC_VUV_Povodne_2013_Ekonomicke_Dopady">(VÚV TGM, tabulka 5.1)</SourceLink>
+          Dvě povodně na stejných řekách mohou skončit velmi odlišným účtem. V srpnu 2002 a v červnu
+          2013 zasáhla voda hlavně povodí Vltavy a Labe. Při druhé z nich byla škoda v Praze
+          v přepočtu na stejné ceny přibližně devětkrát menší, v celém Česku šestkrát menší.{" "}
+          <SourceLink id={vuv2013}>(VÚV TGM, tabulka 5.1)</SourceLink>{" "}
+          <SourceLink id={own}>(přepočet cen)</SourceLink>
         </p>
         <figure className="method-data-output method-data-output--compact">
           <div className="method-data-output__table-wrap">
             <table aria-describedby="povodne-2002-2013-podklady">
-              <caption>Odhad škod po povodních v srpnu 2002 a v červnu 2013 (mil. Kč)</caption>
+              <caption>Škody v srpnu 2002 a v červnu 2013 (mld. Kč v cenách roku 2013)</caption>
               <thead><tr><th scope="col">Území</th><th scope="col">Srpen 2002</th><th scope="col">Červen 2013</th></tr></thead>
               <tbody>
                 {regions2002and2013.map(([region, first, second]) => (
@@ -419,422 +563,614 @@ export function FloodConsequencesArticle() {
             </table>
           </div>
           <figcaption id="povodne-2002-2013-podklady">
-            Řádek „Celé Česko“ zahrnuje i kraje, které v tabulce neuvádíme. V Praze klesla
-            škoda z 26 914 na 3 841 milionů korun, tedy přibližně na sedminu.{" "}
-            <SourceLink id="DOC_VUV_Povodne_2013_Ekonomicke_Dopady">(původní tabulka s jedenácti kraji)</SourceLink>
+            Vybrali jsme čtyři kraje s nejvyšší škodou v roce 2002. Částky pro srpen 2002 jsme
+            převedli indexem spotřebitelských cen. Celek zahrnuje i ostatní kraje. Od Punčochářova
+            přehledu se pro rok 2002 v tehdejších cenách liší o dvě miliardy a důvod prameny
+            neuvádějí.{" "}
+            <SourceLink id={vuv2013}>(původní tabulka)</SourceLink>{" "}
+            <SourceLink id={eurostat}>(cenový index)</SourceLink>
           </figcaption>
         </figure>
         <p>
-          Stejná zpráva rozepisuje škody z června 2013 podle druhu majetku. Na dopravní
-          infrastrukturu připadalo 4,5 miliardy korun, asi 30 % součtu. Vodohospodářské
-          stavby a koryta toků tvořily 2,4 miliardy a bydlení 1,6 miliardy, přibližně desetinu.
-          Také v září 2024 připadla na bydlení menší část škod, 9,3 z 68,1 miliardy.
-          Největší díl povodňového účtu v obou případech tvořily silnice, mosty a stavby
-          na řekách.{" "}
-          <SourceLink id="DOC_VUV_Povodne_2013_Ekonomicke_Dopady">(VÚV TGM, tabulka 3.4)</SourceLink>{" "}
-          <SourceLink id="DOC_MMR_Strategie_Obnovy_2024">(škody v roce 2024)</SourceLink>
-        </p>
-        <p>
-          Samotná tabulka neříká, proč byly škody v roce 2013 nižší. Menší mohla být
-          povodeň, lepší ochrana, nebo obojí. K rozlišení těchto vlivů je třeba srovnat
-          také průtoky a zjistit, co se mezi oběma povodněmi změnilo na březích. Takové
-          srovnání dvojic povodní popisujeme <a href="#dvojice-povodni">níže</a>.
+          Tabulka sama neříká, proč druhá povodeň stála méně. Menší mohla být voda, lepší
+          ochrana, nebo obojí. Rozlišit tyto vlivy dovolují až práce, které u dvojic
+          povodní sledovaly také průtoky a připravenost. Vracíme se k nim
+          v <a href="#dvojice-povodni">oddílu o dvojicích povodní</a>.
         </p>
 
-        <h2 id="evropa">Evropa v letech 2021 a 2024</h2>
-        <h3 id="evropa-2024">Rok 2024</h3>
+        <h2 id="skupiny">Koho a co povodeň zasáhne</h2>
+        <h3 id="obeti">Kde lidé umírají</h3>
         <p>
-          Česká povodeň byla součástí širší události. Evropská služba Copernicus ve zprávě
-          o stavu klimatu za rok 2024 uvádí, že při níži Boris dosáhly průtoky nejméně
-          dvojnásobku průměrného ročního maxima na 8 500 kilometrech řek. Pro srovnání,
-          Dunaj měří kolem 2 850 kilometrů. Zasaženo bylo osm zemí včetně Polska, Rakouska,
-          Česka, Slovenska a Rumunska. Vrchol povodně postupoval po Dunaji, Labi a Odře
-          od 15. do 20. září.{" "}
-          <SourceLink id="WEB_C3S_ESOTC_2024_Flooding">(Copernicus, kapitola o povodních)</SourceLink>
+          Nejvíc lidí při povodních utone, a to častěji venku než doma. V devíti územích Evropy
+          a Středomoří včetně Česka se v letech 1980 až 2018 podařilo místo smrti zjistit
+          u 1 270 obětí. Venku nebo v autě zahynulo 65 % z nich. Podobný obraz dávají české
+          záznamy z let 2000 až 2019. Sedm obětí z deseti zemřelo v tekoucí vodě nebo v její
+          blízkosti a 16 % ve zřícených budovách.{" "}
+          <SourceLink id={petrucci}>(Petrucciová a kol. 2019, tabulky A1 až A5)</SourceLink>{" "}
+          <SourceLink id={brazdil2021}>(Brázdil a kol. 2021, česká úmrtí)</SourceLink>
+        </p>
+        <FloodFigure
+          id="graf-obeti"
+          file="obeti-misto"
+          height={262}
+          alt="Dva vodorovné pruhy s podíly úmrtí. Devět území Evropy a Středomoří: 35 procent v budově a 65 procent venku. Údolí Ahru v červenci 2021: 65 procent v budově a 35 procent venku."
+        >
+          Každý pruh představuje všechna úmrtí se známým místem. Oranžová část patří budovám,
+          modrá venkovním místům včetně silnic. U evropského souboru není místo známé u dalších
+          1 196 úmrtí, v údolí Ahru u 25 ze 134. Podíly evropského souboru jsme dopočítali
+          z počtů v tabulkách.{" "}
+          <SourceLink id={petrucci}>(devět území)</SourceLink>{" "}
+          <SourceLink id={rhein}>(údolí Ahru)</SourceLink>
+        </FloodFigure>
+        <p>
+          Když voda přijde v noci a vystoupí o několik metrů, poměr se obrátí. V údolí německé
+          řeky Ahr zemřely v červenci 2021 dvě třetiny obětí uvnitř budov, nejčastěji v přízemí.
+          Čtyři z pěti zemřelých měli přes 60 let. Tři čtvrtiny zahynuly na místech, která
+          nebyla zakreslená ani v mapě pro extrémní povodeň. Údaje pocházejí z vyšetřovacích
+          spisů státního zastupitelství, kde je každé úmrtí popsané jednotlivě.{" "}
+          <SourceLink id={rhein}>(Rheinová a Kreibichová 2025)</SourceLink>
         </p>
         <p>
-          Za celý rok 2024 překročila hranici vysokého povodňového průtoku asi třetina
-          evropské říční sítě a hranici závažné povodně 12 %. Povodně a bouře podle odhadů
-          ve zprávě zasáhly asi 413 000 lidí a nejméně 335 jich připravily o život. Kapitola
-          o povodních neuvádí, z jakých hlášení oba součty vznikly.{" "}
-          <SourceLink id="WEB_C3S_ESOTC_2024_Flooding">(souhrnné údaje za rok 2024)</SourceLink>
+          Častěji umírají muži. V českých záznamech z let 1991 až 2020 tvořili 74 % obětí povodní.
+          V údolí Ahru byl naopak počet mužů a žen téměř stejný. V Česku mezi oběťmi
+          přibývá seniorů. Jejich podíl vzrostl z necelých 5 % v letech 1961 až 1990
+          na 19 %, zatímco podíl dětí klesl z 25 na 8 %. Autoři záznamy sestavili z novinových
+          zpráv, takže část úmrtí v nich může chybět, hlavně ve starších letech.{" "}
+          <SourceLink id={brazdil2022}>(Brázdil a kol. 2022)</SourceLink>{" "}
+          <SourceLink id={rhein}>(Rheinová a Kreibichová 2025)</SourceLink>
         </p>
+
+        <h3 id="dusevni-zdravi">Zdraví po povodni</h3>
         <p>
-          Většina obětí připadá na jedinou událost. Na konci října 2024 zasáhla přívalová povodeň
-          španělskou provincii Valencie. Tamní ústav soudního lékařství, který oběti
-          identifikoval, jich ve své zprávě o zásahu uvádí 224. Jedna prudká povodeň v hustě
-          osídleném území tak může v roční bilanci převážit nad rozsáhlou povodní,
-          která postupovala několik dnů.{" "}
-          <SourceLink id="DOI_10_1016_j_remle_2025_500459">(Colorado a kol. 2025, úvod)</SourceLink>
+          Následky pro zdraví trvají déle než úklid. V jižní Anglii odpovídali lidé na dotazník
+          přibližně rok po povodních ze zimy 2013 a 2014. Příznaky posttraumatické stresové
+          poruchy, tedy vtíravé vzpomínky, úzkostné vyhýbání a trvalé napětí po otřesném zážitku,
+          vykazovalo 36 % těch, kterým voda vnikla do domu. Mezi nezasaženými to bylo 8 %.{" "}
+          <SourceLink id={waite}>(Waite a kol. 2017)</SourceLink>
+        </p>
+        <FloodFigure
+          id="graf-dusevni-zdravi"
+          file="dusevni-zdravi"
+          height={380}
+          alt="Skupiny tří sloupců s podíly dotázaných v procentech. Deprese 6, 10 a 20, úzkost 6, 11 a 28, posttraumatická stresová porucha 8, 15 a 36. Pořadí sloupců je bez zásahu, narušený život v místě a voda v domě."
+        >
+          Výška sloupce ukazuje podíl dotázaných, jejichž odpovědi odpovídaly dané poruše.
+          Dotazník nenahrazuje vyšetření lékařem. Prostřední skupinu tvoří lidé, kterým voda do
+          domu nevnikla, ale odřízla cestu nebo dodávky služeb. Na výzvu odpovědělo 23 %
+          oslovených. CC BY 4.0.{" "}
+          <SourceLink id={waite}>(podíly podle skupin)</SourceLink>
+        </FloodFigure>
+        <p>
+          Zasaženi jsou tedy i lidé se suchým domem. Rozdíl zůstal také po započtení věku, pohlaví,
+          vzdělání, zaměstnání a místa bydliště. Zaplavení lidé měli asi sedmkrát vyšší šanci
+          posttraumatické poruchy než nezasažení, s rozpětím od čtyř do dvanácti. S hloubkou vody
+          v domě šance dál rostla.{" "}
+          <SourceLink id={waite}>(srovnání po započtení dalších vlivů)</SourceLink>
+        </p>
+
+        <h2 id="evropa">Evropa a svět</h2>
+        <h3 id="evropa-2024">Valencie v říjnu 2024</h3>
+        <p>
+          Počet obětí nezávisí na rozloze povodně tolik jako na její rychlosti. Voda po níži Boris
+          postupovala Českem několik dnů a předpověď na nebezpečí upozornila předem. Na konci října 2024
+          zasáhla španělskou provincii Valencie přívalová povodeň, při níž voda stoupá během
+          minut až hodin. Tamní soudní lékaři identifikovali 224 obětí, tedy přibližně třicetkrát
+          víc, než kolik jich měla zářijová povodeň v Česku.{" "}
+          <SourceLink id={valencia}>(Colorado a kol. 2025, úvod)</SourceLink>{" "}
+          <SourceLink id={seventh}>(počet českých obětí)</SourceLink>{" "}
+          <SourceLink id={chmuEarly}>(předpověď v září 2024, body 6 a 7 shrnutí)</SourceLink>
         </p>
 
         <h3 id="nemecko-2021">Varování v Německu v červenci 2021</h3>
         <p>
-          Jak rozhodující je doba mezi varováním a příchodem vody, ukázal červenec 2021
-          v západním Německu. Po prudkých deštích se rozvodnily menší řeky, mezi nimi
-          Ahr a Erft.{" "}
-          <SourceLink id="DOI_10_1007_s10584_023_03502_7">(Tradowsky a kol. 2023, oddíl 1)</SourceLink>{" "}
-          V celém Německu zemřelo 189 lidí, z toho 135 ve spolkové
-          zemi Porýní-Falc a 49 v Severním Porýní-Vestfálsku. Škody dosáhly asi 33 miliard eur.{" "}
-          <SourceLink id="DOI_10_5194_nhess_23_973_2023">(Thiekenová a kol. 2023, úvod)</SourceLink>
+          Varování zmenší následky, jen když k lidem dojde a řekne jim, co mají dělat. V Německu
+          se na to výzkumníci ptali obyvatel zaplavených míst v prvních měsících po povodni.
+          V Porýní-Falci, kde leží údolí Ahru, žádné varování nedostalo 29 % dotázaných,
+          v Severním Porýní-Vestfálsku 35 %. Z těch, které varování zastihlo, nečekalo 85 % tak
+          silnou povodeň a 46 % nevědělo, jak se chránit.{" "}
+          <SourceLink id={warning}>(Thiekenová a kol. 2023, výsledky šetření)</SourceLink>
         </p>
         <p>
-          Tým Annegret Thiekenové se od srpna do října 2021 dotazoval obyvatel zasažených
-          oblastí. Vyhodnotil 1 315 odpovědí z internetového dotazníku. V Severním
-          Porýní-Vestfálsku uvedlo 35 % dotázaných, že žádné varování nedostali, v Porýní-Falci
-          29 %. Z těch, které varování zastihlo, nečekalo 85 % tak silnou povodeň. Téměř
-          polovina, 46 %, nevěděla, jak se má chránit. Varování tedy k části lidí nedošlo
-          a mnoha dalším neřeklo, co je čeká a co mají udělat.{" "}
-          <SourceLink id="DOI_10_5194_nhess_23_973_2023">(Thiekenová a kol. 2023, výsledky šetření)</SourceLink>
-        </p>
-        <p>
-          Dotazník se šířil hlavně přes Facebook a místní tisk. Odpověděli ti, kdo se o něm
-          dozvěděli a chtěli se zúčastnit. Podíly proto popisují dotázané a nelze je bez
-          výhrad vztáhnout na všechny obyvatele zaplavených obcí. Zemřelí v šetření
-          pochopitelně chybějí.{" "}
-          <SourceLink id="DOI_10_5194_nhess_23_973_2023">(způsob sběru odpovědí)</SourceLink>
+          Podíly platí pro 1 315 lidí, kteří se o internetovém dotazníku dozvěděli a vyplnili jej.
+          Šířil se hlavně přes Facebook a místní tisk, takže starší obyvatelé v něm mohou být
+          zastoupeni méně. Přitom právě oni tvořili většinu obětí v údolí Ahru. Skutečný
+          rozsah selhání proto dotazník mohl podcenit i přecenit.{" "}
+          <SourceLink id={warning}>(způsob sběru odpovědí)</SourceLink>{" "}
+          <SourceLink id={rhein}>(věk obětí)</SourceLink>
         </p>
 
-        <h2 id="obeti">Oběti povodní</h2>
+        <h3 id="svet">Bohaté a chudé země</h3>
         <p>
-          Kdo při povodních umírá a za jakých okolností, zjišťovala Olga Petrucciová
-          s kolegy z osmi zemí. Pro devět území v Evropě a Středomoří sestavili databázi
-          úmrtí při povodních z let 1980 až 2018. Zahrnuje 2 466 zemřelých při 812 povodních.
-          Jedním z území je Česko se 142 oběťmi, v průměru 3,6 ročně. České záznamy pocházejí
-          z historicko-klimatologické databáze Geografického ústavu Masarykovy univerzity
-          a pro toto období se opírají hlavně o novinové zprávy.{" "}
-          <SourceLink id="DOI_10_3390_w11081682">(Petrucciová a kol. 2019, tabulka A1 a oddíl 2)</SourceLink>
+          Stejná voda zabíjí víc tam, kde mají lidé méně prostředků. Na konci prvního desetiletí
+          tohoto století připadalo ve světě v průměru asi 40 obětí na milion lidí, které povodeň
+          zasáhla. Mezi zeměmi s nízkými a vysokými příjmy se tento podíl lišil sedmnáctkrát.
+          Počty zasažených pocházejí z výpočtu rozlivu velkých řek, počty obětí z databáze
+          pojišťovny.{" "}
+          <SourceLink id={jongman2015}>(Jongman a kol. 2015)</SourceLink>
         </p>
         <p>
-          Nejčastější příčinou smrti bylo utonutí, které autoři zaznamenali u 1 693 lidí,
-          tedy u 68,7 %. Místo úmrtí se podařilo zjistit jen u poloviny případů. Venku
-          zemřelo 823 lidí, uvnitř budov 447. V autě zastihla povodeň 393 obětí, téměř
-          každou šestou. Pohlaví uvádějí záznamy u 1 936 zemřelých a 1 157 z nich byli muži,
-          přibližně 60 %. Tento podíl jsme dopočítali z počtů v tabulce.{" "}
-          <SourceLink id="DOI_10_3390_w11081682">(tabulky A1 až A3 a A5 a oddíl 3.2)</SourceLink>
+          Po povodni umírá víc lidí i na nemoci. V 761 oblastech ze 35 zemí stoupla v následujících
+          60 dnech celková úmrtnost o 2,1 % s rozpětím 0,6 až 3,6 %. U nemocí dýchacích cest činil
+          vzestup 4,9 %. Studie porovnávala dny po povodni s jinými dny v téže oblasti
+          a zahrnovala i Česko. Samotná česká data ale rozdíl spolehlivě neprokázala. Bezprostřední
+          oběti tedy nejsou celým účtem, česká velikost zbytku však zůstává neznámá.{" "}
+          <SourceLink id={yang}>(Yang a kol. 2023, hlavní výsledky a tabulka 2)</SourceLink>
         </p>
         <p>
-          Velká část obětí tedy nezemřela v zaplaveném domě. Voda je zastihla venku,
-          mnohé v autě na silnici. Počet zaplavených domů a počet obětí
-          proto popisují dvě různé stránky téže povodně a jeden z druhého odhadnout nelze.
-          Autoři upozorňují, že novinové zprávy bývají neúplné a jejich úplnost se liší
-          mezi zeměmi i v čase. Za celé sledované období nenašli v počtu obětí vzestup
-          ani pokles.{" "}
-          <SourceLink id="DOI_10_3390_w11081682">(Petrucciová a kol. 2019, oddíly 3.1 a 4)</SourceLink>
+          V deltách velkých řek záleží na trvání povodně víc než na její hloubce. V Cần Thơ
+          v deltě Mekongu voda v roce 2011 většinou nedosáhla ani metru, ale na některá místa se
+          s přílivem opakovaně vracela. V 858 zasažených domácnostech a provozovnách škodu
+          nejlépe vysvětloval počet hodin a dnů pod vodou. Závěry z krátké a hluboké
+          záplavy v Krnově proto pro deltu neplatí a obráceně.{" "}
+          <SourceLink id={chinh}>(Chinh a kol. 2016, obr. 3)</SourceLink>
         </p>
 
-        <h2 id="vyse-skod">Výše škod</h2>
+        <h3 id="srovnani-definic">Jak různé práce povodeň vymezují</h3>
         <p>
-          U domů rozhoduje o velikosti škody víc než jen to, zda do nich voda vnikla.
-          Výzkumníci proto po povodních obcházejí nebo obvolávají zasažené domácnosti
-          a ptají se na výšku vody, dobu zaplavení i na to, co lidé stihli udělat předem.
+          Studie v tomto článku nepočítají totéž. Jedna sleduje každou povodeň s obětí, druhá
+          vrchol řeky a třetí jen vodu na pozemcích s domy. Tabulka ukazuje, co které číslo
+          znamená, aby se výsledky neporovnávaly přímo tam, kde to nejde.
         </p>
-        <h3 id="skody-v-zahranici">Škody v Německu, Anglii a Vietnamu</h3>
+        <figure className="method-data-output method-data-output--compact">
+          <div className="method-data-output__table-wrap">
+            <table aria-describedby="definice-podklady">
+              <caption>Vymezení povodně a výsledek v hlavních pracích</caption>
+              <thead><tr><th scope="col">Místo a období</th><th scope="col">Vymezení povodně</th><th scope="col">Následek</th><th scope="col">Srovnání</th><th scope="col">Výsledek a rozpětí</th><th scope="col">Zdroj</th></tr></thead>
+              <tbody>
+                {floodDefinitions.map(([place, definition, consequence, comparison, result, source, label]) => (
+                  <tr key={place + consequence}>
+                    <th scope="row">{place}</th><td>{definition}</td><td>{consequence}</td><td>{comparison}</td><td>{result}</td>
+                    <td><SourceLink id={source}>({label})</SourceLink></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <figcaption id="definice-podklady">
+            Rozpětí v závorkách mají různý význam. U studie úmrtí po povodni jde o 95% interval
+            spolehlivosti, u výhledu o prostřední polovinu výpočtů a u září 2024 o rozdíly mezi
+            modely.
+          </figcaption>
+        </figure>
+
+        <h2 id="velikost-skod">Co rozhoduje o velikosti následků</h2>
+        <h3 id="vyse-skod">Voda v domě</h3>
         <p>
-          Po srpnových povodních roku 2002 v Německu uskutečnili Annegret Thiekenová a její
-          kolegové 1 697 telefonických rozhovorů v zasažených domácnostech. Zvlášť zjišťovali
-          škodu na stavbě a na vybavení. Když porovnali domácnosti ze čtvrtiny s nejmenšími
-          a ze čtvrtiny s největšími škodami, odlišovala je především výška vody, doba zaplavení
-          a znečištění vody. U domů zasažených vodou s olejem byl medián poměrné škody
-          na stavbě, tedy škody vztažené k hodnotě domu, asi pětkrát vyšší než u domů
-          bez znečištění.{" "}
-          <SourceLink id="DOI_10_1029_2005WR004177">(Thiekenová a kol. 2005, oddíl 3.1)</SourceLink>
+          Škodu v zaplaveném domě určuje hlavně hloubka vody, doba zaplavení a znečištění.
+          Vyplynulo to z 1 697 rozhovorů v německých domácnostech po povodni v srpnu 2002.
+          Zvlášť silně působil topný olej. Kde se dostal do vody, byla škoda na stavbě v poměru
+          k ceně domu přibližně pětkrát vyšší.{" "}
+          <SourceLink id={thieken2005}>(Thiekenová a kol. 2005, oddíl 3.1)</SourceLink>
         </p>
         <p>
-          V saském Eilenburgu po povodni v roce 2002 a v anglickém Carlisle po povodni v roce
-          2005 poměřil Brenden Jongman se spoluautory škody také s rozlohou zaplaveného území.
-          Na jeden zaplavený metr čtvereční vycházela celková evidovaná škoda v jejich přepočtu
-          přibližně na 64 eur v Eilenburgu a 497 eur v Carlisle. Jmenovatelem je v obou případech
-          celá zatopená plocha včetně ulic a volných pozemků. V Carlisle připadalo na tuto plochu
-          více škod na domech, obchodech a průmyslových objektech. Stejná výměra pod vodou
-          tak může představovat velmi odlišný účet za opravy.{" "}
-          <SourceLink id="DOI_10_5194_nhess_12_3733_2012">(Jongman a kol., oddíl 5.2)</SourceLink>
+          Pro celé město rozhoduje, co v zaplavené ploše stojí. V anglickém Carlisle připadla
+          v roce 2005 na metr čtvereční pod vodou téměř osmkrát vyšší škoda než v saském Eilenburgu
+          v roce 2002. V Carlisle voda zasáhla hustší zástavbu s obchody a průmyslem. Rozloha
+          rozlivu na mapě tedy velikost škody sama neprozradí.{" "}
+          <SourceLink id={jongman2012}>(Jongman a kol. 2012, oddíl 5.2)</SourceLink>
+        </p>
+
+        <h3 id="ochrana">Co následky zmenší</h3>
+        <p>
+          Domácnost dokáže škodu snížit o tisíce eur i bez nových hrází. V Německu výzkumníci
+          porovnali domácnosti, které měly opatření ještě před povodní, s podobnými domácnostmi
+          bez něj. Ke každé hledali protějšek s podobným domem, podobně dlouhým
+          varováním a zkušeností s povodní a u většiny opatření i s podobnou vodou v domě. Rozdíl pak
+          nelze svést na to, že se lépe připravili lidé, kterým povodeň hrozila méně. Prosté srovnání bez tohoto kroku by přínos opatření
+          nadhodnotilo.{" "}
+          <SourceLink id={hudson}>(Hudson a kol. 2014, metoda a výsledky)</SourceLink>
+        </p>
+        <FloodFigure
+          id="graf-opatreni"
+          file="opatreni"
+          height={470}
+          alt="Čtyři opatření a jejich účinek v tisících eur na domácnost, vždy pro budovu a vybavení. Méně cenné využití spodních pater 14,4 a 6,7. Vodě odolné vybavení interiéru 11,3 a 5,2. Zábrany proti vodě 8,6 a minus 4,1. Stavební úprava budovy 3,0 a 1,7. Účinek posledních dvou opatření není průkazný."
+        >
+          Kroužek ukazuje, o kolik nižší škodu měla domácnost s opatřením, a to zvlášť na budově
+          a na vybavení. Je to průměr pěti výpočtů, které se liší způsobem hledání podobných
+          domácností. Vodorovná čára je 95% rozpětí, které jsme spočítali z průměru jejich směrodatných
+          chyb. Povodně let 2002, 2005 a 2006. Cenovou úroveň tabulka neuvádí.{" "}
+          <SourceLink id={hudson}>(tabulky výsledků)</SourceLink>
+        </FloodFigure>
+        <p>
+          Nejvíc pomohlo mít v dolních patrech jen věci, které voda nezničí nebo které lze odnést.
+          Škoda na budově pak byla v průměru o 14 tisíc eur nižší. U zábran proti vodě účinek
+          tak jistý není. Při extrémní povodni v roce 2002 mnohé z nich voda přetekla. Starší
+          rozbor této povodně, který srovnával domácnosti přímo, rovněž přisoudil zábranám menší
+          přínos než úpravám interiéru a využití pater. Pracoval však s částí stejných rozhovorů,
+          a proto není nezávislým potvrzením.{" "}
+          <SourceLink id={hudson}>(Hudson a kol. 2014)</SourceLink>{" "}
+          <SourceLink id={kreibich2005}>(Kreibichová a kol. 2005)</SourceLink>
         </p>
         <p>
-          Ve městě Cần Thơ v deltě Mekongu ovlivňuje průběh povodně také příliv. Po povodni
-          v roce 2011 shromáždila Do Thi Chinh s kolegy výpovědi 858 postižených domácností
-          a provozoven. Ve většině případů byla voda mělčí než jeden metr, ale na některá místa
-          se opakovaně vracela. Vědci proto zjišťovali počet hodin zatopení za den i počet dní,
-          kdy se opakovalo. V jejich rozboru měla délka zaplavení pro vysvětlení škod větší
-          význam než samotná výška vody. V prostředí s krátkou a hlubokou záplavou proto může
-          být stejný údaj o výšce vody jinak výmluvný než v deltě.{" "}
-          <SourceLink id="DOI_10_3390_w8010006">(Chinh a kol., měření doby zaplavení a obr. 3)</SourceLink>
+          Velké nádrže umějí povodeň pod hrází téměř zastavit, dokud se nenaplní. Do přehrad
+          Slezská Harta a Kružberk na Moravici přitékalo v září 2024 podle správce povodí až
+          183 metrů krychlových za sekundu a pod nimi odtékalo jen 1,5. Vodočet ČHMÚ pod
+          Kružberkem ukazoval v těch dnech rovněž jeden až dva metry krychlové. Horní tok Opavy
+          nad Krnovem takovou nádrž nemá. Obě povodí ale nedostala stejně deště, a proto rozdíl
+          mezi nimi neměří účinek přehrady.{" "}
+          <SourceLink id={podri}>(Povodí Odry, září 2024)</SourceLink>{" "}
+          <SourceLink id={chmuHydro}>(průtok pod Kružberkem)</SourceLink>
         </p>
 
         <h3 id="dvojice-povodni">Dvě povodně na stejném místě</h3>
         <p>
-          Účinek ochrany se dá posoudit tam, kde stejné území zasáhly dvě povodně po sobě.
-          Heidi Kreibichová se spoluautory popsala osm takových dvojic z Evropy, Asie
-          a Afriky. U každé porovnali velikost povodně, počet lidí a hodnotu majetku
-          v ohroženém území a to, jak byli lidé na povodeň připraveni. Ve všech osmi případech
-          způsobila druhá povodeň menší škodu než první.{" "}
-          <SourceLink id="DOI_10_1002_2017EF000606">(Kreibichová a kol. 2017, tabulka 1)</SourceLink>
+          Druhá povodeň na stejném místě bývá levnější, pokud není výrazně větší než první.
+          Mezinárodní tým porovnal 26 takových dvojic z celého světa. Následky klesly v patnácti
+          případech, vzrostly v pěti a ve zbylých šesti byly podobné. Kde byla druhá povodeň
+          mnohem větší, následky téměř vždy vzrostly. Hráze a nádrže se totiž stavějí na určitou
+          velikost povodně a nad ní přestávají chránit.{" "}
+          <SourceLink id={pairs2022}>(Kreibichová a kol. 2022, obr. 2)</SourceLink>
         </p>
         <p>
-          Jednou z dvojic jsou povodně na Labi a Dunaji v Německu v letech 2002 a 2013.
-          Druhá z nich byla hydrologicky závažnější. Ukazatel, kterým autoři velikost
-          povodní srovnávají, pro ni vychází 75 oproti 35. Přesto se hrází protrhlo 30 oproti
-          více než 130 v roce 2002. Zemřelo 14 lidí místo 21 a škoda klesla ze 14,6 miliardy
-          na 6 až 8 miliard eur. Na Rýně u Kolína nad Rýnem přišly dvě podobné povodně
-          v letech 1993 a 1995. Škoda klesla ze 767 na 256 milionů eur. Mezi oběma povodněmi
-          se tam více než zdvojnásobil rozsah opatření, jimiž si domácnosti samy chránily
-          domy.{" "}
-          <SourceLink id="DOI_10_1002_2017EF000606">(Kreibichová a kol. 2017, popis dvojic)</SourceLink>
-        </p>
-        <p>
-          Autoři dvojice vybírali záměrně jako úspěšné příklady. Případy, kdy riziko mezi
-          povodněmi vzrostlo, do souboru nezařadili. Studie tedy ukazuje, co snížení škod
-          umožnilo tam, kde se podařilo. Společné měly tyto případy lepší povědomí o nebezpečí,
-          přípravu domácností a řízení záchranných prací. Jak často se takové zlepšení
-          po velké povodni dostaví, z ní vyčíst nelze. Doklady o připravenosti jsou navíc
-          podle autorů slabší než údaje o průtocích a škodách.{" "}
-          <SourceLink id="DOI_10_1002_2017EF000606">(výběr případů a závěry)</SourceLink>
+          Jak může zlepšení vypadat, ukazuje Německo v letech 2002 a 2013. Druhá povodeň na Labi
+          a Dunaji byla podle průtoků závažnější, a přesto se škoda snížila přibližně na polovinu.
+          Zemřelo 14 lidí místo 21 a hráze se protrhly na 30 místech místo více než 130.
+          Autoři zlepšení spojují s větším povědomím o nebezpečí, přípravou domácností a řízením
+          záchranných prací. Podíly těchto změn neoddělili a dvojici vybrali záměrně jako úspěšný
+          příklad.{" "}
+          <SourceLink id={pairs2017}>(Kreibichová a kol. 2017, popis dvojic)</SourceLink>
         </p>
 
-        <h2 id="vyvoj">Vývoj v Evropě od roku 1870</h2>
+        <h2 id="vyvoj">Vývoj od roku 1950</h2>
         <p>
-          Zda povodňových ztrát přibývá, nelze poznat z prostého součtu škod. V ohrožených
-          územích dnes žije víc lidí a stojí tam dražší majetek než před sto lety. Starší
-          povodně jsou také hůř zdokumentované. Dominik Paprotny s kolegy proto sestavil
-          databázi 1 564 povodní z 37 evropských zemí a území z let 1870 až 2016. Ke každé
-          přiřadil odhad, kolik lidí a majetku v zaplavené oblasti tehdy bylo, a ztráty
-          přepočetl na stejný základ. Odhadl také, kolik menších povodní ve starších
-          obdobích v záznamech chybí.{" "}
-          <SourceLink id="DOI_10_1038_s41467_018_04253_1">(Paprotny a kol. 2018, metody)</SourceLink>
+          Obětí povodní v Evropě ubylo, škod v penězích přibylo. Vyplývá to z databáze HANZE, která
+          shromažďuje povodně s nejméně jednou obětí, dvěma sty zasažených lidí nebo škodou
+          nad milion eur. Pro graf jsme její záznamy sečetli po desetiletích.{" "}
+          <SourceLink id={hanze}>(databáze a její pravidla)</SourceLink>{" "}
+          <SourceLink id={own}>(vlastní součty)</SourceLink>
+        </p>
+        <FloodFigure
+          id="graf-vyvoj"
+          file="vyvoj"
+          height={600}
+          alt="Nahoře počty zemřelých po desetiletích od roku 1950. Při povodních z řek a dešťů 1 143, 1 934, 1 041, 577, 1 143, 759 a 808. Při záplavách z moře 2 273 v padesátých a 357 v šedesátých letech, potom jen desítky. Dole škody v miliardách eur 24, 30, 28, 38, 42, 67 a 61."
+        >
+          Horní sloupce dělí zemřelé na oběti povodní z řek a přívalových dešťů a na oběti
+          záplav z moře. Záplavy z moře způsobily hlavně bouře na Severním moři v letech 1953 a 1962.
+          Dolní sloupce ukazují škody v cenách roku 2020. Záznamy zahrnují
+          povodně ve 40 zemích, CC BY 4.0.{" "}
+          <SourceLink id={hanze}>(databáze HANZE 2.1)</SourceLink>{" "}
+          <SourceLink id={own}>(součty)</SourceLink>
+        </FloodFigure>
+        <p>
+          Bez záplav z moře je pokles obětí mírnější. V letech 1950 až 1984 zemřelo při povodních
+          z řek a přívalových dešťů 4 386 lidí, v letech 1985 až 2019 jich bylo 3 019. Jedna
+          velká povodeň přitom změní celé desetiletí. Starší drobné povodně navíc v záznamech
+          častěji chybějí, takže skutečný pokles může být větší.{" "}
+          <SourceLink id={own}>(vlastní součty)</SourceLink>{" "}
+          <SourceLink id={paprotny2018}>(chybějící starší povodně)</SourceLink>
         </p>
         <p>
-          Zaplavená plocha po těchto úpravách od roku 1870 rostla. Zaznamenaný počet obětí
-          naopak od roku 1950 klesal v průměru o 3,3 % ročně. Po přepočtu na stejný počet
-          ohrožených lidí vychází pokles ještě rychlejší, 4,6 % ročně. Peněžní ztráty vztažené k bohatství zasažených oblastí v posledních desetiletích
-          také klesaly. Pro období 1950 až 2016 uvádí tabulka studie pokles o 2,3 % ročně.
-          Evropa tedy při povodních ztrácí menší díl toho, co v záplavových územích má.{" "}
-          <SourceLink id="DOI_10_1038_s41467_018_04253_1">(Paprotny a kol. 2018, tabulka 1)</SourceLink>
+          Růst škod neznamená, že jsou povodně ničivější. V zaplavovaném území přibylo domů
+          a jejich hodnota vzrostla. Když tým Dominika Paprotného škody přepočetl na majetek,
+          který v dosahu vody skutečně stál, klesaly v letech 1950 až 2016 v průměru o 2,3 %
+          ročně. Od roku 1970 však už pokles průkazný není.{" "}
+          <SourceLink id={paprotny2018}>(Paprotny a kol. 2018, tabulka 1)</SourceLink>
         </p>
         <p>
-          Novější práce stejného autora rozebrala 1 729 povodní z let 1950 až 2020. Pro
-          každou z nich tým vypočítal, jaké by měla následky, kdyby se jeden z vlivů
-          zastavil na úrovni roku 1950. Růst počtu obyvatel podle tohoto výpočtu zvýšil
-          počet obětí o 15 % a počet zasažených lidí o 22 %. Lepší hráze a další stavby
-          snížily všechny sledované následky o 14 až 21 %. Pokles
-          zranitelnosti, tedy toho, jak velkou škodu a kolik obětí způsobí stejně velká
-          voda, snížil následky o 39 až 63 %. U počtu obětí a zasažených lidí měl ze všech
-          vlivů největší váhu. U hospodářských ztrát silněji působil růst hospodářství.{" "}
-          <SourceLink id="DOI_10_1126_sciadv_adt7068">(Paprotny a kol. 2025, výsledky, obr. 3 a diskuse)</SourceLink>
+          Co za změnou stojí, lze odhadnout výpočtem, který pokaždé zastaví jediný vliv na úrovni
+          roku 1950. Nová práce tak prošla 1 729 evropských povodní z let 1950 až 2020. Graf
+          ukazuje výsledek pro počet obětí. Zranitelnost v něm znamená, jakou část lidí
+          v zaplaveném území voda zabije. Snižují ji včasné varování, pevnější domy i rychlejší
+          záchrana.{" "}
+          <SourceLink id={paprotny2025}>(Paprotny a kol. 2025, metody)</SourceLink>
         </p>
+        <FloodFigure
+          id="graf-vlivy"
+          file="vlivy"
+          height={404}
+          alt="Vodorovné sloupce od nulové čáry. Doprava rostou oběti kvůli více obyvatelům o 15,3 procenta, kvůli změnám krajiny a nádržím o 7,5 a kvůli změně klimatu o 1,1. Doleva klesají díky hrázím a dalším stavbám o 20,7 a díky menší zranitelnosti o 51,7 procenta."
+        >
+          Sloupec ukazuje, o kolik procent se počet obětí za celé období liší od výpočtu,
+          v němž daný vliv zůstal na úrovni roku 1950. Vlivy nelze sčítat. Procenta jsme spočítali
+          ze zveřejněných výsledků pro jednotlivé povodně. Rozpětí článek v číslech neuvádí,
+          vliv změn krajiny však označuje za málo jistý. CC BY 4.0.{" "}
+          <SourceLink id={paprotny2025}>(Paprotny a kol. 2025, obr. 3)</SourceLink>{" "}
+          <SourceLink id={own}>(přepočet z dat)</SourceLink>
+        </FloodFigure>
         <p>
-          Obě práce vycházejí ze stejné databáze historických povodní a sdílejí hlavního
-          autora. Představují proto jeden pohled na evropský vývoj rozvedený dvěma způsoby.
-          Dvojice povodní popsané výše docházejí k podobnému závěru jinou cestou,
-          na obou pracích se ovšem podíleli někteří stejní výzkumníci.{" "}
-          <SourceLink id="DOI_10_1126_sciadv_adt7068">(zdroj dat v metodách)</SourceLink>
+          Nejvíc obětí tedy podle výpočtu odvrátila nižší zranitelnost. V Česku byl vývoj méně příznivý. Podle
+          novinových záznamů zemřelo při povodních v letech 1961 až 1990 celkem 130 lidí a v letech
+          1991 až 2020 už 217. Zvýšení autoři spojují s častými ničivými povodněmi z trvalých
+          dešťů. Samotný červenec 1997 tvoří téměř třetinu druhého čísla. Uvnitř období 2000 až
+          2019 počet obětí mírně klesal, pokles však není průkazný.{" "}
+          <SourceLink id={brazdil2022}>(Brázdil a kol. 2022)</SourceLink>{" "}
+          <SourceLink id={brazdil2021}>(Brázdil a kol. 2021)</SourceLink>
         </p>
 
-        <h2 id="prehledove-studie">Přehledové studie</h2>
+        <h2 id="prehledove-studie">Přehledové studie a rozdíly výsledků</h2>
         <p>
-          Tina Gerlová s kolegy hledala ve vědeckých pracích a technických zprávách postupy,
-          jimiž se z vlastností povodně odhadují peněžní škody. Výběr rozšířili podle doporučení
-          odborníků a citovaných prací. Po vyřazení duplicit a prací mimo vymezený rozsah popsali
-          47 modelů pro různé druhy majetku. V podrobném srovnání obytných budov postavili vedle
-          sebe tři modely z USA, Japonska a Německa. Jediným společným vstupem byla hloubka vody.
-          V celém souboru 47 modelů popsali autoři původních prací porovnání vypočtených škod
-          se skutečnými škodami ve 45 % případů.{" "}
-          <SourceLink id="DOI_10_1371_journal_pone_0159791">(Gerlová a kol., výběr modelů a jejich ověření)</SourceLink>
+          Že při povodních umírají častěji muži, potvrzuje i systematický přehled 44 prací
+          z let 2010 až 2020. Většina z 26 studií, které oběti počítaly, našla mezi zemřelými
+          převahu mužů. Ve státech s nízkými příjmy bývají naopak ohroženější ženy. V tom, zda
+          víc lidí umírá ve dne, nebo v noci, se práce neshodují. Autorka přehledu vedla i práci
+          na evropské databázi obětí, nejde tedy o zcela nezávislé potvrzení.{" "}
+          <SourceLink id={petrucciReview}>(Petrucciová 2022)</SourceLink>
         </p>
         <p>
-          Přehled Bruna Merze a kolegů ukazuje, proč je takové ověření obtížné. Výše
-          škody podle něj závisí i na účelu sběru, například zda ji zjišťuje pojišťovna, nebo
-          státní fond pomoci. Údaje k ověření navíc často chybějí.{" "}
-          <SourceLink id="DOI_10_5194_nhess_10_1697_2010">(Merz a kol., oddíly 6.1 a 6.3)</SourceLink>
+          U duševního zdraví se studie shodují ve směru, nikoli ve velikosti. Metaanalýza spojila
+          23 prací a posttraumatickou stresovou poruchu našla v průměru u 29 % lidí, kteří povodeň
+          zažili. Rozpětí odhadu je široké, 19 až 40 %. Téměř celý rozptyl plyne ze skutečných rozdílů
+          mezi studiemi, tedy z jiné povodně, jiného dotazníku a jiné doby od zaplavení. Průměr
+          proto nelze přenést na lidi zasažené v Česku v září 2024. Srovnatelné
+          české měření se dohledat nepodařilo.{" "}
+          <SourceLink id={golitaleb}>(Golitaleb a kol. 2022)</SourceLink>
         </p>
         <p>
-          V Krnově lze dosah vody porovnat s městskými zprávami z konkrétních budov. K ověření
-          peněžního odhadu pro celé město by bylo třeba znát také náklady vlastníků a přesně
-          vymezit, které opravy součet pokrývá.
+          Největší nejistotu mají výpočty škod v penězích. Přehled 47 modelů, které z hloubky
+          vody a dalších údajů odhadují škodu, zjistil, že jejich autoři výsledek porovnali se
+          skutečnou škodou jen ve 45 % případů. Skutečnou škodu navíc každý zapisuje jinak.
+          Pojišťovna eviduje smluvené plnění, stát náklady na obnovu.{" "}
+          <SourceLink id={gerl}>(Gerlová a kol. 2016)</SourceLink>{" "}
+          <SourceLink id={merz}>(Merz a kol. 2010, oddíly 6.1 a 6.3)</SourceLink>
+        </p>
+        <p>
+          Práce se rozcházejí i v tom, zda evropské škody po započtení růstu majetku klesají.
+          Starší rozbor 31 zemí za roky 1970 až 2006 nenašel žádný trend. Novější databáze ukazuje
+          pokles od roku 1950, ale od roku 1970 už ne průkazný. Rozdíl tak zčásti vysvětluje začátek
+          sledovaného období. Pro odpověď článku z toho plyne, že pokles škod vztažených k majetku je
+          doložený jen v delším pohledu a pro poslední desetiletí zůstává nejistý. Rozhodly by
+          jednotně vedené záznamy škod s hodnotou majetku v každém rozlivu.{" "}
+          <SourceLink id={barredo}>(Barredo 2009)</SourceLink>{" "}
+          <SourceLink id={paprotny2018}>(Paprotny a kol. 2018, tabulka 1)</SourceLink>
         </p>
 
         <h2 id="vliv-oteplovani">Vliv oteplování</h2>
         <p>
-          Teplejší vzduch pojme více vodní páry, a při stejném proudění z něj proto může
-          spadnout více srážek.{" "}
-          <SourceLink id="DOI_10_1175_JCLI3990_1">(Held a Soden 2006, úvod a rovnice 1)</SourceLink>{" "}
-          Kolik vody navíc přinesla konkrétní tlaková níže, zjišťují
-          vědci srovnáním dvou modelových světů, dnešního a chladnějšího bez lidského vlivu.{" "}
-          <SourceLink id="DOI_10_1038_s43247_024_01847_0">(Athanaseová a kol., úvod a metody)</SourceLink>{" "}
-          Výsledek platí nejprve pro srážky. K průtoku, rozlivu a škodě vede od deště
-          několik dalších kroků a každý potřebuje vlastní výpočet.{" "}
+          Teplejší vzduch pojme víc vodní páry, a při stejném proudění z něj proto může spadnout
+          víc deště. Kolik vody tím přibylo konkrétní povodni, zjišťují badatelé srovnáním
+          dvou výpočtů. Jeden popisuje dnešní klima, druhý klima bez skleníkových plynů, které
+          přidal člověk. Dráha tlakové níže zůstává v obou stejná.{" "}
+          <SourceLink id={athanase}>(Athanaseová a kol. 2024, metody)</SourceLink>{" "}
           <Link href="/mechanismy/termodynamika-a-dynamika-srazek/#mechanismus">Vodní pára, proudění a intenzita deště</Link>
         </p>
 
-        <h3 id="nize-boris">Níže Boris v září 2024</h3>
+        <h3 id="nize-boris">Déšť a řeky v září 2024</h3>
         <p>
-          Marylou Athanaseová a její tým zkoumali déšť, který do střední Evropy přinesla
-          tlaková níže Boris. V klimatickém modelu vedli proudění ve vyšších vrstvách atmosféry
-          podle skutečného průběhu počasí. Mohli tak srovnat podobně se pohybující níži v dnešním
-          a v předindustriálním klimatu. V teplejším vzduchu bylo k dispozici více vodní páry,
-          z níž při výstupu a ochlazování vznikaly srážky. Za 12. až 16. září 2024 vyšlo
-          v současném klimatu přibližně o 9 % více srážek v součtu přes celou sledovanou oblast.{" "}
-          <SourceLink id="DOI_10_1038_s43247_024_01847_0">(Athanaseová a kol., obr. 1 a metody)</SourceLink>{" "}
-          <Link href="/mechanismy/termodynamika-a-dynamika-srazek/#mechanismus">Vodní pára, proudění a intenzita deště</Link>
+          Průtoky zesílilo oteplování víc než samotný déšť. Bez vlivu člověka by při stejné
+          tlakové níži spadlo ve střední Evropě o 6 až 9 % méně srážek. Vrcholy řek by byly
+          v průměru o 14 až 22 % nižší. Autoři vypočtené rozdíly deště a teploty přenesli na skutečná
+          měření ze září 2024 a dvěma modely odtoku spočítali, kolik vody by řekami proteklo.
+          Průměr pokrývá 484 povodí, kde průtok překročil hranici, na kterou řeka dosáhne v průměru
+          jednou za 25 let.{" "}
+          <SourceLink id={miersch}>(Miersch a kol. 2026)</SourceLink>
+        </p>
+        <FloodFigure
+          id="graf-vliv-oteplovani"
+          file="vliv-oteplovani"
+          height={452}
+          alt="Změna proti skutečnému klimatu v procentech podle dvou klimatických modelů. Déšť ve střední Evropě minus 9 a minus 6. Vrcholy řek v průměru 484 povodí minus 17 a minus 20. Opava v Krnově minus 12 a minus 18. Opavice v Krnově minus 11 a minus 18."
+        >
+          Čím víc vlevo kroužek leží, tím slabší by byla povodeň bez oteplování způsobeného
+          člověkem. Prázdné a plné kroužky patří dvěma klimatickým modelům. Silná čára u průměru
+          povodí spojuje výsledky dvou modelů odtoku, u krnovských řek 25 běhů jednoho klimatického
+          modelu. Vše jsou výpočty. Hodnoty pro Krnov jsme přečetli z dat, která autoři
+          zveřejnili, a vycházejí jen z jednoho modelu odtoku. CC BY 4.0.{" "}
+          <SourceLink id={miersch}>(střední Evropa a data)</SourceLink>{" "}
+          <SourceLink id={own}>(výpočet pro Krnov)</SourceLink>{" "}
+          <a className="text-link" href={`${media}/krnov-prutoky-modely.csv`} download>vrcholy podle modelů (CSV)</a>
+        </FloodFigure>
+        <p>
+          Pro Krnov z toho lze udělat názorný převod. Vrchol Opavy 455 metrů krychlových
+          za sekundu by bez vlivu člověka klesl na 374 až 401. Podle vztahu mezi hladinou
+          a průtokem, který ČHMÚ pro září 2024 použil, tomu odpovídá hladina o dva až tři
+          decimetry nižší. Řeka by se tedy v Krnově vylila tak jako tak a průtok by se podobal
+          červenci 1997. Převod je náš a předpokládá, že zeslabení průměrného denního průtoku
+          platí i pro krátký vrchol.{" "}
+          <SourceLink id={own}>(postup v bodě 6 skriptu)</SourceLink>{" "}
+          <SourceLink id={chmuHydro}>(hladina a průtok)</SourceLink>{" "}
+          <SourceLink id={miersch}>(data pro krnovské vodočty)</SourceLink>
         </p>
         <p>
-          Peter Miersch a kolegové přivedli srážky ze dvou klimatických modelů do dvou modelů
-          odtoku. Bez oteplování způsobeného člověkem by při stejném průběhu tlakové níže vyšly
-          srážky o 6 až 9 % nižší a vrcholy průtoků v průměru o 14 až 22 % nižší. Rozpětí
-          vyjadřují rozdíly mezi modelovými výsledky. Jeden z obou klimatických modelů použila
-          už předchozí práce, takže shoda obou studií ve srážkách zčásti vychází ze společného
-          nástroje. Nové je srovnání průtoků. K počtu domů, které v Krnově zasáhla voda navíc, chybí ještě
-          výpočet rozsahu obou záplav v ulicích města.{" "}
-          <SourceLink id="DOI_10_1126_sciadv_aef7703">(Miersch a kol., modely srážek a průtoků)</SourceLink>
-        </p>
-        <p>
-          Zástavba ovlivňuje průběh a rozsah povodně, proto modely Krnova zahrnuly i budovy.{" "}
-          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(modelování proudění v zástavbě, kap. 9)</SourceLink>{" "}
-          Podle naší úvahy bude u jednotlivého domu záležet také na prahu dveří, poloze sklepa
-          nebo přípojkách elektřiny. Regionální rozdíl v průtoku se tak může v jedné ulici projevit
-          jen vyšší vodou v již zaplaveném domě, v jiné ubydou či přibudou celé zasažené domy.
+          Další práce došla ke zvýšení srážek přibližně o 9 %. Použila však jeden ze dvou stejných
+          klimatických modelů, takže shoda není zcela nezávislá. Obě práce navíc odpovídají na otázku,
+          jak oteplení změnilo déšť z této konkrétní níže. Zda se kvůli němu podobné níže nad střední
+          Evropou objevují častěji, neřeší.{" "}
+          <SourceLink id={athanase}>(Athanaseová a kol. 2024, obr. 1)</SourceLink>{" "}
+          <SourceLink id={miersch}>(srovnání obou postupů)</SourceLink>
         </p>
 
         <h3 id="zapadni-evropa-2021">Západní Evropa v červenci 2021</h3>
         <p>
-          Pro deště, které předcházely povodni na Ahru a Erftu, vypracoval rozbor
-          mezinárodní tým, jehož práci jako první podepsala Jordis Tradowsky. Povodí těchto
-          řek jsou malá a z jejich vlastních měření nelze spolehlivě určit, jak se tam
-          mění nejsilnější deště. Autoři proto vyhodnotili širší oblast západní Evropy. Vyšlo jim,
-          že oteplení o 1,2 °C zvýšilo v této oblasti intenzitu nejsilnějšího jednodenního
-          letního deště o 3 až 19 %. Pravděpodobnost takové události vzrostla 1,2krát
-          až 9krát. Přesnější určení podle autorů ztěžují krátké záznamy měření, velká přirozená
-          proměnlivost srážek a to, že modely takové události obtížně napodobují.{" "}
-          <SourceLink id="DOI_10_1007_s10584_023_03502_7">(Tradowsky a kol. 2023, abstrakt a oddíl 1)</SourceLink>
+          U menších řek je odhad vlivu člověka mnohem méně přesný. Pro déšť, který předcházel
+          povodni na Ahru, vyšlo zesílení o 3 až 19 %. Pravděpodobnost takového deště vzrostla
+          1,2krát až devětkrát. Povodí jsou malá, měření krátká a déšť se tam rok od roku hodně
+          liší. Autoři proto vyhodnotili celou západní Evropu a pro samotné údolí Ahru
+          vliv neurčili.{" "}
+          <SourceLink id={tradowsky}>(Tradowsky a kol. 2023, abstrakt a oddíl 1)</SourceLink>
+        </p>
+
+        <h3 id="houston-2017">Zaplavené domy v Houstonu</h3>
+        <p>
+          Až k jednotlivým domům došel výpočet pro americký Houston. Hurikán Harvey tam v srpnu
+          2017 zaplavil v okrese Harris přibližně 106 tisíc pozemků s domy. Bez změny klimatu by podle
+          modelu záplavy zůstalo suchých 32 % z nich, pokud oteplení přidalo pětinu deště. Pokud
+          přidalo 38 %, byla by to polovina. Podíl domů je tedy větší než podíl deště.{" "}
+          <SourceLink id={smiley}>(Smiley a kol. 2022)</SourceLink>
+        </p>
+        <p>
+          Houstonské číslo na Krnov přenést nejde. V okrese Harris má krajina i zástavba jiný tvar
+          a podíl oteplení na dešti tam byl větší než v září 2024 ve střední Evropě. Příklad ale ukazuje, jaký výpočet v Česku chybí. Bylo by třeba pustit
+          skutečnou a zeslabenou vlnu do modelu krnovských ulic a spočítat domy pod vodou v obou
+          případech.{" "}
+          <SourceLink id={smiley}>(model záplavy a jeho podmínky)</SourceLink>{" "}
+          <SourceLink id={chmuFinal}>(model proudění v Krnově, kapitola 9)</SourceLink>
         </p>
 
         <h3 id="podil-na-ztratach">Podíl na evropských ztrátách</h3>
         <p>
-          Práce o 1 729 evropských povodních zkusila projít celou cestu od klimatu
-          k následkům. Skutečný průběh srovnala s výpočtem, v němž klima zůstalo na úrovni
-          roku 1950. Pozorované dlouhodobé změny klimatu podle ní zvýšily počet zasažených
-          lidí i hospodářské ztráty o 8 % a počet obětí o 1 %. Tento vliv je v součtu za
-          celou Evropu menší než vliv růstu populace a než přínos ochrany. Mezi oblastmi
-          se liší a výpočet stojí na modelu, který z povětrnostních údajů odhaduje
-          rozsah každé povodně.{" "}
-          <SourceLink id="DOI_10_1126_sciadv_adt7068">(Paprotny a kol. 2025, obr. 3 a 5)</SourceLink>
+          V součtu za celou Evropu je vliv dosavadní změny klimatu na škody malý. Klima od roku
+          1950 zvýšilo škody i počet zasažených lidí o 8 % a počet obětí o 1 %. Na jihu Evropy, například
+          v Bulharsku, Srbsku a Portugalsku, následky naopak zmenšilo, protože tam velkých průtoků
+          ubylo.{" "}
+          <SourceLink id={paprotny2025}>(Paprotny a kol. 2025, obr. 3 a 5)</SourceLink>
+        </p>
+        <p>
+          Tento údaj neměří vliv člověka. Srovnává skutečné klima s klimatem kolem roku 1950
+          a zahrnuje i přirozené kolísání. Pro 42 českých povodní ze stejných dat nám vyšlo zvýšení
+          škod o 14 %. Sami autoři ale výsledkům pro Česko připisují nízkou jistotu, a proto na
+          tomto čísle odpověď nestavíme.{" "}
+          <SourceLink id={paprotny2025}>(míra jistoty podle zemí)</SourceLink>{" "}
+          <SourceLink id={own}>(součet pro Česko)</SourceLink>
+        </p>
+        <p>
+          Doložená cesta tedy v Česku končí u průtoku. Pro déšť i vrcholy řek ze září 2024 je vliv
+          člověka vyčíslený. Pro rozliv, domy, škody a oběti ne. Z uvedených procent proto nelze
+          odvodit, kolik ze 68 miliard korun připadá na oteplování.{" "}
+          <SourceLink id={miersch}>(výsledky pro srážky a průtoky)</SourceLink>
         </p>
 
-        <h2 id="vyhled">Výhled pro Evropu</h2>
+        <h2 id="vyhled">Výhled pro Česko</h2>
         <p>
-          Projekce pro Evropskou unii a Spojené království zpracoval tým Francesca Dottoriho
-          ze Společného výzkumného střediska Evropské komise. Spojil klimatické projekce
-          s modelem odtoku, mapami záplav a odhadem majetku v ohroženém území. Pro současnost
-          mu vyšla průměrná roční škoda z říčních povodní 7,6 miliardy eur a asi 166 000
-          zasažených lidí ročně. Při globálním oteplení o 3 °C by škoda do konce století
-          bez dalších opatření vzrostla na 44 miliard eur ročně s rozmezím 30 až 61 miliard.
-          Částky jsou v cenách roku 2015. Výpočet předpokládá hospodářský růst podle
-          prognózy Evropské komise.{" "}
-          <SourceLink id="DOI_10_1038_s41558_022_01540_0">(Dottori a kol. 2023, obr. 1 a metody)</SourceLink>
+          Bez nové ochrany by průměrná roční škoda z českých říčních povodní do konce století
+          několikrát vzrostla. Pro globální oteplení o 1,5, 2 a 3 °C proti předindustriálnímu období ji
+          vypočítal tým Společného výzkumného střediska Evropské komise. Spojil klimatické modely
+          pro střední a velmi vysoké emise (RCP4.5 a RCP8.5) s modelem odtoku, mapami záplav
+          a odhadem majetku. Průměrná roční škoda rozkládá vzácné velké povodně na všechny
+          roky, v jednotlivém roce tedy obvykle nenastane.{" "}
+          <SourceLink id={dottori}>(Dottori a kol. 2023, metody)</SourceLink>
+        </p>
+        <FloodFigure
+          id="graf-vyhled"
+          file="vyhled"
+          height={590}
+          alt="Nahoře průměrná roční škoda v Česku v miliardách eur v cenách roku 2015. V letech 1981 až 2010 0,4, při oteplení o 1,5 stupně 1,0, o 2 stupně 1,3 a o 3 stupně 1,9 s rozpětím 1,0 až 3,2. Dole zasažení lidé v tisících za rok, 7, 10, 12 a 19."
+        >
+          Šrafované sloupce jsou střední výsledky modelů, svislá čára ukazuje jejich prostřední polovinu.
+          Levý sloupec popisuje výpočet pro roky 1981 až 2010, nikoli sečtené skutečné škody.
+          Ostatní platí pro konec století při uvedeném globálním oteplení a s hospodářským
+          růstem podle Evropské komise.{" "}
+          <SourceLink id={dottori}>(doplňkové tabulky S3 a S4)</SourceLink>
+        </FloodFigure>
+        <p>
+          Růst škod nevzniká jen kvůli klimatu. Při oteplení o 3 °C vychází škoda přibližně čtyřapůlkrát
+          vyšší než ve výpočtu pro roky 1981 až 2010, počet zasažených lidí asi 2,7krát. Do peněz se totiž promítá i předpoklad,
+          že v zaplavovaném území bude dražší majetek. Výpočet zároveň předpokládá, že se ochrana
+          nezlepší, což dosavadnímu vývoji v Evropě neodpovídá.{" "}
+          <SourceLink id={dottori}>(předpoklady výpočtu)</SourceLink>{" "}
+          <SourceLink id={paprotny2025}>(dosavadní účinek ochrany)</SourceLink>
         </p>
         <p>
-          Stejná práce porovnala čtyři způsoby ochrany. Nejlépe vyšly plochy, kam se voda
-          při povodni řízeně rozlije a kde se vrchol průtoku zploští. Při oteplení o 3 °C
-          by snížily škodu o 83 % a každé vložené euro by ušetřilo přibližně čtyři.
-          Zvyšování hrází by škodu snížilo o 70 %. Úpravy jednotlivých budov vyšly
-          na 16 % a přesídlení z nejohroženějších míst na méně než jedno procento.
-          Jde o projekci pro jeden scénář oteplení a jeden předpoklad vývoje hospodářství.
-          U Česka vychází střední odhad snížení škody úpravami budov jen 1,7 %. V části
-          výpočtů ale přesahuje 10 %.{" "}
-          <SourceLink id="DOI_10_1038_s41558_022_01540_0">(srovnání čtyř strategií, tabulka 1)</SourceLink>
+          S novou ochranou by výsledek vypadal jinak. Nejúčinnější by v Česku byly plochy, kam se
+          voda při povodni řízeně rozlije. Při oteplení o 3 °C by roční škodu snížily o 87 %
+          s rozpětím 77 až 93 %. Zvýšení hrází by ji zmenšilo o 72 %. Úpravy budov vyšly
+          ve středním výpočtu jen na 2 %, v části výpočtů však až na polovinu. Německá měření
+          přitom ukazují, že jednotlivému domu pomohou znatelně.{" "}
+          <SourceLink id={dottori}>(srovnání čtyř způsobů ochrany, doplňkové tabulky)</SourceLink>{" "}
+          <SourceLink id={hudson}>(účinek opatření v domácnostech)</SourceLink>
         </p>
 
+        <h2 id="nejistoty">Nejistoty</h2>
         <p>
-          U všech uvedených čísel záleží na tom, jak vznikla. Počet obětí a zaplavených
-          domů se sčítá z hlášení, škoda je odhad nákladů na obnovu a hranice rozlivu
-          rekonstrukce ze snímků, stop v terénu a výpočtu. Vliv oteplování a výhled jsou
-          výsledky modelů. Co se stalo v jednotlivém domě, dokládá až jeho prohlídka.{" "}
-          <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(rekonstrukce rozlivu a oprava průtoku)</SourceLink>{" "}
-          <SourceLink id="DOC_MMR_Strategie_Obnovy_2024">(sběr údajů o škodách)</SourceLink>
+          Spolehlivost odpovědi závisí na třech místech. Počty obětí jsou nejpevnější, liší se jen
+          o jednotky podle toho, zda zahrnují pozdější úmrtí. Škody jsou odhady nákladů na obnovu
+          a porovnávat je lze až po přepočtu cen, který pořadí povodní nezmění, ale jejich odstup
+          ano. Nejslabší je spojení oteplování se škodou. U průtoku jej vyčíslují modely, u českých
+          domů a obětí odhad chybí.{" "}
+          <SourceLink id={puncochar}>(počty obětí a škody)</SourceLink>{" "}
+          <SourceLink id={own}>(přepočty cen)</SourceLink>{" "}
+          <SourceLink id={miersch}>(modely průtoku)</SourceLink>
         </p>
         <details className="method-details">
-          <summary>Nejistoty měření a odhadů</summary>
+          <summary>Rozbor nejistot měření a odhadů</summary>
           <p>
-            Letecký snímek zachytí jediný okamžik. Rekonstrukce maximálního rozlivu proto využívá
-            také stopy v terénu a výpočty. ČSÚ vycházel z letecky zmapované oblasti, VÚV TGM
-            a ČHMÚ z více druhů podkladů. Část snímků je společná. Obě mapy tedy mohou souhlasit
-            i proto, že vycházejí ze stejného pozorování. Údaj z prohlídky sklepa má jiný původ.{" "}
-            <SourceLink id="DATA_CSU_Povodne_Krnov_2024">(podklady ČSÚ)</SourceLink>{" "}
-            <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(podklady pro hranici maximálního rozlivu)</SourceLink>
+            <strong>Průtok a hladina.</strong> Při velké povodni teče voda i mimo koryto a samo koryto
+            se mění. Vztah mezi hladinou a průtokem, změřený za běžných stavů, pak neplatí přesně.
+            ČHMÚ proto vrchol Opavy v Krnově po výpočtech a kontrole odteklého množství opravil.
+            Článek používá konečnou hodnotu. Náš převod zeslabeného průtoku na hladinu stojí na
+            stejném vztahu a přebírá jeho chybu.{" "}
+            <SourceLink id={chmuFinal}>(oddíl 2.5 a tabulka 6.2.1)</SourceLink>
           </p>
           <p>
-            Při tak velké povodni proudí voda také mimo běžné koryto a samo koryto se může změnit.
-            Dříve změřený vztah mezi hladinou a průtokem pak vyžaduje kontrolu. ČHMÚ po porovnání
-            modelových výpočtů s průběhem vlny a množstvím odteklé vody upravil předběžný odhad
-            maximálního průtoku mimo jiné právě pro Opavu v Krnově. Údaje v článku pocházejí
-            ze závěrečného vyhodnocení.{" "}
-            <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(oddíl 2.5 a tabulka 6.2.1)</SourceLink>
+            <strong>Rozliv a počty domů.</strong> ČSÚ vycházel z leteckých snímků, VÚV TGM a ČHMÚ
+            z více druhů podkladů. Část snímků je společná, takže shoda obou map není nezávislým
+            potvrzením. Soupis městských domů má jiný původ, zahrnuje však jen majetek města.{" "}
+            <SourceLink id={csu}>(podklady ČSÚ)</SourceLink>{" "}
+            <SourceLink id={krnovHouses}>(soupis města)</SourceLink>
           </p>
           <p>
-            České součty škod jsou odhady nákladů na obnovu, které kraje sestavují podle
-            vyhlášky Ministerstva financí. Nezahrnují ušlý výdělek ani dlouhodobé zdravotní
-            následky. Tabulka povodní od roku 1997 cenovou úroveň neuvádí a přepočet na jednotné
-            ceny nezmiňuje.
-            Přepočet na dnešní ceny by vyžadoval zvolit cenový index a žádný z citovaných
-            zdrojů jej neprovádí.{" "}
-            <SourceLink id="DOC_MMR_Strategie_Obnovy_2024">(postup odhadu škod)</SourceLink>{" "}
-            <SourceLink id="DOC_Puncochar_2015_Prevence_Povodni">(tabulka 1)</SourceLink>
+            <strong>Škody.</strong> Součty sestavují kraje z hlášení a různé povodně hodnotily
+            různé týmy. Chybí ušlý výdělek i zdravotní následky. Přepočet spotřebitelskými cenami
+            předpokládá, že oprava silnice zdražovala stejně jako běžný nákup. Ceny staveb proto
+            dávají pro rok 1997 škodu o pětinu vyšší. Přehled povodní také končí rokem 2013
+            a pozdější menší povodně před rokem 2024 v něm nejsou. Obvyklá roční úroveň v grafu
+            je tedy dolním odhadem.{" "}
+            <SourceLink id={mmr}>(postup odhadu)</SourceLink>{" "}
+            <SourceLink id={own}>(přepočty)</SourceLink>
           </p>
           <p>
-            Úhrny srážek ze Švýcárny uvádí předběžná i závěrečná zpráva o září 2024 stejně.
-            U vodoměrných profilů hydrologové počty upřesnili. Předběžná zpráva měla 180 profilů
-            s třetím stupněm a 42 s extrémní povodní, článek používá závěrečné údaje. Z nich
-            pocházejí i vodní stavy a průtoky v Krnově. Evropské součty zasažených lidí a obětí
-            označuje Copernicus za odhady a u obětí uvádí dolní mez.{" "}
-            <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Predbezna">(předběžná zpráva, oddíl 2.2)</SourceLink>{" "}
-            <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(závěrečná zpráva, shrnutí a oddíl 2.6)</SourceLink>{" "}
-            <SourceLink id="WEB_C3S_ESOTC_2024_Flooding">(evropské odhady)</SourceLink>
+            <strong>Oběti v delším období.</strong> České i evropské databáze čerpají ze zpráv
+            v tisku a starších pramenů. Drobné události ze starší doby v nich chybějí častěji.
+            Pokles v čase tím může být podceněný. Rozdělení na povodně z řek a z moře přebíráme
+            z databáze HANZE. Smíšené události počítáme k moři.{" "}
+            <SourceLink id={hanze}>(úplnost databáze)</SourceLink>{" "}
+            <SourceLink id={brazdil2022}>(české záznamy)</SourceLink>
+          </p>
+          <p>
+            <strong>Vliv člověka na povodeň.</strong> Výpočet drží dráhu tlakové níže beze změny,
+            zanedbává tedy, že oteplení může měnit proudění. Rozdíly mezi modely nejsou úplným rozpětím
+            nejistoty. Modely odtoku nepočítají s nádržemi a dalšími vodními stavbami. Vrchol denního průtoku Opavy
+            v nich vychází vyšší než změřený, a proto používáme jen poměrnou změnu. Ta se u Krnova
+            opírá o jeden model odtoku.{" "}
+            <SourceLink id={miersch}>(metody a diskuse)</SourceLink>
+          </p>
+          <p>
+            <strong>Výhled.</strong> Rozpětí vyjadřuje prostřední polovinu výsledků, čtvrtina
+            výpočtů leží nad ním a čtvrtina pod ním. Zahrnuje rozdíly klimatických modelů, nikoli
+            nejistotu map záplav, hodnoty majetku nebo hospodářského růstu. Přívalové povodně
+            na malých potocích výpočet neobsahuje.{" "}
+            <SourceLink id={dottori}>(metody)</SourceLink>
           </p>
         </details>
 
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
-            Při povodni v září 2024 zemřelo v Česku šest lidí a dalších pět zůstalo
-            pohřešováno. Evakuováno bylo 19 173 lidí a škody dosáhly necelých 68,1 miliardy
-            korun. Na domácnosti z toho připadlo 10,9 miliardy, větší díl tvořily silnice,
-            mosty a vodní stavby. V Krnově dosáhla Opava 15. září 595 centimetrů nad nulou
-            vodočtu. Z 103 městských bytových domů bylo zaplaveno 81, přímo zatopených bytů
-            však město evidovalo 58. Zaplavený dům tedy ještě neznamená zatopený byt
-            a zatopený sklep může vyřadit i dům se suchými patry.{" "}
-            <SourceLink id="DOC_MV_Povodne_2024_Vyhodnoceni">(oběti a evakuace)</SourceLink>{" "}
-            <SourceLink id="DOC_MMR_Strategie_Obnovy_2024">(škody)</SourceLink>{" "}
-            <SourceLink id="DOC_Krnov_Mestske_Domy_2024">(městské domy a byty)</SourceLink>{" "}
-            <SourceLink id="DOC_CHMU_Povoden_Zari_2024_Zaver">(hladina Opavy)</SourceLink>
+            Povodeň v září 2024 si v Česku vyžádala nejméně sedm životů a škodu 68 miliard korun.
+            V cenách téhož roku to je asi polovina toho, co způsobily povodně v letech 1997
+            a 2002. Domácnostem připadla šestina škod, víc nesly stát, podniky a obce. V Krnově
+            hladina Opavy dosáhla 595 centimetrů. V zaplavené ploše tam stálo 1 881 domů, mezi
+            městskými bytovými domy jich voda zasáhla 81 ze 103.{" "}
+            <SourceLink id={seventh}>(oběti)</SourceLink>{" "}
+            <SourceLink id={mmr}>(škody)</SourceLink>{" "}
+            <SourceLink id={own}>(přepočet cen)</SourceLink>{" "}
+            <SourceLink id={csu}>(domy v zaplavené ploše)</SourceLink>{" "}
+            <SourceLink id={krnovHouses}>(městské domy)</SourceLink>
           </p>
           <p>
-            Škodou se září 2024 blíží povodním z let 1997 a 2002, obětí bylo desetkrát méně
-            než v roce 1997. V Evropě zaznamenaný počet obětí povodní od roku 1950 klesal
-            v průměru o 3,3 % ročně, přestože v záplavových územích přibylo lidí i majetku.
-            Po přepočtu na stejný počet ohrožených lidí je pokles ještě rychlejší.
-            Kde stejné místo zasáhly dvě povodně po sobě, snížilo škody hlavně lepší
-            varování a příprava. Německo v červenci 2021 ukázalo opak. Varování nedostala
-            asi třetina dotázaných a zemřelo 189 lidí. Evropská databáze úmrtí navíc
-            dokládá, že velká část obětí umírá venku a v autech, nikoli v zaplavených domech.{" "}
-            <SourceLink id="DOC_Puncochar_2015_Prevence_Povodni">(české povodně)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1038_s41467_018_04253_1">(vývoj v Evropě)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1002_2017EF000606">(dvojice povodní)</SourceLink>{" "}
-            <SourceLink id="DOI_10_5194_nhess_23_973_2023">(varování v Německu)</SourceLink>{" "}
-            <SourceLink id="DOI_10_3390_w11081682">(okolnosti úmrtí)</SourceLink>
+            O velikosti následků rozhoduje, kolik lidí a majetku je v dosahu vody, jak vysoko a jak
+            rychle voda přijde a zda jsou na ni lidé připraveni. V evropském souboru zemřela většina obětí
+            venku nebo v autě. V noci na Ahru to bylo naopak v domech. Rok po povodni mělo v Anglii
+            příznaky posttraumatické poruchy 36 % lidí z vytopených domů proti 8 % nezasažených.
+            Škodu v domě snížilo hlavně to, že v dolních patrech nebylo nic cenného.{" "}
+            <SourceLink id={petrucci}>(oběti v Evropě)</SourceLink>{" "}
+            <SourceLink id={rhein}>(oběti na Ahru)</SourceLink>{" "}
+            <SourceLink id={waite}>(duševní zdraví)</SourceLink>{" "}
+            <SourceLink id={hudson}>(ochrana domácností)</SourceLink>
           </p>
           <p>
-            Bez oteplování způsobeného člověkem by byl déšť při níži Boris přibližně o 6 až 9 %
-            slabší a vrcholy průtoků by byly podle modelů v průměru o 14 až 22 % nižší.
-            Pozorované dlouhodobé změny klimatu od roku 1950 zvýšily hospodářské ztráty
-            z evropských povodní let 1950 až 2020 o 8 %. Kolik z toho připadá na vliv člověka,
-            studie neurčuje. Otevřené
-            zůstává, kolik domů v Krnově nebo jinde v Česku by při stejné níži v chladnějším
-            klimatu zůstalo suchých. Odpověď vyžaduje propojit obě vypočtené povodňové
-            vlny s místním terénem a zástavbou. Bez dalších opatření by při oteplení
-            o 3 °C roční škody z říčních povodní v Evropské unii a Spojeném království
-            vzrostly podle projekce ze 7,6 na 44 miliard eur.{" "}
-            <SourceLink id="DOI_10_1126_sciadv_aef7703">(srážky a průtoky při níži Boris)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1126_sciadv_adt7068">(vliv klimatu na evropské ztráty)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1038_s41558_022_01540_0">(projekce)</SourceLink>
+            Obětí povodní z řek a přívalových dešťů v Evropě od poloviny 20. století ubylo téměř
+            o třetinu, hlavně díky nižší zranitelnosti a lepším hrázím. Škody v penězích rostly
+            s majetkem v zaplavovaném území. Zda klesají i po jeho započtení, není pro dobu
+            po roce 1970 prokázané. Dobře připravená místa zvládla druhou povodeň lépe, výrazně
+            větší voda však ochranu obvykle překonala. V Česku obětí mezi obdobími 1961 až 1990
+            a 1991 až 2020 přibylo.{" "}
+            <SourceLink id={hanze}>(databáze povodní)</SourceLink>{" "}
+            <SourceLink id={paprotny2025}>(příčiny vývoje)</SourceLink>{" "}
+            <SourceLink id={paprotny2018}>(škody podle majetku)</SourceLink>{" "}
+            <SourceLink id={pairs2022}>(dvojice povodní)</SourceLink>{" "}
+            <SourceLink id={brazdil2022}>(české oběti)</SourceLink>
+          </p>
+          <p>
+            Bez oteplování způsobeného člověkem by v září 2024 spadlo o 6 až 9 % méně deště
+            a vrcholy řek by byly v průměru o 14 až 22 % nižší. Opava by se v Krnově přesto vylila. Kolik domů by zůstalo suchých, nevíme. Chybí
+            výpočet rozlivu zeslabené vlny v ulicích města. Při oteplení o 3 °C a bez nové ochrany by
+            průměrná roční škoda v Česku vzrostla z 0,4 na 1,9 miliardy eur v cenách roku 2015.
+            Plochy pro řízený rozliv by většině tohoto růstu zabránily.{" "}
+            <SourceLink id={miersch}>(déšť a průtoky)</SourceLink>{" "}
+            <SourceLink id={own}>(převod pro Krnov)</SourceLink>{" "}
+            <SourceLink id={dottori}>(výhled a ochrana)</SourceLink>
           </p>
         </div>
       </div>

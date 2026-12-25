@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="556" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 556" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Cesta od deště ke škodě</title>
+	<desc>Déšť v povodí: rozhoduje kolik vody spadne, kde a jak rychle, záznam: srážkoměry a radar. Odtok: rozhoduje kolik pojme půda a nádrže, záznam: výpočet z deště a průtoku. Průtok a hladina: rozhoduje kdy se sejdou přítoky, záznam: vodočet: 595 cm. Rozliv: rozhoduje koryto, hráze a tvar údolí, záznam: mapa zaplaveného území. Domy, silnice a lidé v dosahu: rozhoduje co a kdo v zaplaveném území je, záznam: 1 881 domů v Krnově. Škoda a oběti: rozhoduje hloubka, varování a příprava, záznam: prohlídky, hlášení, policie.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="556"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-556)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="556" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="532" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1064) scale(1,-1)" text-anchor="start">Jak se z deště stane škoda</text>
+			<rect x="14" y="452" width="412" height="62" rx="6" ry="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="14" y="458" width="6" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="30" y="493" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,986) scale(1,-1)" text-anchor="start">Déšť v povodí</text>
+			<text x="30" y="476" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,952) scale(1,-1)" text-anchor="start">Rozhoduje: kolik vody spadne, kde a jak rychle</text>
+			<text x="30" y="460" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,920) scale(1,-1)" text-anchor="start">Záznam: srážkoměry a radar</text>
+			<rect x="14" y="366" width="412" height="62" rx="6" ry="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="14" y="372" width="6" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="30" y="407" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,814) scale(1,-1)" text-anchor="start">Odtok</text>
+			<text x="30" y="390" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,780) scale(1,-1)" text-anchor="start">Rozhoduje: kolik pojme půda a nádrže</text>
+			<text x="30" y="374" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,748) scale(1,-1)" text-anchor="start">Záznam: výpočet z deště a průtoku</text>
+			<path d="M 220,451 L 220,430" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 430, 224 438, 216 438" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="280" width="412" height="62" rx="6" ry="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="14" y="286" width="6" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="30" y="321" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,642) scale(1,-1)" text-anchor="start">Průtok a hladina</text>
+			<text x="30" y="304" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,608) scale(1,-1)" text-anchor="start">Rozhoduje: kdy se sejdou přítoky</text>
+			<text x="30" y="288" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,576) scale(1,-1)" text-anchor="start">Záznam: vodočet: 595 cm</text>
+			<path d="M 220,365 L 220,344" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 344, 224 352, 216 352" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="194" width="412" height="62" rx="6" ry="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="14" y="200" width="6" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="30" y="235" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,470) scale(1,-1)" text-anchor="start">Rozliv</text>
+			<text x="30" y="218" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,436) scale(1,-1)" text-anchor="start">Rozhoduje: koryto, hráze a tvar údolí</text>
+			<text x="30" y="202" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,404) scale(1,-1)" text-anchor="start">Záznam: mapa zaplaveného území</text>
+			<path d="M 220,279 L 220,258" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 258, 224 266, 216 266" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="108" width="412" height="62" rx="6" ry="6" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="14" y="114" width="6" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="30" y="149" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,298) scale(1,-1)" text-anchor="start">Domy, silnice a lidé v dosahu</text>
+			<text x="30" y="132" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,264) scale(1,-1)" text-anchor="start">Rozhoduje: co a kdo v zaplaveném území je</text>
+			<text x="30" y="116" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,232) scale(1,-1)" text-anchor="start">Záznam: 1 881 domů v Krnově</text>
+			<path d="M 220,193 L 220,172" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 172, 224 180, 216 180" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="22" width="412" height="62" rx="6" ry="6" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="14" y="28" width="6" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="30" y="63" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,126) scale(1,-1)" text-anchor="start">Škoda a oběti</text>
+			<text x="30" y="46" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,92) scale(1,-1)" text-anchor="start">Rozhoduje: hloubka, varování a příprava</text>
+			<text x="30" y="30" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,60) scale(1,-1)" text-anchor="start">Záznam: prohlídky, hlášení, policie</text>
+			<path d="M 220,107 L 220,86" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 86, 224 94, 216 94" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>

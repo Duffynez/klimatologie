@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="322" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 322" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Škody po povodni v září 2024 podle vlastníka majetku</title>
+	<desc>V miliardách korun: Stát 25,7, Podnikatelé 14,1, Obce 12,8, Domácnosti 10,9, Kraje 3,8, Spolky a jiné organizace 0,7.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="322"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-322)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="322" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="298" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,596) scale(1,-1)" text-anchor="start">Komu vznikla škoda v září 2024</text>
+			<text x="14" y="279" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,558) scale(1,-1)" text-anchor="start">Miliardy korun v cenách roku 2024</text>
+			<text x="14" y="257" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,514) scale(1,-1)" text-anchor="start">Stát</text>
+			<rect x="14" y="238" width="346.95" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,71%,58%); fill-rule: evenodd;"/>
+			<text x="366.95" y="240" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,480) scale(1,-1)" text-anchor="start">25,7</text>
+			<text x="14" y="214" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,428) scale(1,-1)" text-anchor="start">Podnikatelé</text>
+			<rect x="14" y="195" width="190.35" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,71%,58%); fill-rule: evenodd;"/>
+			<text x="210.35" y="197" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,394) scale(1,-1)" text-anchor="start">14,1</text>
+			<text x="14" y="171" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,342) scale(1,-1)" text-anchor="start">Obce</text>
+			<rect x="14" y="152" width="172.8" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,71%,58%); fill-rule: evenodd;"/>
+			<text x="192.8" y="154" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,308) scale(1,-1)" text-anchor="start">12,8</text>
+			<text x="14" y="128" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,256) scale(1,-1)" text-anchor="start">Domácnosti</text>
+			<rect x="14" y="109" width="147.15" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="167.15" y="111" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,222) scale(1,-1)" text-anchor="start">10,9</text>
+			<text x="14" y="85" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,170) scale(1,-1)" text-anchor="start">Kraje</text>
+			<rect x="14" y="66" width="51.3" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,71%,58%); fill-rule: evenodd;"/>
+			<text x="71.3" y="68" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,136) scale(1,-1)" text-anchor="start">3,8</text>
+			<text x="14" y="42" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="start">Spolky a jiné organizace</text>
+			<rect x="14" y="23" width="9.45" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,71%,58%); fill-rule: evenodd;"/>
+			<text x="29.45" y="25" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,50) scale(1,-1)" text-anchor="start">0,7</text>
+		</g>
+	</g>
+</svg>

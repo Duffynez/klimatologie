@@ -1,0 +1,284 @@
+{
+  "popis": "Vlastní výpočty Klimatologie.eu pro článek Povodně a jejich následky. Postup je ve skriptu vypocet.py.",
+  "krnov": {
+    "petidenniSrazkyMm": {
+      "1997": {
+        "Heřmanovice": 427.5,
+        "Vidly": 501.2,
+        "Krnov": 223.7
+      },
+      "2024": {
+        "Heřmanovice": 512.5,
+        "Vidly": 363.1,
+        "Krnov": 208.3
+      }
+    },
+    "nejvyssiHodinovaHladinaCm": 594,
+    "nejvyssiHodinovyPrutok": 453.0
+  },
+  "ceskeSkody": {
+    "popis": "Miliardy korun, přepočet na ceny roku 2024.",
+    "povodne": [
+      {
+        "rok": 1997,
+        "zemreli": 60,
+        "bezneCeny": 62.6,
+        "ceny2024": 149.5,
+        "ceny2024DeflatorHdp": 139.9,
+        "ceny2024Stavby": 177.3,
+        "podilHdpProcent": 3.16
+      },
+      {
+        "rok": 2002,
+        "zemreli": 16,
+        "bezneCeny": 75.1,
+        "ceny2024": 145.9,
+        "ceny2024DeflatorHdp": 135.0,
+        "ceny2024Stavby": 170.5,
+        "podilHdpProcent": 2.78
+      },
+      {
+        "rok": 2006,
+        "zemreli": 9,
+        "bezneCeny": 6.2,
+        "ceny2024": 11.3,
+        "ceny2024DeflatorHdp": 10.5,
+        "ceny2024Stavby": 12.1,
+        "podilHdpProcent": 0.18
+      },
+      {
+        "rok": 2009,
+        "zemreli": 15,
+        "bezneCeny": 8.5,
+        "ceny2024": 14.1,
+        "ceny2024DeflatorHdp": 13.2,
+        "ceny2024Stavby": 15.0,
+        "podilHdpProcent": 0.22
+      },
+      {
+        "rok": 2010,
+        "zemreli": 8,
+        "bezneCeny": 15.2,
+        "ceny2024": 24.9,
+        "ceny2024DeflatorHdp": 23.8,
+        "ceny2024Stavby": 26.8,
+        "podilHdpProcent": 0.38
+      },
+      {
+        "rok": 2013,
+        "zemreli": 15,
+        "bezneCeny": 15.4,
+        "ceny2024": 23.6,
+        "ceny2024DeflatorHdp": 23.5,
+        "ceny2024Stavby": 27.0,
+        "podilHdpProcent": 0.37
+      },
+      {
+        "rok": 2024,
+        "zemreli": 7,
+        "bezneCeny": 68.1,
+        "ceny2024": 68.1,
+        "ceny2024DeflatorHdp": 68.1,
+        "ceny2024Stavby": 68.1,
+        "podilHdpProcent": 0.84
+      }
+    ],
+    "soucet": 437.4,
+    "prumerNaRok1997az2024": 15.6,
+    "indexHicp": {
+      "1997": 63.6,
+      "2002": 78.2,
+      "2006": 83.2,
+      "2009": 91.5,
+      "2010": 92.6,
+      "2013": 99.3,
+      "2024": 151.9
+    },
+    "krajeMldKc": {
+      "Praha": {
+        "srpen2002CenyRoku2013": 34.2,
+        "cerven2013": 3.8
+      },
+      "Středočeský kraj": {
+        "srpen2002CenyRoku2013": 18.1,
+        "cerven2013": 4.1
+      },
+      "Jihočeský kraj": {
+        "srpen2002CenyRoku2013": 20.0,
+        "cerven2013": 2.0
+      },
+      "Ústecký kraj": {
+        "srpen2002CenyRoku2013": 14.9,
+        "cerven2013": 3.5
+      },
+      "Celé Česko": {
+        "srpen2002CenyRoku2013": 92.9,
+        "cerven2013": 15.4
+      }
+    }
+  },
+  "evropskePovodne": {
+    "popis": "Povodně z moře zahrnují i povodně, při nichž se moře spojilo s řekou.",
+    "desetileti": [
+      {
+        "desetileti": "1950–1959",
+        "povodni": 206,
+        "zemreli": 3416,
+        "zemreliRekyADeste": 1143,
+        "zemreliMorskeZaplavy": 2273,
+        "zemreliCesko": 0,
+        "ztratyMldEur2020": 23.7
+      },
+      {
+        "desetileti": "1960–1969",
+        "povodni": 194,
+        "zemreli": 2291,
+        "zemreliRekyADeste": 1934,
+        "zemreliMorskeZaplavy": 357,
+        "zemreliCesko": 5,
+        "ztratyMldEur2020": 29.8
+      },
+      {
+        "desetileti": "1970–1979",
+        "povodni": 225,
+        "zemreli": 1054,
+        "zemreliRekyADeste": 1041,
+        "zemreliMorskeZaplavy": 13,
+        "zemreliCesko": 40,
+        "ztratyMldEur2020": 27.5
+      },
+      {
+        "desetileti": "1980–1989",
+        "povodni": 222,
+        "zemreli": 605,
+        "zemreliRekyADeste": 577,
+        "zemreliMorskeZaplavy": 28,
+        "zemreliCesko": 15,
+        "ztratyMldEur2020": 38.3
+      },
+      {
+        "desetileti": "1990–1999",
+        "povodni": 329,
+        "zemreli": 1154,
+        "zemreliRekyADeste": 1143,
+        "zemreliMorskeZaplavy": 11,
+        "zemreliCesko": 63,
+        "ztratyMldEur2020": 42.0
+      },
+      {
+        "desetileti": "2000–2009",
+        "povodni": 436,
+        "zemreli": 769,
+        "zemreliRekyADeste": 759,
+        "zemreliMorskeZaplavy": 10,
+        "zemreliCesko": 57,
+        "ztratyMldEur2020": 66.6
+      },
+      {
+        "desetileti": "2010–2019",
+        "povodni": 395,
+        "zemreli": 859,
+        "zemreliRekyADeste": 808,
+        "zemreliMorskeZaplavy": 51,
+        "zemreliCesko": 28,
+        "ztratyMldEur2020": 60.6
+      }
+    ],
+    "zemreliRekyADeste": {
+      "1950–1984": 4386,
+      "1985–2019": 3019
+    }
+  },
+  "vlivyOdRoku1950": {
+    "popis": "Rozdíl v % proti výpočtu, v němž vliv zůstal na úrovni roku 1950. Povodně 1950–2020.",
+    "evropa": {
+      "povodni": 1729,
+      "ztraty": {
+        "klima": 8.0,
+        "zmenyPovodi": 3.5,
+        "ochrana": -21.4,
+        "zranitelnost": -62.8,
+        "rustMajetkuAObyvatel": 270.2
+      },
+      "zasazeni": {
+        "klima": 7.9,
+        "zmenyPovodi": 0.7,
+        "ochrana": -14.0,
+        "zranitelnost": -39.1,
+        "rustMajetkuAObyvatel": 22.4
+      },
+      "umrti": {
+        "klima": 1.1,
+        "zmenyPovodi": 7.5,
+        "ochrana": -20.7,
+        "zranitelnost": -51.7,
+        "rustMajetkuAObyvatel": 15.3
+      }
+    },
+    "cesko": {
+      "povodni": 42,
+      "ztraty": {
+        "klima": 13.8,
+        "zmenyPovodi": -9.9,
+        "ochrana": 19.8,
+        "zranitelnost": -69.9,
+        "rustMajetkuAObyvatel": 267.8
+      },
+      "zasazeni": {
+        "klima": 13.4,
+        "zmenyPovodi": -8.9,
+        "ochrana": 18.7,
+        "zranitelnost": -7.7,
+        "rustMajetkuAObyvatel": 14.5
+      },
+      "umrti": {
+        "klima": 7.1,
+        "zmenyPovodi": -16.5,
+        "ochrana": 11.0,
+        "zranitelnost": -73.6,
+        "rustMajetkuAObyvatel": 16.5
+      }
+    }
+  },
+  "vrcholPrutokuBezVlivuCloveka": {
+    "popis": "Změna nejvyššího denního průtoku v % proti skutečnému klimatu, září 2024.",
+    "Opava": {
+      "CESM2": {
+        "behu": 1,
+        "prumer": -11.8,
+        "nejmensi": -11.8,
+        "nejvetsi": -11.8
+      },
+      "AWI-CM1": {
+        "behu": 25,
+        "prumer": -17.8,
+        "nejmensi": -15.8,
+        "nejvetsi": -19.6
+      }
+    },
+    "Opavice": {
+      "CESM2": {
+        "behu": 1,
+        "prumer": -11.2,
+        "nejmensi": -11.2,
+        "nejvetsi": -11.2
+      },
+      "AWI-CM1": {
+        "behu": 25,
+        "prumer": -18.3,
+        "nejmensi": -16.0,
+        "nejvetsi": -20.2
+      }
+    }
+  },
+  "nazornyPrevodProOpavu": {
+    "CESM2": {
+      "prutok": 401,
+      "hladinaCm": 574
+    },
+    "AWI-CM1": {
+      "prutok": 374,
+      "hladinaCm": 562
+    }
+  }
+}
