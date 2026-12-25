@@ -5,7 +5,7 @@ import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 
 export const metadata: Metadata = {
   title: "Horko, sucho a výnos pšenice",
-  description: "České sklizně pšenice v suchém roce 2018 a v letech 2012 až 2023, polní pokus v Praze-Ruzyni, evropské ztráty při suchu a vedru, pokusy s horkem při kvetení a růstu zrna, vliv oteplování a výhled.",
+  description: "Pokus se suchem a závlahou v Praze-Ruzyni, české výnosy pšenice 1961 až 2026 podle počasí května a června, horko při kvetení, rozdíly mezi půdami, ochrana, podíl změny klimatu a výhled.",
 };
 
 export default function WheatHeatDroughtPage() {
@@ -15,7 +15,7 @@ export default function WheatHeatDroughtPage() {
       <PageLead
         eyebrow="Důsledky / Úroda"
         title="Horko, sucho a výnos pšenice"
-        meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
+        meta={<time dateTime="2026-12-26">26. prosince 2026</time>} />
       <WheatHeatDroughtArticle />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-horko-sucho-a-vynos-psenice">
         ← Zpět na přehled důsledků

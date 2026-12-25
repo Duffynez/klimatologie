@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="560" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 560" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Výhled nedostatku vody na světových polích pšenice a evropského výnosu</title>
+	<desc>Podíl plochy s velmi vážným nedostatkem vody během tří let. 1961–1990, výchozí klima: 11,8 ± 4,4 %. 2011–2040, nízké emise (RCP2.6): 26,8 ± 10,6 %. 2011–2040, velmi vysoké emise (RCP8.5): 28,5 ± 11,7 %. konec století, střední emise (RCP4.5): 44,5 ± 12,3 %. konec století, velmi vysoké emise (RCP8.5): 62,3 ± 13,7 %. Průměrný výnos ozimé pšenice v Evropské unii v letech 2040 až 2069: +4 % s účinkem oxidu uhličitého na růst, −9 % bez něj.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="560"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-560)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="560" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="536" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1072) scale(1,-1)" text-anchor="start">Výhled pro pšenici</text>
+			<text x="14" y="516" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,1032) scale(1,-1)" text-anchor="start">Podíl světových polí pšenice, která během tří let</text>
+			<text x="14" y="500" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,1000) scale(1,-1)" text-anchor="start">zasáhne velmi vážný nedostatek vody, v %</text>
+			<path d="M 184,196 L 184,486" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="184.0" y="178" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,356) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 239,196 L 239,486" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="239.0" y="178" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,356) scale(1,-1)" text-anchor="middle">20</text>
+			<path d="M 294,196 L 294,486" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="294.0" y="178" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,356) scale(1,-1)" text-anchor="middle">40</text>
+			<path d="M 349,196 L 349,486" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="349.0" y="178" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,356) scale(1,-1)" text-anchor="middle">60</text>
+			<path d="M 404,196 L 404,486" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="404.0" y="178" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,356) scale(1,-1)" text-anchor="middle">80</text>
+			<text x="14" y="460" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,920) scale(1,-1)" text-anchor="start">výchozí klima</text>
+			<text x="14" y="444" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,888) scale(1,-1)" text-anchor="start">1961–1990</text>
+			<rect x="184" y="441" width="32.44999999999999" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<path d="M 204.35,452 L 228.55,452" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 204.35,447 L 204.35,457" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 228.55,447 L 228.55,457" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="235.55" y="447" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,894) scale(1,-1)" text-anchor="start">11,8</text>
+			<text x="14" y="402" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,804) scale(1,-1)" text-anchor="start">nízké emise</text>
+			<text x="14" y="386" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,772) scale(1,-1)" text-anchor="start">2011–2040, RCP2.6</text>
+			<rect x="184" y="383" width="73.69999999999999" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 184,383 L 184,383" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 192,383 L 184,391" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 200,383 L 184,399" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 208,383 L 186,405" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 216,383 L 194,405" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 224,383 L 202,405" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 232,383 L 210,405" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 240,383 L 218,405" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 248,383 L 226,405" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 256,383 L 234,405" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 257.7,389.3 L 242,405" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 257.7,397.3 L 250,405" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="184" y="383" width="73.69999999999999" height="22" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<path d="M 228.55,394 L 286.85,394" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 228.55,389 L 228.55,399" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 286.85,389 L 286.85,399" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="293.85" y="389" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,778) scale(1,-1)" text-anchor="start">26,8</text>
+			<text x="14" y="344" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,688) scale(1,-1)" text-anchor="start">velmi vysoké emise</text>
+			<text x="14" y="328" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,656) scale(1,-1)" text-anchor="start">2011–2040, RCP8.5</text>
+			<rect x="184" y="325" width="78.375" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 184,325 L 184,325" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 192,325 L 184,333" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 200,325 L 184,341" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 208,325 L 186,347" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 216,325 L 194,347" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 224,325 L 202,347" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 232,325 L 210,347" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 240,325 L 218,347" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 248,325 L 226,347" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 256,325 L 234,347" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 262.375,326.625 L 242,347" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 262.375,334.625 L 250,347" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 262.375,342.625 L 258,347" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="184" y="325" width="78.375" height="22" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<path d="M 230.2,336 L 294.55,336" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 230.2,331 L 230.2,341" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 294.55,331 L 294.55,341" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="301.55" y="331" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,662) scale(1,-1)" text-anchor="start">28,5</text>
+			<text x="14" y="286" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,572) scale(1,-1)" text-anchor="start">střední emise</text>
+			<text x="14" y="270" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,540) scale(1,-1)" text-anchor="start">konec století, RCP4.5</text>
+			<rect x="184" y="267" width="122.375" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 184,267 L 184,267" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 192,267 L 184,275" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 200,267 L 184,283" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 208,267 L 186,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 216,267 L 194,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 224,267 L 202,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 232,267 L 210,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 240,267 L 218,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 248,267 L 226,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 256,267 L 234,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 264,267 L 242,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 272,267 L 250,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 280,267 L 258,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 288,267 L 266,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 296,267 L 274,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 304,267 L 282,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 306.375,272.625 L 290,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 306.375,280.625 L 298,289" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="184" y="267" width="122.375" height="22" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<path d="M 272.55,278 L 340.2,278" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 272.55,273 L 272.55,283" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 340.2,273 L 340.2,283" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="347.2" y="273" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,546) scale(1,-1)" text-anchor="start">44,5</text>
+			<text x="14" y="228" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,456) scale(1,-1)" text-anchor="start">velmi vysoké emise</text>
+			<text x="14" y="212" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,424) scale(1,-1)" text-anchor="start">konec století, RCP8.5</text>
+			<rect x="184" y="209" width="171.325" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 184,209 L 184,209" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 192,209 L 184,217" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 200,209 L 184,225" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 208,209 L 186,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 216,209 L 194,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 224,209 L 202,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 232,209 L 210,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 240,209 L 218,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 248,209 L 226,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 256,209 L 234,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 264,209 L 242,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 272,209 L 250,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 280,209 L 258,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 288,209 L 266,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 296,209 L 274,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 304,209 L 282,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 312,209 L 290,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 320,209 L 298,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 328,209 L 306,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 336,209 L 314,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 344,209 L 322,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 352,209 L 330,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 355.325,213.675 L 338,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 355.325,221.675 L 346,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 355.325,229.675 L 354,231" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="184" y="209" width="171.325" height="22" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<path d="M 317.65,220 L 393,220" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 317.65,215 L 317.65,225" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 393,215 L 393,225" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="400.0" y="215" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,430) scale(1,-1)" text-anchor="start">62,3</text>
+			<path d="M 14,158 L 426,158" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="14" y="134" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,268) scale(1,-1)" text-anchor="start">Průměrný výnos ozimé pšenice v EU, změna v %</text>
+			<path d="M 190,46 L 190,120" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="190" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">−10</text>
+			<path d="M 260,46 L 260,120" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="260" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">−5</text>
+			<path d="M 330,46 L 330,120" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="330" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 400,46 L 400,120" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="400" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">5</text>
+			<text x="14" y="94" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,188) scale(1,-1)" text-anchor="start">s účinkem CO₂ na růst</text>
+			<rect x="330" y="88" width="56" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 330,88 L 330,88" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 338,88 L 330,96" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 346,88 L 330,104" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 354,88 L 334,108" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 362,88 L 342,108" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 370,88 L 350,108" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 378,88 L 358,108" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 386,88 L 366,108" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 386,96 L 374,108" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 386,104 L 382,108" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="330" y="88" width="56" height="20" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<text x="393" y="93" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,186) scale(1,-1)" text-anchor="start">+4</text>
+			<text x="14" y="58" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,116) scale(1,-1)" text-anchor="start">bez účinku CO₂</text>
+			<rect x="204" y="52" width="126" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 204,52 L 204,52" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 212,52 L 204,60" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 220,52 L 204,68" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 228,52 L 208,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 236,52 L 216,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 244,52 L 224,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 252,52 L 232,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 260,52 L 240,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 268,52 L 248,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 276,52 L 256,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 284,52 L 264,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 292,52 L 272,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 300,52 L 280,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 308,52 L 288,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 316,52 L 296,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 324,52 L 304,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 330,54 L 312,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 330,62 L 320,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 330,70 L 328,72" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="204" y="52" width="126" height="20" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<text x="197" y="57" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,114) scale(1,-1)" text-anchor="end">−9</text>
+			<text x="14" y="6" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,12) scale(1,-1)" text-anchor="start">Šrafovaně výpočty modelů. EU: 2040–2069 proti 1981–2010.</text>
+		</g>
+	</g>
+</svg>
