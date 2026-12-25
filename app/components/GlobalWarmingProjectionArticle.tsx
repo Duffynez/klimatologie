@@ -29,6 +29,7 @@ const ceda = "DOI_10_5285_98af2184e13e4b91893ab72f301790db";
 const atlas = "DOI_10_1017_9781009157896_021";
 const atlasPaper = "DOI_10_1038_s41597_022_01739_y";
 const regions = "DOI_10_5194_essd_12_2959_2020";
+const holtanova = "DOI_10_3389_feart_2022_1018661";
 const degrees = new Intl.NumberFormat("cs-CZ", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
 type FigureProps = { id: string; file: string; height: number; alt: string; extra?: ReactNode; children: ReactNode };
@@ -483,9 +484,11 @@ export function GlobalWarmingProjectionArticle() {
           měřením. <SourceLink id={forster}>(Forster a kol. 2026, oddíl 7)</SourceLink> <SourceLink id={tebaldi}>(Tebaldi a kol. 2021, tab. A3)</SourceLink>
         </p>
         <p>
-          Původní studii s projekcí průměrné teploty přímo pro Česko se nám nepodařilo ověřit v otevřeném plném
-          textu, a proto ji zde neuvádíme. Spočítali jsme tedy sami, co dávají modely CMIP6 pro oblast západní
-          a střední Evropy, do které Česko patří. Oblast patří mezi referenční oblasti pracovní skupiny I IPCC
+          Změny teploty přímo pro Česko porovnala v modelech CMIP5 a CMIP6 česká studie. Oteplení v ní vyšlo ve všech
+          měsících, ve většině případů větší v létě a na podzim než v zimě a na jaře. <SourceLink id={holtanova}>(Holtanová a kol. 2022, oddíl výsledků a obr. 4)</SourceLink> Odhad
+          pro Česko oproti letům 1850–1900 uvádí naše <Link className="text-link" href="/projekce/otepleni-evropy/#cesko">projekce oteplení
+          Evropy</Link>. Zde ukazujeme, co dávají samotné modely CMIP6 pro oblast západní a střední Evropy, do které
+          Česko patří. Oblast patří mezi referenční oblasti pracovní skupiny I IPCC
           a Atlas IPCC pro ni zveřejňuje měsíční teploty jednotlivých modelů. Použili jsme jeden běh
           každého modelu a stejný postup jako u globální teploty. Evropským oblastem se podrobněji věnuje
           projekce <Link className="text-link" href="/projekce/otepleni-evropy/">oteplení
