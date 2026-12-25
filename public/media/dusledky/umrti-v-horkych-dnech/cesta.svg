@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="614" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 614" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Jak horké dny vedou k úmrtí</title>
+	<desc>Horko několika dnů za sebou pronikne do bytů a domů. Tělo se brání pocením a větším průtokem krve kůží, srdce bije rychleji. Když obrana nestačí, nastane úpal nebo dehydratace a evidence je zapíše jako horko. Když obrana vyčerpá nemocný orgán, zapíše se jako příčina nemoc a vliv horka se pozná až ze součtů.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="614"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-614)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="614" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="590" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1180) scale(1,-1)" text-anchor="start">Cesta od horkého dne k úmrtí</text>
+			<rect x="14" y="514" width="412" height="54" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="220.0" y="548" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1096) scale(1,-1)" text-anchor="middle">Několik horkých dnů za sebou</text>
+			<text x="220.0" y="530" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,1060) scale(1,-1)" text-anchor="middle">horko pronikne i do bytů a domů</text>
+			<path d="M 220,513 L 220,489" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 489, 224 497, 216 497" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="384" width="412" height="102" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="220.0" y="466" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,932) scale(1,-1)" text-anchor="middle">Tělo se brání přehřátí</text>
+			<text x="220.0" y="448" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,896) scale(1,-1)" text-anchor="middle">potí se, takže ztrácí vodu</text>
+			<text x="220.0" y="432" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,864) scale(1,-1)" text-anchor="middle">do kůže posílá víc krve, srdce bije rychleji</text>
+			<text x="220.0" y="416" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,832) scale(1,-1)" text-anchor="middle">po osmi hodinách v 36 °C: tělo o 0,9 °C teplejší,</text>
+			<text x="220.0" y="400" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,800) scale(1,-1)" text-anchor="middle">srdce o 13 tepů za minutu rychlejší</text>
+			<path d="M 130,383 L 111,353" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="111 353, 118.6597 357.6183, 111.9011 361.8988" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 310,383 L 329,353" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="329 353, 328.0989 361.8988, 321.3403 357.6183" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="258" width="194" height="92" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="111.0" y="330" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,660) scale(1,-1)" text-anchor="middle">Obrana nestačí</text>
+			<text x="111.0" y="312" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,624) scale(1,-1)" text-anchor="middle">tělo se přehřeje</text>
+			<text x="111.0" y="296" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,592) scale(1,-1)" text-anchor="middle">nebo ztratí příliš vody:</text>
+			<text x="111.0" y="280" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,560) scale(1,-1)" text-anchor="middle">úpal, dehydratace</text>
+			<rect x="232" y="258" width="194" height="92" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="329.0" y="330" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,660) scale(1,-1)" text-anchor="middle">Obrana vyčerpá</text>
+			<text x="329.0" y="312" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,624) scale(1,-1)" text-anchor="middle">nemocné srdce, plíce,</text>
+			<text x="329.0" y="296" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,592) scale(1,-1)" text-anchor="middle">ledviny nebo mozek</text>
+			<text x="329.0" y="280" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,560) scale(1,-1)" text-anchor="middle">zátěž nezvládnou</text>
+			<path d="M 111,257 L 111,227" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="111 227, 115 235, 107 235" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 329,257 L 329,227" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="329 227, 333 235, 325 235" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="132" width="194" height="92" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="111.0" y="204" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,408) scale(1,-1)" text-anchor="middle">Zapsáno jako horko</text>
+			<text x="111.0" y="186" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,372) scale(1,-1)" text-anchor="middle">v evidenci příčin úmrtí</text>
+			<text x="111.0" y="170" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,340) scale(1,-1)" text-anchor="middle">se jako horko pozná</text>
+			<text x="111.0" y="154" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,308) scale(1,-1)" text-anchor="middle">jen tato menší část</text>
+			<rect x="232" y="132" width="194" height="92" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="329.0" y="204" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,408) scale(1,-1)" text-anchor="middle">Zapsáno jako nemoc</text>
+			<text x="329.0" y="186" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,372) scale(1,-1)" text-anchor="middle">příčinou je infarkt nebo</text>
+			<text x="329.0" y="170" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,340) scale(1,-1)" text-anchor="middle">zápal plic, vliv horka se</text>
+			<text x="329.0" y="154" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,308) scale(1,-1)" text-anchor="middle">pozná až ze součtů</text>
+			<text x="14" y="98" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,196) scale(1,-1)" text-anchor="start">Riziko zvyšuje vysoký věk, nemocné srdce, osamělý život</text>
+			<text x="14" y="78" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,156) scale(1,-1)" text-anchor="start">a první vedro v roce, na které tělo ještě není zvyklé.</text>
+			<text x="14" y="50" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,100) scale(1,-1)" text-anchor="start">Riziko snižuje chlazená místnost a varování,</text>
+			<text x="14" y="30" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,60) scale(1,-1)" text-anchor="start">na které naváže pomoc ohroženým lidem.</text>
+		</g>
+	</g>
+</svg>

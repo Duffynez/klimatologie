@@ -5,7 +5,7 @@ import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 
 export const metadata: Metadata = {
   title: "Úmrtí v horkých dnech",
-  description: "Úmrtí za veder v Česku, Evropě a ve světě. Denní počty ze srpna 2015, rozdíly podle věku a pohlaví, vliv ochrany, vývoj v Praze od roku 1982, podíl lidského oteplování a výhled do konce století.",
+  description: "Kolik lidí umírá v Česku kvůli horku a co o tom rozhoduje. Srpen 2015, rozdíly podle věku a pohlaví, Evropa a svět, účinek ochrany, vývoj od roku 1994, podíl oteplování způsobeného člověkem a výhled do konce století.",
 };
 
 export default function HeatMortalityPage() {
@@ -15,7 +15,7 @@ export default function HeatMortalityPage() {
       <PageLead
         eyebrow="Důsledky / Lidské zdraví"
         title="Úmrtí v horkých dnech"
-        meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
+        meta={<time dateTime="2026-12-26">26. prosince 2026</time>} />
       <HeatMortalityArticle />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-umrti-v-horkych-dnech">
         ← Zpět na přehled důsledků

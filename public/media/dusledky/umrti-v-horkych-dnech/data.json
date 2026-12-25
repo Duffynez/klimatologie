@@ -1,0 +1,70 @@
+{
+ "poznamka": "Převzaté hodnoty grafů s původem. Vlastní výsledky jsou ve vypocty.json, týdenní úmrtí v umrti-tydny.csv, teploty v teploty-denni.csv.",
+ "skupiny": {
+  "zdroj": "Vésier a Urban 2023, doi:10.1007/s00484-023-02507-2, tabulka 2, CC BY 4.0",
+  "popis": "Zvýšení rizika úmrtí v % při průměrné denní teplotě 25,5 °C (99. percentil května až září) proti teplotě s nejnižší úmrtností, Česko, květen až září 1995–2019, účinek 14 dnů, 95% interval spolehlivosti",
+  "hodnoty": [
+   {"vek": "do 64 let", "zeny": [8, -3, 20], "muzi": [11, 3, 19]},
+   {"vek": "65–74 let", "zeny": [9, 0, 19], "muzi": [11, 3, 20]},
+   {"vek": "75–84 let", "zeny": [26, 18, 34], "muzi": [25, 16, 34]},
+   {"vek": "od 85 let", "zeny": [42, 34, 50], "muzi": [18, 7, 30]}
+  ]
+ },
+ "evropa": {
+  "zdroj": "Janoš a kol. 2025, doi:10.1038/s41591-025-03954-7, tabulka 1, CC BY 4.0",
+  "popis": "Úmrtí připsaná horku na milion obyvatel, červen až září, 95% interval spolehlivosti",
+  "rok2024": {
+   "Řecko": [574, 428, 699], "Bulharsko": [530, 355, 679], "Itálie": [323, 235, 398], "Rumunsko": [259, 117, 380],
+   "Maďarsko": [150, 14, 265], "Španělsko": [140, 97, 177], "Rakousko": [116, 39, 180], "Slovensko": [96, -2, 178],
+   "Německo": [74, 53, 93], "Česko": [50, -1, 95], "Polsko": [48, -10, 100], "Francie": [37, 13, 57], "Švédsko": [3, -6, 11]
+  },
+  "rok2022": {
+   "Řecko": 241, "Bulharsko": 223, "Itálie": 318, "Rumunsko": 154, "Maďarsko": 105, "Španělsko": 256, "Rakousko": 64,
+   "Slovensko": 78, "Německo": 116, "Česko": 35, "Polsko": 43, "Francie": 89, "Švédsko": 9
+  }
+ },
+ "francie2006": {
+  "zdroj": "Fouillet a kol. 2008, doi:10.1093/ije/dym253, tabulka 1",
+  "popis": "Úmrtí navíc ve Francii 11.–28. července 2006: odhad ze vztahu teploty a úmrtnosti let 1975–2003 a skutečný přírůstek, 95% interval",
+  "ocekavano": [6452, 6178, 6726],
+  "skutecnost": [2065, 1630, 2499]
+ },
+ "plany": {
+  "zdroj": "Urban a kol. 2025, doi:10.1088/1748-9326/ae2775, tabulka 1, CC BY 4.0",
+  "popis": "Změna podílu úmrtí připsaných horku v % po zavedení plánu proti výpočtu bez plánu, města, 1990–2019, 95% interval spolehlivosti",
+  "hodnoty": {
+   "Švýcarsko": [-39.4, -47.2, -31.5], "Nizozemsko": [-37.7, -45.4, -29.6], "Česko": [-29.8, -42.5, -20.6], "Polsko": [-28.6, -41.3, -20.0],
+   "Francie": [-25.2, -31.5, -19.1], "Německo": [-20.6, -25.7, -15.8], "Španělsko": [-15.3, -23.0, -7.2], "Itálie": [-11.6, -16.4, -6.7],
+   "Všech 14 zemí": [-25.2, -31.9, -19.8]
+  }
+ },
+ "praha": {
+  "zdroj": "Urban a kol. 2022, doi:10.1016/j.uclim.2022.101197, tabulky 1 a 2",
+  "popis": "Praha, květen až září, průměr na sezónu, 95% interval spolehlivosti",
+  "hodnoty": [
+   {"obdobi": "1982–1989", "umrti": [61, 32, 89], "dnyVeder": 2.6},
+   {"obdobi": "1990–1999", "umrti": [43, 20, 65], "dnyVeder": 4.9},
+   {"obdobi": "2000–2009", "umrti": [53, 29, 74], "dnyVeder": 5.1},
+   {"obdobi": "2010–2019", "umrti": [86, 64, 107], "dnyVeder": 11.0}
+  ]
+ },
+ "podil": {
+  "zdroj": "Barnes a kol. 2026, doi:10.1038/s44360-026-00209-8, tabulka 2 a rozšířená tabulka 2 (léta 2000–2025), a Barnes a kol. 2026, doi:10.1038/s44360-026-00220-z, tabulka 1 (léto 2026), CC BY 4.0",
+  "popis": "Úmrtí připsaná horku za léto (červen až srpen) u lidí od 20 let a část připsaná oteplení způsobenému člověkem, 95% interval. Hodnotu bez lidského vlivu počítá Klimatologie.eu jako rozdíl.",
+  "hodnoty": [
+   {"misto": "Praha", "obdobi": "průměr let 2000–2025", "celkem": [62, 38, 96], "clovek": [39, 23, 59]},
+   {"misto": "Česká města", "obdobi": "průměr let 2000–2025", "celkem": [193, 118, 288], "clovek": [119, 70, 175]},
+   {"misto": "Česká města", "obdobi": "léto 2026", "celkem": [701, 472, 896], "clovek": [425, 276, 569]}
+  ]
+ },
+ "vyhled": {
+  "zdroj": "Naz a kol. 2026, doi:10.1088/2752-5295/aea925, tabulka 1, CC BY 4.0. Původní údaje na 100 000 obyvatel jsou vynásobené deseti.",
+  "popis": "Úmrtí připsaná horku v Česku na milion obyvatel za rok, průměr deseti regionálních klimatických modelů, 95% interval, bez přizpůsobení",
+  "vychozi": {"obdobi": "1994–2005", "hodnota": [20, 10, 40]},
+  "obdobi": ["2025–2036", "2045–2056", "2065–2076", "2085–2096"],
+  "scenare": {
+   "Střední emise (RCP4.5)": {"stejna": [[40, 10, 60], [40, 10, 70], [40, 10, 80], [50, 10, 90]], "starnouci": [[50, 20, 80], [70, 30, 110], [100, 40, 160], [100, 40, 160]]},
+   "Velmi vysoké emise (RCP8.5)": {"stejna": [[40, 10, 60], [50, 10, 80], [70, 20, 120], [90, 30, 160]], "starnouci": [[50, 20, 80], [70, 30, 110], [130, 60, 210], [200, 90, 300]]}
+  }
+ }
+}
