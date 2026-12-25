@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="350" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 350" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Vypočtený pokryv živých korálů na Velkém bariérovém útesu</title>
+	<desc>Zpětný výpočet pro roky 2008 až 2023 dává 25,4 % s rozpětím 13,8 až 37,1. Pro rok 2040 vychází 17 % (0 až 39), při středních emisích 16 % v roce 2050 (0 až 40) a 8 % v roce 2100 (0 až 26).</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="350"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-350)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="350" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="326" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,652) scale(1,-1)" text-anchor="start">Výhled pro Velký bariérový útes</text>
+			<text x="14" y="304" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,608) scale(1,-1)" text-anchor="start">Průměrný pokryv živých korálů, v procentech</text>
+			<path d="M 44,70 L 428,70" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="66" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,132) scale(1,-1)" text-anchor="end">0</text>
+			<path d="M 44,120 L 428,120" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="116" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,232) scale(1,-1)" text-anchor="end">10</text>
+			<path d="M 44,170 L 428,170" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="166" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,332) scale(1,-1)" text-anchor="end">20</text>
+			<path d="M 44,220 L 428,220" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="216" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,432) scale(1,-1)" text-anchor="end">30</text>
+			<path d="M 44,270 L 428,270" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="266" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,532) scale(1,-1)" text-anchor="end">40</text>
+			<path d="M 92,139 L 92,255.5" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="92" cy="197.0" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<text x="103" y="193.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,386) scale(1,-1)" text-anchor="start">25,4</text>
+			<text x="92" y="50" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,100) scale(1,-1)" text-anchor="middle">2008–2023</text>
+			<text x="92" y="33" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)" text-anchor="middle">zpětný výpočet</text>
+			<path d="M 188,70 L 188,265" style="stroke: rgb(41%,29%,54%); stroke-linecap: butt; stroke-width: 3; stroke-dasharray: 5, 3;"/>
+			<circle cx="188" cy="155" r="6" style="stroke: rgb(41%,29%,54%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="199" y="151" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,302) scale(1,-1)" text-anchor="start">17</text>
+			<text x="188" y="50" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,100) scale(1,-1)" text-anchor="middle">2040</text>
+			<text x="188" y="33" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)" text-anchor="middle">všechny scénáře</text>
+			<path d="M 284,70 L 284,270" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 3; stroke-dasharray: 5, 3;"/>
+			<circle cx="284" cy="150" r="6" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="295" y="146" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,292) scale(1,-1)" text-anchor="start">16</text>
+			<text x="284" y="50" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,100) scale(1,-1)" text-anchor="middle">2050</text>
+			<text x="284" y="33" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)" text-anchor="middle">střední emise</text>
+			<path d="M 380,70 L 380,200" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 3; stroke-dasharray: 5, 3;"/>
+			<circle cx="380" cy="110" r="6" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="391" y="106" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,212) scale(1,-1)" text-anchor="start">8</text>
+			<text x="380" y="50" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,100) scale(1,-1)" text-anchor="middle">2100</text>
+			<text x="380" y="33" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)" text-anchor="middle">střední emise</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)" text-anchor="start">Svislá čára: 95 % výsledků modelu.</text>
+		</g>
+	</g>
+</svg>

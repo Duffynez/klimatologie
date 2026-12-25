@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="320" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 320" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Změna pokryvu korálů podle zásahů proti trnovým hvězdicím</title>
+	<desc>Bez přemnožení přibývalo 1,1 % za rok, při hojných zásazích 0,54 %, při nemnoha zásazích ubývalo 1,6 % a bez zásahů 3,6 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="320"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-320)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="320" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="296" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,592) scale(1,-1)" text-anchor="start">Zásahy proti hvězdicím a změna pokryvu</text>
+			<text x="14" y="274" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,548) scale(1,-1)" text-anchor="start">Změna pokryvu živých korálů, v procentech za rok</text>
+			<path d="M 132,48 L 132,258" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="132" y="29" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,58) scale(1,-1)" text-anchor="middle">−6</text>
+			<path d="M 198,48 L 198,258" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="198" y="29" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,58) scale(1,-1)" text-anchor="middle">−4</text>
+			<path d="M 264,48 L 264,258" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="264" y="29" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,58) scale(1,-1)" text-anchor="middle">−2</text>
+			<path d="M 330,48 L 330,258" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<text x="330" y="29" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,58) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 396,48 L 396,258" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="396" y="29" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,58) scale(1,-1)" text-anchor="middle">2</text>
+			<path d="M 336.6,226 L 396,226" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="366.3" cy="226" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(0%,53%,46%); fill-rule: evenodd;"/>
+			<text x="14" y="237" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,474) scale(1,-1)" text-anchor="start">bez přemnožení</text>
+			<text x="366.3" y="237" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,474) scale(1,-1)" text-anchor="middle">1,1</text>
+			<path d="M 310.2,178 L 386.1,178" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="347.82" cy="178" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(0%,53%,46%); fill-rule: evenodd;"/>
+			<text x="14" y="189" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,378) scale(1,-1)" text-anchor="start">hodně zásahů</text>
+			<text x="347.82" y="189" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,378) scale(1,-1)" text-anchor="middle">0,54</text>
+			<path d="M 231,130 L 321.42,130" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="277.2" cy="130" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="14" y="141" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,282) scale(1,-1)" text-anchor="start">málo zásahů</text>
+			<text x="277.2" y="141" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,282) scale(1,-1)" text-anchor="middle">−1,6</text>
+			<path d="M 151.8,82 L 270.6,82" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="211.2" cy="82" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="14" y="93" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,186) scale(1,-1)" text-anchor="start">žádný zásah</text>
+			<text x="211.2" y="93" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,186) scale(1,-1)" text-anchor="middle">−3,6</text>
+		</g>
+	</g>
+</svg>

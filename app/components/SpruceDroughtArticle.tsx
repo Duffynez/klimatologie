@@ -233,7 +233,7 @@ export function SpruceDroughtArticle() {
         <h2 id="cesko-2018-2021">Česko v letech 2018–2021</h2>
         <h3 id="pocasi">Suché a teplé roky</h3>
         <p>
-          Kalamitě předcházelo sucho, které se rok od roku prodlužovalo. V roce 2018 spadlo v Česku
+          Kůrovcová kalamita je období, kdy brouci zahubí mnohem víc stromů než obvykle. Té české předcházelo sucho, které se rok od roku prodlužovalo. V roce 2018 spadlo v Česku
           průměrně 522 mm srážek, o 162 mm méně než v průměru let 1991 až 2020. Od roku 1961 byl sušší jen
           rok 2003 a třetí nejsušší byl rok 2015. Když sečteme schodky za roky 2015 až 2019, chybělo
           414 mm, tedy asi 60&nbsp;% jednoho běžného roku. Každý z těchto pěti roků byl zároveň teplejší než
@@ -409,16 +409,14 @@ export function SpruceDroughtArticle() {
           a text)</SourceLink>, licence CC BY 4.0.
         </Figure>
         <p>
-          Poslední kalamita byla za rok téměř pětkrát větší než druhá největší. Na 55,5 milionu metrů
-          krychlových, které vykázaly roky 2015 až 2021, nestačí ani součet za celých předchozích 51 let,
-          34,8 milionu. Ve starších případech se sucho objevuje opakovaně. V roce 1947, na začátku
+          Poslední kalamita byla za rok téměř pětkrát větší než druhá největší. V letech 2015 až 2021 připadlo na kůrovce 55,5 milionu metrů krychlových, víc než za celých předchozích 51 let dohromady, kdy to bylo 34,8 milionu. Výkazy odpovídají údajům Lesní ochranné služby, proto jsou nižší než součty ČSÚ. Ve starších případech se sucho objevuje opakovaně. V roce 1947, na začátku
           osmdesátých let i v roce 1992 bylo sucho a teplo, vedle něj však působily i další vlivy, například nezpracované dřevo z válečných let nebo znečištěný vzduch. Kalamity z osmdesátých let a z let 2007 až 2010 navíc provázely silné vichřice. V letech 1992 až 1995 a 2015 až 2021 vítr podle autorů hlavním spouštěčem nebyl.{" "}
           <SourceLink id={brazdil}>(Brázdil a kol. 2022)</SourceLink>
         </p>
 
         <h2 id="cesta">Jak sucho a teplo smrk zahubí</h2>
         <p>
-          Většinu českých smrků nezahubila přímo žízeň. Dorazil je drobný brouk, lýkožrout smrkový, kterému
+          Většinu odumřelých českých smrků nezahubila přímo žízeň. Dorazil je drobný brouk, lýkožrout smrkový, kterému
           se spolu s příbuznými druhy říká kůrovec. Samička klade vajíčka do lýka, tenké vrstvy pod kůrou,
           kterou strom rozvádí cukry z jehlic ke kořenům. Larvy lýko vyžerou a strom odumře. Sucho a teplo ovlivňují obě strany tohoto střetu. Schéma ukazuje, kde.
         </p>
@@ -440,7 +438,7 @@ export function SpruceDroughtArticle() {
 
         <h3 id="obrana">Oslabená obrana stromu</h3>
         <p>
-          Smrk se brání pryskyřicí, kterou zalije místo závrtu, a na její výrobu potřebuje vodu a cukry.
+          Smrk se brání pryskyřicí. Zalije jí místo, kudy se brouk zavrtává pod kůru, a na její výrobu potřebuje vodu a cukry.
           Vztah mezi suchem a obranou ověřil pokus v rakouské Rosalii. Vědci nad půdou v lese postavili
           střechy, které ke kořenům části stromů nepustily déšť. Na kmeny pak připevnili krabičky, z nichž
           vypouštěli vždy dvacet brouků. Zakryté stromy se bránily hůř. Uspělo u nich 16 z 27 útoků, stromy s běžným deštěm naopak 23 z 36 útoků odrazily.{" "}
@@ -592,8 +590,7 @@ export function SpruceDroughtArticle() {
         <h2 id="evropa-a-svet">Evropa a svět</h2>
         <h3 id="evropa-sucho">Síla sucha a odumírání v Evropě</h3>
         <p>
-          Odumírání lesů s rostoucím suchem nepřibývá rovnoměrně. Do určité meze se neděje téměř nic, za ní
-          riziko prudce stoupá. Zjistila to práce, která na družicových snímcích z let 1987 až 2016
+          Odumírání lesů s rostoucím suchem nepřibývá rovnoměrně. Do určité meze se riziko mění málo, za ní prudce stoupá. Zjistila to práce, která na družicových snímcích z let 1987 až 2016
           sledovala všechny evropské lesy, nejen smrkové. Sucho popisuje vodní bilancí: srážkami od března
           do července, od nichž se odečte možný výpar. Zlom přišel, když byla bilance 1,6 směrodatné
           odchylky pod místním průměrem. Směrodatná odchylka udává, jak moc se roky v daném místě běžně
@@ -876,8 +873,7 @@ export function SpruceDroughtArticle() {
 
         <h2 id="nejistoty">Nejistoty</h2>
         <p>
-          Nejpevnější částí odpovědi je velikost české kalamity, protože ji nezávisle ukazují dva soubory
-          výkazů i družice. Slabší je určení příčin. Sucho, teplo a množství brouků rostly společně a z českých
+          Nejpevnější částí odpovědi je velikost české kalamity, protože se na ní shodují dva soubory výkazů i snímky z družic. Slabší je určení příčin. Sucho, teplo a množství brouků rostly společně a z českých
           dat je nelze oddělit. Pokusy, které to dokážou, měly nejvýš desítky stromů. Podíl oteplování je
           vyčíslený pro vodu v půdě, a to jedním klimatickým a jedním půdním modelem.
         </p>
