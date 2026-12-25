@@ -10,6 +10,7 @@ import { HeaviestDayProjectionArticle } from "../../components/HeaviestDayProjec
 import { OceanAcidificationProjectionArticle } from "../../components/OceanAcidificationProjectionArticle";
 import { HotDayFrequencyProjectionArticle } from "../../components/HotDayFrequencyProjectionArticle";
 import { IceSheetProjectionArticle } from "../../components/IceSheetProjectionArticle";
+import { OceanHeatProjectionArticle } from "../../components/OceanHeatProjectionArticle";
 import { PageLead } from "../../components/PageLead";
 import { SoilMoistureDroughtProjectionArticle } from "../../components/SoilMoistureDroughtProjectionArticle";
 import { SourceLink } from "../../components/SourceLink";
@@ -67,6 +68,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "nejdestivejsi-den" && <HeaviestDayProjectionArticle />}
       {slug === "okyselovani-oceanu" && <OceanAcidificationProjectionArticle />}
       {slug === "nejsilnejsi-tropicke-cyklony" && <TropicalCycloneIntensityProjectionArticle />}
+      {slug === "ohrev-svetoveho-oceanu" && <OceanHeatProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">
         <h2 id="podklady">Podklady k projekci</h2>
         <ul className="grid gap-2">
