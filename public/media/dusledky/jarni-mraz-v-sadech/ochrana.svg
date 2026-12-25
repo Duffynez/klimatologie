@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="330" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 330" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Sklizeň kropených a nekropených jabloní po mrazu 16. května 2015</title>
+	<desc>Úrodnější část sadu: kropené stromy 22,2 kg, nekropené 3,3 kg na strom. Méně úrodná část: 8,3 a 0,6 kg.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="330"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-330)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="330" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="306" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)" text-anchor="start">Kropení při mrazu v polském sadu</text>
+			<text x="14" y="286" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)" text-anchor="start">Sklizeň jablek v kg na strom, podzim 2015</text>
+			<path d="M 118,36 L 118,272" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="118.0" y="18" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 180,36 L 180,272" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="180.0" y="18" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)" text-anchor="middle">5</text>
+			<path d="M 242,36 L 242,272" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="242.0" y="18" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)" text-anchor="middle">10</text>
+			<path d="M 304,36 L 304,272" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="304.0" y="18" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)" text-anchor="middle">15</text>
+			<path d="M 366,36 L 366,272" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="366.0" y="18" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)" text-anchor="middle">20</text>
+			<path d="M 428,36 L 428,272" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="428.0" y="18" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)" text-anchor="middle">25</text>
+			<text x="14" y="250" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,500) scale(1,-1)" text-anchor="start">Úrodnější část sadu</text>
+			<text x="110" y="219" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,438) scale(1,-1)" text-anchor="end">kropené</text>
+			<rect x="118" y="210" width="275.28" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="399.28" y="218" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,436) scale(1,-1)" text-anchor="start">22,2</text>
+			<text x="110" y="185" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,370) scale(1,-1)" text-anchor="end">nekropené</text>
+			<rect x="118" y="176" width="40.920000000000016" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="164.92000000000002" y="184" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,368) scale(1,-1)" text-anchor="start">3,3</text>
+			<text x="14" y="132" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,264) scale(1,-1)" text-anchor="start">Méně úrodná část</text>
+			<text x="110" y="101" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,202) scale(1,-1)" text-anchor="end">kropené</text>
+			<rect x="118" y="92" width="102.92000000000002" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="226.92000000000002" y="100" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,200) scale(1,-1)" text-anchor="start">8,3</text>
+			<text x="110" y="67" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,134) scale(1,-1)" text-anchor="end">nekropené</text>
+			<rect x="118" y="58" width="7.439999999999998" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="131.44" y="66" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,132) scale(1,-1)" text-anchor="start">0,6</text>
+		</g>
+	</g>
+</svg>

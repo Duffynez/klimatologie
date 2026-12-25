@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="384" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 384" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Sklizeň ovocných druhů v Česku v roce 2024 vůči průměru let 2019 až 2023</title>
+	<desc>Třešně 17 %, Višně 28 %, Jablka 32 %, Švestky 40 %, Meruňky 63 %, Broskve 66 %, Hrušky 77 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="384"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-384)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="384" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="360" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,720) scale(1,-1)" text-anchor="start">Která úroda v roce 2024 chyběla nejvíc</text>
+			<text x="14" y="340" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,680) scale(1,-1)" text-anchor="start">Sklizeň v % průměru let 2019–2023, produkční sady</text>
+			<path d="M 96,52 L 96,326" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="96.0" y="34" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 176,52 L 176,326" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="176.0" y="34" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)" text-anchor="middle">25</text>
+			<path d="M 256,52 L 256,326" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="256.0" y="34" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)" text-anchor="middle">50</text>
+			<path d="M 336,52 L 336,326" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="336.0" y="34" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)" text-anchor="middle">75</text>
+			<path d="M 416,52 L 416,326" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.5; stroke-dasharray: 5, 4;"/>
+			<text x="416.0" y="34" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)" text-anchor="middle">100</text>
+			<text x="88" y="300" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,600) scale(1,-1)" text-anchor="end">Třešně</text>
+			<rect x="96" y="291" width="54.400000000000006" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="156.4" y="299" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,598) scale(1,-1)" text-anchor="start">17 %</text>
+			<text x="88" y="262" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,524) scale(1,-1)" text-anchor="end">Višně</text>
+			<rect x="96" y="253" width="89.60000000000002" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="191.60000000000002" y="261" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,522) scale(1,-1)" text-anchor="start">28 %</text>
+			<text x="88" y="224" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,448) scale(1,-1)" text-anchor="end">Jablka</text>
+			<rect x="96" y="215" width="102.4" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="204.4" y="223" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,446) scale(1,-1)" text-anchor="start">32 %</text>
+			<text x="88" y="186" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,372) scale(1,-1)" text-anchor="end">Švestky</text>
+			<rect x="96" y="177" width="128.0" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="230.0" y="185" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,370) scale(1,-1)" text-anchor="start">40 %</text>
+			<text x="88" y="148" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,296) scale(1,-1)" text-anchor="end">Meruňky</text>
+			<rect x="96" y="139" width="201.60000000000002" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="303.6" y="147" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,294) scale(1,-1)" text-anchor="start">63 %</text>
+			<text x="88" y="110" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,220) scale(1,-1)" text-anchor="end">Broskve</text>
+			<rect x="96" y="101" width="211.20000000000005" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="313.20000000000005" y="109" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,218) scale(1,-1)" text-anchor="start">66 %</text>
+			<text x="88" y="72" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,144) scale(1,-1)" text-anchor="end">Hrušky</text>
+			<rect x="96" y="63" width="246.39999999999998" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="348.4" y="71" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,142) scale(1,-1)" text-anchor="start">77 %</text>
+			<text x="14" y="9" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,18) scale(1,-1)" text-anchor="start">Přerušovaná čára: obvyklá sklizeň, 100 %.</text>
+		</g>
+	</g>
+</svg>

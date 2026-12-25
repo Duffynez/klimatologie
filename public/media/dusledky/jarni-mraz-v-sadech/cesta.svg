@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="600" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 600" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Jak se jarní počasí promítne do úrody</title>
+	<desc>Teplý březen a duben uspíší kvetení. Za jasné bezvětrné noci země vyzáří teplo a chladný vzduch steče do dolin. Při rašení zničí desetinu pupenů jabloně −7,8 °C a devět desetin −12,2 °C, u sevřených poupat −2,8 a −6,1 °C, v plném květu −2,2 a −3,9 °C. Ze zničeného květu plod nevyroste. Úroda se udrží, když zbylo dost květů, rostlina má náhradní pupeny nebo se dá znovu zasít.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="600"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-600)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="600" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="576" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1152) scale(1,-1)" text-anchor="start">Cesta od jarního počasí k úrodě</text>
+			<rect x="14" y="472" width="194" height="76" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="111" y="525" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1050) scale(1,-1)" text-anchor="middle">Teplý březen a duben</text>
+			<text x="111" y="505" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,1010) scale(1,-1)" text-anchor="middle">strom dřív vyraší</text>
+			<text x="111" y="489" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,978) scale(1,-1)" text-anchor="middle">a vykvete</text>
+			<path d="M 111,471 L 181.85,441" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="181.85 441, 176.0429 447.8027, 172.9235 440.4359" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="232" y="472" width="194" height="76" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="329" y="525" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1050) scale(1,-1)" text-anchor="middle">Jasná bezvětrná noc</text>
+			<text x="329" y="505" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,1010) scale(1,-1)" text-anchor="middle">země vyzáří teplo, chladný</text>
+			<text x="329" y="489" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,978) scale(1,-1)" text-anchor="middle">vzduch steče do dolin</text>
+			<path d="M 329,471 L 258.15,441" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="258.15 441, 267.0765 440.4359, 263.9571 447.8027" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="308" width="412" height="130" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="220" y="416" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,832) scale(1,-1)" text-anchor="middle">Snese květ takový mráz?</text>
+			<text x="34" y="394" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,788) scale(1,-1)" text-anchor="start">fáze jabloně</text>
+			<text x="292" y="394" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,788) scale(1,-1)" text-anchor="end">zničí 10 %</text>
+			<text x="406" y="394" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,788) scale(1,-1)" text-anchor="end">zničí 90 % pupenů</text>
+			<path d="M 34,386 L 406,386" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="370" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,740) scale(1,-1)" text-anchor="start">rašení, zelená špička</text>
+			<text x="292" y="370" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,740) scale(1,-1)" text-anchor="end">−7,8 °C</text>
+			<text x="406" y="370" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,740) scale(1,-1)" text-anchor="end">−12,2 °C</text>
+			<path d="M 34,364 L 406,364" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="348" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,696) scale(1,-1)" text-anchor="start">sevřená poupata</text>
+			<text x="292" y="348" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,696) scale(1,-1)" text-anchor="end">−2,8 °C</text>
+			<text x="406" y="348" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,696) scale(1,-1)" text-anchor="end">−6,1 °C</text>
+			<path d="M 34,342 L 406,342" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="326" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,652) scale(1,-1)" text-anchor="start">plný květ a plůdek</text>
+			<text x="292" y="326" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,652) scale(1,-1)" text-anchor="end">−2,2 °C</text>
+			<text x="406" y="326" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,652) scale(1,-1)" text-anchor="end">−3,9 °C</text>
+			<path d="M 220,307 L 220,279" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 279, 224 287, 216 287" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="60" y="224" width="320" height="52" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="220" y="254" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,508) scale(1,-1)" text-anchor="middle">Zahyne květ nebo mladý plůdek</text>
+			<text x="220" y="235" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,470) scale(1,-1)" text-anchor="middle">z takového květu už plod nevyroste</text>
+			<path d="M 130,223 L 111,193" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="111 193, 118.6597 197.6183, 111.9011 201.8988" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 310,223 L 329,193" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="329 193, 328.0989 201.8988, 321.3403 197.6183" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="98" width="194" height="92" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="111" y="168" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,336) scale(1,-1)" text-anchor="middle">Úroda se udrží</text>
+			<text x="111" y="148" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,296) scale(1,-1)" text-anchor="middle">zbylo dost květů, rostlina</text>
+			<text x="111" y="132" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,264) scale(1,-1)" text-anchor="middle">má náhradní pupeny</text>
+			<text x="111" y="116" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,232) scale(1,-1)" text-anchor="middle">nebo se dá znovu zasít</text>
+			<rect x="232" y="98" width="194" height="92" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="329" y="168" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,336) scale(1,-1)" text-anchor="middle">Úroda chybí</text>
+			<text x="329" y="148" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,296) scale(1,-1)" text-anchor="middle">mráz zničil skoro vše,</text>
+			<text x="329" y="132" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,264) scale(1,-1)" text-anchor="middle">zbylé plody bývají</text>
+			<text x="329" y="116" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,232) scale(1,-1)" text-anchor="middle">poškozené a levnější</text>
+			<text x="14" y="62" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,124) scale(1,-1)" text-anchor="start">Oteplování mění oba horní rámečky.</text>
+			<text x="14" y="44" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,88) scale(1,-1)" text-anchor="start">Květ uspíší a mrazivé noci zmírní.</text>
+			<text x="14" y="26" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,52) scale(1,-1)" text-anchor="start">Výsledek závisí na tom, co převáží.</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="412" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 412" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Výnos kvetoucí pšenice s mrazem a bez něj ve třech australských pokusech</title>
+	<desc>Horsham 2016: bez ochlazení 6,8 tuny na hektar, po jedné noci s −2,2 °C 6,8, po dvou nocích 4,7. Dale 2019, setí v půli dubna: přihřívaná 2,3, nechráněná 0,8. Setí v půli května: 5,0 a 4,5.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="412"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-412)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="412" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="388" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,776) scale(1,-1)" text-anchor="start">Mráz v kvetoucí pšenici</text>
+			<text x="14" y="368" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,736) scale(1,-1)" text-anchor="start">Výnos zrna v tunách na hektar, polní pokusy</text>
+			<path d="M 168,30 L 168,356" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="168" y="12" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,24) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 236,30 L 236,356" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="236" y="12" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,24) scale(1,-1)" text-anchor="middle">2</text>
+			<path d="M 304,30 L 304,356" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="304" y="12" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,24) scale(1,-1)" text-anchor="middle">4</text>
+			<path d="M 372,30 L 372,356" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="372" y="12" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,24) scale(1,-1)" text-anchor="middle">6</text>
+			<text x="14" y="338" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,676) scale(1,-1)" text-anchor="start">Horsham 2016</text>
+			<text x="160" y="310" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,620) scale(1,-1)" text-anchor="end">bez ochlazení</text>
+			<rect x="168" y="303" width="231.94799999999998" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="405.948" y="310" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,620) scale(1,-1)" text-anchor="start">6,8</text>
+			<text x="160" y="280" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,560) scale(1,-1)" text-anchor="end">jedna noc, −2,2 °C</text>
+			<rect x="168" y="273" width="230.622" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="404.622" y="280" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,560) scale(1,-1)" text-anchor="start">6,8</text>
+			<text x="160" y="250" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,500) scale(1,-1)" text-anchor="end">dvě noci, −2,6 a −1,6 °C</text>
+			<rect x="168" y="243" width="159.086" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="333.086" y="250" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,500) scale(1,-1)" text-anchor="start">4,7</text>
+			<text x="14" y="210" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,420) scale(1,-1)" text-anchor="start">Dale 2019, setí v půli dubna</text>
+			<text x="160" y="182" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,364) scale(1,-1)" text-anchor="end">přihřívaná</text>
+			<rect x="168" y="175" width="78.19999999999999" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="252.2" y="182" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,364) scale(1,-1)" text-anchor="start">2,3</text>
+			<text x="160" y="152" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,304) scale(1,-1)" text-anchor="end">nechráněná</text>
+			<rect x="168" y="145" width="27.19999999999999" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="201.2" y="152" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,304) scale(1,-1)" text-anchor="start">0,8</text>
+			<text x="14" y="112" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,224) scale(1,-1)" text-anchor="start">Dale 2019, setí v půli května</text>
+			<text x="160" y="84" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,168) scale(1,-1)" text-anchor="end">přihřívaná</text>
+			<rect x="168" y="77" width="170.0" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="344.0" y="84" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,168) scale(1,-1)" text-anchor="start">5,0</text>
+			<text x="160" y="54" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,108) scale(1,-1)" text-anchor="end">nechráněná</text>
+			<rect x="168" y="47" width="153.0" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="327.0" y="54" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,108) scale(1,-1)" text-anchor="start">4,5</text>
+		</g>
+	</g>
+</svg>

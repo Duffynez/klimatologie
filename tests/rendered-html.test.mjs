@@ -3597,7 +3597,7 @@ test("publishes the shell acidification article with larval shares that follow f
   assert.equal(Math.round(slope * Math.log(1.05) + intercept), 58);
 });
 
-test("publishes the harvest article from the existing frost tile with reproducible wheat yields", async () => {
+test("publishes the harvest article from the existing frost tile with results that follow from the published data", async () => {
   const site = new URL("dist/client/", root);
   const path = "/dusledky/jarni-mraz-v-sadech/";
   const [html, directory, catalogue, sitemap] = await Promise.all([
@@ -3620,7 +3620,11 @@ test("publishes the harvest article from the existing frost tile with reproducib
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
   assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)">/g)].map(match => match[1]),
-    ["cesko", "jednotlive-stromy", "evropa", "psenice", "ochrana", "vyvoj", "vliv-oteplovani", "shrnuti"]);
+    ["cesko", "delsi-obdobi", "cesta", "plodiny", "evropa", "ochrana", "vyvoj", "srovnani-vysledku", "vliv-oteplovani", "vyhled", "nejistoty", "shrnuti"]);
+  // Kotvy z předchozí verze článku zůstávají platné.
+  for (const id of ["jablka", "ovocne-druhy", "vinice", "jednotlive-stromy", "styrsko-2016", "raseni", "psenice", "ceske-stanice", "severni-polokoule", "francie-2021", "vyhled-jablone"]) {
+    assert.ok(body.includes('id="' + id + '"'), id);
+  }
   const fruit = body.match(/<table aria-describedby="ovoce-podklady">([\s\S]*?)<\/table>/)?.[1];
   const fruitRows = [...fruit.matchAll(/<th scope="row">([^<]+)<\/th><td>([\d\s]+)<\/td><td>([\d\s]+)<\/td><td>(\d+)<\/td>/g)]
     .map(([, name, harvest, average, share]) => [name, Number(harvest.replace(/\s/g, "")), Number(average.replace(/\s/g, "")), Number(share)]);
@@ -3643,8 +3647,50 @@ test("publishes the harvest article from the existing frost tile with reproducib
   for (const id of ["DATA_UKZUZ_Sklizen_Ovoce_2024", "WEB_MZE_Reva_Vinna_2025", "DOI_10_1111_jac_12319",
     "DOI_10_3390_genes13040578", "DATA_Agreste_Cukrovka_2021", "DATA_Drepper_2022_Vynosy", "DOI_10_5194_nhess_23_1045_2023",
     "DOI_10_1371_journal_pone_0200201", "DOI_10_1007_s10584_019_02570_y", "DOI_10_1073_pnas_1920816117",
-    "DOI_10_1007_s00704_023_04671_2"]) {
+    "DOI_10_1007_s00704_023_04671_2", "DOI_10_1016_j_eja_2026_128288", "DATA_Dusledky_Jarni_Mraz_2026"]) {
     assert.ok(sourceIds.has(id), id);
+  }
+
+  const assets = "media/dusledky/jarni-mraz-v-sadech/";
+  const [own, data, yearly, yields] = await Promise.all([
+    readFile(new URL(assets + "vypocty.json", site), "utf8").then(JSON.parse),
+    readFile(new URL(assets + "data.json", site), "utf8").then(JSON.parse),
+    readFile(new URL(assets + "mrazy-po-letech.csv", site), "utf8"),
+    readFile(new URL(assets + "urody-csu.csv", site), "utf8"),
+  ]);
+  const graphs = ["duben-2024", "sklizen", "vztah", "cesta", "druhy", "nahrada", "psenice", "ochrana", "vyvoj", "podil-oteplovani", "vyhled"];
+  for (const file of [...graphs.map(name => name + ".svg"), "data.json", "vypocty.json", "graf.py"]) {
+    assert.ok(body.includes("/" + assets + file), file);
+  }
+  for (const file of [...graphs.map(name => name + ".svg"), "vypocet.py", "modely.py", "stanice.csv", "tresen-a-stanice.csv"]) {
+    await access(new URL(assets + file, site));
+  }
+  const uncertainty = body.match(/<summary>Rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  assert.ok(uncertainty && uncertainty.replace(/<[^>]+>/g, " ").trim().split(/\s+/).length <= 600);
+
+  // Průměry, korelace a pětiletý průměr v textu musí vyjít ze souborů, které si čtenář stáhne.
+  const parse = text => {
+    const [head, ...lines] = text.trim().split(/\r?\n/).map(row => row.split(","));
+    return new Map(lines.map(row => [Number(row[0]), Object.fromEntries(head.map((name, i) => [name, row[i]]))]));
+  };
+  const mean = values => values.reduce((sum, value) => sum + value, 0) / values.length;
+  const frost = parse(yearly);
+  const share = (column, first, last) => Math.round(100 * mean([...frost]
+    .filter(([year]) => year >= first && year <= last).map(([, row]) => Number(row[column]))));
+  const text = body.replace(/<!-- -->/g, "");
+  assert.ok(text.includes("průměrně " + share("podil", 1961, 1990) + " % stanic a v letech 1996–2025 " + share("podil", 1996, 2025) + " %"));
+  assert.ok(text.includes("v průměru " + share("podil_jablone", 1961, 1990) + " % stanic, v letech 1996–2025 " + share("podil_jablone", 1996, 2025) + " %"));
+  const pairs = [...parse(yields)].map(([year, row]) => [Number(frost.get(year).podil_jablone), Number(row.jablka_kg_na_strom)]);
+  assert.equal(pairs.length, 16);
+  const centre = [0, 1].map(i => mean(pairs.map(pair => pair[i])));
+  const spread = (a, b) => mean(pairs.map(pair => (pair[a] - centre[a]) * (pair[b] - centre[b])));
+  const correlation = (spread(0, 1) / Math.sqrt(spread(0, 0) * spread(1, 1))).toFixed(2);
+  assert.equal(Number(correlation), own.jablone.korelaceSUrodou);
+  assert.ok(text.includes("korelace " + correlation.replace("-", "−").replace(".", ",")));
+  const tons = data.jablkaProdukcniSady.tuny;
+  assert.equal(Math.round(mean([2019, 2020, 2021, 2022, 2023].map(year => tons[year]))), 113882);
+  for (const [key, label] of [["hlavni", "zasáhl "], ["jablone", "i bez něj "]]) {
+    assert.ok(text.includes(label + Math.round(100 * own.podilCloveka[key].souhrn.podilBez.median) + " % případů"), key);
   }
   for (const id of sourceIds) assert.ok(catalogue.includes('id="' + id + '"'), id);
   const related = [...body.matchAll(/href="\/((?:pozorovani|mechanismy)\/[^"]+\/)#([^"]+)"/g)];

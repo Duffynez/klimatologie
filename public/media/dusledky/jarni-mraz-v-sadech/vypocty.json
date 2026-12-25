@@ -1,0 +1,740 @@
+{
+ "modelKvetu": {
+  "jinePrahy": {
+   "nad 4 °C": {
+    "prah": 130,
+    "odchylkaDnu": 6.5
+   },
+   "nad 5 °C": {
+    "prah": 105,
+    "odchylkaDnu": 6.7
+   }
+  },
+  "prahSoucetStupnuDni": 300,
+  "pozorovani": 324,
+  "lokalit": 30,
+  "odchylkaDnu": 5.9,
+  "odchylkaVynechanyRok": 6.1,
+  "korelace": 0.85
+ },
+ "tresen": {
+  "2014": {
+   "lokalit": 28,
+   "podilSMrazem": 0.61,
+   "nociSMrazem": 1.0,
+   "prumerneMinimum": -2.8,
+   "nejnizsi": -8.4,
+   "zacatekKvetu": "8. 4.",
+   "plnyKvet": "11. 4.",
+   "konecKvetu": "27. 4."
+  },
+  "2015": {
+   "lokalit": 28,
+   "podilSMrazem": 0.11,
+   "nociSMrazem": 0.2,
+   "prumerneMinimum": -0.5,
+   "nejnizsi": -4.6,
+   "zacatekKvetu": "23. 4.",
+   "plnyKvet": "26. 4.",
+   "konecKvetu": "9. 5."
+  },
+  "2016": {
+   "lokalit": 28,
+   "podilSMrazem": 0.75,
+   "nociSMrazem": 1.5,
+   "prumerneMinimum": -2.7,
+   "nejnizsi": -5.6,
+   "zacatekKvetu": "19. 4.",
+   "plnyKvet": "22. 4.",
+   "konecKvetu": "9. 5."
+  },
+  "2017": {
+   "lokalit": 30,
+   "podilSMrazem": 0.87,
+   "nociSMrazem": 1.7,
+   "prumerneMinimum": -3.3,
+   "nejnizsi": -8.2,
+   "zacatekKvetu": "16. 4.",
+   "plnyKvet": "19. 4.",
+   "konecKvetu": "8. 5."
+  },
+  "2018": {
+   "lokalit": 29,
+   "podilSMrazem": 0.07,
+   "nociSMrazem": 0.1,
+   "prumerneMinimum": 1.0,
+   "nejnizsi": -5.4,
+   "zacatekKvetu": "18. 4.",
+   "plnyKvet": "20. 4.",
+   "konecKvetu": "29. 4."
+  },
+  "2019": {
+   "lokalit": 29,
+   "podilSMrazem": 0.48,
+   "nociSMrazem": 1.1,
+   "prumerneMinimum": -2.2,
+   "nejnizsi": -5.6,
+   "zacatekKvetu": "15. 4.",
+   "plnyKvet": "18. 4.",
+   "konecKvetu": "2. 5."
+  },
+  "2020": {
+   "lokalit": 28,
+   "podilSMrazem": 0.57,
+   "nociSMrazem": 1.6,
+   "prumerneMinimum": -2.6,
+   "nejnizsi": -6.6,
+   "zacatekKvetu": "15. 4.",
+   "plnyKvet": "18. 4.",
+   "konecKvetu": "2. 5."
+  },
+  "2021": {
+   "lokalit": 26,
+   "podilSMrazem": 0.31,
+   "nociSMrazem": 0.5,
+   "prumerneMinimum": -0.8,
+   "nejnizsi": -5.5,
+   "zacatekKvetu": "1. 5.",
+   "plnyKvet": "4. 5.",
+   "konecKvetu": "19. 5."
+  },
+  "2022": {
+   "lokalit": 26,
+   "podilSMrazem": 0.27,
+   "nociSMrazem": 0.6,
+   "prumerneMinimum": -1.0,
+   "nejnizsi": -5.5,
+   "zacatekKvetu": "24. 4.",
+   "plnyKvet": "28. 4.",
+   "konecKvetu": "12. 5."
+  },
+  "2023": {
+   "lokalit": 24,
+   "podilSMrazem": 0.08,
+   "nociSMrazem": 0.1,
+   "prumerneMinimum": -0.6,
+   "nejnizsi": -3.2,
+   "zacatekKvetu": "27. 4.",
+   "plnyKvet": "30. 4.",
+   "konecKvetu": "13. 5."
+  },
+  "2024": {
+   "lokalit": 24,
+   "podilSMrazem": 0.92,
+   "nociSMrazem": 3.2,
+   "prumerneMinimum": -4.7,
+   "nejnizsi": -9.0,
+   "zacatekKvetu": "3. 4.",
+   "plnyKvet": "7. 4.",
+   "konecKvetu": "19. 4."
+  },
+  "2025": {
+   "lokalit": 24,
+   "podilSMrazem": 0.33,
+   "nociSMrazem": 1.3,
+   "prumerneMinimum": -1.9,
+   "nejnizsi": -7.4,
+   "zacatekKvetu": "15. 4.",
+   "plnyKvet": "18. 4.",
+   "konecKvetu": "30. 4."
+  }
+ },
+ "tresenPrumer": {
+  "zacatekKvetu": "19. 4.",
+  "plnyKvet": "22. 4.",
+  "konecKvetu": "6. 5.",
+  "podilSMrazemBez2024": 0.4
+ },
+ "dlouhaRada": {
+  "stanic": 75,
+  "stanic2026": 73,
+  "podilPrumer": 0.221,
+  "podil1961_1990": 0.232,
+  "podil1996_2025": 0.21,
+  "kvet1961_1990": "25. 4.",
+  "kvet1996_2025": "21. 4.",
+  "rozdilPodilu": {
+   "bodu": -2.1,
+   "dolni": -15.0,
+   "horni": 10.3
+  },
+  "trendPodilu": {
+   "zaDesetileti": -0.0,
+   "dolni": -0.013,
+   "horni": 0.022,
+   "p": 0.84
+  },
+  "trendKvetu": {
+   "zaDesetileti": -1.554,
+   "dolni": -2.396,
+   "horni": -0.508,
+   "p": 0.0
+  },
+  "trendMinima": {
+   "zaDesetileti": 0.002,
+   "dolni": -0.255,
+   "horni": 0.258,
+   "p": 0.98
+  },
+  "nejhorsi": {
+   "1981": 0.93,
+   "2017": 0.83,
+   "2024": 0.79,
+   "1974": 0.77,
+   "2026": 0.77,
+   "1972": 0.75,
+   "2016": 0.68,
+   "1991": 0.65,
+   "2011": 0.58,
+   "2005": 0.56
+  },
+  "rok2026": {
+   "podil": 0.77,
+   "plnyKvet": "16. 4.",
+   "prumerneMinimum": -3.4
+  },
+  "varianty": {
+   "jen úplné stanice": {
+    "stanic": 43,
+    "podilPrumer": 0.206,
+    "podil1961_1990": 0.207,
+    "podil1996_2025": 0.207,
+    "rozdil": {
+     "bodu": -0.0,
+     "dolni": -12.8,
+     "horni": 12.6
+    },
+    "trend": {
+     "zaDesetileti": -0.0,
+     "dolni": -0.009,
+     "horni": 0.021,
+     "p": 0.85
+    }
+   },
+   "mráz −3,9 °C a nižší": {
+    "stanic": 75,
+    "podilPrumer": 0.065,
+    "podil1961_1990": 0.081,
+    "podil1996_2025": 0.048,
+    "rozdil": {
+     "bodu": -3.3,
+     "dolni": -9.9,
+     "horni": 2.6
+    },
+    "trend": {
+     "zaDesetileti": -0.0,
+     "dolni": -0.0,
+     "horni": -0.0,
+     "p": 0.67
+    }
+   },
+   "odhadovaný květ jabloní": {
+    "stanic": 75,
+    "podilPrumer": 0.054,
+    "podil1961_1990": 0.025,
+    "podil1996_2025": 0.088,
+    "rozdil": {
+     "bodu": 6.3,
+     "dolni": 0.8,
+     "horni": 13.0
+    },
+    "trend": {
+     "zaDesetileti": -0.0,
+     "dolni": -0.0,
+     "horni": -0.0,
+     "p": 0.6
+    }
+   },
+   "jabloně, květ o 3 dny dřív": {
+    "stanic": 75,
+    "podilPrumer": 0.075,
+    "podil1961_1990": 0.051,
+    "podil1996_2025": 0.106,
+    "rozdil": {
+     "bodu": 5.5,
+     "dolni": -1.5,
+     "horni": 13.5
+    },
+    "trend": {
+     "zaDesetileti": -0.0,
+     "dolni": -0.0,
+     "horni": -0.0,
+     "p": 0.89
+    }
+   },
+   "jabloně, květ o 3 dny později": {
+    "stanic": 75,
+    "podilPrumer": 0.038,
+    "podil1961_1990": 0.014,
+    "podil1996_2025": 0.067,
+    "rozdil": {
+     "bodu": 5.3,
+     "dolni": 1.3,
+     "horni": 9.9
+    },
+    "trend": {
+     "zaDesetileti": -0.0,
+     "dolni": -0.0,
+     "horni": -0.0,
+     "p": 0.66
+    }
+   },
+   "jarní teplo nad 4 °C": {
+    "stanic": 75,
+    "podilPrumer": 0.231,
+    "podil1961_1990": 0.234,
+    "podil1996_2025": 0.233,
+    "rozdil": {
+     "bodu": -0.1,
+     "dolni": -13.5,
+     "horni": 12.7
+    },
+    "trend": {
+     "zaDesetileti": -0.0,
+     "dolni": -0.014,
+     "horni": 0.027,
+     "p": 0.86
+    }
+   },
+   "jarní teplo nad 5 °C": {
+    "stanic": 75,
+    "podilPrumer": 0.208,
+    "podil1961_1990": 0.214,
+    "podil1996_2025": 0.209,
+    "rozdil": {
+     "bodu": -0.5,
+     "dolni": -12.9,
+     "horni": 12.0
+    },
+    "trend": {
+     "zaDesetileti": -0.0,
+     "dolni": -0.013,
+     "horni": 0.017,
+     "p": 0.69
+    }
+   }
+  }
+ },
+ "urodaAMraz": {
+  "let": 16,
+  "jablka": {
+   "korelace": -0.61,
+   "p": 0.012,
+   "bez2024": -0.46
+  },
+  "hrusky": {
+   "korelace": -0.58,
+   "p": 0.019,
+   "bez2024": -0.58
+  },
+  "tresne": {
+   "korelace": -0.03,
+   "p": 0.914,
+   "bez2024": 0.31
+  },
+  "visne": {
+   "korelace": -0.27,
+   "p": 0.305,
+   "bez2024": 0.05
+  },
+  "merunky": {
+   "korelace": -0.39,
+   "p": 0.132,
+   "bez2024": -0.34
+  },
+  "broskve": {
+   "korelace": -0.52,
+   "p": 0.039,
+   "bez2024": -0.51
+  }
+ },
+ "jablone": {
+  "posunPrahu": 129,
+  "podil": {
+   "1981": 0.17,
+   "2011": 0.5,
+   "2016": 0.05,
+   "2017": 0.41,
+   "2019": 0.17,
+   "2020": 0.05,
+   "2024": 0.64,
+   "2026": 0.18
+  },
+  "nejhorsi": {
+   "2024": 0.64,
+   "2011": 0.5,
+   "2017": 0.41,
+   "2012": 0.3,
+   "2007": 0.27,
+   "2026": 0.18,
+   "1981": 0.17,
+   "2019": 0.17
+  },
+  "letNadDesetinou": {
+   "1961–1990": 2,
+   "1996–2025": 7
+  },
+  "plnyKvet2017": "30. 4.",
+  "plnyKvet2024": "17. 4.",
+  "korelaceSUrodou": -0.74,
+  "p": 0.001
+ },
+ "duben2024": {
+  "stanic": 75,
+  "nejnizsiPrumer": {
+   "04-23": -2.3,
+   "03-26": -2.1,
+   "04-19": -1.2,
+   "04-22": -1.1,
+   "04-26": -0.9
+  },
+  "podil": {
+   "04-23": 0.56,
+   "03-26": 0.44,
+   "04-22": 0.35,
+   "04-19": 0.21,
+   "04-26": 0.19,
+   "04-21": 0.17
+  },
+  "nejnizsiStanice": {
+   "04-23": -6.7,
+   "03-26": -6.5,
+   "04-22": -5.0,
+   "04-19": -5.1,
+   "04-26": -4.8,
+   "04-21": -3.7
+  }
+ },
+ "podilCloveka": {
+  "modelu": 15,
+  "modeluSMinimy": 6,
+  "obdobi": "2001–2020",
+  "stanicoRoku": 1487,
+  "otepleniMedian": {
+   "3": 1.01,
+   "4": 0.63,
+   "5": 0.75,
+   "6": 0.73
+  },
+  "hlavni": {
+   "podilS": 0.244,
+   "minimumS": -0.35,
+   "souhrn": {
+    "kvetDrivDnu": {
+     "median": 4.116,
+     "nejmene": 0.809,
+     "nejvice": 9.028
+    },
+    "podilBez": {
+     "median": 0.248,
+     "nejmene": 0.186,
+     "nejvice": 0.367
+    },
+    "pomer": {
+     "median": 0.984,
+     "nejmene": 0.666,
+     "nejvice": 1.31
+    },
+    "minimumBez": {
+     "median": -0.533,
+     "nejmene": -1.164,
+     "nejvice": -0.068
+    },
+    "podilBezVlastniMinima": {
+     "median": 0.263,
+     "nejmene": 0.182,
+     "nejvice": 0.305
+    }
+   },
+   "modely": {
+    "ACCESS-CM2": {
+     "kvetDrivDnu": 4.617,
+     "podilBez": 0.248,
+     "pomer": 0.984,
+     "minimumBez": -0.533
+    },
+    "ACCESS-ESM1-5": {
+     "kvetDrivDnu": 2.426,
+     "podilBez": 0.256,
+     "pomer": 0.955,
+     "minimumBez": -0.586
+    },
+    "BCC-CSM2-MR": {
+     "kvetDrivDnu": 5.181,
+     "podilBez": 0.186,
+     "pomer": 1.31,
+     "minimumBez": -0.068,
+     "podilBezVlastniMinima": 0.182
+    },
+    "CESM2": {
+     "kvetDrivDnu": 2.458,
+     "podilBez": 0.206,
+     "pomer": 1.182,
+     "minimumBez": -0.203
+    },
+    "CNRM-CM6-1": {
+     "kvetDrivDnu": 2.173,
+     "podilBez": 0.278,
+     "pomer": 0.879,
+     "minimumBez": -0.652,
+     "podilBezVlastniMinima": 0.281
+    },
+    "CanESM5": {
+     "kvetDrivDnu": 9.028,
+     "podilBez": 0.235,
+     "pomer": 1.04,
+     "minimumBez": -0.385
+    },
+    "FGOALS-g3": {
+     "kvetDrivDnu": 4.97,
+     "podilBez": 0.266,
+     "pomer": 0.919,
+     "minimumBez": -0.618
+    },
+    "GFDL-CM4": {
+     "kvetDrivDnu": 4.116,
+     "podilBez": 0.324,
+     "pomer": 0.753,
+     "minimumBez": -0.975
+    },
+    "GFDL-ESM4": {
+     "kvetDrivDnu": 0.809,
+     "podilBez": 0.202,
+     "pomer": 1.21,
+     "minimumBez": -0.085,
+     "podilBezVlastniMinima": 0.243
+    },
+    "GISS-E2-1-G": {
+     "kvetDrivDnu": 6.63,
+     "podilBez": 0.367,
+     "pomer": 0.666,
+     "minimumBez": -1.164
+    },
+    "HadGEM3-GC31-LL": {
+     "kvetDrivDnu": 6.322,
+     "podilBez": 0.282,
+     "pomer": 0.866,
+     "minimumBez": -0.689,
+     "podilBezVlastniMinima": 0.278
+    },
+    "IPSL-CM6A-LR": {
+     "kvetDrivDnu": 6.315,
+     "podilBez": 0.286,
+     "pomer": 0.852,
+     "minimumBez": -0.706,
+     "podilBezVlastniMinima": 0.305
+    },
+    "MIROC6": {
+     "kvetDrivDnu": 3.111,
+     "podilBez": 0.216,
+     "pomer": 1.131,
+     "minimumBez": -0.312
+    },
+    "MRI-ESM2-0": {
+     "kvetDrivDnu": 3.763,
+     "podilBez": 0.245,
+     "pomer": 0.997,
+     "minimumBez": -0.52,
+     "podilBezVlastniMinima": 0.247
+    },
+    "NorESM2-LM": {
+     "kvetDrivDnu": 2.192,
+     "podilBez": 0.215,
+     "pomer": 1.134,
+     "minimumBez": -0.268
+    }
+   }
+  },
+  "jablone": {
+   "podilS": 0.092,
+   "minimumS": 0.91,
+   "souhrn": {
+    "kvetDrivDnu": {
+     "median": 4.365,
+     "nejmene": 0.55,
+     "nejvice": 8.876
+    },
+    "podilBez": {
+     "median": 0.091,
+     "nejmene": 0.052,
+     "nejvice": 0.19
+    },
+    "pomer": {
+     "median": 1.007,
+     "nejmene": 0.486,
+     "nejvice": 1.756
+    },
+    "minimumBez": {
+     "median": 0.892,
+     "nejmene": 0.185,
+     "nejvice": 1.328
+    },
+    "podilBezVlastniMinima": {
+     "median": 0.108,
+     "nejmene": 0.062,
+     "nejvice": 0.173
+    }
+   },
+   "modely": {
+    "ACCESS-CM2": {
+     "kvetDrivDnu": 4.601,
+     "podilBez": 0.087,
+     "pomer": 1.062,
+     "minimumBez": 0.892
+    },
+    "ACCESS-ESM1-5": {
+     "kvetDrivDnu": 2.314,
+     "podilBez": 0.145,
+     "pomer": 0.637,
+     "minimumBez": 0.442
+    },
+    "BCC-CSM2-MR": {
+     "kvetDrivDnu": 4.642,
+     "podilBez": 0.062,
+     "pomer": 1.489,
+     "minimumBez": 1.284,
+     "podilBezVlastniMinima": 0.062
+    },
+    "CESM2": {
+     "kvetDrivDnu": 2.149,
+     "podilBez": 0.068,
+     "pomer": 1.356,
+     "minimumBez": 1.153
+    },
+    "CNRM-CM6-1": {
+     "kvetDrivDnu": 2.14,
+     "podilBez": 0.172,
+     "pomer": 0.535,
+     "minimumBez": 0.378,
+     "podilBezVlastniMinima": 0.173
+    },
+    "CanESM5": {
+     "kvetDrivDnu": 8.876,
+     "podilBez": 0.054,
+     "pomer": 1.691,
+     "minimumBez": 1.263
+    },
+    "FGOALS-g3": {
+     "kvetDrivDnu": 4.971,
+     "podilBez": 0.111,
+     "pomer": 0.83,
+     "minimumBez": 0.721
+    },
+    "GFDL-CM4": {
+     "kvetDrivDnu": 4.365,
+     "podilBez": 0.19,
+     "pomer": 0.486,
+     "minimumBez": 0.185
+    },
+    "GFDL-ESM4": {
+     "kvetDrivDnu": 0.55,
+     "podilBez": 0.052,
+     "pomer": 1.756,
+     "minimumBez": 1.328,
+     "podilBezVlastniMinima": 0.075
+    },
+    "GISS-E2-1-G": {
+     "kvetDrivDnu": 7.27,
+     "podilBez": 0.159,
+     "pomer": 0.578,
+     "minimumBez": 0.321
+    },
+    "HadGEM3-GC31-LL": {
+     "kvetDrivDnu": 6.367,
+     "podilBez": 0.124,
+     "pomer": 0.745,
+     "minimumBez": 0.653,
+     "podilBezVlastniMinima": 0.115
+    },
+    "IPSL-CM6A-LR": {
+     "kvetDrivDnu": 6.462,
+     "podilBez": 0.117,
+     "pomer": 0.787,
+     "minimumBez": 0.735,
+     "podilBezVlastniMinima": 0.141
+    },
+    "MIROC6": {
+     "kvetDrivDnu": 2.91,
+     "podilBez": 0.074,
+     "pomer": 1.245,
+     "minimumBez": 1.084
+    },
+    "MRI-ESM2-0": {
+     "kvetDrivDnu": 3.74,
+     "podilBez": 0.091,
+     "pomer": 1.007,
+     "minimumBez": 0.908,
+     "podilBezVlastniMinima": 0.101
+    },
+    "NorESM2-LM": {
+     "kvetDrivDnu": 1.966,
+     "podilBez": 0.088,
+     "pomer": 1.046,
+     "minimumBez": 1.018
+    }
+   }
+  },
+  "teplo nad 4 °C": {
+   "podilS": 0.264,
+   "minimumS": -0.45,
+   "souhrn": {
+    "kvetDrivDnu": {
+     "median": 4.581,
+     "nejmene": 0.895,
+     "nejvice": 10.044
+    },
+    "podilBez": {
+     "median": 0.258,
+     "nejmene": 0.208,
+     "nejvice": 0.358
+    },
+    "pomer": {
+     "median": 1.023,
+     "nejmene": 0.739,
+     "nejvice": 1.272
+    },
+    "minimumBez": {
+     "median": -0.568,
+     "nejmene": -1.1,
+     "nejvice": -0.173
+    },
+    "podilBezVlastniMinima": {
+     "median": 0.275,
+     "nejmene": 0.202,
+     "nejvice": 0.31
+    }
+   }
+  },
+  "teplo nad 5 °C": {
+   "podilS": 0.238,
+   "minimumS": -0.3,
+   "souhrn": {
+    "kvetDrivDnu": {
+     "median": 4.523,
+     "nejmene": 0.781,
+     "nejvice": 9.972
+    },
+    "podilBez": {
+     "median": 0.237,
+     "nejmene": 0.193,
+     "nejvice": 0.333
+    },
+    "pomer": {
+     "median": 1.003,
+     "nejmene": 0.715,
+     "nejvice": 1.233
+    },
+    "minimumBez": {
+     "median": -0.401,
+     "nejmene": -0.932,
+     "nejvice": -0.035
+    },
+    "podilBezVlastniMinima": {
+     "median": 0.257,
+     "nejmene": 0.189,
+     "nejvice": 0.288
+    }
+   }
+  }
+ }
+}
