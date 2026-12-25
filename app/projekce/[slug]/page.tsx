@@ -6,6 +6,7 @@ import { ArcticSeptemberProjectionArticle } from "../../components/ArcticSeptemb
 import { AtlanticCirculationProjectionArticle } from "../../components/AtlanticCirculationProjectionArticle";
 import { CarbonBudgetProjectionArticle } from "../../components/CarbonBudgetProjectionArticle";
 import { GlacierMassProjectionArticle } from "../../components/GlacierMassProjectionArticle";
+import { EuropeWarmingProjectionArticle } from "../../components/EuropeWarmingProjectionArticle";
 import { PermafrostCarbonProjectionArticle } from "../../components/PermafrostCarbonProjectionArticle";
 import { GlobalWarmingProjectionArticle } from "../../components/GlobalWarmingProjectionArticle";
 import { HeatwaveDurationProjectionArticle } from "../../components/HeatwaveDurationProjectionArticle";
@@ -62,6 +63,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
         </div>
       )}
       {slug === "globalni-otepleni" && <GlobalWarmingProjectionArticle />}
+      {slug === "otepleni-evropy" && <EuropeWarmingProjectionArticle />}
       {slug === "teplota-po-zastaveni-emisi-co2" && <ZeroEmissionsTemperatureProjectionArticle />}
       {slug === "cetnost-mimoradne-horkych-dnu" && <HotDayFrequencyProjectionArticle />}
       {slug === "sucho-a-pudni-vlhkost" && <SoilMoistureDroughtProjectionArticle />}

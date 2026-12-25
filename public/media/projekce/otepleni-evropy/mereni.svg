@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="400" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 400" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Naměřené a vypočtené tempo oteplování v letech 1980–2024</title>
+	<desc>Lineární trendy Berkeley Earth, globálních modelů CMIP6 a CMIP5 a regionálních modelů EURO-CORDEX.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="400" shape-rendering="crispEdges"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-400)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="400" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;" shape-rendering="crispEdges"/>
+			<text x="14" y="376" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,752) scale(1,-1)">Tempo oteplování v letech 1980–2024</text>
+			<text x="14" y="358" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,716) scale(1,-1)">Oteplení za deset let (°C)</text>
+			<path d="M 126.4,74 L 126.4,344 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="115.7355" y="58" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,116) scale(1,-1)">−0,2</text>
+			<path d="M 178,74 L 178,344 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="170.355" y="58" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,116) scale(1,-1)">0,0</text>
+			<path d="M 229.6,74 L 229.6,344 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="221.95499999999998" y="58" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,116) scale(1,-1)">0,2</text>
+			<path d="M 281.2,74 L 281.2,344 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="273.555" y="58" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,116) scale(1,-1)">0,4</text>
+			<path d="M 332.8,74 L 332.8,344 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="325.155" y="58" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,116) scale(1,-1)">0,6</text>
+			<path d="M 384.4,74 L 384.4,344 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="376.755" y="58" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,116) scale(1,-1)">0,8</text>
+			<rect x="12" y="330" width="206" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;" shape-rendering="crispEdges"/>
+			<text x="14" y="333" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,666) scale(1,-1)">Celý svět, celý rok</text>
+			<text x="14" y="312" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,624) scale(1,-1)">CMIP6</text>
+			<path d="M 227.02,316 L 281.2,316 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 227.02,312 L 227.02,320 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 281.2,312 L 281.2,320 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="242.5" cy="316" r="4" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 229.6,326 L 229.6,307 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="234.6" y="325" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,650) scale(1,-1)">0,20</text>
+			<rect x="12" y="285" width="206" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;" shape-rendering="crispEdges"/>
+			<text x="14" y="288" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,576) scale(1,-1)">Evropa, celý rok</text>
+			<text x="14" y="267" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,534) scale(1,-1)">CMIP6</text>
+			<path d="M 245.08,271 L 366.34,271 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 245.08,267 L 245.08,275 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 366.34,267 L 366.34,275 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="291.52" cy="271" r="4" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 296.68,281 L 296.68,262 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="301.68" y="280" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,560) scale(1,-1)">0,46</text>
+			<rect x="12" y="240" width="206" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;" shape-rendering="crispEdges"/>
+			<text x="14" y="243" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,486) scale(1,-1)">Západní a střední Evropa, zima</text>
+			<text x="14" y="222" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,444) scale(1,-1)">CMIP6</text>
+			<path d="M 227.02,226 L 412.78,226 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 227.02,222 L 227.02,230 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 412.78,222 L 412.78,230 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="304.42" cy="226" r="4" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="202" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,404) scale(1,-1)">CMIP5</text>
+			<path d="M 159.94,206 L 353.44,206 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 159.94,202 L 159.94,210 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 353.44,202 L 353.44,210 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="276.04" cy="206" r="4" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="182" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,364) scale(1,-1)">EURO-CORDEX</text>
+			<path d="M 123.82,186 L 343.12,186 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 123.82,182 L 123.82,190 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 343.12,182 L 343.12,190 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="265.72" cy="186" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 330.22,236 L 330.22,177 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="335.22" y="232" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,464) scale(1,-1)">0,59</text>
+			<rect x="12" y="155" width="206" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;" shape-rendering="crispEdges"/>
+			<text x="14" y="158" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,316) scale(1,-1)">Západní a střední Evropa, léto</text>
+			<text x="14" y="137" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,274) scale(1,-1)">CMIP6</text>
+			<path d="M 260.56,141 L 399.88,141 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 260.56,137 L 260.56,145 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 399.88,137 L 399.88,145 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="327.64" cy="141" r="4" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="117" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,234) scale(1,-1)">CMIP5</text>
+			<path d="M 227.02,121 L 389.56,121 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 227.02,117 L 227.02,125 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 389.56,117 L 389.56,125 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="299.26" cy="121" r="4" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="97" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,194) scale(1,-1)">EURO-CORDEX</text>
+			<path d="M 206.38,101 L 337.96,101 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 206.38,97 L 206.38,105 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 337.96,97 L 337.96,105 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="250.24" cy="101" r="4" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 327.64,151 L 327.64,92 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="332.64" y="147" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,294) scale(1,-1)">0,58</text>
+			<path d="M 22,24 L 22,40 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="34" y="28" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)">měření</text>
+			<circle cx="100" cy="32" r="4" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="112" y="28" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)">medián modelů, úsečka: rozpětí 5–95 % modelů</text>
+			<text x="14" y="8" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)">CMIP6 a CMIP5: globální modely, EURO-CORDEX: regionální</text>
+		</g>
+	</g>
+</svg>
