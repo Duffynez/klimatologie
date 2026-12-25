@@ -312,7 +312,7 @@ export function HotDayFrequencyProjectionArticle() {
           článku přímo nesrovnává. <SourceLink id={kharin}>(Kharin a kol. 2018, oddíl 3.1 a obr. 1)</SourceLink>
         </p>
         <p>
-          Nejteplejší dny se nad pevninou oteplují více než globální průměr. Ve srovnání 24 modelů je zvýšení
+          Nejteplejší dny se nad pevninou oteplují více než globální průměr. Ve srovnání 21 modelů CMIP6 je zvýšení
           teploty nejteplejšího dne roku v průměru přes pevninu o 10 až 20 % větší než samotné globální oteplení.
           V místech s největší změnou dosahuje zhruba dvojnásobku globálního oteplení a v žádné oblasti pevniny
           se nejteplejší den neochlazuje. <SourceLink id={wehner}>(Wehner 2020, oddíl 3.1)</SourceLink>
@@ -339,11 +339,12 @@ export function HotDayFrequencyProjectionArticle() {
         <p>
           Zadáním výpočtu jsou scénáře, tedy možné průběhy emisí skleníkových plynů v 21. století. Studie,
           ze které hlavní výsledek vychází, použila čtyři: nízké emise (SSP1-2.6), střední emise (SSP2-4.5),
-          vysoké emise (SSP3-7.0) a velmi vysoké emise (SSP5-8.5). Stejné zadání dostalo dvacet klimatických
-          modelů ze společného srovnání CMIP6 (Coupled Model Intercomparison Project, šestá fáze). Od každého
-          modelu vstoupil do výpočtu jeden běh pokrývající roky 1851–2100. Čím se scénáře liší, popisuje
+          vysoké emise (SSP3-7.0) a velmi vysoké emise (SSP5-8.5). Počítalo s nimi dvacet klimatických
+          modelů ze společného srovnání CMIP6 (Coupled Model Intercomparison Project, šestá fáze). Ne každý model
+          měl výpočty pro všechny scénáře, všechny čtyři jich mělo osm. Z každého modelu se použil jeden běh
+          a údaje pokrývají roky 1851–2100. Čím se scénáře liší, popisuje
           oddíl <Link className="text-link" href="/projekce/globalni-otepleni/#pet-scenaru">o pěti průbězích
-          oteplení</Link>. <SourceLink id={li}>(Li a kol. 2021, s. 3442)</SourceLink>
+          oteplení</Link>. <SourceLink id={li}>(Li a kol. 2021, s. 3442 a obr. 1a)</SourceLink>
         </p>
         <p>
           Nástrojem je klimatický model, který pro každé pole své sítě počítá denní maximum teploty. Z každého
@@ -356,10 +357,10 @@ export function HotDayFrequencyProjectionArticle() {
           Výsledky se neuvádějí pro letopočty, ale pro úrovně globálního oteplení. V každém běhu modelu se najde
           první období 31 let, ve kterém průměrná globální teplota překročí danou úroveň nad průměr let
           1851–1900. Modely se oteplují různě rychle, a tak stejné úrovně dosahují v různých letech. Protože se
-          použijí všechny čtyři scénáře, může jeden model přispět k jedné úrovni až čtyřmi obdobími. <SourceLink id={li}>(Li a kol. 2021, s. 3444)</SourceLink>
+          použijí všechny dostupné scénáře, může jeden model přispět k jedné úrovni až čtyřmi obdobími. <SourceLink id={li}>(Li a kol. 2021, s. 3444)</SourceLink>
         </p>
         <Figure id="schema-vypoctu" file="vypocet" height={650}
-          alt="Schéma pěti kroků. Čtyři emisní scénáře vstupují do dvaceti klimatických modelů, z denních maxim se vybere nejteplejší den roku, pro každou úroveň globálního oteplení se najde první období 31 let, ročními maximy se proloží rozdělení a výsledkem je podíl let nad místní hranicí. Ilustrační křivky ukazují, že po posunu rozdělení k vyšším teplotám leží nad pevnou hranicí větší část let.">
+          alt="Schéma pěti kroků. Čtyři emisní scénáře vstupují do dvaceti klimatických modelů, všechny čtyři jich mělo osm. Z denních maxim se vybere nejteplejší den roku, pro každou úroveň globálního oteplení se najde první období 31 let, ročními maximy se proloží rozdělení a výsledkem je podíl let nad místní hranicí. Ilustrační křivky ukazují, že po posunu rozdělení k vyšším teplotám leží nad pevnou hranicí větší část let.">
           Cesta od zadání k výsledku. Křivky ve čtvrtém kroku jsou ilustrační a neukazují data. Znázorňují, že se
           rozdělení ročních maxim posouvá k vyšším teplotám, zatímco místní hranice zůstává na místě. Vybarvená
           plocha odpovídá podílu let, ve kterých nejteplejší den hranici překoná. Schéma Klimatologie.eu podle
@@ -495,7 +496,7 @@ export function HotDayFrequencyProjectionArticle() {
           Světový medián shrnuje místa s velmi odlišným podnebím. Četnost vedra roste poměrně nejvíce v nízkých
           zeměpisných šířkách, například nad tropickými oceány a na Arabském poloostrově. Teplota tam mezi
           jednotlivými roky kolísá málo, takže i menší oteplení posune roční maxima nad starou hranici. Zvýšení
-          teploty samotného vedra je přitom větší ve vyšších zeměpisných šířkách. <SourceLink id={li}>(Li a kol. 2021, s. 3450)</SourceLink> <SourceLink id={kharin}>(Kharin a kol. 2018, oddíl 3.1)</SourceLink>
+          teploty samotného vedra je přitom větší ve vyšších zeměpisných šířkách. <SourceLink id={li}>(Li a kol. 2021, s. 3450)</SourceLink> <SourceLink id={kharin}>(Kharin a kol. 2018, oddíl 3.2)</SourceLink>
         </p>
         <p>
           Velikost rozdílů ukazuje studie starší generace modelů, která uvádí výsledky pro jednotlivé oblasti.
@@ -518,7 +519,12 @@ export function HotDayFrequencyProjectionArticle() {
           Ve východní Africe roste četnost dvacetiletého vedra při oteplení o 2 °C více než devětkrát, ve východní
           Asii zhruba třikrát. Podle našeho přepočtu to znamená roční pravděpodobnost asi 46 % a 16 % místo
           výchozích 5 %. Nad oceány je násobek vyšší než nad pevninou. Autoři to vysvětlují tím, že přirozené
-          kolísání teploty je tam vůči změně malé. <SourceLink id={kharin}>(Kharin a kol. 2018, tab. 1 a oddíl 3.1)</SourceLink>
+          kolísání teploty je tam vůči změně malé. <SourceLink id={kharin}>(Kharin a kol. 2018, tab. 1 a oddíl 3.2)</SourceLink>
+        </p>
+        <p>
+          Tyto násobky mohou být o něco nadsazené. Autoři upozorňují, že horké extrémy se v použitých modelech
+          oteplují trochu rychleji než v měření. Skutečný růst četnosti proto podle nich může být menší, než
+          uvádí tabulka. <SourceLink id={kharin}>(Kharin a kol. 2018, oddíl 3.2)</SourceLink>
         </p>
 
         <h2 id="cesko">Ve střední Evropě vychází při 2 °C téměř čtyřnásobná četnost dvacetiletého vedra</h2>
@@ -563,8 +569,9 @@ export function HotDayFrequencyProjectionArticle() {
         <p>
           Druhé srovnání dochází k podobnému výsledku za delší období 1961–2004. Prostorové rozložení teploty
           nejteplejšího dne roku se v modelech shoduje se souborem HadEX3 s korelací 0,8 až 0,92. U dvacetiletého
-          vedra je shoda výrazně slabší, s korelací jen 0,2 až 0,4. Vzácná vedra tedy modely vystihují hůře než
-          běžný nejteplejší den roku. <SourceLink id={wehnerEvaluation}>(Wehner a kol. 2020, oddíly 2 a 3)</SourceLink>
+          vedra je shoda výrazně slabší, s korelací jen 0,2 až 0,4. Autoři to zčásti přičítají malé oblasti, pro
+          kterou bylo možné srovnání provést, a zčásti o něco větším chybám modelů. Teplotní rozdíly mezi
+          jednotlivými místy modely navíc přehánějí, proti měření jsou v nich více než dvojnásobné. <SourceLink id={wehnerEvaluation}>(Wehner a kol. 2020, oddíly 2 a 3)</SourceLink>
         </p>
         <p>
           Třetí srovnání provedli sami autoři hlavního výpočtu. Padesátileté vedro z let 1985–2014 je v jejich
@@ -616,17 +623,18 @@ export function HotDayFrequencyProjectionArticle() {
         <h2 id="rozdily-studii">Studie se liší výchozím klimatem a vzácností vedra, ve směru a řádu změny se shodují</h2>
         <p>
           Hlavní číslo tohoto článku, 5,6 roku z deseti při oteplení o 2 °C, má oporu v jediném výpočtu. Datový
-          soubor pro zprávu IPCC připravili autoři stejnou metodou a ze stejné generace modelů jako původní
-          studii. Druhou nezávislou práci se stejnou definicí, tedy s desetiletým vedrem a hranicí z let
+          soubor pro zprávu IPCC připravili Chao Li, první autor původní studie, a Mathias Hauser z modelů stejné
+          generace. Odpovídající graf v kapitole 11 zprávy je podle popisku upravený z původní studie. Druhou nezávislou práci se stejnou definicí, tedy s desetiletým vedrem a hranicí z let
           1850–1900, jsme nenašli. Ostatní studie volí jiné výchozí klima nebo jinou vzácnost vedra. Jejich
-          výsledky proto shrnuje tabulka. <SourceLink id={dataset}>(Li a Hauser 2021, popis souborů)</SourceLink> <SourceLink id={li}>(Li a kol. 2021, s. 3444)</SourceLink>
+          výsledky proto shrnuje tabulka. <SourceLink id={dataset}>(Li a Hauser 2021, popis souborů)</SourceLink> <SourceLink id={chapter}>(IPCC 2021, kapitola 11, popisek obr. 11.6)</SourceLink> <SourceLink id={li}>(Li a kol. 2021, s. 3444)</SourceLink>
         </p>
         <StudyTable />
         <p>
           Na výchozím klimatu záleží víc, než by se mohlo zdát. Původní studie určuje hranici v klimatu teplejším
           o 1 °C a desetileté vedro v ní při oteplení o 2 °C vychází 3,0krát častější. V datech pro zprávu IPCC
-          je hranice určena pro roky 1850–1900 a násobek při stejném oteplení činí 5,57. Obě čísla popisují
-          stejné modely. Liší se tím, od jakého stavu se změna měří, a jedno z druhého nelze získat prostým
+          je hranice určena pro roky 1850–1900 a násobek při stejném oteplení činí 5,57. Obě čísla vycházejí
+          z modelů CMIP6. Zda šlo o přesně stejný výběr modelů, popis dat neuvádí. Hlavní rozdíl je v tom, od
+          jakého stavu se změna měří, a jedno z druhého nelze získat prostým
           dělením. <SourceLink id={li}>(Li a kol. 2021, s. 3444 a 3455)</SourceLink> <SourceLink id={dataset}>(Li a Hauser 2021, data k obr. SPM.6)</SourceLink>
         </p>
         <p>
@@ -697,9 +705,10 @@ export function HotDayFrequencyProjectionArticle() {
           </p>
           <p>
             <strong>Proudění a chybějící děje.</strong> V západní Evropě rostou teploty nejteplejších dnů
-            rychleji než v téměř všech výpočtech a příspěvek změny proudění nezachytil žádný z nich. Modely
+            rychleji než v téměř všech výpočtech. Tak velký příspěvek změny proudění, jaký vychází z měření, neměl
+            žádný ze 170 výpočtů, u kterých jej šlo určit. Modely
             starší generace neobsahují zavlažování, které nejteplejší dny ochlazuje. Podle autorů lze tam, kde
-            chybějící děje hrají roli, stanovit pro lidský vliv na vedra jen opatrnou dolní mez. <SourceLink id={vautard}>(Vautard a kol. 2023, oddíly Results a Discussion)</SourceLink> <SourceLink id={oldenborgh}>(van Oldenborgh a kol. 2022, oddíl 4)</SourceLink>
+            chybějící děje hrají roli, stanovit pro lidský vliv na vedra jen dolní nebo horní mez. <SourceLink id={vautard}>(Vautard a kol. 2023, oddíly Results a Discussion)</SourceLink> <SourceLink id={oldenborgh}>(van Oldenborgh a kol. 2022, oddíly 4 a 6)</SourceLink>
           </p>
           <p>
             <strong>Měření použitá ke srovnání.</strong> Pořadí modelů podle shody s měřením závisí na tom,
@@ -742,8 +751,9 @@ export function HotDayFrequencyProjectionArticle() {
           <p>
             Modely dobře vystihují rozložení veder na pevnině i jejich celkové oteplování. V západní Evropě
             však teplota nejteplejšího dne roste rychleji než v 269 z 273 výpočtů, takže tamní projekce mohou
-            být příliš nízké. Hlavní číslo stojí na jediném výpočtu se stejnou definicí. Směr změny, její řád
-            a závislost na vzácnosti potvrzuje nezávislá studie starší generace modelů i měření. <SourceLink id={kim}>(Kim a kol. 2020)</SourceLink> <SourceLink id={vautard}>(Vautard a kol. 2023)</SourceLink> <SourceLink id={kharin}>(Kharin a kol. 2018)</SourceLink> <SourceLink id={estrada}>(Estrada a kol. 2023)</SourceLink>
+            být příliš nízké. Hlavní číslo stojí na jediném výpočtu se stejnou definicí. Směr změny
+            a její řád potvrzuje nezávislá studie starší generace modelů i měření. Závislost na vzácnosti
+            potvrzuje starší generace modelů. <SourceLink id={kim}>(Kim a kol. 2020)</SourceLink> <SourceLink id={chapter}>(IPCC 2021, kapitola 11, oddíl 11.3.3)</SourceLink> <SourceLink id={vautard}>(Vautard a kol. 2023)</SourceLink> <SourceLink id={kharin}>(Kharin a kol. 2018)</SourceLink> <SourceLink id={estrada}>(Estrada a kol. 2023)</SourceLink>
           </p>
         </div>
       </div>

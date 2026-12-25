@@ -14,8 +14,8 @@
 			<text x="14" y="626" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1252) scale(1,-1)">Cesta od výpočtu modelu k četnosti vedra</text>
 			<rect x="14" y="544" width="412" height="68" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
 			<text x="24" y="594" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,1188) scale(1,-1)">1. Zadání: čtyři emisní scénáře</text>
-			<text x="24" y="577" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1154) scale(1,-1)">Stejný průběh emisí dostane každý z 20 klimatických modelů.</text>
-			<text x="24" y="562" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1124) scale(1,-1)">Výpočty pokrývají roky 1851–2100.</text>
+			<text x="24" y="577" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1154) scale(1,-1)">Použilo se 20 klimatických modelů, všechny čtyři scénáře</text>
+			<text x="24" y="562" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1124) scale(1,-1)">jich mělo osm. Výpočty pokrývají roky 1851–2100.</text>
 			<path d="M 220,544 L 220,530 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
 			<polygon points="220 524, 215 532, 225 532" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
 			<rect x="14" y="440" width="412" height="84" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>

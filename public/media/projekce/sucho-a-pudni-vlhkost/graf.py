@@ -295,7 +295,7 @@ def europe_levels():
             dot(d, x(i), y(value), color, 4.2)
         offset = {"Mediterranean": 4, "Continental": 4, "Atlantic": -14}[key]
         text(d, x(3) + 8, y(values[-1]) + offset - 4, f"{name} {cz(values[-1])}", 12, color, True)
-    text(d, 14, 6, "Samaniego a kol. (2018), tabulka 1. Rozptyl výpočtů studie ukazuje v obrázku 2.", 11, MUTED)
+    text(d, 14, 6, "Samaniego a kol. (2018), tabulka 1. Rozptyl pro oblasti studie neuvádí.", 11, MUTED)
     save(d, "evropa-urovne.svg", "Počet měsíců sucha za rok v evropských oblastech",
          "V kontinentální oblasti připadají v letech 1971–2000 na rok 2,0 měsíce sucha, při oteplení o 1,5 K 2,6, "
          "o 2 K 2,8 a o 3 K 3,9 měsíce. Ve Středomoří je to 2,1, 3,2, 3,7 a 5,6 měsíce, v atlantské oblasti "

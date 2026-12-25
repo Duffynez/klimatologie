@@ -77,7 +77,7 @@ export function HeatWaveMechanismsArticle() {
       </p>
       <p>
         Když v létě nad krajinou setrvává tlaková výše, vzduch v ní klesá. Blíž k povrchu roste tlak, takže se sestupující vzduch stlačuje a ohřívá.
-        Za těchto podmínek se tvoří méně oblaků a slunce déle ohřívá zem. Také vítr může několik dní přinášet teplý vzduch ze stejného směru. <SourceLink id="DOI_10_1029_2010GL046582">(Dole a kol. 2011)</SourceLink>
+        Za těchto podmínek se tvoří méně oblaků a slunce déle ohřívá zem. Také vítr může několik dní přinášet teplý vzduch ze stejného směru. <SourceLink id="DOI_10_1029_2010GL046582">(Dole a kol. 2011, oddíl 3)</SourceLink> <SourceLink id="DOI_10_1038_s41467_024_48280_7">(Leach a kol. 2024, úvod)</SourceLink>
       </p>
       <p>
         Kdyby častější nebo vytrvalejší přísun horkého vzduchu stačil k vysvětlení celého dlouhodobého růstu teplotních maxim, měl by jít tento růst vypočítat už ze změn proudění.
@@ -88,7 +88,7 @@ export function HeatWaveMechanismsArticle() {
           { title: "Test 1 · Ruské vedro 2010", prediction: "Silné blokování může vyvolat velkou odchylku.", test: "Porovnání teplot, tlakových map a simulací s dřívějšími podmínkami.", result: "Velká role počasí v síle jedné události." },
           { title: "Test 2 · Západní Evropa 1950–2022", prediction: "Změny proudění mají vysvětlit celý růst extrému.", test: "Dny nahradíme dny s podobným prouděním při sjednocené úrovni oteplení.", result: "Změny proudění vysvětlují jen část." },
         ]}>
-        Fyzikální děje podle <SourceLink id="DOI_10_1029_2010GL046582">Doleho a kol. (2011)</SourceLink>, rozlišení dlouhodobého příspěvku podle <SourceLink id="DOI_10_1038_s41467_023_42143_3">Vautarda a kol. (2023)</SourceLink>.
+        Fyzikální děje podle <SourceLink id="DOI_10_1029_2010GL046582">Doleho a kol. (2011)</SourceLink> a <SourceLink id="DOI_10_1038_s41467_024_48280_7">Leache a kol. (2024)</SourceLink>, rozlišení dlouhodobého příspěvku podle <SourceLink id="DOI_10_1038_s41467_023_42143_3">Vautarda a kol. (2023)</SourceLink>.
       </Graphic>
 
       <h4 id="rusko-2010" className={styles.testHeading}>Test 1 · Ruské vedro 2010</h4>
@@ -104,7 +104,7 @@ export function HeatWaveMechanismsArticle() {
 
       <h4 id="evropske-proudeni" className={styles.testHeading}>Test 2 · Západní Evropa 1950–2022</h4>
       <p>
-        K oddělení vlivu proudění od dlouhodobého oteplování využil Vautardův tým léta 1950–2022. Ke každému letnímu dni hledal v jiných letech dny s podobným prouděním několik kilometrů nad západní Evropou.
+        K oddělení vlivu proudění od dlouhodobého oteplování využil Vautardův tým léta 1950–2022. Ke každému letnímu dni hledal mezi ostatními letními dny tohoto období dny s podobným prouděním několik kilometrů nad západní Evropou. Nejbližší dny téhož léta přitom vynechal, jak ukazuje <SourceLink id="DOI_10_5281_zenodo_8310140">zveřejněný kód</SourceLink>.
         Jejich teploty přepočítal na stejnou úroveň globálního oteplení. Z takto sestavené řady mohl odhadnout, o kolik by se zvýšila letní maxima už tím, že některé směry proudění byly v pozdějších letech častější. <SourceLink id="DOI_10_1038_s41467_023_42143_3">(Vautard a kol. 2023)</SourceLink>
       </p>
       <p>
@@ -113,7 +113,7 @@ export function HeatWaveMechanismsArticle() {
         Změny proudění, zejména častější přísun vzduchu od jihu, vysvětlily podle odhadu <strong>0,8 °C</strong> na stejný stupeň globálního oteplení (95% interval 0,2 až 1,4 °C). <SourceLink id="DOI_10_1038_s41467_023_42143_3">(Vautard a kol. 2023, výsledky a metody)</SourceLink>
       </p>
       <p>
-        Tento výpočet využil rekonstrukci počasí ERA5, která spojuje měření s modelem atmosféry. Podobný výsledek vyšel i z teplot stanic zpracovaných do souboru E-OBS a při použití druhé statistické metody.
+        Tento výpočet využil rekonstrukci počasí ERA5, která spojuje měření s modelem atmosféry. Z teplot stanic zpracovaných do souboru E-OBS vyšel příspěvek proudění podobný, asi 0,9 °C na stupeň globálního oteplení. Druhá statistická metoda dala o něco menší hodnotu, asi 0,6 °C. <SourceLink id="DOI_10_1038_s41467_023_42143_3">(Vautard a kol. 2023, výsledky)</SourceLink>
         <Link href="/pozorovani/vlny-veder/#evropska-vedra">Obě teplotní řady</Link> tak podporují závěr, že změny proudění vysvětlují jen část růstu letních maxim. Kolik ze zbývajícího růstu připadá na jednotlivé další vlivy, toto srovnání samo nerozliší.
       </p>
     </HypothesisStory>
@@ -125,11 +125,11 @@ export function HeatWaveMechanismsArticle() {
       </p>
       <p>
         Při nezměněné teplotě uniká po přidání CO₂ do vesmíru méně tepelného záření. Země tak nějakou dobu přijímá víc energie, než vydává. Povrch a dolní vrstvy atmosféry se oteplují a výdej energie postupně roste.
-        Podrobněji tento vztah vysvětluje článek o <Link href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/#mechanismus">účinku dalšího CO₂ na tepelné záření</Link>. <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, kapitola 7)</SourceLink>
+        Podrobněji tento vztah vysvětluje článek o <Link href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/#mechanismus">účinku dalšího CO₂ na tepelné záření</Link>. <SourceLink id="1956_Plass">(Plass 1956, s. 141–142)</SourceLink> <SourceLink id="DOI_10_1063_1_3653855">(Pierrehumbert 2011, s. 241)</SourceLink> <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, kapitola 7)</SourceLink>
       </p>
       <p>
         V teplejším klimatu může za letní tlakové výše stačit menší dodatečný ohřev, aby teplota překročila stejnou hranici jako dřív. Na pevnině záleží také na tom, kam se poděje energie, kterou povrch přijme.
-        Část se spotřebuje na vypařování vody z půdy a rostlin. Při nedostatku vody výpar slábne a více energie může připadnout na ohřev povrchu a vzduchu nad ním. Toto rozdělení popisuje <SourceLink id="DOI_10_1017_9781009157896_009">IPCC AR6, oddíl 7.2</SourceLink>.
+        Část se spotřebuje na vypařování vody z půdy a rostlin. Při nedostatku vody výpar slábne a více energie může připadnout na ohřev povrchu a vzduchu nad ním. <SourceLink id="DOI_10_1175_JCLI4288_1">(Fischer a kol. 2007, oddíly 4e a 5)</SourceLink>
       </p>
       <Graphic name="oteplovani-a-puda" alt="Dvě pevninské krajiny pod podobným prouděním. Ve vlhčí půdě se část energie spotřebuje na výpar. V teplejší a vyschlé krajině je výpar omezen a vzduch se může více ohřívat. Rozdíl je kvalitativní, nejde o naměřené energetické toky."
         tests={[
@@ -148,7 +148,7 @@ export function HeatWaveMechanismsArticle() {
       </p>
       <p>
         Bez mimořádného vyschnutí půdy vyšla v některých částech Evropy teplotní odchylka asi <strong>o 40 % menší</strong>. Autoři počítali, o kolik průměrná teplota od června do srpna 2003 převýšila letní průměr modelu za roky 1970–2000.
-        Těch 40 % se tedy vztahuje k velikosti odchylky za jedno léto v částech Evropy zasažených suchem. <SourceLink id="DOI_10_1175_JCLI4288_1">(Fischer a kol. 2007, oddíly 4–6)</SourceLink>
+        Těch 40 % se tedy vztahuje k velikosti odchylky za jedno léto v částech Evropy zasažených suchem. <SourceLink id="DOI_10_1175_JCLI4288_1">(Fischer a kol. 2007, oddíly 4 a 5)</SourceLink>
       </p>
 
       <h4 id="pravdepodobnost" className={styles.testHeading}>Test 2 · Pravděpodobnost</h4>
@@ -217,11 +217,11 @@ export function HeatWaveMechanismsArticle() {
     <h3 id="energie-a-voda">Proč sucho zesiluje horko a teplo může přetrvat přes noc</h3>
     <p>
       Za slunného dne se z vlhké půdy a z listů vypařuje voda. Přeměna kapalné vody na páru spotřebuje energii a povrch se tolik neohřeje.
-      Teplé, suché počasí výpar zprvu urychluje. Jakmile zásoba vody v půdě klesne natolik, že se výpar omezí, toto ochlazování slábne. Horko tak přispívá k vysychání a vysychání může další horko zesílit. <SourceLink id="DOI_10_1017_9781009157896_013">(IPCC AR6, box 11.1)</SourceLink>
+      Teplé, suché počasí výpar zprvu urychluje. Jakmile zásoba vody v půdě klesne natolik, že se výpar omezí, toto ochlazování slábne. Horko tak přispívá k vysychání a vysychání může další horko zesílit. <SourceLink id="DOI_10_1175_JCLI4288_1">(Fischer a kol. 2007, oddíl 5)</SourceLink> <SourceLink id="DOI_10_1017_9781009157896_013">(IPCC AR6, box 11.1)</SourceLink>
     </p>
     <p>
-      Za podobného slunečního svitu se proto mohou dvě pole ohřát rozdílně. Z povrchu energie odchází vyzařováním, část se předává půdě a vzduchu a část spotřebuje výpar.
-      Nad vyschlým polem může na ohřev vzduchu připadnout větší díl. Právě tento rozdíl pomohl vysvětlit výsledek pokusu s vlhkostí půdy v létě 2003. <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, oddíl 7.2)</SourceLink>
+      Za podobného slunečního svitu se proto mohou dvě pole ohřát rozdílně. Z povrchu energie odchází vyzařováním, část se předává půdě a vzduchu a část spotřebuje výpar. <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, oddíl 7.2)</SourceLink>
+      Nad vyschlým polem může na ohřev vzduchu připadnout větší díl. Právě tento rozdíl pomohl vysvětlit výsledek pokusu s vlhkostí půdy v létě 2003. <SourceLink id="DOI_10_1175_JCLI4288_1">(Fischer a kol. 2007, oddíly 4e a 5)</SourceLink>
     </p>
     <p>
       Co se s teplem stane po západu slunce? Mirallesův tým spojil při rozboru francouzských veder z roku 2003 a ruských z roku 2010 měření z družic, údaje z meteorologických balónů a model půdy a vzduchu nad ní.
@@ -235,7 +235,11 @@ export function HeatWaveMechanismsArticle() {
     <h3 id="co-je-dolozeno">Co platí celosvětově a co závisí na místě</h3>
     <p>
       Podle hodnocení IPCC je extrémně pravděpodobné, že lidský vliv je hlavní příčinou celosvětového růstu četnosti a intenzity horkých extrémů na souši od poloviny 20. století.
-      Označení „extrémně pravděpodobné“ vyjadřuje pravděpodobnost tohoto závěru v rozmezí 95 až 100 %. Vychází z dlouhodobých měření, porovnání modelů i znalosti toho, jak skleníkové plyny ovlivňují teplotu. <SourceLink id="DOI_10_1017_9781009157896_013">(IPCC AR6, oddíl 11.3.4)</SourceLink>
+      Označení „extrémně pravděpodobné“ vyjadřuje pravděpodobnost tohoto závěru v rozmezí 95 až 100 %. Vychází z dlouhodobých měření, porovnání modelů i znalosti toho, jak skleníkové plyny ovlivňují teplotu. <SourceLink id="DOI_10_1017_9781009157896_013">(IPCC AR6, oddíl 11.3.4 a tabulka 11.1)</SourceLink> <SourceLink id="DOI_10_1017_9781009157896_001">(IPCC AR6, shrnutí, poznámka 4)</SourceLink>
+    </p>
+    <p>
+      Jak se takový vliv počítá, ukazuje práce Ting Hu a dalších autorů. Porovnali měření z pevniny v letech 1951–2018 s výpočty klimatických modelů. Sledovali podíl dnů, jejichž maximum překročilo místní hranici. V letech 1961–1990 ji překračovalo deset procent dnů.
+      Tento podíl vzrostl přibližně o <strong>8,5 procentního bodu</strong>. Samotné skleníkové plyny by ho podle výpočtu zvýšily asi o 11,2 bodu, drobné částice z lidské činnosti však část růstu ztlumily. Vliv Slunce a sopek byl nepatrný. <SourceLink id="DOI_10_1088_1748_9326_ab8497">(Hu a kol. 2020, oddíl 3.5)</SourceLink>
     </p>
     <p>
       Pro konkrétní oblast záleží také na směru větru, vodě v půdě, množství drobných částic v ovzduší a způsobu využívání krajiny.
@@ -248,8 +252,11 @@ export function HeatWaveMechanismsArticle() {
         V klimatických simulacích vyšel pro západní Evropu slabší vliv změn proudění než v rekonstrukci podle pozorování. Modely mohou podceňovat reakci proudění na vnější vlivy včetně skleníkových plynů, přirozené výkyvy v délce desetiletí nebo obojí. <SourceLink id="DOI_10_1038_s41467_023_42143_3">(Vautard a kol. 2023)</SourceLink>
       </p>
       <p>
-        Další vysychání horko nejsnáze zesílí tam, kde dosud zbývalo dost vody pro výpar. V půdě, z níž se už téměř žádná voda nevypařuje, má další úbytek vody na ochlazování malý vliv.
-        Pro posouzení zátěže, kterou vedro působí člověku, záleží vedle denních maxim také na vlhkosti vzduchu a na tom, jak chladné jsou noci. <SourceLink id="DOI_10_1017_9781009157896_013">(IPCC AR6, box 11.1 a oddíl 11.3)</SourceLink>
+        V modelu evropského léta 2003 zesilovalo další vysychání horko nejvíc při střední vlhkosti půdy. V téměř suché půdě už výpar klesat skoro nemohl, v půdě nasycené vodou jí na výpar zbývalo dost. V obou případech měl úbytek vody na teplotu malý vliv. <SourceLink id="DOI_10_1175_JCLI4288_1">(Fischer a kol. 2007, oddíl 4b)</SourceLink>
+      </p>
+      <p>
+        Pro posouzení zátěže, kterou vedro působí člověku, denní maxima nestačí. Podle výpočtu tepelné bilance lidského těla klesá s vlhkostí vzduchu fyzická námaha, kterou lze v horku bezpečně vydržet. <SourceLink id="DOI_10_1038_s41467_023_43121_5">(Vanos a kol. 2023)</SourceLink>
+        Záleží i na nocích. V Japonsku byla v letech 1973–2015 po nocích, kdy teplota neklesla pod 25 °C, úmrtnost asi o 9 % vyšší než po ostatních nocích. Výpočet přitom zohlednil průměrnou teplotu dne. <SourceLink id="DOI_10_1289_EHP11444">(Kim a kol. 2023)</SourceLink>
       </p>
       <p>
         Odhad vlivu oteplování na místní vedra by bylo třeba snížit, kdyby opakovaná měření ukázala, že při srovnatelném proudění a vlhkosti půdy zůstávají maxima dlouhodobě stejná i po prokazatelném oteplení okolí.
@@ -281,15 +288,21 @@ export function HeatWaveMechanismsArticle() {
       </ul></section>
       <section><h3>Oteplování a půdní voda</h3><ul>
         <li><SourceLink id="1896_Arrhenius">Arrhenius 1896: historický výpočet souvislosti CO₂ a teploty</SourceLink></li>
+        <li><SourceLink id="1956_Plass">Plass 1956: výpočet toků tepelného záření při změně CO₂</SourceLink> a <SourceLink id="DOI_10_1063_1_3653855">Pierrehumbert 2011: výklad přenosu záření</SourceLink></li>
         <li><SourceLink id="DOI_10_1175_JCLI4288_1">Fischer a kol. 2007: pokusy s evropskou půdní vodou</SourceLink></li>
         <li><SourceLink id="DOI_10_1029_2011GL050422">Otto a kol. 2012: rozdíl mezi velikostí a pravděpodobností</SourceLink></li>
         <li><SourceLink id="DOI_10_1038_ngeo2141">Miralles a kol. 2014: výšková měření a uchování tepla přes noc</SourceLink></li>
         <li><SourceLink id="DOI_10_1038_s41467_024_48280_7">Leach a kol. 2024: ověření pomocí předpovědního systému</SourceLink></li>
+        <li><SourceLink id="DOI_10_1088_1748_9326_ab8497">Hu a kol. 2020: lidský vliv na četnost horkých dnů nad pevninou</SourceLink></li>
+        <li><SourceLink id="DOI_10_1038_s41467_023_43121_5">Vanos a kol. 2023: vlhkost vzduchu a meze lidského těla v horku</SourceLink></li>
+        <li><SourceLink id="DOI_10_1289_EHP11444">Kim a kol. 2023: horké noci a úmrtnost v Japonsku</SourceLink></li>
+        <li><SourceLink id="DOI_10_1017_9781009157896_009">IPCC AR6, kapitola 7: energetická bilance Země</SourceLink></li>
         <li><SourceLink id="DOI_10_1017_9781009157896_013">IPCC AR6, kapitola 11: syntéza důkazů a regionálních nejistot</SourceLink></li>
+        <li><SourceLink id="DOI_10_1017_9781009157896_001">IPCC AR6, shrnutí: stupnice pravděpodobnosti</SourceLink></li>
       </ul></section>
       <section><h3>Veřejná data a výpočty</h3><ul>
         <li><SourceLink id="WEB_Copernicus_ERA5_hourly_data_on_single_levels_from_1940_to_p_7e4f50d4">ERA5</SourceLink> a <SourceLink id="WEB_Copernicus_E_OBS_data_access_94a6a7b1">E-OBS</SourceLink>: vstupní teplotní řady, vyžadují volbu verze, období a oblasti. ERA5 se stahuje s bezplatným účtem.</li>
-        <li><SourceLink id="DOI_10_5281_zenodo_8310140">Vautard: veřejné aplikační skripty</SourceLink>. Přepočet vyžaduje také vstupní data a prostředí popsané ve studii.</li>
+        <li><SourceLink id="DOI_10_5281_zenodo_8310140">Vautard: veřejné aplikační skripty</SourceLink>. Přepočet vyžaduje také vstupní data, překladač jazyka Fortran a knihovnu NetCDF. Jejich nastavení je zapsané ve skriptech, ne ve studii.</li>
         <li><SourceLink id="DOI_10_5281_zenodo_10728125">Leach: zpracovaná data a kód k obrázkům</SourceLink>. Původní experimenty jsou v archivu ECMWF MARS, identifikátory uvádí studie. Balíček obrázků není celý předpovědní systém.</li>
         <li><SourceLink id="WEB_Wyoming_Upper_Air_Archive">University of Wyoming: archiv radiosondáží</SourceLink>, použitý pro výškové profily ve studii Mirallese a kol.</li>
         <li><a href={`${media}/vysledky-studii.csv`}>Přepis zde použitých čísel ze studií</a> zachovává jednotky, rozsah a různé intervaly. Neobsahuje původní měřicí řady.</li>

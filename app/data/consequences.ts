@@ -218,7 +218,7 @@ export const consequenceAreas: ConsequenceArea[] = [
             mechanism: drySoilAndHeat,
             study: {
               title: "Pšenice Rebel v Praze-Ruzyni",
-              summary: "V roce 2018 sklidili vědci z parcel, kam po odkvětu nedopadl déšť, 4,12 tuny zrna na hektar. Na kontrolních parcelách stejné odrůdy byl výnos 7,03 tuny a se závlahou 8,19 tuny na hektar.",
+              summary: "V roce 2018 sklidili vědci z parcel, které od kvetení chránil před vydatnějším deštěm přístřešek, 4,12 tuny zrna na hektar. Na kontrolních parcelách stejné odrůdy byl výnos 7,03 tuny a se závlahou 8,19 tuny na hektar.",
               sources: [{ id: "DOI_10_3390_agronomy12122941", label: "Výnosy a teplota porostu jednotlivých variant" }],
             },
           },

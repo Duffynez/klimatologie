@@ -247,18 +247,19 @@
           5.6
         ]
       },
-      "note": "Studie pro jednotlivé oblasti uvádí jen medián souboru, rozptyl výpočtů je v jejím obrázku 2."
+      "note": "Studie pro jednotlivé oblasti uvádí jen medián souboru. Rozdělení jednotlivých výpočtů ukazuje obrázek 1 pouze pro plochu a trvání sucha v celé Evropě."
     },
     "europe": {
-      "source": "abstrakt a oddíl výsledků",
+      "source": "abstrakt, obr. 1 a text k němu",
+      "note": "Plocha a trvání největšího sucha za třicetileté období při dané úrovni oteplení, medián výpočtů. Hodnoty 24 a 22 jsou údaje za znaménkem ± v abstraktu, jejich význam hlavní text neupřesňuje.",
       "areaMedian15": 18.7,
       "areaMedian30": 26.2,
       "areaIncreasePercent": 40,
-      "areaIncreaseSd": 24,
+      "areaIncreasePlusMinus": 24,
       "durationMedian15": 20,
       "durationMedian30": 55,
       "populationMoreThan15Percent": 42,
-      "populationSd": 22
+      "populationPlusMinus": 22
     }
   },
   "trnka": {

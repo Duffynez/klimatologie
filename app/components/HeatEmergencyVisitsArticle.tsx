@@ -58,7 +58,9 @@ export function HeatEmergencyVisitsArticle() {
         </details>
         <h2 id="cesko">Urgentní příjmy v Česku</h2>
         <p>
-          Také mezi pražskými nemocnicemi se červnová hlášení lišila. Fakultní nemocnice Motol
+          Při vedrech v červnu 2026 hlásila Fakultní nemocnice Ostrava přibližně o pětinu více
+          pacientů. Fakultní nemocnice Brno ve stejné době výraznější nárůst nezaznamenala.
+          Také mezi pražskými nemocnicemi se hlášení lišila. Fakultní nemocnice Motol
           a Homolka uvedla nárůst o 10 až 15 %, Všeobecná fakultní nemocnice o 15 až 25 %.
           Ministerstvo zdravotnictví zveřejnilo odhady jednotlivých pracovišť. Neuvedlo, kolik
           pacientů tam přicházelo před vedry ani s jak dlouhým obdobím nemocnice nárůst porovnávaly.{" "}
@@ -93,8 +95,8 @@ export function HeatEmergencyVisitsArticle() {
           Všeobecná zdravotní pojišťovna
           evidovala v roce 2024 s diagnózou „Účinky horka a světla“ 1 665 léčených pojištěnců,
           v roce 2025 jich bylo 1 277. Počet akutních hospitalizací přitom klesl ze 66 na 61.
-          Pojišťovna do počtu léčených zahrnuje také ošetření v ordinacích. Z těchto dvou ročních
-          součtů proto nevyčteme, kolik lidí přišlo na pohotovost za konkrétní vlny veder.{" "}
+          Tabulka nerozlišuje, zda pacienty ošetřila pohotovost, nebo jiný lékař. Z těchto dvou
+          ročních součtů proto nevyčteme, kolik lidí přišlo na pohotovost za konkrétní vlny veder.{" "}
           <SourceLink id="WEB_VZP_Ucinky_Horka_2025">(VZP ČR, tabulka do roku 2024)</SourceLink>{" "}
           <SourceLink id="WEB_VZP_Ucinky_Horka_2026">(aktualizace s údaji za rok 2025)</SourceLink>
         </p>
@@ -230,9 +232,9 @@ export function HeatEmergencyVisitsArticle() {
           Červnová vedra v roce 2021 zachytila také síť pohotovostí v Oregonu, Washingtonu,
           Idahu a na Aljašce.
           V hlášeních hledala jak zmínky o horku v důvodu návštěvy, tak diagnózy
-          spojené s vysokou venkovní teplotou. Když se jeden člověk vrátil podruhé, vznikl další
-          záznam. Z 3 504 návštěv kvůli horku za květen a červen jich 2 779 připadlo na šest dnů
-          od 25. do 30. června.{" "}
+          spojené s vysokou venkovní teplotou. Zpráva počítá návštěvy, nikoli
+          jednotlivé osoby. Z 3 504 návštěv kvůli horku za květen a červen jich 2 779 připadlo
+          na šest dnů od 25. do 30. června.{" "}
           <SourceLink id="DOI_10_15585_mmwr_mm7029e1">(Schramm a kol. 2021)</SourceLink>
         </p>
         <p>
@@ -343,9 +345,10 @@ export function HeatEmergencyVisitsArticle() {
         <h3 id="deti">Dětské pohotovosti</h3>
         <p>
           Ve dvou nemocnicích v kanadském městě London zaznamenali od června do srpna v letech
-          2002–2019 celkem 95 454 dětských návštěv. Místní maximum 33,1 °C patřilo
+          2002–2019 celkem 95 454 dětských návštěv. Ošetření kvůli úrazům
+          autoři do denních počtů nezahrnuli. Místní maximum 33,1 °C patřilo
           k nejteplejšímu procentu letních dnů. Ve srovnání s maximem 21 °C byl odhadovaný
-          počet návštěv při započtení odezvy až do sedmého dne o 22 % vyšší
+          počet těchto návštěv při započtení odezvy až do sedmého dne o 22 % vyšší
           (95% interval 12 až 32 %). Nejzřetelněji se zvýšení projevilo druhý až pátý den po horku.{" "}
           <SourceLink id="DOI_10_1093_pch_pxaa096">(Wilk a kol. 2021, obrázek 1)</SourceLink>
         </p>
@@ -479,12 +482,14 @@ export function HeatEmergencyVisitsArticle() {
           <SourceLink id="DOI_10_3390_diseases14050176">(Pinto a kol. 2026, obrázek 5 a tabulka 3)</SourceLink>
         </p>
         <p>
-          U dětí zkoumala Laura Schapiro se svými kolegy také to, za jak dlouho po vedru přicházejí
-          potíže. Jejich přehled zahrnuje 113 publikací o vlivu horka na zdraví dětí.
-          Z nich se 22 věnuje návštěvám pohotovostí nebo přijetím do nemocnice. Osm pochází
-          z Austrálie a sedm z USA. Přehled vychází mimo jiné z obou popsaných studií dětských
-          pohotovostí v Kanadě a USA, které sledovaly děti až týden po horkém dni.{" "}
-          <SourceLink id="DOI_10_1016_j_joclim_2024_100335">(Schapiro a kol. 2024, oddíl 3.2.2)</SourceLink>
+          Vlivem horka na zdraví dětí se zabývá přehled Laury Schapiro a jejích kolegů.
+          Zahrnuje 113 publikací. Z nich se 22 věnuje návštěvám pohotovostí nebo přijetím
+          do nemocnice. Osm pochází z Austrálie a sedm z USA. Přehled vychází mimo jiné z obou popsaných studií dětských
+          pohotovostí v Kanadě a USA.{" "}
+          <SourceLink id="DOI_10_1016_j_joclim_2024_100335">(Schapiro a kol. 2024, oddíl 3.2.2)</SourceLink>{" "}
+          Obě tyto původní práce započítaly návštěvy až do sedmého dne po horkém dni.{" "}
+          <SourceLink id="DOI_10_1093_pch_pxaa096">(Wilk a kol. 2021)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1289_EHP8083">(Bernstein a kol. 2022)</SourceLink>
         </p>
 
         <h3 id="prehled-ledvinove-koliky">Ledvinová kolika</h3>
@@ -566,6 +571,20 @@ export function HeatEmergencyVisitsArticle() {
             <SourceLink id="DOI_10_7910_DVN_QHPZOX">(data k opakování přepočtu)</SourceLink>
           </p>
           <p>
+            Průměr za všechny dny dohromady vychází v našem přepočtu na 61,6 návštěvy denně
+            v Gaborone a 157,9 v Karáčí. Studie uvádí 62 a 157. Pro Karáčí ovšem při stejné
+            hranici 4 °C udává 104 dnů po oteplení a 2 690 ostatních, zatímco náš přepočet 68
+            a 2 714. Příčinu tohoto rozdílu jsme nezjistili.{" "}
+            <SourceLink id="DOI_10_1371_journal_pone_0214242">(van der Linden a kol. 2019, tabulky 2 a 3)</SourceLink>
+          </p>
+          <p>
+            Ve Veroně autoři napočítali 74 dnů nad hranicí 28,8 °C, kterou odhadli pro
+            návštěvy bez nejméně naléhavých případů. Ve veřejných datech leží nad touto hranicí
+            i nad hranicí 28,6 °C shodně 75 dnů. Rozdíl jednoho dne studie nevysvětluje.{" "}
+            <SourceLink id="DOI_10_1371_journal_pone_0141054">(Ghirardi a kol. 2015, výsledky)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1371_journal_pone_0141054_s002">(příloha S1)</SourceLink>
+          </p>
+          <p>
             Seattleský tým vyřadil z 2 103 návštěv 57 návštěv lidí mladších 18 let a 249 bez
             zařaditelné diagnózy. Součty jsou veřejné. K ověření diagnózy jednotlivce je třeba
             přístup k chráněným záznamům. Seattle leží ve sledované americké oblasti a část
@@ -610,7 +629,8 @@ export function HeatEmergencyVisitsArticle() {
             Ve zbývajících pěti se nárůst projevil jen u některých skupin pacientů nebo diagnóz.
             Záleží také na tom, kolik dní po vedru ještě započítáme. Ve dvou nemocnicích
             v kanadském městě London byl nárůst
-            dětských návštěv nejzřetelnější od druhého do pátého dne po horkém dni.{" "}
+            dětských návštěv z jiných příčin než kvůli úrazu nejzřetelnější
+            od druhého do pátého dne po horkém dni.{" "}
             <SourceLink id="DOI_10_1111_1742_6723_14317">(Wu a kol. 2023)</SourceLink>{" "}
             <SourceLink id="DOI_10_1093_pch_pxaa096">(Wilk a kol. 2021, obrázek 1)</SourceLink>
           </p>

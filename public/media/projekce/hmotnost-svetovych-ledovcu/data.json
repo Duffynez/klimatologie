@@ -207,13 +207,13 @@
         "median": 40,
         "low": 8,
         "high": 97,
-        "range": "Medián přibližně 40 mm, 95% rozpětí souboru"
+        "range": "Medián přibližně 40 mm, 95% rozpětí souboru podle textu práce, popisek rozšířeného obrázku 5 uvádí 90 %"
       },
       {
         "label": "Novější výpočty s modely CMIP6 kalibrované na výškových mapách",
         "low": 32,
         "high": 67,
-        "range": "95% rozpětí, medián práce neuvádí"
+        "range": "95% rozpětí podle textu práce, medián práce neuvádí"
       }
     ]
   },

@@ -387,7 +387,7 @@ test("publishes glacier mechanisms with seasonal evidence, energy tests and dela
   assert.ok(body, "The mechanism must replace the catalogue outline");
   assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)"/g)].map(m => m[1]), ["co-vysvetlujeme", "hypotezy", "pribehy", "jak-mechanismus-funguje", "shrnuti", "prameny"]);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
-  assert.match(html, /20\. listopadu 2026/);
+  assert.match(html, /25\. prosince 2026/);
   for (const id of ["test-mala-doba-ledova", "test-sarennes", "test-morteratsch", "test-odezva-cela"]) assert.ok(body.includes(`id="${id}"`));
   const bibliography = body.slice(body.indexOf('<h2 id="prameny"'));
   const catalogue = await readFile(new URL("dist/client/zdroje/index.html", root), "utf8");
@@ -512,7 +512,7 @@ test("publishes ice-sheet mechanisms with distinct water and ice budgets and tra
   assert.ok(body, "Replace the catalogue outline with the full article");
   assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)"/g)].map(m => m[1]), ["co-vysvetlujeme", "hypotezy", "pribehy", "jak-mechanismus-funguje", "shrnuti", "prameny"]);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
-  assert.match(html, /20\. listopadu 2026/);
+  assert.match(html, /25\. prosince 2026/);
   for (const id of ["test-reka", "test-gronska-bilance", "test-larsen", "test-spodek-selfu"]) {
     assert.ok(body.includes(`id="${id}"`));
   }
@@ -637,7 +637,7 @@ test("publishes the permafrost mechanism with complete evidence paths and reprod
   assert.ok(body, "Publish the full article at the existing catalogue address");
   assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)"/g)].map(m => m[1]), ["co-vysvetlujeme", "hypotezy", "pribehy", "jak-mechanismus-funguje", "shrnuti", "prameny"]);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
-  assert.match(html, /<p class="page-lead__meta">21\. listopadu 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
   assert.equal((body.match(/<h4 id="test-/g) ?? []).length, 4);
   const bibliography = body.slice(body.indexOf('<h2 id="prameny"'));
   for (const id of new Set([...body.matchAll(/href="\/zdroje#([^"]+)"/g)].map(m => m[1]))) {
@@ -748,7 +748,7 @@ test("phenology mechanism publishes the full argument with working evidence path
   const html = await readFile(new URL("dist/client" + route + "/index.html", root), "utf8");
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body, "Replace the outline at the existing address with a full article");
-  assert.match(html, /<p class="page-lead__meta">21\. listopadu 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
   assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)"/g)].map(match => match[1]),
     ["co-vysvetlujeme", "hypotezy", "pribehy", "jak-mechanismus-funguje", "shrnuti", "prameny"]);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
@@ -2442,7 +2442,7 @@ test("publishes the heat and emergency visits article with checkable daily data 
     readFile(new URL("public/sitemap.xml", root), "utf8"),
   ]);
   assert.match(html, /<h1>Vedra a návštěvy pohotovostí<\/h1>/);
-  assert.match(html, /<time dateTime="2026-12-02">2\. prosince 2026<\/time>/i);
+  assert.match(html, /<time dateTime="2026-12-25">25\. prosince 2026<\/time>/i);
   assert.ok(html.includes('href="/dusledky/#tema-vedra-a-zdravi"'));
   const legacyDetail = directory.match(/<article\b[^>]*\bid="vedra-a-zdravi"[^>]*>([\s\S]*?)<\/article>/)?.[1];
   assert.ok(legacyDetail?.includes('href="' + path + '"'));

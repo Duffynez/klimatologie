@@ -20,9 +20,13 @@ Profil není důkaz sám o sobě. Naměřené hodnoty a podmínky testu jsou v �
 
 teplo-od-povrchu.svg
 Princip: letní přísun tepla dolů a zimní omezení ztráty tepla pod sněhem.
-Podklad: Lachenbruch 1994, s. 12–20.
+Podklad: Lachenbruch 1994, s. 12–21.
 DOI https://doi.org/10.3133/ofr94694
 Plný text https://pubs.usgs.gov/of/1994/0694/report.pdf
+Letní příjem slunečního záření, odraz světla od sněhu a tání sněhu:
+Westermann et al. 2009, oddíly 3.2, 4.6 a 5.
+https://doi.org/10.5194/tc-3-245-2009
+https://tc.copernicus.org/articles/3/245/2009/tc-3-245-2009.pdf
 Terénní zkouška: Hinkel a Hurd 2006, zejména obr. 4, 7, 8, tab. 2.
 DOI https://doi.org/10.1657/1523-0430(2006)38[530:PDATFS]2.0.CO;2
 Plný text https://www.tandfonline.com/doi/full/10.1657/1523-0430%282006%2938%5B530%3APDATFS%5D2.0.CO%3B2
@@ -32,6 +36,15 @@ Rozsah 2–14 °C v textu je místní zimní rozdíl oproti kontrole, ne trend z
 Celoroční účinek zahrnuje i opožděné odtání závěje a změnu vodních poměrů.
 
 Další porovnání
+Lachenbruch 1959: útlum teplotních výkyvů s hloubkou, s. 1 a 26–27,
+a vliv tloušťky a hustoty sněhu na teplotu půdy, s. 10 a 28–30.
+https://doi.org/10.3133/b1083A
+https://pubs.usgs.gov/bul/1083a/report.pdf
+Kade a Walker 2008: pokus s odstraněním rostlin a přidáním mechu.
+https://doi.org/10.1657/1523-0430(06-029)[KADE]2.0.CO;2
+https://www.geobotany.org/library/pubs/KadeA2008_aaar_40_96.pdf
+Biskaborn et al. 2019: vzduch, sníh a teplota ve vrtech, změny tloušťky sněhu a obr. 4.
+https://doi.org/10.1038/s41467-018-08240-4
 Clow 2014: opakovaná měření 1973–2013, oteplení ve 20 m o 2–3 °C od konce
 osmdesátých let je předběžné regionální vyhodnocení v oddílu 3, nikoli globální údaj.
 https://doi.org/10.5194/essd-6-201-2014

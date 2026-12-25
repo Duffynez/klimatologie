@@ -8,7 +8,7 @@ import styles from "./ProjectionFigure.module.css";
 const media = "/media/projekce/atlanticka-cirkulace";
 const weijer = "DOI_10_1029_2019GL086075";
 const smeed = "DOI_10_1002_2017GL076350";
-const rapid = "DOI_10_5285_3bb1f764_5e6c_4b27_e063_7086abc03b0b";
+const rapid = "DOI_10_5285_33826d6e_801c_b0a7_e063_7086abc0b9db";
 const worthington = "DOI_10_5194_os_17_285_2021";
 const terhaar = "DOI_10_1038_s41467_024_55297_5";
 const gregory = "DOI_10_1029_2005GL023209";
@@ -19,6 +19,7 @@ const ditlevsen = "DOI_10_1038_s41467_023_39810_w";
 const benYami = "DOI_10_1126_sciadv_adl4841";
 const drijfhout = "DOI_10_1088_1748_9326_adfa3b";
 const jackson = "DOI_10_5194_gmd_16_1975_2023";
+const levermann = "DOI_10_1175_JCLI4232_1";
 const bellomo = "DOI_10_1038_s41467_021_24015_w";
 const ipcc = "DOI_10_1017_9781009157896_011";
 const sv = new Intl.NumberFormat("cs-CZ", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
@@ -190,7 +191,7 @@ export function AtlanticCirculationProjectionArticle() {
         </p>
         <p>
           Autoři zároveň upozorňují, že záznam je příliš krátký, aby oddělil dlouhodobou změnu vyvolanou
-          oteplením od kolísání trvajícího desetiletí. Pokles po roce 2008 byl podle nich řádově rychlejší než
+          oteplením od kolísání trvajícího desetiletí. Pokles v letech 2007–2011 byl podle nich řádově rychlejší než
           dlouhodobý trend, který modely přisuzují oteplení, a proto ho připisují hlavně
           kolísání. <SourceLink id={smeed}>(Smeed a kol. 2018, oddíl 1)</SourceLink>
         </p>
@@ -233,7 +234,7 @@ export function AtlanticCirculationProjectionArticle() {
           výslovně uvádějí, že se s nimi neshodují. Mezivládní panel pro změnu klimatu (IPCC) proto ve svém
           hodnocení z roku 2021 přisoudil rekonstruovaným i modelovaným změnám AMOC ve 20. století nízkou
           spolehlivost. Pro projekci z toho plyne, že ji nelze opřít o měřený dlouhodobý trend. Pevné je jen
-          měřítko, tedy dnešní síla kolem 17 Sv. <SourceLink id={worthington}>(Worthington a kol. 2021, abstrakt)</SourceLink> <SourceLink id={ipcc}>(IPCC 2021, kapitola 9, shrnutí, s. 1215)</SourceLink>
+          měřítko, tedy dnešní síla kolem 17 Sv. <SourceLink id={worthington}>(Worthington a kol. 2021, abstrakt)</SourceLink> <SourceLink id={ipcc}>(IPCC 2021, kapitola 9, shrnutí, s. 1214)</SourceLink>
         </p>
 
         <h2 id="co-ridi">Proudění slábne, protože voda na severu méně houstne a hůř klesá</h2>
@@ -259,7 +260,8 @@ export function AtlanticCirculationProjectionArticle() {
           prouděním mají méně stabilně navrstvený severní Atlantik. Změny tepla a sladké vody u hladiny v nich proto
           pronikají hlouběji, okruh se víc změlčí a víc zeslábne. Rozdíly mezi projekcemi podle autorů vznikají
           hlavně tím, jak moc se okruh změlčí. <SourceLink id={bonan}>(Bonan a kol. 2025, abstrakt a oddíl Results)</SourceLink> Jiná
-          studie stejný vztah připisuje mořskému ledu. Obě vysvětlení vedou k témuž závěru: dnešní síla proudění
+          studie stejný vztah připisuje mořskému ledu. Kde je proudění slabé, sahá led dál na jih, při oteplení víc
+          ustoupí a odkrytá hladina pak ztrácí víc tepla. To slábnutí brzdí. <SourceLink id={levermann}>(Levermann a kol. 2007, abstrakt a oddíly 4 a 6)</SourceLink> Obě vysvětlení vedou k témuž závěru: dnešní síla proudění
           prozrazuje, jak citlivě model reaguje na oteplení. <SourceLink id={weijer}>(Weijer a kol. 2020, oddíl 4)</SourceLink>
         </p>
         <p>
@@ -368,9 +370,9 @@ export function AtlanticCirculationProjectionArticle() {
         </p>
         <p>
           Souhrnné hodnocení IPCC z roku 2021 označilo pokles AMOC v 21. století za velmi pravděpodobný při všech
-          scénářích. Kvantitativním projekcím poklesu však přisoudilo nízkou spolehlivost, protože modely se v síle
-          a vývoji proudění výrazně liší. Konkrétní čísla tohoto oddílu je proto třeba číst jako nejlepší dostupný
-          odhad, nikoli jako přesnou předpověď. <SourceLink id={ipcc}>(IPCC 2021, kapitola 9, shrnutí, s. 1215)</SourceLink>
+          scénářích. Kvantitativním projekcím poklesu však přisoudilo nízkou spolehlivost, protože se rekonstrukce
+          a modely neshodují ve vývoji ve 20. století a modelům i měřením chybějí důležité procesy. Konkrétní čísla tohoto oddílu je proto třeba číst jako nejlepší dostupný
+          odhad, nikoli jako přesnou předpověď. <SourceLink id={ipcc}>(IPCC 2021, kapitola 9, shrnutí, s. 1214)</SourceLink>
         </p>
 
         <h2 id="po-roce-2100">Po roce 2100 se proudění při velmi vysokých emisích v prodloužených výpočtech zastavuje</h2>
@@ -446,25 +448,26 @@ export function AtlanticCirculationProjectionArticle() {
           Systém, který se blíží bodu zvratu, se po náhodném vychýlení vrací do původního stavu pomaleji. Jedna
           studie tyto znaky hledala v teplotě hladiny subpolárního Atlantiku v letech 1870–2020, kterou použila jako
           nepřímý ukazatel síly proudění. Od ní odečetla dvojnásobek změny průměrné teploty hladiny celé Země. Ze
-          statistického modelu vyšel zvrat v roce 2057 s 95% intervalem spolehlivosti 2025–2095. <SourceLink id={ditlevsen}>(Ditlevsen a Ditlevsen 2023, abstrakt a oddíl Results)</SourceLink>
+          statistického modelu vyšel zvrat v roce 2065 s 95% intervalem spolehlivosti 2037–2109. Jde o opravená čísla.
+          V roce 2025 autoři oznámili chybu ve výpočetním kódu, kvůli které původně uváděli rok 2057. <SourceLink id={ditlevsen}>(Ditlevsen a Ditlevsen 2023, opravené znění z roku 2025, oddíl Results)</SourceLink>
         </p>
         <p>
           Výsledek platí za předpokladů, které autoři sami vyjmenovávají. Ukazatel má věrně sledovat proudění,
           podmínky se mají měnit rovnoměrně a zvolený statistický model má být přibližně správný. Při odečtení
-          jednonásobku globální změny místo dvojnásobku se zvrat posune asi o 25 let
-          později. <SourceLink id={ditlevsen}>(Ditlevsen a Ditlevsen 2023, oddíly Results a Discussion)</SourceLink>
+          jednonásobku globální změny místo dvojnásobku se zvrat posune asi o 58 let
+          později. <SourceLink id={ditlevsen}>(Ditlevsen a Ditlevsen 2023, opravené znění, oddíly Discussion a Methods, tab. 1)</SourceLink>
         </p>
         <p>
-          Pozdější rozbor stejné metody došel k závěru, že nejistoty jsou na spolehlivý odhad roku zvratu příliš
-          velké. S různými soubory teploty hladiny vycházel zvrat od 2000. let až po 3000. léta. Při započtení
+          Rozbor z roku 2024 prověřil tutéž metodu ještě v původním znění před opravou. Došel k závěru, že nejistoty
+          jsou na spolehlivý odhad roku zvratu příliš velké. S různými soubory teploty hladiny vycházel zvrat od 2000. let až po 3000. léta. Při započtení
           nejistoty měření sahalo rozpětí od roku 2050 až po stav, kdy zvrat vůbec nenastane. Samotná volba
           ukazatele posunula odhad o 70 let. <SourceLink id={benYami}>(Ben-Yami a kol. 2024, oddíly Results a Discussion)</SourceLink>
         </p>
         <Figure id="graf-cas-zvratu" file="cas-zvratu" height={250}
-          alt="Ditlevsen a Ditlevsen 2023 odhadli zvrat na rok 2057 s rozpětím 2025 až 2095. Při zahrnutí nejistoty měření vychází od roku 2050 až po žádný zvrat a s různými soubory teploty hladiny od 2000. let po 3000. léta.">
-          Statistické odhady roku zvratu AMOC z teploty hladiny. Kosočtverec a úsečka nahoře jsou původní odhad
-          s 95% intervalem spolehlivosti. Šedé úsečky ukazují, jak se stejný výpočet mění při zahrnutí nejistoty
-          měření a při použití různých souborů teploty hladiny. Šipka znamená, že rozpětí sahá až ke stavu bez
+          alt="Ditlevsen a Ditlevsen 2023 odhadli po opravě z roku 2025 zvrat na rok 2065 s rozpětím 2037 až 2109. Při zahrnutí nejistoty měření vychází od roku 2050 až po žádný zvrat a s různými soubory teploty hladiny od 2000. let po 3000. léta.">
+          Statistické odhady roku zvratu AMOC z teploty hladiny. Kosočtverec a úsečka nahoře jsou odhad
+          po opravě z roku 2025 s 95% intervalem spolehlivosti. Šedé úsečky ukazují, jak se výpočet mění při zahrnutí
+          nejistoty měření a při použití různých souborů teploty hladiny. Vznikly metodou ve znění před opravou. Šipka znamená, že rozpětí sahá až ke stavu bez
           zvratu. Klimatologie.eu podle prací <SourceLink id={ditlevsen}>Ditlevsen a Ditlevsen (2023)</SourceLink>, CC BY 4.0,
           a <SourceLink id={benYami}>Ben-Yami a kol. (2024)</SourceLink>, CC BY-NC 4.0.
         </Figure>
@@ -504,7 +507,8 @@ export function AtlanticCirculationProjectionArticle() {
           Zhroucení by mělo podstatně větší následky. V modelu CESM se během něj severozápadní Evropa ochlazovala
           o více než 1 °C za desetiletí a únorová teplota v norském Bergenu asi o 3,5 °C za desetiletí. U některých
           pobřeží stoupla hladina moře jen kvůli změně proudění o více než 70 cm. Jde o jeden model v pokusu bez
-          globálního oteplení, který by část ochlazení v reálném světě vyrovnalo. <SourceLink id={westen}>(van Westen a kol. 2024, oddíl Results a obr. 3)</SourceLink>
+          globálního oteplení. <SourceLink id={westen}>(van Westen a kol. 2024, oddíl Results a obr. 3)</SourceLink> Při vysokých emisích
+          může oteplení skleníkovými plyny takové ochlazení i převážit. <SourceLink id={drijfhout}>(Drijfhout a kol. 2025, oddíl 4)</SourceLink>
         </p>
 
         <h2 id="srovnani-s-merenim">Průměr modelů odpovídá měřené síle, jednotlivé modely i stavba proudění se ale liší</h2>
@@ -534,7 +538,7 @@ export function AtlanticCirculationProjectionArticle() {
         </p>
         <p>
           Přímou zkoušku starších projekcí proti pozdějšímu vývoji měření zatím neumožňují. Modely předpokládaly
-          pomalý pokles, kdežto měřený pokles po roce 2008 byl řádově rychlejší a autoři ho připisují hlavně
+          pomalý pokles, kdežto měřený pokles v letech 2007–2011 byl řádově rychlejší a autoři ho připisují hlavně
           kolísání. Na dlouhodobý trend je záznam RAPID podle nich stále příliš krátký. Zúžený odhad proto
           nestojí na měřeném trendu, ale na průměrné síle, kterou měření určují spolehlivě. <SourceLink id={smeed}>(Smeed a kol. 2018, oddíl 1)</SourceLink>
         </p>
@@ -584,15 +588,15 @@ export function AtlanticCirculationProjectionArticle() {
         <p>
           Ostřeji se studie rozcházejí v otázce zhroucení. Rozbor 34 modelů po náhlém zvýšení CO₂ zhroucení do 90 let
           nenašel, prodloužené projekce ho po roce 2100 při velmi vysokých emisích ukazují ve všech případech
-          a statistický odhad z teploty hladiny ho klade do tohoto století. Liší se časovým horizontem, zadáním
-          i tím, zda vycházejí z modelů s jejich známými chybami, nebo z nepřímého ukazatele v měření. <SourceLink id={baker}>(Baker a kol. 2025, abstrakt)</SourceLink> <SourceLink id={drijfhout}>(Drijfhout a kol. 2025, abstrakt)</SourceLink> <SourceLink id={ditlevsen}>(Ditlevsen a Ditlevsen 2023, abstrakt)</SourceLink>
+          a statistický odhad z teploty hladiny klade zvrat k roku 2065 s intervalem až za rok 2100. Liší se časovým horizontem, zadáním
+          i tím, zda vycházejí z modelů s jejich známými chybami, nebo z nepřímého ukazatele v měření. <SourceLink id={baker}>(Baker a kol. 2025, abstrakt)</SourceLink> <SourceLink id={drijfhout}>(Drijfhout a kol. 2025, abstrakt)</SourceLink> <SourceLink id={ditlevsen}>(Ditlevsen a Ditlevsen 2023, opravené znění, oddíl Results)</SourceLink>
         </p>
         <p>
           IPCC v roce 2021 uvedl se střední spolehlivostí, že pokles před rokem 2100 nepřejde v náhlé zhroucení.
           Autoři prodloužených projekcí navrhují toto hodnocení v příští zprávě přehodnotit. Spor by rozhodla delší
           měření hlubokého promíchávání a přenosu sladké vody přes jižní okraj Atlantiku a lepší pozorování
           cirkulace v Jižním a Tichém oceánu. Pro odpověď článku z něj plyne, že zhroucení do roku 2100 je podle
-          většiny modelových prací nepravděpodobné, po roce 2100 však při vysokých emisích reálné. <SourceLink id={ipcc}>(IPCC 2021, kapitola 9, shrnutí, s. 1215)</SourceLink> <SourceLink id={drijfhout}>(Drijfhout a kol. 2025, oddíl Conclusions)</SourceLink> <SourceLink id={baker}>(Baker a kol. 2025, oddíl o budoucím vývoji)</SourceLink>
+          většiny modelových prací nepravděpodobné, po roce 2100 však při vysokých emisích reálné. <SourceLink id={ipcc}>(IPCC 2021, kapitola 9, shrnutí, s. 1214)</SourceLink> <SourceLink id={drijfhout}>(Drijfhout a kol. 2025, oddíl Conclusions)</SourceLink> <SourceLink id={baker}>(Baker a kol. 2025, oddíl o budoucím vývoji)</SourceLink>
         </p>
 
         <h2 id="nejistoty">Na čem spolehlivost odpovědi závisí</h2>

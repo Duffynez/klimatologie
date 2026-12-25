@@ -1,7 +1,7 @@
 """Vykreslí grafy článku Jak dlouho mohou trvat vlny veder v Evropě?
 
 Všechna čísla čte ze souboru data.json, kde je u každé hodnoty uvedeno místo v původní studii.
-Vlastní výpočty (násobení sklonu úrovní oteplení a srovnání s měřením) provádí tento skript.
+Vlastní výpočet (srovnání začátku křivky modelů s měřením) provádí tento skript.
 Vyžaduje ReportLab. Spuštění: python3 graf.py
 """
 
@@ -75,52 +75,68 @@ LONGEST = "délka nejdelší vlny (dny)"
 DAYS = "dny ve vlnách veder za sezónu"
 
 
-def projected_lengthening():
-    """Vlastní výpočet: sklon na 1 °C krát úroveň oteplení. Vrací tabulku pro text článku."""
-    rows = []
-    for region in ("NEU", "MED"):
-        median, low, high = rate(LONGEST, region)
-        for warming in (1.0, 1.5, 2.0, 3.0, 4.0):
-            rows.append((region, warming, median * warming, low * warming, high * warming))
-    return rows
+def at_level(quantity, region, warming):
+    """Změna odečtená z obrázku 2 při dané úrovni oteplení (medián 27 modelů)."""
+    levels = DATA["perkinsGibson2017"]["changeAtLevel"]
+    return levels[quantity][region][levels["levels"].index(warming)]
+
+
+def model_trend(quantity, region):
+    """Tempo za desetiletí při naměřeném oteplování: celý první stupeň, jeho první a druhá polovina."""
+    trend = DATA["hadcrut5"]["trendPerDecade"]
+    half, one = at_level(quantity, region, 0.5), at_level(quantity, region, 1)
+    return one * trend, 2 * half * trend, 2 * (one - half) * trend
 
 
 def main_result():
-    d = canvas(470, "O kolik se prodlouží nejdelší vlna veder léta")
-    text(d, 14, 428, "Prodloužení proti klimatu let 1861–1890, dny", 12, MUTED)
-    x = lambda w: 70 + 85 * w
-    y = lambda days: 60 + 4.6 * days
-    for tick in range(0, 71, 10):
-        line(d, x(0), y(tick), x(4), y(tick))
+    curves = DATA["perkinsGibson2017"]["changeAtLevel"]
+    levels = curves["levels"]
+    d = canvas(620, "O kolik se prodlouží nejdelší vlna veder léta")
+    text(d, 14, 574, "A. Prodloužení proti klimatu let 1861–1890, dny", 13, INK, True)
+    x = lambda w: 50 + 74 * w
+    y = lambda days: 256 + 5 * days
+    for tick in range(0, 61, 10):
+        line(d, x(0), y(tick), x(5), y(tick))
         text(d, x(0) - 8, y(tick) - 4, str(tick), 11, MUTED, anchor="end")
-    for w in range(0, 5):
+    for w in range(0, 6):
         line(d, x(w), y(0), x(w), y(0) - 5, MUTED)
-        text(d, x(w), y(0) - 18, f"+{w} °C", 11, MUTED, anchor="middle")
-    text(d, x(2), 14, "Globální oteplení vůči letům 1861–1890", 12, MUTED, anchor="middle")
+        text(d, x(w), y(0) - 18, f"+{w} °C" if w else "0 °C", 11, MUTED, anchor="middle")
+    text(d, x(2.5), 220, "Globální oteplení vůči letům 1861–1890", 12, MUTED, anchor="middle")
     for region in ("MED", "NEU"):
+        points = list(zip(levels, curves["longestWave"][region]))
+        for (w1, v1), (w2, v2) in zip(points, points[1:]):
+            line(d, x(w1), y(v1), x(w2), y(v2), REGION[region], 2.6)
+        for w, v in points:
+            dot(d, x(w), y(v), REGION[region], 5 if w in (2, 4) else 3)
+    for w in (2, 4):
+        med, neu = at_level("longestWave", "MED", w), at_level("longestWave", "NEU", w)
+        text(d, x(w) - 6, y(med) + 10, f"+{med:.0f} dní", 12, REGION["MED"], True, "end")
+        text(d, x(w) + 6, y(neu) - 17, f"+{neu:.0f} dní", 12, REGION["NEU"], True)
+    line(d, 64, 538, 84, 538, REGION["MED"], 2.6)
+    text(d, 90, 534, "Středomoří, medián 27 modelů", 12)
+    line(d, 64, 518, 84, 518, REGION["NEU"], 2.6)
+    text(d, 90, 514, "Severní a střední Evropa, medián", 12)
+    text(d, 14, 186, "B. Průměrné tempo mezi 0,5 a 5 °C, dny na 1 °C", 13, INK, True)
+    r = lambda v: 110 + 15 * v
+    for tick in range(0, 21, 5):
+        line(d, r(tick), 74, r(tick), 172)
+        text(d, r(tick), 58, str(tick), 11, MUTED, anchor="middle")
+    for i, (region, name) in enumerate((("MED", ["Středomoří"]), ("NEU", ["Severní", "a střední Evropa"]))):
         median, low, high = rate(LONGEST, region)
-        d.add(Polygon([x(0), y(0), x(4), y(4 * high), x(4), y(4 * low)],
-                      fillColor=PALE[region], fillOpacity=0.55, strokeColor=None))
-    for region in ("MED", "NEU"):
-        median, low, high = rate(LONGEST, region)
-        line(d, x(0), y(0), x(4), y(4 * median), REGION[region], 2.6)
-        for w in (1.5, 2.0):
-            dot(d, x(w), y(w * median), REGION[region])
-    med2 = rate(LONGEST, "MED")[0] * 2
-    neu2 = rate(LONGEST, "NEU")[0] * 2
-    text(d, x(2) - 6, y(med2) + 10, f"+{med2:.0f} dní", 12, REGION["MED"], True, "end")
-    text(d, x(2) + 8, y(neu2) - 16, f"+{cz(neu2)} dne", 12, REGION["NEU"], True)
-    line(d, 84, 388, 104, 388, REGION["MED"], 2.6)
-    text(d, 110, 384, "Středomoří, medián 27 modelů", 12)
-    line(d, 84, 368, 104, 368, REGION["NEU"], 2.6)
-    text(d, 110, 364, "Severní a střední Evropa, medián", 12)
-    d.add(Rect(84, 342, 9, 10, fillColor=PALE["MED"], strokeColor=None))
-    d.add(Rect(95, 342, 9, 10, fillColor=PALE["NEU"], strokeColor=None))
-    text(d, 110, 343, "1. až 99. percentil modelů (rozpětí)", 12)
+        yy = 146 - 46 * i
+        for j, part in enumerate(name):
+            text(d, 14, yy - 4 + 7 * (len(name) - 1) - 14 * j, part, 11, INK, True)
+        line(d, r(low), yy, r(high), yy, PALE[region], 10)
+        ring(d, r(median), yy, REGION[region], 5)
+        text(d, r(median), yy + 10, cz(median), 12, REGION[region], True, "middle")
+    text(d, 14, 34, "Pruh v části B: 1. až 99. percentil modelů. Část A rozpětí nemá,", 11, MUTED)
+    text(d, 14, 20, "studie ho pro jednotlivé úrovně neuvádí. Část A je náš odečet z obr. 2c,", 11, MUTED)
+    text(d, 14, 6, "část B tabulka 1. Perkins-Kirkpatrick a Gibson (2017).", 11, MUTED)
     save(d, "hlavni-vysledek.svg", "Prodloužení nejdelší vlny veder podle globálního oteplení",
-         "Při globálním oteplení o 2 °C oproti letům 1861–1890 je nejdelší vlna veder sezóny ve Středomoří podle "
-         "mediánu 27 modelů o 17 dní delší, v severní a střední Evropě o 8,4 dne. Rozpětí modelů sahá ve "
-         "Středomoří od 8 do 35 dní, v severní a střední Evropě od 3,8 do 26 dní.")
+         "Při globálním oteplení o 2 °C oproti letům 1861–1890 je nejdelší vlna veder sezóny podle mediánu "
+         "27 modelů ve Středomoří asi o 7 dní delší, v severní a střední Evropě asi o 6 dní. Při 4 °C je to asi "
+         "30 a 14 dní. Průměrné tempo mezi 0,5 a 5 °C je ve Středomoří 8,5 dne na 1 °C s rozpětím modelů 4 až 17,5, "
+         "v severní a střední Evropě 4,2 dne s rozpětím 1,9 až 13.")
 
 
 def box(d, x, y, w, h, title, lines, color):
@@ -165,14 +181,14 @@ def calculation():
     text(d, 14, y(24) - 48, "Vlny: 7.–12. den (6 dní, nejdelší, tmavě) a 17.–19. den (3 dny).", 11, MUTED)
     box(d, 14, 112, 412, 104, "B. Od jednoho léta k číslu v článku",
         ["1. Hranice z let 1861–1890 v témže modelu a poli.", "2. Každé léto: délka nejdelší vlny (dny).",
-         "3. Průměr přes pole oblasti a přes roky úrovně oteplení.", "4. Sklon: změna délky na 1 °C globálního oteplení."],
+         "3. Průměr za pět let, kdy model drží danou úroveň oteplení.", "4. Změna proti letům 1861–1890, medián 27 modelů (obr. 2c)."],
         color)
     box(d, 14, 20, 412, 80, "C. Článek",
-        ["Sklon krát úroveň oteplení = prodloužení proti", "klimatu let 1861–1890 (náš přepočet)."], color)
+        ["Prodloužení při dané úrovni čteme z křivky v obr. 2c.", "Sklon z tab. 1 udává jen průměrné tempo na 1 °C."], color)
     save(d, "vypocet.svg", "Schéma určení délky vlny veder",
          "Ilustrační řada dvaceti denních maxim. Dny nad místní hranicí tvoří vlnu veder, jen když jdou nejméně "
-         "tři po sobě. Ukázka má dvě vlny, nejdelší trvá šest dní. Ze všech let a modelů se pak spočítá, o kolik se "
-         "délka nejdelší vlny mění na jeden stupeň globálního oteplení.")
+         "tři po sobě. Ukázka má dvě vlny, nejdelší trvá šest dní. Z pěti let, kdy model drží danou úroveň "
+         "oteplení, se spočítá průměrná délka a z 27 modelů medián její změny proti letům 1861–1890.")
 
 
 def days_vs_events():
@@ -211,35 +227,39 @@ def days_vs_events():
 
 
 def observed_vs_models():
-    """Vlastní srovnání: naměřený trend délky nejdelší vlny a trend, který odpovídá sklonu modelů."""
-    trend = DATA["hadcrut5"]["trendPerDecade"]
+    """Vlastní srovnání: naměřený trend délky nejdelší vlny a tempo modelů při oteplení od 0 do 1 °C."""
     observed = {row[0]: row[3] for row in DATA["perkinsLewis2020"]["rows"]}
-    d = canvas(310, "Naměřené prodlužování a sklon modelů")
-    text(d, 14, 268, "Změna délky nejdelší vlny veder, dny za desetiletí, 1950–2017", 12, MUTED)
-    x = lambda v: 170 + 85 * v
-    for tick in (0, 0.5, 1.0, 1.5, 2.0, 2.5):
-        line(d, x(tick), 80, x(tick), 250)
-        text(d, x(tick), 64, cz(tick), 11, MUTED, anchor="middle")
+    d = canvas(340, "Naměřené prodlužování a výpočet modelů")
+    text(d, 14, 298, "Změna délky nejdelší vlny veder, dny za desetiletí, 1950–2017", 12, MUTED)
+    x = lambda v: 170 + 300 * v
+    for tick in (0, 0.2, 0.4, 0.6, 0.8):
+        line(d, x(tick), 96, x(tick), 284)
+        text(d, x(tick), 80, cz(tick), 11, MUTED, anchor="middle")
+    layout = (("NEU", "Severní a střední Evropa", 266, (("NEU", "měření, severní Evropa"), ("CEU", "měření, střední Evropa"))),
+              ("MED", "Středomoří", 168, (("MED", "měření"),)))
     rows = []
-    for i, region in enumerate(("NEU", "MED")):
-        median, low, high = rate(LONGEST, region)
-        yy = 230 - 80 * i
-        text(d, 14, yy - 4, NAMES[region] if region == "MED" else "Severní Evropa", 12, INK, True)
-        text(d, 14, yy - 34, "měření (Berkeley Earth)", 11, MUTED)
-        text(d, 14, yy - 4 - 14, "modely × oteplení", 11, MUTED)
-        line(d, x(low * trend), yy - 14, x(high * trend), yy - 14, PALE[region], 9)
-        ring(d, x(median * trend), yy - 14, REGION[region], 5)
-        text(d, x(high * trend) + 8, yy - 18, cz(median * trend, 2), 12, REGION[region], True)
-        dot(d, x(observed[region]), yy - 30, REGION[region], 5.5)
-        text(d, x(observed[region]) + 10, yy - 34, cz(observed[region], 2), 12, INK, True)
-        rows.append((region, median * trend, low * trend, high * trend, observed[region]))
-    text(d, 14, 40, "Plný bod: naměřený trend. Kroužek a pruh: sklon 27 modelů", 11, MUTED)
-    text(d, 14, 26, "(medián, 1.–99. percentil) krát globální oteplení 0,15 °C za desetiletí", 11, MUTED)
-    text(d, 14, 12, "podle HadCRUT5. Definice vlny shodná, výchozí období hranice různé.", 11, MUTED)
+    for region, name, top, measured in layout:
+        text(d, 14, top, name, 12, INK, True)
+        for j, (key, label) in enumerate(measured):
+            yy = top - 20 - 20 * j
+            text(d, 14, yy - 4, label, 11, MUTED)
+            dot(d, x(observed[key]), yy, REGION[region], 5.5)
+            text(d, x(observed[key]) + 10, yy - 4, cz(observed[key], 2), 12, INK, True)
+        yy = top - 20 - 20 * len(measured)
+        middle, first, second = model_trend("longestWave", region)
+        text(d, 14, yy - 4, "modely, 0 až 1 °C", 11, MUTED)
+        line(d, x(first), yy, x(second), yy, PALE[region], 9)
+        ring(d, x(middle), yy, REGION[region], 5)
+        text(d, x(second) + 8, yy - 4, cz(middle, 2), 12, REGION[region], True)
+        rows.append((region, middle, first, second, *[observed[key] for key, _ in measured]))
+    text(d, 14, 54, "Plný bod: měření (Berkeley Earth). Kroužek: medián 27 modelů, prodloužení", 11, MUTED)
+    text(d, 14, 40, "při 1 °C krát oteplování 0,15 °C za desetiletí podle HadCRUT5.", 11, MUTED)
+    text(d, 14, 26, "Pruh: totéž pro první a druhou polovinu stupně, ne rozpětí modelů.", 11, MUTED)
+    text(d, 14, 12, "Definice vlny shodná, výchozí období hranice různé.", 11, MUTED)
     save(d, "srovnani-s-merenim.svg", "Naměřený trend délky nejdelší vlny veder a trend podle modelů",
-         "V severní Evropě se nejdelší vlna veder v letech 1950–2017 prodlužovala o 0,23 dne za desetiletí, "
-         "sklon modelů krát naměřené globální oteplení dává 0,62 dne s rozpětím 0,28 až 1,92. Ve Středomoří "
-         "je naměřený trend 0,61 dne za desetiletí, podle modelů 1,26 dne s rozpětím 0,59 až 2,59.")
+         "Nejdelší vlna veder se v letech 1950–2017 prodlužovala v severní Evropě o 0,23 dne za desetiletí a ve střední "
+         "Evropě o 0,36 dne. Medián modelů pro obě oblasti dohromady dává při stejném oteplování 0,37 dne. Ve Středomoří je "
+         "naměřený trend 0,61 dne za desetiletí, podle modelů 0,53 dne.")
     return rows
 
 
@@ -276,7 +296,8 @@ if __name__ == "__main__":
     days_vs_events()
     strongest()
     rows = observed_vs_models()
-    for row in projected_lengthening():
-        print("prodloužení", row[0], row[1], [round(v, 2) for v in row[2:]])
+    for region in ("NEU", "MED"):
+        print("prodloužení", region, [(w, at_level("longestWave", region, w)) for w in (1, 1.5, 2, 3, 4)])
+        print("dny ve vlnách za desetiletí", region, [round(v, 2) for v in model_trend("heatwaveDays", region)])
     for row in rows:
         print("srovnání", row[0], [round(v, 2) for v in row[1:]])

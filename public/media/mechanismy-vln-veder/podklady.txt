@@ -24,7 +24,8 @@ Rex (1950), blokování a jeho historické vymezení.
 DOI: 10.3402/tellusa.v2i3.8546
 Plný text: https://tellusjournal.org/articles/4050/files/659cecd46b781.pdf
 
-Dole a kol. (2011), ruské vedro a atmosférické blokování.
+Dole a kol. (2011), ruské vedro, atmosférické blokování, sestup vzduchu,
+menší oblačnost a přísun teplého vzduchu.
 DOI: 10.1029/2010GL046582
 Plný autorský rukopis: https://psl.noaa.gov/csi/pubs/docs/RussianHeatWave_revisedGRLmerged_version.pdf
 
@@ -46,7 +47,8 @@ Miralles a kol. (2014), půda a noční teplá vrstva nad povrchem.
 DOI: 10.1038/ngeo2141
 Plný text: https://climate.fas.harvard.edu/resource/mirallesea2014ngeopdf
 
-Leach a kol. (2024), atribuční pokus s předpovědním modelem.
+Leach a kol. (2024), atribuční pokus s předpovědním modelem. Úvod popisuje také
+ohřev sestupujícího vzduchu stlačením a silné sluneční záření u povrchu.
 DOI: 10.1038/s41467-024-48280-7
 Plný text: https://www.nature.com/articles/s41467-024-48280-7
 Zpracovaná data a kód k obrázkům: https://zenodo.org/records/10728125

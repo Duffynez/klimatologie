@@ -108,9 +108,10 @@
     ]
   },
   "tippingTime": {
-    "source": "Ditlevsen a Ditlevsen 2023, Nature Communications 14, 4254, DOI 10.1038/s41467-023-39810-w; Ben-Yami a kol. 2024, Science Advances 10, eadl4841, DOI 10.1126/sciadv.adl4841, oddíly Results a Discussion",
+    "source": "Ditlevsen a Ditlevsen 2023, Nature Communications 14, 4254, DOI 10.1038/s41467-023-39810-w, opravené znění podle opravy z roku 2025, DOI 10.1038/s41467-025-63201-y; Ben-Yami a kol. 2024, Science Advances 10, eadl4841, DOI 10.1126/sciadv.adl4841, oddíly Results a Discussion",
+    "note": "Původní znění první práce uvádělo rok 2057 a interval 2025–2095. Autoři v roce 2025 opravili chybu ve výpočetním kódu. Ben-Yami a kol. prověřovali metodu ve znění před opravou.",
     "rows": [
-      { "label": "Ditlevsen a Ditlevsen 2023, HadISST", "central": 2057, "low": 2025, "high": 2095, "meaning": "95% interval spolehlivosti" },
+      { "label": "Ditlevsen a Ditlevsen 2023, HadISST", "central": 2065, "low": 2037, "high": 2109, "meaning": "95% interval spolehlivosti" },
       { "label": "Stejná metoda, nejistota měření", "low": 2050, "high": null, "meaning": "od roku 2050 až po žádný zvrat (Ben-Yami a kol. 2024)" },
       { "label": "Stejná metoda, různé soubory teploty hladiny", "low": 2000, "high": 3000, "meaning": "od 2000. let (HadISST) po 3000. léta (ERSSTv5) (Ben-Yami a kol. 2024)" }
     ]

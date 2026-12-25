@@ -139,7 +139,7 @@ def main_result():
     text(d, 14, 46, "Sloupec: průměr přes povodí. Tenká čára: rozpětí mezi povodími", 11, MUTED)
     text(d, 14, 32, f"({cz(m['RCP2.6']['min'])} až {cz(m['RCP2.6']['max'], sign=True)} % a "
                     f"{cz(m['RCP8.5']['min'])} až {cz(m['RCP8.5']['max'])} %).", 11, MUTED)
-    text(d, 14, 14, "Jeníček a kol. (2021), oddíl 3.1. Muelchi a kol. (2021a), oddíl 4.1.", 11, MUTED)
+    text(d, 14, 14, "Jeníček a kol. (2021), oddíly 3.1 a 5. Muelchi a kol. (2021a), oddíl 4.1.", 11, MUTED)
     save(d, "hlavni-vysledek.svg", "Úbytek sněhu v Česku a změna letního průtoku ve Švýcarsku podle scénáře",
          "V 59 českých horských povodích se do let 2070–2099 zmenší největší zásoba vody ve sněhu o 29 % při nízkých "
          "a o 68 % při velmi vysokých emisích, mezi klimatickými řetězci o 13 až 76 %. V 93 švýcarských povodích klesne "
@@ -242,7 +242,7 @@ def elevation():
 
 def comparison():
     obs = DATA["weingartnerSchwanbeck2020"]["summerRatio2018to1961"]["rows"]
-    proj = DATA["muelchi2021lowflow"]["alpineSummerHalfYearChange_percent"]
+    proj = DATA["muelchi2021lowflow"]["summerHalfYearChange_percent"]
     d = canvas(440, "Měřené a vypočtené letní minimum průtoku")
     text(d, 14, 398, "Nejmenší sedmidenní průměr průtoku v létě, změna v procentech", 12, MUTED)
     x = scale(-60, 80)
@@ -261,18 +261,18 @@ def comparison():
         value_label(d, x, value, y)
     text(d, 14, 158, "B. Vypočteno, 2070–2099, velmi vysoké emise", 13, INK, True)
     y = 124
-    text(d, 14, y + 2, "Vysokohorská povodí", 11)
+    text(d, 14, y + 2, "Švýcarská povodí", 11)
     text(d, 14, y - 10, "květen až říjen", 11, MUTED)
     bar(d, x(0), x(proj["mean"]), y, 12, SCENARIO["RCP8.5"], hollow=True)
     value_label(d, x, proj["mean"], y)
-    text(d, 14, 46, "A: hodnota kolem roku 2018 proti hodnotě kolem roku 1961, medián povodí", 10, MUTED)
-    text(d, 14, 32, "daného typu (Weingartner a Schwanbeck 2020). B: průměr povodí proti", 10, MUTED)
+    text(d, 14, 46, "A: hodnota kolem roku 2018 proti hodnotě kolem roku 1961, medián, u ledovcových", 10, MUTED)
+    text(d, 14, 32, "způsob neuveden (Weingartner a Schwanbeck 2020). B: průměr povodí proti", 10, MUTED)
     text(d, 14, 18, "1981–2010, nejhlubší pokles v jednom povodí −74 % (Muelchi a kol. 2021b).", 10, MUTED)
     save(d, "srovnani-s-merenim.svg", "Měřená a vypočtená změna letního minima průtoku ve Švýcarsku",
          "Podle měření klesl nejmenší sedmidenní průtok v létě mezi roky 1961 a 2018 o 28 % ve sněhových povodích, "
          "o 32 % ve sněhových povodích předhůří, o 29 % v dešťových povodích a o 28 % v Juře. V ledovcových povodích "
-         "vzrostl o 65 %. Projekce pro velmi vysoké emise počítá ve vysokohorských povodích do let 2070–2099 "
-         "s poklesem letního minima o 40 %.")
+         "vzrostl o 65 %. Projekce pro velmi vysoké emise počítá ve švýcarských povodích do let 2070–2099 "
+         "s poklesem letního minima v průměru o 40 %.")
 
 
 def warming_levels():

@@ -20,7 +20,8 @@ const hadcrut = "DATA_HadCRUT_5_2_0_0_Annual_Ensemble";
 const chmi = "WEB_Cesky_hydrometeorologicky_us_Vlny_veder_v_historii_a_dnes_27ba4cfb";
 
 const one = new Intl.NumberFormat("cs-CZ", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-const longest = data.perkinsGibson2017.perDegree.rows.filter(row => row[0] === "délka nejdelší vlny (dny)");
+const atLevel = data.perkinsGibson2017.changeAtLevel;
+const slopes = data.perkinsGibson2017.perDegree.rows.filter(row => row[0] === "délka nejdelší vlny (dny)");
 
 type FigureProps = { id: string; file: string; height: number; alt: string; children: ReactNode };
 
@@ -39,28 +40,31 @@ function Figure({ id, file, height, alt, children }: FigureProps) {
 
 function LengtheningTable() {
   const levels = [1.5, 2, 3, 4];
-  const names: Record<string, string> = { MED: "Středomoří", NEU: "Severní a střední Evropa" };
+  const regions = [["MED", "Středomoří"], ["NEU", "Severní a střední Evropa"]] as const;
   return (
     <div className={styles.tableScroll}>
       <table className={styles.table}>
-        <caption>O kolik dní se prodlouží nejdelší vlna veder sezóny proti klimatu let 1861–1890</caption>
+        <caption>O kolik dní se prodlouží nejdelší vlna veder sezóny proti klimatu let 1861–1890, medián 27 modelů odečtený z grafu studie</caption>
         <thead>
           <tr>
             <th scope="col">Oblast</th>
             {levels.map(level => <th scope="col" key={level}>+{level.toLocaleString("cs-CZ")} °C</th>)}
+            <th scope="col">Průměrné tempo na 1 °C mezi 0,5 a 5 °C (rozpětí modelů)</th>
           </tr>
         </thead>
         <tbody>
-          {longest.map(([, region, median, low, high]) => (
-            <tr key={region as string}>
-              <th scope="row">{names[region as string]}</th>
-              {levels.map(level => (
-                <td key={level}>
-                  {one.format((median as number) * level)} ({one.format((low as number) * level)}–{one.format((high as number) * level)})
-                </td>
-              ))}
-            </tr>
-          ))}
+          {regions.map(([region, name]) => {
+            const [median, low, high] = (slopes.find(row => row[1] === region) ?? []).slice(2) as number[];
+            return (
+              <tr key={region}>
+                <th scope="row">{name}</th>
+                {levels.map(level => (
+                  <td key={level}>asi {Math.round(atLevel.longestWave[region][atLevel.levels.indexOf(level)])}</td>
+                ))}
+                <td>{one.format(median)} ({one.format(low)}–{one.format(high)})</td>
+              </tr>
+            );
+          })}
         </tbody>
       </table>
     </div>
@@ -88,8 +92,8 @@ function StudyTable() {
             <td>27 modelů CMIP5, velmi vysoké emise (RCP8.5)</td>
             <td>Denní maximum nad 90. percentilem dne, nejméně 3 dny, květen až září</td>
             <td>Hranice i oteplení z let 1861–1890</td>
-            <td>Nejdelší vlna +4,2 dne na 1 °C v severní a střední Evropě, +8,5 dne ve Středomoří. Dny ve vlnách +16,1 a +24,2 na 1 °C</td>
-            <td>1. až 99. percentil modelů</td>
+            <td>Nejdelší vlna při 2 °C asi +6 dní v severní a střední Evropě a +7 dní ve Středomoří, při 4 °C asi +14 a +30 dní (náš odečet z obr. 2c). Průměrné tempo +4,2 a +8,5 dne na 1 °C, dny ve vlnách +16,1 a +24,2 na 1 °C</td>
+            <td>1. až 99. percentil modelů, jen u tempa na 1 °C</td>
           </tr>
           <tr>
             <th scope="row"><SourceLink id={ruosteenoja}>Ruosteenoja a Jylhä 2023</SourceLink></th>
@@ -144,17 +148,20 @@ export function HeatwaveDurationProjectionArticle() {
 
         <p>
           Při globálním oteplení o 2 °C oproti letům 1861–1890 vychází nejdelší vlna veder léta ve střední
-          a severní Evropě o 8 dní delší, než byla v tehdejším klimatu. Ve Středomoří je delší o 17 dní. Jde
-          o medián 27 klimatických modelů. Nejméně citlivé modely dávají zhruba poloviční prodloužení,
-          nejcitlivější dvakrát až třikrát větší. Vlnou veder se tu rozumí nejméně tři dny po sobě, kdy denní
-          maximum teploty překročí hranici, kterou dané místo v dané části léta dříve překračovalo jen
-          v desetině dnů. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1 a oddíl Methods, náš přepočet)</SourceLink>
+          a severní Evropě asi o 6 dní delší, než byla v tehdejším klimatu. Ve Středomoří je delší asi o 7 dní.
+          S dalším oteplením se růst zrychluje, nejvíc ve Středomoří. Jde o medián 27 klimatických modelů, který
+          jsme odečetli z grafu ve studii a zaokrouhlili na celé dny. Rozpětí modelů pro jednotlivé úrovně
+          oteplení studie neuvádí. Vlnou veder se tu rozumí nejméně tři dny po sobě, kdy denní maximum teploty
+          překročí hranici, kterou dané místo v dané části léta dříve překračovalo jen v desetině dnů.
+          {" "}<SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2c a oddíl Methods, náš odečet)</SourceLink>
         </p>
         <p>
           Odpověď není jedno číslo ze tří důvodů. Délka vln roste s globálním oteplením, takže záleží na tom,
-          jak velkého oteplení svět dosáhne. Roste rychleji na jihu Evropy než na severu. A modely se v ní
-          rozcházejí víc než v samotné teplotě. Článek proto nejdřív ukáže, jak dlouhé vlny veder byly a jak se
-          prodlužovaly podle měření. Pak vysvětlí, proč se prodlužují, jak se jejich délka v modelech počítá,
+          jak velkého oteplení svět dosáhne. Při 4 °C vychází prodloužení asi o 14 dní ve střední a severní Evropě
+          a asi o 30 dní ve Středomoří. Délka roste rychleji na jihu Evropy než na severu, výrazně ale až při
+          oteplení nad 2 °C. A modely se v tempu prodlužování rozcházejí několikanásobně. Článek proto nejdřív
+          ukáže, jak dlouhé vlny veder byly a jak se prodlužovaly podle měření. Pak vysvětlí, proč se
+          prodlužují, jak se jejich délka v modelech počítá,
           co vychází pro jednotlivé části Evropy a pro Česko a jak výpočty obstály proti měření.
         </p>
 
@@ -190,8 +197,8 @@ export function HeatwaveDurationProjectionArticle() {
         <p>
           Rychleji než délka nejdelší vlny přibývá dní ve vlnách veder celkem. Ve střední Evropě to bylo 1,84 dne
           za desetiletí, ve Středomoří 2,61 dne. Ve Středomoří se tempo zrychluje. Pro trendy počítané od začátku
-          80. let přesahuje 6 dní za desetiletí. Stejné trendy dal i druhý, nezávisle sestavený soubor staničních
-          měření HadGHCND, se kterým autoři výsledky porovnali. <SourceLink id={lewis}>(Perkins-Kirkpatrick a Lewis 2020, tab. 1, obr. 3 a oddíl Results)</SourceLink>
+          80. let přesahuje 6 dní za desetiletí. Velmi podobné trendy dal ve společných oblastech i druhý soubor
+          staničních měření HadGHCND, se kterým autoři výsledky porovnali. <SourceLink id={lewis}>(Perkins-Kirkpatrick a Lewis 2020, tab. 1, obr. 1 a 3 a oddíl Results)</SourceLink>
         </p>
         <p>
           Jednotlivé vlny mohou trvat mnohem déle než průměr. Při vlně veder v létě 2015 zůstávala teplota podle
@@ -235,8 +242,8 @@ export function HeatwaveDurationProjectionArticle() {
           Z těchto dějů plyne, proč výsledek závisí na emisích a proč se modely rozcházejí. Posun rozdělení
           teplot sleduje globální oteplení, a to je dáno množstvím vypuštěných skleníkových plynů. Odezva půdy
           a proudění se ale mezi modely liší. Model, který má v létě sušší půdu nebo delší setrvání tlakových
-          výší, dá při stejném globálním oteplení delší vlny. Proto článek uvádí u každého výsledku rozpětí
-          modelů.
+          výší, dá při stejném globálním oteplení delší vlny. Proto článek uvádí rozpětí modelů všude, kde ho
+          studie zveřejnily.
         </p>
 
         <h2 id="vypocet">Jak se délka vln počítá</h2>
@@ -255,30 +262,41 @@ export function HeatwaveDurationProjectionArticle() {
         <p>
           Třetím krokem je globální oteplení. Pro každý model a rok se spočítá průměrná teplota celé Země
           vůči letům 1861–1890. Úroveň oteplení, například 1,5 °C, model dosáhne v roce, od kterého ji drží
-          nejméně pět let po sobě. Úrovně jdou po půl stupni. Ve čtvrtém kroku se délka nejdelší vlny přiřadí
-          k úrovni oteplení, při které nastala. V pátém kroku se proloží přímka, jejíž sklon udává změnu délky
-          na jeden stupeň globálního oteplení. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, oddíl Methods)</SourceLink>
+          nejméně pět let po sobě. Úrovně jdou po půl stupni. Ve čtvrtém kroku se délka nejdelší vlny
+          zprůměruje za těchto pět let a porovná se stavem v letech 1861–1890. Medián změn ze všech modelů tvoří
+          křivku, ze které pocházejí hlavní čísla článku. V pátém kroku se pro každý model proloží úrovněmi
+          od 0,5 do 5 °C přímka. Její sklon udává průměrnou změnu délky na jeden stupeň globálního oteplení. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, oddíl Methods)</SourceLink>
         </p>
         <p>
           Výsledek tedy není vztažen k roku, ale k úrovni oteplení. Autoři uvádějí, že se většina charakteristik
-          vln veder mění s globálním oteplením přibližně přímočaře. Výjimkou je počet vln v některých tropických
-          oblastech a zpomalování přírůstku dnů ve vlnách nad 2,5 až 3 °C tam, kde už vedro trvá většinu
-          sezóny. Pro Evropu to umožňuje převést sklon na prodloužení při dané úrovni oteplení. Tento převod je
-          náš: sklon násobíme úrovní oteplení. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, oddíl Results a Discussion)</SourceLink>
+          vln veder mění s globálním oteplením přibližně přímočaře. K výjimkám patří počet vln a také délka
+          nejdelší vlny, která ve většině oblastí mimo tropy roste od oteplení o 3,5 °C prudčeji. Přímka
+          proložená celým rozsahem proto nízké úrovně vystihuje
+          špatně. Kdybychom její sklon pro Středomoří vynásobili dvěma stupni, dostali bychom 17 dní místo 7,
+          které při 2 °C ukazuje sama křivka. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2c, oddíl Results a Discussion)</SourceLink>
+        </p>
+        <p>
+          Hodnoty pro jednotlivé úrovně práce v tabulce neuvádí, jsou jen v grafu. Odečetli jsme je proto
+          přímo z něj. Čáry grafu jsou v elektronické verzi článku uložené jako přesné úsečky, takže stačilo
+          změřit polohu jejich vrcholů a převést ji na dny podle popsané osy. Oblast určuje barva v legendě.
+          Chyba odečtu je menší než půl dne, čísla přesto zaokrouhlujeme na celé dny. Čára není hladká, protože
+          každý její bod vychází jen z pětiletých průměrů. Rozdíl jednoho dne mezi oblastmi proto není
+          spolehlivý. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2c, náš odečet)</SourceLink>
         </p>
         <Figure id="graf-vypoctu" file="vypocet" height={560}
-          alt="Ilustrační řada dvaceti denních maxim s hranicí 90. percentilu. Nad hranicí jsou dva dny na začátku, šest dní uprostřed a tři dny na konci. Vlnami veder jsou jen úseky se třemi a více dny, nejdelší trvá šest dní. Pod řadou jsou kroky od hranice z let 1861–1890 ke sklonu na jeden stupeň globálního oteplení.">
+          alt="Ilustrační řada dvaceti denních maxim s hranicí 90. percentilu. Nad hranicí jsou dva dny na začátku, šest dní uprostřed a tři dny na konci. Vlnami veder jsou jen úseky se třemi a více dny, nejdelší trvá šest dní. Pod řadou jsou kroky od hranice z let 1861–1890 k mediánu změny délky v 27 modelech při každé úrovni oteplení.">
           Jak vzniká číslo v článku. Horní část je ilustrace s vymyšlenými teplotami: plné body leží nad místní
           hranicí, prázdné pod ní a vodorovné proužky dole označují úseky, které se počítají jako vlna veder.
-          Dolní část shrnuje kroky výpočtu ve studii a náš převod sklonu na úroveň oteplení. Schéma Klimatologie.eu
+          Dolní část shrnuje kroky výpočtu ve studii a to, odkud článek bere svá čísla. Schéma Klimatologie.eu
           podle oddílu Methods práce <SourceLink id={gibson}>Perkins-Kirkpatrick a Gibson (2017)</SourceLink>.
         </Figure>
         <p>
-          Rozpětí, které článek uvádí, vyjadřuje rozdíly mezi modely. Z 27 sklonů vybrali autoři medián a 1. až
-          99. percentil. Při 27 modelech jde prakticky o rozsah od nejnižšího po nejvyšší model. Kolísání počasí
+          Rozpětí, které článek uvádí u průměrného tempa, vyjadřuje rozdíly mezi modely. Z 27 sklonů vybrali
+          autoři medián a 1. až 99. percentil. Při 27 modelech jde prakticky o rozsah od nejnižšího po nejvyšší model. Kolísání počasí
           z roku na rok rozpětí obsahuje jen zčásti. Autoři ho zvlášť odhadli z 21 výpočtů jednoho modelu a podle
           nich vysvětluje jen malou část rozdílů ve sklonu, ale větší část rozptylu při určité úrovni oteplení.
-          {" "}<SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1 a 3 a oddíl Results)</SourceLink>
+          Rozpětí změn při jednotlivých úrovních do článku kvůli jeho délce nezařadili.
+          {" "}<SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1 a 3 a oddíly Results a Methods)</SourceLink>
         </p>
         <p>
           Hranici každý model počítá ze svých vlastních teplot. Systematická chyba modelu, například o stupeň
@@ -291,33 +309,42 @@ export function HeatwaveDurationProjectionArticle() {
         <h2 id="co-vychazi">Co vychází</h2>
         <h3 id="nejdelsi-vlna">Nejdelší vlna sezóny</h3>
         <p>
-          Na každý stupeň globálního oteplení se nejdelší vlna veder sezóny ve Středomoří prodlouží podle mediánu
-          modelů o 8,5 dne. V severní a střední Evropě je to 4,2 dne, tedy zhruba polovina. Graf ukazuje, co
-          z toho plyne pro jednotlivé úrovně oteplení, a pás kolem čáry rozpětí modelů. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1)</SourceLink>
+          Nejdelší vlna veder sezóny se s globálním oteplením prodlužuje zpočátku pomalu a potom stále rychleji.
+          Horní část grafu ukazuje, o kolik dní je při jednotlivých úrovních oteplení delší než v letech
+          1861–1890. Čím strmější je čára, tím víc dní přidá další půlstupeň. Dolní část ukazuje průměrné tempo
+          přes celý rozsah a rozpětí modelů kolem něj. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2c a tab. 1)</SourceLink>
         </p>
-        <Figure id="graf-hlavni" file="hlavni-vysledek" height={470}
-          alt="Prodloužení nejdelší vlny veder roste s globálním oteplením. Při 2 °C je ve Středomoří medián 17 dní, v severní a střední Evropě 8,4 dne. Rozpětí modelů při 2 °C sahá ve Středomoří od 8 do 35 dní a v severní a střední Evropě od 3,8 do 26 dní.">
-          Prodloužení nejdelší vlny veder sezóny (květen až září) proti klimatu let 1861–1890. Čáry jsou medián
-          27 modelů CMIP5, pásy 1. až 99. percentil modelů. Body označují oteplení o 1,5 a 2 °C. Celý graf je
-          výpočet, měření v něm není. Vznikl naším vynásobením sklonu z tabulky 1 práce <SourceLink id={gibson}>Perkins-Kirkpatrick
-          a Gibson (2017)</SourceLink> úrovní oteplení. Graf Klimatologie.eu.
+        <Figure id="graf-hlavni" file="hlavni-vysledek" height={620}
+          alt="Prodloužení nejdelší vlny veder roste s globálním oteplením zrychleně. Při 2 °C je medián ve Středomoří asi 7 dní a v severní a střední Evropě asi 6 dní, při 4 °C asi 30 a 14 dní. Průměrné tempo mezi 0,5 a 5 °C je ve Středomoří 8,5 dne na 1 °C s rozpětím modelů 4 až 17,5, v severní a střední Evropě 4,2 dne s rozpětím 1,9 až 13.">
+          Nejdelší vlna veder sezóny (květen až září) ve 27 modelech CMIP5. Část A: medián prodloužení proti
+          klimatu let 1861–1890, body leží na úrovních oteplení po půl stupni. Hodnoty jsme odečetli z obr. 2c
+          práce <SourceLink id={gibson}>Perkins-Kirkpatrick a Gibson (2017, CC BY 4.0)</SourceLink> s chybou menší než půl dne.
+          Rozpětí modelů pro ně práce neuvádí. Část B: průměrné tempo podle tabulky 1, kroužek je medián, pruh
+          1. až 99. percentil modelů. Celý graf je výpočet, měření v něm není. Graf Klimatologie.eu.
         </Figure>
         <p>
-          Při oteplení o 2 °C to dává ve střední a severní Evropě prodloužení o 8 dní a ve Středomoří o 17 dní,
-          při 4 °C dvojnásobek. Rozdíl mezi oběma oblastmi se s oteplením zvětšuje, protože ve Středomoří roste
-          délka rychleji. Všechny hodnoty s rozpětím shrnuje tabulka. <SourceLink id={gibson}>(náš přepočet tab. 1 práce Perkins-Kirkpatrick a Gibson 2017)</SourceLink>
+          Při oteplení o 2 °C je prodloužení v obou oblastech podobné, ve střední a severní Evropě asi 6 dní a ve
+          Středomoří asi 7 dní. Další dva stupně ale přidají víc než první dva. Při 4 °C je prodloužení ve
+          Středomoří asi čtyřikrát větší než při 2 °C, ve střední a severní Evropě víc než dvakrát. Rozdíl mezi
+          oblastmi se tak rozevírá až při vyšším oteplení. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2c, náš odečet)</SourceLink>
+        </p>
+        <p>
+          Průměrné tempo shrnuje celý rozsah od 0,5 do 5 °C do jediného čísla. Ve Středomoří je to 8,5 dne na
+          stupeň, v severní a střední Evropě 4,2 dne. Pomalý začátek a rychlý konec se v něm zprůměrují, takže při
+          nízkém oteplení skutečné prodloužení nadsazuje. Hodí se k porovnání oblastí a modelů, ne k výpočtu
+          prodloužení při 1,5 nebo 2 °C. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1)</SourceLink>
         </p>
         <LengtheningTable />
         <p>
-          Tabulka ukazuje také velikost nejistoty. V severní a střední Evropě se nejcitlivější model od mediánu
-          liší víc než trojnásobně, ve Středomoří zhruba dvojnásobně. Spodní okraj je naopak blízko polovině
-          mediánu. Žádný z 27 modelů tedy nedává při oteplení vlnu stejně dlouhou jako dříve. Rozcházejí se
-          v tom, o kolik se prodlouží, nikoli v tom, zda se prodlouží. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1)</SourceLink>
+          Poslední sloupec tabulky ukazuje také velikost nejistoty. V severní a střední Evropě se tempo
+          nejcitlivějšího modelu od mediánu liší víc než trojnásobně, ve Středomoří zhruba dvojnásobně. Spodní
+          okraj je naopak blízko polovině mediánu. I ten je kladný, a proto usuzujeme, že se vlny s oteplením
+          prodlužují prakticky ve všech modelech. Modely se rozcházejí v tom, o kolik, nikoli v tom, zda. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1)</SourceLink>
         </p>
 
         <h3 id="dny-a-vlny">Dny ve vlnách a počet vln</h3>
         <p>
-          Prodlužování nejdelší vlny je součástí širší změny. Na každý stupeň globálního oteplení přibude
+          Prodlužování nejdelší vlny je součástí širší změny. Na každý stupeň globálního oteplení přibude v průměru
           v severní a střední Evropě 16,1 dne ve vlnách veder za sezónu, ve Středomoří 24,2 dne. Počet samostatných
           vln přitom roste pomalu, o 1,3 a 1,5 vlny na stupeň. Dní ve vlnách tak přibývá víc, než by odpovídalo
           novým krátkým vlnám. Část přírůstku nesou delší vlny. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1)</SourceLink>
@@ -391,9 +418,10 @@ export function HeatwaveDurationProjectionArticle() {
         <p>
           Otevřeně dostupnou projekci délky vln veder přímo pro české území jsme nenašli. Česko proto popisujeme
           pomocí oblastí, do kterých patří. V hlavním výpočtu leží na jižním okraji oblasti severní Evropy, která
-          sahá od 48. rovnoběžky po Skandinávii. Platí pro něj tedy sklon 4,2 dne na stupeň, s rozpětím 1,9 až 13
-          dní. Protože se prodloužení v Evropě zvětšuje od severu k jihu, je pravděpodobné, že skutečná hodnota
-          pro Česko leží nad průměrem celé oblasti. Výpočet pro menší oblast by to ale musel potvrdit. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1 a dopl. tab. S2)</SourceLink>
+          sahá od 48. rovnoběžky po Skandinávii. Platí pro něj tedy prodloužení asi o 6 dní při oteplení o 2 °C
+          a asi o 14 dní při 4 °C. Protože se prodloužení v Evropě zvětšuje od severu k jihu, je pravděpodobné, že
+          skutečná hodnota pro Česko leží nad průměrem celé oblasti. Výpočet pro menší oblast by to ale musel
+          potvrdit. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2c a dopl. tab. S2, náš odečet)</SourceLink>
         </p>
         <p>
           Novější práce s modely CMIP6 dělí Evropu jemněji. Česko leží převážně v její západní části, jen východní
@@ -435,33 +463,46 @@ export function HeatwaveDurationProjectionArticle() {
           {" "}<SourceLink id={ruosteenoja}>(Ruosteenoja a Jylhä 2023, oddíl 2.4)</SourceLink>
         </p>
         <p>
-          Druhým způsobem je proto porovnat naměřené prodlužování se sklonem modelů. Práci, která by to pro délku
-          vln v Evropě udělala přímo, jsme nenašli. Provedli jsme proto vlastní srovnání. Sklon modelů na jeden
-          stupeň jsme vynásobili tempem globálního oteplení v letech 1950–2017. Podle souboru HadCRUT5 činilo
-          0,15 °C za desetiletí, jde o sklon přímky proložené 68 ročními hodnotami. <SourceLink id={hadcrut}>(HadCRUT5, globální roční anomálie, náš výpočet)</SourceLink>
+          Druhým způsobem je proto porovnat naměřené prodlužování s tempem, které dávají modely. Práci, která by to
+          pro délku vln v Evropě udělala přímo, jsme nenašli. Provedli jsme proto vlastní srovnání. Nejdřív je
+          potřeba vědět, které části křivky měření odpovídá. Přímka proložená 68 ročními hodnotami souboru
+          HadCRUT5 stoupá mezi lety 1950 a 2017 z 0,05 na 1,04 °C nad průměr let 1861–1890. Měření tedy zachycuje
+          první stupeň oteplení. <SourceLink id={hadcrut}>(HadCRUT5, globální roční anomálie, náš výpočet)</SourceLink>
         </p>
-        <Figure id="graf-mereni" file="srovnani-s-merenim" height={310}
-          alt="V severní Evropě se nejdelší vlna veder v letech 1950–2017 prodlužovala o 0,23 dne za desetiletí, modely by při naměřeném oteplení dávaly 0,62 dne s rozpětím 0,28 až 1,92. Ve Středomoří je naměřený trend 0,61 dne za desetiletí, podle modelů 1,26 dne s rozpětím 0,59 až 2,58.">
+        <p>
+          Při oteplení o 1 °C ukazuje křivka modelů prodloužení o 2,5 dne v severní a střední Evropě a o 3,6 dne ve
+          Středomoří. Země se v letech 1950–2017 oteplovala o 0,15 °C za desetiletí. Když oba údaje
+          vynásobíme, dostaneme tempo, jakým by se nejdelší vlna prodlužovala podle modelů: 0,37 a 0,53 dne za
+          desetiletí. Průměrné tempo z tabulky 1 se sem nehodí, protože zahrnuje i rychlý růst při oteplení až
+          o 5 °C. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2c, náš odečet a výpočet)</SourceLink>
+        </p>
+        <Figure id="graf-mereni" file="srovnani-s-merenim" height={340}
+          alt="Nejdelší vlna veder se v letech 1950–2017 prodlužovala v severní Evropě o 0,23 dne za desetiletí a ve střední Evropě o 0,36 dne. Medián modelů pro obě oblasti dohromady dává při naměřeném oteplování 0,37 dne. Ve Středomoří je naměřený trend 0,61 dne za desetiletí, podle modelů 0,53 dne.">
           Změna délky nejdelší vlny veder v letech 1950–2017 v dnech za desetiletí. Plné body jsou naměřený trend
           ze souboru Berkeley Earth podle <SourceLink id={lewis}>Perkins-Kirkpatrick a Lewis (2020, tab. 1, CC BY 4.0)</SourceLink>.
-          Prázdné kroužky a pruhy jsou výpočet: sklon 27 modelů podle <SourceLink id={gibson}>Perkins-Kirkpatrick
-          a Gibson (2017, tab. 1)</SourceLink> krát globální oteplení 0,15 °C za desetiletí podle <SourceLink id={hadcrut}>HadCRUT5</SourceLink>,
-          medián a 1. až 99. percentil. Obě práce používají stejnou definici vlny, ale hranici z jiného období
-          a mírně jinak ohraničené oblasti. Graf Klimatologie.eu.
+          Prázdné kroužky jsou výpočet: medián prodloužení ve 27 modelech při oteplení o 1 °C podle <SourceLink id={gibson}>Perkins-Kirkpatrick
+          a Gibson (2017, obr. 2c, náš odečet)</SourceLink> krát globální oteplení 0,15 °C za desetiletí podle <SourceLink id={hadcrut}>HadCRUT5</SourceLink>.
+          Pruhy ukazují totéž zvlášť pro první a druhou polovinu stupně. Rozpětí modelů nevyjadřují, to práce pro
+          tuto část křivky neuvádí. Severní a střední Evropa tvoří v modelové práci jednu oblast, v měření dvě.
+          Graf Klimatologie.eu.
         </Figure>
         <p>
-          Měření i modely ukazují prodlužování stejným směrem. Naměřené tempo je ale nižší, než dává medián modelů.
-          V severní Evropě vychází 0,23 dne za desetiletí proti 0,62 dne z modelů, tedy těsně pod nejnižším
-          modelem. Ve Středomoří je naměřených 0,61 dne na spodním okraji rozpětí modelů, medián dává 1,26 dne.
-          U dní ve vlnách veder celkem leží měření v obou oblastech uvnitř rozpětí modelů, ale opět v jeho dolní
-          polovině. <SourceLink id={lewis}>(Perkins-Kirkpatrick a Lewis 2020, tab. 1)</SourceLink> <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1, náš výpočet)</SourceLink>
+          Měření i modely ukazují prodlužování stejným směrem a podobně rychlé. Ve střední Evropě se naměřené tempo
+          0,36 dne za desetiletí s mediánem modelů téměř kryje. V severní Evropě je naměřené prodlužování pomalejší,
+          činí 0,23 dne. Ve Středomoří je naopak o něco rychlejší, 0,61 dne proti 0,53 dne z modelů.
+          {" "}<SourceLink id={lewis}>(Perkins-Kirkpatrick a Lewis 2020, tab. 1)</SourceLink> <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2c, náš výpočet)</SourceLink>
         </p>
         <p>
-          Srovnání je hrubé a jeho rozdíl nelze přímo číst jako chybu modelů. Sklon modelů je proložený přes
-          oteplení až do 5 °C, zatímco měření zachycují první stupeň. Hranici měření počítají z let 1961–1990,
-          modely z let 1861–1890. Oblasti mají podobné, ale ne stejné hranice. A trend za 68 let zahrnuje
-          přirozené kolísání, které autoři modelů považují u jedné úrovně oteplení za podstatné. Žádnou z těchto
-          příčin jsme nevyčíslili.
+          Stejný postup pro počet dní ve vlnách veder dává podobný obraz. Z modelů vychází 1,5 dne za desetiletí pro
+          severní a střední Evropu, naměřené hodnoty 1,23 a 1,84 dne leží po obou stranách. Ve Středomoří je
+          naměřených 2,61 dne proti 2,4 dne z modelů. <SourceLink id={lewis}>(Perkins-Kirkpatrick a Lewis 2020, tab. 1)</SourceLink> <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2a, náš výpočet)</SourceLink>
+        </p>
+        <p>
+          Srovnání je hrubé a ani shodu, ani rozdíly nelze číst jako přesnou zkoušku modelů. Hranici měření počítají
+          z let 1961–1990, modely z chladnějších let 1861–1890. Hranice měření tedy leží výš a naměřené vlny spíše
+          zkracuje. Oblasti mají podobné, ale ne stejné hranice. Trend za 68 let zahrnuje i přirozené kolísání,
+          které autoři modelů považují u jedné úrovně oteplení za podstatné. Protože neznáme rozpětí modelů pro
+          první stupeň, nelze říct, zda je odchylka severní Evropy významná.
         </p>
         <p>
           U jiné veličiny ukazuje srovnání opačný směr. Teplota nejteplejšího letního dne rostla v západní Evropě
@@ -471,8 +512,8 @@ export function HeatwaveDurationProjectionArticle() {
           {" "}<SourceLink id={vautard}>(Vautard a kol. 2023, abstrakt a oddíl Results)</SourceLink> <SourceLink id={rousi}>(Rousi a kol. 2022, oddíl Discussion)</SourceLink>
         </p>
         <p>
-          Pro hlavní odpověď z toho plyne, že směr změny je dobře doložený, ale její tempo zatím měření přesně
-          neověřila. V severní a střední Evropě se vlny dosud prodlužovaly spíše podle méně citlivých modelů.
+          Pro hlavní odpověď z toho plyne, že směr změny je dobře doložený a že na prvním stupni oteplení odpovídá
+          měření i její velikost. Zrychlení, které modely počítají pro vyšší oteplení, zatím měření ověřit nemohlo.
           V západní Evropě naopak modely podceňují růst nejvyšších teplot, a pokud tento rozdíl vychází ze změny
           proudění, mohou podcenit i délku vln. Práci, která by porovnala starší zveřejněnou projekci délky vln
           s pozdějším měřením, jsme v otevřené literatuře nenašli. <SourceLink id={vautard}>(Vautard a kol. 2023, oddíl Discussion)</SourceLink>
@@ -494,33 +535,39 @@ export function HeatwaveDurationProjectionArticle() {
         <StudyTable />
         <p>
           Při stejné veličině se obě modelové práce shodují v řádu. Novější práce udává pro sever Evropy přírůstek
-          asi dvou týdnů ve vlnách veder mezi oteplením 0,5 a 2,0 °C. Na jeden stupeň to dělá podle našeho přepočtu
-          zhruba 9 dní, starší práce dává pro severní a střední Evropu 16,1 dne. <SourceLink id={ruosteenoja}>(Ruosteenoja a Jylhä 2023, oddíl 3.1)</SourceLink> <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1)</SourceLink>
+          asi dvou týdnů ve vlnách veder mezi oteplením 0,5 a 2,0 °C. Ze starší práce vychází mezi týmiž úrovněmi
+          pro severní a střední Evropu asi 21 dní. <SourceLink id={ruosteenoja}>(Ruosteenoja a Jylhä 2023, oddíl 3.1)</SourceLink> <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2a, náš odečet)</SourceLink>
         </p>
         <p>
-          Pro jih Evropy vychází z novější práce víc než 20 dní na stupeň, starší dává pro Středomoří 24,2 dne.
-          Na jihu se tedy obě práce shodují lépe než na severu. <SourceLink id={ruosteenoja}>(Ruosteenoja a Jylhä 2023, oddíl 3.1)</SourceLink> <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1)</SourceLink>
+          Pro jih Evropy udává novější práce víc než 30 dní, ze starší vychází pro Středomoří asi 28 dní.
+          Na jihu se tedy obě práce shodují lépe než na severu. <SourceLink id={ruosteenoja}>(Ruosteenoja a Jylhä 2023, oddíl 3.1)</SourceLink> <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2a, náš odečet)</SourceLink>
         </p>
         <p>
           Nižší hodnota novější práce pro sever má několik možných důvodů, které autoři přímo nerozebírají.
           Novější práce používá denní průměr teploty místo denního maxima a hranici určuje z teplot června až
-          srpna let 1961–2000. Přírůstek vztahuje k oteplení 0,5 °C, nikoli k předindustriálnímu stavu. Její oblast severní
+          srpna let 1961–2000, tedy z teplejšího období. Její oblast severní
           Evropy začíná až na 54. rovnoběžce, zatímco ve starší sahá na jih až k 48. rovnoběžce. Rozdíl tedy
           neříká, která generace modelů je přesnější, ale připomíná, že číslo závisí na definici.
         </p>
         <p>
-          Ve všech třech pracích platí stejné pořadí oblastí. Na jihu Evropy přibývá dní ve vlnách i délky
-          vln rychleji než na severu, a to v měření i v obou generacích modelů. Tato shoda nezávislých postupů má
-          větší váhu než kterékoli jednotlivé číslo. Pro odpověď článku z ní plyne, že rozdíl mezi Středomořím
-          a střední Evropou je doložen lépe než přesná velikost prodloužení.
+          Ve všech třech pracích platí stejné pořadí oblastí. Na jihu Evropy přibývá dní ve vlnách rychleji než na
+          severu, a to v měření i v obou generacích modelů. Totéž platí pro délku nejdelší vlny v obou pracích,
+          které ji pro evropské oblasti vyčíslily. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2 a tab. 1)</SourceLink> <SourceLink id={lewis}>(Perkins-Kirkpatrick a Lewis 2020, tab. 1)</SourceLink> <SourceLink id={ruosteenoja}>(Ruosteenoja a Jylhä 2023, oddíly 3.1 a 6.1)</SourceLink>
+        </p>
+        <p>
+          Velikost tohoto rozdílu závisí na úrovni oteplení. Při 2 °C činí u délky nejdelší vlny jen asi den, což je
+          v mezích nepřesnosti výpočtu. Při 4 °C je prodloužení ve Středomoří zhruba dvojnásobné. Pro odpověď článku
+          z toho plyne, že pořadí oblastí je doložené dobře, ale výrazný náskok Středomoří platí až pro silné
+          oteplení a stojí na jedné práci. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2c, náš odečet)</SourceLink>
         </p>
 
         <h2 id="nejistoty">Na čem spolehlivost odpovědi závisí</h2>
         <p>
           Spolehlivost odpovědi určují čtyři vlivy. Největší je rozdíl mezi modely, které se při stejném
           globálním oteplení rozcházejí v délce vln až několikanásobně. Druhým je úroveň oteplení, kterou určí
-          budoucí emise. Třetím je, že hlavní číslo stojí na jedné práci se staršími modely a že naměřené
-          prodlužování leží na spodním okraji jejího rozpětí. Čtvrtým je definice vlny, na které závisí
+          budoucí emise. Třetím je, že hlavní číslo stojí na jedné práci se staršími modely, která pro jednotlivé
+          úrovně oteplení neuvádí rozpětí, a že měření zatím ověřila jen první stupeň. Čtvrtým je definice vlny,
+          na které závisí
           konkrétní čísla, ale ne směr změny. Modely navíc nemusí správně zachytit změny proudění nad Evropou,
           a to může délku vln v západní Evropě posunout nahoru.
         </p>
@@ -529,14 +576,16 @@ export function HeatwaveDurationProjectionArticle() {
           <p>
             <strong>Rozdíly mezi modely.</strong> Rozpětí 1. až 99. percentilu sklonů zahrnuje při 27 modelech
             prakticky nejnižší i nejvyšší model. V severní a střední Evropě sahá od 1,9 do 13 dní na stupeň.
-            Autoři jej spojují hlavně s rozdílnou odezvou modelů v jednotlivých oblastech. Přirozené kolísání
-            vysvětluje podle 21 výpočtů jednoho modelu jen malou část rozdílů ve sklonu. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1 a 3)</SourceLink>
+            Autoři jej připisují hlavně fyzikálním rozdílům mezi modely, například zachyceným dějům, jejich
+            zjednodušení, rozlišení a citlivosti klimatu. Přirozené kolísání
+            vysvětluje podle 21 výpočtů jednoho modelu jen malou část rozdílů ve sklonu. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1 a oddíl Results)</SourceLink>
           </p>
           <p>
-            <strong>Přímočarý převod.</strong> Prodloužení při dané úrovni oteplení je náš součin sklonu a úrovně.
-            Autoři uvádějí, že se charakteristiky vln mění většinou přímočaře, ale výjimky existují. Pro úrovně
-            1,5 a 2 °C je převod blíž výchozímu stavu než u 4 °C, kde se už mohou projevit odchylky od přímky.
-            {" "}<SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, oddíl Results)</SourceLink>
+            <strong>Odečet z grafu.</strong> Prodloužení při dané úrovni oteplení čteme z mediánové křivky, samotný
+            odečet přidává chybu menší než půl dne. Větší nejistota je v křivce samé. Její body vycházejí
+            z pětiletých průměrů, takže v severní a střední Evropě se mezi 2 a 2,5 °C téměř nezvedne. Sklon
+            z tabulky 1 je medián sklonů jednotlivých modelů. Popisuje celý rozsah do 5 °C a pro 1,5 °C by
+            prodloužení nadsadil asi dvojnásobně. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2c, tab. 1 a oddíl Methods)</SourceLink>
           </p>
           <p>
             <strong>Velké oblasti.</strong> Oblast severní Evropy sahá od Česka po Skandinávii a průměr za ni
@@ -549,10 +598,11 @@ export function HeatwaveDurationProjectionArticle() {
             počítají vlny veder samy. Pro menší oblasti jsou odchylky větší. <SourceLink id={ruosteenoja}>(Ruosteenoja a Jylhä 2023, oddíly 2.4 a 6.2)</SourceLink>
           </p>
           <p>
-            <strong>Vlastní srovnání s měřením.</strong> Srovnání trendu za léta 1950–2017 se sklonem modelů
-            spojuje dvě práce s různým výchozím obdobím hranice a mírně jinými hranicemi oblastí. Tempo globálního
-            oteplení 0,15 °C za desetiletí je sklon přímky z 68 ročních hodnot HadCRUT5. Rozdíl mezi měřením
-            a mediánem modelů proto ukazuje směr, nikoli přesnou velikost chyby modelů. <SourceLink id={lewis}>(Perkins-Kirkpatrick a Lewis 2020)</SourceLink> <SourceLink id={hadcrut}>(HadCRUT5)</SourceLink>
+            <strong>Vlastní srovnání s měřením.</strong> Srovnání trendu za léta 1950–2017 se začátkem křivky modelů
+            spojuje dvě práce s různým výchozím obdobím hranice a mírně jinými hranicemi oblastí. Předpokládá, že
+            při nulovém oteplení je změna nulová. Podle první poloviny stupně by tempo modelů vyšlo asi o pětinu
+            nižší, podle druhé asi o pětinu vyšší. Shoda mediánu s měřením proto neznamená, že modely mají přesnost
+            na setiny dne. <SourceLink id={lewis}>(Perkins-Kirkpatrick a Lewis 2020)</SourceLink> <SourceLink id={hadcrut}>(HadCRUT5)</SourceLink>
           </p>
           <p>
             <strong>Proudění a půda.</strong> Modely podceňují růst nejvyšších teplot v západní Evropě, zčásti
@@ -566,9 +616,10 @@ export function HeatwaveDurationProjectionArticle() {
         <div className="method-conclusion">
           <p>
             Při globálním oteplení o 2 °C oproti letům 1861–1890 je nejdelší vlna veder léta ve střední a severní
-            Evropě podle mediánu 27 modelů o 8 dní delší a ve Středomoří o 17 dní delší. Modely se rozcházejí
-            v tom, o kolik se vlny prodlouží: od zhruba poloviny mediánu až po jeho dvoj- až trojnásobek.
-            Žádný z nich nedává vlny stejně dlouhé jako dříve. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, tab. 1, náš přepočet)</SourceLink>
+            Evropě podle mediánu 27 modelů asi o 6 dní delší a ve Středomoří asi o 7 dní delší. Růst se s oteplením
+            zrychluje, při 4 °C je to asi 14 a 30 dní. Čísla jsme odečetli z grafu studie, která pro ně neuvádí
+            rozpětí modelů. V průměrném tempu na 1 °C se modely rozcházejí od zhruba poloviny mediánu až po jeho
+            dvoj- až trojnásobek. <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017, obr. 2c a tab. 1, náš odečet)</SourceLink>
           </p>
           <p>
             Vlny se prodlužují, protože se rozdělení letních teplot posouvá nad pevnou hranici a dny na okrajích
@@ -579,17 +630,17 @@ export function HeatwaveDurationProjectionArticle() {
           </p>
           <p>
             Měření už prodlužování zachytila. Ve střední Evropě se nejdelší vlna v letech 1950–2017 prodlužovala
-            o 0,36 dne za desetiletí. V severní Evropě a ve Středomoří bylo naměřené tempo nižší, než dává medián
-            modelů při skutečném oteplení, a leželo na spodním okraji jejich rozpětí. V západní Evropě naopak
+            o 0,36 dne za desetiletí, téměř stejně jako podle mediánu modelů pro první stupeň oteplení. V severní
+            Evropě bylo naměřené tempo pomalejší než v modelech, ve Středomoří o něco rychlejší. V západní Evropě
             modely podceňují růst nejvyšších teplot. Pro Česko jsme otevřenou projekci délky vln nenašli. Patří do
-            oblasti se sklonem 4,2 dne na stupeň a v srpnu 2015 tu nastalo 16 tropických dnů po sobě.
-            {" "}<SourceLink id={lewis}>(Perkins-Kirkpatrick a Lewis 2020)</SourceLink> <SourceLink id={vautard}>(Vautard a kol. 2023)</SourceLink> <SourceLink id={chmi}>(ČHMÚ 2026)</SourceLink>
+            oblasti s prodloužením asi o 6 dní při 2 °C a v srpnu 2015 tu nastalo 16 tropických dnů po sobě.
+            {" "}<SourceLink id={lewis}>(Perkins-Kirkpatrick a Lewis 2020)</SourceLink> <SourceLink id={gibson}>(Perkins-Kirkpatrick a Gibson 2017)</SourceLink> <SourceLink id={vautard}>(Vautard a kol. 2023)</SourceLink> <SourceLink id={chmi}>(ČHMÚ 2026)</SourceLink>
           </p>
           <p>
             Na směr odpovědi se lze spolehnout, protože jej dokládají dvě generace modelů i měření. Na přesné
-            číslo méně, protože stojí na jedné práci, modely se v něm rozcházejí několikanásobně a měření jej
-            zatím neověřila. Rozdíl mezi rychlejším prodlužováním ve Středomoří a pomalejším ve střední a severní
-            Evropě je doložen lépe než velikost prodloužení samotného.
+            číslo méně, protože stojí na jedné práci, modely se v tempu rozcházejí několikanásobně a měření zatím
+            pokrývá jen první stupeň oteplení. Že se vlny ve Středomoří prodlužují rychleji než ve střední a severní
+            Evropě, ukazují modely i měření. Při 2 °C je ale tento rozdíl malý a výrazný je až při vyšším oteplení.
           </p>
         </div>
       </div>

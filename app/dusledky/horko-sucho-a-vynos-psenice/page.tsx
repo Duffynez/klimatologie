@@ -15,7 +15,7 @@ export default function WheatHeatDroughtPage() {
       <PageLead
         eyebrow="Důsledky / Úroda"
         title="Horko, sucho a výnos pšenice"
-        meta={<time dateTime="2026-12-04">4. prosince 2026</time>} />
+        meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
       <WheatHeatDroughtArticle />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-horko-sucho-a-vynos-psenice">
         ← Zpět na přehled důsledků

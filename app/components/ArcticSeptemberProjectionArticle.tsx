@@ -61,13 +61,13 @@ function StudyTable() {
             <td>Plocha ledu, první rok se zářijovým průměrem pod 1 milion km²</td>
             <td>Velmi nízké, nízké, střední a velmi vysoké emise</td>
             <td>Před rokem 2050 ve zřetelné většině výpočtů každého scénáře</td>
-            <td>Podíl jednotlivých výpočtů. První rok pod prahem v nich sahá od několika let před současností po konec století.</td>
+            <td>Podíl jednotlivých výpočtů. První rok pod prahem v nich sahá od několika let před současností po konec století, 21 z 243 výpočtů pod práh do roku 2100 neklesne.</td>
           </tr>
           <tr>
             <th scope="row">Kim a kol. 2023<small>10 modelů CMIP6 a tři družicová zpracování</small></th>
             <td>Plocha ledu, rok, kdy pod 1 milion km² klesne zářijový průměr modelů</td>
             <td>Nízké, střední, vysoké a velmi vysoké emise</td>
-            <td>Po zúžení měřením 30. až 50. léta ve všech scénářích. Bez zúžení 50. až 60. léta, při nízkých emisích vůbec.</td>
+            <td>Po zúžení měřením podle textu 30. až 50. léta ve všech scénářích, podle obr. 4e při nízkých emisích zhruba rok 2047, 2050 nebo 2067. Bez zúžení 50. až 60. léta, při nízkých emisích vůbec.</td>
             <td>Desetiletí, ve kterém pod práh poprvé klesne průměr modelů přepočtený podle měření.</td>
           </tr>
           <tr>
@@ -219,9 +219,10 @@ export function ArcticSeptemberProjectionArticle() {
           Z výstupu modelu vzniká výsledek ve třech krocích. V každé buňce se koncentrace ledu vynásobí plochou
           buňky a součin se sečte přes celou severní polokouli. Pro každý rok se vezme měsíční průměr za září.
           Nakonec se v každém výpočtu najde první rok, ve kterém tento průměr klesne pod 1 milion km². Jeden výpočet
-          tak dá jeden letopočet a soubor výpočtů dá jejich rozdělení. Z 243 výpočtů jich například 158 kleslo pod
+          tak dá nejvýše jeden letopočet a soubor výpočtů dá jejich rozdělení. Některé výpočty pod práh do roku 2100
+          neklesnou a žádný rok nedají. V souboru 243 výpočtů jich bylo 21. Ze všech 243 výpočtů jich například 158 kleslo pod
           práh dříve, než další emise CO₂ po roce 2019 dosáhly 1 000 miliard tun. Podle našeho přepočtu jsou to
-          zhruba dvě třetiny souboru. <SourceLink id={kim}>(Kim a kol. 2023, Methods)</SourceLink> <SourceLink id={notz}>(Notz a tým SIMIP 2020, oddíl 4)</SourceLink>
+          zhruba dvě třetiny souboru. <SourceLink id={kim}>(Kim a kol. 2023, Methods)</SourceLink> <SourceLink id={notz}>(Notz a tým SIMIP 2020, oddíl 4 a obr. 3)</SourceLink>
         </p>
         <Figure id="schema-vypoctu" file="vypocet" height={640}
           alt="Schéma pěti kroků. Emisní scénář vstupuje do klimatického modelu, model počítá podíl ledu v buňkách, z něj vzniká zářijová plocha ledu, ta se zužuje podle měření od roku 1979 a výsledkem je první rok s plochou pod 1 milion km². Ilustrační křivka klesá s výkyvy a první rok pod prahem je na ní vyznačen bodem.">
@@ -277,7 +278,8 @@ export function ArcticSeptemberProjectionArticle() {
           u středních emisí je studie uvádí v abstraktu bez dalšího vysvětlení a u nízkých emisí je neuvádí.
           Prázdné kolečko o řádek níže platí pro stejný jednoduchý vztah s hodnotami z modelů bez zúžení měřením,
           šipka znamená dobu po roce 2100. Šedý pás vyznačuje 30. až 50. léta, do kterých první září pod prahem
-          klade pro všechny čtyři scénáře studie Kim a kol. Ta udává výsledek jen s přesností na desetiletí.
+          klade pro všechny čtyři scénáře text studie Kim a kol. Ten udává výsledek jen s přesností na desetiletí.
+          Při nízkých emisích leží jedna ze tří hodnot v jejím obr. 4e až za pásem, zhruba v roce 2067.
           Barvy označují scénáře stejně jako v dalších grafech článku.
           Graf Klimatologie.eu podle čísel z prací <SourceLink id={bonan}>Bonan a kol. (2021)</SourceLink>
           {" "}a <SourceLink id={kim}>Kim a kol. (2023)</SourceLink>, CC BY 4.0.
@@ -286,14 +288,16 @@ export function ArcticSeptemberProjectionArticle() {
           Zúžení měřením posouvá výsledek k dřívějším rokům. Vztah k teplotě Arktidy dává pro velmi vysoké emise
           rok 2046 a pro střední emise rok 2051, v obou případech o více než deset let dříve než bez zúžení.
           Přepočet podle naměřeného úbytku klade pokles průměru modelů pod práh do 30. až 50. let, zatímco bez
-          přepočtu vychází na 50. až 60. léta. Postupy se rozcházejí u nízkých emisí. Podle přepočtu klesne plocha
-          pod práh ve stejných desetiletích jako u ostatních scénářů, podle vztahu k teplotě Arktidy až kolem roku
-          2091. Tomuto rozporu se věnuje samostatný oddíl níže. <SourceLink id={kim}>(Kim a kol. 2023, oddíl Results)</SourceLink> <SourceLink id={bonan}>(Bonan a kol. 2021, oddíl 4.1)</SourceLink>
+          přepočtu vychází na 50. až 60. léta. Postupy se rozcházejí u nízkých emisí. Text studie s přepočtem uvádí
+          stejná desetiletí jako u ostatních scénářů, tento souhrn je ale zaokrouhlený. Z jejího obr. 4e jsme pro nízké
+          emise odečetli zhruba rok 2047, 2050 nebo 2067 podle toho, které ze tří družicových zpracování se použije.
+          Podle vztahu k teplotě Arktidy klesne plocha pod práh až kolem roku
+          2091. Tomuto rozporu se věnuje samostatný oddíl níže. <SourceLink id={kim}>(Kim a kol. 2023, oddíl Results a obr. 4)</SourceLink> <SourceLink id={bonan}>(Bonan a kol. 2021, oddíl 4.1)</SourceLink>
         </p>
         <p>
           Výsledky těchto prací nelze přímo porovnávat, protože každá hledá něco jiného. Srovnání CMIP6 hledá
           první rok pod prahem v každém jednotlivém výpočtu. Studie s přepočtem hledá rok, kdy pod práh poprvé
-          klesne průměr všech modelů, a pracuje s tříletými průměry plochy. Studie se vztahem k teplotě Arktidy
+          klesne průměr všech modelů. Tříleté průměry plochy používá jen při odvození činitele z let 1979–2019. Studie se vztahem k teplotě Arktidy
           udává rok, do kterého jev nastane s danou pravděpodobností. <SourceLink id={notz}>(Notz a tým SIMIP 2020, oddíl 4)</SourceLink> <SourceLink id={kim}>(Kim a kol. 2023, Methods a popisek obr. 4)</SourceLink> <SourceLink id={bonan}>(Bonan a kol. 2021, oddíl 4.1)</SourceLink>
         </p>
 
@@ -331,26 +335,29 @@ export function ArcticSeptemberProjectionArticle() {
           dolní část totéž pro další emise CO₂ po roce 2019.
         </p>
         <Figure id="graf-podminky" file="otepleni-a-emise" height={400}
-          alt={`Ve všech 243 výpočtech klesne zářijová plocha ledu pod 1 milion km² při globálním oteplení ${signed(warming[0].low)} až ${signed(warming[0].high)} °C, ve 128 výpočtech vybraných modelů při ${signed(warming[1].low)} až ${signed(warming[1].high)} °C. Další emise CO₂ po roce 2019 sahají ve všech výpočtech od ${signed(emissions[0].low)} do více než 5 000 miliard tun, u vybraných modelů od ${signed(emissions[1].low)} do ${signed(emissions[1].high)} miliard tun. Odhad autorů studie je 200 až 1 100 miliard tun.`}>
+          alt={`Z 243 výpočtů kleslo do roku 2100 pod 1 milion km² zářijové plochy ledu ${warming[0].reached}, a to při globálním oteplení ${signed(warming[0].low)} až ${signed(warming[0].high)} °C. Ze 128 výpočtů vybraných modelů jich kleslo ${warming[1].reached}, při oteplení ${signed(warming[1].low)} až ${signed(warming[1].high)} °C. Další emise CO₂ po roce 2019 u nich sahají v celém souboru od ${signed(emissions[0].low)} do více než 5 000 miliard tun, u vybraných modelů od ${signed(emissions[1].low)} do ${signed(emissions[1].high)} miliard tun. Odhad autorů studie je 200 až 1 100 miliard tun.`}>
           Globální oteplení oproti předprůmyslovému stavu každého modelu a další emise CO₂ po roce 2019, při
           kterých zářijová plocha ledu poprvé klesne pod 1 milion km². Úsečky sahají od nejnižšího po nejvyšší
-          výpočet. Záporné emise znamenají, že výpočet klesl pod práh dříve,
+          výpočet a zahrnují jen výpočty, které do roku 2100 pod práh klesly. V celém souboru jich bylo 222 z 243,
+          u vybraných modelů 127 ze 128. Záporné emise znamenají, že výpočet klesl pod práh dříve,
           než bylo vypuštěno množství CO₂ odpovídající roku 2019. Šedý pás vyznačuje odhad, který autoři uvádějí. Graf
           ukazuje výpočty, nikoli měření. Graf Klimatologie.eu podle čísel
-          z práce <SourceLink id={notz}>Notz a tým SIMIP (2020)</SourceLink>, CC BY 4.0.
+          z práce <SourceLink id={notz}>Notz a tým SIMIP (2020), oddíl 4 a obr. 3</SourceLink>, CC BY 4.0.
         </Figure>
         <p>
-          Výběr modelů podle měření zužuje rozpětí oteplení z obou stran, na 1,3 až 2,9 °C. Rozpětí dalších emisí
+          Výběr modelů podle měření zužuje rozpětí oteplení z obou stran, na 1,3 až 2,9 °C. Horní mez je podle autorů
+          pravděpodobně příliš vysoká, protože v modelech CMIP6 ubývá ledu na stupeň oteplení méně než ve skutečnosti.
+          Přímý odhad z měření, který autoři citují, dává 1,7 ± 0,4 °C. Rozpětí dalších emisí
           se výběrem zmenší také, jak ukazuje dolní část grafu. Autoři uvádějí jako svůj odhad, že první září pod
           prahem nastane po dalších 200 až 1 100 miliardách tun CO₂ nad úroveň roku
           2019. <SourceLink id={notz}>(Notz a tým SIMIP 2020, oddíl 4)</SourceLink>
         </p>
         <p>
-          Tento odhad lze porovnat s odhadem, který sklon vztahu mezi ledem a emisemi bere přímo z měření. Podle
+          Do tohoto rozmezí autoři zahrnuli i starší odhad, který sklon vztahu mezi ledem a emisemi bere přímo z měření. Podle
           něj bude Severní ledový oceán v srpnu a září v průměru bez ledu nejvýše po dalších 800 miliardách tun
           CO₂. S přirozeným kolísáním, které autoři odhadli z měření i z modelových výpočtů, vychází rozmezí 500 až 1 100
-          miliard tun. Obě rozmezí se z velké části překrývají. Při dnešních emisích kolem 40 miliard tun ročně
-          odpovídá střední hodnota podle našeho přepočtu dvaceti letům. <SourceLink id={trajectory}>(Notz a Stroeve 2018, oddíl o budoucím vývoji)</SourceLink>
+          miliard tun. Překryv obou rozmezí proto není nezávislým potvrzením. Při dnešních emisích kolem 40 miliard tun ročně
+          odpovídá střední hodnota podle našeho přepočtu dvaceti letům. <SourceLink id={trajectory}>(Notz a Stroeve 2018, oddíl o budoucím vývoji)</SourceLink> <SourceLink id={notz}>(Notz a tým SIMIP 2020, oddíl 4)</SourceLink>
         </p>
         <p>
           Jiná studie se ptá, s jakou pravděpodobností klesne zářijová plocha pod práh při daném globálním
@@ -399,7 +406,8 @@ export function ArcticSeptemberProjectionArticle() {
           pravděpodobně kolem roku 2059. Největší posun přináší zúžení měřením u července, kde výpočet bez zúžení
           dává rok 2081 a zúžený výpočet rok 2052. Studie s přepočtem podle měření dochází k podobnému obrazu. Do
           roku 2100 v ní plocha klesá pod práh v srpnu a září při středních emisích a od června do října při velmi
-          vysokých emisích. <SourceLink id={bonan}>(Bonan a kol. 2021, oddíly 4.2 a 6)</SourceLink> <SourceLink id={kim}>(Kim a kol. 2023, oddíl Results)</SourceLink>
+          vysokých emisích. Její obr. 4f přitom při středních emisích ukazuje pokles pod práh také v říjnu, zhruba
+          kolem roku 2070, a podle jednoho ze tří družicových zpracování i v červenci. <SourceLink id={bonan}>(Bonan a kol. 2021, oddíly 4.2 a 6)</SourceLink> <SourceLink id={kim}>(Kim a kol. 2023, oddíl Results a obr. 4)</SourceLink>
         </p>
         <p>
           Hodnoticí zpráva IPCC shrnula výpočty CMIP6 tak, že při středních, vysokých a velmi vysokých emisích bude
@@ -495,21 +503,22 @@ export function ArcticSeptemberProjectionArticle() {
           U středních a vyšších emisí oba postupy s měřením kladou první září pod prahem mezi 30. a 50. léta.
           Tuto shodu ale nelze brát jako nezávislé potvrzení. Všechny tři novější práce vycházejí z modelů CMIP6
           a z družicových záznamů od roku 1979. Jiným postupem je odhad, který sklon vztahu mezi ledem a emisemi
-          bere z měření a dává nejvýše 800 miliard tun dalších emisí. <SourceLink id={notz}>(Notz a tým SIMIP 2020)</SourceLink> <SourceLink id={kim}>(Kim a kol. 2023)</SourceLink> <SourceLink id={bonan}>(Bonan a kol. 2021)</SourceLink> <SourceLink id={trajectory}>(Notz a Stroeve 2018)</SourceLink>
+          bere z měření a dává nejvýše 800 miliard tun dalších emisí. Srovnání CMIP6 jej ale už zahrnulo do svého
+          rozmezí 200 až 1 100 miliard tun. <SourceLink id={notz}>(Notz a tým SIMIP 2020)</SourceLink> <SourceLink id={kim}>(Kim a kol. 2023)</SourceLink> <SourceLink id={bonan}>(Bonan a kol. 2021)</SourceLink> <SourceLink id={trajectory}>(Notz a Stroeve 2018)</SourceLink>
         </p>
         <p>
-          Rozpor se týká nízkých emisí. Přepočet podle naměřeného úbytku dává i pro ně 30. až 50. léta, zatímco
-          vztah k teplotě Arktidy dává rok kolem 2091. Starší studie s rozsahem ledu při středních emisích
+          Rozpor se týká nízkých emisí. Přepočet podle naměřeného úbytku dává podle textu studie i pro ně 30. až
+          50. léta, podle jejího obr. 4e zhruba roky 2047 až 2067. Vztah k teplotě Arktidy naproti tomu dává rok kolem 2091. Starší studie s rozsahem ledu při středních emisích
           v tomto století pokles pod práh podle zúženého odhadu nenašla. Přepočet násobí budoucí změnu průměru
           modelů činitelem odvozeným z let 1979–2019. Vliv přirozeného kolísání na tento činitel autoři odhadují
           z výpočtů s neměnným klimatem a uvádějí, že použité modely kolísání plochy ledu nepodceňují. Zároveň
           připomínají práce, podle kterých přirozené kolísání úbytek ledu v posledních desetiletích
-          zesílilo. <SourceLink id={kim}>(Kim a kol. 2023, Methods a oddíl Discussion)</SourceLink> <SourceLink id={bonan}>(Bonan a kol. 2021, oddíl 4.1)</SourceLink> <SourceLink id={liu}>(Liu a kol. 2013, oddíl Methods and Results)</SourceLink>
+          zesílilo. <SourceLink id={kim}>(Kim a kol. 2023, Methods, obr. 4 a oddíl Discussion)</SourceLink> <SourceLink id={bonan}>(Bonan a kol. 2021, oddíl 4.1)</SourceLink> <SourceLink id={liu}>(Liu a kol. 2013, oddíl Methods and Results)</SourceLink>
         </p>
         <p>
           Pro odpověď článku z toho plyne dvojí míra jistoty. Období 30. až 50. let pro první září pod prahem je
           při středních a vyšších emisích výsledkem obou postupů s měřením. Při nízkých emisích se studie
-          neshodují, zda práh padne před polovinou století, nebo až na jeho konci. <SourceLink id={kim}>(Kim a kol. 2023, oddíl Results)</SourceLink> <SourceLink id={bonan}>(Bonan a kol. 2021, oddíl 4.1)</SourceLink>
+          neshodují, zda práh padne už kolem poloviny století, nebo až na jeho konci. <SourceLink id={kim}>(Kim a kol. 2023, oddíl Results)</SourceLink> <SourceLink id={bonan}>(Bonan a kol. 2021, oddíl 4.1)</SourceLink>
         </p>
 
         <h2 id="nejistoty">Na čem spolehlivost odpovědi závisí</h2>
@@ -577,7 +586,7 @@ export function ArcticSeptemberProjectionArticle() {
           <p>
             Modely dosavadní úbytek ledu podceňovaly, a zúžení měřením proto posouvá výsledek k dřívějším rokům.
             Pro střední a vyšší emise se oba postupy s měřením shodují na 30. až 50. letech. Při nízkých emisích
-            se studie neshodují, zda práh padne před polovinou století, nebo až na jeho
+            se studie neshodují, zda práh padne už kolem poloviny století, nebo až na jeho
             konci. <SourceLink id={stroeve}>(Stroeve a kol. 2007)</SourceLink> <SourceLink id={kim}>(Kim a kol. 2023)</SourceLink> <SourceLink id={bonan}>(Bonan a kol. 2021)</SourceLink>
           </p>
         </div>

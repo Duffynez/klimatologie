@@ -138,11 +138,14 @@ export function IceSheetMechanismsArticle() {
         <SourceLink id="DOI_10_3189_s0022143000034067"> (Glen 1952)</SourceLink>
       </p>
       <p>
-        Jednu takovou překážku tvoří samotný šelf. Robert Thomas v roce 1973 porovnal výpočty proudění s pozorováním čtyř šelfů.
+        Jednu takovou překážku tvoří samotný šelf. Robert Thomas v roce 1973 porovnal výpočty proudění s pozorováním několika šelfů.
         Zatímco šelf s volnými okraji se může rozpínat do stran, v úzkém zálivu ho brzdí tření o břehy. Místy se šelf také opírá o vyvýšené mořské dno.
-        Tento odpor se přes spojenou masu ledu přenáší až na ledovec na pevnině. Pokud jej šelf brzdí, měl by ledovec po rozpadu šelfu zrychlit.
-        Sousední ledovce, před nimiž šelf zůstane, poskytují možnost tuto předpověď ověřit.
         <SourceLink id="DOI_10_3189_s002214300002270x"> (Thomas 1973)</SourceLink>
+      </p>
+      <p>
+        Tento odpor se přes spojenou masu ledu přenáší až na ledovec na pevnině. Pokud jej šelf brzdí, měl by ledovec po rozpadu šelfu zrychlit.
+        <SourceLink id="DOI_10_1029_2006jf000664"> (Schoof 2007, oddíl 4.2)</SourceLink>
+        {" "}Sousední ledovce, před nimiž šelf zůstane, poskytují možnost tuto předpověď ověřit.
       </p>
       <Graphic name="povrch-a-odtok-ledu" alt="Ledovec spočívající na podloží přechází přes linii ukotvení do plovoucího šelfu. Kontakty šelfu s boky zálivu a podmořským vyvýšením přenášejí odpor proti toku. Rozpad nebo ztenčení může tuto oporu zeslabit. Voda pod šelfem jej může tavit zespodu."
         tests={[
@@ -165,7 +168,7 @@ export function IceSheetMechanismsArticle() {
       </p>
       <p>
         Na ledovcích Hektoria, Green, Jorum a Crane, které o šelf přišly, vzrostla rychlost v měřených úsecích <strong>na dvojnásobek až šestinásobek</strong>.
-        U ledovců Flask a Leppard, před nimiž šelf zůstal, se rychlost změnila jen málo. Zrychlování uvolněných ledovců pokračovalo i přes zimu, tedy i mimo sezonu povrchového tání.
+        U ledovců Flask a Leppard, před nimiž šelf zůstal, se rychlost změnila jen málo. Hektoria, Green a Crane zrychlovaly i přes zimu, tedy i mimo sezonu povrchového tání. Jorum v zimě přechodně zpomalil, zůstal ale rychlejší než před rozpadem šelfu.
         <Link href="/pozorovani/nestabilita-prikrovu/#larsen-b"> Laserová měření výšky</Link> navíc zachytila na Hektorii místní pokles povrchu až o <strong>38 ± 6 metrů</strong> přibližně za půl roku v roce 2003.
         <SourceLink id="DOI_10_1029_2004gl020670"> (Scambos a kol. 2004, výsledky)</SourceLink>
       </p>
@@ -198,8 +201,8 @@ export function IceSheetMechanismsArticle() {
       </p>
       <p>
         Tento odhad spodního tání lze kontrolovat už u jeho prvního kroku. V <SourceLink id="DOI_10_1594_pangaea_775984">datovém souboru PANGAEA</SourceLink>
-        jsou k dispozici výšky po opravách i změny firnu vypočtené modelem. Lze tak posoudit, jak velkou část družicí zjištěného poklesu povrchu autoři připsali sněhu
-        a z jaké části odvodili ztenčení ledu.
+        jsou ke stažení výšky po opravách. Změny firnu vypočtené modelem jsou tam popsané, odkaz na jejich soubor ale 25. prosince 2026 nefungoval.
+        Teprve z obou souborů společně lze posoudit, jak velkou část družicí zjištěného poklesu povrchu autoři připsali sněhu a z jaké části odvodili ztenčení ledu.
       </p>
     </HypothesisStory>
 
@@ -230,8 +233,11 @@ export function IceSheetMechanismsArticle() {
     <p>
       O tom, jak silně šelf přidržuje ledovec, rozhoduje místo jeho kontaktu s okolím. Pokud se šelf ztenčí a přestane se opírat o vyvýšené dno,
       zeslábne odpor, který brzdil přítok ledu z pevniny. Rozpad šelfu sevřeného v zálivu může podobně uvolnit led, jehož pohyb přibrzďovalo tření o břehy.
-      Ztráta stejně velké plochy na volně plovoucím okraji proto může mít na rychlost ledovce mnohem menší vliv.
-      <SourceLink id="DOI_10_3189_s002214300002270x"> (Thomas 1973)</SourceLink>
+      <SourceLink id="DOI_10_1029_2006jf000664"> (Schoof 2007, oddíly 4.2 a 4.3.1)</SourceLink>
+      <SourceLink id="DOI_10_1038_nature10968"> (Pritchard a kol. 2012)</SourceLink>
+      {" "}Volně plovoucí část šelfu, která se o nic neopírá, podle Schoofova výpočtu led na pevnině nebrzdí.
+      Vyplývá z toho, že ztráta stejně velké plochy na volném okraji má na rychlost ledovce mnohem menší vliv.
+      <SourceLink id="DOI_10_1029_2006jf000664"> (Schoof 2007, oddíl 4.2)</SourceLink>
     </p>
     <p>
       Pro výpočet úbytku na pevnině záleží na okamžiku, kdy se led odpoutal od podloží a začal plavat. Tehdy už přešel do moře a může přispívat ke vzestupu hladiny, i když je dosud pevný.
@@ -241,8 +247,9 @@ export function IceSheetMechanismsArticle() {
     </p>
     <p>
       Přísun tepla ke spodní straně šelfu závisí na tom, kudy k němu voda proudí. Prohlubně v mořském dně mohou vodu přivést až pod hluboko ponořený led.
-      K tání pak stačí, aby byla teplejší než místní bod mrznutí mořské vody. Ten závisí na slanosti a tlaku, takže i voda chladnější než 0 °C může předávat ledu teplo.
       <SourceLink id="DOI_10_1038_nature10968"> (Pritchard a kol. 2012)</SourceLink>
+      {" "}K tání pak stačí, aby byla teplejší než místní bod mrznutí mořské vody. Ten klesá s rostoucí slaností i tlakem, takže i voda chladnější než 0 °C může předávat ledu teplo.
+      <SourceLink id="DOI_10_5670_oceanog_2012_90"> (Jacobs a kol. 2012, oddíl o proměnlivosti teploty a slanosti)</SourceLink>
     </p>
 
     <h3 id="linie-ukotveni">Proč může ústup po prohlubujícím se dně zesilovat</h3>
@@ -287,23 +294,25 @@ export function IceSheetMechanismsArticle() {
       <SourceLink id="DOI_10_1038_s41597_026_08088_0"> (Otosaka a kol. 2026)</SourceLink>
     </p>
     <p>
-      <SourceLink id="DOI_10_5285_128c5e33_5224_4197_82f0_19dcc95b80a0">Veřejná data IMBIE</SourceLink> uvádějí průběh změn hmotnosti i nejistotu jednotlivých odhadů.
+      <SourceLink id="DOI_10_5285_128c5e33_5224_4197_82f0_19dcc95b80a0">Veřejná data IMBIE</SourceLink> uvádějí průběh změn hmotnosti i nejistotu každé měsíční hodnoty sloučeného odhadu.
       Zde lze z <a href={`${media}/tabulka-4.csv`}>přepisu čtyř řádků</a> zopakovat <a href={`${media}/bilance.mjs`}>výpočet součtů příspěvků</a>.
       Nejistoty přebíráme z původní práce.
     </p>
 
     <p id="nejistoty">
       Jak přesně lze v jednotlivých povodích rozdělit úbytek mezi povrchové změny a odtok pevného ledu, závisí mimo jiné na odhadu změn sněhu a tloušťky proudícího ledu.
-      U konkrétního šelfu by vysvětlení táním zespodu bylo třeba přehodnotit, kdyby úbytek tloušťky vysvětlila podrobnější měření sněhu nebo přítoku ledu.
       <SourceLink id="DOI_10_1038_s41597_026_08088_0"> (Otosaka a kol. 2026)</SourceLink>
-      <SourceLink id="DOI_10_1029_2006jf000664"> (Schoof 2007)</SourceLink>
+      {" "}U konkrétního šelfu by vysvětlení táním zespodu bylo třeba přehodnotit, kdyby úbytek tloušťky vysvětlila podrobnější měření sněhu nebo přítoku ledu.
+      <SourceLink id="DOI_10_1038_nature10968"> (Pritchard a kol. 2012, souhrn metod)</SourceLink>
     </p>
     <details className="method-details">
       <summary>Co omezuje odhad ztrát a jak lze vysvětlení prověřit</summary>
       <p>
         Při převodu výšky povrchu na hmotnost je potřeba zohlednit, jak se měnila vrstva sněhu a firnu. Podobný model sněhu se používá také při rozdělování povrchového a dynamického příspěvku.
         Chyba modelu se proto může projevit v obou výsledcích. Gravitační měření zase zachycuje i pomalý pohyb hornin pod ledem, jehož vliv je třeba odečíst.
-        U toku ledu ovlivňuje výsledek zejména odhad tloušťky. Posune-li se linie ukotvení, musíme započítat také led, který přišel o kontakt se dnem.
+        U toku ledu ovlivňuje výsledek zejména odhad tloušťky.
+        <SourceLink id="DOI_10_1038_s41597_026_08088_0"> (Otosaka a kol. 2026, úvod a metody)</SourceLink>
+        {" "}Posune-li se linie ukotvení, musíme započítat také led, který přišel o kontakt se dnem.
         Měření toku přes řez na původním místě tuto změnu samo nezachytí. Dopady těchto rozdílů rozvádí <Link href="/pozorovani/nestabilita-prikrovu/">porovnání měřicích postupů</Link>.
       </p>
       <p>
@@ -336,7 +345,8 @@ export function IceSheetMechanismsArticle() {
       <li><SourceLink id="DOI_10_5194_tc_6_199_2012">Van As a kol. 2012: tání a říční odtok v oblasti Kangerlussuaq.</SourceLink> Metody, nejistoty a porovnání v obr. 8.</li>
       <li><SourceLink id="DOI_10_1029_2004gl020670">Scambos a kol. 2004: zrychlení a ztenčení po rozpadu Larsen B.</SourceLink> Veřejný autorský rukopis v NASA NTRS.</li>
       <li><SourceLink id="DOI_10_1038_nature10968">Pritchard a kol. 2012: oddělení povrchových a spodních změn šelfů.</SourceLink> Veřejný plný text v univerzitním archivu spoluautora.</li>
-      <li><SourceLink id="DOI_10_1594_pangaea_775984">Pritchard a kol. 2012: data ICESat a modelu firnu.</SourceLink> Veřejné tabulky a prostorové soubory, CC BY 3.0.</li>
+      <li><SourceLink id="DOI_10_5670_oceanog_2012_90">Jacobs a kol. 2012: teplota a slanost vody u ledových šelfů v Amundsenově moři.</SourceLink> Závislost bodu mrznutí na slanosti a tlaku.</li>
+      <li><SourceLink id="DOI_10_1594_pangaea_775984">Pritchard a kol. 2012: data ICESat a modelu firnu.</SourceLink> Prostorové soubory opravených výšek, CC BY 3.0. Soubor s modelovými změnami firnu je popsán, jeho odkaz ale 25. prosince 2026 nefungoval.</li>
       <li><SourceLink id="DOI_10_1029_2006jf000664">Schoof 2007: tok přes linii ukotvení a stabilita příkrovu.</SourceLink> Odvození a numerické ověření za uvedených předpokladů.</li>
       <li><SourceLink id="DOI_10_1038_s41597_026_08088_0">Otosaka a kol. 2026: současná syntéza hmotnostních bilancí.</SourceLink> Tabulka 4 a postup rozdělení příspěvků.</li>
       <li><SourceLink id="DOI_10_5285_128c5e33_5224_4197_82f0_19dcc95b80a0">IMBIE: veřejné časové řady do roku 2023.</SourceLink> Stahovatelné soubory v repozitáři British Antarctic Survey.</li>

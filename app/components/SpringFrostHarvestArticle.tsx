@@ -89,9 +89,15 @@ export function SpringFrostHarvestArticle() {
         <h3 id="ovocne-druhy">Ovocné druhy vedle sebe</h3>
         <p>
           Stejná tabulka ústavu uvádí i ostatní ovoce z produkčních sadů. U každého druhu
-          stojí sklizeň roku 2024 vedle pětiletého průměru. Druhy kvetou v různou dobu
-          a jejich květy snášejí mráz různě, proto je dubnové noci nezasáhly stejně.{" "}
-          <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(ÚKZÚZ, porovnání s pětiletým průměrem)</SourceLink>
+          stojí sklizeň roku 2024 vedle pětiletého průměru.{" "}
+          <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(ÚKZÚZ, porovnání s pětiletým průměrem)</SourceLink>{" "}
+          Druhy nekvetou ve stejnou dobu, a tak je mráz může zastihnout v různé fázi vývoje.
+          Na jižní Moravě rozkvétají v dubnu nejdřív meruňky, o několik dní později třešně a hrušně
+          a poslední jabloně.{" "}
+          <SourceLink id="DOI_10_1007_s00704_023_04671_2">(Zahradníček a kol. 2024, obrázek 10 a tabulka 6)</SourceLink>{" "}
+          Záleží i na dalším průběhu sezóny. U hrušní sklizeň podle ústavu zlepšil dostatek srážek,
+          dlouhý teplý podzim a odrůda Konference, která dokáže vytvořit plody i bez opylení.{" "}
+          <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(ÚKZÚZ, tisková zpráva)</SourceLink>
         </p>
         <figure className="method-data-output method-data-output--compact">
           <div className="method-data-output__table-wrap">
@@ -131,10 +137,12 @@ export function SpringFrostHarvestArticle() {
           Na moravských vinicích réva rašila už koncem března. Dubnové mrazy zasáhly mladé výhony.
           Z vedlejších pupenů pak vyrostly nové, takže poškozené keře vstoupily do květu později. Při vinobraní
           se v celém Česku sklidilo 69 279 tun hroznů oproti 76 976 tunám v roce 2023. Klesl i výnos z hektaru,
-          ze 4,73 na 4,32 tuny. Rozdíl mezi dvěma vinobraními zahrnuje vše, co se za sezónu na vinicích stalo.
+          ze 4,73 na 4,32 tuny.{" "}
+          <SourceLink id="DATA_CSU_Sklizen_2024">(ČSÚ, tabulka 1, řádek Vinice plodné)</SourceLink>{" "}
+          Rozdíl mezi dvěma vinobraními zahrnuje vše, co se za sezónu na vinicích stalo.
           Například v místech, kde při kvetení hodně pršelo, pozorovali pěstitelé u citlivých odrůd opadávání květů.
           Část úbytku, která připadá na samotný dubnový mráz, z celostátního součtu nevyčteme.{" "}
-          <SourceLink id="WEB_MZE_Reva_Vinna_2025">(Réva vinná a víno 2025, tabulka 4 a příloha 1)</SourceLink>
+          <SourceLink id="WEB_MZE_Reva_Vinna_2025">(Réva vinná a víno 2025, příloha 1)</SourceLink>
         </p>
 
         <h2 id="jednotlive-stromy">Úroda jednotlivých stromů</h2>
@@ -143,18 +151,20 @@ export function SpringFrostHarvestArticle() {
           jabloní. U každé odrůdy pozorovali patnáct stromů. Za začátek kvetení označili den, kdy se otevřela
           alespoň desetina květů. Při sklizni zaznamenali kilogramy jablek z každého stromu zvlášť. V roce
           2011, kdy mráz poškodil květy a mladé plody, vyšlo na strom v průměru jen 0,29 kilogramu. Průměr
-          za všech dvanáct let včetně roku 2011 byl 7,75 kilogramu. V roce 2017 rovněž za květu mrzlo,
+          jedenácti let, pro která tabulka sklizeň uvádí, byl 7,75 kilogramu, a to včetně roku 2011.
+          Údaj za rok 2014 v ní chybí. V roce 2017 rovněž za květu mrzlo,
           minimum však dosáhlo jen −0,7 °C a výzkumníci úbytek nasazených plodů ani sklizně nezaznamenali.{" "}
           <SourceLink id="2019_Suran_Fiala_Uroda_Jabloni">(Suran a Fiala 2019, tabulky 10–12)</SourceLink>
         </p>
         <p>
-          Část škody může při vážení uniknout. Některá jablka po dubnových mrazech v Česku ještě dorostla,
-          ale kvůli velikosti a vzhledu se hodila už jen ke zpracování. Ve Švýcarsku porovnali vědci
+          Část škody může při vážení uniknout. Většinu ovoce, které po dubnových mrazech na stromech
+          v Česku zůstalo, mráz poškodil. Kvůli velikosti a vzhledu se nehodilo k prodeji jako stolní ovoce
+          a sklizené plody šly ke zpracování. Ve Švýcarsku porovnali vědci
           ve stejných sadech sklizené množství i cenu za kilogram. V záznamech z let 1997–2014 souvisel mírný
           mráz při kvetení s nižší cenou, a to i po započtení pohybů cen na trhu mezi roky. U sklizeného
           množství byl rozdíl v mezích běžného kolísání. Švýcarští pěstitelé uváděli prodejní cenu bez počtu
           jablek v jednotlivých jakostních třídách. O horší jakosti tedy v tomto případě svědčí cena jen nepřímo.{" "}
-          <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(závěrečné hlášení českých pěstitelů)</SourceLink>{" "}
+          <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(ÚKZÚZ, tisková zpráva)</SourceLink>{" "}
           <SourceLink id="DOI_10_1038_s41598_020_64806_7">(Dalhaus a kol. 2020, obrázek 2)</SourceLink>
         </p>
 
@@ -235,12 +245,21 @@ export function SpringFrostHarvestArticle() {
         <h2 id="ochrana">Výnos chráněných sadů a vinic</h2>
         <p>
           Pokus, ve kterém část rostlin projde stejnou nocí pod ochranou, se dá udělat také v sadu nebo
-          ve vinici. Bianca Drepperová s kolegy vyhledala práce, které srovnávaly ochranné opatření
-          s rostlinami ponechanými bez ochrany. Do systematického přehledu zařadili 104 prací. Většina pokusů sledovala poškození
+          ve vinici. V sadu v polské vsi Psy klesla v noci na 16. května 2015 teplota u země na −4,6 °C.
+          Postřikovače tam kropily jabloně odrůdy Idared vodou. Když voda na květech mrzne, uvolňuje teplo.
+          Na všechny stromy se vody nedostávalo, proto v každé ze dvou částí sadu zůstala jedna řada postřikovačů vypnutá.
+          Na podzim sklidili vědci z kropených stromů v průměru 22,2 a 8,3 kilogramu jablek, z nekropených
+          3,3 a 0,6 kilogramu. Jde o jedinou noc v jednom sadu a stromy na úrodnější půdě plodily víc v obou skupinách.{" "}
+          <SourceLink id="DOI_10_14597_infraeco_2017_3_2_086">(Treder a kol. 2017, průběh pokusu a obrázek 4)</SourceLink>
+        </p>
+        <p>
+          Bianca Drepperová s kolegy vyhledala práce, které srovnávaly ochranné opatření
+          s rostlinami ponechanými bez ochrany. Do systematického přehledu zařadili 104 prací. Nejčastěji pokusy sledovaly poškození
           pupenů a květů. Některé skončily už ranním odečtem teploty. V datové příloze lze u 32 prací
           dohledat číselný výnos jak u chráněných, tak u kontrolních rostlin. Při postřikování vodou během
           mrazu přežívalo více květů a pěstitelé sklízeli vyšší úrodu. V obou ohledech patřilo
-          postřikování k nejúčinnějším ze srovnávaných postupů.
+          postřikování k nejúčinnějším ze srovnávaných postupů. Podklad je ale malý. Přežití květů
+          při použití vody popisují tři práce a výnos čtyři.
           Pouze devět ze všech 104 prací však uvedlo, nakolik se výsledky mezi opakováními lišily.
           Pro společný odhad, kolik úrody ochrana zachrání při konkrétním mrazu, tak podklady nestačily.{" "}
           <SourceLink id="DOI_10_1186_s13750_022_00281_z">(Drepperová a kol. 2022, výběr studií a obrázky 6 a 10)</SourceLink>{" "}
@@ -253,11 +272,11 @@ export function SpringFrostHarvestArticle() {
           Přibývá mrazů, které zastihnou stromy po rozkvětu? Pro Česko na to odpovídal
           Pavel Zahradníček s kolegy. Zpracovali denní teploty ze 155 stanic do nadmořské
           výšky 600 metrů za roky 1961 až 2021. Poslední jarní mráz pod −1,5 °C přichází
-          o jeden až dva dny za desetiletí dříve. Průkazný je tento posun jen ve výškách
-          od 301 do 600 metrů, kde činí 1,18 dne za desetiletí. Dříve ovšem začíná i jaro.
+          na stanicích do 300 metrů o 0,65 dne a ve výškách od 301 do 600 metrů o 1,18 dne
+          za desetiletí dříve. Průkazný je jen druhý posun. Dříve ovšem začíná i jaro.
           Autoři proto počítali dny mezi prvním teplým obdobím roku a posledním mrazem.
           Za teplé období brali nejméně deset dní po sobě s maximem alespoň 10 °C.{" "}
-          <SourceLink id="DOI_10_1007_s00704_023_04671_2">(Zahradníček a kol. 2024, data a definice)</SourceLink>
+          <SourceLink id="DOI_10_1007_s00704_023_04671_2">(Zahradníček a kol. 2024, data, definice a tabulka 3)</SourceLink>
         </p>
         <p>
           Takových rizikových dnů bylo v průměru 11,6 ročně na stanicích do 300 metrů
@@ -273,9 +292,10 @@ export function SpringFrostHarvestArticle() {
           třešně ve 39,0 %, hrušně v Lednici ve 26,0 % a jabloně v 16,0 % let. Pořadí
           odpovídá tomu, že meruňky a třešně kvetou dříve než jabloně. Mezi roky s velkými
           škodami práce jmenuje rok 2011 u jablek, který se projevil i v Holovousích.
-          Celostátní výnosy ovoce z let 1996 až 2021 souvisely s mrazy jen slabě. Mráz
-          podle autorů vysvětluje malou část jejich kolísání a spolupůsobí další vlivy.{" "}
-          <SourceLink id="DOI_10_1007_s00704_023_04671_2">(kvetení a mrazy podle druhů, výnosy)</SourceLink>
+          Celostátní výnosy z let 1996 až 2021 s mrazy průkazně souvisely u meruněk, broskví,
+          hrušek a jablek. Po pozdějších mrazech bývaly nižší. U švestek se souvislost neprokázala.
+          Mráz podle autorů přesto vysvětluje jen malou část kolísání výnosů a spolupůsobí další vlivy.{" "}
+          <SourceLink id="DOI_10_1007_s00704_023_04671_2">(kvetení a mrazy podle druhů, výnosy v tabulce 8)</SourceLink>
         </p>
 
         <h3 id="severni-polokoule">Severní polokoule 1959 až 2017</h3>
@@ -303,7 +323,8 @@ export function SpringFrostHarvestArticle() {
         <p>
           Oteplování působí na jarní mrazy dvěma směry. Mrazivé noci jsou mírnější.
           Rostliny zároveň raší a kvetou dříve, tedy v době, kdy mrazy ještě
-          přicházejí. Který vliv převáží, závisí na místě a plodině a je třeba to spočítat.
+          přicházejí. Který vliv převáží, závisí na místě a plodině a je třeba to spočítat.{" "}
+          <SourceLink id="DOI_10_5194_nhess_23_1045_2023">(Vautard a kol. 2023, úvod)</SourceLink>
         </p>
 
         <h3 id="francie-2021">Réva ve střední Francii</h3>
@@ -343,12 +364,16 @@ export function SpringFrostHarvestArticle() {
         <p>
           Štýrská studie dosadila do modelu rozkvětu jedenáct regionálních klimatických
           projekcí. Při středním scénáři emisí se rozkvět posouvá o 1,6 dne za desetiletí
-          k časnějšímu datu. Roční pravděpodobnost škodlivého mrazu po rozkvětu se přitom
-          téměř nemění. Vychází 12,5 % dnes a 14 % v budoucnu s rozmezím 13 až 16 %.
-          Riziko tedy s oteplováním nemizí. V obou pracích časnější kvetení vyrovnává
-          mírnější noci. Výsledky platí pro Německo a Štýrsko a pro použité
+          k časnějšímu datu. Dříve ale přicházejí i poslední mrazy, a výskyt škodlivých mrazů
+          se proto v projekcích průkazně nezměnil. Klimatické modely ovšem podceňují četnost blokujících
+          tlakových výší. Tak se označují výše, které se dlouho drží na místě a při nichž může do střední Evropy
+          proudit studený vzduch. Autoři proto jejich vliv odhadli zvlášť z pozorování. Za roky 1978 až 2017
+          zaznamenali ve Štýrsku pět neúrod po mrazu, tedy roční pravděpodobnost 12,5 %. Kdyby jabloně kvetly
+          počátkem dubna, kdy tyto výše přinášejí mráz častěji, stoupla by na 14 % s rozmezím 13 až 16 %.
+          Riziko tedy s oteplováním nemizí. V projekcích pro Štýrsko časnější kvetení vyrovnal
+          dřívější konec mrazů, v částech Německa časnější kvetení převážilo. Výsledky platí pro Německo a Štýrsko a pro použité
           modely rozkvětu. Výpočet pro české sady v nich není.{" "}
-          <SourceLink id="DOI_10_1371_journal_pone_0200201">(Unterberger a kol. 2018, posun rozkvětu a riziko mrazu)</SourceLink>
+          <SourceLink id="DOI_10_1371_journal_pone_0200201">(Unterberger a kol. 2018, posun rozkvětu a riziko mrazu, obrázky 3 a 4)</SourceLink>
         </p>
 
         <p>
@@ -396,7 +421,7 @@ export function SpringFrostHarvestArticle() {
             navíc ovlivnila plocha výsadeb a další průběh sezóny.{" "}
             <SourceLink id="WEB_CHMU_Mraz_Duben_2024">(pozorování ČHMÚ)</SourceLink>{" "}
             <SourceLink id="DATA_UKZUZ_Sklizen_Ovoce_2024">(sklizeň jablek)</SourceLink>{" "}
-            <SourceLink id="WEB_MZE_Reva_Vinna_2025">(poškození révy a vinobraní)</SourceLink>
+            <SourceLink id="WEB_MZE_Reva_Vinna_2025">(poškození révy)</SourceLink>
           </p>
           <p>
             Ovocné druhy nedopadly stejně. Třešní se sklidilo 17 % pětiletého průměru,
@@ -423,9 +448,9 @@ export function SpringFrostHarvestArticle() {
             Pokud réva vyraší dříve, mohou ji ještě zasáhnout chladnější noci. Pro střední Francii
             odhadli vědci, že mráz tak silný jako v dubnu 2021 přichází po vyrašení révy vlivem oteplování
             přibližně o polovinu častěji než v předprůmyslovém klimatu. Odhadované zvýšení pravděpodobnosti
-            sahá od 10 do 110 %. Výhledy pro německé a štýrské jabloně docházejí
-            k podobnému závěru. Rozkvět se posouvá k časnějšímu datu a riziko mrazu
-            po něm neklesá, místy roste až o desetinu. V Evropě a Asii se od roku 1959
+            sahá od 10 do 110 %. Také ve výhledech pro německé a štýrské jabloně
+            se rozkvět posouvá k časnějšímu datu. Riziko mrazu po něm v částech Německa roste, podle souhrnu
+            studie až o desetinu, jinde se modely neshodují. Ve Štýrsku projekce průkaznou změnu neukázaly. V Evropě a Asii se od roku 1959
             poslední mrazy posouvaly do teplejší části jara, v Severní Americe naopak.
             Na českých stanicích se počet rizikových dnů mezi nástupem jara a posledním
             mrazem od roku 1961 průkazně nezměnil.

@@ -1,46 +1,46 @@
 {
   "about": "Čísla grafů článku Jaká část tropických cyklon dosáhne v teplejším světě nejvyšších kategorií? (Klimatologie.eu). U každé hodnoty je uvedeno místo v původní práci. Hodnoty označené jako náš výpočet spočítal skript graf.py ze zde uvedených čísel.",
   "saffirSimpson": {
-    "source": "NOAA Hurricane Research Division, TCFAQ D1 How are Atlantic hurricanes ranked?; vítr zprůměrovaný za 1 minutu ve výšce 10 m podle Emanuel 2013, oddíl Methods",
+    "source": "NOAA National Hurricane Center, Saffir-Simpson Hurricane Wind Scale, https://www.nhc.noaa.gov/aboutsshws.php. Vítr zprůměrovaný za 1 minutu ve výšce 10 m",
     "columns": [
       "kategorie",
-      "od (m/s)",
-      "do (m/s)",
+      "od (km/h)",
+      "do (km/h)",
       "od (uzly)",
       "do (uzly)"
     ],
     "rows": [
       [
         1,
-        33,
-        42,
+        119,
+        153,
         64,
         82
       ],
       [
         2,
-        43,
-        49,
+        154,
+        177,
         83,
         95
       ],
       [
         3,
-        50,
-        58,
+        178,
+        208,
         96,
         112
       ],
       [
         4,
-        59,
-        69,
+        209,
+        251,
         113,
         136
       ],
       [
         5,
-        70,
+        252,
         null,
         137,
         null

@@ -290,10 +290,10 @@ def tipping_time():
             d.add(Polygon([year(3100) + 10, y, year(3100), y + 5, year(3100), y - 5], fillColor=color, strokeColor=None))
         if row.get("central"):
             diamond(d, year(row["central"]), y, color, 5)
-    text(d, year(2057) + 8, 146, "2057 (2025–2095)", 12, HIGH)
+    text(d, year(2109) + 8, 146, "2065 (2037–2109), po opravě 2025", 12, HIGH)
     text(d, year(3100) + 4, 112 + 10, "zvrat nemusí nastat", 11, MUTED, anchor="end")
     save(d, "cas-zvratu.svg", "Odhady roku zvratu AMOC z teploty hladiny a jejich rozpětí",
-         "Ditlevsen a Ditlevsen 2023: rok 2057, 95% interval 2025–2095. Při zahrnutí nejistoty měření vychází od roku 2050 "
+         "Ditlevsen a Ditlevsen 2023: po opravě z roku 2025 rok 2065, 95% interval 2037–2109. Při zahrnutí nejistoty měření vychází od roku 2050 "
          "až po žádný zvrat a při jiných souborech teploty hladiny od 2000. let po 3000. léta (Ben-Yami a kol. 2024).")
 
 

@@ -142,8 +142,9 @@ export function GlacierMassProjectionArticle() {
           Ledovce mimo grónský a antarktický ledový příkrov ztratí mezi lety 2015 a 2100 přibližně čtvrtinu
           své hmotnosti, pokud se Země do konce století oteplí o 1,5 °C oproti letům 1850–1900. Přesněji jde
           o 26 ± 6 %. Při oteplení o 4 °C vychází ztráta 41 ± 11 %. Rozpětí je 95% interval spolehlivosti
-          kolem mediánu výpočtů, které spočítaly vývoj každého ledovce světa zvlášť. Nezávislý výpočet se dvěma
-          jinými modely ledovců dává podobná čísla. <SourceLink id={rounce}>(Rounce a kol. 2023, abstrakt)</SourceLink> <SourceLink id={zekollari24}>(Zekollari a kol. 2024, abstrakt)</SourceLink>
+          kolem mediánu výpočtů, které spočítaly vývoj každého ledovce světa zvlášť. Další výpočet s modely
+          ledovců GloGEM a OGGM dává při stejných scénářích emisí podobná čísla, není však zcela
+          nezávislý. <SourceLink id={rounce}>(Rounce a kol. 2023, abstrakt)</SourceLink> <SourceLink id={zekollari24}>(Zekollari a kol. 2024, abstrakt)</SourceLink>
         </p>
         <p>
           Odpověď není jedno číslo, protože nikdo neví, jak moc se Země oteplí, a protože modely ledovců počítají
@@ -448,23 +449,30 @@ export function GlacierMassProjectionArticle() {
         </p>
         <p>
           Vyhodnocení GlaMBIE tyto výpočty porovnalo s měřením. Naměřených 18,1 ± 0,9 mm do konce roku 2023
-          odpovídá mediánu výpočtů pro nízké emise. Nejnižší projekce pro celé období do roku 2040 už
-          skutečný úbytek překročil. <SourceLink id={glambie}>(GlaMBIE Team 2025, oddíl Comparison with IPCC estimates a rozšířený obr. 5a)</SourceLink>
+          odpovídá mediánu výpočtů pro nízké emise. Medián všech výpočtů dával pro roky 2007 až 2023 o něco větší
+          úbytek než měření, 347 ± 125 gigatun ročně proti naměřeným 300 ± 19. V mezích nejistoty se obě hodnoty shodují. Nejnižší projekce pro celé období do roku 2040 už
+          skutečný úbytek překročil. <SourceLink id={glambie}>(GlaMBIE Team 2025, oddíl Comparison with IPCC estimates, rozšířený obr. 5a a rozšířená tabulka 3)</SourceLink>
         </p>
         <Figure id="graf-mereni" file="srovnani-s-merenim" height={340}
           alt="Naměřený příspěvek ledovců k hladině moře od roku 2000: přibližně 7,6 mm do konce roku 2011 a 18,1 mm do konce roku 2023. Projekce k roku 2040: soubor použitý v šesté zprávě IPCC medián 40 mm s rozpětím 8 až 97 mm, novější výpočty s modely CMIP6 32 až 67 mm.">
           Plná zelená čára je měření GlaMBIE, součet od roku 2000. Hodnotu na konci roku 2011 jsme spočítali
           z průměrného ročního úbytku 231 gigatun v letech 2000 až 2011. Čárkované úsečky vpravo jsou 95%
           rozpětí projekcí pro rok 2040. Modře soubor GlacierMIP2 použitý v šesté zprávě IPCC s mediánem,
-          červeně novější výpočty s modely CMIP6, u kterých práce medián neuvádí. Graf Klimatologie.eu podle
+          červeně novější výpočty s modely CMIP6, u kterých práce medián neuvádí. Šířku rozpětí 95 % přebíráme
+          z textu práce, popisek jejího rozšířeného obr. 5 uvádí 90 %. Graf Klimatologie.eu podle
           práce <SourceLink id={glambie}>GlaMBIE Team (2025), rozšířený obr. 5</SourceLink>, CC BY 4.0.
         </Figure>
         <p>
           Novější výpočty s klimatickými modely CMIP6, které jsou kalibrované na výškových mapách jednotlivých
-          ledovců, dávají k roku 2040 rozpětí 32 až 67 mm od roku 2000. S měřením souhlasí podle GlaMBIE lépe.
-          Regionálně se ale výpočty od měření liší. V ruské Arktidě, ve Střední Asii a v západní části Jižní
-          Asie počítají modely větší úbytek, než ukazují měření. V jižních Andách a na Novém Zélandu naopak
-          menší. <SourceLink id={glambie}>(GlaMBIE Team 2025, oddíl Comparison with IPCC estimates a rozšířený obr. 5b)</SourceLink>
+          ledovců, dávají k roku 2040 rozpětí 32 až 67 mm od roku 2000. S měřením souhlasí podle GlaMBIE lépe,
+          a to i v jednotlivých oblastech. Podstatná odchylka zůstává v Antarktidě a na subantarktických ostrovech,
+          kde měření ukazují výrazně menší úbytek než modely. Může to být tím, že modely započítávají i led pod
+          hladinou moře, který měření nezahrnují. <SourceLink id={glambie}>(GlaMBIE Team 2025, oddíl Comparison with IPCC estimates, rozšířený obr. 5b a doplňkový obr. 21)</SourceLink>
+        </p>
+        <p>
+          Starší soubor GlacierMIP2 se od měření regionálně lišil víc. V ruské Arktidě, ve Střední Asii a v západní
+          části Jižní Asie počítal větší úbytek, než ukazují měření. V jižních Andách a na Novém Zélandu naopak
+          podstatně menší. <SourceLink id={glambie}>(GlaMBIE Team 2025, oddíl Comparison with IPCC estimates a doplňkový obr. 20)</SourceLink>
         </p>
         <p>
           Druhou zkouškou je dnešní tempo úbytku. Modely GloGEM a OGGM, nastavené na měření jednotlivých ledovců,
@@ -474,14 +482,15 @@ export function GlacierMassProjectionArticle() {
         </p>
         <p>
           Nezávislejší je zkouška proti měřením, která do kalibrace nevstoupila. Alpský model byl kalibrován
-          na výškových mapách a ověřen na 1 672 ročních bilancích ledovců změřených tyčemi a sondami. Průměrná
-          chyba jedné roční bilance činila 0,67 metru vodního ekvivalentu, tedy vrstvy vody, která by vznikla
-          roztáním ztraceného ledu. Celkový průměrný rozdíl byl jen −0,09 metru. Úbytek plochy alpských
-          ledovců v letech 2003 až 2017 model mírně podcenil. <SourceLink id={zekollari19}>(Zekollari a kol. 2019, oddíly 4.1 a 4.4.2)</SourceLink>
+          na výškových mapách a ověřen na 1 302 ročních bilancích ledovců změřených tyčemi a sondami. Typická
+          odchylka jedné roční bilance, vyjádřená jako mediánová absolutní odchylka, činila 0,67 metru vodního
+          ekvivalentu, tedy vrstvy vody, která by vznikla roztáním ztraceného ledu. Střední kvadratická chyba, ve
+          které mají větší váhu velké odchylky, byla 0,74 metru. Celkový průměrný rozdíl byl jen −0,09 metru. Úbytek plochy alpských
+          ledovců v letech 2003 až 2017 model mírně podcenil. <SourceLink id={zekollari19}>(Zekollari a kol. 2019, oddíly 4.1 a 4.4.2 a obr. 4)</SourceLink>
         </p>
         <p>
-          Pro hlavní odpověď z toho plynou dva závěry. Starší soubor GlacierMIP2 dával pro blízké desetiletí
-          spíše příliš malý úbytek a jeho nejnižší výpočty už měření vyvrátila. Novější výpočty, ze kterých
+          Pro hlavní odpověď z toho plynou dva závěry. Medián staršího souboru GlacierMIP2 s měřením v mezích
+          nejistoty souhlasí, jeho nejnižší výpočty ale skutečný úbytek už překonal. Novější výpočty, ze kterých
           vychází hlavní výsledek, jsou kalibrovány na zrychlující se úbytek z let 2000 až 2019 a s měřením
           souhlasí lépe. Kalibrace však zaručuje shodu jen pro dosavadní podnebí. Pro mnohem teplejší konec
           století stojí výsledek na fyzice modelů.
@@ -489,7 +498,7 @@ export function GlacierMassProjectionArticle() {
 
         <h2 id="rozdily-studii">Novější výpočty dávají větší úbytek než starší soubor modelů</h2>
         <p>
-          Hlavní výsledek má oporu ve třech pracích s odlišnými modely ledovců. Tabulka shrnuje jejich definice
+          Hlavní výsledek lze porovnat s dalšími pracemi, které používají jiné sestavy modelů ledovců. Tabulka shrnuje jejich definice
           a výsledky. Většina z nich počítá ztrátu hmotnosti od roku 2015 do roku 2100. Jedna z nich uvádí
           ztrátu objemu, což při stejné hustotě ledu odpovídá stejnému procentu. Alpský výpočet a dlouhodobé
           srovnání GlacierMIP3 začínají později.
@@ -509,11 +518,12 @@ export function GlacierMassProjectionArticle() {
           prací <SourceLink id={marzeion}>Marzeion a kol. (2020)</SourceLink>, <SourceLink id={rounce}>Rounce a kol. (2023)</SourceLink> a <SourceLink id={zekollari24}>Zekollari a kol. (2024)</SourceLink>.
         </Figure>
         <p>
-          Rozdíl autoři připisují hlavně kalibraci. Novější práce nastavují každý ledovec podle družicových
-          měření z let 2000 až 2019, která zachytila zrychlující se úbytek. Rounce a kol. uvádějí, že jejich
+          Příčinu rozdílu vidí autoři různě. Rounce a kol. uvádějí, že jejich
           výsledek pro nízké emise je o 11 mm hladiny, tedy o 14 %, vyšší než u GlacierMIP2, a to i po odečtení
-          ledu pod hladinou moře. Připisují to měřením, na která model kalibrovali. Zekollari a kol. rovněž
-          dostávají pro stejné zadání podstatně větší úbytek než GlacierMIP2. <SourceLink id={rounce}>(Rounce a kol. 2023, oddíl o srovnání s dřívějšími studiemi)</SourceLink> <SourceLink id={zekollari24}>(Zekollari a kol. 2024, srovnání s GlacierMIP2)</SourceLink>
+          ledu pod hladinou moře. Připisují to měřením z let 2000 až 2019, na která model kalibrovali a která
+          zachytila zrychlující se úbytek, a také lepšímu popisu fyzikálních dějů v modelu. Zekollari a kol. rovněž
+          dostávají při srovnatelném zadání větší úbytek než GlacierMIP2. Příčinu ale hledají hlavně ve výběru
+          modelů ledovců, nikoli ve vstupních údajích o ledovcích a v klimatických datech. <SourceLink id={rounce}>(Rounce a kol. 2023, oddíl o srovnání s dřívějšími studiemi)</SourceLink> <SourceLink id={zekollari24}>(Zekollari a kol. 2024, srovnání s GlacierMIP2 a závěr)</SourceLink>
         </p>
         <p>
           Shoda novějších prací má menší váhu, než by se mohlo zdát. Rounce a kol. i Zekollari a kol. používají
@@ -542,10 +552,11 @@ export function GlacierMassProjectionArticle() {
         <p>
           Spolehlivost odpovědi závisí na třech vlivech. Do poloviny století rozhodují hlavně rozdíly mezi
           modely ledovců, později budoucí emise a rozdíly mezi klimatickými modely. Kalibrace na družicová měření
-          z let 2000 až 2019 zúžila rozdíly mezi modely a přiblížila výpočty dosavadnímu úbytku. Nezaručuje ale,
+          z let 2000 až 2019 přiblížila výpočty dosavadnímu úbytku v jednotlivých oblastech. Nezaručuje ale,
           že modely správně zachytí reakci ledovců na mnohem teplejší podnebí. Výsledky pro ledovce končící
           v moři jsou nejistější, protože jejich rozpětí zahrnuje nejistotu odlamování ker jen zčásti.
-          Starší soubor GlacierMIP2 úbytek spíše podceňoval. <SourceLink id={marzeion}>(Marzeion a kol. 2020, oddíl 6)</SourceLink> <SourceLink id={rounceSm}>(Rounce a kol. 2023, doplňkové materiály, odlamování ker)</SourceLink> <SourceLink id={glambie}>(GlaMBIE Team 2025, oddíl Comparison with IPCC estimates)</SourceLink>
+          Medián staršího souboru GlacierMIP2 dával pro roky 2007 až 2023 o něco větší úbytek než měření,
+          v mezích nejistoty s ním ale souhlasí. <SourceLink id={marzeion}>(Marzeion a kol. 2020, oddíl 6)</SourceLink> <SourceLink id={rounceSm}>(Rounce a kol. 2023, doplňkové materiály, odlamování ker)</SourceLink> <SourceLink id={glambie}>(GlaMBIE Team 2025, oddíl Comparison with IPCC estimates)</SourceLink>
         </p>
         <details className="method-details">
           <summary>Rozbor hlavních nejistot</summary>
@@ -573,8 +584,9 @@ export function GlacierMassProjectionArticle() {
             se proto u různých modelů vztahuje k různě velkému základu. <SourceLink id={marzeion}>(Marzeion a kol. 2020, oddíl 3)</SourceLink>
           </p>
           <p>
-            <strong>Regionální odchylky.</strong> V některých oblastech se výpočty od měření z let 2000 až 2023
-            odchylují v obou směrech. Ve světovém součtu se odchylky zčásti vyrovnávají, pro jednotlivou oblast
+            <strong>Regionální odchylky.</strong> Starší soubor GlacierMIP2 se v některých oblastech od měření odchyluje
+            v obou směrech. U novějších výpočtů zůstává podstatná odchylka v Antarktidě a na subantarktických
+            ostrovech. Ve světovém součtu se odchylky zčásti vyrovnávají, pro jednotlivou oblast
             ale mohou být podstatné. Měření GlaMBIE mají sloužit k další kalibraci a zúžení rozpětí
             projekcí. <SourceLink id={glambie}>(GlaMBIE Team 2025, abstrakt a oddíl Comparison with IPCC estimates)</SourceLink>
           </p>
@@ -590,8 +602,8 @@ export function GlacierMassProjectionArticle() {
           <p>
             Ledovce mimo grónský a antarktický příkrov ztratí mezi lety 2015 a 2100 přibližně čtvrtinu až
             polovinu své hmotnosti. Při oteplení o 1,5 °C oproti letům 1850–1900 jde o 26 ± 6 %, při oteplení
-            o 4 °C o 41 ± 11 %. Hladinu moře tím zvednou o 90 až 154 mm. Nezávislé modely GloGEM a OGGM dávají
-            podobná čísla. <SourceLink id={rounce}>(Rounce a kol. 2023)</SourceLink> <SourceLink id={zekollari24}>(Zekollari a kol. 2024)</SourceLink>
+            o 4 °C o 41 ± 11 %. Hladinu moře tím zvednou o 90 až 154 mm. Výpočty s modely GloGEM a OGGM dávají
+            při stejných scénářích emisí podobná čísla, jsou však kalibrované na stejná měření. <SourceLink id={rounce}>(Rounce a kol. 2023)</SourceLink> <SourceLink id={zekollari24}>(Zekollari a kol. 2024)</SourceLink>
           </p>
           <p>
             Úbytek řídí oteplení a zpožděná odezva ledovců. Ztráta roste s oteplením téměř přímo úměrně. Velká
@@ -607,8 +619,9 @@ export function GlacierMassProjectionArticle() {
           </p>
           <p>
             Výpočty obstály proti měření. Do konce roku 2023 zvedly ledovce hladinu o 18,1 mm od roku 2000.
-            Starší soubor modelů použitý v šesté zprávě IPCC úbytek spíše podceňoval. Novější výpočty
-            kalibrované na družicová měření s měřením souhlasí lépe a dávají větší ztrátu. Celosvětovému výsledku
+            Medián staršího souboru modelů použitého v šesté zprávě IPCC dával pro roky 2007 až 2023 o něco větší
+            úbytek než měření, v mezích nejistoty s ním ale souhlasí. Nejnižší výpočty už skutečný úbytek překonal. Novější výpočty
+            kalibrované na družicová měření s měřením souhlasí lépe a do roku 2100 dávají větší ztrátu. Celosvětovému výsledku
             se tak dá věřit v rozsahu uvedených rozpětí. Pro jednotlivé oblasti a pro ledovce končící v moři je
             nejistější. <SourceLink id={glambie}>(GlaMBIE Team 2025)</SourceLink> <SourceLink id={marzeion}>(Marzeion a kol. 2020)</SourceLink>
           </p>

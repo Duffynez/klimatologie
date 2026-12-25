@@ -11,7 +11,7 @@
   "firstSeptember": {
     "kim2023": {
       "source": "Kim a kol. 2023, Nature Communications 14, 3139, DOI 10.1038/s41467-023-38511-8, oddíly Results a Discussion",
-      "note": "Studie uvádí výsledek v textu jen s přesností na desetiletí, pro všechny scénáře stejně. V grafu je proto zakreslen jediný pás 2030 až 2059 pro výpočty přepočtené podle měření. Jde o desetiletí, ve kterých pod práh poprvé klesne průměr deseti modelů CMIP6. Bez přepočtu klesá průměr modelů pod práh kolem 50. až 60. let a při nízkých emisích prahu nedosáhne. Hranice 2030, 2059, 2050 a 2069 jsou náš převod desetiletí na roky, studie je takto neuvádí.",
+      "note": "Studie uvádí výsledek v textu jen s přesností na desetiletí, pro všechny scénáře stejně. Souhrn je zaokrouhlený. Z obr. 4e jsme pro nízké emise odečetli zhruba roky 2047 (Bootstrap), 2050 (OSISAF) a 2067 (NASATeam), poslední z nich leží mimo zakreslený pás. V grafu je proto zakreslen jediný pás 2030 až 2059 pro výpočty přepočtené podle měření. Jde o desetiletí, ve kterých pod práh poprvé klesne průměr deseti modelů CMIP6. Bez přepočtu klesá průměr modelů pod práh kolem 50. až 60. let a při nízkých emisích prahu nedosáhne. Hranice 2030, 2059, 2050 a 2069 jsou náš převod desetiletí na roky, studie je takto neuvádí.",
       "rows": [
         {
           "scenario": "SSP1-2.6",
@@ -108,18 +108,20 @@
     ]
   },
   "thresholdConditions": {
-    "source": "Notz a tým SIMIP 2020, Geophysical Research Letters 47, e2019GL086749, DOI 10.1029/2019GL086749, oddíl 4",
-    "note": "Nejnižší a nejvyšší hodnota ze všech výpočtů CMIP6 a z výpočtů modelů vybraných podle shody s měřením. Oteplení je vztaženo k předprůmyslovému stavu každého modelu. Emise jsou další emise CO₂ po roce 2019, záporná hodnota znamená, že výpočet klesl pod práh už při nižších emisích, než jaké byly do roku 2019 vypuštěny. Horní mez všech výpočtů studie udává jako „více než 5 000 Gt“.",
+    "source": "Notz a tým SIMIP 2020, Geophysical Research Letters 47, e2019GL086749, DOI 10.1029/2019GL086749, oddíl 4 a obr. 3",
+    "note": "Nejnižší a nejvyšší hodnota z výpočtů CMIP6 a z výpočtů modelů vybraných podle shody s měřením. Rozpětí platí jen pro výpočty, které do roku 2100 klesly pod práh (pole „reached“). Pod práh do roku 2100 nekleslo 21 z 243 výpočtů (4 + 12 + 4 + 1 podle scénářů SSP1-1.9, SSP1-2.6, SSP2-4.5 a SSP5-8.5) a 1 ze 128 výpočtů vybraných modelů. Oteplení je vztaženo k předprůmyslovému stavu každého modelu. Emise jsou další emise CO₂ po roce 2019, záporná hodnota znamená, že výpočet klesl pod práh už při nižších emisích, než jaké byly do roku 2019 vypuštěny. Horní mez všech výpočtů studie udává jako „více než 5 000 Gt“.",
     "warming": [
       {
         "label": "Všechny výpočty",
         "runs": 243,
+        "reached": 222,
         "low": 0.9,
         "high": 3.2
       },
       {
         "label": "Vybrané modely",
         "runs": 128,
+        "reached": 127,
         "low": 1.3,
         "high": 2.9
       }
@@ -128,6 +130,7 @@
       {
         "label": "Všechny výpočty",
         "runs": 243,
+        "reached": 222,
         "low": -450,
         "high": 5000,
         "openEnded": true,
@@ -136,6 +139,7 @@
       {
         "label": "Vybrané modely",
         "runs": 128,
+        "reached": 127,
         "low": -170,
         "high": 2200,
         "openEnded": false,
