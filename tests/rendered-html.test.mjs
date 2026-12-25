@@ -2940,7 +2940,7 @@ test("links each projection topic and consequence to observations, a mechanism a
       "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-ustrice", "ledni-medvedi-na-sousi"],
     },
   };
-  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "snih-a-letni-prutoky", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu", "vytapeni-a-chlazeni-domu", "nizka-voda-a-ricni-plavba"]);
+  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "snih-a-letni-prutoky", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu", "vytapeni-a-chlazeni-domu", "nizka-voda-a-ricni-plavba", "priliv-v-pobreznich-ulicich"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
   const { consequenceAreas } = await import(
@@ -3328,6 +3328,45 @@ test("publishes the heating and cooling article with a gas estimate that readers
   }));
 });
 
+test("publishes the high tide flooding article with day counts that readers can recompute", async () => {
+  const path = "/dusledky/priliv-v-pobreznich-ulicich/";
+  const assets = "/media/dusledky/priliv-v-pobreznich-ulicich/";
+  const [html, own, maxima, sources, sitemap] = await Promise.all([
+    readFile(new URL("dist/client" + path + "index.html", root), "utf8"),
+    readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client" + assets + "benatky-denni-maxima.csv", root), "utf8"),
+    readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
+    readFile(new URL("public/sitemap.xml", root), "utf8"),
+  ]);
+  assert.ok(html.includes("<h1>Příliv v pobřežních ulicích</h1>"));
+  assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body);
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(contents);
+  assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
+    [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
+  for (const match of body.matchAll(/href="\/zdroje#([^"]+)"/g)) {
+    assert.ok(sources.includes('id="' + match[1] + '"'), match[1]);
+  }
+  const graphs = ["benatky", "tyden", "cesta", "ulice", "citlivost", "bariery", "vyvoj", "podil", "vyhled"];
+  for (const file of [...graphs.map(name => name + ".svg"), "data.json", "vypocty.json", "vypocet.py", "graf.py", "benatky-denni-maxima.csv"]) {
+    assert.ok(body.includes(assets + file), file);
+    await access(new URL("dist/client" + assets + file, root));
+  }
+  const uncertainty = body.match(/<summary>Podrobný rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  assert.ok(uncertainty && uncertainty.replace(/<[^>]+>/g, " ").trim().split(/\s+/).length <= 600);
+  // Čtenář si podle článku spočítá dny s hladinou od 80 cm ze staženého souboru.
+  const days = maxima.trim().split(/\r?\n/).slice(1).map(row => row.split(",")).map(([day, level]) => [Number(day.slice(0, 4)), Number(level)]);
+  const perYear = (first, last) => days.filter(([year, level]) => year >= first && year <= last && level >= 80).length / (last - first + 1);
+  for (const [first, last, printed] of [[1983, 1992, "39,3"], [2014, 2023, "94,2"]]) {
+    const value = perYear(first, last);
+    assert.equal(value.toFixed(1).replace(".", ","), printed);
+    assert.ok(body.includes(printed), printed);
+    assert.ok(Math.abs(value - own.benatky.obdobi[`${first}-${last}`].dny_80_cm) < 0.1);
+  }
+});
+
 test("publishes the low water article with counts that follow from the published data", async () => {
   const path = "/dusledky/nizka-voda-a-ricni-plavba/";
   const assets = "/media/dusledky/nizka-voda-a-ricni-plavba/";
@@ -3639,6 +3678,7 @@ test("leaves local consequence fragments to the browser and other routes to the 
     ["/dusledky/", "tematicke-okruhy", ["#vedra-a-zdravi", "#tema-vedra-a-zdravi", ""]],
     ["/dusledky/vedra-a-zdravi/", "clanek-vedra-a-zdravi", ["#cesko", "#diagnozy", "#prehledove-studie", ""]],
     ["/dusledky/umrti-v-horkych-dnech/", "clanek-umrti-v-horkych-dnech", ["#dve-vlny", "#vyvoj", "#podil-oteplovani", "#vyhled", "#shrnuti", ""]],
+    ["/dusledky/priliv-v-pobreznich-ulicich/", "clanek-priliv-v-pobreznich-ulicich", ["#pocet-dnu", "#bariery", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/povodne/", "clanek-povodne", ["#krnov", "#mapa-rozlivu", "#opava-a-opavice", "#vliv-oteplovani", "#shrnuti", ""]],
     ["/dusledky/jarni-mraz-v-sadech/", "clanek-jarni-mraz", ["#cesko", "#psenice", "#shrnuti", ""]],
     ["/dusledky/horko-sucho-a-vynos-psenice/", "clanek-horko-sucho-psenice", ["#ruzyne", "#teplota-porostu", "#shrnuti", ""]],

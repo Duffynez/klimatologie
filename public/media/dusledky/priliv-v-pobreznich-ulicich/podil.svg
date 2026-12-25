@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="350" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 350" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Skutečný počet dnů a odhad bez vlivu člověka v Benátkách, Charlestonu a Sydney</title>
+	<desc>Benátky 97 dnů, bez vlivu člověka 42 (32 až 57). Charleston 31 a 10 (6 až 17). Sydney 10 a 1,5 (0,4 až 3,2).</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="350"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-350)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="350" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="326" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,652) scale(1,-1)">Dny se zaplavenou výškou a vliv člověka</text>
+			<text x="14" y="307" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,614) scale(1,-1)">Průměr za rok, 2009–2018</text>
+			<path d="M 26,62 L 26,286 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="22.942" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)">0</text>
+			<path d="M 102.8,62 L 102.8,286 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="96.684" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)">20</text>
+			<path d="M 179.6,62 L 179.6,286 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="173.48399999999998" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)">40</text>
+			<path d="M 256.4,62 L 256.4,286 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="250.28399999999996" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)">60</text>
+			<path d="M 333.2,62 L 333.2,286 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="327.084" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)">80</text>
+			<path d="M 410,62 L 410,286 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="400.826" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)">100</text>
+			<text x="30" y="276" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,552) scale(1,-1)">Benátky</text>
+			<rect x="26.0" y="252" width="374.0160000000001" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="379.56000000000006" y="256" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,512) scale(1,-1)">97</text>
+			<polyline points="26 248, 186.128 248, 186.128 230, 26 230, 26 248" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<path d="M 147.728,239 L 244.112,239 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 147.728,234 L 147.728,244 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 244.112,234 L 244.112,244 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="252.11199999999997" y="235" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,470) scale(1,-1)">42</text>
+			<text x="30" y="200" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,400) scale(1,-1)">Charleston</text>
+			<rect x="26.0" y="176" width="120.19200000000001" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="152.192" y="180" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,360) scale(1,-1)">31</text>
+			<polyline points="26 172, 65.552 172, 65.552 154, 26 154, 26 172" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<path d="M 49.808,163 L 90.128,163 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 49.808,158 L 49.808,168 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 90.128,158 L 90.128,168 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="98.12799999999999" y="159" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,318) scale(1,-1)">10</text>
+			<text x="30" y="124" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,248) scale(1,-1)">Sydney</text>
+			<rect x="26.0" y="100" width="38.400000000000006" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="70.4" y="104" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,208) scale(1,-1)">10</text>
+			<polyline points="26 96, 31.76 96, 31.76 78, 26 78, 26 96" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<path d="M 27.536,87 L 38.288,87 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 27.536,82 L 27.536,92 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 38.288,82 L 38.288,92 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="46.288000000000004" y="83" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,166) scale(1,-1)">1,5</text>
+			<text x="14" y="26" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,52) scale(1,-1)">Plné sloupce: měření. Čárkované: odhad bez vzestupu hladiny</text>
+			<text x="14" y="11" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,22) scale(1,-1)">způsobeného člověkem, úsečka je pravděpodobné rozpětí (17 až 83 %).</text>
+		</g>
+	</g>
+</svg>
