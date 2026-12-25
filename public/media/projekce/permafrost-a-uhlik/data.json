@@ -1,0 +1,523 @@
+{
+  "title": "Kolik uhlíku se může uvolnit z rozmrzajícího permafrostu? Data grafů",
+  "description": "Všechny hodnoty jsou převzaty z uvedených prací. Vlastní přepočty Klimatologie.eu jsou označené v poli ownCalculation.",
+  "license": "Výběr a uspořádání dat a skript CC BY 4.0. Převzatá čísla uvádějte s původní prací.",
+  "unit": "1 miliarda tun uhlíku = 1 Pg C = 1 Gt C. Hmotnost CO₂ je 44/12krát větší než hmotnost uhlíku v něm.",
+  "stock": {
+    "source": "Hugelius a kol. 2014, Biogeosciences 11, 6573–6593, abstrakt, DOI 10.5194/bg-11-6573-2014, CC BY 3.0",
+    "quantity": "Zásoba organického uhlíku v oblasti severního permafrostu, miliardy tun",
+    "range": "Odhad ± 95% interval spolehlivosti",
+    "note": "Celkem asi 1 300 (1 100 až 1 500) miliard tun, z toho asi 800 v trvale zmrzlé půdě.",
+    "rows": [
+      {
+        "label": "Půda do hloubky 3 m",
+        "value": 1035,
+        "error": 150
+      },
+      {
+        "label": "Yedoma hlouběji než 3 m",
+        "value": 181,
+        "error": 54
+      },
+      {
+        "label": "Říční delty hlouběji než 3 m",
+        "value": 91,
+        "error": 52
+      }
+    ],
+    "independent": {
+      "source": "Mishra a kol. 2021, Science Advances 7, eaaz5236, DOI 10.1126/sciadv.aaz5236, CC BY-NC 4.0",
+      "value": 1014,
+      "low": 839,
+      "high": 1208,
+      "depth": "0–3 m"
+    }
+  },
+  "release": {
+    "source": "Schneider von Deimling a kol. 2015, Biogeosciences 12, 3469–3488, tabulka 2, DOI 10.5194/bg-12-3469-2015, CC BY 3.0",
+    "quantity": "Kumulativní uvolnění uhlíku ve formě CO₂ z nově rozmrzlé půdy, miliardy tun uhlíku",
+    "range": "Medián a prostředních 68 % z 500 výpočtů pro každý scénář",
+    "definition": "Jen uhlík, který rozmrzl oteplením nad předprůmyslovou úroveň. Letní rozmrzání dosavadní aktivní vrstvy se nepočítá. Bez odečtení uhlíku, který pohltí rostliny.",
+    "rows": [
+      {
+        "scenario": "RCP2.6",
+        "label": "Nízké emise",
+        "values": [
+          {
+            "year": 2050,
+            "median": 17,
+            "low": 8,
+            "high": 29
+          },
+          {
+            "year": 2100,
+            "median": 36,
+            "low": 20,
+            "high": 58
+          },
+          {
+            "year": 2200,
+            "median": 56,
+            "low": 35,
+            "high": 89
+          },
+          {
+            "year": 2300,
+            "median": 64,
+            "low": 40,
+            "high": 98
+          }
+        ]
+      },
+      {
+        "scenario": "RCP4.5",
+        "label": "Střední emise",
+        "values": [
+          {
+            "year": 2050,
+            "median": 18,
+            "low": 9,
+            "high": 32
+          },
+          {
+            "year": 2100,
+            "median": 54,
+            "low": 28,
+            "high": 92
+          },
+          {
+            "year": 2200,
+            "median": 118,
+            "low": 75,
+            "high": 180
+          },
+          {
+            "year": 2300,
+            "median": 155,
+            "low": 104,
+            "high": 216
+          }
+        ]
+      },
+      {
+        "scenario": "RCP6.0",
+        "label": "Mezi středními a velmi vysokými",
+        "values": [
+          {
+            "year": 2050,
+            "median": 18,
+            "low": 8,
+            "high": 30
+          },
+          {
+            "year": 2100,
+            "median": 60,
+            "low": 29,
+            "high": 101
+          },
+          {
+            "year": 2200,
+            "median": 156,
+            "low": 103,
+            "high": 224
+          },
+          {
+            "year": 2300,
+            "median": 193,
+            "low": 134,
+            "high": 270
+          }
+        ]
+      },
+      {
+        "scenario": "RCP8.5",
+        "label": "Velmi vysoké emise",
+        "values": [
+          {
+            "year": 2050,
+            "median": 20,
+            "low": 9,
+            "high": 36
+          },
+          {
+            "year": 2100,
+            "median": 87,
+            "low": 42,
+            "high": 141
+          },
+          {
+            "year": 2200,
+            "median": 194,
+            "low": 136,
+            "high": 270
+          },
+          {
+            "year": 2300,
+            "median": 228,
+            "low": 157,
+            "high": 313
+          }
+        ]
+      }
+    ]
+  },
+  "thawed": {
+    "source": "Schneider von Deimling a kol. 2015, oddíly 2.2, 3.2 a 4",
+    "scenario": "RCP8.5",
+    "frozenPool": 750,
+    "thawedBy2100": {
+      "median": 367,
+      "low": 233,
+      "high": 497
+    },
+    "releasedBy2100": {
+      "median": 87,
+      "low": 42,
+      "high": 141
+    }
+  },
+  "methane": {
+    "source": "Schneider von Deimling a kol. 2015, Biogeosciences 12, 3469–3488, tabulka 2, DOI 10.5194/bg-12-3469-2015, CC BY 3.0",
+    "quantity": "Kumulativní uvolnění metanu do roku 2100, miliony tun CH₄",
+    "range": "Medián a prostředních 68 % z 500 výpočtů",
+    "rows": [
+      {
+        "scenario": "RCP2.6",
+        "label": "Nízké emise",
+        "median": 446,
+        "low": 218,
+        "high": 921
+      },
+      {
+        "scenario": "RCP4.5",
+        "label": "Střední emise",
+        "median": 1126,
+        "low": 538,
+        "high": 2356
+      },
+      {
+        "scenario": "RCP8.5",
+        "label": "Velmi vysoké emise",
+        "median": 1474,
+        "low": 836,
+        "high": 2614
+      }
+    ],
+    "ownCalculation": "Podíl metanu na uvolněném uhlíku při RCP8.5: 1 474 milionů tun CH₄ × 12/16 = 1,1 miliardy tun uhlíku, tedy asi 1,3 % z 87 miliard."
+  },
+  "warming": {
+    "source": "Schneider von Deimling a kol. 2015, Biogeosciences 12, 3469–3488, tabulka 2, DOI 10.5194/bg-12-3469-2015, CC BY 3.0",
+    "quantity": "Dodatečné oteplení Země způsobené uhlíkem z nově rozmrzlé půdy, °C",
+    "range": "Medián a prostředních 68 % z 500 výpočtů",
+    "rows": [
+      {
+        "scenario": "RCP2.6",
+        "label": "Nízké emise",
+        "2100": {
+          "median": 0.06,
+          "low": 0.03,
+          "high": 0.1
+        },
+        "2300": {
+          "median": 0.11,
+          "low": 0.06,
+          "high": 0.18
+        }
+      },
+      {
+        "scenario": "RCP4.5",
+        "label": "Střední emise",
+        "2100": {
+          "median": 0.08,
+          "low": 0.05,
+          "high": 0.14
+        },
+        "2300": {
+          "median": 0.19,
+          "low": 0.13,
+          "high": 0.29
+        }
+      },
+      {
+        "scenario": "RCP8.5",
+        "label": "Velmi vysoké emise",
+        "2100": {
+          "median": 0.09,
+          "low": 0.05,
+          "high": 0.14
+        },
+        "2300": {
+          "median": 0.16,
+          "low": 0.11,
+          "high": 0.23
+        }
+      }
+    ]
+  },
+  "studies": {
+    "quantity": "Uvolnění uhlíku z rozmrzlého permafrostu do roku 2100, miliardy tun uhlíku",
+    "range": "Prostředních 68 % výpočtů. U druhé práce rozpětí přepočítali její autoři, aby se dalo srovnat s první.",
+    "rows": [
+      {
+        "study": "Schneider von Deimling a kol. 2015",
+        "short": "500 výpočtů, medián",
+        "source": "Schneider von Deimling a kol. 2015, Biogeosciences 12, 3469–3488, tabulka 2, DOI 10.5194/bg-12-3469-2015, CC BY 3.0",
+        "RCP2.6": {
+          "median": 36,
+          "low": 20,
+          "high": 58
+        },
+        "RCP8.5": {
+          "median": 87,
+          "low": 42,
+          "high": 141
+        }
+      },
+      {
+        "study": "MacDougall a Knutti 2016",
+        "short": "250 variant modelu",
+        "source": "MacDougall a Knutti 2016, Biogeosciences 13, 2123–2136, DOI 10.5194/bg-13-2123-2016, CC BY 3.0, oddíl 4",
+        "RCP2.6": {
+          "median": 46,
+          "low": 19,
+          "high": 75
+        },
+        "RCP8.5": {
+          "median": 75,
+          "low": 31,
+          "high": 120
+        }
+      }
+    ],
+    "originalRanges": {
+      "source": "MacDougall a Knutti 2016, Biogeosciences 13, 2123–2136, DOI 10.5194/bg-13-2123-2016, CC BY 3.0, tabulka 1",
+      "range": "Průměr a 5. až 95. percentil 250 variant modelu",
+      "rows": [
+        {
+          "scenario": "RCP2.6",
+          "2100": {
+            "median": 56,
+            "low": 13,
+            "high": 118
+          },
+          "2300": {
+            "median": 91,
+            "low": 32,
+            "high": 175
+          }
+        },
+        {
+          "scenario": "RCP4.5",
+          "2100": {
+            "median": 71,
+            "low": 16,
+            "high": 146
+          },
+          "2300": {
+            "median": 149,
+            "low": 45,
+            "high": 285
+          }
+        },
+        {
+          "scenario": "RCP6.0",
+          "2100": {
+            "median": 74,
+            "low": 15,
+            "high": 154
+          },
+          "2300": {
+            "median": 204,
+            "low": 63,
+            "high": 371
+          }
+        },
+        {
+          "scenario": "RCP8.5",
+          "2100": {
+            "median": 101,
+            "low": 27,
+            "high": 199
+          },
+          "2300": {
+            "median": 376,
+            "low": 159,
+            "high": 587
+          }
+        }
+      ]
+    }
+  },
+  "balance": {
+    "source": "McGuire a kol. 2018, PNAS 115, 3882–3887, oddíl Results, DOI 10.1073/pnas.1719903115",
+    "quantity": "Změna zásoby uhlíku v oblasti severního permafrostu mezi lety 2010 a 2299, miliardy tun uhlíku. Kladné číslo znamená přírůstek na pevnině, záporné ztrátu.",
+    "range": "Průměr pěti modelů a rozdíl mezi nejnižším a nejvyšším modelem",
+    "rows": [
+      {
+        "scenario": "RCP4.5",
+        "label": "Střední emise",
+        "soil": {
+          "mean": 3,
+          "low": -67,
+          "high": 70
+        },
+        "vegetation": {
+          "mean": 69,
+          "low": -3,
+          "high": 175
+        },
+        "total": {
+          "mean": 71,
+          "low": 8,
+          "high": 244
+        }
+      },
+      {
+        "scenario": "RCP8.5",
+        "label": "Velmi vysoké emise",
+        "soil": {
+          "mean": -341,
+          "low": -652,
+          "high": -74
+        },
+        "vegetation": {
+          "mean": 132,
+          "low": 10,
+          "high": 363
+        },
+        "total": {
+          "mean": -208,
+          "low": -641,
+          "high": 167
+        }
+      }
+    ]
+  },
+  "deepCarbon": {
+    "source": "Xi a kol. 2026, Science Advances 12, eadz8478, oddíl Results, DOI 10.1126/sciadv.adz8478, CC BY-NC 4.0",
+    "quantity": "Změna zásoby uhlíku v půdě a opadu severně od 30° s. š. mezi lety 1900 a 2100, miliardy tun uhlíku",
+    "range": "Jediný model ORCHIDEE-MICT ve dvou nastaveních. Rozptyl mezi modely práce neuvádí.",
+    "rows": [
+      {
+        "scenario": "SSP1-2.6",
+        "label": "Nízké emise",
+        "withoutDeep": 87,
+        "withDeep": 41
+      },
+      {
+        "scenario": "SSP3-7.0",
+        "label": "Vysoké emise",
+        "withoutDeep": 65,
+        "withDeep": -3
+      },
+      {
+        "scenario": "SSP5-8.5",
+        "label": "Velmi vysoké emise",
+        "withoutDeep": 42,
+        "withDeep": -32
+      }
+    ]
+  },
+  "abrupt": {
+    "source": "Turetsky a kol. 2020, Nature Geoscience 13, 138–143, DOI 10.1038/s41561-019-0526-0. Postupné rozmrzání autoři přebírají z McGuire a kol. 2018.",
+    "scenario": "RCP8.5",
+    "quantity": "Čistá ztráta uhlíku do roku 2300, miliardy tun uhlíku",
+    "range": "Náhlé rozmrzání: průměr ± směrodatná odchylka modelových průměrů. Postupné rozmrzání: průměr ± směrodatná odchylka pěti modelů.",
+    "rows": [
+      {
+        "label": "Náhlé rozmrzání",
+        "value": 80,
+        "error": 19
+      },
+      {
+        "label": "Postupné rozmrzání",
+        "value": 208,
+        "error": 307
+      }
+    ]
+  },
+  "europe": {
+    "source": "Fewster a kol. 2022, Nature Climate Change 12, 373–379, DOI 10.1038/s41558-022-01296-7, přijatý rukopis",
+    "quantity": "Uhlík v rašeliništích Evropy a západní Sibiře, která v 90. letech 21. století ztratí podnebí vhodné pro permafrost, miliardy tun",
+    "range": "Výsledek ze souboru 12 modelů CMIP6. Rozptyl mezi modely práce pro uhlík neuvádí.",
+    "note": "Neudává uvolněný uhlík. Udává uhlík na místech, kde by nový permafrost už nemohl vzniknout.",
+    "rows": [
+      {
+        "scenario": "SSP1-2.6",
+        "label": "Nízké emise",
+        "value": 24.9
+      },
+      {
+        "scenario": "SSP2-4.5",
+        "label": "Střední emise",
+        "value": 37.0
+      },
+      {
+        "scenario": "SSP3-7.0",
+        "label": "Vysoké emise",
+        "value": 39.2
+      },
+      {
+        "scenario": "SSP5-8.5",
+        "label": "Velmi vysoké emise",
+        "value": 39.5
+      }
+    ],
+    "today": {
+      "fennoscandia": 1.5,
+      "westSiberia": 35.9
+    }
+  },
+  "winter": {
+    "source": "Natali a kol. 2019, Nature Climate Change 9, 852–857, DOI 10.1038/s41558-019-0592-8",
+    "quantity": "Zimní uvolňování CO₂ z oblasti permafrostu, říjen až duben 2003–2017, miliardy tun uhlíku",
+    "measured": {
+      "value": 1.662,
+      "error": 0.813,
+      "range": "Odhad z měření na více než 100 místech ± uvedená nejistota"
+    },
+    "models": {
+      "value": 1.008,
+      "low": 0.503,
+      "high": 1.301,
+      "range": "Průměr a nejnižší a nejvyšší z pěti procesních modelů"
+    }
+  },
+  "annual": {
+    "source": "Hugelius a kol. 2024, Global Biogeochemical Cycles 38, e2023GB007969, DOI 10.1029/2023GB007969, CC BY 4.0",
+    "quantity": "Roční bilance CO₂ suchozemských ekosystémů v oblasti permafrostu, 2000–2020, miliardy tun uhlíku za rok. Záporné číslo znamená pohlcování.",
+    "range": "Odhad a 95% rozpětí",
+    "rows": [
+      {
+        "label": "Odhad z měření",
+        "kind": "measured",
+        "value": -0.218,
+        "low": -0.738,
+        "high": 0.302
+      },
+      {
+        "label": "Modely bez požárů",
+        "kind": "model",
+        "value": -0.45,
+        "low": -1.37,
+        "high": -0.11,
+        "runs": 52
+      },
+      {
+        "label": "Modely s požáry",
+        "kind": "model",
+        "value": -0.35,
+        "low": -1.04,
+        "high": -0.15,
+        "runs": 26
+      }
+    ]
+  },
+  "emissions": {
+    "source": "Friedlingstein a kol. 2026, Earth System Science Data 18, 3211–3288, DOI 10.5194/essd-18-3211-2026, CC BY 4.0",
+    "quantity": "Fosilní emise CO₂ v roce 2024, miliardy tun uhlíku",
+    "value": 10.3,
+    "error": 0.5,
+    "ownCalculation": "36 / 10,3 = 3,5 roku, 54 / 10,3 = 5,2 roku, 87 / 10,3 = 8,4 roku emisí na úrovni roku 2024"
+  }
+}
