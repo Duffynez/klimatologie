@@ -190,7 +190,7 @@ function CaseTable() {
             <tr>
               <th scope="row">Německo, Kielský fjord a Sylt</th>
               <td>slávka jedlá</td>
-              <td>délka první schránky při 2 400 a 390 µatm CO₂</td>
+              <td>délka první schránky při 2&nbsp;400 a 390 µatm CO₂</td>
               <td>−24&nbsp;% v Baltu, −38&nbsp;% v Severním moři</td>
               <td>laboratorní pokus</td>
               <td><SourceLink id={baltic}>Thomsen a kol. 2017</SourceLink></td>
@@ -198,7 +198,7 @@ function CaseTable() {
             <tr>
               <th scope="row">Norsko, Austevoll</th>
               <td>hřebenatka velká</td>
-              <td>larvy přeživší 14 dní při 1 294 a 465 µatm CO₂</td>
+              <td>larvy přeživší 14 dní při 1&nbsp;294 a 465 µatm CO₂</td>
               <td>3,1 proti 18,2&nbsp;%</td>
               <td>laboratorní pokus</td>
               <td><SourceLink id={scallop2017}>Andersen a kol. 2017</SourceLink></td>
@@ -312,7 +312,7 @@ export function ShellAcidificationArticle() {
         </p>
         <p>
           Bod, ve kterém skupina larev přestala přibývat na hmotě, si čtenář může dopočítat. Studie udává
-          přímku se směrnicí 1,22 a průsečíkem −2,13. Stačí vydělit 2,13 číslem 1,22 a vyjde nasycení asi 1,75. Autoři v pozdější práci uvádějí pro ziskovou výrobu
+          přímku se směrnicí 1,22 a průsečíkem −2,13. Stačí vydělit druhé číslo prvním, vynechat znaménko a vyjde nasycení asi 1,75. Autoři v pozdější práci uvádějí pro ziskovou výrobu
           mez 1,7. Vztah vysvětluje zhruba polovinu rozdílů mezi skupinami, zbytek připadá na jiné vlivy.{" "}
           <SourceLink id={hatchery2009}>(Barton a kol. 2012)</SourceLink>{" "}
           <SourceLink id={hatchery}>(Barton a kol. 2015, s. 149)</SourceLink>{" "}
@@ -344,8 +344,7 @@ export function ShellAcidificationArticle() {
           <SourceLink id={buffering}>(Gimenez a kol. 2018, tab. 3)</SourceLink>, licence CC BY 4.0.
         </Figure>
         <p>
-          Úprava vody zachránila první skupinu téměř celou. U dalších tří byl rozdíl malý nebo žádný. Nejhůř
-          přitom dopadli larvy při nasycení 2,3, nikoli při nejnižší hodnotě 1,3. Samotné nasycení tedy
+          Úprava vody zachránila první skupinu téměř celou. U dalších tří byl rozdíl malý nebo žádný. Nejhůř přitom dopadly larvy při nasycení 2,3, nikoli při nejnižší hodnotě 1,3. Samotné nasycení tedy
           výsledek nevysvětlí. Autoři soudí, že první skupina pocházela od oslabených rodičů nebo čelila další
           zátěži, a chudou vodu proto nezvládla.{" "}
           <SourceLink id={buffering}>(Gimenez a kol. 2018)</SourceLink>
@@ -519,8 +518,7 @@ export function ShellAcidificationArticle() {
         </p>
         <p>
           Česka se tento důsledek dotýká jen přes obchod. V roce 2025 se sem dovezlo 112 tun živých
-          a chlazených ústřic za 0,8 milionu eur. Skoro všechny přišly z Francie a Nizozemska. Vliv okyselení
-          na jejich cenu ani množství nikdo nezkoumal.{" "}
+          a chlazených ústřic za 0,8 milionu eur. Skoro všechny přišly z Francie a Nizozemska. Studii o vlivu okyselení na jejich cenu nebo množství jsme nenašli.{" "}
           <SourceLink id={trade}>(Eurostat, zahraniční obchod)</SourceLink>
         </p>
 
@@ -528,7 +526,7 @@ export function ShellAcidificationArticle() {
         <h3 id="balt">Balt a Severní moře</h3>
         <p>
           Slávky v Kielském fjordu žijí už dnes ve vodě, jaká v otevřeném oceánu může převládnout nejdřív koncem století. Od července do září 2012 tam
-          průměrný obsah oxidu uhličitého dosahoval 1 087 mikroatmosfér, více než dvojnásobku hodnoty ve vzduchu.
+          průměrný obsah oxidu uhličitého dosahoval 1&nbsp;087 mikroatmosfér, více než dvojnásobku hodnoty ve vzduchu.
           Přesto se na jednu zkušební desku usadilo přes tisíc larev. Místní populace tedy v těchto podmínkách
           prospívá.{" "}
           <SourceLink id={baltic}>(Thomsen a kol. 2017)</SourceLink>
@@ -698,7 +696,7 @@ export function ShellAcidificationArticle() {
           <SourceLink id={production}>(Eurostat)</SourceLink>, licence CC BY 4.0.
         </Figure>
         <p>
-          První propad způsobila hlavně nemoc. V letech 2008 a 2009 hynuly na francouzském pobřeží mladé ústřice a vědci
+          První propad souvisí s nemocí. V letech 2008 a 2009 hynuly na francouzském pobřeží mladé ústřice a vědci
           v nich našli zhoubný herpesvirus. Když přefiltrovaný výtažek z nakažených zvířat vpíchli zdravým, začala hynout také.
           Po ozáření, které virus ničí, neškodil. Pokles výnosů tedy nelze vydávat za následek
           kyselejší vody.{" "}
@@ -714,9 +712,9 @@ export function ShellAcidificationArticle() {
 
         <h2 id="prehledove-studie">Přehledové studie</h2>
         <p>
-          Nejčastěji citovaný souhrn 228 pokusů řadí měkkýše mezi nejcitlivější skupiny. Tvorba schránky u nich klesla
+          Často citovaný souhrn 228 studií řadí měkkýše mezi nejcitlivější skupiny. Tvorba schránky u nich klesla
           průměrně o 40&nbsp;%, vývoj larev o 25&nbsp;% a růst o 17&nbsp;%. Souhrn bral pokusy s poklesem pH nejvýš o půl
-          jednotky. U korýšů a ježovek průkazný účinek na tvorbu schránky nenašel. Larvy měkkýšů přežívaly hůř než
+          jednotky. U korýšů a ostnokožců, mezi které patří ježovky, průkazný účinek na tvorbu schránky nenašel. Larvy měkkýšů přežívaly hůř než
           dospělí.{" "}
           <SourceLink id={review2013}>(Kroeker a kol. 2013)</SourceLink>
         </p>
@@ -792,11 +790,11 @@ export function ShellAcidificationArticle() {
         <h3 id="konec-retezce">Chybějící krok k úlovkům a výnosům</h3>
         <p>
           Doložená cesta končí u jednotlivých zvířat. Víme, že emise zhoršily vodu, a víme, že taková voda larvám
-          a tenkým schránkám škodí. Nikdo ale nespočítal, o kolik kvůli tomu ubylo divokých mlžů, plovoucích
-          plžů nebo sklizených ústřic. Ani úhyn v Oregonu v letech 2007 a 2008 nemá vyčíslený podíl.
+          a tenkým schránkám škodí. Práci, která by spočítala, o kolik kvůli tomu ubylo divokých mlžů, plovoucích plžů nebo
+          sklizených ústřic, jsme ale nenašli. Ani úhyn v Oregonu v letech 2007 a 2008 nemá vyčíslený podíl.
         </p>
         <p>
-          Procenta z předchozích kroků přitom nejde přenést na úlovek. Dvakrát méně larev v nádrži neznamená dvakrát méně dospělých v moři,
+          Procenta z předchozích kroků přitom nejde přenést na úlovek. Poloviční počet larev v nádrži neznamená poloviční počet dospělých v moři,
           protože přeživším zbude víc místa a potravy. K odpovědi by byl potřeba model celé populace s předprůmyslovou
           a dnešní vodou, ověřený na dlouhém záznamu z přírody. Takovou práci jsme pro mlže nenašli.
         </p>
@@ -804,8 +802,7 @@ export function ShellAcidificationArticle() {
         <h2 id="vyhled">Výhled do konce století</h2>
         <p>
           Budoucnost schránek závisí na tom, kolik oxidu uhličitého ještě přidáme. Horní část grafu ukazuje, jak
-          se podle emisí změní voda v celém oceánu. Dolní část přináší výsledek nejdelšího pokusu, který
-          budoucí vodu zkoušel na chovaných mlžích přímo ve Středomoří.
+          se podle emisí změní voda v celém oceánu. Dolní část přináší výsledek čtrnáctiměsíčního pokusu, který budoucí vodu zkoušel na chovaných mlžích ve Středomoří.
         </p>
         <Figure
           id="graf-vyhled"
@@ -895,7 +892,7 @@ export function ShellAcidificationArticle() {
           <h3>Pokusy v nádobách</h3>
           <p>
             Larvy v laboratoři mají stálou teplotu, dost potravy a žádné dravce. Mnoho starších pokusů drží kyselost
-            stálou, ačkoli u pobřeží během dne kolísá. Vysoké hodnoty kolem 1 500 mikroatmosfér navíc v otevřeném oceánu
+            stálou, ačkoli u pobřeží během dne kolísá. Vysoké hodnoty kolem 1&nbsp;500 mikroatmosfér navíc v otevřeném oceánu
             do konce století nenastanou ani při velmi vysokých emisích. Některé kontrolní skupiny měly nízké
             přežití, u norských hřebenatek jen 18&nbsp;%.{" "}
             <SourceLink id={scallop2017}>(Andersen a kol. 2017)</SourceLink>
@@ -950,9 +947,7 @@ export function ShellAcidificationArticle() {
             <SourceLink id={baltic}>(Thomsen a kol. 2017)</SourceLink>
           </p>
           <p>
-            Líhně se brání měřením vody, sodou a šlechtěním. Volně žijící druhy tuto možnost nemají. V přírodě
-            a ve výnosech evropských chovů se přitom vliv kyselosti zatím oddělit nepodařilo. Pokles francouzské produkce po roce 2008
-            souvisel hlavně s virem.{" "}
+            Líhně se brání měřením vody, sodou a šlechtěním. Volně žijící druhy tuto možnost nemají. U divokých ústřic v americké zátoce ani ve výnosech evropských chovů se přitom vliv kyselosti zatím neprojevil zřetelně. Pokles francouzské produkce po roce 2008 souvisí s virem.{" "}
             <SourceLink id={hatchery}>(Barton a kol. 2015)</SourceLink>{" "}
             <SourceLink id={willapa}>(Ruesink a kol. 2018)</SourceLink>{" "}
             <SourceLink id={virus}>(Schikorski a kol. 2011)</SourceLink>
