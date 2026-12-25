@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="440pt" height="370pt" viewBox="0 0 440 370" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<title>Změna srážek kolem Česka podle ročního období</title>
+<desc>Při oteplení o 2 °C: celý rok +4,6 %, zima +10,7 %, jaro +11,1 %, léto −3,7 %, podzim +2,5 %.</desc>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 370 
+L 440 370 
+L 440 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 141.2 296 
+L 141.2 58 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #dce5e2"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 179.8 296 
+L 179.8 58 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #dce5e2"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 218.4 296 
+L 218.4 58 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #dce5e2"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 257 296 
+L 257 58 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #455c62; stroke-width: 1.4"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 295.5 296 
+L 295.5 58 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #dce5e2"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 334.1 296 
+L 334.1 58 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #dce5e2"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 372.7 296 
+L 372.7 58 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #dce5e2"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 260.9 76.5 
+L 295.9 76.5 
+L 295.9 67.5 
+L 260.9 67.5 
+z
+" clip-path="url(#pc4a24052b9)" style="fill: #6d9fc4"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 250.9 92.5 
+L 303.7 92.5 
+L 303.7 83.5 
+L 250.9 83.5 
+z
+" clip-path="url(#pc4a24052b9)" style="fill: #1f4f7a"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 274.1 121.5 
+L 320.9 121.5 
+L 320.9 112.5 
+L 274.1 112.5 
+z
+" clip-path="url(#pc4a24052b9)" style="fill: #6d9fc4"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 289.9 137.5 
+L 348.1 137.5 
+L 348.1 128.5 
+L 289.9 128.5 
+z
+" clip-path="url(#pc4a24052b9)" style="fill: #1f4f7a"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 275.0 166.5 
+L 322.8 166.5 
+L 322.8 157.5 
+L 275.0 157.5 
+z
+" clip-path="url(#pc4a24052b9)" style="fill: #6d9fc4"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 278.0 182.5 
+L 334.9 182.5 
+L 334.9 173.5 
+L 278.0 173.5 
+z
+" clip-path="url(#pc4a24052b9)" style="fill: #1f4f7a"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 200.7 211.5 
+L 281.2 211.5 
+L 281.2 202.5 
+L 200.7 202.5 
+z
+" clip-path="url(#pc4a24052b9)" style="fill: #6d9fc4"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 174.2 227.5 
+L 275.2 227.5 
+L 275.2 218.5 
+L 174.2 218.5 
+z
+" clip-path="url(#pc4a24052b9)" style="fill: #1f4f7a"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 245.6 256.5 
+L 303.4 256.5 
+L 303.4 247.5 
+L 245.6 247.5 
+z
+" clip-path="url(#pc4a24052b9)" style="fill: #6d9fc4"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 236.2 272.5 
+L 300.5 272.5 
+L 300.5 263.5 
+L 236.2 263.5 
+z
+" clip-path="url(#pc4a24052b9)" style="fill: #1f4f7a"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 14 334 
+L 28 334 
+L 28 325 
+L 14 325 
+z
+" clip-path="url(#pc4a24052b9)" style="fill: #6d9fc4"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 144 334 
+L 158 334 
+L 158 325 
+L 144 325 
+z
+" clip-path="url(#pc4a24052b9)" style="fill: #1f4f7a"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 253.9 72 
+L 308.1 72 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #6d9fc4; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 274.7 78 
+L 274.7 66 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 274.7 78 
+L 274.7 66 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 237.3 88 
+L 320.7 88 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #1f4f7a; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 273.5 94 
+L 273.5 82 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 273.5 94 
+L 273.5 82 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 256.3 117 
+L 344.4 117 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #6d9fc4; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 298.2 123 
+L 298.2 111 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 298.2 123 
+L 298.2 111 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 278.6 133 
+L 381.1 133 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #1f4f7a; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 310.6 139 
+L 310.6 127 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 310.6 139 
+L 310.6 127 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 258.2 162 
+L 340.2 162 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #6d9fc4; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 300.0 168 
+L 300.0 156 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 300.0 168 
+L 300.0 156 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 254.6 178 
+L 351.1 178 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #1f4f7a; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 306.7 184 
+L 306.7 172 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 306.7 184 
+L 306.7 172 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 172.2 207 
+L 311.7 207 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #6d9fc4; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 242.7 213 
+L 242.7 201 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 242.7 213 
+L 242.7 201 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 136.6 223 
+L 299.0 223 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #1f4f7a; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 223.4 229 
+L 223.4 217 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 223.4 229 
+L 223.4 217 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 221.6 252 
+L 321.2 252 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #6d9fc4; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 266.6 258 
+L 266.6 246 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 266.6 258 
+L 266.6 246 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 207.7 268 
+L 325.1 268 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #1f4f7a; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 264.3 274 
+L 264.3 262 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 264.3 274 
+L 264.3 262 
+" clip-path="url(#pc4a24052b9)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="24" transform="rotate(-0 14 24)">Česko: vlhčí zima a jaro, nejisté léto</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #455c62" x="14" y="43" transform="rotate(-0 14 43)">Změna srážek oproti 1850–1900 v modelech CMIP6, buňky kolem Česka</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #455c62" x="141.2" y="310" transform="rotate(-0 141.2 310)">−30 %</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #455c62" x="179.8" y="310" transform="rotate(-0 179.8 310)">−20 %</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #455c62" x="218.4" y="310" transform="rotate(-0 218.4 310)">−10 %</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #455c62" x="257" y="310" transform="rotate(-0 257 310)">0 %</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #455c62" x="295.5" y="310" transform="rotate(-0 295.5 310)">+10 %</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #455c62" x="334.1" y="310" transform="rotate(-0 334.1 310)">+20 %</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #455c62" x="372.7" y="310" transform="rotate(-0 372.7 310)">+30 %</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="84" transform="rotate(-0 14 84)">Celý rok</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #16383b" x="434" y="76" transform="rotate(-0 434 76)">+4,6</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #16383b" x="434" y="92" transform="rotate(-0 434 92)">+4,3</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="129" transform="rotate(-0 14 129)">Zima</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #16383b" x="434" y="121" transform="rotate(-0 434 121)">+10,7</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #16383b" x="434" y="137" transform="rotate(-0 434 137)">+13,9</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="174" transform="rotate(-0 14 174)">Jaro</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #16383b" x="434" y="166" transform="rotate(-0 434 166)">+11,1</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #16383b" x="434" y="182" transform="rotate(-0 434 182)">+12,9</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="219" transform="rotate(-0 14 219)">Léto</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #16383b" x="434" y="211" transform="rotate(-0 434 211)">−3,7</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #16383b" x="434" y="227" transform="rotate(-0 434 227)">−8,7</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="264" transform="rotate(-0 14 264)">Podzim</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #16383b" x="434" y="256" transform="rotate(-0 434 256)">+2,5</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #16383b" x="434" y="272" transform="rotate(-0 434 272)">+1,9</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="34" y="334" transform="rotate(-0 34 334)">oteplení o 2 °C</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="164" y="334" transform="rotate(-0 164 334)">oteplení o 3 °C</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 9.8px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #455c62" x="14" y="358" transform="rotate(-0 14 358)">Čára 90 % výpočtů, sloupec prostřední dvě třetiny, svislá čárka medián. Vpravo medián v %.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc4a24052b9">
+   <rect x="0" y="0" width="440" height="370"/>
+  </clipPath>
+ </defs>
+</svg>
