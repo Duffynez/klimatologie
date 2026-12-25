@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="430" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 430" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Závislost pH povrchového oceánu na koncentraci CO₂ ve vzduchu</title>
+	<desc>Body všech scénářů leží na společné křivce. Při koncentraci 457 ppm je pH asi o 0,16 nižší než v letech 1870–1899, při 596 ppm o 0,26 a při 992 ppm o 0,44. Chemický výpočet pro vodu v rovnováze se vzduchem dává o jednotky procent větší pokles.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="430"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-430)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="430" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="406" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,812) scale(1,-1)">pH sleduje koncentraci CO₂ ve vzduchu</text>
+			<text x="14" y="386" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,772) scale(1,-1)">Změna průměrného pH u hladiny oproti 1870–1899</text>
+			<path d="M 76.444444,92 L 76.444444,366 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="67.27044444444445" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">300</text>
+			<path d="M 158.222222,92 L 158.222222,366 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="149.04822222222222" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">500</text>
+			<path d="M 240,92 L 240,366 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="230.826" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">700</text>
+			<path d="M 321.777778,92 L 321.777778,366 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="312.6037777777778" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">900</text>
+			<path d="M 403.555556,92 L 403.555556,366 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="391.3235555555555" y="76" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">1100</text>
+			<path d="M 56,355.461538 L 424,355.461538 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34.71" y="351.46153846153845" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,702) scale(1,-1)">0,0</text>
+			<path d="M 56,302.769231 L 424,302.769231 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="28.671" y="298.7692307692308" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,597) scale(1,-1)">−0,1</text>
+			<path d="M 56,250.076923 L 424,250.076923 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="28.671" y="246.07692307692307" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,492) scale(1,-1)">−0,2</text>
+			<path d="M 56,197.384615 L 424,197.384615 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="28.671" y="193.3846153846154" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,386) scale(1,-1)">−0,3</text>
+			<path d="M 56,144.692308 L 424,144.692308 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="28.671" y="140.69230769230768" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,281) scale(1,-1)">−0,4</text>
+			<path d="M 56,92 L 424,92 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="28.671" y="88.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,176) scale(1,-1)">−0,5</text>
+			<text x="150.8395" y="59" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,118) scale(1,-1)">koncentrace CO₂ ve vzduchu (ppm)</text>
+			<polyline points="68.3 362.6, 74.2 353.2, 80.1 344.2, 86 335.6, 92 327.4, 97.9 319.4, 103.8 311.7, 109.7 304.3, 115.7 297.2, 121.6 290.2, 127.5 283.5, 133.4 277, 139.4 270.7, 145.3 264.5, 151.2 258.6, 157.1 252.7, 163.1 247.1, 169 241.5, 174.9 236.2, 180.8 230.9, 186.8 225.8, 192.7 220.7, 198.6 215.8, 204.6 211, 210.5 206.3, 216.4 201.7, 222.3 197.2, 228.3 192.8, 234.2 188.4, 240.1 184.2, 246 180, 252 175.9, 257.9 171.9, 263.8 168, 269.7 164.1, 275.7 160.3, 281.6 156.5, 287.5 152.8, 293.4 149.2, 299.4 145.6, 305.3 142.1, 311.2 138.6, 317.1 135.2, 323.1 131.9, 329 128.6, 334.9 125.3, 340.8 122.1, 346.8 118.9, 352.7 115.8, 358.6 112.7, 364.5 109.7, 370.5 106.7, 376.4 103.7, 382.3 100.8, 388.2 97.9, 394.2 95, 400.1 92.2, 406 89.5, 411.9 86.7, 417.9 84" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<circle cx="119.73841777777776" cy="298.1791034798533" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="126.10154666666669" cy="291.42101391941395" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="133.47872" cy="283.76685402930394" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="141.98606222222224" cy="275.15121007325985" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="151.76341333333335" cy="265.58123315018304" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="162.92199111111114" cy="255.08628040293033" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="175.5885511111111" cy="243.68404139194126" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="189.89148444444444" cy="231.5203232600731" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="206.09084444444443" cy="218.38962600732583" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="224.34364444444446" cy="204.41216336996325" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="244.6948622222222" cy="189.71417106227094" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="267.1927466666666" cy="174.42835842490837" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="291.6761955555555" cy="158.94005677655656" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="318.00291555555555" cy="143.23835128205116" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="345.33877333333334" cy="128.0215655677654" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="373.1898311111112" cy="113.43242051282047" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="401.1864533333334" cy="99.63802600732585" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="119.7588622222222" cy="298.16156446886424" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="126.28881777777775" cy="291.38819413919407" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="133.58094222222223" cy="283.73998095238096" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="141.54528000000002" cy="275.49935567765544" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="150.08451555555553" cy="266.88055018315004" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="159.17902222222222" cy="258.15515567765567" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="168.80508444444447" cy="249.08440073260059" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="178.96924444444446" cy="239.8758177655677" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="189.67640888888891" cy="230.59625073260057" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="200.9437511111111" cy="221.23809688644664" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="212.8015288888889" cy="211.72412435897434" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="225.2775466666666" cy="202.1225320512819" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="238.39061333333336" cy="192.42669578754567" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="252.1677155555556" cy="182.72310622710617" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="266.69799111111115" cy="172.96336172161162" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="282.04359111111114" cy="163.1467847985346" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="298.24785777777777" cy="153.14540842490828" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="119.70243555555555" cy="298.21192326007326" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="125.59861333333336" cy="291.72557545787527" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="131.6575288888889" cy="285.17223315018305" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="137.91434666666666" cy="278.5366155677656" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="144.28156444444443" cy="271.8302397435897" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="150.72728888888886" cy="265.24528205128195" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="157.17710222222223" cy="258.7918293040291" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="163.58193777777774" cy="252.56901831501818" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="169.78723555555555" cy="246.58618315018293" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="175.70222222222222" cy="241.08766556776547" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="181.2328533333333" cy="235.90477490842486" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="186.3096177777778" cy="231.2818529304028" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="190.71335111111114" cy="227.2610534798535" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="194.3197511111111" cy="223.89740238095226" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="197.0045155555556" cy="221.28213260073247" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="198.74229333333335" cy="219.5024122710622" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="199.82584888888886" cy="218.31149084249068" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<circle cx="119.69098666666665" cy="298.20672930402924" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="125.40479999999998" cy="291.91270842490843" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="130.6385777777778" cy="285.8751485347983" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="135.26147555555556" cy="280.57768974358964" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="139.14755555555556" cy="276.0557864468864" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="142.25265777777776" cy="272.32562271062267" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="144.5972266666667" cy="269.4410952380951" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="146.20252444444444" cy="267.4509067765567" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="147.16668444444446" cy="265.89046172161164" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="147.55758222222224" cy="265.109411172161" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="147.47008" cy="264.81599029304016" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="146.93525333333332" cy="264.98475622710606" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="145.8279822222222" cy="265.6675732600731" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="144.1180088888889" cy="266.90358424908413" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="142.00896000000003" cy="268.65635622710613" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="139.62677333333335" cy="270.7592309523807" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="137.29856" cy="272.96651172161154" r="3.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<circle cx="70.27226666666665" cy="358.4631306776556" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="70.93098666666666" cy="357.77587243589727" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="71.62732444444447" cy="356.8783342490841" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="72.64913777777775" cy="355.7921952380951" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="73.95267555555557" cy="353.7140858974357" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="75.30405333333334" cy="352.0226251831499" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="77.1223822222222" cy="349.7559902930403" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="78.71173333333331" cy="347.2365076007327" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="79.87297777777778" cy="345.5453479853479" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="81.45537777777777" cy="343.30995210622683" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="82.26048000000002" cy="341.94627518315" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="84.53063111111109" cy="339.56492161172156" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="88.93722666666667" cy="334.46603754578746" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="94.88451555555557" cy="327.39751501831483" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="100.9810488888889" cy="319.7753845238095" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<circle cx="108.27889777777776" cy="310.9508532051282" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="244" y="226" width="160" height="116" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 250,332 L 280,332 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; stroke-dasharray: 5, 3;"/>
+			<text x="286" y="328" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,656) scale(1,-1)">voda v rovnováze</text>
+			<text x="286" y="314" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,628) scale(1,-1)">se vzduchem</text>
+			<circle cx="265" cy="298" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="286" y="294" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,588) scale(1,-1)">nízké emise</text>
+			<circle cx="265" cy="283" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<text x="286" y="279" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,558) scale(1,-1)">střední emise</text>
+			<circle cx="265" cy="268" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="286" y="264" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(76%,34%,10%); stroke:none;" transform="translate(0,528) scale(1,-1)">vysoké emise</text>
+			<circle cx="265" cy="253" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="286" y="249" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,498) scale(1,-1)">velmi vysoké emise</text>
+			<circle cx="265" cy="238" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<text x="286" y="234" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,468) scale(1,-1)">1850–2009</text>
+			<text x="14" y="36" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">Body: průměr 14 modelů za 5 let (šedě za 10 let). Rozdíly mezi modely jsou</text>
+			<text x="14" y="23" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,46) scale(1,-1)">menší než velikost bodu. Čára: chemický výpočet pro 18 °C, slanost 34,7</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">a alkalinitu 2 270 µmol/kg (PyCO2SYS). Výpočet a graf: Klimatologie.eu.</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="430" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 430" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Změna průměrného pH povrchového oceánu na konci století podle emisního scénáře</title>
+	<desc>V letech 2080–2099 vychází pH oproti letům 1870–1899 nižší: velmi nízké emise −0,12 (modely −0,121 až −0,117), nízké emise −0,16 (modely −0,164 až −0,158), střední emise −0,26 (modely −0,259 až −0,251), vysoké emise −0,36 (modely −0,361 až −0,349), velmi vysoké emise −0,44 (modely −0,451 až −0,435). V letech 2015–2024 byl pokles v modelech −0,11.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="430"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-430)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="430" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="406" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,812) scale(1,-1)">Čím víc emisí, tím větší pokles pH</text>
+			<text x="14" y="386" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,772) scale(1,-1)">Průměr světového oceánu u hladiny, 2080–2099 oproti 1870–1899</text>
+			<path d="M 150,88 L 150,368 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="139.3355" y="72" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,144) scale(1,-1)">−0,5</text>
+			<path d="M 204.8,88 L 204.8,368 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="194.13549999999998" y="72" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,144) scale(1,-1)">−0,4</text>
+			<path d="M 259.6,88 L 259.6,368 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="248.93549999999996" y="72" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,144) scale(1,-1)">−0,3</text>
+			<path d="M 314.4,88 L 314.4,368 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="303.7355" y="72" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,144) scale(1,-1)">−0,2</text>
+			<path d="M 369.2,88 L 369.2,368 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="358.53549999999996" y="72" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,144) scale(1,-1)">−0,1</text>
+			<path d="M 424,88 L 424,368 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="416.35499999999996" y="72" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,144) scale(1,-1)">0,0</text>
+			<text x="260.80899999999997" y="55" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">změna pH</text>
+			<path d="M 361.087499,88 L 361.087499,368 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4; stroke-dasharray: 4, 3;"/>
+			<text x="366.0874993333333" y="104" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,208) scale(1,-1)">už v letech</text>
+			<text x="366.0874993333333" y="92" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,184) scale(1,-1)">2015–2024</text>
+			<text x="14" y="342" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,684) scale(1,-1)">Velmi nízké emise</text>
+			<text x="14" y="327" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,654) scale(1,-1)">SSP1-1.9, 3 modely</text>
+			<path d="M 357.771369,340 L 359.925191,340 Z" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 8;"/>
+			<path d="M 357.771369,333 L 357.771369,347 Z" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 359.925191,333 L 359.925191,347 Z" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="318.13532222222227" y="335" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,670) scale(1,-1)">−0,12</text>
+			<text x="14" y="288" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,576) scale(1,-1)">Nízké emise</text>
+			<text x="14" y="273" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,546) scale(1,-1)">SSP1-2.6, 14 modelů</text>
+			<path d="M 333.879025,286 L 337.222373,286 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 8;"/>
+			<path d="M 333.879025,279 L 333.879025,293 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 337.222373,279 L 337.222373,293 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="318.71677761904766" y="298" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,596) scale(1,-1)">−0,16</text>
+			<circle cx="336.32" cy="270" r="4" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="234" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,468) scale(1,-1)">Střední emise</text>
+			<text x="14" y="219" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,438) scale(1,-1)">SSP2-4.5, 14 modelů</text>
+			<path d="M 282.236236,232 L 286.688827,232 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 8;"/>
+			<path d="M 282.236236,225 L 282.236236,239 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 286.688827,225 L 286.688827,239 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="267.6807939047618" y="244" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,488) scale(1,-1)">−0,26</text>
+			<circle cx="281.52" cy="216" r="4" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="180" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,360) scale(1,-1)">Vysoké emise</text>
+			<text x="14" y="165" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,330) scale(1,-1)">SSP3-7.0, 14 modelů</text>
+			<path d="M 226.31585,178 L 232.530901,178 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 8;"/>
+			<path d="M 226.31585,171 L 226.31585,185 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 232.530901,171 L 232.530901,185 Z" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="212.8169519047617" y="190" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(76%,34%,10%); stroke:none;" transform="translate(0,380) scale(1,-1)">−0,36</text>
+			<circle cx="232.20000000000002" cy="162" r="4" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="126" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,252) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="111" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,222) scale(1,-1)">SSP5-8.5, 14 modelů</text>
+			<path d="M 176.877482,124 L 185.734989,124 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 8;"/>
+			<path d="M 176.877482,117 L 176.877482,131 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 185.734989,117 L 185.734989,131 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="164.02839447619036" y="136" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,272) scale(1,-1)">−0,44</text>
+			<circle cx="182.88" cy="108" r="4" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 14,34 L 44,34 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 8;"/>
+			<text x="52" y="30" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,60) scale(1,-1)">od nejnižšího po nejvyšší model, číslo je průměr (výpočet Klimatologie.eu)</text>
+			<circle cx="29" cy="14" r="4" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="52" y="10" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">průměr publikovaný v práci Kwiatkowski a kol. (2020), tab. 4</text>
+		</g>
+	</g>
+</svg>
