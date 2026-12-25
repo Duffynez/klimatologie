@@ -6,7 +6,7 @@ import { SourceLink } from "./SourceLink";
 const media = "/media/dusledky/nizka-voda-a-ricni-plavba";
 const authority = "WEB_SPS_Zprava_2018";
 const freight = "DATA_Eurostat_Vodni_Naklad_Ctvrtletni";
-const hydrology = "DATA_CHMU_Hydrologie_Historicka";
+const hydrology = "DATA_CHMU_Prutoky_Historicka";
 const simulation = "DOI_10_5281_zenodo_22124878";
 const shipCapacity = "DOI_10_18757_ejtir_2020_20_3_3981";
 const tripsRhine = "DOI_10_1016_j_crm_2023_100578";
@@ -387,10 +387,9 @@ export function LowWaterArticle() {
           <SourceLink id="DOI_10_5194_hess_29_4473_2025">(Bruno a kol. 2025)</SourceLink>
         </p>
         <p>
-          Druhou složkou je sníh. Zima s malou zásobou sněhu pošle do řek méně vody na jaře a potom chybí
-          i v podzemí. U českých horských toků tuto souvislost popisuje oddíl{" "}
-          <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#zasoba-v-povodich">Zásoba vody v českých povodích</Link>,
-          podzemní vodě se věnuje článek{" "}
+          Druhou složkou je sníh. Zima s malou zásobou sněhu pošle do řek méně vody hlavně na jaře. Jak silně
+          to české horské řeky pocítí ještě v létě, zkoumá článek{" "}
+          <Link href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</Link>. Podzemní vodě se věnuje článek{" "}
           <Link href="/dusledky/sucho-a-voda-ve-studnich/">Sucho a voda ve studních</Link>.
           Na Rýně podobně působí alpské ledovce. V horkém létě tají a řeku přikrmují, jenže tato pomoc slábne
           s tím, jak ledovce mizí.{" "}

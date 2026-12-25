@@ -679,18 +679,18 @@ h3 {
   scroll-margin-top: 106px;
 }
 
-.article-prose a:is([href^="/metody/"], [href^="/pozorovani/"]) {
+.article-prose a:is([href^="/metody/"], [href^="/pozorovani/"], [href^="/mechanismy/"], [href^="/projekce/"], [href^="/dusledky/"]) {
   color: var(--sea);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
 }
 
-.article-prose a:is([href^="/metody/"], [href^="/pozorovani/"]):hover {
+.article-prose a:is([href^="/metody/"], [href^="/pozorovani/"], [href^="/mechanismy/"], [href^="/projekce/"], [href^="/dusledky/"]):hover {
   color: var(--sea-dark);
 }
 
-.article-prose a:is([href^="/metody/"], [href^="/pozorovani/"]):focus-visible {
+.article-prose a:is([href^="/metody/"], [href^="/pozorovani/"], [href^="/mechanismy/"], [href^="/projekce/"], [href^="/dusledky/"]):focus-visible {
   outline: 2px solid var(--sea);
   outline-offset: 3px;
 }
