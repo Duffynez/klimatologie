@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="430" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 430" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Úspěšnost hnízdění tučňáků císařských v kolonii Pointe Géologie v letech 1979 až 2017</title>
+	<desc>Když byl okraj ledu do 20 kilometrů, odrostlo mládě průměrně ze 74 procent vajec. Při vzdálenosti 20 až 60 kilometrů to bylo 52 procent a nad 60 kilometrů 33 procent. Jednotlivé roky se ale silně liší.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="430"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-430)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="430" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="406" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,812) scale(1,-1)" text-anchor="start">Tučňáci císařští a vzdálenost k okraji ledu</text>
+			<text x="14" y="386" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,772) scale(1,-1)" text-anchor="start">Podíl vajec, z nichž mládě odrostlo, v %. Bod je jeden rok.</text>
+			<path d="M 48,78 L 420,78" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="74" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,148) scale(1,-1)" text-anchor="end">0</text>
+			<path d="M 48,150 L 420,150" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="146.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,292) scale(1,-1)" text-anchor="end">25</text>
+			<path d="M 48,222 L 420,222" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="218.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,436) scale(1,-1)" text-anchor="end">50</text>
+			<path d="M 48,294 L 420,294" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="290.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,580) scale(1,-1)" text-anchor="end">75</text>
+			<path d="M 48,366 L 420,366" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="362" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,724) scale(1,-1)" text-anchor="end">100</text>
+			<text x="48.0" y="58" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,116) scale(1,-1)" text-anchor="middle">0</text>
+			<text x="130.0" y="58" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,116) scale(1,-1)" text-anchor="middle">20</text>
+			<text x="212.0" y="58" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,116) scale(1,-1)" text-anchor="middle">40</text>
+			<text x="294.0" y="58" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,116) scale(1,-1)" text-anchor="middle">60</text>
+			<text x="376.0" y="58" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,116) scale(1,-1)" text-anchor="middle">80</text>
+			<path d="M 50,291.12 L 128,291.12" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="126.0" y="274.12" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,548) scale(1,-1)" text-anchor="end">74</text>
+			<path d="M 132,227.76 L 292,227.76" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="290.0" y="234.76" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,469) scale(1,-1)" text-anchor="end">52</text>
+			<path d="M 296,173.04 L 415,173.04" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="412.99999999999994" y="180.04000000000002" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,360) scale(1,-1)" text-anchor="end">33</text>
+			<circle cx="207.48999999999998" cy="257.13599999999997" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="278.41999999999996" cy="213.072" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="112.78" cy="301.488" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="134.92" cy="158.64000000000001" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="77.11" cy="233.232" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="254.64" cy="147.98399999999998" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="179.60999999999999" cy="294.0" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="79.97999999999999" cy="264.624" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="102.94" cy="259.44" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="265.71" cy="276.432" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="221.83999999999997" cy="221.136" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="334.17999999999995" cy="122.352" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="232.49999999999997" cy="250.512" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="298.51" cy="110.832" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="83.25999999999999" cy="311.28000000000003" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="405.52" cy="84.912" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="257.91999999999996" cy="120.912" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="339.91999999999996" cy="176.20800000000003" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="182.89" cy="211.632" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="88.59" cy="299.76" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="91.46" cy="296.01599999999996" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="174.27999999999997" cy="295.152" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="312.45" cy="198.096" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="214.87" cy="275.568" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="306.29999999999995" cy="190.608" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="186.98999999999998" cy="198.672" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="171.41" cy="307.24800000000005" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="202.16" cy="197.51999999999998" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="249.72" cy="269.23199999999997" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="304.65999999999997" cy="281.03999999999996" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="325.97999999999996" cy="292.848" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="129.58999999999997" cy="299.472" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="117.28999999999999" cy="307.536" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="94.74" cy="318.76800000000003" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="265.29999999999995" cy="109.392" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="348.53" cy="85.776" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="103.35" cy="296.304" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="307.12" cy="193.2" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="274.32" cy="294.288" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="234" y="38" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">Kilometry k nejbližšímu okraji pevného ledu, srpen–listopad</text>
+			<path d="M 14,18 L 40,18" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="46" y="14" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,28) scale(1,-1)" text-anchor="start">průměr let v daném rozmezí vzdálenosti</text>
+		</g>
+	</g>
+</svg>

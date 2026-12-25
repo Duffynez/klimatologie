@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="310" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 310" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Úhyn mláďat tuleně saimaaského podle sněhu a ochrany</title>
+	<desc>V zimách s dostatkem sněhu hyne 8 až 10 procent mláďat. V zimách 2006 a 2007 s málem sněhu a bez pomoci uhynulo téměř 30 procent. V letech 2014 až 2016 s navršenými závějemi to bylo 8 až 16 procent.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="310"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-310)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="310" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="286" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,572) scale(1,-1)" text-anchor="start">Úhyn mláďat tuleně saimaaského</text>
+			<text x="14" y="266" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,532) scale(1,-1)" text-anchor="start">Podíl mláďat uhynulých před odstavením, v %</text>
+			<path d="M 178,46 L 178,246" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="178" y="26" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,52) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 248,46 L 248,246" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="248" y="26" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,52) scale(1,-1)" text-anchor="middle">10</text>
+			<path d="M 318,46 L 318,246" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="318" y="26" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,52) scale(1,-1)" text-anchor="middle">20</text>
+			<path d="M 388,46 L 388,246" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="388" y="26" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,52) scale(1,-1)" text-anchor="middle">30</text>
+			<text x="168" y="216" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,432) scale(1,-1)" text-anchor="end">Dostatek sněhu</text>
+			<text x="168" y="200" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,400) scale(1,-1)" text-anchor="end">přirozené závěje</text>
+			<rect x="178" y="202" width="56" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="234" y="202" width="14" height="24" style="stroke: rgb(68%,74%,75%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<text x="254" y="209" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,418) scale(1,-1)" text-anchor="start">8–10</text>
+			<text x="168" y="154" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,308) scale(1,-1)" text-anchor="end">Málo sněhu 2006 a 2007</text>
+			<text x="168" y="138" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,276) scale(1,-1)" text-anchor="end">bez pomoci</text>
+			<rect x="178" y="140" width="210" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="388" y="169" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,338) scale(1,-1)" text-anchor="end">téměř 30</text>
+			<text x="168" y="92" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,184) scale(1,-1)" text-anchor="end">Zimy 2014–2016</text>
+			<text x="168" y="76" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)" text-anchor="end">s navršenými závějemi</text>
+			<rect x="178" y="78" width="56" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<rect x="234" y="78" width="56" height="24" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<text x="296" y="85" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,170) scale(1,-1)" text-anchor="start">8–16</text>
+			<text x="14" y="6" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,12) scale(1,-1)" text-anchor="start">Prázdná část sloupce je rozmezí uváděných hodnot.</text>
+		</g>
+	</g>
+</svg>

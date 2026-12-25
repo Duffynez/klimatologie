@@ -1,0 +1,141 @@
+{
+ "popis": "Hodnoty grafů článku Lední medvědi a další zvířata bez mořského ledu převzaté z původních prací. Vlastní výpočty jsou v souboru vypocty.json, denní pokrytí ledem v led-hudsonuv-zaliv.csv a výstupy modelů v modely-led.csv.",
+ "medvedi": {
+  "zdroj": "Pagano a kol. 2024, tabulka 1, doi:10.1038/s41467-023-44682-1, CC BY 4.0",
+  "vysvetleni": "Hmotnost v kilogramech při prvním a druhém vážení a počet dní mezi nimi. Národní park Wapusk, Manitoba, konec srpna až druhá polovina září.",
+  "hodnoty": [
+   {"medved": "X17517", "skupina": "dospělý samec", "rok": 2019, "prvniKg": 410, "druheKg": 387, "dni": 19},
+   {"medved": "X19911", "skupina": "dospělá samice", "rok": 2019, "prvniKg": 273, "druheKg": 242, "dni": 19},
+   {"medved": "X33823", "skupina": "mladý samec", "rok": 2021, "prvniKg": 235, "druheKg": 267, "dni": 20},
+   {"medved": "X33824", "skupina": "mladý samec", "rok": 2021, "prvniKg": 215, "druheKg": 204, "dni": 21},
+   {"medved": "X33935", "skupina": "mladá samice", "rok": 2021, "prvniKg": 182, "druheKg": 165, "dni": 20},
+   {"medved": "X33939", "skupina": "mladá samice", "rok": 2021, "prvniKg": 202, "druheKg": 192, "dni": 19},
+   {"medved": "X33653", "skupina": "dospělá samice", "rok": 2021, "prvniKg": 165, "druheKg": 157, "dni": 21},
+   {"medved": "X33934", "skupina": "dospělá samice", "rok": 2021, "prvniKg": 262, "druheKg": 242, "dni": 21},
+   {"medved": "X33928", "skupina": "dospělá samice", "rok": 2021, "prvniKg": 263, "druheKg": 244, "dni": 21},
+   {"medved": "X33936", "skupina": "dospělá samice", "rok": 2021, "prvniKg": 209, "druheKg": 191, "dni": 21},
+   {"medved": "X33938", "skupina": "dospělá samice", "rok": 2021, "prvniKg": 259, "druheKg": 245, "dni": 21},
+   {"medved": "X33991", "skupina": "mladá samice", "rok": 2022, "prvniKg": 155, "druheKg": 139, "dni": 21},
+   {"medved": "X33954", "skupina": "mladá samice", "rok": 2022, "prvniKg": 166, "druheKg": 150, "dni": 22},
+   {"medved": "X33851", "skupina": "mladý samec", "rok": 2022, "prvniKg": 273, "druheKg": 243, "dni": 21},
+   {"medved": "X33410", "skupina": "dospělá samice", "rok": 2022, "prvniKg": 318, "druheKg": 305, "dni": 21},
+   {"medved": "X33712", "skupina": "dospělá samice", "rok": 2022, "prvniKg": 296, "druheKg": 273, "dni": 23},
+   {"medved": "X32415", "skupina": "dospělý samec", "rok": 2022, "prvniKg": 446, "druheKg": 414, "dni": 21},
+   {"medved": "X19842", "skupina": "dospělý samec", "rok": 2022, "prvniKg": 526, "druheKg": 490, "dni": 23},
+   {"medved": "X33302", "skupina": "dospělý samec", "rok": 2022, "prvniKg": 484, "druheKg": 451, "dni": 21},
+   {"medved": "X32422", "skupina": "dospělý samec", "rok": 2022, "prvniKg": 583, "druheKg": 550, "dni": 21}
+  ]
+ },
+ "pocetMedvedu": {
+  "zdroj": "Letecká sčítání, McGeachy a kol. 2023, závěrečná zpráva Environment and Climate Change Canada, s odkazy na jednotlivá sčítání",
+  "vysvetleni": "Odhad počtu medvědů a 95% interval.",
+  "zapadniHudsonuvZaliv": [
+   {"rok": 2011, "odhad": 1030, "od": 754, "do": 1406},
+   {"rok": 2016, "odhad": 842, "od": 562, "do": 1121},
+   {"rok": 2021, "odhad": 618, "od": 425, "do": 899}
+  ],
+  "jizniHudsonuvZaliv": [
+   {"rok": 2011.5, "odhad": 943, "od": 658, "do": 1350},
+   {"rok": 2016, "odhad": 780, "od": 590, "do": 1029},
+   {"rok": 2021, "odhad": 1119, "od": 860, "do": 1454}
+  ]
+ },
+ "trendyLedu": {
+  "zdroj": "Stern a Laidre 2016, tabulka 3, doi:10.5194/tc-10-2027-2016, CC BY 3.0",
+  "vysvetleni": "Změna počtu dní s ledem za desetiletí v letech 1979–2014, celá mořská plocha oblasti. Všech pět hodnot je statisticky odlišných od nuly na hladině 99 %. Sloupec zjisteni shrnuje výsledky citovaných prací o medvědech v téže oblasti.",
+  "hodnoty": [
+   {"oblast": "Barentsovo moře", "podoblast": "Svalbard", "dniZaDesetileti": -41.0, "horsi": false, "zjisteni": "medvědi nezhubli"},
+   {"oblast": "Jižní Beaufortovo moře", "podoblast": "Aljaška a Kanada", "dniZaDesetileti": -17.5, "horsi": true, "zjisteni": "medvědů ubylo"},
+   {"oblast": "Baffinův záliv", "podoblast": "Grónsko a Kanada", "dniZaDesetileti": -12.7, "horsi": true, "zjisteni": "medvědi zhubli"},
+   {"oblast": "Čukotské moře", "podoblast": "Aljaška a Rusko", "dniZaDesetileti": -8.9, "horsi": false, "zjisteni": "medvědi nezhubli"},
+   {"oblast": "Západ Hudsonova zálivu", "podoblast": "Kanada", "dniZaDesetileti": -8.6, "horsi": true, "zjisteni": "zhubli a ubylo jich"}
+  ]
+ },
+ "mladataTulenu": {
+  "zdroj": "Hammill, Stenson, Doniol-Valcroze a Mosnier 2011, DFO Research Document 2011/099, tabulka 4",
+  "vysvetleni": "Podíl mláďat tuleně grónského, která podle odborného odhadu nepřežila rozpad ledu před lovem. Autoři uvádějí podíl přeživších, zde je doplněk do 100 %. V ostatních letech od roku 1969 zpráva zvláštní úhyn nepředpokládá.",
+  "hodnoty": [
+   {"rok": 1969, "uhynProcent": 40},
+   {"rok": 1981, "uhynProcent": 57},
+   {"rok": 1998, "uhynProcent": 6},
+   {"rok": 2000, "uhynProcent": 9},
+   {"rok": 2002, "uhynProcent": 12},
+   {"rok": 2005, "uhynProcent": 17},
+   {"rok": 2006, "uhynProcent": 1},
+   {"rok": 2007, "uhynProcent": 6},
+   {"rok": 2010, "uhynProcent": 41},
+   {"rok": 2011, "uhynProcent": 79}
+  ]
+ },
+ "tucnaci": {
+  "zdroj": "Labrousse a kol. 2021, data doi:10.5061/dryad.cnp5hqc47, CC0",
+  "vysvetleni": "Kolonie tučňáka císařského Pointe Géologie. Vzdálenost k nejbližšímu okraji pevninského ledu v kilometrech od srpna do listopadu a podíl vajec, z nichž mládě odrostlo.",
+  "hodnoty": [
+   {"rok": 1979, "vzdalenostKm": 38.9, "uspesnost": 0.622},
+   {"rok": 1980, "vzdalenostKm": 56.2, "uspesnost": 0.469},
+   {"rok": 1981, "vzdalenostKm": 15.8, "uspesnost": 0.776},
+   {"rok": 1982, "vzdalenostKm": 21.2, "uspesnost": 0.28},
+   {"rok": 1983, "vzdalenostKm": 7.1, "uspesnost": 0.539},
+   {"rok": 1984, "vzdalenostKm": 50.4, "uspesnost": 0.243},
+   {"rok": 1985, "vzdalenostKm": 32.1, "uspesnost": 0.75},
+   {"rok": 1986, "vzdalenostKm": 7.8, "uspesnost": 0.648},
+   {"rok": 1987, "vzdalenostKm": 13.4, "uspesnost": 0.63},
+   {"rok": 1988, "vzdalenostKm": 53.1, "uspesnost": 0.689},
+   {"rok": 1989, "vzdalenostKm": 42.4, "uspesnost": 0.497},
+   {"rok": 1990, "vzdalenostKm": 69.8, "uspesnost": 0.154},
+   {"rok": 1991, "vzdalenostKm": 45.0, "uspesnost": 0.599},
+   {"rok": 1992, "vzdalenostKm": 61.1, "uspesnost": 0.114},
+   {"rok": 1993, "vzdalenostKm": 8.6, "uspesnost": 0.81},
+   {"rok": 1994, "vzdalenostKm": 87.2, "uspesnost": 0.024},
+   {"rok": 1995, "vzdalenostKm": 51.2, "uspesnost": 0.149},
+   {"rok": 1996, "vzdalenostKm": 71.2, "uspesnost": 0.341},
+   {"rok": 1997, "vzdalenostKm": 32.9, "uspesnost": 0.464},
+   {"rok": 1998, "vzdalenostKm": 9.9, "uspesnost": 0.77},
+   {"rok": 1999, "vzdalenostKm": 10.6, "uspesnost": 0.757},
+   {"rok": 2000, "vzdalenostKm": 30.8, "uspesnost": 0.754},
+   {"rok": 2001, "vzdalenostKm": 64.5, "uspesnost": 0.417},
+   {"rok": 2002, "vzdalenostKm": 40.7, "uspesnost": 0.686},
+   {"rok": 2003, "vzdalenostKm": 63.0, "uspesnost": 0.391},
+   {"rok": 2004, "vzdalenostKm": 33.9, "uspesnost": 0.419},
+   {"rok": 2005, "vzdalenostKm": 30.1, "uspesnost": 0.796},
+   {"rok": 2006, "vzdalenostKm": 37.6, "uspesnost": 0.415},
+   {"rok": 2007, "vzdalenostKm": 49.2, "uspesnost": 0.664},
+   {"rok": 2008, "vzdalenostKm": 62.6, "uspesnost": 0.705},
+   {"rok": 2009, "vzdalenostKm": 67.8, "uspesnost": 0.746},
+   {"rok": 2010, "vzdalenostKm": 19.9, "uspesnost": 0.769},
+   {"rok": 2011, "vzdalenostKm": 16.9, "uspesnost": 0.797},
+   {"rok": 2012, "vzdalenostKm": 11.4, "uspesnost": 0.836},
+   {"rok": 2013, "vzdalenostKm": 53.0, "uspesnost": 0.109},
+   {"rok": 2014, "vzdalenostKm": 73.3, "uspesnost": 0.027},
+   {"rok": 2015, "vzdalenostKm": 13.5, "uspesnost": 0.758},
+   {"rok": 2016, "vzdalenostKm": 63.2, "uspesnost": 0.4},
+   {"rok": 2017, "vzdalenostKm": 55.2, "uspesnost": 0.751}
+  ]
+ },
+ "saimaa": {
+  "zdroj": "Auttila a kol. 2014, Jakkila a kol. 2024 a případová studie Climate-ADAPT Evropské agentury pro životní prostředí",
+  "vysvetleni": "Úhyn mláďat tuleně saimaaského před odstavením v procentech.",
+  "hodnoty": [
+   {"nazev": "Dostatek sněhu", "podnazev": "přirozené závěje", "od": 8, "do": 10},
+   {"nazev": "Málo sněhu 2006 a 2007", "podnazev": "bez pomoci", "od": 30, "do": 30},
+   {"nazev": "Zimy 2014–2016", "podnazev": "s navršenými závějemi", "od": 8, "do": 16}
+  ]
+ },
+ "vyhled": {
+  "zdroj": "Stroeve a kol. 2024, doi:10.1038/s43247-024-01430-7, CC BY 4.0",
+  "vysvetleni": "Počet dní bez ledu za rok při daném globálním oteplení, průměr 20 modelů CMIP6. První hodnota po opravě odchylky modelů, druhá s váhami podle kvality modelů. Rozptyl uvádí studie pro 4 °C.",
+  "zapad": [
+   {"c": 1, "dni": 140, "vazene": 140},
+   {"c": 1.5, "dni": 150, "vazene": 155},
+   {"c": 2, "dni": 165, "vazene": 170},
+   {"c": 4, "dni": 220, "vazene": 240, "rozptyl": 43}
+  ],
+  "jih": [
+   {"c": 1, "dni": 140, "vazene": 150},
+   {"c": 1.5, "dni": 155, "vazene": 170},
+   {"c": 2, "dni": 175, "vazene": 180},
+   {"c": 4, "dni": 255, "vazene": 280, "rozptyl": 63}
+  ],
+  "mez": {"mladata": 135, "dospeliSamci": 183}
+ }
+}
