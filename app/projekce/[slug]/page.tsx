@@ -8,6 +8,7 @@ import { GlacierMassProjectionArticle } from "../../components/GlacierMassProjec
 import { PermafrostCarbonProjectionArticle } from "../../components/PermafrostCarbonProjectionArticle";
 import { GlobalWarmingProjectionArticle } from "../../components/GlobalWarmingProjectionArticle";
 import { HeatwaveDurationProjectionArticle } from "../../components/HeatwaveDurationProjectionArticle";
+import { TropicalPacificProjectionArticle } from "../../components/TropicalPacificProjectionArticle";
 import { HeaviestDayProjectionArticle } from "../../components/HeaviestDayProjectionArticle";
 import { OceanAcidificationProjectionArticle } from "../../components/OceanAcidificationProjectionArticle";
 import { HotDayFrequencyProjectionArticle } from "../../components/HotDayFrequencyProjectionArticle";
@@ -70,6 +71,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "delka-vln-veder" && <HeatwaveDurationProjectionArticle />}
       {slug === "hmotnost-svetovych-ledovcu" && <GlacierMassProjectionArticle />}
       {slug === "permafrost-a-uhlik" && <PermafrostCarbonProjectionArticle />}
+      {slug === "pacificke-pasaty" && <TropicalPacificProjectionArticle />}
       {slug === "nejdestivejsi-den" && <HeaviestDayProjectionArticle />}
       {slug === "okyselovani-oceanu" && <OceanAcidificationProjectionArticle />}
       {slug === "nejsilnejsi-tropicke-cyklony" && <TropicalCycloneIntensityProjectionArticle />}

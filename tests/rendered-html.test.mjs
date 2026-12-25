@@ -1935,6 +1935,61 @@ test("the heaviest day projection follows the projection standard and shows the 
   }
 });
 
+test("the tropical Pacific projection follows the projection standard and shows the computed values", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "pacificke-pasaty";
+  const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
+  const figures = ["oblasti", "mereni", "vypocet", "hlavni-vysledek", "prubeh", "podel-rovniku", "kolisani", "kolisani-v-case",
+    "vydatne-zimy", "stredni-evropa", "srovnani-s-merenim", "srovnavana-obdobi"];
+  const downloads = ["data.json", "modely.csv", "prubehy.csv", "profil.csv", "urovne.csv", "mereni.csv", "listopady.csv",
+    "stazeni.py", "vypocet.py", "graf.py"];
+  const [html, ...assets] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    ...downloads.map(asset),
+    ...figures.map(name => asset(`${name}.svg`)),
+  ]);
+  const graphics = assets.slice(downloads.length);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  assert.match(body, /<figure\b[^>]*\bid="graf"/);
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  const text = markup => markup.replace(/<[^>]*>/g, " ").replace(/&[^;\s]+;/g, " ");
+  const words = markup => text(markup).split(/\s+/).filter(word => /[\p{L}\p{N}]/u.test(word)).length;
+  assert.doesNotMatch(text(body), /;/);
+  assert.ok(words(body) >= 4000, String(words(body)));
+  assert.ok(words(body.replace(/<details[\s\S]*?<\/details>/g, "").replace(/<(figure|table)[\s\S]*?<\/\1>/g, "")) >= 3200);
+  const uncertainty = body.match(/<details class="method-details"><summary>Rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  assert.ok(uncertainty && words(uncertainty) <= 600, "The uncertainty section stays within 600 words");
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  for (const name of downloads) assert.ok(body.includes(`href="/media/projekce/${slug}/${name}"`), name);
+
+  const rows = csv => csv.trimEnd().split("\n").slice(1).map(row => row.split(","));
+  const median = values => {
+    const sorted = values.toSorted((a, b) => a - b);
+    const middle = sorted.length >> 1;
+    return sorted.length % 2 ? sorted[middle] : (sorted[middle - 1] + sorted[middle]) / 2;
+  };
+  const middle = rows(assets[1]).filter(row => row[2] === "ssp245");
+  assert.equal(middle.length, 43);
+  assert.equal(median(middle.map(row => Number(row[5]))).toFixed(2), "-0.36");
+  assert.ok(middle.every(row => Number(row[7]) < 0), "The pressure gradient weakens in every model");
+  assert.equal(median(middle.filter(row => row[16]).map(row => Number(row[16]))).toFixed(0), "42");
+  const trend = csv => {
+    const points = rows(csv).map(row => [Number(row[0]), Number(row[1])]);
+    const mean = index => points.reduce((sum, point) => sum + point[index], 0) / points.length;
+    const [year, value] = [mean(0), mean(1)];
+    return 10 * points.reduce((sum, [x, y]) => sum + (x - year) * (y - value), 0) / points.reduce((sum, [x]) => sum + (x - year) ** 2, 0);
+  };
+  const measured = trend(assets[5]);
+  assert.equal(measured.toFixed(2), "0.13");
+  assert.ok(middle.every(row => Number(row[20]) < measured), "No model reproduces the measured trend");
+});
+
 test("the precipitation pattern projection follows the projection standard and shows the computed values", async () => {
   const site = new URL("dist/client/", root);
   const slug = "rozlozeni-srazek";
@@ -2527,7 +2582,7 @@ test("links each projection topic and consequence to observations, a mechanism a
     "globalni-otepleni", "teplota-po-zastaveni-emisi-co2", "cetnost-mimoradne-horkych-dnu", "delka-vln-veder", "nejdestivejsi-den",
     "letni-prutok", "sucho-a-pudni-vlhkost", "nejsilnejsi-tropicke-cyklony", "hmotnost-svetovych-ledovcu",
     "arkticke-zari", "ledove-prikrovy", "atlanticka-cirkulace", "okyselovani-oceanu", "permafrost-a-uhlik", "rozlozeni-srazek",
-    "zbyvajici-uhlikovy-rozpocet",
+    "zbyvajici-uhlikovy-rozpocet", "pacificke-pasaty",
   ]);
   for (const [, name, count, group] of projectionGroups) {
     const tiles = [...group.matchAll(tilePattern)];
