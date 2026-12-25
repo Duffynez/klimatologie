@@ -3807,7 +3807,7 @@ test("keeps the former Krnov flood address as a redirect to the flood article", 
   assert.ok(!sitemap.includes("/dusledky/povoden-v-krnove/"));
 });
 
-test("publishes the wheat heat and drought article with reproducible Ruzyně yields", async () => {
+test("publishes the wheat heat and drought article with results that follow from the published data", async () => {
   const site = new URL("dist/client/", root);
   const path = "/dusledky/horko-sucho-a-vynos-psenice/";
   const [html, directory, catalogue, sitemap] = await Promise.all([
@@ -3831,32 +3831,68 @@ test("publishes the wheat heat and drought article with reproducible Ruzyně yie
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
   assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)">/g)].map(match => match[1]),
-    ["ruzyne", "ceska-sklizen", "evropa", "kveteni-a-rust-zrna", "souhrn-pokusu", "vliv-oteplovani", "vyhled", "shrnuti"]);
-  const series = body.match(/<table aria-describedby="sklizne-podklady">([\s\S]*?)<\/table>/)?.[1];
-  const years = [...series.matchAll(/<th scope="row">(\d{4})<\/th><td>([\d ]+)<\/td><td>([\d ]+)<\/td><td>([\d,]+)<\/td>/g)]
-    .map(([, year, area, harvest, perHectare]) => [Number(year), Number(area.replace(/\D/g, "")), Number(harvest.replace(/\D/g, "")), Number(perHectare.replace(",", "."))]);
-  assert.equal(years.length, 12);
-  for (const [year, area, harvest, perHectare] of years) assert.equal((harvest / area).toFixed(2), perHectare.toFixed(2), String(year));
-  const meanYield = years.reduce((sum, row) => sum + row[3], 0) / years.length;
-  assert.equal(meanYield.toFixed(2), "6.02");
-  assert.equal(Math.round(100 * (meanYield - 5.46) / meanYield), 9);
-  assert.deepEqual(years.map(row => row[3]).sort((a, b) => a - b).slice(0, 2), [4.34, 5.46]);
+    ["ruzyne", "ceska-sklizen", "cesta-k-zrnu", "puda-a-kraje", "evropa", "ochrana", "vyvoj", "srovnani-studii", "vliv-oteplovani", "vyhled", "nejistoty", "shrnuti"]);
+  // Kotvy z předchozí verze článku zůstávají platné.
+  for (const id of ["teplota-porostu", "rok-2018", "sklizne-2012-2023", "sucho-od-roku-1961", "evropa-2018", "sucha-a-vedra-1964-2015", "kveteni-a-rust-zrna", "souhrn-pokusu", "stupen-otepleni", "evropske-vynosy", "kazachstan"]) {
+    assert.ok(body.includes('id="' + id + '"'), id);
+  }
+
+  // Standard CONSEQUENCES.md: rozsah, rozbor nejistot a odpověď před prvním nadpisem.
+  const words = (part) => part.replace(/<[^>]+>/g, " ").split(/\s+/).filter(word => /[\p{L}\d]/u.test(word)).length;
+  const main = body.replace(/<(details|figure|table)\b[\s\S]*?<\/\1>/g, " ");
+  assert.ok(words(main) >= 3600, "main text: " + words(main));
+  assert.ok(words(body) >= 4500, "whole article: " + words(body));
+  const uncertainty = body.match(/<summary>Rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  assert.ok(uncertainty && words(uncertainty) <= 600, "uncertainty analysis: " + words(uncertainty ?? ""));
+  assert.equal([...main.slice(0, main.indexOf("<h2")).matchAll(/<p>/g)].length, 3);
+
   const table = body.match(/<table aria-describedby="ruzyne-podklady">([\s\S]*?)<\/table>/)?.[1];
   assert.ok(table);
   const rows = [...table.matchAll(/<th scope="row">[^<]+<\/th><td>([\d,]+)<\/td><td>([\d,]+)<\/td>/g)]
     .map(([, yieldTons, canopy]) => [yieldTons, canopy].map(cell => Number(cell.replace(",", "."))));
   assert.deepEqual(rows, [[4.12, 36.05], [7.03, 32.7], [8.19, 26.9]]);
-  const lossPercent = Math.round(100 * (rows[1][0] - rows[0][0]) / rows[1][0]);
-  assert.equal(lossPercent, 41);
-  assert.ok(body.replace(/\s/g, "").includes(lossPercent + "%"));
-  assert.ok(body.includes("4 227 344") && body.includes("773 678"));
+  assert.equal(Math.round(100 * (rows[1][0] - rows[0][0]) / rows[1][0]), 41);
+  const text = body.replace(/<!-- -->/g, "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ");
+  assert.ok(text.includes("773 678 hektarů") && text.includes("4 227 344 tun"));
   assert.equal((4227344 / 773678).toFixed(2), "5.46");
+  assert.match(body, /<th scope="col">Místo a období<\/th>/);
+
+  // Každý graf má soubor, data i skript a čísla v textu vycházejí ze souborů, které si čtenář stáhne.
+  const assets = "media/dusledky/horko-sucho-a-vynos-psenice/";
+  const graphs = ["ruzyne-2018", "vynosy", "skupiny", "cesta", "doba-horka", "oblasti", "zavlaha", "vyvoj-pocasi", "podil-cloveka", "vyhled"];
+  for (const file of [...graphs.map(name => name + ".svg"), "data.json", "vypocty.json", "graf.py"]) {
+    assert.ok(body.includes("/" + assets + file), file);
+  }
+  for (const file of [...graphs.map(name => name + ".svg"), "vypocet.py", "stanice.csv", "vynosy-csu.csv", "vynosy-oblasti.csv", "ruzyne-2018.csv"]) {
+    await access(new URL(assets + file, site));
+  }
+  const [own, data, yearly] = await Promise.all([
+    readFile(new URL(assets + "vypocty.json", site), "utf8").then(JSON.parse),
+    readFile(new URL(assets + "data.json", site), "utf8").then(JSON.parse),
+    readFile(new URL(assets + "roky.csv", site), "utf8"),
+  ]);
+  assert.deepEqual(data.ruzyne.hodnoty[0].bezDeste[0], rows[0][0]);
+  const [head, ...lines] = yearly.trim().split(/\r?\n/).map(row => row.split(","));
+  const years = lines.map(row => Object.fromEntries(head.map((name, i) => [name, row[i]])));
+  assert.equal(years.length, 66);
+  const mean = values => values.reduce((sum, value) => sum + value, 0) / values.length;
+  for (const [name, group] of Object.entries(own.skupiny)) {
+    const values = years.filter(row => row.skupina === name && row.rok !== "2026").map(row => Number(row.odchylka_procent));
+    assert.equal(values.length, group.let, name);
+    assert.ok(Math.abs(mean(values) - group.prumer) < 0.1, name);
+  }
+  const yieldOf = year => Number(years.find(row => row.rok === String(year)).vynos_t_ha);
+  const versusFive = year => Math.round(100 * (1 - yieldOf(year) / mean([1, 2, 3, 4, 5].map(step => yieldOf(year - step)))));
+  assert.ok(text.includes("asi o " + versusFive(2018) + " % nižší než v průměru předchozích pěti let, v nejhorším roce 2012 o " + versusFive(2012) + " %"));
+  const czech = (value) => String(Math.abs(value)).replace(".", ",");
+  assert.ok(text.includes("v průměru o " + czech(own.vztah.sklonProcentNaStupen) + " % nižší, s rozpětím " + own.vztah.sklonRozpeti95.map(czech).reverse().join(" až ") + " %"));
+  assert.ok(text.includes("v průměru o " + czech(own.lidskyVlivKvetenCerven.prumer) + " °C teplejší"));
 
   const sourceIds = new Set([...html.matchAll(/href="\/zdroje#([^"]+)"/g)].map(match => match[1]));
-  for (const id of ["DOI_10_3390_agronomy12122941", "DATA_CSU_Sklizen_2018", "2010_Talukder_Horko_Kveteni",
-    "DOI_10_1371_journal_pone_0285218", "DOI_10_1016_j_agrformet_2026_111189", "DOI_10_1088_2752_5295_ad53f7",
-    "DATA_CSU_Sklizen_2023", "DOI_10_1007_s00704_009_0148_3", "DOI_10_1098_rstb_2019_0510", "DOI_10_1088_1748_9326_abf004",
-    "DOI_10_1073_pnas_1701762114", "DOI_10_1073_pnas_1409606112", "DOI_10_1038_s41467_018_06525_2"]) {
+  for (const id of ["DOI_10_3390_agronomy12122941", "DOI_10_3390_agriculture13071315", "DATA_CSU_Sklizen_2018", "2010_Talukder_Horko_Kveteni",
+    "DOI_10_1371_journal_pone_0285218", "DOI_10_1016_j_agrformet_2026_111189", "DOI_10_1088_2752_5295_ad53f7", "DOI_10_1088_2752_5295_ae541a",
+    "DATA_CSU_Sklizen_2023", "DATA_CSU_Zemedelstvi_1918_2024", "DOI_10_1007_s00704_009_0148_3", "DOI_10_1098_rstb_2019_0510", "DOI_10_1088_1748_9326_abf004",
+    "DOI_10_1073_pnas_1701762114", "DOI_10_1073_pnas_1409606112", "DOI_10_1038_s41467_018_06525_2", "DATA_Dusledky_Psenice_2026"]) {
     assert.ok(sourceIds.has(id), id);
   }
   for (const id of sourceIds) assert.ok(catalogue.includes('id="' + id + '"'), id);
