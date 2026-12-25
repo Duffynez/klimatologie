@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="570" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 570" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Změna globální teploty 50 let po zastavení emisí CO₂ v osmnácti modelech</title>
+	<desc>Průměr osmnácti modelů je −0,07 °C a směrodatná odchylka 0,19 °C. Nejvíc se ochlazuje model PLASIM-GENIE (−0,36 °C), nejvíc se dál otepluje model IAPRAS (+0,29 °C). Ochlazení vychází v 10 modelech, oteplení v 8.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="570"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-570)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="570" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="546" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1092) scale(1,-1)">Po 50 letech bez emisí se teplota mění málo</text>
+			<text x="14" y="527" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,1054) scale(1,-1)">Změna globální teploty oproti chvíli, kdy emise CO₂ skončily</text>
+			<rect x="201.27717108676484" y="96" width="109.74565782647034" height="412" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,94%); fill-rule: evenodd;"/>
+			<path d="M 159,96 L 159,508 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="140.6355" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">−0,4 °C</text>
+			<path d="M 217,96 L 217,508 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="198.6355" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">−0,2 °C</text>
+			<path d="M 275,96 L 275,508 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="259.655" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">0,0 °C</text>
+			<path d="M 333,96 L 333,508 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="314.443" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">+0,2 °C</text>
+			<path d="M 391,96 L 391,508 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="372.443" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">+0,4 °C</text>
+			<polyline points="256.15 96, 256.15 508" style="stroke: rgb(8%,21%,23%); stroke-linecap: round; stroke-width: 1.6; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<text x="14" y="492.0" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,984) scale(1,-1)">IAPRAS</text>
+			<path d="M 275,496 L 359.1,496 Z" style="stroke: rgb(88%,67%,54%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="359.1 501.6, 364.7 496, 359.1 490.4, 353.5 496" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="368.1" y="492.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,984) scale(1,-1)">+0,29</text>
+			<text x="14" y="469.6" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,939) scale(1,-1)">UKESM1-0-LL</text>
+			<path d="M 275,473.6 L 356.2,473.6 Z" style="stroke: rgb(55%,70%,81%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="356.20000000000005" cy="473.6" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="365.20000000000005" y="469.6" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,939) scale(1,-1)">+0,28</text>
+			<text x="14" y="447.2" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,894) scale(1,-1)">CNRM-ESM2-1</text>
+			<path d="M 275,451.2 L 292.4,451.2 Z" style="stroke: rgb(55%,70%,81%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="292.4" cy="451.2" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="301.4" y="447.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,894) scale(1,-1)">+0,06</text>
+			<text x="14" y="424.8" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,849) scale(1,-1)">DCESS</text>
+			<path d="M 275,428.8 L 292.4,428.8 Z" style="stroke: rgb(88%,67%,54%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="292.4 434.4, 298 428.8, 292.4 423.2, 286.8 428.8" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="301.4" y="424.8" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,849) scale(1,-1)">+0,06</text>
+			<text x="14" y="402.4" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,804) scale(1,-1)">UVic ESCM</text>
+			<path d="M 275,406.4 L 283.7,406.4 Z" style="stroke: rgb(88%,67%,54%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="283.7 412, 289.3 406.4, 283.7 400.8, 278.1 406.4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="292.70000000000005" y="402.4" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,804) scale(1,-1)">+0,03</text>
+			<text x="14" y="380.0" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,760) scale(1,-1)">ACCESS-ESM1.5</text>
+			<path d="M 275,384 L 277.9,384 Z" style="stroke: rgb(55%,70%,81%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="277.9" cy="384.0" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="286.9" y="380.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,760) scale(1,-1)">+0,01</text>
+			<text x="14" y="357.6" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,715) scale(1,-1)">Bern3D-LPX</text>
+			<path d="M 275,361.6 L 277.9,361.6 Z" style="stroke: rgb(88%,67%,54%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="277.9 367.2, 283.5 361.6, 277.9 356, 272.3 361.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="286.9" y="357.6" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,715) scale(1,-1)">+0,01</text>
+			<text x="14" y="335.20000000000005" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,670) scale(1,-1)">MESM</text>
+			<path d="M 275,339.2 L 277.9,339.2 Z" style="stroke: rgb(88%,67%,54%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="277.9 344.8, 283.5 339.2, 277.9 333.6, 272.3 339.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="286.9" y="335.20000000000005" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,670) scale(1,-1)">+0,01</text>
+			<text x="14" y="312.8" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,625) scale(1,-1)">LOVECLIM</text>
+			<path d="M 275,316.8 L 263.4,316.8 Z" style="stroke: rgb(88%,67%,54%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="263.4 322.4, 269 316.8, 263.4 311.2, 257.8 316.8" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="226.95499999999998" y="312.8" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,625) scale(1,-1)">−0,04</text>
+			<text x="14" y="290.4" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,580) scale(1,-1)">MIROC-lite</text>
+			<path d="M 275,294.4 L 257.6,294.4 Z" style="stroke: rgb(88%,67%,54%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="257.6 300, 263.2 294.4, 257.6 288.8, 252 294.4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="221.15500000000003" y="290.4" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,580) scale(1,-1)">−0,06</text>
+			<text x="14" y="268.0" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,536) scale(1,-1)">CLIMBER-2</text>
+			<path d="M 275,272 L 254.7,272 Z" style="stroke: rgb(88%,67%,54%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="254.7 277.6, 260.3 272, 254.7 266.4, 249.1 272" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="218.255" y="268.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,536) scale(1,-1)">−0,07</text>
+			<text x="14" y="245.60000000000002" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,491) scale(1,-1)">MIROC-ES2L</text>
+			<path d="M 275,249.6 L 251.8,249.6 Z" style="stroke: rgb(55%,70%,81%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="251.8" cy="249.60000000000002" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="215.35500000000002" y="245.60000000000002" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,491) scale(1,-1)">−0,08</text>
+			<text x="14" y="223.20000000000005" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,446) scale(1,-1)">CanESM5</text>
+			<path d="M 275,227.2 L 237.3,227.2 Z" style="stroke: rgb(55%,70%,81%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="237.3" cy="227.20000000000005" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="200.85500000000002" y="223.20000000000005" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,446) scale(1,-1)">−0,13</text>
+			<text x="14" y="200.8" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,401) scale(1,-1)">GFDL-ESM2M</text>
+			<path d="M 275,204.8 L 196.7,204.8 Z" style="stroke: rgb(55%,70%,81%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="196.7" cy="204.8" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="160.255" y="200.8" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,401) scale(1,-1)">−0,27</text>
+			<text x="14" y="178.40000000000003" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,356) scale(1,-1)">MPI-ESM1.2-LR</text>
+			<path d="M 275,182.4 L 196.7,182.4 Z" style="stroke: rgb(55%,70%,81%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="196.7" cy="182.40000000000003" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="160.255" y="178.40000000000003" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,356) scale(1,-1)">−0,27</text>
+			<text x="14" y="156.0" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,312) scale(1,-1)">CESM2</text>
+			<path d="M 275,160 L 185.1,160 Z" style="stroke: rgb(55%,70%,81%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="185.1" cy="160.0" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="148.655" y="156.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,312) scale(1,-1)">−0,31</text>
+			<text x="14" y="133.60000000000002" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,267) scale(1,-1)">NorESM2-LM</text>
+			<path d="M 275,137.6 L 179.3,137.6 Z" style="stroke: rgb(55%,70%,81%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="179.3" cy="137.60000000000002" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="142.85500000000002" y="133.60000000000002" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,267) scale(1,-1)">−0,33</text>
+			<text x="14" y="111.20000000000005" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,222) scale(1,-1)">PLASIM-GENIE</text>
+			<path d="M 275,115.2 L 170.6,115.2 Z" style="stroke: rgb(88%,67%,54%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="170.6 120.8, 176.2 115.2, 170.6 109.6, 165 115.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="134.155" y="111.20000000000005" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,222) scale(1,-1)">−0,36</text>
+			<circle cx="24" cy="58" r="4.6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<text x="40" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">složitý model (ESM)</text>
+			<polygon points="200 63.6, 205.6 58, 200 52.4, 194.4 58" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="216" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">zjednodušený model (EMIC)</text>
+			<text x="14" y="34" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">Čárkovaně průměr −0,07 °C, šedý pruh jedna směrodatná odchylka (0,19 °C).</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Data: MacDougall a kol. 2020, tabulka 5 (CC BY 4.0). Graf: Klimatologie.eu.</text>
+		</g>
+	</g>
+</svg>
