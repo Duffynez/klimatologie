@@ -1,0 +1,130 @@
+{
+  "title": "Zbývající uhlíkový rozpočet pro 1,5 °C a 2 °C",
+  "compiledBy": "Klimatologie.eu",
+  "licence": "CC BY 4.0",
+  "unit": "miliardy tun CO2 (GtCO2), pokud není uvedeno jinak",
+  "carbonToCO2": 3.664,
+  "baseline": "1850–1900",
+  "start": "začátek roku 2026",
+  "main": {
+    "source": "Forster a kol. 2026, Earth System Science Data 18, 3889–3933, https://doi.org/10.5194/essd-18-3889-2026, oddíl 9, tabulka 8 (CC BY 4.0)",
+    "meaning": "Rozpočet, při kterém oteplení zůstane pod hranicí s danou pravděpodobností v procentech. Rozpětí zahrnuje nejistotu vztahu mezi vypuštěným CO2 a oteplením.",
+    "probabilities": [10, 17, 33, 50, 67, 83, 90],
+    "limits": {
+      "1.5": [480, 340, 210, 130, 80, 30, 10],
+      "1.6": [840, 630, 430, 320, 240, 170, 130],
+      "1.7": [1210, 930, 650, 500, 390, 300, 250],
+      "1.8": [1570, 1220, 870, 680, 550, 430, 370],
+      "1.9": [1940, 1510, 1090, 860, 700, 560, 480],
+      "2.0": [2300, 1800, 1310, 1050, 860, 690, 600]
+    }
+  },
+  "withZeroEmissionsCommitment": {
+    "source": "Datový soubor IGCC-2025a, https://doi.org/10.5281/zenodo.21494229, složka data/base/carbon_budget (CC BY 4.0)",
+    "meaning": "Varianta s nejistotou oteplení po zastavení emisí (směrodatná odchylka 0,19 °C), pravděpodobnosti 17, 50 a 83 %",
+    "1.5": [720, 188, -217],
+    "2.0": [2015, 1092, 577]
+  },
+  "calculation": {
+    "source": "Forster a kol. 2026, oddíl 9",
+    "limit": 1.5,
+    "humanWarming": 1.24,
+    "period": "2016–2025",
+    "futureNonCO2": 0.10,
+    "tcre": 0.45,
+    "tcreRange": [0.27, 0.63],
+    "sincePeriodMiddle": 360,
+    "emittedSinceMiddle": 213,
+    "earthSystemFeedbacks": 7,
+    "result": 130,
+    "note": "Přesný součet zaokrouhlených kroků dává 136, autoři uvádějí 130 zaokrouhleně na desítky."
+  },
+  "currentEmissions": {
+    "source": "Forster a kol. 2026, oddíl 2, rok 2025 jako projekce celoročních emisí",
+    "fossil2024": [38.6, 3.1],
+    "landUse2024": [4.6, 3.2],
+    "fossil2025": 38.9,
+    "landUse2025": 4.1,
+    "total2025": 43.0
+  },
+  "emitted": {
+    "source": "Vlastní součet Klimatologie.eu ze souboru emise-a-otepleni.csv (Andrew a Peters 2026, https://doi.org/10.5281/zenodo.23667912, a Jones a kol. 2025, https://doi.org/10.5281/zenodo.16640595)",
+    "period": "1850–2025",
+    "total": 2790,
+    "uncertainty": 200,
+    "uncertaintySource": "Friedlingstein a kol. 2026, preprint essd-2026-895: fosilní emise 510 ± 25 a využití půdy 245 ± 50 miliard tun uhlíku, složeno kvadraticky"
+  },
+  "nonCO2": {
+    "source": "Rogelj a Lamboll 2024, Communications Earth & Environment 5, 35, https://doi.org/10.1038/s43247-023-01168-8 (CC BY 4.0)",
+    "meaning": "Pokles světových emisí mezi roky 2020 a 2050, který předpokládá rozpočet s poloviční pravděpodobností, medián a rozpětí v procentech",
+    "limits": ["1.5", "1.7", "2.0"],
+    "methane": [[51, 47, 60], [44, 39, 53], [34, 27, 43]],
+    "nitrousOxide": [[22, 7, 35], [18, 3, 30], [11, -1, 23]],
+    "lossIfMethaneStays": [431, 370, 280]
+  },
+  "removal": {
+    "perTenthDegree": {
+      "source": "Vlastní výpočet: 0,1 °C děleno hodnotou TCRE 0,45 (0,27–0,63) °C na 1 000 miliard tun CO2",
+      "range": [160, 220, 370]
+    },
+    "return2100": {
+      "source": "Schleussner a kol. 2024, Nature 634, 366–373, https://doi.org/10.1038/s41586-024-08020-9 (CC BY 4.0)",
+      "meaning": "Čisté odstranění CO2 do roku 2100 potřebné k návratu na 1,5 °C, prostřední polovina výpočtů s různě silnou odezvou klimatu",
+      "range": [0, 400]
+    }
+  },
+  "constraint": {
+    "source": "Cox a kol. 2024, Nature Communications 15, 1885, https://doi.org/10.1038/s41467-024-46137-7 (CC BY 4.0), oddíl Results a obrázek 3",
+    "meaning": "Celkové emise CO2 od roku 1850 dělené oteplením, v miliardách tun uhlíku na 1 °C, střední hodnota a pravděpodobné rozpětí 66 %",
+    "rows": [
+      {"name": "měření do let 2011–2020", "kind": "measured", "PgCperDegree": [553, 82]},
+      {"name": "devět modelů při oteplení o 2 °C", "kind": "models", "PgCperDegree": [456, 123]},
+      {"name": "tytéž modely zúžené měřením", "kind": "constrained", "PgCperDegree": [524, 84]}
+    ]
+  },
+  "emissionsFrom": {
+    "source": "Součet ročních emisí podle datového souboru IGCC-2025a a hodnoty 43,0 pro rok 2025",
+    "annual": {"2018": 41.6, "2019": 42.0, "2020": 39.7, "2021": 41.5, "2022": 42.3, "2023": 42.8, "2024": 43.2, "2025": 43.0},
+    "toStartOf2026": {"2018": 336, "2020": 253, "2023": 129}
+  },
+  "older": {
+    "meaning": "Rozpočet pro 1,5 °C s poloviční pravděpodobností od začátku uvedeného roku a rozpětí",
+    "rows": [
+      {"name": "IPCC 2018", "from": 2018, "value": 580, "low": 420, "high": 840, "range": "67 až 33 %", "source": "Zvláštní zpráva IPCC o oteplení o 1,5 °C, tabulka 2.2"},
+      {"name": "IPCC 2021", "from": 2020, "value": 500, "low": 300, "high": 900, "range": "83 až 17 %", "source": "IPCC AR6 WGI, tabulka SPM.2"},
+      {"name": "Lamboll 2023", "from": 2023, "value": 250, "low": -200, "high": 830, "range": "83 až 17 %", "source": "Lamboll a kol. 2023, https://doi.org/10.1038/s41558-023-01848-5"},
+      {"name": "Forster 2026", "from": 2026, "value": 130, "low": 30, "high": 340, "range": "83 až 17 %", "source": "Forster a kol. 2026, tabulka 8"}
+    ]
+  },
+  "studies": {
+    "meaning": "Rozpočty převedené na začátek roku 2026 odečtením ročních emisí podle emissionsFrom, u předběžné práce Friedlingstein a kol. přičtením 43 miliard tun za rok 2026",
+    "1.5": [
+      {"name": "Forster a kol. 2026", "value": 130, "low": 30, "high": 340, "original": "130 (30–340) od roku 2026"},
+      {"name": "Friedlingstein a kol. 2026", "value": 190, "low": null, "high": null, "original": "150 od roku 2027, předběžná práce před recenzí"},
+      {"name": "Lamboll a kol. 2023", "value": 120, "low": -330, "high": 700, "original": "250 (−200 až 830) od roku 2023"},
+      {"name": "Matthews a kol. 2021", "value": 190, "low": -20, "high": 420, "original": "440 (230–670, pravděpodobnost 67 až 33 %) od roku 2020"},
+      {"name": "Cox a kol. 2024", "value": 430, "low": 0, "high": 860, "original": "186 (69–304) miliard tun uhlíku od roku 2020"}
+    ],
+    "2.0": [
+      {"name": "Forster a kol. 2026", "value": 1050, "low": 690, "high": 1800, "original": "1 050 (690–1 800) od roku 2026"},
+      {"name": "Friedlingstein a kol. 2026", "value": 1080, "low": null, "high": null, "original": "1 035 od roku 2027, předběžná práce před recenzí"},
+      {"name": "Lamboll a kol. 2023", "value": 1090, "low": 470, "high": 2110, "original": "1 220 (600–2 240) od roku 2023"},
+      {"name": "Cox a kol. 2024", "value": 1290, "low": 690, "high": 1890, "original": "422 (258–586) miliard tun uhlíku od roku 2020"}
+    ]
+  },
+  "czechia": {
+    "source": "Weber, Brunner a Knutti 2026, Nature Communications, https://doi.org/10.1038/s41467-026-69078-9, data https://doi.org/10.5281/zenodo.17426185 (CC BY 4.0), soubory Czechia, složka with_LULUCF",
+    "unit": "miliony tun CO2",
+    "from": 2023,
+    "limits": {
+      "1.5": {"probability": 50, "equalPerCapita": 191, "responsibilitySince1990": [-2436, -1733, -1701, -1531, -1498]},
+      "2.0": {"probability": 66, "equalPerCapita": 993, "responsibilitySince1990": [-1509, -931, -774, -730, -571]}
+    },
+    "emitted2023to2025": 238,
+    "ownShare": {
+      "note": "Vlastní výpočet: rozpočet podle Forster a kol. 2026 dělený stejným dílem na obyvatele, 10,609 z 8 231,6 milionu lidí v roce 2025",
+      "perPersonTonnes": {"1.5": 16, "2.0": 128},
+      "czechiaMt": {"1.5": 168, "2.0": 1353}
+    }
+  }
+}

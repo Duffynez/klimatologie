@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="430" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 430" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Starší odhady rozpočtu pro 1,5 °C po odečtení emisí a dnešní odhad</title>
+	<desc>Odhad IPCC z roku 2018 se po odečtení emisí zmenší z 580 na 244, odhad IPCC z roku 2021 z 500 na 247 a odhad Lambolla z 250 na 121 miliard tun CO2. Forster a kol. 2026 uvádějí 130.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="430"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-430)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="430" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="406" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,812) scale(1,-1)">Starší odhady po odečtení skutečných emisí</text>
+			<text x="14" y="388" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,776) scale(1,-1)">Zbývá do 1,5 °C, pravděpodobnost 50 % (miliardy tun CO₂)</text>
+			<path d="M 48,140 L 430,140" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="17.613" y="136.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,272) scale(1,-1)">−200</text>
+			<path d="M 48,183.2 L 430,183.2" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="35.884" y="179.2" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,358) scale(1,-1)">0</text>
+			<path d="M 48,226.4 L 430,226.4" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="23.652" y="222.4" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,444) scale(1,-1)">200</text>
+			<path d="M 48,269.6 L 430,269.6" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="23.652" y="265.6" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,531) scale(1,-1)">400</text>
+			<path d="M 48,312.8 L 430,312.8" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="23.652" y="308.8" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,617) scale(1,-1)">600</text>
+			<path d="M 48,356 L 430,356" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="23.652" y="352.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,704) scale(1,-1)">800</text>
+			<text x="61.968000000003684" y="118" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,236) scale(1,-1)">2018</text>
+			<text x="142.96800000000368" y="118" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,236) scale(1,-1)">2020</text>
+			<text x="223.96800000000368" y="118" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,236) scale(1,-1)">2022</text>
+			<text x="304.96800000000366" y="118" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,236) scale(1,-1)">2024</text>
+			<text x="385.96800000000366" y="118" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,236) scale(1,-1)">2026</text>
+			<path d="M 74.2,273.92 L 74.2,364.64" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 69.2,273.92 L 79.2,273.92" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 69.2,364.64 L 79.2,364.64" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polyline points="74.2 308.48, 114.7 299.4944, 155.2 290.4224, 195.7 281.8472, 236.2 272.8832, 276.7 263.7464, 317.2 254.5016, 357.7 245.1704, 398.2 235.8824" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polygon points="74.2 314.98, 80.7 308.48, 74.2 301.98, 67.7 308.48" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<text x="82.20000000000368" y="332.48" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,664) scale(1,-1)">IPCC 2018</text>
+			<text x="82.20000000000368" y="319.48" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,638) scale(1,-1)">580</text>
+			<path d="M 155.2,248 L 155.2,377.6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 150.2,248 L 160.2,248" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 150.2,377.6 L 160.2,377.6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polyline points="155.2 291.2, 195.7 282.6248, 236.2 273.6608, 276.7 264.524, 317.2 255.2792, 357.7 245.948, 398.2 236.66" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polygon points="155.2 297.7, 161.7 291.2, 155.2 284.7, 148.7 291.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="163.20000000000368" y="315.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,630) scale(1,-1)">IPCC 2021</text>
+			<text x="163.20000000000368" y="302.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,604) scale(1,-1)">500</text>
+			<path d="M 276.7,140 L 276.7,362.48" style="stroke: rgb(48%,29%,58%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 271.7,140 L 281.7,140" style="stroke: rgb(48%,29%,58%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 271.7,362.48 L 281.7,362.48" style="stroke: rgb(48%,29%,58%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polyline points="276.7 237.2, 317.2 227.9552, 357.7 218.624, 398.2 209.336" style="stroke: rgb(48%,29%,58%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polygon points="276.7 243.7, 283.2 237.2, 276.7 230.7, 270.2 237.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(48%,29%,58%); fill-rule: evenodd;"/>
+			<text x="194.83600000000368" y="227.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(48%,29%,58%); stroke:none;" transform="translate(0,454) scale(1,-1)">Lamboll 2023</text>
+			<text x="248.5180000000037" y="214.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(48%,29%,58%); stroke:none;" transform="translate(0,428) scale(1,-1)">250</text>
+			<path d="M 398.2,189.68 L 398.2,256.64" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 393.2,189.68 L 403.2,189.68" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 393.2,256.64 L 403.2,256.64" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="398.2 217.78, 404.7 211.28, 398.2 204.78, 391.7 211.28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,65%); fill-rule: evenodd;"/>
+			<text x="335.8095000000037" y="278.64" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,557) scale(1,-1)">Forster 2026</text>
+			<text x="385.01800000000367" y="265.64" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,531) scale(1,-1)">130</text>
+			<polygon points="24 96, 30 90, 24 84, 18 90" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<text x="40" y="86" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,172) scale(1,-1)">zveřejněný odhad od začátku daného roku</text>
+			<path d="M 14,72 L 34,72" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; stroke-dasharray: 5, 3;"/>
+			<text x="40" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">týž odhad po odečtení skutečných emisí</text>
+			<path d="M 24,48 L 24,62" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 19,48 L 29,48" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 19,62 L 29,62" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<text x="40" y="50" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,100) scale(1,-1)">rozpětí pravděpodobnosti 83 až 17 %, u IPCC 2018 67 až 33 %</text>
+			<text x="14" y="24" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">Na začátku roku 2026 zbývá z odhadů 244, 247 a 121 miliard tun,</text>
+			<text x="14" y="9" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,18) scale(1,-1)">nejnovější odhad je 130 miliard tun.</text>
+		</g>
+	</g>
+</svg>
