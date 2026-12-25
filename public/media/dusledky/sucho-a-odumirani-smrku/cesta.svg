@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="470" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 470" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Schéma cesty od sucha k odumření smrku</title>
+	<desc>Málo deště a teplo oslabují smrk, teplo zároveň zrychluje množení kůrovců. Úspěšný nálet dá vzniknout dalším broukům. Konečný počet odumřelých stromů určuje podíl, stáří a rozmístění smrků, stanoviště a péče o les.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="470"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-470)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="470" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="446" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,892) scale(1,-1)">Jak sucho vede k odumření smrku</text>
+			<text x="14" y="427" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,854) scale(1,-1)">Kroky, které v českých lesích rozhodly</text>
+			<rect x="14" y="350" width="196" height="60" rx="6" ry="6" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="78.41874999999999" y="392" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(54%,35%,16%); stroke:none;" transform="translate(0,784) scale(1,-1)">Málo deště</text>
+			<text x="68.3115" y="376" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,752) scale(1,-1)">půda ztrácí vodu</text>
+			<rect x="230" y="350" width="196" height="60" rx="6" ry="6" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="311.33125" y="392" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,784) scale(1,-1)">Teplo</text>
+			<text x="253.3305" y="376" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,752) scale(1,-1)">rychlejší výpar i vývoj brouků</text>
+			<polyline points="112 350, 112 322" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="112 322, 117 331, 107 331" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<polyline points="328 350, 328 322" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="328 322, 333 331, 323 331" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<polyline points="230 366, 190 322" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="190 322, 199.7538 325.2961, 192.3544 332.0228" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="248" width="196" height="74" rx="6" ry="6" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="67.1875" y="304" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(54%,35%,16%); stroke:none;" transform="translate(0,608) scale(1,-1)">Oslabený smrk</text>
+			<text x="43.1725" y="288" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,576) scale(1,-1)">méně pryskyřice a zásob,</text>
+			<text x="68.40925" y="274" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,548) scale(1,-1)">hůř odráží nálet</text>
+			<rect x="230" y="248" width="196" height="74" rx="6" ry="6" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="290.69375" y="304" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,608) scale(1,-1)">Víc kůrovců</text>
+			<text x="274.40425" y="288" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,576) scale(1,-1)">další pokolení v létě,</text>
+			<text x="260.6675" y="274" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,548) scale(1,-1)">víc brouků na jeden strom</text>
+			<polyline points="112 248, 170 216" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="170 216, 164.5352 224.7256, 159.7044 215.9698" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<polyline points="328 248, 270 216" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="270 216, 280.2956 215.9698, 275.4648 224.7256" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="110" y="146" width="220" height="70" rx="6" ry="6" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="176.34375" y="198" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,396) scale(1,-1)">Úspěšný nálet</text>
+			<text x="139.99450000000002" y="182" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,364) scale(1,-1)">larvy zničí lýko, strom odumře</text>
+			<text x="144.66924999999998" y="168" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,336) scale(1,-1)">a vylétne z něj nové pokolení</text>
+			<polyline points="330 180, 410 180, 410 248" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="410 248, 405 239, 415 239" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="362.4505" y="162" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,324) scale(1,-1)">zesílení</text>
+			<polyline points="220 146, 220 116" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="220 116, 225 125, 215 125" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="60" y="22" width="320" height="94" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="95.275" y="98" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,196) scale(1,-1)">Kolik smrků nakonec odumře, určuje les</text>
+			<text x="125.74025" y="82" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,164) scale(1,-1)">podíl smrku a vzdálenost mezi smrky</text>
+			<text x="157.02025" y="68" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,136) scale(1,-1)">stáří a tloušťka stromů</text>
+			<text x="133.04275" y="54" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,108) scale(1,-1)">stanoviště a zásoba vody v půdě</text>
+			<text x="122.07749999999999" y="40" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">včasné odvezení napadených stromů</text>
+			<polyline points="14 285, 4 285, 4 180, 110 180" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="110 180, 101 185, 101 175" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<text x="12" y="196" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,35%,16%); stroke:none;" transform="translate(0,392) scale(1,-1)">při krajním suchu</text>
+			<text x="12" y="164" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,35%,16%); stroke:none;" transform="translate(0,328) scale(1,-1)">i bez kůrovce</text>
+		</g>
+	</g>
+</svg>
