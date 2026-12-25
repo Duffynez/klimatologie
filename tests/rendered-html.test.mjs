@@ -2940,7 +2940,7 @@ test("links each projection topic and consequence to observations, a mechanism a
       "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-ustrice", "ledni-medvedi-na-sousi"],
     },
   };
-  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "beleni-a-obnova-koralu"]);
+  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
   const { consequenceAreas } = await import(
@@ -3195,6 +3195,53 @@ test("publishes the spruce drought article with felling records that readers can
   const values = [...table.matchAll(/<td>(\d{1,2}(?:\s\d{3}){2})<\/td>/g)].map(match => Number(match[1].replace(/\s/g, "")));
   const peak = [2018, 2019, 2020, 2021].map(insects);
   assert.deepEqual(values, [Math.round(usual), ...peak, peak.reduce((sum, value) => sum + value, 0)]);
+});
+
+test("publishes the drought and wells article with levels that readers can recompute", async () => {
+  const path = "/dusledky/sucho-a-voda-ve-studnich/";
+  const assets = "/media/dusledky/sucho-a-voda-ve-studnich/";
+  const [html, own, data, wells, sources, directory, sitemap] = await Promise.all([
+    readFile(new URL("dist/client" + path + "index.html", root), "utf8"),
+    readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client" + assets + "data.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client" + assets + "vrty.csv", root), "utf8"),
+    readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
+    readFile(new URL("dist/client/dusledky/index.html", root), "utf8"),
+    readFile(new URL("public/sitemap.xml", root), "utf8"),
+  ]);
+  assert.ok(html.includes("<h1>Sucho a voda ve studních</h1>"));
+  assert.ok(directory.includes('href="' + path + '"'));
+  assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body && !html.includes("citation--missing"));
+  assert.doesNotMatch(body.replace(/&[a-z#0-9]+;/gi, ""), /;/, "Czech article text must not contain semicolons");
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(contents);
+  assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
+    [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
+  for (const match of body.matchAll(/href="\/zdroje#([^"]+)"/g)) {
+    assert.ok(sources.includes('id="' + match[1] + '"'), match[1]);
+  }
+  const graphs = ["rijen-2026", "dest-a-hladina", "vyvoj", "cesta", "mapa-vrtu", "prubeh", "kalifornie", "oteplovani", "vyhled"];
+  for (const file of [...graphs.map(name => name + ".svg"), "data.json", "vypocty.json", "vrty.csv", "vypocet.py", "graf.py"]) {
+    assert.ok(body.includes(assets + file), file);
+  }
+  // Tabulka hladin ve Slatinách musí odpovídat výsledkům výpočtu ke stažení.
+  const table = body.match(/<table aria-describedby="slatiny-podklad">([\s\S]*?)<\/table>/)?.[1];
+  const rows = [...table.matchAll(/<th scope="row">[^<]+<\/th><td>([\d,]+)<\/td><td>([\d,]+)<\/td><td>−([\d,]+)<\/td>/g)]
+    .map(match => match.slice(1).map(cell => Number(cell.replace(",", "."))));
+  const level = own.slatiny_vp0403;
+  assert.deepEqual(rows.map(([measured, usual]) => [measured, usual]),
+    [1, 3, 5, 7, 9].map(month => [level["2026"][month], level.obvykla_hladina_1991_2020[month]]));
+  for (const [measured, usual, difference] of rows) assert.ok(Math.abs(usual - measured - difference) < 0.011);
+  // Souhrn za říjen 2026 lze spočítat ze seznamu vrtů.
+  const changes = wells.trim().split("\n").slice(1).map(row => row.split(",").at(-1)).filter(Boolean).map(Number).sort((a, b) => a - b);
+  assert.equal(changes.length, own.rijen_2026.vrtu_s_udajem);
+  assert.ok(Math.abs((changes[134] + changes[135]) / 2 - own.rijen_2026.median_rozdilu_m) < 0.011);
+  const ranking = Object.entries(own.podil_nizkych_hladin_procenta).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([year]) => year);
+  assert.deepEqual(ranking, ["2026", "2018", "2019"]);
+  const waves = [2014, 2015, 2016, 2021, 2022, 2023].reduce((sum, year) => sum + data.kalifornie.hlaseni[year], 0);
+  assert.equal(Math.round(100 * waves / 5899), 86);
 });
 
 test("publishes the harvest article from the existing frost tile with reproducible wheat yields", async () => {
@@ -3473,6 +3520,7 @@ test("leaves local consequence fragments to the browser and other routes to the 
     ["/dusledky/povodne/", "clanek-povodne", ["#krnov", "#mapa-rozlivu", "#opava-a-opavice", "#vliv-oteplovani", "#shrnuti", ""]],
     ["/dusledky/jarni-mraz-v-sadech/", "clanek-jarni-mraz", ["#cesko", "#psenice", "#shrnuti", ""]],
     ["/dusledky/horko-sucho-a-vynos-psenice/", "clanek-horko-sucho-psenice", ["#ruzyne", "#teplota-porostu", "#shrnuti", ""]],
+    ["/dusledky/sucho-a-voda-ve-studnich/", "clanek-sucho-a-voda-ve-studnich", ["#slatiny", "#kalifornie", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/sucho-a-odumirani-smrku/", "clanek-sucho-a-odumirani-smrku", ["#krajina", "#smiseny-les", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/beleni-a-obnova-koralu/", "clanek-beleni-koralu", ["#velky-utes", "#one-tree", "#doba-obnovy", "#podil-oteplovani", "#shrnuti", ""]],
   ]) {

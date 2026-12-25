@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Výhled vody v české půdě a doplňování podzemní vody v Evropě</title>
+	<desc>Při stejném počasí by v české půdě chybělo 28 mm v dnešním klimatu, 33 mm při oteplení o 2 °C, 52 mm při 3 °C a 72 mm při 4 °C. Doplňování podzemní vody ve vnitrozemské Evropě klesne o 5 % při 1,5 a 2 °C a o 18 % při 3 °C, ve Středomoří o 35 %, na severu vzroste o 14 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="500"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="500" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="476" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,952) scale(1,-1)">Výhled při dalším oteplení</text>
+			<text x="14" y="457" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,914) scale(1,-1)">Půda v Česku a doplňování podzemní vody v Evropě</text>
+			<text x="14" y="430" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,860) scale(1,-1)">A. Česko: voda v půdě při suchu, jaké bylo 2018–2022 (mm)</text>
+			<text x="14" y="415" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,830) scale(1,-1)">Rozdíl proti létům 1980–2017, teploty jsou proti době před průmyslem</text>
+			<path d="M 157.818182,252 L 157.818182,406 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="148.6826818181818" y="237" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,474) scale(1,-1)">−80</text>
+			<path d="M 222.363636,252 L 222.363636,406 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="213.22813636363637" y="237" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,474) scale(1,-1)">−60</text>
+			<path d="M 286.909091,252 L 286.909091,406 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="277.7735909090909" y="237" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,474) scale(1,-1)">−40</text>
+			<path d="M 351.454545,252 L 351.454545,406 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="342.3190454545455" y="237" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,474) scale(1,-1)">−20</text>
+			<path d="M 416,252 L 416,406 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="412.942" y="237" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,474) scale(1,-1)">0</text>
+			<text x="77.324" y="387" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,774) scale(1,-1)">dnešní</text>
+			<text x="90.33699999999999" y="374" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,748) scale(1,-1)">klima</text>
+			<rect x="324.6681818181818" y="377" width="91.33181818181822" height="18" style="stroke: rgb(75%,49%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 305.627273,386 L 341.45,386 Z" style="stroke: rgb(75%,49%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 305.627273,381 L 305.627273,391 Z" style="stroke: rgb(75%,49%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 341.45,381 L 341.45,391 Z" style="stroke: rgb(75%,49%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="278.6952727272727" y="382" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,764) scale(1,-1)">−28</text>
+			<text x="74.648" y="351" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,702) scale(1,-1)">teplejší</text>
+			<text x="85.31" y="338" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,676) scale(1,-1)">o 2 °C</text>
+			<rect x="310.46818181818185" y="341" width="105.53181818181815" height="18" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 302.4,350 L 321.440909,350 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 302.4,345 L 302.4,355 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 321.440909,345 L 321.440909,355 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="275.46799999999996" y="346" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,692) scale(1,-1)">−33</text>
+			<text x="74.648" y="315" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,630) scale(1,-1)">teplejší</text>
+			<text x="85.31" y="302" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,604) scale(1,-1)">o 3 °C</text>
+			<rect x="249.4727272727273" y="305" width="166.5272727272727" height="18" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 231.722727,314 L 261.736364,314 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 231.722727,309 L 231.722727,319 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 261.736364,309 L 261.736364,319 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="204.79072727272728" y="310" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,620) scale(1,-1)">−52</text>
+			<text x="74.648" y="279" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,558) scale(1,-1)">teplejší</text>
+			<text x="85.31" y="266" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,532) scale(1,-1)">o 4 °C</text>
+			<rect x="182.34545454545452" y="269" width="233.65454545454548" height="18" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 167.822727,278 L 197.190909,278 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 167.822727,273 L 167.822727,283 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 197.190909,273 L 197.190909,283 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="140.89072727272725" y="274" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,548) scale(1,-1)">−72</text>
+			<text x="14" y="210" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,420) scale(1,-1)">B. Evropa: změna doplňování podzemní vody (%)</text>
+			<text x="14" y="195" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,390) scale(1,-1)">Proti letům 1971–2000 při globálním oteplení o 1,5, 2 a 3 °C</text>
+			<path d="M 156.571429,50 L 156.571429,186 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="147.43592857142855" y="35" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,70) scale(1,-1)">−40</text>
+			<path d="M 230.857143,50 L 230.857143,186 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="221.72164285714285" y="35" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,70) scale(1,-1)">−20</text>
+			<path d="M 305.142857,50 L 305.142857,186 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="302.0848571428571" y="35" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,70) scale(1,-1)">0</text>
+			<path d="M 379.428571,50 L 379.428571,186 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="370.10057142857147" y="35" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,70) scale(1,-1)">+20</text>
+			<text x="45.29599999999999" y="160" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,320) scale(1,-1)">Severská</text>
+			<text x="68.652" y="146" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,292) scale(1,-1)">oblast</text>
+			<rect x="305.1428571428571" y="169" width="11.142857142857167" height="10" style="stroke: rgb(68%,74%,75%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="321.2857142857143" y="170" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,340) scale(1,-1)">+3 (1,5 °C)</text>
+			<rect x="305.1428571428571" y="155" width="26.0" height="10" style="stroke: rgb(75%,49%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="336.1428571428571" y="156" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,312) scale(1,-1)">+7 (2 °C)</text>
+			<rect x="305.1428571428571" y="141" width="52.0" height="10" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="362.1428571428571" y="142" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,284) scale(1,-1)">+14 (3 °C)</text>
+			<text x="19.976" y="114" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,228) scale(1,-1)">Vnitrozemská</text>
+			<text x="68.652" y="100" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,200) scale(1,-1)">oblast</text>
+			<rect x="287.68571428571425" y="123" width="17.457142857142856" height="10" style="stroke: rgb(68%,74%,75%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="231.87621428571424" y="124" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,248) scale(1,-1)">−5 (1,5 °C)</text>
+			<rect x="285.0857142857143" y="109" width="20.05714285714282" height="10" style="stroke: rgb(75%,49%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="238.03321428571428" y="110" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,220) scale(1,-1)">−5 (2 °C)</text>
+			<rect x="240.14285714285714" y="95" width="64.99999999999997" height="10" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="187.25235714285714" y="96" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,192) scale(1,-1)">−18 (3 °C)</text>
+			<text x="21.524" y="68" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,136) scale(1,-1)">Středozemní</text>
+			<text x="68.652" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">oblast</text>
+			<rect x="253.14285714285714" y="77" width="51.99999999999997" height="10" style="stroke: rgb(68%,74%,75%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="191.49535714285713" y="78" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,156) scale(1,-1)">−14 (1,5 °C)</text>
+			<rect x="245.71428571428572" y="63" width="59.42857142857139" height="10" style="stroke: rgb(75%,49%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="192.82378571428572" y="64" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,128) scale(1,-1)">−16 (2 °C)</text>
+			<rect x="175.14285714285714" y="49" width="129.99999999999997" height="10" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="122.25235714285714" y="50" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,100) scale(1,-1)">−35 (3 °C)</text>
+			<text x="14" y="20" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,40) scale(1,-1)">Všechny sloupce jsou výsledky modelů. Úsečky v A spojují nejnižší a nejvyšší</text>
+			<text x="14" y="6" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,12) scale(1,-1)">z pěti výpočtů. Hladiny ve studních graf neukazuje.</text>
+		</g>
+	</g>
+</svg>
