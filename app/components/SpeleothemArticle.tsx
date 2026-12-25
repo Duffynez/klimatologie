@@ -28,16 +28,18 @@ export function SpeleothemArticle() {
           vápence a voda pak puklinami přenáší rozpuštěný vápník
           a hydrogenuhličitan. Hydrogenuhličitan je rozpuštěná částice
           obsahující vodík, uhlík a kyslík.{" "}
+          <SourceLink id="DOI_10_3285_eg_57_1_2_3">(Scholz a Hoffmann 2008, rovnice 6–9)</SourceLink>{" "}
           <SourceLink id="WEB_NPS_Oregon_Speleothems">(NPS: vznik jeskynních útvarů)</SourceLink>
         </p>
         <p>
-          Když voda vstoupí do jeskyně s nižším obsahem oxidu uhličitého
-          ve vzduchu, část tohoto plynu z vody uniká.
+          Když voda vstoupí do jeskyně, kde je ve vzduchu méně oxidu uhličitého
+          než v půdě, část tohoto plynu z vody uniká.
           Změní se tím chemická rovnováha a z roztoku se může vylučovat
           pevný uhličitan vápenatý. Jeho krystalická forma se nazývá kalcit.
           Na místě dopadu kapek přibývá tenká vrstva kalcitu.
           Další kapky ji postupně překrývají, až vznikne stalagmit
           se staršími vrstvami uvnitř a mladšími na povrchu.{" "}
+          <SourceLink id="DOI_10_3285_eg_57_1_2_3">(Scholz a Hoffmann 2008, růst stalagmitu)</SourceLink>{" "}
           <SourceLink id="WEB_NPS_Oregon_Speleothems">(NPS: ukládání kalcitu)</SourceLink>
         </p>
         <p>
@@ -45,12 +47,12 @@ export function SpeleothemArticle() {
           Atomy kyslíku se vyskytují v několika podobách, izotopech.
           Mají stejný počet protonů, ale odlišný počet neutronů,
           a proto i odlišnou hmotnost. Pro tento záznam je důležitý
-          poměr těžšího kyslíku 18 k běžnějšímu kyslíku 16.
+          poměr těžšího kyslíku 18 k běžnějšímu kyslíku 16.{" "}
+          <SourceLink id="DOI_10_3133_ofr01257">(Révészová a kol. 2001, izotopový rozbor)</SourceLink>{" "}
           Při vypařování vody a vzniku srážek se oba izotopy rozdělují
           trochu odlišně. Jejich poměr tak nese informaci o cestě vody
           atmosférou a o podmínkách, za kterých srážky vznikly.{" "}
-          <SourceLink id="DOI_10_3133_ofr01257">(Révészová a kol. 2001, izotopový rozbor)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1038_s41467_019_11027_w">(Baker a kol. 2019, voda v jeskynním systému)</SourceLink>
+          <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard 1964, izotopy ve srážkách)</SourceLink>
         </p>
         <p>
           Do jeskyně přitéká voda, která se během průchodu půdou a puklinami
@@ -66,9 +68,14 @@ export function SpeleothemArticle() {
         <h3>Výběr krápníku a příprava vzorků</h3>
         <p>
           Pro výzkum hledáme zachovalý sled vrstev, jehož růst lze sledovat
-          od starších částí k mladším. Rozříznutí podél osy růstu odkryje
-          vnitřní stavbu. Vyleštěný řez umožní prohlédnout krystaly,
-          rozpoznat přerušení růstu a zvolit místa odběru.
+          od starších částí k mladším. Vhodný je čistý a celistvý kalcit,
+          který lépe uchovává své původní složení.{" "}
+          <SourceLink id="DOI_10_5194_gchron_7_335_2025">(Pollard a kol. 2025, vlastnosti vhodných krápníků)</SourceLink>{" "}
+          Rozříznutí podél osy růstu odkryje vnitřní stavbu. Na vyleštěném
+          řezu rozeznáme jednotlivé vrstvy a můžeme zvolit místa odběru.{" "}
+          <SourceLink id="DOI_10_3285_eg_57_1_2_3">(Scholz a Hoffmann 2008, odběr z vrstev)</SourceLink>{" "}
+          Krystaly a stopy přerušeného růstu ukážou tenké výbrusy
+          pod mikroskopem.
           Z osy pak odebíráme malé vzorky ve známé vzdálenosti od vrcholu.
           Tato vzdálenost propojí údaje z různých laboratorních rozborů.{" "}
           <SourceLink id="DOI_10_5194_cp_8_1751_2012">(Fohlmeister a kol. 2012, příprava a stavba vzorků)</SourceLink>
@@ -104,7 +111,8 @@ export function SpeleothemArticle() {
           rozpustné, takže čistý kalcit při vzniku obsahuje jen velmi málo
           thoria 230. To v něm potom postupně vzniká radioaktivní přeměnou
           uranu 234. Rychlost této přeměny známe z laboratorních měření.{" "}
-          <SourceLink id="DOI_10_3285_eg_57_1_2_3">(Scholz a Hoffmann 2008, princip datování)</SourceLink>
+          <SourceLink id="DOI_10_3285_eg_57_1_2_3">(Scholz a Hoffmann 2008, princip datování)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_gchron_7_335_2025">(Pollard a kol. 2025, výpočet stáří krápníků)</SourceLink>
         </p>
         <p>
           Z vybraných míst řezu odebereme materiál pro stanovení izotopů
@@ -120,7 +128,8 @@ export function SpeleothemArticle() {
           Výsledkem je stáří konkrétní odebrané části kalcitu.
           U vhodných vzorků má uran-thoriové datování časový dosah
           přibližně 600 000 let.{" "}
-          <SourceLink id="DOI_10_3285_eg_57_1_2_3">(Scholz a Hoffmann 2008, výpočet, časový dosah a počáteční thorium)</SourceLink>
+          <SourceLink id="DOI_10_3285_eg_57_1_2_3">(Scholz a Hoffmann 2008, výpočet a počáteční thorium)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_gchron_7_335_2025">(Pollard a kol. 2025, časový dosah)</SourceLink>
         </p>
         <p>
           Datované části tvoří opěrné body podél řezu.
@@ -163,7 +172,8 @@ export function SpeleothemArticle() {
           Po oddělení vodní páry vstupuje do izotopového hmotnostního
           spektrometru. Přístroj z molekul vytvoří elektricky nabité ionty
           a oddělí je podle poměru hmotnosti a náboje.
-          Detektory zaznamenají jejich množství.
+          Detektory zaznamenají jejich množství.{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(příručka FIRMS 2025, oddíl 6.1)</SourceLink>{" "}
           Z poměrů signálů a příslušných izotopových korekcí se pak určuje
           zastoupení těžšího a lehčího kyslíku.{" "}
           <SourceLink id="DOI_10_3133_ofr01257">(Révészová a kol. 2001, laboratorní postup)</SourceLink>{" "}
@@ -275,12 +285,14 @@ export function SpeleothemArticle() {
         <p>
           Jeskyně uchovávají i usazeniny přinesené proudící vodou.
           Při zaplavení může na krápníku zůstat vrstvička jemného bahna,
-          kterou pozdější růst kalcitu překryje.
+          kterou pozdější růst krápníku překryje.
           Její poloha v datovaném řezu umožní určit dobu povodně.
           Denniston a spoluautoři tímto způsobem zkoumali četnost
           zaplavování jeskyně KNI-51 v severozápadní Austrálii.
+          Tamní stalagmity tvoří aragonit, jiná krystalická forma
+          uhličitanu vápenatého než kalcit.
           Zde čteme záznam přinesených částic a jednotlivých událostí,
-          zatímco izotopový rozbor sleduje chemické složení vzniklého kalcitu.{" "}
+          zatímco izotopový rozbor sleduje chemické složení vzniklého minerálu.{" "}
           <SourceLink id="DOI_10_1073_pnas_1422270112">(Denniston a kol. 2015)</SourceLink>{" "}
           Práci s posloupností usazených vrstev dále vysvětluje{" "}
           <Link href="/metody/sedimentarni-jadra-a-stratigrafie">článek o sedimentárních jádrech a stratigrafii</Link>.
@@ -294,8 +306,9 @@ export function SpeleothemArticle() {
           Tehdejší postup měřil záření při radioaktivních přeměnách.
           Pozdější hmotnostní spektrometrie umožnila přesnější rozbory
           menšího množství materiálu.{" "}
-          <SourceLink id="1975_Harmon_Speleothem_Dating">(Harmon a kol. 1975, původní postup)</SourceLink>{" "}
-          <SourceLink id="DOI_10_3285_eg_57_1_2_3">(Scholz a Hoffmann 2008, vývoj datování)</SourceLink>
+          <SourceLink id="1975_Harmon_Speleothem_Dating">(Harmon a kol. 1975, dobový postup)</SourceLink>{" "}
+          <SourceLink id="DOI_10_3285_eg_57_1_2_3">(Scholz a Hoffmann 2008, vývoj datování)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_gchron_7_335_2025">(Pollard a kol. 2025, zpřesnění měření)</SourceLink>
         </p>
         <p>
           Dnes projekt SISAL spojuje záznamy z mnoha jeskyní do společné
@@ -333,6 +346,7 @@ export function SpeleothemArticle() {
             nejistoty. Jde o konkrétní soubor s nízkým obsahem uranu,
             nikoli obecnou přesnost metody.{" "}
             <SourceLink id="DOI_10_3285_eg_57_1_2_3">(předpoklady datování)</SourceLink>{" "}
+            <SourceLink id="DOI_10_5194_gchron_7_335_2025">(uzavřenost vzorku a kontrola druhou metodou)</SourceLink>{" "}
             <SourceLink id="DOI_10_5194_cp_8_1751_2012">(datování Bunkerhöhle)</SourceLink>
           </p>
           <p>
@@ -365,8 +379,8 @@ export function SpeleothemArticle() {
             odlišná pozorování. Jejich souběh ověřuje přenos izotopového
             signálu, nikoli přesnost dávné teploty.
             Do srovnání vstoupily alespoň roční, časově se překrývající
-            řady. Doba zdržení vody v hornině však nebyla pro všechna
-            místa známá. Průsak, vypařování a sezónní doplňování vody
+            řady. Průměrné stáří skapové vody však není známé u žádného
+            z míst. Průsak, vypařování a sezónní doplňování vody
             vysvětlují část rozdílů.{" "}
             <SourceLink id="DOI_10_1038_s41467_019_11027_w">(Baker a kol. 2019, výsledek a výběr dat)</SourceLink>
           </p>
@@ -488,7 +502,8 @@ export function SpeleothemArticle() {
             Jejich složení vypovídá také o půdě a vegetaci nad jeskyní.
             Jeskynní sedimenty umožňují zjišťovat, kdy docházelo k povodním.
             Při datování pomocí uranu a thoria lze takto zkoumat minulost
-            až přibližně 600 000 let nazpět.
+            až přibližně 600 000 let nazpět.{" "}
+            <SourceLink id="DOI_10_5194_gchron_7_335_2025">(časový dosah uran-thoriového datování)</SourceLink>
           </p>
         </div>
       </div>

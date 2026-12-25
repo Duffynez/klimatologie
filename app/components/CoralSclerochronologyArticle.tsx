@@ -47,6 +47,7 @@ export function CoralSclerochronologyArticle() {
           méně stroncia v poměru k vápníku. Poměr označovaný Sr/Ca proto
           s oteplením klesá. Spojením chemického rozboru s kalendářem vrstev
           získáme záznam, který lze porovnat s teplotou vody.{" "}
+          <SourceLink id="DOI_10_5194_cp_11_523_2015">(Moreau a kol. 2015, s. 523)</SourceLink>{" "}
           <SourceLink id="WEB_USGS_Coral_Geochemistry">(USGS: princip korálového Sr/Ca)</SourceLink>
         </p>
 
@@ -215,6 +216,8 @@ export function CoralSclerochronologyArticle() {
           Poměr směrodatných odchylek teploty a Sr/Ca určí,
           jak tuto odchylku převést na stupně Celsia.
           Znaménko otočíme, protože vyšší Sr/Ca odpovídá nižší teplotě.
+          Studie ho ve vytištěné rovnici neuvádí, vyplývá však ze zjištěné
+          opačné závislosti Sr/Ca a teploty.
           Nakonec přičteme průměrnou teplotu společného období.
           Celý převod lze zapsat takto:{" "}
           <SourceLink id="DOI_10_1126_sciadv_ado5107">(postup podle D’Olivo a kol. 2024)</SourceLink>
@@ -233,6 +236,9 @@ export function CoralSclerochronologyArticle() {
           Takto nastavený vztah je empirický, určený porovnáním dat.
           Pro použití na starší vrstvy předpokládáme, že se vztah mezi
           tvorbou kostry a teplotou dlouhodobě zachoval.
+          Podobně Zinke a kolegové při rekonstrukci 334 let u Madagaskaru
+          vycházeli z předpokladu, že Sr/Ca závisí jen na teplotě moře.{" "}
+          <SourceLink id="DOI_10_5194_cp_18_1453_2022">(Zinke a kol. 2022, oddíl 2.4)</SourceLink>{" "}
           Výsledkem je průběh odhadované roční teploty povrchového moře
           v oblasti Fidži. Roky v něm určuje datování korálu,
           velikost teplotních změn určuje zvolená kalibrace.{" "}
@@ -274,7 +280,8 @@ export function CoralSclerochronologyArticle() {
           tedy jeho atomů s různou hmotností. Tento poměr ovlivňuje
           teplota i izotopové složení vody, ve které kostra vzniká.
           Pokud současně známe Sr/Ca, můžeme odhadnout teplotní příspěvek
-          a oddělit jej od změn složení vody. Ty mohou souviset se srážkami,
+          a oddělit jej od změn složení vody.{" "}
+          <SourceLink id="DOI_10_5194_cp_18_1453_2022">(Zinke a kol. 2022, oddíl 2.4)</SourceLink> Ty mohou souviset se srážkami,
           výparem nebo přítokem jiné vodní masy.
           Princip měření izotopů vysvětluje{" "}
           <Link href="/metody/hmotnostni-a-izotopova-spektrometrie">hmotnostní a izotopová spektrometrie</Link>.
@@ -289,7 +296,10 @@ export function CoralSclerochronologyArticle() {
           U fosilních korálů určí stáří také radioaktivní přeměna uranu na thorium.
           Korál při růstu přijímá uran z mořské vody. Z poměru uranu a vzniklého thoria
           lze vypočítat dobu, která od vzniku kostry uplynula. Metoda umožňuje datovat
-          zachované korály až přibližně 600 000 let staré. Jejich růstové vrstvy pak
+          zachované korály až přibližně 600 000 let staré. Takový věk, s nejistotou
+          15 000 let, určili Andersen a kolegové u nejlépe zachovaného vzorku
+          z ostrova Henderson v Tichém oceánu.{" "}
+          <SourceLink id="DOI_10_1016_j_epsl_2007_10_010">(Andersen a kol. 2008)</SourceLink> Růstové vrstvy fosilních korálů pak
           zpřístupňují jednotlivé úseky mořské minulosti.{" "}
           <SourceLink id="DOI_10_3285_eg_57_1_2_3">(Scholz a Hoffmann, 2008)</SourceLink>
         </p>
@@ -356,6 +366,9 @@ export function CoralSclerochronologyArticle() {
             období, nikoli shodu jednotlivých teplot.
             Korelace měří podobnost průběhu od −1 do +1, kde kladná hodnota
             znamená souběžný růst a pokles. Není to podíl správně určených let.
+            Metodický text studie uvádí pro samotné Sr/Ca a teplotu
+            také hodnotu −0,361. Náš přepočet dává −0,393, tedy stejnou
+            velikost jako obrázek 1B po převodu na teplotu.
             Úplnou nejistotu historické teploty nelze odvodit jen z ní
             nebo z laboratorní opakovatelnosti.{" "}
             <SourceLink id="DOI_10_1126_sciadv_ado5107">(D’Olivo a kol. 2024, SST calculations from Sr/Ca)</SourceLink>
@@ -458,6 +471,7 @@ export function CoralSclerochronologyArticle() {
             pomocí uranu a thoria zkoumat vybraná období až přibližně 600 000 let
             nazpět.{" "}
             <SourceLink id="WEB_NCAR_Coral_Geochemistry_2023">(Lawmanová, 2023)</SourceLink>,{" "}
+            <SourceLink id="DOI_10_1016_j_epsl_2007_10_010">(Andersen a kol., 2008)</SourceLink>,{" "}
             <SourceLink id="DOI_10_3285_eg_57_1_2_3">(Scholz a Hoffmann, 2008)</SourceLink>
           </p>
         </div>

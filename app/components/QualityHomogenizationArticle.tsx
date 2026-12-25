@@ -25,7 +25,8 @@ export function QualityHomogenizationArticle() {
           před slunečním zářením. Taková změna může posunout zaznamenávané teploty
           i tehdy, když se počasí v oblasti vyvíjí dál stejně. V dlouhém záznamu se
           pak spojují úseky pořízené za odlišných podmínek.{" "}
-          <SourceLink id="DOI_10_1175_2008jcli2263_1">(Menne a Williams 2009, původ nehomogenit)</SourceLink>
+          <SourceLink id="DOI_10_1175_2008jcli2263_1">(Menne a Williams 2009, původ nehomogenit)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1175_jcli_d_18_0094_1">(Menne a kol. 2018, oddíl 5, okolí a ochrana čidla)</SourceLink>
         </p>
         <p>
           K rozpoznání místního posunu využíváme stanice se společným průběhem
@@ -42,10 +43,12 @@ export function QualityHomogenizationArticle() {
         <p>
           Vstupem do vysvětlovaného postupu jsou měsíční průměry teploty,
           identifikátory stanic a údaje o jejich poloze. U každé hodnoty musí být
-          dohledatelný měsíc, jednotka a původ. Připojuje se historie stanice,
-          tedy záznamy o přesunech, výměnách přístrojů nebo změnách odečítání.
+          dohledatelný měsíc, jednotka a původ. Kde existuje, připojuje se i historie
+          stanice, tedy záznamy o přesunech, výměnách přístrojů nebo změnách odečítání.
           Tyto doprovodné informace se nazývají <strong>metadata</strong>.
-          Pomáhají spojit změnu v číslech se změnou měření.{" "}
+          Pomáhají spojit změnu v číslech se změnou měření. U většiny stanic
+          však záznamy o takových změnách chybí, proto musí postup umět najít
+          změnu i bez nich.{" "}
           <SourceLink id="WEB_NOAA_GHCNMv4_ATBD_2018">(NOAA, vstupy a historie stanic)</SourceLink>
         </p>
         <p>
@@ -178,9 +181,11 @@ export function QualityHomogenizationArticle() {
           ve stejném období nebyl nalezen vlastní zlom. U jednoduchého skoku mezi dvěma stálými úrovněmi vezmeme průběh
           párových rozdílů a spočítáme jeho průměr před zlomem i po něm.
           Od průměru po zlomu odečteme průměr před zlomem. Výsledek udává,
-          o kolik a kterým směrem se vztah stanic změnil. Když průběh obsahuje
-          i pozvolný vývoj, použije se popis, který jej odděluje od skoku.{" "}
-          <SourceLink id="DOI_10_1175_2008jcli2263_1">(odhad velikosti posunu)</SourceLink>
+          o kolik a kterým směrem se vztah stanic změnil. Autoři zkoušeli i popis
+          s pozvolným vývojem. Zachované místní trendy však někdy dávaly
+          nevěrohodné teploty, a proto pro výslednou úpravu u všech skoků
+          zvolili rozdíl stálých průměrů.{" "}
+          <SourceLink id="DOI_10_1175_2008jcli2263_1">(odhad velikosti posunu, oddíly 3f a 5)</SourceLink>
         </p>
         <p>
           Z více sousedů tak vznikne více odhadů téže úpravy. Původní párový
@@ -215,9 +220,12 @@ export function QualityHomogenizationArticle() {
           Výsledkem jsou srovnatelnější staniční záznamy a informace o jejich
           zpracování. GHCN-M zveřejňuje vedle sebe verzi QCU, která prošla
           kontrolou kvality a zachovává teploty před homogenizačními úpravami
-          tohoto archivu, a verzi QCF s provedenými úpravami. To umožňuje
+          tohoto archivu, a verzi QCF s provedenými úpravami. Severně od 60° s. š.
+          a jižně od 60° j. š. se automatické úpravy neprovádějí a QCF tam obsahuje
+          neupravené hodnoty. Zveřejnění obou verzí umožňuje
           zkoumat jejich účinek na konkrétní stanici i na souhrn stanic.{" "}
-          <SourceLink id="WEB_NOAA_GHCNMv4_Format">(význam verzí QCU a QCF)</SourceLink>
+          <SourceLink id="WEB_NOAA_GHCNMv4_Format">(význam verzí QCU a QCF)</SourceLink>{" "}
+          <SourceLink id="WEB_NOAA_GHCNMv4_ATBD_2018">(oddíl 3.5.4, vysoké zeměpisné šířky)</SourceLink>
         </p>
         <p>
           Z takto zpracovaných teplot lze počítat dlouhodobé změny a regionální
@@ -261,8 +269,10 @@ export function QualityHomogenizationArticle() {
         </p>
         <p>
           Stejnou otázku srovnatelnosti řeší i výšková měření atmosféry.
-          Postupy RAOBCORE a RICH hledají změny radiosondových teplot pomocí
-          porovnání s meteorologickými analýzami a okolními sondážemi.
+          Postup RAOBCORE hledá zlomy v teplotách z radiosond porovnáním
+          s krátkými předpověďmi, ze kterých vychází reanalýza, tedy zpětný
+          výpočet stavu atmosféry z pozorování a modelu. Postup RICH tyto termíny
+          přebírá a velikost posunu odhaduje podle okolních radiosondových stanic.
           Konkrétní zpracování a navazující záznamy popisuje pozorování
           <Link href="/pozorovani/stratosfericke-ochlazovani/#homogenizace"> teploty stratosféry</Link>.{" "}
           <SourceLink id="DOI_10_1175_jcli_d_11_00668_1">(Haimberger a kol. 2012)</SourceLink>
@@ -272,10 +282,11 @@ export function QualityHomogenizationArticle() {
           rozdílů teplot. Oprava potom může mít podobu násobícího koeficientu,
           který vyjadřuje relativní změnu zachyceného množství vody.
           Pro teplotu a srážky proto existují odlišné varianty postupů.
-          U denních údajů je navíc potřeba zachovat podobu rozdělení hodnot,
-          včetně četnosti silných srážek nebo velmi horkých dnů.{" "}
+          U podrobnějších než měsíčních údajů je navíc potřeba zachovat podobu
+          rozdělení hodnot, včetně skutečných extrémů. Kvůli této obtížnosti
+          autoři HadISD svá data zkontrolovali, ale nehomogenizovali.{" "}
           <SourceLink id="DOI_10_5194_cp_8_89_2012">(teplotní a srážkové postupy)</SourceLink>{" "}
-          <SourceLink id="DOI_10_5194_cp_8_1649_2012">(zachování extrémů při kontrole)</SourceLink>
+          <SourceLink id="DOI_10_5194_cp_8_1649_2012">(Dunn a kol. 2012, rozdělení podrobných údajů)</SourceLink>
         </p>
         <p>
           Párové porovnávání rozvinuli Menne a Williams v roce 2009 do
@@ -329,7 +340,9 @@ export function QualityHomogenizationArticle() {
         <p>
           Výsledek závisí hlavně na dostupnosti vhodných sousedů, délce společných
           měření a velikosti místního posunu. Krátké úseky a změny společné celé
-          síti se rozlišují obtížněji. Projekt HOME porovnal 25 řešení odevzdaných bez znalosti změn,
+          síti se rozlišují obtížněji.{" "}
+          <SourceLink id="DOI_10_1175_2008jcli2263_1">(oddíly 3f, 4 a 6)</SourceLink>{" "}
+          Projekt HOME porovnal 25 řešení odevzdaných bez znalosti změn,
           které autoři do testovacích záznamů vložili. Relativní postupy
           obvykle zlepšily teplotní záznamy.
           U srážek zlepšení dosáhly jen nejlepší postupy, takže úspěch u jedné
@@ -354,7 +367,7 @@ export function QualityHomogenizationArticle() {
             Malý skok se může ztratit v běžných rozdílech mezi stanicemi.
             Změna společná všem porovnávaným stanicím se naopak při odečítání
             oslabí spolu s počasím. Pomáhá dohledání historie přístrojů a způsobu měření. Blízkost stanic sama nezaručuje vhodnost
-            srovnání, zejména v členitém terénu. U izolovaných míst tak může
+            srovnání, proto postup řadí sousedy podle podobnosti jejich kolísání. U izolovaných míst tak může
             zůstat větší část nejistoty neodstraněná.{" "}
             <SourceLink id="DOI_10_1175_2008jcli2263_1">(meze párového porovnání)</SourceLink>{" "}
             <SourceLink id="DOI_10_1175_jcli_d_18_0094_1">(nezachycené nehomogenity)</SourceLink>

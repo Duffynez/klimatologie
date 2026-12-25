@@ -74,17 +74,18 @@ export function CarbonDioxideOriginArticle() {
         <HypothesisStory id="ocean" number={1} title="Hlavním čistým zdrojem je oceán">
           <p>
             Ve studené mořské vodě se za jinak stejných podmínek rozpustí více CO₂ než v teplé. Když se tedy
-            povrch moře ohřeje, může část rozpuštěného plynu uniknout do vzduchu. CO₂ se může
-            uvolňovat také tam, kde k hladině vystupuje hlubší voda bohatá na uhlík z rozložených zbytků organismů.{" "}
-            <SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, oddíl 5.2.1.3)</SourceLink>
+            povrch moře ohřeje, může část rozpuštěného plynu uniknout do vzduchu.{" "}
+            <SourceLink id="DOI_10_5194_os_9_193_2013">(Rödenbeck a kol. 2013, příloha A1.1)</SourceLink>{" "}<SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, oddíl 5.4.4.1)</SourceLink> CO₂ se může
+            uvolňovat také tam, kde k hladině vystupuje hlubší voda bohatá na uhlík z rozložených zbytků organismů.
+            Nejvíce ho takto uniká v tropech, zejména podél rovníku.{" "}
+            <SourceLink id="DOI_10_5194_os_9_193_2013">(Rödenbeck a kol. 2013, oddíl 3.4)</SourceLink>{" "}<SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíl 3.6.2)</SourceLink>
           </p>
           <p>
             Oteplení moře zvažovali už v roce 1957 Roger Revelle a Hans Suess jako jednu z možných příčin tehdy
             odhadovaného růstu CO₂. Zároveň zkoumali, kolik CO₂ ze spalování paliv oceán pohltí. Ukázali, že chemické
             reakce v mořské vodě ovlivňují, jak velká část přijatého uhlíku v ní může zůstat.{" "}
             <SourceLink id="DOI_10_1111_j_2153_3490_1957_tb01849_x">(Revelle a Suess 1957, s. 23–26)</SourceLink> Kdyby oceán sám dodával do atmosféry uhlík, který v ní dlouhodobě přibývá, muselo by se přes jeho
-            hladinu za celé sledované období uvolnit víc CO₂, než kolik ho moře přijalo.{" "}
-            <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíl 2.5)</SourceLink>
+            hladinu za celé sledované období uvolnit víc CO₂, než kolik ho moře přijalo.
           </p>
           <Graphic name="ocean" alt="Oceánská hypotéza a dvě kontroly přenosu uhlíku. Oteplení a přísun vody z hloubky mohou podporovat uvolňování CO₂. Celková výměna v letech 2015–2024 však směřovala do oceánu. Odhad jeho zásoby antropogenního uhlíku vzrostl mezi roky 1994 a 2007 o 34 ± 4 miliardy tun.">
             Horní část ukazuje možný zdroj, spodní panely výsledky dvou zkoušek. Korálová označuje uvolňování a tyrkysová pohlcování CO₂. Šipka uvnitř vody představuje proudění. „Místní propad“ znamená oblast, která CO₂ čistě přijímá. Šipky ukazují směr toku. První test odhaduje čistý tok přes hladinu v letech 2015–2024. Druhý sleduje přírůstek zásoby uhlíku z lidské činnosti v letech 1994–2007. <SourceLink id="DOI_10_1126_science_aau5153">(Gruber a kol. 2019)</SourceLink>{" "}<SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026)</SourceLink>
@@ -92,18 +93,20 @@ export function CarbonDioxideOriginArticle() {
           <h4 id="ocean-hladina" className={styles.testHeading}>Kterým směrem přechází CO₂ přes hladinu?</h4>
           <p>
             Na výzkumné lodi lze porovnat okolní vzduch se vzduchem, který se nechá ustálit v kontaktu se vzorkem
-            povrchové vody. V obou se změří parciální tlak CO₂, tedy část celkového tlaku, kterou vytváří tento plyn.
+            povrchové vody.{" "}
+            <SourceLink id="DOI_10_5194_essd_8_383_2016">(Bakker a kol. 2016, s. 387)</SourceLink> V obou se změří parciální tlak CO₂, tedy část celkového tlaku, kterou vytváří tento plyn.
             Je-li parciální tlak CO₂ vyšší u vzorku než v okolním vzduchu, moře na daném místě plyn uvolňuje. Při opačném rozdílu
-            ho přijímá. Z rozdílu tlaků a z rychlosti větru se odhaduje, kolik plynu projde přes hladinu.
-            Pro celosvětový součet vědci doplňují mezery mezi lodními trasami mimo jiné podle teploty vody.{" "}
-            <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíly 2.5 a 3.6)</SourceLink>
+            ho přijímá.{" "}
+            <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíl 3.6.2)</SourceLink> Z rozdílu tlaků, rozpustnosti CO₂ a rychlosti větru se odhaduje, kolik plynu projde přes hladinu.{" "}
+            <SourceLink id="DOI_10_5194_os_9_193_2013">(Rödenbeck a kol. 2013, příloha A1.1)</SourceLink> Pro celosvětový součet vědci doplňují mezery mezi lodními trasami mimo jiné podle teploty vody.{" "}
+            <SourceLink id="DOI_10_5194_essd_8_383_2016">(Bakker a kol. 2016, s. 404)</SourceLink>
           </p>
           <p>
             V letech 2015–2024 pohltil světový oceán podle souhrnné bilance v průměru o 3,2 ± 0,4 miliardy tun
             uhlíku ročně více než před průmyslovou érou. Tehdy moře v součtu uvolňovalo do vzduchu část uhlíku,
             který do něj přinášely řeky, odhadem 0,65 ± 0,3 miliardy tun ročně. Dodatečný příjem je větší než tento
             původní výdej. I po jeho započtení tedy přes hladinu procházelo více CO₂ do oceánu než z něj do ovzduší.{" "}
-            <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíly 2.5.2 a 3.8.1)</SourceLink>
+            <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíly 2.5.1, 3.6.2 a 3.8.1)</SourceLink>
           </p>
           <h4 id="ocean-zasoba" className={styles.testHeading}>Kolik uhlíku přibylo pod hladinou?</h4>
           <p>
@@ -129,17 +132,20 @@ export function CarbonDioxideOriginArticle() {
             V lese najdeme uhlík ve dřevě a kořenech stejně jako v tělech dalších organismů a v odumřelé hmotě
             v půdě. Tyto zásoby sledujeme i v ostatních ekosystémech na souši, které dohromady tvoří pevninskou
             biosféru. Rostliny při fotosyntéze využívají světlo k tvorbě organických látek z CO₂ a vody. Dýcháním,
-            rozkladem a při požárech se uhlík vrací do vzduchu. Pokud by na souši dlouhodobě převládal výdej,
+            rozkladem a při požárech se uhlík vrací do vzduchu.{" "}
+            <SourceLink id="DOI_10_5194_acp_10_11707_2010">(van der Werf a kol. 2010, požáry)</SourceLink>{" "}<SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, oddíl 5.2.1.4 a obr. 5.12)</SourceLink> Pokud by na souši dlouhodobě převládal výdej,
             musely by se zásoby uhlíku v rostlinách a půdě zmenšovat.{" "}
-            <SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, oddíl 5.2.1.4)</SourceLink>
+            <SourceLink id="DOI_10_2307_1942531">(Houghton a kol. 1983, s. 235–236)</SourceLink>
           </p>
           <p>
-            První soustavná měření Charlese Keelinga zachytila na severní polokouli výrazné sezónní kolísání.
+            První soustavná měření Charlese Keelinga zachytila na severní polokouli výrazné sezónní kolísání.{" "}
+            <SourceLink id="DOI_10_1111_j_2153_3490_1960_tb01300_x">(Keeling 1960)</SourceLink>{" "}
             Když během vegetačního období přijímají rostliny více uhlíku, než se ho vrací dýcháním a rozkladem,
-            koncentrace CO₂ ve vzduchu klesá. Jakmile fotosyntéza zeslábne, může se poměr obrátit. V místních
-            vzorcích Keeling zachytil i CO₂ uvolněný z půdy. Samotná roční vlna však neříká, kolik uhlíku ve
-            vegetaci a půdě zůstalo za celý rok.{" "}
-            <SourceLink id="DOI_10_1111_j_2153_3490_1960_tb01300_x">(Keeling 1960)</SourceLink>{" "}<SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, oddíl 5.2.1)</SourceLink>
+            koncentrace CO₂ ve vzduchu klesá. Jakmile fotosyntéza zeslábne, může se poměr obrátit.{" "}
+            <SourceLink id="DOI_10_1146_annurev_energy_23_1_207">(Bender, Battle a Keeling 1998, s. 209 a 211)</SourceLink> Už dříve Keeling v místních
+            vzorcích vzduchu zachytil i CO₂ uvolněný rostlinami a půdou.{" "}
+            <SourceLink id="WEB_SCRIPPS_Keeling_Variations_1957">(Keeling 1957, s. 45)</SourceLink> Samotná roční vlna však neříká, kolik uhlíku ve
+            vegetaci a půdě zůstalo za celý rok.
           </p>
           <p>
             Množství uhlíku uvolněného po odlesnění se dá odhadnout ze změn v krajině. Tým Richarda Houghtona
@@ -149,7 +155,7 @@ export function CarbonDioxideOriginArticle() {
             v tehdejší rozloze odlesnění.{" "}
             <SourceLink id="DOI_10_2307_1942531">(Houghton a kol. 1983, s. 235–236)</SourceLink> Uhlík ovšem mohou ukládat jiné lesy i půdy. O směru výměny mezi celou pevninou a ovzduším
             proto rozhoduje bilance všech ekosystémů.{" "}
-            <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíly 2.3 a 2.6)</SourceLink>
+            <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíly 2.2 a 2.6)</SourceLink>
           </p>
           <Graphic name="pevnina" alt="Pevnina současně uhlík uvolňuje a ukládá. Kyslíkový test za roky 1991–1994 odhadl čistý příjem 2,0 ± 0,9 miliardy tun uhlíku ročně. V bilanci 2015–2024 proti emisím z využití půdy 1,4 ± 0,7 stojí pohlcování 2,4 ± 0,8 miliardy tun uhlíku ročně.">
             Horní část porovnává uvolňování při hoření a rozkladu za přístupu kyslíku s ukládáním při růstu.
@@ -161,7 +167,7 @@ export function CarbonDioxideOriginArticle() {
             Při spalování paliv v ovzduší přibývá CO₂ a ubývá kyslíku. Když uhlík ze vzduchu přijímají rostliny
             při fotosyntéze, uvolňují kyslík zpět. Při dýchání a rozkladu za přístupu vzduchu se kyslík naopak
             spotřebovává. Přechod CO₂ do mořské vody takovou výměnu kyslíku nevyžaduje. Změny obou plynů proto pomáhají rozlišit, kolik uhlíku přijala pevnina a kolik oceán.{" "}
-            <SourceLink id="DOI_10_1146_annurev_energy_23_1_207">(Bender, Battle a Keeling 1998)</SourceLink>
+            <SourceLink id="DOI_10_1038_358723a0">(Keeling a Shertz 1992, s. 723)</SourceLink>{" "}<SourceLink id="DOI_10_1146_annurev_energy_23_1_207">(Bender, Battle a Keeling 1998)</SourceLink>
           </p>
           <p>
             Ralph Keeling a Stephen Shertz v roce 1992 ukázali, že přesná měření poměru kyslíku k dusíku ve vzduchu
@@ -185,7 +191,7 @@ export function CarbonDioxideOriginArticle() {
             při následném růstu. Druhý sleduje, jak růst rostlin, dýchání a zásoby uhlíku v půdě
             reagují na koncentraci CO₂, teplotu, srážky a dostupnost živin. Díky tomuto rozdělení se může projevit
             úbytek uhlíku po odlesnění, i když jinde vegetace uhlík získává.{" "}
-            <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíly 2.3, 2.6 a 2.7)</SourceLink>
+            <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíly 2.2 a 2.6)</SourceLink>
           </p>
           <p>
             Emise ze změn využití půdy činily v tomto desetiletí v průměru 1,4 ± 0,7 miliardy tun uhlíku ročně.
@@ -198,7 +204,7 @@ export function CarbonDioxideOriginArticle() {
             Vyšel jim čistý příjem 1,3 ± 0,3 miliardy tun uhlíku ročně. Z kyslíkové bilance vyšlo pro stejné období
             0,7 ± 0,8 miliardy tun ročně. Druhý odhad připouští i malý čistý výdej. Žádný z těchto výsledků však
             neukazuje tak velký úbytek uhlíku na souši, aby mohl vysvětlit dlouhodobý růst CO₂ ve vzduchu.{" "}
-            <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, tab. 7 a oddíl 3.8.1)</SourceLink>
+            <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, tab. 7 a oddíly 2.7, 2.8 a 3.8.1)</SourceLink>
           </p>
         </HypothesisStory>
 
@@ -207,27 +213,31 @@ export function CarbonDioxideOriginArticle() {
             Při spalování uhlí, ropy a zemního plynu se uhlík z paliv slučuje s kyslíkem a do ovzduší odchází
             jako CO₂. Kolik ho mohlo ve vzduchu přibýt, odhadoval už v roce 1938 Guy Stewart Callendar. Porovnal
             spotřebu paliv se staršími měřeními koncentrace a spočítal, že za předchozí půlstoletí lidé vypustili
-            asi 150 miliard tun CO₂. Zde jde o hmotnost celého plynu včetně kyslíku. Podíl emisí, který ve vzduchu
-            zůstává, se podařilo zpřesnit až pozdějšími měřeními atmosféry a oceánu.{" "}
-            <SourceLink id="1938_Callendar">(Callendar 1938)</SourceLink>
+            asi 150 miliard tun CO₂. Zde jde o hmotnost celého plynu včetně kyslíku. Ve vzduchu podle
+            něj zůstaly přibližně tři čtvrtiny.{" "}
+            <SourceLink id="1938_Callendar">(Callendar 1938, s. 223)</SourceLink> Pozdější měření atmosféry a oceánu tento podíl
+            zpřesnila. Z emisí od roku 1959, včetně těch ze změn využití půdy, zůstalo ve vzduchu asi 44 %.{" "}
+            <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíl 3.9.1)</SourceLink>
           </p>
           <p>
             Původ uhlíku lze zkoumat i přímo ve vzduchu. Atomy uhlíku se vyskytují v různě těžkých podobách,
             kterým říkáme izotopy. Nejběžnější je stabilní uhlík 12, vzácnější je stabilní uhlík 13.
             Při fotosyntéze rostliny o něco snáze přijímají lehčí uhlík 12. Stejnou stopu si uchovala fosilní paliva vzniklá z dávné organické
             hmoty. Jejich spalováním by se proto měl v atmosférickém CO₂ snižovat poměr uhlíku 13 k uhlíku 12.
-            Mezi lety 1850 a 2015 tento poměr skutečně klesl. Stejným směrem jej však může změnit i uhlík
+            Mezi lety 1850 a 2015 tento poměr skutečně klesl, jak ukazují rozbory vzduchu z ledu a pozdější přímé odběry.{" "}
+            <SourceLink id="DOI_10_5194_gmd_10_4405_2017">(Graven a kol. 2017, oddíl 4)</SourceLink> Stejným směrem jej však může změnit i uhlík
             uvolněný z dnešních rostlin.{" "}
-            <SourceLink id="DOI_10_1029_2019GB006170">(Graven, Keeling a Rogelj 2020, oddíly 2–3)</SourceLink>
+            <SourceLink id="DOI_10_1029_2019GB006170">(Graven, Keeling a Rogelj 2020, oddíly 2 a 5)</SourceLink>
           </p>
           <p>
             Stáří obou zdrojů pomáhá rozlišit uhlík 14 neboli radiouhlík. V atmosféře průběžně vzniká a živé
             rostliny ho přijímají spolu s ostatním uhlíkem. Je však radioaktivní. Za miliony let v horninách se
             v palivech prakticky všechen rozpadl. Spalováním se proto do vzduchu přidává CO₂ s téměř nulovým
             obsahem uhlíku 14 a jeho podíl v okolním CO₂ se snižuje. Takové ředění rozpoznal už v roce 1955 Hans
-            Suess porovnáním uhlíku v letokruzích. Poměr izotopů lze měřit pomocí{" "}
-            <Link href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní spektrometrie</Link>.{" "}
-            <SourceLink id="DOI_10_1029_2019GB006170">(Graven a kol. 2020, oddíl 2)</SourceLink>
+            Suess porovnáním uhlíku v letokruzích. Dřevo z let 1936–1953 obsahovalo i po opravě o radioaktivní
+            rozpad v průměru asi o 1,7 % méně uhlíku 14 než dřevo z 19. století.{" "}
+            <SourceLink id="DOI_10_1111_j_2153_3490_1957_tb01849_x">(Revelle a Suess 1957, s. 22–23 a tab. 5)</SourceLink>{" "}<SourceLink id="DOI_10_1029_2019GB006170">(Graven a kol. 2020, oddíl 2)</SourceLink> Poměr izotopů lze měřit pomocí{" "}
+            <Link href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní spektrometrie</Link>.
           </p>
           <Graphic name="fosilni-uhlik" alt="Původ uhlíku z fosilních paliv a dvě zkoušky. Fosilní uhlík má rostlinnou izotopovou stopu a téměř neobsahuje radiouhlík. Test USA za rok 2010 odhadl 1,653 ± 0,030 miliardy tun uhlíku z fosilních zdrojů a cementu. Globální bilance 2015–2024 porovnává emise 9,8 a 1,4 s pohlcováním 3,2 a 2,4 a atmosférickým přírůstkem 5,6 miliardy tun uhlíku ročně.">
             Horní část vysvětluje přísun a mísení. Barevné oblaky znázorňují vzorky plynu, nejsou viditelným CO₂.
@@ -267,7 +277,7 @@ export function CarbonDioxideOriginArticle() {
             řádcích. Výsledek můžeme porovnat s měřením v posledním řádku. U fosilních paliv a průmyslu je již
             odečten CO₂, který postupně vážou cementové materiály při chemické reakci zvané karbonatace.{" "}
             <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, tab. 7)</SourceLink>{" "}
-            <SourceLink id="DATA_GCB_2025">(globální datová tabulka, verze 1.0)</SourceLink>
+            <SourceLink id="DATA_GCB_2025">(globální datová tabulka, verze 1.1)</SourceLink>
           </p>
           <div className={styles.tableScroll}>
             <table className={styles.budget}>
@@ -296,11 +306,13 @@ export function CarbonDioxideOriginArticle() {
           Oceán v letech 2015–2024 uhlík v součtu přijímal. Na pevnině se část uhlíku vracela do vzduchu
           kvůli odlesňování, celkově však i zde převládalo ukládání. Izotopové složení uhlíku spolu se světovou
           bilancí ukazuje na spalování fosilních paliv jako hlavní příčinu růstu.{" "}
-          <SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, oddíl 5.2.1)</SourceLink> Spalováním se do výměny mezi vzduchem, vodou a organismy zapojuje uhlík, který byl
+          <SourceLink id="DOI_10_1073_pnas_1919032117">(Basu a kol. 2020)</SourceLink>{" "}<SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, tab. 7)</SourceLink>{" "}<SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, oddíl 5.2.1)</SourceLink> Spalováním se do výměny mezi vzduchem, vodou a organismy zapojuje uhlík, který byl
           miliony let uložený pod zemí. Moře a rostliny si každý rok vymění s atmosférou mnohem více uhlíku,
-          než kolik ho lidé uvolní spalováním paliv. Velikost této výměny však sama o sobě růst koncentrace
+          než kolik ho lidé uvolní spalováním paliv. Jen rostliny na souši přijmou při fotosyntéze podle odhadů
+          pro roky 2008–2010 asi 106 až 130 miliard tun uhlíku ročně, a většina se ho zase vrátí do vzduchu.{" "}
+          <SourceLink id="DOI_10_5194_bg_17_1343_2020">(Jung a kol. 2020, abstrakt)</SourceLink>{" "}<SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, obr. 5.12)</SourceLink> Velikost této výměny však sama o sobě růst koncentrace
           nezastaví. Rozhoduje, kolik uhlíku oceán a pevnina po odečtení vlastního výdeje skutečně uloží.{" "}
-          <SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, oddíl 5.1.1)</SourceLink>{" "}<SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, obr. 5.12)</SourceLink>
+          <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíl 3.6.2)</SourceLink>{" "}<SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, oddíl 5.1.1)</SourceLink>
         </p>
         <h3>Co omezuje pohlcování v oceánu a na souši</h3>
         <p>
@@ -318,16 +330,19 @@ export function CarbonDioxideOriginArticle() {
           záleží i na tom, zda mají stromy dost vody a živin. Když strom odumře a jeho dřevo se rozkládá, část
           uhlíku se vrací do ovzduší. Pro dlouhodobé pohlcování proto záleží na tom, o kolik se zásoba uhlíku
           v porostu a v půdě za danou dobu zvětší.{" "}
-          <SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, oddíl 5.2.1.4)</SourceLink>{" "}<SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, tab. 7)</SourceLink>
+          <SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, oddíl 5.2.1.4)</SourceLink>{" "}<SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíl 2.6)</SourceLink>
         </p>
         <h3>Proč v některém roce přibude více CO₂ než v jiném</h3>
         <p>
-          Sezónní pokles a opětovný růst CO₂ se v měřeních z Mauna Loa opakují. Velikost celoročního přírůstku
-          se přitom rok od roku mění.{" "}
-          <SourceLink id="DOI_10_1111_j_2153_3490_1960_tb01300_x">(Keeling 1960)</SourceLink> V suchém roce mohou rostliny přijmout méně CO₂ a požáry mohou uvolnit uhlík uložený v předchozích
-          letech. Mezi roky se mění také rozklad v půdě a proudění v oceánu. V ovzduší tak může přibýt více CO₂
-          i při stejné spotřebě paliv.{" "}
-          <SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, oddíl 5.2.1.4)</SourceLink>
+          Sezónní pokles a opětovný růst CO₂ se v měřeních z Mauna Loa opakují.{" "}
+          <SourceLink id="DOI_10_1111_j_2153_3490_1976_tb00701_x">(Keeling a kol. 1976, s. 547)</SourceLink> Velikost celoročního přírůstku
+          se přitom rok od roku mění. V roce 2022 přibylo asi 1,9 ppm, v roce 2024 asi 3,3 ppm.{" "}
+          <SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_8f52d95b">(NOAA, roční přírůstky na Mauna Loa)</SourceLink> Sucho oslabuje fotosyntézu více než dýchání ekosystémů, takže
+          pevnina může přijmout méně CO₂. Požáry navíc mohou uvolnit uhlík uložený v předchozích letech. V ovzduší
+          tak může přibýt více CO₂ i při stejné spotřebě paliv.{" "}
+          <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíly 3.7.2 a 3.7.3)</SourceLink>{" "}<SourceLink id="DOI_10_5194_acp_10_11707_2010">(van der Werf a kol. 2010)</SourceLink>{" "}<SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, Cross-Chapter Box 5.1)</SourceLink> Mezi roky se mění
+          také proudění v oceánu, a s ním množství CO₂, které uniká z tropického Pacifiku.{" "}
+          <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíl 3.6.2)</SourceLink>
         </p>
         <p>
           Zvlášť nejistý je odhad, kolik uhlíku v konkrétním roce přijala pevnina. Například v roce 2024 přesáhl součet
@@ -354,7 +369,7 @@ export function CarbonDioxideOriginArticle() {
           <p>
             Oceán si s atmosférou vyměňuje také kyslík. Oteplující se voda může část rozpuštěného kyslíku vydat do
             vzduchu. Přisouzení všeho tohoto kyslíku fotosyntéze na souši by nadhodnotilo množství uhlíku, které
-            pevnina uložila. Současné odhady proto zahrnují také oteplování vody a změny činnosti mořských organismů.
+            pevnina uložila. Současné odhady proto započítávají také kyslík uvolněný při oteplování oceánu.
             Starší odhad z let 1991–1994 vychází z tehdejších předpokladů o této výměně.{" "}
             <SourceLink id="DOI_10_1146_annurev_energy_23_1_207">(Bender a kol. 1998)</SourceLink>{" "}<SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026, oddíl 2.8)</SourceLink>
           </p>
@@ -392,21 +407,27 @@ export function CarbonDioxideOriginArticle() {
           <section><h3>Historické kroky</h3><ul>
             <li><SourceLink id="1938_Callendar">Callendar 1938</SourceLink>: bilance spalování a atmosférického přibývání CO₂.</li>
             <li><SourceLink id="DOI_10_1111_j_2153_3490_1957_tb01849_x">Revelle a Suess 1957</SourceLink>: oceánská výměna, chemie mořské vody a možné příčiny růstu.</li>
-            <li><SourceLink id="DOI_10_1111_j_2153_3490_1960_tb01300_x">Keeling 1960</SourceLink>: složení vzduchu a sezónní vývoj.</li>
+            <li><SourceLink id="WEB_SCRIPPS_Keeling_Variations_1957">Keeling 1957</SourceLink>: CO₂ uvolněný rostlinami a půdou v místních vzorcích vzduchu.</li>
+            <li><SourceLink id="DOI_10_1111_j_2153_3490_1960_tb01300_x">Keeling 1960</SourceLink> a <SourceLink id="DOI_10_1111_j_2153_3490_1976_tb00701_x">Keeling a kol. 1976</SourceLink>: složení vzduchu, sezónní vývoj a záznam z Mauna Loa.</li>
             <li><SourceLink id="DOI_10_2307_1942531">Houghton a kol. 1983</SourceLink>: změny zásob po využití půdy. Veřejný přetisk v příloze D zprávy ORNL/CDIAC-79 začíná na straně 118 souboru PDF.</li>
             <li><SourceLink id="DOI_10_1038_358723a0">Keeling a Shertz 1992</SourceLink> a <SourceLink id="DOI_10_1038_381218a0">Keeling, Piper a Heimann 1996</SourceLink>: přesná kyslíková měření a rozdělení propadů.</li>
           </ul></section>
           <section><h3>Nezávislé testy a výklad</h3><ul>
+            <li><SourceLink id="DOI_10_5194_essd_8_383_2016">Bakker a kol. 2016</SourceLink>: soubor lodních měření CO₂ v povrchové vodě a jeho použití.</li>
+            <li><SourceLink id="DOI_10_5194_os_9_193_2013">Rödenbeck a kol. 2013</SourceLink>: výpočet výměny CO₂ přes hladinu z lodních měření, větru a teploty vody.</li>
+            <li><SourceLink id="DOI_10_5194_bg_17_1343_2020">Jung a kol. 2020</SourceLink>: odhad světové fotosyntézy z měření nad ekosystémy.</li>
+            <li><SourceLink id="DOI_10_5194_acp_10_11707_2010">van der Werf a kol. 2010</SourceLink>: uhlík uvolněný požáry a jeho meziroční změny.</li>
+            <li><SourceLink id="DOI_10_5194_gmd_10_4405_2017">Graven a kol. 2017</SourceLink>: sestavené záznamy izotopů uhlíku v atmosférickém CO₂ od roku 1850.</li>
             <li><SourceLink id="DOI_10_1126_science_aau5153">Gruber a kol. 2019</SourceLink>: odhad změny zásoby antropogenního uhlíku v oceánu, 1994–2007.</li>
             <li><SourceLink id="DOI_10_1073_pnas_1919032117">Basu a kol. 2020</SourceLink>: radiouhlíková kontrola emisí USA za rok 2010.</li>
             <li><SourceLink id="DOI_10_1029_2019GB006170">Graven, Keeling a Rogelj 2020</SourceLink>: fyzika, historie a záznamy izotopů uhlíku.</li>
             <li><SourceLink id="DOI_10_1146_annurev_energy_23_1_207">Bender, Battle a Keeling 1998</SourceLink>: vysvětlení kyslíkové bilance a jejích předpokladů.</li>
             <li><SourceLink id="DOI_10_1017_9781009157896_007">IPCC AR6, kapitola 5</SourceLink>: souhrnné hodnocení uhlíkového cyklu, původu růstu a zpětných vazeb.</li>
-            <li><SourceLink id="DOI_10_5194_essd_18_3211_2026">Global Carbon Budget 2025</SourceLink>, Friedlingstein a kol. 2026: postupy a výsledky globální bilance, zejména tabulka 7 a oddíly 2.5–2.8 a 3.6–3.9.</li>
+            <li><SourceLink id="DOI_10_5194_essd_18_3211_2026">Global Carbon Budget 2025</SourceLink>, Friedlingstein a kol. 2026: postupy a výsledky globální bilance, zejména tabulka 7 a oddíly 2.2, 2.5–2.8 a 3.6–3.9.</li>
           </ul></section>
           <section><h3>Pozorování, data a podklady grafik</h3><ul>
-            <li><SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_8f52d95b">NOAA: Mauna Loa</SourceLink>: tabulky přímého měření. Použitá čísla odpovídají verzi v navazujícím pozorovacím článku.</li>
-            <li><SourceLink id="DATA_GCB_2025">Datový doplněk Global Carbon Budget 2025</SourceLink>. Karta odkazuje na globální tabulku ve verzi 1.0 a na celé vydání s národními bilancemi.</li>
+            <li><SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_8f52d95b">NOAA: Mauna Loa</SourceLink>: tabulky přímého měření. Roční průměry odpovídají verzi v navazujícím pozorovacím článku.</li>
+            <li><SourceLink id="DATA_GCB_2025">Datový doplněk Global Carbon Budget 2025</SourceLink>. Karta odkazuje na globální tabulku ve verzi 1.1 a na celé vydání s národními bilancemi.</li>
             <li><SourceLink id="DATA_GRUBER_2019_OCEAN">NOAA: oceánský uhlík 1994–2007</SourceLink>: původní zpracované výsledky Gruberova týmu a dokumentace.</li>
             <li><SourceLink id="DATA_SCRIPPS_O2">Scripps O₂: veřejná měření</SourceLink>: současné staniční záznamy CO₂ a poměru kyslíku k dusíku.</li>
             <li><a href={`${media}/podklady.csv`}>Přepis čísel použitých v článku a grafikách</a>, <a href={`${media}/podklady.txt`}>význam údajů, prameny a licence</a>. Přepis souhrnných výsledků nenahrazuje původní měření.</li>

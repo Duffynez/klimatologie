@@ -25,7 +25,8 @@ Tabulka neuvádí intervaly nejistoty. Pozorování a model mají různé prosto
 Z rozdílu procent zásoby a srážek nelze přímo vypočítat teplotní příspěvek.
 CSV jsou publikované souhrnné výsledky, nikoli původní odběry. Zachováváme i nesoulad pro Kalifornii.
 Mapa 824 profilů za roky 1950–1997 používá jiné vymezení než toto porovnání dvou průměrů.
-Kontrolní modelový pokus s pevnými měsíčními srážkami popisuje obrázek 7 a navazující text.
+Kontrolní modelový pokus s pevnými srážkami popisuje text na s. 47 a obrázek 7.
+Text mluví o stejných úhrnech pro každý měsíc, popisek obrázku o stejném ročním úhrnu každý rok.
 
 3. Skupenství srážek
 Keith S. Jennings, Taylor S. Winchell, Ben Livneh, Noah P. Molotch (2018).
@@ -36,6 +37,7 @@ https://repository.library.noaa.gov/view/noaa/26564/noaa_26564_DS1.pdf
 Data zveřejněná v roce 2019:
 https://doi.org/10.5061/dryad.c9h35
 https://datadryad.org/dataset/doi:10.5061/dryad.c9h35
+Tytéž soubory bez přihlášení: https://zenodo.org/records/5012332
 file1: souřadnice a výšky stanic.
 file2: zpracovaná hlášení skupenství a počasí, přibližně 1,21 GB.
 file3: odhadnuté teploty stejně častého deště a sněhu, přibližně 202 kB.
@@ -45,7 +47,9 @@ Teplotní práh je proložený bod 50% četnosti, nikoli naměřená teplota tá
 NA znamená nedostatek údajů k proložení stanice. Smíšené srážky byly z analýzy vyřazeny.
 Rozpětí −0,4 až 2,4 °C zahrnuje 95 % stanic, není 95% intervalem spolehlivosti průměru.
 V této redakční kontrole byl ověřen plný text a veřejný seznam souborů.
-Automatické stažení jednotlivých souborů Dryad server odmítl kódem 403, proto neuvádíme vlastní opakování výpočtu prahů.
+Stažení z Dryadu vyžaduje přihlášení, soubory file1, file3 a file6 jsme proto stáhli ze Zenodo.
+Ze souboru file3 vychází 6 883 stanic s určeným prahem a jejich průměr 0,97 °C, zaokrouhleně 1,0 °C.
+Samotné proložení prahů z hlášení v souboru file2 jsme neopakovali.
 
 4. Povodí Kaweah
 Keith N. Musselman, Noah P. Molotch, Steven A. Margulis (2017).
@@ -60,7 +64,8 @@ Obrázek 4: měřená výška sněhu proti výpočtu.
 Obrázek 7 a tabulka S4: modelované roční objemy vody z tání při zvýšení teploty o 1 až 6 °C.
 Rozpětí −9,3 až −10,8 % na stupeň označuje výsledky tří sezon, není intervalem spolehlivosti.
 Při oteplení se upravuje i příchozí dlouhovlnné záření, relativní vlhkost a množství srážek zůstávají stejné.
-Plný vstupní a výstupní modelový soubor studie nabízí na vyžádání. Citované tabulky jsou otevřené.
+Vstupní měření počasí nabízejí volně agentury uvedené v tabulce 1 studie.
+Úplný soubor dat a výstupy modelu poskytují autoři na vyžádání. Citované tabulky jsou otevřené.
 Zde nepředkládáme opakování modelového běhu ani údajnou přímou observaci budoucích sezon.
 
 5. Přisouzení dlouhodobých změn
@@ -74,7 +79,9 @@ Code availability odkazuje na kód: https://doi.org/10.5281/zenodo.10035276
 Při kontrole rozlišujte původní produkty, 120 kombinací statistické rekonstrukce a odhad lidského příspěvku.
 120 kombinací sdílí zdrojové soubory, nejde o 120 nezávislých měření.
 31 ze 169 povodí s rozlišeným lidským vlivem zahrnuje ztráty i přírůstky sněhu.
-2961 stanic nebylo použito při učení statistického modelu. Mohou se však podílet na některých vstupních produktech.
+2961 stanic nebylo použito při učení statistického modelu, který se kontroloval.
+Vlastní upozornění: některé vstupní mapy, například Snow CCI, samy využívají staniční měření výšky sněhu.
+Studie případný překryv stanic nerozebírá. Popis Snow CCI: Mudryk a kol. (2025), viz oddíl 6.
 Hodnota přibližně 22 % je medián normalizované chyby kontroly, nikoli interval hemisférického trendu.
 Kódový archiv Zenodo nebyl v této kontrole stažen. Vlastní opakování hemisférické rekonstrukce neuvádíme.
 

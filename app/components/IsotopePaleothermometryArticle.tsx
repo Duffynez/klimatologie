@@ -41,7 +41,9 @@ export function IsotopePaleothermometryArticle() {
         </figure>
         <p>
           Kyslík se v přírodě vyskytuje především jako lehký izotop ¹⁶O,
-          vedle něj také jako těžší ¹⁸O. Oba mají v jádře osm protonů,
+          vedle něj také jako těžší ¹⁸O.{" "}
+          <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard 1964, oddíl 1.1)</SourceLink>{" "}
+          Oba mají v jádře osm protonů,
           ale ¹⁸O obsahuje o dva neutrony více. Chemicky se chovají velmi
           podobně. Rozdílná hmotnost však mění kmitání atomů v chemických vazbách,
           a tím i to, jak výhodné je pro daný izotop být součástí vody nebo
@@ -65,13 +67,14 @@ export function IsotopePaleothermometryArticle() {
           Po odumření dírkonošce může jeho schránka zůstat v usazeninách na dně.
           Pro rekonstrukci vybíráme místo s dochovaným sledem vrstev a dobře
           zachovanými schránkami. Odebereme sedimentární jádro a rozdělíme je
-          na vzorky z jednotlivých hloubek. Usazeninu promyjeme přes síto
-          a pod mikroskopem vybereme schránky jednoho určeného druhu a vhodné
-          velikosti. Každý vzorek tak představuje vymezenou část záznamu.
+          na vzorky z jednotlivých hloubek. Usazeninu promyjeme přes jemné síto
+          a z usušeného zbytku vybereme schránky jednoho určeného druhu a vhodné
+          velikosti. Jejich podobu zkontrolujeme pod mikroskopem. Každý vzorek tak představuje vymezenou část záznamu.
           Odběr vrstev a sestavení jejich časové osy vysvětluje článek o{" "}
           <Link href="/metody/sedimentarni-jadra-a-stratigrafie">sedimentárních jádrech</Link>.{" "}
           <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020, původ vzorků a časové osy)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1016_j_gca_2013_12_034">(Marchitto a kol. 2014, výběr schránek)</SourceLink>
+          <SourceLink id="DOI_10_5194_bg_16_643_2019">(Pracht a kol. 2019, oddíl 2.1, příprava schránek)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1016_j_gca_2013_12_034">(Marchitto a kol. 2014, výběr druhu a velikosti)</SourceLink>
         </p>
         <p>
           Stáří vrstvy určujeme samostatně, například radiokarbonovým datováním
@@ -164,7 +167,11 @@ export function IsotopePaleothermometryArticle() {
         <p>
           U dávné schránky doplníme ještě odhad izotopového složení tehdejší
           vody. Při růstu pevninských ledovců se v ledu ukládá voda chudší
-          na ¹⁸O a zbývající oceán se o něj obohacuje. Záznam objemu ledu
+          na ¹⁸O a zbývající oceán se o něj obohacuje. Pro vrchol poslední doby
+          ledové se počítá se zvýšením δ¹⁸O oceánu přibližně o 1 ‰.{" "}
+          <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard 1964, složení srážek a ledu)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_cp_10_1939_2014">(Caley a kol. 2014, vliv ledovců a řek na složení oceánu)</SourceLink>{" "}
+          Záznam objemu ledu
           nebo výšky moře proto pomáhá určit změnu průměrného složení oceánu.
           V jednotlivých oblastech je dále mění výpar, srážky a přítok sladké
           vody. Místní hodnotu lze odhadovat z dalších měření a z modelů
@@ -199,8 +206,10 @@ export function IsotopePaleothermometryArticle() {
         </p>
         <p>
           Rozsah použití ukazuje studie Gaskella a kolegů z roku 2022.
-          Z rozsáhlého souboru měření vybrali 4 238 hodnot dobře zachovaných
-          planktonních schránek z tropů a vysokých jižních šířek. Se znalostí
+          Z rozsáhlého souboru měření vybrali 4 238 hodnot planktonních
+          schránek z tropů a vysokých jižních šířek. V tropech použili jen
+          výborně zachované schránky, v Jižním oceánu schránky všech stupňů
+          zachování, protože tam stav schránek výsledek výrazně neměnil. Se znalostí
           jejich někdejší polohy, stáří a s modelovými odhady složení mořské
           vody rekonstruovali rozdíly teplot mezi oblastmi za posledních
           95 milionů let. Metoda tak dovoluje zkoumat i teplá období
@@ -222,8 +231,9 @@ export function IsotopePaleothermometryArticle() {
         </p>
         <p>
           Pro jiné druhy se používají jiné kalibrace. Marchitto a kolegové
-          spojili měření dírkonošců žijících u dna z tropických i polárních
-          vod. Pro rody <em>Cibicidoides</em> a <em>Planulina</em> stanovili
+          spojili měření dírkonošců žijících u dna z teplých vod u Floridy
+          a Baham, ze severozápadního Pacifiku a ze Severního ledového oceánu.
+          Pro rody <em>Cibicidoides</em> a <em>Planulina</em> stanovili
           vztah podložený teplotami od −0,6 do 25,6 °C. V tomto širším
           rozsahu jej popsali mírně zakřivenou křivkou. Rozdíl oproti
           jednoduché přímce se projevuje zejména při porovnání velmi
@@ -236,10 +246,14 @@ export function IsotopePaleothermometryArticle() {
           přednostně do srážek. Zbývající pára se o ně ochuzuje a její další
           srážky mívají nižší izotopové poměry. Sníh uložený v ledu tento
           průběh zachovává. Vztah k místní teplotě stanovujeme z pozorování
-          srážek a doplňujeme znalostí jejich původu a sezónnosti.
+          srážek a doplňujeme znalostí jejich původu a sezónnosti.{" "}
+          <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard 1964, izotopy srážek a vztah k teplotě)</SourceLink>{" "}
+          Johnsen a kolegové takto převedli záznam z grónského vrtu GRIP na teploty
+          za posledních 113 000 let. Převod nastavili podle teploty změřené
+          přímo ve vrtu, protože led si část informace o dávném chladu uchovává.{" "}
+          <SourceLink id="DOI_10_3402_tellusb_v47i5_16077">(Johnsen a kol. 1995)</SourceLink>{" "}
           Odběr a datování rozebírá článek o{" "}
-          <Link href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu">ledových jádrech</Link>.{" "}
-          <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard 1964, izotopy srážek a vztah k teplotě)</SourceLink>
+          <Link href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu">ledových jádrech</Link>.
         </p>
         <p>
           U uhličitanů lze také měřit, jak často se těžký uhlík ¹³C a těžký
@@ -260,8 +274,11 @@ export function IsotopePaleothermometryArticle() {
           laboratorní kalibraci <em>O. universa</em> s jedinci z Indického
           oceánu. Po úpravách pro chemické podmínky vody získali velmi
           podobnou teplotní závislost. Tato kontrola podporuje přenos
-          laboratorního vztahu do přírody.{" "}
-          <SourceLink id="DOI_10_1029_98PA00070">(Bemis a kol. 1998, oddíl 3.4)</SourceLink>{" "}
+          laboratorního vztahu do přírody. Schránky planktonních druhů z povrchu
+          mořského dna však rovnice vystihuje méně přesně. U druhu{" "}
+          <em>Globigerinoides ruber</em> byla většina hodnot téměř o 1 ‰ nižší, než
+          rovnice předpovídá, což odpovídá rozdílu téměř 5 °C.{" "}
+          <SourceLink id="DOI_10_1029_98PA00070">(Bemis a kol. 1998, oddíly 3.4 a 3.6.1)</SourceLink>{" "}
           <SourceLink id="DOI_10_5194_cp_19_1265_2023">(Gaskell a Hullová 2023, meze převodu)</SourceLink>
         </p>
         <details className="article-details">
@@ -271,7 +288,7 @@ export function IsotopePaleothermometryArticle() {
             a znovu vysrážet. Nově vzniklý minerál přijímá izotopové složení
             pozdějšího prostředí. Proto se kontroluje vzhled a struktura schránek
             a pro teplotní rekonstrukci se vybírají dobře zachované vzorky.
-            Takový výběr byl zásadní i ve studii za 95 milionů let.{" "}
+            Takový výběr byl zásadní i pro tropickou část studie za 95 milionů let.{" "}
             <SourceLink id="DOI_10_1073_pnas_2111332119">(Gaskell a kol. 2022, výběr podle zachování)</SourceLink>
           </p>
           <p>
@@ -415,6 +432,7 @@ export function IsotopePaleothermometryArticle() {
             znalosti izotopového složení vody.{" "}
             <SourceLink id="DOI_10_1073_pnas_2111332119">(Gaskell a kol. 2022)</SourceLink>{" "}
             <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard 1964)</SourceLink>{" "}
+            <SourceLink id="DOI_10_3402_tellusb_v47i5_16077">(Johnsen a kol. 1995)</SourceLink>{" "}
             <SourceLink id="DOI_10_1016_j_gca_2007_03_015">(Ghosh a kol. 2007)</SourceLink>
           </p>
         </div>

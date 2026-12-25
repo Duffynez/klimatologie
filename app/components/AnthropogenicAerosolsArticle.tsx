@@ -73,7 +73,7 @@ export function AnthropogenicAerosolsArticle() {
         Pokud má za vznikem dlouhé stopy stát ohřev nebo přísun vody, záleží na tom, jak rychle se teplo a pára po cestě od lodi rozptýlí.{" "}
         <SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">(Durkee a kol. 2000, úvod)</SourceLink>
       </p>
-      <Graphic name="teplo-a-para" alt="Teplo z lodi může podporovat výstup vzduchu a emise dodávají vodní páru. Letecký test hledá změny teploty a páry proti okolí. Druhý test porovnává simulace se stejnými částicemi, s teplem a bez něj. Výsledky nepodporují teplo a páru jako hlavní příčinu dlouhé stopy.">Údaj 150 m vymezuje blízkost lodí při čtyřech zachycených otepleních. Přibližně 8 km je vzdálenost po větru v konkrétním modelovém testu, nikoli obecná hranice pro všechny lodě. <SourceLink id="DOI_10_1175_Hobbs_2000_EFSWRT">(Hobbs a kol. 2000, oddíl 6g)</SourceLink>{" "}<SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">(Durkee a kol. 2000, oddíl 4a5)</SourceLink></Graphic>
+      <Graphic name="teplo-a-para" alt="Teplo z lodi může podporovat výstup vzduchu a emise dodávají vodní páru. Letecký test hledá změny teploty a páry proti okolí. Druhý test porovnává simulace se stejnými částicemi, s teplem a bez něj. Výsledky nepodporují teplo a páru jako hlavní příčinu dlouhé stopy.">Údaj 150 m vymezuje blízkost lodí při čtyřech zachycených otepleních. Přibližně 8 km je vzdálenost po větru v konkrétním modelovém testu, nikoli obecná hranice pro všechny lodě. <SourceLink id="DOI_10_1175_Hobbs_2000_EFSWRT">(Hobbs a kol. 2000, oddíl 6g)</SourceLink>{" "}<SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">(Durkee a kol. 2000, oddíl 4d)</SourceLink></Graphic>
       <h4 id="test-teplota-para" className={styles.testHeading}>Jak daleko od lodi lze změřit oteplení nebo přebytek páry?</h4>
       <p>
         V červnu 1994 výzkumná letadla u Kalifornie prolétala napříč proudem lodních spalin.
@@ -99,7 +99,7 @@ export function AnthropogenicAerosolsArticle() {
         V jednom nechali loď ohřívat okolní vzduch výkonem blízkým horní hranici odhadu pro její motor.
         Ve druhém zdroj tepla vypnuli.
         Případný rozdíl v počtu kapek mezi oběma výpočty tak mohli připsat ohřevu.{" "}
-        <SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">(Durkee a kol. 2000, oddíl 4a5)</SourceLink>
+        <SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">(Durkee a kol. 2000, oddíl 4d)</SourceLink>
       </p>
       <p>
         Letadlo za touto lodí naměřilo v okolním oblaku asi 70 kapek na krychlový centimetr vzduchu.
@@ -134,11 +134,11 @@ export function AnthropogenicAerosolsArticle() {
       <p>
         Takovou dvojici zastihli vědci 27. června 1994.
         Nákladní loď Tai He i vojenská loď Mount Vernon pluly u Kalifornie ve stejné vzduchové hmotě.
-        V okolním oblaku bylo u obou lodí přibližně 70 až 100 kapek v krychlovém centimetru vzduchu.
+        V okolním oblaku bylo u Tai He asi 150 a u Mount Vernon asi 200 kapek v krychlovém centimetru vzduchu.
         Za Tai He vznikla viditelná stopa, za Mount Vernon žádnou nepozorovali.
-        Podmínky pro vznik kapek tedy byly podobné a vědci mohli hledat příčinu rozdílu přímo ve spalinách.{" "}
-        <SourceLink id="DOI_10_1175_Noone_2000_ACSOSF">(Noone a kol. 2000, oddíly 2, 3 a 5)</SourceLink>{" "}
-        <SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">(Durkee a kol. 2000, oddíl 4a2)</SourceLink>
+        Samotný rozdíl v počtu kapek okolního oblaku podle autorů chybějící stopu pravděpodobně nevysvětluje, protože stopy při stejné výpravě vznikaly i v oblacích s větším znečištěním.
+        Příčinu proto mohli hledat přímo ve spalinách.{" "}
+        <SourceLink id="DOI_10_1175_Noone_2000_ACSOSF">(Noone a kol. 2000, oddíly 2, 3 a 5)</SourceLink>
       </p>
       <p>
         Za Mount Vernon převažovaly velmi malé částice, zatímco Tai He vypouštěla ve velkém množství i částice větší.
@@ -146,7 +146,7 @@ export function AnthropogenicAerosolsArticle() {
         Za Tai He byl podíl takových částic vyšší.
         Do podobného oblaku tedy lodě dodávaly částice s různou schopností tvořit kapky a stopa se objevila tam, kde ji toto vysvětlení předpovídalo.{" "}
         <SourceLink id="DOI_10_1175_Noone_2000_ACSOSF">(Noone a kol. 2000, oddíl 5)</SourceLink>{" "}
-        <SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">(Durkee a kol. 2000, oddíl 4a2)</SourceLink>
+        <SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">(Durkee a kol. 2000, oddíl 4c2)</SourceLink>
       </p>
       <p>
         Porovnání obou lodí doplnilo měření tepla a páry, všechna tato zjištění však pocházejí z téže kalifornské výpravy.
@@ -157,16 +157,18 @@ export function AnthropogenicAerosolsArticle() {
       <h4 id="test-palivo" className={styles.testHeading}>Jak se změnily oblaky po omezení síry v lodním palivu?</h4>
       <p>
         Při spalování paliva s obsahem síry vzniká oxid siřičitý.
-        Z tohoto plynu se ve vzduchu mohou tvořit sírany, které se stávají součástí částic a pomáhají jim vázat vodu.
+        Z tohoto plynu se ve vzduchu tvoří síranové částice, které mohou sloužit jako kondenzační jádra.{" "}
+        <SourceLink id="DOI_10_1038_s41586_019_1423_9">(Toll a kol. 2019, metody)</SourceLink>{" "}
         Lodě i průmyslové zdroje tedy mohou ovlivnit zásobu kondenzačních jader dvojím způsobem.
-        Částice vypouštějí přímo, další vznikají až z plynů po cestě od zdroje.{" "}
-        <SourceLink id="DOI_10_1175_Hobbs_2000_EFSWRT">(Hobbs a kol. 2000)</SourceLink>{" "}
-        <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, kapitola 7)</SourceLink>
+        Částice vypouštějí přímo, další vznikají až z plynů.
+        U dieselových lodí zkoumaných v roce 1994 tvořily přímo vypouštěné částice převážně organické látky, možná spojené s kyselinou sírovou, která vznikla z oxidu siřičitého.{" "}
+        <SourceLink id="DOI_10_1175_Hobbs_2000_EFSWRT">(Hobbs a kol. 2000, oddíl 6f)</SourceLink>
       </p>
       <p>
         V lednu 2020 klesl celosvětový limit obsahu síry v lodním palivu z 3,5 % na 0,5 % jeho hmotnosti.
         Loď mohla používat i palivo s vyšším obsahem síry, pokud čištěním spalin dosáhla odpovídajícího snížení emisí.
-        Vědci tak mohli sledovat účinek omezení síry i na trasách, kde lodě dál proplouvaly pod oblačností.
+        Vědci tak mohli sledovat účinek omezení síry i na trasách, kde lodě dál proplouvaly pod oblačností.{" "}
+        <SourceLink id="DOI_10_5194_acp_23_8259_2023">(Diamond 2023, úvod)</SourceLink>
       </p>
       <p>
         Tianle Yuan a jeho kolegové sledovali, jak velkou část nízké oblačnosti zabíraly na družicových snímcích rozpoznatelné lodní stopy.
@@ -212,16 +214,19 @@ export function AnthropogenicAerosolsArticle() {
       Také v Atlantiku zeslábl vliv lodí na velikost kapek poté, co se omezily emise síry.
       V obou případech spojují emise s jasem oblaku kapky.
       Jejich počet se může zvýšit tam, kde proud vzduchu zanese vhodné částice do prostředí dost vlhkého pro růst kapek.{" "}
-      <SourceLink id="DOI_10_5194_acp_22_641_2022">(Christensen a kol. 2022)</SourceLink>
+      <SourceLink id="DOI_10_1175_Noone_2000_ACSOSF">(Noone a kol. 2000, oddíly 1 a 5)</SourceLink>{" "}
+      <SourceLink id="DOI_10_5194_acp_23_8259_2023">(Diamond 2023)</SourceLink>
     </p>
     <h3 id="vznik-kapky">Kdy může na částici vyrůst oblačná kapka?</h3>
     <p>
       Nad rovnou hladinou čisté vody se část vody vypařuje a část páry se vrací do kapaliny.
       Když se oba děje vyrovnají, je vzduch nad hladinou vodní párou nasycen.
+      Je-li ve vzduchu páry víc, než odpovídá nasycení, mluvíme o přesycení.{" "}
+      <SourceLink id="DOI_10_5194_acp_8_1153_2008">(Rose a kol. 2008, příloha A)</SourceLink>{" "}
       Při nižší teplotě stačí k nasycení méně páry v daném objemu vzduchu.
-      Když tedy vlhký vzduch stoupá a ochlazuje se, může v něm být páry víc, než odpovídá nasycení.
-      Tomuto stavu říkáme přesycení.{" "}
-      <SourceLink id="DOI_10_5194_acp_8_1153_2008">(Rose a kol. 2008)</SourceLink>
+      Když tedy vlhký vzduch stoupá, rozpíná se a ochlazuje, může přesycení dosáhnout.
+      Jak velké bude, závisí na rychlosti výstupu a na množství částic, na kterých se pára sráží.{" "}
+      <SourceLink id="DOI_10_5194_acp_9_7067_2009">(Reutter a kol. 2009, oddíly 2.1 a 3.1)</SourceLink>
     </p>
     <p>
       Na kterých částicích začne voda při takovém přesycení přibývat, záleží na jejich velikosti a složení.
@@ -262,8 +267,7 @@ export function AnthropogenicAerosolsArticle() {
     <h3 id="vyvoj-oblaku">Kolik vody zůstane ve stopě za lodí nebo továrnou?</h3>
     <p>
       Množství kapalné vody v oblaku se může po příchodu částic změnit.
-      Drobné kapky podobné velikosti padají podobnou rychlostí.
-      Méně často proto jedna dostihne druhou a spojí se s ní do větší kapky, která by mohla z oblaku vypadnout.
+      Drobné kapky se méně často srážejí a spojují do větších, které by mohly z oblaku vypadnout.
       Když mrholení zeslábne, může v oblaku zůstat více vody.
       Přimíchá-li se však do oblaku suchý vzduch shora, část vody z kapek se vypaří.
       Při úbytku vody může původní zesvětlení zeslábnout.{" "}
@@ -283,33 +287,44 @@ export function AnthropogenicAerosolsArticle() {
     <p>
       U lodní stopy sledujeme světlo odražené od oblačných kapek.
       Při hodnocení klimatu je třeba započítat i působení samotných částic na záření.
-      Síranové částice sluneční světlo převážně rozptylují.
+      Síranové částice sluneční světlo převážně rozptylují.{" "}
+      <SourceLink id="DOI_10_5194_acp_20_9591_2020">(Smith a kol. 2020, oddíl 5.3.1)</SourceLink>{" "}
       Černý uhlík obsažený v sazích ho naopak silně pohlcuje a tím ohřívá okolní vzduch.
+      Toto pohlcování změřily nad severním Indickým oceánem přístroje na bezpilotních letounech.{" "}
+      <SourceLink id="DOI_10_1073_pnas_1525746113">(Wilcox a kol. 2016)</SourceLink>{" "}
       Dva zdroje znečištění tak mohou působit na sluneční záření různě i při stejné oblačnosti.{" "}
-      <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, kapitola 7, oddíl 7.3.3)</SourceLink>
+      <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, kapitola 7, oddíl 7.3.3 a otázka FAQ 7.1)</SourceLink>
     </p>
     <p>
       Mezivládní panel pro změnu klimatu (IPCC) vyhodnotil společný účinek částic z lidské činnosti i rychlých změn, které tyto částice vyvolávají v atmosféře a oblacích.
       Pro rok 2019 vůči roku 1750 odhadl, jak aerosoly změnily rozdíl mezi zářením, které Země přijímá, a tím, které na horní hranici atmosféry odchází do vesmíru.
       V průměru přes celou Zemi vychází změna na −1,1 wattu na metr čtvereční.
       Velmi pravděpodobné rozmezí je −1,7 až −0,4 W/m².
-      Záporná hodnota říká, že působením aerosolů Zemi zbývá méně zářivé energie.
-      Tento účinek částečně tlumí oteplování skleníkovými plyny, které vysvětluje <Link href="/mechanismy/energeticka-bilance-zeme/">článek o energetické bilanci Země</Link>.{" "}
-      <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, kapitola 7)</SourceLink>
+      Záporná hodnota říká, že působením aerosolů Zemi zbývá méně zářivé energie.{" "}
+      <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, kapitola 7, oddíl 7.3.3.4)</SourceLink>{" "}
+      Mezi podklady tohoto hodnocení patří porovnání sedmnácti klimatických modelů.
+      Pro rok 2014 vůči roku 1850 vyšel jejich průměr na −1,01 W/m², jednotlivé modely dávaly −0,63 až −1,37 W/m².{" "}
+      <SourceLink id="DOI_10_5194_acp_20_9591_2020">(Smith a kol. 2020)</SourceLink>{" "}
+      Tento účinek částečně tlumí oteplování skleníkovými plyny, které vysvětluje <Link href="/mechanismy/energeticka-bilance-zeme/">článek o energetické bilanci Země</Link>.
     </p>
     <p>
       Počet kapek v jedné stopě lze ověřit průletem.
       Pro celosvětový odhad je obtížnější určit, kolik vody oblaky v různých podmínkách získají nebo ztratí, jakou plochu pokryjí a jak dlouho vydrží.
-      Kdyby měření na větších územích ukázala trvalejší úbytek vody, než s jakým se dnes počítá, snížil by se i odhad ochlazení způsobeného zesvětlením oblaků.{" "}
+      Kdyby měření na větších územích ukázala trvalejší úbytek vody, než s jakým se dnes počítá, snížil by se i odhad ochlazení způsobeného zesvětlením oblaků.
+      Glassmeier a kol. na to upozornili u vrstevnatých oblaků bez srážek.
+      Lodní stopa podle jejich výpočtů trvá příliš krátce, než aby se v ní úbytek vody plně projevil.{" "}
+      <SourceLink id="DOI_10_1126_science_abd3980">(Glassmeier a kol. 2021)</SourceLink>{" "}
       <SourceLink id="DOI_10_5194_acp_22_641_2022">(Christensen a kol. 2022)</SourceLink>
     </p>
     <details className="method-details"><summary>Nejistoty, meze a další ověřování</summary>
       <p>
-        <strong>Které stopy na snímku rozeznáme?</strong> Jasný pruh snadno vynikne v souvislém nízkém oblaku.
-        V členité oblačnosti nebo při slabším rozdílu proti okolí může zůstat skrytý.
-        Výběrem viditelných stop tak častěji zachytíme právě podmínky, ve kterých je změna nápadná.
-        Pro větší oblast potřebujeme měření i v místech, kde jednotlivý pruh nerozlišíme.{" "}
-        <SourceLink id="DOI_10_5194_acp_22_641_2022">(Christensen a kol. 2022)</SourceLink>
+        <strong>Které stopy na snímku rozeznáme?</strong> Zřetelné stopy vznikají hlavně v mělké, dobře promíchané vrstvě vzduchu nad mořem, kde je málo jiného znečištění.
+        Jinde nebo při slabém rozdílu proti okolí může stopa zůstat skrytá.
+        Výběrem viditelných stop tak častěji zachytíme právě podmínky, ve kterých je změna nápadná.{" "}
+        <SourceLink id="DOI_10_5194_acp_22_641_2022">(Christensen a kol. 2022, oddíl 4.7.3)</SourceLink>{" "}
+        Manshausen a kol. proto vypočítali, kam vítr zanesl emise jednotlivých lodí.
+        V oblacích na těchto místech našli více kapek i ve dnech, kdy na snímcích žádnou stopu neviděli.{" "}
+        <SourceLink id="DOI_10_1038_s41586_022_05122_0">(Manshausen a kol. 2022)</SourceLink>
       </p>
       <p>
         <strong>Jak přesný je odhad oblaku bez lodí?</strong> Oblak v atlantské trase měří družice, zatímco jeho podobu bez místních emisí Diamond vypočítal z okolních měření.
@@ -317,9 +332,10 @@ export function AnthropogenicAerosolsArticle() {
         <SourceLink id="DOI_10_5194_acp_23_8259_2023">(Diamond 2023)</SourceLink>
       </p>
       <p>
-        <strong>Co by oslabilo vysvětlení konkrétní stopy?</strong> Ve více případech by bylo třeba současně měřit vhodná kondenzační jádra i kapky uvnitř stopy a v okolním oblaku.
-        Kdyby při srovnatelné vlhkosti a proudění v oblaku opakovaně přibylo částic vhodných pro vznik kapek a počet kapek se přitom nezměnil, bylo by třeba pro takovou stopu hledat jiné vysvětlení.{" "}
-        <SourceLink id="DOI_10_1038_s41586_019_1423_9">(Toll a kol. 2019)</SourceLink>
+        <strong>Co by oslabilo vysvětlení konkrétní stopy?</strong> Podle autorů kalifornských měření by proti němu silně svědčilo, kdyby se částice ve spalinách počtem a složením neodlišovaly od částic v okolí.{" "}
+        <SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">(Durkee a kol. 2000, úvod oddílu 4)</SourceLink>{" "}
+        Podobně lze vyzkoušet i další krok, vznik kapek. Ve více případech by bylo třeba současně měřit vhodná kondenzační jádra i kapky uvnitř stopy a v okolním oblaku.
+        Kdyby při srovnatelné vlhkosti a proudění v oblaku opakovaně přibylo částic vhodných pro vznik kapek a počet kapek se přitom nezměnil, bylo by třeba pro takovou stopu hledat jiné vysvětlení.
       </p>
     </details>
 
@@ -345,12 +361,17 @@ export function AnthropogenicAerosolsArticle() {
         <li><SourceLink id="DOI_10_1175_Noone_2000_ACSOSF">Noone a kol. 2000</SourceLink>, letecká a družicová měření u lodí Tai He a Mount Vernon</li>
         <li><SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">Durkee a kol. 2000: porovnání lodí a modelové zkoušky MAST</SourceLink></li>
         <li><SourceLink id="DOI_10_5194_acp_8_1153_2008">Rose a kol. 2008: kontrolované pokusy se vznikem kapek</SourceLink></li>
+        <li><SourceLink id="DOI_10_5194_acp_9_7067_2009">Reutter a kol. 2009: vznik kapek ve stoupajícím a chladnoucím vzduchu</SourceLink></li>
+        <li><SourceLink id="DOI_10_1073_pnas_1525746113">Wilcox a kol. 2016: měření pohlcování světla černým uhlíkem</SourceLink></li>
       </ul></section>
       <section><h3>Novější testy a souhrn poznání</h3><ul>
         <li><SourceLink id="DOI_10_1126_sciadv_abn7988">Yuan a kol. 2022: výskyt lodních stop v letech 2003–2020</SourceLink></li>
         <li><SourceLink id="DOI_10_5194_acp_23_8259_2023">Diamond 2023: změna kapek a odrazivosti v atlantském koridoru</SourceLink></li>
         <li><SourceLink id="DOI_10_5194_acp_23_8259_2023_supplement">Diamond 2023, tabulky S1 a S2</SourceLink>, publikované hodnoty a jejich intervaly</li>
         <li><SourceLink id="DOI_10_1038_s41586_019_1423_9">Toll a kol. 2019: přírůstky a úbytky kapalné vody</SourceLink></li>
+        <li><SourceLink id="DOI_10_1038_s41586_022_05122_0">Manshausen a kol. 2022: změny oblaků bez viditelných lodních stop</SourceLink></li>
+        <li><SourceLink id="DOI_10_1126_science_abd3980">Glassmeier a kol. 2021: úbytek vody v oblacích a meze lodních stop</SourceLink>, veřejný rukopis</li>
+        <li><SourceLink id="DOI_10_5194_acp_20_9591_2020">Smith a kol. 2020: účinek aerosolů v sedmnácti klimatických modelech</SourceLink></li>
         <li><SourceLink id="DOI_10_5194_acp_22_641_2022">Christensen a kol. 2022: syntéza přirozených experimentů</SourceLink></li>
         <li><SourceLink id="DOI_10_1017_9781009157896_009">IPCC AR6, kapitola 7: hodnocení celkového radiačního účinku</SourceLink></li>
       </ul></section>

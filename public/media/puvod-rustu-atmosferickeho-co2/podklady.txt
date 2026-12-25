@@ -7,7 +7,7 @@ CSV je redakční přepis souhrnných výsledků, nikoli původní nezpracovaná
 
 OCEÁN
 Oteplení při stejných ostatních podmínkách a výstup vody bohaté uhlíkem mohou podporovat uvolňování CO₂. Dnešní celkový směr se určuje součtem prostorově proměnlivé výměny.
-Global Carbon Budget 2025 (Friedlingstein a kol., publikováno 2026), tabulka 7 a oddíly 2.5 a 3.6–3.9:
+Global Carbon Budget 2025 (Friedlingstein a kol., publikováno 2026), tabulka 7 a oddíly 2.5.1 a 3.6–3.9:
 https://doi.org/10.5194/essd-18-3211-2026
 https://essd.copernicus.org/articles/18/3211/2026/
 https://essd.copernicus.org/articles/18/3211/2026/essd-18-3211-2026-t07.xlsx
@@ -30,7 +30,7 @@ Současná data: https://scrippso2.ucsd.edu/data/
 Global Carbon Budget, tabulka 7: 2,4 ± 0,8 je příjem v reakci na změnu prostředí, oddělený od využívání půdy 1,4 ± 0,7. Číslo 2,4 není hrubá fotosyntéza. Rozdíl středních hodnot je 1,0 GtC/rok, grafika mu nepřiřazuje vymyšlenou nejistotu. Moderní odhady z atmosférických inverzí a O₂ jsou doplňující kontroly, nejsou zcela nezávislé na emisních soupisech.
 
 FOSILNÍ UHLÍK
-Graven, Keeling a Rogelj 2020, oddíly 2–3 a obr. 1–3:
+Graven, Keeling a Rogelj 2020, oddíly 2, 3 a 5 a obr. 1–3:
 https://doi.org/10.1029/2019GB006170
 https://spiral.imperial.ac.uk/server/api/core/bitstreams/8c304496-f721-48b9-bc9e-3b03b8839493/content
 Uhlík 12 a 13 jsou stabilní, uhlík 14 radioaktivní. Fosilní paliva obsahují téměř nulový radiouhlík a mají rostlinnou izotopovou stopu. δ13C samo nerozlišuje fosilní přísun od rozkladu rostlin. Celkový radiouhlíkový záznam ovlivňují také jaderné zkoušky, výměna s vodou a půdou a jaderné provozy. Grafika nezobrazuje naměřený časový graf.
@@ -42,6 +42,7 @@ https://repository.library.noaa.gov/view/noaa/32732/noaa_32732_DS1.pdf
 
 Pět hodnot globální bilance přebírá tabulku 7 Global Carbon Budget 2025. Roční průměry 2015–2024, GtC/rok, ±1σ. Fosilní položka 9,8 již odečítá pohlcování při karbonataci cementu. Součet zaokrouhlených středních hodnot 9,8 + 1,4 − 3,2 − 2,4 ≈ 5,6 je kontrola, nikoli definice pevninského příjmu. Jednotlivé roky se mohou uzavírat hůře, rok 2024 má rozdíl −1,7 GtC/rok.
 Datový doplněk: https://doi.org/10.18160/GCP-2025
+Globální tabulka, verze 1.1 (XLSX): https://globalcarbonbudget.org/download/2341/
 https://www.icos-cp.eu/impact/science/global-carbon-budget/2025
 
 Další historické a syntetické prameny jsou připojené k jednotlivým odstavcům článku a uvedené v jeho bibliografii. Zdroje mají vlastní podmínky užití. Licence vlastních grafik a redakčního CSV není změnou licence původních článků nebo datasetů.

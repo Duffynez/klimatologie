@@ -68,13 +68,13 @@ export function SeaLevelBudgetArticle() {
         Hustota vody udává, kolik kilogramů váží jeden metr krychlový.
         V rozmezí teplot běžných v oceánu hustota mořské vody při ohřevu klesá, pokud se slanost a tlak nemění.
         Kilogram ohřáté vody proto zabírá o něco víc místa než před ohřevem.
-        Její objem <i>V</i> v metrech krychlových dostaneme, když hmotnost <i>m</i> v kilogramech vydělíme hustotou <i>ρ</i> v kilogramech na metr krychlový.<SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 2.7 a 2.18–2.20)</SourceLink>
+        Její objem <i>V</i> v metrech krychlových dostaneme, když hmotnost <i>m</i> v kilogramech vydělíme hustotou <i>ρ</i> v kilogramech na metr krychlový.<SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 2.7, 2.8, 2.18 a 3.42)</SourceLink>
       </p>
       <Equation tex={String.raw`V=\frac{m}{\rho}`} />
       <p>
         V oceánu může voda proudit i do stran.
         Pokud se ale objem ohřáté vrstvy zvětší, při stejné ploše oceánu musí jeho průměrná hladina stoupnout.<SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019)</SourceLink> O kolik, to záleží i na výchozí teplotě vody, její slanosti a hloubce, s níž roste tlak.
-        Dvě stejně silné vrstvy se proto mohou při ohřátí o jeden stupeň roztáhnout různě.<SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019, N17–N20)</SourceLink>
+        Dvě stejně silné vrstvy se proto mohou při ohřátí o jeden stupeň roztáhnout různě.<SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíl 2.18)</SourceLink>
       </p>
       <figure className={`article-figure ${styles.explanatoryFigure}`}>
         <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Schéma rozpínání vody, na úzké obrazovce posuvné do stran">
@@ -104,17 +104,16 @@ export function SeaLevelBudgetArticle() {
       <h4 className={styles.testHeading} id="test-profily">2. Kolik ke vzestupu přidal ohřev jednotlivých vrstev?</h4>
       <p>
         Teplota hladiny sama neukáže, zda se oteplila jen mělká vrstva, nebo také stovky metrů vody pod ní.
-        Thomas Frederikse a jeho kolegové proto v roce 2020 použili měření z lodí a plováků.
-        Záznam <Link href="/pozorovani/gmsl/#bilance-hladiny">teploty a slanosti v různých hloubkách</Link> na jednom místě tvoří takzvaný profil.
-        Ze změny hustoty odvodili, o kolik se při stejné hmotnosti změnila tloušťka každé vrstvy.
-        Příspěvky vrstev pod sebou sečetli.
-        V celosvětovém průměru pak měla každá oblast váhu podle své plochy.<SourceLink id="DOI_10_1038_s41586_020_2591_3"> (Frederikse a kol. 2020, metody)</SourceLink>
+        Thomas Frederikse a jeho kolegové proto v roce 2020 vyšli z map sestavených z měření přímo v oceánu.
+        Základem takových map jsou záznamy <Link href="/pozorovani/gmsl/#bilance-hladiny">teploty a slanosti v různých hloubkách</Link> na jednom místě, takzvané profily.
+        Teplotu a slanost autoři převedli podle standardu TEOS-10 na změny výšky hladiny.<SourceLink id="DOI_10_1038_s41586_020_2591_3"> (Frederikse a kol. 2020, Methods: Steric changes)</SourceLink> Při takovém výpočtu se ze změny hustoty zjistí, o kolik se při stejné hmotnosti změní tloušťka každé vrstvy.
+        Příspěvky vrstev pod sebou se sečtou.
+        V celosvětovém průměru má pak každá oblast váhu podle své plochy.<SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019, N16–N17)</SourceLink>
       </p>
       <p>
         Z měření v horních 2 000 metrech vznikly pro období po roce 1957 tři soubory map.
-        Autoři využili všechny tři.
-        Soubory mají část profilů společnou, liší se však například tím, jak doplňují údaje v místech bez měření.
-        Pro větší hloubky, odkud bylo dat podstatně méně, autoři použili rekonstrukci založenou na šíření teplotních změn oceánem.<SourceLink id="DOI_10_1038_s41586_020_2591_3"> (Frederikse a kol. 2020, Methods: Steric changes)</SourceLink>
+        Autoři využili všechny tři, u jednoho z nich převzali už hotový odhad změny výšky hladiny.<SourceLink id="DOI_10_1038_s41586_020_2591_3"> (Frederikse a kol. 2020, Methods: Steric changes)</SourceLink> Takové mapy mají část profilů společnou, protože čerpají ze stejné světové databáze oceánských měření.
+        Liší se však například tím, jak doplňují údaje v místech bez měření.<SourceLink id="DOI_10_1029_2012gl051106"> (Levitus a kol. 2012)</SourceLink><SourceLink id="DOI_10_2151_sola_2017_030"> (Ishii a kol. 2017, oddíl 2)</SourceLink><SourceLink id="DOI_10_1126_sciadv_1601545"> (Cheng a kol. 2017, metody)</SourceLink> Pro větší hloubky, odkud bylo dat podstatně méně, autoři použili rekonstrukci založenou na šíření teplotních změn oceánem.<SourceLink id="DOI_10_1073_pnas_1808838115"> (Zanna a kol. 2019)</SourceLink>
       </p>
       <p>
         Pro období 1993–2018 vyšel příspěvek rozpínání <strong>1,19 mm za rok</strong>.
@@ -150,8 +149,7 @@ export function SeaLevelBudgetArticle() {
         Právě takové měření dříve chybělo.
         V roce 2002 ukázal Walter Munk, že tehdejší odhady rozpínání a úbytku pevninského ledu dohromady nestačí na rekonstruovaný vzestup ve 20. století.
         Zvažoval, zda je problém v odhadu samotné hladiny, v podcenění ohřevu nebo v tom, kolik úbytku ledu tehdy připouštěly údaje o rotaci Země.<SourceLink id="DOI_10_1073_pnas_092704599"> (Munk 2002)</SourceLink> V témže roce odstartovala dvojice družic GRACE.
-        Družice během letu zaznamenávaly drobné změny své vzájemné vzdálenosti způsobené tím, jak silně je přitahovala hmota pod nimi.
-        Z opakovaných přeletů lze pomocí <Link href="/metody/druzicova-gravimetrie/#hmotnost-oceanu">družicové gravimetrie</Link> odhadnout přesun vody i bez měření výšky hladiny.<SourceLink id="DOI_10_1029_2012gl053055"> (Boening a kol. 2012, oddíl 2)</SourceLink>
+        Družice během letu zaznamenávaly drobné změny své vzájemné vzdálenosti způsobené tím, jak silně je přitahovala hmota pod nimi.<SourceLink id="DOI_10_1038_s41558_019_0456_2"> (Tapley a kol. 2019)</SourceLink> Z opakovaných přeletů lze pomocí <Link href="/metody/druzicova-gravimetrie/#hmotnost-oceanu">družicové gravimetrie</Link> odhadnout přesun vody i bez měření výšky hladiny.<SourceLink id="DOI_10_1029_2012gl053055"> (Boening a kol. 2012, oddíl 2)</SourceLink>
       </p>
       <figure className={`article-figure ${styles.explanatoryFigure}`}>
         <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Schéma přesunu vody, na úzké obrazovce posuvné do stran">
@@ -174,7 +172,7 @@ export function SeaLevelBudgetArticle() {
         Oceán se mohl ochladit a smrštit, nebo mohla část vody zůstat po srážkách na souši.<SourceLink id="DOI_10_1029_2012gl053055"> (Boening a kol. 2012)</SourceLink>
       </p>
       <p>
-        Vedle výšky hladiny sledoval tým hmotnost oceánu pomocí družic GRACE a teplotu a slanost v horních 900 metrech pomocí plováků Argo.
+        Vedle výšky hladiny sledoval tým hmotnost oceánu pomocí družic GRACE a teplotu v horních 900 metrech pomocí plováků Argo.
         Ze záznamů odečetl pravidelné sezónní kolísání a vyhladil krátké výkyvy.
         Mezi začátkem a koncem epizody se příspěvek odvozený z teploty vody změnil jen málo.
         Oceán však podle gravimetrie ztratil asi <strong>1 800 gigatun vody</strong>.
@@ -233,18 +231,18 @@ export function SeaLevelBudgetArticle() {
     </p>
     <h3 id="mistni-hladina">Proč se výsledek liší pobřeží od pobřeží?</h3>
     <p>
-      Na konkrétním pobřeží záleží i na tom, kam proudy přinesou vodu a teplo a zda se souš zvedá, nebo klesá.
-      U velkého ledového příkrovu působí navíc jeho gravitace.
+      Na konkrétním pobřeží záleží i na tom, kam proudy přinesou vodu a teplo a zda se souš zvedá, nebo klesá.<SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019, N20–N21)</SourceLink> U velkého ledového příkrovu působí navíc jeho gravitace.
       Příkrov k sobě přitahuje mořskou vodu.
       Jak led ubývá, přitažlivost slábne a část vody se přesune dál od pobřeží.
       Souš se navíc může po odlehčení zvedat.
-      V blízkosti tajícího příkrovu proto může hladina vůči pevnině klesat, zatímco na vzdálenějším pobřeží může růst rychleji než v globálním průměru.<SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019)</SourceLink> Tyto místní rozdíly podrobněji rozebírá<SourceLink id="DOI_10_1017_9781009157896_011"> IPCC 2021, oddíl 9.6.1.3</SourceLink>.
+      V blízkosti tajícího příkrovu proto může hladina vůči pevnině klesat, zatímco na vzdálenějším pobřeží může růst rychleji než v globálním průměru.<SourceLink id="DOI_10_1175_JCLI_D_17_0465_1"> (Mitrovica a kol. 2018, s. 3702)</SourceLink> Tyto místní rozdíly podrobněji rozebírá<SourceLink id="DOI_10_1017_9781009157896_011"> IPCC 2021, Box 9.1 a oddíl 9.6.1.3</SourceLink>.
     </p>
 
     <h2 id="nejistoty">Jak přesně umíme příčiny vzestupu oddělit?</h2>
     <p id="dalsi-overeni">
-      K nejistým příspěvkům patří ohřev hlubokého oceánu a dlouhodobé změny zásob vody na pevnině, jak shrnuje<SourceLink id="DOI_10_1017_9781009157896_011"> IPCC 2021, oddíl 9.6.1</SourceLink>.
-      Kdyby se první příspěvek podcenil a druhý o stejnou hodnotu přecenil, v součtu by se chyby vyrovnaly.<SourceLink id="DOI_10_1038_s41586_020_2591_3"> (Frederikse a kol. 2020)</SourceLink> Pokud by výškoměry i pobřežní stanice dlouhodobě ukazovaly vzestup mimo interval nejistoty společné bilance, stálo by za to hledat chybějící přesun vody, přehlédnuté oteplení nebo chybu ve výpočtu.
+      K nejistým příspěvkům patří ohřev hlubokého oceánu a dlouhodobé změny zásob vody na pevnině.<SourceLink id="DOI_10_5194_essd_10_1551_2018"> (WCRP 2018, oddíl 1)</SourceLink><SourceLink id="DOI_10_1017_9781009157896_011"> (IPCC 2021, oddíly 9.2.2.1 a 9.6.1)</SourceLink>
+      Kdyby se první příspěvek podcenil a druhý o stejnou hodnotu přecenil, v součtu by se chyby vyrovnaly.
+      Pokud by výškoměry i pobřežní stanice dlouhodobě ukazovaly vzestup mimo interval nejistoty společné bilance, stálo by za to hledat chybějící přesun vody, přehlédnuté oteplení nebo chybu ve výpočtu.
       Rozhodnout mezi nimi pomohou přesnější měření hmotnosti a výšky hladiny spolu s teplotními profily zasahujícími až do hlubin.
     </p>
     <details className="article-details"><summary>Podrobnosti k měřením a jejich nejistotám</summary>
@@ -255,16 +253,13 @@ export function SeaLevelBudgetArticle() {
         Udává, jak dobře rovnice vystihla údaje, ze kterých ji autoři sestavili.<SourceLink id="DOI_10_1016_0198_0149_81_90122_9"> (Millero a Poisson 1981, s. 628–629)</SourceLink>
       </p>
       <p>
-        Před rozšířením měřicích plováků chyběly profily i ve velkých oblastech horního oceánu.
-        Pod 2 000 metry je měření stále málo.
-        Rozdíly mezi třemi zpracováními ukazují, jak výsledek ovlivňuje doplnění mezer.
+        Před rozšířením měřicích plováků chyběly profily i ve velkých oblastech horního oceánu.<SourceLink id="DOI_10_1126_sciadv_1601545"> (Cheng a kol. 2017)</SourceLink> V hlubinách je měření stále málo.<SourceLink id="DOI_10_5194_essd_10_1551_2018"> (WCRP 2018, oddíl 1)</SourceLink> Rozdíly mezi třemi zpracováními ukazují, jak výsledek ovlivňuje doplnění mezer.
         Chyba ve společných profilech se však může projevit ve všech třech podobně.
         Od roku 2015 byl v datech patrný posun měřené slanosti.
         Aby nezkreslil odhad tepelného rozpínání, autoři od map odečetli odhad globální objemové změny související se slaností.<SourceLink id="DOI_10_1038_s41586_020_2591_3"> (Frederikse a kol. 2020, metody)</SourceLink>
       </p>
       <p>
-        Poblíž pobřeží zasahuje do gravitačního měření jak změna hmotnosti oceánu, tak přesun vody na souši.
-        Navíc se po ústupu dávných ledovců dodnes pomalu pohybuje zemský plášť.
+        Poblíž pobřeží zasahuje do gravitačního měření jak změna hmotnosti oceánu, tak přesun vody na souši.<SourceLink id="DOI_10_1002_2014JB011547"> (Watkins a kol. 2015, oddíl 6)</SourceLink> Navíc se po ústupu dávných ledovců dodnes pomalu pohybuje zemský plášť.
         Gravimetrie i některé opravy pobřežních měření proto závisejí na společných odhadech pohybu pevné Země.
         Pobřežní rekonstrukce zohledňuje také přerozdělení vody a změnu tvaru Země při dnešním úbytku ledu.<SourceLink id="DOI_10_1038_s41586_020_2591_3"> (Frederikse a kol. 2020, metody)</SourceLink>
       </p>
@@ -277,9 +272,9 @@ export function SeaLevelBudgetArticle() {
       <p>
         U ledu, který před ústupem spočíval na dně pod úrovní moře, část uvolněného prostoru vyplní mořská voda.
         O tento objem se příspěvek ledu k hladině zmenší.
-        Přesný výpočet zahrnuje i malé rozdíly spojené s hustotou a slaností.
-        U kapalné vody na souši činí potíže hlavně dlouhodobé změny zásob.
-        Některé studie se liší i v tom, zda přesuny této vody v součtu zvedaly hladinu, nebo ji snižovaly.<SourceLink id="DOI_10_1017_9781009157896_011"> (IPCC 2021, oddíly 9.6.1.1–9.6.1.2)</SourceLink>
+        Přesný výpočet zahrnuje i malé rozdíly spojené s hustotou a slaností.<SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019, N19 a dodatek 2)</SourceLink> U kapalné vody na souši činí potíže hlavně dlouhodobé změny zásob.
+        Některé studie se liší i v tom, zda přesuny této vody v součtu zvedaly hladinu, nebo ji snižovaly.
+        Frederikseho týmu vyšlo za roky 1957–2018 snížení o 0,14 mm za rok, ale s intervalem, který zahrnuje i nulu.<SourceLink id="DOI_10_1038_s41586_020_2591_3"> (Frederikse a kol. 2020, tab. 1)</SourceLink> Hydrologický model týmu Denise Cáceres dává za roky 1948–2016 naopak zvýšení.<SourceLink id="DOI_10_5194_hess_24_4831_2020"> (Cáceres a kol. 2020, oddíl 3.2.2)</SourceLink>
       </p>
       <p>
         Čísla v grafu jsou publikované lineární trendy z jedné studie za období 1993–2018.
@@ -303,12 +298,18 @@ export function SeaLevelBudgetArticle() {
       <section><h3>Vlastnosti vody a vývoj otázky</h3><ul>
         <li><SourceLink id="DOI_10_1016_0198_0149_81_90122_9">Millero a Poisson 1981</SourceLink> – původní rovnice hustoty a porovnání laboratorních měření. Veřejný reprint v souboru UNESCO, strany 15–19 PDF.</li>
         <li><SourceLink id="TEOS10_MANUAL_2010">IOC, SCOR a IAPSO 2010: TEOS-10</SourceLink> – oficiální veřejný manuál vztahů mezi teplotou, slaností, tlakem a hustotou.</li>
+        <li><SourceLink id="DOI_10_1029_2012gl051106">Levitus a kol. 2012</SourceLink>, <SourceLink id="DOI_10_2151_sola_2017_030">Ishii a kol. 2017</SourceLink> a <SourceLink id="DOI_10_1126_sciadv_1601545">Cheng a kol. 2017</SourceLink> – tři postupy, jak z oceánských profilů sestavit celosvětové mapy.</li>
+        <li><SourceLink id="DOI_10_1073_pnas_1808838115">Zanna a kol. 2019</SourceLink> – rekonstrukce ohřevu oceánu včetně hloubek pod 2 000 metry.</li>
         <li><SourceLink id="DOI_10_1073_pnas_092704599">Munk 2002</SourceLink> – původní rozbor tehdejšího nesouladu bilance 20. století, veřejný plný text.</li>
       </ul></section>
       <section><h3>Zkoušky a vymezení příspěvků</h3><ul>
         <li><SourceLink id="DOI_10_1029_2012gl053055">Boening a kol. 2012</SourceLink> – konečná publikovaná verze rozboru poklesu hladiny, přístroje a opravy v oddílu 2, srovnání na obrázcích 2–3.</li>
         <li><SourceLink id="DOI_10_1038_s41586_020_2591_3">Frederikse a kol. 2020</SourceLink> – veřejný plný text. Graf přebírá trendy 1993–2018 z tabulky 1 na s. 395, postupy jsou v části Methods.</li>
         <li><SourceLink id="DOI_10_1007_s10712_019_09525_z">Gregory a kol. 2019</SourceLink> – veřejný plný text, vymezení globální a místní hladiny, převod hmotnosti na vodní vrstvu v rovnici 37.</li>
+        <li><SourceLink id="DOI_10_1038_s41558_019_0456_2">Tapley a kol. 2019</SourceLink> a <SourceLink id="DOI_10_1002_2014JB011547">Watkins a kol. 2015</SourceLink> – princip měření družic GRACE a mísení signálu pevniny a oceánu u pobřeží.</li>
+        <li><SourceLink id="DOI_10_1175_JCLI_D_17_0465_1">Mitrovica a kol. 2018</SourceLink> – výpočet místních změn hladiny při úbytku ledových příkrovů.</li>
+        <li><SourceLink id="DOI_10_5194_essd_10_1551_2018">WCRP 2018</SourceLink> – společné porovnání příspěvků ke globální hladině od roku 1993 a jejich nejistot.</li>
+        <li><SourceLink id="DOI_10_5194_hess_24_4831_2020">Cáceres a kol. 2020</SourceLink> – modelový výpočet přesunů vody z pevniny do oceánu za roky 1948–2016.</li>
         <li><SourceLink id="DOI_10_1017_9781009157896_011">IPCC 2021, kapitola 9</SourceLink> – odborná syntéza, bilance a rozdíly odhadů v oddílu 9.6.1.</li>
       </ul></section>
       <section><h3>Data a vlastní grafika</h3><ul>

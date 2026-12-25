@@ -39,10 +39,10 @@ Oueslati a kol. 2019, DOI 10.1038/s41598-019-39306-y, obrázky 1–3 a metodika.
 
 Kontrola čísel v článku
 Westra 2013: 8 326 stanic, alespoň 30 let záznamu v období 1900–2009.
-64 % kladných a 36 % záporných trendů. Rozmezí 5,9–7,7 % na 1 °C tvoří výsledky různých analytických variant, není intervalem spolehlivosti.
+64 % kladných a 36 % záporných trendů. Samostatně průkazný růst mělo 8,6 % stanic, průkazný pokles 2,0 %. Rozmezí 5,9–7,7 % na 1 °C tvoří výsledky různých analytických variant, není intervalem spolehlivosti.
 Held a Soden 2006: dvacet modelů, scénář A1B, první a poslední dvacetiletí 21. století. Pára přibližně 7,5 % na 1 °C, medián změny srážek 1,7 % na 1 °C.
-Pendergrass a Hartmann 2014: CMIP5, koncentrace CO₂ roste o 1 % ročně, porovnání modelových let 1–10 a 61–70. Průměrná změna globálních srážek 1,4 % na 1 °C. Nejde o scénář RCP8.5.
-IPCC 2021: velmi pravděpodobných 2–3 % na 1 °C náleží samotné teplotní odezvě. Rychlá reakce na změnu složení atmosféry se hodnotí odděleně.
+Pendergrass a Hartmann 2014: CMIP5, koncentrace CO₂ roste o 1 % ročně, porovnání modelových let 1–10 a 61–70. Průměrná změna globálních srážek 1,4 % na 1 °C. Nejde o scénář RCP8.5. Shoda s vypočteným ochlazováním platí pro jasnou oblohu, vliv oblaků a přímého přenosu tepla z povrchu uvádí tabulka 1.
+IPCC 2021: velmi pravděpodobných 2–3 % na 1 °C náleží samotné teplotní odezvě. Rychlá reakce na změnu složení atmosféry se hodnotí odděleně. Původní modelové výpočty: Samset a kol. 2018, DOI 10.1038/s41612-017-0005-5, obrázek 1, přibližně 2,5 % na 1 °C v deseti modelech.
 Oueslati 2019: oblast 50–52° severní šířky a 6,5° západní délky až 0°, leden 2014, reference 1981–2010.
 
 Veřejné plné texty a data

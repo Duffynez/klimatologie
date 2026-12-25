@@ -34,7 +34,7 @@ export function BoreholeTemperatureArticle() {
           Krátké výkyvy se utlumí blízko povrchu, zatímco déle trvající změny
           ovlivní mocnější vrstvu. Podzemí tak uchovává hlavně pomalé změny
           teploty, rozložené do desetiletí a staletí.{" "}
-          <SourceLink id="DOI_10_5194_cp_5_97_2009">(González-Rouco a kol. 2009, oddíl 2.2)</SourceLink>
+          <SourceLink id="DOI_10_5194_cp_5_97_2009">(González-Rouco a kol. 2009, oddíl 1.2)</SourceLink>
         </p>
         <p>
           Rychlost tohoto vyrovnávání popisuje <strong>teplotní vodivost</strong>.
@@ -70,13 +70,15 @@ export function BoreholeTemperatureArticle() {
 
         <h3>Co změříme ve vrtu</h3>
         <p>
-          Pro rekonstrukci vybíráme vrt, kolem kterého se teplo šíří převážně
-          vedením. Geologické údaje nám řeknou, jaké horniny protíná,
-          a informace o podzemní vodě pomohou posoudit proudění v okolí.
+          Pro rekonstrukci potřebujeme vrt, kolem kterého se teplo šíří převážně
+          vedením. Tento předpoklad může narušit proudění podzemní vody,
+          členitý terén nebo proměnlivé vlastnosti hornin.{" "}
+          <SourceLink id="DOI_10_5194_cp_5_97_2009">(González-Rouco a kol. 2009, oddíl 2.2)</SourceLink>{" "}
+          Jaké horniny vrt protíná, ukáže jeho geologický záznam.{" "}
+          <SourceLink id="DOI_10_1002_2014JF003382">(Beltrami a kol. 2015, vlastnosti hornin)</SourceLink>{" "}
           Často se využijí starší průzkumné vrty. Před měřením musí odeznít
           teplotní změna způsobená vrtáním a oběhem vrtné kapaliny,
           aby naměřené hodnoty vystihovaly okolní horninu.{" "}
-          <SourceLink id="DOI_10_5194_cp_5_97_2009">(výběr prostředí)</SourceLink>{" "}
           <SourceLink id="DOI_10_5194_essd_6_201_2014">(Clow 2014, využití a ustálení průzkumných vrtů)</SourceLink>
         </p>
         <p>
@@ -195,11 +197,12 @@ export function BoreholeTemperatureArticle() {
           Používaný výpočet nejprve určí, které změny povrchové historie
           by se v dnešním profilu projevily výrazně a které jen nepatrně.
           Rekonstrukci potom sestaví z těch dobře rozlišitelných.
-          Tím omezí vliv drobných chyb měření na hledaný průběh.
+          Tím omezí vliv drobných chyb měření na hledaný průběh.{" "}
+          <SourceLink id="DOI_10_5194_cp_17_451_2021">(výběr rozlišitelných změn v oddílu 2.3)</SourceLink>{" "}
           Protože se nejlépe uchovávají dlouhodobé změny, výsledná historie
           zachytí především pozvolný vývoj teploty. Čím starší období
           zkoumáme, tím širší časový úsek potřebujeme k rozpoznání změny.{" "}
-          <SourceLink id="DOI_10_5194_cp_17_451_2021">(výběr rozlišitelných změn v oddílu 2.3)</SourceLink>
+          <SourceLink id="DOI_10_1038_35001556">(Huang, Pollack a Shen 2000, ztráta podrobností ve starších obdobích)</SourceLink>
         </p>
 
         <h3>Co získaná historie říká o klimatu</h3>
@@ -236,7 +239,10 @@ export function BoreholeTemperatureArticle() {
           Tepelná kapacita vyjadřuje, kolik energie je potřeba k ohřátí
           určitého množství horniny o jeden stupeň. Z ní a z teplotní
           odchylky vypočteme, kolik energie přibylo v dané vrstvě. Součtem přes hloubku získáme
-          změnu zásoby tepla pod jednotkou plochy.
+          změnu zásoby tepla pod jednotkou plochy.{" "}
+          <SourceLink id="DOI_10_1002_2014JF003382">(Beltrami a kol. 2015, rovnice 2)</SourceLink>{" "}
+          Zásobu lze určit také z toku tepla povrchem, sečteného v čase.
+          Tak ji pro pevniny odhadli Cuesta-Valero a spoluautoři.
           Časový vývoj těchto zásob pomáhá zjistit, jak se přebytečná
           energie v klimatickém systému rozděluje mezi pevniny a ostatní
           prostředí.{" "}
@@ -253,9 +259,11 @@ export function BoreholeTemperatureArticle() {
 
         <h3>Vývoj metody a provedení v ledu</h3>
         <p>
-          Klimatické využití navázalo na měření zemského tepla.
+          Stopa klimatu v teplotách z vrtů byla dříve považována za nežádoucí
+          šum. Později se stala předmětem výzkumu.{" "}
+          <SourceLink id="DOI_10_5194_cp_5_97_2009">(González-Rouco a kol. 2009, oddíl 1.2)</SourceLink>{" "}
           Vývoj na Aljašce popsal účastník měřicího programu Gary Clow:
-          průzkumné vrty ze 70. let byly zachovány pro sledování podzemních
+          průzkumné vrty z let 1975 až 1981 byly zachovány pro sledování podzemních
           teplot a v 80. letech v nich vědci rozpoznali stopu povrchového
           oteplování. Od roku 1993 USGS vyvíjela přesnější polární měřicí
           sestavu, která umožnila zachycovat menší teplotní rozdíly.
@@ -316,20 +324,24 @@ export function BoreholeTemperatureArticle() {
             Zakřivení profilu proto může mít i jiný původ než změnu klimatu.
             Důležité jsou také sklon terénu, změna vegetace, sněhu
             nebo využití půdy. Odhad pozadí z příliš mělkého úseku může
-            pohltit část hledané teplotní stopy. Tyto vlivy se posuzují
-            podle geologie, historie místa a srovnání více vrtů.{" "}
+            pohltit část hledané teplotní stopy. Soustavné změny hornin
+            lze rozpoznat z geologického záznamu vrtu a výpočet o ně opravit.{" "}
             <SourceLink id="DOI_10_5194_cp_5_97_2009">(místní vlivy a vztah povrchu ke vzduchu)</SourceLink>{" "}
-            <SourceLink id="DOI_10_5194_cp_17_451_2021">(nejistota pozadí)</SourceLink>
+            <SourceLink id="DOI_10_5194_cp_17_451_2021">(nejistota pozadí)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1002_2014JF003382">(oprava na vlastnosti hornin)</SourceLink>
           </p>
           <p>
-            <strong>Časové rozlišení.</strong> Starší krátké výkyvy mohou
-            vytvořit téměř stejný dnešní profil jako plynulejší změna.
+            <strong>Časové rozlišení.</strong> Podrobnosti starších výkyvů
+            se v dnešním profilu postupně ztrácejí, takže je nelze spolehlivě
+            odlišit od plynulejší změny.{" "}
+            <SourceLink id="DOI_10_1038_35001556">(Huang, Pollack a Shen 2000)</SourceLink>{" "}
             Jemný časový krok výpočtu proto nezaručuje stejně jemný záznam
             minulosti. Autoři studie z roku 2021 porovnávali kroky
             25, 40 a 50 let a pro každý vrt počítali různé přípustné
             tepelné vlastnosti a podoby pozadí. Rozptyl takových výsledků
             zachycuje část modelové nejistoty. Neúplné geografické pokrytí
-            a rozdílná data měření přidávají další nejistotu souhrnům.{" "}
+            a rozdílná data měření přidávají další nejistotu souhrnům.
+            Vliv omezeného pokrytí na globální odhad má být podle autorů malý.{" "}
             <SourceLink id="DOI_10_5194_cp_17_451_2021">(soubor inverzí a pokrytí)</SourceLink>
           </p>
           <p>

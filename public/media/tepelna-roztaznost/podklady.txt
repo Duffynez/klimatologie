@@ -38,6 +38,15 @@ mililitry. S=35, tlak 1 atm, stupnice IPTS-68.
 5 → 6 °C: přírůstek 119,2393897 ml. 25 → 26 °C: 300,8532157 ml.
 Publikovaný text zaokrouhluje na 119 a 301 ml.
 
+OBJEM ROZPUŠTĚNÉ SOLI
+58,44 g NaCl (jeden mol) zabírá v krystalech asi 27 ml, vlastní výpočet
+58,44 / 2,165 s běžnou tabulkovou hustotou krystalu 2,165 g/cm³.
+Ve velmi zředěném roztoku při 25 °C přidá týž mol k objemu asi 18 ml.
+Rogers a Pitzer (1982), Volumetric Properties of Aqueous Sodium Chloride
+Solutions, J. Phys. Chem. Ref. Data 11, 15–81, údaj na s. 18.
+https://doi.org/10.1063/1.555660
+https://srd.nist.gov/jpcrdreprint/1.555660.pdf
+
 REPRODUKCE
 Node.js bez doplňkových balíčků. Stáhněte soubory do jednoho adresáře.
 node vypocty.mjs
@@ -53,7 +62,8 @@ https://doi.org/10.1029/2008GL036010
 https://ftp.soest.hawaii.edu/coastal/Climate%20Articles/Leuliette%20Closing%20sea%20level%20budget%202004%202007.pdf
 Období leden 2004 až prosinec 2007, trendy v mm/rok, intervaly 95%.
 Dolní a horní meze jsou publikovaná střední hodnota minus/plus rozpětí.
-Součet 1,5 přebíráme ze studie, nesčítáme zaokrouhlené složky 0,8 a 0,8.
+Součet 1,5 přebíráme ze studie, nesčítáme složky 0,8 a 0,8.
+Rozdíl nejspíš vznikl zaokrouhlením, studie ho nevysvětluje.
 Objemový příspěvek Argo omezen na 0–900 m, oblast převážně ±66°.
 Masky se mezi přístroji liší, viz oddíl 2 studie a pozorovací článek.
 Nejistoty pocházejí z proložení trendu a ročního cyklu s předpokladem

@@ -65,8 +65,13 @@ export function ChemicalPaleothermometersArticle() {
           <SourceLink id="DOI_10_1029_2000GC000058">(Prahl a kol. 2000, uchování alkenonového záznamu)</SourceLink>
         </p>
         <p>
-          Pro odběr vybíráme místo, kde se ukládá dostatek organického materiálu
-          a kde lze sledovat návaznost vrstev. Z výzkumné lodi vyzvedneme sloupec
+          Pro odběr vybíráme místo, kde se vrstvy ukládají souvisle a bez velkých
+          poruch.{" "}
+          <SourceLink id="DOI_10_5194_sd_16_13_2013">(Hodell a kol. 2013, volba lokality a návaznost záznamu)</SourceLink>{" "}
+          Usazenina musí také obsahovat dost alkenonů, protože při jejich malém
+          množství přesnost rozboru klesá.{" "}
+          <SourceLink id="DOI_10_1029_2000GC000141">(Rosell-Melé a kol. 2001, oddíl 3.2)</SourceLink>{" "}
+          Z výzkumné lodi vyzvedneme sloupec
           usazeniny, sedimentární jádro. Z jeho jednotlivých hloubek odebereme
           malé vzorky a každý rozbor vztáhneme k příslušné vrstvě.
           {" "}
@@ -211,7 +216,9 @@ export function ChemicalPaleothermometersArticle() {
           aplikaci publikovali Farrimond, Poynter a Eglinton v roce 1990:
           analyzovali 84 vzorků z vrtu u Peru a sledovali teplotní proměny
           spojené i s výstupem hlubší vody k povrchu. Novější kalibrace BAYSPLINE
-          z roku 2018 využila soubor 1 344 povrchových vzorků. Umožnila popsat
+          z roku 2018 vychází ze souboru 1 344 povrchových vzorků. Po vyřazení
+          problematických oblastí a zprůměrování blízkých míst z něj pro výpočet
+          zůstalo 1 137 hodnot. Umožnila popsat
           také zakřivení teplotního vztahu a sezónní rozdíly mezi oblastmi.{" "}
           <SourceLink id="DOI_10_2973_odp_proc_sr_112_150_1990">(Farrimond a kol. 1990)</SourceLink>{" "}
           <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018)</SourceLink>
@@ -234,8 +241,11 @@ export function ChemicalPaleothermometersArticle() {
           lipidy archeí, skupiny jednobuněčných mikroorganismů. Jejich membrána
           odděluje nitro buňky od okolní vody. V dlouhých molekulách jejích lipidů
           se vyskytují uhlíkové kruhy a zastoupení různých molekul souvisí
-          s teplotou prostředí. Zastoupení lipidů zachovaných v sedimentu tak
+          s teplotou prostředí. Tierney a Tingley tento vztah ověřili na 1 095
+          vzorcích z povrchu mořského dna: teplota vysvětlovala přes 70 %
+          rozdílů v indexu. Zastoupení lipidů zachovaných v sedimentu tak
           uchovává další chemickou informaci o někdejší vodě.{" "}
+          <SourceLink id="DOI_10_1038_sdata_2015_29">(Tierney a Tingley 2015, databáze a kalibrace TEX₈₆)</SourceLink>{" "}
           <SourceLink id="DOI_10_5194_bg_22_6465_2025">(Bijl a kol. 2025, princip TEX₈₆)</SourceLink>
         </p>
         <p>
@@ -262,10 +272,11 @@ export function ChemicalPaleothermometersArticle() {
         <p>
           Výsledek závisí hlavně na uchování materiálu, podmínkách růstu organismů
           a použité kalibraci. Řasy mohou nejvíce růst v určité sezoně, takže jejich
-          záznam nemusí přesně odpovídat celoročnímu průměru. Při porovnání 370 mořských povrchových
-          vzorků s teplotami oceánu vyšla kalibrační přímka shodná
-          v mezích chyb s původní kultivační kalibrací.{" "}
-          <SourceLink id="DOI_10_1029_2000GC000058">(Prahl a kol. 2000)</SourceLink>{" "}
+          záznam nemusí přesně odpovídat celoročnímu průměru. Müller a kolegové
+          v roce 1998 porovnali 370 vzorků z povrchu mořského dna s teplotami
+          oceánu. Jejich kalibrační přímka byla shodná v mezích chyb s původní
+          kultivační kalibrací.{" "}
+          <SourceLink id="DOI_10_1029_2000GC000058">(Prahl a kol. 2000, souhrn obou kalibrací)</SourceLink>{" "}
           <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018)</SourceLink>
         </p>
         <details className="article-details">
@@ -274,22 +285,27 @@ export function ChemicalPaleothermometersArticle() {
           <p>
             Promíchání sedimentu spojí materiál různého stáří, přenos proudy
             může přidat látky z jiného místa. Rozklad a pozdější zahřátí sedimentu
-            mohou pozměnit jeho složení. Kontrolujeme proto stav vrstev
-            i zachování organických látek. Časové rozlišení závisí na rychlosti
-            usazování, promíchání a tloušťce vzorku. Nejistota datování se promítá
-            do umístění změny v čase.{" "}
+            mohou pozměnit jeho složení. Poměr obou alkenonů se však podle
+            dosavadních prací rozkladem významně nemění. Kontrolujeme stav vrstev
+            i zachování organických látek. Časové rozlišení záznamu závisí na rychlosti
+            usazování a promíchání.{" "}
             <SourceLink id="DOI_10_1029_2000GC000058">(Prahl a kol. 2000)</SourceLink>{" "}
-            <SourceLink id="DOI_10_5194_bg_22_6465_2025">(Bijl a kol. 2025)</SourceLink>
+            <SourceLink id="DOI_10_5194_bg_22_6465_2025">(Bijl a kol. 2025)</SourceLink>{" "}
+            Silnější vzorek navíc spojí delší období a nejistota datování se
+            promítá do umístění změny v čase.
           </p>
           <p>
-            V laboratoři záleží na oddělení píků, správném odečtení základní úrovně
-            a stabilitě odezvy. Opakované analýzy reference pomáhají sledovat
-            změnu citlivosti detektoru, opakovaný rozbor vzorku opakovatelnost
-            postupu. Standard přidaný až do hotového výluhu nekontroluje předchozí
-            ztráty při extrakci. Při velmi malém množství C₃₇:₃ se jeho pík
+            V laboratoři záleží na úplném oddělení píků.{" "}
+            <SourceLink id="WEB_Harvey_Gas_Chromatography_12_4">(Harvey)</SourceLink>{" "}
+            Opakovaný rozbor téhož vzorku ukazuje opakovatelnost postupu,
+            porovnání laboratoří odhalí jejich soustavné odchylky. V mezinárodním srovnání
+            vyšlo, že teploty určené z téže usazeniny dvěma laboratořemi se
+            s 95% pravděpodobností liší nejvýše zhruba o 2,1 °C.{" "}
+            <SourceLink id="DOI_10_1029_2000GC000141">(Rosell-Melé a kol. 2001)</SourceLink>{" "}
+            Standard přidaný až do hotového výluhu nemůže zachytit látky ztracené
+            už při extrakci. Při velmi malém množství C₃₇:₃ se jeho pík
             přibližuje šumu a index se blíží jedničce. Další oteplení se pak
             projevuje stále menší změnou indexu.{" "}
-            <SourceLink id="WEB_Harvey_Gas_Chromatography_12_4">(Harvey)</SourceLink>{" "}
             <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018)</SourceLink>
           </p>
           <h3>Co ověřuje porovnání s oceánem</h3>

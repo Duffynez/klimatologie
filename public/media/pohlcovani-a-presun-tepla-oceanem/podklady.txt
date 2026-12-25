@@ -54,7 +54,18 @@ se týkají zejména severnější oblasti a nepředstavují stejný děj jako v
 
 IPCC AR6 WGI 2021, kapitola 9, DOI 10.1017/9781009157896.011.
 https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter09.pdf
-Oddíl 9.2.3.2: vodní hmoty, přenos a promíchávání tepla s vysokou mírou jistoty.
+Oddíl 9.2.2.3: vodní hmoty, přenos a promíchávání tepla s vysokou mírou jistoty.
+Oddíl 9.2.3.2: vliv větrů, sladké vody a mořského ledu v posledních desetiletích.
+
+Li, England a Groeskamp 2023, Nature Communications 14, 6888.
+DOI 10.1038/s41467-023-42468-z.
+Subantarktická modální a antarktická intermediální voda, období 2005–2020.
+Asi 36 % je podíl na oteplení světového oceánu po odečtení vlivu změn objemu.
+
+Haumann, Gruber a Münnich 2020, AGU Advances 1, e2019AV000132.
+DOI 10.1029/2019AV000132.
+Regionální model oceánu, období 1982–2011: větrem zesílený odnos mořského ledu
+na sever, sladší hladina, slabší promíchávání a ochlazení povrchu.
 
 ČÍSELNÝ GRAF
 povrchove-trendy.png a povrchove-trendy.svg, vlastní graf, CC BY 4.0.
@@ -68,7 +79,7 @@ Neprováděli jsme nový výpočet z měsíčních dat, nedigitalizovali jsme ma
 Studie u těchto tří zaokrouhlených údajů neuvádí samostatná rozmezí nejistoty.
 Nevytváříme proto chybové úsečky ani vlastní odhad jejich velikosti.
 Datový archiv původní verze:
-https://www.ncei.noaa.gov/pub/data/cmb/ersst/v3b/
+https://www.ncei.noaa.gov/data/sea-surface-temperature-extended-reconstructed/v3b/netcdf/
 Profily teploty a slanosti:
 https://www.metoffice.gov.uk/hadobs/en4/
 Povrchové toky:

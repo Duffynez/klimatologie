@@ -10,11 +10,14 @@ function typeset(tex: string, displayMode: boolean) {
   });
 }
 
-/** Each part stays intact, while long equations wrap between complete terms. */
-export function Equation({ tex }: { tex: string | readonly string[] }) {
+/**
+ * Each part stays intact, while long equations wrap between complete terms.
+ * An optional label names the equation for screen readers and is not shown.
+ */
+export function Equation({ tex, label }: { tex: string | readonly string[]; label?: string }) {
   const parts = typeof tex === "string" ? [tex] : tex;
   return (
-    <div className="article-equation">
+    <div className="article-equation" role={label ? "group" : undefined} aria-label={label}>
       {parts.map((part, index) => (
         <span className="article-equation__part" key={index}
           dangerouslySetInnerHTML={{ __html: typeset(part, true) }} />

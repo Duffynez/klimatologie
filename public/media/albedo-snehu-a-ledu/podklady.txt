@@ -65,7 +65,8 @@ Budyko (1969), DOI 10.3402/tellusa.v21i5.10109: historický model.
 Gallet et al. (2009), DOI 10.5194/tc-3-167-2009: laboratorní vztah mezi plochou zrn a odrazem.
 Vérin et al. (2022), DOI 10.5194/tc-16-3431-2022: terénní struktura a spektrální odraz sněhu.
 Hodnoty celkového albeda 0,87 a asi 0,70 jsou MODELOVÉ pro spektrum 300–3000 nm.
-Přímé spektrální měření v této práci pokrývá 300–1100 nm.
+Přímé spektrální měření popisují metody pro pásmo 400–1100 nm (abstrakt uvádí 300–1100 nm).
+Výpočet je s měřením porovnán při 500 a 1000 nm, na údajích z roku 2015.
 Článek odkazuje na data Green Edge (DOI 10.17882/59892) a model TARTES (DOI 10.5281/zenodo.7031229).
 Richardson et al. (2024), DOI 10.1029/2023JG007833: pokus SPRUCE a analýza místní zpětné vazby.
 Sníh odvozený z fotografií: https://doi.org/10.6084/m9.figshare.24226177.v2

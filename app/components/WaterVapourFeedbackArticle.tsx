@@ -55,7 +55,7 @@ export function WaterVapourFeedbackArticle() {
       energii do vesmíru. Zvlášť citelný účinek má vysoko v troposféře, spodní části atmosféry, kde se odehrává
       většina počasí. V těchto výškách je vzduch chladnější a sám vyzařuje méně energie než vzduch u povrchu. Celkový přírůstek páry
       nad oceánem přitom ještě neříká, zda jí přibylo i vysoko nad hladinou.{" "}
-      <SourceLink id="DOI_10_1146_annurev_energy_25_1_441">(Held a Soden 2000)</SourceLink>
+      <SourceLink id="DOI_10_1175_2007JCLI2110_1">(Soden a kol. 2008, oddíl 5b)</SourceLink>{" "}<SourceLink id="DOI_10_1146_annurev_energy_25_1_441">(Held a Soden 2000)</SourceLink>
     </p>
 
     <h2 id="hypotezy">Dvě hypotézy a jejich předpovědi</h2>
@@ -68,9 +68,10 @@ export function WaterVapourFeedbackArticle() {
       <p>
         Když teplý a vlhký vzduch stoupá v tropickém bouřkovém oblaku, rozpíná se a chladne. Část jeho vodní páry
         se mění v kapičky a ledové krystalky. Srážky pak část vody odnášejí. Nahoře z oblaku proudí do okolí vzduch,
-        kterému z původní zásoby zbývá málo páry. Když tento vzduch dále od oblaku sestupuje, stlačuje se a ohřívá.
+        kterému z původní zásoby zbývá málo páry.{" "}
+        <SourceLink id="DOI_10_1175_1520_0477_1990_071_0288_SCCGW">(Lindzen 1990, s. 296–297)</SourceLink>{" "}Když tento vzduch dále od oblaku sestupuje, stlačuje se a ohřívá.
         Jeho relativní vlhkost tak dál klesá, i když už žádnou vodu neztratí.{" "}
-        <SourceLink id="DOI_10_1175_1520_0477_1990_071_0288_SCCGW">(Lindzen 1990, s. 296–297)</SourceLink>
+        <SourceLink id="DOI_10_1146_annurev_energy_25_1_441">(Held a Soden 2000, s. 466–468)</SourceLink>
       </p>
       <p>
         Richard Lindzen v roce 1990 navrhl, že nad teplejším oceánem by bouřkové oblaky mohly sahat výše a cestou
@@ -94,9 +95,9 @@ export function WaterVapourFeedbackArticle() {
       </p>
       <p>
         Mezi 20° jižní a 20° severní šířky porovnali autoři teplotu oceánu v oblastech
-        výstupu vzduchu s družicovými údaji z let 1993–1999. Když byl oceán teplejší, přístroj HALOE zjistil
+        výstupu vzduchu s družicovými údaji. Když byl oceán teplejší, přístroj HALOE v letech 1993–1999 zjistil
         více páry i ve výšce asi 11 km nad hladinou, kde má vzduch tlak přibližně 215 hektopascalů. Jiný družicový
-        přístroj, MLS, ve srovnatelné výšce zaznamenal pokles relativní vlhkosti. Páry přibylo, jen pomaleji, než s teplotou rostlo množství potřebné k nasycení.{" "}
+        přístroj, MLS, v letech 1992–1997 ve srovnatelné výšce zaznamenal pokles relativní vlhkosti. Páry přibylo, jen pomaleji, než s teplotou rostlo množství potřebné k nasycení.{" "}
         <SourceLink id="DOI_10_1175_1520_0442_2004_017_1272_WVFITT">(Minschwaner a Dessler 2004, oddíl 5)</SourceLink>
       </p>
       <p>
@@ -114,13 +115,15 @@ export function WaterVapourFeedbackArticle() {
         Suchý vzduch proudící z jednotlivých oblaků a přibývání páry v průměru nad tropy se tedy nevylučují.
         Lindzenova předpověď vyžadovala, aby při oteplování v horní troposféře převládl úbytek páry. Tropická měření
         i delší globální záznam ukázaly opačný směr.{" "}
+        <SourceLink id="DOI_10_1175_1520_0477_1990_071_0288_SCCGW">(Lindzen 1990)</SourceLink>{" "}<SourceLink id="DOI_10_1175_1520_0442_2004_017_1272_WVFITT">(Minschwaner a Dessler 2004)</SourceLink>{" "}<SourceLink id="DOI_10_1073_pnas_1409659111">(Chung a kol. 2014)</SourceLink>{" "}
+        Přibývání páry zachycené družicemi uvádí i souhrnná zpráva IPCC.{" "}
         <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC 2021, oddíl 7.4.2.2)</SourceLink>
       </p>
     </HypothesisStory>
 
     <HypothesisStory id="zesileni" number={2} title="Vodní pára zesiluje původní změnu teploty">
       <p>
-        V roce 1861 měřil John Tyndall, kolik tepelného záření projde trubicí naplněnou vzduchem. Když vysušený
+        V roce 1860 měřil John Tyndall, kolik tepelného záření projde trubicí naplněnou vzduchem. Když vysušený
         vzduch nahradil vlhkým, na druhý konec trubice dorazilo méně záření. Pokusem tak oddělil vliv vodní páry
         od vlivu ostatních plynů ve vzduchu. Na tomto principu stojí i dnešní{" "}
         <Link href="/metody/absorpcni-spektroskopie/#pohlcovani-svetla">absorpční spektroskopie</Link>. O kolik by
@@ -174,8 +177,11 @@ export function WaterVapourFeedbackArticle() {
       <p>
         Účinek páry lze odhadnout i během běžného střídání teplejších a chladnějších let. Andrew Dessler a kolegové
         použili údaje z infračerveného přístroje AIRS na družici Aqua, z nichž se odhaduje teplota a množství páry
-        v různých výškách. Každý leden od roku 2003 do roku 2007 porovnali s chladnějším lednem 2008. V modelu pak měnili vlhkost v každé vrstvě zvlášť podle družicových měření.
-        Počítali, jak tato změna ovlivní rozdíl mezi příchozím a odchozím zářením na horním okraji atmosféry. Příspěvky vrstev sečetli a spočítali průměr za celou Zemi. Ten vydělili rozdílem globální povrchové
+        v různých výškách. Každý leden od roku 2003 do roku 2007 porovnali s chladnějším lednem 2008. Z dřívějšího
+        modelového výpočtu Briana Sodena a jeho kolegů převzali, jak změna vlhkosti v každé vrstvě ovlivní rozdíl mezi
+        příchozím a odchozím zářením na horním okraji atmosféry. Tyto hodnoty vynásobili změnou vlhkosti, kterou
+        ukázala družice.{" "}
+        <SourceLink id="DOI_10_1175_2007JCLI2110_1">(Soden a kol. 2008)</SourceLink>{" "}Příspěvky vrstev sečetli a spočítali průměr za celou Zemi. Ten vydělili rozdílem globální povrchové
         teploty mezi oběma ledny.{" "}
         <SourceLink id="DOI_10_1029_2008GL035333">(Dessler a kol. 2008, oddíly 2 a 4)</SourceLink>
       </p>
@@ -206,16 +212,17 @@ export function WaterVapourFeedbackArticle() {
     <p>
       I nad klidnou vodní hladinou část molekul opouští kapalinu a část se z páry do kapaliny vrací. Je-li vzduch
       u hladiny nasycený, v průměru se za stejnou dobu vrátí tolik molekul, kolik se jich vypaří. Když se voda ohřeje,
-      molekuly z hladiny unikají rychleji. Rovnováha se obnoví při vyšším tlaku vodní páry. Tuto závislost tlaku
+      molekuly z hladiny unikají rychleji. Rovnováha se obnoví při vyšším tlaku vodní páry.{" "}
+      <SourceLink id="DOI_10_1103_PhysRev_2_329">(Langmuir 1913, s. 330–331)</SourceLink>{" "}Tuto závislost tlaku
       nasycené páry na teplotě popisuje Clausiova–Clapeyronova rovnice. Aby v ovzduší opravdu přibylo vody, musí ji
       dodat výpar nebo přinést proudící vzduch.{" "}
-      <SourceLink id="DOI_10_1146_annurev_energy_25_1_441">(Held a Soden 2000, s. 443–445)</SourceLink>{" "}<SourceLink id="2013_NPL_Humidity">(Bell 2013, oddíl 3)</SourceLink>
+      <SourceLink id="DOI_10_1146_annurev_energy_25_1_441">(Held a Soden 2000, s. 443–445)</SourceLink>{" "}<SourceLink id="2013_NPL_Humidity">(Bell 2013, oddíly 2.1 a 2.3)</SourceLink>
     </p>
     <p>
       Relativní vlhkost (RH) vyjadřuje v procentech poměr dvou tlaků. Při relativní vlhkosti 50 % dosahuje tlak
       vodní páry poloviny tlaku potřebného k nasycení při dané teplotě. Tlak páry je ta část celkového tlaku vzduchu,
       kterou působí molekuly vody.{" "}
-      <SourceLink id="2013_NPL_Humidity">(Bell 2013, oddíl 3.2)</SourceLink>
+      <SourceLink id="2013_NPL_Humidity">(Bell 2013, oddíly 2.3 a 10)</SourceLink>
     </p>
     <Equation tex={String.raw`\mathrm{RH}=100\,\frac{e}{e_{\mathrm{s}}(T)}\,\%`} />
     <p>
@@ -246,7 +253,9 @@ export function WaterVapourFeedbackArticle() {
       Povrch i atmosféra vydávají energii v podobě infračerveného záření. Molekuly vodní páry je v určitých
       pásmech vlnových délek pohlcují a samy v těchto pásmech vyzařují všemi směry. Když páry přibude,
       menší část záření z nižších vrstev projde atmosférou až do vesmíru. Záření, které pak v těchto pásmech
-      zachytí družice, pochází v průměru z větší výšky. V troposféře bývá výše chladněji
+      zachytí družice, pochází v průměru z větší výšky. Právě tento posun pomohl
+      Chungovu týmu rozpoznat, že páry vysoko v troposféře přibývá.{" "}
+      <SourceLink id="DOI_10_1073_pnas_1409659111">(Chung a kol. 2014)</SourceLink>{" "}V troposféře bývá výše chladněji
       a chladnější vrstvy vyzařují méně. Dokud se teploty nezmění, Země tak vydává méně energie. Tento rozdíl přispívá k dalšímu ohřevu. Teplejší povrch a vzduch pak opět vyzařují více energie.{" "}
       <SourceLink id="DOI_10_1146_annurev_energy_25_1_441">(Held a Soden 2000, s. 445–449)</SourceLink>
     </p>
@@ -260,18 +269,21 @@ export function WaterVapourFeedbackArticle() {
     <p>
       V dlouhodobých výpočtech dvou generací klimatických modelů vyšel pro vodní páru v troposféře průměrný
       příspěvek k energetické bilanci Země +1,77 W/m² na 1 °C globálního oteplení. Hodnota ± 0,20 W/m² na stupeň
-      vyjadřuje jednu směrodatnou odchylku mezi výsledky modelů. Kladné znaménko znamená, že pára podporuje další oteplování. Na stejný směr účinku ukázalo také pět
+      vyjadřuje jednu směrodatnou odchylku mezi výsledky modelů. Souhrn uvádí IPCC podle výpočtů, v nichž tým Marka
+      Zelinky určil vliv páry v každém modelu zvlášť.{" "}
+      <SourceLink id="DOI_10_1029_2019GL085782">(Zelinka a kol. 2020)</SourceLink>{" "}<SourceLink id="DOI_10_1017_9781009157896_009">(IPCC 2021, oddíl 7.4.2.2)</SourceLink>{" "}Kladné znaménko znamená, že pára podporuje další oteplování. Na stejný směr účinku ukázalo také pět
       lednových srovnání z družice Aqua. O celkovém oteplení ale rozhoduje i to, jak se s výškou mění
       teplota vzduchu. Když se horní troposféra ohřeje silněji než povrch, vyzařuje více energie do vesmíru a část
       účinku přidané páry vyvažuje.{" "}
       <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC 2021, oddíl 7.4.2.2)</SourceLink>
     </p>
     <p>
-      Nejistota se týká hlavně velikosti zesílení. Družice sledují některé výšky a oblasti zakryté oblaky hůře než
-      jiné. Závěr o směru vazby by oslabil například dlouhodobý záznam, v němž by při oteplování v horní troposféře
+      Nejistota se týká hlavně velikosti zesílení.{" "}
+      <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC 2021, oddíl 7.4.2.2)</SourceLink>{" "}Dlouhý infračervený záznam vlhkosti vysoko v troposféře navíc
+      vychází jen z míst s jasnou oblohou, takže o oblastech zakrytých oblaky vypovídá hůře.{" "}
+      <SourceLink id="DATA_NOAA_HIRS_UTH_V4">(NOAA IR Sounder UTH v4)</SourceLink>{" "}Závěr o směru vazby by oslabil například dlouhodobý záznam, v němž by při oteplování v horní troposféře
       soustavně ubývalo páry. Zároveň by měření musela ukázat, že tento úbytek zvýšil únik tepelného záření i po
-      oddělení vlivu teploty a oblaků.{" "}
-      <SourceLink id="DOI_10_1073_pnas_1409659111">(Chung a kol. 2014)</SourceLink>{" "}<SourceLink id="DOI_10_1017_9781009157896_009">(IPCC 2021)</SourceLink>
+      oddělení vlivu teploty a oblaků.
     </p>
     <details className="method-details">
       <summary>Co omezuje přesnost jednotlivých zkoušek</summary>
@@ -309,6 +321,7 @@ export function WaterVapourFeedbackArticle() {
     <h2 id="prameny">Prameny, data a podklady</h2>
     <ul>
       <li><SourceLink id="1862_Tyndall">Tyndall 1861</SourceLink>: původní laboratorní měření pohlcování tepelného záření.</li>
+      <li><SourceLink id="DOI_10_1103_PhysRev_2_329">Langmuir 1913</SourceLink>: nasycená pára jako rovnováha mezi vypařováním a kondenzací.</li>
       <li><SourceLink id="1967_Manabe_Wetherald">Manabe a Wetherald 1967</SourceLink>: modelové porovnání zachovaného množství páry a relativní vlhkosti.</li>
       <li><SourceLink id="DOI_10_1175_1520_0477_1990_071_0288_SCCGW">Lindzen 1990</SourceLink>: původní vysušující hypotéza, s. 296–297 a obrázky 7–8.</li>
       <li><SourceLink id="DOI_10_1146_annurev_energy_25_1_441">Held a Soden 2000</SourceLink>: fyzikální základ, historie a porovnání argumentů.</li>
@@ -319,6 +332,7 @@ export function WaterVapourFeedbackArticle() {
       <li><SourceLink id="DOI_10_1073_pnas_1409659111">Chung a kol. 2014</SourceLink>: dlouhodobý signál horní troposféry a modelové zkoušky jeho původu.</li>
       <li><SourceLink id="DOI_10_1073_pnas_1722312115">Byrne a O’Gorman 2018</SourceLink>: propojení teploty a vlhkosti nad souší s oceánem.</li>
       <li><SourceLink id="DOI_10_1002_2018ea000363">Mears a kol. 2018</SourceLink>: dlouhodobá sloupcová pára nad oceány. <SourceLink id="WEB_Remote_Sensing_Systems_Remote_Sensing_Systems_e8e6fee6">RSS</SourceLink> zpřístupňuje navazující měsíční data.</li>
+      <li><SourceLink id="DOI_10_1029_2019GL085782">Zelinka a kol. 2020</SourceLink>: zpětné vazby vypočtené zvlášť pro jednotlivé klimatické modely.</li>
       <li><SourceLink id="2013_NPL_Humidity">Bell 2013, NPL</SourceLink>: definice, nasycení a převody vlhkostních veličin.</li>
       <li><SourceLink id="DOI_10_1017_9781009157896_009">IPCC 2021, kapitola 7</SourceLink>: současná odborná syntéza, zejména oddíl 7.4.2.2.</li>
       <li><SourceLink id="DATA_NOAA_HIRS_UTH_V4">NOAA IR Sounder UTH v4</SourceLink>: veřejná měsíční data a dokumentace. Současná verze rozšiřuje původní záznam, není totožná s verzí použitou v roce 2014.</li>

@@ -48,17 +48,21 @@ export function AlbedoFeedbackArticle() {
       <p>
         Michail Budyko v roce 1969 zkoumal, jak se může rozšířit zalednění, když na Zemi začne dopadat méně slunečního záření.
         V jeho modelu se při počátečním ochlazení rozšířila plocha ledu. Led odrážel více světla, takže k ohřevu povrchu zbývalo méně energie a ochlazení zesílilo.
-        Při počátečním oteplení vedl ústup ledu naopak k většímu pohlcování sluneční energie. Právě tomu, že změna pokrývky zesiluje původní ochlazení či oteplení, říkáme <strong>kladná zpětná vazba</strong>.
+        Pro srovnání spočítal i teploty na Zemi bez polárního ledu. Vysoké šířky by pak byly mnohem teplejší. Stejná úvaha tedy platí i opačně: když led při oteplení ustoupí, povrch pohltí více sluneční energie. Právě tomu, že změna pokrývky zesiluje původní ochlazení či oteplení, říkáme <strong>kladná zpětná vazba</strong>.
         Budyko přidělil ledu a nezaledněným oblastem různou odrazivost předem. Jak silná je tato vazba v přírodě, závisí na skutečném rozdílu mezi povrchy.
-        <SourceLink id="1969_Budyko"> (Budyko 1969)</SourceLink>
+        <SourceLink id="1969_Budyko"> (Budyko 1969, obr. 4–6)</SourceLink>
       </p>
 
       <h4 id="pohlceni">Kolik záření zůstane u povrchu</h4>
       <p>
         Když na pevnině roztaje sníh, sluneční světlo dopadá přímo na půdu nebo vegetaci. Když ustoupí mořský led, odkryje se hladina vody.
-        Tyto povrchy obvykle odrážejí méně světla než sníh a led. Ztmavnout může i pokrývka, která dosud nezmizela, třeba když se na ledu vytvoří jezírka vody z tání.
+        Tyto povrchy obvykle odrážejí méně světla než sníh a led. <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC 2021, oddíl 7.4.2.3)</SourceLink>{" "}
+        Ztmavnout může i pokrývka, která dosud nezmizela, třeba když se na ledu vytvoří jezírka vody z tání. Při měření v Baffinově zálivu odrážel holý led 74 % viditelného světla o vlnové délce 500 nanometrů, jezírko na ledu jen 32 %. Nanometr je miliardtina metru.
+        <SourceLink id="DOI_10_5194_tc_16_3431_2022"> (Vérin a kol. 2022, tab. 2)</SourceLink>
+      </p>
+      <p>
         Ze stejného množství dopadajícího záření pak větší díl zůstane v pokrývce a jejím podkladu. Do tohoto součtu patří i světlo, které projde ledem a pohltí ho až voda pod ním.
-        <SourceLink id="DOI_10_1017_9781009157896_009"> (IPCC 2021, oddíl 7.4.2.3)</SourceLink>
+        <SourceLink id="DOI_10_3189_172756411795931714"> (Perovich a kol. 2011)</SourceLink>
       </p>
       <p>
         Označme dopadající sluneční tok <InlineMath tex={String.raw`S`} /> a odražený podíl, tedy albedo, <InlineMath tex={String.raw`\alpha`} />.
@@ -92,11 +96,12 @@ export function AlbedoFeedbackArticle() {
       <h4 className={styles.testHeading} id="test-laborator">Zkouška 1. Proč záleží na velikosti sněhových zrn?</h4>
       <p>
         Kus čistého ledu může být průhledný, zatímco sníh ze stejného ledu je bílý. Mezi sněhovými zrny je totiž vzduch. Na rozhraních ledu a vzduchu mění světlo směr a část se po opakovaném rozptylu vrací vzhůru.
-        Ve větších zrnech urazí světlo delší dráhu uvnitř ledu, než znovu narazí na rozhraní. Led tak může pohltit větší část záření. Zvlášť dobře je tento rozdíl patrný v blízké infračervené části slunečního záření, na vlnových délkách delších než u viditelného světla.
-        <SourceLink id="DOI_10_5194_tc_3_167_2009"> (Gallet a kol. 2009)</SourceLink>
+        Ve větších zrnech urazí světlo delší dráhu uvnitř ledu, než znovu narazí na rozhraní. Led tak může pohltit větší část záření. <SourceLink id="DOI_10_1029_RG020i001p00067">(Warren 1982, oddíl F)</SourceLink>{" "}
+        Zvlášť dobře je tento rozdíl patrný v blízké infračervené části slunečního záření, na vlnových délkách delších než u viditelného světla.
+        <SourceLink id="DOI_10_1175_1520_0469_1980_037_2712_AMFTSA_2_0_CO_2"> (Wiscombe a Warren 1980, obr. 8)</SourceLink>
       </p>
       <p>
-        Při stejné hmotnosti sněhu mají jemnější zrna dohromady větší povrch. Jean-Charles Gallet a kolegové v roce 2009 zkoušeli, zda vzorek s větším povrchem zrn na kilogram opravdu odráží více záření. Použili dvě vlnové délky, 1 310 a 1 550 nanometrů. Nanometr je miliardtina metru.
+        Při stejné hmotnosti sněhu mají jemnější zrna dohromady větší povrch. Jean-Charles Gallet a kolegové v roce 2009 zkoušeli, zda vzorek s větším povrchem zrn na kilogram opravdu odráží více záření. Použili dvě vlnové délky, 1 310 a 1 550 nanometrů.
         Světlo odražené od vzorku sbírala dutá koule, aby se zachytily i paprsky rozptýlené do stran. Plochu zrn přitom změřili zvlášť. Při velmi nízké teplotě nechali na ledu ulpět metan a z jeho množství určili, jak velký povrch mu byl přístupný.
         <SourceLink id="DOI_10_5194_tc_3_167_2009"> (Gallet a kol. 2009, obr. 2 a 5)</SourceLink>
       </p>
@@ -110,7 +115,7 @@ export function AlbedoFeedbackArticle() {
       <p>
         Na mořském ledu se vrství sníh z několika sněžení a jednotlivé vrstvy se při tání mění různě. Takovou pokrývku v letech 2015 a 2016 sledovali Gauthier Vérin a kolegové u Qikiqtarjuaqu v Baffinově zálivu.
         U jednotlivých vrstev změřili tloušťku, hustotu a povrch zrn připadající na kilogram sněhu. Z těchto vlastností vypočítali, jaká část dopadajícího světla by se měla vrátit nad sníh.
-        Výsledek mohli zkontrolovat při vlnových délkách od 300 do 1 100 nanometrů, kde vedle vlastností sněhu přímo měřili také jeho odraz.
+        Výpočet pro rok 2015 pak porovnali s odrazem, který nad sněhem přímo naměřili při vlnových délkách 500 a 1 000 nanometrů. První patří viditelnému světlu, druhá blízkému infračervenému záření.
         <SourceLink id="DOI_10_5194_tc_16_3431_2022"> (Vérin a kol. 2022)</SourceLink>
       </p>
       <p>
@@ -124,7 +129,7 @@ export function AlbedoFeedbackArticle() {
       <p>
         Oblaka odrážejí část slunečního světla ještě předtím, než dopadne na sníh nebo vodu. Ovlivňují také to, kolik světla odraženého povrchem projde zpět do vesmíru. Změna odrazu se proto nad oblaky obvykle projeví slaběji než přímo nad povrchem.
         Mark Flanner a kolegové vyšli z <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#odrazivost-snehu-a-ledu">měsíčních map sněhu a mořského ledu</Link> z let 1979–2008. Pro každou změnu pokrývky počítali, jak se změní množství světla vracejícího se do vesmíru.
-        Přenos světla atmosférou popsali čtyřmi způsoby. Dva vycházely z klimatických modelů a dva z družicových údajů o oblacích.
+        Přenos světla atmosférou s oblaky popsali čtyřmi způsoby. Dva vycházely z klimatických modelů a dva z družicových údajů o oblacích. Další dva výpočty pro oblohu bez oblaků zde neukazujeme.
         <SourceLink id="DOI_10_1038_ngeo1062"> (Flanner a kol. 2011, tab. 2)</SourceLink>
       </p>
       <p>
@@ -166,12 +171,13 @@ export function AlbedoFeedbackArticle() {
       <p>
         Z měření záření víme, kolik sluneční energie v oblasti zůstane. Jak se změní teplota, záleží na tom, kam se tato energie dostane.
         Voda mezi krami se může ohřát a část tepla předat ledu zespodu. Během samotného tání se energie spotřebovává na přeměnu ledu ve vodu, i když teplota tajícího ledu zůstává stejná.
-        Část tepla může oceán také uchovat a předat vzduchu až později.
-        <SourceLink id="DOI_10_3189_172756411795931714"> (Perovich a kol. 2011)</SourceLink>
+        <SourceLink id="DOI_10_3189_172756411795931714"> (Perovich a kol. 2011)</SourceLink>{" "}
+        Část tepla může oceán také uchovat a předat vzduchu až později. Mark Serreze a kolegové to v roce 2009 zkoumali v reanalýzách, tedy v průběhu počasí zpětně dopočítaném modelem z dostupných měření. Vzduch nad Severním ledovým oceánem se na podzim nejvíce oteplil u hladiny, a to v oblastech, kde v září ubylo ledu.
+        <SourceLink id="DOI_10_5194_tc_3_11_2009"> (Serreze a kol. 2009)</SourceLink>
       </p>
       <p>
-        Donald Perovich a kolegové v létě 2008 u sedmi arktických bójí porovnali odhad energie pohlcené okolní otevřenou vodou s tím, kolik ledu odtálo shora a kolik zespodu.
-        Větší příjem sluneční energie ve vodě provázelo větší tání především na spodní straně ker, právě tam, kde se voda ledu dotýká.
+        Donald Perovich a kolegové v létě 2008 u sedmi arktických bójí porovnali odhad energie pohlcené okolní otevřenou vodou s táním zespodu a odhad energie pohlcené ledem s táním shora.
+        Těsný vztah vyšel jen mezi ohřevem vody a táním na spodní straně ker, právě tam, kde se voda ledu dotýká. Tání shora souviselo s energií pohlcenou v ledu jen slabě.
         Podrobnosti ukazuje <Link href="/mechanismy/vznik-tani-a-pohyb-morskeho-ledu/#test-boje">porovnání tání u jednotlivých bójí</Link>.
         <SourceLink id="DOI_10_3189_172756411795931714"> (Perovich a kol. 2011, obr. 3)</SourceLink>
       </p>
@@ -206,7 +212,9 @@ export function AlbedoFeedbackArticle() {
       Mezivládní panel pro změnu klimatu (IPCC) v roce 2021 shrnul měření, fyzikální výpočty i klimatické modely do odhadu, který vztahuje změnu v příjmu záření ke změně teploty.
       Když globální průměrná teplota u povrchu vzroste o 1 °C, změna odrazivosti povrchu podle tohoto odhadu zvýší příjem sluneční energie v průměru za celou Zemi přibližně o 0,35 W/m².
       Pravděpodobné rozmezí činí 0,25–0,45 W/m² na stupeň. Tento vztah vyjadřuje, nakolik změna odrazivosti už probíhající oteplování zesiluje.
-      <SourceLink id="DOI_10_1017_9781009157896_009"> (IPCC 2021, oddíl 7.4.2.3)</SourceLink>
+      <SourceLink id="DOI_10_1017_9781009157896_009"> (IPCC 2021, oddíl 7.4.2.3)</SourceLink>{" "}
+      Jedním z podkladů byla práce Petera Caldwella a kolegů z roku 2016. Z pokusů se čtyřnásobným množstvím oxidu uhličitého v ovzduší spočítali tuto hodnotu pro 28 klimatických modelů. Vyšlo jim 0,16 až 0,56 W/m² na stupeň, v průměru přibližně 0,37.
+      <SourceLink id="DOI_10_1175_JCLI_D_15_0352_1"> (Caldwell a kol. 2016, tab. 1)</SourceLink>
     </p>
 
     <h2 id="nejistoty">Proč se odhady velikosti účinku liší</h2>
@@ -218,8 +226,8 @@ export function AlbedoFeedbackArticle() {
     <details className="article-details">
       <summary>Podrobnosti k měření a srovnání odhadů</summary>
       <p>
-        Převod mezi odrazem a plochou sněhových zrn závisí na vlnové délce, hustotě a typu sněhu. V přírodě přistupují nerovnosti povrchu, vrstvy různého stáří a nečistoty.
-        Přímé srovnání s měřením v Baffinově zálivu prověřilo výpočet v pásmu 300–1 100 nanometrů. V dalších částech slunečního spektra závisí odhad na tom, jak dobře výpočet zachytí pohlcování světla v ledu a v nečistotách.
+        Převod mezi odrazem a plochou sněhových zrn závisí na vlnové délce a hustotě sněhu. Vliv tvaru zrn autoři v měření nezjistili, ale započítali jej do nejistoty. V přírodě přistupují nerovnosti povrchu, vrstvy různého stáří a nečistoty.
+        Přímé srovnání s měřením v Baffinově zálivu prověřilo výpočet při vlnových délkách 500 a 1 000 nanometrů. V ostatních částech slunečního spektra závisí odhad na tom, jak dobře výpočet zachytí pohlcování světla v ledu a v nečistotách.
         <SourceLink id="DOI_10_5194_tc_3_167_2009"> (Gallet a kol. 2009)</SourceLink>
         <SourceLink id="DOI_10_5194_tc_16_3431_2022"> (Vérin a kol. 2022)</SourceLink>
       </p>
@@ -256,11 +264,14 @@ export function AlbedoFeedbackArticle() {
     <ul>
       <li><SourceLink id="1969_Budyko">Budyko 1969</SourceLink>: historický model vazby mezi ledem, odrazem a teplotou.</li>
       <li><SourceLink id="DOI_10_5194_tc_3_167_2009">Gallet a kol. 2009</SourceLink>: laboratorní aparatura, nezávislé určení plochy zrn a kalibrace odrazu.</li>
+      <li><SourceLink id="DOI_10_1175_1520_0469_1980_037_2712_AMFTSA_2_0_CO_2">Wiscombe a Warren 1980</SourceLink> a <SourceLink id="DOI_10_1029_RG020i001p00067">Warren 1982</SourceLink>: výpočet odrazu čistého sněhu a vysvětlení vlivu velikosti zrn.</li>
       <li><SourceLink id="DOI_10_1038_ngeo1062">Flanner a kol. 2011</SourceLink>: metody, vstupní datové produkty a tabulka 2. <a href={`${media}/flanner-2011-tabulka-2.csv`}>Veřejný přepis použitých čísel</a>.</li>
       <li><SourceLink id="DOI_10_1073_pnas_1318201111">Pistone a kol. 2014</SourceLink>: článek i doplňkové metody, CERES SSF Terra Edition 2.6 a Bootstrap v2. Rozdíl měřeného a rekonstruovaného období ukazuje obr. 4.</li>
       <li><SourceLink id="DOI_10_5194_tc_16_3431_2022">Vérin a kol. 2022</SourceLink>: sněhové profily, spektrální měření a model TARTES. Oddíl dostupnosti uvádí odkazy na terénní data Green Edge a kód modelu.</li>
       <li><SourceLink id="DOI_10_1029_2023jg007833">Richardson a kol. 2024</SourceLink> a <SourceLink id="DOI_10_6084_m9_figshare_24226177_v2">data SPRUCE, verze 2</SourceLink>: sníh odvozený z fotografií, metody pokusu a statistický rozbor místního teplotního účinku.</li>
       <li><SourceLink id="DOI_10_3189_172756411795931714">Perovich a kol. 2011</SourceLink>: terénní kontrola slunečního ohřevu vody a tání ledu.</li>
+      <li><SourceLink id="DOI_10_5194_tc_3_11_2009">Serreze a kol. 2009</SourceLink>: podzimní oteplení vzduchu nad oblastmi s úbytkem mořského ledu.</li>
+      <li><SourceLink id="DOI_10_1175_JCLI_D_15_0352_1">Caldwell a kol. 2016</SourceLink>: zpětná vazba povrchové odrazivosti v jednotlivých klimatických modelech.</li>
       <li><SourceLink id="DOI_10_1017_9781009157896_009">IPCC 2021, kapitola 7</SourceLink>: oddíl 7.4.2.3, zhodnocení povrchové odrazivosti a globální zpětné vazby.</li>
       <li><SourceLink id="MEDIA_ALBEDO_2026">Podklady grafiky a výpočtů</SourceLink>: zdroje, licence, rozdíl mezi tabulkou a textem studie, <a href={`${media}/grafika.mjs`}>kreslicí skript</a> a <a href={`${media}/vypocty.mjs`}>reprodukční výpočet</a>.</li>
     </ul>

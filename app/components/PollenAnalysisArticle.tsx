@@ -26,7 +26,9 @@ export function PollenAnalysisArticle() {
           Zrna postupně klesají ke dnu a ukládají se spolu s jemným materiálem.
           Nové usazeniny překrývají starší, takže v různých hloubkách zůstává
           pyl z různých období.{" "}
-          <SourceLink id="WEB_USGS_Paleoclimate_Proxies">(USGS: původ a ukládání pylu)</SourceLink>
+          <SourceLink id="WEB_USGS_Paleoclimate_Proxies">(USGS: původ a šíření pylu)</SourceLink>{" "}
+          <SourceLink id="WEB_NPS_Florissant_Microscopic">(NPS: ukládání pylu v jezeře, s. 2)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1016_j_earscirev_2020_103384">(Chevalier a kol. 2020, oddíl 3.2.2 a obrázek 4)</SourceLink>
         </p>
         <p>
           Uchovat se může především odolná vnější stěna zrna.
@@ -40,11 +42,14 @@ export function PollenAnalysisArticle() {
         </p>
         <p>
           Podobu zrna můžeme porovnat s pylem dnešních známých rostlin.
+          Slouží k tomu srovnávací preparáty z rostlin, jejichž druh je
+          spolehlivě určený.{" "}
+          <SourceLink id="DOI_10_1080_01916122_2021_1878305">(Riding 2021, oddíl 11.5)</SourceLink>{" "}
           Sledujeme tvar, velikost, kresbu povrchu a počet i rozmístění
           otvorů a rýh ve stěně. Kombinace těchto znaků umožňuje přiřadit
           zrno k určité skupině rostlin. Tím vzniká spojení mezi drobným
           nálezem v usazenině a vegetací, která pyl vytvořila.{" "}
-          <SourceLink id="WEB_NPS_Florissant_Microscopic">(NPS: rozpoznávání fosilního pylu)</SourceLink>
+          <SourceLink id="WEB_NPS_Florissant_Microscopic">(NPS: rozpoznávací znaky pylu, s. 2)</SourceLink>
         </p>
 
         <h3>Odběr a příprava vzorku</h3>
@@ -98,7 +103,8 @@ export function PollenAnalysisArticle() {
           Pylový typ sdružuje zrna se stejnými rozpoznávacími znaky.
           Jeden typ proto může zahrnovat více blízce příbuzných druhů.
           Výsledkem počítání je tabulka s počtem zrn v každé skupině.{" "}
-          <SourceLink id="DOI_10_1080_01916122_2021_1878305">(Riding 2021, práce s pylovými preparáty)</SourceLink>
+          <SourceLink id="DOI_10_1016_j_earscirev_2020_103384">(Chevalier a kol. 2020, oddíl 3.2.3, pylové typy)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_cp_8_1287_2012">(Andreev a kol. 2012, počítání zrn)</SourceLink>
         </p>
         <p>
           Pro porovnání vzorků převedeme počty na procenta. Nejdříve
@@ -124,12 +130,12 @@ export function PollenAnalysisArticle() {
         <h3>Jak získáme časový záznam vegetace</h3>
         <p>
           Každá tabulka zatím patří k určité hloubce. Pro sledování změn
-          v čase k ní potřebujeme přiřadit stáří. U mladších jezerních
+          v čase k ní potřebujeme přiřadit stáří. U mladších
           usazenin lze datovat například zachované rostlinné zbytky
           radiouhlíkovou metodou. Ta využívá postupný úbytek radioaktivního
           uhlíku po odumření organismu. Několik datovaných úrovní poskytne
           opěrné body, mezi nimiž sestavíme vztah hloubky a stáří.{" "}
-          <SourceLink id="DOI_10_5194_cp_8_1287_2012">(Andreev a kol. 2012, datování rostlinného materiálu)</SourceLink>
+          <SourceLink id="DOI_10_5194_cp_8_1287_2012">(Andreev a kol. 2012, datování jader z okolí jezera Elgygytgyn)</SourceLink>
         </p>
         <p>
           Dlouhé záznamy potřebují i další časová vodítka. U jezera
@@ -167,7 +173,8 @@ export function PollenAnalysisArticle() {
           vzorky pylu. U každého známe pylové složení a údaje o místní
           teplotě či srážkách. Vznikne referenční soubor, který propojuje
           pozorovaná pylová společenstva s klimatickými podmínkami.{" "}
-          <SourceLink id="DOI_10_1016_j_earscirev_2020_103384">(Chevalier a kol. 2020, moderní referenční soubory)</SourceLink>
+          <SourceLink id="DOI_10_1016_j_earscirev_2020_103384">(Chevalier a kol. 2020, moderní referenční soubory)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_essd_15_2235_2023">(Herzschuhová a kol. 2023, oddíl 2.1, soubor z 15 379 míst)</SourceLink>
         </p>
         <p>
           Jedním postupem je hledání moderních obdob. Složení starého
@@ -176,7 +183,8 @@ export function PollenAnalysisArticle() {
           známého klimatu vypočítáme odhad pro minulost. Při váženém průměru
           dostanou podobnější vzorky větší vliv. Postup využívá předpoklad,
           že obdobné rostlinné společenstvo mělo obdobné nároky na klima.{" "}
-          <SourceLink id="DOI_10_1016_j_earscirev_2020_103384">(Chevalier a kol. 2020, metoda moderních obdob)</SourceLink>
+          <SourceLink id="DOI_10_1016_j_earscirev_2020_103384">(Chevalier a kol. 2020, oddíl 5.3.1, metoda moderních obdob)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_essd_15_2235_2023">(Herzschuhová a kol. 2023, oddíl 2.2, použití metody)</SourceLink>
         </p>
         <p>
           Výstupem může být například průměrná červencová teplota
@@ -234,6 +242,7 @@ export function PollenAnalysisArticle() {
           Protože různým rozsivkám vyhovuje jiné chemické prostředí,
           získáváme tak informace například o někdejší slanosti vody
           nebo změnách pobřežních mokřadů.{" "}
+          <SourceLink id="REPORT_UCL_ECRC_3_Juggins_1993">(Juggins a kol. 1993, vztah rozsivek a slanosti jezer)</SourceLink>{" "}
           <SourceLink id="DOI_10_3133_fs20103115">(Smithová a Flocks 2010, rozbor rozsivek)</SourceLink>
         </p>
         <p>
@@ -242,6 +251,7 @@ export function PollenAnalysisArticle() {
           o prostředí, ve kterém žili, včetně teploty vody.
           Spojení různých skupin mikrofosilií rozšiřuje pohled
           z okolní souše na samotné vodní prostředí.{" "}
+          <SourceLink id="DOI_10_5194_cp_9_859_2013">(Telford a kol. 2013, společenstva dírkovců a teplota vody)</SourceLink>{" "}
           <SourceLink id="WEB_USGS_Paleoclimate_Proxies">(USGS: mořské biologické ukazatele)</SourceLink>
         </p>
 
@@ -249,7 +259,8 @@ export function PollenAnalysisArticle() {
         <p>
           Výsledek ovlivňuje množství a doprava pylu, jeho uchování,
           datování i volba dnešních vzorků pro srovnání. Procento pylu
-          proto neodpovídá přímo procentu plochy pokryté rostlinou.
+          proto neodpovídá přímo procentu plochy pokryté rostlinou.{" "}
+          <SourceLink id="DOI_10_1016_j_earscirev_2020_103384">(Chevalier a kol. 2020, oddíl 3.2.2)</SourceLink>{" "}
           V souboru LegacyClimate měla metoda moderních obdob při kontrole
           na vynechávaných dnešních vzorcích souhrnnou chybu odhadu
           červencové teploty, označovanou RMSEP, v průměru 1,90 °C.
@@ -269,17 +280,19 @@ export function PollenAnalysisArticle() {
             vzorky, znalost šíření pylu a porovnání s většími rostlinnými
             zbytky, například semeny. Ty mohou doložit místní výskyt rostliny.{" "}
             <SourceLink id="DOI_10_1016_j_earscirev_2020_103384">(Chevalier a kol. 2020)</SourceLink>{" "}
-            <SourceLink id="WEB_USGS_Paleoclimate_Proxies">(USGS: rostlinné zbytky)</SourceLink>
+            <SourceLink id="DOI_10_5194_cp_8_1287_2012">(Andreev a kol. 2012, semena modřínu jako doklad místního výskytu)</SourceLink>
           </p>
           <h3>Uchování, počítání a stáří</h3>
           <p>
-            Poškozená zrna se určují hůře a různé typy mohou rozklad
-            přežívat různě. Rozbor zahrnuje jen spočítanou část vzorku,
+            Podrobnost určení závisí i na tom, jak dobře se zrno zachovalo.
+            Různé typy navíc mohou rozklad přežívat různě.{" "}
+            <SourceLink id="DOI_10_5194_bg_23_9249_2026">(Hoffman a kol. 2026, úvod)</SourceLink>{" "}
+            Rozbor zahrnuje jen spočítanou část vzorku,
             takže zvláště málo zastoupené typy zachycujeme méně jistě.
             V publikovaném postupu pro oblast Elgygytgyn autoři počítali
             nejméně 250 pylových zrn na vzorek. Tento počet popisuje
             jejich provedení, není obecnou zárukou přesnosti.{" "}
-            <SourceLink id="DOI_10_1080_01916122_2021_1878305">(Riding 2021)</SourceLink>{" "}
+            <SourceLink id="DOI_10_1016_j_earscirev_2020_103384">(Chevalier a kol. 2020, oddíl 3.2.1)</SourceLink>{" "}
             <SourceLink id="DOI_10_5194_cp_8_1287_2012">(Andreev a kol. 2012)</SourceLink>
           </p>
           <p>
@@ -304,13 +317,14 @@ export function PollenAnalysisArticle() {
             <SourceLink id="DOI_10_5194_essd_15_2235_2023">(Herzschuhová a kol. 2023, křížové ověření a meze)</SourceLink>
           </p>
           <p>
-            Vegetaci mění také požáry, půda a lidské zásahy.
+            Vegetaci mění také požáry, množství živin v půdě a lidské zásahy.
             Klimatický výklad proto porovnáváme s dalšími záznamy
             a posuzujeme, zda změnu dokáže vysvětlit jiný vliv.
             Při porovnání dvou výpočtových metod nad stejnými pylovými
             daty kontrolujeme citlivost výpočtu. Nezískáváme tím druhé
             nezávislé měření minulého klimatu.{" "}
             <SourceLink id="DOI_10_5194_cp_16_799_2020">(Dietzeová a kol. 2020, vegetace a požáry)</SourceLink>{" "}
+            <SourceLink id="DOI_10_5194_bg_23_9249_2026">(Hoffman a kol. 2026, živiny v půdě a hospodaření)</SourceLink>{" "}
             <SourceLink id="DOI_10_1016_j_earscirev_2020_103384">(Chevalier a kol. 2020, vyhodnocení rekonstrukcí)</SourceLink>
           </p>
         </details>
@@ -382,7 +396,8 @@ export function PollenAnalysisArticle() {
           Proměna složení odpovídá rozšíření keřové vegetace na úkor
           otevřené krajiny s vysokým zastoupením trav a pelyňků.
           V regionálním výkladu patří k přechodu z chladné doby ledové
-          do teplejšího meziledového období. Přesnou teplotu jsme tímto
+          do teplejšího meziledového období. Autoři pro ně z nálezů pylu
+          modřínu a olše usuzují i na modřínový les blízko jezera. Přesnou teplotu jsme tímto
           součtem nevypočítali. K ní by bylo třeba navázat popsané
           porovnání s moderními pylovými soubory.{" "}
           <SourceLink id="DOI_10_5194_cp_16_799_2020">(Dietzeová a kol. 2020, vegetační a klimatický kontext)</SourceLink>

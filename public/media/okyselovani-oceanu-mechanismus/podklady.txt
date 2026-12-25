@@ -29,7 +29,7 @@ s obrázkem 1. Povrchová vrstva stanice ALOHA: 0–30 m.
 První dvě hodnoty popisují období říjen 1988 až prosinec 2007.
 Přímé měření: duben 1992 až červen 1998 a červen 2003 až prosinec 2007.
 pH je na celkové stupnici a při podmínkách odběru. Přímé optické měření
-probíhalo při 25 °C, přepočet na podmínky odběru používá chemické vztahy.
+probíhalo při 25 °C, přepočet na podmínky odběru používá empirické vztahy.
 Roční sklony a jejich standardní chyby jsou v aloha-trendy.csv.
 Na desetiletí převádíme sklon i jeho standardní chybu násobením deseti.
 Úsečky představují ±1 standardní chybu sklonu, nikoli 95% interval.

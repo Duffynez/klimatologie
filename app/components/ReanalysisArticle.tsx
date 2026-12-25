@@ -24,11 +24,13 @@ export function ReanalysisArticle() {
         <p>
           Stav atmosféry popisujeme souborem hodnot v různých místech a výškách.
           Patří k nim tlak, teplota, množství vodní páry a směr i rychlost větru.
-          Atmosférický model rozděluje prostor do výpočetní sítě. Pomocí rovnic
-          pohybu a zachování hmoty a energie počítá, jak se tento stav postupně
-          mění. Vítr například přenáší teplo a vodní páru do sousedních oblastí.
-          Změna na jednom místě proto ovlivňuje i další části atmosféry.{" "}
-          <SourceLink id="WEB_ECMWF_Bouttier_Courtier_Assimilation">(modelový stav a jeho vývoj)</SourceLink>
+          Atmosférický model rozděluje prostor do výpočetní sítě.{" "}
+          <SourceLink id="WEB_ECMWF_Bouttier_Courtier_Assimilation">(modelový stav, oddíl 2.1)</SourceLink>{" "}
+          Pomocí rovnic pohybu a zachování hmoty a energie počítá, jak se tento
+          stav postupně mění. Vítr například přenáší teplo a vodní páru
+          do sousedních oblastí. Změna na jednom místě proto ovlivňuje i další
+          části atmosféry.{" "}
+          <SourceLink id="DOI_10_21957_83wouv80">(rovnice modelu ECMWF použitého v ERA5, oddíl 2.1)</SourceLink>
         </p>
         <p>
           Model potřebuje také podmínky na svých hranicích. Pro 20CRv3 jsou
@@ -236,12 +238,13 @@ export function ReanalysisArticle() {
           Souvislé pokrytí ERA5 pomáhá také při
           <Link href="/pozorovani/narust-vlhkosti/#srovnani-s-reanalyzou"> porovnání záznamů vlhkosti</Link>.
           Výpočet lze omezit na stejná místa, která pokrývají stanice,
-          a porovnat jej s výsledkem za celou oblast.
+          a porovnat jej s výsledkem za celou oblast.{" "}
+          <SourceLink id="DOI_10_1029_2022jd036728">(Allan a kol. 2022, doplnění míst bez měření)</SourceLink>{" "}
+          <SourceLink id="WEB_NOAA_State_of_the_Climate_in_2024_tabulka_2_8_4784f00d">(Willett a kol. 2025, ERA5 omezená na místa se stanicemi, tabulka 2.6)</SourceLink>{" "}
           Hodinové teploty se využívají i při zkoumání
           <Link href="/pozorovani/vlny-veder/#era5"> vln veder</Link>.
           V obou případech je podkladem rekonstrukce spojující model
           s pozorováními.{" "}
-          <SourceLink id="DOI_10_1029_2022jd036728">(Allan a kol. 2022, vlhkost a pokrytí)</SourceLink>{" "}
           <SourceLink id="DOI_10_1002_qj_3803">(Hersbach a kol. 2020, údaje ERA5)</SourceLink>
         </p>
 
@@ -263,7 +266,8 @@ export function ReanalysisArticle() {
           rozebírá pozorování <Link href="/pozorovani/tepelny-obsah-oceanu/#srovnani">obsahu tepla v oceánu</Link>.
           Reanalýzy a rekonstrukce založené přímo na profilech mohou sdílet
           část vstupních měření, i když je prostorově propojují odlišným způsobem.{" "}
-          <SourceLink id="DOI_10_3389_feart_2021_698876">(vstupy a vyhodnocení GLORYS12)</SourceLink>
+          <SourceLink id="DOI_10_3389_feart_2021_698876">(vstupy a vyhodnocení GLORYS12)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_essd_16_3517_2024">(Cheng a kol. 2024, vstupní profily rekonstrukce IAPv4, oddíl 2.1)</SourceLink>
         </p>
 
         <h3 id="piomas">Modelový záznam objemu mořského ledu</h3>
@@ -296,7 +300,7 @@ export function ReanalysisArticle() {
           proměny výšky tlakové hladiny než předchozí verze 20CRv2c.
           Takové porovnání dokládá, že přízemní tlak může prostřednictvím
           modelu poskytovat užitečnou informaci i o atmosféře nad povrchem.{" "}
-          <SourceLink id="DOI_10_1175_JCLI_D_20_0505_1">(nezávislá výšková měření, oddíl 3d)</SourceLink>
+          <SourceLink id="DOI_10_1175_JCLI_D_20_0505_1">(nezávislá výšková měření, oddíl 4d)</SourceLink>
         </p>
         <details className="method-details">
           <summary>Co omezuje přesnost a jak byla kontrolována</summary>
@@ -304,24 +308,28 @@ export function ReanalysisArticle() {
             Pozorovací síť se v čase mění. Přestože reanalýza používá sjednocený
             systém, přibývající stanice nebo družicové přístroje mohou měnit
             její vlastnosti. Dlouhodobé trendy proto porovnáváme také se
-            staničními soubory a jinými postupy. Rozdílné reanalýzy často
-            sdílejí měření, takže jejich shoda není plně nezávislou kontrolou.
-            Některé části 20CR jsou přímo určeny převzatými údaji, například
-            teplotou mořského povrchu. Také dobové meteorologické mapy mohou
-            sdílet tlakové údaje s reanalýzou, a jejich porovnání proto
-            nepředstavuje zcela nezávislé ověření.{" "}
-            <SourceLink id="DOI_10_1175_JCLI_D_20_0505_1">(porovnání a společné vstupy)</SourceLink>
+            staničními soubory a jinými postupy.{" "}
+            <SourceLink id="DOI_10_1002_qj_3803">(proměny pozorovací sítě a vstupy ERA5, oddíly 5.1 a 10.4)</SourceLink>{" "}
+            Tlak u povrchu zapojuje 20CRv3, ale také například reanalýzy
+            ERA-20C a ERA5. Některé části 20CR jsou navíc přímo určeny
+            převzatými údaji, například teplotou mořského povrchu.{" "}
+            <SourceLink id="DOI_10_1175_JCLI_D_20_0505_1">(vstupy reanalýz, oddíly 1 a 2)</SourceLink>{" "}
+            Z toho vyvozujeme, že shoda reanalýz není plně nezávislou kontrolou,
+            protože mohou sdílet část měření. Tlakové údaje mohou s reanalýzou
+            sdílet i dobové meteorologické mapy. Ani porovnání s nimi proto
+            nepovažujeme za zcela nezávislé ověření.
           </p>
           <p>
             Soubor 80 realizací zachycuje jen omezený výběr možných stavů.
-            20CRv3 proto upravuje jeho rozptýlení také podle zjišťovaných
-            rozdílů mezi předpovědí a měřeními. Nejistota měřeného tlaku
+            Zapojení měření jeho rozptýlení zmenší. Aby nevycházelo příliš
+            malé, 20CRv3 toto rozptýlení částečně vrací k hodnotě před zapojením
+            měření, nejvíce tam, kde je pozorovací síť hustá. Nejistota měřeného tlaku
             zahrnuje chybu přístroje i rozdíl mezi místními podmínkami
             a jejich modelovým zastoupením. Výstupní rozestup 1° je vlastnost
             sítě, nikoli doklad přesnosti nebo schopnosti rozlišit všechny
             místní jevy. Srážky a další veličiny, které 20CR přímo neasimiluje,
             jsou výrazně závislé na modelovém popisu dějů.{" "}
-            <SourceLink id="DOI_10_1002_qj_3598">(úpravy rozptylu a modelové vlivy)</SourceLink>
+            <SourceLink id="DOI_10_1002_qj_3598">(úpravy rozptýlení, oddíl 3.1, a modelové vlivy)</SourceLink>
           </p>
           <p>
             Kontrola v Lindenbergu porovnávala mimo jiné výšku, ve které
@@ -355,7 +363,7 @@ export function ReanalysisArticle() {
           Pro vlastní výpočet vybereme bod <strong>41° s. š., 74° z. d.</strong>,
           poblíž New Yorku, a období od 10. března 00 UTC do 15. března 21 UTC.
           UTC je jednotný světový čas, kterým sladíme všechny záznamy.{" "}
-          <SourceLink id="DOI_10_1175_JCLI_D_20_0505_1">(rekonstrukce bouře, oddíl 3a)</SourceLink>
+          <SourceLink id="DOI_10_1175_JCLI_D_20_0505_1">(rekonstrukce bouře, oddíl 3)</SourceLink>
         </p>
         <p>
           Začínáme u veřejně dostupného výstupu reanalýzy, tedy u již

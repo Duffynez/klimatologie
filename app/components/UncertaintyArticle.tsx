@@ -221,7 +221,7 @@ export function UncertaintyArticle() {
           prostoru a času. Které z těchto složek se vztahují k přízemním
           a družicovým údajům, rozebírá pozorování
           <Link href="/pozorovani/narust-vlhkosti/#nejistota"> vlhkosti atmosféry</Link>.{" "}
-          <SourceLink id="DOI_10_5194_cp_10_1983_2014">(Willettová a kol. 2014, oddíly 4 a 6)</SourceLink>
+          <SourceLink id="DOI_10_5194_cp_10_1983_2014">(Willettová a kol. 2014, oddíly 4 a 5, obrázek 13)</SourceLink>
         </p>
         <figure className="article-figure">
           <Image src="/media/uncertainty/workflow.svg" width={760} height={1100}
@@ -286,7 +286,9 @@ export function UncertaintyArticle() {
           se znovu vypočte prostorový záznam. Rozdíly výsledků ukazují citlivost
           na zastoupení míst. Další opakování mění hodnoty podle nejistoty
           měření a variability, kterou odběry nezachytí. Výsledný interval
-          tak zahrnuje i způsob sestavení globálního záznamu.{" "}
+          tak spojuje vliv rozmístění stanic, proměnlivosti ovzduší mezi
+          odběry a nejistoty měření. Možnou odchylku ze samotného způsobu
+          výpočtu NOAA zmiňuje, ale do intervalu ji nezahrnuje.{" "}
           <SourceLink id="WEB_NOAA_MBL_Reference_Method">(NOAA: metodika MBL, oddíl 8)</SourceLink>
         </p>
 
@@ -340,9 +342,10 @@ export function UncertaintyArticle() {
             Opakovaná měření zachytí jen vlivy, které se při opakování
             skutečně mění. Stálý posun společné reference proto vyhodnocujeme
             zvlášť. Také typ A a typ B označují způsob vyhodnocení, nikoli
-            automaticky náhodnou a soustavnou chybu. Při slučování hlídáme,
-            aby stejný příspěvek nebyl zahrnut dvakrát.{" "}
-            <SourceLink id="DOI_10_6028_NIST_tn_1297">(původ a rozlišení příspěvků)</SourceLink>
+            automaticky náhodnou a soustavnou chybu.{" "}
+            <SourceLink id="DOI_10_6028_NIST_tn_1297">(původ a rozlišení příspěvků)</SourceLink>{" "}
+            Při slučování hlídáme, aby stejný příspěvek nebyl zahrnut dvakrát.{" "}
+            <SourceLink id="DOI_10_59161_JCGM100_2008E">(GUM, oddíl 4.3.10)</SourceLink>
           </p>
           <p>
             Jednoduchý přenos pomocí místních sklonů ověřujeme u silně

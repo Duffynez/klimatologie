@@ -104,7 +104,8 @@ export function EarthEnergyBalanceArticle() {
             <strong>Pohlcený tok přitom rostl</strong> o 0,65 ± 0,17 W/m²
             za deset let, s 90% intervalem spolehlivosti. Oba toky jsou přepočtené na
             plochu celé Země. Více energie se pohltilo díky poklesu odrazu, zatímco
-            příkon měl směr opačný, než předpovídá hypotéza silnějšího Slunce.{' '}
+            změnu příkonu označili autoři za zanedbatelnou. Hypotéza silnějšího Slunce
+            přitom předpovídá jeho růst.{' '}
             <SourceLink id="DOI_10_1029_2021GL093047">(Loeb a kol. 2021, oddíl 3.2)</SourceLink>
           </p>
 
@@ -113,9 +114,11 @@ export function EarthEnergyBalanceArticle() {
             Rind a kolegové porovnali výpočty pro silnější a slabší Slunce. V jednotlivých
             pokusech měnili, zda může reagovat teplota oceánského povrchu a množství ozonu.
             Tím rozlišili ohřev vzduchu od povrchu a přímý ohřev ve stratosféře.
-            Při silnějším Slunci model vypočetl ohřev troposféry i horní stratosféry,
-            s různou velikostí podle výšky, místa a roční doby.{' '}
-            <SourceLink id="DOI_10_1029_2008JD010114">(Rind a kol. 2008, oddíly 2 a 4)</SourceLink>
+            Při silnějším Slunci model vypočetl výrazný ohřev horní stratosféry.
+            Troposféra se ve většině pokusů také oteplila, ale slaběji a často
+            jen v mezích náhodného kolísání. Velikost ohřevu se lišila podle výšky,
+            místa a roční doby.{' '}
+            <SourceLink id="DOI_10_1029_2008JD010114">(Rind a kol. 2008, oddíly 2, 4.1.1, 4.2.1 a 5)</SourceLink>
           </p>
           <p>
             Steinerová a kolegové porovnali změny teplot v jednotlivých vrstvách.
@@ -146,23 +149,35 @@ export function EarthEnergyBalanceArticle() {
             a povrch se otepluje. Teplejší voda pak mění, kde vzniká déšť a jak proudí
             vzduch. Tím může pasáty dále oslabit. Tento společný výkyv
             oceánu a atmosféry známe v teplé fázi jako El Niño.{' '}
-            <SourceLink id="DOI_10_1175_BJERKNES_1969">(Bjerknes 1969, oddíly 2–4)</SourceLink>
+            <SourceLink id="DOI_10_1175_BJERKNES_1969">(Bjerknes 1969, oddíly 1–5)</SourceLink>
           </p>
           <p>
             Při předávání tepla získá vzduch právě tolik energie, kolik jí voda odevzdá.
             Část přenosu zajišťuje odpar. Energie odebraná vodě se uvolní ve vzduchu,
             když pára zkondenzuje na kapičky. Součet energie vody a vzduchu se tímto
             přenosem nezmění.{' '}
+            <SourceLink id="2016_OpenStax_University_Physics_2">(University Physics, oddíly 1.5 a 3.3)</SourceLink>{' '}
             <SourceLink id="WEB_NASA_Earth_Energy_Budget">(NASA, přenos energie mezi povrchem a atmosférou)</SourceLink>
           </p>
           <p>
             Kolísání ale může změnit také množství energie, které Zemi opouští.
             Změní-li se například oblaka, může planeta odrážet méně světla a více
             ho pohltit. Oblaka současně ovlivňují únik tepelného záření. Když se zmenší
-            součet těchto dvou ztrát, v klimatickém systému skutečně přibude energie.
-            Vedle přesunu tepla mezi vodou a vzduchem proto musíme ověřit i tuto možnost.{' '}
-            <SourceLink id="WEB_NASA_Earth_Energy_Budget">(NASA, příjem a výdej záření)</SourceLink>{' '}
-            <SourceLink id="DOI_10_1017_9781009157896_005">(IPCC AR6, rámeček 3.1 a oddíl 3.7)</SourceLink>
+            součet těchto dvou ztrát, v klimatickém systému skutečně přibude energie.{' '}
+            <SourceLink id="WEB_NASA_Earth_Energy_Budget">(NASA, příjem a výdej záření)</SourceLink>
+          </p>
+          <p>
+            Příkladem je pacifická dekádová oscilace, rozsáhlé kolísání teplot hladiny
+            a oblačnosti v Tichém oceánu. V její kladné fázi se ohřívá hladina ve východní
+            části oceánu, ubývá nad ní nízkých oblaků a pohltí se tam více slunečního
+            záření. Do této fáze oscilace přešla v roce 2014 a růst pohlceného záření
+            byl potom rychlejší než předtím.{' '}
+            <SourceLink id="DOI_10_1029_2021GL093047">(Loeb a kol. 2021, oddíl 3.2)</SourceLink>{' '}
+            Podle souhrnu IPCC kolísání v řádu desetiletí teplo hlavně přesouvá
+            a příjem ani výdej záření celé Země mění jen slabě.{' '}
+            <SourceLink id="DOI_10_1017_9781009157896_005">(IPCC AR6, rámeček 3.1)</SourceLink>{' '}
+            Vedle přesunu tepla mezi vodou a vzduchem proto musíme ověřit i to,
+            jak velký přebytek energie dokáže kolísání vytvořit.
           </p>
           <figure id="prirozene-kolisani-schema" className={`article-figure ${styles.explanatoryFigure}`}>
             <div className={styles.figureScroll} tabIndex={0} role="region"
@@ -199,7 +214,9 @@ export function EarthEnergyBalanceArticle() {
             Inventura v úvodu zkoumá, zda přírůstek v jedné části Země nevyvažují ztráty
             v jiné. Von Schuckmannová a kolegové z měřených změn teploty vody, vzduchu
             a půdy odvodili, kolik energie tyto složky získaly či ztratily. Připočetli
-            i energii potřebnou k roztátí ledu. Za roky 1971–2020 vyšly kladně všechny
+            i energii potřebnou k roztátí ledu. Malou část tepla uloženou v jezerech,
+            řekách a tajícím permafrostu, dlouhodobě zmrzlé půdě, určili převážně
+            modelovým výpočtem. Za roky 1971–2020 vyšly kladně všechny
             čtyři složky a celkový přírůstek zůstal kladný i na spodní hranici
             intervalu spolehlivosti. Pouhý přesun už přítomného tepla takový součet
             nevytvoří.{' '}
@@ -278,8 +295,8 @@ export function EarthEnergyBalanceArticle() {
             tedy podíl vodní páry vzhledem k nasycení vzduchu při dané teplotě.
             Když se vzduch ohřál, stejný podíl nasycení znamenal více páry.
             Ta zesilovala počáteční účinek CO₂. Při jeho zdvojnásobení vyšlo
-            v tomto výpočtu oteplení povrchu přibližně o 2 °C.{' '}
-            <SourceLink id="1967_Manabe_Wetherald">(Manabe a Wetherald 1967)</SourceLink>
+            v tomto výpočtu oteplení povrchu asi o 2,3 °C.{' '}
+            <SourceLink id="1967_Manabe_Wetherald">(Manabe a Wetherald 1967, oddíl 5)</SourceLink>
           </p>
 
           <h4 id="lidske-pusobeni-princip" className={styles.subheading}>Proč se povrch otepluje a stratosféra chladne</h4>
@@ -388,13 +405,23 @@ export function EarthEnergyBalanceArticle() {
             <SourceLink id="DOI_10_1126_science_1112418">(Barnett a kol. 2005, obr. 1)</SourceLink>
           </p>
           <p>
-            Autoři porovnali sílu a rozložení naměřeného ohřevu s výpočty dvou modelů.
-            Při stálých vnějších vlivech bylo samotné kolísání oproti měření slabé.
+            Autoři porovnali sílu a rozložení naměřeného ohřevu s výpočty klimatického
+            modelu. Při stálých vnějších vlivech bylo samotné kolísání oproti měření slabé.
             Pozorovaný ohřev nevysvětlilo ani započtení změn Slunce a sopečné činnosti.
-            Po zahrnutí lidských vlivů oba modely zachytily jeho podstatné rysy.
+            Po zahrnutí lidských vlivů model zachytil jeho podstatné rysy. Potvrdil to
+            i druhý, nezávisle vyvinutý model, který spojil lidské a přirozené vlivy.
             Tento test prověřil příčinu ohřevu přímo v prostředí, kam připadá
             většina přibývající energie.{' '}
-            <SourceLink id="DOI_10_1126_science_1112418">(Barnett a kol. 2005, obr. 2–3)</SourceLink>
+            <SourceLink id="DOI_10_1126_science_1112418">(Barnett a kol. 2005, obr. 2, 3 a 5)</SourceLink>
+          </p>
+          <p>
+            Gleckler a kolegové později porovnali měření s novější skupinou modelů,
+            a to i ve větších hloubkách. Ohřev horních 700 metrů v letech 1971–2005 byl
+            v měřeních i ve výpočtech se skutečnými vnějšími vlivy až na výjimky
+            zřetelně silnější než 35leté výkyvy při stálých vnějších vlivech. V průměru modelů kolísání
+            výrazně převýšil i ohřev hlubších vrstev. Ve výpočtech od 19. století rostl
+            obsah tepla hlavně kvůli přibývání skleníkových plynů.{' '}
+            <SourceLink id="DOI_10_1038_nclimate2915">(Gleckler a kol. 2016, obr. 1 a 2)</SourceLink>
           </p>
           <p>
             Souhrn studií umožnil posoudit i velikost lidského příspěvku.
@@ -466,9 +493,14 @@ export function EarthEnergyBalanceArticle() {
           vyzařuje hlavně troposféra, tak vzroste příspěvek vyšších vrstev.
           Ty bývají chladnější a vyzařují slaběji. V těchto pásmech proto uniká
           méně záření. Když při původních teplotách sečteme změny napříč spektrem,
-          celkový výdej tepelného záření klesne. Jak se účinek liší v jednotlivých pásmech,
-          objasňuje <Link href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/">výklad přenosu tepelného záření při růstu CO₂</Link>.{' '}
-          <SourceLink id="1967_Manabe_Wetherald">(Manabe a Wetherald 1967)</SourceLink>
+          celkový výdej tepelného záření klesne.{' '}
+          <SourceLink id="DOI_10_1016_S0065_2687_08_60171_5">(Manabe 1983, s. 45–46)</SourceLink>{' '}
+          <SourceLink id="1967_Manabe_Wetherald">(Manabe a Wetherald 1967, oddíl 4c)</SourceLink>{' '}
+          Rozbor družicových spekter z let 2003–2021 přisoudil růstu CO₂ úbytek záření
+          na okrajích jeho hlavního pásma. V samém středu pásma, odkud do vesmíru září
+          stratosféra, působil přidaný plyn opačně.{' '}
+          <SourceLink id="DOI_10_1029_2023GL103947">(Raghuraman a kol. 2023, oddíl 3 a obr. 2)</SourceLink>{' '}
+          Podrobněji to objasňuje <Link href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/">výklad přenosu tepelného záření při růstu CO₂</Link>.
         </p>
 
         <h3 id="nerovnovaha-a-teplota">Proč se nejvíc energie ukládá v oceánu</h3>
@@ -485,7 +517,7 @@ export function EarthEnergyBalanceArticle() {
           hlouběji. I malá změna teploty v tak velké hmotnosti vody proto představuje
           velké množství uložené energie. To vysvětluje, proč v bilanci z úvodu
           převládá přírůstek v oceánu.{' '}
-          <SourceLink id="2016_OpenStax_University_Physics_2">(University Physics, oddíl 1.5)</SourceLink>{' '}
+          <SourceLink id="2016_OpenStax_University_Physics_2">(University Physics, oddíly 1.4 a 1.5)</SourceLink>{' '}
           <SourceLink id="DOI_10_5194_essd_16_3517_2024">(Cheng a kol. 2024)</SourceLink>
         </p>
 
@@ -497,7 +529,7 @@ export function EarthEnergyBalanceArticle() {
           vztah se v této části spektra od výsledků odchyloval. Celkový výkon
           ideálního černého tělesa, které pohltí všechno dopadající záření, udává
           Stefanův–Boltzmannův zákon.{' '}
-          <SourceLink id="DOI_10_1086_140874">(Rubens a Kurlbaum 1901, obr. 2 a 3)</SourceLink>{' '}
+          <SourceLink id="DOI_10_1086_140874">(Rubens a Kurlbaum 1901, obr. 2 a 3 a s. 346)</SourceLink>{' '}
           <SourceLink id="DOI_10_1002_andp_19013090310">(Planck 1901)</SourceLink>
         </p>
         <Equation tex={String.raw`F = \sigma T^4`} />
@@ -534,7 +566,10 @@ export function EarthEnergyBalanceArticle() {
           drobné částice a kapičky rozptýlené ve vzduchu. Mění množství odraženého
           světla i vlastnosti oblaků a v souhrnu tlumí část oteplení vyvolaného
           skleníkovými plyny.{' '}
-          <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, oddíl 7.3)</SourceLink>
+          <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, oddíl 7.3)</SourceLink>{' '}
+          Také v porovnání sedmnácti klimatických modelů vyšel účinek
+          lidských aerosolů v roce 2014 záporný, v průměru −1,01 W/m² vůči roku 1850.{' '}
+          <SourceLink id="DOI_10_5194_acp_20_9591_2020">(Smith a kol. 2020, oddíl 5.3.1)</SourceLink>
         </p>
         <p>
           Země může více vyzařovat a přitom získávat energii stále rychleji.
@@ -561,7 +596,7 @@ export function EarthEnergyBalanceArticle() {
           průměrný čistý příjem 0,48 ± 0,10 W/m².
           I několik desetin wattu na metr čtvereční tedy za půlstoletí stačí
           na pozorovaný přírůstek energie.{' '}
-          <SourceLink id="2016_OpenStax_University_Physics_2">(University Physics, oddíl 3.3)</SourceLink>{' '}
+          <SourceLink id="2016_OpenStax_University_Physics_2">(University Physics, oddíly 1.6 a 3.3)</SourceLink>{' '}
           <SourceLink id="DOI_10_5194_essd_15_1675_2023">(von Schuckmannová a kol. 2023)</SourceLink>
         </p>
 
@@ -574,7 +609,7 @@ export function EarthEnergyBalanceArticle() {
           sledují odražené světlo a tepelné záření unikající do vesmíru.
           Oceánské sondy měří teplotu v různých hloubkách. Z jejího vývoje
           autoři vypočítali rychlost ukládání energie v horních 2 000 metrech.{' '}
-          <SourceLink id="DOI_10_1029_2021GL093047">(Loeb a kol. 2021, oddíl 3.1)</SourceLink>
+          <SourceLink id="DOI_10_1029_2021GL093047">(Loeb a kol. 2021, oddíly 2.1, 2.2 a 3.1)</SourceLink>
         </p>
         <p>
           Od poloviny roku 2005 do poloviny roku 2019 rostl družicový čistý
@@ -604,17 +639,21 @@ export function EarthEnergyBalanceArticle() {
           rostoucí přebytek záření projevil i v rychlejším přibývání tepla
           pod hladinou.{' '}
           <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">(Loeb a kol. 2018, kalibrace EBAF)</SourceLink>{' '}
-          <SourceLink id="DOI_10_1029_2021GL093047">(Loeb a kol. 2021, oddíl 3.1)</SourceLink>
+          <SourceLink id="DOI_10_1029_2021GL093047">(Loeb a kol. 2021, oddíly 2.1 a 3.1)</SourceLink>
         </p>
 
         <h3 id="nejistoty">Co se v bilanci ještě zpřesňuje</h3>
         <p>
-          Největší prostor ke zpřesnění zbývá v tom, kolik k bilanci přispěly
-          jednotlivé plyny, aerosoly, změny oblačnosti a přirozené kolísání.
-          Jejich podíly ovlivňují hlavně výklad změn v jednotlivých desetiletích
-          a odhad toho, jak rychle se oceán bude dál ohřívat.{' '}
-          <SourceLink id="DOI_10_1017_9781009157896_005">(IPCC AR6, oddíly 3.5.1 a 3.8)</SourceLink>{' '}
-          <SourceLink id="DOI_10_1038_s41467_021_24544_4">(Raghuraman a kol. 2021, diskuse)</SourceLink>
+          Nejistota zůstává v tom, kolik k bilanci přispěly jednotlivé vlivy.
+          V součtu působení plynů, částic a dalších vnějších vlivů od roku 1971
+          pochází nejvíc nejistoty od lidských aerosolů.{' '}
+          <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, kapitola 7, rámeček 7.2)</SourceLink>{' '}
+          Modely se rozcházejí v tom, jak na ně reagují oblaka.{' '}
+          <SourceLink id="DOI_10_5194_acp_20_9591_2020">(Smith a kol. 2020, oddíl 5.3.1)</SourceLink>{' '}
+          Výklad změn v jednotlivých desetiletích ovlivňuje také přirozené kolísání.
+          Obrat pacifické dekádové oscilace by podle Loeba a kolegů pravděpodobně
+          zpomalil ukládání tepla.{' '}
+          <SourceLink id="DOI_10_1029_2021GL093047">(Loeb a kol. 2021, oddíl 4)</SourceLink>
         </p>
         <details className="method-details">
           <summary>Podrobnosti nejistot a dalších testů</summary>
@@ -640,7 +679,7 @@ export function EarthEnergyBalanceArticle() {
             a menší ochlazení dolní stratosféry než měření. Odpovídalo rozložení
             změn mezi vrstvami a zeměpisnými šířkami. Jejich přesnou velikost
             modely zachytily hůř.{' '}
-            <SourceLink id="DOI_10_1073_pnas_1305332110">(Santer a kol. 2013, diskuse)</SourceLink>
+            <SourceLink id="DOI_10_1073_pnas_1305332110">(Santer a kol. 2013, oddíl Sensitivity Tests)</SourceLink>
           </p>
           <p>
             Celkový 95% interval družicového trendu v práci Raghuramana a kolegů
@@ -714,7 +753,7 @@ export function EarthEnergyBalanceArticle() {
               <li><SourceLink id="1967_Manabe_Wetherald">Manabe a Wetherald 1967</SourceLink>: výpočet teplotní odezvy atmosféry.</li>
               <li><SourceLink id="DOI_10_1016_S0065_2687_08_60171_5">Manabe 1983</SourceLink>: fyzikální vysvětlení oteplování povrchu a troposféry a ochlazování stratosféry, s. 45–47.</li>
               <li><SourceLink id="DOI_10_1175_BJERKNES_1969">Bjerknes 1969</SourceLink>: vzájemné působení rovníkového Pacifiku a atmosféry při teplých epizodách.</li>
-              <li><SourceLink id="2016_OpenStax_University_Physics_2">University Physics, svazek 2</SourceLink>: otevřená učebnice, oddíly 1.5, 1.6 a 3.3.</li>
+              <li><SourceLink id="2016_OpenStax_University_Physics_2">University Physics, svazek 2</SourceLink>: otevřená učebnice, oddíly 1.4, 1.5, 1.6 a 3.3.</li>
               <li><SourceLink id="DOI_10_1175_2007JCLI2110_1">Soden a kol. 2008</SourceLink>: oddělení teplotní odezvy a zpětných vazeb.</li>
               <li><SourceLink id="WEB_NASA_Earth_Energy_Budget">NASA: Climate and Earth’s Energy Budget</SourceLink>: vymezení globálních toků a jejich velikosti.</li>
             </ul>
@@ -727,6 +766,7 @@ export function EarthEnergyBalanceArticle() {
               <li><SourceLink id="DOI_10_1029_2008JD010114">Rind a kol. 2008</SourceLink>: modelové oddělení slunečního ohřevu přes povrch a přes stratosféru, podklad vysvětlujícího obrázku.</li>
               <li><SourceLink id="DOI_10_1175_jcli_d_19_0998_1">Steinerová a kol. 2020</SourceLink>: porovnání pozorovaných teplotních změn od troposféry po horní stratosféru za roky 1979–2018.</li>
               <li><SourceLink id="DOI_10_1126_science_1112418">Barnett a kol. 2005</SourceLink>: rozložení ohřevu v oceánu a porovnání přirozených a lidských vlivů.</li>
+              <li><SourceLink id="DOI_10_1038_nclimate2915">Gleckler a kol. 2016</SourceLink>: porovnání ohřevu oceánu v různých hloubkách s modely, veřejný rukopis.</li>
               <li><SourceLink id="DOI_10_1038_nature12534">Kosaka a Xie 2013</SourceLink>: modelový pokus s předepsaným vývojem rovníkového Pacifiku a zpomalením povrchového oteplování.</li>
               <li><SourceLink id="DOI_10_1073_pnas_1305332110">Santer a kol. 2013</SourceLink>: test výškového a zeměpisného rozložení změn teploty atmosféry.</li>
               <li><SourceLink id="DOI_10_1038_nature14240">Feldman a kol. 2015</SourceLink>: test příspěvku rostoucího CO₂ k záření na povrch, dvě stanice v letech 2000–2010.</li>
@@ -735,6 +775,8 @@ export function EarthEnergyBalanceArticle() {
               <li><SourceLink id="DOI_10_1029_2021GL093047">Loeb a kol. 2021</SourceLink>: porovnání družic a oceánských měření, oddíl 3.1 a obr. 1.</li>
               <li><SourceLink id="DOI_10_5194_essd_15_1675_2023">Von Schuckmannová a kol. 2023</SourceLink>: inventura energie, oddíl 6 a obr. 8.</li>
               <li><SourceLink id="DOI_10_1038_s41467_021_24544_4">Raghuraman a kol. 2021</SourceLink>: test vnitřní proměnlivosti a vnějšího působení. Oddíly Data availability a Code availability odkazují na veřejná data a výpočetní kód.</li>
+              <li><SourceLink id="DOI_10_1029_2023GL103947">Raghuraman a kol. 2023</SourceLink>: změny spektra tepelného záření odcházejícího do vesmíru a příspěvek skleníkových plynů, roky 2003–2021.</li>
+              <li><SourceLink id="DOI_10_5194_acp_20_9591_2020">Smith a kol. 2020</SourceLink>: účinek aerosolů a dalších vlivů v sedmnácti klimatických modelech.</li>
               <li><SourceLink id="DOI_10_1017_9781009157896_005">IPCC AR6, kapitola 3</SourceLink>: souhrnné odborné posouzení lidského vlivu, zejména oddíl 3.5.1 o oceánu.</li>
               <li><SourceLink id="DOI_10_1017_9781009157896_009">IPCC AR6, kapitola 7</SourceLink>: ukládání energie v klimatickém systému a souhrn radiačních účinků plynů a aerosolů, oddíly 7.2 a 7.3.</li>
             </ul>
