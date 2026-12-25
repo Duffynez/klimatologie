@@ -13,6 +13,7 @@ import { IceSheetProjectionArticle } from "../../components/IceSheetProjectionAr
 import { PageLead } from "../../components/PageLead";
 import { SoilMoistureDroughtProjectionArticle } from "../../components/SoilMoistureDroughtProjectionArticle";
 import { SourceLink } from "../../components/SourceLink";
+import { SnowSeasonProjectionArticle } from "../../components/SnowSeasonProjectionArticle";
 import { SummerRunoffProjectionArticle } from "../../components/SummerRunoffProjectionArticle";
 import { TropicalCycloneIntensityProjectionArticle } from "../../components/TropicalCycloneIntensityProjectionArticle";
 import { projectionArticleSlugs, projectionBySlug, projections } from "../../data/projections";
@@ -62,6 +63,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "ledove-prikrovy" && <IceSheetProjectionArticle />}
       {slug === "arkticke-zari" && <ArcticSeptemberProjectionArticle />}
       {slug === "letni-prutok" && <SummerRunoffProjectionArticle />}
+      {slug === "snih-v-ceskych-horach" && <SnowSeasonProjectionArticle />}
       {slug === "delka-vln-veder" && <HeatwaveDurationProjectionArticle />}
       {slug === "hmotnost-svetovych-ledovcu" && <GlacierMassProjectionArticle />}
       {slug === "nejdestivejsi-den" && <HeaviestDayProjectionArticle />}

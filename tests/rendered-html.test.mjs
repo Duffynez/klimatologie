@@ -1899,6 +1899,48 @@ test("the summer runoff projection follows the projection standard and shows the
   }
 });
 
+test("the snow season projection follows the projection standard and shows published and computed values", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "snih-v-ceskych-horach";
+  const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
+  const figures = ["hlavni-vysledek", "vypocet", "mereni", "mesice", "vyska", "prubeh", "srovnani-s-merenim", "srovnani-studii"];
+  const [html, json, computed, script, calculation, ...graphics] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    asset("data.json"),
+    asset("vypocty.json"),
+    asset("graf.py"),
+    asset("vypocet.py"),
+    ...figures.map(name => asset(`${name}.svg`)),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  assert.match(body, /<figure\b[^>]*\bid="graf"/);
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/);
+  const data = JSON.parse(json);
+  assert.deepEqual(data.jenicek2021.snowDaysChange, { "RCP2.6": -22, "RCP8.5": -82, source: "oddíl 3.1" });
+  assert.deepEqual(data.jenicek2021.boundaryChains.snowPoorDry.snowDays, [131, 39]);
+  const own = JSON.parse(computed);
+  assert.deepEqual(own.dny.borderUplands["600-1000"].rcp85["2071to2100"].change_days, { mean: -47, min: -57, max: -31, n: 23 });
+  assert.equal(own.stanice.average.trend.perDecade, -5.8);
+  assert.equal(own.crocus.change_percent.RCP85["2070to2099"].all.mean, -67);
+  assert.ok(script.includes("data.json") && script.includes("vypocty.json") && calculation.includes("10.5281/zenodo.6489002"));
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  for (const value of ["−22", "−82", "−14", "−47"]) assert.ok(graphics[0].includes(`>${value}</text>`), value);
+  for (const id of ["DOI_10_1016_j_ejrh_2021_100899", "DATA_Projekce_Snehova_Sezona_2026", "DOI_10_5281_zenodo_5109574",
+    "DOI_10_5194_tc_15_1343_2021", "DOC_Nedelcev_2026_Disertace", "DOI_10_1007_s00704_019_02770_7",
+    "DOI_10_1007_s10584_016_1806_y", "DOI_10_1038_s41467_018_03629_7", "DOI_10_5194_hess_26_3037_2022",
+    "DOI_10_5281_zenodo_6489002", "DOI_10_5194_tc_17_567_2023", "DOI_10_1016_j_cliser_2021_100215",
+    "DOI_10_5281_zenodo_15190216", "DOI_10_5194_tc_17_3617_2023", "DOI_10_3390_atmos11010046", "DOI_10_5194_tc_11_517_2017"]) {
+    assert.ok(body.includes(id), id);
+  }
+});
+
 test("the heaviest day projection follows the projection standard and shows the CMIP6 values", async () => {
   const site = new URL("dist/client/", root);
   const slug = "nejdestivejsi-den";
@@ -2320,6 +2362,7 @@ test("links each projection topic and consequence to observations, a mechanism a
     "globalni-otepleni", "cetnost-mimoradne-horkych-dnu", "delka-vln-veder", "nejdestivejsi-den",
     "letni-prutok", "sucho-a-pudni-vlhkost", "nejsilnejsi-tropicke-cyklony", "hmotnost-svetovych-ledovcu",
     "arkticke-zari", "ledove-prikrovy", "atlanticka-cirkulace", "okyselovani-oceanu",
+    "snih-v-ceskych-horach",
   ]);
   for (const [, name, count, group] of projectionGroups) {
     const tiles = [...group.matchAll(tilePattern)];

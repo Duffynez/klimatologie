@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="380" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 380" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Naměřený počet dní se sněhem na pěti stanicích u šumavské hranice, zimy 1962–2018</title>
+	<desc>Průměr pěti stanic klesl ze 143 dní v zimách 1962–1990 na 126 dní v zimách 1991–2018. Jednotlivé zimy kolísají zhruba od 80 do 190 dní.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="380"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-380)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="380" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="356" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,712) scale(1,-1)">Dní se sněhem na hranici Šumavy ubývá</text>
+			<text x="14" y="338" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,676) scale(1,-1)">Počet dní v zimě se sněhem alespoň 1 cm, měření</text>
+			<path d="M 50,70 L 420,70 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="31.768" y="66.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,132) scale(1,-1)">40</text>
+			<path d="M 50,101 L 420,101 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="31.768" y="97.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,194) scale(1,-1)">60</text>
+			<path d="M 50,132 L 420,132 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="31.768" y="128.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,256) scale(1,-1)">80</text>
+			<path d="M 50,163 L 420,163 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.652" y="159.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,318) scale(1,-1)">100</text>
+			<path d="M 50,194 L 420,194 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.652" y="190.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,380) scale(1,-1)">120</text>
+			<path d="M 50,225 L 420,225 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.652" y="221.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,442) scale(1,-1)">140</text>
+			<path d="M 50,256 L 420,256 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.652" y="252.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,504) scale(1,-1)">160</text>
+			<path d="M 50,287 L 420,287 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.652" y="283.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,566) scale(1,-1)">180</text>
+			<path d="M 50,318 L 420,318 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.652" y="314.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,628) scale(1,-1)">200</text>
+			<text x="90.62514285714286" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">1970</text>
+			<text x="156.69657142857145" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">1980</text>
+			<text x="222.768" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">1990</text>
+			<text x="288.8394285714285" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">2000</text>
+			<text x="354.91085714285714" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">2010</text>
+			<polygon points="50 240.5, 56.60714 257.55, 63.21429 190.9, 69.82143 237.4, 76.42857 251.35, 83.03571 279.25, 89.64286 249.8, 96.25 217.25, 102.8571 273.05, 109.4643 238.95, 116.0714 195.55, 122.6786 279.25, 129.2857 259.1, 135.8929 310.25, 142.5 259.1, 149.1071 225, 155.7143 273.05, 162.3214 265.3, 168.9286 274.6, 175.5357 235.85, 182.1429 294.75, 188.75 215.7, 195.3571 256, 201.9643 218.8, 208.5714 266.85, 215.1786 226.55, 221.7857 231.2, 228.3929 228.1, 235 173.85, 241.6071 212.6, 248.2143 276.15, 254.8214 246.7, 261.4286 243.6, 268.0357 220.35, 274.6429 271.5, 281.25 248.25, 287.8571 178.5, 294.4643 263.75, 301.0714 256, 307.6786 178.5, 314.2857 225, 320.8929 181.6, 327.5 226.55, 334.1071 256, 340.7143 254.45, 347.3214 138.2, 353.9286 248.25, 360.5357 231.2, 367.1429 209.5, 373.75 206.4, 380.3571 201.75, 386.9643 234.3, 393.5714 178.5, 400.1786 186.25, 406.7857 175.4, 413.3929 214.15, 420 240.5, 420 223.45, 413.3929 152.15, 406.7857 87.05, 400.1786 108.75, 393.5714 74.65, 386.9643 181.6, 380.3571 176.95, 373.75 133.55, 367.1429 175.4, 360.5357 217.25, 353.9286 173.85, 347.3214 76.2, 340.7143 240.5, 334.1071 198.65, 327.5 200.2, 320.8929 150.6, 314.2857 195.55, 307.6786 158.35, 301.0714 229.65, 294.4643 234.3, 287.8571 114.95, 281.25 195.55, 274.6429 254.45, 268.0357 192.45, 261.4286 207.95, 254.8214 184.7, 248.2143 232.75, 241.6071 178.5, 235 155.25, 228.3929 197.1, 221.7857 192.45, 215.1786 198.65, 208.5714 231.2, 201.9643 190.9, 195.3571 223.45, 188.75 192.45, 182.1429 257.55, 175.5357 197.1, 168.9286 240.5, 162.3214 212.6, 155.7143 232.75, 149.1071 192.45, 142.5 232.75, 135.8929 249.8, 129.2857 220.35, 122.6786 240.5, 116.0714 97.9, 109.4643 203.3, 102.8571 252.9, 96.25 183.15, 89.64286 223.45, 83.03571 252.9, 76.42857 201.75, 69.82143 209.5, 63.21429 166.1, 56.60714 234.3, 50 218.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,89%,88%); fill-rule: evenodd;"/>
+			<polyline points="50 230.58, 56.60714 248.87, 63.21429 174.47, 69.82143 225.93, 76.42857 235.23, 83.03571 263.285, 89.64286 236.78, 96.25 204.23, 102.8571 265.145, 109.4643 227.17, 116.0714 146.725, 122.6786 268.09, 129.2857 241.43, 135.8929 287.155, 142.5 246.08, 149.1071 210.43, 155.7143 253.83, 162.3214 236.16, 168.9286 259.1, 175.5357 217.56, 182.1429 281.42, 188.75 199.115, 195.3571 232.905, 201.9643 204.54, 208.5714 251.66, 215.1786 214.46, 221.7857 216.63, 228.3929 210.74, 235 167.96, 241.6071 198.03, 248.2143 259.1, 254.8214 216.32, 261.4286 226.24, 268.0357 206.09, 274.6429 265.3, 281.25 213.53, 287.8571 138.51, 294.4643 247.32, 301.0714 244.84, 307.6786 168.89, 314.2857 211.98, 320.8929 167.96, 327.5 211.05, 334.1071 224.07, 340.7143 248.56, 347.3214 111.54, 353.9286 225.31, 360.5357 226.24, 367.1429 196.79, 373.75 184.855, 380.3571 189.97, 386.9643 219.73, 393.5714 149.67, 400.1786 161.76, 406.7857 148.43, 413.3929 196.79, 420 230.425" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polyline points="50 229.65, 235 229.65" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2.4; fill: None; fill-rule: evenodd; stroke-dasharray: 6, 3;"/>
+			<text x="97.356" y="304.05" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(54%,35%,16%); stroke:none;" transform="translate(0,608) scale(1,-1)">průměr 143 dní</text>
+			<polyline points="241.6071 203.3, 420 203.3" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2.4; fill: None; fill-rule: evenodd; stroke-dasharray: 6, 3;"/>
+			<text x="285.65957142857144" y="296.3" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(54%,35%,16%); stroke:none;" transform="translate(0,592) scale(1,-1)">průměr 126 dní</text>
+			<text x="14" y="32" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,64) scale(1,-1)">Čára: průměr pěti stanic v 823 až 1 015 m. Šedý pás: nejnižší a nejvyšší stanice.</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Data: Deutscher Wetterdienst v souboru Matiu a kol. (2021).</text>
+		</g>
+	</g>
+</svg>
