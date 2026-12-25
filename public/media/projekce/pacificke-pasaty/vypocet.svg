@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Postup výpočtu změny rozdílu teplot od scénáře po rozpětí modelů</title>
+	<desc>Scénář emisí vstupuje do modelu Země. V modelu MPI-ESM1-2-LR klesne rozdíl teplot z 3,09 na 2,72 °C, tedy o 0,37 °C. Stejný výpočet ve 43 modelech dává medián −0,36 °C.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="500"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="500" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="476" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,952) scale(1,-1)">Jak vznikne jedno číslo</text>
+			<rect x="14" y="392" width="412" height="66" rx="6" ry="6" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="26" y="439" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,878) scale(1,-1)">1. Vstup</text>
+			<text x="26" y="421" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,842) scale(1,-1)">Budoucí množství skleníkových plynů a aerosolů,</text>
+			<text x="26" y="405" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,810) scale(1,-1)">zde střední emise (SSP2-4.5)</text>
+			<path d="M 220,390 L 220,382 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 376, 215 384, 225 384" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="292" width="412" height="82" rx="6" ry="6" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="26" y="355" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(18%,43%,62%); stroke:none;" transform="translate(0,710) scale(1,-1)">2. Model Země, zde MPI-ESM1-2-LR</text>
+			<text x="26" y="337" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,674) scale(1,-1)">Počítá společně ovzduší, oceán, led a pevninu</text>
+			<text x="26" y="321" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,642) scale(1,-1)">od roku 1850 do roku 2100, výsledkem jsou</text>
+			<text x="26" y="305" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,610) scale(1,-1)">měsíční mapy teploty hladiny a tlaku</text>
+			<path d="M 220,290 L 220,282 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 276, 215 284, 225 284" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="192" width="412" height="82" rx="6" ry="6" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="26" y="255" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,510) scale(1,-1)">3. Rozdíl západ minus východ</text>
+			<text x="26" y="237" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,474) scale(1,-1)">průměr let 1850–1900: 3,09 °C</text>
+			<text x="26" y="221" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,442) scale(1,-1)">průměr let 2081–2100: 2,72 °C</text>
+			<text x="26" y="205" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,410) scale(1,-1)">změna: −0,37 °C</text>
+			<path d="M 220,190 L 220,182 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 176, 215 184, 225 184" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="40" width="412" height="134" rx="6" ry="6" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="26" y="155" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,310) scale(1,-1)">4. Totéž ve 43 modelech</text>
+			<text x="26" y="137" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,274) scale(1,-1)">medián −0,36 °C, prostředních 90 % −0,70 až −0,03 °C</text>
+			<path d="M 60,72 L 60,114 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="41.6355" y="57" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,114) scale(1,-1)">−1,0 °C</text>
+			<path d="M 193.333333,72 L 193.333333,114 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="174.96883333333335" y="57" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,114) scale(1,-1)">−0,5 °C</text>
+			<path d="M 326.666667,72 L 326.666667,114 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="315.9086666666667" y="57" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,114) scale(1,-1)">0 °C</text>
+			<circle cx="21.06666666666669" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="84.53333333333333" cy="101" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="135.20000000000002" cy="106" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="172.0" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="173.06666666666666" cy="101" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="174.93333333333334" cy="106" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="179.46666666666664" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="186.93333333333334" cy="101" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="188.26666666666665" cy="106" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="190.13333333333333" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="193.33333333333334" cy="101" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="196.26666666666668" cy="106" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="199.73333333333335" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="206.39999999999998" cy="101" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="212.26666666666665" cy="106" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="218.66666666666666" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="221.33333333333334" cy="101" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="222.93333333333334" cy="106" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="226.93333333333334" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="229.06666666666666" cy="101" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="229.06666666666666" cy="106" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="231.73333333333335" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="233.33333333333334" cy="101" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="242.4" cy="106" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="242.93333333333334" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="247.4666666666667" cy="101" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="247.4666666666667" cy="106" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="248.53333333333336" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="250.4" cy="101" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="250.4" cy="106" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="267.4666666666667" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="269.33333333333337" cy="101" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="270.1333333333333" cy="106" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="286.6666666666667" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="287.73333333333335" cy="101" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="293.6" cy="106" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="293.6" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="294.1333333333333" cy="101" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="314.4" cy="106" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="314.4" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="319.2" cy="101" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="333.6" cy="106" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="349.06666666666666" cy="96" r="2.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,85%,74%); fill-rule: evenodd;"/>
+			<circle cx="229.06666666666666" cy="101" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,62%); fill-rule: evenodd;"/>
+			<path d="M 138.88,82 L 318.72,82 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 138.88,77 L 138.88,87 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 318.72,77 L 318.72,87 Z" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<rect x="187.12" y="77.5" width="105.6586666666667" height="9.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<path d="M 231.733333,75.5 L 231.733333,88.5 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 9.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Data: CMIP6 (Google Cloud). Výpočet a graf: Klimatologie.eu. Modrá tečka je model z příkladu.</text>
+		</g>
+	</g>
+</svg>

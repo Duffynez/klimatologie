@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="480" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 480" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Změna teploty hladiny a srážek podél rovníku v Pacifiku při středních emisích</title>
+	<desc>Medián oteplení hladiny roste od 2,1 °C na západě po 2,7 °C na východě. Srážek přibude v mediánu nejvíc kolem 180° zeměpisné délky, o 1,5 mm za den, u Indonésie se medián téměř nemění.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="480"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-480)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="480" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="456" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,912) scale(1,-1)">Východ se ohřeje víc, déšť přibude uprostřed</text>
+			<text x="14" y="437" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,874) scale(1,-1)">Rovník, střední emise (SSP2-4.5), 2081–2100 oproti 1850–1900</text>
+			<polygon points="71.25 292.728, 93.75 290.264, 116.25 287.844, 138.75 287.58, 161.25 295.588, 183.75 294.312, 206.25 297.04, 228.75 300.032, 251.25 303.332, 273.75 307.688, 296.25 307.028, 318.75 305.4, 341.25 306.896, 363.75 311.076, 386.25 310.856, 408.75 308.744, 408.75 378.924, 386.25 384.072, 363.75 386.008, 341.25 385.172, 318.75 384.38, 296.25 381.74, 273.75 380.86, 251.25 380.024, 228.75 379.496, 206.25 377.868, 183.75 374.744, 161.25 370.168, 138.75 366.868, 116.25 364.184, 93.75 361.368, 71.25 357.848" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,81%,77%); fill-rule: evenodd;"/>
+			<path d="M 60,268 L 420,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="26.06" y="264.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,528) scale(1,-1)">+1 °C</text>
+			<path d="M 60,312 L 420,312 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="26.06" y="308.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,616) scale(1,-1)">+2 °C</text>
+			<path d="M 60,356 L 420,356 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="26.06" y="352.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,704) scale(1,-1)">+3 °C</text>
+			<path d="M 60,400 L 420,400 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="26.06" y="396.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,792) scale(1,-1)">+4 °C</text>
+			<polyline points="71.25 319.128, 93.75 319.876, 116.25 317.808, 138.75 317.28, 161.25 321.24, 183.75 325.64, 206.25 329.116, 228.75 331.404, 251.25 333.428, 273.75 335.012, 296.25 337.96, 318.75 339.896, 341.25 339.412, 363.75 341.216, 386.25 341.084, 408.75 330.392" style="stroke: rgb(69%,27%,17%); stroke-linecap: butt; stroke-width: 2.8; fill: None; fill-rule: evenodd;"/>
+			<text x="14" y="412" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,824) scale(1,-1)">Teplota hladiny</text>
+			<path d="M 60,268 L 60,264 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="44.379999999999995" y="252" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,504) scale(1,-1)">120° v.</text>
+			<path d="M 127.5,268 L 127.5,264 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="111.88" y="252" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,504) scale(1,-1)">150° v.</text>
+			<path d="M 195,268 L 195,264 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="184.66" y="252" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,504) scale(1,-1)">180°</text>
+			<path d="M 262.5,268 L 262.5,264 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="246.88" y="252" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,504) scale(1,-1)">150° z.</text>
+			<path d="M 330,268 L 330,264 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="314.38" y="252" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,504) scale(1,-1)">120° z.</text>
+			<path d="M 397.5,268 L 397.5,264 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="384.66" y="252" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,504) scale(1,-1)">90° z.</text>
+			<polygon points="71.25 97.468, 93.75 111.24, 116.25 112.076, 138.75 117.928, 161.25 130.886, 183.75 129.566, 206.25 133.504, 228.75 134.428, 251.25 131.678, 273.75 127.498, 296.25 127.3, 318.75 128.334, 341.25 130.116, 363.75 130.754, 386.25 129.698, 408.75 131.216, 408.75 178.406, 386.25 163.886, 363.75 163.82, 341.25 157.242, 318.75 159.926, 296.25 162.676, 273.75 168.616, 251.25 176.03, 228.75 182.894, 206.25 194.818, 183.75 186.612, 161.25 199.416, 138.75 192.09, 116.25 169.98, 93.75 184.698, 71.25 147.408" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(77%,88%,86%); fill-rule: evenodd;"/>
+			<path d="M 60,80 L 420,80 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="20.461" y="76.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,152) scale(1,-1)">−2 mm</text>
+			<path d="M 60,124 L 420,124 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="26.5" y="120.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,240) scale(1,-1)">0 mm</text>
+			<path d="M 60,168 L 420,168 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="20.076" y="164.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,328) scale(1,-1)">+2 mm</text>
+			<path d="M 60,212 L 420,212 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="20.076" y="208.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,416) scale(1,-1)">+4 mm</text>
+			<polyline points="71.25 124.352, 93.75 131.216, 116.25 131.26, 138.75 142.766, 161.25 154.514, 183.75 155.9, 206.25 156.626, 228.75 150.796, 251.25 146.66, 273.75 145.098, 296.25 144.064, 318.75 143.47, 341.25 143.976, 363.75 144.152, 386.25 145.054, 408.75 149.784" style="stroke: rgb(12%,47%,41%); stroke-linecap: butt; stroke-width: 2.8; fill: None; fill-rule: evenodd;"/>
+			<text x="14" y="224" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,448) scale(1,-1)">Srážky</text>
+			<path d="M 60,80 L 60,76 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="44.379999999999995" y="64" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">120° v.</text>
+			<path d="M 127.5,80 L 127.5,76 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="111.88" y="64" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">150° v.</text>
+			<path d="M 195,80 L 195,76 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="184.66" y="64" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">180°</text>
+			<path d="M 262.5,80 L 262.5,76 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="246.88" y="64" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">150° z.</text>
+			<path d="M 330,80 L 330,76 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="314.38" y="64" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">120° z.</text>
+			<path d="M 397.5,80 L 397.5,76 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="384.66" y="64" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,128) scale(1,-1)">90° z.</text>
+			<text x="60" y="50" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,100) scale(1,-1)">Indonésie</text>
+			<text x="355.53" y="50" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,100) scale(1,-1)">Jižní Amerika</text>
+			<text x="14" y="28" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)">Čára je medián, pás 5.–95. percentil modelů. Srážky v mm za den, 5° j. š. až 5° s. š.</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">Data: CMIP6 (Google Cloud). Výpočet a graf: Klimatologie.eu.</text>
+		</g>
+	</g>
+</svg>
