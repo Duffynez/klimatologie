@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="480" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 480" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Tepelná zátěž útesů ve skutečnosti a bez oteplení způsobeného člověkem</title>
+	<desc>V devíti z deseti vybraných oblastí leží vypočtená hodnota bez oteplení pod 2 stupňotýdny, zatímco skutečná dosáhla 7,1 až 23,4. Výjimkou je střední Kurošio s 5,4 bez oteplení a 17,4 ve skutečnosti.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="480"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-480)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="480" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="456" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,912) scale(1,-1)" text-anchor="start">Kolik tepla by útesy zasáhlo</text>
+			<text x="14" y="437" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,874) scale(1,-1)" text-anchor="start">bez oteplení způsobeného člověkem</text>
+			<text x="14" y="414" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,828) scale(1,-1)" text-anchor="start">Nejvyšší tepelná zátěž 2018–2025, stupňotýdny</text>
+			<path d="M 188,62 L 188,402" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="188.0" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 226.4,62 L 226.4,402" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<text x="226.4" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">4</text>
+			<path d="M 264.8,62 L 264.8,402" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<text x="264.8" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">8</text>
+			<path d="M 303.2,62 L 303.2,402" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="303.2" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">12</text>
+			<path d="M 341.6,62 L 341.6,402" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="341.6" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">16</text>
+			<path d="M 380,62 L 380,402" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="380.0" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">20</text>
+			<path d="M 418.4,62 L 418.4,402" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="418.4" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">24</text>
+			<text x="176" y="380.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,760) scale(1,-1)" text-anchor="end">Jižní Karibik</text>
+			<path d="M 196.64,384 L 412.64,384" style="stroke: rgb(78%,72%,68%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="196.64" cy="384.0" r="5" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="412.64" cy="384.0" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="176" y="346.5" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,693) scale(1,-1)" text-anchor="end">Velké Antily</text>
+			<path d="M 188.96,350.5 L 353.12,350.5" style="stroke: rgb(78%,72%,68%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="188.96" cy="350.5" r="5" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="353.12" cy="350.5" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="176" y="313.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,626) scale(1,-1)" text-anchor="end">Florida</text>
+			<path d="M 203.36,317 L 337.76,317" style="stroke: rgb(78%,72%,68%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="203.36" cy="317.0" r="5" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="337.76" cy="317.0" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="176" y="279.5" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,559) scale(1,-1)" text-anchor="end">Severní a střední Rudé moře</text>
+			<path d="M 190.88,283.5 L 332,283.5" style="stroke: rgb(78%,72%,68%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="190.88" cy="283.5" r="5" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="332.0" cy="283.5" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="176" y="246.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,492) scale(1,-1)" text-anchor="end">Seychely</text>
+			<path d="M 189.92,250 L 311.84,250" style="stroke: rgb(78%,72%,68%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="189.92" cy="250.0" r="5" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="311.84000000000003" cy="250.0" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="176" y="212.5" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,425) scale(1,-1)" text-anchor="end">Severní Velký útes</text>
+			<path d="M 198.56,216.5 L 311.84,216.5" style="stroke: rgb(78%,72%,68%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="198.56" cy="216.5" r="5" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="311.84000000000003" cy="216.5" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="176" y="179.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,358) scale(1,-1)" text-anchor="end">Severozápadní Austrálie</text>
+			<path d="M 202.4,183 L 301.28,183" style="stroke: rgb(78%,72%,68%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="202.4" cy="183.0" r="5" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="301.28" cy="183.0" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="176" y="145.5" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,291) scale(1,-1)" text-anchor="end">Střední a jižní Velký útes</text>
+			<path d="M 196.64,149.5 L 273.44,149.5" style="stroke: rgb(78%,72%,68%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="196.64" cy="149.5" r="5" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="273.44" cy="149.5" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="176" y="112.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,224) scale(1,-1)" text-anchor="end">Čagoské ostrovy</text>
+			<path d="M 188,116 L 256.16,116" style="stroke: rgb(78%,72%,68%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="188.0" cy="116.0" r="5" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="256.15999999999997" cy="116.0" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="176" y="78.5" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,157) scale(1,-1)" text-anchor="end">Střední Kurošio</text>
+			<path d="M 239.84,82.5 L 355.04,82.5" style="stroke: rgb(78%,72%,68%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="239.84" cy="82.5" r="5" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="355.03999999999996" cy="82.5" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<circle cx="22" cy="20" r="5" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="32" y="16" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,32) scale(1,-1)" text-anchor="start">výpočet bez oteplení</text>
+			<circle cx="190" cy="20" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="201" y="16" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,32) scale(1,-1)" text-anchor="start">skutečnost podle měření</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,105 @@
+{
+  "popis": "Podklady grafů článku Bělení a obnova korálových útesů. U každé skupiny hodnot je uvedené místo v původní práci. Žádná hodnota není odečtená z obrázku.",
+  "utes": {
+    "jednotka": "pokryv živých tvrdých korálů, % plochy dna",
+    "interval": "95% interval věrohodnosti",
+    "zdroj": "Nejnižší hodnoty a roky 2024 a 2025: Ceccarelli a kol. 2026, doi:10.1007/s00338-026-02829-8 (CC BY 4.0), a AIMS, Annual Summary Report 2024/25. Rok 2026 a dlouhodobý průměr: AIMS, Annual Summary Report 2025/26.",
+    "sever": {"nejnizsi": {"rok": 2017, "stred": 13.6, "od": 11.4, "do": 15.7}, "2024": {"stred": 39.8, "od": 34.8, "do": 44.2}, "2025": {"stred": 30.0, "od": 26.6, "do": 33.8}, "2026": {"stred": 35.1, "od": 30.9, "do": 38.8}, "prumer": 27.0},
+    "stred": {"nejnizsi": {"rok": 2012, "stred": 11.2, "od": 9.2, "do": 13.3}, "2024": {"stred": 33.2, "od": 29.7, "do": 37.1}, "2025": {"stred": 28.6, "od": 25.5, "do": 31.7}, "2026": {"stred": 31.6, "od": 28.3, "do": 35.1}, "prumer": 20.0},
+    "jih": {"nejnizsi": {"rok": 2011, "stred": 11.8, "od": 8.5, "do": 15.2}, "2024": {"stred": 38.9, "od": 33.9, "do": 44.0}, "2025": {"stred": 26.9, "od": 23.1, "do": 30.9}, "2026": {"stred": 26.4, "od": 22.9, "do": 30.2}, "prumer": 29.3}
+  },
+  "oneTree": {
+    "zdroj": "Byrne a kol. 2025, doi:10.1002/lol2.10456 (CC BY 4.0), oddíl Results a abstrakt",
+    "teplo": {"jednotka": "stupňotýdny podle čidel přímo na útesu", "body": [["2024-01-16", 4.0], ["2024-02-04", 8.0], ["2024-03-09", 14.6]]},
+    "kolonie": {
+      "sledovano": 462, "vybelenoVUnoru": 305, "vybelenoDoDubna": 370,
+      "zaklad": "kolonie vybělené do dubna",
+      "duben": {"mrtve": 0, "vybelene": 100, "zotavene": 0, "poznamka": "výchozí stav, 370 kolonií"},
+      "kveten": {"mrtve": 44, "vybelene": 44, "zotavene": 12, "poznamka": "vybělené = dopočet Klimatologie.eu do 100 %"},
+      "cervenec": {"mrtve": 53, "vybelene": 31, "zotavene": 16}
+    },
+    "rody": {"jednotka": "% vybělených kolonií mrtvých v červenci", "hodnoty": [
+      {"rod": "Seriatopora", "tvar": "větevnatý", "podil": 100, "n": null},
+      {"rod": "Acropora", "tvar": "větevnatý a deskovitý", "podil": 95, "n": 37},
+      {"rod": "Goniopora", "tvar": "masivní", "podil": 73, "n": 105},
+      {"rod": "Isopora", "tvar": "větevnatý", "podil": 63, "n": 41},
+      {"rod": "Porites", "tvar": "masivní", "podil": 31, "n": 129},
+      {"rod": "Pocillopora", "tvar": "větevnatý", "podil": 23, "n": 22}
+    ]}
+  },
+  "davka": {
+    "zdroj": "Hughes a kol. 2018, doi:10.1038/s41586-018-0041-2, vztah mezi teplem a ztrátou pokryvu za osm měsíců roku 2016",
+    "jednotka": "ztráta pokryvu živých korálů, %",
+    "hodnoty": [
+      {"teplo": "0 až 3", "ztrata": 0, "popis": "téměř žádná"},
+      {"teplo": "4", "ztrata": 40, "popis": "asi 40 %"},
+      {"teplo": "8", "ztrata": 66, "popis": "asi 66 %"},
+      {"teplo": "nad 9", "ztrata": 80, "popis": "víc než 80 %"}
+    ]
+  },
+  "obnova": {
+    "jednotka": "roky",
+    "doby": [
+      {"misto": "Ostrov Lizard", "od": 6, "do": 6, "druh": "zaznam", "zdroj": "Madin a kol. 2018, doi:10.3354/meps12735, a Anderson 2025, doi:10.3389/fmars.2024.1509455, roky 2017 až 2023"},
+      {"misto": "Sever Velkého útesu", "od": 7, "do": 7, "druh": "zaznam", "zdroj": "Ceccarelli a kol. 2026, doi:10.1007/s00338-026-02829-8, roky 2017 až 2024"},
+      {"misto": "Pět míst Velkého útesu", "od": 7, "do": 10, "druh": "zaznam", "zdroj": "Johns a kol. 2014, doi:10.1007/s00338-014-1148-z"},
+      {"misto": "Seychely, 6 útesů", "od": 7, "do": 12, "druh": "zaznam", "zdroj": "Robinson a kol. 2019, doi:10.1007/s00338-019-01831-7"},
+      {"misto": "Scottův útes", "od": 12, "do": 12, "druh": "zaznam", "zdroj": "Thomas a kol. 2024, doi:10.1038/s42003-024-06100-0, po roce 1998"},
+      {"misto": "Seychely, dalších 6", "od": 17, "do": 29, "druh": "vypocet", "zdroj": "Robinson a kol. 2019, předpověď modelu pro útesy, které se do roku 2014 neobnovily"}
+    ],
+    "odstupy": {"zdroj": "Hughes a kol. 2018, doi:10.1126/science.aan8048, 100 míst v 54 zemích", "zacatek80": 27, "rok2016": 5.9}
+  },
+  "ochrana": {
+    "zdroj": "Matthews a kol. 2024, doi:10.1371/journal.pone.0298073 (CC BY 4.0), oddíl o změně pokryvu na jednotlivých útesech",
+    "jednotka": "změna pokryvu živých korálů, % za rok", "interval": "90% interval věrohodnosti",
+    "hodnoty": [
+      {"skupina": "bez přemnožení", "stred": 1.1, "od": 0.2, "do": 2.0},
+      {"skupina": "hodně zásahů", "stred": 0.54, "od": -0.6, "do": 1.7},
+      {"skupina": "málo zásahů", "stred": -1.6, "od": -3.0, "do": -0.26},
+      {"skupina": "žádný zásah", "stred": -3.6, "od": -5.4, "do": -1.8}
+    ]
+  },
+  "svet": {
+    "teplo": {
+      "zdroj": "Eakin a kol. 2026, doi:10.1038/s41467-025-67506-w (CC BY 4.0)", "jednotka": "% čtverců 5 × 5 km s korálovým útesem",
+      "hodnoty": [
+        {"obdobi": "1997–1999", "aspon4": 20.9, "aspon8": 2.5},
+        {"obdobi": "2009–2011", "aspon4": 37.2, "aspon8": 9.5},
+        {"obdobi": "2014–2017", "aspon4": 65.8, "aspon8": 23.6}
+      ]
+    },
+    "pokryv": {
+      "zdroj": "GCRMN 2026, Status of Coral Reefs of the World: 2025, doi:10.59387/LFPR6347, Executive Summary", "jednotka": "pokryv živých tvrdých korálů, % plochy dna",
+      "hodnoty": [
+        {"obdobi": "1980–2009", "stred": 30.2},
+        {"obdobi": "2020–2024", "stred": 27.3},
+        {"obdobi": "rok 2024", "stred": 25.8, "od": 24.6, "do": 27.0}
+      ]
+    }
+  },
+  "podil": {
+    "zdroj": "Pershing a kol. 2026, doi:10.5670/oceanog.2026.e210 (CC BY 4.0), doplňková tabulka S1", "jednotka": "nejvyšší tepelná zátěž v letech 2018 až 2025, stupňotýdny",
+    "poznamka": "Tabulka neuvádí rozpětí jednotlivých hodnot.",
+    "hodnoty": [
+      {"oblast": "Jižní Karibik", "skutecnost": 23.4, "bezOtepleni": 0.9},
+      {"oblast": "Velké Antily", "skutecnost": 17.2, "bezOtepleni": 0.1},
+      {"oblast": "Florida", "skutecnost": 15.6, "bezOtepleni": 1.6},
+      {"oblast": "Severní a střední Rudé moře", "skutecnost": 15.0, "bezOtepleni": 0.3},
+      {"oblast": "Seychely", "skutecnost": 12.9, "bezOtepleni": 0.2},
+      {"oblast": "Severní Velký útes", "skutecnost": 12.9, "bezOtepleni": 1.1},
+      {"oblast": "Severozápadní Austrálie", "skutecnost": 11.8, "bezOtepleni": 1.5},
+      {"oblast": "Střední a jižní Velký útes", "skutecnost": 8.9, "bezOtepleni": 0.9},
+      {"oblast": "Čagoské ostrovy", "skutecnost": 7.1, "bezOtepleni": 0.0},
+      {"oblast": "Střední Kurošio", "skutecnost": 17.4, "bezOtepleni": 5.4}
+    ]
+  },
+  "vyhled": {
+    "zdroj": "Bozec a kol. 2025, doi:10.1038/s41467-025-65015-4", "jednotka": "průměrný pokryv živých korálů na Velkém bariérovém útesu, %", "interval": "95% predikční interval",
+    "hodnoty": [
+      {"popis": "2008–2023", "scenar": "zpětný výpočet", "stred": 25.4, "od": 13.8, "do": 37.1},
+      {"popis": "2040", "scenar": "všechny scénáře", "stred": 17, "od": 0, "do": 39},
+      {"popis": "2050", "scenar": "střední emise", "stred": 16, "od": 0, "do": 40},
+      {"popis": "2100", "scenar": "střední emise", "stred": 8, "od": 0, "do": 26}
+    ]
+  }
+}

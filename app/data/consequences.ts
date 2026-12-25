@@ -267,10 +267,18 @@ export const consequenceAreas: ConsequenceArea[] = [
           {
             id: "beleni-a-obnova-koralu",
             title: "Bělení a obnova korálových útesů",
-            question: "Kdy se korálový útes po mořské vlně veder zotaví?",
-            description: "Na snímcích stejných míst pořízených s odstupem měsíců a let můžeme sledovat, které kolonie po vybělení přežily a kde znovu přibývá živých korálů.",
+            articleHref: "/dusledky/beleni-a-obnova-koralu/",
+            description: "Severní část Velkého bariérového útesu ztratila po mořském vedru roku 2024 čtvrtinu živých korálů. Obnova útesů trvá zpravidla 6 až 12 let a těžká vybělení přicházejí v kratších odstupech.",
             observation: { href: "/pozorovani/tepelny-obsah-oceanu/#mereni-profilu", label: "Měření teploty vody v různých hloubkách" },
             mechanism: { href: "/mechanismy/pohlcovani-a-presun-tepla-oceanem/#pres-hladinu", label: "Jak oceán přijímá a ztrácí teplo na hladině" },
+            study: {
+              title: "Vybělené kolonie na útesu One Tree",
+              summary: "Potápěči sledovali v roce 2024 v rezervaci na jihu Velkého bariérového útesu 462 kolonií po dobu 161 dnů. Do dubna jich zbělalo 370. V červenci bylo z vybělených kolonií 53 % mrtvých a 16 % zotavených.",
+              sources: [
+                { id: "DOI_10_1002_lol2_10456", label: "Studie útesu One Tree" },
+                { id: "DOI_10_1007_s00338_026_02829_8", label: "Pokryv korálů na celém Velkém bariérovém útesu" },
+              ],
+            },
           },
           {
             id: "okyselovani-more-a-ustrice",
