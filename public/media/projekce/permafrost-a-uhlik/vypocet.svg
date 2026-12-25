@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="446" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 446" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Šest kroků výpočtu uvolněného uhlíku</title>
+	<desc>Scénář emisí, oteplení Země a Arktidy, hloubka rozmrznutí, rozmrzlý uhlík, rozklad mikroorganismy a uhlík v ovzduší. Při velmi vysokých emisích rozmrzne do roku 2100 367 z asi 750 miliard tun uhlíku a 87 miliard tun se uvolní jako CO₂.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="446"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-446)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="446" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="422" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,844) scale(1,-1)">Jak vzniká číslo 87 miliard tun</text>
+			<rect x="14" y="356" width="412" height="48" rx="6" ry="6" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="384" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,768) scale(1,-1)">1  Scénář emisí</text>
+			<text x="26" y="366" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,732) scale(1,-1)">RCP8.5, velmi vysoké emise do konce století</text>
+			<path d="M 220,356 L 220,342" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="214 344, 226 344, 220 337" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="288" width="412" height="48" rx="6" ry="6" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="316" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,632) scale(1,-1)">2  Oteplení Země a Arktidy</text>
+			<text x="26" y="298" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,596) scale(1,-1)">klimatická citlivost a zesílení směrem k pólu</text>
+			<path d="M 220,288 L 220,274" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="214 276, 226 276, 220 269" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="220" width="412" height="48" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="248" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,496) scale(1,-1)">3  Hloubka rozmrznutí</text>
+			<text x="26" y="230" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,460) scale(1,-1)">čtyři druhy zmrzlé půdy v severojižních pásmech</text>
+			<path d="M 220,220 L 220,206" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="214 208, 226 208, 220 201" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="152" width="412" height="48" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="180" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,360) scale(1,-1)">4  Rozmrzlý uhlík</text>
+			<text x="26" y="162" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,324) scale(1,-1)">367 z asi 750 miliard tun do roku 2100</text>
+			<path d="M 220,152 L 220,138" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="214 140, 226 140, 220 133" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="84" width="412" height="48" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="112" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,224) scale(1,-1)">5  Rozklad mikroorganismy</text>
+			<text x="26" y="94" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,188) scale(1,-1)">rychlá, pomalá a téměř netečná část, s kyslíkem i bez</text>
+			<path d="M 220,84 L 220,70" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="214 72, 226 72, 220 65" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="16" width="412" height="48" rx="6" ry="6" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="44" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,88) scale(1,-1)">6  Uhlík v ovzduší</text>
+			<text x="26" y="26" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,52) scale(1,-1)">87 miliard tun jako CO₂, medián 500 výpočtů</text>
+		</g>
+	</g>
+</svg>

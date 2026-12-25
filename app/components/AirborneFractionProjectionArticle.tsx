@@ -236,7 +236,7 @@ export function AirborneFractionProjectionArticle() {
           stanice po celém světě. Koncentrace se uvádí v jednotkách ppm. Jedna ppm znamená jednu molekulu CO₂
           na milion molekul suchého vzduchu a v celém ovzduší odpovídá 2,124 miliardy tun uhlíku. Druhým údajem
           jsou emise. Vznikají spalováním fosilních paliv, výrobou cementu a kácením lesů nebo jinou změnou
-          využití půdy. Měření koncentrace vysvětluje <Link className="text-link" href={`${observation}/#pozorovani`}>článek o CO₂ v ovzduší</Link>. <SourceLink id={budget26}>(Friedlingstein a kol. 2026, Global Carbon Budget 2026, převod jednotek, recenzní verze)</SourceLink>
+          využití půdy. Měření koncentrace vysvětluje <Link className="text-link" href={`${observation}/#pozorovani`}>článek o CO₂ v ovzduší</Link>. <SourceLink id={budget26}>(Friedlingstein a kol. 2026, Global Carbon Budget 2026, převod jednotek, předběžná verze)</SourceLink>
         </p>
         <p>
           Celý článek počítá hmotnost uhlíku, nikoli hmotnost CO₂. Uhlík totiž při cestě z paliva do vzduchu,
@@ -459,8 +459,8 @@ export function AirborneFractionProjectionArticle() {
         <p>
           Většina těchto modelů přitom neobsahuje uhlík z trvale zmrzlé půdy, permafrostu. Novější výpočet, který
           jej zahrnul, ukazuje, že vysoké severní oblasti se mohou stát zdrojem uhlíku už při oteplení pod 2 °C.
-          Zahrnutí permafrostu zvýšilo pravděpodobnost takového obratu při 2 °C o více než polovinu. Samotný děj
-          vysvětluje článek <Link className="text-link" href="/mechanismy/permafrost-a-uhlik/">o permafrostu a uhlíku</Link>. <SourceLink id={varney}>(Varney a kol. 2026, abstrakt)</SourceLink>
+          Zahrnutí permafrostu zvýšilo pravděpodobnost takového obratu při 2 °C o více než polovinu. Podrobně se
+          tomu věnuje <Link className="text-link" href="/projekce/permafrost-a-uhlik/">projekce uhlíku z permafrostu</Link>. <SourceLink id={varney}>(Varney a kol. 2026, abstrakt)</SourceLink>
         </p>
 
         <h2 id="cesko">Pro Česko platí světový podíl, nejisté je chování lesů</h2>
@@ -645,7 +645,7 @@ export function AirborneFractionProjectionArticle() {
             <strong>Emise z využití půdy.</strong> Uhlík uvolněný kácením modely samostatně nevykazují. My i de Mora
             a kol. jsme proto použili jednu hodnotu pro všechny modely. Skutečné rozdíly mezi modely tak mohou být
             větší. Bilance uvádí tyto emise v posledním desetiletí jako 1,3 ± 0,7 miliardy tun uhlíku za rok, tedy
-            s nejistotou poloviny hodnoty. <SourceLink id={deMora}>(de Mora a kol. 2023, oddíl 4)</SourceLink> <SourceLink id={budget26}>(Global Carbon Budget 2026, recenzní verze)</SourceLink>
+            s nejistotou poloviny hodnoty. <SourceLink id={deMora}>(de Mora a kol. 2023, oddíl 4)</SourceLink> <SourceLink id={budget26}>(Global Carbon Budget 2026, předběžná verze)</SourceLink>
           </p>
           <p>
             <strong>Předepsaná koncentrace.</strong> Při stejné koncentraci se nejistota pohlcování projeví
@@ -660,7 +660,7 @@ export function AirborneFractionProjectionArticle() {
           <p>
             <strong>Citlivost souše na klima.</strong> V posledním desetiletí zmenšily změna klimatu a jeho kolísání pohlcování souše
             přibližně o pětinu. Předchozí vydání bilance uvádělo pro roky 2015–2024 čtvrtinu. Rozdíl mezi dvěma po
-            sobě jdoucími vydáními ukazuje, jak nejistý tento údaj je. <SourceLink id={budget26}>(Global Carbon Budget 2026, recenzní verze)</SourceLink> <SourceLink id={budget25}>(Global Carbon Budget 2025)</SourceLink>
+            sobě jdoucími vydáními ukazuje, jak nejistý tento údaj je. <SourceLink id={budget26}>(Global Carbon Budget 2026, předběžná verze)</SourceLink> <SourceLink id={budget25}>(Global Carbon Budget 2025)</SourceLink>
           </p>
           <p>
             <strong>Oceán.</strong> Modely podceňují přenos uhlíku z povrchu do hlubin hlavně v Jižním oceánu.
@@ -671,7 +671,7 @@ export function AirborneFractionProjectionArticle() {
             <strong>Nejistota měření.</strong> Koncentrace CO₂ se měří velmi přesně. Nejistotu měřeného podílu určují
             emise. Pro fosilní paliva počítáme s odchylkou 5 % a pro využití půdy s 0,7 miliardy tun uhlíku za rok.
             Předpokládáme přitom, že chyba míří ve všech letech stejným směrem, a uvedená nejistota je proto spíše
-            opatrná. <SourceLink id={budget26}>(Global Carbon Budget 2026, recenzní verze)</SourceLink>
+            opatrná. <SourceLink id={budget26}>(Global Carbon Budget 2026, předběžná verze)</SourceLink>
           </p>
         </details>
 
