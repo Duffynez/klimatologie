@@ -1,0 +1,220 @@
+{
+ "title": "Kolik dalšího tepla může oceán pohltit do roku 2100?",
+ "unit": "ZJ (zettajoule, 10^21 J)",
+ "license": "CC BY 4.0, Klimatologie.eu",
+ "projection": {
+  "origin": "Vogt a kol. 2025, tabulka A2, https://doi.org/10.5194/esd-16-1453-2025",
+  "quantity": "teplo pohlcené celým oceánem v letech 2024–2100",
+  "range": "střed a pravděpodobné rozpětí 66 %, constrained = zúžení podle naměřené plochy ledu u Antarktidy, prior = původní soubor modelů",
+  "rows": [
+   {
+    "scenario": "SSP1-2.6",
+    "label": "Nízké emise",
+    "constrained": 1244,
+    "constrainedCI": 141,
+    "prior": 1205,
+    "priorCI": 163,
+    "models": 25
+   },
+   {
+    "scenario": "SSP2-4.5",
+    "label": "Střední emise",
+    "constrained": 1678,
+    "constrainedCI": 129,
+    "prior": 1528,
+    "priorCI": 178,
+    "models": 26
+   },
+   {
+    "scenario": "SSP3-7.0",
+    "label": "Vysoké emise",
+    "constrained": 2193,
+    "constrainedCI": 270,
+    "prior": 1981,
+    "priorCI": 308,
+    "models": 24
+   },
+   {
+    "scenario": "SSP5-8.5",
+    "label": "Velmi vysoké emise",
+    "constrained": 2595,
+    "constrainedCI": 208,
+    "prior": 2273,
+    "priorCI": 314,
+    "models": 28
+   }
+  ]
+ },
+ "measured1971_2018": {
+  "value": 396,
+  "low": 329,
+  "high": 463,
+  "range": "pravděpodobné rozpětí",
+  "origin": "IPCC AR6 WGI, kapitola 9, shrnutí kapitoly, celý vodní sloupec"
+ },
+ "ipcc": {
+  "origin": "IPCC AR6 WGI, kapitola 9, oddíl 9.2.2.1 a tabulka 9.1, https://doi.org/10.1017/9781009157896.011",
+  "quantity": "rozdíl průměrů let 2081–2100 a 1995–2014, v originále v YJ (1 YJ = 1 000 ZJ)",
+  "range": "medián, 17. až 83. percentil",
+  "rows": [
+   {
+    "scenario": "SSP1-2.6",
+    "label": "Nízké emise",
+    "cmip6Upper2000m": {
+     "median": 1060,
+     "low": 800,
+     "high": 1310
+    },
+    "twoLayerModel": {
+     "median": 1180,
+     "low": 990,
+     "high": 1420
+    }
+   },
+   {
+    "scenario": "SSP2-4.5",
+    "label": "Střední emise",
+    "cmip6Upper2000m": {
+     "median": 1350,
+     "low": 1080,
+     "high": 1670
+    },
+    "twoLayerModel": {
+     "median": 1560,
+     "low": 1330,
+     "high": 1860
+    }
+   },
+   {
+    "scenario": "SSP3-7.0",
+    "label": "Vysoké emise",
+    "cmip6Upper2000m": {
+     "median": 1620,
+     "low": 1370,
+     "high": 1910
+    },
+    "twoLayerModel": {
+     "median": 1900,
+     "low": 1630,
+     "high": 2210
+    }
+   },
+   {
+    "scenario": "SSP5-8.5",
+    "label": "Velmi vysoké emise",
+    "cmip6Upper2000m": {
+     "median": 1890,
+     "low": 1600,
+     "high": 2290
+    },
+    "twoLayerModel": {
+     "median": 2230,
+     "low": 1920,
+     "high": 2640
+    }
+   }
+  ]
+ },
+ "cheng2019": {
+  "origin": "Cheng a kol. 2019, https://doi.org/10.1126/science.aav7619",
+  "trends0_2000mWm2": [
+   {
+    "period": "1971–2010",
+    "models": 0.39,
+    "modelsError": 0.07,
+    "measured": [
+     0.36,
+     0.37,
+     0.39
+    ]
+   },
+   {
+    "period": "2005–2017",
+    "models": 0.68,
+    "modelsError": 0.02,
+    "measured": [
+     0.54,
+     0.64,
+     0.68
+    ]
+   }
+  ],
+  "projection0_2000m": {
+   "period": "2081–2100 proti 1991–2005",
+   "RCP2.6": 1037,
+   "RCP8.5": 2020
+  }
+ },
+ "mediterranean": {
+  "origin": "Soto-Navarro a kol. 2020, tabulka 4, https://doi.org/10.1007/s00382-019-05105-4",
+  "quantity": "změna průměrné teploty vody ve °C, 2075–2100 proti 1980–2005",
+  "range": "průměr simulací ± směrodatná odchylka",
+  "rows": [
+   {
+    "layer": "Hladina",
+    "RCP4.5": [
+     1.23,
+     0.31
+    ],
+    "RCP8.5": [
+     2.71,
+     0.47
+    ]
+   },
+   {
+    "layer": "0–150 m",
+    "RCP4.5": [
+     1.28,
+     0.21
+    ],
+    "RCP8.5": [
+     2.62,
+     0.47
+    ]
+   },
+   {
+    "layer": "150–600 m",
+    "RCP4.5": [
+     1.41,
+     0.27
+    ],
+    "RCP8.5": [
+     2.19,
+     0.36
+    ]
+   },
+   {
+    "layer": "600 m až dno",
+    "RCP4.5": [
+     0.14,
+     0.02
+    ],
+    "RCP8.5": [
+     0.12,
+     0.07
+    ]
+   }
+  ]
+ },
+ "seaIce": {
+  "value": 4.41,
+  "error": 1.0,
+  "unit": "mil. km², průměr ledna a února 1980–2020",
+  "origin": "Vogt a kol. 2025, tabulka A2, https://doi.org/10.5194/esd-16-1453-2025 a oddíl o metodách (družicová data OSI SAF)"
+ },
+ "ownCalculations": {
+  "script": "vypocet.py",
+  "summary": "souhrn.json",
+  "inputs": [
+   "https://doi.org/10.5281/zenodo.15693980",
+   "https://github.com/BrodiePearson/IPCC_AR6_Chapter9_Figures"
+  ],
+  "files": [
+   "modely.csv",
+   "prubeh.csv",
+   "mereni.csv",
+   "prodlouzeni.csv",
+   "mapa.csv"
+  ]
+ }
+}
