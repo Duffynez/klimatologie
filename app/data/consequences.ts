@@ -237,10 +237,19 @@ export const consequenceAreas: ConsequenceArea[] = [
           {
             id: "sucho-a-odumirani-smrku",
             title: "Sucho a odumírání smrků",
-            question: "Proč při stejném suchu některé smrkové porosty odumřou a jiné přežijí?",
-            description: "U sousedních porostů lze porovnat podíl odumřelých stromů, vlhkost půdy, druhové složení lesa i míru napadení kůrovcem.",
+            articleHref: "/dusledky/sucho-a-odumirani-smrku/",
+            question: "Kolik smrků odumírá po suchých a teplých letech a proč některé porosty přežijí?",
+            description: "V roce 2020 se v Česku vytěžilo 26,2 milionu m³ dřeva napadeného hmyzem, dvaadvacetkrát víc než v průměru let 2000–2014. Článek sleduje cestu od sucha přes oslabený strom ke kůrovci, srovnává porosty i země a ukazuje účinek smíšeného lesa, podíl oteplování a výhled.",
             observation: rainfall,
             mechanism: drySoilAndHeat,
+            study: {
+              title: "Kůrovcová kalamita 2018–2021 v Česku",
+              summary: "Za čtyři roky se kvůli hmyzu vytěžilo 80,4 milionu m³ dřeva. V české krajině bez velké vichřice kůrovec za tutéž dobu zasáhl 40,6 % zásoby smrku.",
+              sources: [
+                { id: "DATA_CSU_Nahodila_Tezba", label: "Roční tabulka těžby ČSÚ" },
+                { id: "DOI_10_1007_s10980_025_02125_w", label: "Studie české krajiny" },
+              ],
+            },
           },
           {
             id: "hnizdeni-a-potrava",

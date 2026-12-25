@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="300" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 300" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Srovnání pěti kůrovcových kalamit v českých zemích</title>
+	<desc>Za rok kalamity připadalo v letech 1944–1954 asi 0,9 až 1,0 milionu m³, 1982–1987 1,0, 1992–1995 1,4, 2007–2010 1,7 a 2015–2021 7,9 milionu m³.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="300"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-300)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="300" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="276" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,552) scale(1,-1)">Kůrovcové kalamity v Česku</text>
+			<text x="14" y="257" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,514) scale(1,-1)">Průměr za jeden rok kalamity, miliony m³</text>
+			<path d="M 104,48 L 104,240 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="100.942" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">0</text>
+			<path d="M 172.444444,48 L 172.444444,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="169.38644444444446" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">2</text>
+			<path d="M 240.888889,48 L 240.888889,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="237.8308888888889" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">4</text>
+			<path d="M 309.333333,48 L 309.333333,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="306.2753333333334" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">6</text>
+			<path d="M 377.777778,48 L 377.777778,240 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="374.7197777777778" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">8</text>
+			<text x="35.952" y="216" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,432) scale(1,-1)">1944–1954</text>
+			<rect x="104.0" y="210" width="34.22222222222223" height="20" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="145.22222222222223" y="216" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,432) scale(1,-1)">0,9–1,0</text>
+			<text x="201.22222222222223" y="216" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,432) scale(1,-1)">(8–10 celkem, odhad)</text>
+			<text x="35.952" y="179" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,358) scale(1,-1)">1982–1987</text>
+			<rect x="104.0" y="173" width="35.39148148148149" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<text x="146.3914814814815" y="179" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,358) scale(1,-1)">1,0</text>
+			<text x="170.3914814814815" y="179" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,358) scale(1,-1)">(6,2 celkem)</text>
+			<text x="35.952" y="142" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,284) scale(1,-1)">1992–1995</text>
+			<rect x="104.0" y="136" width="47.82555555555555" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<text x="158.82555555555555" y="142" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,284) scale(1,-1)">1,4</text>
+			<text x="182.82555555555555" y="142" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,284) scale(1,-1)">(5,6 celkem)</text>
+			<text x="35.952" y="105" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,210) scale(1,-1)">2007–2010</text>
+			<rect x="104.0" y="99" width="56.98000000000002" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<text x="167.98000000000002" y="105" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,210) scale(1,-1)">1,7</text>
+			<text x="191.98000000000002" y="105" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,210) scale(1,-1)">(6,7 celkem)</text>
+			<text x="35.952" y="68" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,136) scale(1,-1)">2015–2021</text>
+			<rect x="104.0" y="62" width="271.1377777777777" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="382.1377777777777" y="68" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,136) scale(1,-1)">7,9</text>
+			<text x="305.14127777777776" y="68" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,136) scale(1,-1)">55,5 celkem</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">Plné sloupce jsou výkazy těžby, prázdný sloupec starší odhad.</text>
+		</g>
+	</g>
+</svg>

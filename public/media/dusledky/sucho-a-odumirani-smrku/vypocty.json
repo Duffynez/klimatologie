@@ -1,0 +1,135 @@
+{
+  "tezba": {
+    "prumer_2000_2014_m3": 1186478,
+    "soucet_2000_2014_m3": 17797173,
+    "soucet_2018_2021_m3": 80368281,
+    "nasobek_2020": 22.1,
+    "nasobek_2024": 2.0
+  },
+  "voda_v_pude_cesko_mm": {
+    "pocet_bunek": 624,
+    "prumer_1980_2017_mm": 873.5,
+    "PI": {
+      "prumer": -14.6,
+      "nejmensi": -17.2,
+      "nejvetsi": -10.7,
+      "vypocty": [
+        -10.7,
+        -17.2,
+        -15.9,
+        -16.9,
+        -12.4
+      ]
+    },
+    "PD": {
+      "prumer": -28.3,
+      "nejmensi": -34.2,
+      "nejvetsi": -23.1,
+      "vypocty": [
+        -27.8,
+        -34.2,
+        -28.6,
+        -23.1,
+        -27.7
+      ]
+    },
+    "2K": {
+      "prumer": -32.7,
+      "nejmensi": -35.2,
+      "nejvetsi": -29.3,
+      "vypocty": [
+        -33.1,
+        -34.7,
+        -35.2,
+        -29.3,
+        -31.4
+      ]
+    },
+    "3K": {
+      "prumer": -51.6,
+      "nejmensi": -57.1,
+      "nejvetsi": -47.8,
+      "vypocty": [
+        -52.2,
+        -57.1,
+        -50.2,
+        -50.9,
+        -47.8
+      ]
+    },
+    "4K": {
+      "prumer": -72.4,
+      "nejmensi": -76.9,
+      "nejvetsi": -67.8,
+      "vypocty": [
+        -74.7,
+        -71.2,
+        -71.1,
+        -76.9,
+        -67.8
+      ]
+    }
+  },
+  "rozloha_sucha_evropa_mil_km2": {
+    "PI": {
+      "prumer": 0.29,
+      "nejmensi": 0.27,
+      "nejvetsi": 0.31,
+      "vypocty": [
+        0.31,
+        0.27,
+        0.29,
+        0.3,
+        0.28
+      ]
+    },
+    "PD": {
+      "prumer": 0.63,
+      "nejmensi": 0.52,
+      "nejvetsi": 0.68,
+      "vypocty": [
+        0.61,
+        0.67,
+        0.66,
+        0.52,
+        0.68
+      ]
+    },
+    "2K": {
+      "prumer": 0.84,
+      "nejmensi": 0.77,
+      "nejvetsi": 0.92,
+      "vypocty": [
+        0.77,
+        0.92,
+        0.86,
+        0.79,
+        0.84
+      ]
+    },
+    "3K": {
+      "prumer": 1.49,
+      "nejmensi": 1.33,
+      "nejvetsi": 1.59,
+      "vypocty": [
+        1.43,
+        1.59,
+        1.59,
+        1.33,
+        1.49
+      ]
+    },
+    "4K": {
+      "prumer": 2.25,
+      "nejmensi": 2.18,
+      "nejvetsi": 2.27,
+      "vypocty": [
+        2.25,
+        2.18,
+        2.26,
+        2.27,
+        2.27
+      ]
+    }
+  }
+}

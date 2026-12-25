@@ -1,0 +1,428 @@
+{
+  "popis": "Hodnoty grafů v článku Sucho a odumírání smrků na webu Klimatologie.eu. Každý blok uvádí původ čísel. Převzaté hodnoty zůstávají pod licencemi původních zdrojů, vlastní uspořádání je CC BY 4.0.",
+  "tezba_csu": {
+    "zdroj": "Český statistický úřad, otevřená data Těžba dřeva podle druhů dřevin a typu nahodilé těžby (kód 100013-25), výkaz Les 8-01, https://csu.gov.cz/produkty/tezba-dreva-podle-druhu-drevin-a-typu-nahodile-tezby",
+    "jednotka": "m³ dřeva bez kůry za rok, celé Česko",
+    "poznamka": "hmyz = druh těžby 22, příčina 3 (hmyzová, všechny dřeviny). nahodila = všechny příčiny. zivelni = vítr, sníh a další živly. Rok 2025 je z tabulky 2.11 ročenky Lesnictví 2025 a je zaokrouhlený na tisíce m³.",
+    "roky": {
+      "2000": {
+        "hmyz": 320203,
+        "nahodila": 3288123,
+        "zivelni": 2387859,
+        "celkem": 14440990
+      },
+      "2001": {
+        "hmyz": 230969,
+        "nahodila": 2373479,
+        "zivelni": 1488605,
+        "celkem": 14374001
+      },
+      "2002": {
+        "hmyz": 291965,
+        "nahodila": 4213140,
+        "zivelni": 3380462,
+        "celkem": 14541000
+      },
+      "2003": {
+        "hmyz": 1257802,
+        "nahodila": 8194247,
+        "zivelni": 6116426,
+        "celkem": 15139933
+      },
+      "2004": {
+        "hmyz": 1267655,
+        "nahodila": 5378796,
+        "zivelni": 2764592,
+        "celkem": 15601376
+      },
+      "2005": {
+        "hmyz": 982557,
+        "nahodila": 4538748,
+        "zivelni": 2302995,
+        "celkem": 15510546
+      },
+      "2006": {
+        "hmyz": 1139076,
+        "nahodila": 8027177,
+        "zivelni": 5973227,
+        "celkem": 17678268
+      },
+      "2007": {
+        "hmyz": 1555503,
+        "nahodila": 14885256,
+        "zivelni": 12652365,
+        "celkem": 18508294
+      },
+      "2008": {
+        "hmyz": 2314909,
+        "nahodila": 10748778,
+        "zivelni": 7600743,
+        "celkem": 16187295
+      },
+      "2009": {
+        "hmyz": 2624203,
+        "nahodila": 6628193,
+        "zivelni": 3245614,
+        "celkem": 15502319
+      },
+      "2010": {
+        "hmyz": 1787624,
+        "nahodila": 6458564,
+        "zivelni": 4074501,
+        "celkem": 16736274
+      },
+      "2011": {
+        "hmyz": 1054475,
+        "nahodila": 3819842,
+        "zivelni": 2169887,
+        "celkem": 15381218
+      },
+      "2012": {
+        "hmyz": 785502,
+        "nahodila": 3236561,
+        "zivelni": 1699764,
+        "celkem": 15061130
+      },
+      "2013": {
+        "hmyz": 1051884,
+        "nahodila": 4247512,
+        "zivelni": 2276715,
+        "celkem": 15330780
+      },
+      "2014": {
+        "hmyz": 1132846,
+        "nahodila": 4526952,
+        "zivelni": 2455236,
+        "celkem": 15475959
+      },
+      "2015": {
+        "hmyz": 2309173,
+        "nahodila": 8153095,
+        "zivelni": 4387506,
+        "celkem": 16162645
+      },
+      "2016": {
+        "hmyz": 4420065,
+        "nahodila": 9399229,
+        "zivelni": 2635711,
+        "celkem": 17616553
+      },
+      "2017": {
+        "hmyz": 5852984,
+        "nahodila": 11742894,
+        "zivelni": 4345044,
+        "celkem": 19387109
+      },
+      "2018": {
+        "hmyz": 13059157,
+        "nahodila": 23012587,
+        "zivelni": 8377841,
+        "celkem": 25688785
+      },
+      "2019": {
+        "hmyz": 22779865,
+        "nahodila": 30944758,
+        "zivelni": 5878948,
+        "celkem": 32585563
+      },
+      "2020": {
+        "hmyz": 26243307,
+        "nahodila": 33912020,
+        "zivelni": 4597015,
+        "celkem": 35753599
+      },
+      "2021": {
+        "hmyz": 18285952,
+        "nahodila": 26278904,
+        "zivelni": 4861654,
+        "celkem": 30256482
+      },
+      "2022": {
+        "hmyz": 11544685,
+        "nahodila": 19776372,
+        "zivelni": 5862356,
+        "celkem": 25110201
+      },
+      "2023": {
+        "hmyz": 5579591,
+        "nahodila": 11033836,
+        "zivelni": 3421804,
+        "celkem": 18492856
+      },
+      "2024": {
+        "hmyz": 2387782,
+        "nahodila": 8018861,
+        "zivelni": 3917451,
+        "celkem": 17806956
+      },
+      "2025": {
+        "hmyz": 1281000,
+        "nahodila": 5276000,
+        "zivelni": 2576000,
+        "celkem": 16713000
+      }
+    }
+  },
+  "pocasi_chmu": {
+    "zdroj": "Český hydrometeorologický ústav, územní průměry pro celé Česko z ročních zpráv a ročenek",
+    "soubory": {
+      "2014": "https://www.chmi.cz/files/portal/docs/hydro/ohp/2014_RZ.pdf",
+      "2016": "https://www.chmi.cz/files/portal/docs/hydro/ohp/2016_RZ.pdf",
+      "2017": "https://www.chmi.cz/files/portal/docs/hydro/sucho/Zpravy/ROK_2017.pdf",
+      "2018": "https://www.chmi.cz/files/portal/docs/hydro/sucho/Zpravy/ROK_2018.pdf",
+      "2019": "https://www.chmi.cz/files/portal/docs/hydro/sucho/Zpravy/ROK_2019.pdf",
+      "2020-2023, 2025": "https://info.chmi.cz/rocenka/ (meteorologické ročenky)",
+      "2024": "https://info.chmi.cz/rocniShrnuti/Rocenka_2024.pdf"
+    },
+    "normal_1991_2020": {
+      "srazky_mm": 684,
+      "teplota_c": 8.3
+    },
+    "roky": {
+      "2014": {
+        "srazky_mm": 672,
+        "teplota_c": 9.4
+      },
+      "2015": {
+        "srazky_mm": 532,
+        "teplota_c": 9.4
+      },
+      "2016": {
+        "srazky_mm": 635,
+        "teplota_c": 8.7
+      },
+      "2017": {
+        "srazky_mm": 683,
+        "teplota_c": 8.6
+      },
+      "2018": {
+        "srazky_mm": 522,
+        "teplota_c": 9.6
+      },
+      "2019": {
+        "srazky_mm": 634,
+        "teplota_c": 9.5
+      },
+      "2020": {
+        "srazky_mm": 766,
+        "teplota_c": 9.1
+      },
+      "2021": {
+        "srazky_mm": 683,
+        "teplota_c": 8.0
+      },
+      "2022": {
+        "srazky_mm": 634,
+        "teplota_c": 9.2
+      },
+      "2023": {
+        "srazky_mm": 732,
+        "teplota_c": 9.7
+      },
+      "2024": {
+        "srazky_mm": 776,
+        "teplota_c": 10.3
+      },
+      "2025": {
+        "srazky_mm": 571,
+        "teplota_c": 8.8
+      }
+    }
+  },
+  "gradace_brazdil2022": {
+    "zdroj": "Brázdil a kol. 2022, Climate of the Past 18, 2155–2180, https://doi.org/10.5194/cp-18-2155-2022, CC BY 4.0. První řádek: souhrn Kalandry a kol. 1957 a Hoška 1981 v téže práci. Ostatní řádky: výkazy nahodilé těžby, obr. 2.",
+    "jednotka": "miliony m³ dřeva napadeného kůrovci za celé období",
+    "obdobi": [
+      {
+        "nazev": "1944–1954",
+        "roku": 10,
+        "odhad": true,
+        "od": 8,
+        "do": 10,
+        "poznamka": "10 mil. m³ pro 10 let 1944–1947 a 1949–1954 (Kalandra), 8 mil. m³ pro 9 let 1946–1954 (Hošek)"
+      },
+      {
+        "nazev": "1982–1987",
+        "roku": 6,
+        "objem": 6.205
+      },
+      {
+        "nazev": "1992–1995",
+        "roku": 4,
+        "objem": 5.59
+      },
+      {
+        "nazev": "2007–2010",
+        "roku": 4,
+        "objem": 6.66
+      },
+      {
+        "nazev": "2015–2021",
+        "roku": 7,
+        "objem": 55.46
+      }
+    ]
+  },
+  "porosty_netherer2019": {
+    "zdroj": "Netherer a kol. 2019, Frontiers in Forests and Global Change 2, 39, https://doi.org/10.3389/ffgc.2019.00039, CC BY. Podnik Waldviertel-Voralpen, léta 2009–2016.",
+    "jednotka": "% smrkových porostů s kůrovcovou těžbou",
+    "tridy": [
+      [
+        "do 20 mm",
+        8.2
+      ],
+      [
+        "20–40 mm",
+        14.2
+      ],
+      [
+        "nad 40 mm",
+        35.0
+      ]
+    ]
+  },
+  "stromy_korolyova2022": {
+    "zdroj": "Korolyova a kol. 2022, Agricultural and Forest Meteorology 322, 109025, https://doi.org/10.1016/j.agrformet.2022.109025, CC BY, obr. 5a",
+    "jednotka": "% smrků o průměru kmene 50 cm, které podle modelu kůrovce přežijí",
+    "hodnoty": [
+      [
+        "nejvlhčí stanoviště",
+        78
+      ],
+      [
+        "nejsušší stanoviště",
+        43
+      ]
+    ],
+    "poznamka": "Autoři uvádějí, že se rozmezí obou odhadů výrazně překrývají. Číselné meze v textu neuvádějí."
+  },
+  "smisene_jactel2025": {
+    "zdroj": "Jactel a kol. 2025, Journal of Pest Science, https://doi.org/10.1007/s10340-025-01995-y, preprint https://doi.org/10.21203/rs.3.rs-6370382/v1, CC BY",
+    "jednotka": "% smrků odumřelých v letech 2019–2023",
+    "radky": [
+      {
+        "druhu": 1,
+        "podil_smrku": 100,
+        "namereno": 29.2,
+        "ocekavano": 29.2
+      },
+      {
+        "druhu": 2,
+        "podil_smrku": 50,
+        "namereno": 5.4,
+        "ocekavano": 14.6
+      },
+      {
+        "druhu": 3,
+        "podil_smrku": 33,
+        "namereno": 0.8,
+        "ocekavano": 9.6
+      },
+      {
+        "druhu": 4,
+        "podil_smrku": 25,
+        "namereno": 1.1,
+        "ocekavano": 7.3
+      }
+    ],
+    "poznamka": "Čistou smrčinu zastupují 2 dílčí plochy, směsi 25. Autoři u podílů neuvádějí rozmezí."
+  },
+  "evropa_senf2020": {
+    "zdroj": "Senf a kol. 2020, Nature Communications 11, 6200, https://doi.org/10.1038/s41467-020-19924-1, CC BY, text k obr. 1",
+    "jednotka": "% pravděpodobnost, že v ploše 0,5° × 0,5° odumře víc lesa, než odpovídá dlouhodobému vývoji",
+    "rozmezi": "95% interval věrohodnosti",
+    "radky": [
+      [
+        -1,
+        43.0,
+        33.3,
+        56.2
+      ],
+      [
+        -2,
+        55.9,
+        45.3,
+        67.7
+      ],
+      [
+        -3,
+        91.6,
+        83.8,
+        97.5
+      ]
+    ]
+  },
+  "vyhled_das2025": {
+    "zdroj": "Das a kol. 2025, Landscape Ecology 40, 108, https://doi.org/10.1007/s10980-025-02125-w, CC BY, obr. 4 a text",
+    "jednotka": "% roků, v nichž sucho vzduchu v červnu a červenci překročí 0,84 kPa",
+    "rozmezi": "nejmenší a největší hodnota ze 14 klimatických modelů",
+    "radky": [
+      [
+        "1961–1990",
+        "měření",
+        0,
+        null,
+        null
+      ],
+      [
+        "2021–2050",
+        "RCP4.5",
+        24,
+        7,
+        38
+      ],
+      [
+        "2021–2050",
+        "RCP8.5",
+        18,
+        7,
+        27
+      ],
+      [
+        "2071–2100",
+        "RCP4.5",
+        19,
+        0,
+        47
+      ],
+      [
+        "2071–2100",
+        "RCP8.5",
+        46,
+        17,
+        83
+      ]
+    ]
+  },
+  "vyhled_grunig2026": {
+    "zdroj": "Grünig a kol. 2026, Science 391, https://doi.org/10.1126/science.adx6329, rukopis autorů",
+    "jednotka": "tisíce hektarů lesa narušených kůrovcem za rok, Evropa",
+    "rozmezi": "hodnota ± podle autorů, její význam u této veličiny text nevysvětluje",
+    "radky": [
+      [
+        "1986–2020",
+        "pozorování",
+        32.251,
+        null
+      ],
+      [
+        "2081–2100",
+        "RCP2.6",
+        33.512,
+        1.539
+      ],
+      [
+        "2081–2100",
+        "RCP4.5",
+        40.714,
+        1.052
+      ],
+      [
+        "2081–2100",
+        "RCP8.5",
+        58.923,
+        1.599
+      ]
+    ]
+  }
+}
