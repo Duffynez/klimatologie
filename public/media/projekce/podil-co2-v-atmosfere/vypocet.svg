@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="420" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 420" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Cesta od předepsané koncentrace k podílu CO₂ v ovzduší</title>
+	<desc>Čtyři kroky výpočtu a příklad: v modelu MPI-ESM1-2-LR přibude při středních emisích v ovzduší 676 miliard tun uhlíku, v oceánu 394 a na souši 321, podíl v ovzduší je 48,6 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="420"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-420)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="420" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="396" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,792) scale(1,-1)">Jak vznikne jedno číslo</text>
+			<rect x="14" y="354" width="412" height="34" rx="5" ry="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="366" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,732) scale(1,-1)">1  Zadání</text>
+			<text x="112" y="366" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,732) scale(1,-1)">Scénář předepíše koncentraci CO₂ v každém roce.</text>
+			<path d="M 220,354 L 220,344" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="216 348, 224 348, 220 343" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="308" width="412" height="34" rx="5" ry="5" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="320" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,640) scale(1,-1)">2  Model</text>
+			<text x="112" y="320" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,640) scale(1,-1)">Souš a oceán v modelu na tuto koncentraci reagují.</text>
+			<path d="M 220,308 L 220,298" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="216 302, 224 302, 220 297" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="262" width="412" height="34" rx="5" ry="5" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="274" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,548) scale(1,-1)">3  Součet</text>
+			<text x="112" y="274" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,548) scale(1,-1)">Sečte se uhlík v ovzduší, na souši a v oceánu.</text>
+			<path d="M 220,262 L 220,252" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="216 256, 224 256, 220 251" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="216" width="412" height="34" rx="5" ry="5" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(94%,93%,90%); fill-rule: evenodd;"/>
+			<text x="26" y="228" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,456) scale(1,-1)">4  Podíl</text>
+			<text x="112" y="228" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,456) scale(1,-1)">Přírůstek v ovzduší se vydělí celým součtem.</text>
+			<text x="14" y="184" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,368) scale(1,-1)">Příklad: model MPI-ESM1-2-LR, střední emise</text>
+			<text x="14" y="167" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,334) scale(1,-1)">miliardy tun uhlíku za roky 1850–2100</text>
+			<rect x="14" y="108" width="200.31397354801607" height="44" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 2; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="89.95748677400803" y="131" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,262) scale(1,-1)">ovzduší</text>
+			<text x="103.31498677400803" y="115" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,230) scale(1,-1)">676</text>
+			<rect x="214.31397354801607" y="108" width="116.62277170787809" height="44" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 2; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="253.8403594019551" y="131" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,262) scale(1,-1)">oceán</text>
+			<text x="261.7833594019551" y="115" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,230) scale(1,-1)">394</text>
+			<rect x="330.93674525589415" y="108" width="95.06325474410579" height="44" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 2; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="363.297372627947" y="131" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,262) scale(1,-1)">souš</text>
+			<text x="367.62637262794703" y="115" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,230) scale(1,-1)">321</text>
+			<text x="115.55499999999999" y="78" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,156) scale(1,-1)">676 : (676 + 394 + 321) = 49 %</text>
+			<text x="53.122000000000014" y="50" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,100) scale(1,-1)">Všech sedm modelů dává při stejném zadání 45,5 až 52,5 %.</text>
+		</g>
+	</g>
+</svg>

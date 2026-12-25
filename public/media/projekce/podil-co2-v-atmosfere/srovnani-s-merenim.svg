@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="350" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 350" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Pohlcování uhlíku v modelech a podle uhlíkové bilance, 1850–2014</title>
+	<desc>Souš: modely 148 ± 31, bilance 180 ± 40 miliard tun uhlíku. Oceán: modely 137 ± 11, bilance 150 ± 30. Koncentrace CO₂ v roce 2014 v modelech, které dostaly jen emise: 405 ± 14 ppm, měření 397,6 ppm.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="350"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-350)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="350" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="326" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,652) scale(1,-1)">Modely a měření za roky 1850–2014</text>
+			<path d="M 170,170 L 170,300" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="166.664" y="155" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,310) scale(1,-1)">0</text>
+			<path d="M 222.5,170 L 222.5,300" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="215.828" y="155" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,310) scale(1,-1)">50</text>
+			<path d="M 275,170 L 275,300" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="264.992" y="155" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,310) scale(1,-1)">100</text>
+			<path d="M 327.5,170 L 327.5,300" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="317.492" y="155" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,310) scale(1,-1)">150</text>
+			<path d="M 380,170 L 380,300" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="369.992" y="155" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,310) scale(1,-1)">200</text>
+			<text x="226.652" y="139" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,278) scale(1,-1)">miliardy tun uhlíku</text>
+			<text x="14" y="264" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,528) scale(1,-1)">Souš</text>
+			<path d="M 292.85,276 L 357.95,276" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 292.85,271 L 292.85,281" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 357.95,271 L 357.95,281" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="325.4 282, 331.4 276, 325.4 270, 319.4 276" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<path d="M 317,254 L 401,254" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 317,249 L 317,259" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 401,249 L 401,259" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="359.0" cy="254" r="4.5" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="66" y="272" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,544) scale(1,-1)">modely 148</text>
+			<text x="66" y="250" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,500) scale(1,-1)">bilance 180</text>
+			<text x="14" y="208" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,416) scale(1,-1)">Oceán</text>
+			<path d="M 302.3,220 L 325.4,220" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 302.3,215 L 302.3,225" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 325.4,215 L 325.4,225" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="313.85 226, 319.85 220, 313.85 214, 307.85 220" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<path d="M 296,198 L 359,198" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 296,193 L 296,203" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 359,193 L 359,203" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="327.5" cy="198" r="4.5" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="66" y="216" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,432) scale(1,-1)">modely 137</text>
+			<text x="66" y="194" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,388) scale(1,-1)">bilance 150</text>
+			<path d="M 170,48 L 170,118" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="159.992" y="33" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">380</text>
+			<path d="M 222.5,48 L 222.5,118" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="212.492" y="33" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">390</text>
+			<path d="M 275,48 L 275,118" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="264.992" y="33" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">400</text>
+			<path d="M 327.5,48 L 327.5,118" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="317.492" y="33" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">410</text>
+			<path d="M 380,48 L 380,118" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="369.992" y="33" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">420</text>
+			<text x="176.732" y="17" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,34) scale(1,-1)">koncentrace CO₂ v roce 2014 (ppm)</text>
+			<text x="14" y="82" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,164) scale(1,-1)">Ovzduší</text>
+			<text x="14" y="66" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,132) scale(1,-1)">zadané emise</text>
+			<path d="M 225.65,98 L 376.85,98" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 225.65,93 L 225.65,103" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 376.85,93 L 376.85,103" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="301.25 104, 307.25 98, 301.25 92, 295.25 98" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="96" y="94" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,188) scale(1,-1)">modely 405</text>
+			<circle cx="262.4000000000001" cy="72" r="4.5" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="271.4000000000001" y="68" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,136) scale(1,-1)">měření 397,6</text>
+		</g>
+	</g>
+</svg>

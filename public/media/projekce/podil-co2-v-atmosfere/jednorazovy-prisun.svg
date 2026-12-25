@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="290" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 290" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Část jednorázového přísunu 100 miliard tun uhlíku, která zbývá v ovzduší</title>
+	<desc>Po 20 letech 60 ± 14 %, po 100 letech 41 ± 13 % a po 1000 letech 25 ± 9 %. Rozpětí jsou dvě směrodatné odchylky.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="290"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-290)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="290" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="266" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,532) scale(1,-1)">Co zbude z jednorázově vypuštěného CO₂ (%)</text>
+			<path d="M 130,54 L 130,244" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="126.664" y="39" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,78) scale(1,-1)">0</text>
+			<path d="M 188,54 L 188,244" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="181.328" y="39" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,78) scale(1,-1)">20</text>
+			<path d="M 246,54 L 246,244" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="239.328" y="39" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,78) scale(1,-1)">40</text>
+			<path d="M 304,54 L 304,244" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="297.328" y="39" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,78) scale(1,-1)">60</text>
+			<path d="M 362,54 L 362,244" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="355.328" y="39" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,78) scale(1,-1)">80</text>
+			<path d="M 420,54 L 420,244" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="409.992" y="39" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,78) scale(1,-1)">100</text>
+			<text x="142.712" y="23" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,46) scale(1,-1)">% vypuštěného množství, které je stále v ovzduší</text>
+			<text x="14" y="214" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,428) scale(1,-1)">po 20 letech</text>
+			<path d="M 263.4,218 L 344.6,218" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 263.4,213 L 263.4,223" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 344.6,213 L 344.6,223" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="304 224, 310 218, 304 212, 298 218" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="352.6" y="214" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,428) scale(1,-1)">60 ± 14 %</text>
+			<text x="14" y="158" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,316) scale(1,-1)">po 100 letech</text>
+			<path d="M 211.2,162 L 286.6,162" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 211.2,157 L 211.2,167" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 286.6,157 L 286.6,167" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="248.9 168, 254.9 162, 248.9 156, 242.9 162" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="294.6" y="158" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,316) scale(1,-1)">41 ± 13 %</text>
+			<text x="14" y="102" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,204) scale(1,-1)">po 1000 letech</text>
+			<path d="M 176.4,106 L 228.6,106" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8;"/>
+			<path d="M 176.4,101 L 176.4,111" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 228.6,101 L 228.6,111" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="202.5 112, 208.5 106, 202.5 100, 196.5 106" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="236.6" y="102" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,204) scale(1,-1)">25 ± 9 %</text>
+		</g>
+	</g>
+</svg>

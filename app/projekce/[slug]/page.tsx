@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AirborneFractionProjectionArticle } from "../../components/AirborneFractionProjectionArticle";
 import { ArcticSeptemberProjectionArticle } from "../../components/ArcticSeptemberProjectionArticle";
 import { AtlanticCirculationProjectionArticle } from "../../components/AtlanticCirculationProjectionArticle";
 import { CarbonBudgetProjectionArticle } from "../../components/CarbonBudgetProjectionArticle";
@@ -77,6 +78,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "hmotnost-svetovych-ledovcu" && <GlacierMassProjectionArticle />}
       {slug === "permafrost-a-uhlik" && <PermafrostCarbonProjectionArticle />}
       {slug === "nejdestivejsi-den" && <HeaviestDayProjectionArticle />}
+      {slug === "podil-co2-v-atmosfere" && <AirborneFractionProjectionArticle />}
       {slug === "vzestup-hladiny" && <SeaLevelProjectionArticle />}
       {slug === "okyselovani-oceanu" && <OceanAcidificationProjectionArticle />}
       {slug === "nejsilnejsi-tropicke-cyklony" && <TropicalCycloneIntensityProjectionArticle />}

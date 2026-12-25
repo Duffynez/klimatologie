@@ -1,0 +1,78 @@
+{
+  "description": "Převzaté hodnoty grafů článku Jaká část vypuštěného CO₂ zůstane v atmosféře? s místem ve zdroji. Vlastní výpočty Klimatologie.eu jsou v souboru podil.json, který vytváří skript podil.py.",
+  "scenarioNames": {
+    "SSP1-1.9": "Velmi nízké emise",
+    "SSP1-2.6": "Nízké emise",
+    "SSP2-4.5": "Střední emise",
+    "SSP3-7.0": "Vysoké emise",
+    "SSP5-8.5": "Velmi vysoké emise"
+  },
+  "allocation2100": {
+    "source": "de Mora a kol. 2023, Earth System Dynamics 14, 1295–1315, obr. 2. DOI 10.5194/esd-14-1295-2023, CC BY 4.0",
+    "quantity": "Rozdělení celkových emisí CO₂ z let 1850–2100 v roce 2100 v procentech",
+    "range": "Vážený průměr až 13 modelů CMIP6, každý model má stejnou váhu. Rozpětí mezi modely pro rok 2100 práce číselně neuvádí.",
+    "rows": [
+      { "scenario": "SSP1-1.9", "atmosphere": 30.3, "land": 34.6, "ocean": 35.1 },
+      { "scenario": "SSP1-2.6", "atmosphere": 35.4, "land": 32.9, "ocean": 31.7 },
+      { "scenario": "SSP2-4.5", "atmosphere": 47.0, "land": 25.3, "ocean": 27.7 },
+      { "scenario": "SSP3-7.0", "atmosphere": 55.7, "land": 22.0, "ocean": 22.3 },
+      { "scenario": "SSP5-8.5", "atmosphere": 63.2, "land": 17.0, "ocean": 19.8 }
+    ]
+  },
+  "historicalSinks": {
+    "source": "Hajima a kol. 2025, Biogeosciences 22, 1447–1473, oddíl 3.1.1. DOI 10.5194/bg-22-1447-2025, CC BY 4.0",
+    "quantity": "Uhlík pohlcený v letech 1850–2014 v GtC a koncentrace CO₂ v roce 2014 v ppm",
+    "range": "Průměr modelů CMIP6 ± jedna směrodatná odchylka. Odhad Global Carbon Budget 2021 ± jedna směrodatná odchylka.",
+    "rows": [
+      { "item": "Přirozené pohlcování na souši", "models": 148, "modelsError": 31, "budget": 180, "budgetError": 40 },
+      { "item": "Pohlcování v oceánu", "models": 137, "modelsError": 11, "budget": 150, "budgetError": 30 }
+    ],
+    "co2": { "models": 405, "modelsError": 14.4, "measured": 397.6 }
+  },
+  "longTerm": {
+    "source": "Koven a kol. 2022, Earth System Dynamics 13, 885–909, tabulka B1. DOI 10.5194/esd-13-885-2022, CC BY 4.0",
+    "quantity": "Uhlík přijatý souší a oceánem za období v GtC, záporná hodnota znamená uvolňování",
+    "range": "Průměr šesti modelů ± jedna směrodatná odchylka",
+    "rows": [
+      { "scenario": "SSP5-8.5", "period": "2015–2100", "land": 264, "landError": 172, "ocean": 392, "oceanError": 31 },
+      { "scenario": "SSP5-8.5", "period": "2100–2200", "land": -29, "landError": 264, "ocean": 445, "oceanError": 71 },
+      { "scenario": "SSP5-8.5", "period": "2200–2300", "land": -178, "landError": 251, "ocean": 266, "oceanError": 85 },
+      { "scenario": "SSP5-3.4-overshoot", "period": "2015–2100", "land": 146, "landError": 78, "ocean": 226, "oceanError": 22 },
+      { "scenario": "SSP5-3.4-overshoot", "period": "2100–2200", "land": -60, "landError": 48, "ocean": -2, "oceanError": 21 },
+      { "scenario": "SSP5-3.4-overshoot", "period": "2200–2300", "land": -7, "landError": 18, "ocean": 32, "oceanError": 19 }
+    ]
+  },
+  "pulse": {
+    "source": "Joos a kol. 2013, Atmospheric Chemistry and Physics 13, 2793–2825, abstrakt a oddíl 4. DOI 10.5194/acp-13-2793-2013",
+    "quantity": "Část jednorázově vypuštěných 100 GtC, která po dané době zbývá v ovzduší, v procentech",
+    "range": "Průměr modelů ± dvě směrodatné odchylky",
+    "rows": [
+      { "years": 20, "share": 60, "error": 14 },
+      { "years": 100, "share": 41, "error": 13 },
+      { "years": 1000, "share": 25, "error": 9 }
+    ]
+  },
+  "oceanConstraint": {
+    "source": "Terhaar a kol. 2022, Biogeosciences 19, 4431–4457, tabulka 1. DOI 10.5194/bg-19-4431-2022, CC BY 4.0",
+    "quantity": "Uhlík z lidské činnosti přijatý oceánem v GtC",
+    "range": "Průměr 17 modelů CMIP6 ± jedna směrodatná odchylka před zúžením měřením a po něm",
+    "rows": [
+      { "period": "1850–2020", "scenario": "minulost", "models": 174, "modelsError": 13, "constrained": 189, "constrainedError": 7 },
+      { "period": "2020–2100", "scenario": "SSP1-2.6", "models": 156, "modelsError": 11, "constrained": 173, "constrainedError": 8 },
+      { "period": "2020–2100", "scenario": "SSP2-4.5", "models": 251, "modelsError": 17, "constrained": 277, "constrainedError": 9 },
+      { "period": "2020–2100", "scenario": "SSP5-8.5", "models": 407, "modelsError": 30, "constrained": 445, "constrainedError": 12 }
+    ]
+  },
+  "czechForests": {
+    "source": "Cienciala a Melichar 2024, Carbon Balance and Management 19, článek 1, oddíl Overall carbon balance and emissions. DOI 10.1186/s13021-023-00246-w, CC BY 4.0",
+    "quantity": "Roční bilance českých lesů v milionech tun CO₂, kladná hodnota znamená uvolňování do ovzduší",
+    "range": "Tři scénáře vývoje kůrovcové kalamity. Práce uvádí přibližné ustálené hodnoty v textu, nejistotu modelu nevyčísluje.",
+    "rows": [
+      { "label": "Skutečnost 2018–2021", "value": 9.34, "kind": "inventura" },
+      { "label": "Model 2018–2021", "value": 8.37, "kind": "model" },
+      { "label": "Rychlý ústup kalamity", "value": -1.0, "kind": "projekce", "note": "scénář Green, ustálená hodnota, předtím přechodně asi −2,5. Text práce uvádí 1 bez znaménka a popisuje ji jako trvalé ukládání." },
+      { "label": "Ústup do roku 2030", "value": -3.5, "kind": "projekce", "note": "scénář Red, po roce 2030" },
+      { "label": "Šíření do roku 2030", "value": -4.0, "kind": "projekce", "note": "scénář Black, po roce 2030" }
+    ]
+  }
+}
