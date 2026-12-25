@@ -3,7 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArcticSeptemberProjectionArticle } from "../../components/ArcticSeptemberProjectionArticle";
 import { AtlanticCirculationProjectionArticle } from "../../components/AtlanticCirculationProjectionArticle";
+import { CarbonBudgetProjectionArticle } from "../../components/CarbonBudgetProjectionArticle";
 import { GlacierMassProjectionArticle } from "../../components/GlacierMassProjectionArticle";
+import { PermafrostCarbonProjectionArticle } from "../../components/PermafrostCarbonProjectionArticle";
 import { GlobalWarmingProjectionArticle } from "../../components/GlobalWarmingProjectionArticle";
 import { HeatwaveDurationProjectionArticle } from "../../components/HeatwaveDurationProjectionArticle";
 import { HeaviestDayProjectionArticle } from "../../components/HeaviestDayProjectionArticle";
@@ -11,11 +13,13 @@ import { OceanAcidificationProjectionArticle } from "../../components/OceanAcidi
 import { HotDayFrequencyProjectionArticle } from "../../components/HotDayFrequencyProjectionArticle";
 import { IceSheetProjectionArticle } from "../../components/IceSheetProjectionArticle";
 import { PageLead } from "../../components/PageLead";
+import { PrecipitationPatternProjectionArticle } from "../../components/PrecipitationPatternProjectionArticle";
 import { SoilMoistureDroughtProjectionArticle } from "../../components/SoilMoistureDroughtProjectionArticle";
 import { SourceLink } from "../../components/SourceLink";
 import { SnowSeasonProjectionArticle } from "../../components/SnowSeasonProjectionArticle";
 import { SummerRunoffProjectionArticle } from "../../components/SummerRunoffProjectionArticle";
 import { TropicalCycloneIntensityProjectionArticle } from "../../components/TropicalCycloneIntensityProjectionArticle";
+import { ZeroEmissionsTemperatureProjectionArticle } from "../../components/ZeroEmissionsTemperatureProjectionArticle";
 import { projectionArticleSlugs, projectionBySlug, projections } from "../../data/projections";
 
 type ProjectionPageProps = { params: Promise<{ slug: string }> };
@@ -57,6 +61,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
         </div>
       )}
       {slug === "globalni-otepleni" && <GlobalWarmingProjectionArticle />}
+      {slug === "teplota-po-zastaveni-emisi-co2" && <ZeroEmissionsTemperatureProjectionArticle />}
       {slug === "cetnost-mimoradne-horkych-dnu" && <HotDayFrequencyProjectionArticle />}
       {slug === "sucho-a-pudni-vlhkost" && <SoilMoistureDroughtProjectionArticle />}
       {slug === "atlanticka-cirkulace" && <AtlanticCirculationProjectionArticle />}
@@ -66,9 +71,12 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "snih-v-ceskych-horach" && <SnowSeasonProjectionArticle />}
       {slug === "delka-vln-veder" && <HeatwaveDurationProjectionArticle />}
       {slug === "hmotnost-svetovych-ledovcu" && <GlacierMassProjectionArticle />}
+      {slug === "permafrost-a-uhlik" && <PermafrostCarbonProjectionArticle />}
       {slug === "nejdestivejsi-den" && <HeaviestDayProjectionArticle />}
       {slug === "okyselovani-oceanu" && <OceanAcidificationProjectionArticle />}
       {slug === "nejsilnejsi-tropicke-cyklony" && <TropicalCycloneIntensityProjectionArticle />}
+      {slug === "zbyvajici-uhlikovy-rozpocet" && <CarbonBudgetProjectionArticle />}
+      {slug === "rozlozeni-srazek" && <PrecipitationPatternProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">
         <h2 id="podklady">Podklady k projekci</h2>
         <ul className="grid gap-2">

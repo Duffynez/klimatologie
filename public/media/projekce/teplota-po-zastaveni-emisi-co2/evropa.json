@@ -1,0 +1,82 @@
+{
+ "source": "CMIP6, pokus esm-1pct-brch-1000PgC, veřejné úložiště esgf-world v Amazon S3 (CC BY-SA 4.0). Výpočet Klimatologie.eu.",
+ "note": "Střední Evropa: 45–55° s. š., 5–25° v. d., pevnina i moře podle středu buňky. Vždy jeden běh modelu, rozdíl 20letých průměrů (roky 40 až 59 po zastavení minus 20 let kolem zastavení).",
+ "models": {
+  "CESM2": {
+   "warming_at_stop": {
+    "world": 2.138,
+    "central_europe": 2.197,
+    "band_30_60N": 2.267
+   },
+   "zec50": {
+    "world": -0.309,
+    "central_europe": -0.991,
+    "band_30_60N": -0.979
+   },
+   "variability_1sd": {
+    "world": 0.111,
+    "central_europe": 0.254,
+    "band_30_60N": 0.194
+   },
+   "control_years": 299,
+   "members": 1
+  },
+  "GFDL-ESM4": {
+   "warming_at_stop": {
+    "world": 1.406,
+    "central_europe": 1.706,
+    "band_30_60N": 1.649
+   },
+   "zec50": {
+    "world": -0.206,
+    "central_europe": -0.164,
+    "band_30_60N": -0.12
+   },
+   "variability_1sd": {
+    "world": 0.133,
+    "central_europe": 0.468,
+    "band_30_60N": 0.199
+   },
+   "control_years": 300,
+   "members": 1
+  },
+  "GISS-E2-1-G-CC": {
+   "warming_at_stop": {
+    "world": 1.646,
+    "central_europe": 2.049,
+    "band_30_60N": 1.908
+   },
+   "zec50": {
+    "world": -0.044,
+    "central_europe": -0.742,
+    "band_30_60N": -0.288
+   },
+   "variability_1sd": {
+    "world": 0.062,
+    "central_europe": 0.195,
+    "band_30_60N": 0.11
+   },
+   "control_years": 151,
+   "members": 1
+  },
+  "NorESM2-LM": {
+   "warming_at_stop": {
+    "world": 1.433,
+    "central_europe": 1.858,
+    "band_30_60N": 2.006
+   },
+   "zec50": {
+    "world": -0.335,
+    "central_europe": -0.562,
+    "band_30_60N": -0.484
+   },
+   "variability_1sd": {
+    "world": 0.075,
+    "central_europe": 0.259,
+    "band_30_60N": 0.148
+   },
+   "control_years": 250,
+   "members": 1
+  }
+ }
+}

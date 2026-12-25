@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Zbývající rozpočet podle pěti prací přepočtený na začátek roku 2026</title>
+	<desc>Pro 1,5 °C leží střední odhady mezi 120 a 430 miliardami tun CO2, pro 2 °C mezi 1 050 a 1 290 miliardami tun.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="500"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="500" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="476" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,952) scale(1,-1)">Pět prací přepočtených na začátek roku 2026</text>
+			<text x="14" y="444" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,888) scale(1,-1)">Hranice 1,5 °C, miliardy tun CO₂</text>
+			<path d="M 194.74,287 L 194.74,436" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="182.5465" y="272" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,544) scale(1,-1)">−300</text>
+			<path d="M 242.14,287 L 242.14,436" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="239.082" y="272" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,544) scale(1,-1)">0</text>
+			<path d="M 289.54,287 L 289.54,436" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="280.36600000000004" y="272" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,544) scale(1,-1)">300</text>
+			<path d="M 336.94,287 L 336.94,436" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="327.766" y="272" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,544) scale(1,-1)">600</text>
+			<path d="M 384.34,287 L 384.34,436" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="375.16600000000005" y="272" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,544) scale(1,-1)">900</text>
+			<text x="14" y="416" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,832) scale(1,-1)">Forster a kol. 2026</text>
+			<path d="M 246.88,420 L 295.86,420" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 246.88,416 L 246.88,424" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 295.86,416 L 295.86,424" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="262.68 425.5, 268.18 420, 262.68 414.5, 257.18 420" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,65%); fill-rule: evenodd;"/>
+			<text x="253.506" y="427" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,854) scale(1,-1)">130</text>
+			<text x="14" y="389" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,778) scale(1,-1)">Friedlingstein a kol. 2026</text>
+			<circle cx="272.15999999999997" cy="393" r="4" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="262.986" y="400" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,800) scale(1,-1)">190</text>
+			<text x="14" y="362" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,724) scale(1,-1)">Lamboll a kol. 2023</text>
+			<path d="M 190,366 L 352.74,366" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 190,362 L 190,370" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 352.74,362 L 352.74,370" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="261.1 371.5, 266.6 366, 261.1 360.5, 255.6 366" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,65%); fill-rule: evenodd;"/>
+			<text x="251.92600000000002" y="373" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,746) scale(1,-1)">120</text>
+			<text x="14" y="335" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,670) scale(1,-1)">Matthews a kol. 2021</text>
+			<path d="M 238.98,339 L 308.5,339" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 238.98,335 L 238.98,343" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 308.5,335 L 308.5,343" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="272.16 344.5, 277.66 339, 272.16 333.5, 266.66 339" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,65%); fill-rule: evenodd;"/>
+			<text x="262.986" y="346" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,692) scale(1,-1)">190</text>
+			<text x="14" y="308" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,616) scale(1,-1)">Cox a kol. 2024</text>
+			<path d="M 242.14,312 L 378.02,312" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 242.14,308 L 242.14,316" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 378.02,308 L 378.02,316" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="310.08 317.5, 315.58 312, 310.08 306.5, 304.58 312" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,65%); fill-rule: evenodd;"/>
+			<text x="300.906" y="319" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,638) scale(1,-1)">430</text>
+			<text x="14" y="244" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(69%,29%,10%); stroke:none;" transform="translate(0,488) scale(1,-1)">Hranice 2 °C, miliardy tun CO₂</text>
+			<path d="M 190,114 L 190,236" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="186.942" y="99" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,198) scale(1,-1)">0</text>
+			<path d="M 239.5,114 L 239.5,236" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="230.326" y="99" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,198) scale(1,-1)">500</text>
+			<path d="M 289,114 L 289,236" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="275.239" y="99" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,198) scale(1,-1)">1 000</text>
+			<path d="M 338.5,114 L 338.5,236" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="324.739" y="99" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,198) scale(1,-1)">1 500</text>
+			<path d="M 388,114 L 388,236" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="374.239" y="99" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,198) scale(1,-1)">2 000</text>
+			<text x="14" y="216" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,432) scale(1,-1)">Forster a kol. 2026</text>
+			<path d="M 258.31,220 L 368.2,220" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 258.31,216 L 258.31,224" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 368.2,216 L 368.2,224" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="293.95 225.5, 299.45 220, 293.95 214.5, 288.45 220" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(69%,29%,10%); fill-rule: evenodd;"/>
+			<text x="280.18899999999996" y="227" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(69%,29%,10%); stroke:none;" transform="translate(0,454) scale(1,-1)">1 050</text>
+			<text x="14" y="189" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,378) scale(1,-1)">Friedlingstein a kol. 2026</text>
+			<circle cx="296.92" cy="193" r="4" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="283.159" y="200" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(69%,29%,10%); stroke:none;" transform="translate(0,400) scale(1,-1)">1 080</text>
+			<text x="14" y="162" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,324) scale(1,-1)">Lamboll a kol. 2023</text>
+			<path d="M 236.53,166 L 398.89,166" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 236.53,162 L 236.53,170" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 398.89,162 L 398.89,170" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="297.91 171.5, 303.41 166, 297.91 160.5, 292.41 166" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(69%,29%,10%); fill-rule: evenodd;"/>
+			<text x="284.149" y="173" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(69%,29%,10%); stroke:none;" transform="translate(0,346) scale(1,-1)">1 090</text>
+			<text x="14" y="135" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,270) scale(1,-1)">Cox a kol. 2024</text>
+			<path d="M 258.31,139 L 377.11,139" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 258.31,135 L 258.31,143" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 377.11,135 L 377.11,143" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="317.71 144.5, 323.21 139, 317.71 133.5, 312.21 139" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(69%,29%,10%); fill-rule: evenodd;"/>
+			<text x="303.949" y="146" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(69%,29%,10%); stroke:none;" transform="translate(0,292) scale(1,-1)">1 290</text>
+			<polygon points="22 65.5, 27.5 60, 22 54.5, 16.5 60" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<text x="34" y="56" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,112) scale(1,-1)">medián, úsečka 83 až 17 % (Matthews 67 až 33 %, Cox 66 %)</text>
+			<circle cx="22" cy="42" r="4" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="34" y="38" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">předběžná práce před recenzí, rozpětí neuvádí</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Odečteny jsou skutečné emise od data každého odhadu.</text>
+		</g>
+	</g>
+</svg>

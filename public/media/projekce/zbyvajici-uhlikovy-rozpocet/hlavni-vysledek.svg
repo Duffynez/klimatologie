@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="420" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 420" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Zbývající uhlíkový rozpočet pro šest hranic oteplení od začátku roku 2026</title>
+	<desc>Pro 1,5 °C zbývá s poloviční pravděpodobností 130 miliard tun CO2, pro 2 °C 1 050 miliard tun, podle tabulky 8 práce Forster a kol. 2026.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="420"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-420)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="420" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="396" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,792) scale(1,-1)">Zbývající rozpočet od začátku roku 2026</text>
+			<text x="14" y="378" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,756) scale(1,-1)">Miliardy tun CO₂, které lze ještě vypustit</text>
+			<path d="M 62,104 L 62,366" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="58.942" y="89" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,178) scale(1,-1)">0</text>
+			<path d="M 133.5,104 L 133.5,366" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="124.326" y="89" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,178) scale(1,-1)">500</text>
+			<path d="M 205,104 L 205,366" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="191.239" y="89" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,178) scale(1,-1)">1 000</text>
+			<path d="M 276.5,104 L 276.5,366" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="262.739" y="89" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,178) scale(1,-1)">1 500</text>
+			<path d="M 348,104 L 348,366" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="334.239" y="89" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,178) scale(1,-1)">2 000</text>
+			<text x="14" y="340" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,680) scale(1,-1)">1,5 °C</text>
+			<path d="M 63.43,344 L 130.64,344" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<rect x="66.29" y="337" width="44.33" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,65%); fill-rule: evenodd;"/>
+			<path d="M 80.59,335 L 80.59,353" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="136.64" y="340" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,680) scale(1,-1)">130</text>
+			<text x="14" y="297" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,594) scale(1,-1)">1,6 °C</text>
+			<path d="M 80.59,301 L 182.12,301" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<rect x="86.31" y="294" width="65.77999999999997" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 107.76,292 L 107.76,310" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="188.12" y="297" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,594) scale(1,-1)">320</text>
+			<text x="14" y="254" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,508) scale(1,-1)">1,7 °C</text>
+			<path d="M 97.75,258 L 235.03,258" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<rect x="104.9" y="251" width="90.08999999999997" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 133.5,249 L 133.5,267" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="241.02999999999997" y="254" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,508) scale(1,-1)">500</text>
+			<text x="14" y="211" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,422) scale(1,-1)">1,8 °C</text>
+			<path d="M 114.91,215 L 286.51,215" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<rect x="123.49" y="208" width="112.96999999999998" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 159.24,206 L 159.24,224" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="292.51" y="211" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,422) scale(1,-1)">680</text>
+			<text x="14" y="168" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,336) scale(1,-1)">1,9 °C</text>
+			<path d="M 130.64,172 L 339.42,172" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<rect x="142.07999999999998" y="165" width="135.84999999999997" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 184.98,163 L 184.98,181" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="345.41999999999996" y="168" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,336) scale(1,-1)">860</text>
+			<text x="14" y="125" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(69%,29%,10%); stroke:none;" transform="translate(0,250) scale(1,-1)">2 °C</text>
+			<path d="M 147.8,129 L 390.9,129" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<rect x="160.67" y="122" width="158.73" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(69%,29%,10%); fill-rule: evenodd;"/>
+			<path d="M 212.15,120 L 212.15,138" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="396.9" y="125" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(69%,29%,10%); stroke:none;" transform="translate(0,250) scale(1,-1)">1 050</text>
+			<text x="14" y="72" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,144) scale(1,-1)">Stejný objem v letech dnešních emisí</text>
+			<path d="M 62,62 L 62,56" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="58.942" y="43" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,86) scale(1,-1)">0</text>
+			<path d="M 123.49,62 L 123.49,56" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="117.374" y="43" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,86) scale(1,-1)">10</text>
+			<path d="M 184.98,62 L 184.98,56" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="178.86399999999998" y="43" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,86) scale(1,-1)">20</text>
+			<path d="M 246.47,62 L 246.47,56" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="240.35399999999998" y="43" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,86) scale(1,-1)">30</text>
+			<path d="M 307.96,62 L 307.96,56" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="301.844" y="43" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,86) scale(1,-1)">40</text>
+			<path d="M 369.45,62 L 369.45,56" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="363.334" y="43" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,86) scale(1,-1)">50</text>
+			<path d="M 62,62 L 369.45,62" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="14" y="20" width="20" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 24,19 L 24,32" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="40" y="21" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,42) scale(1,-1)">bílá čárka 50 %, sloupec 83 až 17 %, čára 90 až 10 %</text>
+			<text x="14" y="6" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,12) scale(1,-1)">procenta: pravděpodobnost, že oteplení hranici nepřekročí</text>
+		</g>
+	</g>
+</svg>

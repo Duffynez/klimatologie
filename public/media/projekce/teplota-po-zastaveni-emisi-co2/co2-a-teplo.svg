@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="610" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 610" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Úbytek CO₂ v ovzduší a toku tepla do oceánu po zastavení emisí</title>
+	<desc>Po 50 letech bez emisí je v ovzduší v mediánu o 77 ppm CO₂ méně a po 90 letech o 98 ppm méně než při zastavení. Přebytek energie, který Země ukládá hlavně do oceánu, klesl v mediánu z 1,3 na 0,6 a pak na 0,4 W/m².</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="610"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-610)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="610" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="586" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1172) scale(1,-1)">Ubývá CO₂ i tepla ukládaného v oceánu</text>
+			<text x="14" y="560" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1120) scale(1,-1)">A. Úbytek CO₂ v ovzduší od zastavení (ppm)</text>
+			<path d="M 58,359.6 L 390,359.6 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.613" y="355.6" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,711) scale(1,-1)">−120</text>
+			<path d="M 58,420.4 L 390,420.4 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="33.729" y="416.4" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,832) scale(1,-1)">−80</text>
+			<path d="M 58,481.2 L 390,481.2 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="33.729" y="477.2" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,954) scale(1,-1)">−40</text>
+			<path d="M 58,542 L 390,542 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="45.884" y="538.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,1076) scale(1,-1)">0</text>
+			<polyline points="58 542, 94.88889 505.672, 131.7778 476.184, 168.6667 455.36, 205.5556 440.008, 242.4444 426.024, 279.3333 414.016, 316.2222 405.352, 353.1111 396.384, 390 388.176" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 542, 94.88889 502.176, 131.7778 468.888, 168.6667 447.456, 205.5556 432.256, 242.4444 420.856, 279.3333 411.888, 316.2222 404.44, 353.1111 398.056, 390 392.584" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 542, 94.88889 516.464, 131.7778 488.8, 168.6667 468.432, 205.5556 452.32, 242.4444 439.248, 279.3333 428.304, 316.2222 418.728, 353.1111 410.52, 390 403.072" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 542, 94.88889 518.744, 131.7778 486.824, 168.6667 463.872, 205.5556 445.176, 242.4444 429.216, 279.3333 415.08, 316.2222 402.464, 353.1111 391.368, 390 381.792" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 542, 94.88889 501.416, 131.7778 464.632, 168.6667 446.088, 205.5556 432.864, 242.4444 417.36, 279.3333 409, 316.2222 401.248, 353.1111 390.76, 390 387.872" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 542, 94.88889 509.168, 131.7778 478.16, 168.6667 455.056, 205.5556 436.664, 242.4444 421.92, 279.3333 409.76, 316.2222 399.728, 353.1111 391.216, 390 384.072" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 542, 94.88889 501.112, 131.7778 465.24, 168.6667 444.72, 205.5556 433.016, 242.4444 425.264, 279.3333 419.032, 316.2222 414.32, 353.1111 408.544, 390 402.464" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 542, 94.88889 502.784, 131.7778 477.856, 168.6667 460.224, 205.5556 446.24, 242.4444 435.904, 279.3333 427.544, 316.2222 420.4, 353.1111 413.712, 390 405.2" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 542, 94.88889 520.416, 131.7778 499.592, 168.6667 486.064, 205.5556 476.336, 242.4444 468.888, 279.3333 462.808, 316.2222 457.488, 353.1111 452.776, 390 448.368" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 542, 94.88889 516.008, 131.7778 494.88, 168.6667 481.048, 205.5556 470.104, 242.4444 459.008, 279.3333 451.408, 316.2222 443.352, 353.1111 437.12, 390 431.344" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 542, 94.88889 490.624, 131.7778 459.768, 168.6667 440.768, 205.5556 428, 242.4444 419.488, 279.3333 412.344, 316.2222 406.112, 353.1111 401.704, 390 399.576" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 542, 94.88889 500.352, 131.7778 467.824, 168.6667 443.656, 205.5556 425.568, 242.4444 412.344, 279.3333 402.464, 316.2222 394.864, 353.1111 388.176, 390 382.552" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 542, 94.88889 507.192, 131.7778 468.736, 168.6667 441.68, 205.5556 424.96, 242.4444 413.408, 279.3333 405.352, 316.2222 399.88, 353.1111 395.624, 390 392.736" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 542, 94.88889 498.072, 131.7778 465.696, 168.6667 445.48, 205.5556 430.888, 242.4444 419.336, 279.3333 411.128, 316.2222 403.832, 353.1111 396.992, 390 391.672" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 542, 94.88889 499.896, 131.7778 474.816, 168.6667 460.68, 205.5556 449.432, 242.4444 441.072, 279.3333 433.928, 316.2222 426.784, 353.1111 419.488, 390 413.56" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 542, 94.88889 503.24, 131.7778 472.992, 168.6667 452.016, 205.5556 437.424, 242.4444 425.416, 279.3333 414.624, 316.2222 405.808, 353.1111 398.816, 390 391.672" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 542, 94.88889 487.736, 131.7778 453.688, 168.6667 428.76, 205.5556 410.216, 242.4444 396.08, 279.3333 384.984, 316.2222 376.472, 353.1111 369.632, 390 363.552" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 542, 94.88889 496.704, 131.7778 476.488, 168.6667 463.416, 205.5556 453.232, 242.4444 445.176, 279.3333 438.336, 316.2222 431.648, 353.1111 426.784, 390 421.464" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 542, 94.88889 502.48, 131.7778 473.904, 168.6667 453.536, 205.5556 437.044, 242.4444 425.34, 279.3333 414.32, 316.2222 405.58, 353.1111 398.436, 390 392.66" style="stroke: rgb(8%,21%,23%); stroke-linecap: round; stroke-width: 3; fill: None; fill-rule: evenodd;"/>
+			<text x="396" y="388.65999999999997" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,777) scale(1,-1)">−98</text>
+			<path d="M 58,346 L 58,342 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="54.942" y="329" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,658) scale(1,-1)">0</text>
+			<path d="M 168.666667,346 L 168.666667,342 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="162.55066666666667" y="329" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,658) scale(1,-1)">30</text>
+			<path d="M 279.333333,346 L 279.333333,342 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="273.2173333333334" y="329" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,658) scale(1,-1)">60</text>
+			<path d="M 390,346 L 390,342 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="383.884" y="329" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,658) scale(1,-1)">90</text>
+			<text x="166.228" y="313" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,626) scale(1,-1)">roky od zastavení emisí</text>
+			<text x="14" y="288" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,576) scale(1,-1)">B. Teplo, které Země přijímá navíc (W/m²)</text>
+			<path d="M 58,122.444444 L 390,122.444444 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="36.71" y="118.44444444444444" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,236) scale(1,-1)">0,0</text>
+			<path d="M 58,159.333333 L 390,159.333333 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="36.71" y="155.33333333333334" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,310) scale(1,-1)">0,5</text>
+			<path d="M 58,196.222222 L 390,196.222222 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="36.71" y="192.22222222222223" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,384) scale(1,-1)">1,0</text>
+			<path d="M 58,233.111111 L 390,233.111111 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="36.71" y="229.11111111111111" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,458) scale(1,-1)">1,5</text>
+			<path d="M 58,270 L 390,270 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="36.71" y="266.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,532) scale(1,-1)">2,0</text>
+			<polyline points="58 212.0107, 94.88889 196.1484, 131.7778 179.8436, 168.6667 170.5476, 205.5556 164.424, 242.4444 159.9973, 279.3333 156.6036, 316.2222 153.9476, 353.1111 151.7342, 390 149.8898" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 195.4107, 94.88889 165.0142, 131.7778 134.4702, 168.6667 118.4604, 205.5556 110.0498, 242.4444 107.0249, 279.3333 107.8364, 316.2222 109.4596, 353.1111 111.0827, 390 112.4107" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 222.5609, 94.88889 209.4284, 131.7778 195.8533, 168.6667 186.7049, 205.5556 176.4498, 242.4444 168.7031, 279.3333 163.096, 316.2222 161.4729, 353.1111 160.0711, 390 152.3982" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 241.2267, 94.88889 228.3156, 131.7778 213.3387, 168.6667 203.0098, 205.5556 194.5253, 242.4444 188.328, 279.3333 183.68, 316.2222 178.5893, 353.1111 176.5973, 390 174.6053" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 190.984, 94.88889 177.9253, 131.7778 166.2684, 168.6667 161.4729, 205.5556 158.8907, 242.4444 156.7511, 279.3333 155.0542, 316.2222 153.6524, 353.1111 151.808, 390 150.0373" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 149.5947, 94.88889 135.5031, 131.7778 129.8222, 168.6667 121.6329, 205.5556 120.6738, 242.4444 114.4764, 279.3333 110.9351, 316.2222 112.4107, 353.1111 109.2382, 390 106.7298" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 248.9733, 94.88889 240.2676, 131.7778 229.8649, 168.6667 224.4791, 205.5556 220.5689, 242.4444 217.1751, 279.3333 214.0027, 316.2222 210.9778, 353.1111 208.1004, 390 205.2231" style="stroke: rgb(88%,67%,54%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="58 189.656, 94.88889 185.2293, 131.7778 179.7698, 168.6667 167.1538, 205.5556 161.0302, 242.4444 163.8338, 279.3333 165.1618, 316.2222 159.2596, 353.1111 152.1031, 390 149.6684" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 215.0356, 94.88889 196.8124, 131.7778 181.688, 168.6667 175.5644, 205.5556 172.392, 242.4444 170.1049, 279.3333 165.1618, 316.2222 162.7271, 353.1111 163.3173, 390 162.8747" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 223.2249, 94.88889 203.0098, 131.7778 189.4347, 168.6667 185.672, 205.5556 182.0569, 242.4444 181.4667, 279.3333 176.4498, 316.2222 174.0151, 353.1111 172.0231, 390 172.6133" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 175.5644, 94.88889 163.1698, 131.7778 159.9236, 168.6667 155.7182, 205.5556 150.7751, 242.4444 146.4222, 279.3333 144.1351, 316.2222 148.8569, 353.1111 145.9058, 390 139.5609" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 266.7538, 94.88889 255.5396, 131.7778 244.0302, 168.6667 242.2596, 205.5556 238.792, 242.4444 236.136, 279.3333 230.3813, 316.2222 227.6516, 353.1111 228.5369, 390 231.0453" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 233.4062, 94.88889 224.2578, 131.7778 206.256, 168.6667 199.4684, 205.5556 203.3049, 242.4444 196.6649, 279.3333 191.4267, 316.2222 193.4924, 353.1111 188.4756, 390 185.8933" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 188.5493, 94.88889 169.6622, 131.7778 159.6284, 168.6667 163.0222, 205.5556 156.6773, 242.4444 152.3982, 279.3333 150.6276, 316.2222 152.6933, 353.1111 148.5618, 390 143.2498" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 235.3982, 94.88889 222.0444, 131.7778 207.3627, 168.6667 200.7964, 205.5556 195.2631, 242.4444 188.6969, 279.3333 187.4427, 316.2222 186.0409, 353.1111 180.4338, 390 176.0809" style="stroke: rgb(55%,70%,81%); stroke-linecap: round; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="58 215.0356, 94.88889 196.8124, 131.7778 181.688, 168.6667 175.5644, 205.5556 172.392, 242.4444 168.7031, 279.3333 165.1618, 316.2222 161.4729, 353.1111 160.0711, 390 152.3982" style="stroke: rgb(8%,21%,23%); stroke-linecap: round; stroke-width: 3; fill: None; fill-rule: evenodd;"/>
+			<text x="396" y="148.39822222222222" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,296) scale(1,-1)">0,4</text>
+			<path d="M 58,98 L 58,94 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="54.942" y="81" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,162) scale(1,-1)">0</text>
+			<path d="M 168.666667,98 L 168.666667,94 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="162.55066666666667" y="81" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,162) scale(1,-1)">30</text>
+			<path d="M 279.333333,98 L 279.333333,94 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="273.2173333333334" y="81" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,162) scale(1,-1)">60</text>
+			<path d="M 390,98 L 390,94 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="383.884" y="81" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,162) scale(1,-1)">90</text>
+			<text x="166.228" y="65" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,130) scale(1,-1)">roky od zastavení emisí</text>
+			<path d="M 14,48 L 34,48 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="40" y="44" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,88) scale(1,-1)">prostřední model (medián, A: 18 modelů, B: 15 modelů)</text>
+			<path d="M 14,32 L 34,32 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="40" y="28" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)">složitý model (ESM)</text>
+			<polyline points="190 32, 210 32" style="stroke: rgb(76%,34%,10%); stroke-linecap: round; stroke-width: 2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<text x="216" y="28" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)">zjednodušený model (EMIC)</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">Data: Tarshish a kol. 2026 (CC BY 4.0), model po modelu. Graf: Klimatologie.eu.</text>
+		</g>
+	</g>
+</svg>
