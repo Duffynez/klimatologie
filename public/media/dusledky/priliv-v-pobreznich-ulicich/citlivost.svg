@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="430" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 430" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Jak se zvýší počet dnů nad stejnou výškou, když hladina stoupne o 10 a 20 cm</title>
+	<desc>Z pěti dnů za rok by se při hladině vyšší o 20 cm stalo v Majuru 61, na Funafuti 52, v Sydney 45, v Charlestonu 37, v Benátkách 30, v Newlynu 20, v La Rochelle 15 a v Cuxhavenu 7 dnů.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="430"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-430)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="430" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="406" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,812) scale(1,-1)">Co udělá hladina vyšší o 10 a 20 cm</text>
+			<text x="14" y="387" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,774) scale(1,-1)">Dny v roce s vodou nad výškou, která bývala dosažena 5krát</text>
+			<path d="M 132,62 L 132,352 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="128.942" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)">0</text>
+			<path d="M 173.142857,62 L 173.142857,352 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="167.02685714285712" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)">10</text>
+			<path d="M 214.285714,62 L 214.285714,352 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="208.16971428571426" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)">20</text>
+			<path d="M 255.428571,62 L 255.428571,352 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="249.31257142857143" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)">30</text>
+			<path d="M 296.571429,62 L 296.571429,352 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="290.45542857142857" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)">40</text>
+			<path d="M 337.714286,62 L 337.714286,352 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="331.59828571428574" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)">50</text>
+			<path d="M 378.857143,62 L 378.857143,352 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="372.7411428571429" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)">60</text>
+			<path d="M 420,62 L 420,352 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="413.884" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)">70</text>
+			<circle cx="138" cy="366" r="4.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 0; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="147" y="362" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,724) scale(1,-1)">dnes</text>
+			<circle cx="200" cy="366" r="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="209" y="362" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,724) scale(1,-1)">o 10 cm výš</text>
+			<circle cx="300" cy="366" r="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="309" y="362" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,724) scale(1,-1)">o 20 cm výš</text>
+			<text x="81.025" y="333" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,666) scale(1,-1)">Majuro</text>
+			<text x="24.814999999999998" y="320" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,640) scale(1,-1)">Marshallovy ostrovy</text>
+			<path d="M 152.571429,332 L 384.617143,332 Z" style="stroke: rgb(68%,74%,75%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="384.6171428571429" cy="332" r="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="234.85714285714286" cy="332" r="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<circle cx="152.57142857142858" cy="332" r="4.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 0; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="393.6171428571429" y="328" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,656) scale(1,-1)">61</text>
+			<text x="72.7" y="298" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,596) scale(1,-1)">Funafuti</text>
+			<text x="88.989" y="285" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,570) scale(1,-1)">Tuvalu</text>
+			<path d="M 152.571429,297 L 346.354286,297 Z" style="stroke: rgb(68%,74%,75%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="346.35428571428577" cy="297" r="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="226.62857142857143" cy="297" r="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<circle cx="152.57142857142858" cy="297" r="4.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 0; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="355.35428571428577" y="293" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,586) scale(1,-1)">52</text>
+			<text x="77.5375" y="263" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,526) scale(1,-1)">Sydney</text>
+			<text x="79.21000000000001" y="250" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,500) scale(1,-1)">Austrálie</text>
+			<path d="M 152.571429,262 L 315.497143,262 Z" style="stroke: rgb(68%,74%,75%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="315.4971428571429" cy="262" r="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="205.6457142857143" cy="262" r="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<circle cx="152.57142857142858" cy="262" r="4.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 0; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="324.4971428571429" y="258" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,516) scale(1,-1)">45</text>
+			<text x="56.712500000000006" y="228" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,456) scale(1,-1)">Charleston</text>
+			<text x="99.384" y="215" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,430) scale(1,-1)">USA</text>
+			<path d="M 152.571429,227 L 284.228571,227 Z" style="stroke: rgb(68%,74%,75%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="284.2285714285714" cy="227" r="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="194.94857142857143" cy="227" r="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<circle cx="152.57142857142858" cy="227" r="4.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 0; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="293.2285714285714" y="223" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,446) scale(1,-1)">37</text>
+			<text x="73.375" y="193" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,386) scale(1,-1)">Benátky</text>
+			<text x="98.768" y="180" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,360) scale(1,-1)">Itálie</text>
+			<path d="M 153.394286,192 L 254.194286,192 Z" style="stroke: rgb(68%,74%,75%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="254.19428571428574" cy="192" r="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="182.60571428571427" cy="192" r="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<circle cx="153.39428571428573" cy="192" r="4.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 0; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="263.19428571428574" y="188" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,376) scale(1,-1)">30</text>
+			<text x="78.23750000000001" y="158" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,316) scale(1,-1)">Newlyn</text>
+			<text x="91.431" y="145" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,290) scale(1,-1)">Anglie</text>
+			<path d="M 152.982857,157 L 215.931429,157 Z" style="stroke: rgb(68%,74%,75%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="215.93142857142857" cy="157" r="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="172.32" cy="157" r="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<circle cx="152.98285714285714" cy="157" r="4.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 0; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="224.93142857142857" y="153" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,306) scale(1,-1)">20</text>
+			<text x="51.83749999999999" y="123" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,246) scale(1,-1)">La Rochelle</text>
+			<text x="85.326" y="110" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,220) scale(1,-1)">Francie</text>
+			<path d="M 152.571429,122 L 192.48,122 Z" style="stroke: rgb(68%,74%,75%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="192.48" cy="122" r="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="168.2057142857143" cy="122" r="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<circle cx="152.57142857142858" cy="122" r="4.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 0; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="201.48" y="118" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,236) scale(1,-1)">15</text>
+			<text x="62.2625" y="88" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,176) scale(1,-1)">Cuxhaven</text>
+			<text x="75.547" y="75" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,150) scale(1,-1)">Německo</text>
+			<path d="M 152.982857,87 L 159.154286,87 Z" style="stroke: rgb(68%,74%,75%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="159.15428571428572" cy="87" r="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="157.09714285714284" cy="87" r="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<circle cx="152.98285714285714" cy="87" r="4.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 0; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="168.15428571428572" y="83" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,166) scale(1,-1)">7</text>
+			<text x="14" y="26" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,52) scale(1,-1)">Černé body: měření 2009–2018. Modré a prázdné body: náš výpočet,</text>
+			<text x="14" y="11" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,22) scale(1,-1)">ke každému naměřenému dni přičítáme 10 nebo 20 cm.</text>
+		</g>
+	</g>
+</svg>

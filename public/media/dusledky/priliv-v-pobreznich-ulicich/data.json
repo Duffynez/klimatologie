@@ -1,0 +1,14 @@
+{
+ "note": "Převzaté hodnoty použité v grafech a tabulkách článku Příliv v pobřežních ulicích. U každé skupiny je uvedené místo, odkud čísla pocházejí. Vlastní výpočty jsou v souboru vypocty.json.",
+ "licence": "Graf a tento soubor: CC BY 4.0, Klimatologie.eu. Vstupní data si ponechávají licence svých autorů.",
+ "vstupni_data": {
+  "vodocty": {"zdroj": "GESLA 4.1, https://doi.org/10.5281/zenodo.22712060", "popis": "Hodinové výšky hladiny z osmi vodočtů: Benátky (Centro Maree, Comune di Venezia), Charleston (NOAA), Sydney Fort Denison (Bureau of Meteorology), Majuro a Funafuti (University of Hawaii Sea Level Center), Newlyn (British Oceanographic Data Centre), La Rochelle (Refmar, SHOM) a Cuxhaven (Bundesanstalt für Gewässerkunde). Pro týden v Carolina Beach také Wrightsville Beach (NOAA)."},
+  "voda_na_silnicich": {"zdroj": "Sunny Day Flooding Project, https://doi.org/10.5281/zenodo.23918886", "popis": "Tlaková čidla u silnice a snímky kamer, květen 2024 až duben 2026. Čas je východoamerický standardní (UTC−5)."},
+  "vzestup_zpusobeny_clovekem": {"zdroj": "Gilford a kol. 2026, https://doi.org/10.5281/zenodo.15446540", "popis": "Vzestup hladiny způsobený člověkem na jednotlivých vodočtech, 17., 50. a 83. percentil, 1900–2018."},
+  "vyhled_hladiny_benatky": {"zdroj": "Zanchettin a kol. 2021, https://doi.org/10.5281/zenodo.5139890", "popis": "Výhled hladiny v severním Jadranu proti průměru let 1986–2005, včetně poklesu země 1 mm za rok, scénáře RCP2.6 a RCP8.5."}
+ },
+ "ulice_2023_2024": {"zdroj": "Hino a kol. 2025, https://doi.org/10.1038/s43247-025-02326-w", "popis": "Dny s vodou na silnici od května 2023 do dubna 2024 a dny, které by z vodočtu odvodil práh národní meteorologické služby (NWS) a práh NOAA. Odhady jsou bez bouřkových dnů.",
+  "Carolina Beach": {"dny": 65, "dny_bez_bouri": 60, "vodocet_nws": 120}, "Beaufort": {"dny": 26, "dny_bez_bouri": 20}, "Sea Level": {"dny": 128, "dny_bez_bouri": 122, "vodocet_nws": 31, "vodocet_noaa": 9}},
+ "benatky_more_110_cm": {"zdroj": "Comune di Venezia, Centro Previsioni e Segnalazioni Maree, Previsioni delle altezze di marea 2024, tabulka 4b", "popis": "Přílivy aspoň 110 cm na plošině Acqua alta v Jaderském moři, říjen 2020 až prosinec 2022.",
+  "udalosti": [["2020-10-03", 119], ["2020-10-15", 132], ["2020-10-16", 111], ["2020-12-02", 124], ["2020-12-05", 122], ["2020-12-06", 123], ["2020-12-08", 140], ["2020-12-09", 113], ["2020-12-10", 122], ["2020-12-11", 124], ["2020-12-12", 113], ["2020-12-28", 128], ["2020-12-30", 110], ["2021-02-09", 116], ["2021-02-10", 127], ["2021-11-01", 123], ["2021-11-02", 116], ["2021-11-03", 133], ["2021-11-06", 112], ["2021-12-01", 117], ["2021-12-02", 120], ["2021-12-05", 113], ["2021-12-09", 111], ["2022-11-04", 113], ["2022-11-05", 110], ["2022-11-22", 173], ["2022-11-23", 142], ["2022-11-24", 134], ["2022-11-25", 114], ["2022-12-04", 121], ["2022-12-16", 117]]}
+}
