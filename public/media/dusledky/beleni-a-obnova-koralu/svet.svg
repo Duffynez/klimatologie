@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Tepelná zátěž útesů a světový pokryv živých korálů</title>
+	<desc>Aspoň 4 stupňotýdny zasáhly 20,9 % míst v letech 1997 až 1999, 37,2 % v letech 2009 až 2011 a 65,8 % v letech 2014 až 2017. Aspoň 8 stupňotýdnů zasáhlo 2,5 %, 9,5 % a 23,6 %. Světový pokryv činil 30,2 % v letech 1980 až 2009, 27,3 % v letech 2020 až 2024 a 25,8 % v roce 2024.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="500"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="500" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="476" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,952) scale(1,-1)" text-anchor="start">Teplo na útesech a živí koráli ve světě</text>
+			<text x="14" y="454" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,908) scale(1,-1)" text-anchor="start">Podíl míst s útesem, kde se nahromadilo tolik tepla, v %</text>
+			<path d="M 44,284 L 428,284" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="280" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,560) scale(1,-1)" text-anchor="end">0</text>
+			<path d="M 44,334 L 428,334" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="330" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,660) scale(1,-1)" text-anchor="end">25</text>
+			<path d="M 44,384 L 428,384" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="380" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,760) scale(1,-1)" text-anchor="end">50</text>
+			<path d="M 44,434 L 428,434" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="430" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,860) scale(1,-1)" text-anchor="end">75</text>
+			<rect x="66" y="284" width="43" height="41.80000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,62%,45%); fill-rule: evenodd;"/>
+			<text x="87" y="330.8" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,661) scale(1,-1)" text-anchor="middle">20,9</text>
+			<rect x="112" y="284" width="43" height="5.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="133" y="294.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,588) scale(1,-1)" text-anchor="middle">2,5</text>
+			<text x="110" y="266" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,532) scale(1,-1)" text-anchor="middle">1997–1999</text>
+			<rect x="190" y="284" width="43" height="74.39999999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,62%,45%); fill-rule: evenodd;"/>
+			<text x="211" y="363.4" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,726) scale(1,-1)" text-anchor="middle">37,2</text>
+			<rect x="236" y="284" width="43" height="19.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="257" y="308.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,616) scale(1,-1)" text-anchor="middle">9,5</text>
+			<text x="234" y="266" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,532) scale(1,-1)" text-anchor="middle">2009–2011</text>
+			<rect x="314" y="284" width="43" height="131.60000000000002" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,62%,45%); fill-rule: evenodd;"/>
+			<text x="335" y="420.6" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,841) scale(1,-1)" text-anchor="middle">65,8</text>
+			<rect x="360" y="284" width="43" height="47.19999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="381" y="336.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,672) scale(1,-1)" text-anchor="middle">23,6</text>
+			<text x="358" y="266" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,532) scale(1,-1)" text-anchor="middle">2014–2017</text>
+			<rect x="44" y="240" width="13" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,62%,45%); fill-rule: evenodd;"/>
+			<text x="63" y="241" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,482) scale(1,-1)" text-anchor="start">aspoň 4 stupňotýdny</text>
+			<rect x="232" y="240" width="13" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="251" y="241" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,482) scale(1,-1)" text-anchor="start">aspoň 8 stupňotýdnů</text>
+			<text x="14" y="206" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,412) scale(1,-1)" text-anchor="start">Průměrný pokryv živých korálů na světě, v %</text>
+			<path d="M 44,44 L 428,44" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="40" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)" text-anchor="end">0</text>
+			<path d="M 44,84 L 428,84" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="80" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)" text-anchor="end">10</text>
+			<path d="M 44,124 L 428,124" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="120" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,240) scale(1,-1)" text-anchor="end">20</text>
+			<path d="M 44,164 L 428,164" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="160" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,320) scale(1,-1)" text-anchor="end">30</text>
+			<rect x="66" y="44" width="89" height="120.80000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,53%,46%); fill-rule: evenodd;"/>
+			<text x="106" y="145.8" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,291) scale(1,-1)" text-anchor="middle">30,2</text>
+			<text x="110" y="26" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,52) scale(1,-1)" text-anchor="middle">1980–2009</text>
+			<rect x="190" y="44" width="89" height="109.19999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,53%,46%); fill-rule: evenodd;"/>
+			<text x="230" y="134.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,268) scale(1,-1)" text-anchor="middle">27,3</text>
+			<text x="234" y="26" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,52) scale(1,-1)" text-anchor="middle">2020–2024</text>
+			<rect x="314" y="44" width="89" height="103.19999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,53%,46%); fill-rule: evenodd;"/>
+			<path d="M 384,141.4 L 384,153" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 5;"/>
+			<path d="M 384,142.4 L 384,152" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="354" y="128.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,256) scale(1,-1)" text-anchor="middle">25,8</text>
+			<text x="358" y="26" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,52) scale(1,-1)" text-anchor="middle">rok 2024</text>
+		</g>
+	</g>
+</svg>

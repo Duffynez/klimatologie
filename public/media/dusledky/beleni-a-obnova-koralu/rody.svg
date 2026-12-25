@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="330" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 330" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Úmrtnost vybělených kolonií podle rodu</title>
+	<desc>Seriatopora 100 %, Acropora 95 %, Goniopora 73 %, Isopora 63 %, Porites 31 %, Pocillopora 23 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="330"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-330)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="330" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="306" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)" text-anchor="start">Které vybělené kolonie na One Tree zemřely</text>
+			<text x="14" y="284" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,568) scale(1,-1)" text-anchor="start">Podíl mrtvých v červenci 2024, v procentech</text>
+			<path d="M 150,44 L 150,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="150.0" y="27" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,54) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 210,44 L 210,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="210.0" y="27" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,54) scale(1,-1)" text-anchor="middle">25</text>
+			<path d="M 270,44 L 270,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="270.0" y="27" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,54) scale(1,-1)" text-anchor="middle">50</text>
+			<path d="M 330,44 L 330,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="330.0" y="27" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,54) scale(1,-1)" text-anchor="middle">75</text>
+			<path d="M 390,44 L 390,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="390.0" y="27" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,54) scale(1,-1)" text-anchor="middle">100</text>
+			<text x="142" y="246" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,492) scale(1,-1)" text-anchor="end">Seriatopora</text>
+			<text x="142" y="232" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="end">počet neuveden</text>
+			<rect x="150" y="232" width="240.0" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,18%,17%); fill-rule: evenodd;"/>
+			<text x="383.0" y="240" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,480) scale(1,-1)" text-anchor="end">100</text>
+			<text x="142" y="209" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,418) scale(1,-1)" text-anchor="end">Acropora</text>
+			<text x="142" y="195" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,390) scale(1,-1)" text-anchor="end">37 kolonií</text>
+			<rect x="150" y="195" width="228.0" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,18%,17%); fill-rule: evenodd;"/>
+			<text x="371.0" y="203" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,406) scale(1,-1)" text-anchor="end">95</text>
+			<text x="142" y="172" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,344) scale(1,-1)" text-anchor="end">Goniopora</text>
+			<text x="142" y="158" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,316) scale(1,-1)" text-anchor="end">105 kolonií</text>
+			<rect x="150" y="158" width="175.2" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,18%,17%); fill-rule: evenodd;"/>
+			<text x="318.2" y="166" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,332) scale(1,-1)" text-anchor="end">73</text>
+			<text x="142" y="135" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,270) scale(1,-1)" text-anchor="end">Isopora</text>
+			<text x="142" y="121" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,242) scale(1,-1)" text-anchor="end">41 kolonií</text>
+			<rect x="150" y="121" width="151.2" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,18%,17%); fill-rule: evenodd;"/>
+			<text x="294.2" y="129" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,258) scale(1,-1)" text-anchor="end">63</text>
+			<text x="142" y="98" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,196) scale(1,-1)" text-anchor="end">Porites</text>
+			<text x="142" y="84" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,168) scale(1,-1)" text-anchor="end">129 kolonií</text>
+			<rect x="150" y="84" width="74.39999999999998" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,18%,17%); fill-rule: evenodd;"/>
+			<text x="217.39999999999998" y="92" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,184) scale(1,-1)" text-anchor="end">31</text>
+			<text x="142" y="61" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,122) scale(1,-1)" text-anchor="end">Pocillopora</text>
+			<text x="142" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,94) scale(1,-1)" text-anchor="end">22 kolonií</text>
+			<rect x="150" y="47" width="55.19999999999999" height="24" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,18%,17%); fill-rule: evenodd;"/>
+			<text x="198.2" y="55" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,110) scale(1,-1)" text-anchor="end">23</text>
+		</g>
+	</g>
+</svg>

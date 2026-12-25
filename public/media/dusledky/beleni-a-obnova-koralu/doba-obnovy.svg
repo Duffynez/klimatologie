@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="420" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 420" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Doba obnovy a odstup mezi těžkými vyběleními</title>
+	<desc>Obnova pokryvu trvala 6 let u ostrova Lizard, 7 let na severu Velkého bariérového útesu, 7 až 10 let na pěti jeho místech, 7 až 12 let na šesti seychelských útesech a 12 let na Scottově útesu. Pro dalších šest seychelských útesů vychází 17 až 29 let. Odstup mezi těžkými vyběleními se zkrátil z 27 na 5,9 roku.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="420"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-420)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="420" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="396" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,792) scale(1,-1)" text-anchor="start">Obnova trvá déle než klid mezi vedry</text>
+			<text x="14" y="374" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,748) scale(1,-1)" text-anchor="start">Roky od velké ztráty do obnovení pokryvu</text>
+			<path d="M 172,40 L 172,362" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="172.0" y="23" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,46) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 256,40 L 256,362" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="256.0" y="23" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,46) scale(1,-1)" text-anchor="middle">10</text>
+			<path d="M 340,40 L 340,362" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="340.0" y="23" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,46) scale(1,-1)" text-anchor="middle">20</text>
+			<path d="M 424,40 L 424,362" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="424.0" y="23" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,46) scale(1,-1)" text-anchor="middle">30</text>
+			<text x="162" y="336" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,672) scale(1,-1)" text-anchor="end">Ostrov Lizard</text>
+			<circle cx="222.4" cy="340" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(0%,53%,46%); fill-rule: evenodd;"/>
+			<text x="232.4" y="336" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,672) scale(1,-1)" text-anchor="start">6</text>
+			<text x="162" y="303" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,606) scale(1,-1)" text-anchor="end">Sever Velkého útesu</text>
+			<circle cx="230.8" cy="307" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(0%,53%,46%); fill-rule: evenodd;"/>
+			<text x="240.8" y="303" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,606) scale(1,-1)" text-anchor="start">7</text>
+			<text x="162" y="270" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,540) scale(1,-1)" text-anchor="end">Pět míst Velkého útesu</text>
+			<path d="M 230.8,274 L 256,274" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="256.0" cy="274" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(0%,53%,46%); fill-rule: evenodd;"/>
+			<circle cx="230.8" cy="274" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(0%,53%,46%); fill-rule: evenodd;"/>
+			<text x="266.0" y="270" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,540) scale(1,-1)" text-anchor="start">7–10</text>
+			<text x="162" y="237" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,474) scale(1,-1)" text-anchor="end">Seychely, 6 útesů</text>
+			<path d="M 230.8,241 L 272.8,241" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="272.8" cy="241" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(0%,53%,46%); fill-rule: evenodd;"/>
+			<circle cx="230.8" cy="241" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(0%,53%,46%); fill-rule: evenodd;"/>
+			<text x="282.8" y="237" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,474) scale(1,-1)" text-anchor="start">7–12</text>
+			<text x="162" y="204" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,408) scale(1,-1)" text-anchor="end">Scottův útes</text>
+			<circle cx="272.8" cy="208" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(0%,53%,46%); fill-rule: evenodd;"/>
+			<text x="282.8" y="204" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,408) scale(1,-1)" text-anchor="start">12</text>
+			<text x="162" y="171" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,342) scale(1,-1)" text-anchor="end">Seychely, dalších 6</text>
+			<path d="M 314.8,175 L 415.6,175" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 3; stroke-dasharray: 4, 3;"/>
+			<circle cx="314.8" cy="175" r="5" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="415.6" cy="175" r="5" style="stroke: rgb(0%,53%,46%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="365.20000000000005" y="184" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,368) scale(1,-1)" text-anchor="middle">17–29, výpočet</text>
+			<path d="M 14,143 L 426,143" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="14" y="122" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,244) scale(1,-1)" text-anchor="start">Roky mezi dvěma těžkými vyběleními téhož místa</text>
+			<text x="162" y="87" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,174) scale(1,-1)" text-anchor="end">Začátek 80. let</text>
+			<rect x="172" y="82" width="226.8" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="391.8" y="87" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,174) scale(1,-1)" text-anchor="end">27</text>
+			<text x="162" y="53" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,106) scale(1,-1)" text-anchor="end">Rok 2016</text>
+			<rect x="172" y="48" width="49.56" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="214.56" y="53" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,106) scale(1,-1)" text-anchor="end">5,9</text>
+		</g>
+	</g>
+</svg>

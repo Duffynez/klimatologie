@@ -2940,7 +2940,7 @@ test("links each projection topic and consequence to observations, a mechanism a
       "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-ustrice", "ledni-medvedi-na-sousi"],
     },
   };
-  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice"]);
+  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "beleni-a-obnova-koralu"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
   const { consequenceAreas } = await import(
@@ -3358,6 +3358,78 @@ test("publishes the wheat heat and drought article with reproducible Ruzyně yie
   }
 });
 
+test("publishes the coral bleaching article with graphs that match their published data", async () => {
+  const site = new URL("dist/client/", root);
+  const path = "/dusledky/beleni-a-obnova-koralu/";
+  const media = "media/dusledky/beleni-a-obnova-koralu/";
+  const [html, catalogue, sitemap, data, script] = await Promise.all([
+    readFile(new URL(path.slice(1) + "index.html", site), "utf8"),
+    readFile(new URL("zdroje/index.html", site), "utf8"),
+    readFile(new URL("sitemap.xml", site), "utf8"),
+    readFile(new URL(media + "data.json", site), "utf8").then(JSON.parse),
+    readFile(new URL(media + "graf.py", site), "utf8"),
+  ]);
+  assert.ok(html.includes("<h1>Bělení a obnova korálových útesů</h1>"));
+  assert.ok(html.includes('href="/dusledky/#tema-beleni-a-obnova-koralu"'));
+  assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body);
+
+  // Standard CONSEQUENCES.md: obsah, povinné části, rozsah a rozbor nejistot.
+  const headings = [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]);
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]), headings);
+  for (const id of ["doba-obnovy", "ochrana-koralu", "vyvoj-ve-svete", "prehledove-studie", "podil-oteplovani", "vyhled", "nejistoty"]) {
+    assert.ok(headings.includes(id), id);
+  }
+  assert.equal(headings.at(-1), "shrnuti");
+  assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion">/);
+  const words = (part) => part.replace(/<[^>]+>/g, " ").split(/\s+/).filter(word => /[\p{L}\d]/u.test(word)).length;
+  const main = body.replace(/<(details|figure|table)\b[\s\S]*?<\/\1>/g, " ");
+  assert.ok(words(main) >= 3600, "main text: " + words(main));
+  assert.ok(words(body) >= 4500);
+  const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(([part]) => part);
+  assert.equal(details.length, 2);
+  assert.ok(words(details[1]) <= 600, "uncertainty analysis: " + words(details[1]));
+  assert.doesNotMatch(body.replace(/<[^>]+>/g, " ").replace(/&[#\w]+;/g, " "), /;/);
+
+  const sourceIds = new Set([...body.matchAll(/href="\/zdroje#([^"]+)"/g)].map(match => match[1]));
+  assert.ok(sourceIds.size >= 35);
+  for (const id of sourceIds) assert.ok(catalogue.includes('id="' + id + '"'), id);
+
+  // Každý graf má soubor, data i skript a jeho hodnoty odpovídají datům.
+  const images = [...body.matchAll(/src="\/(media\/dusledky\/beleni-a-obnova-koralu\/[^"]+\.svg)"/g)].map(match => match[1]);
+  assert.equal(images.length, 10);
+  for (const image of images) {
+    const svg = await readFile(new URL(image, site), "utf8");
+    assert.match(svg, /<svg\b/);
+    assert.ok(script.includes(image.split("/").at(-1).replace(".svg", "")), image);
+  }
+  assert.equal(body.split(media + "data.json").length - 1, images.length);
+  assert.equal(body.split(media + "graf.py").length - 1, images.length);
+
+  const table = body.match(/<table aria-describedby="tri-oblasti-podklad">([\s\S]*?)<\/table>/)?.[1];
+  const number = (value) => Number(value.replace(",", "."));
+  const rows = [...table.matchAll(/<tr><th scope="row">[^<]+<\/th>([\s\S]*?)<\/tr>/g)].map(([, row]) =>
+    [...row.matchAll(/<td>([\d,]+) \(([^)]+)\)<\/td>/g)].map(([, value, note]) => [number(value), ...note.split("–").map(number)]));
+  for (const [i, part] of ["sever", "stred", "jih"].entries()) {
+    const region = data.utes[part];
+    assert.deepEqual(rows[i], [
+      [region.nejnizsi.stred, region.nejnizsi.rok],
+      ...["2024", "2025", "2026"].map(year => [region[year].stred, region[year].od, region[year].do]),
+    ], part);
+  }
+  const { sever } = data.utes;
+  assert.equal((100 * (sever["2024"].stred - sever["2025"].stred) / sever["2024"].stred).toFixed(1), "24.6");
+  const cover = data.svet.pokryv.hodnoty;
+  assert.equal(Math.round(100 * (1 - cover.at(-1).stred / cover[0].stred)), 15);
+
+  for (const [, route, id] of body.matchAll(/href="\/((?:pozorovani|mechanismy)\/[^"]+\/)#([^"]+)"/g)) {
+    const target = await readFile(new URL(route + "index.html", site), "utf8");
+    assert.ok(target.includes('id="' + id + '"'), route + "#" + id);
+  }
+});
+
 test("leaves local consequence fragments to the browser and other routes to the router", async () => {
   for (const [page, marker, fragments] of [
     ["/dusledky/", "tematicke-okruhy", ["#vedra-a-zdravi", "#tema-vedra-a-zdravi", ""]],
@@ -3366,6 +3438,7 @@ test("leaves local consequence fragments to the browser and other routes to the 
     ["/dusledky/povodne/", "clanek-povodne", ["#krnov", "#mapa-rozlivu", "#opava-a-opavice", "#vliv-oteplovani", "#shrnuti", ""]],
     ["/dusledky/jarni-mraz-v-sadech/", "clanek-jarni-mraz", ["#cesko", "#psenice", "#shrnuti", ""]],
     ["/dusledky/horko-sucho-a-vynos-psenice/", "clanek-horko-sucho-psenice", ["#ruzyne", "#teplota-porostu", "#shrnuti", ""]],
+    ["/dusledky/beleni-a-obnova-koralu/", "clanek-beleni-koralu", ["#velky-utes", "#one-tree", "#doba-obnovy", "#podil-oteplovani", "#shrnuti", ""]],
   ]) {
     const html = await readFile(new URL("dist/client" + page + "index.html", root), "utf8");
     const beforeFirstHeading = html.slice(html.indexOf("<main>"), html.indexOf("<h1>"));
