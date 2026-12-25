@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="400" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 400" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Vytápění a chlazení domácností v deseti evropských zemích v roce 2024</title>
+	<desc>Česko 4 294 kWh na vytápění a 20 kWh na chlazení na osobu, Řecko 2 039 a 319, Finsko 7 200 a 43.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="400"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-400)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="400" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="376" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,752) scale(1,-1)">Energie domácností na jednoho obyvatele</text>
+			<text x="14" y="357" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,714) scale(1,-1)">Rok 2024, kWh na osobu</text>
+			<text x="96" y="334" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,668) scale(1,-1)">Vytápění</text>
+			<text x="292" y="334" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,668) scale(1,-1)">Chlazení</text>
+			<path d="M 96,48 L 96,326 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="92.942" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">0</text>
+			<path d="M 173,48 L 173,326 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="159.239" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">4 000</text>
+			<path d="M 250,48 L 250,326 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="236.239" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">8 000</text>
+			<path d="M 292,48 L 292,326 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="288.942" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">0</text>
+			<path d="M 342.571429,48 L 342.571429,326 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="333.3974285714286" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">150</text>
+			<path d="M 393.142857,48 L 393.142857,326 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="383.96885714285713" y="33" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,66) scale(1,-1)">300</text>
+			<text x="53.992" y="306" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)">Řecko</text>
+			<rect x="96.0" y="302" width="39.25074999999998" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="139.25074999999998" y="306" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)">2 039</text>
+			<rect x="292.0" y="302" width="107.54857142857145" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="403.54857142857145" y="306" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)">319</text>
+			<text x="62.656" y="279" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,558) scale(1,-1)">Itálie</text>
+			<rect x="96.0" y="275" width="65.16125" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="165.16125" y="279" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,558) scale(1,-1)">3 385</text>
+			<rect x="292.0" y="275" width="41.805714285714316" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="337.8057142857143" y="279" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,558) scale(1,-1)">124</text>
+			<text x="31.971999999999994" y="252" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,504) scale(1,-1)">Španělsko</text>
+			<rect x="96.0" y="248" width="22.88825" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="122.88825" y="252" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,504) scale(1,-1)">1 189</text>
+			<rect x="292.0" y="248" width="27.64571428571429" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="323.6457142857143" y="252" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,504) scale(1,-1)">82</text>
+			<text x="27.315999999999995" y="225" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,450) scale(1,-1)">Chorvatsko</text>
+			<rect x="96.0" y="221" width="84.52674999999999" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="184.52675" y="225" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,450) scale(1,-1)">4 391</text>
+			<rect x="292.0" y="221" width="46.52571428571429" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="342.5257142857143" y="225" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,450) scale(1,-1)">138</text>
+			<text x="35.32000000000001" y="198" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,396) scale(1,-1)">Maďarsko</text>
+			<rect x="96.0" y="194" width="86.5865" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="186.5865" y="198" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,396) scale(1,-1)">4 498</text>
+			<rect x="292.0" y="194" width="11.12571428571431" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="307.1257142857143" y="198" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,396) scale(1,-1)">33</text>
+			<text x="47.992" y="171" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,342) scale(1,-1)">Francie</text>
+			<rect x="96.0" y="167" width="80.619" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="180.619" y="171" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,342) scale(1,-1)">4 188</text>
+			<rect x="292.0" y="167" width="12.811428571428564" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="308.81142857142856" y="171" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,342) scale(1,-1)">38</text>
+			<text x="51.988" y="144" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,288) scale(1,-1)">Česko</text>
+			<rect x="96.0" y="140" width="82.65949999999998" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="182.65949999999998" y="144" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,288) scale(1,-1)">4 294</text>
+			<rect x="292.0" y="140" width="6.742857142857133" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="302.74285714285713" y="144" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,288) scale(1,-1)">20</text>
+			<text x="37.324" y="117" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,234) scale(1,-1)">Německo</text>
+			<rect x="96.0" y="113" width="90.91775000000001" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="190.91775" y="117" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,234) scale(1,-1)">4 723</text>
+			<rect x="292.0" y="113" width="5.394285714285729" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="301.39428571428573" y="117" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,234) scale(1,-1)">16</text>
+			<text x="34.648" y="90" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,180) scale(1,-1)">Rakousko</text>
+			<rect x="96.0" y="86" width="112.68950000000001" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="212.6895" y="90" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,180) scale(1,-1)">5 854</text>
+			<rect x="292.0" y="86" width="2.6971428571428646" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="298.69714285714286" y="90" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,180) scale(1,-1)">8</text>
+			<text x="52.660000000000004" y="63" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,126) scale(1,-1)">Finsko</text>
+			<rect x="96.0" y="59" width="138.6" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="238.6" y="63" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,126) scale(1,-1)">7 200</text>
+			<rect x="292.0" y="59" width="14.497142857142876" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="310.4971428571429" y="63" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,126) scale(1,-1)">43</text>
+			<text x="14" y="12" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,24) scale(1,-1)">Pozor na měřítka: vpravo je osa asi osmnáctkrát podrobnější než vlevo.</text>
+		</g>
+	</g>
+</svg>
