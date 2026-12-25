@@ -130,6 +130,8 @@ Téma důsledků zařaďte do příslušné oblasti a skupiny v `app/data/conseq
 
 Plný článek zpracujte podle [standardu pro důsledky](../CONSEQUENCES.md). Text uložte do článkové komponenty a připojte ji na stránce `app/dusledky/<id>/page.tsx` s titulkem a datem. Adresu `/dusledky/<id>/` zapište do pole `articleHref` u tématu a do `public/sitemap.xml`. Dlaždice pak otevře přímo článek. Z původního krátkého vysvětlení na `/dusledky/#<id>` lze přejít na stejný článek. Odkaz zpět z článku vede na dlaždici `/dusledky/#tema-<id>`.
 
+Grafy jsou povinné i u důsledku podle [CONSEQUENCES.md, oddílu 9](../CONSEQUENCES.md#9-grafy-a-mapy-jsou-povinné). Podklady každého vlastního grafu nebo mapy ukládejte do `public/media/dusledky/<id>/`: číselná data s původem každé hodnoty (CSV, JSON nebo GeoJSON), skript, který graf vykreslil, a výsledný soubor SVG nebo PNG. Graf vložte značkou `figure` s třídou `article-figure` a v popisku nabídněte stažení dat i skriptu. Shrnutí vysázejte v bloku `method-conclusion` pod nadpisem „Shrnutí“ a rozbor nejistot v bloku `details` s třídou `method-details`. Popis tématu, příklad a odkazy v `app/data/consequences.ts` upravte až podle hotového textu, jak žádá [CONSEQUENCES.md, oddíl 6.14](../CONSEQUENCES.md#614-dlaždice-a-propojení).
+
 Název a adresa článku pojmenují důsledek, nikoli jednu místní událost. Pravidlo stanovuje [CONSEQUENCES.md, oddíl 1](../CONSEQUENCES.md#1-téma-a-pořadí-výkladu). Když se dříve zveřejněný článek stane podčástí širšího článku, původní adresa zůstane ve statickém exportu jako stránka, která přesměruje na nový článek a zachová kotvu. Vzorem je `app/dusledky/povoden-v-krnove/page.tsx`. Kotvy převzatých oddílů v novém článku zachovejte. Původní ID tématu zapište do `legacyTopicIds` v `app/data/consequences.ts`, aby dál fungovaly odkazy `/dusledky/#id` a `/dusledky/#tema-id`. Přesměrovací adresu do sitemapy nezapisujte.
 
 ## 8. Citace v textu
@@ -158,6 +160,7 @@ Před zveřejněním ověřte:
 - že zdroj a licence odpovídají konkrétní verzi obrázku.
 - že čtenář pozná, zda jde o měření, rekonstrukci, model nebo ilustraci.
 - že graf projekce ukazuje rozpětí výsledků a splňuje další podmínky z [PROJECTIONS.md, oddílu 8](../PROJECTIONS.md#8-grafy-a-grafiky-jsou-povinné).
+- že graf důsledku odlišuje záznam od odhadu a splňuje další podmínky z [CONSEQUENCES.md, oddílu 9](../CONSEQUENCES.md#9-grafy-a-mapy-jsou-povinné).
 - že obrázek není zaměněn za důkaz tvrzení, které ve skutečnosti nezobrazuje.
 - že soubor funguje po statickém exportu a na živé adrese.
 
