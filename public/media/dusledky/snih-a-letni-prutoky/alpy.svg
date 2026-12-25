@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Podíl sněhových such, po nichž přišlo sucho v řece, podle nadmořské výšky</title>
+	<desc>Vodorovné sloupce. Pod 1300 metry méně než 4 procenta, mezi 1300 a 1600 metry 23 procent, nad 1900 metry 29 procent a v povodích bez ledovců v této výšce 37 procent.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="270" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="246" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,492) scale(1,-1)">Kdy po zimě s málo sněhem klesne i řeka</text>
+			<text x="14" y="227" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,454) scale(1,-1)">Podíl sněhových such v Rakousku a Švýcarsku, %</text>
+			<path d="M 172,46 L 172,208 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="168.942" y="31" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,62) scale(1,-1)">0</text>
+			<path d="M 233,46 L 233,208 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="226.884" y="31" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,62) scale(1,-1)">10</text>
+			<path d="M 294,46 L 294,208 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="287.884" y="31" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,62) scale(1,-1)">20</text>
+			<path d="M 355,46 L 355,208 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="348.884" y="31" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,62) scale(1,-1)">30</text>
+			<path d="M 416,46 L 416,208 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="409.884" y="31" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,62) scale(1,-1)">40</text>
+			<text x="14" y="186" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,372) scale(1,-1)">pod 1 300 m</text>
+			<rect x="172.0" y="179" width="24.400000000000006" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="202.4" y="186" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,372) scale(1,-1)">méně než 4</text>
+			<text x="14" y="146" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,292) scale(1,-1)">1 300–1 600 m</text>
+			<rect x="172.0" y="139" width="140.3" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="318.3" y="146" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,292) scale(1,-1)">23</text>
+			<text x="14" y="106" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,212) scale(1,-1)">nad 1 900 m</text>
+			<rect x="172.0" y="99" width="176.89999999999998" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="354.9" y="106" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,212) scale(1,-1)">29</text>
+			<text x="14" y="73" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,146) scale(1,-1)">nad 1 900 m</text>
+			<text x="14" y="58" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,116) scale(1,-1)">bez ledovců</text>
+			<rect x="172.0" y="59" width="225.7" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="403.7" y="66" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,132) scale(1,-1)">37</text>
+			<text x="14" y="8" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)">Zjištěné případy z let 1961–2020 ve 149 povodích.</text>
+		</g>
+	</g>
+</svg>

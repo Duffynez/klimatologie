@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="560" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 560" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Jarní a letní průtok deseti povodí po zimě s málo sněhem</title>
+	<desc>Bodový graf. Jarní průtok je po chudé zimě nižší ve všech deseti povodích, o 34 až 62 procent. Letní průtok je průkazně nižší jen na Vydře, Teplé Vltavě, Rolavě a Úpě, na východě rozdíl průkazný není.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="560"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-560)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="560" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="536" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1072) scale(1,-1)">Jarní a letní průtok po zimě s málo sněhem</text>
+			<text x="14" y="517" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,1034) scale(1,-1)">Rozdíl proti zimám s hodně sněhem, v procentech</text>
+			<path d="M 128,66 L 128,488 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="118.86449999999999" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">−80</text>
+			<path d="M 169.428571,66 L 169.428571,488 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="160.29307142857144" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">−60</text>
+			<path d="M 210.857143,66 L 210.857143,488 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="201.72164285714285" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">−40</text>
+			<path d="M 252.285714,66 L 252.285714,488 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="243.15021428571427" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">−20</text>
+			<path d="M 293.714286,66 L 293.714286,488 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="290.65628571428573" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">0</text>
+			<path d="M 335.142857,66 L 335.142857,488 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="325.81485714285714" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">+20</text>
+			<path d="M 376.571429,66 L 376.571429,488 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="367.2434285714286" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">+40</text>
+			<path d="M 418,66 L 418,488 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="408.672" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">+60</text>
+			<text x="14" y="470" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,940) scale(1,-1)">Západ: Šumava, Krušné hory, Krkonoše</text>
+			<text x="14" y="441" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,882) scale(1,-1)">Vydra</text>
+			<path d="M 154.721429,450 L 203.192857,450 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 154.721429,445 L 154.721429,455 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 203.192857,445 L 203.192857,455 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="175.43571428571428" cy="450" r="5.5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 204.228571,436 L 268.442857,436 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 204.228571,431 L 204.228571,441 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 268.442857,431 L 268.442857,441 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="233.43571428571428" cy="436" r="5.5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="406" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,812) scale(1,-1)">Teplá Vltava</text>
+			<path d="M 161.142857,415 L 210.857143,415 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 161.142857,410 L 161.142857,420 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 210.857143,410 L 210.857143,420 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="183.30714285714288" cy="415" r="5.5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 221.628571,401 L 281.492857,401 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 221.628571,396 L 221.628571,406 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 281.492857,396 L 281.492857,406 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="249.3857142857143" cy="401" r="5.5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="371" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,742) scale(1,-1)">Rolava</text>
+			<path d="M 156.585714,380 L 219.557143,380 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 156.585714,375 L 156.585714,385 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 219.557143,375 L 219.557143,385 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="183.30714285714288" cy="380" r="5.5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 182.064286,366 L 273.414286,366 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 182.064286,361 L 182.064286,371 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 273.414286,361 L 273.414286,371 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="219.55714285714288" cy="366" r="5.5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="336" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,672) scale(1,-1)">Mumlava</text>
+			<path d="M 155.135714,345 L 193.871429,345 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 155.135714,340 L 155.135714,350 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 193.871429,340 L 193.871429,350 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="173.3642857142857" cy="345" r="5.5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 193.042857,331 L 330.171429,331 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 193.042857,326 L 193.042857,336 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 330.171429,326 L 330.171429,336 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="245.03571428571428" cy="331" r="5.5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="301" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,602) scale(1,-1)">Jizerka</text>
+			<path d="M 161.971429,310 L 217.692857,310 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 161.971429,305 L 161.971429,315 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 217.692857,305 L 217.692857,315 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="187.03571428571428" cy="310" r="5.5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 216.657143,296 L 386.1,296 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 216.657143,291 L 216.657143,301 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 386.1,291 L 386.1,301 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="285.42857142857144" cy="296" r="5.5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="266" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,532) scale(1,-1)">Úpa</text>
+			<path d="M 180.821429,275 L 242.55,275 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 180.821429,270 L 180.821429,280 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 242.55,270 L 242.55,280 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="206.3" cy="275" r="5.5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 199.05,261 L 285.428571,261 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 199.05,256 L 199.05,266 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 285.428571,256 L 285.428571,266 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="235.3" cy="261" r="5.5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="236" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,472) scale(1,-1)">Východ: Jeseníky a Beskydy</text>
+			<text x="14" y="207" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,414) scale(1,-1)">Branná</text>
+			<path d="M 186.414286,216 L 270.928571,216 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 186.414286,211 L 186.414286,221 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 270.928571,211 L 270.928571,221 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="223.7" cy="216" r="5.5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 213.757143,202 L 418,202 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 213.757143,197 L 213.757143,207 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 418,197 L 418,207 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="426 202, 417 208, 417 196" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="318.77857142857147" cy="202" r="5.5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="172" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,344) scale(1,-1)">Opava</text>
+			<path d="M 163.007143,181 L 227.842857,181 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 163.007143,176 L 163.007143,186 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 227.842857,176 L 227.842857,186 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="190.7642857142857" cy="181" r="5.5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 223.7,167 L 379.471429,167 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 223.7,162 L 223.7,172 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 379.471429,162 L 379.471429,172 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="285.63571428571424" cy="167" r="5.5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="137" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,274) scale(1,-1)">Ostravice</text>
+			<path d="M 139.185714,146 L 201.95,146 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 139.185714,141 L 139.185714,151 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 201.95,141 L 201.95,151 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="165.07857142857142" cy="146" r="5.5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 263.264286,132 L 418,132 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 263.264286,127 L 263.264286,137 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 418,127 L 418,137 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="426 132, 417 138, 417 126" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="328.1" cy="132" r="5.5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="102" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,204) scale(1,-1)">Čeladenka</text>
+			<path d="M 173.571429,111 L 278.8,111 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 173.571429,106 L 173.571429,116 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 278.8,106 L 278.8,116 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="216.03571428571428" cy="111" r="5.5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 238.821429,97 L 418,97 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 238.821429,92 L 238.821429,102 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 418,92 L 418,102 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="426 97, 417 103, 417 91" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<circle cx="333.48571428571427" cy="97" r="5.5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="22" cy="34" r="5.5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="33" y="30" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,60) scale(1,-1)">duben a květen</text>
+			<circle cx="150" cy="34" r="5.5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="161" y="30" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,60) scale(1,-1)">červen až srpen</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">Čáry jsou 95% intervaly, šipka značí, že interval pokračuje za okraj.</text>
+		</g>
+	</g>
+</svg>

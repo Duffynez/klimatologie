@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Jak zimní sníh dojde do letní řeky</title>
+	<desc>Schéma. Po mrazivé zimě taje sníh v dubnu a květnu a část vody doplní podzemní zásobu, z níž řeka čerpá v létě. Po mírné zimě voda odteče už během zimy a zásoba se doplní méně. Letní průtok určuje hlavně letní déšť, výpar vodu odebírá.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="500"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="500" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="476" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,952) scale(1,-1)">Jak zimní sníh dojde do letní řeky</text>
+			<text x="14" y="457" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,914) scale(1,-1)">Kroky, které rozhodly v českých horách</text>
+			<rect x="14" y="384" width="196" height="58" rx="6" ry="6" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="74.98599999999999" y="416.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,833) scale(1,-1)">Mrazivá zima</text>
+			<text x="57.982" y="401.5" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,803) scale(1,-1)">srážky leží jako sníh</text>
+			<rect x="230" y="384" width="196" height="58" rx="6" ry="6" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="296.992" y="416.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,833) scale(1,-1)">Mírná zima</text>
+			<text x="261.61" y="401.5" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,803) scale(1,-1)">prší, sníh průběžně taje</text>
+			<rect x="14" y="286" width="196" height="58" rx="6" ry="6" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="85.324" y="318.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,637) scale(1,-1)">Jarní tání</text>
+			<text x="31.49199999999999" y="303.5" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,607) scale(1,-1)">voda přijde v dubnu a květnu</text>
+			<rect x="230" y="286" width="196" height="58" rx="6" ry="6" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="281.092" y="318.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,637) scale(1,-1)">Odtok už v zimě</text>
+			<text x="277.402" y="303.5" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,607) scale(1,-1)">na jaře není co tát</text>
+			<polyline points="112 384, 112 353" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="112 346, 106 355, 118 355" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<polyline points="328 384, 328 353" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="328 346, 322 355, 334 355" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="14" y="180" width="196" height="66" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(95%,92%,89%); fill-rule: evenodd;"/>
+			<text x="67.99000000000001" y="224.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,448) scale(1,-1)">Podzemní voda</text>
+			<text x="42.07000000000001" y="209.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,418) scale(1,-1)">část tající vody se vsákne</text>
+			<text x="41.068" y="194.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,388) scale(1,-1)">a do řeky prosakuje týdny</text>
+			<polyline points="112 286, 112 255" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="112 248, 106 257, 118 257" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<polyline points="328 286, 328 213, 219 213" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polygon points="212 213, 221 219, 221 207" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="336" y="246" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,492) scale(1,-1)">doplní se méně</text>
+			<rect x="14" y="66" width="412" height="58" rx="6" ry="6" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="184.43200000000002" y="98.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,197) scale(1,-1)">Letní průtok</text>
+			<text x="76.56400000000002" y="83.5" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,167) scale(1,-1)">zbytek ze sněhu, podzemní voda a hlavně letní déšť</text>
+			<polyline points="112 180, 112 133" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="112 126, 106 135, 118 135" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<rect x="230" y="154" width="92" height="34" rx="6" ry="6" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="245.094" y="167.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,334) scale(1,-1)">Letní déšť</text>
+			<polyline points="276 154, 276 133" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 6; fill: None; fill-rule: evenodd;"/>
+			<polygon points="276 126, 270 135, 282 135" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<rect x="334" y="154" width="92" height="34" rx="6" ry="6" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="363.326" y="167.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,334) scale(1,-1)">Výpar</text>
+			<polyline points="380 154, 380 133" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2.2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="380 126, 374 135, 386 135" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<text x="14" y="38" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">Tloušťka šipky letního deště naznačuje jeho převahu, měřítko nemá.</text>
+			<text x="14" y="22" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)">Čárkovaná šipka značí oslabené doplňování. Výpar vodu odebírá.</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,41 @@
+{
+  "popis": "Převzaté hodnoty grafů v článku Zimní sníh a letní průtoky řek na webu Klimatologie.eu. Vlastní roční údaje z měření ČHMÚ jsou v souboru leta.json a výpočty z nich v souboru vypocty.json. Převzaté hodnoty zůstávají pod licencemi původních zdrojů, vlastní uspořádání je CC BY 4.0.",
+  "alpy_nadmorska_vyska": {
+    "zdroj": "Chartier-Rescan C., Wood R. R., Brunner M. I. (2025): Environmental Research Letters, https://doi.org/10.1088/1748-9326/adc824",
+    "licence": "CC BY 4.0",
+    "misto_v_praci": "text výsledků, podíl sněhových such, po nichž následovalo sucho v řece",
+    "vymezeni": "Rakousko a Švýcarsko, 149 povodí blízkých přirozenému stavu, 1961–2020. Sucho je aspoň 15 dní s hodnotou ukazatele pod −1. Pásmo 1 600–1 900 m studie číslem neuvádí.",
+    "procent": {"pod 1 300 m": 4, "1 300–1 600 m": 23, "nad 1 900 m": 29, "nad 1 900 m bez ledovců": 37},
+    "poznamka": "U pásma pod 1 300 m práce uvádí méně než 4 %."
+  },
+  "lidsky_vliv_na_snih": {
+    "zdroj": "Gottlieb A. R., Mankin J. S. (2024): Nature 625, 293–300, https://doi.org/10.1038/s41586-023-06794-y",
+    "podklad": "obr. 3e v souboru fig3.pdf, https://doi.org/10.5281/zenodo.10035276",
+    "misto_v_praci": "Hodnoty jsou odečtené z barvy povodí v mapě, barevná stupnice má krok 1 % za deset let. Uvedeny jsou proto meze barvy, nikoli přesná hodnota ani interval nejistoty.",
+    "vymezeni": "Změna březnové zásoby vody ve sněhu připsaná lidskému vlivu na teplotu a srážky, 1981–2020, % za deset let. shoda = nejméně 80 % odhadů má stejné znaménko.",
+    "povodi": [
+      {"nazev": "Visla", "od": null, "do": -10, "shoda": true},
+      {"nazev": "Odra", "od": -8, "do": -7, "shoda": false},
+      {"nazev": "Dunaj", "od": -7, "do": -6, "shoda": true},
+      {"nazev": "Rhôna", "od": -4, "do": -3, "shoda": false},
+      {"nazev": "Pád", "od": -4, "do": -3, "shoda": false},
+      {"nazev": "Rýn", "od": -3, "do": -2, "shoda": false}
+    ],
+    "labe": "V mapě chybí.",
+    "stredni_sirky": {"zmena": -4.1, "smerodatna_odchylka": 3.4, "poznamka": "povodí jižně od 60° s. š., údaj z textu práce"}
+  },
+  "vyhled_jarni_odtok": {
+    "zdroj": "Gottlieb A. R., Mankin J. S. (2024), https://doi.org/10.1038/s41586-023-06794-y",
+    "misto_v_praci": "text k obr. 4 a rozšířený obr. 8",
+    "vymezeni": "Změna odtoku od dubna do července způsobená změnou březnového sněhu, 2070–2099 proti 1981–2020, scénář SSP2-4.5. Rozpětí text neuvádí.",
+    "procent": {"Dunaj": -41.0, "Pád": -40.5, "Volha": -39.5, "Rýn": -33.0}
+  },
+  "vyhled_ceske_hory": {
+    "zdroj": "Jeníček M., Hnilica J., Nedělčev O., Šípek V. (2021): Journal of Hydrology: Regional Studies 37, 100899, https://doi.org/10.1016/j.ejrh.2021.100899",
+    "licence": "CC BY 4.0",
+    "misto_v_praci": "oddíly 3.1 a 5",
+    "vymezeni": "Největší zásoba vody ve sněhu, průměr 59 povodí, 2070–2099 proti 1980–2005",
+    "procent": {"RCP2.6": -29, "RCP8.5": -68},
+    "nejmirnejsi_a_nejtezsi_vypocet": [-13, -76]
+  }
+}
