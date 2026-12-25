@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="470" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 470" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Cesta od oxidu uhličitého ke schránkám a ke sklizni</title>
+	<desc>Šest kroků pod sebou: víc CO₂ ve vzduchu, kyselejší voda s menším nasycením, dražší stavba první schránky, menší nebo mrtvé larvy, méně násady a slabší schránky, menší sklizeň a změny v potravní síti. Poslední krok je čárkovaný, protože ho měření dokládají jen zčásti. Účinek mění místní voda, úprava vody sodou, původ rodičů a potrava.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="470"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-470)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="470" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="446" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,892) scale(1,-1)">Jak oxid uhličitý oslabí schránku</text>
+			<text x="14" y="427" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,854) scale(1,-1)">Kroky, které na sebe navazují</text>
+			<rect x="14" y="360" width="252" height="48" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="388" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,776) scale(1,-1)">Víc CO₂ ve vzduchu</text>
+			<text x="24" y="371" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,742) scale(1,-1)">Část ho pohltí hladina moře.</text>
+			<path d="M 140,360 L 140,348 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="135 350, 145 350, 140 342" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<rect x="14" y="294" width="252" height="48" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="322" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,644) scale(1,-1)">Kyselejší voda, méně uhličitanů</text>
+			<text x="24" y="305" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,610) scale(1,-1)">Klesá nasycení vody aragonitem.</text>
+			<path d="M 140,294 L 140,282 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="135 284, 145 284, 140 276" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<polyline points="266 318, 288 318" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<text x="294" y="322" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,644) scale(1,-1)">místní voda</text>
+			<text x="294" y="306" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,612) scale(1,-1)">řasy, řeky, výstup z hloubky</text>
+			<rect x="14" y="228" width="252" height="48" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="256" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,512) scale(1,-1)">Dražší stavba první schránky</text>
+			<text x="24" y="239" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,478) scale(1,-1)">Larva na ni má jen zásobu z vajíčka.</text>
+			<path d="M 140,228 L 140,216 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="135 218, 145 218, 140 210" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<polyline points="266 252, 288 252" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<text x="294" y="256" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,512) scale(1,-1)">soda v nádrži</text>
+			<text x="294" y="240" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,480) scale(1,-1)">a volba doby vytření</text>
+			<rect x="14" y="162" width="252" height="48" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="190" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,380) scale(1,-1)">Menší, slabší nebo mrtvé larvy</text>
+			<text x="24" y="173" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,346) scale(1,-1)">Dospělí živočichové vydrží víc.</text>
+			<path d="M 140,162 L 140,150 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="135 152, 145 152, 140 144" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<polyline points="266 186, 288 186" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<text x="294" y="190" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,380) scale(1,-1)">původ rodičů</text>
+			<text x="294" y="174" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,348) scale(1,-1)">a šlechtění</text>
+			<rect x="14" y="96" width="252" height="48" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="124" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,248) scale(1,-1)">Méně násady a slabší schránky</text>
+			<text x="24" y="107" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,214) scale(1,-1)">V líhních i ve volném moři.</text>
+			<path d="M 140,96 L 140,84 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="135 86, 145 86, 140 78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<polyline points="266 120, 288 120" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<text x="294" y="124" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,248) scale(1,-1)">dost potravy</text>
+			<text x="294" y="108" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,216) scale(1,-1)">pomáhá opravovat</text>
+			<rect x="14" y="30" width="252" height="48" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-dasharray: 5, 4;"/>
+			<text x="24" y="58" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,116) scale(1,-1)">Menší sklizeň, změny v potravní síti</text>
+			<text x="24" y="41" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,82) scale(1,-1)">Tento krok doložila měření jen zčásti.</text>
+			<text x="294" y="424" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,848) scale(1,-1)">Co krok mění</text>
+		</g>
+	</g>
+</svg>
