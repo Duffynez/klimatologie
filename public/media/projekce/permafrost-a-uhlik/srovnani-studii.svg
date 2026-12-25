@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="300" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 300" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Uhlík uvolněný do roku 2100 podle dvou nezávislých výpočtů</title>
+	<desc>Schneider von Deimling a kol. 2015: 36 miliard tun při nízkých emisích (20 až 58) a 87 při velmi vysokých (42 až 141). MacDougall a Knutti 2016: 46 (19 až 75) a 75 (31 až 120). Prostředních 68 % výpočtů.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="300"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-300)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="300" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="276" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,552) scale(1,-1)">Dva nezávislé výpočty do roku 2100</text>
+			<path d="M 40,70 L 40,262" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="36.664" y="55" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">0</text>
+			<path d="M 165,70 L 165,262" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="158.328" y="55" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">50</text>
+			<path d="M 290,70 L 290,262" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="279.992" y="55" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">100</text>
+			<path d="M 415,70 L 415,262" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="404.992" y="55" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,110) scale(1,-1)">150</text>
+			<text x="179.152" y="39" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,78) scale(1,-1)">miliardy tun uhlíku</text>
+			<text x="40" y="246" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,492) scale(1,-1)">Schneider von Deimling a kol. 2015 (500 výpočtů, medián)</text>
+			<path d="M 90,222 L 185,222" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 90,217 L 90,227" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 185,217 L 185,227" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="130 228, 136 222, 130 216, 124 222" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="123.328" y="231" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,462) scale(1,-1)">36</text>
+			<path d="M 145,190 L 392.5,190" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 145,185 L 145,195" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 392.5,185 L 392.5,195" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="257.5 196, 263.5 190, 257.5 184, 251.5 190" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="250.828" y="199" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,398) scale(1,-1)">87</text>
+			<text x="40" y="156" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,312) scale(1,-1)">MacDougall a Knutti 2016 (250 variant modelu)</text>
+			<path d="M 87.5,132 L 227.5,132" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 87.5,127 L 87.5,137" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 227.5,127 L 227.5,137" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="155 138, 161 132, 155 126, 149 132" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="148.328" y="141" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,282) scale(1,-1)">46</text>
+			<path d="M 117.5,100 L 340,100" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2.8; stroke-dasharray: 5, 3;"/>
+			<path d="M 117.5,95 L 117.5,105" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 340,95 L 340,105" style="stroke: rgb(63%,23%,14%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="227.5 106, 233.5 100, 227.5 94, 221.5 100" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<text x="220.828" y="109" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,218) scale(1,-1)">75</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Modře nízké emise (RCP2.6), červeně velmi vysoké (RCP8.5).</text>
+		</g>
+	</g>
+</svg>

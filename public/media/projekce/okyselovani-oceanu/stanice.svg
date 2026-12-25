@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Trend pH na sedmi oceánských stanicích v měření a v modelech</title>
+	<desc>Měření a průměr modelů za desetiletí: Islandské moře −0,014 a −0,024, Irmingerovo moře −0,026 a −0,017, Bermudy (BATS) −0,017 a −0,016, Kanárské ostrovy (ESTOC) −0,018 a −0,017, Havaj (HOT) −0,016 a −0,018, Karibik (CARIACO) −0,025 a −0,016, Nový Zéland (Munida) −0,013 a −0,018.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="500"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="500" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="476" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,952) scale(1,-1)">Na jednotlivých místech se shoda liší</text>
+			<text x="14" y="456" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,912) scale(1,-1)">Změna pH za desetiletí, od začátku měření do roku 2012</text>
+			<path d="M 208.705882,84 L 208.705882,440 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="194.9833823529412" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">−0,03</text>
+			<path d="M 280.470588,84 L 280.470588,440 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="266.7480882352941" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">−0,02</text>
+			<path d="M 352.235294,84 L 352.235294,440 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="338.51279411764705" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">−0,01</text>
+			<path d="M 424,84 L 424,440 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="420.942" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">0</text>
+			<text x="14" y="416" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,832) scale(1,-1)">Islandské moře</text>
+			<text x="14" y="402" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,804) scale(1,-1)">od roku 1983</text>
+			<path d="M 213.657647,421 L 311.042353,421 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 7;"/>
+			<path d="M 250.211513,415 L 250.211513,427 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 251.764706,406 L 395.294118,406 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="323.52941176470586" cy="406" r="4.5" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="366" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,732) scale(1,-1)">Irmingerovo moře</text>
+			<text x="14" y="352" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,704) scale(1,-1)">od roku 1983</text>
+			<path d="M 240.354118,371 L 327.261176,371 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 7;"/>
+			<path d="M 299.057647,365 L 299.057647,377 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 151.294118,356 L 323.529412,356 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="237.41176470588238" cy="356" r="4.5" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="316" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,632) scale(1,-1)">Bermudy</text>
+			<text x="14" y="302" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,604) scale(1,-1)">BATS, od roku 1983</text>
+			<path d="M 298.770588,321 L 313.841176,321 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 7;"/>
+			<path d="M 307.033782,315 L 307.033782,327 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 287.647059,306 L 316.352941,306 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="302.0" cy="306" r="4.5" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="266" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,532) scale(1,-1)">Kanárské ostrovy</text>
+			<text x="14" y="252" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,504) scale(1,-1)">ESTOC, od roku 1995</text>
+			<path d="M 260.950588,271 L 324.247059,271 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 7;"/>
+			<path d="M 301.564286,265 L 301.564286,277 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 266.117647,256 L 323.529412,256 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="294.82352941176475" cy="256" r="4.5" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="216" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,432) scale(1,-1)">Havaj</text>
+			<text x="14" y="202" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,404) scale(1,-1)">HOT, od roku 1988</text>
+			<path d="M 285.924706,221 L 322.309412,221 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 7;"/>
+			<path d="M 298.288739,215 L 298.288739,227 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 294.823529,206 L 323.529412,206 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="309.1764705882353" cy="206" r="4.5" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="166" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,332) scale(1,-1)">Karibik</text>
+			<text x="14" y="152" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,304) scale(1,-1)">CARIACO, od roku 1995</text>
+			<path d="M 247.387059,171 L 330.06,171 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 7;"/>
+			<path d="M 306.10084,165 L 306.10084,177 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 187.176471,156 L 302,156 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="244.58823529411765" cy="156" r="4.5" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="116" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,232) scale(1,-1)">Nový Zéland</text>
+			<text x="14" y="102" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,204) scale(1,-1)">Munida, od roku 1998</text>
+			<path d="M 271.571765,121 L 311.042353,121 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 7;"/>
+			<path d="M 292.465546,115 L 292.465546,127 Z" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 287.647059,106 L 373.764706,106 Z" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="330.7058823529412" cy="106" r="4.5" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="24" cy="44" r="4.5" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="36" y="40" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">měření na stanici ± dvě standardní chyby (Bates a kol. 2014, tab. 2)</text>
+			<path d="M 14,28 L 32,28 Z" style="stroke: rgb(18%,43%,62%); stroke-linecap: butt; stroke-width: 7;"/>
+			<text x="36" y="24" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">rozpětí 14 modelů v nejbližší buňce, bílá čárka je průměr</text>
+			<text x="14" y="8" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)">Výpočet z výstupů CMIP6 a graf: Klimatologie.eu.</text>
+		</g>
+	</g>
+</svg>
