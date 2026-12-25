@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="400" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 400" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Délka období bez ledu v modelech s lidským vlivem a bez něj</title>
+	<desc>Model CNRM dává pro roky 2011 až 2020 bez lidského vlivu 118 dní a s ním 138 dní, model GFDL 166 a 175, model IPSL 112 a 140. Lidský vliv tedy období bez ledu prodloužil o 9 až 28 dní.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="400"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-400)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="400" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="376" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,752) scale(1,-1)" text-anchor="start">Doba bez ledu v klimatu s lidským vlivem</text>
+			<text x="14" y="357" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,714) scale(1,-1)" text-anchor="start">a bez něj</text>
+			<text x="14" y="334" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,668) scale(1,-1)" text-anchor="start">Dny v roce, západ Hudsonova zálivu, 2011–2020</text>
+			<path d="M 128,86 L 128,314" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="128.0" y="66" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,132) scale(1,-1)" text-anchor="middle">100</text>
+			<path d="M 200,86 L 200,314" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="200.0" y="66" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,132) scale(1,-1)" text-anchor="middle">120</text>
+			<path d="M 272,86 L 272,314" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="272.0" y="66" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,132) scale(1,-1)" text-anchor="middle">140</text>
+			<path d="M 344,86 L 344,314" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="344.0" y="66" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,132) scale(1,-1)" text-anchor="middle">160</text>
+			<path d="M 416,86 L 416,314" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="416.0" y="66" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,132) scale(1,-1)" text-anchor="middle">180</text>
+			<text x="14" y="277" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,554) scale(1,-1)" text-anchor="start">CNRM (Francie)</text>
+			<path d="M 157.16,293 L 227.72,293" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<circle cx="192.8" cy="293" r="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 250.76,271 L 279.92,271" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<circle cx="263.0" cy="271" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="14" y="259" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,518) scale(1,-1)" text-anchor="start">rozdíl 20 dní</text>
+			<text x="14" y="201" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,402) scale(1,-1)" text-anchor="start">GFDL (USA)</text>
+			<path d="M 359.12,217 L 377.84,217" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<circle cx="365.96" cy="217" r="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 391.52,195 L 407.36,195" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<circle cx="398.71999999999997" cy="195" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="14" y="183" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,366) scale(1,-1)" text-anchor="start">rozdíl 9 dní</text>
+			<text x="14" y="125" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,250) scale(1,-1)" text-anchor="start">IPSL (Francie)</text>
+			<path d="M 147.08,141 L 194.96,141" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<circle cx="171.55999999999997" cy="141" r="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 233.12,119 L 286.76,119" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<circle cx="270.91999999999996" cy="119" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="14" y="107" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,214) scale(1,-1)" text-anchor="start">rozdíl 28 dní</text>
+			<circle cx="22" cy="38" r="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="34" y="34" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,68) scale(1,-1)" text-anchor="start">jen přirozené vlivy</text>
+			<circle cx="194" cy="38" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="206" y="34" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,68) scale(1,-1)" text-anchor="start">i lidský vliv</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)" text-anchor="start">Úsečka je rozmezí běhů téhož modelu. Osa začíná na 100 dnech.</text>
+		</g>
+	</g>
+</svg>

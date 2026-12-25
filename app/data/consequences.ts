@@ -41,6 +41,7 @@ export const legacyTopicIds: Record<string, string> = {
   "nizka-voda-a-plavba-na-labi": "nizka-voda-a-ricni-plavba",
   "hnizdeni-a-potrava": "posun-jara-a-souhra-druhu",
   "okyselovani-more-a-ustrice": "okyselovani-more-a-schranky",
+  "ledni-medvedi-na-sousi": "zvirata-bez-morskeho-ledu",
 };
 
 export const consequenceAreas: ConsequenceArea[] = [
@@ -357,15 +358,16 @@ export const consequenceAreas: ConsequenceArea[] = [
             },
           },
           {
-            id: "ledni-medvedi-na-sousi",
-            title: "Lední medvědi na souši",
-            question: "Jak se mění hmotnost ledních medvědů, když nemohou lovit z mořského ledu?",
-            description: "U západního pobřeží Hudsonova zálivu tráví lední medvědi období bez mořského ledu převážně na souši, kde mají omezený přístup k tuleňům.",
+            id: "zvirata-bez-morskeho-ledu",
+            title: "Lední medvědi a další zvířata bez mořského ledu",
+            articleHref: "/dusledky/zvirata-bez-morskeho-ledu/",
+            question: "Kterým zvířatům úbytek mořského ledu škodí a kdy ho zvládnou?",
+            description: "Lední medvědi na souši u Hudsonova zálivu hubli průměrně o kilogram denně a období téměř bez ledu tam trvá skoro o čtyři týdny déle než v 80. letech. Na Svalbardu medvědi nezhubli. Článek přidává tuleně, mrože a tučňáky, ochranu mláďat, podíl člověka na ztrátě ledu a výhled.",
             observation: { href: "/pozorovani/ubytek-arktickeho-ledu/#pozorovani", label: "Úbytek arktického mořského ledu" },
             mechanism: { href: "/mechanismy/vznik-tani-a-pohyb-morskeho-ledu/#jak-mechanismus-funguje", label: "Jak mořský led vzniká, taje a pohybuje se" },
             study: {
               title: "Vážení medvědů u Hudsonova zálivu",
-              summary: "V letech 2019 až 2022 vědci vážili medvědy na začátku a na konci přibližně třítýdenního sledování na souši. Hmotnost klesla u 19 z 20 sledovaných zvířat.",
+              summary: "V létě 2019, 2021 a 2022 vědci zvážili medvědy na souši dvakrát, s odstupem asi tří týdnů. Hmotnost klesla u 19 z 20 zvířat.",
               sources: [
                 { id: "DOI_10_1038_s41467_023_44682_1", label: "Studie medvědů na souši" },
                 { id: "DATA_Pagano_2024_Polar_Bears", label: "Data ke grafům studie" },

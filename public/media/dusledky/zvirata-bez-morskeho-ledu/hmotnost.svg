@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="560" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 560" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Denní změna hmotnosti dvaceti ledních medvědů na souši</title>
+	<desc>Pět dospělých samců ztrácelo 1,2 až 1,6 kilogramu denně, osm dospělých samic 0,4 až 1,6, čtyři mladé samice 0,5 až 0,8. Ze tří mladých samců dva hubli o 0,5 a 1,4 kilogramu denně a jeden přibíral 1,6 kilogramu denně.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="560"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-560)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="560" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="536" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1072) scale(1,-1)" text-anchor="start">Změna hmotnosti dvaceti medvědů</text>
+			<text x="14" y="517" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1034) scale(1,-1)" text-anchor="start">na souši u Hudsonova zálivu</text>
+			<text x="14" y="494" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,988) scale(1,-1)" text-anchor="start">Kilogramy za den, sloupec je jeden medvěd</text>
+			<path d="M 208,54 L 208,476" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="208" y="36" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)" text-anchor="middle">−1</text>
+			<path d="M 280,54 L 280,476" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<text x="280" y="36" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 352,54 L 352,476" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="352" y="36" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)" text-anchor="middle">+1</text>
+			<text x="14" y="456" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,912) scale(1,-1)" text-anchor="start">Dospělí samci</text>
+			<rect x="166.95999999999998" y="453" width="113.04000000000002" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="160.95999999999998" y="455" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,910) scale(1,-1)" text-anchor="end">−1,6</text>
+			<rect x="166.95999999999998" y="435" width="113.04000000000002" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="160.95999999999998" y="437" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,874) scale(1,-1)" text-anchor="end">−1,6</text>
+			<rect x="166.95999999999998" y="417" width="113.04000000000002" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="160.95999999999998" y="419" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,838) scale(1,-1)" text-anchor="end">−1,6</text>
+			<rect x="170.56" y="399" width="109.44" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="164.56" y="401" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,802) scale(1,-1)" text-anchor="end">−1,5</text>
+			<rect x="192.88" y="381" width="87.12" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="186.88" y="383" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,766) scale(1,-1)" text-anchor="end">−1,2</text>
+			<text x="14" y="352" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,704) scale(1,-1)" text-anchor="start">Dospělé samice</text>
+			<rect x="162.64000000000001" y="349" width="117.35999999999999" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="156.64000000000001" y="351" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,702) scale(1,-1)" text-anchor="end">−1,6</text>
+			<rect x="208.0" y="331" width="72.0" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="202.0" y="333" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,666) scale(1,-1)" text-anchor="end">−1,0</text>
+			<rect x="211.60000000000002" y="313" width="68.39999999999998" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="205.60000000000002" y="315" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,630) scale(1,-1)" text-anchor="end">−0,9</text>
+			<rect x="215.2" y="295" width="64.80000000000001" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="209.2" y="297" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,594) scale(1,-1)" text-anchor="end">−0,9</text>
+			<rect x="218.07999999999998" y="277" width="61.920000000000016" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="212.07999999999998" y="279" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,558) scale(1,-1)" text-anchor="end">−0,9</text>
+			<rect x="231.76" y="259" width="48.24000000000001" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="225.76" y="261" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,522) scale(1,-1)" text-anchor="end">−0,7</text>
+			<rect x="235.36" y="241" width="44.639999999999986" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="229.36" y="243" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,486) scale(1,-1)" text-anchor="end">−0,6</text>
+			<rect x="252.64" y="223" width="27.360000000000014" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="246.64" y="225" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,450) scale(1,-1)" text-anchor="end">−0,4</text>
+			<text x="14" y="194" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,388) scale(1,-1)" text-anchor="start">Mladé samice</text>
+			<rect x="218.8" y="191" width="61.19999999999999" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="212.8" y="193" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,386) scale(1,-1)" text-anchor="end">−0,8</text>
+			<rect x="225.28" y="173" width="54.72" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="219.28" y="175" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,350) scale(1,-1)" text-anchor="end">−0,8</text>
+			<rect x="227.44" y="155" width="52.56" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="221.44" y="157" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,314) scale(1,-1)" text-anchor="end">−0,7</text>
+			<rect x="241.84" y="137" width="38.16" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="235.84" y="139" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,278) scale(1,-1)" text-anchor="end">−0,5</text>
+			<text x="14" y="108" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,216) scale(1,-1)" text-anchor="start">Mladí samci</text>
+			<rect x="177.04000000000002" y="105" width="102.95999999999998" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="171.04000000000002" y="107" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,214) scale(1,-1)" text-anchor="end">−1,4</text>
+			<rect x="242.56" y="87" width="37.44" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="236.56" y="89" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,178) scale(1,-1)" text-anchor="end">−0,5</text>
+			<rect x="280" y="69" width="115.19999999999999" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="401.2" y="71" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,142) scale(1,-1)" text-anchor="start">+1,6</text>
+			<text x="14" y="12" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,24) scale(1,-1)" text-anchor="start">Vlevo od nuly medvědi hubli, vpravo přibral jediný.</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="470" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 470" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Výhled délky období bez ledu v Hudsonově zálivu podle globálního oteplení</title>
+	<desc>Na západě zálivu vychází 140 dní bez ledu při oteplení o 1 °C, 150 při 1,5, 165 při 2 a 220 při 4 °C. Na jihu 140, 155, 175 a 255 dní. Mez pro odchov mláďat je 135 dní a pro dospělé samce 183 dní.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="470"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-470)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="470" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="446" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,892) scale(1,-1)" text-anchor="start">Doba bez ledu při dalším oteplení</text>
+			<text x="14" y="424" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,848) scale(1,-1)" text-anchor="start">Dny v roce podle klimatických modelů</text>
+			<path d="M 44,92 L 428,92" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="88.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,176) scale(1,-1)" text-anchor="end">0</text>
+			<path d="M 44,150.8 L 428,150.8" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="146.8" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,293) scale(1,-1)" text-anchor="end">60</text>
+			<path d="M 44,209.6 L 428,209.6" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="205.6" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,411) scale(1,-1)" text-anchor="end">120</text>
+			<path d="M 44,268.4 L 428,268.4" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="264.4" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,528) scale(1,-1)" text-anchor="end">180</text>
+			<path d="M 44,327.2 L 428,327.2" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="323.2" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,646) scale(1,-1)" text-anchor="end">240</text>
+			<path d="M 44,386 L 428,386" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="382.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,764) scale(1,-1)" text-anchor="end">300</text>
+			<path d="M 44,224.3 L 428,224.3" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 2, 3;"/>
+			<text x="56" y="208.3" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,416) scale(1,-1)" text-anchor="start">135: ohrožen odchov mláďat</text>
+			<path d="M 44,271.34 L 428,271.34" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 2, 3;"/>
+			<text x="56" y="277.34000000000003" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,554) scale(1,-1)" text-anchor="start">183: hynou i dospělí samci</text>
+			<path d="M 75,229.2 L 127,239" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<path d="M 127,239 L 179,253.7" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<path d="M 179,253.7 L 387,307.6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<circle cx="75.0" cy="229.2" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="127.0" cy="239.0" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<circle cx="179.0" cy="253.7" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<path d="M 387,265.46 L 387,349.74" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="387.0" cy="307.6" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="375.0" y="289.6" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,579) scale(1,-1)" text-anchor="end">220</text>
+			<path d="M 89,229.2 L 141,243.9" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<path d="M 141,243.9 L 193,263.5" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<path d="M 193,263.5 L 401,341.9" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<circle cx="89.0" cy="229.2" r="6" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="141.0" cy="243.9" r="6" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="193.0" cy="263.5" r="6" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 401,280.16 L 401,403.64" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="401.0" cy="341.9" r="6" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="411.0" y="349.9" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,699) scale(1,-1)" text-anchor="start">255</text>
+			<text x="82.0" y="70" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,140) scale(1,-1)" text-anchor="middle">1 °C</text>
+			<text x="134.0" y="70" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,140) scale(1,-1)" text-anchor="middle">1,5 °C</text>
+			<text x="186.0" y="70" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,140) scale(1,-1)" text-anchor="middle">2 °C</text>
+			<text x="394.0" y="70" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,140) scale(1,-1)" text-anchor="middle">4 °C</text>
+			<text x="236" y="50" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,100) scale(1,-1)" text-anchor="middle">globální oteplení proti předindustriální době</text>
+			<circle cx="22" cy="28" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="34" y="24" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,48) scale(1,-1)" text-anchor="start">západ zálivu</text>
+			<circle cx="142" cy="28" r="6" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="154" y="24" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,48) scale(1,-1)" text-anchor="start">jih zálivu</text>
+			<text x="14" y="6" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,12) scale(1,-1)" text-anchor="start">Svislá úsečka je rozptyl modelů při oteplení o 4 °C.</text>
+		</g>
+	</g>
+</svg>
