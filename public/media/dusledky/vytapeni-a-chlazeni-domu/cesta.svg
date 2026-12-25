@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="420" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 420" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Cesta od počasí k energii na vytápění a chlazení</title>
+	<desc>V zimě dům ztrácí teplo a topení je doplňuje. V létě se byt zahřívá a energii spotřebuje jen klimatizace.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="420"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-420)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="420" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="396" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,792) scale(1,-1)">Jak počasí určuje spotřebu energie</text>
+			<text x="14" y="377" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,754) scale(1,-1)">Vlevo zima, vpravo léto</text>
+			<rect x="14" y="321" width="196" height="41" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(95%,92%,89%); fill-rule: evenodd;"/>
+			<text x="58.5375" y="344" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,688) scale(1,-1)">Venku je chladno</text>
+			<text x="54.091750000000005" y="328" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,656) scale(1,-1)">denní průměr do 15 °C</text>
+			<path d="M 112,321 L 112,300 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="112 300, 107 308, 117 308" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="242" width="196" height="56" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(95%,92%,89%); fill-rule: evenodd;"/>
+			<text x="61.4365" y="280" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,560) scale(1,-1)">Dům ztrácí teplo</text>
+			<text x="54.154999999999994" y="264" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,528) scale(1,-1)">přes zdi, okna, střechu</text>
+			<text x="85.15899999999999" y="249" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,498) scale(1,-1)">a větráním</text>
+			<path d="M 112,242 L 112,221 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="112 221, 107 229, 117 229" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="163" width="196" height="56" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(95%,92%,89%); fill-rule: evenodd;"/>
+			<text x="42.3005" y="201" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,402) scale(1,-1)">Topení ztrátu doplňuje</text>
+			<text x="51.2685" y="185" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,370) scale(1,-1)">podle nastavené teploty</text>
+			<text x="70.77250000000001" y="170" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,340) scale(1,-1)">a účinnosti kotle</text>
+			<path d="M 112,163 L 112,142 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="112 142, 107 150, 117 150" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="84" width="196" height="56" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(95%,92%,89%); fill-rule: evenodd;"/>
+			<text x="50.587999999999994" y="122" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,244) scale(1,-1)">Energie na vytápění</text>
+			<text x="43.943" y="106" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,212) scale(1,-1)">v Česku 46,8 miliardy kWh</text>
+			<text x="81.95625" y="91" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,182) scale(1,-1)">za rok 2024</text>
+			<rect x="230" y="321" width="196" height="41" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(95%,92%,89%); fill-rule: evenodd;"/>
+			<text x="281.4015" y="344" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,688) scale(1,-1)">Venku je horko</text>
+			<text x="270.09175" y="328" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,656) scale(1,-1)">denní průměr od 24 °C</text>
+			<path d="M 328,321 L 328,300 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="328 300, 323 308, 333 308" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="230" y="242" width="196" height="56" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(95%,92%,89%); fill-rule: evenodd;"/>
+			<text x="284.2875" y="280" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,560) scale(1,-1)">Byt se zahřívá</text>
+			<text x="281.98275" y="264" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,528) scale(1,-1)">sluncem v oknech</text>
+			<text x="278.4695" y="249" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,498) scale(1,-1)">a teplým vzduchem</text>
+			<path d="M 328,242 L 328,221 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="328 221, 323 229, 333 229" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="230" y="163" width="196" height="56" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(95%,92%,89%); fill-rule: evenodd;"/>
+			<text x="276.702" y="201" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,402) scale(1,-1)">Lidé větrají, stíní</text>
+			<text x="267.59625" y="185" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,370) scale(1,-1)">nebo chladí, pokud mají</text>
+			<text x="301.48675000000003" y="170" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,340) scale(1,-1)">klimatizaci</text>
+			<path d="M 328,163 L 328,142 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="328 142, 323 150, 333 150" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="230" y="84" width="196" height="56" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(95%,92%,89%); fill-rule: evenodd;"/>
+			<text x="267.3095" y="122" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,244) scale(1,-1)">Energie na chlazení</text>
+			<text x="263.14" y="106" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,212) scale(1,-1)">v Česku 0,2 miliardy kWh</text>
+			<text x="297.95625" y="91" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,182) scale(1,-1)">za rok 2024</text>
+			<text x="14" y="52" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,104) scale(1,-1)">Zimní cesta končí spotřebou skoro v každém domě.</text>
+			<text x="14" y="34" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,68) scale(1,-1)">Letní cesta končí spotřebou jen tam, kde je klimatizace.</text>
+			<text x="14" y="16" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,32) scale(1,-1)">Jinde zůstává horko v bytě a spotřeba ho nezachytí.</text>
+		</g>
+	</g>
+</svg>

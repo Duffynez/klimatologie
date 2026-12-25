@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="420" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 420" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Změřený účinek zateplení a venkovního stínění</title>
+	<desc>Zateplené polské domy ušetřily průměrně 30,2 %, audit sliboval 38,4 %. V Anglii a Walesu byla úspora v prvním roce 6,9 % a 4,0 % a rychle slábla. Venkovní rolety snížily chlazení asi o 20 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="420"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-420)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="420" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="396" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,792) scale(1,-1)">O kolik ochrana domu snížila spotřebu</text>
+			<text x="14" y="377" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,754) scale(1,-1)">Úspora v procentech, svislá osa nemá význam</text>
+			<path d="M 184,50 L 184,356 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="180.942" y="35" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,70) scale(1,-1)">0</text>
+			<path d="M 261.333333,50 L 261.333333,356 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="255.2173333333333" y="35" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,70) scale(1,-1)">20</text>
+			<path d="M 338.666667,50 L 338.666667,356 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="332.55066666666664" y="35" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,70) scale(1,-1)">40</text>
+			<path d="M 416,50 L 416,356 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="409.884" y="35" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,70) scale(1,-1)">60</text>
+			<text x="14" y="350" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,700) scale(1,-1)">Vytápění</text>
+			<text x="86.624" y="325" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,650) scale(1,-1)">Polsko, 43 domů</text>
+			<text x="70.83999999999999" y="311" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,622) scale(1,-1)">změřeno po zateplení</text>
+			<path d="M 238.133333,322 L 353.746667,322 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 238.133333,317 L 238.133333,327 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 353.746667,317 L 353.746667,327 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="300.7733333333333" cy="322" r="6" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="289.0973333333333" y="332" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,664) scale(1,-1)">30,2</text>
+			<text x="75.96799999999999" y="281" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,562) scale(1,-1)">Tytéž polské domy</text>
+			<text x="54.32900000000001" y="267" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,534) scale(1,-1)">slib energetického auditu</text>
+			<path d="M 296.52,278 L 404.4,278 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 296.52,273 L 296.52,283 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 404.4,273 L 404.4,283 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="332.48" cy="278" r="6" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="320.80400000000003" y="288" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,576) scale(1,-1)">38,4</text>
+			<text x="73.964" y="237" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,474) scale(1,-1)">Anglie a Wales, zdi</text>
+			<text x="127.083" y="223" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,446) scale(1,-1)">1. a 2. rok</text>
+			<rect x="184.0" y="236" width="26.680000000000007" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="184.0" y="222" width="10.439999999999998" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="215.68" y="238" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,476) scale(1,-1)">6,9</text>
+			<text x="199.44" y="224" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,448) scale(1,-1)">2,7</text>
+			<text x="62.611999999999995" y="193" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,386) scale(1,-1)">Anglie a Wales, půda</text>
+			<text x="127.083" y="179" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,358) scale(1,-1)">1. a 2. rok</text>
+			<rect x="184.0" y="192" width="15.466666666666669" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="184.0" y="178" width="6.960000000000008" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<text x="204.46666666666667" y="194" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,388) scale(1,-1)">4,0</text>
+			<text x="195.96" y="180" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,360) scale(1,-1)">1,8</text>
+			<text x="14" y="152" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,304) scale(1,-1)">Chlazení, venkovní rolety</text>
+			<text x="61.28" y="125" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,250) scale(1,-1)">Proti oknu bez stínění</text>
+			<text x="73.90899999999999" y="111" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,222) scale(1,-1)">zkušební domy, USA</text>
+			<rect x="184.0" y="114" width="77.33333333333331" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="266.3333333333333" y="119" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,238) scale(1,-1)">asi 20</text>
+			<text x="59.323999999999984" y="81" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,162) scale(1,-1)">Proti vnitřním žaluziím</text>
+			<text x="122.815" y="67" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,134) scale(1,-1)">tytéž domy</text>
+			<rect x="184.0" y="70" width="38.66666666666666" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="227.66666666666666" y="75" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,150) scale(1,-1)">asi 10</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Plné značky: měření. Prázdný bod: výpočet předem. Úsečka: nejmenší a největší dům.</text>
+		</g>
+	</g>
+</svg>

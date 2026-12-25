@@ -124,10 +124,21 @@ export const consequenceAreas: ConsequenceArea[] = [
           {
             id: "vytapeni-a-chlazeni-domu",
             title: "Vytápění a chlazení domů",
-            question: "Jak se mění spotřeba energie na zimní vytápění a letní chlazení?",
-            description: "Odečty spotřeby v jednom domě lze porovnat s venkovní teplotou v různých letech. Při srovnání záleží také na tom, jestli se dům mezitím zateplil nebo se změnil počet jeho obyvatel.",
+            articleHref: "/dusledky/vytapeni-a-chlazeni-domu/",
+            question: "Kolik energie ušetří teplejší zimy na topení a kolik přidají horká léta na chlazení?",
+            description: "České domácnosti spotřebují na topení asi dvěstěkrát víc energie než na chlazení. Spotřebu určuje hlavně venkovní chlad, potom zateplení domu a nastavená teplota. Oteplování způsobené člověkem snížilo potřebu topit přibližně o desetinu.",
             observation: { href: "/pozorovani/gmst/#mereni-vzduchu", label: "Měření venkovní teploty na stanicích" },
             mechanism: { href: "/mechanismy/mechanismy-vln-veder/#mechanismus", label: "Jak se mění síla a trvání letních veder" },
+            study: {
+              title: "Plyn v únoru 2024 a 2025",
+              summary: "V rekordně teplém únoru 2024 spotřebovaly české domácnosti a služby 2,3 miliardy kilowatthodin plynu. O rok později, při téměř obvyklé únorové teplotě, to bylo 3,3 miliardy.",
+              sources: [
+                { id: "DATA_Eurostat_NRG_CB_GASM", label: "Měsíční spotřeba plynu" },
+                { id: "DATA_Eurostat_NRG_CHDD", label: "Denostupně podle měsíců" },
+                { id: "DATA_Eurostat_NRG_D_HHQ", label: "Energie domácností podle účelu" },
+                { id: "DATA_Dusledky_Vytapeni_Chlazeni_2026", label: "Vlastní výpočty a skripty" },
+              ],
+            },
           },
           {
             id: "nizka-voda-a-plavba-na-labi",

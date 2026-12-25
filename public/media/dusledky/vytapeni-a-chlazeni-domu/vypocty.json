@@ -1,0 +1,1112 @@
+{
+  "note": "Výsledky skriptu vypocet.py. TWh je miliarda kilowatthodin, plyn je ve spalném teple. Denostupně jsou ve °C krát den. Rozpětí p5 až p95 zahrnuje devět z deseti modelů.",
+  "plyn": {
+    "mesice": {
+      "2023-05": {
+        "plyn_gwh": 760,
+        "denostupne": 159
+      },
+      "2023-06": {
+        "plyn_gwh": 346,
+        "denostupne": 30
+      },
+      "2023-07": {
+        "plyn_gwh": 291,
+        "denostupne": 4
+      },
+      "2023-08": {
+        "plyn_gwh": 314,
+        "denostupne": 23
+      },
+      "2023-09": {
+        "plyn_gwh": 318,
+        "denostupne": 20
+      },
+      "2023-10": {
+        "plyn_gwh": 986,
+        "denostupne": 176
+      },
+      "2023-11": {
+        "plyn_gwh": 2378,
+        "denostupne": 399
+      },
+      "2023-12": {
+        "plyn_gwh": 3254,
+        "denostupne": 487
+      },
+      "2024-01": {
+        "plyn_gwh": 3819,
+        "denostupne": 561
+      },
+      "2024-02": {
+        "plyn_gwh": 2338,
+        "denostupne": 342
+      },
+      "2024-03": {
+        "plyn_gwh": 1969,
+        "denostupne": 317
+      },
+      "2024-04": {
+        "plyn_gwh": 1246,
+        "denostupne": 218
+      },
+      "2024-05": {
+        "plyn_gwh": 495,
+        "denostupne": 74
+      },
+      "2024-06": {
+        "plyn_gwh": 341,
+        "denostupne": 25
+      },
+      "2024-07": {
+        "plyn_gwh": 298,
+        "denostupne": 4
+      },
+      "2024-08": {
+        "plyn_gwh": 297,
+        "denostupne": 1
+      },
+      "2024-09": {
+        "plyn_gwh": 516,
+        "denostupne": 83
+      },
+      "2024-10": {
+        "plyn_gwh": 1416,
+        "denostupne": 228
+      },
+      "2024-11": {
+        "plyn_gwh": 2727,
+        "denostupne": 439
+      },
+      "2024-12": {
+        "plyn_gwh": 3415,
+        "denostupne": 520
+      },
+      "2025-01": {
+        "plyn_gwh": 3665,
+        "denostupne": 536
+      },
+      "2025-02": {
+        "plyn_gwh": 3288,
+        "denostupne": 510
+      },
+      "2025-03": {
+        "plyn_gwh": 2283,
+        "denostupne": 370
+      },
+      "2025-04": {
+        "plyn_gwh": 1287,
+        "denostupne": 218
+      },
+      "2025-05": {
+        "plyn_gwh": 873,
+        "denostupne": 192
+      },
+      "2025-06": {
+        "plyn_gwh": 366,
+        "denostupne": 18
+      },
+      "2025-07": {
+        "plyn_gwh": 326,
+        "denostupne": 9
+      },
+      "2025-08": {
+        "plyn_gwh": 342,
+        "denostupne": 19
+      },
+      "2025-09": {
+        "plyn_gwh": 541,
+        "denostupne": 88
+      },
+      "2025-10": {
+        "plyn_gwh": 1755,
+        "denostupne": 285
+      },
+      "2025-11": {
+        "plyn_gwh": 2743,
+        "denostupne": 442
+      },
+      "2025-12": {
+        "plyn_gwh": 3356,
+        "denostupne": 518
+      }
+    },
+    "primka": {
+      "zaklad_gwh": 102,
+      "gwh_na_denostupen": 6.16,
+      "p_2_5_gwh": 5.85,
+      "p_97_5_gwh": 6.48,
+      "r2": 0.982,
+      "odchylka_gwh": 169,
+      "mesicu": 32
+    },
+    "obvykly_unor_1991_2020": {
+      "denostupne": 504,
+      "plyn_gwh": 3206,
+      "p5_gwh": 2875,
+      "p95_gwh": 3538
+    },
+    "rok": {
+      "2024": 18879,
+      "2025": 20825
+    },
+    "zkouska_2025": {
+      "skutecnost_gwh": 20825,
+      "odhad_z_let_2023_2024_gwh": 21065
+    },
+    "teplota_unora_c": {
+      "2024": 6.4,
+      "2025": -0.4,
+      "1991-2020": 0.4,
+      "nejteplejsi": {
+        "2024": 6.4,
+        "2020": 4.6,
+        "1990": 4.4
+      }
+    }
+  },
+  "domacnosti": {
+    "cesko": {
+      "2015": {
+        "vytapeni_twh": 53.1,
+        "chlazeni_twh": 0.05,
+        "vse_twh": 78.9,
+        "denostupne": 3126,
+        "chladici": 95.4,
+        "vytapeni_na_1000_denostupnu_twh": 17.0
+      },
+      "2016": {
+        "vytapeni_twh": 56.5,
+        "chlazeni_twh": 0.051,
+        "vse_twh": 82.4,
+        "denostupne": 3285,
+        "chladici": 9.9,
+        "vytapeni_na_1000_denostupnu_twh": 17.2
+      },
+      "2017": {
+        "vytapeni_twh": 58.1,
+        "chlazeni_twh": 0.05,
+        "vse_twh": 84.2,
+        "denostupne": 3349,
+        "chladici": 21.5,
+        "vytapeni_na_1000_denostupnu_twh": 17.4
+      },
+      "2018": {
+        "vytapeni_twh": 57.1,
+        "chlazeni_twh": 0.064,
+        "vse_twh": 83.4,
+        "denostupne": 3030,
+        "chladici": 44.3,
+        "vytapeni_na_1000_denostupnu_twh": 18.8
+      },
+      "2019": {
+        "vytapeni_twh": 56.5,
+        "chlazeni_twh": 0.069,
+        "vse_twh": 82.2,
+        "denostupne": 3033,
+        "chladici": 38.5,
+        "vytapeni_na_1000_denostupnu_twh": 18.6
+      },
+      "2020": {
+        "vytapeni_twh": 57.5,
+        "chlazeni_twh": 0.065,
+        "vse_twh": 84.2,
+        "denostupne": 3112,
+        "chladici": 6.0,
+        "vytapeni_na_1000_denostupnu_twh": 18.5
+      },
+      "2021": {
+        "vytapeni_twh": 63.9,
+        "chlazeni_twh": 0.078,
+        "vse_twh": 92.1,
+        "denostupne": 3486,
+        "chladici": 10.4,
+        "vytapeni_na_1000_denostupnu_twh": 18.3
+      },
+      "2022": {
+        "vytapeni_twh": 58.4,
+        "chlazeni_twh": 0.097,
+        "vse_twh": 84.4,
+        "denostupne": 3115,
+        "chladici": 26.3,
+        "vytapeni_na_1000_denostupnu_twh": 18.8
+      },
+      "2023": {
+        "vytapeni_twh": 50.4,
+        "chlazeni_twh": 0.1,
+        "vse_twh": 75.5,
+        "denostupne": 2957,
+        "chladici": 30.1,
+        "vytapeni_na_1000_denostupnu_twh": 17.0
+      },
+      "2024": {
+        "vytapeni_twh": 46.8,
+        "chlazeni_twh": 0.221,
+        "vse_twh": 73.1,
+        "denostupne": 2812,
+        "chladici": 42.3,
+        "vytapeni_na_1000_denostupnu_twh": 16.6
+      }
+    },
+    "zeme_2024": {
+      "Řecko": {
+        "vytapeni_kwh_na_osobu": 2039,
+        "chlazeni_kwh_na_osobu": 319,
+        "pomer": 6,
+        "denostupne": 1383,
+        "chladici": 538
+      },
+      "Itálie": {
+        "vytapeni_kwh_na_osobu": 3385,
+        "chlazeni_kwh_na_osobu": 124,
+        "pomer": 27,
+        "denostupne": 1678,
+        "chladici": 365
+      },
+      "Španělsko": {
+        "vytapeni_kwh_na_osobu": 1189,
+        "chlazeni_kwh_na_osobu": 82,
+        "pomer": 15,
+        "denostupne": 1497,
+        "chladici": 304
+      },
+      "Chorvatsko": {
+        "vytapeni_kwh_na_osobu": 4391,
+        "chlazeni_kwh_na_osobu": 138,
+        "pomer": 32,
+        "denostupne": 1942,
+        "chladici": 312
+      },
+      "Francie": {
+        "vytapeni_kwh_na_osobu": 4188,
+        "chlazeni_kwh_na_osobu": 38,
+        "pomer": 109,
+        "denostupne": 2103,
+        "chladici": 62
+      },
+      "Maďarsko": {
+        "vytapeni_kwh_na_osobu": 4498,
+        "chlazeni_kwh_na_osobu": 33,
+        "pomer": 137,
+        "denostupne": 2292,
+        "chladici": 272
+      },
+      "Česko": {
+        "vytapeni_kwh_na_osobu": 4294,
+        "chlazeni_kwh_na_osobu": 20,
+        "pomer": 212,
+        "denostupne": 2812,
+        "chladici": 42
+      },
+      "Německo": {
+        "vytapeni_kwh_na_osobu": 4723,
+        "chlazeni_kwh_na_osobu": 16,
+        "pomer": 297,
+        "denostupne": 2583,
+        "chladici": 19
+      },
+      "Rakousko": {
+        "vytapeni_kwh_na_osobu": 5854,
+        "chlazeni_kwh_na_osobu": 8,
+        "pomer": 762,
+        "denostupne": 3088,
+        "chladici": 56
+      },
+      "Finsko": {
+        "vytapeni_kwh_na_osobu": 7200,
+        "chlazeni_kwh_na_osobu": 43,
+        "pomer": 167,
+        "denostupne": 5151,
+        "chladici": 0
+      },
+      "EU": {
+        "vytapeni_kwh_na_osobu": 3625,
+        "chlazeni_kwh_na_osobu": 50,
+        "pomer": 73,
+        "denostupne": 2729,
+        "chladici": 139
+      }
+    },
+    "eu_chlazeni_twh": {
+      "2015": 10.5,
+      "2024": 22.3
+    },
+    "eu_chladici_denostupne": {
+      "1980": 36,
+      "2024": 139
+    }
+  },
+  "chladne_byty_procent": {
+    "vsichni": {
+      "2019": 2.8,
+      "2020": 2.2,
+      "2021": 2.2,
+      "2022": 2.9,
+      "2023": 6.1,
+      "2024": 4.9,
+      "2025": 4.1
+    },
+    "prijem_pod_hranici_chudoby": {
+      "2019": 9.0,
+      "2020": 6.8,
+      "2021": 7.7,
+      "2022": 7.3,
+      "2023": 16.0,
+      "2024": 14.4,
+      "2025": 12.8
+    },
+    "prijem_nad_hranici_chudoby": {
+      "2019": 2.1,
+      "2020": 1.8,
+      "2021": 1.7,
+      "2022": 2.4,
+      "2023": 5.0,
+      "2024": 3.9,
+      "2025": 3.1
+    },
+    "samotni_65_a_starsi": {
+      "2019": 4.4,
+      "2020": 4.3,
+      "2021": 4.0,
+      "2022": 5.8,
+      "2023": 11.5,
+      "2024": 8.7,
+      "2025": 7.7
+    }
+  },
+  "denostupne": {
+    "stanice": {
+      "0-203-0-11785": "Frenštát pod Radhoštěm",
+      "0-203-0-11468": "Žatec",
+      "0-203-0-11563": "Brandýs nad Labem",
+      "0-20000-0-11406": "Cheb",
+      "0-20000-0-11519": "Praha-Karlov",
+      "0-203-0-11561": "Semčice",
+      "0-203-0-11769": "Valašské Meziříčí",
+      "0-203-0-11742": "Olomouc-Holice",
+      "0-20000-0-11567": "Praha-Kbely",
+      "0-203-0-11788": "Vsetín",
+      "0-20000-0-11603": "Liberec",
+      "0-203-0-11455": "Klatovy",
+      "0-20000-0-11659": "Přibyslav"
+    },
+    "roky": {
+      "1961": {
+        "vytapeci": 3432,
+        "chladici": 5.1
+      },
+      "1962": {
+        "vytapeci": 4018,
+        "chladici": 4.2
+      },
+      "1963": {
+        "vytapeci": 4003,
+        "chladici": 15.4
+      },
+      "1964": {
+        "vytapeci": 3877,
+        "chladici": 8.4
+      },
+      "1965": {
+        "vytapeci": 3963,
+        "chladici": 4.2
+      },
+      "1966": {
+        "vytapeci": 3415,
+        "chladici": 3.2
+      },
+      "1967": {
+        "vytapeci": 3422,
+        "chladici": 14.4
+      },
+      "1968": {
+        "vytapeci": 3672,
+        "chladici": 4.9
+      },
+      "1969": {
+        "vytapeci": 3867,
+        "chladici": 13.7
+      },
+      "1970": {
+        "vytapeci": 3824,
+        "chladici": 3.5
+      },
+      "1971": {
+        "vytapeci": 3659,
+        "chladici": 20.4
+      },
+      "1972": {
+        "vytapeci": 3715,
+        "chladici": 17.7
+      },
+      "1973": {
+        "vytapeci": 3668,
+        "chladici": 2.5
+      },
+      "1974": {
+        "vytapeci": 3360,
+        "chladici": 8.9
+      },
+      "1975": {
+        "vytapeci": 3404,
+        "chladici": 3.4
+      },
+      "1976": {
+        "vytapeci": 3656,
+        "chladici": 14.9
+      },
+      "1977": {
+        "vytapeci": 3515,
+        "chladici": 1.7
+      },
+      "1978": {
+        "vytapeci": 3783,
+        "chladici": 0.5
+      },
+      "1979": {
+        "vytapeci": 3684,
+        "chladici": 7.2
+      },
+      "1980": {
+        "vytapeci": 3986,
+        "chladici": 2.8
+      },
+      "1981": {
+        "vytapeci": 3612,
+        "chladici": 4.5
+      },
+      "1982": {
+        "vytapeci": 3489,
+        "chladici": 9.5
+      },
+      "1983": {
+        "vytapeci": 3396,
+        "chladici": 29.3
+      },
+      "1984": {
+        "vytapeci": 3707,
+        "chladici": 10.3
+      },
+      "1985": {
+        "vytapeci": 3916,
+        "chladici": 5.6
+      },
+      "1986": {
+        "vytapeci": 3722,
+        "chladici": 12.3
+      },
+      "1987": {
+        "vytapeci": 3894,
+        "chladici": 7.8
+      },
+      "1988": {
+        "vytapeci": 3390,
+        "chladici": 11.0
+      },
+      "1989": {
+        "vytapeci": 3245,
+        "chladici": 12.4
+      },
+      "1990": {
+        "vytapeci": 3234,
+        "chladici": 13.0
+      },
+      "1991": {
+        "vytapeci": 3705,
+        "chladici": 13.9
+      },
+      "1992": {
+        "vytapeci": 3332,
+        "chladici": 45.9
+      },
+      "1993": {
+        "vytapeci": 3551,
+        "chladici": 5.6
+      },
+      "1994": {
+        "vytapeci": 3234,
+        "chladici": 70.5
+      },
+      "1995": {
+        "vytapeci": 3551,
+        "chladici": 16.5
+      },
+      "1996": {
+        "vytapeci": 4067,
+        "chladici": 4.1
+      },
+      "1997": {
+        "vytapeci": 3629,
+        "chladici": 5.2
+      },
+      "1998": {
+        "vytapeci": 3446,
+        "chladici": 25.6
+      },
+      "1999": {
+        "vytapeci": 3302,
+        "chladici": 9.1
+      },
+      "2000": {
+        "vytapeci": 3071,
+        "chladici": 26.6
+      },
+      "2001": {
+        "vytapeci": 3527,
+        "chladici": 10.2
+      },
+      "2002": {
+        "vytapeci": 3263,
+        "chladici": 16.9
+      },
+      "2003": {
+        "vytapeci": 3475,
+        "chladici": 47.2
+      },
+      "2004": {
+        "vytapeci": 3467,
+        "chladici": 11.8
+      },
+      "2005": {
+        "vytapeci": 3569,
+        "chladici": 18.1
+      },
+      "2006": {
+        "vytapeci": 3458,
+        "chladici": 46.1
+      },
+      "2007": {
+        "vytapeci": 3125,
+        "chladici": 30.8
+      },
+      "2008": {
+        "vytapeci": 3196,
+        "chladici": 12.0
+      },
+      "2009": {
+        "vytapeci": 3300,
+        "chladici": 7.8
+      },
+      "2010": {
+        "vytapeci": 3815,
+        "chladici": 44.1
+      },
+      "2011": {
+        "vytapeci": 3240,
+        "chladici": 14.8
+      },
+      "2012": {
+        "vytapeci": 3390,
+        "chladici": 41.1
+      },
+      "2013": {
+        "vytapeci": 3505,
+        "chladici": 54.1
+      },
+      "2014": {
+        "vytapeci": 2905,
+        "chladici": 21.7
+      },
+      "2015": {
+        "vytapeci": 3081,
+        "chladici": 114.7
+      },
+      "2016": {
+        "vytapeci": 3224,
+        "chladici": 19.3
+      },
+      "2017": {
+        "vytapeci": 3281,
+        "chladici": 29.7
+      },
+      "2018": {
+        "vytapeci": 2972,
+        "chladici": 65.1
+      },
+      "2019": {
+        "vytapeci": 2994,
+        "chladici": 55.9
+      },
+      "2020": {
+        "vytapeci": 3045,
+        "chladici": 16.5
+      },
+      "2021": {
+        "vytapeci": 3457,
+        "chladici": 20.3
+      },
+      "2022": {
+        "vytapeci": 3071,
+        "chladici": 45.4
+      },
+      "2023": {
+        "vytapeci": 2909,
+        "chladici": 41.5
+      },
+      "2024": {
+        "vytapeci": 2787,
+        "chladici": 52.8
+      },
+      "2025": {
+        "vytapeci": 3185,
+        "chladici": 29.2
+      }
+    },
+    "vytapeci": {
+      "prumery": {
+        "1961-1990": 3650.9,
+        "1991-2020": 3357.3,
+        "2016-2025": 3092.7
+      },
+      "trend_1961_2025": {
+        "za_desetileti": -110.9,
+        "smerodatna_chyba": 14.8
+      },
+      "nejnizsi": {
+        "2024": 2787,
+        "2014": 2905,
+        "2023": 2909
+      },
+      "nejvyssi": {
+        "1996": 4067,
+        "1962": 4018,
+        "1963": 4003
+      }
+    },
+    "chladici": {
+      "prumery": {
+        "1961-1990": 9.1,
+        "1991-2020": 30.0,
+        "2016-2025": 37.6
+      },
+      "trend_1961_2025": {
+        "za_desetileti": 6.4,
+        "smerodatna_chyba": 1.1
+      },
+      "nejnizsi": {
+        "1978": 0,
+        "1977": 2,
+        "1973": 2
+      },
+      "nejvyssi": {
+        "2015": 115,
+        "1994": 71,
+        "2018": 65
+      }
+    },
+    "shoda_s_eurostatem_1980_2025": {
+      "vytapeci": 0.996,
+      "chladici": 0.982
+    }
+  },
+  "podil_cloveka": {
+    "2011-2020": {
+      "skutecnost": {
+        "vytapeci": 3164,
+        "chladici": 43.3
+      },
+      "modely": {
+        "ACCESS-CM2": {
+          "otepleni_c": 1.21,
+          "vytapeci": 3521,
+          "chladici": 16.1,
+          "zmena_vytapeci_procent": -10.1
+        },
+        "ACCESS-ESM1-5": {
+          "otepleni_c": 1.04,
+          "vytapeci": 3446,
+          "chladici": 13.4,
+          "zmena_vytapeci_procent": -8.2
+        },
+        "BCC-CSM2-MR": {
+          "otepleni_c": 1.28,
+          "vytapeci": 3557,
+          "chladici": 18.9,
+          "zmena_vytapeci_procent": -11.0
+        },
+        "CESM2": {
+          "otepleni_c": 1.1,
+          "vytapeci": 3492,
+          "chladici": 19.3,
+          "zmena_vytapeci_procent": -9.4
+        },
+        "CNRM-CM6-1": {
+          "otepleni_c": 1.26,
+          "vytapeci": 3567,
+          "chladici": 24.3,
+          "zmena_vytapeci_procent": -11.3
+        },
+        "CanESM5": {
+          "otepleni_c": 2.29,
+          "vytapeci": 3887,
+          "chladici": 10.1,
+          "zmena_vytapeci_procent": -18.6
+        },
+        "FGOALS-g3": {
+          "otepleni_c": 1.69,
+          "vytapeci": 3719,
+          "chladici": 23.4,
+          "zmena_vytapeci_procent": -14.9
+        },
+        "GFDL-CM4": {
+          "otepleni_c": 1.5,
+          "vytapeci": 3641,
+          "chladici": 21.3,
+          "zmena_vytapeci_procent": -13.1
+        },
+        "GFDL-ESM4": {
+          "otepleni_c": 0.64,
+          "vytapeci": 3370,
+          "chladici": 34.0,
+          "zmena_vytapeci_procent": -6.1
+        },
+        "GISS-E2-1-G": {
+          "otepleni_c": 1.68,
+          "vytapeci": 3685,
+          "chladici": 14.1,
+          "zmena_vytapeci_procent": -14.2
+        },
+        "HadGEM3-GC31-LL": {
+          "otepleni_c": 2.05,
+          "vytapeci": 3819,
+          "chladici": 16.1,
+          "zmena_vytapeci_procent": -17.2
+        },
+        "IPSL-CM6A-LR": {
+          "otepleni_c": 1.62,
+          "vytapeci": 3670,
+          "chladici": 16.5,
+          "zmena_vytapeci_procent": -13.8
+        },
+        "MIROC6": {
+          "otepleni_c": 0.59,
+          "vytapeci": 3340,
+          "chladici": 30.3,
+          "zmena_vytapeci_procent": -5.3
+        },
+        "MRI-ESM2-0": {
+          "otepleni_c": 1.05,
+          "vytapeci": 3493,
+          "chladici": 25.6,
+          "zmena_vytapeci_procent": -9.4
+        },
+        "NorESM2-LM": {
+          "otepleni_c": 1.05,
+          "vytapeci": 3476,
+          "chladici": 20.7,
+          "zmena_vytapeci_procent": -9.0
+        }
+      },
+      "bez_vlivu_cloveka": {
+        "vytapeci": {
+          "median": 3557.0,
+          "p5": 3361.0,
+          "p95": 3839.0
+        },
+        "chladici": {
+          "median": 19.3,
+          "p5": 12.4,
+          "p95": 31.4
+        }
+      },
+      "zmena_vytapeci_procent": {
+        "median": -11.0,
+        "p5": -17.6,
+        "p95": -5.9
+      },
+      "otepleni_c": {
+        "median": 1.3,
+        "p5": 0.6,
+        "p95": 2.1
+      },
+      "prepocet_na_plyn_twh": {
+        "median": 2.4,
+        "p5": 1.2,
+        "p95": 4.2
+      }
+    },
+    "2001-2020": {
+      "skutecnost": {
+        "vytapeci": 3292,
+        "chladici": 33.9
+      },
+      "modely": {
+        "ACCESS-CM2": {
+          "otepleni_c": 1.0,
+          "vytapeci": 3591,
+          "chladici": 15.6,
+          "zmena_vytapeci_procent": -8.3
+        },
+        "ACCESS-ESM1-5": {
+          "otepleni_c": 0.96,
+          "vytapeci": 3566,
+          "chladici": 13.0,
+          "zmena_vytapeci_procent": -7.7
+        },
+        "BCC-CSM2-MR": {
+          "otepleni_c": 1.25,
+          "vytapeci": 3695,
+          "chladici": 20.3,
+          "zmena_vytapeci_procent": -10.9
+        },
+        "CESM2": {
+          "otepleni_c": 0.86,
+          "vytapeci": 3548,
+          "chladici": 17.1,
+          "zmena_vytapeci_procent": -7.2
+        },
+        "CNRM-CM6-1": {
+          "otepleni_c": 0.93,
+          "vytapeci": 3587,
+          "chladici": 21.3,
+          "zmena_vytapeci_procent": -8.2
+        },
+        "CanESM5": {
+          "otepleni_c": 1.99,
+          "vytapeci": 3924,
+          "chladici": 9.2,
+          "zmena_vytapeci_procent": -16.1
+        },
+        "FGOALS-g3": {
+          "otepleni_c": 1.36,
+          "vytapeci": 3741,
+          "chladici": 20.0,
+          "zmena_vytapeci_procent": -12.0
+        },
+        "GFDL-CM4": {
+          "otepleni_c": 1.16,
+          "vytapeci": 3665,
+          "chladici": 19.2,
+          "zmena_vytapeci_procent": -10.2
+        },
+        "GFDL-ESM4": {
+          "otepleni_c": 0.39,
+          "vytapeci": 3421,
+          "chladici": 29.6,
+          "zmena_vytapeci_procent": -3.8
+        },
+        "GISS-E2-1-G": {
+          "otepleni_c": 1.67,
+          "vytapeci": 3809,
+          "chladici": 9.7,
+          "zmena_vytapeci_procent": -13.6
+        },
+        "HadGEM3-GC31-LL": {
+          "otepleni_c": 1.59,
+          "vytapeci": 3805,
+          "chladici": 15.1,
+          "zmena_vytapeci_procent": -13.5
+        },
+        "IPSL-CM6A-LR": {
+          "otepleni_c": 1.41,
+          "vytapeci": 3734,
+          "chladici": 13.9,
+          "zmena_vytapeci_procent": -11.8
+        },
+        "MIROC6": {
+          "otepleni_c": 0.82,
+          "vytapeci": 3557,
+          "chladici": 23.9,
+          "zmena_vytapeci_procent": -7.5
+        },
+        "MRI-ESM2-0": {
+          "otepleni_c": 0.88,
+          "vytapeci": 3563,
+          "chladici": 19.4,
+          "zmena_vytapeci_procent": -7.6
+        },
+        "NorESM2-LM": {
+          "otepleni_c": 0.57,
+          "vytapeci": 3451,
+          "chladici": 18.9,
+          "zmena_vytapeci_procent": -4.6
+        }
+      },
+      "bez_vlivu_cloveka": {
+        "vytapeci": {
+          "median": 3591.0,
+          "p5": 3442.0,
+          "p95": 3844.0
+        },
+        "chladici": {
+          "median": 18.9,
+          "p5": 9.5,
+          "p95": 25.6
+        }
+      },
+      "zmena_vytapeci_procent": {
+        "median": -8.3,
+        "p5": -14.3,
+        "p95": -4.4
+      },
+      "otepleni_c": {
+        "median": 1.0,
+        "p5": 0.5,
+        "p95": 1.8
+      },
+      "prepocet_na_plyn_twh": {
+        "median": 1.8,
+        "p5": 0.9,
+        "p95": 3.4
+      }
+    }
+  },
+  "vyhled": {
+    "vychozi_1991_2020": {
+      "vytapeci": 3357,
+      "chladici": 30.0
+    },
+    "SSP1-2.6": {
+      "2041-2060": {
+        "modelu": 30,
+        "vytapeci": {
+          "median": 3048.0,
+          "p5": 2778.0,
+          "p95": 3240.0
+        },
+        "chladici": {
+          "median": 55.0,
+          "p5": 35.0,
+          "p95": 100.0
+        },
+        "zmena_vytapeci_procent": {
+          "median": -9.0,
+          "p5": -17.0,
+          "p95": -3.0
+        }
+      },
+      "2081-2100": {
+        "modelu": 30,
+        "vytapeci": {
+          "median": 3032.0,
+          "p5": 2647.0,
+          "p95": 3208.0
+        },
+        "chladici": {
+          "median": 55.0,
+          "p5": 33.0,
+          "p95": 134.0
+        },
+        "zmena_vytapeci_procent": {
+          "median": -10.0,
+          "p5": -21.0,
+          "p95": -4.0
+        }
+      }
+    },
+    "SSP2-4.5": {
+      "2041-2060": {
+        "modelu": 31,
+        "vytapeci": {
+          "median": 2977.0,
+          "p5": 2646.0,
+          "p95": 3106.0
+        },
+        "chladici": {
+          "median": 64.0,
+          "p5": 41.0,
+          "p95": 126.0
+        },
+        "zmena_vytapeci_procent": {
+          "median": -11.0,
+          "p5": -21.0,
+          "p95": -7.0
+        }
+      },
+      "2081-2100": {
+        "modelu": 31,
+        "vytapeci": {
+          "median": 2738.0,
+          "p5": 2417.0,
+          "p95": 2953.0
+        },
+        "chladici": {
+          "median": 101.0,
+          "p5": 59.0,
+          "p95": 192.0
+        },
+        "zmena_vytapeci_procent": {
+          "median": -18.0,
+          "p5": -28.0,
+          "p95": -12.0
+        }
+      }
+    },
+    "SSP3-7.0": {
+      "2041-2060": {
+        "modelu": 27,
+        "vytapeci": {
+          "median": 2901.0,
+          "p5": 2577.0,
+          "p95": 3027.0
+        },
+        "chladici": {
+          "median": 70.0,
+          "p5": 47.0,
+          "p95": 162.0
+        },
+        "zmena_vytapeci_procent": {
+          "median": -14.0,
+          "p5": -23.0,
+          "p95": -10.0
+        }
+      },
+      "2081-2100": {
+        "modelu": 27,
+        "vytapeci": {
+          "median": 2373.0,
+          "p5": 2014.0,
+          "p95": 2682.0
+        },
+        "chladici": {
+          "median": 191.0,
+          "p5": 114.0,
+          "p95": 377.0
+        },
+        "zmena_vytapeci_procent": {
+          "median": -29.0,
+          "p5": -40.0,
+          "p95": -20.0
+        }
+      }
+    },
+    "SSP5-8.5": {
+      "2041-2060": {
+        "modelu": 31,
+        "vytapeci": {
+          "median": 2811.0,
+          "p5": 2538.0,
+          "p95": 3025.0
+        },
+        "chladici": {
+          "median": 88.0,
+          "p5": 50.0,
+          "p95": 160.0
+        },
+        "zmena_vytapeci_procent": {
+          "median": -16.0,
+          "p5": -24.0,
+          "p95": -10.0
+        }
+      },
+      "2081-2100": {
+        "modelu": 31,
+        "vytapeci": {
+          "median": 2129.0,
+          "p5": 1717.0,
+          "p95": 2532.0
+        },
+        "chladici": {
+          "median": 306.0,
+          "p5": 136.0,
+          "p95": 527.0
+        },
+        "zmena_vytapeci_procent": {
+          "median": -37.0,
+          "p5": -49.0,
+          "p95": -25.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="430" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 430" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Vytápěcí denostupně a spotřeba plynu od května 2023 do prosince 2025</title>
+	<desc>Obě veličiny mají vrchol v prosinci a lednu a v létě klesají téměř k nule. V únoru 2024 klesly obě.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="430"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-430)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="430" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="406" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,812) scale(1,-1)">Zima a spotřeba plynu měsíc po měsíci</text>
+			<text x="14" y="387" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,774) scale(1,-1)">Česko, květen 2023 až prosinec 2025</text>
+			<text x="14" y="370" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,740) scale(1,-1)">Vytápěcí denostupně (°C × den)</text>
+			<path d="M 40,238 L 426,238 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="27.884" y="234.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,468) scale(1,-1)">0</text>
+			<path d="M 40,278.666667 L 426,278.666667 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="15.652000000000001" y="274.6666666666667" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,549) scale(1,-1)">200</text>
+			<path d="M 40,319.333333 L 426,319.333333 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="15.652000000000001" y="315.3333333333333" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,630) scale(1,-1)">400</text>
+			<path d="M 40,360 L 426,360 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="15.652000000000001" y="356.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,712) scale(1,-1)">600</text>
+			<text x="14" y="192" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,384) scale(1,-1)">Plyn v domácnostech a službách (miliardy kWh)</text>
+			<path d="M 40,48 L 426,48 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="27.884" y="44.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,88) scale(1,-1)">0</text>
+			<path d="M 40,81 L 426,81 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.884" y="77.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,154) scale(1,-1)">1</text>
+			<path d="M 40,114 L 426,114 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.884" y="110.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,220) scale(1,-1)">2</text>
+			<path d="M 40,147 L 426,147 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.884" y="143.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,286) scale(1,-1)">3</text>
+			<path d="M 40,180 L 426,180 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.884" y="176.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,352) scale(1,-1)">4</text>
+			<rect x="43.6" y="238.0" width="8.799999999999997" height="32.329999999999984" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="43.6" y="48.0" width="8.799999999999997" height="25.08" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="55.535483870967745" y="238.0" width="8.800000000000004" height="6.099999999999994" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="55.535483870967745" y="48.0" width="8.800000000000004" height="11.418" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="67.47096774193548" y="238.0" width="8.800000000000011" height="0.8133333333333326" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="67.47096774193548" y="48.0" width="8.800000000000011" height="9.603000000000002" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="50.57171774193549" y="224" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,448) scale(1,-1)">červenec</text>
+			<text x="60.194967741935486" y="212" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,424) scale(1,-1)">2023</text>
+			<text x="50.57171774193549" y="34" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">červenec</text>
+			<text x="60.194967741935486" y="22" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)">2023</text>
+			<rect x="79.40645161290323" y="238.0" width="8.800000000000011" height="4.6766666666666765" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="79.40645161290323" y="48.0" width="8.800000000000011" height="10.362000000000002" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="91.34193548387097" y="238.0" width="8.800000000000011" height="4.066666666666663" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="91.34193548387097" y="48.0" width="8.800000000000011" height="10.494" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="103.27741935483871" y="238.0" width="8.800000000000011" height="35.78666666666669" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="103.27741935483871" y="48.0" width="8.800000000000011" height="32.538" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="115.21290322580644" y="238.0" width="8.800000000000011" height="81.13" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="115.21290322580644" y="48.0" width="8.800000000000011" height="78.474" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="127.1483870967742" y="238.0" width="8.800000000000011" height="99.02333333333331" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="127.1483870967742" y="48.0" width="8.800000000000011" height="107.382" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="139.08387096774194" y="238.0" width="8.800000000000011" height="114.07" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="139.08387096774194" y="48.0" width="8.800000000000011" height="126.02699999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="130.64237096774195" y="224" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,448) scale(1,-1)">leden</text>
+			<text x="131.80787096774196" y="212" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,424) scale(1,-1)">2024</text>
+			<text x="130.64237096774195" y="34" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">leden</text>
+			<text x="131.80787096774196" y="22" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)">2024</text>
+			<rect x="151.0193548387097" y="238.0" width="8.800000000000011" height="69.54000000000002" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="151.0193548387097" y="48.0" width="8.800000000000011" height="77.154" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="162.95483870967743" y="238.0" width="8.800000000000011" height="64.45666666666665" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="162.95483870967743" y="48.0" width="8.800000000000011" height="64.977" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="174.89032258064515" y="238.0" width="8.800000000000011" height="44.326666666666654" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="174.89032258064515" y="48.0" width="8.800000000000011" height="41.117999999999995" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="186.8258064516129" y="238.0" width="8.800000000000011" height="15.046666666666681" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="186.8258064516129" y="48.0" width="8.800000000000011" height="16.335000000000008" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="198.76129032258063" y="238.0" width="8.800000000000011" height="5.083333333333343" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="198.76129032258063" y="48.0" width="8.800000000000011" height="11.253" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="210.69677419354838" y="238.0" width="8.800000000000011" height="0.8133333333333326" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="210.69677419354838" y="48.0" width="8.800000000000011" height="9.834000000000003" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="193.79752419354838" y="224" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,448) scale(1,-1)">červenec</text>
+			<text x="203.42077419354837" y="212" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,424) scale(1,-1)">2024</text>
+			<text x="193.79752419354838" y="34" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">červenec</text>
+			<text x="203.42077419354837" y="22" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)">2024</text>
+			<rect x="222.63225806451612" y="238.0" width="8.800000000000011" height="0.20333333333334735" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="222.63225806451612" y="48.0" width="8.800000000000011" height="9.801000000000002" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="234.56774193548387" y="238.0" width="8.800000000000011" height="16.876666666666665" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="234.56774193548387" y="48.0" width="8.800000000000011" height="17.02799999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="246.5032258064516" y="238.0" width="8.800000000000011" height="46.360000000000014" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="246.5032258064516" y="48.0" width="8.800000000000011" height="46.727999999999994" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="258.4387096774194" y="238.0" width="8.799999999999955" height="89.26333333333332" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="258.4387096774194" y="48.0" width="8.799999999999955" height="89.99099999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="270.3741935483871" y="238.0" width="8.799999999999955" height="105.73333333333335" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="270.3741935483871" y="48.0" width="8.799999999999955" height="112.695" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="282.3096774193549" y="238.0" width="8.799999999999955" height="108.98666666666668" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="282.3096774193549" y="48.0" width="8.799999999999955" height="120.945" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="273.8681774193549" y="224" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,448) scale(1,-1)">leden</text>
+			<text x="275.0336774193549" y="212" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,424) scale(1,-1)">2025</text>
+			<text x="273.8681774193549" y="34" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">leden</text>
+			<text x="275.0336774193549" y="22" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)">2025</text>
+			<rect x="294.2451612903226" y="238.0" width="8.799999999999955" height="103.69999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="294.2451612903226" y="48.0" width="8.799999999999955" height="108.50399999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="306.18064516129033" y="238.0" width="8.799999999999955" height="75.23333333333335" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="306.18064516129033" y="48.0" width="8.799999999999955" height="75.339" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="318.1161290322581" y="238.0" width="8.799999999999955" height="44.326666666666654" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="318.1161290322581" y="48.0" width="8.799999999999955" height="42.471000000000004" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="330.0516129032258" y="238.0" width="8.799999999999955" height="39.04000000000002" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="330.0516129032258" y="48.0" width="8.799999999999955" height="28.808999999999997" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="341.98709677419356" y="238.0" width="8.799999999999955" height="3.6599999999999966" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="341.98709677419356" y="48.0" width="8.799999999999955" height="12.078000000000003" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="353.9225806451613" y="238.0" width="8.799999999999955" height="1.8300000000000125" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="353.9225806451613" y="48.0" width="8.799999999999955" height="10.758000000000003" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="337.0233306451613" y="224" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,448) scale(1,-1)">červenec</text>
+			<text x="346.6465806451613" y="212" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,424) scale(1,-1)">2025</text>
+			<text x="337.0233306451613" y="34" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">červenec</text>
+			<text x="346.6465806451613" y="22" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)">2025</text>
+			<rect x="365.85806451612905" y="238.0" width="8.799999999999955" height="3.863333333333344" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="365.85806451612905" y="48.0" width="8.799999999999955" height="11.286000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="377.7935483870968" y="238.0" width="8.799999999999955" height="17.893333333333345" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="377.7935483870968" y="48.0" width="8.799999999999955" height="17.85300000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="389.72903225806454" y="238.0" width="8.799999999999955" height="57.94999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="389.72903225806454" y="48.0" width="8.799999999999955" height="57.91499999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="401.6645161290323" y="238.0" width="8.799999999999955" height="89.87333333333333" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="401.6645161290323" y="48.0" width="8.799999999999955" height="90.519" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<rect x="413.6" y="238.0" width="8.799999999999955" height="105.32666666666665" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="413.6" y="48.0" width="8.799999999999955" height="110.74799999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="162.4193548387097" y="129.154" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,258) scale(1,-1)">únor 2024</text>
+			<path d="M 155.419355,126.154 L 161.419355,131.154 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<text x="305.64516129032256" y="164.504" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,329) scale(1,-1)">únor 2025</text>
+			<path d="M 298.645161,157.504 L 304.645161,162.504 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<text x="14" y="6" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,12) scale(1,-1)">Obě části jsou úřední měsíční údaje, žádný sloupec není odhad.</text>
+		</g>
+	</g>
+</svg>
