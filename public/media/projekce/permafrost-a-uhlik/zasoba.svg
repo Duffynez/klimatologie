@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="250" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 250" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Zásoba uhlíku v oblasti severního permafrostu</title>
+	<desc>V půdě do hloubky tří metrů je 1 035 ± 150 miliard tun uhlíku, v hlubších usazeninách yedoma 181 ± 54 a v hlubších usazeninách říčních delt 91 ± 52 miliard tun. Hugelius a kol. 2014, 95% interval.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="250"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-250)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="250" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="226" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,452) scale(1,-1)">Uhlík v oblasti permafrostu (miliardy tun)</text>
+			<path d="M 190,52 L 190,212" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="186.664" y="37" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)">0</text>
+			<path d="M 276,52 L 276,212" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="265.992" y="37" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)">500</text>
+			<path d="M 362,52 L 362,212" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="346.988" y="37" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)">1 000</text>
+			<text x="227.652" y="21" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,42) scale(1,-1)">miliardy tun uhlíku</text>
+			<text x="14" y="184" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,368) scale(1,-1)">Půda do hloubky 3 m</text>
+			<rect x="190.0" y="177" width="178.01999999999998" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 342.22,188 L 393.82,188" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 342.22,182 L 342.22,194" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 393.82,182 L 393.82,194" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="270.5" y="184" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,368) scale(1,-1)">1 035 ± 150</text>
+			<text x="14" y="142" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,284) scale(1,-1)">Yedoma</text>
+			<text x="14" y="126" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,252) scale(1,-1)">hlouběji než 3 m</text>
+			<rect x="190.0" y="129" width="31.132000000000005" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 211.844,140 L 230.42,140" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 211.844,134 L 211.844,146" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 230.42,134 L 230.42,146" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="237.42" y="136" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,272) scale(1,-1)">181 ± 54</text>
+			<text x="14" y="94" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,188) scale(1,-1)">Říční delty</text>
+			<text x="14" y="78" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">hlouběji než 3 m</text>
+			<rect x="190.0" y="81" width="15.651999999999987" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<path d="M 196.708,92 L 214.596,92" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 196.708,86 L 196.708,98" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 214.596,86 L 214.596,98" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="221.596" y="88" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,176) scale(1,-1)">91 ± 52</text>
+		</g>
+	</g>
+</svg>
