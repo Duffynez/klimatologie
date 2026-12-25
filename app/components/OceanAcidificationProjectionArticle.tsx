@@ -127,7 +127,7 @@ function StudyTable() {
           <tr>
             <th scope="row"><SourceLink id={cao}>Cao a kol. 2007</SourceLink><small>zjednodušený model ISAM-2.5D</small></th>
             <td>rok 1765</td>
-            <td>WRE1000, ustálení CO₂ na 1 000 ppm až po roce 2100</td>
+            <td>WRE1000, ustálení CO₂ na 1 000 ppm až po roce 2100</td>
             <td>rok 2100</td>
             <td>−0,30 až −0,31</td>
             <td>Tři citlivosti klimatu, od nulového oteplení po 4,5 °C při zdvojnásobení CO₂</td>
@@ -260,7 +260,7 @@ export function OceanAcidificationProjectionArticle() {
         <Figure id="co2-graf" file="co2-a-ph" height={430} data={["co2-scenare.csv", "Stáhnout koncentrace CO₂ (CSV)"]} alt="Změna pH proti koncentraci CO₂ ve vzduchu. Body čtyř scénářů leží na společné křivce. Při 457 ppm je pH o 0,16 nižší než v letech 1870–1899, při 596 ppm o 0,26 a při 992 ppm o 0,44. Křivka chemického výpočtu bez klimatického modelu leží jen o málo níž.">
           Každý barevný bod je průměr 14 modelů za pět let mezi roky 2015 a 2099, šedé body jsou desetiletí
           1850–2009. Čárkovaná křivka je chemický výpočet pro vodu o teplotě 18 °C, slanosti 34,7 a alkalinitě
-          2 270 µmol/kg podle práce <SourceLink id={mcneil}>McNeil a Matear 2006</SourceLink>. Alkalinita udává,
+          2 270 µmol/kg podle práce <SourceLink id={mcneil}>McNeil a Matear 2006</SourceLink>. Alkalinita udává,
           kolik kyseliny dokáže voda zneutralizovat. Výpočet v programu{" "}
           <SourceLink id={pyco2sys}>PyCO2SYS</SourceLink>, koncentrace{" "}
           <SourceLink id={meinshausen}>Meinshausen a kol. 2020 (CC BY 4.0)</SourceLink>, modely{" "}
@@ -274,7 +274,7 @@ export function OceanAcidificationProjectionArticle() {
           <SourceLink id={ownData}>(vlastní výpočet Klimatologie.eu)</SourceLink>
         </p>
         <p>
-          Křivka se směrem doprava zplošťuje. Růst ze 400 na 500 ppm sníží pH o 0,08, růst z 900 na 1 000 ppm jen
+          Křivka se směrem doprava zplošťuje. Růst ze 400 na 500 ppm sníží pH o 0,08, růst z 900 na 1 000 ppm jen
           o 0,04. Neznamená to, že by se oceán změně lépe bránil. Vodíkových iontů přibude v obou případech
           téměř stejně, ale ve druhém se přidávají k většímu množství. Logaritmická stupnice pak tentýž přírůstek ukáže
           jako menší krok. <SourceLink id={ownData}>(vlastní výpočet Klimatologie.eu)</SourceLink>
@@ -308,7 +308,7 @@ export function OceanAcidificationProjectionArticle() {
         <p>
           Koncentraci CO₂ spočítal pro každý scénář jednoduchý model MAGICC7, který sleduje, kolik uhlíku pohltí
           souš a oceán. Výsledný průběh dostaly všechny složité modely předepsaný. Při nízkých emisích dosáhne
-          koncentrace v roce 2100 hodnoty 446 ppm, při velmi vysokých 1 135 ppm. V roce 2024 ukázala měření v celosvětovém
+          koncentrace v roce 2100 hodnoty 446 ppm, při velmi vysokých 1 135 ppm. V roce 2024 ukázala měření v celosvětovém
           průměru 423 ppm. <SourceLink id={meinshausen}>(Meinshausen a kol. 2020)</SourceLink>{" "}
           <SourceLink id={kwiatkowski}>(Kwiatkowski a kol. 2020, oddíl 3.2)</SourceLink>{" "}
           <SourceLink id={noaa}>(NOAA GML)</SourceLink>
@@ -489,7 +489,7 @@ export function OceanAcidificationProjectionArticle() {
         <p>
           Při velmi vysokých emisích se pokles v použitém modelu zastaví až ve 23. století. V letech 2280–2299
           je pH o 0,77 nižší než na konci 19. století a vodíkových iontů je ve vodě šestkrát více. Koncentrace CO₂
-          přitom v tomto scénáři přesáhne 2 000 ppm.{" "}
+          přitom v tomto scénáři přesáhne 2 000 ppm.{" "}
           <SourceLink id={ownData}>(vlastní výpočet Klimatologie.eu, jeden model)</SourceLink>
         </p>
         <p>
@@ -621,7 +621,7 @@ export function OceanAcidificationProjectionArticle() {
         <h2 id="rozdily-studii">Kde se studie rozcházejí</h2>
         <p>
           Starší generace modelů CMIP5 dávala pro velmi vysoké emise pokles 0,38, novější CMIP6 dává 0,44. Rozdíl vzniká v zadání. Starší scénář RCP8.5 počítal pro rok 2100 s 936 ppm CO₂, novější SSP5-8.5
-          s 1 135 ppm, přestože oba nesou na konci století stejné označení radiačního působení. Větší pokles odpovídá větší
+          s 1 135 ppm, přestože oba nesou na konci století stejné označení radiačního působení. Větší pokles odpovídá větší
           koncentraci. <SourceLink id={kwiatkowski}>(Kwiatkowski a kol. 2020, oddíl 3.2 a tab. 4)</SourceLink>
         </p>
         <Figure id="studie-graf" file="srovnani-studii" height={430} alt="Pokles pH v letech 2080–2099 oproti 1870–1899 podle čtyř postupů. Nízké emise: náš výpočet −0,16, CMIP6 −0,16, CMIP5 −0,14, rovnováha se vzduchem −0,16. Střední emise: −0,26, −0,26, −0,21 a −0,26. Velmi vysoké emise: −0,44, −0,44, −0,38 a −0,46.">
@@ -669,7 +669,7 @@ export function OceanAcidificationProjectionArticle() {
         <p>
           Jakmile si modely koncentraci počítají samy, rozdíl mezi krajními z nich vzroste z 0,016 na 0,076, tedy
           téměř pětkrát. Potvrzuje to i starší pokus s jedenácti modely. Při stejných velmi vysokých emisích v něm
-          koncentrace CO₂ v roce 2100 vyšla od 794 do 1 149 ppm.{" "}
+          koncentrace CO₂ v roce 2100 vyšla od 794 do 1 149 ppm.{" "}
           <SourceLink id={ownData}>(vlastní výpočet Klimatologie.eu, sedm modelů)</SourceLink>{" "}
           <SourceLink id={friedlingstein}>(Friedlingstein a kol. 2014, tab. 3)</SourceLink>
         </p>
