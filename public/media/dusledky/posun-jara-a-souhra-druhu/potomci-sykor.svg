@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="478" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 478" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Úspěch hnízd sýkory koňadry podle načasování vůči housenkám</title>
+	<desc>Poměr k průměru roku: 10 a víc dní napřed 0,91, 5–10 dní napřed 1,08, do 5 dní napřed 1,22, do 5 dní pozdě 1,28, 5–10 dní pozdě 1,14, 10–15 dní pozdě 0,90, 15–20 dní pozdě 0,51, 20–25 dní pozdě 0,35, 25 a víc dní pozdě 0,05.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="478"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-478)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="478" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="454" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,908) scale(1,-1)" text-anchor="start">Kdy se sýkorám vyplatilo hnízdit</text>
+			<text x="14" y="434" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,868) scale(1,-1)" text-anchor="start">Počet potomků, kteří později sami zahnízdili,</text>
+			<text x="14" y="417" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,834) scale(1,-1)" text-anchor="start">proti průměru všech hnízd téhož roku</text>
+			<path d="M 172,62 L 172,398" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="172" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">0,0</text>
+			<path d="M 248,62 L 248,398" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="248.0" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">0,5</text>
+			<path d="M 324,62 L 324,398" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.5; stroke-dasharray: 5, 4;"/>
+			<text x="324" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">1,0</text>
+			<path d="M 400,62 L 400,398" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="400.0" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">1,5</text>
+			<text x="14" y="381" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,762) scale(1,-1)" text-anchor="start">10 a víc dní napřed</text>
+			<text x="14" y="367" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,734) scale(1,-1)" text-anchor="start">151 hnízd</text>
+			<path d="M 243.44,380 L 357.44,380" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="310.32" cy="380" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<text x="310.32" y="389" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,778) scale(1,-1)" text-anchor="middle">0,91</text>
+			<text x="14" y="345" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,690) scale(1,-1)" text-anchor="start">5–10 dní napřed</text>
+			<text x="14" y="331" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,662) scale(1,-1)" text-anchor="start">195 hnízd</text>
+			<path d="M 290.56,344 L 384.8,344" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="336.16" cy="344" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<text x="336.16" y="353" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,706) scale(1,-1)" text-anchor="middle">1,08</text>
+			<text x="14" y="309" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,618) scale(1,-1)" text-anchor="start">do 5 dní napřed</text>
+			<text x="14" y="295" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,590) scale(1,-1)" text-anchor="start">338 hnízd</text>
+			<path d="M 330.08,308 L 403.04,308" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="357.44" cy="308" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(18%,49%,30%); fill-rule: evenodd;"/>
+			<text x="357.44" y="317" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,634) scale(1,-1)" text-anchor="middle">1,22</text>
+			<text x="14" y="273" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,546) scale(1,-1)" text-anchor="start">do 5 dní pozdě</text>
+			<text x="14" y="259" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,518) scale(1,-1)" text-anchor="start">369 hnízd</text>
+			<path d="M 317.92,272 L 413.68,272" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="366.56" cy="272" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<text x="366.56" y="281" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,562) scale(1,-1)" text-anchor="middle">1,28</text>
+			<text x="14" y="237" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,474) scale(1,-1)" text-anchor="start">5–10 dní pozdě</text>
+			<text x="14" y="223" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,446) scale(1,-1)" text-anchor="start">876 hnízd</text>
+			<path d="M 316.4,236 L 375.68,236" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="345.28" cy="236" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<text x="345.28" y="245" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,490) scale(1,-1)" text-anchor="middle">1,14</text>
+			<text x="14" y="201" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,402) scale(1,-1)" text-anchor="start">10–15 dní pozdě</text>
+			<text x="14" y="187" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,374) scale(1,-1)" text-anchor="start">746 hnízd</text>
+			<path d="M 272.32,200 L 337.68,200" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="308.8" cy="200" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<text x="308.8" y="209" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,418) scale(1,-1)" text-anchor="middle">0,90</text>
+			<text x="14" y="165" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,330) scale(1,-1)" text-anchor="start">15–20 dní pozdě</text>
+			<text x="14" y="151" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,302) scale(1,-1)" text-anchor="start">310 hnízd</text>
+			<path d="M 225.2,164 L 276.88,164" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="249.51999999999998" cy="164" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="249.51999999999998" y="173" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,346) scale(1,-1)" text-anchor="middle">0,51</text>
+			<text x="14" y="129" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,258) scale(1,-1)" text-anchor="start">20–25 dní pozdě</text>
+			<text x="14" y="115" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,230) scale(1,-1)" text-anchor="start">73 hnízd</text>
+			<path d="M 191.76,128 L 278.4,128" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="225.2" cy="128" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="225.2" y="137" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,274) scale(1,-1)" text-anchor="middle">0,35</text>
+			<text x="14" y="93" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,186) scale(1,-1)" text-anchor="start">25 a víc dní pozdě</text>
+			<text x="14" y="79" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,158) scale(1,-1)" text-anchor="start">29 hnízd</text>
+			<path d="M 172,92 L 199.36,92" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="179.6" cy="92" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="179.6" y="101" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,202) scale(1,-1)" text-anchor="middle">0,05</text>
+			<text x="14" y="22" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)" text-anchor="start">1,0 je průměr roku. Vodorovná čára: 95% interval.</text>
+			<text x="14" y="6" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,12) scale(1,-1)" text-anchor="start">Napřed a pozdě: potřeba mláďat vůči vrcholu housenek.</text>
+		</g>
+	</g>
+</svg>

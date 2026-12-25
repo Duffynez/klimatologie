@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="470" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 470" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Počet dní mezi rozkvětem sasanky a olistěním buku a dubu v Česku</title>
+	<desc>Pod buky 27, 19, 21, 30, 9, 19, 23, 28, 26, 26, 27 a 20 dní v letech 2014 až 2025, nejméně v roce 2018. Pod duby 36, 28, 34, 39, 14, 30, 32, 38, 36, 36, 33 a 28 dní.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="470"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-470)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="470" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="446" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,892) scale(1,-1)" text-anchor="start">Kolik dní mají jarní byliny na světle</text>
+			<text x="14" y="426" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,852) scale(1,-1)" text-anchor="start">Dny od rozkvětu sasanky do olistění stromu</text>
+			<text x="40" y="400" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,800) scale(1,-1)" text-anchor="start">Pod buky (27 míst)</text>
+			<path d="M 40,248 L 428,248" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="244.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,488) scale(1,-1)" text-anchor="end">0</text>
+			<path d="M 40,283 L 428,283" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="279.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,558) scale(1,-1)" text-anchor="end">10</text>
+			<path d="M 40,318 L 428,318" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="314.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,628) scale(1,-1)" text-anchor="end">20</text>
+			<path d="M 40,353 L 428,353" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="349.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,698) scale(1,-1)" text-anchor="end">30</text>
+			<path d="M 40,388 L 428,388" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="384.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,768) scale(1,-1)" text-anchor="end">40</text>
+			<rect x="45" y="248" width="25" height="95.55000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="57.5" y="253" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,506) scale(1,-1)" text-anchor="middle">27</text>
+			<text x="57.5" y="232" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="middle">14</text>
+			<rect x="77" y="248" width="25" height="65.44999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="89.5" y="253" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,506) scale(1,-1)" text-anchor="middle">19</text>
+			<text x="89.5" y="232" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="middle">15</text>
+			<rect x="109" y="248" width="25" height="73.85000000000002" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="121.5" y="253" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,506) scale(1,-1)" text-anchor="middle">21</text>
+			<text x="121.5" y="232" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="middle">16</text>
+			<rect x="141" y="248" width="25" height="105.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="153.5" y="253" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,506) scale(1,-1)" text-anchor="middle">30</text>
+			<text x="153.5" y="232" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="middle">17</text>
+			<rect x="173" y="248" width="25" height="32.89999999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="185.5" y="253" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,506) scale(1,-1)" text-anchor="middle">9</text>
+			<text x="185.5" y="232" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="middle">18</text>
+			<rect x="205" y="248" width="25" height="67.89999999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="217.5" y="253" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,506) scale(1,-1)" text-anchor="middle">19</text>
+			<text x="217.5" y="232" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="middle">19</text>
+			<rect x="237" y="248" width="25" height="81.55000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="249.5" y="253" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,506) scale(1,-1)" text-anchor="middle">23</text>
+			<text x="249.5" y="232" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="middle">20</text>
+			<rect x="269" y="248" width="25" height="96.94999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="281.5" y="253" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,506) scale(1,-1)" text-anchor="middle">28</text>
+			<text x="281.5" y="232" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="middle">21</text>
+			<rect x="301" y="248" width="25" height="91.69999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="313.5" y="253" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,506) scale(1,-1)" text-anchor="middle">26</text>
+			<text x="313.5" y="232" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="middle">22</text>
+			<rect x="333" y="248" width="25" height="92.05000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="345.5" y="253" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,506) scale(1,-1)" text-anchor="middle">26</text>
+			<text x="345.5" y="232" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="middle">23</text>
+			<rect x="365" y="248" width="25" height="93.80000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="377.5" y="253" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,506) scale(1,-1)" text-anchor="middle">27</text>
+			<text x="377.5" y="232" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="middle">24</text>
+			<rect x="397" y="248" width="25" height="70.35000000000002" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="409.5" y="253" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,506) scale(1,-1)" text-anchor="middle">20</text>
+			<text x="409.5" y="232" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="middle">25</text>
+			<path d="M 40,328.5 L 428,328.5" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.5; stroke-dasharray: 5, 4;"/>
+			<text x="40" y="196" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,392) scale(1,-1)" text-anchor="start">Pod duby (26 míst)</text>
+			<path d="M 40,44 L 428,44" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="40.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)" text-anchor="end">0</text>
+			<path d="M 40,79 L 428,79" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="75.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,150) scale(1,-1)" text-anchor="end">10</text>
+			<path d="M 40,114 L 428,114" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="110.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,220) scale(1,-1)" text-anchor="end">20</text>
+			<path d="M 40,149 L 428,149" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="145.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,290) scale(1,-1)" text-anchor="end">30</text>
+			<path d="M 40,184 L 428,184" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="180.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,360) scale(1,-1)" text-anchor="end">40</text>
+			<rect x="45" y="44" width="25" height="124.95000000000002" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="57.5" y="49" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,98) scale(1,-1)" text-anchor="middle">36</text>
+			<text x="57.5" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">14</text>
+			<rect x="77" y="44" width="25" height="98.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="89.5" y="49" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,98) scale(1,-1)" text-anchor="middle">28</text>
+			<text x="89.5" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">15</text>
+			<rect x="109" y="44" width="25" height="118.29999999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="121.5" y="49" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,98) scale(1,-1)" text-anchor="middle">34</text>
+			<text x="121.5" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">16</text>
+			<rect x="141" y="44" width="25" height="136.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="153.5" y="49" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,98) scale(1,-1)" text-anchor="middle">39</text>
+			<text x="153.5" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">17</text>
+			<rect x="173" y="44" width="25" height="50.05000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="185.5" y="49" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,98) scale(1,-1)" text-anchor="middle">14</text>
+			<text x="185.5" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">18</text>
+			<rect x="205" y="44" width="25" height="106.05000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="217.5" y="49" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,98) scale(1,-1)" text-anchor="middle">30</text>
+			<text x="217.5" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">19</text>
+			<rect x="237" y="44" width="25" height="113.75" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="249.5" y="49" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,98) scale(1,-1)" text-anchor="middle">32</text>
+			<text x="249.5" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">20</text>
+			<rect x="269" y="44" width="25" height="131.25" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="281.5" y="49" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,98) scale(1,-1)" text-anchor="middle">38</text>
+			<text x="281.5" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">21</text>
+			<rect x="301" y="44" width="25" height="125.64999999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="313.5" y="49" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,98) scale(1,-1)" text-anchor="middle">36</text>
+			<text x="313.5" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">22</text>
+			<rect x="333" y="44" width="25" height="124.95000000000002" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="345.5" y="49" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,98) scale(1,-1)" text-anchor="middle">36</text>
+			<text x="345.5" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">23</text>
+			<rect x="365" y="44" width="25" height="114.79999999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="377.5" y="49" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,98) scale(1,-1)" text-anchor="middle">33</text>
+			<text x="377.5" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">24</text>
+			<rect x="397" y="44" width="25" height="99.39999999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,71%,62%); fill-rule: evenodd;"/>
+			<text x="409.5" y="49" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,98) scale(1,-1)" text-anchor="middle">28</text>
+			<text x="409.5" y="28" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">25</text>
+			<path d="M 40,156 L 428,156" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.5; stroke-dasharray: 5, 4;"/>
+			<path d="M 60,12 L 84,12" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.5; stroke-dasharray: 5, 4;"/>
+			<text x="90" y="8" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)" text-anchor="start">průměr let 2014–2025</text>
+			<text x="240" y="8" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)" text-anchor="start">roky jsou zkrácené, 18 je 2018</text>
+		</g>
+	</g>
+</svg>

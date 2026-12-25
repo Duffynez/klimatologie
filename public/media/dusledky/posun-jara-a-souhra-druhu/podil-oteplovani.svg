@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="330" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 330" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Vypočtený podíl lidského vlivu na posunu jara v Hoge Veluwe</title>
+	<desc>Vrchol housenek je podle prostředního modelu o 4,2 dne dřív, rozpětí 0,3 až 8,4. Hnízdění sýkor o 2,8 dne dřív, rozpětí 0,4 až 4,7. Nesoulad je o 2,0 dne větší, rozpětí −0,1 až 3,7.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="330"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-330)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="330" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="306" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)" text-anchor="start">Oč lidský vliv posunul jaro v Hoge Veluwe</text>
+			<text x="14" y="286" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,572) scale(1,-1)" text-anchor="start">Vypočtené dny, průměr let 2001–2020</text>
+			<path d="M 156,62 L 156,268" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="156" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 216,62 L 216,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="216" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">2</text>
+			<path d="M 276,62 L 276,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="276" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">4</text>
+			<path d="M 336,62 L 336,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="336" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">6</text>
+			<path d="M 396,62 L 396,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="396" y="45" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">8</text>
+			<text x="14" y="239" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,478) scale(1,-1)" text-anchor="start">Vrchol housenek</text>
+			<text x="14" y="223" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,446) scale(1,-1)" text-anchor="start">nastává dřív o</text>
+			<path d="M 165,236 L 407.7,236" style="stroke: rgb(76%,81%,79%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="311.70000000000005" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="281.70000000000005" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="283.2" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219.3" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="242.39999999999998" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="389.1" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="324.0" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="330.0" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="184.2" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="392.4" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="363.6" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="407.70000000000005" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="254.1" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="283.5" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="165.0" cy="236" r="4" style="stroke: rgb(18%,49%,30%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 282,223 L 282,249" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="282.0" y="254" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,508) scale(1,-1)" text-anchor="middle">4,2</text>
+			<text x="14" y="173" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,346) scale(1,-1)" text-anchor="start">Hnízdění sýkor</text>
+			<text x="14" y="157" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,314) scale(1,-1)" text-anchor="start">začíná dřív o</text>
+			<path d="M 166.8,170 L 298.2,170" style="stroke: rgb(76%,81%,79%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="252.0" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="221.7" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="240.0" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="202.8" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="193.5" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="293.1" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="246.6" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="260.7" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="177.3" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="284.7" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="272.1" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="298.20000000000005" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="216.89999999999998" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="230.7" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="166.8" cy="170" r="4" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 240,157 L 240,183" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="240.0" y="188" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,376) scale(1,-1)" text-anchor="middle">2,8</text>
+			<text x="14" y="107" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,214) scale(1,-1)" text-anchor="start">Nesoulad</text>
+			<text x="14" y="91" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,182) scale(1,-1)" text-anchor="start">se zvětšil o</text>
+			<path d="M 153.9,104 L 265.8,104" style="stroke: rgb(76%,81%,79%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="215.7" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="216.0" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="199.2" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="172.5" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="204.9" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="252.0" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="233.4" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="225.3" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="162.9" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="263.7" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="247.2" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="265.8" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="193.2" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="208.8" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="153.9" cy="104" r="4" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 216,91 L 216,117" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="216.0" y="122" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,244) scale(1,-1)" text-anchor="middle">2,0</text>
+			<circle cx="22" cy="16" r="4" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="32" y="12" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,24) scale(1,-1)" text-anchor="start">jeden klimatický model</text>
+			<path d="M 200,8 L 200,24" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="209" y="12" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,24) scale(1,-1)" text-anchor="start">prostřední výsledek 15 modelů</text>
+		</g>
+	</g>
+</svg>
