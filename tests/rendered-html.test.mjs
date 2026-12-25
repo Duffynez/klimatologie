@@ -1935,6 +1935,57 @@ test("the heaviest day projection follows the projection standard and shows the 
   }
 });
 
+test("the ocean pH projection follows the projection standard and shows the computed scenario means", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "okyselovani-oceanu";
+  const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
+  const figures = ["hlavni-vysledek", "vypocet", "co2-a-ph", "prubeh", "mapa", "oblasti", "po-roce-2100", "evropska-more",
+    "srovnani-s-merenim", "stanice", "srovnani-studii", "emise-a-koncentrace"];
+  const [html, json, script, series, ...graphics] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    asset("data.json"),
+    asset("graf.py"),
+    asset("ph-modely.csv"),
+    ...figures.map(name => asset(`${name}.svg`)),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  const text = markup => markup.replace(/<[^>]*>/g, " ").replace(/&[^;\s]+;/g, " ");
+  const words = markup => text(markup).split(/\s+/).filter(word => /[\p{L}\p{N}]/u.test(word)).length;
+  assert.match(body, /<figure\b[^>]*\bid="graf"/);
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  assert.doesNotMatch(text(body), /;/);
+  assert.ok(words(body) >= 4000, String(words(body)));
+  assert.ok(words(body.replace(/<details[\s\S]*?<\/details>/g, "").replace(/<(figure|table)[\s\S]*?<\/\1>/g, "")) >= 3200);
+  const uncertainty = body.match(/<details class="method-details"><summary>Rozbor hlavních nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  assert.ok(uncertainty && words(uncertainty) <= 600, String(uncertainty && words(uncertainty)));
+  for (const [, id] of body.matchAll(/href="#([^"]+)"/g)) assert.ok(body.includes(`id="${id}"`), id);
+  const lead = text(body.match(/<p id="odpoved"[\s\S]*?<\/p>/)[0]).replace(/\s+/g, " ");
+  for (const value of ["2080–2099", "1870–1899", "o 0,16", "o 0,26", "o 0,44", "0,02"]) assert.ok(lead.includes(value), value);
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  for (const value of ["−0,12", "−0,16", "−0,26", "−0,36", "−0,44"]) assert.ok(graphics[0].includes(`>${value}</text>`), value);
+  assert.deepEqual(JSON.parse(json).kwiatkowski2020.CMIP6, { ssp126: [-0.16, 0.002], ssp245: [-0.26, 0.003], ssp370: [-0.35, 0.003], ssp585: [-0.44, 0.005] });
+  assert.ok(script.includes("data.json") && script.includes("ph-modely.csv"));
+  // Hlavní čísla článku musí vyjít přímo ze zveřejněných dat.
+  const rows = series.trim().split("\n").slice(1).map(line => line.split(","));
+  const average = (model, scenario, from, to) => {
+    const values = rows.filter(([m, s, year]) => m === model && s === scenario && +year >= from && +year <= to).map(row => +row[3]);
+    return values.reduce((sum, value) => sum + value, 0) / values.length;
+  };
+  const models = [...new Set(rows.filter(([, s]) => s === "ssp245").map(([m]) => m))];
+  assert.equal(models.length, 14);
+  for (const [scenario, expected] of [["ssp126", -0.16], ["ssp245", -0.26], ["ssp370", -0.36], ["ssp585", -0.44]]) {
+    const changes = models.map(model => average(model, scenario, 2080, 2099) - average(model, "historical", 1870, 1899));
+    assert.ok(Math.abs(changes.reduce((sum, value) => sum + value, 0) / 14 - expected) <= 0.005, scenario);
+    assert.ok(Math.max(...changes) - Math.min(...changes) < 0.02, scenario);
+  }
+});
+
 test("the soil moisture projection follows the projection standard and shows the published land fractions", async () => {
   const site = new URL("dist/client/", root);
   const slug = "sucho-a-pudni-vlhkost";
@@ -2322,7 +2373,7 @@ test("links each projection topic and consequence to observations, a mechanism a
   const doneProjections = new Set([
     "globalni-otepleni", "cetnost-mimoradne-horkych-dnu", "delka-vln-veder", "nejdestivejsi-den",
     "letni-prutok", "sucho-a-pudni-vlhkost", "nejsilnejsi-tropicke-cyklony", "hmotnost-svetovych-ledovcu",
-    "arkticke-zari", "ledove-prikrovy", "atlanticka-cirkulace",
+    "arkticke-zari", "ledove-prikrovy", "atlanticka-cirkulace", "okyselovani-oceanu",
   ]);
   for (const [, name, count, group] of projectionGroups) {
     const tiles = [...group.matchAll(tilePattern)];

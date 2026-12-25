@@ -345,8 +345,7 @@ export function PermafrostCarbonProjectionArticle() {
         </p>
         <p>
           Druhý model dává pro rok 2300 stejné pořadí scénářů, při velmi vysokých emisích ale vyšší průměr, 376 miliard tun.
-          Mezi 5. a 95. percentilem jeho variant leží 159 až 587 miliard. Čím vzdálenější rok, tím víc záleží na tom, jak modely
-          zacházejí s pomalu rozložitelným uhlíkem, a tím je číslo méně jisté. <SourceLink id={macdougall}>(MacDougall a Knutti 2016, tabulka 1)</SourceLink>
+          Mezi 5. a 95. percentilem jeho variant leží 159 až 587 miliard. Rozpětí je více než dvakrát širší než pro rok 2100, takže řád výsledku je jistější než jeho přesná velikost. <SourceLink id={macdougall}>(MacDougall a Knutti 2016, tabulka 1)</SourceLink>
         </p>
 
         <p>
