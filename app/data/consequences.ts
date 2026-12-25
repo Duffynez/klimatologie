@@ -38,6 +38,7 @@ const drySoilAndHeat = {
 // /dusledky/#id a /dusledky/#tema-id vedou na nástupnické téma.
 export const legacyTopicIds: Record<string, string> = {
   "povoden-v-krnove": "povodne",
+  "nizka-voda-a-plavba-na-labi": "nizka-voda-a-ricni-plavba",
 };
 
 export const consequenceAreas: ConsequenceArea[] = [
@@ -141,12 +142,21 @@ export const consequenceAreas: ConsequenceArea[] = [
             },
           },
           {
-            id: "nizka-voda-a-plavba-na-labi",
-            title: "Nízká voda a plavba na Labi",
-            question: "Při jak nízkém stavu vody na Labi musí lodě vézt méně nákladu?",
-            description: "Omezení závisí na hloubce plavební dráhy i na ponoru naložené lodi. Přepravní záznamy ukážou, kolik tun nákladu lodě při různých stavech vody skutečně vezly.",
+            id: "nizka-voda-a-ricni-plavba",
+            title: "Nízká voda a říční plavba",
+            articleHref: "/dusledky/nizka-voda-a-ricni-plavba/",
+            question: "Kolik nákladu lodě uvezou, když v řece klesne voda?",
+            description: "V roce 2018 ležela hladina Labe v Ústí nad Labem 226 dnů na úrovni, při které velké lodě přestávají jezdit. Článek sleduje nízkou vodu na Labi od roku 1888, následky na Rýně, Dunaji, Mississippi a v Amazonii, účinek přehrad a podíl oteplování.",
             observation: { href: "/pozorovani/snehova-pokryvka-a-permafrost/#zasoba-v-povodich", label: "Zimní zásoba vody v českých povodích" },
             mechanism: rainDistribution,
+            study: {
+              title: "Kolik unese loď při malém ponoru",
+              summary: "Nizozemští vědci sestavili ze 157 lodních osvědčení výpočet nákladu při různé hloubce. Tanker běžný na Rýně uveze při plném ponoru 2 679 tun, při nejmenším provozním ponoru 1,4 metru jen 318 tun.",
+              sources: [
+                { id: "DOI_10_18757_ejtir_2020_20_3_3981", label: "Náklad lodí při nízké vodě" },
+                { id: "DOI_10_1016_j_crm_2023_100578", label: "Skutečné plavby na Rýně v letech 2010–2020" },
+              ],
+            },
           },
           {
             id: "permafrost-a-stavby",

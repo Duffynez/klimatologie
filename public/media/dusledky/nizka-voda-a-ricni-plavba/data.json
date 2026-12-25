@@ -1,0 +1,357 @@
+{
+ "popis": "Hodnoty grafů v článku Nízká voda a říční plavba na webu Klimatologie.eu. Každý blok uvádí původ čísel. Převzaté hodnoty zůstávají pod licencemi původních zdrojů, vlastní uspořádání je CC BY 4.0. Vlastní výpočty jsou v souboru vypocty.json.",
+ "naklad_eurostat": {
+  "zdroj": "Eurostat, tabulky iww_go_qnave a iww_go_atygo, https://ec.europa.eu/eurostat/databrowser/view/iww_go_qnave/default/table",
+  "jednotka": "tisíce tun",
+  "poznamka": "Česko, všechna plavidla bez ohledu na vlajku. Mezinárodní náklad jsou vývoz, dovoz a průjezd. Nula znamená méně než 500 tun. Hodnota za druhé čtvrtletí 2025 má v databázi příznak zanedbatelné hodnoty.",
+  "ctvrtleti_mezinarodni_tis_t": {
+   "1997": [
+    294,
+    361,
+    326,
+    343
+   ],
+   "1998": [
+    370,
+    278,
+    255,
+    403
+   ],
+   "1999": [
+    431,
+    402,
+    229,
+    234
+   ],
+   "2000": [
+    434,
+    284,
+    198,
+    192
+   ],
+   "2001": [
+    178,
+    151,
+    359,
+    309
+   ],
+   "2002": [
+    218,
+    212,
+    128,
+    251
+   ],
+   "2003": [
+    253,
+    267,
+    40,
+    66
+   ],
+   "2004": [
+    155,
+    189,
+    75,
+    139
+   ],
+   "2005": [
+    254,
+    242,
+    255,
+    177
+   ],
+   "2006": [
+    175,
+    193,
+    172,
+    182
+   ],
+   "2007": [
+    188,
+    106,
+    65,
+    152
+   ],
+   "2008": [
+    160,
+    129,
+    24,
+    50
+   ],
+   "2009": [
+    113,
+    155,
+    98,
+    104
+   ],
+   "2010": [
+    86,
+    125,
+    110,
+    140
+   ],
+   "2011": [
+    111,
+    88,
+    107,
+    95
+   ],
+   "2012": [
+    156,
+    101,
+    77,
+    95
+   ],
+   "2013": [
+    114,
+    105,
+    62,
+    91
+   ],
+   "2014": [
+    87,
+    52,
+    45,
+    80
+   ],
+   "2015": [
+    95,
+    57,
+    0,
+    15
+   ],
+   "2016": [
+    70,
+    38,
+    14,
+    27
+   ],
+   "2017": [
+    30,
+    21,
+    2,
+    41
+   ],
+   "2018": [
+    55,
+    20,
+    0,
+    0
+   ],
+   "2019": [
+    79,
+    27,
+    0,
+    3
+   ],
+   "2020": [
+    26,
+    8,
+    5,
+    41
+   ],
+   "2021": [
+    39,
+    15,
+    19,
+    8
+   ],
+   "2022": [
+    35,
+    5,
+    1,
+    1
+   ],
+   "2023": [
+    5,
+    6,
+    0,
+    3
+   ],
+   "2024": [
+    30,
+    11,
+    0,
+    0
+   ],
+   "2025": [
+    2,
+    0,
+    2,
+    1
+   ]
+  },
+  "rok_vnitrostatni_tis_t": {
+   "2007": 630,
+   "2008": 388,
+   "2009": 335,
+   "2010": 371,
+   "2011": 510,
+   "2012": 410,
+   "2013": 236,
+   "2014": 538,
+   "2015": 684,
+   "2016": 682,
+   "2017": 418,
+   "2018": 315,
+   "2019": 670,
+   "2020": 318,
+   "2021": 263,
+   "2022": 276,
+   "2023": 363,
+   "2024": 216,
+   "2025": 272
+  },
+  "nemecko_celkem_ctvrtleti_tis_t": {
+   "2017": [
+    53816,
+    57082,
+    55956,
+    55876
+   ],
+   "2018": [
+    53842,
+    55833,
+    47058,
+    41171
+   ],
+   "2019": [
+    54115,
+    52156,
+    49720,
+    49122
+   ]
+  }
+ },
+ "plavebni_sprava": {
+  "zdroj": "Státní plavební správa, zprávy o činnosti, https://sps.gov.cz/downloads/zpravy_o_cinnosti/Zprava_2018.pdf (s. 10, 17, 26) a obdobné soubory pro další roky",
+  "dny_stav_nejvys_160_cm_usti": {
+   "2014": 54,
+   "2018": 226,
+   "2019": 167,
+   "2023": 120
+  },
+  "dny_stav_nejvys_140_cm_usti": {
+   "2018": 189
+  },
+  "dny_plna_splavnost_275_cm": {
+   "2018": 35
+  },
+  "nejnizsi_stav_cm": {
+   "1934-06-26": 66,
+   "2018": 105
+  },
+  "poznamka": "Údaj za rok 2014 je pro stav pod 160 cm."
+ },
+ "lode_van_dorsser2020": {
+  "zdroj": "van Dorsser a kol. 2020, EJTIR 20(3), tabulka 7, https://doi.org/10.18757/ejtir.2020.20.3.3981",
+  "jednotka": "tuny nákladu",
+  "lode": [
+   {
+    "nazev": "Menší loď na sypký náklad, 55 × 6 m",
+    "plny_ponor_m": 2.41,
+    "plny_naklad_t": 505,
+    "nejmensi_ponor_m": 1.2,
+    "nejmensi_naklad_t": 155
+   },
+   {
+    "nazev": "Tanker třídy V",
+    "plny_naklad_t": 2679,
+    "nejmensi_ponor_m": 1.4,
+    "nejmensi_naklad_t": 318
+   },
+   {
+    "nazev": "Kontejnerová loď, 110 × 11,45 m",
+    "plny_ponor_m": 3.5,
+    "plny_naklad_t": 2882,
+    "nejmensi_ponor_m": 1.4,
+    "nejmensi_naklad_t": 461
+   }
+  ]
+ },
+ "projekce_ryn_mkor2024": {
+  "zdroj": "Mezinárodní komise pro ochranu Rýna, zpráva č. 297, tabulka 8, s. 30, https://www.iksr.org/fileadmin/user_upload/DKDM/Dokumente/Fachberichte/DE/rp_De_0297.pdf",
+  "jednotka": "změna nejmenšího sedmidenního průtoku letního půlroku v %, scénář RCP8.5, proti letům 1981–2010",
+  "Kaub": {
+   "2031-2060": {
+    "cele_rozpeti": [
+     -35,
+     1
+    ],
+    "prunik": [
+     -19,
+     -3
+    ]
+   },
+   "2071-2100": {
+    "cele_rozpeti": [
+     -54,
+     -5
+    ],
+    "prunik": [
+     -28,
+     -18
+    ]
+   }
+  },
+  "Lobith": {
+   "2031-2060": {
+    "cele_rozpeti": [
+     -33,
+     0
+    ],
+    "prunik": [
+     -22,
+     -2
+    ]
+   },
+   "2071-2100": {
+    "cele_rozpeti": [
+     -53,
+     -6
+    ],
+    "prunik": [
+     -32,
+     -17
+    ]
+   }
+  }
+ },
+ "projekce_labe_kliwas2014": {
+  "zdroj": "Nilson a kol. 2014, KLIWAS 43/2014, tabulka 9, s. 46, https://doi.org/10.5675/Kliwas_43/2014_4.01",
+  "jednotka": "změna nejmenšího sedmidenního průtoku v %, scénář SRES A1B, proti letům 1961–1990",
+  "Drazdany": {
+   "2021-2050": [
+    -10,
+    10
+   ],
+   "2071-2100": [
+    -25,
+    5
+   ]
+  },
+  "Brandys": {
+   "2021-2050": [
+    -15,
+    20
+   ],
+   "2071-2100": [
+    -30,
+    0
+   ]
+  },
+  "Praha": {
+   "2021-2050": [
+    -10,
+    15
+   ],
+   "2071-2100": [
+    -30,
+    10
+   ]
+  }
+ },
+ "simulace_kettaren2026": {
+  "zdroj": "Kettaren a kol. 2026, https://zenodo.org/records/22124878, CC BY 4.0",
+  "poznamka": "Hodnoty počítá vypocet.py, výsledky jsou ve vypocty.json, části simulace_kettaren_2026."
+ }
+}

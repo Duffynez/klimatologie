@@ -61,6 +61,7 @@ Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržovan�
 | `/dusledky/horko-sucho-a-vynos-psenice/` | `app/dusledky/horko-sucho-a-vynos-psenice/page.tsx` | Polní pokus se suchem a závlahou v Praze-Ruzyni, horko při kvetení a růstu zrna a odhad vlivu oteplování na sklizeň. |
 | `/dusledky/snih-a-letni-prutoky/` | `app/dusledky/snih-a-letni-prutoky/page.tsx` | Vydra v létě 2025, deset českých horských řek po zimách s málo a hodně sněhem, Alpy, Pád, Kalifornie, nádrže, vývoj od roku 1981, lidský vliv na sníh a výhled. |
 | `/dusledky/sucho-a-odumirani-smrku/` | `app/dusledky/sucho-a-odumirani-smrku/page.tsx` | Česká kůrovcová kalamita 2018–2021 v evidenci těžby, pokusy se suchem, rozdíly mezi porosty, Evropa, smíšený les, podíl oteplování a výhled. |
+| `/dusledky/nizka-voda-a-ricni-plavba/` | `app/dusledky/nizka-voda-a-ricni-plavba/page.tsx` | Nízká voda na Labi od roku 1888 a náklad v roce 2018, ponor lodí, Rýn, Dunaj, Mississippi a Amazonie, přehrady a jezy, podíl oteplování a výhled. Původní ID tématu `nizka-voda-a-plavba-na-labi` převádí `legacyTopicIds`. |
 | `/dusledky/vytapeni-a-chlazeni-domu/` | `app/dusledky/vytapeni-a-chlazeni-domu/page.tsx` | Plyn v únoru 2024 a 2025, denostupně, energie českých domácností, nevytopené a přehřáté byty, Evropa, zateplení a stínění, podíl oteplování a výhled. |
 | `/historie/` | `app/historie/page.tsx` | `app/data/history.ts` a zdroje podle ID. |
 | `/zdroje/` | `app/zdroje/page.tsx` | Spojené pole `sources` z `app/data/sources.ts`. |
