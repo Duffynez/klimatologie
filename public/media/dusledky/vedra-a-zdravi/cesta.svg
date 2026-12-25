@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="620" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 620" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Kroky mezi horkým dnem a záznamem o ošetření</title>
+	<desc>Horký den nad místní zvyk zatíží tělo podle prostředí a námahy. Následuje přehřátí týž den, ztráta vody a solí během dnů nebo zhoršení nemoci hned i po dnech. Když někdo zavolá pomoc, záznam vznikne jako výjezd, návštěva pohotovosti nebo hospitalizace.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="620"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-620)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="620" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="596" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1192) scale(1,-1)" text-anchor="start">Jak se horko promění v ošetření</text>
+			<rect x="60" y="516" width="320" height="58" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="220" y="551" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1102) scale(1,-1)" text-anchor="middle">Horký den nad místní zvyk</text>
+			<text x="220" y="532" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,1064) scale(1,-1)" text-anchor="middle">nejvyšší teplota, teplá noc, délka vlny</text>
+			<rect x="60" y="424" width="320" height="58" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="220" y="459" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,918) scale(1,-1)" text-anchor="middle">Zátěž těla</text>
+			<text x="220" y="440" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,880) scale(1,-1)" text-anchor="middle">horký byt, slunce, práce, sport, alkohol</text>
+			<path d="M 220,515 L 220,485" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 485, 224 493, 216 493" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 110,423 L 82,395" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="82 395, 90.48528 397.8284, 84.82843 403.4853" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 220,423 L 220,395" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 395, 224 403, 216 403" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 330,423 L 358,395" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="358 395, 355.1716 403.4853, 349.5147 397.8284" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="292" width="132" height="100" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="80" y="370" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,740) scale(1,-1)" text-anchor="middle">Přehřátí</text>
+			<text x="80" y="350" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,700) scale(1,-1)" text-anchor="middle">mdloba, křeče,</text>
+			<text x="80" y="334" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,668) scale(1,-1)" text-anchor="middle">vyčerpání, úpal</text>
+			<text x="80" y="305" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(72%,26%,12%); stroke:none;" transform="translate(0,610) scale(1,-1)" text-anchor="middle">týž den</text>
+			<path d="M 80,291 L 119.2,263" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="119.2 263, 115.0151 270.9048, 110.3652 264.395" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="154" y="292" width="132" height="100" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="220" y="370" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,740) scale(1,-1)" text-anchor="middle">Ztráta vody a solí</text>
+			<text x="220" y="350" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,700) scale(1,-1)" text-anchor="middle">dehydratace,</text>
+			<text x="220" y="334" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,668) scale(1,-1)" text-anchor="middle">zátěž ledvin</text>
+			<text x="220" y="305" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(72%,26%,12%); stroke:none;" transform="translate(0,610) scale(1,-1)" text-anchor="middle">dny</text>
+			<path d="M 220,291 L 220,263" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 263, 224 271, 216 271" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="294" y="292" width="132" height="100" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="360" y="370" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,740) scale(1,-1)" text-anchor="middle">Zhoršení nemoci</text>
+			<text x="360" y="350" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,700) scale(1,-1)" text-anchor="middle">ledvinová kolika,</text>
+			<text x="360" y="334" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,668) scale(1,-1)" text-anchor="middle">duševní potíže</text>
+			<text x="360" y="305" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(72%,26%,12%); stroke:none;" transform="translate(0,610) scale(1,-1)" text-anchor="middle">hned i po dnech</text>
+			<path d="M 360,291 L 320.8,263" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="320.8 263, 329.6348 264.395, 324.9849 270.9048" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="60" y="206" width="320" height="54" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="220" y="238" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,476) scale(1,-1)" text-anchor="middle">Někdo zavolá pomoc</text>
+			<text x="220" y="219" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,438) scale(1,-1)" text-anchor="middle">osamělý nebo zmatený člověk to nemusí stihnout</text>
+			<path d="M 120,205 L 82,175" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="82 175, 90.75764 176.8176, 85.80048 183.0967" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 220,205 L 220,175" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="220 175, 224 183, 216 183" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 320,205 L 358,175" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="358 175, 354.1995 183.0967, 349.2424 176.8176" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="98" width="132" height="74" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="80" y="150" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,300) scale(1,-1)" text-anchor="middle">Ošetření na místě</text>
+			<text x="80" y="130" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,260) scale(1,-1)" text-anchor="middle">počítá se</text>
+			<text x="80" y="114" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,228) scale(1,-1)" text-anchor="middle">jen výjezd</text>
+			<rect x="154" y="98" width="132" height="74" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="220" y="150" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,300) scale(1,-1)" text-anchor="middle">Pohotovost</text>
+			<text x="220" y="130" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,260) scale(1,-1)" text-anchor="middle">počítá se</text>
+			<text x="220" y="114" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,228) scale(1,-1)" text-anchor="middle">návštěva</text>
+			<rect x="294" y="98" width="132" height="74" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="360" y="150" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,300) scale(1,-1)" text-anchor="middle">Přijetí na lůžko</text>
+			<text x="360" y="130" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,260) scale(1,-1)" text-anchor="middle">počítá se</text>
+			<text x="360" y="114" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,228) scale(1,-1)" text-anchor="middle">hospitalizace</text>
+			<text x="14" y="62" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,124) scale(1,-1)" text-anchor="start">Výstraha a chladný prostor působí v horních krocích.</text>
+			<text x="14" y="42" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="start">Každá evidence vidí jen svou část dolní řady.</text>
+		</g>
+	</g>
+</svg>
