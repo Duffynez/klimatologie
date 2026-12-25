@@ -42,6 +42,11 @@ const scenarios = [
   ["SSP1-2.6", "nízké emise"], ["SSP2-4.5", "střední emise"],
   ["SSP3-7.0", "vysoké emise"], ["SSP5-8.5", "velmi vysoké emise"],
 ] as const;
+const tableRows = [
+  ["evropa", "rok", "2041-2060", "Evropa, polovina století"], ["evropa", "rok", "2081-2100", "Evropa, konec století"],
+  ["evropa", "zima", "2081-2100", "Evropa, zima"], ["evropa", "léto", "2081-2100", "Evropa, léto"],
+  ["cesko", "rok", "2041-2060", "Česko, polovina století"], ["cesko", "rok", "2081-2100", "Česko, konec století"],
+] as const;
 const warming = estimate.warming as Record<string, number[]>;
 
 type FigureProps = { id: string; file: string; height: number; alt: string; extra?: ReactNode; children: ReactNode };
@@ -74,25 +79,19 @@ function EstimateTable() {
     <details className="method-details">
       <summary>Tabulka odhadů pro Evropu a Česko</summary>
       <div className={styles.tableScroll}>
-        <table className={styles.table}>
+        <table className={`${styles.table} ${styles.studyTable}`}>
           <caption>Oteplení ve °C oproti průměru let 1850–1900. V závorce je rozpětí 5–95 % výpočtu.</caption>
           <thead>
             <tr>
-              <th scope="col">Emise</th><th scope="col">Evropa 2041–2060</th><th scope="col">Evropa 2081–2100</th>
-              <th scope="col">Evropa, zima 2081–2100</th><th scope="col">Evropa, léto 2081–2100</th>
-              <th scope="col">Česko 2041–2060</th><th scope="col">Česko 2081–2100</th>
+              <th scope="col">Oblast a období</th>
+              {scenarios.map(([id, name]) => <th key={id} scope="col">{name}<small>{id}</small></th>)}
             </tr>
           </thead>
           <tbody>
-            {scenarios.map(([id, name]) => (
-              <tr key={id}>
-                <th scope="row">{name}<small>{id}</small></th>
-                <Estimate id={`evropa rok ${id} 2041-2060`} />
-                <Estimate id={`evropa rok ${id} 2081-2100`} />
-                <Estimate id={`evropa zima ${id} 2081-2100`} />
-                <Estimate id={`evropa léto ${id} 2081-2100`} />
-                <Estimate id={`cesko rok ${id} 2041-2060`} />
-                <Estimate id={`cesko rok ${id} 2081-2100`} />
+            {tableRows.map(([area, season, period, label]) => (
+              <tr key={label}>
+                <th scope="row">{label}<small>{period.replace("-", "–")}</small></th>
+                {scenarios.map(([id]) => <Estimate key={id} id={`${area} ${season} ${id} ${period}`} />)}
               </tr>
             ))}
           </tbody>
@@ -336,7 +335,7 @@ export function EuropeWarmingProjectionArticle() {
         </p>
         <EstimateTable />
 
-        <h2 id="prubeh">Kolem poloviny století rozhodují emise jen o necelém stupni</h2>
+        <h2 id="prubeh">Kolem poloviny století se scénáře liší asi o jeden stupeň</h2>
         <p>
           V průměru let 2041–2060 vychází při nízkých emisích 2,5 °C a při velmi vysokých 3,5 °C. Rozpětí všech čtyř
           scénářů se do velké míry kryjí. Při nízkých emisích se teplota ve druhé polovině století téměř nemění.
@@ -344,7 +343,7 @@ export function EuropeWarmingProjectionArticle() {
           stupně. <SourceLink id={ownData}>(Klimatologie.eu 2026, vlastní výpočet)</SourceLink>
         </p>
         <Figure id="graf-prubeh" file="prubeh" height={400}
-          extra={download("mereni.csv", "Stáhnout naměřené roční hodnoty (CSV)")}
+          extra={<>{download("mereni.csv", "Stáhnout naměřené roční hodnoty (CSV)")}{download("mereni.py", "Stáhnout skript zpracování měření (Python)")}</>}
           alt="Naměřená odchylka evropské pevniny kolísá v letech 1950 až 1985 kolem 0,5 °C a potom roste na 2,2 °C v desetiletí 2015–2024. Výpočet od roku 2016 se do roku 2040 podle scénářů liší málo. Ke konci století vychází přibližně 2,6 °C při nízkých, 3,8 °C při středních, 5,3 °C při vysokých a 6,4 °C při velmi vysokých emisích.">
           Oteplení evropské pevniny oproti průměru let 1850–1900. Plné čáry jsou měření, silná udává průměr daného roku
           a devíti předchozích. Přerušované čáry jsou mediány výpočtu pro čtyři scénáře a světlé pásy jejich rozpětí
@@ -550,9 +549,9 @@ export function EuropeWarmingProjectionArticle() {
           pojmenovaly studie, kterým se věnuje další oddíl. <SourceLink id={atlas}>(Atlas IPCC, vlastní výpočet z 50 výpočtů)</SourceLink>
         </p>
 
-        <h2 id="rozdily-studii">Regionální modely dávají menší oteplení, protože jim chybí dva vlivy</h2>
+        <h2 id="rozdily-studii">Regionální modely dávají menší oteplení kvůli výběru a chybějícím vlivům</h2>
         <p>
-          Podrobné projekce pro evropské země dosud vycházejí hlavně ze souboru EURO-CORDEX. Tvoří ho regionální modely,
+          Pro podrobné projekce evropských zemí slouží soubor EURO-CORDEX. Tvoří ho regionální modely,
           které počítají jen Evropu v jemné síti a na okrajích přebírají počasí z globálního modelu. Graf porovnává jejich
           výsledek s globálními modely pro západní a střední Evropu při velmi vysokých emisích. Srovnáváme změnu od let
           1995–2014, takže do čísel nevstupuje měření.

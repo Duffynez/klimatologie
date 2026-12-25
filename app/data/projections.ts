@@ -67,6 +67,7 @@ export const projections: Projection[] = [
       { id: "DOI_10_1017_9781009157896_021", label: "Měsíční teploty jednotlivých modelů podle oblastí (Atlas IPCC)" },
       { id: "DOI_10_1038_s41597_022_01739_y", label: "Jak vznikla data Atlasu IPCC (Iturbide a kol. 2022)" },
       { id: "DOI_10_5194_essd_12_2959_2020", label: "Vymezení oblasti západní a střední Evropy (Iturbide a kol. 2020)" },
+      { id: "DOI_10_3389_feart_2022_1018661", label: "Změny měsíčních teplot v Česku v modelech CMIP5 a CMIP6 (Holtanová a kol. 2022)" },
     ],
   },
   {
