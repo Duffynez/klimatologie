@@ -5,7 +5,7 @@ import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 
 export const metadata: Metadata = {
   title: "Vedra a návštěvy pohotovostí",
-  description: "Červnová vedra v Ostravě a Brně, denní počty návštěv v zahraničních nemocnicích a výsledky šesti přehledových studií.",
+  description: "O kolik lidí za veder víc přichází na pohotovosti a s čím. Ostravsko v červnu 2026, česká záchranka, Evropa a svět, účinek výstrah, vývoj, podíl oteplování a výhled.",
 };
 
 export default function HeatEmergencyVisitsPage() {

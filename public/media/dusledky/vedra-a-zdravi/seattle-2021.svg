@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="478" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 478" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Všechny návštěvy a návštěvy kvůli horku ve třech nemocnicích v Seattlu</title>
+	<desc>Za tři chladnější dny přišlo 888 dospělých, z toho 33 kvůli horku. Za tři dny veder 909, z toho 113 kvůli horku. Po dnech 12, 12 a 9 návštěv proti 20, 29 a 64.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="478"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-478)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="478" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="454" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,908) scale(1,-1)" text-anchor="start">Tři nemocnice v Seattlu, červen 2021</text>
+			<text x="14" y="428" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,856) scale(1,-1)" text-anchor="start">Návštěvy dospělých za tři dny, sobota až pondělí</text>
+			<text x="14" y="406" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,812) scale(1,-1)" text-anchor="start">5.–7. června, 13 až 19 °C</text>
+			<rect x="14" y="372" width="13.200000000000003" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,26%,12%); fill-rule: evenodd;"/>
+			<rect x="27.200000000000003" y="372" width="342.0" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,78%,77%); fill-rule: evenodd;"/>
+			<text x="377.20000000000005" y="380" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,760) scale(1,-1)" text-anchor="start">888</text>
+			<text x="35.2" y="380" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,760) scale(1,-1)" text-anchor="start">z toho 33 kvůli horku</text>
+			<text x="14" y="344" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,688) scale(1,-1)" text-anchor="start">26.–28. června, 39 až 42 °C</text>
+			<rect x="14" y="310" width="45.2" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,26%,12%); fill-rule: evenodd;"/>
+			<rect x="59.2" y="310" width="318.40000000000003" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,78%,77%); fill-rule: evenodd;"/>
+			<text x="385.6" y="318" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,636) scale(1,-1)" text-anchor="start">909</text>
+			<text x="67.2" y="318" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,636) scale(1,-1)" text-anchor="start">z toho 113 kvůli horku</text>
+			<text x="14" y="272" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,544) scale(1,-1)" text-anchor="start">Návštěvy kvůli horku v jednotlivých dnech</text>
+			<path d="M 44,58 L 430,58" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="54.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)" text-anchor="end">0</text>
+			<path d="M 44,114 L 430,114" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="110.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,220) scale(1,-1)" text-anchor="end">20</text>
+			<path d="M 44,170 L 430,170" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="166.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,332) scale(1,-1)" text-anchor="end">40</text>
+			<path d="M 44,226 L 430,226" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="222.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,444) scale(1,-1)" text-anchor="end">60</text>
+			<rect x="56" y="58" width="44" height="33.599999999999994" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,78%,77%); fill-rule: evenodd;"/>
+			<text x="78" y="97.6" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,195) scale(1,-1)" text-anchor="middle">12</text>
+			<text x="78" y="40" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)" text-anchor="middle">5. 6.</text>
+			<text x="78" y="22" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,44) scale(1,-1)" text-anchor="middle">19 °C</text>
+			<rect x="112" y="58" width="44" height="33.599999999999994" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,78%,77%); fill-rule: evenodd;"/>
+			<text x="134" y="97.6" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,195) scale(1,-1)" text-anchor="middle">12</text>
+			<text x="134" y="40" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)" text-anchor="middle">6. 6.</text>
+			<text x="134" y="22" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,44) scale(1,-1)" text-anchor="middle">13 °C</text>
+			<rect x="168" y="58" width="44" height="25.200000000000003" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,78%,77%); fill-rule: evenodd;"/>
+			<text x="190" y="89.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,178) scale(1,-1)" text-anchor="middle">9</text>
+			<text x="190" y="40" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)" text-anchor="middle">7. 6.</text>
+			<text x="190" y="22" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,44) scale(1,-1)" text-anchor="middle">17 °C</text>
+			<rect x="256" y="58" width="44" height="56.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,26%,12%); fill-rule: evenodd;"/>
+			<text x="278" y="120.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,240) scale(1,-1)" text-anchor="middle">20</text>
+			<text x="278" y="40" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)" text-anchor="middle">26. 6.</text>
+			<text x="278" y="22" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,44) scale(1,-1)" text-anchor="middle">39 °C</text>
+			<rect x="312" y="58" width="44" height="81.19999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,26%,12%); fill-rule: evenodd;"/>
+			<text x="334" y="145.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,290) scale(1,-1)" text-anchor="middle">29</text>
+			<text x="334" y="40" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)" text-anchor="middle">27. 6.</text>
+			<text x="334" y="22" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,44) scale(1,-1)" text-anchor="middle">40 °C</text>
+			<rect x="368" y="58" width="44" height="179.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,26%,12%); fill-rule: evenodd;"/>
+			<text x="390" y="243.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,486) scale(1,-1)" text-anchor="middle">64</text>
+			<text x="390" y="40" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)" text-anchor="middle">28. 6.</text>
+			<text x="390" y="22" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,44) scale(1,-1)" text-anchor="middle">42 °C</text>
+		</g>
+	</g>
+</svg>
