@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="400" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 400" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Počet dnů za rok s hladinou aspoň 80 cm v Benátkách, 1983–2023</title>
+	<desc>Průměr 39 dnů v letech 1983–1992 a 94 dnů v letech 2014–2023. Při neměnné průměrné hladině by v posledním období vyšlo 26 dnů.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="400"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-400)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="400" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="376" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,752) scale(1,-1)">Dny s přílivem aspoň 80 cm v Benátkách</text>
+			<text x="14" y="357" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,714) scale(1,-1)">Počet dnů za rok, 1983–2023</text>
+			<path d="M 38,82 L 426,82 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="25.884" y="78.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">0</text>
+			<path d="M 38,144 L 426,144 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="19.768" y="140.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,280) scale(1,-1)">40</text>
+			<path d="M 38,206 L 426,206 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="19.768" y="202.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,404) scale(1,-1)">80</text>
+			<path d="M 38,268 L 426,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="13.652000000000001" y="264.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,528) scale(1,-1)">120</text>
+			<path d="M 38,330 L 426,330 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="13.652000000000001" y="326.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,652) scale(1,-1)">160</text>
+			<rect x="43.99223300970791" y="82.0" width="7.200000000000003" height="46.5" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="53.31262135922252" y="82.0" width="7.200000000000003" height="88.195" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="62.63300970873713" y="82.0" width="7.199999999999996" height="71.30000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="71.95339805825174" y="82.0" width="7.199999999999989" height="63.55000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="81.27378640776634" y="82.0" width="7.199999999999989" height="88.35" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="90.59417475728094" y="82.0" width="7.199999999999989" height="46.345" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="99.91456310679555" y="82.0" width="7.199999999999989" height="34.099999999999994" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="109.23495145631016" y="82.0" width="7.199999999999989" height="60.44999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="118.55533980582476" y="82.0" width="7.199999999999989" height="48.05000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="127.87572815533937" y="82.0" width="7.199999999999989" height="61.845" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="137.19611650485396" y="82.0" width="7.199999999999989" height="58.900000000000006" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="146.51650485436855" y="82.0" width="7.199999999999989" height="46.5" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="155.8368932038832" y="82.0" width="7.199999999999989" height="51.150000000000006" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="165.15728155339778" y="82.0" width="7.199999999999989" height="123.69" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="174.47766990291237" y="82.0" width="7.199999999999989" height="100.75" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="183.79805825242698" y="82.0" width="7.199999999999989" height="62.0" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="193.1184466019416" y="82.0" width="7.199999999999989" height="68.19999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="202.4388349514562" y="82.0" width="7.199999999999989" height="99.04499999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="211.7592233009708" y="82.0" width="7.199999999999989" height="119.505" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="221.0796116504854" y="82.0" width="7.199999999999989" height="144.305" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="230.4" y="82.0" width="7.199999999999989" height="82.15" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="239.72038834951462" y="82.0" width="7.199999999999989" height="103.695" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="249.0407766990292" y="82.0" width="7.199999999999989" height="89.9" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="258.3611650485438" y="82.0" width="7.2000000000000455" height="86.80000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="267.6815533980584" y="82.0" width="7.2000000000000455" height="85.25" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="277.001941747573" y="82.0" width="7.2000000000000455" height="105.245" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="286.3223300970876" y="82.0" width="7.2000000000000455" height="158.255" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="295.6427184466022" y="82.0" width="7.2000000000000455" height="231.10499999999996" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="304.9631067961168" y="82.0" width="7.2000000000000455" height="83.69999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="314.28349514563143" y="82.0" width="7.2000000000000455" height="128.33999999999997" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="323.603883495146" y="82.0" width="7.2000000000000455" height="195.45499999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="332.9242718446606" y="82.0" width="7.2000000000000455" height="212.505" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="342.24466019417525" y="82.0" width="7.2000000000000455" height="127.255" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="351.56504854368984" y="82.0" width="7.2000000000000455" height="126.78999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="360.8854368932044" y="82.0" width="7.2000000000000455" height="96.1" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="370.205825242719" y="82.0" width="7.2000000000000455" height="150.505" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="379.52621359223366" y="82.0" width="7.2000000000000455" height="164.45499999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="388.84660194174825" y="82.0" width="7.2000000000000455" height="125.23999999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="398.16699029126283" y="82.0" width="7.2000000000000455" height="153.605" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="407.4873786407775" y="82.0" width="7.2000000000000455" height="108.5" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="416.80776699029207" y="82.0" width="7.2000000000000455" height="195.45499999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<path d="M 42.932039,142.915 L 136.135922,142.915 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 3.5;"/>
+			<text x="44.38498058252364" y="184.3" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,368) scale(1,-1)">průměr 39 dnů</text>
+			<path d="M 331.864078,228.01 L 425.067961,228.01 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 3.5;"/>
+			<text x="333.3170194174764" y="338" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,676) scale(1,-1)">průměr 94 dnů</text>
+			<polyline points="331.8641 121.525, 425.068 121.525" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 3; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<rect x="348.4660194174764" y="95.525" width="60.0" height="20.0" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="357.5165194174764" y="100.525" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,201) scale(1,-1)">26 dnů</text>
+			<text x="35.36023300970791" y="66" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,132) scale(1,-1)">1983</text>
+			<text x="100.60295145631015" y="66" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,132) scale(1,-1)">1990</text>
+			<text x="193.80683495145618" y="66" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,132) scale(1,-1)">2000</text>
+			<text x="287.0107184466022" y="66" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,132) scale(1,-1)">2010</text>
+			<text x="408.17576699029206" y="66" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,132) scale(1,-1)">2023</text>
+			<text x="14" y="40" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,80) scale(1,-1)">Sloupce a plné čáry: měření na vodočtu Punta della Salute.</text>
+			<text x="14" y="24" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">Čárkovaná čára: náš výpočet se stejným počasím a přílivy,</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">ale s průměrnou hladinou z let 1983–1992.</text>
+		</g>
+	</g>
+</svg>

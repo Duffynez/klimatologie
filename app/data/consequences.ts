@@ -112,10 +112,21 @@ export const consequenceAreas: ConsequenceArea[] = [
           {
             id: "priliv-v-pobreznich-ulicich",
             title: "Příliv v pobřežních ulicích",
-            question: "Jak často zaplaví příliv pobřežní ulici, když stoupá místní hladina moře?",
-            description: "U konkrétní ulice můžeme spočítat dny, kdy na ni moře dosáhlo i bez bouře. Záznamy o zaplavení se pak dají srovnat s výškou přílivu na místním vodočtu.",
+            articleHref: "/dusledky/priliv-v-pobreznich-ulicich/",
+            question: "Jak často zaplaví ulici obyčejný příliv a proč takových dnů přibývá?",
+            description: "V Benátkách přibylo dnů s vodou na nejnižších místech z 39 na 94 za rok. O počtu rozhoduje výška ulice nad obvyklým přílivem, takže i několik centimetrů moře navíc znamená desítky dnů. Bez vzestupu hladiny způsobeného člověkem by jich byla méně než polovina.",
             observation: { href: "/pozorovani/gmsl/#pobrezni-mereni", label: "Měření výšky moře na pobřeží" },
             mechanism: { href: "/mechanismy/bilance-globalni-hladiny-more/#mistni-hladina", label: "Proč se vzestup hladiny liší pobřeží od pobřeží" },
+            study: {
+              title: "Benátky od roku 1983",
+              summary: "Hladina od 80 centimetrů, při níž začíná stát voda na náměstí svatého Marka, přicházela v letech 1983 až 1992 v 39 dnech za rok. V letech 2014 až 2023 to bylo 94 dnů. Se stejným počasím a neměnnou průměrnou hladinou by dnů nepřibylo.",
+              sources: [
+                { id: "DATA_GESLA_4_1", label: "Hodinová měření hladiny" },
+                { id: "WEB_ISPRA_Acque_Alte", label: "Počet vysokých přílivů" },
+                { id: "DOI_10_5194_nhess_21_2705_2021", label: "Záplavy a bouře v Benátkách" },
+                { id: "DOI_10_1126_sciadv_adz3595", label: "Vliv člověka na vysokou hladinu" },
+              ],
+            },
           },
         ],
       },
