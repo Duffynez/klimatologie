@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="320" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 320" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Hlášení vyschlých domácích studní v Kalifornii v letech 2013–2026</title>
+	<desc>Dvě vlny hlášení připadají na sucha let 2014–2016 s vrcholem 1 248 v roce 2015 a let 2021–2023 s vrcholem 1 377 v roce 2022. Mezi nimi bylo hlášení nejvýš 110 za rok.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="320"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-320)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="320" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="296" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,592) scale(1,-1)">Hlášení o vyschlých studnách v Kalifornii</text>
+			<text x="14" y="277" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,554) scale(1,-1)">Studny domácností, počet hlášení za rok</text>
+			<path d="M 46,50 L 430,50 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="33.884" y="46.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)">0</text>
+			<path d="M 46,118.666667 L 430,118.666667 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="21.652" y="114.66666666666667" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,229) scale(1,-1)">500</text>
+			<path d="M 46,187.333333 L 430,187.333333 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="12.477999999999998" y="183.33333333333334" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,366) scale(1,-1)">1 000</text>
+			<path d="M 46,256 L 430,256 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="12.477999999999998" y="252.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,504) scale(1,-1)">1 500</text>
+			<rect x="54.0" y="50.0" width="20.0" height="2.7466666666666697" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="57.884" y="57.74666666666667" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,115) scale(1,-1)">20</text>
+			<text x="57.884" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">13</text>
+			<rect x="80.92307692307692" y="50.0" width="20.0" height="93.66133333333335" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="81.74907692307693" y="148.66133333333335" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,297) scale(1,-1)">682</text>
+			<text x="84.80707692307692" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">14</text>
+			<rect x="107.84615384615384" y="50.0" width="20.0" height="171.392" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="104.08515384615384" y="226.392" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,452) scale(1,-1)">1 248</text>
+			<text x="105.61415384615384" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">2015</text>
+			<rect x="134.76923076923077" y="50.0" width="20.0" height="61.66266666666667" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="135.59523076923077" y="116.66266666666667" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,233) scale(1,-1)">449</text>
+			<text x="138.65323076923076" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">16</text>
+			<rect x="161.69230769230768" y="50.0" width="20.0" height="15.10666666666667" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="162.51830769230767" y="70.10666666666667" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,140) scale(1,-1)">110</text>
+			<text x="165.57630769230767" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">17</text>
+			<rect x="188.6153846153846" y="50.0" width="20.0" height="9.338666666666668" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="192.4993846153846" y="64.33866666666667" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,128) scale(1,-1)">68</text>
+			<text x="192.4993846153846" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">18</text>
+			<rect x="215.53846153846155" y="50.0" width="20.0" height="6.31733333333333" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="219.42246153846153" y="61.31733333333333" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,122) scale(1,-1)">46</text>
+			<text x="219.42246153846153" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">19</text>
+			<rect x="242.46153846153845" y="50.0" width="20.0" height="10.712000000000003" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="246.34553846153844" y="65.712" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,131) scale(1,-1)">78</text>
+			<text x="240.22953846153845" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">2020</text>
+			<rect x="269.38461538461536" y="50.0" width="20.0" height="123.87466666666666" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="270.2106153846154" y="178.87466666666666" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,357) scale(1,-1)">902</text>
+			<text x="273.2686153846154" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">21</text>
+			<rect x="296.3076923076923" y="50.0" width="20.0" height="189.108" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="292.5466923076923" y="244.108" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,488) scale(1,-1)">1 377</text>
+			<text x="300.19169230769234" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">22</text>
+			<rect x="323.2307692307692" y="50.0" width="20.0" height="60.01466666666667" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="324.05676923076925" y="115.01466666666667" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,230) scale(1,-1)">437</text>
+			<text x="327.11476923076924" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">23</text>
+			<rect x="350.15384615384613" y="50.0" width="20.0" height="24.72" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="350.97984615384615" y="79.72" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,159) scale(1,-1)">180</text>
+			<text x="354.03784615384615" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">24</text>
+			<rect x="377.0769230769231" y="50.0" width="20.0" height="20.05066666666667" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="377.9029230769231" y="75.05066666666667" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,150) scale(1,-1)">146</text>
+			<text x="374.84492307692307" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">2025</text>
+			<rect x="404.0" y="50.0" width="20.0" height="20.599999999999994" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="404.826" y="75.6" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,151) scale(1,-1)">150</text>
+			<text x="407.884" y="34" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">26</text>
+			<text x="14" y="8" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,16) scale(1,-1)">Dobrovolná hlášení domácností, nikoli úplný soupis.</text>
+		</g>
+	</g>
+</svg>

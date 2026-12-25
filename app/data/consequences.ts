@@ -184,10 +184,19 @@ export const consequenceAreas: ConsequenceArea[] = [
           {
             id: "sucho-a-voda-ve-studnich",
             title: "Sucho a voda ve studních",
-            question: "Kdy se sucho projeví ve studních a jakou roli hrají odběry vody?",
-            description: "Hladina v mělké a hlubší studni může na nedostatek deště reagovat s různým zpožděním. K vysvětlení poklesu pomohou také údaje o čerpání v okolí.",
+            articleHref: "/dusledky/sucho-a-voda-ve-studnich/",
+            question: "Kdy sucho vyprázdní studnu a kdo přijde o vodu první?",
+            description: "V říjnu 2026 měly téměř tři čtvrtiny mělkých vrtů v Česku hladinu, jaká bývá jen asi v 15 % případů. Článek ukazuje cestu od suchého jara ke dnu studny, nejohroženější domy, zkušenosti Německa, Kalifornie a dalších zemí, podíl oteplování a výhled.",
             observation: rainfall,
-            mechanism: rainDistribution,
+            mechanism: drySoilAndHeat,
+            study: {
+              title: "Mělké vrty v letech 1971–2026",
+              summary: "Podle vlastního výpočtu z dat ČHMÚ byla hladina v roce 2026 nízko v průměru v 58 % z 278 mělkých vrtů. V roce 2018 to bylo 55 %, v obyčejném roce kolem 15 %.",
+              sources: [
+                { id: "DATA_CHMU_Podzemni_Vody", label: "Denní hladiny podle vrtů" },
+                { id: "DATA_Dusledky_Sucho_Studny_2026", label: "Výpočet a seznam vrtů" },
+              ],
+            },
           },
         ],
       },
