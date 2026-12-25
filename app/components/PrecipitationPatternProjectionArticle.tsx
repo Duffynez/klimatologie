@@ -491,7 +491,7 @@ export function PrecipitationPatternProjectionArticle() {
         </Figure>
         <p>
           Mezi nízkými a velmi vysokými emisemi leží ve Středomoří rozdíl mezi poklesem o 7 % a o 23 %. V ostatních
-          oblastech se rozdíl mezi krajními scénáři pohybuje kolem dvojnásobku. Směr změny se se scénářem nemění.
+          oblastech se rozdíl mezi krajními scénáři pohybuje kolem dvojnásobku. Směr změny na scénáři nezávisí.
           Emise tedy nerozhodují o tom, kde srážek přibude, ale o tom, jak velká změna bude.{" "}
           <SourceLink id={ownData}>(vlastní výpočet Klimatologie.eu)</SourceLink>
         </p>
@@ -605,6 +605,7 @@ export function PrecipitationPatternProjectionArticle() {
           modely počítaly růst. Dokumentace databáze ovšem upozorňuje, že ve vysokých šířkách má
           méně podkladů a slabší družicové odhady, takže chyba může být na obou stranách. Na jihozápadě Jižní Ameriky srážek ubývalo výrazně rychleji než v modelech, ve
           stejném směru. Ve východní a jihovýchodní Asii naopak přibývalo víc.{" "}
+          <SourceLink id={gpcpNew}>(GPCP V3.3, dokumentace)</SourceLink>{" "}
           <SourceLink id={ownData}>(vlastní výpočet Klimatologie.eu)</SourceLink>
         </p>
         <p>
@@ -644,14 +645,16 @@ export function PrecipitationPatternProjectionArticle() {
         </Figure>
         <p>
           Obě generace se shodují téměř všude. Ve Středomoří vychází −9,5 a −9,9 %, na východní Sibiři +9,9 a +10,4 %.
-          Výjimkou je západní Afrika, kde novější modely počítají růst a starší mírný pokles. Směr změny srážek západoafrického
+          Výjimkou je západní Afrika, kde novější modely počítají růst a starší mírný pokles, a Sahara, kde starší modely
+          na rozdíl od novějších žádnou výraznou změnu neukazují. Směr změny srážek západoafrického
           monzunu proto za vyřešený nepovažujeme, i když se na něm modely CMIP6 mezi sebou většinou shodnou.{" "}
           <SourceLink id={ownData}>(vlastní výpočet Klimatologie.eu)</SourceLink>
         </p>
         <p>
           Shoda generací má ovšem omezenou váhu. Mnoho modelů CMIP6 vzniklo z modelů CMIP5 a sdílí s nimi části
           programu i zjednodušení. Podstatnější je, že stejné rozložení vyplývá z fyzikálních úvah o přenosu páry
-          a že růst na severu potvrzují měření. Také Tebaldi s kolegy našla při přímém srovnání obou generací velmi
+          a že růst na severu Evropy a Asie a v části Severní Ameriky ukazují
+          i měření. Také Tebaldi s kolegy našla při přímém srovnání obou generací velmi
           podobné mapy. Stejný obrazec mají i mapy v šesté zprávě IPCC, které vycházejí z modelů CMIP6, a naši
           mapu proto nepotvrzují nezávisle.{" "}
           <SourceLink id={tebaldi}>(Tebaldi a kol. 2021, oddíl 3.1.2)</SourceLink>{" "}
@@ -763,7 +766,7 @@ export function PrecipitationPatternProjectionArticle() {
           </p>
           <p>
             Česko leží na rozhraní. Roční úhrn se při 2 °C zvýší v mediánu asi o 5 %, víc srážek přinese zima a jaro.
-            Léto spíše zeslábne, ale výpočty se na tom neshodnou.{" "}
+            Letních srážek spíše ubude, ale výpočty se na tom neshodnou.{" "}
             <SourceLink id={ownData}>(vlastní výpočet Klimatologie.eu)</SourceLink>{" "}
             <SourceLink id={holtanova}>(Holtanová a kol. 2022)</SourceLink>
           </p>
