@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Cesta od sucha k omezené říční plavbě</title>
+	<desc>Šest kroků pod sebou: málo deště a teplý vzduch, menší přítok do řeky, pokles hladiny, menší náklad na loď, víc jízd nebo zastavení plavby, zdržený či dražší náklad. Následek zmenšují přehrady, jezy a lodě s menším ponorem.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="500"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="500" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="476" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,952) scale(1,-1)">Od sucha k prázdné lodi</text>
+			<text x="14" y="457" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,914) scale(1,-1)">Kroky, které na sebe navazují</text>
+			<rect x="14" y="386" width="292" height="50" rx="5" ry="5" style="stroke: rgb(54%,35%,16%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="26" y="415" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(54%,35%,16%); stroke:none;" transform="translate(0,830) scale(1,-1)">Málo deště a teplý vzduch</text>
+			<text x="26" y="398" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,796) scale(1,-1)">Půda i rostliny vracejí víc vody do ovzduší.</text>
+			<path d="M 160,386 L 160,374 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="155 375, 165 375, 160 368" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="318" width="292" height="50" rx="5" ry="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="26" y="347" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,694) scale(1,-1)">Do řeky přitéká méně vody</text>
+			<text x="26" y="330" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,660) scale(1,-1)">V suchu ji živí podzemní voda a přehrady.</text>
+			<path d="M 160,318 L 160,306 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="155 307, 165 307, 160 300" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="250" width="292" height="50" rx="5" ry="5" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="26" y="279" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,558) scale(1,-1)">Hladina klesá</text>
+			<text x="26" y="262" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,524) scale(1,-1)">Rozhoduje nejmělčí místo na celé trase.</text>
+			<path d="M 160,250 L 160,238 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="155 239, 165 239, 160 232" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="182" width="292" height="50" rx="5" ry="5" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="26" y="211" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,422) scale(1,-1)">Loď smí naložit méně</text>
+			<text x="26" y="194" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,388) scale(1,-1)">S každým decimetrem ubývá nákladu.</text>
+			<path d="M 160,182 L 160,170 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="155 171, 165 171, 160 164" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="114" width="292" height="50" rx="5" ry="5" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="26" y="143" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,286) scale(1,-1)">Víc jízd, nebo zastavení</text>
+			<text x="26" y="126" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,252) scale(1,-1)">Pod určitou hloubkou se plavba nevyplatí.</text>
+			<path d="M 160,114 L 160,102 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="155 103, 165 103, 160 96" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="14" y="46" width="292" height="50" rx="5" ry="5" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="26" y="75" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,150) scale(1,-1)">Náklad čeká nebo jede jinudy</text>
+			<text x="26" y="58" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,116) scale(1,-1)">Dražší doprava, menší výroba, méně výletů.</text>
+			<polyline points="306 343, 322 343" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<rect x="322" y="322" width="106" height="42" rx="5" ry="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,92%,89%); fill-rule: evenodd;"/>
+			<text x="349.1115" y="347" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,694) scale(1,-1)">Přehrady</text>
+			<text x="344.2165" y="332" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,664) scale(1,-1)">vodu přidají</text>
+			<polyline points="306 275, 322 275" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<rect x="322" y="254" width="106" height="42" rx="5" ry="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,92%,89%); fill-rule: evenodd;"/>
+			<text x="341.98900000000003" y="279" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,558) scale(1,-1)">Jezy hladinu</text>
+			<text x="359.7155" y="264" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,528) scale(1,-1)">podrží</text>
+			<polyline points="306 207, 322 207" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<rect x="322" y="186" width="106" height="42" rx="5" ry="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,92%,89%); fill-rule: evenodd;"/>
+			<text x="348.3855" y="211" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,422) scale(1,-1)">Mělčí loď</text>
+			<text x="351.46" y="196" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,392) scale(1,-1)">unese víc</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Vpravo je to, co následek zmenšuje.</text>
+		</g>
+	</g>
+</svg>

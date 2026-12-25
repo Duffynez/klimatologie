@@ -2929,7 +2929,7 @@ test("links each projection topic and consequence to observations, a mechanism a
     "zdravi-a-sidla": {
       "lidske-zdravi": ["vedra-a-zdravi", "umrti-v-horkych-dnech"],
       "povodne-a-zivot-na-pobrezi": ["povodne", "priliv-v-pobreznich-ulicich"],
-      "budovy-energie-a-doprava": ["vytapeni-a-chlazeni-domu", "nizka-voda-a-plavba-na-labi", "permafrost-a-stavby"],
+      "budovy-energie-a-doprava": ["vytapeni-a-chlazeni-domu", "nizka-voda-a-ricni-plavba", "permafrost-a-stavby"],
     },
     "voda-a-zemedelstvi": {
       "voda-v-ceske-krajine": ["snih-a-letni-prutoky", "sucho-a-voda-ve-studnich"],
@@ -2940,7 +2940,7 @@ test("links each projection topic and consequence to observations, a mechanism a
       "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-ustrice", "ledni-medvedi-na-sousi"],
     },
   };
-  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu", "vytapeni-a-chlazeni-domu"]);
+  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu", "vytapeni-a-chlazeni-domu", "nizka-voda-a-ricni-plavba"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
   const { consequenceAreas } = await import(
@@ -3280,6 +3280,44 @@ test("publishes the heating and cooling article with a gas estimate that readers
   }));
 });
 
+test("publishes the low water article with counts that follow from the published data", async () => {
+  const path = "/dusledky/nizka-voda-a-ricni-plavba/";
+  const assets = "/media/dusledky/nizka-voda-a-ricni-plavba/";
+  const [html, data, own, sources, sitemap] = await Promise.all([
+    readFile(new URL("dist/client" + path + "index.html", root), "utf8"),
+    readFile(new URL("dist/client" + assets + "data.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
+    readFile(new URL("public/sitemap.xml", root), "utf8"),
+  ]);
+  assert.ok(html.includes("<h1>Nízká voda a říční plavba</h1>"));
+  assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body);
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(contents);
+  assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
+    [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
+  for (const match of body.matchAll(/href="\/zdroje#([^"]+)"/g)) {
+    assert.ok(sources.includes('id="' + match[1] + '"'), match[1]);
+  }
+  const graphs = ["pocasi-a-naklad", "vyvoj", "cesta", "lode", "prehrady", "naklad", "naklad-podle-vody", "vliv-oteplovani", "vyhled"];
+  for (const file of [...graphs.map(name => name + ".svg"), "data.json", "vypocty.json", "vypocet.py", "graf.py"]) {
+    assert.ok(body.includes(assets + file), file);
+  }
+  // Průměr v textu musí vyjít ze čtvrtletních hodnot a počtů dnů, které si čtenář stáhne.
+  const quarters = data.naklad_eurostat.ctvrtleti_mezinarodni_tis_t;
+  const days = own.naklad_a_nizka_voda.dny_ve_ctvrtleti;
+  const mean = keep => {
+    const values = Array.from({ length: 10 }, (_, i) => 1997 + i)
+      .flatMap(year => quarters[year].filter((_, quarter) => keep(days[year][quarter])));
+    return values.reduce((sum, value) => sum + value, 0) / values.length;
+  };
+  assert.equal(Math.round(mean(count => count <= 10)), 261);
+  assert.equal(Math.round(mean(count => count > 45)), 103);
+  assert.equal(own.nizka_voda.usti_dny_stav_nejvys_160_cm[2018], 213);
+});
+
 test("publishes the harvest article from the existing frost tile with reproducible wheat yields", async () => {
   const site = new URL("dist/client/", root);
   const path = "/dusledky/jarni-mraz-v-sadech/";
@@ -3558,6 +3596,7 @@ test("leaves local consequence fragments to the browser and other routes to the 
     ["/dusledky/horko-sucho-a-vynos-psenice/", "clanek-horko-sucho-psenice", ["#ruzyne", "#teplota-porostu", "#shrnuti", ""]],
     ["/dusledky/sucho-a-voda-ve-studnich/", "clanek-sucho-a-voda-ve-studnich", ["#slatiny", "#kalifornie", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/sucho-a-odumirani-smrku/", "clanek-sucho-a-odumirani-smrku", ["#krajina", "#smiseny-les", "#podil-oteplovani", "#shrnuti", ""]],
+    ["/dusledky/nizka-voda-a-ricni-plavba/", "clanek-nizka-voda-a-ricni-plavba", ["#labe-2018", "#prehrady", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/vytapeni-a-chlazeni-domu/", "clanek-vytapeni-a-chlazeni-domu", ["#vypocet", "#zatepleni", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/beleni-a-obnova-koralu/", "clanek-beleni-koralu", ["#velky-utes", "#one-tree", "#doba-obnovy", "#podil-oteplovani", "#shrnuti", ""]],
   ]) {

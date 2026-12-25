@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="300" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 300" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Náklad tří typů lodí při plném a nejmenším provozním ponoru</title>
+	<desc>Menší loď uveze 505 tun, při ponoru 1,2 metru 155. Tanker třídy V uveze 2 679 tun, při ponoru 1,4 metru 318. Kontejnerová loď uveze 2 882 tun, při ponoru 1,4 metru 461.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="300"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-300)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="300" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="276" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,552) scale(1,-1)">Kolik nákladu unese loď při nízké vodě</text>
+			<text x="14" y="257" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,514) scale(1,-1)">Tuny při plném a při nejmenším provozním ponoru</text>
+			<text x="24" y="234" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,468) scale(1,-1)">Menší loď na sypký náklad, 55 × 6 m</text>
+			<rect x="24.0" y="212" width="65.98666666666666" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="24.0" y="194" width="20.25333333333333" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="95.98666666666666" y="215" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,430) scale(1,-1)">505 t</text>
+			<text x="50.25333333333333" y="197" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,394) scale(1,-1)">155 t, tedy 31 %</text>
+			<text x="24" y="168" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,336) scale(1,-1)">Tanker třídy V</text>
+			<rect x="24.0" y="146" width="350.056" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="24.0" y="128" width="41.55199999999999" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="330.7" y="149" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,298) scale(1,-1)">2 679 t</text>
+			<text x="71.55199999999999" y="131" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,262) scale(1,-1)">318 t, tedy 12 %</text>
+			<text x="24" y="102" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,204) scale(1,-1)">Kontejnerová loď, 110 × 11,45 m</text>
+			<rect x="24.0" y="80" width="376.58133333333336" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<rect x="24.0" y="62" width="60.23733333333334" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="357.22533333333337" y="83" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,166) scale(1,-1)">2 882 t</text>
+			<text x="90.23733333333334" y="65" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,130) scale(1,-1)">461 t, tedy 16 %</text>
+			<path d="M 24,40 L 24,240 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<rect x="24" y="18" width="10" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<text x="40" y="19" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,38) scale(1,-1)">plný ponor</text>
+			<rect x="130" y="18" width="10" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="146" y="19" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,38) scale(1,-1)">ponor 1,2 m u menší lodi, 1,4 m u dvou větších</text>
+		</g>
+	</g>
+</svg>

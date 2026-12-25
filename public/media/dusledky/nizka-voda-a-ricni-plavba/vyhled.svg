@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="520" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 520" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Projekce nízkých průtoků Labe a Rýna</title>
+	<desc>Panel A: nejmenší sedmidenní průtok se má do konce století změnit v Drážďanech o minus 25 až plus 5 procent, v Brandýse o minus 30 až 0, v Kaubu o minus 54 až minus 5 a v Lobithu o minus 53 až minus 6. Panel B: v červenci 2026 by v Děčíně proti světu bez oteplení teklo dnes 79 procent, při oteplení o 2 stupně 69 a o 3 stupně 53. V Lobithu 73, 72 a 59 procent.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="520"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-520)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="520" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="496" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,992) scale(1,-1)">Nízká voda v teplejším světě</text>
+			<text x="14" y="477" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,954) scale(1,-1)">Výsledky modelů, ne předpověď konkrétního roku</text>
+			<text x="14" y="452" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,904) scale(1,-1)">A. Nejmenší týdenní průtok na konci století (%)</text>
+			<path d="M 150,316 L 150,440 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="140.8645" y="301" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,602) scale(1,-1)">−60</text>
+			<path d="M 218,316 L 218,440 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="208.8645" y="301" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,602) scale(1,-1)">−40</text>
+			<path d="M 286,316 L 286,440 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="276.8645" y="301" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,602) scale(1,-1)">−20</text>
+			<path d="M 354,316 L 354,440 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="350.942" y="301" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,602) scale(1,-1)">0</text>
+			<path d="M 422,316 L 422,440 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="412.672" y="301" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,602) scale(1,-1)">+20</text>
+			<text x="14" y="422" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,844) scale(1,-1)">Labe, Drážďany</text>
+			<path d="M 269,426 L 371,426 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 269,421 L 269,431 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 371,421 L 371,431 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<text x="14" y="393" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,786) scale(1,-1)">Labe, Brandýs</text>
+			<path d="M 252,397 L 354,397 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 252,392 L 252,402 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 354,392 L 354,402 Z" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<text x="14" y="364" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,728) scale(1,-1)">Rýn, Kaub</text>
+			<rect x="258.8" y="362" width="34.0" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<path d="M 170.4,368 L 337,368 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 170.4,363 L 170.4,373 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 337,363 L 337,373 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<text x="14" y="335" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,670) scale(1,-1)">Rýn, Lobith</text>
+			<rect x="245.2" y="333" width="51.0" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
+			<path d="M 173.8,339 L 333.6,339 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 173.8,334 L 173.8,344 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 333.6,334 L 333.6,344 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<text x="14" y="278" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,556) scale(1,-1)">Labe: střední emise (A1B), proti letům 1961–1990.</text>
+			<text x="14" y="263" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,526) scale(1,-1)">Rýn: velmi vysoké emise (RCP8.5), léto, proti 1981–2010.</text>
+			<text x="14" y="228" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,456) scale(1,-1)">B. Červenec 2026 v různě teplém světě</text>
+			<text x="14" y="212" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,424) scale(1,-1)">Průtok v % hodnoty bez oteplení, stejné proudění vzduchu</text>
+			<path d="M 46,56 L 428,56 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="33.884" y="52.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,104) scale(1,-1)">0</text>
+			<path d="M 46,114.333333 L 428,114.333333 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27.768" y="110.33333333333334" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,220) scale(1,-1)">50</text>
+			<path d="M 46,172.666667 L 428,172.666667 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="21.652" y="168.66666666666669" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,337) scale(1,-1)">100</text>
+			<rect x="61" y="56.0" width="30" height="116.66666666666669" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="65.992" y="177.66666666666669" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,355) scale(1,-1)">100</text>
+			<text x="67.134" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">bez</text>
+			<rect x="104" y="56.0" width="30" height="92.08391284191003" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="112.328" y="153.08391284191003" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,306) scale(1,-1)">79</text>
+			<text x="107.076" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">dnes</text>
+			<rect x="147" y="56.0" width="30" height="80.4821511358368" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="155.328" y="141.4821511358368" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,282) scale(1,-1)">69</text>
+			<text x="148.03" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">+2 °C</text>
+			<rect x="190" y="56.0" width="30" height="61.25405656003707" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="198.328" y="122.25405656003707" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,244) scale(1,-1)">53</text>
+			<text x="191.03" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">+3 °C</text>
+			<text x="95.96000000000001" y="24" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,48) scale(1,-1)">Labe v Děčíně</text>
+			<rect x="255" y="56.0" width="30" height="116.66666666666669" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="259.992" y="177.66666666666669" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,355) scale(1,-1)">100</text>
+			<text x="261.134" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">bez</text>
+			<rect x="298" y="56.0" width="30" height="84.61438113128784" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="306.328" y="145.61438113128784" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,291) scale(1,-1)">73</text>
+			<text x="301.076" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">dnes</text>
+			<rect x="341" y="56.0" width="30" height="83.70121060321435" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="349.328" y="144.70121060321435" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,289) scale(1,-1)">72</text>
+			<text x="342.03" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">+2 °C</text>
+			<rect x="384" y="56.0" width="30" height="68.79826758505531" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="392.328" y="129.79826758505533" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,259) scale(1,-1)">59</text>
+			<text x="385.03" y="40" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">+3 °C</text>
+			<text x="293.998" y="24" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,48) scale(1,-1)">Rýn v Lobithu</text>
+			<text x="14" y="6" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,12) scale(1,-1)">Prázdné sloupce jsou průměry pěti výpočtů jednoho modelu.</text>
+		</g>
+	</g>
+</svg>
