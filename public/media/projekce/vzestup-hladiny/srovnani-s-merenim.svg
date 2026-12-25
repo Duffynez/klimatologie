@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="588" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 588" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Naměřený vzestup hladiny proti projekcím</title>
+	<desc>Naměřená hladina v roce 2025 je 7,4 cm. Projekce pro střední emise uvádí 5,0 cm pro rok 2020 a 9,4 cm pro rok 2030. Tempo v letech 2007–2018: Družice, CSIRO 4,0 ± 0,4 mm za rok, Družice, NASA/GSFC 3,8 ± 0,3 mm za rok, Rekonstrukce, Dangendorf 3,7 ± 0,3 mm za rok, RCP2.6 3,9 ± 0,6 mm za rok, RCP4.5 3,8 ± 0,6 mm za rok, RCP8.5 3,9 ± 0,5 mm za rok.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="588"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-588)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="588" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="564" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1128) scale(1,-1)">Projekce proti skutečnosti</text>
+			<text x="14" y="542" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1084) scale(1,-1)">Hladina v centimetrech proti letům 1995–2014</text>
+			<path d="M 44,360 L 420,360 Z" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="31.884" y="356.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,712) scale(1,-1)">0</text>
+			<path d="M 44,408 L 420,408 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="31.884" y="404.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,808) scale(1,-1)">4</text>
+			<path d="M 44,456 L 420,456 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="31.884" y="452.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,904) scale(1,-1)">8</text>
+			<path d="M 44,504 L 420,504 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.768" y="500.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,1000) scale(1,-1)">12</text>
+			<text x="45.693925925925925" y="320" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,640) scale(1,-1)">2005</text>
+			<text x="115.32355555555556" y="320" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,640) scale(1,-1)">2010</text>
+			<text x="184.9531851851852" y="320" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,640) scale(1,-1)">2015</text>
+			<text x="254.58281481481478" y="320" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,640) scale(1,-1)">2020</text>
+			<text x="324.21244444444443" y="320" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,640) scale(1,-1)">2025</text>
+			<text x="393.84207407407405" y="320" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,640) scale(1,-1)">2030</text>
+			<polygon points="266.8148 411.6, 406.0741 456, 406.0741 500.4, 266.8148 433.2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd; fill-opacity: 0.22;"/>
+			<polyline points="266.8148 420, 406.0741 472.8" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2.2; fill: None; fill-rule: evenodd; stroke-dasharray: 6, 3;"/>
+			<polyline points="57.92593 363, 71.85185 365.16, 85.77778 366.12, 99.7037 370.56, 113.6296 375.72, 127.5556 377.88, 141.4815 377.04, 155.4074 389.52, 169.3333 392.76, 183.2593 396.36, 197.1852 407.64, 211.1111 411.48, 225.037 412.56, 238.963 416.52, 252.8889 424.68, 266.8148 427.56, 280.7407 433.32, 294.6667 436.56, 308.5926 444, 322.5185 448.32, 336.4444 448.8" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6; fill: None; fill-rule: evenodd;"/>
+			<circle cx="57.925925925925924" cy="363.0" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="71.85185185185185" cy="365.16" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="85.77777777777777" cy="366.12" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="99.7037037037037" cy="370.56" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="113.62962962962963" cy="375.72" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="127.55555555555556" cy="377.88" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="141.48148148148147" cy="377.04" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="155.4074074074074" cy="389.52" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="169.33333333333331" cy="392.76" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="183.25925925925927" cy="396.36" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="197.1851851851852" cy="407.64" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="211.11111111111111" cy="411.48" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="225.03703703703704" cy="412.56" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="238.96296296296296" cy="416.52" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="252.88888888888889" cy="424.68" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="266.8148148148148" cy="427.56" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="280.74074074074076" cy="433.32" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="294.66666666666663" cy="436.56" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="308.5925925925926" cy="444.0" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="322.51851851851853" cy="448.32" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<circle cx="336.44444444444446" cy="448.8" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="57.925925925925924" y="420.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,840) scale(1,-1)">Měření, roční průměry</text>
+			<text x="204.14814814814815" y="511.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,1022) scale(1,-1)">Projekce, střední emise</text>
+			<path d="M 14,300 L 426,300 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="14" y="280" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,560) scale(1,-1)">Tempo v letech 2007–2018 v milimetrech za rok</text>
+			<path d="M 232,82 L 232,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="224.355" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">3,0</text>
+			<path d="M 274,82 L 274,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="266.355" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">3,5</text>
+			<path d="M 316,82 L 316,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="308.355" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">4,0</text>
+			<path d="M 358,82 L 358,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="350.355" y="68" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,136) scale(1,-1)">4,5</text>
+			<text x="14" y="248" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,496) scale(1,-1)">Družice, CSIRO</text>
+			<path d="M 282.4,252 L 349.6,252 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="316.0" cy="252" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="410.015" y="248" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,496) scale(1,-1)">4,0</text>
+			<text x="14" y="218" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,436) scale(1,-1)">Družice, NASA/GSFC</text>
+			<path d="M 274,222 L 324.4,222 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="299.2" cy="222" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="410.015" y="218" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,436) scale(1,-1)">3,8</text>
+			<text x="14" y="188" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,376) scale(1,-1)">Rekonstrukce, Dangendorf</text>
+			<path d="M 265.6,192 L 316,192 Z" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="290.8" cy="192" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="410.015" y="188" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,376) scale(1,-1)">3,7</text>
+			<text x="14" y="150" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,300) scale(1,-1)">Výpočet, nízké emise</text>
+			<polyline points="257.2 154, 358 154" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 3; fill: None; fill-rule: evenodd; stroke-dasharray: 6, 3;"/>
+			<polygon points="307.6 160, 313.6 154, 307.6 148, 301.6 154" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="410.015" y="150" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,300) scale(1,-1)">3,9</text>
+			<text x="14" y="120" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,240) scale(1,-1)">Výpočet, střední emise</text>
+			<polyline points="248.8 124, 349.6 124" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 3; fill: None; fill-rule: evenodd; stroke-dasharray: 6, 3;"/>
+			<polygon points="299.2 130, 305.2 124, 299.2 118, 293.2 124" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<text x="410.015" y="120" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,240) scale(1,-1)">3,8</text>
+			<text x="14" y="90" style="font-family: Arial, sans-serif; font-size: 11.5px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,180) scale(1,-1)">Výpočet, velmi vysoké emise</text>
+			<polyline points="265.6 94, 349.6 94" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 3; fill: None; fill-rule: evenodd; stroke-dasharray: 6, 3;"/>
+			<polygon points="307.6 100, 313.6 94, 307.6 88, 301.6 94" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="410.015" y="90" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,180) scale(1,-1)">3,9</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">Garner a kol. 2021, Wang a kol. 2021 (vše CC BY 4.0). Graf: Klimatologie.eu.</text>
+			<text x="14" y="24" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,48) scale(1,-1)">páté zprávy IPCC (RCP2.6, RCP4.5, RCP8.5), úsečky: 90% interval. Data: Forster a kol. 2026,</text>
+			<text x="14" y="38" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">Nahoře plocha: 17. až 83. percentil výpočtu. Dole kroužek: měření, kosočtverec: výpočet</text>
+		</g>
+	</g>
+</svg>
