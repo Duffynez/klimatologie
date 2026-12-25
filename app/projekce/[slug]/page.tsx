@@ -13,10 +13,12 @@ import { HotDayFrequencyProjectionArticle } from "../../components/HotDayFrequen
 import { IceSheetProjectionArticle } from "../../components/IceSheetProjectionArticle";
 import { OceanHeatProjectionArticle } from "../../components/OceanHeatProjectionArticle";
 import { PageLead } from "../../components/PageLead";
+import { PrecipitationPatternProjectionArticle } from "../../components/PrecipitationPatternProjectionArticle";
 import { SoilMoistureDroughtProjectionArticle } from "../../components/SoilMoistureDroughtProjectionArticle";
 import { SourceLink } from "../../components/SourceLink";
 import { SummerRunoffProjectionArticle } from "../../components/SummerRunoffProjectionArticle";
 import { TropicalCycloneIntensityProjectionArticle } from "../../components/TropicalCycloneIntensityProjectionArticle";
+import { ZeroEmissionsTemperatureProjectionArticle } from "../../components/ZeroEmissionsTemperatureProjectionArticle";
 import { projectionArticleSlugs, projectionBySlug, projections } from "../../data/projections";
 
 type ProjectionPageProps = { params: Promise<{ slug: string }> };
@@ -58,6 +60,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
         </div>
       )}
       {slug === "globalni-otepleni" && <GlobalWarmingProjectionArticle />}
+      {slug === "teplota-po-zastaveni-emisi-co2" && <ZeroEmissionsTemperatureProjectionArticle />}
       {slug === "cetnost-mimoradne-horkych-dnu" && <HotDayFrequencyProjectionArticle />}
       {slug === "sucho-a-pudni-vlhkost" && <SoilMoistureDroughtProjectionArticle />}
       {slug === "atlanticka-cirkulace" && <AtlanticCirculationProjectionArticle />}
@@ -71,6 +74,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "okyselovani-oceanu" && <OceanAcidificationProjectionArticle />}
       {slug === "nejsilnejsi-tropicke-cyklony" && <TropicalCycloneIntensityProjectionArticle />}
       {slug === "ohrev-svetoveho-oceanu" && <OceanHeatProjectionArticle />}
+      {slug === "rozlozeni-srazek" && <PrecipitationPatternProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">
         <h2 id="podklady">Podklady k projekci</h2>
         <ul className="grid gap-2">

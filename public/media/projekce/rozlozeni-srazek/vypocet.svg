@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="440pt" height="540pt" viewBox="0 0 440 540" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<title>Schéma výpočtu změny srážek</title>
+<desc>Scénář řídí klimatický model. Najde se první dvacetiletí s oteplením o 2 °C, v příkladu 2039 až 2058. Srážky ve Středomoří se v modelu CNRM-CM6-1 změní z 615 na 555 mm za rok, tedy o −9,8 %. Nakonec se shrne 108 výpočtů.</desc>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 540 
+L 440 540 
+L 440 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 24 106 
+L 416 106 
+Q 422 106 422 100 
+L 422 50 
+Q 422 44 416 44 
+L 24 44 
+Q 18 44 18 50 
+L 18 100 
+Q 18 106 24 106 
+z
+" clip-path="url(#p443ec9b7a7)" style="fill: #ffffff; stroke: #2f6f9f; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 24 188 
+L 416 188 
+Q 422 188 422 182 
+L 422 132 
+Q 422 126 416 126 
+L 24 126 
+Q 18 126 18 132 
+L 18 182 
+Q 18 188 24 188 
+z
+" clip-path="url(#p443ec9b7a7)" style="fill: #ffffff; stroke: #2f6f9f; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 220 125 
+L 215 117 
+L 225 117 
+z
+" clip-path="url(#p443ec9b7a7)" style="fill: #455c62; stroke: #455c62; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 24 270 
+L 416 270 
+Q 422 270 422 264 
+L 422 214 
+Q 422 208 416 208 
+L 24 208 
+Q 18 208 18 214 
+L 18 264 
+Q 18 270 24 270 
+z
+" clip-path="url(#p443ec9b7a7)" style="fill: #ffffff; stroke: #2f6f9f; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 220 207 
+L 215 199 
+L 225 199 
+z
+" clip-path="url(#p443ec9b7a7)" style="fill: #455c62; stroke: #455c62; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 24 352 
+L 416 352 
+Q 422 352 422 346 
+L 422 296 
+Q 422 290 416 290 
+L 24 290 
+Q 18 290 18 296 
+L 18 346 
+Q 18 352 24 352 
+z
+" clip-path="url(#p443ec9b7a7)" style="fill: #ffffff; stroke: #2f6f9f; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 220 289 
+L 215 281 
+L 225 281 
+z
+" clip-path="url(#p443ec9b7a7)" style="fill: #455c62; stroke: #455c62; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 24 434 
+L 416 434 
+Q 422 434 422 428 
+L 422 378 
+Q 422 372 416 372 
+L 24 372 
+Q 18 372 18 378 
+L 18 428 
+Q 18 434 24 434 
+z
+" clip-path="url(#p443ec9b7a7)" style="fill: #ffffff; stroke: #2f6f9f; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 220 371 
+L 215 363 
+L 225 363 
+z
+" clip-path="url(#p443ec9b7a7)" style="fill: #455c62; stroke: #455c62; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 24 516 
+L 416 516 
+Q 422 516 422 510 
+L 422 460 
+Q 422 454 416 454 
+L 24 454 
+Q 18 454 18 460 
+L 18 510 
+Q 18 516 24 516 
+z
+" clip-path="url(#p443ec9b7a7)" style="fill: #ffffff; stroke: #2f6f9f; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 220 453 
+L 215 445 
+L 225 445 
+z
+" clip-path="url(#p443ec9b7a7)" style="fill: #455c62; stroke: #455c62; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 220 107 
+L 220 119 
+" clip-path="url(#p443ec9b7a7)" style="fill: none; stroke: #455c62; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 220 189 
+L 220 201 
+" clip-path="url(#p443ec9b7a7)" style="fill: none; stroke: #455c62; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 220 271 
+L 220 283 
+" clip-path="url(#p443ec9b7a7)" style="fill: none; stroke: #455c62; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 220 353 
+L 220 365 
+" clip-path="url(#p443ec9b7a7)" style="fill: none; stroke: #455c62; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 220 435 
+L 220 447 
+" clip-path="url(#p443ec9b7a7)" style="fill: none; stroke: #455c62; stroke-width: 1.6"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="24" transform="rotate(-0 14 24)">Jak vznikne jedno číslo projekce</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #2f6f9f" x="28" y="62" transform="rotate(-0 28 62)">1. Zadání: emisní scénář</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="28" y="79" transform="rotate(-0 28 79)">Například střední emise (SSP2-4.5).</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="28" y="94" transform="rotate(-0 28 94)">Předepisuje vývoj plynů a aerosolů do roku 2100.</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #2f6f9f" x="28" y="144" transform="rotate(-0 28 144)">2. Globální klimatický model</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="28" y="161" transform="rotate(-0 28 161)">Počítá výpar, proudění, oblačnost a srážky</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="28" y="176" transform="rotate(-0 28 176)">v síti buněk po celé Zemi. Příklad: CNRM-CM6-1.</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 13px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #2f6f9f" x="28" y="226" transform="rotate(-0 28 226)">3. Kdy se Země oteplí o 2 °C</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="28" y="243" transform="rotate(-0 28 243)">Prvních 20 let, jejichž průměr je o 2 °C teplejší</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="28" y="258" transform="rotate(-0 28 258)">než 1850–1900. V příkladu 2039–2058.</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 13px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #2f6f9f" x="28" y="308" transform="rotate(-0 28 308)">4. Kolik vody spadne za rok</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="28" y="325" transform="rotate(-0 28 325)">Středomoří 1850–1900: 615 mm za rok.</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="28" y="340" transform="rotate(-0 28 340)">Středomoří 2039–2058: 555 mm za rok.</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 13px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #2f6f9f" x="28" y="390" transform="rotate(-0 28 390)">5. Změna v procentech</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="28" y="407" transform="rotate(-0 28 407)">(555 − 615) / 615 = −9,8 %.</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="28" y="422" transform="rotate(-0 28 422)">Totéž pro každou oblast i každou buňku mapy.</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 13px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #2f6f9f" x="28" y="472" transform="rotate(-0 28 472)">6. Souhrn přes modely</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="28" y="489" transform="rotate(-0 28 489)">Při 2 °C 108 výpočtů z 34 modelů. Medián, rozpětí</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="28" y="504" transform="rotate(-0 28 504)">a podíl výpočtů, které se shodnou na směru.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p443ec9b7a7">
+   <rect x="0" y="0" width="440" height="540"/>
+  </clipPath>
+ </defs>
+</svg>

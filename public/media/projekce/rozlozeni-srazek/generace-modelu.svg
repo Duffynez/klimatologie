@@ -1,0 +1,774 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="440pt" height="550pt" viewBox="0 0 440 550" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<title>Změna ročních srážek při oteplení o 2 °C v modelech CMIP6 a CMIP5</title>
+<desc>Arktický oceán: CMIP6 +25,0 %, CMIP5 +22,1 %. Severovýchod Sev. Ameriky: CMIP6 +12,4 %, CMIP5 +11,7 %. Rovníkový Pacifik: CMIP6 +10,2 %, CMIP5 +12,6 %. Východní Sibiř: CMIP6 +9,9 %, CMIP5 +10,4 %. Západní Afrika: CMIP6 +7,9 %, CMIP5 −2,6 %. Severní Evropa: CMIP6 +7,8 %, CMIP5 +9,1 %. Jižní Asie: CMIP6 +4,7 %, CMIP5 +3,3 %. Západní a stř. Evropa: CMIP6 +3,3 %, CMIP5 +2,7 %. Západ jižní Afriky: CMIP6 −5,5 %, CMIP5 −5,8 %. Karibik: CMIP6 −6,8 %, CMIP5 −8,3 %. Jihozápad Jižní Ameriky: CMIP6 −8,1 %, CMIP5 −7,7 %. Středomoří: CMIP6 −9,5 %, CMIP5 −9,9 %.</desc>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 550 
+L 440 550 
+L 440 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 186.2 484 
+L 186.2 56 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #dce5e2"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 218.8 484 
+L 218.8 56 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #dce5e2"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 251.4 484 
+L 251.4 56 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #455c62; stroke-width: 1.4"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 284 484 
+L 284 56 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #dce5e2"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 316.5 484 
+L 316.5 56 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #dce5e2"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 349.1 484 
+L 349.1 56 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #dce5e2"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 381.7 484 
+L 381.7 56 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #dce5e2"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 315.3 73 
+L 356.5 73 
+L 356.5 65 
+L 315.3 65 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #2f6f9f"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 310.7 87 
+L 352.6 87 
+L 352.6 79 
+L 310.7 79 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #8d7bb5"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 282.1 108 
+L 301.2 108 
+L 301.2 100 
+L 282.1 100 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #2f6f9f"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 283.0 122 
+L 300.2 122 
+L 300.2 114 
+L 283.0 114 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #8d7bb5"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 274.6 143 
+L 301.1 143 
+L 301.1 135 
+L 274.6 135 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #2f6f9f"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 280.5 157 
+L 302.6 157 
+L 302.6 149 
+L 280.5 149 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #8d7bb5"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 273.5 178 
+L 295.9 178 
+L 295.9 170 
+L 273.5 170 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #2f6f9f"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 279.4 192 
+L 297.4 192 
+L 297.4 184 
+L 279.4 184 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #8d7bb5"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 253.4 213 
+L 292.8 213 
+L 292.8 205 
+L 253.4 205 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #2f6f9f"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 231.1 227 
+L 254.9 227 
+L 254.9 219 
+L 231.1 219 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #8d7bb5"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 266.0 248 
+L 288.1 248 
+L 288.1 240 
+L 266.0 240 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #2f6f9f"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 270.8 262 
+L 290.8 262 
+L 290.8 254 
+L 270.8 254 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #8d7bb5"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 251.9 283 
+L 296.2 283 
+L 296.2 275 
+L 251.9 275 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #2f6f9f"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 249.4 297 
+L 278.9 297 
+L 278.9 289 
+L 249.4 289 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #8d7bb5"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 251.7 318 
+L 277.4 318 
+L 277.4 310 
+L 251.7 310 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #2f6f9f"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 249.5 332 
+L 270.3 332 
+L 270.3 324 
+L 249.5 324 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #8d7bb5"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 213.5 353 
+L 251.6 353 
+L 251.6 345 
+L 213.5 345 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #2f6f9f"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 217.7 367 
+L 250.4 367 
+L 250.4 359 
+L 217.7 359 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #8d7bb5"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 211.0 388 
+L 244.1 388 
+L 244.1 380 
+L 211.0 380 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #2f6f9f"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 208.6 402 
+L 245.8 402 
+L 245.8 394 
+L 208.6 394 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #8d7bb5"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 208.4 423 
+L 237.0 423 
+L 237.0 415 
+L 208.4 415 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #2f6f9f"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 211.8 437 
+L 241.3 437 
+L 241.3 429 
+L 211.8 429 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #8d7bb5"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 207.2 458 
+L 238.6 458 
+L 238.6 450 
+L 207.2 450 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #2f6f9f"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 204.8 472 
+L 230.5 472 
+L 230.5 464 
+L 204.8 464 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #8d7bb5"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 14 520 
+L 28 520 
+L 28 511 
+L 14 511 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #2f6f9f"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 154 520 
+L 168 520 
+L 168 511 
+L 154 511 
+z
+" clip-path="url(#p50cb43e976)" style="fill: #8d7bb5"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 302.6 69 
+L 383.8 69 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #2f6f9f; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 332.8 74.5 
+L 332.8 63.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 332.8 74.5 
+L 332.8 63.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 304.0 83 
+L 372.6 83 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #8d7bb5; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 323.4 88.5 
+L 323.4 77.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 323.4 88.5 
+L 323.4 77.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 274.8 104 
+L 308.6 104 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #2f6f9f; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 291.6 109.5 
+L 291.6 98.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 291.6 109.5 
+L 291.6 98.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 279.7 118 
+L 306.6 118 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #8d7bb5; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 289.5 123.5 
+L 289.5 112.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 289.5 123.5 
+L 289.5 112.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 265.4 139 
+L 307.9 139 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #2f6f9f; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 284.8 144.5 
+L 284.8 133.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 284.8 144.5 
+L 284.8 133.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 270.9 153 
+L 317.8 153 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #8d7bb5; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 292.4 158.5 
+L 292.4 147.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 292.4 158.5 
+L 292.4 147.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 267.2 174 
+L 307.1 174 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #2f6f9f; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 283.6 179.5 
+L 283.6 168.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 283.6 179.5 
+L 283.6 168.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 273.9 188 
+L 306.3 188 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #8d7bb5; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 285.3 193.5 
+L 285.3 182.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 285.3 193.5 
+L 285.3 182.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 217.8 209 
+L 316.9 209 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #2f6f9f; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 277.1 214.5 
+L 277.1 203.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 277.1 214.5 
+L 277.1 203.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 218.1 223 
+L 268.3 223 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #8d7bb5; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 242.9 228.5 
+L 242.9 217.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 242.9 228.5 
+L 242.9 217.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_38">
+    <path d="M 261.7 244 
+L 297.0 244 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #2f6f9f; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_39">
+    <path d="M 276.9 249.5 
+L 276.9 238.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_40">
+    <path d="M 276.9 249.5 
+L 276.9 238.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_41">
+    <path d="M 263.0 258 
+L 294.0 258 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #8d7bb5; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_42">
+    <path d="M 281.0 263.5 
+L 281.0 252.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_43">
+    <path d="M 281.0 263.5 
+L 281.0 252.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_44">
+    <path d="M 240.2 279 
+L 309.8 279 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #2f6f9f; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_45">
+    <path d="M 266.5 284.5 
+L 266.5 273.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_46">
+    <path d="M 266.5 284.5 
+L 266.5 273.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_47">
+    <path d="M 244.5 293 
+L 296.1 293 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #8d7bb5; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_48">
+    <path d="M 262.1 298.5 
+L 262.1 287.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_49">
+    <path d="M 262.1 298.5 
+L 262.1 287.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_50">
+    <path d="M 244.2 314 
+L 286.2 314 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #2f6f9f; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_51">
+    <path d="M 262.1 319.5 
+L 262.1 308.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_52">
+    <path d="M 262.1 319.5 
+L 262.1 308.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_53">
+    <path d="M 235.9 328 
+L 276.3 328 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #8d7bb5; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_54">
+    <path d="M 260.2 333.5 
+L 260.2 322.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_55">
+    <path d="M 260.2 333.5 
+L 260.2 322.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_56">
+    <path d="M 204.4 349 
+L 267.0 349 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #2f6f9f; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_57">
+    <path d="M 233.6 354.5 
+L 233.6 343.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_58">
+    <path d="M 233.6 354.5 
+L 233.6 343.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_59">
+    <path d="M 209.6 363 
+L 255.8 363 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #8d7bb5; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_60">
+    <path d="M 232.5 368.5 
+L 232.5 357.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_61">
+    <path d="M 232.5 368.5 
+L 232.5 357.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_62">
+    <path d="M 203.0 384 
+L 255.4 384 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #2f6f9f; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_63">
+    <path d="M 229.1 389.5 
+L 229.1 378.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_64">
+    <path d="M 229.1 389.5 
+L 229.1 378.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_65">
+    <path d="M 192.0 398 
+L 256.4 398 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #8d7bb5; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_66">
+    <path d="M 224.3 403.5 
+L 224.3 392.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_67">
+    <path d="M 224.3 403.5 
+L 224.3 392.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_68">
+    <path d="M 195.7 419 
+L 241.9 419 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #2f6f9f; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_69">
+    <path d="M 225.2 424.5 
+L 225.2 413.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_70">
+    <path d="M 225.2 424.5 
+L 225.2 413.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_71">
+    <path d="M 204.7 433 
+L 249.0 433 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #8d7bb5; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_72">
+    <path d="M 226.3 438.5 
+L 226.3 427.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_73">
+    <path d="M 226.3 438.5 
+L 226.3 427.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_74">
+    <path d="M 198.5 454 
+L 253.8 454 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #2f6f9f; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_75">
+    <path d="M 220.4 459.5 
+L 220.4 448.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_76">
+    <path d="M 220.4 459.5 
+L 220.4 448.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="line2d_77">
+    <path d="M 190.1 468 
+L 242.3 468 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #8d7bb5; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_78">
+    <path d="M 219.1 473.5 
+L 219.1 462.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #ffffff; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_79">
+    <path d="M 219.1 473.5 
+L 219.1 462.5 
+" clip-path="url(#p50cb43e976)" style="fill: none; stroke: #16383b"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="24" transform="rotate(-0 14 24)">Dvě generace modelů při oteplení o 2 °C</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #455c62" x="14" y="43" transform="rotate(-0 14 43)">Změna ročních srážek oproti předindustriálnímu období</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #455c62" x="186.2" y="498" transform="rotate(-0 186.2 498)">−20 %</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #455c62" x="218.8" y="498" transform="rotate(-0 218.8 498)">−10 %</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #455c62" x="251.4" y="498" transform="rotate(-0 251.4 498)">0 %</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #455c62" x="284" y="498" transform="rotate(-0 284 498)">+10 %</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #455c62" x="316.5" y="498" transform="rotate(-0 316.5 498)">+20 %</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #455c62" x="349.1" y="498" transform="rotate(-0 349.1 498)">+30 %</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #455c62" x="381.7" y="498" transform="rotate(-0 381.7 498)">+40 %</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="80" transform="rotate(-0 14 80)">Arktický oceán</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #2f6f9f" x="434" y="73" transform="rotate(-0 434 73)">+25,0</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #8d7bb5" x="434" y="87" transform="rotate(-0 434 87)">+22,1</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="115" transform="rotate(-0 14 115)">Severovýchod Sev. Ameriky</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #2f6f9f" x="434" y="108" transform="rotate(-0 434 108)">+12,4</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #8d7bb5" x="434" y="122" transform="rotate(-0 434 122)">+11,7</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="150" transform="rotate(-0 14 150)">Rovníkový Pacifik</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #2f6f9f" x="434" y="143" transform="rotate(-0 434 143)">+10,2</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #8d7bb5" x="434" y="157" transform="rotate(-0 434 157)">+12,6</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="185" transform="rotate(-0 14 185)">Východní Sibiř</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #2f6f9f" x="434" y="178" transform="rotate(-0 434 178)">+9,9</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #8d7bb5" x="434" y="192" transform="rotate(-0 434 192)">+10,4</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="220" transform="rotate(-0 14 220)">Západní Afrika</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #2f6f9f" x="434" y="213" transform="rotate(-0 434 213)">+7,9</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #8d7bb5" x="434" y="227" transform="rotate(-0 434 227)">−2,6</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="255" transform="rotate(-0 14 255)">Severní Evropa</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #2f6f9f" x="434" y="248" transform="rotate(-0 434 248)">+7,8</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #8d7bb5" x="434" y="262" transform="rotate(-0 434 262)">+9,1</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="290" transform="rotate(-0 14 290)">Jižní Asie</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #2f6f9f" x="434" y="283" transform="rotate(-0 434 283)">+4,7</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #8d7bb5" x="434" y="297" transform="rotate(-0 434 297)">+3,3</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="325" transform="rotate(-0 14 325)">Západní a stř. Evropa</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #2f6f9f" x="434" y="318" transform="rotate(-0 434 318)">+3,3</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #8d7bb5" x="434" y="332" transform="rotate(-0 434 332)">+2,7</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="360" transform="rotate(-0 14 360)">Západ jižní Afriky</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #2f6f9f" x="434" y="353" transform="rotate(-0 434 353)">−5,5</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #8d7bb5" x="434" y="367" transform="rotate(-0 434 367)">−5,8</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="395" transform="rotate(-0 14 395)">Karibik</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #2f6f9f" x="434" y="388" transform="rotate(-0 434 388)">−6,8</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #8d7bb5" x="434" y="402" transform="rotate(-0 434 402)">−8,3</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="430" transform="rotate(-0 14 430)">Jihozápad Jižní Ameriky</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #2f6f9f" x="434" y="423" transform="rotate(-0 434 423)">−8,1</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #8d7bb5" x="434" y="437" transform="rotate(-0 434 437)">−7,7</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 11.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="14" y="465" transform="rotate(-0 14 465)">Středomoří</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #2f6f9f" x="434" y="458" transform="rotate(-0 434 458)">−9,5</text>
+   </g>
+   <g id="text_45">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #8d7bb5" x="434" y="472" transform="rotate(-0 434 472)">−9,9</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="34" y="520" transform="rotate(-0 34 520)">CMIP6, 34 modelů</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 11px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #16383b" x="174" y="520" transform="rotate(-0 174 520)">CMIP5, 27 modelů</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 10px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #455c62" x="14" y="540" transform="rotate(-0 14 540)">Čára 90 % výpočtů, sloupec prostřední dvě třetiny. Vpravo medián v %.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p50cb43e976">
+   <rect x="0" y="0" width="440" height="550"/>
+  </clipPath>
+ </defs>
+</svg>
