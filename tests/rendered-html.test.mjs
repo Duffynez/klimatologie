@@ -3142,54 +3142,100 @@ test("publishes the heat and emergency visits article with checkable daily data 
   }
 });
 
-test("publishes the Czech heat mortality article and the daily counts behind its graph", async () => {
+test("publishes the Czech heat mortality article with results that follow from the published data", async () => {
+  const site = new URL("dist/client/", root);
   const path = "/dusledky/umrti-v-horkych-dnech/";
-  const assets = "/media/dusledky/umrti-v-horkych-dnech/srpen-2015";
-  const [html, csv, sources, sitemap] = await Promise.all([
-    readFile(new URL("dist/client" + path + "index.html", root), "utf8"),
-    readFile(new URL("dist/client" + assets + ".csv", root), "utf8"),
-    readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+  const assets = "media/dusledky/umrti-v-horkych-dnech/";
+  const read = file => readFile(new URL(file, site), "utf8");
+  const [html, sources, sitemap, daily, weekly, yearly, waves, own, data] = await Promise.all([
+    read(path.slice(1) + "index.html"), read("zdroje/index.html"), read("sitemap.xml"),
+    ...["srpen-2015.csv", "umrti-tydny.csv", "odhad-po-letech.csv", "vlny.csv"].map(name => read(assets + name)),
+    ...["vypocty.json", "data.json"].map(name => read(assets + name).then(JSON.parse)),
   ]);
   assert.ok(html.includes("<h1>Úmrtí v horkých dnech</h1>"));
   assert.ok(html.includes('href="/dusledky/#tema-umrti-v-horkych-dnech"'));
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
-  assert.ok(body);
-  const headings = [...body.matchAll(/<h2 id="([^"]+)">/g)].map(match => match[1]);
-  assert.equal(headings[0], "srpen-v-cesku");
-  assert.equal(headings.at(-1), "shrnuti");
-  assert.deepEqual(headings, ["srpen-v-cesku", "dve-vlny", "ohrozene-skupiny", "evropska-leta", "svet", "vyvoj",
-    "prehledove-studie", "podil-oteplovani", "vyhled", "shrnuti"]);
+  assert.ok(body && !html.includes("citation--missing"));
+  assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)">/g)].map(match => match[1]),
+    ["srpen-v-cesku", "dve-vlny", "telo-v-horku", "ohrozene-skupiny", "evropska-leta", "svet", "velikost", "ochrana", "vyvoj",
+      "prehledove-studie", "podil-oteplovani", "vyhled", "nejistoty", "shrnuti"]);
   const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
-  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  // Kotvy z předchozí verze článku zůstávají platné.
+  for (const id of ["vek", "zeny-a-muzi", "leta-2022-2024", "francie-2003-a-2006", "kanada-a-indie", "afrika-a-amerika",
+    "horko-a-chlad", "praha-2000-2025", "svet-1991-2018"]) {
+    assert.ok(body.includes('id="' + id + '"'), id);
+  }
+  // Úvod stojí před prvním mezititulkem a má dva až tři odstavce.
+  const intro = body.slice(body.indexOf("</nav>"), body.indexOf("<h2"));
+  assert.equal([...intro.matchAll(/<p>/g)].length, 3);
+  const uncertainty = body.match(/<summary>Rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  assert.ok(uncertainty && uncertainty.replace(/<[^>]+>/g, " ").trim().split(/\s+/).length <= 600);
+  const text = body.replace(/<!-- -->/g, "");
+  assert.ok(!text.replace(/<[^>]+>/g, " ").replace(/&[#\w]+;/g, "").includes(";"));
+
+  for (const match of body.matchAll(/href="\/zdroje#([^"]+)"/g)) assert.ok(sources.includes('id="' + match[1] + '"'), match[1]);
   for (const id of ["DOI_10_1007_s00484_023_02507_2", "DOI_10_1016_j_uclim_2022_101197", "DOI_10_1093_ije_dym253",
-    "DOI_10_1016_S2542_5196_21_00081_4", "DOI_10_1038_s41558_021_01058_x", "DOI_10_1038_s41591_024_03452_2"]) {
+    "DOI_10_1088_1748_9326_ae2775", "DOI_10_1097_EDE_0000000000001241", "DOI_10_1038_s44360_026_00209_8", "DOI_10_1038_s44360_026_00220_z",
+    "DOI_10_1088_2752_5295_aea925", "DOI_10_1038_s41591_024_03452_2", "DATA_Eurostat_Umrti_Tydny", "DATA_Dusledky_Umrti_Horko_2026"]) {
     assert.ok(body.includes('href="/zdroje#' + id + '"'), id);
   }
-  const decades = body.match(/<table aria-describedby="praha-desetileti-podklad">([\s\S]*?)<\/table>/)?.[1];
-  assert.deepEqual([...decades.matchAll(/<td>(\d+) \(\d+–\d+\)<\/td>/g)].map(match => Number(match[1])), [61, 43, 53, 86]);
-  const outlook = body.match(/<table aria-describedby="vyhled-cesko-podklad">([\s\S]*?)<\/table>/)?.[1];
-  const net = [...outlook.matchAll(/<td>([−+][\d,]+) [^<]*<\/td>/g)].map(match => Number(match[1].replace("−", "-").replace(",", ".")));
-  assert.equal(net.length, 6);
-  for (const i of [0, 3]) assert.ok(Math.abs(net[i] + net[i + 1] - net[i + 2]) < 0.15);
-  for (const match of body.matchAll(/href="\/zdroje#([^"]+)"/g)) {
-    assert.ok(sources.includes('id="' + match[1] + '"'), match[1]);
+  const graphs = ["srpen-2015", "leto-2015", "cesta", "skupiny", "evropa", "vlny", "francie-2006", "plany", "vyvoj", "praha", "podil-oteplovani", "vyhled"];
+  for (const file of [...graphs.map(name => name + ".svg"), "data.json", "vypocty.json", "graf.py", "srpen-2015.csv", "srpen-2015.py",
+    "teploty-denni.csv", "umrti-tydny.csv", "vlny.csv", "odhad-po-letech.csv"]) {
+    assert.ok(body.includes("/" + assets + file), file);
+    await access(new URL(assets + file, site));
   }
-  for (const extension of [".png", ".csv", ".py"]) assert.ok(body.includes(assets + extension));
-  const [header, ...rows] = csv.trim().split(/\r?\n/);
-  assert.equal(header, "datum,zem_celkem");
-  const counts = rows.map((row, i) => {
-    const [day, value] = row.split(",");
-    assert.equal(day, "2015-08-" + String(i + 1).padStart(2, "0"));
-    return Number(value);
+  await access(new URL(assets + "vypocet.py", site));
+
+  // Součty v textu musí vyjít ze souborů, které si čtenář stáhne.
+  const rows = csv => {
+    const [head, ...lines] = csv.trim().split(/\r?\n/).map(row => row.split(","));
+    return lines.map(row => Object.fromEntries(head.map((name, i) => [name, row[i]])));
+  };
+  const number = value => String(value).replace(/\B(?=(\d{3})+$)/g, " ");
+  const has = value => assert.ok(text.includes(value), value);
+  const sum = values => values.reduce((total, value) => total + value, 0);
+  const counts = rows(daily).map((row, i) => {
+    assert.equal(row.datum, "2015-08-" + String(i + 1).padStart(2, "0"));
+    return Number(row.zem_celkem);
   });
   assert.equal(counts.length, 31);
   assert.equal(counts[13], 385);
-  assert.equal(counts.slice(2, 15).reduce((sum, count) => sum + count, 0), 4351);
+  assert.equal(sum(counts.slice(2, 15)), 4351);
+  const week = new Map(rows(weekly).map(row => [row.tyden, row]));
+  const pair = (year, column = "celkem") => Number(week.get(year + "-W32")[column]) + Number(week.get(year + "-W33")[column]);
+  assert.equal(pair(2015), sum(counts.slice(2, 16)));
+  has(number(pair(2015)));
+  const around = [2012, 2013, 2014, 2016, 2017, 2018];
+  has(number(Math.round(sum(around.map(year => pair(year))) / 6)));
+  assert.equal(pair(2015, "zeny_85+"), 1014);
+  assert.equal(Math.round(100 * (1014 / (sum(around.map(year => pair(year, "zeny_85+"))) / 6) - 1)), 35);
+  const summer = own.leto_2015.filter(row => ["2015-W32", "2015-W33"].includes(row.tyden));
+  has(number(sum(summer.map(row => row.ocekavane))));
+  has(number(sum(summer.map(row => row.umrti - row.ocekavane))));
+
+  const estimate = new Map(rows(yearly).map(row => [Number(row.rok), Number(row.odhad)]));
+  assert.equal(estimate.size, 22);
+  assert.deepEqual([...estimate].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([year]) => year), [2015, 2024, 2026]);
+  for (const [first, last] of [[2005, 2015], [2016, 2026]]) {
+    has(number(Math.round(sum([...estimate].filter(([year]) => year >= first && year <= last).map(row => row[1])) / 11)));
+  }
+  assert.equal(rows(waves).length, 49);
+  assert.equal(rows(waves).filter(row => Number(row.dolni) > 0).length, 40);
+  assert.deepEqual(rows(waves).sort((a, b) => b.navic - a.navic).slice(0, 2).map(row => row.vlna), ["1994_4", "2015_3"]);
+
+  for (const { celkem, clovek } of data.podil.hodnoty) for (const [value] of [celkem, clovek]) has(number(value));
+  const decades = body.match(/<table aria-describedby="praha-desetileti-podklad">([\s\S]*?)<\/table>/)?.[1];
+  assert.deepEqual([...decades.matchAll(/<td>(\d+) \(\d+–\d+\)<\/td>/g)].map(match => Number(match[1])), data.praha.hodnoty.map(row => row.umrti[0]));
+  const outlook = body.match(/<table aria-describedby="vyhled-cesko-podklad">([\s\S]*?)<\/table>/)?.[1];
+  const cells = [...outlook.matchAll(/<td>([−+]?[\d\s]+) \([^<]*\)<\/td>/g)].map(match => Number(match[1].replace("−", "-").replace(/\s/g, "")));
+  assert.equal(cells.length, 15);
+  for (let i = 0; i < 15; i += 3) assert.ok(Math.abs(cells[i] + cells[i + 1] - cells[i + 2]) <= 10, String(cells[i]));
 });
 
 test("publishes the spruce drought article with felling records that readers can recompute", async () => {

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="404" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 404" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Změna podílu úmrtí připsaných horku po zavedení plánu ochrany v evropských městech</title>
+	<desc>Švýcarsko −39,4 % (−47,2 až −31,5); Nizozemsko −37,7 % (−45,4 až −29,6); Česko −29,8 % (−42,5 až −20,6); Polsko −28,6 % (−41,3 až −20,0); Francie −25,2 % (−31,5 až −19,1); Německo −20,6 % (−25,7 až −15,8); Španělsko −15,3 % (−23,0 až −7,2); Itálie −11,6 % (−16,4 až −6,7); Všech 14 zemí −25,2 % (−31,9 až −19,8).</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="404"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-404)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="404" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="380" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,760) scale(1,-1)" text-anchor="start">Účinek plánů ochrany před horkem</text>
+			<text x="14" y="360" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,720) scale(1,-1)" text-anchor="start">Změna podílu úmrtí připsaných horku, v %</text>
+			<path d="M 118,40 L 118,346" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="118" y="22" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)" text-anchor="middle">−50</text>
+			<path d="M 178,40 L 178,346" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="178" y="22" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)" text-anchor="middle">−40</text>
+			<path d="M 238,40 L 238,346" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="238" y="22" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)" text-anchor="middle">−30</text>
+			<path d="M 298,40 L 298,346" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="298" y="22" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)" text-anchor="middle">−20</text>
+			<path d="M 358,40 L 358,346" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="358" y="22" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)" text-anchor="middle">−10</text>
+			<path d="M 418,40 L 418,346" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="418" y="22" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)" text-anchor="middle">0</text>
+			<text x="112" y="322" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,644) scale(1,-1)" text-anchor="end">Švýcarsko</text>
+			<path d="M 134.8,326 L 229,326" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 134.8,322 L 134.8,330" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 229,322 L 229,330" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="181.60000000000002" cy="326" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<text x="112" y="288" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,576) scale(1,-1)" text-anchor="end">Nizozemsko</text>
+			<path d="M 145.6,292 L 240.4,292" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 145.6,288 L 145.6,296" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 240.4,288 L 240.4,296" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="191.79999999999998" cy="292" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<text x="112" y="254" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,508) scale(1,-1)" text-anchor="end">Česko</text>
+			<path d="M 163,258 L 294.4,258" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 163,254 L 163,262" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 294.4,254 L 294.4,262" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="239.2" cy="258" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,28%,10%); fill-rule: evenodd;"/>
+			<text x="112" y="220" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,440) scale(1,-1)" text-anchor="end">Polsko</text>
+			<path d="M 170.2,224 L 298,224" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 170.2,220 L 170.2,228" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 298,220 L 298,228" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="246.39999999999998" cy="224" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<text x="112" y="186" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,372) scale(1,-1)" text-anchor="end">Francie</text>
+			<path d="M 229,190 L 303.4,190" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 229,186 L 229,194" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 303.4,186 L 303.4,194" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="266.8" cy="190" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<text x="112" y="152" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,304) scale(1,-1)" text-anchor="end">Německo</text>
+			<path d="M 263.8,156 L 323.2,156" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 263.8,152 L 263.8,160" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 323.2,152 L 323.2,160" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="294.4" cy="156" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<text x="112" y="118" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,236) scale(1,-1)" text-anchor="end">Španělsko</text>
+			<path d="M 280,122 L 374.8,122" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 280,118 L 280,126" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 374.8,118 L 374.8,126" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="326.20000000000005" cy="122" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<text x="112" y="84" style="font-family: Arial, sans-serif; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,168) scale(1,-1)" text-anchor="end">Itálie</text>
+			<path d="M 319.6,88 L 377.8,88" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 319.6,84 L 319.6,92" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 377.8,84 L 377.8,92" style="stroke: rgb(12%,37%,40%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="348.4" cy="88" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<text x="112" y="50" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,100) scale(1,-1)" text-anchor="end">Všech 14 zemí</text>
+			<path d="M 226.6,54 L 299.2,54" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 226.6,50 L 226.6,58" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 299.2,50 L 299.2,58" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="266.8" cy="54" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="14" y="4" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,8) scale(1,-1)" text-anchor="start">Bod: střední odhad. Úsečka: 95% interval spolehlivosti.</text>
+		</g>
+	</g>
+</svg>

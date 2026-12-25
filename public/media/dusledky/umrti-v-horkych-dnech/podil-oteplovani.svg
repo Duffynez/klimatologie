@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="412" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 412" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Úmrtí připsaná horku v českých městech ve skutečném klimatu a v klimatu bez člověkem způsobeného oteplení</title>
+	<desc>Praha, průměr let 2000–2025: 62 úmrtí (38 až 96), z toho oteplení připsáno 39 (23 až 59), bez něj zbývá 23; Česká města, průměr let 2000–2025: 193 úmrtí (118 až 288), z toho oteplení připsáno 119 (70 až 175), bez něj zbývá 74; Česká města, léto 2026: 701 úmrtí (472 až 896), z toho oteplení připsáno 425 (276 až 569), bez něj zbývá 276.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="412"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-412)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="412" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="388" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,776) scale(1,-1)" text-anchor="start">Úmrtí z horka v českých městech</text>
+			<text x="14" y="366" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,732) scale(1,-1)" text-anchor="start">Úmrtí připsaná horku za jedno léto</text>
+			<path d="M 44,104 L 430,104" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="100.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,200) scale(1,-1)" text-anchor="end">0</text>
+			<path d="M 44,158 L 430,158" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="154.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,308) scale(1,-1)" text-anchor="end">200</text>
+			<path d="M 44,212 L 430,212" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="208.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,416) scale(1,-1)" text-anchor="end">400</text>
+			<path d="M 44,266 L 430,266" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="262.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,524) scale(1,-1)" text-anchor="end">600</text>
+			<path d="M 44,320 L 430,320" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="316.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,632) scale(1,-1)" text-anchor="end">800</text>
+			<rect x="58" y="104" width="42" height="16.74000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,28%,10%); fill-rule: evenodd;"/>
+			<rect x="112" y="104" width="42" height="6.210000000000008" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 112,104 L 112,104" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 120,104 L 113.79,110.21" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 128,104 L 121.79,110.21" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 136,104 L 129.79,110.21" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 144,104 L 137.79,110.21" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 152,104 L 145.79,110.21" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="112" y="104" width="42" height="6.210000000000008" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<path d="M 79,114.26 L 79,129.92" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 75,114.26 L 83,114.26" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 75,129.92 L 83,129.92" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<text x="79" y="135.92000000000002" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,271) scale(1,-1)" text-anchor="middle">62</text>
+			<text x="133" y="116.21000000000001" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,232) scale(1,-1)" text-anchor="middle">23</text>
+			<text x="106" y="84" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,168) scale(1,-1)" text-anchor="middle">Praha</text>
+			<text x="106" y="67" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,134) scale(1,-1)" text-anchor="middle">léta 2000–2025</text>
+			<rect x="186" y="104" width="42" height="52.110000000000014" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,28%,10%); fill-rule: evenodd;"/>
+			<rect x="240" y="104" width="42" height="19.980000000000004" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 240,104 L 240,104" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 248,104 L 240,112" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 256,104 L 240,120" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 264,104 L 244.02,123.98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 272,104 L 252.02,123.98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 280,104 L 260.02,123.98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 282,110 L 268.02,123.98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 282,118 L 276.02,123.98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="240" y="104" width="42" height="19.980000000000004" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<path d="M 207,135.86 L 207,181.76" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 203,135.86 L 211,135.86" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 203,181.76 L 211,181.76" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<text x="207" y="187.76" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,375) scale(1,-1)" text-anchor="middle">193</text>
+			<text x="261" y="129.98000000000002" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,259) scale(1,-1)" text-anchor="middle">74</text>
+			<text x="234" y="84" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,168) scale(1,-1)" text-anchor="middle">Česká města</text>
+			<text x="234" y="67" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,134) scale(1,-1)" text-anchor="middle">léta 2000–2025</text>
+			<rect x="314" y="104" width="42" height="189.26999999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,28%,10%); fill-rule: evenodd;"/>
+			<rect x="368" y="104" width="42" height="74.52000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 368,104 L 368,104" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 376,104 L 368,112" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 384,104 L 368,120" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 392,104 L 368,128" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 400,104 L 368,136" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 408,104 L 368,144" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 410,110 L 368,152" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 410,118 L 368,160" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 410,126 L 368,168" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 410,134 L 368,176" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 410,142 L 373.48,178.52" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 410,150 L 381.48,178.52" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 410,158 L 389.48,178.52" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 410,166 L 397.48,178.52" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 410,174 L 405.48,178.52" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="368" y="104" width="42" height="74.52000000000001" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<path d="M 335,231.44 L 335,345.92" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 331,231.44 L 339,231.44" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 331,345.92 L 339,345.92" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<text x="335" y="351.92" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,703) scale(1,-1)" text-anchor="middle">701</text>
+			<text x="389" y="184.52" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,369) scale(1,-1)" text-anchor="middle">276</text>
+			<text x="362" y="84" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,168) scale(1,-1)" text-anchor="middle">Česká města</text>
+			<text x="362" y="67" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,134) scale(1,-1)" text-anchor="middle">léto 2026</text>
+			<rect x="14" y="38" width="13" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,28%,10%); fill-rule: evenodd;"/>
+			<text x="33" y="39" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,78) scale(1,-1)" text-anchor="start">skutečné klima, úsečka 95% interval</text>
+			<rect x="14" y="14" width="13" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 14,14 L 14,14" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 22,14 L 14,22" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 27,17 L 17,27" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 27,25 L 25,27" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="14" y="14" width="13" height="13" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<text x="33" y="15" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,30) scale(1,-1)" text-anchor="start">klima bez člověkem způsobeného oteplení (rozdíl)</text>
+		</g>
+	</g>
+</svg>

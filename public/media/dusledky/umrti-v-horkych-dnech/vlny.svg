@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="414" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 414" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Úmrtí navíc během 49 českých vln veder podle jejich celkového tepla</title>
+	<desc>Vodorovná osa sčítá, o kolik stupňů byl každý den vlny teplejší než 21,2 °C. Nejtěžší tři vlny: přelom července a srpna 1994: 54,6 stupně, 120 úmrtí navíc na milion (100 až 140); červenec 2007: 28,0 stupně, 63 úmrtí navíc na milion (51 až 75); srpen 2015: 62,9 stupně, 85 úmrtí navíc na milion (71 až 99). Součet tepla vysvětluje 62 % rozdílů mezi vlnami.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="414"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-414)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="414" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="390" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,780) scale(1,-1)" text-anchor="start">Velikost 49 českých vln veder</text>
+			<text x="14" y="371" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,742) scale(1,-1)" text-anchor="start">a jejich následek, 1994–2015</text>
+			<text x="14" y="354" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,708) scale(1,-1)" text-anchor="start">Úmrtí navíc na milion obyvatel</text>
+			<path d="M 46,82.8 L 430,82.8" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="40" y="78.8" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,157) scale(1,-1)" text-anchor="end">0</text>
+			<path d="M 46,166.8 L 430,166.8" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="40" y="162.8" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,325) scale(1,-1)" text-anchor="end">50</text>
+			<path d="M 46,250.8 L 430,250.8" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="40" y="246.79999999999998" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,493) scale(1,-1)" text-anchor="end">100</text>
+			<path d="M 46,334.8 L 430,334.8" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="40" y="330.8" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,661) scale(1,-1)" text-anchor="end">150</text>
+			<text x="46.0" y="42" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="middle">0</text>
+			<text x="104.0" y="42" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="middle">10</text>
+			<text x="162.0" y="42" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="middle">20</text>
+			<text x="220.0" y="42" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="middle">30</text>
+			<text x="278.0" y="42" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="middle">40</text>
+			<text x="336.0" y="42" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="middle">50</text>
+			<text x="394.0" y="42" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="middle">60</text>
+			<text x="430" y="22" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,44) scale(1,-1)" text-anchor="end">stupně nad 21,2 °C sečtené za všechny dny vlny</text>
+			<path d="M 46,90.8976 L 423,250.3296" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4; stroke-dasharray: 5, 4;"/>
+			<path d="M 134.16,159.24 L 134.16,192.672" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 130.16,159.24 L 138.16,159.24" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 130.16,192.672 L 138.16,192.672" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 73.84,84.816 L 73.84,111.36" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 69.84,84.816 L 77.84,84.816" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 69.84,111.36 L 77.84,111.36" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 78.48,88.848 L 78.48,125.976" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 74.48,88.848 L 82.48,88.848" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 74.48,125.976 L 82.48,125.976" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 362.68,251.136 L 362.68,317.496" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 358.68,251.136 L 366.68,251.136" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 358.68,317.496 L 366.68,317.496" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 116.18,148.488 L 116.18,190.152" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 112.18,148.488 L 120.18,148.488" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 112.18,190.152 L 120.18,190.152" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 86.6,77.088 L 86.6,103.128" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 82.6,77.088 L 90.6,77.088" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 82.6,103.128 L 90.6,103.128" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 86.02,96.744 L 86.02,126.984" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 82.02,96.744 L 90.02,96.744" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 82.02,126.984 L 90.02,126.984" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 102.84,108.672 L 102.84,135.216" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 98.84,108.672 L 106.84,108.672" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 98.84,135.216 L 106.84,135.216" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 119.66,130.512 L 119.66,161.424" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 115.66,130.512 L 123.66,130.512" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 115.66,161.424 L 123.66,161.424" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 94.14,127.992 L 94.14,158.4" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 90.14,127.992 L 98.14,127.992" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 90.14,158.4 L 98.14,158.4" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 109.8,95.904 L 109.8,121.104" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 105.8,95.904 L 113.8,95.904" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 105.8,121.104 L 113.8,121.104" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 117.92,132.528 L 117.92,173.52" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 113.92,132.528 L 121.92,132.528" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 113.92,173.52 L 121.92,173.52" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 87.76,100.776 L 87.76,135.888" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 83.76,100.776 L 91.76,100.776" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 83.76,135.888 L 91.76,135.888" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 113.28,135.384 L 113.28,171.336" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 109.28,135.384 L 117.28,135.384" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 109.28,171.336 L 117.28,171.336" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 79.06,78.432 L 79.06,102.624" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 75.06,78.432 L 83.06,78.432" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 75.06,102.624 L 83.06,102.624" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 75,90.528 L 75,118.752" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 71,90.528 L 79,90.528" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 71,118.752 L 79,118.752" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 81.38,77.592 L 81.38,102.12" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 77.38,77.592 L 85.38,77.592" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 77.38,102.12 L 85.38,102.12" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 86.02,113.208 L 86.02,142.44" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 82.02,113.208 L 90.02,113.208" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 82.02,142.44 L 90.02,142.44" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 178.24,103.632 L 178.24,147.984" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 174.24,103.632 L 182.24,103.632" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 174.24,147.984 L 182.24,147.984" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 89.5,74.568 L 89.5,98.592" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 85.5,74.568 L 93.5,74.568" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 85.5,98.592 L 93.5,98.592" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 84.28,102.456 L 84.28,136.896" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 80.28,102.456 L 88.28,102.456" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 80.28,136.896 L 88.28,136.896" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 73.84,69.36 L 73.84,92.376" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 69.84,69.36 L 77.84,69.36" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 69.84,92.376 L 77.84,92.376" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 75,90.024 L 75,114.048" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 71,90.024 L 79,90.024" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 71,114.048 L 79,114.048" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 76.16,85.488 L 76.16,109.512" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 72.16,85.488 L 80.16,85.488" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 72.16,109.512 L 80.16,109.512" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 133,113.376 L 133,142.104" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 129,113.376 L 137,113.376" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 129,142.104 L 137,142.104" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 79.06,111.024 L 79.06,139.248" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 75.06,111.024 L 83.06,111.024" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 75.06,139.248 L 83.06,139.248" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 76.16,70.032 L 76.16,92.88" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 72.16,70.032 L 80.16,70.032" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 72.16,92.88 L 80.16,92.88" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 94.14,101.448 L 94.14,129.168" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 90.14,101.448 L 98.14,101.448" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 90.14,129.168 L 98.14,129.168" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 244.94,122.616 L 244.94,167.808" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 240.94,122.616 L 248.94,122.616" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 240.94,167.808 L 248.94,167.808" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 208.4,168.816 L 208.4,208.464" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 204.4,168.816 L 212.4,168.816" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 204.4,208.464 L 212.4,208.464" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 95.88,115.392 L 95.88,150.672" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 91.88,115.392 L 99.88,115.392" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 91.88,150.672 L 99.88,150.672" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 70.94,75.072 L 70.94,100.776" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 66.94,75.072 L 74.94,75.072" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 66.94,100.776 L 74.94,100.776" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 90.08,105.144 L 90.08,132.024" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 86.08,105.144 L 94.08,105.144" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 86.08,132.024 L 94.08,132.024" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 87.18,84.48 L 87.18,115.896" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 83.18,84.48 L 91.18,84.48" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 83.18,115.896 L 91.18,115.896" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 224.64,142.272 L 224.64,182.424" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 220.64,142.272 L 228.64,142.272" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 220.64,182.424 L 228.64,182.424" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 136.48,103.464 L 136.48,132.528" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 132.48,103.464 L 140.48,103.464" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 132.48,132.528 L 140.48,132.528" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 77.9,79.776 L 77.9,101.784" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 73.9,79.776 L 81.9,79.776" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 73.9,101.784 L 81.9,101.784" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 108.64,94.392 L 108.64,120.096" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 104.64,94.392 L 112.64,94.392" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 104.64,120.096 L 112.64,120.096" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 70.94,93.552 L 70.94,115.896" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 66.94,93.552 L 74.94,93.552" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 66.94,115.896 L 74.94,115.896" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 101.68,77.256 L 101.68,101.952" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 97.68,77.256 L 105.68,77.256" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 97.68,101.952 L 105.68,101.952" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 146.92,138.24 L 146.92,168.648" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 142.92,138.24 L 150.92,138.24" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 142.92,168.648 L 150.92,168.648" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 144.6,113.712 L 144.6,139.92" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 140.6,113.712 L 148.6,113.712" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 140.6,139.92 L 148.6,139.92" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 184.04,85.32 L 184.04,120.096" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 180.04,85.32 L 188.04,85.32" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 180.04,120.096 L 188.04,120.096" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 112.12,103.296 L 112.12,129" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 108.12,103.296 L 116.12,103.296" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 108.12,129 L 116.12,129" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 100.52,96.24 L 100.52,124.128" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 96.52,96.24 L 104.52,96.24" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 96.52,124.128 L 104.52,124.128" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 178.82,117.744 L 178.82,150.84" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 174.82,117.744 L 182.82,117.744" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 174.82,150.84 L 182.82,150.84" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 217.68,91.032 L 217.68,129.168" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 213.68,91.032 L 221.68,91.032" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 213.68,129.168 L 221.68,129.168" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 410.82,202.248 L 410.82,248.784" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 406.82,202.248 L 414.82,202.248" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 406.82,248.784 L 414.82,248.784" style="stroke: rgb(72%,28%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 128.36,102.456 L 128.36,135.048" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 124.36,102.456 L 132.36,102.456" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 124.36,135.048 L 132.36,135.048" style="stroke: rgb(62%,73%,75%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="134.16" cy="175.536" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="73.84" cy="97.752" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="78.47999999999999" cy="106.99199999999999" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="362.68" cy="283.89599999999996" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,28%,10%); fill-rule: evenodd;"/>
+			<text x="350.68" y="279.89599999999996" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,559) scale(1,-1)" text-anchor="end">přelom července a srpna 1994</text>
+			<circle cx="116.17999999999999" cy="168.816" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="86.6" cy="89.856" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="86.02000000000001" cy="111.52799999999999" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="102.84" cy="121.608" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="119.66" cy="145.464" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="94.14" cy="142.776" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="109.8" cy="108.0" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="117.92" cy="152.51999999999998" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="87.75999999999999" cy="117.912" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="113.28" cy="153.024" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="79.06" cy="90.19200000000001" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="75.0" cy="104.304" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="81.38" cy="89.52" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="86.02000000000001" cy="127.32" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="178.24" cy="125.472" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="89.5" cy="86.328" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="84.28" cy="119.256" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="73.84" cy="80.448" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="75.0" cy="101.616" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="76.16" cy="97.08" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="133.0" cy="127.32" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="79.06" cy="124.632" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="76.16" cy="80.952" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="94.14" cy="114.888" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="244.93999999999997" cy="144.792" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="208.4" cy="188.30399999999997" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,28%,10%); fill-rule: evenodd;"/>
+			<text x="196.4" y="212.30399999999997" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,424) scale(1,-1)" text-anchor="middle">červenec 2007</text>
+			<circle cx="95.88" cy="132.52800000000002" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="70.94" cy="87.504" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="90.08" cy="118.24799999999999" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="87.18" cy="99.768" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="224.64" cy="161.928" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="136.48" cy="117.576" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="77.9" cy="90.36" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="108.64" cy="106.824" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="70.94" cy="104.304" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="101.68" cy="89.352" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="146.92" cy="153.024" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="144.6" cy="126.312" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="184.04" cy="102.28800000000001" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="112.12" cy="115.72800000000001" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="100.52000000000001" cy="109.848" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="178.82" cy="133.872" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="217.68" cy="109.68" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+			<circle cx="410.82" cy="225.096" r="5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,28%,10%); fill-rule: evenodd;"/>
+			<text x="424.82" y="185.096" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,370) scale(1,-1)" text-anchor="end">srpen 2015</text>
+			<circle cx="128.36" cy="118.24799999999999" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,37%,40%); fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>

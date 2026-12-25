@@ -1,8 +1,93 @@
-import Image from "next/image";
 import Link from "next/link";
+import type { ReactNode } from "react";
+import { ProjectionStudyFigure } from "./ProjectionStudyFigure";
 import { SourceLink } from "./SourceLink";
 
 const media = "/media/dusledky/umrti-v-horkych-dnech";
+
+const uzis = "DATA_UZIS_Denni_Umrti";
+const eurostat = "DATA_Eurostat_Umrti_Tydny";
+const chmu = "DATA_CHMU_Denni_Teploty_Profesionalni";
+const own = "DATA_Dusledky_Umrti_Horko_2026";
+const urban2017 = "DOI_10_3390_ijerph14121562";
+const urban2017Data = "DATA_Urban_2017_Vlny_a_umrti";
+const janos2023 = "DOI_10_1093_ije_dyad141";
+const vesier = "DOI_10_1007_s00484_023_02507_2";
+const meade = "DOI_10_1289_EHP13159";
+const coroners = "WEB_BC_Coroners_Heat_2021";
+const france2003 = "DOI_10_1007_s00420_006_0089_4";
+const france2006 = "DOI_10_1093_ije_dym253";
+const janos2025 = "DOI_10_1038_s41591_025_03954_7";
+const ballester = "DOI_10_1038_s41591_023_02419_z";
+const azhar = "DOI_10_1371_journal_pone_0091831";
+const scovronick = "DOI_10_1016_j_envres_2017_11_001";
+const kephart = "DOI_10_1038_s41591_022_01872_6";
+const zhao = "DOI_10_1016_S2542_5196_21_00081_4";
+const plans = "DOI_10_1088_1748_9326_ae2775";
+const sera = "DOI_10_1097_EDE_0000000000001241";
+const prague = "DOI_10_1016_j_uclim_2022_101197";
+const bunker = "DOI_10_1016_j_ebiom_2016_02_034";
+const dimitrova = "DOI_10_1016_j_envint_2020_106170";
+const tobias = "DOI_10_1007_s40572_026_00571_5";
+const barnes = "DOI_10_1038_s44360_026_00209_8";
+const barnesData = "DOI_10_5281_zenodo_22228326";
+const barnes2026 = "DOI_10_1038_s44360_026_00220_z";
+const vicedo = "DOI_10_1038_s41558_021_01058_x";
+const naz = "DOI_10_1088_2752_5295_aea925";
+const masselot = "DOI_10_1038_s41591_024_03452_2";
+
+const strongestWaves = [
+  ["22. 7. – 8. 8. 1994", "18", "13,4 %", "120 (100–140)"],
+  ["3. – 15. 8. 2015", "13", "20,4 %", "85 (71–99)"],
+  ["14. – 21. 7. 2007", "8", "20,9 %", "63 (51–75)"],
+  ["26. – 29. 6. 1994", "4", "26,8 %", "55 (46–65)"],
+  ["8. – 14. 7. 1995", "7", "14,7 %", "51 (39–64)"],
+];
+
+const pragueDecades = [
+  ["1982–1989", "15,3 °C", "2,6", "61 (32–89)", "0,90 %"],
+  ["1990–1999", "15,7 °C", "4,9", "43 (20–65)", "0,73 %"],
+  ["2000–2009", "16,5 °C", "5,1", "53 (29–74)", "1,03 %"],
+  ["2010–2019", "16,9 °C", "11,0", "86 (64–107)", "1,75 %"],
+];
+
+const definitions = [
+  ["Česko, srpen 2015", "Vlna veder: nejméně tři dny s průměrem od 21,2 °C, jednou nad 23,2 °C", "Úmrtí z přirozených příčin v týž den", "Očekávaný počet pro stejný den bez vlny", "+20,4 % denně, celkem 85 na milion (71–99)", urban2017, "Urban a kol. 2017"],
+  ["Česko, 1995–2019", "Den teplejší než 99 % dnů sezóny (25,5 °C)", "Všechna úmrtí do 14 dnů", "Teplota s nejnižší úmrtností", "Ženy +25 % (21–30), muži +16 % (11–20)", vesier, "Vésier a Urban 2023"],
+  ["Česko, 1987–2019", "Každý den nad 18,1 °C, průměr v kraji", "Všechna úmrtí do 21 dnů", "Teplota s nejnižší úmrtností", "406 úmrtí za rok, z toho 253 (203–304) v mimořádném horku", janos2023, "Janoš a kol. 2023"],
+  ["Česko, 2005–2026", "Teplo nad 18,1 °C, průměr týdne", "Všechna úmrtí v týž týden a ve dvou dalších", "Stejný týden téhož roku bez tepla", "840 úmrtí za rok (620–1 055)", own, "vlastní výpočet"],
+  ["Praha, 2010–2019", "Den teplejší než 99 % dnů sezóny", "Všechna úmrtí od května do září", "Prostřední teplota desetiletí", "+50 % (33–69)", prague, "Urban a kol. 2022"],
+  ["Ahmadábád, květen 2010", "Celý měsíc s mimořádným vedrem", "Všechna úmrtí v městské evidenci", "Průměr května 2009 a 2011", "+43 %, rozmezí studie neuvádí", azhar, "Azhar a kol. 2014"],
+  ["Jižní Afrika, 1997–2013", "Den teplejší než 99 % dnů, podle denního maxima", "Všechna úmrtí do 21 dnů", "Teplota s nejnižší úmrtností", "+6 % (3–9)", scovronick, "Scovronick a kol. 2018"],
+  ["Latinská Amerika, 2002–2015", "Pět procent nejteplejších dnů", "Všechna úmrtí ve 326 městech", "Oteplení o 1 °C uvnitř tohoto pásma", "+5,7 % (4,6–6,7)", kephart, "Kephart a kol. 2022"],
+];
+
+const balance = [
+  ["Celé Česko, 1994–2005", "výchozí stav", "20 (10–40)", "800 (590–1 000)", "820 (600–1 030)", naz, "Naz a kol. 2026"],
+  ["Celé Česko, 2085–2096", "velmi vysoké emise, obyvatelstvo beze změny", "90 (30–160)", "580 (430–740)", "680 (490–860)", naz, "Naz a kol. 2026"],
+  ["Celé Česko, 2085–2096", "velmi vysoké emise, stárnoucí obyvatelstvo", "200 (90–300)", "1 050 (770–1 320)", "1 240 (930–1 560)", naz, "Naz a kol. 2026"],
+  ["Česká města, 2050–2054", "vysoké emise, změna způsobená oteplením", "+205 (20–566)", "−226 (−482 až −63)", "−21 (−228 až +304)", masselot, "Masselot a kol. 2025"],
+  ["Česká města, 2095–2099", "vysoké emise, změna způsobená oteplením", "+741 (180–1 779)", "−427 (−688 až −211)", "+315 (−225 až +1 269)", masselot, "Masselot a kol. 2025"],
+];
+
+type HeatFigureProps = { id: string; file: string; height: number; alt: string; children: ReactNode };
+
+function HeatFigure({ id, file, height, alt, children }: HeatFigureProps) {
+  return (
+    <ProjectionStudyFigure
+      id={id}
+      src={`${media}/${file}.svg`}
+      height={height}
+      alt={alt}
+      dataHref={`${media}/data.json`}
+      dataLabel="převzatá data s původem (JSON)"
+    >
+      {children} Obrázek sestavila Klimatologie.eu. Ke stažení:{" "}
+      <a className="text-link" href={`${media}/graf.py`} download>skript grafu (Python)</a>,{" "}
+      <a className="text-link" href={`${media}/vypocty.json`} download>vlastní výpočty (JSON)</a> a
+    </ProjectionStudyFigure>
+  );
+}
 
 export function HeatMortalityArticle() {
   return (
@@ -12,12 +97,28 @@ export function HeatMortalityArticle() {
           <summary>Obsah článku</summary>
           <nav aria-label="Části článku">
             <ul>
-              <li><a href="#srpen-v-cesku">Srpen 2015 v Česku</a></li>
-              <li><a href="#dve-vlny">Česká vedra v letech 1994 a 2015</a></li>
               <li>
-                <a href="#ohrozene-skupiny">Koho horko v Česku ohrožuje nejvíc</a>
+                <a href="#srpen-v-cesku">Srpen 2015 v Česku</a>
                 <ul>
-                  <li><a href="#telo-v-horku">Co horko dělá s tělem</a></li>
+                  <li><a href="#zaznam">Co evidence úmrtí počítá</a></li>
+                  <li><a href="#ocekavany-stav">Kolik lidí by zemřelo bez vedra</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#dve-vlny">Česká vedra od roku 1994</a>
+                <ul>
+                  <li><a href="#teple-dny">Teplé dny mimo vlny veder</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#telo-v-horku">Cesta od horkého dne k úmrtí</a>
+                <ul>
+                  <li><a href="#priciny">Co stojí v úmrtním záznamu</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#ohrozene-skupiny">Kdo v horku umírá nejčastěji</a>
+                <ul>
                   <li><a href="#vek">Věk</a></li>
                   <li><a href="#zeny-a-muzi">Ženy a muži</a></li>
                 </ul>
@@ -26,319 +127,555 @@ export function HeatMortalityArticle() {
                 <a href="#evropska-leta">Evropa</a>
                 <ul>
                   <li><a href="#leta-2022-2024">Léta 2022–2024</a></li>
-                  <li><a href="#francie-2003-a-2006">Francie v letech 2003 a 2006</a></li>
                 </ul>
               </li>
               <li>
                 <a href="#svet">Svět mimo Evropu</a>
                 <ul>
-                  <li><a href="#kanada-a-indie">Britská Kolumbie a Ahmadábád</a></li>
+                  <li><a href="#kanada-a-indie">Ahmadábád a Britská Kolumbie</a></li>
                   <li><a href="#afrika-a-amerika">Jižní Afrika a Latinská Amerika</a></li>
-                  <li><a href="#horko-a-chlad">Horko a chlad v celosvětovém odhadu</a></li>
+                  <li><a href="#horko-a-chlad">Horko a chlad ve světovém odhadu</a></li>
                 </ul>
               </li>
-              <li><a href="#vyvoj">Vývoj v Praze od roku 1982</a></li>
-              <li><a href="#prehledove-studie">Přehledové studie</a></li>
+              <li><a href="#velikost">Co rozhoduje o velikosti následku</a></li>
               <li>
-                <a href="#podil-oteplovani">Podíl oteplování</a>
+                <a href="#ochrana">Co počet úmrtí snižuje</a>
                 <ul>
-                  <li><a href="#praha-2000-2025">Praha v letech 2000–2025</a></li>
-                  <li><a href="#svet-1991-2018">Města a oblasti ve 43 zemích</a></li>
+                  <li><a href="#francie-2003-a-2006">Francie v letech 2003 a 2006</a></li>
+                  <li><a href="#plany-ochrany">Plány ochrany v evropských městech</a></li>
+                  <li><a href="#chlazeni">Chlazené místnosti</a></li>
                 </ul>
               </li>
-              <li><a href="#vyhled">Výhled do konce století</a></li>
+              <li>
+                <a href="#vyvoj">Vývoj v Česku</a>
+                <ul>
+                  <li><a href="#cesko-po-letech">Celá země od roku 1994</a></li>
+                  <li><a href="#praha">Praha od roku 1982</a></li>
+                </ul>
+              </li>
+              <li><a href="#prehledove-studie">Přehledové studie a rozdíly výsledků</a></li>
+              <li>
+                <a href="#podil-oteplovani">Vliv oteplování způsobeného člověkem</a>
+                <ul>
+                  <li><a href="#praha-2000-2025">Česká města v letech 2000–2026</a></li>
+                  <li><a href="#svet-1991-2018">Města a oblasti ve 43 zemích</a></li>
+                  <li><a href="#konec-cesty">Kde doložená cesta končí</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#vyhled">Výhled do konce století</a>
+                <ul>
+                  <li><a href="#vyhled-horko">Úmrtí z horka</a></li>
+                  <li><a href="#chlad-a-horko">Chlad a celková bilance</a></li>
+                </ul>
+              </li>
+              <li><a href="#nejistoty">Na čem spolehlivost odpovědi závisí</a></li>
               <li><a href="#shrnuti">Shrnutí</a></li>
             </ul>
           </nav>
         </details>
 
+        <p>
+          Za vlny veder od 3. do 15. srpna 2015 zemřelo v Česku 4 351 lidí. Úmrtí z přirozených příčin bylo
+          každý den průměrně o 20,4 % víc, než vědci očekávali pro stejné dny bez vedra. Rozdíl je vidět i v
+          prostých součtech. Během dvou kalendářních týdnů, do kterých vlna patří, zemřelo 4 677 lidí,
+          zatímco ve stejných týdnech šesti okolních let to bylo průměrně 3
+          826. <SourceLink id={uzis}>(ÚZIS, denní počty)</SourceLink> <SourceLink id={urban2017}>(Urban a
+          kol. 2017)</SourceLink> <SourceLink id={eurostat}>(Eurostat, týdenní počty)</SourceLink>
+        </p>
+        <p>
+          Horko v Česku podle dostupných výpočtů předčasně ukončí život několika stům lidí za běžné léto. V
+          nejteplejších létech, ke kterým patří také roky 2024 a 2026, vychází v našem výpočtu přes tisíc
+          úmrtí. O jejich počtu rozhoduje hlavně to, kolik tepla se nasčítá během jedné vlny a jak staří a
+          nemocní lidé mu čelí. Nejvyšší riziko mají ženy od 85 let. V evropských městech klesl následek po
+          zavedení plánů ochrany asi o čtvrtinu. Od roku 2005 úmrtí z horka v Česku přibylo, především
+          proto, že přibylo horka. V českých městech výpočet připisuje asi tři pětiny těchto úmrtí oteplení,
+          které způsobil člověk. <SourceLink id={janos2023}>(Janoš a kol.
+          2023)</SourceLink> <SourceLink id={own}>(vlastní
+          výpočet)</SourceLink> <SourceLink id={vesier}>(Vésier a Urban
+          2023)</SourceLink> <SourceLink id={plans}>(Urban a kol.
+          2025)</SourceLink> <SourceLink id={barnes}>(Barnes a kol. 2026)</SourceLink>
+        </p>
+        <p>
+          Výklad začíná srpnem 2015 a jeho místem mezi ostatními českými vedry. Potom vysvětlí, jak horko k
+          úmrtí vede, koho ohrožuje nejvíc a co počet úmrtí zvětšuje nebo zmenšuje. Závěrečné oddíly sledují
+          vývoj v čase, podíl oteplování a výhled do konce století.
+        </p>
+
         <h2 id="srpen-v-cesku">Srpen 2015 v Česku</h2>
         <p>
-          V pátek 14. srpna zemřelo v Česku 385 lidí, nejvíc za celý měsíc. Každé úmrtí má
-          v evidenci svůj den a příčinu. Ústav zdravotnických informací a statistiky ČR (ÚZIS)
-          zveřejňuje součty za skupiny obyvatel. Například řádek pro muže ve věku 70 až 74 let
-          uvádí toho dne 32 zemřelých. Součtem za všechny věkové skupiny a obě pohlaví dostaneme 385.{" "}
-          <SourceLink id="DATA_UZIS_Denni_Umrti">(ÚZIS, otevřená data a jejich popis)</SourceLink>
+          Nejvíc lidí zemřelo v pátek 14. srpna, kdy vedro trvalo už dvanáctý den. Evidence uvádí 385 úmrtí.
+          Dva dny po konci vlny jich bylo 243. Čtrnáct stanic Českého hydrometeorologického ústavu (ČHMÚ)
+          mělo během vlny průměrnou denní teplotu 26,0 °C. Započítává se do ní den i noc, proto je nižší než
+          odpolední maxima, která známe z předpovědí. <SourceLink id={uzis}>(ÚZIS, denní
+          počty)</SourceLink> <SourceLink id={chmu}>(ČHMÚ, denní
+          teploty)</SourceLink> <SourceLink id={own}>(vlastní průměr stanic)</SourceLink>
         </p>
         <p>
-          Které dny patřily k vlně veder, určili Aleš Urban a jeho kolegové z měření dvanácti
-          stanic Českého hydrometeorologického ústavu. Vypočetli z nich průměrnou teplotu pro
-          každý den. Hledali alespoň tři dny za sebou s průměrem 21,2 °C nebo vyšším, přičemž
-          alespoň jednou musela teplota překročit 23,2 °C. První hranice oddělovala přibližně
-          pět procent nejteplejších dnů v letech 1994–2015. Podle těchto měření trvala srpnová
-          vlna od pondělí 3. do soboty 15. srpna.{" "}
-          <SourceLink id="DOI_10_3390_ijerph14121562">(výběr stanic a pravidlo pro vlnu veder)</SourceLink>{" "}
-          <Link href="/pozorovani/vlny-veder/#hranice-a-trvani">Hranice a trvání vlny veder</Link>
+          Začátek a konec vlny určuje teplota, nikoli počet úmrtí. Vlnou veder v tomto článku rozumíme
+          nejméně tři dny za sebou, kdy průměrná denní teplota českých stanic dosáhne 21,2 °C a alespoň
+          jednou překročí 23,2 °C. Nižší hranici překonalo v letech 1994–2015 jen asi pět procent dnů.
+          Pravidlo zavedl tým Aleše Urbana z Ústavu fyziky atmosféry. Jiná pravidla
+          porovnává <Link href="/pozorovani/vlny-veder/#hranice-a-trvani">článek o vlnách veder</Link>. V
+          grafu si všimněte, kdy počet úmrtí začal růst a jak rychle po ochlazení
+          klesl. <SourceLink id={urban2017}>(Urban a kol. 2017, oddíl 2)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <a href={media + "/srpen-2015.png"} aria-label="Otevřít graf denních počtů úmrtí v plné velikosti">
-            <Image
-              className="article-figure__media"
-              src={media + "/srpen-2015.png"}
-              width={1200}
-              height={720}
-              sizes="(max-width: 900px) 100vw, 780px"
-              alt="Denní počty zemřelých v Česku během srpna 2015. V prvním dni označené vlny zemřelo 256 lidí, 14. srpna 385 a po skončení vlny 17. srpna 243."
-              unoptimized
-            />
-          </a>
-          <figcaption>
-            Každý bod představuje úmrtí ze všech příčin v jednom dni. Barevný pruh vyznačuje
-            třináct dnů veder podle měření teploty. Součet v pruhu je 4 351.{" "}
-            <SourceLink id="DATA_UZIS_Denni_Umrti">(zdrojová data ÚZIS)</SourceLink>{" "}
-            <a href={media + "/srpen-2015.csv"}>Denní hodnoty grafu (CSV)</a>
-          </figcaption>
-        </figure>
-        <details className="method-details">
-          <summary>Výpočet z původních dat</summary>
-          <p>
-            V souboru ÚZIS vyberte ve sloupci <code>datum</code> období od <code>2015-08-03</code>{" "}
-            do <code>2015-08-15</code> včetně a sečtěte sloupec <code>zem_celkem</code>. Každý
-            řádek obsahuje počet lidí téhož pohlaví a věkové skupiny za jeden den. Počty podle
-            jednotlivých příčin už jsou zahrnuté v celku. Soubor s grafem vznikl stejným postupem
-            pro všech 31 dnů srpna.{" "}
-            <SourceLink id="DATA_UZIS_Denni_Umrti">(původní CSV)</SourceLink>{" "}
-            <a href={media + "/srpen-2015.py"}>Postup pro výpočet a vykreslení grafu</a>
-          </p>
-        </details>
+        <HeatFigure id="graf-srpen-2015" file="srpen-2015" height={464} alt="Dva grafy pod sebou pro 1. až 31. srpen 2015. Průměrná denní teplota se od 3. do 15. srpna držela nad hranicí 21,2 °C a vystoupila až na 28,4 °C. Denní počet zemřelých vzrostl z 256 dne 3. srpna na 385 dne 14. srpna a 17. srpna klesl na 243.">
+          <b>Teplota a úmrtí v srpnu 2015.</b> Nahoře průměrná denní teplota čtrnácti stanic ve stupních
+          Celsia. Její osa začíná na 10 °C. Dole počet všech zemřelých v Česku za den, osa začíná na nule.
+          Barevný pruh a tmavé sloupce označují třináct dnů vlny. Obojí jsou záznamy, nikoli odhady.
+          Zdroje: <SourceLink id={uzis}>(ÚZIS, denní počty)</SourceLink> <SourceLink id={chmu}>(ČHMÚ, denní
+          teploty, CC BY 4.0)</SourceLink>{" "}
+          <a className="text-link" href={media + "/srpen-2015.csv"} download>denní počty
+          (CSV)</a>, <a className="text-link" href={media + "/srpen-2015.py"} download>postup jejich součtu
+          (Python)</a>, <a className="text-link" href={media + "/teploty-denni.csv"} download>denní teploty
+          (CSV)</a>.
+        </HeatFigure>
+        <p>
+          Úmrtí přibývalo se zpožděním několika dnů. Teplota přešla hranici už 3. srpna, výrazně víc lidí
+          ale začalo umírat až 7. srpna. Po ochlazení se počet vrátil k obvyklým hodnotám během dvou dnů.
+          Samotný průběh ovšem ještě neříká, kolik lidí by zemřelo i bez vedra. K tomu potřebujeme vědět, co
+          evidence obsahuje a jaký počet byl v té době běžný. <SourceLink id={uzis}>(ÚZIS, denní
+          počty)</SourceLink>
+        </p>
 
-        <h2 id="dve-vlny">Česká vedra v letech 1994 a 2015</h2>
+        <h3 id="zaznam">Co evidence úmrtí počítá</h3>
         <p>
-          Kolik lidí by ve stejných srpnových dnech zemřelo při obvyklém počasí? Počet se mění
-          během roku, liší se i podle dne v týdnu a s tím, jak populace stárne. Urbanův tým proto
-          použil 22 let denních záznamů. Vybral úmrtí z přirozených příčin, tedy například na
-          srdeční onemocnění. Úmrtí při nehodách patří mezi vnější příčiny a do této studie
-          nevstupovala. Aby šlo porovnat rok 1994 s rokem 2015, přepočetl tým obě období na deset
-          milionů obyvatel se stejnou věkovou skladbou.{" "}
-          <SourceLink id="DOI_10_3390_ijerph14121562">(Urban a kol., oddíly 2.1 a 2.5)</SourceLink>
+          Každý zemřelý je v součtu právě jednou, pod dnem svého úmrtí. Denní počty zveřejňuje Ústav
+          zdravotnických informací a statistiky (ÚZIS) podle pohlaví, věku a příčiny. Číslo 4 351 zahrnuje
+          všechny příčiny včetně nehod. Soubor neobsahuje jména ani bydliště a u žádného člověka neříká, zda
+          by žil déle, kdyby bylo chladněji. <SourceLink id={uzis}>(ÚZIS, popis dat)</SourceLink>
         </p>
         <p>
-          Z dlouhodobého průběhu úmrtnosti, ročního období a dne v týdnu vědci odhadli pro každý
-          den očekávaný počet bez vlny veder. Odečetli jej od počtu ve skutečných vedrech a denní
-          rozdíly sečetli. Za třináct dnů v roce 2015 tak vyšlo 847 úmrtí navíc na deset milionů
-          obyvatel s uvedenou věkovou skladbou. Uvedené 95% rozmezí od 711 do 988 vyjadřuje náhodné
-          kolísání počtu úmrtí. Nejistotu v tom, kolik lidí by zemřelo i bez vlny veder,
-          nezahrnuje.{" "}
-          <SourceLink id="DOI_10_3390_ijerph14121562">(výpočet očekávané úmrtnosti a tabulka 2)</SourceLink>
+          Součet za vlnu si můžete ověřit dvěma cestami. V souboru ÚZIS vyberte ve
+          sloupci <code>datum</code> dny 2015-08-03 až 2015-08-15 a sečtěte sloupec <code>zem_celkem</code>.
+          Vyjde 4 351. Druhou cestu nabízí Eurostat, který vydává počty po týdnech. Týdny 32 a 33 roku 2015
+          začínají pondělím 3. srpna, končí nedělí 16. srpna a mají 2 156 a 2 521 zemřelých, dohromady 4
+          677. Když k součtu z ÚZIS přidáte neděli s 326 úmrtími, dostanete totéž
+          číslo. <SourceLink id={uzis}>(ÚZIS, soubor CSV)</SourceLink> <SourceLink id={eurostat}>(Eurostat,
+          demo_r_mwk_05)</SourceLink>
+        </p>
+
+        <h3 id="ocekavany-stav">Kolik lidí by zemřelo bez vedra</h3>
+        <p>
+          Bez vedra by v těchto dvou týdnech zemřelo asi o osm set lidí méně. Nejjednodušší odhad dává
+          průměr stejných týdnů v letech 2012–2014 a 2016–2018, tedy 3 826 úmrtí. V jednotlivých letech se
+          počet pohyboval mezi 3 755 a 4 041. Srovnání má slabinu, protože i některé z těchto let bylo v
+          srpnu horké, nejvíc rok 2018. <SourceLink id={eurostat}>(Eurostat, týdenní
+          počty)</SourceLink> <SourceLink id={own}>(vlastní součty)</SourceLink>
+        </p>
+        <p>
+          Přesnější odhad proto vliv tepla od ostatních vlivů oddělí. Vzali jsme týdenní počty zemřelých z
+          teplé části let 2005–2026 a pro každý týden spočítali, kolik úmrtí odpovídá danému roku a roční
+          době, kdyby teplota nepřekročila 18,1 °C. Při této průměrné denní teplotě umírá podle studie
+          krajských záznamů v Česku lidí nejméně. Pro oba srpnové týdny vychází bez horka dohromady 3 844
+          úmrtí, o 833 méně než ve skutečnosti. <SourceLink id={own}>(vlastní
+          výpočet)</SourceLink> <SourceLink id={janos2023}>(Janoš a kol. 2023, teplota nejnižší
+          úmrtnosti)</SourceLink>
+        </p>
+        <HeatFigure id="graf-leto-2015" file="leto-2015" height={376} alt="Sloupce týdenních počtů zemřelých v Česku v létě 2015. Ve dvou týdnech od 3. srpna zemřelo 2 156 a 2 521 lidí. Odhad bez horka je pro tyto týdny 1 917 a 1 927. Nad odhadem jsou i týdny od 29. června, 6. července a 20. července.">
+          <b>Zemřelí v létě 2015 po týdnech.</b> Sloupce jsou evidované počty, svislá osa začíná na nule.
+          Vodorovná čárka ukazuje odhad pro týž týden bez horka a úsečka jeho 95% interval, tedy rozmezí,
+          které vyjadřuje statistickou nepřesnost odhadu. Porovnávejte výšku sloupce s čárkou.
+          Zdroje: <SourceLink id={eurostat}>(Eurostat, týdenní
+          počty)</SourceLink> <SourceLink id={own}>(vlastní odhad, CC BY 4.0)</SourceLink>{" "}
+          <a className="text-link" href={media + "/umrti-tydny.csv"} download>týdenní počty (CSV)</a>.
+        </HeatFigure>
+        <p>
+          Srpnová vlna přišla do léta, které už mělo dvě vlny za sebou. V grafu vyčnívají první dva týdny od
+          29. června a týden od 20. července. Naopak chladné týdny od 15. června a od 17. srpna leží pod
+          odhadem. Graf tak ukazuje i důvod, proč nestačí porovnat srpen s červencem téhož
+          roku. <SourceLink id={own}>(vlastní výpočet)</SourceLink>
+        </p>
+        <p>
+          K podobné velikosti došel jiným postupem denní výpočet Urbanova týmu. Autoři vybrali úmrtí z
+          přirozených příčin, takže nehody do něj nevstupují. Očekávaný počet pro každý den odvodili z
+          dlouhodobého vývoje úmrtnosti, roční doby a dne v týdnu. Za třináct dnů vlny jim vyšlo 847 úmrtí
+          navíc na deset milionů obyvatel, v přepočtu 85 na milion (95% interval 71–99). Interval vyjadřuje
+          náhodné kolísání počtu zemřelých. Nejistotu samotného očekávaného počtu
+          nezahrnuje. <SourceLink id={urban2017}>(Urban a kol. 2017, oddíl 2.5 a tabulka 2)</SourceLink>
+        </p>
+
+        <h2 id="dve-vlny">Česká vedra od roku 1994</h2>
+        <p>
+          Srpen 2015 je druhý nejhorší ze 49 českých vln veder let 1994–2015. Víc úmrtí navíc připadlo jen
+          na přelom července a srpna 1994. Tehdejší vedro bylo slabší, trvalo ale osmnáct dnů, o pět déle
+          než v roce 2015. Pořadí podle celkového počtu a podle průměrného dne se proto liší, jak ukazuje
+          tabulka. Obě období lze porovnat, protože autoři všechny roky přepočetli na stejně velké
+          obyvatelstvo se stejnou věkovou skladbou. <SourceLink id={urban2017Data}>(Urban a kol. 2017,
+          tabulky S1 a S2)</SourceLink>
         </p>
         <figure className="method-data-output method-data-output--compact">
           <div className="method-data-output__table-wrap">
             <table aria-describedby="ceske-vlny-podklad">
-              <caption>Úmrtí z přirozených příčin během dvou českých vln veder</caption>
+              <caption>Pět českých vln veder s největším následkem, 1994–2015</caption>
               <thead>
                 <tr>
                   <th scope="col">Vlna veder</th>
+                  <th scope="col">Dny</th>
                   <th scope="col">Průměrný denní nárůst</th>
-                  <th scope="col">Úmrtí navíc na 10 mil.</th>
+                  <th scope="col">Úmrtí navíc na milion</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><th scope="row">22. 7. – 8. 8. 1994</th><td>13,4 %</td><td>1 197 (1 002–1 397)</td></tr>
-                <tr><th scope="row">3.–15. 8. 2015</th><td>20,4 %</td><td>847 (711–988)</td></tr>
+                {strongestWaves.map(([wave, days, daily, total]) => (
+                  <tr key={wave}><th scope="row">{wave}</th><td>{days}</td><td>{daily}</td><td>{total}</td></tr>
+                ))}
               </tbody>
             </table>
           </div>
           <figcaption id="ceske-vlny-podklad">
-            Prostřední sloupec porovnává každý den s jeho očekávanou hodnotou a výsledná procenta
-            průměruje. Poslední sloupec sčítá počty za celou vlnu po přepočtu na stejnou populaci.
-            V závorkách jsou 95% intervaly spolehlivosti. V originále jde o řádky 1994_4 a 2015_3.{" "}
-            <SourceLink id="DOI_10_3390_ijerph14121562">(tabulka 2)</SourceLink>
+            Úmrtí z přirozených příčin nad očekávaný počet, celé Česko. Třetí sloupec průměruje denní
+            rozdíly v procentech, čtvrtý sčítá celou vlnu na milion obyvatel standardizované populace. V
+            závorkách 95% intervaly. Původní údaje na deset milionů obyvatel jsme vydělili
+            deseti. <SourceLink id={urban2017Data}>(tabulky S1 a S2)</SourceLink>{" "}
+            <a className="text-link" href={media + "/vlny.csv"} download>všech 49 vln (CSV)</a>
           </figcaption>
         </figure>
         <p>
-          V roce 1994 trvalo vedro osmnáct dnů, o pět déle než v roce 2015. Za celou vlnu se
-          nasčítalo více úmrtí navíc, přestože průměrný nárůst za den byl menší. Záleží také
-          na tom, kdy sčítání ukončíme. Když autoři zahrnuli
-          i následný pokles úmrtnosti, vyšlo za prodloužené období kolem srpnové vlny roku 2015
-          celkem 681 úmrtí navíc na deset milionů obyvatel (506–859 za 23 dnů). To odpovídá
-          tomu, že vedro mohlo u části lidí uspíšit smrt o několik dnů. Z denních součtů neurčíme,
-          kolik života ztratil konkrétní člověk.{" "}
-          <SourceLink id="DATA_Urban_2017_Vlny_a_umrti">(tabulky S2B a S3)</SourceLink>
+          Srpnová vlna byla výjimečná i proti průměru. Běžná česká vlna veder zvedla denní počet úmrtí o
+          10,7 %, tedy asi o polovinu méně než srpen 2015. U 40 vln ležel celý interval přírůstku nad nulou.
+          U zbylých devíti, které trvaly jen tři nebo čtyři dny, nešel následek od náhodného kolísání
+          odlišit. <SourceLink id={urban2017Data}>(Urban a kol. 2017, tabulka
+          S2)</SourceLink> <SourceLink id={own}>(vlastní průměr)</SourceLink>
+        </p>
+        <p>
+          Část lidí by zemřela o několik dnů nebo týdnů později i bez vedra. Po vlně proto na čas umírá méně
+          lidí než obvykle a celkový přírůstek se zmenší. Když autoři sledovali 23 dnů kolem srpnové vlny
+          včetně tohoto poklesu, vyšlo 68 úmrtí navíc na milion (51–86) místo 85. Většina přírůstku tedy
+          zůstala. O kolik si vedro zkrátilo život konkrétního člověka, z denních součtů
+          nezjistíme. <SourceLink id={urban2017Data}>(tabulka S3)</SourceLink>
+        </p>
+        <h3 id="teple-dny">Teplé dny mimo vlny veder</h3>
+        <p>
+          Úmrtí přibývá i ve dnech, které pravidlo pro vlnu veder nesplní. Tým Tomáše Janoše porovnal denní
+          počty zemřelých s teplotou ve všech čtrnácti krajích v letech 1987–2019. Mimořádně horkým dnům,
+          kterých jsou v každém kraji asi dvě a půl procenta, připsal 253 úmrtí za rok (203–304). Dalších
+          153 (123–183) připadlo na dny jen teplé, s průměrem nad 18,1 °C. Teplé dny jsou mírnější, je jich
+          ale mnohem víc. Součet za vlny veder proto celý následek horka
+          podceňuje. <SourceLink id={janos2023}>(Janoš a kol. 2023, tabulka 2)</SourceLink>
         </p>
 
-        <h2 id="ohrozene-skupiny">Koho horko v Česku ohrožuje nejvíc</h2>
-        <h3 id="telo-v-horku">Co horko dělá s tělem</h3>
+        <h2 id="telo-v-horku">Cesta od horkého dne k úmrtí</h2>
         <p>
-          Člověk se v horku ochlazuje odpařováním potu, při pocení ztrácí vodu a srdce mu bije
-          rychleji. Tým Roberta Meada to změřil u šestnácti lidí ve věku 66 až 78 let bez
-          chronických nemocí, které citlivost na horko zvyšují. Každý z nich strávil převážně
-          vsedě osm hodin v místnosti s teplotou 22 °C a jindy v místnosti s 36 °C. V horku se
-          účastníci potili asi čtyřikrát víc. Na konci měli tělesnou teplotu vyšší o 0,9 °C
-          (95% rozmezí 0,8–1,1 °C) a srdce jim tlouklo o 13 tepů za minutu rychleji (10–16).
-          Krevní tlak jim naopak klesl.{" "}
-          <SourceLink id="DOI_10_1289_EHP13159">(Meade a kol., oddíl Results, tabulky 3 a 5)</SourceLink>
+          Horko nejčastěji zabíjí tím, že přetíží už oslabené srdce, plíce nebo jiný orgán. Tělo si
+          potřebuje udržet stálou vnitřní teplotu. V teple proto posílá víc krve do kůže a potí se. Srdce
+          musí pracovat rychleji a s potem odchází voda. Zdravý člověk to krátkou dobu zvládne. Komu orgány
+          fungují na hranici svých možností, tomu taková zátěž trvající několik dnů může přivodit smrtelné
+          zhoršení nemoci. <SourceLink id={meade}>(Meade a kol. 2024, úvod a výsledky)</SourceLink>
         </p>
         <p>
-          Snaha těla odvést teplo zatěžuje srdce i ledviny. U člověka se srdečním onemocněním může horko
-          přispět ke zhoršení nemoci, na kterou pak zemře. Proto vědci sledují také úmrtí
-          na nemoci srdce a úmrtí ze všech příčin. Další horký den může zátěž prodloužit.
-          V teplejším klimatu může teplotní hranici překročit i den těsně před začátkem
-          nebo po konci dřívější vlny.{" "}
-          <SourceLink id="WEB_WHO_Heat_and_Health">(Světová zdravotnická organizace)</SourceLink>{" "}
-          <Link href="/mechanismy/mechanismy-vln-veder/#teplotni-posun">Prodloužení vlny veder</Link>
+          Zátěž roste i lidem, kteří v horku jen sedí. Šestnáct starších lidí strávilo v pokusu osm hodin v
+          místnosti s teplotou 36 °C a jindy v místnosti s 22 °C. V horku měli na konci tělesnou teplotu o
+          0,9 °C vyšší (0,8–1,1 °C). Srdce jim bilo rychleji a krevní tlak klesl. Účastníci přitom neměli
+          chronické nemoci, které citlivost na horko zvyšují. U nemocných lze čekat silnější odezvu, pokus
+          ji ale neměřil. <SourceLink id={meade}>(Meade a kol. 2024, tabulky 3 a 5)</SourceLink>
         </p>
+        <p>
+          Rozhoduje teplota místa, kde člověk skutečně je, a tím bývá nejčastěji byt. Při vedru v kanadské
+          Britské Kolumbii v roce 2021 zemřelo uvnitř obydlí 98 % obětí, u kterých koroneři potvrdili vliv
+          horka. Ve Francii v srpnu 2003 stouplo úmrtí doma o 74 % a v domovech pro seniory o 91 %, v
+          nemocnicích jen o 45 %. Venkovní teploměr proto riziko vystihuje jen
+          nepřímo. <SourceLink id={coroners}>(koroneři Britské Kolumbie
+          2022)</SourceLink> <SourceLink id={france2003}>(Fouillet a kol. 2006, tabulka 2)</SourceLink>
+        </p>
+        <HeatFigure id="schema-cesta" file="cesta" height={614} alt="Schéma. Několik horkých dnů za sebou ohřeje byty a domy. Tělo se brání pocením a větším průtokem krve kůží. Když obrana nestačí, nastane úpal nebo dehydratace a úmrtí se zapíše jako horko. Když obrana vyčerpá nemocný orgán, zapíše se jako příčina nemoc.">
+          <b>Jak horké dny vedou k úmrtí.</b> Šipky ukazují pořadí kroků. Oranžové rámečky popisují děj v
+          těle, zelené to, co se objeví v evidenci. Údaje o tělesné teplotě a tepu pocházejí z pokusu se
+          šestnácti lidmi ve věku 66 až 78 let. <SourceLink id={meade}>(Meade a kol.
+          2024)</SourceLink> Rozdělení příčin vychází z Francie v roce
+          2003. <SourceLink id={france2003}>(Fouillet a kol. 2006)</SourceLink>
+        </HeatFigure>
+        <h3 id="priciny">Co stojí v úmrtním záznamu</h3>
+        <p>
+          Většinu úmrtí způsobených horkem evidence příčin jako horko neoznačí. Ve Francii přibylo v srpnu
+          2003 za dvacet dnů 14 729 úmrtí. Dehydrataci, úpal nebo přehřátí uváděly záznamy jen u 3 306 z
+          nich, tedy asi u pětiny. Skoro stejně velký přírůstek, 3 004 úmrtí, připadl na nemoci srdce a cév.
+          Úmrtí na nemoci dýchacích cest se téměř zdvojnásobila. Proto studie v tomto článku pracují se
+          všemi úmrtími nebo se všemi přirozenými příčinami a hledají rozdíl proti obvyklému
+          počtu. <SourceLink id={france2003}>(Fouillet a kol. 2006, tabulka 3)</SourceLink>
+        </p>
+        <p>
+          Úmrtí následuje rychle. V našem výpočtu připadá celý český nárůst na týž týden, ve kterém bylo
+          horko. Následující týden už žádný další nepřináší a o týden později umírá lidí o něco méně, což
+          odpovídá úmrtím, která vedro jen uspíšilo. Také v Jižní Africe byl vliv horka nejsilnější hned po
+          horkém dni. Ochrana tedy musí začít ještě před vedrem nebo v jeho prvních
+          dnech. <SourceLink id={own}>(vlastní výpočet, koeficienty
+          modelu)</SourceLink> <SourceLink id={scovronick}>(Scovronick a kol. 2018, obrázek 2)</SourceLink>
+        </p>
+
+        <h2 id="ohrozene-skupiny">Kdo v horku umírá nejčastěji</h2>
         <h3 id="vek">Věk</h3>
         <p>
-          Tým Tomáše Janoše spojil denní počty zemřelých v letech 1987–2019 s průměrnou venkovní
-          teplotou ve všech čtrnácti českých krajích. V krajské teplotě dostala větší váhu místa,
-          kde žilo více lidí. Autoři pro každý kraj hledali teplotu, při níž podle dat umíralo
-          nejméně lidí. Pak mohli počítat i vliv horka ve dnech, které samy o sobě vlnu veder
-          netvořily. V celostátním průměru připisují mimořádně horkým dnům odhadem 253 úmrtí
-          za rok (95% rozmezí 203–304). Dnům mezi teplotou nejnižší úmrtnosti a hranicí
-          mimořádného horka připisují dalších 153 (123–183). Hranici určovalo místně nejteplejších
-          2,5 % dnů.{" "}
-          <SourceLink id="DOI_10_1093_ije_dyad141">(Janoš a kol., tabulka 2)</SourceLink>
+          Riziko prudce roste zhruba od pětasedmdesáti let. Chloé Vésier a Aleš Urban porovnali dny s
+          průměrnou teplotou 25,5 °C, tedy teplejší než 99 % dnů od května do září, se dny, kdy lidí umíralo
+          nejméně. Ve věku 75 až 84 let vycházelo v horku riziko úmrtí asi o čtvrtinu vyšší u obou pohlaví.
+          U lidí do 64 let to byla přibližně desetina a u žen této skupiny interval zahrnoval i nulu. Přes
+          tři čtvrtiny všech úmrtí, která autoři horku připsali, tvořili lidé od 75
+          let. <SourceLink id={vesier}>(Vésier a Urban 2023, tabulka 1)</SourceLink>
         </p>
+        <HeatFigure id="graf-skupiny" file="skupiny" height={430} alt="Zvýšení rizika úmrtí v horkém dni podle věku a pohlaví. Do 64 let ženy 8 % a muži 11 %, 65 až 74 let ženy 9 % a muži 11 %, 75 až 84 let ženy 26 % a muži 25 %, od 85 let ženy 42 % a muži 18 %.">
+          <b>Riziko podle věku a pohlaví.</b> Vodorovná osa udává, o kolik procent je riziko úmrtí v den s
+          průměrem 25,5 °C vyšší než při teplotě s nejnižší úmrtností. Plná kolečka patří ženám, prázdná
+          mužům. Úsečky jsou 95% intervaly spolehlivosti. Kde se překrývají, nelze rozdíl mezi skupinami
+          pokládat za prokázaný. Česko, květen až září 1995–2019. <SourceLink id={vesier}>(Vésier a Urban
+          2023, CC BY 4.0)</SourceLink>
+        </HeatFigure>
         <p>
-          Vztah k horku se proměňoval i uvnitř země. Když tým porovnal stejně mimořádnou
-          teplotu v různých částech sledovaného období, u lidí od 60 do 74 let relativní riziko
-          úmrtí klesalo. Ve skupině od 90 let naopak rostlo. V tomto srovnání jde o riziko
-          vůči dnům s nejnižší úmrtností v dané skupině. Samotné počty zemřelých by závisely
-          i na tom, kolik lidí se tak vysokého věku v každém z porovnávaných let dožilo.{" "}
-          <SourceLink id="DOI_10_1093_ije_dyad141">(obrázek 3, vývoj rizika podle věku)</SourceLink>
+          Rozdíl mezi mladšími a nejstaršími seniory se během desetiletí zvětšil. Lidé ve věku 60 až 74 let
+          snášeli stejně mimořádnou teplotu v novějších letech lépe než dřív. U lidí od 90 let riziko naopak
+          vzrostlo. Celostátní průměr tento protichůdný vývoj zakrývá. <SourceLink id={janos2023}>(Janoš a
+          kol. 2023, obrázek 3)</SourceLink>
         </p>
 
         <h3 id="zeny-a-muzi">Ženy a muži</h3>
         <p>
-          Chloé Vésier a Aleš Urban rozdělili česká úmrtí z května až září let 1995–2019 podle
-          pohlaví, věku a rodinného stavu. Šlo o 1 079 302 zemřelých, z toho 529 740 žen
-          a 549 562 mužů. Teplotu každého dne určili jako průměr ze čtrnácti stanic. Riziko
-          počítali vůči teplotě, při které umíralo nejméně lidí, a k horkému dni přičítali
-          i úmrtí v následujících čtrnácti dnech.{" "}
-          <SourceLink id="DOI_10_1007_s00484_023_02507_2">(Vésier a Urban, data a metody)</SourceLink>
+          Za 25 let připsal výpočet horku 4 762 úmrtí českých žen a 3 002 úmrtí mužů. Příčina rozdílu leží
+          téměř celá v nejvyšším věku. Mladší ženy a muži mají v grafu podobné hodnoty, od 85 let ale stoupá
+          riziko u žen o 42 % a u mužů o 18 %. Žen se navíc tak vysokého věku dožívá víc, takže se vyšší
+          riziko násobí větším počtem lidí. <SourceLink id={vesier}>(Vésier a Urban 2023, výsledky podle
+          pohlaví a věku)</SourceLink>
         </p>
         <p>
-          Při teplotě, kterou překročilo jen nejteplejší procento dnů, vyšlo u žen riziko úmrtí
-          o 25 % vyšší (95% rozmezí 21–30 %). U mužů bylo vyšší o 16 % (11–20 %). Za celých
-          25 let připsali autoři horku 4 762 úmrtí žen (4 116–5 411) a 3 002 úmrtí mužů
-          (2 281–3 715). U žen to bylo 0,90 % všech úmrtí v teplé části roku, u mužů 0,55 %.{" "}
-          <SourceLink id="DOI_10_1007_s00484_023_02507_2">(výsledky podle pohlaví)</SourceLink>
+          Část rozdílu může souviset s osamělostí. Mezi zemřelými od 85 let nežilo v manželství 96 % žen,
+          ale jen 59 % mužů. Nejvyšší riziko podle rodinného stavu měly rozvedené ženy, v horku o 40 % vyšší
+          (25–56), zatímco u vdaných šlo o 12 % (4–22). Úmrtní záznam ovšem uvádí jen rodinný stav, nikoli
+          to, s kým člověk bydlel. Vysvětlení osamělostí proto autoři předkládají jako
+          možnost. <SourceLink id={vesier}>(Vésier a Urban 2023, diskuse)</SourceLink>
         </p>
         <p>
-          Největší rozdíl našli u lidí od 85 let. U žen tohoto věku vyšlo riziko vyšší o 42 %
-          (34–50 %), u mužů o 18 % (7–30 %). Mezi zemřelými od 85 let nežilo v manželství
-          96 % žen, ale jen 59 % mužů. Autoři proto uvažují, že část rozdílu může souviset
-          s častějším osaměním starých žen, s jejich nižší kvalitou života a horším zdravím. Úmrtní záznam ovšem
-          uvádí rodinný stav, nikoli to, s kým člověk bydlel. Toto vysvětlení tedy data přímo
-          neověřují.{" "}
-          <SourceLink id="DOI_10_1007_s00484_023_02507_2">(věk, rodinný stav a diskuse)</SourceLink>
+          Stejný obraz vidíme v prostých součtech ze srpna 2015. Ve dvou týdnech vlny zemřelo 1 014 žen od
+          85 let, zatímco ve stejných týdnech šesti okolních let průměrně 753, tedy o 35 % víc. U mužů do 64
+          let činil rozdíl 9 %. Tyto počty pocházejí ze stejné národní evidence jako česká studie,
+          nezávislým potvrzením proto nejsou. Tím je Francie, kde v srpnu 2003 přibylo úmrtí žen od 45 let
+          víc než úmrtí stejně starých mužů. <SourceLink id={eurostat}>(Eurostat, týdenní
+          počty)</SourceLink> <SourceLink id={own}>(vlastní
+          součty)</SourceLink> <SourceLink id={france2003}>(Fouillet a kol. 2006)</SourceLink>
         </p>
 
         <h2 id="evropska-leta">Evropa</h2>
         <h3 id="leta-2022-2024">Léta 2022–2024</h3>
         <p>
-          V týdnu od 18. do 24. července 2022 zasáhla vedra současně několik částí Evropy.
-          Joan Ballester a jeho kolegové pro tento jediný týden odhadli 11 637 úmrtí souvisejících
-          s horkem (95% rozmezí 7 639–15 970). Pracovali s týdenními počty zemřelých v 823
-          regionech 35 zemí. Takový součet zachytí nárůst za celý týden, ale denní vrchol,
-          jaký vidíme v českých datech, v něm zaniká.{" "}
-          <SourceLink id="DOI_10_1038_s41591_023_02419_z">(Ballester a kol., obrázek 2)</SourceLink>
+          V přepočtu na obyvatele umírá v horku nejvíc lidí na jihu a jihovýchodě Evropy. V Řecku připadlo v
+          létě 2024 na horko 574 úmrtí na milion obyvatel (428–699), v Česku 50. Český interval je široký a
+          zahrnuje i nulu (−1 až 95), mimo jiné proto, že vztah k teplotě autoři určili jen z pěti let
+          2015–2019. Že horko v Česku skutečně zabíjí, dokládají delší české záznamy z předchozích oddílů.
+          Střední odhad pro Česko je podobný jako pro Polsko a nižší než pro Rakousko nebo
+          Maďarsko. <SourceLink id={janos2025}>(Janoš a kol. 2025, tabulka 1)</SourceLink>
+        </p>
+        <HeatFigure id="graf-evropa" file="evropa" height={534} alt="Úmrtí připsaná horku na milion obyvatel v létě 2024: Řecko 574, Bulharsko 530, Itálie 323, Rumunsko 259, Maďarsko 150, Španělsko 140, Rakousko 116, Slovensko 96, Německo 74, Česko 50, Polsko 48, Francie 37, Švédsko 3. Ve Španělsku a ve Francii byly hodnoty v létě 2022 vyšší.">
+          <b>Srovnání evropských zemí.</b> Vodorovná osa udává odhad úmrtí připsaných horku na milion
+          obyvatel od června do září. Plné kolečko patří létu 2024 a úsečka je jeho 95% interval. Prázdné
+          kolečko ukazuje střední odhad pro léto 2022. Porovnávejte zároveň polohu zemí a rozdíl mezi oběma
+          léty. <SourceLink id={janos2025}>(Janoš a kol. 2025, CC BY 4.0)</SourceLink>
+        </HeatFigure>
+        <p>
+          Pořadí zemí se mění podle toho, kam vedra v daném roce přijdou. Španělsko a Francie měly v roce
+          2022 asi dvakrát tolik úmrtí než o dva roky později, Řecko naopak méně než polovinu. Celá
+          sledovaná část Evropy se tolik neměnila. Autoři pro ni odhadli 67 873 úmrtí v létě 2022, 50 798 v
+          roce 2023 a 62 775 v roce 2024 a intervaly všech tří let se překrývají. Jedno klidné léto v Česku
+          tedy neznamená, že následek v Evropě slábne. <SourceLink id={janos2025}>(Janoš a kol. 2025,
+          tabulka 1)</SourceLink>
         </p>
         <p>
-          Pozdější tým porovnal tři léta stejným postupem v 654 regionech 32 evropských zemí.
-          Pro léto 2022 odhadl 67 873 úmrtí souvisejících s horkem (38 465–92 455), pro rok
-          2023 celkem 50 798 (29 442–68 610) a pro rok 2024 celkem 62 775 (36 765–84 379).
-          Rozmezí odhadů se překrývají. Každý zahrnuje městské i venkovské obyvatelstvo a
-          vychází z místního vztahu mezi teplotou a úmrtností. Obě evropské studie se částečně
-          překrývají. V roce 2022 zachycují mnoho stejných obyvatel za týchž veder.{" "}
-          <SourceLink id="DOI_10_1038_s41591_025_03954_7">(Janoš a kol. 2025, výsledky za tři léta)</SourceLink>
-        </p>
-
-        <h3 id="francie-2003-a-2006">Francie v letech 2003 a 2006</h3>
-        <p>
-          Kolik lidí za veder zemře, závisí také na tom, jak je země připravená. V srpnu 2003
-          zemřelo ve Francii během veder asi o 15 000 lidí více, než odpovídalo obvyklé
-          úmrtnosti. Od roku 2004 má země národní plán pro vedra s výstražným systémem.
-          Tým Anne Fouillet pak zkoumal další velkou vlnu veder, která trvala od 11. do
-          28. července 2006.{" "}
-          <SourceLink id="DOI_10_1093_ije_dym253">(Fouillet a kol., úvod a diskuse)</SourceLink>
-        </p>
-        <p>
-          Vztah mezi teplotou a denní úmrtností odhadl tým z let 1975–2003. Podle něj
-          spočítal, kolik úmrtí navíc by při teplotách z července 2006 čekal. Vyšlo 6 452.
-          Skutečně jich bylo asi 2 065, tedy přibližně o 4 400 méně (95% rozmezí
-          3 855–4 920).{" "}
-          <SourceLink id="DOI_10_1093_ije_dym253">(očekávaná a pozorovaná úmrtí)</SourceLink>
-        </p>
-        <p>
-          Autoři rozdíl spojují s tím, že si lidé po roce 2003 nebezpečí horka více
-          uvědomovali, s preventivními opatřeními a s výstražným systémem. Podíl jednotlivých
-          vlivů z dat určit nedokázali. V létech 2004 a 2005 navíc tentýž model úmrtnost
-          nadhodnocoval o 2 až 8 %. Část rozdílu proto může připadat na nepřesnost odhadu.{" "}
-          <SourceLink id="DOI_10_1093_ije_dym253">(diskuse a ověření modelu)</SourceLink>
+          Velká část úmrtí se nahromadí v několika málo týdnech. V jediném týdnu od 18. do 24. července 2022
+          odhadla starší práce pro 35 zemí 11 637 úmrtí (7 639–15 970). Obě studie sledují zčásti stejné
+          obyvatele, takže nejde o dva nezávislé doklady. Pro zdravotnictví z toho plyne, že rozhodující
+          zátěž přichází naráz. Co přinášejí vedra ambulancím,
+          popisuje <Link href="/dusledky/vedra-a-zdravi/">článek o
+          pohotovostech</Link>. <SourceLink id={ballester}>(Ballester a kol. 2023, obrázek 2)</SourceLink>
         </p>
 
         <h2 id="svet">Svět mimo Evropu</h2>
-        <h3 id="kanada-a-indie">Britská Kolumbie a Ahmadábád</h3>
+        <h3 id="kanada-a-indie">Ahmadábád a Britská Kolumbie</h3>
         <p>
-          V kanadské Britské Kolumbii vyšetřovali úmrtí za veder na přelomu června a července 2021
-          koroneři. Procházeli zdravotnickou dokumentaci, policejní zprávy i záznamy z místa,
-          kde člověka horko zasáhlo. Souvislost s horkem určili u 619 zemřelých. V 98 % těchto
-          případů působilo vedro na člověka uvnitř obydlí. Teploměr venku tedy sám nevystihuje
-          podmínky, v nichž se ocitli lidé v domech a bytech. Číslo 619 vychází z vyšetření
-          jednotlivých případů. K odhadu všech úmrtí, která vedro v provincii uspíšilo, bychom
-          potřebovali také srovnání s běžnou úmrtností.{" "}
-          <SourceLink id="WEB_BC_Coroners_Heat_2021">(zpráva koronerů, vyšetřování a podmínky bydlení)</SourceLink>
+          Úmrtí přibývá i tam, kde jsou lidé na horko zvyklí. V indickém Ahmadábádu zemřelo v květnu 2010
+          podle městské evidence 4 462 lidí. V květnu 2009 a 2011 to bylo průměrně 3 118, rozdíl tedy činí
+          43 %. Srovnání se dvěma roky zachycuje jen malou část běžných výkyvů. Autoři také upozorňují, že v
+          evidenci mohou chybět úmrtí doma a úmrtí lidí bez domova, takže skutečný počet mohl být
+          vyšší. <SourceLink id={azhar}>(Azhar a kol. 2014, výsledky a obrázek 2)</SourceLink>
         </p>
         <p>
-          V indickém Ahmadábádu lze takové srovnání přímo přepočítat. Městská evidence uvádí
-          za květen 2010 celkem 4 462 úmrtí ze všech příčin. Průměr dvou sousedních květnů,
-          tedy let 2009 a 2011, činil 3 118. Rozdíl 1 344 představuje 43,1 % tohoto průměru.
-          V denních záznamech byl nárůst největší 21. května. Srovnání za stejný měsíc pomáhá
-          zohlednit průběh ročních období. Dva srovnávací roky však zachycují jen malou část
-          obvyklých výkyvů a do městské evidence se podle autorů mohla hůře dostat úmrtí doma
-          či úmrtí lidí bez domova.{" "}
-          <SourceLink id="DOI_10_1371_journal_pone_0091831">(Azhar a kol., výsledky a obrázek 2)</SourceLink>
+          Dva způsoby počítání dávají různě úplný obraz. V Britské Kolumbii prošli koroneři záznamy o
+          jednotlivých zemřelých a vliv horka na přelomu června a července 2021 potvrdili u 619 z nich.
+          Takové číslo popisuje prokázané případy. Neobsahuje úmrtí, u kterých si vlivu horka nikdo nevšiml.
+          Srovnání s obvyklým počtem, jaké známe z Česka nebo z Ahmadábádu, je zahrne, konkrétní oběti ale
+          určit neumí. <SourceLink id={coroners}>(koroneři Britské Kolumbie 2022)</SourceLink>
         </p>
-
         <h3 id="afrika-a-amerika">Jižní Afrika a Latinská Amerika</h3>
         <p>
-          V Jižní Africe měl tým Noaha Scovronicka k dispozici denní úmrtnost a nejvyšší denní
-          teplotu v 52 okresech v letech 1997–2013. Pro každý okres porovnal mimořádně horký
-          den s místní teplotou, při níž umíralo nejméně lidí. Při teplotě, které dosáhlo
-          jen nejteplejší procento dnů, vyšlo po spojení okresů riziko úmrtí vyšší o 6 %
-          (95% rozmezí 3–9 %). Model započítal i úmrtí v následujících třech týdnech. Nárůst
-          spojený s horkem se projevil nejvýrazněji hned po vystavení vysoké teplotě.{" "}
-          <SourceLink id="DOI_10_1016_j_envres_2017_11_001">(Scovronick a kol., obrázky 1 a 2)</SourceLink>
+          Vztah mezi horkem a úmrtností se potvrdil i na jižní polokouli. V 52 jihoafrických okresech bylo
+          riziko úmrtí v den teplejší než 99 % ostatních vyšší o 6 % (3–9). Je to méně než v Česku. Studie
+          ovšem pracovala s odpoledními maximy, takže stejně vzácný den znamená v obou zemích jiné počasí. K
+          závěru, že jsou tamní obyvatelé odolnější, toto srovnání
+          nestačí. <SourceLink id={scovronick}>(Scovronick a kol. 2018, obrázek 1)</SourceLink>
         </p>
         <p>
-          Ve 326 latinskoamerických městech v devíti zemích zkoumal tým Josiaha Kepharta jiný
-          rozdíl. Vybral místně nejteplejších pět procent dnů a zjišťoval, co v tomto pásmu
-          znamená další stupeň Celsia. V datech z let 2002–2015 odpovídal jednomu stupni
-          v souhrnu nárůst rizika úmrtí o 5,7 % (4,6–6,7 %). V některých vysoko položených
-          andských městech se odhadované riziko měnilo jen málo, zatímco v pobřežním Mexiku
-          či na jihu Brazílie rostlo riziko s teplotou strměji. Jihoafrických 6 % a zdejších
-          5,7 % jsou si číselně blízké, každý výsledek se však vztahuje k jinému rozdílu teplot.{" "}
-          <SourceLink id="DOI_10_1038_s41591_022_01872_6">(Kephart a kol., mapa na obrázku 3)</SourceLink>
+          Podobně teplá města se přitom mohou lišit. Ve 326 městech Latinské Ameriky rostlo v nejteplejších
+          dnech riziko s každým dalším stupněm průměrně o 5,7 % (4,6–6,7). V některých vysoko položených
+          andských městech se ale skoro neměnilo, zatímco na pobřeží Mexika stoupalo strmě. Jeden světový
+          přepočet stupňů na úmrtí tedy neexistuje. Pro každé místo je potřeba vlastní
+          záznam. <SourceLink id={kephart}>(Kephart a kol. 2022, obrázek 3)</SourceLink>
+        </p>
+        <h3 id="horko-a-chlad">Horko a chlad ve světovém odhadu</h3>
+        <p>
+          S chladem je dosud spojeno mnohem víc úmrtí než s horkem. Světový odhad pro roky 2000–2019 připsal
+          chladu 8,52 % všech úmrtí a horku 0,91 % (0,56–1,36). Započítává ovšem každý den chladnější než
+          teplota s nejnižší úmrtností, tedy i mírné podzimní dny. Pro oblasti bez denních záznamů,
+          například velkou část Afriky, jde o odhad z modelu. Rozdíl mezi chladem a horkem se během
+          sledovaných let zmenšil, k čemuž se vrátíme u <a href="#konec-cesty">vlivu
+          oteplování</a>. <SourceLink id={zhao}>(Zhao a kol. 2021, souhrn výsledků)</SourceLink>
         </p>
 
-        <h3 id="horko-a-chlad">Horko a chlad v celosvětovém odhadu</h3>
+        <h2 id="velikost">Co rozhoduje o velikosti následku</h2>
         <p>
-          Tým, který vedli Qi Zhao a Yuming Guo, spojil denní úmrtnost ze 750 míst ve 43 zemích
-          s teplotami v síti o straně půl stupně. Výsledek pak rozšířil na celý svět pro roky
-          2000–2019. S teplotami mimo místní optimum spojil ročně 5 083 173 úmrtí (95% rozmezí
-          4 087 967–5 965 520), tedy 9,43 % všech. Na chlad připadlo 8,52 % všech úmrtí
-          a na horko 0,91 % (0,56–1,36 %). Pro oblasti bez denních záznamů jde o modelový odhad.{" "}
-          <SourceLink id="DOI_10_1016_S2542_5196_21_00081_4">(Zhao a kol., souhrn výsledků)</SourceLink>
+          Následek vlny veder nejlépe předpoví teplo nasčítané za všechny její dny. U každé ze 49 českých
+          vln jsme sečetli, o kolik stupňů její dny překročily hranici 21,2 °C. Tento součet vysvětlil 62 %
+          rozdílů v počtu úmrtí navíc. Samotná délka vlny jich vysvětlila 59 %. Nejhorší jsou proto vlny,
+          které jsou zároveň dlouhé a silné, tedy léta 1994 a 2015 v pravé části
+          grafu. <SourceLink id={own}>(vlastní výpočet z dat
+          ČHMÚ)</SourceLink> <SourceLink id={urban2017Data}>(úmrtí podle Urbana a kol. 2017)</SourceLink>
+        </p>
+        <HeatFigure id="graf-vlny" file="vlny" height={414} alt="Bodový graf 49 českých vln veder. Čím víc tepla se za vlnu nasčítá, tím víc úmrtí navíc. Srpen 2015 má 63 stupňů a 85 úmrtí na milion, přelom července a srpna 1994 má 55 stupňů a 120 úmrtí, červenec 2007 má 28 stupňů a 63 úmrtí.">
+          <b>Teplo vlny a úmrtí navíc.</b> Každý bod je jedna česká vlna veder z let 1994–2015. Vodorovná
+          osa sčítá stupně nad 21,2 °C za všechny její dny, svislá udává úmrtí navíc na milion obyvatel.
+          Úsečky jsou 95% intervaly, přerušovaná přímka ukazuje průměrný vztah. Body nad přímkou patří
+          vlnám, které měly větší následek, než odpovídá jejich
+          teplu. <SourceLink id={urban2017Data}>(úmrtí: Urban a kol. 2017, CC BY
+          4.0)</SourceLink> <SourceLink id={chmu}>(teploty: ČHMÚ, CC BY 4.0)</SourceLink>
+        </HeatFigure>
+        <p>
+          První vedro v roce škodí víc než pozdější stejně silné. První vlna v sezóně zvedla denní úmrtnost
+          průměrně o 13,1 %, další vlny téhož roku o 8,9 %. Ukazuje to i dvojice skoro stejně teplých vln.
+          Červencová vlna v roce 2007 byla první po mírném začátku léta a měla 63 úmrtí navíc na milion. V
+          červenci 2010 už předcházely dvě jiné a stejné teplo přineslo 47. Autoři to vysvětlují tím, že si
+          tělo i chování lidí na horko zvyknou a že nejzranitelnější lidé zemřeli už za dřívější
+          vlny. <SourceLink id={own}>(vlastní průměry z tabulky
+          S2)</SourceLink> <SourceLink id={urban2017}>(Urban a kol. 2017, diskuse)</SourceLink>
         </p>
         <p>
-          Mezi obdobími 2000–2003 a 2016–2019 klesl podíl úmrtí spojených s chladem
-          o 0,51 procentního bodu. Podíl spojený s horkem vzrostl o 0,21 bodu. Nejvyšší míru
-          úmrtí z horka v přepočtu na obyvatele měla východní Evropa. Tento článek sleduje
-          horké dny. Úplná bilance teplot a úmrtnosti ale musí počítat i s chladnou částí
-          roku, ke které se vrací <a href="#vyhled">výhled</a>.{" "}
-          <SourceLink id="DOI_10_1016_S2542_5196_21_00081_4">(vývoj 2000–2019 a regiony)</SourceLink>
+          Stejné teplo má větší následek tam, kde žije víc zranitelných lidí. Z předchozích oddílů plyne, že
+          k nim patří lidé od 75 let, nemocní a pravděpodobně i osamělí. Rozhoduje také, zda se dokážou
+          ochladit. Tyto podmínky se na rozdíl od počasí dají měnit, a proto lze jejich účinek
+          změřit. <SourceLink id={vesier}>(Vésier a Urban
+          2023)</SourceLink> <SourceLink id={france2003}>(Fouillet a kol. 2006)</SourceLink>
         </p>
 
-        <h2 id="vyvoj">Vývoj v Praze od roku 1982</h2>
+        <h2 id="ochrana">Co počet úmrtí snižuje</h2>
+        <h3 id="francie-2003-a-2006">Francie v letech 2003 a 2006</h3>
         <p>
-          Přibývá úmrtí z horka, když přibývá veder? Aleš Urban s kolegy sledoval Prahu od května
-          do září v letech 1982–2019. V těchto měsících zde za celé období zemřelo 213 313 lidí.
-          Teplotu měřila stanice Praha-Ruzyně. Autoři období rozdělili na čtyři desetiletí a pro
-          každé odhadli vztah teploty a úmrtnosti zvlášť. Riziko vztahovali k prostřední teplotě
-          daného desetiletí. Zohlednili tak, že si lidé na teplejší léta zvykají.{" "}
-          <SourceLink id="DOI_10_1016_j_uclim_2022_101197">(Urban a kol. 2022, data a metody)</SourceLink>
+          Po roce 2003 umíralo ve Francii při vedru mnohem méně lidí, než odpovídalo dřívější zkušenosti.
+          Země v roce 2004 zavedla národní plán. Při výstraze obce navštěvují osamělé a ohrožené lidi, o
+          kterých si předem vedou přehled, a domovy pro seniory s nemocnicemi mají chlazené místnosti a
+          krizový postup. Při vlně z července 2006 mělo podle vztahu mezi teplotou a úmrtností v letech
+          1975–2003 přibýt 6 452 úmrtí. Skutečně jich přibylo 2 065, tedy asi
+          třetina. <SourceLink id={france2006}>(Fouillet a kol. 2008, úvod a výsledky)</SourceLink>
         </p>
+        <HeatFigure id="graf-francie" file="francie-2006" height={362} alt="Dva sloupce. Podle úmrtnosti v letech 1975 až 2003 se ve Francii v červenci 2006 čekalo 6 452 úmrtí navíc, skutečně jich bylo 2 065.">
+          <b>Vypočtená a skutečná úmrtí navíc ve Francii.</b> Šrafovaný sloupec je výpočet, plný sloupec
+          přírůstek odhadnutý z evidovaných úmrtí mezi 11. a 28. červencem 2006. Osa začíná na nule a úsečky
+          jsou 95% intervaly. <SourceLink id={france2006}>(Fouillet a kol. 2008)</SourceLink>
+        </HeatFigure>
+        <p>
+          Celý rozdíl ale nelze přičíst plánu. Po katastrofě s téměř patnácti tisíci mrtvými si lidé
+          uvědomovali nebezpečí horka víc než dřív a mohli se chránit i bez pomoci úřadů. Stejný model navíc
+          úmrtnost v klidnějších létech 2004 a 2005 nadhodnocoval o 2 až 8 %. Autoři proto mluví o společném
+          vlivu informovanosti, prevence a varování. <SourceLink id={france2006}>(Fouillet a kol. 2008,
+          diskuse)</SourceLink>
+        </p>
+        <h3 id="plany-ochrany">Plány ochrany v evropských městech</h3>
+        <p>
+          Zavedení plánů snížilo podíl úmrtí připsaných horku průměrně o 25,2 % (19,8–31,9). Vychází to ze
+          srovnání 102 evropských míst ve 14 zemích v letech 1990–2019. Autoři odhadli, jak by se riziko
+          vyvíjelo bez plánu, a odečetli od toho skutečnost. Odlišili tak účinek plánu od dlouhodobého
+          trendu, kterým se riziko měnilo i jinde. Po vynechání léta 2003 klesl účinek na 15,2 % (4,1–23,7),
+          nezmizel však. <SourceLink id={plans}>(Urban a kol. 2025, tabulka 1)</SourceLink>
+        </p>
+        <HeatFigure id="graf-plany" file="plany" height={404} alt="Změna podílu úmrtí připsaných horku po zavedení plánu: Švýcarsko −39,4 %, Nizozemsko −37,7 %, Česko −29,8 %, Polsko −28,6 %, Francie −25,2 %, Německo −20,6 %, Španělsko −15,3 %, Itálie −11,6 %, průměr 14 zemí −25,2 %.">
+          <b>Účinek plánů ochrany před horkem.</b> Vodorovná osa ukazuje, o kolik procent se zmenšil podíl
+          úmrtí připsaných horku proti výpočtu bez plánu. Čím víc vlevo bod leží, tím větší pokles. Úsečky
+          jsou 95% intervaly. Zahrnutá jsou jen města. <SourceLink id={plans}>(Urban a kol. 2025, CC BY
+          4.0)</SourceLink>
+        </HeatFigure>
+        <p>
+          Pro česká města vychází pokles o 29,8 % (20,6–42,5). Toto číslo je třeba číst opatrně. Výpočet
+          přebírá část informace z ostatních měst východní Evropy a český plán patřil v hodnocení odborníků
+          k nejslabším, protože varování ČHMÚ nenavazovalo na žádná další opatření. Studie zároveň nenašla
+          průkazný rozdíl mezi podrobnějšími a jednoduššími plány. Co přesně v plánu pomáhá, tedy zatím
+          nevíme. <SourceLink id={plans}>(Urban a kol. 2025, oddíly 3 a 4)</SourceLink>
+        </p>
+        <h3 id="chlazeni">Chlazené místnosti</h3>
+        <p>
+          Nejpříměji chrání pobyt v chladu. V kanadském pokusu se po osmi hodinách při 26 °C tělesná teplota
+          starších lidí téměř nezměnila, vzrostla o 0,2 °C (0,0–0,3). Při 31 °C už to bylo o 0,7 °C.
+          Kritická hranice tedy ležela mezi teplotou běžnou v chlazené místnosti a teplotou nechlazeného
+          bytu za vedra. Pokus měřil zátěž těla u šestnácti lidí, nikoli
+          úmrtí. <SourceLink id={meade}>(Meade a kol. 2024, obrázek 2)</SourceLink>
+        </p>
+        <p>
+          Klimatizace vysvětluje jen menší část poklesu úmrtí z horka. Ve městech Spojených států klesl
+          podíl těchto úmrtí z 1,70 % v roce 1975 na 0,53 % v roce 2004. Domácností s klimatizací mezitím
+          výrazně přibylo, rozdílům v jejím rozšíření však autoři připsali asi šestinu poklesu. Podobný
+          podíl vyšel v Kanadě, Japonsku a Španělsku. Větší část tedy připadá na jiné způsoby přizpůsobení,
+          které studie neoddělila. <SourceLink id={sera}>(Sera a kol. 2020, výsledky)</SourceLink>
+        </p>
+
+        <h2 id="vyvoj">Vývoj v Česku</h2>
+        <h3 id="cesko-po-letech">Celá země od roku 1994</h3>
+        <p>
+          Od roku 2005 úmrtí z horka v Česku přibylo. V letech 2005–2015 jim náš výpočet připisuje průměrně
+          734 úmrtí ročně, v letech 2016–2026 už 947. Přepočteno na milion obyvatel roste odhad asi o 20
+          úmrtí za desetiletí (2–38). Pro starší období máme jen součty za vlny veder. Podle nich se první a
+          druhá polovina let 1994–2015 nelišila, protože mimořádný rok 2015 vyvážil stejně mimořádný rok
+          1994. <SourceLink id={own}>(vlastní výpočet)</SourceLink> <SourceLink id={urban2017Data}>(Urban a
+          kol. 2017, tabulka S2)</SourceLink>
+        </p>
+        <HeatFigure id="graf-vyvoj" file="vyvoj" height={520} alt="Dva sloupcové grafy. Během vln veder bylo v roce 1994 198 úmrtí navíc na milion obyvatel a v roce 2015 152, v ostatních letech do roku 2015 nejvýš 80. Vlastní odhad za všechny teplé dny je nejvyšší v letech 2015 se 138, 2024 se 127 a 2026 se 125 úmrtími na milion.">
+          <b>Úmrtí z horka po letech.</b> Nahoře úmrtí navíc během vln veder podle Urbanova týmu, sečtená za
+          rok. Dole náš odhad ze všech teplých dnů, proto šrafovaně a s 95% intervalem. Obojí na milion
+          obyvatel. Oba grafy počítají jiný výběr dnů, porovnávejte tedy roky uvnitř jednoho grafu, nikoli
+          výšku sloupců mezi grafy. V letech 2005–2015 spolu oba průběhy těsně souvisejí, korelace je
+          0,93. <SourceLink id={urban2017Data}>(Urban a kol. 2017, CC BY
+          4.0)</SourceLink> <SourceLink id={own}>(vlastní odhad)</SourceLink>{" "}
+          <a className="text-link" href={media + "/odhad-po-letech.csv"} download>odhad po letech (CSV)</a>.
+        </HeatFigure>
+        <p>
+          Nejtěžším rokem zůstává 2015 s odhadem 1 454 úmrtí (1 113–1 786). Následují roky 2024 a 2026, oba
+          s necelými 1 400 úmrtími. Intervaly se překrývají a při jiném nastavení výpočtu si tyto tři roky
+          místa vymění, takže jejich vzájemné pořadí jisté není. Údaje za poslední roky jsou navíc
+          předběžné. Při všech zkoušených nastaveních ale patří roky 2015 a 2026 mezi tři
+          nejtěžší. <SourceLink id={own}>(vlastní výpočet, oddíl
+          citlivost)</SourceLink> <SourceLink id={eurostat}>(Eurostat, předběžná data)</SourceLink>
+        </p>
+        <p>
+          Růst způsobilo hlavně přibývající teplo. Mezi oběma jedenáctiletími se zátěž, tedy součet stupňů
+          nad 18,1 °C, zvětšila o čtvrtinu. Počet úmrtí, který by v týchž týdnech odpovídal létu bez horka,
+          vzrostl jen o 3 %. Lidí od 85 let přitom mezi roky 2005 a 2025 přibylo na více než dvojnásobek.
+          Stárnutí země se v součtu téměř neprojevilo, protože zároveň musela klesat úmrtnost lidí stejného
+          věku. Změnou evidence růst vysvětlit nejde, protože vycházíme z počtu všech zemřelých, nikoli z
+          hlášených případů horka. <SourceLink id={own}>(vlastní
+          výpočet)</SourceLink> <SourceLink id={eurostat}>(Eurostat, úmrtí a obyvatelstvo)</SourceLink>
+        </p>
+        <p>
+          Lepší ochrana se v českém součtu zatím spolehlivě neprojevila. Týden průměrně o sedm stupňů
+          teplejší než 18,1 °C zvyšoval v prvním období riziko úmrtí asi o 21 %, v druhém o 16 %. Zmenšil se
+          však i pokles, který po horku následuje. Když sečteme všechny tři týdny, rozdíl mezi obdobími
+          zmizí v nejistotě. Výpočet proto neumí říct, zda lidé horko opravdu přečkávají lépe, nebo zda jen
+          umírají později. <SourceLink id={own}>(vlastní výpočet, změna odezvy)</SourceLink>
+        </p>
+        <h3 id="praha">Praha od roku 1982</h3>
+        <p>
+          V Praze úmrtí z horka nejdřív ubylo a potom znovu přibylo. V 90. letech střední odhad klesl,
+          přestože dnů ve vlnách veder bylo skoro dvakrát víc než v předchozím desetiletí. V letech
+          2010–2019 se počet těchto dnů opět zdvojnásobil a úmrtí připsaných horku bylo nejvíc za celé
+          období. Intervaly jednotlivých desetiletí se ovšem částečně
+          překrývají. <SourceLink id={prague}>(Urban a kol. 2022, tabulky 1 a 2)</SourceLink>
+        </p>
+        <HeatFigure id="graf-praha" file="praha" height={350} alt="Úmrtí připsaná horku v Praze za sezónu: 61 v letech 1982 až 1989, 43 v letech 1990 až 1999, 53 v letech 2000 až 2009 a 86 v letech 2010 až 2019. Dnů ve vlnách veder bylo ročně 2,6, 4,9, 5,1 a 11.">
+          <b>Praha po desetiletích.</b> Šrafované sloupce jsou odhady úmrtí připsaných horku za jednu sezónu
+          od května do září, úsečky jejich 95% intervaly. Osa začíná na nule. Pod obdobím je průměrný počet
+          dnů ve vlnách veder za rok. <SourceLink id={prague}>(Urban a kol. 2022)</SourceLink>
+        </HeatFigure>
         <figure className="method-data-output method-data-output--compact">
           <div className="method-data-output__table-wrap">
             <table aria-describedby="praha-desetileti-podklad">
@@ -348,222 +685,342 @@ export function HeatMortalityArticle() {
                   <th scope="col">Období</th>
                   <th scope="col">Průměrná teplota</th>
                   <th scope="col">Dny ve vlnách veder za rok</th>
-                  <th scope="col">Úmrtí připsaná horku za sezonu</th>
+                  <th scope="col">Úmrtí připsaná horku za sezónu</th>
                   <th scope="col">Podíl na všech úmrtích</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><th scope="row">1982–1989</th><td>15,3 °C</td><td>2,6</td><td>61 (32–89)</td><td>0,90 %</td></tr>
-                <tr><th scope="row">1990–1999</th><td>15,7 °C</td><td>4,9</td><td>43 (20–65)</td><td>0,73 %</td></tr>
-                <tr><th scope="row">2000–2009</th><td>16,5 °C</td><td>5,1</td><td>53 (29–74)</td><td>1,03 %</td></tr>
-                <tr><th scope="row">2010–2019</th><td>16,9 °C</td><td>11,0</td><td>86 (64–107)</td><td>1,75 %</td></tr>
+                {pragueDecades.map(([period, temperature, days, deaths, share]) => (
+                  <tr key={period}><th scope="row">{period}</th><td>{temperature}</td><td>{days}</td><td>{deaths}</td><td>{share}</td></tr>
+                ))}
               </tbody>
             </table>
           </div>
           <figcaption id="praha-desetileti-podklad">
-            Teplá část roku trvá od května do září. V závorkách jsou 95% intervaly spolehlivosti.
-            Podíl se počítá ze všech úmrtí v teplé části roku.{" "}
-            <SourceLink id="DOI_10_1016_j_uclim_2022_101197">(tabulky 1 a 2)</SourceLink>
+            Květen až září, teplota ze stanice Praha-Ruzyně. V závorkách 95% intervaly. Podíl se počítá ze
+            všech úmrtí v teplé části roku. <SourceLink id={prague}>(tabulky 1 a 2)</SourceLink>
           </figcaption>
         </figure>
         <p>
-          V 90. letech úmrtí připsaných horku ubylo, přestože dnů ve vlnách veder přibylo.
-          V posledním desetiletí se vývoj obrátil. Při teplotě, kterou překročilo jen nejteplejší
-          procento dnů, bylo riziko úmrtí vyšší o 50 % (33–69 %). V předchozích třech
-          desetiletích to bylo o 19 až 24 %. Nejvyšší roční odhad patří roku 2015, kdy model
-          připsal horku 271 úmrtí.{" "}
-          <SourceLink id="DOI_10_1016_j_uclim_2022_101197">(relativní riziko a roční odhady)</SourceLink>
-        </p>
-        <p>
-          Rozdíl mezi posledním desetiletím a staršími obdobími leží na hranici statistické
-          průkaznosti. Jako možné příčiny autoři uvádějí delší a silnější vedra, stárnutí
-          obyvatel a to, že Česku chyběl systém varování navázaný na zdravotní opatření.
-          Studie vychází z jediné stanice a před rokem 1994 neměla údaje o věku zemřelých.
-          Ukazuje přesto, že pokles z 90. let nebyl trvalý.{" "}
-          <SourceLink id="DOI_10_1016_j_uclim_2022_101197">(tabulka 3 a diskuse)</SourceLink>
+          V posledním desetiletí se zvýšilo i riziko při stejně výjimečném horku. V den teplejší než 99 %
+          dnů sezóny bylo v letech 2010–2019 vyšší o 50 % (33–69), v dřívějších desetiletích o 19 až 24 %.
+          Rozdíl leží na hranici statistické průkaznosti. Jako možné příčiny autoři uvádějí delší a silnější
+          vedra, stárnutí obyvatel a chybějící návaznost varování na zdravotní péči. Údaje o věku zemřelých
+          ale před rokem 1994 neměli, takže vliv stárnutí ověřit nemohli. <SourceLink id={prague}>(Urban a
+          kol. 2022, tabulka 3 a diskuse)</SourceLink>
         </p>
 
-        <h2 id="prehledove-studie">Přehledové studie</h2>
+        <h2 id="prehledove-studie">Přehledové studie a rozdíly výsledků</h2>
         <p>
-          Souvislost mezi horkem a nemocemi srdce prověřila Aditi Bunker s kolegy u lidí od
-          65 let. V přehledu shromáždili 25 prací o úmrtnosti, které sledovaly teplotu
-          a konkrétní příčiny úmrtí. Když spojili výsledky pro oběhové nemoci, které šlo
-          přepočítat na rozdíl jednoho stupně, vycházel v horkém počasí
-          na každý další stupeň nárůst rizika úmrtí na nemoci srdce a cév o 3,44 %
-          (95% rozmezí 3,10–3,78 %). Rozmezí vyjadřuje nejistotu společného odhadu. Jednotlivé
-          studie pracovaly s různými místními teplotami a délkou sledování.{" "}
-          <SourceLink id="DOI_10_1016_j_ebiom_2016_02_034">(Bunker a kol., metody a souhrn výsledků)</SourceLink>
+          Souhrny prací z různých zemí potvrzují směr vztahu, velikost ale udávají různě. U lidí od 65 let
+          shromáždil systematický přehled Aditi Bunker a kolegů 25 prací o úmrtnosti. Na každý stupeň v
+          teplém počasí v nich vycházelo riziko úmrtí na nemoci srdce a cév průměrně o 3,44 % vyšší
+          (3,10–3,78). Interval vyjadřuje nejistotu společného průměru. Jednotlivé studie se mezi sebou liší
+          víc, protože začínají počítat od jiné teploty a sledují jiný počet
+          dnů. <SourceLink id={bunker}>(Bunker a kol. 2016)</SourceLink>
         </p>
         <p>
-          Asya Dimitrova a její kolegové vybrali 27 prací o teplotě a úmrtnosti v jižní Asii.
-          Do společného výpočtu vztahu denní teploty k úmrtnosti jich mohli zahrnout pět.
-          Při vysokých teplotách riziko rostlo, ale studie jednotlivých vln veder se lišily
-          výběrem srovnávacích dnů a pokrývaly jen některé oblasti. Autoři proto pokládali
-          důkazy za nedostatečné pro společný závěr o velikosti dopadu vln veder v celé jižní
-          Asii. Přehled už zahrnuje i studii z Ahmadábádu.{" "}
-          <SourceLink id="DOI_10_1016_j_envint_2020_106170">(Dimitrova a kol., výběr studií a obrázek 4)</SourceLink>
+          Pro část světa se společná velikost dosud určit nedá. Přehled z jižní Asie vybral 27 prací o
+          teplotě a úmrtnosti a jen pět z nich šlo spojit do jednoho výpočtu. Riziko při vysokých teplotách
+          rostlo, studie vln veder se však lišily výběrem srovnávacích dnů a velké oblasti nepokrývaly
+          vůbec. Přehled zahrnuje i práci z Ahmadábádu, není tedy jejím nezávislým
+          potvrzením. <SourceLink id={dimitrova}>(Dimitrova a kol. 2021)</SourceLink>
         </p>
         <p>
-          Aurelio Tobías a jeho kolegové prošli 41 prací a na datech ze Španělska ukázali, jak
-          velký rozdíl může způsobit volba srovnávací teploty. Vzali stejné mimořádně horké dny
-          léta 2022 s průměrnou teplotou nad 26,6 °C. Vůči teplotě nejnižší úmrtnosti (20 °C)
-          jim pro tyto dny vyšlo 11 662 úmrtí navíc (9 800–15 014). Když počítali pouze
-          dodatečný vliv oteplení nad hranici 26,6 °C, odhad klesl na 3 220 (1 520–3 831).
-          V prvním odhadu je zahrnutá i zátěž, kterou by obyvatelé zažívali už při 26,6 °C.
-          Každý výpočet tedy odpovídá na jinou otázku o témže létě.{" "}
-          <SourceLink id="DOI_10_1007_s40572_026_00571_5">(Tobías a kol., výběr prací a tabulka 4)</SourceLink>
+          Největší rozdíly vytváří volba stavu, se kterým horko srovnáváme. Aurelio Tobías a jeho kolegové
+          to po rozboru 41 prací ukázali na španělském létě 2022. Vůči teplotě s nejnižší úmrtností, 20 °C,
+          připsali mimořádně horkým dnům 11 662 úmrtí. Když počítali jen to, co přidalo oteplení nad 26,6
+          °C, zbylo 3 220. Oba výsledky jsou správné, každý ale odpovídá na jinou otázku. Následující
+          tabulka proto u hlavních prací uvádí i to, s čím srovnávají. <SourceLink id={tobias}>(Tobías a
+          kol. 2026, tabulka 4)</SourceLink>
         </p>
-
-        <h2 id="podil-oteplovani">Podíl oteplování</h2>
-        <h3 id="praha-2000-2025">Praha v letech 2000–2025</h3>
-        <p>
-          I před průmyslovou revolucí přicházela vedra. K odhadu lidského podílu proto
-          potřebujeme vědět, jak horké by stejné letní dny byly bez člověkem způsobeného
-          oteplování. Tým Clair Barnes takové srovnání připravil pro 854 evropských měst.
-          Z měření a klimatických modelů odhadl, o kolik lidský vliv posunul místní teplotu.
-          Pak pro skutečné a pro odpovídající chladnější podmínky spočítal očekávaná úmrtí
-          z horka. V obou výpočtech ponechal stejný počet obyvatel, výchozí úmrtnost i závislost
-          rizika na místní teplotě. Rozdíl tak připadá na změnu teploty.{" "}
-          <SourceLink id="DOI_10_1038_s44360_026_00209_8">(Barnes a kol., metodika)</SourceLink>{" "}
-          <SourceLink id="DOI_10_5281_zenodo_22228326">(teplotní data a výpočty autorů)</SourceLink>
-        </p>
-        <p>
-          Pro osoby od 20 let na území Prahy vymezeném ve studii vyšlo v průměru za jedno léto
-          v letech 2000–2025 odhadem 62 úmrtí souvisejících s horkem (95% rozmezí 38–96). Z nich model připisuje
-          člověkem způsobenému oteplování 39 (23–59). Obě čísla se vztahují k červnu až srpnu
-          a při výpočtu se předpokládá, že se schopnost obyvatel snášet horko v čase nemění.
-          Pro posouzení jediné vlny veder v celé republice by výpočet
-          musel použít teploty právě z jejích dnů a údaje také za obyvatele ostatních měst a venkova.{" "}
-          <SourceLink id="DOI_10_1038_s44360_026_00209_8">(rozšířená tabulka 2, řádek Prague)</SourceLink>
-        </p>
-
-        <h3 id="svet-1991-2018">Města a oblasti ve 43 zemích</h3>
-        <p>
-          Podobné srovnání udělal tým Any Marie Vicedo-Cabrera pro 732 míst ve 43 zemích
-          v letech 1991–2018. Spočítal úmrtí z horka při skutečných teplotách a při teplotách
-          ze simulací klimatu bez lidského vlivu. V průměru všech míst připsal lidskému
-          oteplování 37,0 % úmrtí z horka v teplé části roku. Mezi zeměmi se podíl pohyboval
-          od 20,5 do 76,3 %. Česko ve studii zastupují čtyři místa s daty z let 1994–2015.
-          Jejich hodnoty uvádí jen příloha.{" "}
-          <SourceLink id="DOI_10_1038_s41558_021_01058_x">(Vicedo-Cabrera a kol., výsledky)</SourceLink>
-        </p>
-        <p>
-          Autoři upozorňují na dvě meze. Chybějí data z velké části Afriky a jižní Asie.
-          Výpočet také předpokládá, že lidé byli po celé období na horko stejně citliví.
-          <a href="#vyvoj">Pražská desetiletí</a> i <a href="#francie-2003-a-2006">Francie
-          po roce 2003</a> přitom ukazují, že se citlivost mění.{" "}
-          <SourceLink id="DOI_10_1038_s41558_021_01058_x">(diskuse a meze)</SourceLink>
-        </p>
-
-        <h2 id="vyhled">Výhled do konce století</h2>
-        <p>
-          V teplejším klimatu přibude horkých dnů a ubude mrazivých. Tým Pierra Masselota
-          proto pro 854 evropských měst ve 30 zemích spočítal obě strany bilance až do roku
-          2099. Zahrnul města nad 50 000 obyvatel a lidi od 20 let. Počítal se stárnutím
-          obyvatel a se třemi scénáři emisí. Bez přizpůsobení horku přibylo
-          ve všech scénářích úmrtí z horka víc, než kolik ubylo úmrtí z chladu.{" "}
-          <SourceLink id="DOI_10_1038_s41591_024_03452_2">(Masselot a kol., abstrakt, výsledky a metody)</SourceLink>
-        </p>
-        <p>
-          Ve scénáři s vysokými emisemi (SSP3-7.0) a bez přizpůsobení horku vychází pro roky
-          2095–2099 ročně o 45,4 úmrtí na 100 000 obyvatel víc (95% rozmezí 0,7–106,0).
-          Za celé období 2015–2099 jde o 2 345 410 úmrtí navíc (327 603–4 775 853).
-          Ve scénáři s nízkými emisemi (SSP1-2.6) vychází 616 798 úmrtí navíc. Rozmezí tu
-          ale sahá od úbytku 790 865 po přírůstek 2 411 446. Při nízkých emisích tedy
-          výpočet nedává jistotu ani o směru změny.{" "}
-          <SourceLink id="DOI_10_1038_s41591_024_03452_2">(souhrnné výsledky)</SourceLink>
-        </p>
-        <figure className="method-data-output method-data-output--compact">
+        <figure className="method-data-output">
           <div className="method-data-output__table-wrap">
-            <table aria-describedby="vyhled-cesko-podklad">
-              <caption>Česká města ve scénáři SSP3-7.0 bez přizpůsobení</caption>
+            <table aria-describedby="definice-podklad">
+              <caption>Co jednotlivé výsledky znamenají</caption>
               <thead>
                 <tr>
-                  <th scope="col">Období</th>
-                  <th scope="col">Chlad</th>
-                  <th scope="col">Horko</th>
-                  <th scope="col">Výsledná změna</th>
+                  <th scope="col">Místo a období</th>
+                  <th scope="col">Co je horko</th>
+                  <th scope="col">Sledovaný následek</th>
+                  <th scope="col">S čím se srovnává</th>
+                  <th scope="col">Výsledek</th>
+                  <th scope="col">Zdroj</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><th scope="row">2050–2054</th><td>−22,6 (−48,2 až −6,3)</td><td>+20,5 (2,0 až 56,6)</td><td>−2,1 (−22,8 až 30,4)</td></tr>
-                <tr><th scope="row">2095–2099</th><td>−42,7 (−68,8 až −21,1)</td><td>+74,1 (18,0 až 177,9)</td><td>+31,5 (−22,5 až 126,9)</td></tr>
+                {definitions.map(([place, heat, outcome, comparison, result, id, label]) => (
+                  <tr key={place}><th scope="row">{place}</th><td>{heat}</td><td>{outcome}</td><td>{comparison}</td><td>{result}</td><td><SourceLink id={id}>{label}</SourceLink></td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <figcaption id="definice-podklad">
+            Procenta vyjadřují zvýšení proti stavu ve čtvrtém sloupci. V závorkách 95% intervaly. České
+            studie čerpají ze stejné národní evidence úmrtí, jejich shoda tedy potvrzuje postup, nikoli
+            nezávislá data.
+          </figcaption>
+        </figure>
+        <p>
+          V Česku se výpočty celoročního následku liší asi dvojnásobně. Janošův tým připsal horku průměrně
+          406 úmrtí za rok, náš výpočet 840. Část rozdílu vysvětlují roky, protože naše období zahrnuje víc
+          horkých lét. Větší část zřejmě plyne z postupu. Náš výpočet pracuje s týdny a teplu připíše vše,
+          co s ním v létě kolísá. Janošův sleduje jednotlivé dny a odečítá i úmrtí, která by přišla během
+          tří týdnů. Rozhodl by výpočet z denních dat pro stejné roky, který by obě metody použil vedle
+          sebe. <SourceLink id={janos2023}>(Janoš a kol. 2023)</SourceLink> <SourceLink id={own}>(vlastní
+          výpočet)</SourceLink>
+        </p>
+        <p>
+          Pro odpověď tohoto článku z toho plynou dvě věci. Směr vztahu, vyšší riziko starých lidí a
+          mimořádnost let 1994 a 2015 vycházejí shodně ve všech českých pracích. Přesný počet úmrtí za rok
+          naproti tomu závisí na postupu. Mluvíme proto o několika stech úmrtí za běžné léto a naše vlastní
+          čísla používáme hlavně k porovnání jednotlivých let. <SourceLink id={urban2017}>(Urban a kol.
+          2017)</SourceLink> <SourceLink id={vesier}>(Vésier a Urban 2023)</SourceLink>
+        </p>
+
+        <h2 id="podil-oteplovani">Vliv oteplování způsobeného člověkem</h2>
+        <h3 id="praha-2000-2025">Česká města v letech 2000–2026</h3>
+        <p>
+          Asi tři pětiny úmrtí z horka v českých městech by bez oteplení způsobeného člověkem nenastaly.
+          Vychází to z výpočtu týmu Clair Barnes pro stovky evropských měst. V letech 2000–2025 připadlo na
+          českou část souboru průměrně 193 úmrtí za léto (118–288). Oteplení z nich studie připsala 119
+          (70–175), tedy 63 %. Pro samotnou Prahu vychází stejný podíl. Údaje se týkají lidí od 20 let a
+          měsíců června až srpna. <SourceLink id={barnes}>(Barnes a kol. 2026, tabulka 2 a rozšířená tabulka
+          2)</SourceLink>
+        </p>
+        <p>
+          Podíl vznikl srovnáním dvou klimat. Vedra přicházela i před průmyslovou revolucí, proto autoři
+          potřebovali vědět, jak teplé by byly tytéž letní dny bez lidského vlivu. Z měření a klimatických
+          modelů odhadli, o kolik člověk místní teplotu zvýšil, a tento rozdíl od skutečných teplot
+          odečetli. Pro obě teploty pak spočítali úmrtí stejným postupem, se stejným počtem obyvatel a
+          stejnou citlivostí na horko. Rozdíl mezi výsledky tak připadá jen na změnu
+          teploty. <SourceLink id={barnes}>(Barnes a kol. 2026,
+          metody)</SourceLink> <SourceLink id={barnesData}>(data a výpočty autorů)</SourceLink>
+        </p>
+        <HeatFigure id="graf-podil" file="podil-oteplovani" height={412} alt="Úmrtí připsaná horku ve skutečném klimatu a v klimatu bez člověkem způsobeného oteplení. Praha v letech 2000 až 2025: 62 a 23 za léto. Česká města ve stejných letech: 193 a 74. Česká města v létě 2026: 701 a 276.">
+          <b>Skutečné klima a klima bez vlivu člověka.</b> Plný sloupec je odhad úmrtí z horka za jedno léto
+          při skutečných teplotách, úsečka jeho 95% interval. Šrafovaný sloupec ukazuje, kolik by zbylo bez
+          člověkem způsobeného oteplení. Spočítali jsme jej jako rozdíl obou středních odhadů, proto nemá
+          vlastní interval. Lidé od 20 let, červen až srpen. <SourceLink id={barnes}>(Barnes a kol. 2026,
+          léta 2000–2025, CC BY 4.0)</SourceLink> <SourceLink id={barnes2026}>(Barnes a kol. 2026, léto
+          2026, CC BY 4.0)</SourceLink>
+        </HeatFigure>
+        <p>
+          V mimořádně horkém létě 2026 byl počet těchto úmrtí víc než trojnásobný. Pro česká města vychází
+          701 úmrtí (472–896) a oteplení odpovídá 425 z nich (276–569). Bez lidského vlivu by tyto letní dny
+          byly podle autorů v průměru o 2,8 °C chladnější. Podíl 62 % se od dlouhodobého průměru skoro
+          neliší. V horkém létě totiž roste jak část, která by nastala i bez oteplení, tak část připsaná
+          člověku. <SourceLink id={barnes2026}>(Barnes a kol. 2026, tabulka 1 a rozšířená tabulka
+          1)</SourceLink>
+        </p>
+        <h3 id="svet-1991-2018">Města a oblasti ve 43 zemích</h3>
+        <p>
+          Starší celosvětový výpočet dospěl k podílu menšímu. Pro stovky míst ve 43 zemích připsal v letech
+          1991–2018 lidskému oteplování průměrně 37 % úmrtí z horka, v jednotlivých zemích 20,5 až 76,3 %.
+          Česko v něm zastupují čtyři místa, jejichž hodnoty uvádí jen příloha. Nižší číslo se dá čekat,
+          protože studie končí rokem 2018 a oteplení od té doby pokračovalo. V evropských městech stoupl
+          vypočtený podíl z 39 % v roce 2000 na 68 % v roce 2025. <SourceLink id={vicedo}>(Vicedo-Cabrera a
+          kol. 2021)</SourceLink> <SourceLink id={barnes}>(Barnes a kol. 2026, rozšířená tabulka
+          1)</SourceLink>
+        </p>
+        <h3 id="konec-cesty">Kde doložená cesta končí</h3>
+        <p>
+          Pro celé Česko ani pro srpen 2015 podíl oteplování na úmrtích vyčíslený není. Známe jej pro
+          teplotu a pro úmrtí v osmnácti větších městech. Pro venkov a menší města chybí stejný výpočet s
+          místními teplotami a místní úmrtností. Pro jednu vlnu by bylo potřeba dosadit teploty právě jejích
+          dnů. Srpen 2015 proto v tomto článku dokládá, co takové vedro způsobí, nikoli to, kolik z jeho
+          obětí připadá na změnu klimatu. <SourceLink id={barnes2026}>(Barnes a kol. 2026, rozšířená tabulka
+          1)</SourceLink>
+        </p>
+        <p>
+          Teplejší zimy naopak část úmrtí ubírají. Ve světovém odhadu klesl mezi roky 2000–2003 a 2016–2019
+          podíl úmrtí spojených s chladem o 0,51 procentního bodu, u horka vzrostl o 0,21 bodu. Studie
+          sledovala vývoj v čase a lidský vliv v něm neoddělila. Pro Česko výpočet, který by určil, kolika
+          zimním úmrtím oteplení způsobené člověkem zabránilo, neznáme. Celou bilanci tak zatím popisují jen
+          výhledy do budoucna. <SourceLink id={zhao}>(Zhao a kol. 2021, vývoj 2000–2019)</SourceLink>
+        </p>
+
+        <h2 id="vyhled">Výhled do konce století</h2>
+        <h3 id="vyhled-horko">Úmrtí z horka</h3>
+        <p>
+          Do konce století vychází v Česku úmrtí z horka několikanásobně víc než kolem přelomu tisíciletí.
+          Tým Falak Naz spojil krajské záznamy o úmrtích s deseti regionálními klimatickými modely. Použil
+          dva průběhy budoucích emisí, střední (RCP4.5) a velmi vysoké (RCP8.5). Výchozím stavem jsou roky
+          1994–2005 s 20 úmrtími na milion obyvatel za rok. Kdyby obyvatel ani jejich věku nepřibylo,
+          stouplo by toto číslo na konci století na 50 při středních a na 90 při velmi vysokých
+          emisích. <SourceLink id={naz}>(Naz a kol. 2026, tabulka 1)</SourceLink>
+        </p>
+        <HeatFigure id="graf-vyhled" file="vyhled" height={552} alt="Úmrtí připsaná horku v Česku na milion obyvatel za rok. Výchozí období 1994 až 2005 má 20. Při středních emisích vychází pro roky 2085 až 2096 bez změny obyvatelstva 50 a se stárnutím 100. Při velmi vysokých emisích 90 a 200.">
+          <b>Výhled pro Česko.</b> Svislá osa udává úmrtí připsaná horku na milion obyvatel za rok. Všechny
+          body jsou výpočty, čtvereček platí pro výchozí období. Prázdná kolečka předpokládají dnešní počet
+          a věk obyvatel, plná jejich stárnutí. Úsečky jsou 95% intervaly, které zahrnují nejistotu vztahu
+          mezi teplotou a úmrtností i rozdíly deseti modelů. Přizpůsobení se nepředpokládá. Původní údaje na
+          100 000 obyvatel jsme vynásobili deseti. <SourceLink id={naz}>(Naz a kol. 2026, CC BY
+          4.0)</SourceLink>
+        </HeatFigure>
+        <p>
+          Stárnutí obyvatelstva toto číslo ještě zhruba zdvojnásobí. Při středních emisích by na konci
+          století připadlo na horko 100 úmrtí na milion (40–160), při velmi vysokých 200 (90–300). Do
+          poloviny století se oba průběhy emisí skoro neliší, rozhoduje zatím stárnutí. Později přidává
+          velký rozdíl i oteplování. Autoři přitom počítají s tím, že lidé budou na horko stejně citliví
+          jako dnes. Lepší ochrana by čísla snížila, o kolik, tento výpočet
+          neříká. <SourceLink id={naz}>(Naz a kol. 2026, tabulka 1 a oddíl 4)</SourceLink>
+        </p>
+        <h3 id="chlad-a-horko">Chlad a celková bilance</h3>
+        <p>
+          V českých městech se přírůstek úmrtí z horka a úbytek úmrtí z chladu v polovině století zhruba
+          vyrovnají. Na jeho konci při vysokých emisích převažuje horko, interval výsledku však zahrnuje i
+          nulu. Samotné oteplení počet úmrtí spojených s chladem v Česku snižuje. Ve stárnoucí zemi jich
+          přesto přibývá, protože chladem trpí nejvíc staří lidé. Tabulka srovnává dvě studie na společném
+          základu jednoho milionu obyvatel. První uvádí celkové hodnoty, druhá jen změnu, kterou způsobí
+          oteplení. <SourceLink id={naz}>(Naz a kol. 2026, tabulky 1 a
+          2)</SourceLink> <SourceLink id={masselot}>(Masselot a kol. 2025, tabulka 1)</SourceLink>
+        </p>
+        <figure className="method-data-output">
+          <div className="method-data-output__table-wrap">
+            <table aria-describedby="vyhled-cesko-podklad">
+              <caption>Úmrtí z horka a z chladu na milion obyvatel za rok, bez přizpůsobení</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Území a období</th>
+                  <th scope="col">Předpoklad</th>
+                  <th scope="col">Horko</th>
+                  <th scope="col">Chlad</th>
+                  <th scope="col">Dohromady</th>
+                  <th scope="col">Zdroj</th>
+                </tr>
+              </thead>
+              <tbody>
+                {balance.map(([place, assumption, heat, cold, net, id, label]) => (
+                  <tr key={place + assumption}><th scope="row">{place}</th><td>{assumption}</td><td>{heat}</td><td>{cold}</td><td>{net}</td><td><SourceLink id={id}>{label}</SourceLink></td></tr>
+                ))}
               </tbody>
             </table>
           </div>
           <figcaption id="vyhled-cesko-podklad">
-            Změna ročního počtu úmrtí na 100 000 obyvatel oproti stavu bez další změny klimatu.
-            V závorkách jsou 95% intervaly. Řádek Czechia shrnuje česká města zahrnutá do studie.{" "}
-            <SourceLink id="DOI_10_1038_s41591_024_03452_2">(tabulka 1)</SourceLink>
+            V závorkách 95% intervaly. První studie zahrnuje celou zemi a velmi vysoké emise označuje
+            RCP8.5. Druhá zahrnuje města nad 50 000 obyvatel a lidi od 20 let, vysoké emise označuje
+            SSP3-7.0 a hodnoty jsou změnou proti stavu bez dalšího oteplování. Původní údaje na 100 000
+            obyvatel jsme vynásobili deseti. Součty se mohou lišit zaokrouhlením.
           </figcaption>
         </figure>
         <p>
-          V českých městech se v polovině století obě změny zhruba vyrovnávají. Na konci
-          století převažuje přírůstek z horka, rozmezí výsledné změny však zahrnuje i nulu.
-          V Evropě se výsledek liší podle polohy. Jižní Evropě vychází na konci století
-          přírůstek 124,0 úmrtí na 100 000 obyvatel (27,9–220,3), severní Evropě úbytek
-          4,9 (od úbytku 34,8 po přírůstek 38,3).{" "}
-          <SourceLink id="DOI_10_1038_s41591_024_03452_2">(tabulka 1, regiony)</SourceLink>
+          Obě práce se shodují na růstu úmrtí z horka, v jeho velikosti se ale několikanásobně liší. Pro
+          česká města vychází na konci století o 741 úmrtí na milion víc (180–1 779), pro celou zemi při
+          velmi vysokých emisích nejvýš 200. Městská studie používá jiný scénář emisí i vývoje obyvatelstva
+          a jinak odhaduje riziko při teplotách, které v Česku dosud nenastaly. Která se blíží skutečnosti
+          víc, z dnešních dat určit nejde. Spolehlivější je proto směr a pořadí scénářů než konkrétní
+          počet. <SourceLink id={masselot}>(Masselot a kol. 2025)</SourceLink> <SourceLink id={naz}>(Naz a
+          kol. 2026)</SourceLink>
         </p>
         <p>
-          Autoři zkoušeli také, co by změnilo přizpůsobení. Snížili nárůst rizika nad teplotou
-          nejnižší úmrtnosti o 10, 50 a 90 %. Poloviční snížení stačilo k obratu výsledné změny
-          ve dvou mírnějších scénářích. Ve scénáři SSP3-7.0 by bylo potřeba snížení o 90 %.
-          Jde o obecné výpočty bez konkrétních opatření. Studie nezahrnuje vlhkost vzduchu
-          ani venkov a menší města, kde žije asi 60 % obyvatel sledovaných zemí.{" "}
-          <SourceLink id="DOI_10_1038_s41591_024_03452_2">(scénáře přizpůsobení a meze)</SourceLink>
+          Přizpůsobení by muselo být při vysokých emisích velmi silné. Městská studie vyzkoušela, co by se
+          stalo, kdyby riziko z horka kleslo o desetinu, o polovinu a o devět desetin. Poloviční snížení
+          stačilo k tomu, aby v Evropě při nízkých a středních emisích ubylo víc úmrtí z chladu, než přibylo
+          z horka. Při vysokých emisích by k tomu bylo potřeba snížení o 90 %. Pro srovnání, plány ochrany
+          dosud přinesly pokles asi o čtvrtinu. <SourceLink id={masselot}>(Masselot a kol. 2025, scénáře
+          přizpůsobení)</SourceLink> <SourceLink id={plans}>(Urban a kol. 2025)</SourceLink>
         </p>
+
+        <h2 id="nejistoty">Na čem spolehlivost odpovědi závisí</h2>
+        <p>
+          Počty zemřelých jsou v Česku úplné a dva samostatně zveřejňované soubory se u srpna 2015 přesně
+          shodují. Nejistý je počet úmrtí, který by nastal bez horka, protože jej nikdo nemůže změřit. Podle
+          zvoleného postupu proto vychází roční následek mezi čtyřmi sty a necelým tisícem úmrtí. Vývoj od
+          roku 2005 závisí na jediném způsobu výpočtu a na krátkém období. Podíl oteplování stojí na
+          předpokladu, že se citlivost lidí na horko neměnila, a pro venkov není znám vůbec.
+        </p>
+        <details className="method-details">
+          <summary>Rozbor nejistot</summary>
+          <p>
+            <b>Evidence úmrtí.</b> Součty podle dne a týdne patří k nejúplnějším zdravotním údajům. Týdenní
+            údaje za poslední roky označuje Eurostat jako předběžné a může je opravit. Příčiny úmrtí jsou
+            méně spolehlivé, proto se o ně hlavní výsledky neopírají. <SourceLink id={eurostat}>(Eurostat,
+            demo_r_mwk_05)</SourceLink>
+          </p>
+          <p>
+            <b>Teplota.</b> Průměr čtrnácti stanic zastupuje celou zemi, ale neměří teplotu v bytech ani
+            rozdíly mezi městem a okolím. Ověřili jsme jej proti hodnotám Urbanova týmu z dvanácti stanic.
+            Hranice nejteplejších pěti procent dnů vyšla 21,3 °C místo 21,2 °C a průměr srpnové vlny shodně
+            26,0 °C. <SourceLink id={own}>(vlastní kontrola)</SourceLink> <SourceLink id={urban2017}>(Urban
+            a kol. 2017)</SourceLink>
+          </p>
+          <p>
+            <b>Vlastní odhad.</b> Týdenní počet úmrtí vysvětlujeme rokem, průběhem léta, který se může v
+            každém roce lišit, a teplem v témže a ve dvou předchozích týdnech. Práh 18,1 °C jsme převzali z
+            jiné studie, abychom jej nevybírali podle výsledku. Při prahu 17 a 20 °C, delším období nebo
+            strmějším růstu rizika vychází průměr mezi 638 a 950 úmrtími za rok. Interval 620–1 055 tyto
+            volby nezahrnuje. Teplo může v letních týdnech souviset i s dalšími vlivy, například s ozonem, a
+            výpočet je neoddělí. Léta 2020 a 2021 mohla ovlivnit epidemie
+            covidu-19. <SourceLink id={own}>(vlastní výpočet, oddíl citlivost)</SourceLink>
+          </p>
+          <p>
+            <b>Překryv studií.</b> Všechny české práce používají stejnou národní evidenci. Janošova studie,
+            Vésier s Urbanem i náš výpočet proto nejsou nezávislá měření. Nezávislou oporu dávají Francie,
+            Jižní Afrika a Latinská Amerika s vlastními záznamy. Obě evropské práce o létech 2022–2024
+            sdílejí velkou část dat. <SourceLink id={janos2025}>(Janoš a kol.
+            2025)</SourceLink> <SourceLink id={ballester}>(Ballester a kol. 2023)</SourceLink>
+          </p>
+          <p>
+            <b>Ochrana.</b> Plány nebyly zaváděny náhodně. Země je přijímaly po velkých vedrech, kdy se
+            zároveň měnilo chování lidí i péče. Autoři odečetli společný trend celé oblasti, místní souběžné
+            změny ale vyloučit nemohli. České číslo je odvozené z několika měst a z modelu společného pro
+            východní Evropu. <SourceLink id={plans}>(Urban a kol. 2025, oddíl 4.4)</SourceLink>
+          </p>
+          <p>
+            <b>Podíl člověka.</b> Interval 46 až 76 % pro česká města zahrnuje nejistotu vlivu na teplotu i
+            nejistotu křivky rizika. Autoři předpokládali, že obyvatelé reagují na horko po celou dobu
+            stejně a že by v chladnějším světě reagovali také tak. Kdyby lidé byli v chladnějším klimatu na
+            horko méně zvyklí, byl by podíl oteplování menší. <SourceLink id={barnes}>(Barnes a kol. 2026,
+            metody a diskuse)</SourceLink>
+          </p>
+          <p>
+            <b>Výhled.</b> Vypočtené intervaly nezahrnují přizpůsobení, budoucí zdravotní péči ani teploty
+            mimo dosavadní zkušenost. Scénář velmi vysokých emisí ukazuje horní část možného vývoje, nikoli
+            předpověď. <SourceLink id={naz}>(Naz a kol. 2026, oddíl 4)</SourceLink>
+          </p>
+        </details>
 
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
-            Za třináct srpnových dnů roku 2015 eviduje Česko 4 351 zemřelých. Vztah k horku
-            se ukáže až při srovnání s tím, kolik lidí by pravděpodobně zemřelo ve stejných dnech
-            bez vlny veder. Po zohlednění věku, roční doby a dne v týdnu byl denní počet úmrtí
-            z přirozených příčin v průměru o 20,4 % vyšší, než vědci očekávali. V roce 1994 byl denní nárůst
-            menší, ale vedro trvalo o pět dnů déle a za celou vlnu se úmrtí navíc nasčítalo víc.{" "}
-            <SourceLink id="DATA_UZIS_Denni_Umrti">(české denní záznamy)</SourceLink>{" "}
-            <SourceLink id="DOI_10_3390_ijerph14121562">(srovnání obou vln)</SourceLink>
+            Během třinácti horkých dnů v srpnu 2015 zemřelo v Česku 4 351 lidí. Ve dvou týdnech, do kterých
+            vlna patří, to bylo asi o osm set lidí víc, než odpovídalo létu bez horka, a denní počet úmrtí z
+            přirozených příčin převyšoval očekávání o 20,4 %. Ze 49 českých vln veder let 1994–2015 měla
+            větší následek jen osmnáctidenní vlna v roce 1994. <SourceLink id={uzis}>(ÚZIS, denní
+            počty)</SourceLink> <SourceLink id={own}>(vlastní
+            výpočet)</SourceLink> <SourceLink id={urban2017}>(Urban a kol. 2017)</SourceLink>
           </p>
           <p>
-            Vztah mezi horkem a úmrtností našli vědci také v jihoafrických okresech
-            a latinskoamerických městech s velmi odlišným klimatem. Jeho velikost závisí na
-            tom, vůči jaké teplotě riziko počítáme a koho sledujeme. V Česku se v průběhu
-            zkoumaných desetiletí při mimořádném horku rozdíl mezi lidmi ve věku 60–74 let
-            a lidmi od 90 let zvětšoval. Celostátní průměr proto sám nevystihuje riziko
-            nejstarších obyvatel.{" "}
-            <SourceLink id="DOI_10_1016_j_envres_2017_11_001">(Jižní Afrika)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1038_s41591_022_01872_6">(Latinská Amerika)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1093_ije_dyad141">(české věkové skupiny)</SourceLink>
+            Horko většinou zhorší nemoc, kterou člověk už má, a v úmrtním záznamu se samo neobjeví. Velikost
+            následku určuje hlavně teplo nasčítané za celou vlnu a zranitelnost lidí. První vedro v roce
+            škodí víc než další. V Česku je nejvyšší riziko u žen od 85 let, při průměrné denní teplotě 25,5
+            °C o 42 % vyšší než v době, kdy lidí umírá nejméně. <SourceLink id={france2003}>(Fouillet a kol.
+            2006)</SourceLink> <SourceLink id={vesier}>(Vésier a Urban 2023)</SourceLink>
           </p>
           <p>
-            Velikost dopadu není daná jen teplotou. V Česku vychází při stejném horku vyšší
-            riziko u žen než u mužů, nejvíc ve věku od 85 let. Ve Francii zemřelo za veder
-            roku 2006 asi o 4 400 lidí méně, než odpovídalo zkušenosti z let 1975–2003.
-            V Praze naopak riziko po poklesu v 90. letech znovu vzrostlo a v letech
-            2010–2019 připadalo na horko 1,75 % úmrtí teplé části roku.{" "}
-            <SourceLink id="DOI_10_1007_s00484_023_02507_2">(ženy a muži)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1093_ije_dym253">(Francie 2006)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1016_j_uclim_2022_101197">(Praha 1982–2019)</SourceLink>
+            Stejný směr mají výsledky z Francie, Indie, Jižní Afriky i Latinské Ameriky. V přepočtu na
+            obyvatele umírá v Evropě v horku nejvíc lidí v Řecku a Bulharsku, Česko patří k zemím s nižšími
+            hodnotami. Počet úmrtí za rok se podle postupu liší. Pro Česko vychází od asi čtyř set do
+            necelého tisíce. <SourceLink id={janos2025}>(Janoš a kol.
+            2025)</SourceLink> <SourceLink id={janos2023}>(Janoš a kol.
+            2023)</SourceLink> <SourceLink id={own}>(vlastní výpočet)</SourceLink>
           </p>
           <p>
-            Samostatnou otázkou je, o kolik zátěž zvýšilo lidské oteplování. Pro Prahu už
-            takové srovnání máme. Ze 62 úmrtí spojených s horkem, která v letech 2000–2025
-            připadala v průměru na jedno léto u lidí od 20 let, připisuje model oteplování
-            způsobenému člověkem přibližně 39.
-            Pražský odhad tak odpovídá na otázku o dlouhodobém průměru v jednom městě.
-            K určení lidského podílu na českých úmrtích ze srpna 2015 ještě potřebujeme
-            stejné srovnání pro tuto konkrétní vlnu v celé zemi.{" "}
-            <SourceLink id="DOI_10_1038_s44360_026_00209_8">(Barnes a kol., rozšířená tabulka 2)</SourceLink>
+            Následek lze zmenšit. Plány ochrany snížily podíl úmrtí z horka v evropských městech průměrně o
+            25,2 %. Česko mělo v době, kterou studie sledovala, jen varování bez navazující pomoci. Mezi
+            lety 2005–2015 a 2016–2026 v Česku úmrtí z horka přibylo, hlavně proto, že o čtvrtinu vzrostlo
+            množství letního tepla. <SourceLink id={plans}>(Urban a kol.
+            2025)</SourceLink> <SourceLink id={own}>(vlastní výpočet)</SourceLink>
           </p>
           <p>
-            V souboru 732 míst ve 43 zemích připsali vědci lidskému oteplování v průměru
-            37 % úmrtí z horka v letech 1991–2018. Pokud se lidé horku nepřizpůsobí, má do
-            konce století v evropských městech přibýt úmrtí z horka víc, než ubude úmrtí z chladu.
-            Zda k tomu dojde a jak velký rozdíl to bude, závisí na emisích a na přizpůsobení. Pro
-            česká města vychází při vysokých emisích a bez přizpůsobení na konci století přírůstek, jeho rozmezí však zahrnuje i nulu.{" "}
-            <SourceLink id="DOI_10_1038_s41558_021_01058_x">(podíl oteplování ve světě)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1038_s41591_024_03452_2">(výhled pro evropská města)</SourceLink>
+            V českých městech výpočet připisuje oteplení způsobenému člověkem 63 % úmrtí z horka v letech
+            2000–2025. Pro celou zemi ani pro samotný srpen 2015 takový výpočet není. Bez lepší ochrany
+            vychází na konci století při středních emisích asi 100 a při velmi vysokých 200 úmrtí z horka na
+            milion obyvatel za rok, proti 20 kolem přelomu tisíciletí. Skutečný počet bude záviset na
+            emisích, na stárnutí obyvatel a na tom, zda se ohroženým lidem dostane chladu a
+            pomoci. <SourceLink id={barnes}>(Barnes a kol. 2026)</SourceLink> <SourceLink id={naz}>(Naz a
+            kol. 2026)</SourceLink>
           </p>
         </div>
       </div>
