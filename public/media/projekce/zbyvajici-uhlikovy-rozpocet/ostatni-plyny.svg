@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="450" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 450" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Předpokládaný pokles metanu a oxidu dusného a jeho význam pro rozpočet</title>
+	<desc>Rozpočet pro 1,5 °C předpokládá do roku 2050 pokles emisí metanu o 51 %. Bez něj by se zmenšil o 431 miliard tun CO2.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="450"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-450)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="450" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="426" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,852) scale(1,-1)">Podmínka: klesnou i metan a oxid dusný</text>
+			<text x="14" y="408" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,816) scale(1,-1)">Předpokládaný pokles emisí 2020–2050 (%)</text>
+			<path d="M 112,232 L 112,396" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="108.942" y="217" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,434) scale(1,-1)">0</text>
+			<path d="M 190,232 L 190,396" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="183.884" y="217" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,434) scale(1,-1)">20</text>
+			<path d="M 268,232 L 268,396" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="261.884" y="217" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,434) scale(1,-1)">40</text>
+			<path d="M 346,232 L 346,396" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="339.884" y="217" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,434) scale(1,-1)">60</text>
+			<text x="14" y="356" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,712) scale(1,-1)">Metan</text>
+			<path d="M 295.3,382 L 346,382" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 295.3,378 L 295.3,386" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 346,378 L 346,386" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="310.9 387, 315.9 382, 310.9 377, 305.9 382" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,65%); fill-rule: evenodd;"/>
+			<text x="352.0" y="378" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,756) scale(1,-1)">1,5 °C: 51 %</text>
+			<path d="M 264.1,360 L 318.7,360" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 264.1,356 L 264.1,364" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 318.7,356 L 318.7,364" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="283.6 365, 288.6 360, 283.6 355, 278.6 360" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="324.7" y="356" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,712) scale(1,-1)">1,7 °C: 44 %</text>
+			<path d="M 217.3,338 L 279.7,338" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 217.3,334 L 217.3,342" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 279.7,334 L 279.7,342" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="244.6 343, 249.6 338, 244.6 333, 239.6 338" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(69%,29%,10%); fill-rule: evenodd;"/>
+			<text x="285.7" y="334" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(69%,29%,10%); stroke:none;" transform="translate(0,668) scale(1,-1)">2 °C: 34 %</text>
+			<text x="14" y="278" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,556) scale(1,-1)">Oxid dusný</text>
+			<path d="M 139.3,304 L 248.5,304" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 139.3,300 L 139.3,308" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 248.5,300 L 248.5,308" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="197.8 309, 202.8 304, 197.8 299, 192.8 304" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,65%); fill-rule: evenodd;"/>
+			<text x="254.5" y="300" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,600) scale(1,-1)">1,5 °C: 22 %</text>
+			<path d="M 123.7,282 L 229,282" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 123.7,278 L 123.7,286" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 229,278 L 229,286" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="182.2 287, 187.2 282, 182.2 277, 177.2 282" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="235.0" y="278" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,556) scale(1,-1)">1,7 °C: 18 %</text>
+			<path d="M 108.1,260 L 201.7,260" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 108.1,256 L 108.1,264" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 201.7,256 L 201.7,264" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="154.9 265, 159.9 260, 154.9 255, 149.9 260" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(69%,29%,10%); fill-rule: evenodd;"/>
+			<text x="207.7" y="256" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(69%,29%,10%); stroke:none;" transform="translate(0,512) scale(1,-1)">2 °C: 11 %</text>
+			<text x="14" y="192" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,384) scale(1,-1)">O kolik by se rozpočet zmenšil, kdyby emise metanu</text>
+			<text x="14" y="178" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,356) scale(1,-1)">zůstaly na úrovni roku 2020 (miliardy tun CO₂)</text>
+			<text x="14" y="150" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,300) scale(1,-1)">1,5 °C</text>
+			<rect x="70.0" y="146" width="284.46000000000004" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,65%); fill-rule: evenodd;"/>
+			<text x="360.46000000000004" y="150" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,300) scale(1,-1)">431</text>
+			<text x="14" y="120" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,240) scale(1,-1)">1,7 °C</text>
+			<rect x="70.0" y="116" width="244.20000000000005" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="320.20000000000005" y="120" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,240) scale(1,-1)">370</text>
+			<text x="14" y="90" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(69%,29%,10%); stroke:none;" transform="translate(0,180) scale(1,-1)">2 °C</text>
+			<rect x="70.0" y="86" width="184.8" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(69%,29%,10%); fill-rule: evenodd;"/>
+			<text x="260.8" y="90" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(69%,29%,10%); stroke:none;" transform="translate(0,180) scale(1,-1)">280</text>
+			<path d="M 155.8,80 L 155.8,168" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 4, 3;"/>
+			<path d="M 14,54 L 38,54" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 4, 3;"/>
+			<text x="44" y="50" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,100) scale(1,-1)">celý zbývající rozpočet pro 1,5 °C: 130</text>
+			<polygon points="26 39, 31 34, 26 29, 21 34" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<path d="M 14,34 L 38,34" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 14,30 L 14,38" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 38,30 L 38,38" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="44" y="30" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,60) scale(1,-1)">medián a rozpětí scénářů pro danou hranici</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)">Čísla podle Rogelj a Lamboll 2024</text>
+		</g>
+	</g>
+</svg>
