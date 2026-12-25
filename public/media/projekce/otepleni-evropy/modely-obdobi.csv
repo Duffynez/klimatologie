@@ -1,0 +1,1951 @@
+scenario,model,member,land_mask,area,season,d1850_1900,d2041_2060,d2081_2100,trend_1980_2024_per_decade
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,svet,rok,-0.618,1.616,1.891,0.288
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,svet,zima,-0.630,1.742,2.043,0.289
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,svet,jaro,-0.587,1.482,1.764,0.250
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,svet,léto,-0.626,1.537,1.790,0.294
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,svet,podzim,-0.628,1.703,1.967,0.319
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,evropa,rok,-0.592,2.460,2.711,0.493
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,evropa,zima,-0.359,3.014,2.911,0.469
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,evropa,jaro,-0.648,1.756,2.396,0.416
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,evropa,léto,-0.866,2.380,2.658,0.642
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,evropa,podzim,-0.496,2.689,2.879,0.442
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,cesko,rok,-0.814,2.125,2.551,0.523
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,cesko,zima,-0.749,2.728,2.622,0.448
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,cesko,jaro,-0.913,1.269,2.282,0.523
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,cesko,léto,-1.162,1.833,2.164,0.709
+SSP1-2.6,ACCESS-CM2,r1i1p1f1,sftlf,cesko,podzim,-0.432,2.672,3.135,0.411
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,svet,rok,-0.618,1.803,2.803,0.277
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,svet,zima,-0.630,1.938,2.989,0.280
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,svet,jaro,-0.587,1.660,2.626,0.242
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,svet,léto,-0.626,1.727,2.740,0.285
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,svet,podzim,-0.628,1.887,2.858,0.303
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,evropa,rok,-0.592,2.792,3.719,0.469
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,evropa,zima,-0.359,3.282,3.636,0.447
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,evropa,jaro,-0.648,2.192,3.122,0.352
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,evropa,léto,-0.866,2.860,4.266,0.647
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,evropa,podzim,-0.496,2.833,3.854,0.431
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,cesko,rok,-0.814,2.559,3.445,0.434
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,cesko,zima,-0.749,2.648,2.845,0.383
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,cesko,jaro,-0.913,2.120,2.819,0.320
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,cesko,léto,-1.162,2.724,4.284,0.725
+SSP2-4.5,ACCESS-CM2,r1i1p1f1,sftlf,cesko,podzim,-0.432,2.745,3.830,0.310
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,svet,rok,-0.618,1.824,3.888,0.286
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,svet,zima,-0.630,1.964,4.139,0.293
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,svet,jaro,-0.587,1.697,3.667,0.249
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,svet,léto,-0.626,1.728,3.825,0.291
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,svet,podzim,-0.628,1.907,3.922,0.311
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,evropa,rok,-0.592,2.594,5.424,0.528
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,evropa,zima,-0.359,2.947,5.600,0.546
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,evropa,jaro,-0.648,1.985,4.477,0.457
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,evropa,léto,-0.866,2.723,5.990,0.653
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,evropa,podzim,-0.496,2.719,5.630,0.455
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,cesko,rok,-0.814,2.192,5.037,0.501
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,cesko,zima,-0.749,2.301,4.480,0.367
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,cesko,jaro,-0.913,1.776,4.170,0.447
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,cesko,léto,-1.162,2.251,5.985,0.747
+SSP3-7.0,ACCESS-CM2,r1i1p1f1,sftlf,cesko,podzim,-0.432,2.439,5.513,0.443
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,svet,rok,-0.618,2.082,4.850,0.306
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,svet,zima,-0.630,2.209,5.088,0.316
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,svet,jaro,-0.587,1.925,4.609,0.264
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,svet,léto,-0.626,2.011,4.788,0.309
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,svet,podzim,-0.628,2.182,4.913,0.334
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,evropa,rok,-0.592,2.932,6.624,0.565
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,evropa,zima,-0.359,3.118,6.521,0.635
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,evropa,jaro,-0.648,2.450,5.544,0.468
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,evropa,léto,-0.866,3.146,7.565,0.613
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,evropa,podzim,-0.496,3.015,6.867,0.544
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,cesko,rok,-0.814,2.446,6.235,0.492
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,cesko,zima,-0.749,2.394,5.508,0.414
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,cesko,jaro,-0.913,2.190,4.993,0.516
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,cesko,léto,-1.162,2.623,7.535,0.618
+SSP5-8.5,ACCESS-CM2,r1i1p1f1,sftlf,cesko,podzim,-0.432,2.576,6.905,0.421
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,svet,rok,-0.809,0.964,1.214,0.309
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,svet,zima,-0.869,1.004,1.289,0.327
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,svet,jaro,-0.798,0.909,1.161,0.288
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,svet,léto,-0.759,0.948,1.162,0.301
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,svet,podzim,-0.812,0.994,1.243,0.321
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,evropa,rok,-1.070,1.481,2.094,0.597
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,evropa,zima,-0.909,1.478,2.102,0.531
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,evropa,jaro,-1.008,1.236,1.957,0.596
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,evropa,léto,-1.331,1.684,2.354,0.699
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,evropa,podzim,-1.031,1.524,1.963,0.563
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,cesko,rok,-1.078,1.500,2.115,0.570
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,cesko,zima,-0.758,1.260,1.981,0.316
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,cesko,jaro,-1.219,0.830,1.623,0.588
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,cesko,léto,-1.400,2.075,2.538,0.783
+SSP1-2.6,ACCESS-ESM1-5,r1i1p1f1,sftlf,cesko,podzim,-0.936,1.837,2.317,0.593
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,svet,rok,-0.809,1.714,3.844,0.302
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,svet,zima,-0.869,1.804,4.021,0.315
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,svet,jaro,-0.798,1.607,3.720,0.282
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,svet,léto,-0.759,1.653,3.783,0.294
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,svet,podzim,-0.812,1.791,3.853,0.317
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,evropa,rok,-1.070,2.639,5.052,0.615
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,evropa,zima,-0.909,2.417,4.958,0.447
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,evropa,jaro,-1.008,2.196,4.400,0.563
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,evropa,léto,-1.331,3.177,5.668,0.788
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,evropa,podzim,-1.031,2.765,5.183,0.662
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,cesko,rok,-1.078,2.928,5.117,0.644
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,cesko,zima,-0.758,2.447,4.870,0.383
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,cesko,jaro,-1.219,2.089,3.951,0.558
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,cesko,léto,-1.400,3.892,6.131,0.935
+SSP5-8.5,ACCESS-ESM1-5,r1i1p1f1,sftlf,cesko,podzim,-0.936,3.282,5.517,0.701
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,rok,-1.089,0.918,0.921,0.281
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,zima,-1.094,0.970,1.008,0.288
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,jaro,-1.077,0.886,0.908,0.269
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,léto,-1.081,0.879,0.855,0.280
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,podzim,-1.102,0.937,0.911,0.289
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,rok,-1.608,1.359,1.272,0.574
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,zima,-1.964,1.196,1.447,0.498
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,jaro,-1.447,1.416,1.336,0.551
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,léto,-1.555,1.342,1.158,0.665
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,podzim,-1.468,1.483,1.146,0.581
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,rok,-1.436,1.514,1.215,0.527
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,zima,-1.832,1.253,1.324,0.363
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,jaro,-0.738,1.669,1.569,0.416
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,léto,-1.518,1.412,0.945,0.812
+SSP1-2.6,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,podzim,-1.655,1.720,1.024,0.518
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,rok,-1.089,1.227,1.849,0.288
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,zima,-1.094,1.280,1.932,0.295
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,jaro,-1.077,1.204,1.785,0.274
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,léto,-1.081,1.201,1.819,0.278
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,podzim,-1.102,1.224,1.861,0.304
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,rok,-1.608,1.765,2.635,0.648
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,zima,-1.964,1.784,2.567,0.557
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,jaro,-1.447,1.688,2.433,0.603
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,léto,-1.555,1.928,2.855,0.698
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,podzim,-1.468,1.659,2.685,0.734
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,rok,-1.436,1.963,2.686,0.623
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,zima,-1.832,2.122,2.654,0.420
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,jaro,-0.738,2.027,2.428,0.515
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,léto,-1.518,2.276,3.061,0.844
+SSP2-4.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,podzim,-1.655,1.428,2.600,0.715
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,rok,-1.089,1.417,2.903,0.264
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,zima,-1.094,1.464,3.021,0.264
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,jaro,-1.077,1.355,2.796,0.254
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,léto,-1.081,1.393,2.875,0.266
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,podzim,-1.102,1.458,2.922,0.271
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,rok,-1.608,2.089,3.924,0.610
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,zima,-1.964,1.972,3.584,0.644
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,jaro,-1.447,1.965,3.544,0.533
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,léto,-1.555,2.318,4.419,0.617
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,podzim,-1.468,2.100,4.151,0.647
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,rok,-1.436,2.105,3.892,0.584
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,zima,-1.832,1.854,3.463,0.572
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,jaro,-0.738,1.870,3.347,0.443
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,léto,-1.518,2.618,4.595,0.707
+SSP3-7.0,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,podzim,-1.655,2.077,4.164,0.615
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,rok,-1.089,1.459,3.623,0.286
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,zima,-1.094,1.497,3.785,0.289
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,jaro,-1.077,1.407,3.496,0.274
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,léto,-1.081,1.424,3.577,0.278
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,svet,podzim,-1.102,1.509,3.635,0.303
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,rok,-1.608,2.269,5.128,0.587
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,zima,-1.964,2.083,5.123,0.543
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,jaro,-1.447,2.146,4.515,0.488
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,léto,-1.555,2.536,5.590,0.666
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,evropa,podzim,-1.468,2.311,5.283,0.649
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,rok,-1.436,2.212,5.281,0.509
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,zima,-1.832,2.222,5.354,0.471
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,jaro,-0.738,2.076,4.232,0.315
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,léto,-1.518,2.656,6.031,0.699
+SSP5-8.5,AWI-CM-1-1-MR,r1i1p1f1,sftlf,cesko,podzim,-1.655,1.895,5.507,0.552
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,rok,-0.659,0.983,0.892,0.225
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,zima,-0.731,1.023,0.968,0.222
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,jaro,-0.639,0.903,0.828,0.212
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,léto,-0.597,0.980,0.874,0.223
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,podzim,-0.670,1.024,0.899,0.244
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,rok,-1.215,0.770,1.203,0.551
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,zima,-1.105,1.496,1.836,0.594
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,jaro,-1.156,0.094,0.877,0.536
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,léto,-1.078,0.881,1.134,0.606
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,podzim,-1.520,0.609,0.965,0.468
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,rok,-1.203,0.545,1.042,0.593
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,zima,-0.971,1.250,1.826,0.572
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,jaro,-1.093,-0.457,0.402,0.739
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,léto,-1.125,0.750,1.052,0.651
+SSP1-2.6,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,podzim,-1.623,0.638,0.887,0.411
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,rok,-0.659,1.222,1.803,0.225
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,zima,-0.731,1.284,1.926,0.223
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,jaro,-0.639,1.116,1.673,0.212
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,léto,-0.597,1.208,1.755,0.222
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,podzim,-0.670,1.282,1.858,0.243
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,rok,-1.215,1.487,2.232,0.497
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,zima,-1.105,1.900,2.842,0.572
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,jaro,-1.156,1.060,1.892,0.350
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,léto,-1.078,1.577,2.372,0.594
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,podzim,-1.520,1.411,1.822,0.473
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,rok,-1.203,1.554,2.003,0.562
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,zima,-0.971,2.043,2.233,0.722
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,jaro,-1.093,0.742,1.568,0.506
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,léto,-1.125,2.153,2.539,0.675
+SSP2-4.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,podzim,-1.623,1.277,1.672,0.345
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,rok,-0.659,1.494,3.000,0.229
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,zima,-0.731,1.543,3.190,0.229
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,jaro,-0.639,1.372,2.815,0.212
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,léto,-0.597,1.481,2.943,0.229
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,podzim,-0.670,1.578,3.051,0.247
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,rok,-1.215,1.888,4.101,0.503
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,zima,-1.105,2.394,4.705,0.582
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,jaro,-1.156,1.286,3.718,0.335
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,léto,-1.078,2.048,4.229,0.487
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,podzim,-1.520,1.825,3.750,0.607
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,rok,-1.203,1.780,3.894,0.498
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,zima,-0.971,2.392,4.258,0.578
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,jaro,-1.093,0.701,3.449,0.395
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,léto,-1.125,2.378,4.479,0.473
+SSP3-7.0,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,podzim,-1.623,1.649,3.390,0.545
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,rok,-0.659,1.686,3.308,0.242
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,zima,-0.731,1.747,3.536,0.236
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,jaro,-0.639,1.586,3.093,0.232
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,léto,-0.597,1.665,3.229,0.239
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,svet,podzim,-0.670,1.744,3.376,0.262
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,rok,-1.215,2.249,4.248,0.493
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,zima,-1.105,2.821,4.877,0.478
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,jaro,-1.156,1.963,3.389,0.505
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,léto,-1.078,2.364,4.633,0.580
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,evropa,podzim,-1.520,1.850,4.095,0.411
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,rok,-1.203,2.088,3.886,0.485
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,zima,-0.971,2.653,4.083,0.439
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,jaro,-1.093,1.631,2.377,0.703
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,léto,-1.125,2.558,4.903,0.438
+SSP5-8.5,BCC-CSM2-MR,r1i1p1f1,Berkeley Earth,cesko,podzim,-1.623,1.511,4.181,0.359
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,svet,rok,-0.896,1.173,1.344,0.236
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,svet,zima,-0.969,1.231,1.357,0.219
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,svet,jaro,-0.899,1.090,1.233,0.225
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,svet,léto,-0.809,1.196,1.420,0.252
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,svet,podzim,-0.907,1.177,1.366,0.250
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,evropa,rok,-1.079,1.241,1.095,0.360
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,evropa,zima,-1.454,0.999,0.603,0.275
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,evropa,jaro,-0.658,1.178,0.976,0.249
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,evropa,léto,-1.015,1.815,1.747,0.537
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,evropa,podzim,-1.188,0.973,1.056,0.377
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,cesko,rok,-1.019,1.579,1.391,0.352
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,cesko,zima,-1.496,1.215,0.949,0.248
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,cesko,jaro,-0.498,1.043,1.045,0.285
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,cesko,léto,-1.042,2.580,2.292,0.538
+SSP1-2.6,CESM2,r4i1p1f1,sftlf,cesko,podzim,-1.039,1.478,1.279,0.338
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,svet,rok,-0.896,1.317,2.385,0.233
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,svet,zima,-0.969,1.379,2.453,0.223
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,svet,jaro,-0.899,1.244,2.292,0.219
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,svet,léto,-0.809,1.323,2.426,0.242
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,svet,podzim,-0.907,1.322,2.369,0.248
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,evropa,rok,-1.079,1.479,1.989,0.400
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,evropa,zima,-1.454,1.252,1.470,0.289
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,evropa,jaro,-0.658,1.478,2.060,0.314
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,evropa,léto,-1.015,1.924,2.511,0.574
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,evropa,podzim,-1.188,1.262,1.914,0.426
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,cesko,rok,-1.019,1.659,2.033,0.421
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,cesko,zima,-1.496,1.293,1.558,0.226
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,cesko,jaro,-0.498,1.180,1.609,0.363
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,cesko,léto,-1.042,2.573,2.770,0.630
+SSP2-4.5,CESM2,r4i1p1f1,sftlf,cesko,podzim,-1.039,1.589,2.195,0.467
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,svet,rok,-0.896,1.452,3.292,0.242
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,svet,zima,-0.969,1.553,3.425,0.225
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,svet,jaro,-0.899,1.404,3.169,0.226
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,svet,léto,-0.809,1.441,3.347,0.259
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,svet,podzim,-0.907,1.411,3.228,0.260
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,evropa,rok,-1.079,1.371,3.322,0.333
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,evropa,zima,-1.454,1.096,2.750,0.145
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,evropa,jaro,-0.658,1.254,2.791,0.277
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,evropa,léto,-1.015,1.829,4.698,0.573
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,evropa,podzim,-1.188,1.304,3.046,0.336
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,cesko,rok,-1.019,1.668,3.544,0.341
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,cesko,zima,-1.496,1.364,2.832,0.060
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,cesko,jaro,-0.498,1.157,2.552,0.270
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,cesko,léto,-1.042,2.579,5.592,0.712
+SSP3-7.0,CESM2,r4i1p1f1,sftlf,cesko,podzim,-1.039,1.572,3.201,0.320
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,svet,rok,-0.896,1.864,4.658,0.262
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,svet,zima,-0.969,1.932,4.841,0.258
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,svet,jaro,-0.899,1.810,4.530,0.248
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,svet,léto,-0.809,1.890,4.738,0.269
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,svet,podzim,-0.907,1.823,4.524,0.273
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,evropa,rok,-1.079,2.081,4.895,0.429
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,evropa,zima,-1.454,1.801,4.182,0.363
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,evropa,jaro,-0.658,2.102,4.223,0.414
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,evropa,léto,-1.015,2.655,6.410,0.562
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,evropa,podzim,-1.188,1.765,4.764,0.377
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,cesko,rok,-1.019,2.094,4.970,0.386
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,cesko,zima,-1.496,1.646,3.759,0.290
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,cesko,jaro,-0.498,1.785,3.591,0.409
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,cesko,léto,-1.042,2.943,7.268,0.531
+SSP5-8.5,CESM2,r4i1p1f1,sftlf,cesko,podzim,-1.039,2.002,5.263,0.316
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,svet,rok,-0.935,1.281,1.505,0.330
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,svet,zima,-0.998,1.307,1.496,0.333
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,svet,jaro,-0.937,1.252,1.466,0.327
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,svet,léto,-0.860,1.292,1.563,0.328
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,svet,podzim,-0.946,1.274,1.494,0.331
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,evropa,rok,-1.042,1.380,1.129,0.491
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,evropa,zima,-1.070,1.394,1.165,0.347
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,evropa,jaro,-0.714,1.262,1.098,0.498
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,evropa,léto,-1.216,1.684,1.424,0.603
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,evropa,podzim,-1.168,1.179,0.829,0.513
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,cesko,rok,-1.242,1.313,1.140,0.474
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,cesko,zima,-1.113,1.492,1.397,0.246
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,cesko,jaro,-0.878,0.898,0.990,0.522
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,cesko,léto,-1.603,1.860,1.683,0.608
+SSP1-2.6,CESM2-WACCM,r1i1p1f1,sftlf,cesko,podzim,-1.375,1.003,0.491,0.522
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,svet,rok,-0.935,1.457,2.368,0.289
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,svet,zima,-0.998,1.520,2.453,0.301
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,svet,jaro,-0.937,1.430,2.293,0.286
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,svet,léto,-0.860,1.438,2.399,0.290
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,svet,podzim,-0.946,1.441,2.327,0.281
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,evropa,rok,-1.042,1.661,2.028,0.516
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,evropa,zima,-1.070,1.911,2.073,0.523
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,evropa,jaro,-0.714,1.634,1.606,0.385
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,evropa,léto,-1.216,1.673,2.513,0.631
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,evropa,podzim,-1.168,1.424,1.920,0.525
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,cesko,rok,-1.242,1.518,1.942,0.517
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,cesko,zima,-1.113,1.947,1.948,0.506
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,cesko,jaro,-0.878,1.223,0.801,0.403
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,cesko,léto,-1.603,1.696,3.255,0.667
+SSP2-4.5,CESM2-WACCM,r1i1p1f1,sftlf,cesko,podzim,-1.375,1.204,1.766,0.493
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,svet,rok,-0.935,1.467,3.352,0.290
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,svet,zima,-0.998,1.553,3.509,0.289
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,svet,jaro,-0.937,1.473,3.254,0.289
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,svet,léto,-0.860,1.424,3.365,0.294
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,svet,podzim,-0.946,1.417,3.279,0.288
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,evropa,rok,-1.042,1.951,3.537,0.447
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,evropa,zima,-1.070,2.271,3.463,0.392
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,evropa,jaro,-0.714,1.887,2.926,0.318
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,evropa,léto,-1.216,1.954,4.512,0.621
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,evropa,podzim,-1.168,1.691,3.248,0.459
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,cesko,rok,-1.242,1.853,3.484,0.446
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,cesko,zima,-1.113,2.238,3.221,0.304
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,cesko,jaro,-0.878,1.426,2.302,0.341
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,cesko,léto,-1.603,2.223,5.197,0.664
+SSP3-7.0,CESM2-WACCM,r1i1p1f1,sftlf,cesko,podzim,-1.375,1.526,3.215,0.477
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,svet,rok,-0.935,1.929,4.785,0.321
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,svet,zima,-0.998,2.025,4.995,0.333
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,svet,jaro,-0.937,1.872,4.710,0.323
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,svet,léto,-0.860,1.915,4.816,0.317
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,svet,podzim,-0.946,1.903,4.618,0.311
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,evropa,rok,-1.042,2.264,5.296,0.475
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,evropa,zima,-1.070,2.560,5.050,0.392
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,evropa,jaro,-0.714,2.035,4.555,0.430
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,evropa,léto,-1.216,2.369,6.516,0.556
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,evropa,podzim,-1.168,2.094,5.065,0.522
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,cesko,rok,-1.242,2.103,4.999,0.442
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,cesko,zima,-1.113,2.699,4.402,0.295
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,cesko,jaro,-0.878,1.489,3.483,0.421
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,cesko,léto,-1.603,2.482,7.235,0.506
+SSP5-8.5,CESM2-WACCM,r1i1p1f1,sftlf,cesko,podzim,-1.375,1.742,4.875,0.546
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,rok,-1.109,1.309,1.711,0.231
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,zima,-1.147,1.445,1.807,0.236
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,jaro,-1.040,1.276,1.677,0.214
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,léto,-1.152,1.256,1.687,0.242
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,podzim,-1.098,1.260,1.674,0.230
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,rok,-1.826,1.641,2.608,0.333
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,zima,-1.677,1.443,1.830,0.155
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,jaro,-1.524,1.639,2.520,0.279
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,léto,-2.351,1.916,3.199,0.551
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,podzim,-1.754,1.563,2.883,0.347
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,rok,-1.649,1.804,2.850,0.395
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,zima,-1.327,1.288,1.680,0.240
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,jaro,-1.112,1.951,3.004,0.197
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,léto,-2.464,2.398,3.671,0.727
+SSP1-2.6,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,podzim,-1.692,1.580,3.044,0.416
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,rok,-1.109,1.371,2.511,0.220
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,zima,-1.147,1.515,2.641,0.230
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,jaro,-1.040,1.331,2.482,0.203
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,léto,-1.152,1.315,2.475,0.229
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,podzim,-1.098,1.323,2.446,0.217
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,rok,-1.826,1.907,3.720,0.355
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,zima,-1.677,1.561,3.150,0.239
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,jaro,-1.524,1.778,3.604,0.335
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,léto,-2.351,2.325,4.326,0.579
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,podzim,-1.754,1.964,3.797,0.268
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,rok,-1.649,2.138,3.683,0.436
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,zima,-1.327,1.172,2.374,0.215
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,jaro,-1.112,2.234,3.560,0.314
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,léto,-2.464,3.041,4.844,0.872
+SSP2-4.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,podzim,-1.692,2.104,3.955,0.344
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,rok,-1.109,1.445,3.080,0.231
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,zima,-1.147,1.599,3.260,0.230
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,jaro,-1.040,1.420,3.045,0.214
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,léto,-1.152,1.377,3.033,0.242
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,podzim,-1.098,1.385,2.984,0.240
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,rok,-1.826,2.246,4.285,0.281
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,zima,-1.677,2.560,4.041,0.117
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,jaro,-1.524,2.170,4.057,0.218
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,léto,-2.351,2.216,4.814,0.501
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,podzim,-1.754,2.037,4.229,0.291
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,rok,-1.649,2.050,4.465,0.336
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,zima,-1.327,1.905,3.479,0.054
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,jaro,-1.112,2.143,4.136,0.188
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,léto,-2.464,2.250,5.594,0.729
+SSP3-7.0,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,podzim,-1.692,1.903,4.650,0.374
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,rok,-1.109,1.805,4.199,0.237
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,zima,-1.147,1.946,4.307,0.251
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,jaro,-1.040,1.795,4.141,0.214
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,léto,-1.152,1.747,4.230,0.238
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,svet,podzim,-1.098,1.733,4.120,0.243
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,rok,-1.826,2.400,5.991,0.267
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,zima,-1.677,1.932,5.494,0.077
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,jaro,-1.524,2.322,5.474,0.193
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,léto,-2.351,2.964,6.942,0.524
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,evropa,podzim,-1.754,2.384,6.056,0.274
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,rok,-1.649,2.490,6.128,0.280
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,zima,-1.327,1.547,4.553,0.135
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,jaro,-1.112,2.268,5.221,0.107
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,léto,-2.464,3.551,8.414,0.632
+SSP5-8.5,CMCC-CM2-SR5,r1i1p1f1,sftlf,cesko,podzim,-1.692,2.592,6.325,0.245
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,svet,rok,-0.838,1.050,1.306,0.222
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,svet,zima,-0.923,1.044,1.356,0.232
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,svet,jaro,-0.794,0.977,1.210,0.202
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,svet,léto,-0.776,1.065,1.301,0.224
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,svet,podzim,-0.860,1.113,1.355,0.228
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,rok,-1.000,1.230,1.416,0.280
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,zima,-1.425,1.193,1.271,0.332
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,jaro,-0.860,0.942,1.172,0.194
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,léto,-0.779,1.613,1.830,0.280
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,podzim,-0.935,1.174,1.391,0.316
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,rok,-0.863,1.270,1.399,0.232
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,zima,-1.321,1.668,1.405,0.310
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,jaro,-0.788,0.713,0.903,0.247
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,léto,-0.520,1.655,1.954,0.016
+SSP1-2.6,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,podzim,-0.822,1.046,1.334,0.354
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,svet,rok,-0.838,1.251,2.326,0.205
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,svet,zima,-0.923,1.237,2.421,0.199
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,svet,jaro,-0.794,1.172,2.186,0.190
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,svet,léto,-0.776,1.270,2.295,0.212
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,svet,podzim,-0.860,1.325,2.401,0.221
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,rok,-1.000,1.279,2.480,0.249
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,zima,-1.425,0.963,2.333,0.213
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,jaro,-0.860,0.980,1.804,0.150
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,léto,-0.779,1.941,3.304,0.337
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,podzim,-0.935,1.230,2.478,0.295
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,rok,-0.863,1.133,2.372,0.294
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,zima,-1.321,0.965,2.572,0.165
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,jaro,-0.788,0.655,1.330,0.180
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,léto,-0.520,1.838,2.991,0.331
+SSP2-4.5,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,podzim,-0.822,1.073,2.594,0.500
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,svet,rok,-0.838,1.416,3.584,0.193
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,svet,zima,-0.923,1.456,3.718,0.195
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,svet,jaro,-0.794,1.322,3.402,0.176
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,svet,léto,-0.776,1.400,3.540,0.193
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,svet,podzim,-0.860,1.486,3.676,0.208
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,rok,-1.000,1.802,4.218,0.173
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,zima,-1.425,2.229,4.130,0.132
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,jaro,-0.860,1.423,3.414,0.094
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,léto,-0.779,2.084,5.141,0.200
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,podzim,-0.935,1.474,4.187,0.267
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,rok,-0.863,1.763,4.049,0.125
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,zima,-1.321,2.496,4.422,0.048
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,jaro,-0.788,1.024,2.715,0.094
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,léto,-0.520,2.070,5.100,-0.015
+SSP3-7.0,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,podzim,-0.822,1.461,3.958,0.374
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,svet,rok,-0.838,1.675,4.746,0.200
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,svet,zima,-0.923,1.667,4.929,0.206
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,svet,jaro,-0.794,1.560,4.517,0.173
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,svet,léto,-0.776,1.719,4.693,0.197
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,svet,podzim,-0.860,1.756,4.843,0.224
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,rok,-1.000,2.020,5.622,0.266
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,zima,-1.425,1.852,5.392,0.211
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,jaro,-0.860,1.488,4.649,0.103
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,léto,-0.779,2.698,6.905,0.369
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,evropa,podzim,-0.935,2.042,5.541,0.380
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,rok,-0.863,2.135,5.541,0.240
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,zima,-1.321,2.210,5.541,0.186
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,jaro,-0.788,1.177,3.959,0.113
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,léto,-0.520,2.921,7.231,0.226
+SSP5-8.5,CNRM-CM6-1,r1i1p1f2,sftlf,cesko,podzim,-0.822,2.231,5.434,0.436
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,rok,-1.042,1.459,1.711,0.267
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,zima,-1.090,1.492,1.765,0.273
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,jaro,-0.994,1.383,1.607,0.245
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,léto,-1.012,1.441,1.698,0.261
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,podzim,-1.072,1.518,1.774,0.289
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,rok,-1.412,1.813,2.066,0.519
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,zima,-1.720,2.259,2.266,0.642
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,jaro,-1.337,1.661,2.016,0.427
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,léto,-1.228,1.686,2.175,0.539
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,podzim,-1.362,1.645,1.808,0.467
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,rok,-1.360,1.664,1.975,0.578
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,zima,-0.840,2.615,2.804,0.740
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,jaro,-1.484,1.411,1.841,0.509
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,léto,-1.542,1.182,1.663,0.486
+SSP1-2.6,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,podzim,-1.574,1.447,1.594,0.576
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,rok,-1.042,1.603,2.792,0.244
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,zima,-1.090,1.650,2.905,0.258
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,jaro,-0.994,1.524,2.663,0.220
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,léto,-1.012,1.573,2.734,0.238
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,podzim,-1.072,1.665,2.867,0.258
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,rok,-1.412,1.983,3.195,0.444
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,zima,-1.720,2.207,3.572,0.628
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,jaro,-1.337,1.925,2.731,0.294
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,léto,-1.228,2.025,3.502,0.449
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,podzim,-1.362,1.774,2.975,0.403
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,rok,-1.360,1.897,2.975,0.512
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,zima,-0.840,2.775,4.145,0.817
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,jaro,-1.484,1.688,2.240,0.336
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,léto,-1.542,1.567,2.810,0.387
+SSP2-4.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,podzim,-1.574,1.560,2.706,0.509
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,rok,-1.042,1.658,3.704,0.243
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,zima,-1.090,1.701,3.861,0.254
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,jaro,-0.994,1.572,3.553,0.226
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,léto,-1.012,1.637,3.609,0.234
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,podzim,-1.072,1.723,3.794,0.258
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,rok,-1.412,1.792,4.515,0.422
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,zima,-1.720,1.976,4.908,0.607
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,jaro,-1.337,1.640,4.100,0.285
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,léto,-1.228,1.831,4.938,0.491
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,podzim,-1.362,1.719,4.114,0.303
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,rok,-1.360,1.578,4.371,0.447
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,zima,-0.840,2.172,5.484,0.728
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,jaro,-1.484,1.356,3.561,0.329
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,léto,-1.542,1.255,4.538,0.401
+SSP3-7.0,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,podzim,-1.574,1.530,3.900,0.331
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,rok,-1.042,1.940,4.755,0.254
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,zima,-1.090,2.011,4.983,0.264
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,jaro,-0.994,1.834,4.555,0.230
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,léto,-1.012,1.900,4.636,0.245
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,svet,podzim,-1.072,2.015,4.848,0.277
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,rok,-1.412,2.631,5.662,0.446
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,zima,-1.720,2.993,5.805,0.671
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,jaro,-1.337,2.504,4.787,0.272
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,léto,-1.228,2.687,6.420,0.447
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,evropa,podzim,-1.362,2.339,5.635,0.392
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,rok,-1.360,2.581,5.347,0.535
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,zima,-0.840,3.442,6.056,0.840
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,jaro,-1.484,2.519,4.285,0.310
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,léto,-1.542,2.272,5.881,0.483
+SSP5-8.5,CNRM-CM6-1-HR,r1i1p1f2,sftlf,cesko,podzim,-1.574,2.089,5.166,0.508
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,rok,-0.688,0.741,0.779,0.248
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,zima,-0.751,0.723,0.780,0.259
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,jaro,-0.627,0.691,0.749,0.235
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,léto,-0.638,0.785,0.791,0.244
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,podzim,-0.737,0.765,0.797,0.253
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,rok,-0.955,0.519,0.868,0.409
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,zima,-1.570,0.152,0.489,0.425
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,jaro,-0.606,0.437,0.835,0.339
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,léto,-0.707,1.092,1.459,0.478
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,podzim,-0.937,0.395,0.687,0.395
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,rok,-1.301,0.704,1.050,0.579
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,zima,-2.582,0.593,0.827,0.784
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,jaro,-0.844,0.521,0.928,0.375
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,léto,-0.788,1.310,1.888,0.753
+SSP1-1.9,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,podzim,-0.989,0.390,0.556,0.405
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,rok,-0.688,0.874,1.307,0.254
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,zima,-0.751,0.853,1.351,0.271
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,jaro,-0.627,0.798,1.251,0.240
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,léto,-0.638,0.918,1.305,0.247
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,podzim,-0.737,0.926,1.321,0.258
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,rok,-0.955,0.623,1.319,0.324
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,zima,-1.570,0.060,1.158,0.385
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,jaro,-0.606,0.427,1.323,0.148
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,léto,-0.707,1.331,1.824,0.355
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,podzim,-0.937,0.676,0.973,0.407
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,rok,-1.301,1.083,1.365,0.376
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,zima,-2.582,0.444,1.187,0.661
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,jaro,-0.844,0.846,1.394,0.005
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,léto,-0.788,2.019,1.924,0.491
+SSP1-2.6,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,podzim,-0.989,1.022,0.956,0.347
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,rok,-0.688,1.173,2.360,0.243
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,zima,-0.751,1.151,2.472,0.254
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,jaro,-0.627,1.116,2.249,0.225
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,léto,-0.638,1.210,2.320,0.237
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,podzim,-0.737,1.217,2.398,0.254
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,rok,-0.955,1.096,2.426,0.338
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,zima,-1.570,0.874,1.861,0.425
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,jaro,-0.606,0.918,2.317,0.180
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,léto,-0.707,1.566,3.113,0.400
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,podzim,-0.937,1.025,2.411,0.346
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,rok,-1.301,1.219,2.385,0.534
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,zima,-2.582,1.406,1.722,0.836
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,jaro,-0.844,0.861,2.038,0.141
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,léto,-0.788,1.644,3.345,0.684
+SSP2-4.5,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,podzim,-0.989,0.965,2.433,0.476
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,rok,-0.688,1.275,3.378,0.230
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,zima,-0.751,1.286,3.544,0.235
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,jaro,-0.627,1.227,3.218,0.220
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,léto,-0.638,1.277,3.316,0.233
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,podzim,-0.737,1.308,3.434,0.234
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,rok,-0.955,1.302,3.716,0.368
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,zima,-1.570,0.827,3.575,0.303
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,jaro,-0.606,1.294,3.163,0.360
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,léto,-0.707,1.910,4.421,0.415
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,podzim,-0.937,1.177,3.704,0.393
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,rok,-1.301,1.525,3.370,0.488
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,zima,-2.582,1.131,3.490,0.624
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,jaro,-0.844,1.480,2.558,0.357
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,léto,-0.788,2.116,3.926,0.592
+SSP3-7.0,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,podzim,-0.989,1.374,3.505,0.379
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,rok,-0.688,1.561,4.325,0.245
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,zima,-0.751,1.596,4.519,0.248
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,jaro,-0.627,1.484,4.111,0.232
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,léto,-0.638,1.524,4.249,0.248
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,svet,podzim,-0.737,1.639,4.421,0.252
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,rok,-0.955,1.609,5.009,0.442
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,zima,-1.570,1.204,4.559,0.565
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,jaro,-0.606,1.376,4.180,0.363
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,léto,-0.707,2.263,6.107,0.420
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,evropa,podzim,-0.937,1.593,5.189,0.418
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,rok,-1.301,1.612,4.792,0.632
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,zima,-2.582,1.145,4.560,0.962
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,jaro,-0.844,1.180,3.522,0.398
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,léto,-0.788,2.403,6.011,0.630
+SSP5-8.5,CNRM-ESM2-1,r1i1p1f2,sftlf,cesko,podzim,-0.989,1.721,5.077,0.536
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,svet,rok,-1.227,1.157,0.974,0.357
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,svet,zima,-1.261,1.251,1.094,0.387
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,svet,jaro,-1.194,1.090,0.938,0.333
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,svet,léto,-1.198,1.026,0.826,0.333
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,svet,podzim,-1.254,1.260,1.040,0.376
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,evropa,rok,-1.479,1.602,1.574,0.491
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,evropa,zima,-1.507,1.805,2.092,0.500
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,evropa,jaro,-1.221,1.206,1.225,0.352
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,evropa,léto,-1.576,1.485,1.243,0.527
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,evropa,podzim,-1.612,1.913,1.735,0.584
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,cesko,rok,-1.567,1.522,1.514,0.496
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,cesko,zima,-1.683,1.808,2.077,0.505
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,cesko,jaro,-1.306,0.931,0.918,0.274
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,cesko,léto,-1.542,1.324,1.216,0.535
+SSP1-1.9,CanESM5,r1i1p1f1,sftlf,cesko,podzim,-1.736,2.026,1.844,0.671
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,svet,rok,-1.227,1.489,1.602,0.335
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,svet,zima,-1.261,1.628,1.773,0.357
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,svet,jaro,-1.194,1.398,1.519,0.308
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,svet,léto,-1.198,1.321,1.431,0.320
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,svet,podzim,-1.254,1.610,1.685,0.355
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,evropa,rok,-1.479,2.196,2.318,0.459
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,evropa,zima,-1.507,2.363,2.781,0.373
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,evropa,jaro,-1.221,1.797,1.924,0.342
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,evropa,léto,-1.576,2.024,2.111,0.544
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,evropa,podzim,-1.612,2.600,2.454,0.578
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,cesko,rok,-1.567,2.046,2.183,0.461
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,cesko,zima,-1.683,2.270,2.649,0.359
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,cesko,jaro,-1.306,1.483,1.662,0.252
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,cesko,léto,-1.542,1.976,2.273,0.535
+SSP1-2.6,CanESM5,r1i1p1f1,sftlf,cesko,podzim,-1.736,2.457,2.149,0.697
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,svet,rok,-1.227,1.823,2.937,0.346
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,svet,zima,-1.261,1.984,3.176,0.371
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,svet,jaro,-1.194,1.717,2.800,0.323
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,svet,léto,-1.198,1.662,2.739,0.322
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,svet,podzim,-1.254,1.930,3.034,0.367
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,evropa,rok,-1.479,2.644,3.914,0.480
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,evropa,zima,-1.507,3.229,4.381,0.432
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,evropa,jaro,-1.221,2.132,3.367,0.382
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,evropa,léto,-1.576,2.473,3.821,0.567
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,evropa,podzim,-1.612,2.741,4.088,0.541
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,cesko,rok,-1.567,2.560,3.577,0.487
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,cesko,zima,-1.683,3.246,4.090,0.462
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,cesko,jaro,-1.306,1.845,2.920,0.330
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,cesko,léto,-1.542,2.433,3.609,0.571
+SSP2-4.5,CanESM5,r1i1p1f1,sftlf,cesko,podzim,-1.736,2.717,3.690,0.586
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,svet,rok,-1.227,2.233,4.661,0.352
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,svet,zima,-1.261,2.379,4.917,0.382
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,svet,jaro,-1.194,2.130,4.533,0.327
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,svet,léto,-1.198,2.104,4.448,0.335
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,svet,podzim,-1.254,2.318,4.746,0.363
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,evropa,rok,-1.479,3.102,5.770,0.478
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,evropa,zima,-1.507,3.154,5.765,0.429
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,evropa,jaro,-1.221,2.840,4.821,0.396
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,evropa,léto,-1.576,3.298,6.313,0.551
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,evropa,podzim,-1.612,3.116,6.183,0.535
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,cesko,rok,-1.567,3.071,5.575,0.442
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,cesko,zima,-1.683,3.252,5.817,0.336
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,cesko,jaro,-1.306,2.745,4.154,0.331
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,cesko,léto,-1.542,3.396,6.363,0.534
+SSP3-7.0,CanESM5,r1i1p1f1,sftlf,cesko,podzim,-1.736,2.893,5.967,0.565
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,svet,rok,-1.227,2.501,5.740,0.363
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,svet,zima,-1.261,2.702,6.001,0.385
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,svet,jaro,-1.194,2.384,5.592,0.334
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,svet,léto,-1.198,2.314,5.536,0.344
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,svet,podzim,-1.254,2.603,5.832,0.390
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,evropa,rok,-1.479,3.363,7.174,0.494
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,evropa,zima,-1.507,3.659,7.134,0.443
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,evropa,jaro,-1.221,2.645,6.064,0.372
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,evropa,léto,-1.576,3.355,7.818,0.592
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,evropa,podzim,-1.612,3.793,7.679,0.567
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,cesko,rok,-1.567,3.263,6.945,0.445
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,cesko,zima,-1.683,3.744,7.003,0.240
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,cesko,jaro,-1.306,2.196,5.491,0.316
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,cesko,léto,-1.542,3.233,7.688,0.546
+SSP5-8.5,CanESM5,r1i1p1f1,sftlf,cesko,podzim,-1.736,3.880,7.596,0.676
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,svet,rok,-0.851,1.188,1.203,0.399
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,svet,zima,-0.851,1.227,1.257,0.432
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,svet,jaro,-0.826,1.158,1.147,0.366
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,svet,léto,-0.817,1.151,1.157,0.366
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,svet,podzim,-0.911,1.217,1.253,0.433
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,evropa,rok,-1.064,1.823,1.406,1.007
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,evropa,zima,-1.517,1.836,1.225,1.140
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,evropa,jaro,-0.880,2.118,1.493,1.005
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,evropa,léto,-0.690,1.866,1.551,0.887
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,evropa,podzim,-1.166,1.472,1.357,0.996
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,cesko,rok,-0.870,1.700,0.999,0.922
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,cesko,zima,-2.071,1.821,0.715,1.095
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,cesko,jaro,-0.766,1.967,0.946,0.898
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,cesko,léto,0.088,1.741,1.347,0.784
+SSP1-2.6,EC-Earth3,r1i1p1f1,sftlf,cesko,podzim,-0.730,1.269,0.989,0.911
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,svet,rok,-0.851,1.379,2.254,0.403
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,svet,zima,-0.851,1.404,2.336,0.432
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,svet,jaro,-0.826,1.303,2.134,0.366
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,svet,léto,-0.817,1.338,2.185,0.369
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,svet,podzim,-0.911,1.469,2.360,0.444
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,evropa,rok,-1.064,2.119,2.891,0.996
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,evropa,zima,-1.517,1.994,2.816,1.129
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,evropa,jaro,-0.880,2.105,2.661,0.925
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,evropa,léto,-0.690,2.244,3.100,0.880
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,evropa,podzim,-1.166,2.132,2.989,1.050
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,cesko,rok,-0.870,2.109,2.422,0.910
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,cesko,zima,-2.071,1.803,2.465,1.056
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,cesko,jaro,-0.766,1.918,1.817,0.783
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,cesko,léto,0.088,2.682,2.678,0.759
+SSP2-4.5,EC-Earth3,r1i1p1f1,sftlf,cesko,podzim,-0.730,2.034,2.728,1.044
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,svet,rok,-0.851,1.597,3.489,0.403
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,svet,zima,-0.851,1.654,3.581,0.429
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,svet,jaro,-0.826,1.526,3.296,0.378
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,svet,léto,-0.817,1.528,3.419,0.371
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,svet,podzim,-0.911,1.681,3.660,0.435
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,evropa,rok,-1.064,2.517,5.104,0.968
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,evropa,zima,-1.517,2.568,4.908,1.043
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,evropa,jaro,-0.880,2.538,4.675,1.006
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,evropa,léto,-0.690,2.487,5.485,0.833
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,evropa,podzim,-1.166,2.475,5.347,0.990
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,cesko,rok,-0.870,2.375,4.734,0.888
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,cesko,zima,-2.071,2.515,4.628,1.063
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,cesko,jaro,-0.766,2.067,3.793,0.938
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,cesko,léto,0.088,2.451,5.330,0.661
+SSP3-7.0,EC-Earth3,r1i1p1f1,sftlf,cesko,podzim,-0.730,2.466,5.188,0.888
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,svet,rok,-0.851,1.872,4.429,0.377
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,svet,zima,-0.851,1.925,4.569,0.399
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,svet,jaro,-0.826,1.750,4.176,0.352
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,svet,léto,-0.817,1.820,4.327,0.349
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,svet,podzim,-0.911,1.992,4.645,0.407
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,evropa,rok,-1.064,2.994,6.329,0.896
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,evropa,zima,-1.517,3.166,6.660,0.899
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,evropa,jaro,-0.880,2.694,5.558,0.945
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,evropa,léto,-0.690,3.068,6.658,0.829
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,evropa,podzim,-1.166,3.046,6.437,0.911
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,cesko,rok,-0.870,2.844,5.871,0.831
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,cesko,zima,-2.071,2.860,6.784,0.850
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,cesko,jaro,-0.766,2.183,4.121,0.916
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,cesko,léto,0.088,3.084,6.449,0.689
+SSP5-8.5,EC-Earth3,r1i1p1f1,sftlf,cesko,podzim,-0.730,3.250,6.128,0.870
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,rok,-1.323,0.768,0.798,0.258
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,zima,-1.383,0.788,0.839,0.261
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,jaro,-1.279,0.717,0.772,0.232
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,léto,-1.240,0.739,0.739,0.255
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,podzim,-1.391,0.828,0.844,0.286
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,rok,-2.566,0.957,1.377,0.578
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,zima,-3.432,0.733,1.302,0.696
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,jaro,-2.449,0.798,1.441,0.623
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,léto,-1.888,1.184,1.450,0.572
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,podzim,-2.497,1.112,1.313,0.423
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,rok,-2.545,0.631,1.230,0.639
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,zima,-3.950,0.291,1.389,0.957
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,jaro,-2.410,0.610,1.266,0.613
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,léto,-1.493,0.753,1.175,0.564
+SSP1-1.9,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,podzim,-2.328,0.871,1.089,0.419
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,rok,-1.323,0.887,1.246,0.240
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,zima,-1.383,0.887,1.308,0.243
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,jaro,-1.279,0.861,1.184,0.213
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,léto,-1.240,0.855,1.179,0.233
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,podzim,-1.391,0.947,1.313,0.272
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,rok,-2.566,0.782,1.876,0.590
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,zima,-3.432,0.282,1.951,0.795
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,jaro,-2.449,0.683,1.735,0.558
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,léto,-1.888,1.340,1.948,0.578
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,podzim,-2.497,0.821,1.870,0.430
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,rok,-2.545,0.510,1.497,0.669
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,zima,-3.950,-0.271,1.841,1.029
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,jaro,-2.410,0.530,0.968,0.573
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,léto,-1.493,1.137,1.518,0.598
+SSP1-2.6,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,podzim,-2.328,0.643,1.664,0.476
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,rok,-1.323,1.217,2.275,0.258
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,zima,-1.383,1.247,2.383,0.257
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,jaro,-1.279,1.130,2.148,0.234
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,léto,-1.240,1.167,2.175,0.253
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,podzim,-1.391,1.324,2.395,0.289
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,rok,-2.566,1.651,2.854,0.490
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,zima,-3.432,1.879,2.879,0.496
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,jaro,-2.449,1.514,2.641,0.518
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,léto,-1.888,1.785,2.893,0.503
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,podzim,-2.497,1.425,3.004,0.443
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,rok,-2.545,1.184,2.296,0.470
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,zima,-3.950,1.546,2.607,0.563
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,jaro,-2.410,0.991,1.852,0.494
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,léto,-1.493,1.219,2.369,0.446
+SSP2-4.5,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,podzim,-2.328,0.979,2.357,0.377
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,rok,-1.323,1.351,3.472,0.258
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,zima,-1.383,1.365,3.567,0.259
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,jaro,-1.279,1.274,3.275,0.233
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,léto,-1.240,1.309,3.374,0.252
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,podzim,-1.391,1.457,3.671,0.287
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,rok,-2.566,1.662,4.835,0.569
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,zima,-3.432,1.522,4.615,0.682
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,jaro,-2.449,1.561,4.148,0.619
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,léto,-1.888,2.132,5.455,0.555
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,podzim,-2.497,1.433,5.120,0.420
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,rok,-2.545,1.190,4.277,0.606
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,zima,-3.950,1.439,4.191,0.919
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,jaro,-2.410,0.997,3.051,0.520
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,léto,-1.493,1.620,5.085,0.567
+SSP3-7.0,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,podzim,-2.328,0.703,4.782,0.419
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,rok,-1.323,1.711,4.363,0.264
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,zima,-1.383,1.759,4.474,0.267
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,jaro,-1.279,1.612,4.120,0.236
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,léto,-1.240,1.630,4.267,0.259
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,svet,podzim,-1.391,1.843,4.593,0.292
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,rok,-2.566,2.624,6.138,0.512
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,zima,-3.432,2.923,5.817,0.623
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,jaro,-2.449,2.366,5.337,0.492
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,léto,-1.888,2.554,6.884,0.518
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,evropa,podzim,-2.497,2.654,6.515,0.417
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,rok,-2.545,2.445,5.422,0.499
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,zima,-3.950,3.226,5.468,0.735
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,jaro,-2.410,2.091,4.029,0.383
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,léto,-1.493,2.037,6.257,0.435
+SSP5-8.5,EC-Earth3-Veg,r1i1p1f1,sftlf,cesko,podzim,-2.328,2.424,5.936,0.445
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,rok,-0.930,0.691,0.567,0.235
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,zima,-0.953,0.734,0.623,0.236
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,jaro,-0.901,0.643,0.525,0.208
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,léto,-0.883,0.656,0.538,0.235
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,podzim,-0.984,0.731,0.581,0.262
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,rok,-1.709,0.813,0.805,0.423
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,zima,-1.979,0.969,1.121,0.357
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,jaro,-1.622,0.836,0.897,0.416
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,léto,-1.268,0.808,0.675,0.454
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,podzim,-1.968,0.639,0.529,0.464
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,rok,-1.405,0.611,0.710,0.423
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,zima,-1.808,1.132,1.308,0.339
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,jaro,-1.404,0.743,1.069,0.436
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,léto,-0.615,0.428,0.260,0.473
+SSP1-1.9,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,podzim,-1.792,0.140,0.205,0.445
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,rok,-0.930,0.900,1.035,0.248
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,zima,-0.953,0.939,1.087,0.246
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,jaro,-0.901,0.840,0.961,0.224
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,léto,-0.883,0.859,0.970,0.252
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,podzim,-0.984,0.964,1.122,0.270
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,rok,-1.709,1.517,1.560,0.455
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,zima,-1.979,1.915,1.671,0.289
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,jaro,-1.622,1.488,1.591,0.407
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,léto,-1.268,1.472,1.549,0.535
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,podzim,-1.968,1.193,1.428,0.591
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,rok,-1.405,1.543,1.491,0.520
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,zima,-1.808,2.333,1.911,0.377
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,jaro,-1.404,1.479,1.576,0.515
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,léto,-0.615,1.470,1.390,0.544
+SSP1-2.6,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,podzim,-1.792,0.892,1.088,0.643
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,rok,-0.930,1.103,2.087,0.260
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,zima,-0.953,1.135,2.112,0.261
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,jaro,-0.901,1.030,1.946,0.238
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,léto,-0.883,1.078,2.031,0.257
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,podzim,-0.984,1.170,2.261,0.282
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,rok,-1.709,1.455,2.702,0.462
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,zima,-1.979,1.554,2.818,0.385
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,jaro,-1.622,1.379,2.751,0.377
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,léto,-1.268,1.311,2.529,0.555
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,podzim,-1.968,1.576,2.709,0.534
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,rok,-1.405,1.302,2.448,0.446
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,zima,-1.808,1.607,3.128,0.392
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,jaro,-1.404,1.322,2.582,0.342
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,léto,-0.615,1.094,1.917,0.582
+SSP2-4.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,podzim,-1.792,1.187,2.164,0.469
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,rok,-0.930,1.313,3.245,0.243
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,zima,-0.953,1.326,3.331,0.237
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,jaro,-0.901,1.210,3.008,0.224
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,léto,-0.883,1.268,3.156,0.249
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,podzim,-0.984,1.448,3.486,0.263
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,rok,-1.709,1.749,4.418,0.377
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,zima,-1.979,1.840,4.780,0.271
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,jaro,-1.622,1.859,3.950,0.364
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,léto,-1.268,1.542,4.339,0.385
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,podzim,-1.968,1.755,4.605,0.490
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,rok,-1.405,1.655,3.959,0.386
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,zima,-1.808,2.158,5.043,0.218
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,jaro,-1.404,1.858,3.073,0.452
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,léto,-0.615,1.223,3.893,0.334
+SSP3-7.0,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,podzim,-1.792,1.380,3.828,0.541
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,rok,-0.930,1.482,4.240,0.243
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,zima,-0.953,1.529,4.374,0.245
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,jaro,-0.901,1.367,3.937,0.222
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,léto,-0.883,1.423,4.116,0.239
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,svet,podzim,-0.984,1.608,4.533,0.266
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,rok,-1.709,1.731,6.063,0.432
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,zima,-1.979,1.872,6.309,0.465
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,jaro,-1.622,1.573,5.383,0.403
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,léto,-1.268,1.762,6.254,0.408
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,evropa,podzim,-1.968,1.718,6.307,0.453
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,rok,-1.405,1.427,5.563,0.426
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,zima,-1.808,1.753,6.497,0.512
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,jaro,-1.404,1.308,4.486,0.478
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,léto,-0.615,1.398,5.625,0.323
+SSP5-8.5,EC-Earth3-Veg-LR,r1i1p1f1,sftlf,cesko,podzim,-1.792,1.248,5.642,0.389
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,svet,rok,-0.963,0.261,0.139,0.235
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,svet,zima,-1.019,0.258,0.133,0.238
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,svet,jaro,-0.932,0.287,0.190,0.239
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,svet,léto,-0.919,0.255,0.121,0.230
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,svet,podzim,-0.982,0.243,0.112,0.235
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,evropa,rok,-1.123,0.472,0.557,0.390
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,evropa,zima,-1.589,0.431,0.425,0.387
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,evropa,jaro,-0.546,0.737,0.874,0.337
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,evropa,léto,-1.084,0.206,0.509,0.445
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,evropa,podzim,-1.275,0.513,0.420,0.392
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,cesko,rok,-0.837,0.375,0.810,0.456
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,cesko,zima,-1.588,0.184,0.256,0.605
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,cesko,jaro,-0.078,0.959,1.239,0.299
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,cesko,léto,-0.511,-0.073,1.031,0.478
+SSP1-1.9,FGOALS-g3,r1i1p1f1,sftlf,cesko,podzim,-1.169,0.431,0.715,0.444
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,svet,rok,-0.963,0.438,0.463,0.254
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,svet,zima,-1.019,0.434,0.486,0.260
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,svet,jaro,-0.932,0.431,0.490,0.259
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,svet,léto,-0.919,0.437,0.431,0.243
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,svet,podzim,-0.982,0.449,0.446,0.254
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,evropa,rok,-1.123,0.648,1.152,0.472
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,evropa,zima,-1.589,0.345,1.243,0.525
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,evropa,jaro,-0.546,1.095,1.445,0.502
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,evropa,léto,-1.084,0.322,0.717,0.447
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,evropa,podzim,-1.275,0.827,1.201,0.414
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,cesko,rok,-0.837,0.814,1.326,0.508
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,cesko,zima,-1.588,0.418,0.943,0.579
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,cesko,jaro,-0.078,1.455,2.064,0.514
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,cesko,léto,-0.511,0.438,0.838,0.513
+SSP1-2.6,FGOALS-g3,r1i1p1f1,sftlf,cesko,podzim,-1.169,0.946,1.460,0.427
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,svet,rok,-0.963,0.869,1.321,0.252
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,svet,zima,-1.019,0.894,1.368,0.258
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,svet,jaro,-0.932,0.869,1.303,0.257
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,svet,léto,-0.919,0.832,1.270,0.240
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,svet,podzim,-0.982,0.879,1.341,0.253
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,evropa,rok,-1.123,1.378,1.672,0.431
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,evropa,zima,-1.589,1.501,1.481,0.495
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,evropa,jaro,-0.546,1.610,1.704,0.363
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,evropa,léto,-1.084,1.125,1.554,0.459
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,evropa,podzim,-1.275,1.277,1.948,0.407
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,cesko,rok,-0.837,1.406,1.385,0.463
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,cesko,zima,-1.588,1.552,0.808,0.680
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,cesko,jaro,-0.078,1.846,1.832,0.308
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,cesko,léto,-0.511,1.104,1.098,0.471
+SSP2-4.5,FGOALS-g3,r1i1p1f1,sftlf,cesko,podzim,-1.169,1.121,1.801,0.393
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,svet,rok,-0.963,1.115,2.294,0.249
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,svet,zima,-1.019,1.132,2.396,0.257
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,svet,jaro,-0.932,1.112,2.246,0.256
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,svet,léto,-0.919,1.067,2.186,0.238
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,svet,podzim,-0.982,1.151,2.349,0.248
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,evropa,rok,-1.123,1.715,2.828,0.419
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,evropa,zima,-1.589,1.360,2.990,0.428
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,evropa,jaro,-0.546,2.091,2.488,0.442
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,evropa,léto,-1.084,1.652,2.525,0.443
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,evropa,podzim,-1.275,1.758,3.308,0.362
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,cesko,rok,-0.837,1.677,2.594,0.362
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,cesko,zima,-1.588,1.128,2.414,0.471
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,cesko,jaro,-0.078,2.260,2.469,0.435
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,cesko,léto,-0.511,1.783,2.231,0.317
+SSP3-7.0,FGOALS-g3,r1i1p1f1,sftlf,cesko,podzim,-1.169,1.536,3.260,0.224
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,svet,rok,-0.963,1.222,2.683,0.261
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,svet,zima,-1.019,1.253,2.842,0.271
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,svet,jaro,-0.932,1.208,2.609,0.270
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,svet,léto,-0.919,1.178,2.539,0.244
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,svet,podzim,-0.982,1.249,2.741,0.259
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,evropa,rok,-1.123,1.816,3.669,0.531
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,evropa,zima,-1.589,2.092,4.227,0.688
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,evropa,jaro,-0.546,1.953,3.198,0.584
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,evropa,léto,-1.084,1.605,3.323,0.486
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,evropa,podzim,-1.275,1.615,3.928,0.368
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,cesko,rok,-0.837,1.589,3.060,0.519
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,cesko,zima,-1.588,1.939,3.062,0.805
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,cesko,jaro,-0.078,1.959,2.960,0.575
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,cesko,léto,-0.511,1.105,2.788,0.418
+SSP5-8.5,FGOALS-g3,r1i1p1f1,sftlf,cesko,podzim,-1.169,1.353,3.430,0.277
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,svet,rok,-0.719,1.307,2.201,0.281
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,svet,zima,-0.736,1.350,2.280,0.273
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,svet,jaro,-0.693,1.236,2.097,0.271
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,svet,léto,-0.715,1.254,2.114,0.282
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,svet,podzim,-0.730,1.388,2.311,0.299
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,evropa,rok,-0.933,2.012,3.465,0.612
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,evropa,zima,-0.933,2.446,4.105,0.584
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,evropa,jaro,-0.838,1.725,3.112,0.634
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,evropa,léto,-0.958,2.002,3.368,0.650
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,evropa,podzim,-1.003,1.873,3.274,0.582
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,cesko,rok,-0.718,1.765,3.285,0.550
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,cesko,zima,-0.922,2.479,4.080,0.597
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,cesko,jaro,-0.668,1.199,2.945,0.483
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,cesko,léto,-0.434,1.715,3.011,0.681
+SSP2-4.5,GFDL-CM4,r1i1p1f1,sftlf,cesko,podzim,-0.849,1.667,3.104,0.441
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,svet,rok,-0.719,1.785,4.005,0.286
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,svet,zima,-0.736,1.838,4.112,0.272
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,svet,jaro,-0.693,1.678,3.817,0.275
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,svet,léto,-0.715,1.716,3.969,0.292
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,svet,podzim,-0.730,1.907,4.122,0.306
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,evropa,rok,-0.933,2.745,5.723,0.562
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,evropa,zima,-0.933,3.164,5.801,0.442
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,evropa,jaro,-0.838,2.381,5.219,0.691
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,evropa,léto,-0.958,2.662,6.311,0.558
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,evropa,podzim,-1.003,2.774,5.563,0.557
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,cesko,rok,-0.718,2.553,5.451,0.472
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,cesko,zima,-0.922,3.257,5.799,0.414
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,cesko,jaro,-0.668,2.060,4.720,0.510
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,cesko,léto,-0.434,2.252,6.062,0.495
+SSP5-8.5,GFDL-CM4,r1i1p1f1,sftlf,cesko,podzim,-0.849,2.645,5.223,0.468
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,svet,rok,-0.621,0.630,0.380,0.235
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,svet,zima,-0.650,0.668,0.411,0.227
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,svet,jaro,-0.568,0.604,0.384,0.218
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,svet,léto,-0.620,0.578,0.325,0.234
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,svet,podzim,-0.647,0.668,0.400,0.261
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,evropa,rok,-0.405,0.782,0.485,0.411
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,evropa,zima,-0.931,0.411,0.068,0.460
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,evropa,jaro,0.120,0.747,0.702,0.427
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,evropa,léto,-0.342,0.842,0.768,0.467
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,evropa,podzim,-0.469,1.127,0.402,0.290
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,cesko,rok,-0.493,0.537,0.304,0.380
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,cesko,zima,-1.670,-0.256,-0.646,0.328
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,cesko,jaro,0.453,0.627,0.920,0.467
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,cesko,léto,-0.225,0.729,0.971,0.443
+SSP1-1.9,GFDL-ESM4,r1i1p1f1,sftlf,cesko,podzim,-0.529,1.046,-0.029,0.282
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,svet,rok,-0.621,0.783,0.787,0.233
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,svet,zima,-0.650,0.818,0.811,0.225
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,svet,jaro,-0.568,0.741,0.775,0.226
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,svet,léto,-0.620,0.742,0.748,0.233
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,svet,podzim,-0.647,0.831,0.813,0.249
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,evropa,rok,-0.405,1.034,0.841,0.523
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,evropa,zima,-0.931,1.026,0.463,0.621
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,evropa,jaro,0.120,1.097,0.935,0.625
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,evropa,léto,-0.342,1.120,0.987,0.465
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,evropa,podzim,-0.469,0.892,0.978,0.382
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,cesko,rok,-0.493,0.819,0.558,0.562
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,cesko,zima,-1.670,0.625,-0.247,0.664
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,cesko,jaro,0.453,0.965,1.159,0.728
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,cesko,léto,-0.225,0.995,0.678,0.462
+SSP1-2.6,GFDL-ESM4,r1i1p1f1,sftlf,cesko,podzim,-0.529,0.689,0.644,0.395
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,svet,rok,-0.621,0.975,1.620,0.250
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,svet,zima,-0.650,1.054,1.691,0.247
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,svet,jaro,-0.568,0.935,1.546,0.241
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,svet,léto,-0.620,0.898,1.564,0.247
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,svet,podzim,-0.647,1.016,1.678,0.263
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,evropa,rok,-0.405,1.277,2.023,0.435
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,evropa,zima,-0.931,1.372,1.994,0.417
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,evropa,jaro,0.120,1.317,1.904,0.540
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,evropa,léto,-0.342,1.408,2.256,0.465
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,evropa,podzim,-0.469,1.012,1.938,0.318
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,cesko,rok,-0.493,1.081,1.936,0.453
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,cesko,zima,-1.670,0.912,2.063,0.407
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,cesko,jaro,0.453,1.314,1.890,0.624
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,cesko,léto,-0.225,1.326,2.030,0.513
+SSP2-4.5,GFDL-ESM4,r1i1p1f1,sftlf,cesko,podzim,-0.529,0.771,1.763,0.267
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,svet,rok,-0.621,1.149,2.641,0.228
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,svet,zima,-0.650,1.196,2.772,0.236
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,svet,jaro,-0.568,1.094,2.502,0.209
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,svet,léto,-0.620,1.111,2.568,0.222
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,svet,podzim,-0.647,1.196,2.721,0.244
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,evropa,rok,-0.405,1.699,3.344,0.456
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,evropa,zima,-0.931,2.073,2.933,0.611
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,evropa,jaro,0.120,1.653,3.383,0.465
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,evropa,léto,-0.342,1.648,3.704,0.460
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,evropa,podzim,-0.469,1.421,3.358,0.290
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,cesko,rok,-0.493,1.546,3.020,0.482
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,cesko,zima,-1.670,2.112,2.407,0.610
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,cesko,jaro,0.453,1.545,3.325,0.548
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,cesko,léto,-0.225,1.294,3.304,0.513
+SSP3-7.0,GFDL-ESM4,r1i1p1f1,sftlf,cesko,podzim,-0.529,1.232,3.044,0.255
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,svet,rok,-0.621,1.290,3.110,0.226
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,svet,zima,-0.650,1.310,3.274,0.220
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,svet,jaro,-0.568,1.237,2.941,0.208
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,svet,léto,-0.620,1.256,3.025,0.225
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,svet,podzim,-0.647,1.358,3.198,0.250
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,evropa,rok,-0.405,1.834,3.953,0.378
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,evropa,zima,-0.931,1.851,4.288,0.268
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,evropa,jaro,0.120,1.700,3.416,0.488
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,evropa,léto,-0.342,2.038,4.462,0.453
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,evropa,podzim,-0.469,1.747,3.645,0.304
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,cesko,rok,-0.493,1.649,3.640,0.363
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,cesko,zima,-1.670,1.647,3.922,0.161
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,cesko,jaro,0.453,1.629,3.184,0.589
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,cesko,léto,-0.225,1.762,4.178,0.448
+SSP5-8.5,GFDL-ESM4,r1i1p1f1,sftlf,cesko,podzim,-0.529,1.558,3.277,0.255
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,rok,-0.746,1.522,1.996,0.422
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,zima,-0.741,1.585,2.147,0.428
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,jaro,-0.726,1.399,1.862,0.392
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,léto,-0.754,1.453,1.864,0.413
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,podzim,-0.764,1.650,2.112,0.453
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,rok,-0.978,1.550,2.245,0.682
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,zima,-1.852,1.265,1.383,0.700
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,jaro,-0.459,1.216,2.190,0.523
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,léto,-0.798,2.031,2.851,0.744
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,podzim,-0.802,1.689,2.556,0.760
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,rok,-1.169,1.320,2.008,0.508
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,zima,-2.193,0.823,0.877,0.350
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,jaro,-0.509,0.854,1.933,0.342
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,léto,-1.142,2.083,2.919,0.690
+SSP1-2.6,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,podzim,-0.833,1.518,2.304,0.651
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,rok,-0.746,1.880,3.079,0.433
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,zima,-0.741,1.991,3.276,0.432
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,jaro,-0.726,1.716,2.879,0.408
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,léto,-0.754,1.791,2.957,0.424
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,podzim,-0.764,2.023,3.205,0.467
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,rok,-0.978,2.053,3.668,0.718
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,zima,-1.852,1.391,3.274,0.847
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,jaro,-0.459,1.633,3.034,0.575
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,léto,-0.798,2.654,4.297,0.757
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,podzim,-0.802,2.533,4.065,0.695
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,rok,-1.169,1.724,3.470,0.605
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,zima,-2.193,0.978,2.962,0.669
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,jaro,-0.509,1.108,2.637,0.381
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,léto,-1.142,2.594,4.193,0.742
+SSP2-4.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,podzim,-0.833,2.216,4.091,0.627
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,rok,-0.746,2.427,5.465,0.422
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,zima,-0.741,2.545,5.678,0.431
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,jaro,-0.726,2.235,5.170,0.392
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,léto,-0.754,2.348,5.420,0.410
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,svet,podzim,-0.764,2.579,5.592,0.455
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,rok,-0.978,2.787,6.877,0.710
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,zima,-1.852,2.638,6.369,0.756
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,jaro,-0.459,2.146,5.608,0.549
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,léto,-0.798,3.346,8.291,0.752
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,evropa,podzim,-0.802,3.020,7.239,0.783
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,rok,-1.169,2.429,6.478,0.587
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,zima,-2.193,2.547,5.596,0.529
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,jaro,-0.509,1.425,4.530,0.280
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,léto,-1.142,3.081,8.534,0.769
+SSP5-8.5,HadGEM3-GC31-LL,r1i1p1f3,sftlf,cesko,podzim,-0.833,2.661,7.251,0.769
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,svet,rok,-0.852,0.651,0.609,0.196
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,svet,zima,-0.852,0.676,0.638,0.190
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,svet,jaro,-0.814,0.634,0.602,0.189
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,svet,léto,-0.845,0.636,0.559,0.206
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,svet,podzim,-0.897,0.657,0.635,0.199
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,evropa,rok,-1.068,0.726,0.990,0.204
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,evropa,zima,-1.315,0.770,1.062,0.143
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,evropa,jaro,-0.940,0.444,1.060,0.134
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,evropa,léto,-1.106,1.091,1.060,0.412
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,evropa,podzim,-0.909,0.601,0.777,0.129
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,cesko,rok,-0.674,0.842,1.102,0.260
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,cesko,zima,-0.816,0.817,1.463,0.167
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,cesko,jaro,-0.174,0.515,1.028,0.184
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,cesko,léto,-1.082,1.445,1.116,0.498
+SSP1-2.6,INM-CM4-8,r1i1p1f1,sftlf,cesko,podzim,-0.625,0.592,0.801,0.191
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,svet,rok,-0.852,0.975,1.402,0.196
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,svet,zima,-0.852,1.003,1.465,0.182
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,svet,jaro,-0.814,0.942,1.328,0.180
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,svet,léto,-0.845,0.941,1.357,0.209
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,svet,podzim,-0.897,1.013,1.456,0.213
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,evropa,rok,-1.068,1.454,1.718,0.233
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,evropa,zima,-1.315,1.412,1.704,0.138
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,evropa,jaro,-0.940,1.507,1.666,0.138
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,evropa,léto,-1.106,1.689,1.913,0.441
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,evropa,podzim,-0.909,1.206,1.587,0.217
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,cesko,rok,-0.674,1.573,1.686,0.331
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,cesko,zima,-0.816,1.615,1.728,0.216
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,cesko,jaro,-0.174,1.400,1.390,0.172
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,cesko,léto,-1.082,1.872,2.020,0.640
+SSP2-4.5,INM-CM4-8,r1i1p1f1,sftlf,cesko,podzim,-0.625,1.407,1.607,0.297
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,svet,rok,-0.852,1.087,2.393,0.184
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,svet,zima,-0.852,1.105,2.510,0.178
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,svet,jaro,-0.814,1.033,2.275,0.163
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,svet,léto,-0.845,1.074,2.300,0.192
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,svet,podzim,-0.897,1.136,2.488,0.203
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,evropa,rok,-1.068,1.338,3.101,0.194
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,evropa,zima,-1.315,1.281,3.217,0.185
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,evropa,jaro,-0.940,1.077,2.859,0.029
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,evropa,léto,-1.106,1.731,3.562,0.349
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,evropa,podzim,-0.909,1.266,2.765,0.212
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,cesko,rok,-0.674,1.530,3.083,0.256
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,cesko,zima,-0.816,1.433,2.851,0.205
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,cesko,jaro,-0.174,1.168,2.248,0.058
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,cesko,léto,-1.082,2.366,4.273,0.495
+SSP3-7.0,INM-CM4-8,r1i1p1f1,sftlf,cesko,podzim,-0.625,1.154,2.960,0.268
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,svet,rok,-0.852,1.338,2.898,0.214
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,svet,zima,-0.852,1.391,3.026,0.199
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,svet,jaro,-0.814,1.268,2.764,0.198
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,svet,léto,-0.845,1.290,2.786,0.229
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,svet,podzim,-0.897,1.405,3.018,0.232
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,evropa,rok,-1.068,1.544,3.720,0.202
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,evropa,zima,-1.315,1.435,3.462,0.098
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,evropa,jaro,-0.940,1.367,3.549,0.220
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,evropa,léto,-1.106,1.983,4.526,0.344
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,evropa,podzim,-0.909,1.390,3.344,0.146
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,cesko,rok,-0.674,1.422,3.792,0.238
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,cesko,zima,-0.816,1.004,3.355,0.129
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,cesko,jaro,-0.174,0.931,3.011,0.264
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,cesko,léto,-1.082,2.516,5.400,0.404
+SSP5-8.5,INM-CM4-8,r1i1p1f1,sftlf,cesko,podzim,-0.625,1.236,3.403,0.155
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,svet,rok,-0.792,0.749,0.678,0.217
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,svet,zima,-0.798,0.782,0.711,0.216
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,svet,jaro,-0.750,0.737,0.659,0.203
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,svet,léto,-0.783,0.696,0.642,0.212
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,svet,podzim,-0.835,0.781,0.699,0.238
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,evropa,rok,-1.088,1.210,1.091,0.380
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,evropa,zima,-1.158,1.537,1.255,0.256
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,evropa,jaro,-1.077,1.054,0.844,0.447
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,evropa,léto,-1.274,1.229,1.137,0.503
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,evropa,podzim,-0.842,1.020,1.130,0.315
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,cesko,rok,-1.169,1.044,1.074,0.411
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,cesko,zima,-1.314,1.977,1.271,0.053
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,cesko,jaro,-1.296,0.217,0.519,0.569
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,cesko,léto,-1.227,1.447,1.644,0.616
+SSP1-2.6,INM-CM5-0,r1i1p1f1,sftlf,cesko,podzim,-0.839,0.536,0.861,0.404
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,svet,rok,-0.792,0.869,1.489,0.211
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,svet,zima,-0.798,0.914,1.584,0.223
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,svet,jaro,-0.750,0.832,1.456,0.193
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,svet,léto,-0.783,0.823,1.411,0.205
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,svet,podzim,-0.835,0.906,1.506,0.225
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,evropa,rok,-1.088,1.130,2.398,0.362
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,evropa,zima,-1.158,1.363,2.946,0.348
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,evropa,jaro,-1.077,1.152,2.134,0.351
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,evropa,léto,-1.274,1.059,2.488,0.505
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,evropa,podzim,-0.842,0.944,2.023,0.243
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,cesko,rok,-1.169,1.065,2.309,0.351
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,cesko,zima,-1.314,1.605,2.963,0.232
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,cesko,jaro,-1.296,0.852,1.507,0.419
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,cesko,léto,-1.227,1.090,3.072,0.532
+SSP2-4.5,INM-CM5-0,r1i1p1f1,sftlf,cesko,podzim,-0.839,0.713,1.695,0.219
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,svet,rok,-0.792,1.218,2.409,0.217
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,svet,zima,-0.798,1.285,2.556,0.213
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,svet,jaro,-0.750,1.176,2.296,0.196
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,svet,léto,-0.783,1.153,2.309,0.217
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,svet,podzim,-0.835,1.258,2.476,0.240
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,evropa,rok,-1.088,1.974,3.509,0.363
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,evropa,zima,-1.158,2.483,4.186,0.220
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,evropa,jaro,-1.077,1.757,3.085,0.420
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,evropa,léto,-1.274,1.989,3.600,0.481
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,evropa,podzim,-0.842,1.666,3.165,0.330
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,cesko,rok,-1.169,1.986,3.345,0.367
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,cesko,zima,-1.314,3.035,4.191,0.020
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,cesko,jaro,-1.296,1.306,1.848,0.567
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,cesko,léto,-1.227,2.276,4.436,0.485
+SSP3-7.0,INM-CM5-0,r1i1p1f1,sftlf,cesko,podzim,-0.839,1.329,2.906,0.396
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,svet,rok,-0.792,1.378,2.815,0.223
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,svet,zima,-0.798,1.448,3.004,0.226
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,svet,jaro,-0.750,1.305,2.694,0.206
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,svet,léto,-0.783,1.305,2.685,0.220
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,svet,podzim,-0.835,1.456,2.875,0.240
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,evropa,rok,-1.088,2.241,4.174,0.368
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,evropa,zima,-1.158,2.667,4.836,0.212
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,evropa,jaro,-1.077,2.037,3.674,0.440
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,evropa,léto,-1.274,2.433,4.523,0.542
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,evropa,podzim,-0.842,1.827,3.662,0.278
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,cesko,rok,-1.169,2.453,4.024,0.354
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,cesko,zima,-1.314,3.286,4.780,0.077
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,cesko,jaro,-1.296,1.368,2.432,0.494
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,cesko,léto,-1.227,3.358,5.415,0.623
+SSP5-8.5,INM-CM5-0,r1i1p1f1,sftlf,cesko,podzim,-0.839,1.801,3.470,0.221
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,rok,-1.083,1.013,0.678,0.264
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,zima,-1.141,1.073,0.716,0.260
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,jaro,-1.025,0.905,0.612,0.228
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,léto,-1.016,0.959,0.651,0.265
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,podzim,-1.150,1.116,0.735,0.301
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,rok,-1.446,1.458,0.779,0.432
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,zima,-1.635,1.316,0.604,0.512
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,jaro,-1.348,1.135,0.663,0.324
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,léto,-1.422,1.554,0.908,0.571
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,podzim,-1.379,1.828,0.942,0.323
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,rok,-1.328,1.420,0.830,0.383
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,zima,-1.457,1.205,0.463,0.529
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,jaro,-1.275,1.030,0.531,0.156
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,léto,-1.293,1.360,1.236,0.575
+SSP1-1.9,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,podzim,-1.287,2.084,1.090,0.271
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,rok,-1.083,1.146,1.268,0.273
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,zima,-1.141,1.230,1.357,0.265
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,jaro,-1.025,1.042,1.174,0.245
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,léto,-1.016,1.086,1.199,0.275
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,podzim,-1.150,1.227,1.341,0.309
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,rok,-1.446,1.602,1.788,0.375
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,zima,-1.635,1.816,2.002,0.421
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,jaro,-1.348,1.203,1.503,0.316
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,léto,-1.422,1.671,1.820,0.513
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,podzim,-1.379,1.718,1.828,0.251
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,rok,-1.328,1.553,1.826,0.379
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,zima,-1.457,2.077,2.285,0.593
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,jaro,-1.275,1.001,1.461,0.215
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,léto,-1.293,1.599,1.754,0.520
+SSP1-2.6,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,podzim,-1.287,1.537,1.805,0.190
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,rok,-1.083,1.492,2.552,0.262
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,zima,-1.141,1.582,2.690,0.253
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,jaro,-1.025,1.373,2.366,0.228
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,léto,-1.016,1.420,2.507,0.262
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,podzim,-1.150,1.593,2.644,0.304
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,rok,-1.446,1.874,3.336,0.418
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,zima,-1.635,2.036,3.508,0.425
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,jaro,-1.348,1.250,2.509,0.388
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,léto,-1.422,2.074,3.641,0.527
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,podzim,-1.379,2.138,3.686,0.331
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,rok,-1.328,1.759,3.202,0.412
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,zima,-1.457,2.166,3.620,0.444
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,jaro,-1.275,0.891,1.973,0.337
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,léto,-1.293,1.923,3.450,0.595
+SSP2-4.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,podzim,-1.287,2.057,3.766,0.273
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,rok,-1.083,1.690,3.779,0.250
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,zima,-1.141,1.789,3.974,0.241
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,jaro,-1.025,1.538,3.519,0.220
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,léto,-1.016,1.645,3.748,0.257
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,podzim,-1.150,1.788,3.873,0.283
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,rok,-1.446,2.180,5.063,0.414
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,zima,-1.635,2.643,5.093,0.496
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,jaro,-1.348,1.532,4.051,0.292
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,léto,-1.422,2.317,5.717,0.546
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,podzim,-1.379,2.229,5.391,0.320
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,rok,-1.328,2.034,4.912,0.477
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,zima,-1.457,2.570,5.212,0.697
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,jaro,-1.275,1.093,3.442,0.297
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,léto,-1.293,2.102,5.781,0.627
+SSP3-7.0,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,podzim,-1.287,2.369,5.211,0.286
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,rok,-1.083,1.944,4.948,0.274
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,zima,-1.141,2.054,5.139,0.270
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,jaro,-1.025,1.782,4.665,0.242
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,léto,-1.016,1.910,4.954,0.272
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,svet,podzim,-1.150,2.031,5.035,0.310
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,rok,-1.446,2.690,6.851,0.422
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,zima,-1.635,2.855,6.891,0.454
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,jaro,-1.348,2.036,5.415,0.379
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,léto,-1.422,3.055,7.848,0.497
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,evropa,podzim,-1.379,2.812,7.250,0.356
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,rok,-1.328,2.702,6.719,0.383
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,zima,-1.457,2.833,6.814,0.463
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,jaro,-1.275,1.882,4.863,0.281
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,léto,-1.293,3.183,8.123,0.472
+SSP5-8.5,IPSL-CM6A-LR,r1i1p1f1,sftlf,cesko,podzim,-1.287,2.911,7.078,0.316
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,rok,-1.322,1.403,1.606,0.359
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,zima,-1.409,1.449,1.670,0.363
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,jaro,-1.252,1.331,1.518,0.325
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,léto,-1.265,1.418,1.629,0.366
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,podzim,-1.364,1.414,1.605,0.384
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,rok,-2.090,1.952,2.023,0.730
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,zima,-2.813,1.449,1.650,0.874
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,jaro,-1.931,1.528,1.626,0.533
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,léto,-1.738,2.939,2.974,0.852
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,podzim,-1.878,1.892,1.841,0.662
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,rok,-2.107,2.094,2.308,0.760
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,zima,-3.068,1.506,1.858,0.824
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,jaro,-1.833,1.111,1.599,0.513
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,léto,-1.638,3.704,3.944,1.030
+SSP1-2.6,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,podzim,-1.891,2.055,1.830,0.674
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,rok,-1.322,1.636,2.495,0.359
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,zima,-1.409,1.702,2.604,0.359
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,jaro,-1.252,1.547,2.374,0.329
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,léto,-1.265,1.644,2.526,0.364
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,podzim,-1.364,1.653,2.477,0.384
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,rok,-2.090,2.163,2.987,0.713
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,zima,-2.813,2.015,2.603,0.844
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,jaro,-1.931,1.667,2.612,0.499
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,léto,-1.738,2.992,3.961,0.787
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,podzim,-1.878,1.980,2.770,0.723
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,rok,-2.107,2.290,3.091,0.750
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,zima,-3.068,1.543,2.467,0.946
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,jaro,-1.833,1.581,2.445,0.342
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,léto,-1.638,3.965,4.399,0.864
+SSP2-4.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,podzim,-1.891,2.071,3.054,0.848
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,rok,-1.322,1.861,3.609,0.360
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,zima,-1.409,1.940,3.838,0.361
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,jaro,-1.252,1.791,3.451,0.324
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,léto,-1.265,1.861,3.606,0.366
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,podzim,-1.364,1.852,3.540,0.389
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,rok,-2.090,2.876,4.727,0.639
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,zima,-2.813,2.517,4.370,0.707
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,jaro,-1.931,2.474,4.167,0.469
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,léto,-1.738,3.947,6.196,0.734
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,podzim,-1.878,2.566,4.177,0.644
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,rok,-2.107,3.059,4.978,0.651
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,zima,-3.068,2.597,4.430,0.687
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,jaro,-1.833,2.380,4.014,0.443
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,léto,-1.638,4.557,7.307,0.862
+SSP3-7.0,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,podzim,-1.891,2.703,4.161,0.610
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,rok,-1.322,2.041,4.418,0.367
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,zima,-1.409,2.155,4.634,0.363
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,jaro,-1.252,1.929,4.243,0.337
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,léto,-1.265,2.043,4.451,0.376
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,svet,podzim,-1.364,2.038,4.343,0.392
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,rok,-2.090,2.921,5.839,0.784
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,zima,-2.813,2.506,5.565,0.943
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,jaro,-1.931,2.391,5.130,0.658
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,léto,-1.738,3.922,7.269,0.877
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,evropa,podzim,-1.878,2.864,5.392,0.657
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,rok,-2.107,2.998,6.005,0.835
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,zima,-3.068,2.317,5.345,1.039
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,jaro,-1.833,2.104,4.800,0.602
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,léto,-1.638,4.373,8.270,1.055
+SSP5-8.5,KACE-1-0-G,r2i1p1f1,Berkeley Earth,cesko,podzim,-1.891,3.200,5.605,0.643
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,rok,-1.130,0.728,0.601,0.251
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,zima,-1.138,0.782,0.710,0.259
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,jaro,-1.126,0.751,0.605,0.243
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,léto,-1.080,0.663,0.498,0.239
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,podzim,-1.175,0.717,0.592,0.264
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,rok,-1.461,1.029,1.042,0.314
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,zima,-1.491,0.906,1.196,0.217
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,jaro,-1.198,1.055,0.992,0.415
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,léto,-1.685,1.077,0.935,0.327
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,podzim,-1.469,1.077,1.045,0.297
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,rok,-1.316,0.921,0.879,0.225
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,zima,-1.313,0.606,0.952,0.196
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,jaro,-1.034,0.986,0.776,0.432
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,léto,-1.772,0.716,0.603,0.187
+SSP1-2.6,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,podzim,-1.144,1.374,1.185,0.083
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,rok,-1.130,1.015,1.547,0.238
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,zima,-1.138,1.101,1.653,0.245
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,jaro,-1.126,1.011,1.565,0.233
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,léto,-1.080,0.913,1.422,0.235
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,podzim,-1.175,1.034,1.548,0.241
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,rok,-1.461,1.313,1.964,0.323
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,zima,-1.491,1.474,1.929,0.198
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,jaro,-1.198,1.186,1.977,0.441
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,léto,-1.685,1.120,1.978,0.382
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,podzim,-1.469,1.472,1.974,0.269
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,rok,-1.316,1.134,1.682,0.296
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,zima,-1.313,1.352,1.574,0.240
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,jaro,-1.034,0.977,1.841,0.465
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,léto,-1.772,0.613,1.384,0.351
+SSP2-4.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,podzim,-1.144,1.593,1.928,0.129
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,rok,-1.130,1.331,2.745,0.270
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,zima,-1.138,1.390,2.849,0.271
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,jaro,-1.126,1.333,2.769,0.263
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,léto,-1.080,1.236,2.594,0.264
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,svet,podzim,-1.175,1.365,2.770,0.282
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,rok,-1.461,1.779,3.254,0.398
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,zima,-1.491,1.751,3.176,0.238
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,jaro,-1.198,1.792,3.078,0.463
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,léto,-1.685,1.776,3.346,0.528
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,evropa,podzim,-1.469,1.795,3.417,0.363
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,rok,-1.316,1.582,3.009,0.391
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,zima,-1.313,1.487,2.847,0.352
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,jaro,-1.034,1.588,2.514,0.462
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,léto,-1.772,1.463,3.087,0.580
+SSP5-8.5,KIOST-ESM,r1i1p1f1,Berkeley Earth,cesko,podzim,-1.144,1.791,3.587,0.170
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,svet,rok,-0.610,0.809,0.622,0.191
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,svet,zima,-0.660,0.831,0.619,0.194
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,svet,jaro,-0.573,0.807,0.622,0.180
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,svet,léto,-0.559,0.766,0.605,0.180
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,svet,podzim,-0.649,0.833,0.641,0.210
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,evropa,rok,-0.342,1.602,1.477,0.409
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,evropa,zima,-0.295,1.771,1.496,0.302
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,evropa,jaro,-0.289,1.644,1.690,0.413
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,evropa,léto,-0.404,1.745,1.596,0.502
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,evropa,podzim,-0.381,1.250,1.124,0.420
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,cesko,rok,-0.005,1.581,1.885,0.455
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,cesko,zima,0.374,2.230,2.668,0.298
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,cesko,jaro,-0.175,1.602,2.168,0.621
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,cesko,léto,-0.180,1.461,1.192,0.465
+SSP1-1.9,MIROC-ES2L,r1i1p1f2,sftlf,cesko,podzim,-0.039,1.033,1.512,0.436
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,svet,rok,-0.610,1.159,1.811,0.225
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,svet,zima,-0.660,1.213,1.902,0.238
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,svet,jaro,-0.573,1.138,1.774,0.212
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,svet,léto,-0.559,1.082,1.704,0.213
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,svet,podzim,-0.649,1.201,1.863,0.236
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,evropa,rok,-0.342,2.304,3.005,0.447
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,evropa,zima,-0.295,2.552,3.052,0.487
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,evropa,jaro,-0.289,2.429,2.983,0.457
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,evropa,léto,-0.404,2.327,3.243,0.478
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,evropa,podzim,-0.381,1.908,2.741,0.367
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,cesko,rok,-0.005,2.498,3.004,0.562
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,cesko,zima,0.374,3.219,3.717,0.763
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,cesko,jaro,-0.175,2.609,3.019,0.653
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,cesko,léto,-0.180,2.027,2.693,0.457
+SSP2-4.5,MIROC-ES2L,r1i1p1f2,sftlf,cesko,podzim,-0.039,2.137,2.588,0.376
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,svet,rok,-0.610,1.274,2.601,0.215
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,svet,zima,-0.660,1.357,2.761,0.227
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,svet,jaro,-0.573,1.227,2.528,0.204
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,svet,léto,-0.559,1.193,2.447,0.201
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,svet,podzim,-0.649,1.317,2.668,0.229
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,evropa,rok,-0.342,2.060,3.925,0.356
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,evropa,zima,-0.295,2.361,3.940,0.265
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,evropa,jaro,-0.289,1.996,4.020,0.366
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,evropa,léto,-0.404,2.237,4.311,0.411
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,evropa,podzim,-0.381,1.643,3.429,0.384
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,cesko,rok,-0.005,2.299,3.739,0.395
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,cesko,zima,0.374,3.308,4.595,0.271
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,cesko,jaro,-0.175,2.191,3.947,0.479
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,cesko,léto,-0.180,2.096,3.556,0.376
+SSP3-7.0,MIROC-ES2L,r1i1p1f2,sftlf,cesko,podzim,-0.039,1.600,2.859,0.453
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,svet,rok,-0.590,0.645,0.490,0.175
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,svet,zima,-0.652,0.657,0.485,0.179
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,svet,jaro,-0.561,0.626,0.476,0.167
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,svet,léto,-0.528,0.594,0.472,0.166
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,svet,podzim,-0.622,0.704,0.527,0.190
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,evropa,rok,-0.767,1.253,0.772,0.458
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,evropa,zima,-0.873,1.100,0.740,0.416
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,evropa,jaro,-0.746,1.218,0.833,0.480
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,evropa,léto,-0.642,1.663,1.138,0.487
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,evropa,podzim,-0.806,1.031,0.375,0.450
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,cesko,rok,-0.628,1.106,0.522,0.513
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,cesko,zima,-1.026,0.718,0.279,0.502
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,cesko,jaro,-0.396,1.549,1.141,0.542
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,cesko,léto,-0.212,1.470,0.858,0.453
+SSP1-1.9,MIROC6,r1i1p1f1,sftlf,cesko,podzim,-0.877,0.688,-0.189,0.555
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,svet,rok,-0.590,0.815,0.873,0.184
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,svet,zima,-0.652,0.854,0.903,0.187
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,svet,jaro,-0.561,0.797,0.867,0.177
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,svet,léto,-0.528,0.747,0.788,0.174
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,svet,podzim,-0.622,0.863,0.933,0.198
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,evropa,rok,-0.767,1.481,1.309,0.515
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,evropa,zima,-0.873,1.630,1.145,0.522
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,evropa,jaro,-0.746,1.367,1.248,0.509
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,evropa,léto,-0.642,1.635,1.737,0.529
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,evropa,podzim,-0.806,1.293,1.105,0.500
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,cesko,rok,-0.628,1.254,0.941,0.571
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,cesko,zima,-1.026,1.382,0.715,0.489
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,cesko,jaro,-0.396,1.522,1.083,0.628
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,cesko,léto,-0.212,1.377,1.475,0.597
+SSP1-2.6,MIROC6,r1i1p1f1,sftlf,cesko,podzim,-0.877,0.735,0.491,0.572
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,svet,rok,-0.590,1.009,1.581,0.174
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,svet,zima,-0.652,1.062,1.668,0.174
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,svet,jaro,-0.561,0.983,1.551,0.174
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,svet,léto,-0.528,0.923,1.451,0.163
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,svet,podzim,-0.622,1.067,1.653,0.187
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,evropa,rok,-0.767,1.498,2.584,0.419
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,evropa,zima,-0.873,1.543,2.660,0.449
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,evropa,jaro,-0.746,1.445,2.407,0.428
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,evropa,léto,-0.642,1.756,2.988,0.450
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,evropa,podzim,-0.806,1.247,2.280,0.349
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,cesko,rok,-0.628,1.275,2.171,0.484
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,cesko,zima,-1.026,1.281,2.556,0.645
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,cesko,jaro,-0.396,1.462,2.216,0.491
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,cesko,léto,-0.212,1.655,2.566,0.451
+SSP2-4.5,MIROC6,r1i1p1f1,sftlf,cesko,podzim,-0.877,0.702,1.346,0.351
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,svet,rok,-0.590,1.145,2.389,0.174
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,svet,zima,-0.652,1.232,2.573,0.181
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,svet,jaro,-0.561,1.107,2.341,0.169
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,svet,léto,-0.528,1.030,2.196,0.162
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,svet,podzim,-0.622,1.211,2.446,0.184
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,evropa,rok,-0.767,1.779,3.515,0.455
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,evropa,zima,-0.873,2.053,3.621,0.583
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,evropa,jaro,-0.746,1.620,3.320,0.418
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,evropa,léto,-0.642,1.833,3.970,0.454
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,evropa,podzim,-0.806,1.611,3.150,0.365
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,cesko,rok,-0.628,1.541,2.827,0.481
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,cesko,zima,-1.026,1.688,2.990,0.657
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,cesko,jaro,-0.396,1.681,2.900,0.427
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,cesko,léto,-0.212,1.674,3.143,0.480
+SSP3-7.0,MIROC6,r1i1p1f1,sftlf,cesko,podzim,-0.877,1.121,2.276,0.359
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,svet,rok,-0.590,1.331,3.193,0.181
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,svet,zima,-0.652,1.396,3.418,0.190
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,svet,jaro,-0.561,1.321,3.139,0.176
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,svet,léto,-0.528,1.213,2.953,0.164
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,svet,podzim,-0.622,1.393,3.262,0.193
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,evropa,rok,-0.767,2.159,4.762,0.475
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,evropa,zima,-0.873,2.269,4.505,0.598
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,evropa,jaro,-0.746,2.124,4.507,0.438
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,evropa,léto,-0.642,2.374,5.532,0.453
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,evropa,podzim,-0.806,1.869,4.504,0.413
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,cesko,rok,-0.628,1.813,4.042,0.538
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,cesko,zima,-1.026,2.141,3.783,0.794
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,cesko,jaro,-0.396,1.950,3.964,0.437
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,cesko,léto,-0.212,1.774,4.900,0.479
+SSP5-8.5,MIROC6,r1i1p1f1,sftlf,cesko,podzim,-0.877,1.389,3.520,0.441
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,rok,-0.828,0.753,0.753,0.205
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,zima,-0.833,0.814,0.837,0.211
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,jaro,-0.815,0.736,0.746,0.192
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,léto,-0.801,0.703,0.679,0.203
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,podzim,-0.863,0.759,0.749,0.216
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,rok,-1.173,1.259,1.094,0.472
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,zima,-1.491,1.171,1.269,0.582
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,jaro,-1.116,1.253,1.039,0.325
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,léto,-1.052,1.306,1.036,0.426
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,podzim,-1.031,1.304,1.033,0.556
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,rok,-1.091,1.115,0.885,0.504
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,zima,-1.475,0.959,1.381,0.687
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,jaro,-0.822,1.341,0.816,0.270
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,léto,-0.820,1.322,0.740,0.435
+SSP1-2.6,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,podzim,-1.248,0.839,0.603,0.624
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,rok,-0.828,0.965,1.583,0.200
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,zima,-0.833,1.003,1.698,0.204
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,jaro,-0.815,0.901,1.523,0.181
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,léto,-0.801,0.925,1.503,0.197
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,podzim,-0.863,1.029,1.608,0.217
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,rok,-1.173,1.217,2.073,0.353
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,zima,-1.491,1.028,1.555,0.421
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,jaro,-1.116,1.178,2.072,0.212
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,léto,-1.052,1.505,2.281,0.373
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,podzim,-1.031,1.157,2.384,0.408
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,rok,-1.091,1.067,1.808,0.337
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,zima,-1.475,0.925,1.216,0.547
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,jaro,-0.822,1.152,1.766,0.051
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,léto,-0.820,1.501,2.044,0.317
+SSP2-4.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,podzim,-1.248,0.691,2.207,0.431
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,rok,-0.828,1.190,2.549,0.195
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,zima,-0.833,1.291,2.703,0.200
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,jaro,-0.815,1.108,2.428,0.175
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,léto,-0.801,1.129,2.466,0.190
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,podzim,-0.863,1.233,2.599,0.216
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,rok,-1.173,1.755,3.578,0.451
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,zima,-1.491,2.042,3.300,0.448
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,jaro,-1.116,1.437,3.261,0.339
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,léto,-1.052,1.733,3.893,0.488
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,podzim,-1.031,1.808,3.860,0.529
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,rok,-1.091,1.364,3.240,0.488
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,zima,-1.475,1.712,2.982,0.509
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,jaro,-0.822,1.076,2.548,0.365
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,léto,-0.820,1.302,3.780,0.562
+SSP3-7.0,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,podzim,-1.248,1.366,3.649,0.514
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,rok,-0.828,1.233,3.088,0.199
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,zima,-0.833,1.297,3.265,0.192
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,jaro,-0.815,1.153,2.948,0.188
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,léto,-0.801,1.161,2.986,0.205
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,svet,podzim,-0.863,1.322,3.155,0.210
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,rok,-1.173,1.516,4.468,0.349
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,zima,-1.491,1.226,4.231,0.299
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,jaro,-1.116,1.223,3.882,0.246
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,léto,-1.052,1.820,5.120,0.411
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,evropa,podzim,-1.031,1.794,4.640,0.439
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,rok,-1.091,1.242,4.280,0.416
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,zima,-1.475,1.175,4.042,0.373
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,jaro,-0.822,0.806,3.151,0.203
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,léto,-0.820,1.666,5.631,0.506
+SSP5-8.5,MPI-ESM1-2-HR,r1i1p1f1,sftlf,cesko,podzim,-1.248,1.321,4.294,0.583
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,rok,-0.887,0.709,0.619,0.174
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,zima,-0.879,0.789,0.709,0.185
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,jaro,-0.865,0.676,0.635,0.173
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,léto,-0.864,0.646,0.557,0.165
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,podzim,-0.939,0.723,0.575,0.174
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,rok,-1.102,1.193,1.030,0.275
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,zima,-1.352,1.151,1.253,0.333
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,jaro,-1.039,1.042,0.872,0.227
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,léto,-1.097,1.491,0.880,0.347
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,podzim,-0.919,1.087,1.114,0.191
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,rok,-0.831,1.351,1.007,0.179
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,zima,-1.299,0.965,1.415,0.280
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,jaro,-0.727,0.753,0.714,0.129
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,léto,-0.944,2.158,0.549,0.201
+SSP1-2.6,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,podzim,-0.355,1.526,1.349,0.106
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,rok,-0.887,0.993,1.545,0.177
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,zima,-0.879,1.059,1.683,0.187
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,jaro,-0.865,0.968,1.465,0.169
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,léto,-0.864,0.932,1.454,0.166
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,podzim,-0.939,1.015,1.577,0.185
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,rok,-1.102,1.428,2.292,0.270
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,zima,-1.352,1.600,2.601,0.250
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,jaro,-1.039,1.197,1.931,0.180
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,léto,-1.097,1.464,2.382,0.307
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,podzim,-0.919,1.450,2.253,0.342
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,rok,-0.831,1.278,2.334,0.161
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,zima,-1.299,1.789,2.672,0.127
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,jaro,-0.727,0.679,1.468,0.056
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,léto,-0.944,1.070,2.544,0.133
+SSP2-4.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,podzim,-0.355,1.573,2.653,0.329
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,rok,-0.887,1.060,2.538,0.167
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,zima,-0.879,1.150,2.713,0.166
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,jaro,-0.865,0.986,2.439,0.170
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,léto,-0.864,1.006,2.433,0.160
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,podzim,-0.939,1.099,2.567,0.171
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,rok,-1.102,1.798,3.591,0.260
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,zima,-1.352,1.955,3.834,0.235
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,jaro,-1.039,1.483,2.977,0.237
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,léto,-1.097,1.883,4.036,0.337
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,podzim,-0.919,1.871,3.515,0.231
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,rok,-0.831,1.719,3.358,0.198
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,zima,-1.299,2.056,3.995,0.254
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,jaro,-0.727,1.072,2.072,0.156
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,léto,-0.944,1.689,3.684,0.291
+SSP3-7.0,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,podzim,-0.355,2.057,3.681,0.089
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,rok,-0.887,1.196,3.067,0.180
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,zima,-0.879,1.300,3.260,0.195
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,jaro,-0.865,1.120,2.937,0.170
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,léto,-0.864,1.125,2.964,0.165
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,svet,podzim,-0.939,1.238,3.109,0.191
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,rok,-1.102,1.689,4.500,0.338
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,zima,-1.352,1.636,4.497,0.405
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,jaro,-1.039,1.325,3.850,0.337
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,léto,-1.097,1.901,5.010,0.350
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,evropa,podzim,-0.919,1.892,4.642,0.260
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,rok,-0.831,1.463,4.562,0.304
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,zima,-1.299,1.280,4.238,0.538
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,jaro,-0.727,0.788,2.978,0.235
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,léto,-0.944,1.849,5.549,0.188
+SSP5-8.5,MPI-ESM1-2-LR,r1i1p1f1,sftlf,cesko,podzim,-0.355,1.936,5.483,0.256
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,svet,rok,-0.708,0.976,0.662,0.259
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,svet,zima,-0.791,1.002,0.585,0.253
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,svet,jaro,-0.665,0.924,0.610,0.226
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,svet,léto,-0.675,0.949,0.708,0.263
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,svet,podzim,-0.702,1.027,0.744,0.293
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,rok,-1.034,0.988,0.244,0.526
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,zima,-1.553,0.310,-0.452,0.348
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,jaro,-0.734,1.116,0.298,0.546
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,léto,-0.842,1.244,0.674,0.590
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,podzim,-1.007,1.283,0.456,0.620
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,rok,-0.969,0.828,0.030,0.540
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,zima,-1.834,-0.329,-1.157,0.354
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,jaro,-0.537,1.225,0.112,0.551
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,léto,-0.393,1.318,0.979,0.591
+SSP1-1.9,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,podzim,-1.111,1.099,0.187,0.665
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,svet,rok,-0.708,1.083,1.032,0.265
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,svet,zima,-0.791,1.085,0.983,0.266
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,svet,jaro,-0.665,1.028,0.941,0.243
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,svet,léto,-0.675,1.073,1.073,0.247
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,svet,podzim,-0.702,1.149,1.129,0.302
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,rok,-1.034,1.110,0.475,0.527
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,zima,-1.553,0.787,-0.200,0.445
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,jaro,-0.734,1.092,0.304,0.533
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,léto,-0.842,1.381,0.937,0.529
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,podzim,-1.007,1.178,0.858,0.602
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,rok,-0.969,0.886,0.468,0.542
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,zima,-1.834,0.250,-0.489,0.474
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,jaro,-0.537,0.891,0.179,0.506
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,léto,-0.393,1.636,1.276,0.561
+SSP1-2.6,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,podzim,-1.111,0.767,0.906,0.627
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,svet,rok,-0.708,1.352,1.995,0.262
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,svet,zima,-0.791,1.417,2.003,0.257
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,svet,jaro,-0.665,1.266,1.833,0.242
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,svet,léto,-0.675,1.305,2.024,0.246
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,svet,podzim,-0.702,1.420,2.118,0.301
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,rok,-1.034,1.391,1.669,0.555
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,zima,-1.553,1.011,1.139,0.545
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,jaro,-0.734,1.372,1.576,0.535
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,léto,-0.842,1.664,2.243,0.492
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,podzim,-1.007,1.515,1.720,0.647
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,rok,-0.969,1.217,1.468,0.579
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,zima,-1.834,0.373,0.836,0.571
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,jaro,-0.537,1.220,1.334,0.547
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,léto,-0.393,1.925,2.395,0.519
+SSP2-4.5,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,podzim,-1.111,1.351,1.306,0.680
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,svet,rok,-0.708,1.493,2.904,0.257
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,svet,zima,-0.791,1.567,3.018,0.259
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,svet,jaro,-0.665,1.406,2.759,0.238
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,svet,léto,-0.675,1.439,2.865,0.243
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,svet,podzim,-0.702,1.559,2.974,0.288
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,rok,-1.034,1.610,2.730,0.513
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,zima,-1.553,1.462,2.351,0.547
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,jaro,-0.734,1.431,2.365,0.494
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,léto,-0.842,1.792,3.286,0.476
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,podzim,-1.007,1.754,2.921,0.535
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,rok,-0.969,1.345,2.604,0.507
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,zima,-1.834,0.828,2.136,0.615
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,jaro,-0.537,1.104,2.211,0.467
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,léto,-0.393,1.838,3.282,0.480
+SSP3-7.0,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,podzim,-1.111,1.609,2.787,0.467
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,svet,rok,-0.708,1.772,3.685,0.276
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,svet,zima,-0.791,1.870,3.804,0.289
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,svet,jaro,-0.665,1.669,3.477,0.250
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,svet,léto,-0.675,1.694,3.688,0.254
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,svet,podzim,-0.702,1.854,3.769,0.310
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,rok,-1.034,1.905,3.589,0.575
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,zima,-1.553,1.472,3.171,0.532
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,jaro,-0.734,1.738,3.106,0.633
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,léto,-0.842,2.335,4.273,0.546
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,evropa,podzim,-1.007,2.077,3.805,0.590
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,rok,-0.969,1.640,3.231,0.592
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,zima,-1.834,0.931,2.629,0.608
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,jaro,-0.537,1.388,2.849,0.687
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,léto,-0.393,2.623,4.113,0.533
+SSP5-8.5,MRI-ESM2-0,r1i1p1f1,sftlf,cesko,podzim,-1.111,1.617,3.334,0.539
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,svet,rok,-0.825,1.190,1.187,0.370
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,svet,zima,-0.944,1.236,1.253,0.400
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,svet,jaro,-0.863,1.106,1.157,0.353
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,svet,léto,-0.741,1.168,1.131,0.353
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,svet,podzim,-0.752,1.250,1.207,0.374
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,evropa,rok,-1.576,1.491,1.519,0.909
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,evropa,zima,-2.194,1.009,1.375,0.752
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,evropa,jaro,-1.798,1.455,1.152,0.968
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,evropa,léto,-1.139,1.775,1.633,0.921
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,evropa,podzim,-1.172,1.726,1.917,0.994
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,cesko,rok,-0.997,1.496,1.494,0.895
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,cesko,zima,-1.414,1.249,1.593,0.703
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,cesko,jaro,-1.288,1.017,0.387,0.942
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,cesko,léto,-0.769,1.677,1.573,0.901
+SSP1-2.6,NESM3,r1i1p1f1,Berkeley Earth,cesko,podzim,-0.516,2.041,2.421,1.035
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,svet,rok,-0.825,1.405,2.134,0.362
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,svet,zima,-0.944,1.490,2.261,0.382
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,svet,jaro,-0.863,1.332,2.050,0.345
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,svet,léto,-0.741,1.348,2.059,0.341
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,svet,podzim,-0.752,1.451,2.166,0.379
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,evropa,rok,-1.576,1.730,2.678,0.741
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,evropa,zima,-2.194,1.533,2.108,0.590
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,evropa,jaro,-1.798,1.344,2.260,0.686
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,evropa,léto,-1.139,2.086,3.045,0.796
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,evropa,podzim,-1.172,1.956,3.298,0.892
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,cesko,rok,-0.997,1.544,2.547,0.729
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,cesko,zima,-1.414,1.425,1.665,0.625
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,cesko,jaro,-1.288,0.546,1.402,0.587
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,cesko,léto,-0.769,2.123,3.234,0.760
+SSP2-4.5,NESM3,r1i1p1f1,Berkeley Earth,cesko,podzim,-0.516,2.081,3.889,0.944
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,svet,rok,-0.825,2.028,4.272,0.375
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,svet,zima,-0.944,2.105,4.492,0.393
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,svet,jaro,-0.863,1.931,4.138,0.359
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,svet,léto,-0.741,1.991,4.204,0.361
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,svet,podzim,-0.752,2.086,4.253,0.386
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,evropa,rok,-1.576,2.583,5.660,0.828
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,evropa,zima,-2.194,2.128,4.823,0.623
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,evropa,jaro,-1.798,1.914,4.677,0.874
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,evropa,léto,-1.139,3.231,6.746,0.930
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,evropa,podzim,-1.172,3.059,6.394,0.884
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,cesko,rok,-0.997,2.541,5.496,0.797
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,cesko,zima,-1.414,1.902,4.171,0.571
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,cesko,jaro,-1.288,0.995,3.304,0.786
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,cesko,léto,-0.769,3.494,7.689,0.898
+SSP5-8.5,NESM3,r1i1p1f1,Berkeley Earth,cesko,podzim,-0.516,3.772,6.821,0.933
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,rok,-0.584,0.624,0.675,0.229
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,zima,-0.677,0.570,0.571,0.223
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,jaro,-0.596,0.516,0.574,0.215
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,léto,-0.489,0.708,0.821,0.236
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,podzim,-0.576,0.703,0.735,0.243
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,rok,-0.788,0.730,0.824,0.459
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,zima,-0.976,0.342,0.449,0.489
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,jaro,-0.687,0.475,0.415,0.299
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,léto,-0.627,1.348,1.567,0.665
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,podzim,-0.863,0.757,0.866,0.382
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,rok,-0.721,0.722,1.083,0.491
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,zima,-0.628,0.547,1.157,0.643
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,jaro,-0.618,0.372,0.675,0.196
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,léto,-0.793,1.327,1.668,0.721
+SSP1-2.6,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,podzim,-0.846,0.641,0.831,0.403
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,rok,-0.584,0.846,1.511,0.232
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,zima,-0.677,0.804,1.504,0.223
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,jaro,-0.596,0.741,1.356,0.224
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,léto,-0.489,0.920,1.600,0.236
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,podzim,-0.576,0.919,1.583,0.244
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,rok,-0.788,0.935,1.924,0.432
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,zima,-0.976,0.278,1.574,0.444
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,jaro,-0.687,0.801,1.331,0.332
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,léto,-0.627,1.561,2.701,0.566
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,podzim,-0.863,1.098,2.089,0.387
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,rok,-0.721,1.217,2.156,0.430
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,zima,-0.628,0.541,1.721,0.562
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,jaro,-0.618,0.962,1.422,0.227
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,léto,-0.793,2.117,3.295,0.546
+SSP2-4.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,podzim,-0.846,1.250,2.187,0.385
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,rok,-0.584,0.914,2.290,0.218
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,zima,-0.677,0.899,2.331,0.215
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,jaro,-0.596,0.819,2.065,0.216
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,léto,-0.489,0.964,2.380,0.220
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,podzim,-0.576,0.974,2.385,0.219
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,rok,-0.788,1.201,2.847,0.517
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,zima,-0.976,1.084,2.198,0.624
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,jaro,-0.687,0.691,2.105,0.342
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,léto,-0.627,1.620,4.135,0.658
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,podzim,-0.863,1.410,2.949,0.443
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,rok,-0.721,1.419,2.726,0.539
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,zima,-0.628,1.627,2.010,0.690
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,jaro,-0.618,0.604,1.667,0.238
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,léto,-0.793,1.797,4.501,0.689
+SSP3-7.0,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,podzim,-0.846,1.650,2.724,0.540
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,rok,-0.584,1.211,3.120,0.238
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,zima,-0.677,1.162,3.195,0.236
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,jaro,-0.596,1.100,2.889,0.228
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,léto,-0.489,1.292,3.220,0.242
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,svet,podzim,-0.576,1.291,3.177,0.247
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,rok,-0.788,1.676,4.101,0.520
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,zima,-0.976,1.438,3.178,0.600
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,jaro,-0.687,1.288,3.251,0.374
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,léto,-0.627,2.303,5.708,0.688
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,evropa,podzim,-0.863,1.676,4.268,0.418
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,rok,-0.721,1.662,4.096,0.563
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,zima,-0.628,1.570,2.889,0.789
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,jaro,-0.618,1.057,2.913,0.282
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,léto,-0.793,2.343,6.129,0.752
+SSP5-8.5,NorESM2-LM,r1i1p1f1,Berkeley Earth,cesko,podzim,-0.846,1.678,4.453,0.430
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,svet,rok,-0.472,0.836,0.868,0.239
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,svet,zima,-0.516,0.860,0.844,0.243
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,svet,jaro,-0.461,0.814,0.828,0.222
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,svet,léto,-0.430,0.828,0.903,0.231
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,svet,podzim,-0.480,0.844,0.895,0.259
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,evropa,rok,-0.684,1.088,1.019,0.455
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,evropa,zima,-0.786,0.814,0.432,0.423
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,evropa,jaro,-0.607,0.855,0.803,0.317
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,evropa,léto,-0.660,1.647,1.774,0.684
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,evropa,podzim,-0.683,1.034,1.069,0.395
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,cesko,rok,-0.850,1.012,1.159,0.454
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,cesko,zima,-1.187,0.395,0.210,0.281
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,cesko,jaro,-0.560,0.785,1.073,0.425
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,cesko,léto,-0.979,1.702,2.131,0.835
+SSP1-2.6,NorESM2-MM,r1i1p1f1,sftlf,cesko,podzim,-0.676,1.168,1.224,0.277
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,svet,rok,-0.472,1.111,1.648,0.232
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,svet,zima,-0.516,1.141,1.675,0.236
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,svet,jaro,-0.461,1.048,1.549,0.218
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,svet,léto,-0.430,1.095,1.657,0.231
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,svet,podzim,-0.480,1.159,1.714,0.243
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,evropa,rok,-0.684,1.456,1.985,0.318
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,evropa,zima,-0.786,1.140,1.574,0.296
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,evropa,jaro,-0.607,1.277,1.629,0.082
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,evropa,léto,-0.660,1.996,2.848,0.550
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,evropa,podzim,-0.683,1.411,1.890,0.345
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,cesko,rok,-0.850,1.525,1.976,0.305
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,cesko,zima,-1.187,0.860,1.131,0.236
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,cesko,jaro,-0.560,1.278,1.344,0.099
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,cesko,léto,-0.979,2.498,3.259,0.647
+SSP2-4.5,NorESM2-MM,r1i1p1f1,sftlf,cesko,podzim,-0.676,1.464,2.168,0.240
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,svet,rok,-0.472,1.162,2.542,0.202
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,svet,zima,-0.516,1.198,2.648,0.195
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,svet,jaro,-0.461,1.115,2.423,0.192
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,svet,léto,-0.430,1.138,2.498,0.205
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,svet,podzim,-0.480,1.198,2.600,0.217
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,evropa,rok,-0.684,1.586,3.442,0.267
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,evropa,zima,-0.786,1.082,3.283,0.248
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,evropa,jaro,-0.607,1.532,2.791,0.137
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,evropa,léto,-0.660,2.126,4.324,0.449
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,evropa,podzim,-0.683,1.604,3.369,0.233
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,cesko,rok,-0.850,1.529,3.476,0.246
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,cesko,zima,-1.187,0.622,2.950,0.189
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,cesko,jaro,-0.560,1.617,2.481,0.187
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,cesko,léto,-0.979,2.242,5.039,0.504
+SSP3-7.0,NorESM2-MM,r1i1p1f1,sftlf,cesko,podzim,-0.676,1.636,3.433,0.104
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,svet,rok,-0.472,1.395,3.323,0.226
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,svet,zima,-0.516,1.416,3.486,0.223
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,svet,jaro,-0.461,1.332,3.151,0.210
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,svet,léto,-0.430,1.394,3.294,0.226
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,svet,podzim,-0.480,1.439,3.361,0.245
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,evropa,rok,-0.684,1.849,4.321,0.396
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,evropa,zima,-0.786,1.665,3.791,0.312
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,evropa,jaro,-0.607,1.193,3.449,0.248
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,evropa,léto,-0.660,2.689,5.727,0.626
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,evropa,podzim,-0.683,1.848,4.316,0.398
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,cesko,rok,-0.850,1.844,4.288,0.372
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,cesko,zima,-1.187,1.595,3.211,0.112
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,cesko,jaro,-0.560,1.016,2.955,0.265
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,cesko,léto,-0.979,2.948,6.295,0.859
+SSP5-8.5,NorESM2-MM,r1i1p1f1,sftlf,cesko,podzim,-0.676,1.817,4.691,0.253
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,svet,rok,-0.688,1.507,1.481,0.416
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,svet,zima,-0.620,1.598,1.624,0.422
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,svet,jaro,-0.697,1.373,1.360,0.377
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,svet,léto,-0.717,1.419,1.358,0.403
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,svet,podzim,-0.719,1.636,1.583,0.461
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,rok,-0.556,2.407,2.544,0.698
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,zima,-0.297,2.627,3.018,0.587
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,jaro,-0.571,1.920,2.059,0.644
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,léto,-0.729,2.780,2.747,0.656
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,podzim,-0.626,2.300,2.351,0.903
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,rok,-0.867,2.611,2.668,0.590
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,zima,-0.997,2.749,3.377,0.414
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,jaro,-0.979,1.687,1.905,0.530
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,léto,-0.850,3.577,2.970,0.578
+SSP1-1.9,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,podzim,-0.642,2.431,2.420,0.840
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,svet,rok,-0.688,1.688,1.986,0.417
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,svet,zima,-0.620,1.800,2.149,0.421
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,svet,jaro,-0.697,1.542,1.825,0.387
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,svet,léto,-0.717,1.579,1.864,0.409
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,svet,podzim,-0.719,1.831,2.106,0.449
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,rok,-0.556,2.385,3.138,0.663
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,zima,-0.297,2.503,3.661,0.586
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,jaro,-0.571,1.902,2.640,0.585
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,léto,-0.729,2.860,3.364,0.694
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,podzim,-0.626,2.274,2.888,0.788
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,rok,-0.867,2.510,3.140,0.520
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,zima,-0.997,3.091,3.506,0.307
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,jaro,-0.979,1.703,2.568,0.455
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,léto,-0.850,3.250,3.556,0.660
+SSP1-2.6,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,podzim,-0.642,1.995,2.929,0.658
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,svet,rok,-0.688,2.004,3.320,0.393
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,svet,zima,-0.620,2.144,3.548,0.398
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,svet,jaro,-0.697,1.838,3.105,0.361
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,svet,léto,-0.717,1.909,3.218,0.382
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,svet,podzim,-0.719,2.126,3.411,0.431
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,rok,-0.556,2.979,4.896,0.576
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,zima,-0.297,3.278,5.059,0.458
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,jaro,-0.571,2.471,4.149,0.456
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,léto,-0.729,3.348,5.666,0.673
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,podzim,-0.626,2.820,4.708,0.718
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,rok,-0.867,3.177,5.119,0.474
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,zima,-0.997,3.625,4.913,0.371
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,jaro,-0.979,2.519,3.982,0.348
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,léto,-0.850,3.860,6.595,0.607
+SSP2-4.5,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,podzim,-0.642,2.704,4.986,0.569
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,svet,rok,-0.688,2.361,4.787,0.398
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,svet,zima,-0.620,2.504,5.066,0.408
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,svet,jaro,-0.697,2.221,4.531,0.368
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,svet,léto,-0.717,2.251,4.670,0.383
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,svet,podzim,-0.719,2.467,4.880,0.431
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,rok,-0.556,3.411,7.022,0.648
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,zima,-0.297,3.556,7.703,0.711
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,jaro,-0.571,3.027,5.897,0.509
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,léto,-0.729,3.883,7.619,0.609
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,podzim,-0.626,3.177,6.868,0.764
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,rok,-0.867,3.477,7.169,0.533
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,zima,-0.997,3.580,7.932,0.631
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,jaro,-0.979,2.740,5.527,0.387
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,léto,-0.850,4.407,8.177,0.459
+SSP3-7.0,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,podzim,-0.642,3.182,7.040,0.656
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,svet,rok,-0.688,2.592,5.830,0.402
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,svet,zima,-0.620,2.736,6.095,0.406
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,svet,jaro,-0.697,2.416,5.556,0.375
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,svet,léto,-0.717,2.479,5.755,0.393
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,svet,podzim,-0.719,2.737,5.915,0.433
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,rok,-0.556,3.923,8.376,0.653
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,zima,-0.297,4.146,8.767,0.618
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,jaro,-0.571,3.200,7.081,0.542
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,léto,-0.729,4.505,9.496,0.679
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,evropa,podzim,-0.626,3.841,8.160,0.773
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,rok,-0.867,4.157,8.554,0.536
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,zima,-0.997,4.389,8.915,0.503
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,jaro,-0.979,2.965,6.500,0.388
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,léto,-0.850,5.348,10.371,0.601
+SSP5-8.5,UKESM1-0-LL,r1i1p1f2,sftlf,cesko,podzim,-0.642,3.924,8.432,0.652

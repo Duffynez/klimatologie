@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ArcticSeptemberProjectionArticle } from "../../components/ArcticSeptemberProjectionArticle";
 import { AtlanticCirculationProjectionArticle } from "../../components/AtlanticCirculationProjectionArticle";
 import { GlacierMassProjectionArticle } from "../../components/GlacierMassProjectionArticle";
+import { EuropeWarmingProjectionArticle } from "../../components/EuropeWarmingProjectionArticle";
 import { GlobalWarmingProjectionArticle } from "../../components/GlobalWarmingProjectionArticle";
 import { HeatwaveDurationProjectionArticle } from "../../components/HeatwaveDurationProjectionArticle";
 import { HeaviestDayProjectionArticle } from "../../components/HeaviestDayProjectionArticle";
@@ -55,6 +56,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
         </div>
       )}
       {slug === "globalni-otepleni" && <GlobalWarmingProjectionArticle />}
+      {slug === "otepleni-evropy" && <EuropeWarmingProjectionArticle />}
       {slug === "cetnost-mimoradne-horkych-dnu" && <HotDayFrequencyProjectionArticle />}
       {slug === "sucho-a-pudni-vlhkost" && <SoilMoistureDroughtProjectionArticle />}
       {slug === "atlanticka-cirkulace" && <AtlanticCirculationProjectionArticle />}
