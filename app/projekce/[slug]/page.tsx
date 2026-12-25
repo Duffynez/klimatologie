@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArcticSeptemberProjectionArticle } from "../../components/ArcticSeptemberProjectionArticle";
 import { AtlanticCirculationProjectionArticle } from "../../components/AtlanticCirculationProjectionArticle";
+import { CarbonBudgetProjectionArticle } from "../../components/CarbonBudgetProjectionArticle";
 import { GlacierMassProjectionArticle } from "../../components/GlacierMassProjectionArticle";
 import { GlobalWarmingProjectionArticle } from "../../components/GlobalWarmingProjectionArticle";
 import { HeatwaveDurationProjectionArticle } from "../../components/HeatwaveDurationProjectionArticle";
@@ -67,6 +68,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "nejdestivejsi-den" && <HeaviestDayProjectionArticle />}
       {slug === "okyselovani-oceanu" && <OceanAcidificationProjectionArticle />}
       {slug === "nejsilnejsi-tropicke-cyklony" && <TropicalCycloneIntensityProjectionArticle />}
+      {slug === "zbyvajici-uhlikovy-rozpocet" && <CarbonBudgetProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">
         <h2 id="podklady">Podklady k projekci</h2>
         <ul className="grid gap-2">

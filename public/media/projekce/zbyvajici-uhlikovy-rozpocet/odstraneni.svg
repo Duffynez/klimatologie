@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Množství CO2, které by bylo nutné odstranit po překročení hranice</title>
+	<desc>Snížení teploty o 0,1 °C vyžaduje odstranit přibližně 220 miliard tun CO2, rozpětí 160 až 370.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="270" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="246" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,492) scale(1,-1)">Kolik CO₂ by bylo nutné odstranit</text>
+			<text x="14" y="228" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,456) scale(1,-1)">Miliardy tun CO₂</text>
+			<path d="M 40,74 L 40,216" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="36.942" y="59" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,118) scale(1,-1)">0</text>
+			<path d="M 133,74 L 133,216" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="123.826" y="59" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,118) scale(1,-1)">100</text>
+			<path d="M 226,74 L 226,216" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="216.826" y="59" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,118) scale(1,-1)">200</text>
+			<path d="M 319,74 L 319,216" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="309.826" y="59" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,118) scale(1,-1)">300</text>
+			<path d="M 412,74 L 412,216" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="402.826" y="59" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,118) scale(1,-1)">400</text>
+			<text x="46" y="196" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,392) scale(1,-1)">snížení teploty o 0,1 °C</text>
+			<path d="M 188.8,180 L 384.1,180" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 188.8,175 L 188.8,185" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.7999999999999998;"/>
+			<path d="M 384.1,175 L 384.1,185" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 1.7999999999999998;"/>
+			<polygon points="244.6 185.5, 250.1 180, 244.6 174.5, 239.1 180" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<text x="235.00900000000001" y="162" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,324) scale(1,-1)">220</text>
+			<text x="46" y="142" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,284) scale(1,-1)">návrat na 1,5 °C do roku 2100</text>
+			<rect x="40.0" y="122" width="372.0" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,61%,63%); fill-rule: evenodd;"/>
+			<text x="46.0" y="107" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,214) scale(1,-1)">prostřední polovina výpočtů 0 až 400</text>
+			<path d="M 79.99,74 L 79.99,104" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.8; stroke-dasharray: 4, 3;"/>
+			<text x="85.99000000000001" y="84" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,168) scale(1,-1)">dnešní emise za jeden rok: 43</text>
+			<text x="14" y="36" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,72) scale(1,-1)">úsečka: rozpětí při sklonu 0,63 až 0,27 °C na 1 000 miliard tun</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Vlastní výpočet a Schleussner a kol. 2024</text>
+		</g>
+	</g>
+</svg>

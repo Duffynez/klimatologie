@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="400" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 400" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Rovnoměrný pokles emisí CO2, který dodrží rozpočet pro 1,5 °C a 2 °C</title>
+	<desc>S poloviční pravděpodobností by emise musely klesnout na nulu na začátku roku 2032 pro 1,5 °C a v roce 2074 pro 2 °C, vlastní výpočet z rozpočtů Forster a kol. 2026.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="400"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-400)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="400" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="376" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,752) scale(1,-1)">Rovnoměrný pokles emisí na nulu</text>
+			<text x="14" y="358" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,716) scale(1,-1)">Emise CO₂ (miliardy tun za rok)</text>
+			<path d="M 40,104 L 426,104" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25.884" y="100.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,200) scale(1,-1)">0</text>
+			<path d="M 40,156 L 426,156" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="19.768" y="152.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,304) scale(1,-1)">10</text>
+			<path d="M 40,208 L 426,208" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="19.768" y="204.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,408) scale(1,-1)">20</text>
+			<path d="M 40,260 L 426,260" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="19.768" y="256.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,512) scale(1,-1)">30</text>
+			<path d="M 40,312 L 426,312" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="19.768" y="308.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,616) scale(1,-1)">40</text>
+			<text x="27.768" y="86" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,172) scale(1,-1)">1990</text>
+			<text x="87.768" y="86" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,172) scale(1,-1)">2005</text>
+			<text x="147.768" y="86" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,172) scale(1,-1)">2020</text>
+			<text x="207.768" y="86" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,172) scale(1,-1)">2035</text>
+			<text x="267.768" y="86" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,172) scale(1,-1)">2050</text>
+			<text x="327.768" y="86" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,172) scale(1,-1)">2065</text>
+			<text x="387.768" y="86" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,172) scale(1,-1)">2080</text>
+			<polygon points="184 104, 184 327.6, 379.3488 104" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(69%,29%,10%); fill-rule: evenodd; fill-opacity: 0.16;"/>
+			<path d="M 184,327.6 L 379.348837,104" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 184,327.6 L 312.372093,104" style="stroke: rgb(69%,29%,10%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 4, 3;"/>
+			<polygon points="184 104, 184 327.6, 208.186 104" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,43%,65%); fill-rule: evenodd; fill-opacity: 0.16;"/>
+			<path d="M 184,327.6 L 208.186047,104" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<path d="M 184,327.6 L 189.581395,104" style="stroke: rgb(18%,43%,65%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 4, 3;"/>
+			<polyline points="42 252.642, 46 254.4724, 50 252.1844, 54 252.1896, 58 258.2788, 62 259.0952, 66 264.1652, 70 272.6984, 74 265.8708, 78 267.3164, 82 268.5436, 86 265.8188, 90 272.1004, 94 285.6828, 98 286.1612, 102 288.8288, 106 294.2524, 110 296.8316, 114 301.418, 118 301.6884, 122 311.0068, 126 316.5396, 130 320.1588, 134 320.1692, 138 322.0152, 142 322.4052, 146 316.524, 150 319.2592, 154 321.1468, 158 322.2024, 162 310.0552, 166 320.1172, 170 323.804, 174 327.0696, 178 328.874, 182 328.094" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2.6; fill: None; fill-rule: evenodd;"/>
+			<text x="72.0" y="234.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,468) scale(1,-1)">skutečné emise</text>
+			<text x="212.0" y="317.20000000000005" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,634) scale(1,-1)">plocha pod čarou = rozpočet</text>
+			<text x="320.0" y="197.60000000000002" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(69%,29%,10%); stroke:none;" transform="translate(0,395) scale(1,-1)">2 °C</text>
+			<text x="320.0" y="182.60000000000002" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(69%,29%,10%); stroke:none;" transform="translate(0,365) scale(1,-1)">nula v roce 2074</text>
+			<text x="137.73" y="192.4" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,384) scale(1,-1)">1,5 °C</text>
+			<text x="66.563" y="177.4" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(18%,43%,65%); stroke:none;" transform="translate(0,354) scale(1,-1)">nula na začátku 2032</text>
+			<path d="M 14,60 L 38,60" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2.4;"/>
+			<text x="44" y="56" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,112) scale(1,-1)">pokles, který dodrží rozpočet s pravděpodobností 50 %</text>
+			<path d="M 14,42 L 38,42" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 4, 3;"/>
+			<text x="44" y="38" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">totéž s pravděpodobností 83 % (nula 2027 a 2058)</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Čáry jsou vlastní výpočet, nikoli předpokládaný vývoj.</text>
+		</g>
+	</g>
+</svg>
