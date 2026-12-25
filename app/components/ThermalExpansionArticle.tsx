@@ -47,9 +47,11 @@ export function ThermalExpansionArticle() {
     <h2 id="pribehy">Jak vědci ověřili vztah mezi hustotou, teplotou a slaností</h2>
     <HypothesisStory id="zmena-hustoty" number={1} title="Teplota a slanost mění hustotu vody">
       <p>
-        Když mořskou vodu ohřejeme, její molekuly se pohybují rychleji a mění se i jejich vzájemné uspořádání. Při slanosti běžné v oceánu pak stejný vzorek zabere za stejného tlaku víc místa.
+        Když mořskou vodu ohřejeme, její molekuly se pohybují rychleji a mění se i jejich vzájemné uspořádání. Lawrie Skinner a jeho kolegové sledovali rozptyl rentgenového záření v čisté vodě. Zjistili, že se s rostoucí teplotou zvětšuje vzdálenost mezi nejbližšími molekulami.
+        <SourceLink id="DOI_10_1063_1_4902412"> (Skinner a kol. 2014)</SourceLink>{" "}
+        Při slanosti běžné v oceánu pak stejný vzorek zabere za stejného tlaku víc místa.
         Na obrázku vlevo je před zahřátím i po něm stejné množství vody i rozpuštěných solí. Rozdíl mezi oběma objemy ukazuje, o kolik se voda při ohřevu roztáhla.
-        <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010)</SourceLink>
+        <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 2.18 a 3.42)</SourceLink>
       </p>
       <p>
         Na pravé straně obrázku mají oba vzorky stejnou hmotnost, teplotu i tlak. Liší se jen tím, jak velkou část jejich hmotnosti tvoří rozpuštěné soli. Slanější voda má větší hustotu, a tak jí při téže hmotnosti odpovídá menší objem.
@@ -90,7 +92,8 @@ export function ThermalExpansionArticle() {
         <SourceLink id="DOI_10_5194_os_5_91_2009"> (Millero a Huang 2009, obr. 2)</SourceLink>
       </p>
       <p>
-        Starší rovnice tak obstála na vzorcích, z nichž ji autoři neodvozovali. Obou prací se ale účastnil Frank Millero a měření slanosti v obou navazovala na stejné standardy.
+        Starší rovnice tak obstála na vzorcích, z nichž ji autoři neodvozovali. Obou prací se ale účastnil Frank Millero. Slanost starších vzorků vědci určili z chlorinity, tedy hlavně z obsahu chloridů, u nových z elektrické vodivosti.
+        <SourceLink id="DOI_10_5194_os_5_91_2009"> (Millero a Huang 2009, oddíly 1–2)</SourceLink>{" "}
         V roce 2009 autoři také odvodili nové rovnice. Pro jejich použití je důležitá oprava vydaná o rok později, která změnila koeficienty v tabulce 2.
         <SourceLink id="DOI_10_5194_os_5_91_2009"> (původní studie)</SourceLink> a
         <SourceLink id="DOI_10_5194_os_6_379_2010"> oprava tabulky 2</SourceLink>
@@ -100,7 +103,7 @@ export function ThermalExpansionArticle() {
       <p>
         V oceánu můžeme změnu objemu ověřit dvěma cestami. Změříme-li teplotu a slanost v různých hloubkách, můžeme ze změn hustoty vypočítat, o kolik vodní sloupec zesílil nebo zeslábl.
         Takto vypočtená změna výšky se nazývá <strong>sterický příspěvek</strong>. Zahrnuje účinek teploty i slanosti. Když k němu připočteme příspěvek změny hmotnosti oceánu, měl by součet odpovídat změně hladiny naměřené z družic.
-        <SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019, N17–N20)</SourceLink>
+        <SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019, N16–N19 a N26)</SourceLink>
       </p>
       <p>
         Eric Leuliette a Laury Miller ověřili tento součet pro období od ledna 2004 do prosince 2007. Z plováků Argo získali 242 305 zkontrolovaných profilů, tedy měření teploty a slanosti v jednotlivých hloubkách.
@@ -141,7 +144,8 @@ export function ThermalExpansionArticle() {
     <p>
       Molekuly vody se k sobě přitahují a vytvářejí mezi sebou vodíkové vazby. Ty průběžně vznikají a zanikají. Některá uspořádání molekul zabírají více prostoru než jiná. Na teplotě záleží i proto, že mění zastoupení těchto uspořádání.
       Zvlášť dobře je to vidět u čisté vody blízko bodu mrazu. Když ji při atmosférickém tlaku zahřejeme z 0 na 4 °C, otevřenější uspořádání ustupují a voda se smršťuje. Největší hustotu má kolem 4 °C. U běžné mořské vody naproti tomu vidíme na grafu rozpínání už při ohřevu z 0 °C.
-      <SourceLink id="DOI_10_1038_ncomms9998"> (Nilsson a Pettersson 2015)</SourceLink>
+      <SourceLink id="DOI_10_1073_pnas_0706504104"> (Mallamace a kol. 2007, úvod)</SourceLink> a
+      <SourceLink id="DOI_10_1038_ncomms9998"> Nilsson a Pettersson 2015</SourceLink>
     </p>
     <p>
       Jak z hustoty zjistíme objem? Známe-li hmotnost vzorku v kilogramech, vydělíme ji počtem kilogramů, které připadají na metr krychlový. Dostaneme objem v metrech krychlových.
@@ -173,20 +177,30 @@ export function ThermalExpansionArticle() {
     </p>
     <h3 id="slanost">Kolik místa zabere kilogram slanější vody?</h3>
     <p>
-      Rozpuštěné soli jsou ve vodě převážně ve formě iontů, elektricky nabitých částic. Ionty na okolní molekuly vody působí a mění jejich uspořádání. Po rozpuštění proto nelze jednoduše sečíst objemy, které měly suchá sůl a voda odděleně.
-      Objem kilogramu mořské vody můžeme spočítat z hodnot hustoty, podle nichž je nakreslená pravá křivka grafu. Při 15 °C a tlaku jedné atmosféry zabere kilogram vody s praktickou salinitou 30 přibližně 978,4 ml. Při salinitě 35 vychází 974,7 ml. Slanější vzorek stejné hmotnosti tedy zabere asi o 3,7 ml méně.
-      <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 2.4 a 2.19)</SourceLink>
+      Rozpuštěné soli jsou ve vodě převážně ve formě iontů, elektricky nabitých částic. Ionty mění uspořádání molekul vody ve svém nejbližším okolí. Ukázala to počítačová simulace, kterou její autoři porovnali s měřením rozptylu neutronů.
+      <SourceLink id="DOI_10_1038_s41467_022_28538_8"> (Zhang a kol. 2022)</SourceLink>{" "}
+      Po rozpuštění nelze jednoduše sečíst objemy, které měly suchá sůl a voda odděleně. V krystalech zabírá 58 gramů kuchyňské soli asi 27 ml. Když se při 25 °C rozpustí ve velkém množství vody, zvětší její objem jen asi o 18 ml.
+      <SourceLink id="DOI_10_1063_1_555660"> (Rogers a Pitzer 1982, s. 18)</SourceLink>
+    </p>
+    <p>
+      Objem kilogramu mořské vody můžeme spočítat z hodnot hustoty, podle nichž je nakreslená pravá křivka grafu. Při 15 °C a tlaku jedné atmosféry zabere kilogram vody s praktickou salinitou 30 přibližně 978,4 ml. Při salinitě 35 vychází 974,7 ml.
+      <SourceLink id="DOI_10_1016_0198_0149_81_90122_9"> (výpočet podle Millera a Poissona 1981)</SourceLink>{" "}
+      Slanější vzorek stejné hmotnosti tedy zabere asi o 3,7 ml méně. Jak hustota roste se slaností při stálé teplotě a tlaku, vyjadřuje v soustavě TEOS-10 součinitel slanostního smrštění.
+      <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíl 2.19)</SourceLink>
     </p>
     <p>
       Když řeka přitéká do moře, dějí se obě věci najednou. Řeka přidává vodu, takže hmotnost oceánu roste. V okolí ústí zároveň klesá slanost, a proto i kilogram výsledné směsi při stejné teplotě a tlaku zabírá o něco víc místa než kilogram původní mořské vody.
-      V bilanci hladiny počítáme zvlášť příspěvek přidané hmotnosti a zvlášť příspěvek změněné hustoty. Při vypařování naopak voda ubývá a soli zůstávají, takže slanost zbývající vody stoupá.
-      <SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019, N18–N20)</SourceLink>
+      V bilanci hladiny počítáme zvlášť příspěvek přidané hmotnosti a zvlášť příspěvek změněné hustoty. Původní mořská voda se při míchání zředí, přitékající sladká voda se naopak osolí. V celosvětovém průměru se proto vliv těchto změn slanosti na objem téměř vyruší a rozhoduje přidaná hmotnost.
+      <SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019, N16, N18–N19 a dodatek 2)</SourceLink>{" "}
+      Při vypařování voda ubývá a soli zůstávají, takže slanost zbývající vody stoupá.
     </p>
     <h3 id="vrstvy">Jak změna objemu jednotlivých vrstev posune hladinu</h3>
     <p>
-      Plovák Argo při výstupu k hladině měří teplotu, tlak a elektrickou vodivost. Z tlaku určíme hloubku měření. Vodivost spolu s teplotou a tlakem umožní určit praktickou salinitu. Tento postup i převod na obsah solí popisuje článek o <Link href="/metody/konduktometrie/#salinita">měření slanosti z elektrické vodivosti</Link>.
+      Plovák Argo při výstupu k hladině měří teplotu, tlak a elektrickou vodivost.
+      <SourceLink id="DOI_10_5194_essd_15_383_2023"> (Wong a kol. 2023, úvod a oddíl 2.2)</SourceLink>{" "}
+      Z tlaku určíme hloubku měření. Vodivost spolu s teplotou a tlakem umožní určit praktickou salinitu. Tento postup i převod na obsah solí popisuje článek o <Link href="/metody/konduktometrie/#salinita">měření slanosti z elektrické vodivosti</Link>.
       Při výpočtu hustoty vrstvy zachováme tlak v místě měření. I při stejné teplotě a slanosti je totiž voda pod vyšším tlakem stlačenější než u hladiny.
-      <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 2 a 3.27)</SourceLink>
+      <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 2.3, 2.8, 2.15 a 3.32)</SourceLink>
     </p>
     <p>
       Představme si vrstvu vody nad pevně vymezenou plochou. Když při stejné hmotnosti klesne její hustota, zabere voda větší objem a vrstva bude silnější.
@@ -195,8 +209,10 @@ export function ThermalExpansionArticle() {
     <Equation tex={"\\Delta h\\approx-H\\,\\frac{\\Delta\\rho}{\\rho}"} />
     <p>
       Náš chladnější vzorek se při ohřevu o jeden stupeň zvětšil o 119 ml. V nádobě se svislými stěnami a dnem o ploše jednoho metru čtverečního by proto hladina vystoupila přibližně o 0,12 mm. V oceánu se sčítají změny tloušťky všech vrstev nad sebou.
-      Při výpočtu průměru pro celý oceán dostává každá oblast váhu podle své plochy. V místech, kde profily chybějí, musejí vědci změnu odhadnout. U konkrétního pobřeží navíc záleží na tom, kolik vody tam přinesou nebo odnesou mořské proudy.
-      <SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019)</SourceLink> a
+      Při výpočtu průměru pro celý oceán dostává každá oblast váhu podle své plochy. V místech, kde profily chybějí, musejí vědci změnu odhadnout, například z okolních měření.
+      <SourceLink id="DOI_10_1029_2008GL036010"> (Leuliette a Miller 2009, oddíl 2.2)</SourceLink>{" "}
+      U konkrétního pobřeží navíc záleží na tom, kolik vody tam přinesou nebo odnesou mořské proudy.
+      <SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019, oddíl 2.4, N16–N17 a N20)</SourceLink> a
       <SourceLink id="DOI_10_1017_9781009157896_011"> IPCC 2021, oddíl 9.6.1</SourceLink>
     </p>
 
@@ -212,16 +228,18 @@ export function ThermalExpansionArticle() {
       </p>
       <p>
         <strong>Teplota a tlak v hloubce.</strong> Když se voda dostane z hloubky k hladině, tlak klesne. Přitom se může ochladit, i když si s okolím nevymění žádné teplo. TEOS-10 proto rozlišuje teplotu naměřenou v hloubce a teplotu přepočtenou na zvolený tlak. Pro výpočet záleží na tom, se kterou veličinou daná rovnice pracuje.
-        <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 2.4–2.5 a 2.18)</SourceLink>
+        <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 2.18, 2.22 a 3.1)</SourceLink>
       </p>
       <p>
         <strong>Krátké období oceánské zkoušky.</strong> Pro roky 2004–2007 oddělili autoři pravidelné sezónní kolísání od trendu. Jeho 95% intervaly odvodili za předpokladu, že měření v jednotlivých časech jsou nezávislá. Výškoměry i gravitační měření přitom vyžadují například opravu pomalých pohybů dna po ústupu někdejších ledovců. Chybu takové opravy samotné intervaly nevystihují.
-        Čtyři roky navíc silně ovlivňují meziroční výkyvy. Součet 1,5 mm za rok pochází z původní studie, kde byly oba dílčí příspěvky až při zveřejnění zaokrouhleny na 0,8 mm za rok.
+        Čtyři roky navíc silně ovlivňují meziroční výkyvy. Studie uvádí součet 1,5 mm za rok a obě složky po 0,8 mm za rok. Rozdíl nejspíš vznikl zaokrouhlením, studie ho nevysvětluje.
         <SourceLink id="DOI_10_1029_2008GL036010"> (Leuliette a Miller 2009)</SourceLink>
       </p>
       <p>
         <strong>Světový průměr a jednotlivá moře.</strong> V dlouhodobém průměru pro celý oceán má na změnu objemu vody hlavní vliv teplota. V jednotlivých oblastech může hrát významnou roli i změna slanosti, například tam, kde přibývá sladká voda. K určení příčiny místního vzestupu hladiny proto potřebujeme znát i přítok a proudění.
-        <SourceLink id="DOI_10_1017_9781009157896_011"> (IPCC 2021, oddíl 9.6.1)</SourceLink>
+        <SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019, N17 a dodatek 2)</SourceLink>,
+        <SourceLink id="DOI_10_1038_s41586_020_2591_3"> Frederikse a kol. 2020</SourceLink> a
+        <SourceLink id="DOI_10_1017_9781009157896_011"> IPCC 2021, Box 9.1 a oddíl 9.6.1.3</SourceLink>
       </p>
     </details>
 
@@ -238,13 +256,18 @@ export function ThermalExpansionArticle() {
         <li><SourceLink id="DOI_10_5194_os_6_379_2010">Millero a Huang 2010</SourceLink> – veřejná oprava koeficientů v tabulce 2 studie z roku 2009.</li>
         <li><SourceLink id="DOI_10_5194_os_14_15_2018">Schmidt a kol. 2018</SourceLink> – veřejný plný text a datový doplněk. Přístroje a nejistoty v oddílu 2, porovnání s TEOS-10 v oddílu 5.</li>
         <li><SourceLink id="TEOS10_MANUAL_2010">IOC, SCOR a IAPSO 2010: TEOS-10</SourceLink> – oficiální manuál, vztahy pro hustotu, teplotní roztažnost a slanostní smrštění.</li>
+        <li><SourceLink id="DOI_10_1063_1_4902412">Skinner a kol. 2014</SourceLink> – vzdálenosti molekul v čisté vodě při −20 až 93 °C podle rozptylu rentgenového záření, veřejný autorský rukopis.</li>
+        <li><SourceLink id="DOI_10_1073_pnas_0706504104">Mallamace a kol. 2007</SourceLink> – hustota vody a zastoupení otevřenějšího uspořádání molekul odvozené ze spekter, veřejný plný text.</li>
         <li><SourceLink id="DOI_10_1038_ncomms9998">Nilsson a Pettersson 2015</SourceLink> – otevřený odborný přehled vztahu molekulárního uspořádání a zvláštních vlastností vody.</li>
+        <li><SourceLink id="DOI_10_1038_s41467_022_28538_8">Zhang a kol. 2022</SourceLink> – uspořádání molekul vody kolem rozpuštěných iontů, simulace porovnaná s rozptylem neutronů.</li>
+        <li><SourceLink id="DOI_10_1063_1_555660">Rogers a Pitzer 1982</SourceLink> – kritické vyhodnocení měření objemu roztoků kuchyňské soli, veřejný reprint NIST.</li>
       </ul></section>
       <section><h3>Oceánská kontrola a rozsah závěrů</h3><ul>
+        <li><SourceLink id="DOI_10_5194_essd_15_383_2023">Wong a kol. 2023</SourceLink> – měření plováků Argo a nejistota jejich údajů o slanosti.</li>
         <li><SourceLink id="DOI_10_1029_2008GL036010">Leuliette a Miller 2009</SourceLink> – veřejný plný text. Výběr a opravy dat v oddílu 2, trendy za leden 2004 až prosinec 2007 v tabulce 1.</li>
         <li><SourceLink id="DOI_10_1038_s41586_020_2591_3">Frederikse a kol. 2020</SourceLink> – veřejný plný text, dlouhodobější porovnání v úvodu tohoto článku, samostatné období 1993–2018.</li>
         <li><SourceLink id="DOI_10_1007_s10712_019_09525_z">Gregory a kol. 2019</SourceLink> – vymezení objemových a hmotnostních příspěvků i místní hladiny.</li>
-        <li><SourceLink id="DOI_10_1017_9781009157896_011">IPCC 2021, kapitola 9</SourceLink> – odborná syntéza oceánských příspěvků a jejich nejistot, oddíl 9.6.1.</li>
+        <li><SourceLink id="DOI_10_1017_9781009157896_011">IPCC 2021, kapitola 9</SourceLink> – odborná syntéza oceánských příspěvků a jejich nejistot, Box 9.1 a oddíl 9.6.1.</li>
       </ul></section>
       <section><h3>Čísla, výpočty a grafika</h3><ul>
         <li><a href={`${media}/hustota-vypocet.csv`}>Číselné body grafu hustoty</a>, <a href={`${media}/priklady.json`}>objemové příklady</a>, <a href={`${media}/vypocty.mjs`}>výpočet</a> a <a href={`${media}/grafika.mjs`}>kód obrázků</a>.</li>

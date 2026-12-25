@@ -64,7 +64,7 @@ export function InternalVariabilityArticle() {
       vzduchu mezi západem a východem a s ním se mění vítr. Této atmosférické části jevu se říká jižní oscilace.
       Pro obě části dohromady se používá zkratka ENSO. Jak může vítr zprvu zesílit změnu teploty a proč se pak
       oceán někdy během několika měsíců obrátí od oteplování k ochlazování?{" "}
-      <SourceLink id="DOI_10_1029_2024RG000843">(Vialard a kol. 2025, oddíl 2)</SourceLink>
+      <SourceLink id="DOI_10_1175_BJERKNES_1969">(Bjerknes 1969, oddíl 5)</SourceLink>{" "}<SourceLink id="DOI_10_1029_2024RG000843">(Vialard a kol. 2025, oddíl 2)</SourceLink>
     </p>
 
     <h2 id="hypotezy">Tři části vysvětlení a jejich předpovědi</h2>
@@ -80,7 +80,7 @@ export function InternalVariabilityArticle() {
         Otáčení Země odklání vodu hnanou větrem na severní straně rovníku doprava a na jižní doleva. Povrchové proudy
         se tak od rovníku rozcházejí a vodu, která odtéká, nahrazuje voda z hloubky. Tento výstup ochlazuje hladinu
         zvlášť účinně na východě, kde chladná voda leží blízko povrchu.{" "}
-        <SourceLink id="DOI_10_1029_2024RG000843">(Vialard a kol. 2025, oddíl 2.1)</SourceLink>
+        <SourceLink id="DOI_10_1175_MEINEN_MCPHADEN_2000">(Meinen a McPhaden 2000, oddíl 2)</SourceLink>{" "}<SourceLink id="DOI_10_1029_2024RG000843">(Vialard a kol. 2025, oddíl 2.1)</SourceLink>
       </p>
       <p>
         Rozdíl mezi teplým západem a chladnějším východem se promítá i do proudění vzduchu. Nad teplou vodou na západě
@@ -88,7 +88,7 @@ export function InternalVariabilityArticle() {
         které výstup vzduchu podporuje. Ve výšce proudí vzduch na východ, nad chladnější hladinou sestupuje
         a při hladině se vrací na západ. Rozdíl v teplotě oceánu tak pomáhá udržovat pasáty. Ty zase ženou teplou
         vodu na západ a udržují východ chladnější.{" "}
-        <SourceLink id="DOI_10_1175_BJERKNES_1969">(Bjerknes 1969, oddíl 3)</SourceLink>
+        <SourceLink id="DOI_10_1175_BJERKNES_1969">(Bjerknes 1969, oddíly 4 a 5)</SourceLink>
       </p>
       <p>
         Jacob Bjerknes v roce 1969 porovnával teplé epizody z let 1957–1958, 1963–1964 a 1965–1966. Navrhl, jak
@@ -96,7 +96,7 @@ export function InternalVariabilityArticle() {
         a chladnější voda z hloubky tam hladinu méně ochlazuje. Teplotní rozdíl mezi západem a východem se zmenší.
         Za teplou vodou se posunou dešťové oblaky i oblast výstupu vzduchu. Tato změna atmosférického proudění může
         pasáty dále oslabit. Vzájemnému zesilování změn ve větru a teplotě hladiny se říká Bjerknesova zpětná vazba.{" "}
-        <SourceLink id="DOI_10_1175_BJERKNES_1969">(Bjerknes 1969, oddíly 2 až 4)</SourceLink>
+        <SourceLink id="DOI_10_1175_BJERKNES_1969">(Bjerknes 1969, oddíly 1 až 5, zejména oddíl 5)</SourceLink>
       </p>
       <Graphic name="zpetna-vazba" alt="Řez rovníkovým Pacifikem porovnává běžné pasáty a nakloněnou termoklinu s oslabenými pasáty, teplejším východem a plošší termoklinou při El Niño. Smyčka spojuje oteplení oceánu se změnou deště a dalším oslabením pasátů.">Vlevo je západ Pacifiku, vpravo východ. Tmavé šipky nad hladinou ukazují vítr, světlé ve vodě výstup vody. Oranžová označuje teplejší vrstvu a modrá chladnější vodu pod ní. Termoklinu zastupuje čára. <SourceLink id="DOI_10_1175_BJERKNES_1969">(Bjerknes 1969)</SourceLink>{" "}<SourceLink id="DOI_10_1029_2024RG000843">(Vialard a kol. 2025, obrázek 1)</SourceLink></Graphic>
       <h4 id="test-propojeny-model" className={styles.testHeading}>Dokáže propojený model oceánu a atmosféry vytvořit výkyvy sám?</h4>
@@ -112,7 +112,7 @@ export function InternalVariabilityArticle() {
         čtyřech letech. Spolu s teplotou kolísal také vítr, podobně jako v pozorováních. Model hůře vystihl začátek
         oteplování u pobřeží Jižní Ameriky. Uměl tedy vytvořit víceletý výkyv sám, ale pro ověření průběhu konkrétního
         El Niño bylo potřeba sledovat vítr i oceán během téže události.{" "}
-        <SourceLink id="DOI_10_1175_ZEBIAK_CANE_1987">(Zebiak a Cane 1987, obrázky 1 až 3 a oddíl 3a)</SourceLink>
+        <SourceLink id="DOI_10_1175_ZEBIAK_CANE_1987">(Zebiak a Cane 1987, obrázky 1 až 3 a oddíl 3)</SourceLink>
       </p>
       <h4 id="test-boje-1997" className={styles.testHeading}>Co při El Niño v letech 1997–1998 zaznamenaly bóje?</h4>
       <p>
@@ -146,7 +146,7 @@ export function InternalVariabilityArticle() {
         El Niño se mění i proudy mířící z tohoto pásu na sever a na jih. Když přes jeho okraje odtéká více teplé vody,
         než do něj přitéká, zásoba v pásu klesá. Východní část oceánu tak může mít stále nezvykle teplý povrch,
         zatímco v celém pásu už teplé vody ubývá.{" "}
-        <SourceLink id="DOI_10_1175_JIN_1997_RECHARGE">(Jin 1997, oddíl 2a)</SourceLink>
+        <SourceLink id="DOI_10_1175_JIN_1997_RECHARGE">(Jin 1997, oddíl 2)</SourceLink>
       </p>
       <p>
         Fei-Fei Jin v roce 1997 navázal na práce Klause Wyrtkiho, Marka Canea a Stephena Zebiaka. V jednoduchém modelu
@@ -163,7 +163,7 @@ export function InternalVariabilityArticle() {
         dost teplé vody, aby se vývoj obrátil. Podle síly vzájemného působení oceánu a atmosféry trval celý modelový
         cyklus přibližně tři až pět let. Kdyby se zásoba vody měnila stejně i ve skutečnosti, měla by dosáhnout maxima
         dříve než teplota hladiny na východě.{" "}
-        <SourceLink id="DOI_10_1175_JIN_1997_RECHARGE">(Jin 1997, oddíly 2b a 3)</SourceLink>
+        <SourceLink id="DOI_10_1175_JIN_1997_RECHARGE">(Jin 1997, oddíly 2 a 3)</SourceLink>
       </p>
       <h4 id="test-predstih" className={styles.testHeading}>Předchází změna zásoby teplé vody oteplení nebo ochlazení hladiny?</h4>
       <p>
@@ -183,9 +183,10 @@ export function InternalVariabilityArticle() {
         <SourceLink id="DOI_10_1175_MEINEN_MCPHADEN_2000">(Meinen a McPhaden 2000, oddíly 3 a 4)</SourceLink>
       </p>
       <p>
-        Sedmiměsíční předstih popisuje vztah za celých dvacet let. U jednotlivých událostí se čas mezi změnou pod
+        Sedmiměsíční předstih je průměr za celých dvacet let. U jednotlivých událostí se čas mezi změnou pod
         hladinou a teplotním vrcholem lišil. Do výpočtu objemu vstoupila i měření ze sítě TAO. Sledování celé řady
-        tak rozšiřuje obraz z bójí za roky 1997–1998 o další události, ale část údajů mají obě studie společnou.
+        tak rozšiřuje obraz z bójí za roky 1997–1998 o další události, ale část údajů mají obě studie společnou.{" "}
+        <SourceLink id="DOI_10_1175_MEINEN_MCPHADEN_2000">(Meinen a McPhaden 2000, oddíly 3 až 5 a obrázek 4)</SourceLink>
       </p>
     </HypothesisStory>
 
@@ -196,7 +197,7 @@ export function InternalVariabilityArticle() {
         prohloubí a studená voda zůstane dál od hladiny. Vítr od východu může oteplování naopak přibrzdit. Výskyt
         těchto větrných epizod ovlivňuje i sám oceán, protože poloha teplé hladiny souvisí s tím, kde vznikají
         tropické bouřky.{" "}
-        <SourceLink id="DOI_10_1029_2024RG000843">(Vialard a kol. 2025, oddíl 3.2)</SourceLink>
+        <SourceLink id="DOI_10_1126_science_283_5404_950">(McPhaden 1999)</SourceLink>{" "}<SourceLink id="DOI_10_1073_pnas_1514182113">(Hu a Fedorov 2016, obrázek 2)</SourceLink>{" "}<SourceLink id="DOI_10_1029_2024RG000843">(Vialard a kol. 2025, oddíl 2.3)</SourceLink>
       </p>
       <p>
         Na začátku roku 2014 zafoukal nad rovníkem dvakrát silný vítr od západu. Teplá voda postupovala na východ
@@ -274,7 +275,10 @@ export function InternalVariabilityArticle() {
       <SourceLink id="DOI_10_1175_ZEBIAK_CANE_1987">(Zebiak a Cane 1987)</SourceLink>{" "}<SourceLink id="DOI_10_1175_BJERKNES_1969">(Bjerknes 1969)</SourceLink>
     </p>
     <p>
-      Jednotlivé události se liší místem největšího oteplení, silou i trváním. U každé zůstává otázkou, jak velký
+      Jednotlivé události se liší místem největšího oteplení, silou i trváním. Některé se obnoví i následující zimu a trvají
+      dva roky nebo déle.{" "}
+      <SourceLink id="DOI_10_1038_s41598_019_50409_4">(Chattopadhyay a kol. 2019, obrázek 6)</SourceLink>{" "}<SourceLink id="DOI_10_1038_s41467_022_31516_9">(Ding a kol. 2022)</SourceLink>{" "}
+      U každé zůstává otázkou, jak velký
       podíl měla předchozí zásoba teplé vody a jak velký následné počasí. Vysvětlení obratu by oslabil například
       dlouhý záznam z celého rovníkového pásu, v němž by se zásoba vody soustavně měnila až po změně povrchové
       teploty. Podobně by bylo třeba přehodnotit roli větru, kdyby jeho zesílení vedlo při srovnatelných podmínkách
@@ -285,8 +289,11 @@ export function InternalVariabilityArticle() {
       <p>
         Vnitřní proměnlivost znamená, že každý jednotlivý výkyv může vzniknout i při stále stejném sezonním průběhu
         slunečního záření. Dlouhodobé oteplování přitom mění průměrný stav oceánu, v němž se následné epizody El Niño
-        a La Niña rozvíjejí. Se změnou tohoto výchozího stavu se mohou měnit i vlastnosti samotného kolísání.{" "}
-        <SourceLink id="DOI_10_1029_2024RG000843">(Vialard a kol. 2025, oddíl 5.3)</SourceLink>
+        a La Niña rozvíjejí. Se změnou tohoto výchozího stavu se mohou měnit i vlastnosti samotného kolísání.
+        Studie z roku 2023 porovnala čtrnáct velkých souborů modelových
+        výpočtů. V polovině z nich se při dalším oteplování výkyvy teploty hladiny zvětšily. V ostatních se zmenšily,
+        téměř nezměnily nebo střídavě rostly a klesaly.{" "}
+        <SourceLink id="DOI_10_5194_esd_14_413_2023">(Maher a kol. 2023, oddíl 3.1)</SourceLink>{" "}<SourceLink id="DOI_10_1029_2024RG000843">(Vialard a kol. 2025, oddíl 5.3)</SourceLink>
       </p>
       <p>
         Objem vody teplejší než 20 °C závisí na ploše sledovaného pásu a na hloubce, kde voda této teploty dosahuje.
@@ -326,6 +333,9 @@ export function InternalVariabilityArticle() {
       <li><SourceLink id="DOI_10_1038_s41598_018_29130_1">Ineson a kol. 2018</SourceLink>: předpovědní soubory Met Office a ECMWF pro roky 2014 a 2015.</li>
       <li><SourceLink id="DOI_10_1029_2024RG000843">Vialard a kol. 2025</SourceLink>: současná syntéza mechanismu, modelů a otevřených otázek.</li>
       <li><SourceLink id="DOI_10_1029_2025GL116328">Weeks a Tziperman 2025</SourceLink>: test spolehlivosti odhadu útlumu či samostatného udržování ENSO.</li>
+      <li><SourceLink id="DOI_10_1038_s41598_019_50409_4">Chattopadhyay a kol. 2019</SourceLink>: rozbor rozdílů mezi událostmi v pozorovaných teplotách.</li>
+      <li><SourceLink id="DOI_10_1038_s41467_022_31516_9">Ding a kol. 2022</SourceLink>: pozorování a modelové pokusy k víceletým událostem El Niño.</li>
+      <li><SourceLink id="DOI_10_5194_esd_14_413_2023">Maher a kol. 2023</SourceLink>: vývoj ENSO při oteplování ve čtrnácti souborech modelových výpočtů.</li>
       <li><SourceLink id="WEB_NOAA_ONI_ERSSTV6">NOAA, ONI z ERSSTv6</SourceLink>: veřejné tříměsíční teplotní odchylky oblasti Niño3.4.</li>
       <li><SourceLink id="WEB_NOAA_PACIFIC_WWV">NOAA, objem teplé vody</SourceLink>: data GODAS a odkaz na historický archiv BMRC.</li>
       <li><SourceLink id="MEDIA_ENSO_MECHANISM_2026">Obrazové a číselné podklady</SourceLink>: licence, úplná zadání tří AI ilustrací a data grafu v navázaném pozorování.</li>

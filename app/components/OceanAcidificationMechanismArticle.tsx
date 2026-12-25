@@ -33,9 +33,11 @@ export function OceanAcidificationMechanismArticle() {
     </p>
     <p>
       Na jednom místě se pH mění i během roku. Záleží na tom, jak je voda teplá, co k hladině přinášejí proudy a kolik uhlíku z vody odeberou řasy při fotosyntéze.
+      <SourceLink id="DOI_10_1073_pnas_0906044106"> (Dore a kol. 2009, obr. 3)</SourceLink>{" "}
       Vedle těchto místních změn působí na celý povrch oceánu rostoucí množství oxidu uhličitého (CO₂) v atmosféře.
+      <SourceLink id="DOI_10_1073_pnas_0906044106"> (Dore a kol. 2009, s. 12235)</SourceLink>
+      <SourceLink id="DOI_10_1017_9781009157896_007"> (IPCC 2021, oddíl 5.3.2.2)</SourceLink>{" "}
       Jak velkou část dlouhodobého poklesu pH můžeme vysvětlit tím, že se tento plyn rozpouští v moři?
-      <SourceLink id="DOI_10_1017_9781009157896_007"> (IPCC 2021, oddíl 5.3.2.2)</SourceLink>
     </p>
 
     <h2 id="hypotezy">Co předpovídá přísun CO₂</h2>
@@ -56,7 +58,7 @@ export function OceanAcidificationMechanismArticle() {
         Molekuly CO₂ přecházejí přes hladinu oběma směry. Když jich za stejnou dobu do vody vstoupí tolik, kolik jich z ní unikne, je voda s okolním vzduchem v rovnováze.
         Když CO₂ ve vzduchu přibude, více molekul vstupuje do vody, než se jich vrací zpět. Jak v ní rozpuštěného CO₂ přibývá, zesiluje i tok zpět do vzduchu.
         Pokud se teplota ani množství CO₂ ve vzduchu dále nemění, oba toky se postupně znovu vyrovnají. O tom, kolik uhlíku mezitím ve vodě přibude, rozhodují i jeho chemické přeměny.
-        <SourceLink id="DOI_10_1017_9781009157896_007"> (IPCC 2021, oddíly 5.2.1.5 a 5.3.2.2)</SourceLink>
+        <SourceLink id="DOI_10_1111_j_2153_3490_1957_tb01849_x"> (Revelle a Suess 1957, s. 20 a 24–25)</SourceLink>
       </p>
 
       <h4 id="chemie">Proč přibývá vodíkových iontů a ubývá uhličitanů</h4>
@@ -72,10 +74,14 @@ export function OceanAcidificationMechanismArticle() {
       </p>
       <Equation tex={String.raw`\mathrm{HCO_3^- \rightleftharpoons H^+ + CO_3^{2-}}`} label="Rovnováha mezi hydrogenuhličitanem a uhličitanem" />
       <p>
+        Reakce a jejich rovnováhu popisuje příručka pro měření CO₂ v mořské vodě.
+        <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a"> (Dickson a kol. 2007, kap. 2, rovnice 2–9)</SourceLink>{" "}
         Tím, že uhličitany část H⁺ navážou, tlumí změnu kyselosti. V nové rovnováze je přesto koncentrace vodíkových iontů vyšší než na začátku, a pH proto klesne.
-        Zároveň ubude uhličitanových iontů, přestože rozpuštěného uhlíku celkem přibylo. Ve schématu ukazují modré šipky výměnu CO₂ přes hladinu, oranžové jeho přeměny ve vodě.
+        Zároveň ubude uhličitanových iontů, přestože rozpuštěného uhlíku celkem přibylo.
+        <SourceLink id="DOI_10_1029_2023gb007765"> (Ma a kol. 2023, oddíl 1)</SourceLink>
+        <SourceLink id="DOI_10_1017_9781009157896_007"> (IPCC 2021, úvod oddílu 5.3)</SourceLink>{" "}
+        Ve schématu ukazují modré šipky výměnu CO₂ přes hladinu, oranžové jeho přeměny ve vodě.
         Zeleně jsou vyznačeny děje, které mění podmínky na jednotlivých místech.
-        <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a"> (Dickson a kol. 2007, kap. 2, rovnice 2–9)</SourceLink>
       </p>
       <figure className={`article-figure ${styles.explanatoryFigure}`}>
         <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Chemické schéma, na úzké obrazovce posuvné do stran">
@@ -143,7 +149,7 @@ export function OceanAcidificationMechanismArticle() {
       <p>
         Autoři ve svém porovnání nezjistili průkazný rozdíl mezi třemi odhady. Růst CO₂ ve vzduchu tak u Havaje vystihl i rychlost, jakou pH klesalo.
         Barvivo poskytlo samostatnou kontrolu, protože k odečtení pH z barvy vzorku vědci nepotřebovali znát jeho obsah uhlíku ani alkalinitu.
-        Přepočet optického měření na teplotu v oceánu ovšem využívá některé stejné chemické vztahy jako výpočet pH z uhlíku a alkalinity.
+        Přepočet optického měření na teplotu v oceánu ovšem využívá empirické vztahy, tedy závislosti zjištěné dřívějším měřením. Také výpočet pH z uhlíku a alkalinity se opírá o konstanty určené pokusem.
         <Link href="/pozorovani/acidifikace-oceanu/#aloha-povrch">Havajská pozorování</Link> a <SourceLink id="WEB_hahana_soest_hawaii_edu_HOT_the_Hawaii_Ocean_Time_series_d7da8037">data programu Hawaii Ocean Time-series</SourceLink> uvádějí také období jednotlivých odběrů.
         <SourceLink id="DOI_10_1073_pnas_0906044106"> (Dore a kol. 2009)</SourceLink>
       </p>
@@ -156,14 +162,17 @@ export function OceanAcidificationMechanismArticle() {
         <SourceLink id="DOI_10_5194_bg_12_1285_2015"> (Lauvset a kol. 2015, oddíl 3.2 a obr. 6)</SourceLink>
       </p>
       <p id="dalsi-vlivy">
-        Proud například může k hladině přinést hlubší vodu tak bohatou na rozpuštěný CO₂, že z ní plyn uniká do vzduchu. Jedna oblast tedy může CO₂ vydávat i v době, kdy ho oceán jako celek přijímá.
-        Také teplota působí dvěma cestami. Oteplení při stejném obsahu uhlíku mění chemickou rovnováhu a snižuje pH. Zároveň klesá rozpustnost CO₂, takže voda může následně část plynu ztratit.
-        <SourceLink id="DOI_10_1017_9781009157896_007"> (IPCC 2021, oddíly 5.2.1.5 a 5.3.2–5.3.3)</SourceLink>
+        Proud například může k hladině přinést hlubší vodu tak bohatou na rozpuštěný CO₂, že z ní plyn uniká do vzduchu. Jedna oblast tedy může CO₂ vydávat i v době, kdy ho oceán jako celek přijímá. Tak je tomu ve východním rovníkovém Pacifiku.
+        <SourceLink id="DOI_10_1038_19273"> (Feely a kol. 1999, obr. 1)</SourceLink>{" "}
+        Také teplota působí dvěma cestami. Oteplení při stejném obsahu uhlíku mění chemickou rovnováhu a snižuje pH.
+        <SourceLink id="DOI_10_1073_pnas_0906044106"> (Dore a kol. 2009, s. 12238)</SourceLink>{" "}
+        Zároveň klesá rozpustnost CO₂, takže voda může následně část plynu ztratit.
+        <SourceLink id="DOI_10_1029_2023gb007765"> (Ma a kol. 2023, oddíl 3.3)</SourceLink>
       </p>
       <p>
         Do změn pH se promítá i život v moři. Při fotosyntéze odebírají řasy z vody CO₂ a pH v okolní vodě může stoupat.
         Dýcháním organismů a rozkladem organické hmoty se CO₂ do vody vrací a pH může opět klesat. Tyto sezónní výkyvy se překrývají s dlouhodobým okyselováním.
-        <SourceLink id="DOI_10_1017_9781009157896_007"> (IPCC 2021, oddíly 5.3.2–5.3.3)</SourceLink>
+        <SourceLink id="DOI_10_1073_pnas_0906044106"> (Dore a kol. 2009, s. 12237 a 12239)</SourceLink>
       </p>
       <p>
         Velikost jednotlivých vlivů odhadli Danling Ma, Luke Gregor a Nicolas Gruber z <Link href="/pozorovani/acidifikace-oceanu/#prostorove-zpracovani">měsíčních map povrchového oceánu</Link> OceanSODA-ETHZ za roky 1982–2021.
@@ -200,7 +209,7 @@ export function OceanAcidificationMechanismArticle() {
       Stupnice pH je logaritmická. Pokles o jednu jednotku odpovídá desetinásobnému růstu koncentrace vodíkových iontů. Stejný vztah platí i pro menší změnu.
       Od počátečního pH odečteme konečné pH a na tento rozdíl umocníme desítku. Vyjde nám poměr konečné a počáteční koncentrace. Koncentraci v rovnici označuje písmeno <i>c</i>.
     </p>
-    <Equation tex={String.raw`\frac{c_{\mathrm{H,konec}}}{c_{\mathrm{H,zacatek}}}=10^{\mathrm{pH}_{\mathrm{zacatek}}-\mathrm{pH}_{\mathrm{konec}}}`} label="Přepočet rozdílu pH na poměr koncentrací vodíkových iontů" />
+    <Equation tex={String.raw`\frac{c_{\text{H, konec}}}{c_{\text{H, začátek}}}=10^{\mathrm{pH}_{\text{začátek}}-\mathrm{pH}_{\text{konec}}}`} label="Přepočet rozdílu pH na poměr koncentrací vodíkových iontů" />
     <p>
       Například pokles z 8,2 na 8,1 dává rozdíl 0,1. Deset na mocninu 0,1 je přibližně 1,26, takže koncentrace vodíkových iontů po takovém poklesu vzroste asi o 26 %.
       Obě hodnoty pH přitom musí být na stejné stupnici. U mořské vody se používá několik stupnic podle toho, které vodíkové ionty se do koncentrace započítávají.
@@ -213,7 +222,8 @@ export function OceanAcidificationMechanismArticle() {
       Pokles pH provází úbytek uhličitanových iontů, protože část z nich navázala vodíkový ion a změnila se na hydrogenuhličitan.
       Méně uhličitanových iontů je tak k dispozici pro vznik aragonitu, jedné z forem uhličitanu vápenatého, z níž některé mořské organismy tvoří schránky.
       Tento posun chemické rovnováhy zachycují vedle pH také <Link href="/pozorovani/acidifikace-oceanu/">údaje o nasycení vody aragonitem</Link>.
-      <SourceLink id="DOI_10_1017_9781009157896_007"> (IPCC 2021, oddíl 5.3.2)</SourceLink>
+      <SourceLink id="DOI_10_1029_2023gb007765"> (Ma a kol. 2023, oddíl 1 a obr. 2)</SourceLink>
+      <SourceLink id="DOI_10_1017_9781009157896_007"> (IPCC 2021, oddíl 5.3.2.2)</SourceLink>
     </p>
 
     <h2 id="nejistoty">Jak přesně známe tempo a příčiny poklesu</h2>
@@ -231,9 +241,12 @@ export function OceanAcidificationMechanismArticle() {
         <SourceLink id="DOI_10_1029_2023gb007765"> (Ma a kol. 2023, oddíl 2.2)</SourceLink>
       </p>
       <p>
-        Při dlouhodobém optickém měření by změna barviva či kalibrace přístroje mohla posunout část záznamu pH a zkreslit tak i odhad tempa poklesu.
-        Právě takový posun může odhalit porovnání s pH vypočteným z uhlíku a alkalinity. Případná chyba společných chemických konstant se naopak může promítnout do obou výsledků.
-        <SourceLink id="DOI_10_1073_pnas_0906044106"> (Dore a kol. 2009)</SourceLink>
+        Výpočet pH z uhlíku a alkalinity zesiluje chyby jednotlivých měření. Vzorky pro ně navíc čekají na rozbor na pevnině a jejich složení se může během skladování změnit, zejména u hlubší vody bohaté na CO₂.
+        Chyby na začátku nebo na konci záznamu by mohly zkreslit i odhad tempa poklesu. Barvivem se pH měří do několika hodin po odběru a výsledek nezávisí na kalibračních roztocích, ale na vlastnostech samotného barviva.
+        Dore a kolegové proto doporučují používat oba postupy současně.
+        <SourceLink id="DOI_10_1073_pnas_0906044106"> (Dore a kol. 2009, s. 12239)</SourceLink>{" "}
+        I optické měření má vlastní zdroj odchylky. Barvivo použité u Havaje obsahovalo příměsi a jejich vliv se v datech neopravoval.
+        <SourceLink id="WEB_HOT_Surface_CO2_Readme_2026"> (Dore 2026, popis dat HOT, s. 1–2)</SourceLink>
       </p>
       <p>
         Mapy OceanSODA a starší rozbory jednotlivých oblastí vycházejí zčásti ze stejných lodních měření. U globální mapy záleží navíc na modelovém odhadu, o kolik příjem CO₂ zaostává za rovnováhou se vzduchem.
@@ -241,9 +254,15 @@ export function OceanAcidificationMechanismArticle() {
         <SourceLink id="DOI_10_1029_2023gb007765"> (Ma a kol. 2023, oddíl 3.3)</SourceLink>
       </p>
       <p>
-        U pobřeží může pH výrazně ovlivnit říční voda či místní rozklad organické hmoty. Do hlubokého oceánu se uhlík přijatý na hladině dostává se zpožděním.
+        U pobřeží může pH výrazně ovlivnit říční voda, dýchání organismů či místní rozklad organické hmoty.
+        <SourceLink id="DOI_10_1371_journal_pone_0028983"> (Hofmann a kol. 2011)</SourceLink>
+        <SourceLink id="DOI_10_1017_9781009157896_007"> (IPCC 2021, oddíl 5.3.5.1)</SourceLink>{" "}
+        Do hlubokého oceánu se uhlík přijatý na hladině dostává se zpožděním.
+        <SourceLink id="DOI_10_1073_pnas_0906044106"> (Dore a kol. 2009, s. 12235 a 12239)</SourceLink>
+        <SourceLink id="DOI_10_1017_9781009157896_007"> (IPCC 2021, oddíl 5.3.3.1)</SourceLink>{" "}
         K odhadu tempa pro taková místa jsou potřeba místní měření. Samotný pokles pH ani údaj o nasycení vody aragonitem neurčuje, jak rychle se bude tvořit nebo rozpouštět schránka konkrétního organismu.
-        <SourceLink id="DOI_10_1017_9781009157896_007"> (IPCC 2021, oddíly 5.3.2, 5.3.3.1 a 5.3.4.1)</SourceLink>
+        Polární plovoucí plži druhu <i>Limacina helicina</i> například dokázali poškozenou schránku zevnitř zesílit i ve vodě, která aragonitem nasycená není.
+        <SourceLink id="DOI_10_1038_s41467_017_02692_w"> (Peck a kol. 2018)</SourceLink>
       </p>
     </details>
 
@@ -262,7 +281,7 @@ export function OceanAcidificationMechanismArticle() {
     <h2 id="prameny">Prameny a veřejné podklady</h2>
     <div className="article-sources">
       <section><h3>Chemie a laboratorní ověření</h3><ul>
-        <li><SourceLink id="DOI_10_1111_j_2153_3490_1957_tb01849_x">Revelle a Suess 1957</SourceLink> – původní rozbor výměny uhlíku, veřejný sken, zejména s. 24–26.</li>
+        <li><SourceLink id="DOI_10_1111_j_2153_3490_1957_tb01849_x">Revelle a Suess 1957</SourceLink> – původní rozbor výměny uhlíku, veřejný sken, zejména s. 20 a 24–26.</li>
         <li><SourceLink id="DOI_10_1016_s0304_4203_00_00022_0">Lueker, Dickson a Keeling 2000</SourceLink> – plný text u UC San Diego, postup pokusu a jednotlivé výsledky v tabulkách 3–4.</li>
         <li><SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">Dickson a kol. 2007</SourceLink> – veřejná příručka, chemické vztahy v kapitole 2 a měřicí postupy v kapitole 4.</li>
       </ul></section>
@@ -270,10 +289,14 @@ export function OceanAcidificationMechanismArticle() {
         <li><SourceLink id="DOI_10_1073_pnas_0906044106">Dore a kol. 2009</SourceLink> – veřejný plný text, havajská měření a jejich porovnání s očekáváním.</li>
         <li><SourceLink id="DOI_10_5194_bg_12_1285_2015">Lauvset a kol. 2015</SourceLink> – otevřený článek, regionální trendy a porovnání s atmosférickou změnou.</li>
         <li><SourceLink id="DOI_10_1029_2023gb007765">Ma, Gregor a Gruber 2023</SourceLink> – veřejný plný text, globální rozklad příčin v oddílech 2.3 a 3.3.</li>
+        <li><SourceLink id="DOI_10_1038_19273">Feely a kol. 1999</SourceLink> – veřejný text u NOAA PMEL, měření úniku CO₂ v rovníkovém Pacifiku.</li>
+        <li><SourceLink id="DOI_10_1371_journal_pone_0028983">Hofmann a kol. 2011</SourceLink> – otevřený článek, proměnlivost pH v různých pobřežních a oceánských prostředích.</li>
+        <li><SourceLink id="DOI_10_1038_s41467_017_02692_w">Peck a kol. 2018</SourceLink> – otevřený článek, oprava schránek polárních plovoucích plžů.</li>
         <li><SourceLink id="DOI_10_1017_9781009157896_007">IPCC 2021, kapitola 5</SourceLink> – odborná syntéza, zejména oddíl 5.3.2.2.</li>
       </ul></section>
       <section><h3>Data a vlastní grafika</h3><ul>
         <li><SourceLink id="WEB_hahana_soest_hawaii_edu_HOT_the_Hawaii_Ocean_Time_series_d7da8037">Veřejná data programu HOT</SourceLink> – odběry a dokumentace. Graf zde přepisuje publikované trendy z roku 2009, nepřepočítává později rozšířený záznam.</li>
+        <li><SourceLink id="WEB_HOT_Surface_CO2_Readme_2026">Popis dat HOT o povrchovém CO₂</SourceLink> – postup odběru, použité barvivo a výpočty.</li>
         <li><SourceLink id="DOI_10_25921_m5wx_ja34">OceanSODA-ETHZ u NOAA NCEI</SourceLink> – zpracované měsíční mapy. Ma a kol. použili aktualizaci pokrývající roky 1982–2021.</li>
         <li><a href={`${media}/aloha-trendy.csv`}>Čísla havajského grafu</a>, <a href={`${media}/vypocty.mjs`}>přepočet</a>, <a href={`${media}/grafika.mjs`}>zdrojový kód obou obrázků</a> a <a href={`${media}/podklady.txt`}>původ a licence</a>. Vlastní grafika a kód CC BY 4.0.</li>
       </ul></section>

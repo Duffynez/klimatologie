@@ -10,7 +10,7 @@ test("thermal expansion connects laboratory controls to ocean measurements and r
   const html = await readFile(new URL("dist/client" + route + "/index.html", root), "utf8");
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body, "The final mechanism must have a complete article");
-  assert.match(html, /<p class="page-lead__meta">21\. listopadu 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
   assert.doesNotMatch(body, /katex-error|_vinext\/image/);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
   for (const id of ["zmena-hustoty", "test-laborator", "test-ocean", "test-presnost", "mechanismus", "slanost", "vrstvy", "zaver"]) assert.ok(body.includes('id="' + id + '"'), id);
@@ -74,7 +74,7 @@ test("sea level budget exposes comparable contributions, uncertainty data and re
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body, "The complete article must replace the catalogue outline");
   assert.match(html, /<h1>Proč stoupá globální hladina moře\?<\/h1>/);
-  assert.match(html, /<p class="page-lead__meta">21\. listopadu 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
   assert.doesNotMatch(body, /katex-error|_vinext\/image/);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
   for (const id of ["rozpinani", "prisun-vody", "test-hustota", "test-profily", "test-pokles", "test-soucet", "mechanismus", "zaver"]) assert.ok(body.includes(`id="${id}"`), id);
@@ -132,7 +132,7 @@ test("ocean acidification connects independent measurements, controls and reprod
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body, "Replace the existing outline with the complete mechanism");
   assert.match(html, /<h1>Proč klesá pH povrchového oceánu\?<\/h1>/);
-  assert.match(html, /<p class="page-lead__meta">21\. listopadu 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
   for (const id of ["prisun-co2", "test-laborator", "test-havaj", "test-globalni", "chemie", "zaver"]) assert.ok(body.includes(`id="${id}"`));
   assert.match(body, /přirozenou složku/);
@@ -194,7 +194,7 @@ test("albedo mechanism links its experiments and distinguishes measured radiatio
   const html = await readFile(new URL("dist/client" + route + "/index.html", root), "utf8");
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body, "Replace the existing outline with the complete article");
-  assert.match(html, /<p class="page-lead__meta">21\. listopadu 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
   assert.match(body, /Jedna hypotéza a její předpovědi/);
   for (const id of ["svetly-povrch", "test-laborator", "test-druzice", "test-teren", "test-oteplovani", "zaver"]) assert.ok(body.includes(`id="${id}"`));
@@ -226,7 +226,7 @@ test("albedo mechanism links its experiments and distinguishes measured radiatio
   assert.match(observation, /Starší období 1979–1999[\s\S]*?dopočítali/);
   assert.match(observation, /6,4 ± 0,9 W\/m²/);
   const fieldTest = body.slice(body.indexOf('id="test-teren"'), body.indexOf('id="test-druzice"'));
-  assert.match(fieldTest, /od 300 do 1 100 nanometrů[^<]*přímo měřili také jeho odraz/);
+  assert.match(fieldTest, /porovnali s odrazem, který nad sněhem přímo naměřili při vlnových délkách 500 a 1 000 nanometrů/);
   assert.match(fieldTest, /výpočet rozšířili[^<]*300–3 000 nanometrů[^<]*0,87[^<]*0,70/);
   assert.match(body, /dennímu maximu teploty vzduchu/);
   const base = new URL("public/media/albedo-snehu-a-ledu/", root);
@@ -6840,7 +6840,7 @@ test("publishes cloud feedback with concurrent processes, testable predictions a
   const html = await readFile(new URL("dist/client/mechanismy/" + slug + "/index.html", root), "utf8");
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  assert.match(html, /21\. listopadu 2026/);
+  assert.match(html, /25\. prosince 2026/);
   assert.doesNotMatch(html, /class="mechanism-detail-evidence"/);
   assert.match(body, /mohou probíhat současně/);
   assert.match(body, /Silná stabilizace nebyla doložena/);
@@ -6909,7 +6909,7 @@ test("precipitation mechanisms connect distinct scales, six tests, open sources 
   const html = await readFile(new URL("dist/client/mechanismy/" + slug + "/index.html", root), "utf8");
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  assert.match(html, /3\. prosince 2026/);
+  assert.match(html, /25\. prosince 2026/);
   assert.doesNotMatch(html, /class="mechanism-detail-evidence"/);
   assert.equal((body.match(/<h4\b/g) ?? []).length, 6);
   assert.equal((body.match(/<img\b/g) ?? []).length, 3);
@@ -6961,14 +6961,14 @@ test("ENSO connects six causal tests, open sources, observed data and reciprocal
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
   assert.match(html, /<h1>Jak vznikají výkyvy El Niño a La Niña\?<\/h1>/);
-  assert.match(html, /<p class="page-lead__meta">21\. listopadu 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
   assert.equal((body.match(/<h4\b/g) ?? []).length, 6);
   assert.equal((body.match(/<img\b/g) ?? []).length, 3);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
   const bibliography = body.slice(body.indexOf('<h2 id="prameny"'));
   const catalogue = await readFile(new URL("dist/client/zdroje/index.html", root), "utf8");
   const ids = new Set([...body.matchAll(/href="\/zdroje#([^"]+)"/g)].map(m => m[1]));
-  assert.equal(ids.size, 12);
+  assert.equal(ids.size, 15);
   for (const id of ids) {
     assert.ok(bibliography.includes('href="/zdroje#' + id + '"'), "Missing bibliography entry " + id);
     const card = catalogue.match(new RegExp('<article[^>]+id="' + id + '"[\\s\\S]*?</article>'))?.[0];

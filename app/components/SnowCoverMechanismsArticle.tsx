@@ -14,7 +14,7 @@ const hypotheses: readonly MechanismHypothesis[] = [
     id: "zmena-srazek",
     name: "Úbytek sněhu vysvětlí samotný pokles srážek",
     prediction: "Při stejném podílu sněžení a stejných podmínkách tání má menší zásobu doprovázet menší přísun srážek. Pokud srážky neklesají, toto vysvětlení nestačí.",
-    test: "Porovnáme vodu uloženou ve sněhu se zimními srážkami na západě Severní Ameriky. V modelu oddělíme změnu teploty od změny měsíčních úhrnů srážek.",
+    test: "Porovnáme vodu uloženou ve sněhu se zimními srážkami na západě Severní Ameriky. V modelu oddělíme změnu teploty od změny úhrnů srážek.",
     observation: "V Kaskádách a vnitrozemských oblastech se zásoba zmenšila výrazněji než srážky. V části oblastí srážky dokonce mírně vzrostly.",
     verdict: "Důležitý vliv, který rozsáhlý úbytek sám nevysvětluje",
     explanation: "Suchá zima může přinést málo sněhu. Pokles celkových srážek však nevysvětluje společný vývoj všech sledovaných oblastí.",
@@ -115,9 +115,9 @@ export function SnowCoverMechanismsArticle() {
       </p>
       <p>
         O kolik jarní zásobu změnila teplota, nelze určit prostým odečtením dvou procentních změn. Každá má jiný základ, jednou jde o všechny zimní srážky, podruhé o vodu ve sněhu k 1. dubnu.
-        Aby autoři účinek teploty oddělili, zadali modelu každý rok stejné měsíční úhrny srážek a teplotu měnili podle skutečného průběhu počasí.
+        Aby autoři účinek teploty oddělili, zadali modelu každý rok stejné úhrny srážek a teplotu měnili podle skutečného průběhu počasí.
         V tomto pokusu rostla dubnová zásoba jen ve 3 % polí modelové sítě. Suchá zima tedy může vysvětlit málo sněhu v jednotlivém roce, ale k dlouhodobému úbytku může docházet i při stálých srážkách.
-        <SourceLink id="DOI_10_1175_bams_86_1_39"> (Mote a kol. 2005, obr. 7)</SourceLink>
+        <SourceLink id="DOI_10_1175_bams_86_1_39"> (Mote a kol. 2005, s. 47 a obr. 7)</SourceLink>
       </p>
     </HypothesisStory>
 
@@ -152,15 +152,15 @@ export function SnowCoverMechanismsArticle() {
         Hlášení ze 6 883 stanic stačila k odhadu teploty, při níž byl déšť stejně častý jako sníh. Průměr činil <strong>1,0 °C</strong>. U 95 % těchto stanic ležela hranice mezi −0,4 a 2,4 °C.
         Když vědci vedle teploty vzali v úvahu také vlhkost vzduchu, rozlišili déšť od sněhu přesněji.
         Oteplení proto mění četnost sněžení hlavně tam, kde už se déšť a sníh střídají. Kde i po oteplení silně mrzne, srážky dál přicházejí převážně v podobě sněhu.
-        <SourceLink id="DOI_10_1038_s41467_018_03629_7"> (Jennings a kol. 2018, obr. 2–5)</SourceLink>
+        <SourceLink id="DOI_10_1038_s41467_018_03629_7"> (Jennings a kol. 2018, obr. 1–5)</SourceLink>
         <SourceLink id="DOI_10_5061_dryad_c9h35"> Veřejná data a výpočetní postup</SourceLink> umožňují porovnat jednotlivé stanice.
       </p>
 
       <h4 id="test-povodi" className={styles.testHeading}>Test 3 · Tání v horském povodí</h4>
       <p>
-        Na zemi sníh pohlcuje sluneční i tepelné záření a sám teplo vyzařuje. Teplo si vyměňuje také s půdou a vzduchem. Když se z něj voda odpařuje, ochlazuje se, při srážení vodní páry na sněhu se naopak teplo uvolňuje.
+        Na zemi sníh pohlcuje sluneční i tepelné záření a sám teplo vyzařuje. Teplo si vyměňuje také s půdou a vzduchem. Když se z něj voda odpařuje, ochlazuje se. Při srážení vodní páry na sněhu se naopak teplo uvolňuje.
         Pokud je sníh promrzlý, dodaná energie ho nejprve ohřívá. Teprve když dosáhne bodu tání, může další přísun energie měnit led ve vodu.
-        <SourceLink id="DOI_10_5194_tc_11_2847_2017"> (Musselman a kol. 2017, oddíl 2)</SourceLink>{" "}
+        <SourceLink id="DOI_10_5194_gmd_5_773_2012"> (Vionnet a kol. 2012, oddíly 2.1 a 3.6–3.9)</SourceLink>{" "}
         Nathan Osborne v roce 1939 vyhodnotil čtyři soubory laboratorních měření. K roztátí kilogramu ledu při bodu tání bylo potřeba přibližně <strong>334 kilojoulů</strong>.
         <SourceLink id="DOI_10_6028_jres_023_043"> (Osborne 1939)</SourceLink>
       </p>
@@ -191,7 +191,7 @@ export function SnowCoverMechanismsArticle() {
       <p>
         V teplejších variantách přibylo deště na úkor sněžení a část tání se přesunula na časnější jaro, kdy sníh dostává méně sluneční energie.
         Sníh tak mohl za den tát pomaleji, a přesto zmizet dřív, protože ho do jara zbylo méně.
-        <SourceLink id="DOI_10_5194_tc_11_2847_2017"> (Musselman a kol. 2017, oddíl 4.2)</SourceLink>{" "}
+        <SourceLink id="DOI_10_5194_tc_11_2847_2017"> (Musselman a kol. 2017, abstrakt a oddíl 4.1)</SourceLink>{" "}
         Stačí porovnat dvě zvolené zásoby bez dalšího sněžení. Odtéká-li každý den 10 mm vody, zásoba 200 mm vydrží 20 dní. Zásoba 80 mm při pomalejším odtoku 8 mm denně vydrží jen 10 dní.
       </p>
 
@@ -221,15 +221,16 @@ export function SnowCoverMechanismsArticle() {
       Podle staničních hlášení s oteplením častěji prší tam, kde se v zimě běžně střídá déšť se sněhem. Jakmile sníh leží na zemi, záleží také na tom, kolik energie dostane a kdy z něj voda odteče, jak ukázal pokus v povodí Kaweah.
       <SourceLink id="DOI_10_5194_tc_11_2847_2017"> (Musselman a kol. 2017)</SourceLink>{" "}
       Zásoba <InlineMath tex="S" /> proto zahrnuje led i vodu zachycenou mezi sněhovými zrny.
-      Její změnu za zvolené období na stejném místě lze spočítat v milimetrech vody.
+      Její změnu za zvolené období na stejném místě lze spočítat v milimetrech vody. Rovnice je naším zápisem zachování hmoty.
     </p>
     <Equation tex={String.raw`\Delta S = P - R - E + D`} />
     <p>
-      K zásobě přičteme vodu, která do pokrývky vstoupí při sněžení nebo dešti (<InlineMath tex="P" />), a odečteme vodu, která z něj odteče (<InlineMath tex="R" />).
+      K zásobě přičteme vodu, která do pokrývky vstoupí při sněžení nebo dešti (<InlineMath tex="P" />), a odečteme vodu, která z ní odteče (<InlineMath tex="R" />).
       Při tání vzniká kapalná voda, která může zůstat mezi zrny a při ochlazení znovu zmrznout. Dokud zůstává ve sněhu, započítává se dál do zásoby.
       Voda může unikat také do vzduchu v podobě páry (<InlineMath tex="E" />). Když se naopak vodní pára ve sněhu ukládá, má tento člen záporné znaménko.
+      <SourceLink id="DOI_10_5194_gmd_5_773_2012"> (Vionnet a kol. 2012, oddíly 3.7 a 3.10–3.11)</SourceLink>{" "}
       Vítr může sníh přinést z okolí nebo ho odnést. Jeho čistý přínos (<InlineMath tex="D" />) je kladný při přísunu a záporný při odnosu.
-      <SourceLink id="DOI_10_5194_tc_11_2847_2017"> (Musselman a kol. 2017, popis modelu)</SourceLink>
+      <SourceLink id="DOI_10_5194_tc_4_545_2010"> (Mott a kol. 2010)</SourceLink>
     </p>
     <p>
       Při stejně rychlém úbytku vody se půda nejdřív odkryje tam, kde na konci zimy leželo nejméně sněhu.
@@ -247,20 +248,26 @@ export function SnowCoverMechanismsArticle() {
       <summary>Co ovlivňuje přesnost měření a výpočtů</summary>
       <p>
         Horský sněhový profil zachycuje jen místo odběru. Za desítky let tu může vyrůst les nebo se může posunout termín měření, takže se sníh při jarní oblevě odebírá v jiné fázi tání.
-        Družice sice zachytí velkou plochu, pod korunami stromů a v členitém terénu však hůře rozeznávají, kde sníh ještě leží.
-        Když se měření výšky, vodní hodnoty a plochy rozcházejí, může porovnání s terénními odběry ukázat, která část krajiny je v datech málo zastoupena.
+        <SourceLink id="DOI_10_1175_bams_86_1_39"> (Mote a kol. 2005, s. 44)</SourceLink>{" "}
+        Družice sice zachytí velkou plochu, pod hustými korunami stromů však hůře rozeznávají, kde sníh ještě leží. Ukázalo to srovnání s laserovým měřením z letadla v Kalifornii a Coloradu.
+        <SourceLink id="DOI_10_5194_tc_17_567_2023"> (Stillinger a kol. 2023, oddíly 5.2 a 6.3)</SourceLink>{" "}
+        Družicový soubor Snow CCI zase v horách údaje o zásobě vynechává.
+        <SourceLink id="DOI_10_1038_s41586_023_06794_y"> (Gottlieb a Mankin 2024, metody)</SourceLink>{" "}
+        Když se měření výšky, vodní hodnoty a plochy rozcházejí, může porovnání s terénními odběry ukázat, která část krajiny je v datech málo zastoupena. V Moteho rozboru bylo takto málo odběrů z velkých výšek, v Kalifornii i z nízkých poloh.
         <SourceLink id="DOI_10_1175_bams_86_1_39"> (Mote a kol. 2005)</SourceLink>
       </p>
       <p>
         Model pro povodí Kaweah rozlišoval déšť a sníh pevnou hranicí 1,2 °C a nezahrnoval přenos sněhu větrem.
-        Skutečná hranice se přitom liší podle místních podmínek a vítr může na některých svazích sníh hromadit a jiné obnažit.
-        Autoři při výpočtu chyby zásoby odmocnili průměr čtverců rozdílů mezi výpočtem a měřením. Větší odchylky tak měly ve výsledku větší váhu.
-        Veřejné tabulky dokládají výsledek pro tři zkoumané sezony. K zopakování celého výpočtu je třeba vyžádat si od autorů také úplné modelové vstupy a výstupy.
+        Skutečná hranice se přitom liší podle místních podmínek. Vítr může na některých svazích sníh hromadit a z jiných ho odnášet, jak ukázalo laserové měření ve švýcarských Alpách.
+        <SourceLink id="DOI_10_5194_tc_4_545_2010"> (Mott a kol. 2010, oddíl 3.2)</SourceLink>{" "}
+        Musselman a kolegové při výpočtu chyby zásoby odmocnili průměr čtverců rozdílů mezi výpočtem a měřením. Větší odchylky tak měly ve výsledku větší váhu.
+        Veřejné tabulky dokládají výsledek pro tři zkoumané sezony. Vstupní měření počasí nabízejí volně agentury uvedené v tabulce 1 studie. Úplný soubor dat a výstupy modelu poskytují autoři na vyžádání.
         <SourceLink id="DOI_10_5194_tc_11_2847_2017"> (Musselman a kol. 2017)</SourceLink>
       </p>
       <p>
-        Při rozboru 169 povodí mohly některé stanice využité ke kontrole vstoupit i do výchozích map sněhu nebo počasí.
-        Taková shoda pomáhá ověřit výpočet, může však skrývat chybu společnou oběma souborům. Odhad lidského příspěvku navíc závisí na tom, jak dobře klimatické modely vystihují teplotu a srážky v jednotlivých povodích.
+        Při rozboru 169 povodí autoři kontrolovali výpočet na staničních údajích, které model při učení nepoužil. Některé výchozí mapy sněhu ale samy využívají měření výšky sněhu na stanicích, například soubor Snow CCI.
+        <SourceLink id="DOI_10_25923_cfhv_c239"> (Mudryk a kol. 2025)</SourceLink>{" "}
+        Mapy a kontrolní stanice proto nemusejí být zcela nezávislé a jejich shoda může skrývat společnou chybu. Na to upozorňujeme my, studie takový překryv nerozebírá. Odhad lidského příspěvku navíc závisí na tom, jak dobře klimatické modely vystihují teplotu a srážky v jednotlivých povodích.
         V povodích, kde se lidský vliv nepodařilo odlišit od přirozeného kolísání, zůstává jeho velikost otevřená.
         <SourceLink id="DOI_10_1038_s41586_023_06794_y"> (Gottlieb a Mankin 2024)</SourceLink>
       </p>
@@ -279,6 +286,9 @@ export function SnowCoverMechanismsArticle() {
     <div className="article-source-groups">
       <section><h3>Fyzika a přímé zkoušky</h3><ul>
         <li><SourceLink id="DOI_10_6028_jres_023_043">Osborne, 1939: Heat of fusion of ice. Laboratorní určení tepla tání.</SourceLink></li>
+        <li><SourceLink id="DOI_10_5194_gmd_5_773_2012">Vionnet a kol., 2012: The detailed snowpack scheme Crocus and its implementation in SURFEX v7.2. Energie, tání a voda ve sněhu.</SourceLink></li>
+        <li><SourceLink id="DOI_10_5194_tc_4_545_2010">Mott a kol., 2010: Understanding snow-transport processes shaping the mountain snow-cover. Přenos sněhu větrem.</SourceLink></li>
+        <li><SourceLink id="DOI_10_5194_tc_17_567_2023">Stillinger a kol., 2023: Landsat, MODIS, and VIIRS snow cover mapping algorithm performance as validated by airborne lidar datasets.</SourceLink></li>
         <li><SourceLink id="DOI_10_1175_bams_86_1_39">Mote a kol., 2005: Declining Mountain Snowpack in Western North America.</SourceLink></li>
         <li><SourceLink id="DOI_10_1038_s41467_018_03629_7">Jennings a kol., 2018: Spatial variation of the rain–snow temperature threshold across the Northern Hemisphere.</SourceLink></li>
         <li><SourceLink id="DOI_10_5194_tc_11_2847_2017">Musselman a kol., 2017: Snowmelt response to simulated warming across a large elevation gradient, southern Sierra Nevada, California.</SourceLink></li>

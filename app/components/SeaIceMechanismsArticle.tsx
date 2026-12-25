@@ -14,7 +14,7 @@ const hypotheses: readonly MechanismHypothesis[] = [
     id: "silnejsi-vyvoz", name: "Úbytek objemu způsobuje rostoucí vývoz ledu",
     prediction: "Při původní rovnováze a stejném růstu, tání i přísunu musí nový úbytek provázet větší vývoz objemu.",
     test: "Ve Framském průlivu sledujeme vývoz podle družic. Pro odhad objemu přidáme měření tloušťky.",
-    observation: "Plocha vyvezeného ledu v letech 1979–2014 rostla. Vyvážený objem v letech 1992–2014 klesal.",
+    observation: "Podle jednoho odhadu plocha vyvezeného ledu v letech 1979–2014 rostla, jiná studie zrychlení ledu v průlivu nenašla. Vyvážený objem v letech 1992–2014 klesal.",
     verdict: "Růst objemového vývozu se ve Framském průlivu nepotvrdil",
     explanation: "Vývoz ovlivňuje množství ledu v jednotlivých letech. Během měření objemu průlivem procházely stále tenčí kry.",
     state: "insufficient",
@@ -56,13 +56,15 @@ export function SeaIceMechanismsArticle() {
       Podle amerického Národního centra pro data o sněhu a ledu se jeho zářijový rozsah v letech 1979–2025 zmenšoval v průměru o 76 100 km² ročně.
       V šesti srovnávaných oblastech byl led na konci sezony tání v letech 2011–2018 přibližně o dva metry tenčí než v letech 1958–1976.
       Jakou roli v těchto <Link href={`${observation}#pozorovani`}>pozorovaných změnách</Link> hraje odnášení ker a jakou jejich růst a tání?
-      <SourceLink id="DOI_10_25923_mmxf_0r86"> (Meier a kol. 2025</SourceLink>,{" "}
+      <SourceLink id="DOI_10_7265_a98x_0f50"> (Fetterer a kol. 2025, data</SourceLink>,{" "}
+      <SourceLink id="DOI_10_25923_mmxf_0r86">Meier a kol. 2025</SourceLink>,{" "}
       <SourceLink id="DOI_10_1088_1748_9326_aae3ec">Kwok 2018)</SourceLink>
     </p>
     <p>
       Vítr může natlačit kry k sobě a zmenšit tak území, na němž se led vyskytuje, i když žádný neroztaje.
       <strong> Rozsah ledu</strong> se na družicové mapě počítá ze všech polí pokrytých alespoň z 15 % ledem.
       Pole pokryté z poloviny se do rozsahu započítá celé, do <strong>plochy ledu</strong> jen z poloviny.
+      <SourceLink id="DOI_10_1038_s41467_023_38511_8"> (Kim a kol. 2023, úvod)</SourceLink>{" "}
       Pro odhad <Link href={`${observation}#objem`}>objemu ledu</Link> v kilometrech krychlových potřebujeme znát i jeho tloušťku.
     </p>
 
@@ -88,7 +90,7 @@ export function SeaIceMechanismsArticle() {
       </p>
       <Graphic name="pohyb-a-vyvoz" alt="Pohled na kry unášené mezi Grónskem a Špicberky. Družice sleduje posun a podíl ledu, sonar pod hladinou měří jeho ponořenou část. Zvětšená plocha tenčích ker může nést menší objem."
         tests={[
-          { title: "Test 1 · Plocha odnášených ker", prediction: "Při stejné tloušťce by většímu odvozu odpovídala větší plocha.", test: "Družice sledují, kolik je mezi krami vody a kam se kry posouvají.", result: "Plocha vývozu v letech 1979–2014 rostla." },
+          { title: "Test 1 · Plocha odnášených ker", prediction: "Při stejné tloušťce by většímu odvozu odpovídala větší plocha.", test: "Družice sledují, kolik je mezi krami vody a kam se kry posouvají.", result: "Podle Smedsruda a kol. plocha vývozu v letech 1979–2014 rostla." },
           { title: "Test 2 · Objem vyvezeného ledu", prediction: "Průlivem prochází větší objem ledu.", test: "Sonary pod ledem dodají údaj potřebný k výpočtu tloušťky.", result: "V letech 1992–2014 vyvážený objem klesal." },
         ]}>
         Měřicí uspořádání podle <SourceLink id="DOI_10_5194_tc_11_65_2017">Smedsruda a kol. (2017)</SourceLink> a{" "}
@@ -108,10 +110,10 @@ export function SeaIceMechanismsArticle() {
       </p>
       <p>
         V celém záznamu z let 1935–2014 se jasný dlouhodobý růst ani pokles neprokázal.
-        V kratším období <strong>1979–2014 rostla plocha vývozu přibližně o 6 % za desetiletí</strong> vzhledem k průměrnému vývozu v tomto období.
+        V kratším období <strong>1979–2014 rostla plocha vývozu přibližně o 6 % za desetiletí</strong>.
         Růst byl nejsilnější od března do srpna. Abychom zjistili, co větší vyvážená plocha znamenala pro ztrátu zásoby,
         potřebujeme ještě změřit tloušťku ker.
-        <SourceLink id="DOI_10_5194_tc_11_65_2017"> (Smedsrud a kol. 2017, obr. 5)</SourceLink>{" "}
+        <SourceLink id="DOI_10_5194_tc_11_65_2017"> (Smedsrud a kol. 2017, oddíl 3.2 a obr. 5)</SourceLink>{" "}
         <SourceLink id="DOI_10_1594_pangaea_868944">Měsíční rekonstrukce 1935–2014</SourceLink> je veřejná.
       </p>
 
@@ -128,7 +130,14 @@ export function SeaIceMechanismsArticle() {
         V letech <strong>1992–2014 klesal vyvážený objem přibližně o 27 % za desetiletí</strong> vzhledem k průměrnému objemovému vývozu.
         Hlavní výpočet použil odhad pohybu od Jet Propulsion Laboratory, pracoviště NASA. Dvě další zpracování pohybu dala pokles
         o 38 a 44 % za desetiletí, druhé bez letních měsíců. Ve všech třech výpočtech se odváželo méně ledu, především proto, že odnášené kry tenčily.
-        <SourceLink id="DOI_10_1029_2019jc016039"> (Spreen a kol. 2020, oddíl 3.3)</SourceLink>
+        <SourceLink id="DOI_10_1029_2019jc016039"> (Spreen a kol. 2020, oddíl 3.3 a příloha A)</SourceLink>
+      </p>
+      <p>
+        Na tom, zda se zvětšovala i vyvážená plocha, se obě studie neshodují. Spreen a kolegové nezjistili, že by se led ve Framském průlivu
+        pohyboval stále rychleji. Kdyby plocha rostla tak, jak vyšlo Smedsrudovi, musel by se podle nich při naměřeném tenčení ker vyvážet větší objem,
+        než jaký zjistili. Rozdíl může souviset s postupem. Spreenův tým počítal přímo z pozorování,
+        zatímco Smedsrudův odhad pro roky před 2004 vychází hlavně z rozdílu tlaku vzduchu. Vývoj plochy tak zůstává otevřený.
+        <SourceLink id="DOI_10_1029_2019jc016039"> (Spreen a kol. 2020, oddíl 4)</SourceLink>
       </p>
       <p>
         Silný vývoz mohl přispět k malé letní pokrývce v jednotlivých letech. Za celé sledované období však průlivem odcházelo čím dál méně ledu,
@@ -147,8 +156,8 @@ export function SeaIceMechanismsArticle() {
       </p>
       <p>
         Gary Maykut a Norbert Untersteiner v roce 1971 zkoumali, jestli lze z přenosu tepla vypočítat, kolik ledu za rok přimrzne a roztaje.
-        V modelu ponechali sloupec ledu na místě. Počítali, jak se v průběhu roku mění přísun tepla z oceánu, výměna se vzduchem a záření,
-        a jak se teplo šíří ledem a sněhem. Pro tehdejší podmínky centrální Arktidy vyšla roční rovnováha růstu a tání při průměrné tloušťce 2,88 m.
+        V modelu ponechali sloupec ledu na místě. Zadali do něj, jak se během roku mění záření a výměna tepla se vzduchem.
+        Přísun tepla z oceánu nechali celý rok stejný. Model pak počítal, jak se teplo šíří ledem a sněhem a jak se mění tloušťka ledu. Pro tehdejší podmínky centrální Arktidy vyšla roční rovnováha růstu a tání při průměrné tloušťce 2,88 m.
         Z povrchu modelového ledu za rok odtálo 0,40 m. Obě hodnoty byly blízké tehdejším terénním údajům.
         <SourceLink id="DOI_10_1029_jc076i006p01550"> (Maykut a Untersteiner 1971)</SourceLink>
       </p>
@@ -174,7 +183,7 @@ export function SeaIceMechanismsArticle() {
         K odhadu, kolik sluneční energie přijala voda, potřebovali vědět, kolik záření dopadlo a jak velké byly mezery mezi krami.
         Družice jim daly podíl otevřené vody v každém poli mapy o rozměrech 25 × 25 km. Dopadající záření vzali z reanalýzy,
         tedy z rekonstrukce počasí založené na měřeních a fyzikálním modelu. Odhad záření upravili podle staršího zpracování s lepším popisem oblačnosti.
-        Započítali jen energii, která dopadla do otevřené vody a kterou voda neodrazila. Součet za dobu tání vztáhli k celé ploše pole včetně ledu.
+        Započítali jen energii, která dopadla do otevřené vody a kterou voda neodrazila. Denní hodnoty sečetli od 1. ledna do 16. října 2008, kdy tání skončilo, a součet vztáhli k celé ploše pole včetně ledu.
         <SourceLink id="DOI_10_3189_172756411795931714"> (Perovich a kol. 2011, rovnice 1)</SourceLink>
       </p>
       <p>
@@ -208,8 +217,9 @@ export function SeaIceMechanismsArticle() {
         Voda u některých ker přijala víc sluneční energie a zpravidla u nich také víc ledu odtálo zespodu. Korelace vyjadřuje,
         jak těsně spolu obě hodnoty souvisejí, a v tomto případě je blízko jedné. Studie uvádí <strong>0,94</strong>,
         přepočet sedmi řádků tabulky <strong>0,98</strong>. Dostupné podklady rozdíl nevysvětlují.
-        U tání shora byla souvislost s týmž ohřevem slabší, s korelací 0,38. To odpovídá tomu, že teplo z vody působí především na spodní stranu kry.
-        <SourceLink id="DOI_10_3189_172756411795931714"> (Perovich a kol. 2011, obr. 3)</SourceLink>
+        Tání shora autoři porovnali se slunečním teplem, které pohltil sám led. Tato souvislost byla podle studie slabší, s korelací 0,38.
+        Povrch ledu totiž ovlivňuje také teplo ze vzduchu a tepelné záření. Z tabulky přitom vychází 0,70 a ani tento rozdíl podklady nevysvětlují.
+        <SourceLink id="DOI_10_3189_172756411795931714"> (Perovich a kol. 2011, obr. 3 a tabulka 1)</SourceLink>
       </p>
 
       <h4 id="test-priciny" className={styles.testHeading}>Test 4 · Příčiny dlouhodobé změny</h4>
@@ -258,9 +268,14 @@ export function SeaIceMechanismsArticle() {
     <p>
       Sůl snižuje bod mrznutí mořské vody pod 0 °C. Když voda dostatečně vychladne a začne mrznout, uvolňuje se teplo.
       Aby mohlo zamrzání pokračovat, musí se uvolněné teplo odvést. Zespodu prochází ledem a případnou vrstvou sněhu k povrchu, odkud uniká do chladného vzduchu.
-      Led roste zespodu, pokud nahoru odchází víc tepla, než zespodu dodává oceán. Za stejných ostatních podmínek teplejší vzduch odvod tepla zpomalí.
-      Na spodní straně pak přimrzá méně vody.
+      Led roste zespodu, pokud nahoru odchází víc tepla, než zespodu dodává oceán.
       <SourceLink id="DOI_10_1029_jc076i006p01550"> (Maykut a Untersteiner 1971)</SourceLink>
+    </p>
+    <p>
+      Za stejných ostatních podmínek teplejší vzduch odvod tepla zpomalí a na spodní straně přimrzá méně vody.
+      Tým Julienne Stroeve to v roce 2018 vyčíslil pro mimořádně teplou zimu 2016/2017. Podle modelového výpočtu tehdy ve sledované části
+      Arktidy přimrzlo o 11 až 13 cm ledu méně, než byl průměr let 2011–2017.
+      <SourceLink id="DOI_10_5194_tc_12_1791_2018"> (Stroeve a kol. 2018, oddíl 3.3 a tabulka 3)</SourceLink>
     </p>
     <p>
       Přes tenkou vrstvu ledu proniká teplo snáze než přes silnou. Pokud mají dvě kry stejnou sněhovou pokrývku a jsou ve stejných podmínkách,
@@ -299,23 +314,27 @@ export function SeaIceMechanismsArticle() {
 
     <h2 id="nejistoty">Co zůstává nejisté</h2>
     <p>
-      Kolik ledu v určité oblasti za rok ubude, záleží také na větru, proudech, sněhu a oblačnosti. Jejich vliv se rok od roku mění.
-      Podíl těchto vlivů na jednotlivých ztrátách známe méně přesně než dlouhodobý úbytek a roli lidského oteplování v celé Arktidě.
-      <SourceLink id="DOI_10_1017_9781009157896_011"> (IPCC 2021, oddíl 9.3)</SourceLink>
+      Kolik ledu v určité oblasti za rok ubude, záleží také na větru, sněhu a teple, které přinášejí oceán a řeky.
+      Při měření severně od Špicberk v zimě 2015 bouře led lámaly a promíchávaly vodu, takže se k němu dostávalo teplo z hloubky.
+      Silná vrstva sněhu zároveň brzdila přimrzání. Teplo z řek podle modelového výpočtu přispělo v letech 1980–2015
+      až 10 % k úbytku ledu v mělkých okrajových mořích Arktidy. Podíl jednotlivých příčin na celkové ztrátě ledu se zatím nedaří spolehlivě vyčíslit.
+      <SourceLink id="DOI_10_1038_s41598_019_45574_5"> (Graham a kol. 2019</SourceLink>,{" "}
+      <SourceLink id="DOI_10_1126_sciadv_abc4699">Park a kol. 2020</SourceLink>,{" "}
+      <SourceLink id="DOI_10_1017_9781009157896_011">IPCC 2021, oddíl 9.3.1.1)</SourceLink>
     </p>
     <details className="article-details">
       <summary>Meze měření a přisouzení příčin</summary>
       <p>
         V některých letech chybějí měsíce měření a sonary nepokrývaly celý průliv. Mezi sonary autoři odhadli tloušťku propojením naměřených hodnot.
-        Mimo jejich dosah použili typický pokles tloušťky směrem od Grónska.
+        Kousek za krajními sonary použili typický pokles tloušťky směrem od Grónska, dál k oběma okrajům průlivu ji ponechali stálou.
         Tři výpočty vývozu používají stejnou sonarovou tloušťku a část společných družicových vstupů. Rozdíly mezi nimi ukazují, jak volba postupu
         a pokrytí měření ovlivní odhad rychlosti poklesu. Tyto rozdíly proto nelze číst jako interval spolehlivosti jednoho odhadu.
-        <SourceLink id="DOI_10_1029_2019jc016039"> (Spreen a kol. 2020, oddíl 3.6)</SourceLink>
+        <SourceLink id="DOI_10_1029_2019jc016039"> (Spreen a kol. 2020, oddíly 2.2 a 3.3 a příloha A)</SourceLink>
       </p>
       <p>
         Akustické proudoměry v letech 2012–2014 ukázaly rychlejší posun ker, než vycházel z družic. Výpočet tak mohl podhodnotit množství vyvezeného ledu.
-        Autoři nenašli doklad, že by tato odchylka měnila pokles vývozu v růst. Tři roky kontroly však nestačí k určení, jak se odchylka měnila v celém období.
-        <SourceLink id="DOI_10_1029_2019jc016039"> (Spreen a kol. 2020, oddíl 3.6)</SourceLink>
+        Autoři nenašli doklad, že by tato odchylka měnila pokles vývozu v růst. Dva roky kontroly však nestačí k určení, jak se odchylka měnila v celém období.
+        <SourceLink id="DOI_10_1029_2019jc016039"> (Spreen a kol. 2020, oddíl 3.6.1)</SourceLink>
       </p>
       <p>
         Sedm ker u bójí zachycuje místní podmínky a tabulka neudává nejistotu jednotlivých hodnot. Energie tání se vztahuje ke konkrétní kře,
@@ -364,9 +383,11 @@ export function SeaIceMechanismsArticle() {
       <li><SourceLink id="DOI_10_5194_tc_11_65_2017">Smedsrud a kol. 2017</SourceLink> a <SourceLink id="DOI_10_1594_pangaea_868944">měsíční data 1935–2014</SourceLink>: plocha vývozu, rekonstrukce a její kontrola.</li>
       <li><SourceLink id="DOI_10_1029_2019jc016039">Spreen a kol. 2020</SourceLink> a <SourceLink id="DOI_10_21334_npolar_2020_696b80db">veřejná řada objemového vývozu</SourceLink>: sonary, pohyb, nejistoty a měsíční výsledky 1992–2014.</li>
       <li><SourceLink id="DOI_10_6028_jres_023_043">Osborne 1939</SourceLink>: laboratorní teplo tání. <SourceLink id="DOI_10_1029_jc076i006p01550">Maykut a Untersteiner 1971</SourceLink>: fyzikální model růstu a tání ledu.</li>
+      <li><SourceLink id="DOI_10_5194_tc_12_1791_2018">Stroeve a kol. 2018</SourceLink>: vliv teplé zimy 2016/2017 na přimrzání ledu podle modelu a družicových měření tloušťky.</li>
+      <li><SourceLink id="DOI_10_1038_s41598_019_45574_5">Graham a kol. 2019</SourceLink>: měření účinku zimních bouří na led severně od Špicberk. <SourceLink id="DOI_10_1126_sciadv_abc4699">Park a kol. 2020</SourceLink>: modelový výpočet vlivu tepla z řek.</li>
       <li><SourceLink id="DOI_10_3189_172756411795931714">Perovich a kol. 2011</SourceLink> a <SourceLink id="DOI_10_1594_pangaea_817713">tabulka v PANGAEA</SourceLink>: sedm bójí v létě 2008. Převzaté údaje CC BY 3.0, samostatně <a href={`${media}/perovich-2011-tabulka.tsv`}>tabulka ke stažení</a>.</li>
       <li><SourceLink id="DOI_10_1038_s41467_023_38511_8">Kim a kol. 2023</SourceLink> a <SourceLink id="DOI_10_25592_uhhfdm_8559">UHH Sea Ice Area Product, verze 2019_fv0.01</SourceLink>: historické přisouzení příčin. Studie odkazuje také na modelová data CMIP6 a veřejný kód analýzy.</li>
-      <li><SourceLink id="DOI_10_1088_1748_9326_aae3ec">Kwok 2018</SourceLink> a <SourceLink id="DOI_10_25923_mmxf_0r86">Meier a kol. 2025</SourceLink>: pozorované změny tloušťky a rozsahu.</li>
+      <li><SourceLink id="DOI_10_1088_1748_9326_aae3ec">Kwok 2018</SourceLink> a <SourceLink id="DOI_10_25923_mmxf_0r86">Meier a kol. 2025</SourceLink>: pozorované změny tloušťky a rozsahu. <SourceLink id="DOI_10_7265_a98x_0f50">Sea Ice Index, verze 4</SourceLink>: původní data o rozsahu.</li>
       <li><SourceLink id="DOI_10_1017_9781009157896_011">IPCC 2021, kapitola 9</SourceLink>: širší zhodnocení mořského ledu a nejistot.</li>
       <li><SourceLink id="MEDIA_SEA_ICE_MECHANISMS_2026">Podklady schémat a výpočtu</SourceLink>: původ grafiky, licence, reprodukční postup a nalezené rozdíly proti číslům v textu studie.</li>
     </ul>
