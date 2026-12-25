@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AirborneFractionProjectionArticle } from "../../components/AirborneFractionProjectionArticle";
 import { ArcticSeptemberProjectionArticle } from "../../components/ArcticSeptemberProjectionArticle";
 import { AtlanticCirculationProjectionArticle } from "../../components/AtlanticCirculationProjectionArticle";
 import { GlacierMassProjectionArticle } from "../../components/GlacierMassProjectionArticle";
@@ -65,6 +66,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "delka-vln-veder" && <HeatwaveDurationProjectionArticle />}
       {slug === "hmotnost-svetovych-ledovcu" && <GlacierMassProjectionArticle />}
       {slug === "nejdestivejsi-den" && <HeaviestDayProjectionArticle />}
+      {slug === "podil-co2-v-atmosfere" && <AirborneFractionProjectionArticle />}
       {slug === "okyselovani-oceanu" && <OceanAcidificationProjectionArticle />}
       {slug === "nejsilnejsi-tropicke-cyklony" && <TropicalCycloneIntensityProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">

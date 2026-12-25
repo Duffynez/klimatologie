@@ -1986,6 +1986,68 @@ test("the ocean pH projection follows the projection standard and shows the comp
   }
 });
 
+test("the airborne fraction projection follows the projection standard and shows the computed scenario shares", async () => {
+  const site = new URL("dist/client/", root);
+  const slug = "podil-co2-v-atmosfere";
+  const asset = name => readFile(new URL(`media/projekce/${slug}/${name}`, site), "utf8");
+  const figures = ["hlavni-vysledek", "mereni", "jednorazovy-prisun", "vypocet", "souse-a-ocean", "prubeh", "budouci-emise",
+    "po-roce-2100", "ceske-lesy", "srovnani-s-merenim", "starsi-projekce", "srovnani-studii"];
+  const [html, json, computed, series, scenarios, script, ...graphics] = await Promise.all([
+    readFile(new URL(`projekce/${slug}/index.html`, site), "utf8"),
+    ...["data.json", "podil.json", "modely-rocne.csv", "scenare.csv", "graf.py"].map(asset),
+    ...figures.map(name => asset(`${name}.svg`)),
+  ]);
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body, "The catalogue entry must display the full projection");
+  const text = markup => markup.replace(/<[^>]*>/g, " ").replace(/&[^;\s]+;/g, " ");
+  const words = markup => text(markup).split(/\s+/).filter(word => /[\p{L}\p{N}]/u.test(word)).length;
+  assert.match(body, /<figure\b[^>]*\bid="graf"/);
+  assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
+  assert.doesNotMatch(html, /citation--missing|chybějící zdroj/);
+  assert.doesNotMatch(text(body), /;/);
+  assert.ok(words(body) >= 4000, String(words(body)));
+  assert.ok(words(body.replace(/<details[\s\S]*?<\/details>/g, "").replace(/<(figure|table)[\s\S]*?<\/\1>/g, "")) >= 3200);
+  const uncertainty = body.match(/<details class="method-details"><summary>Rozbor hlavních nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  assert.ok(uncertainty && words(uncertainty) <= 600, String(uncertainty && words(uncertainty)));
+  const lead = text(body.match(/<p id="odpoved"[\s\S]*?<\/p>/)[0]).replace(/\s+/g, " ");
+  for (const value of ["1850", "2100", "35 %", "47 %", "63 %", "šest procentních bodů"]) assert.ok(lead.includes(value), value);
+  figures.forEach((name, index) => {
+    assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
+    assert.match(graphics[index], /<desc>[^<]+<\/desc>/, name);
+    assert.ok(body.includes(`src="/media/projekce/${slug}/${name}.svg"`), name);
+  });
+  for (const value of ["30 %", "35 %", "47 %", "56 %", "63 %"]) assert.ok(graphics[0].includes(`>${value}</text>`), value);
+  for (const name of ["data.json", "podil.json", "graf.py", "modely.py", "vstupy.py", "podil.py", "modely-rocne.csv", "scenare.csv", "mereni.csv"]) {
+    assert.ok(body.includes(`href="/media/projekce/${slug}/${name}"`), name);
+  }
+  assert.ok(script.includes("data.json") && script.includes("podil.json"));
+  // Hlavní čísla článku musí vyjít přímo ze zveřejněných dat.
+  const published = JSON.parse(json).allocation2100.rows;
+  const result = JSON.parse(computed).scenare;
+  const rows = series.trim().split("\n").slice(1).map(line => line.split(","));
+  const inputs = scenarios.trim().split("\n").slice(1).map(line => line.split(","));
+  const sum = values => values.reduce((total, value) => total + value, 0);
+  for (const [scenario, code, mean] of [["ssp126", "SSP1-2.6", 36.3], ["ssp245", "SSP2-4.5", 47.9], ["ssp370", "SSP3-7.0", 57.8], ["ssp585", "SSP5-8.5", 64.0]]) {
+    const forcing = inputs.filter(([name]) => name === scenario);
+    const landUse = sum(forcing.map(row => +row[3]));
+    const air = 2.124 * (+forcing.find(row => row[1] === "2100")[4] - 284.317);
+    const names = [...new Set(rows.filter(row => row[1] === scenario && row[2] === "oceán").map(row => row[0]))];
+    const shares = names.map(model => {
+      const uptake = sink => {
+        const flux = rows.filter(row => row[0] === model && row[2] === sink);
+        const control = flux.filter(row => row[1] === "piControl").map(row => +row[4]);
+        const years = flux.filter(row => row[1] === "historical" || row[1] === scenario).map(row => +row[4]);
+        return sum(years) - years.length * sum(control) / control.length;
+      };
+      return 100 * air / (air + uptake("oceán") + uptake("souš") + landUse);
+    });
+    assert.ok(Math.abs(sum(shares) / shares.length - mean) < 0.1, `${scenario}: ${sum(shares) / shares.length}`);
+    assert.equal(result[scenario].souhrn["1850-2100"].ovzdusi.mean, mean);
+    const reference = published.find(row => row.scenario === code).atmosphere;
+    assert.ok(shares.every(share => Math.abs(share - reference) <= (code === "SSP3-7.0" ? 7 : 6)), code);
+  }
+});
+
 test("the soil moisture projection follows the projection standard and shows the published land fractions", async () => {
   const site = new URL("dist/client/", root);
   const slug = "sucho-a-pudni-vlhkost";
@@ -2320,6 +2382,7 @@ test("links each projection topic and consequence to observations, a mechanism a
     "globalni-otepleni", "cetnost-mimoradne-horkych-dnu", "delka-vln-veder", "nejdestivejsi-den",
     "letni-prutok", "sucho-a-pudni-vlhkost", "nejsilnejsi-tropicke-cyklony", "hmotnost-svetovych-ledovcu",
     "arkticke-zari", "ledove-prikrovy", "atlanticka-cirkulace", "okyselovani-oceanu",
+    "podil-co2-v-atmosfere",
   ]);
   for (const [, name, count, group] of projectionGroups) {
     const tiles = [...group.matchAll(tilePattern)];

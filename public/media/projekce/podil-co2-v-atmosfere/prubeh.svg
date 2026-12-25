@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="400" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 400" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Jak se podíl CO₂ v ovzduší mění v čase</title>
+	<desc>Podíl z emisí nasčítaných od roku 1850. Podle měření 39,6 % v roce 2025, v modelech 46 % v roce 2020. Do roku 2100 klesá při nízkých emisích na 36 %, při středních zůstává kolem 48 %, při vysokých stoupá na 58 % a při velmi vysokých na 64 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="400"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-400)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="400" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="376" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,752) scale(1,-1)">Podíl v ovzduší z emisí od roku 1850 (%)</text>
+			<path d="M 48,56 L 335,56" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="28.656" y="52.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,104) scale(1,-1)">20</text>
+			<path d="M 48,111 L 335,111" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="28.656" y="107.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,214) scale(1,-1)">30</text>
+			<path d="M 48,166 L 335,166" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="28.656" y="162.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,324) scale(1,-1)">40</text>
+			<path d="M 48,221 L 335,221" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="28.656" y="217.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,434) scale(1,-1)">50</text>
+			<path d="M 48,276 L 335,276" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="28.656" y="272.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,544) scale(1,-1)">60</text>
+			<path d="M 48,331 L 335,331" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="28.656" y="327.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,654) scale(1,-1)">70</text>
+			<text x="335.0" y="337.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,674) scale(1,-1)"></text>
+			<text x="34.656" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">1960</text>
+			<text x="75.656" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">1980</text>
+			<text x="116.656" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">2000</text>
+			<text x="157.656" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">2020</text>
+			<text x="198.656" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">2040</text>
+			<text x="239.65599999999998" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">2060</text>
+			<text x="280.656" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">2080</text>
+			<text x="321.656" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">2100</text>
+			<path d="M 159.725,56 L 159.725,331" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 2, 3;"/>
+			<text x="164.725" y="319.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,638) scale(1,-1)">scénáře</text>
+			<polygon points="48 247.4, 58.25 234.2, 68.5 237.5, 78.75 239.15, 89 243.55, 99.25 243.55, 109.5 245.2, 119.75 237.5, 130 234.75, 140.25 238.05, 150.5 238.6, 160.75 240.25, 160.75 144.55, 150.5 138.5, 140.25 134.65, 130 126.4, 119.75 120.35, 109.5 120.35, 99.25 113.75, 89 109.9, 78.75 101.1, 68.5 93.95, 58.25 89.55, 48 87.35" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,92%,91%); fill-rule: evenodd;"/>
+			<polyline points="48 174.25, 58.25 171.5, 68.5 174.8, 78.75 178.65, 89 184.7, 99.25 185.25, 109.5 188, 119.75 184.15, 130 184.7, 140.25 188.55, 150.5 190.75, 160.75 194.05" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="160.75 194.05, 171 197.35, 181.25 199, 191.5 199, 201.75 197.9, 212 195.7, 222.25 192.95, 232.5 190.2, 242.75 186.35, 253 182.5, 263.25 178.65, 273.5 174.8, 283.75 170.4, 294 166, 304.25 161.05, 314.5 156.1, 324.75 150.05, 335 145.65" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.4; fill: None; fill-rule: evenodd; stroke-dasharray: 6, 3;"/>
+			<path d="M 344,131.9 L 344,169.85" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 339,131.9 L 349,131.9" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 339,169.85 L 349,169.85" style="stroke: rgb(3%,43%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="344 150.15, 348.5 145.65, 344 141.15, 339.5 145.65" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="386" y="141.64999999999998" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,283) scale(1,-1)">36 %</text>
+			<polyline points="160.75 194.05, 171 199, 181.25 202.85, 191.5 206.15, 201.75 208.35, 212 209.45, 222.25 210.55, 232.5 212.2, 242.75 213.3, 253 214.4, 263.25 214.95, 273.5 215.5, 283.75 215.5, 294 214.95, 304.25 214.4, 314.5 213.3, 324.75 211.65, 335 209.45" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2.4; fill: None; fill-rule: evenodd; stroke-dasharray: 6, 3;"/>
+			<path d="M 353,196.25 L 353,234.75" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 348,196.25 L 358,196.25" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 348,234.75 L 358,234.75" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="353 213.95, 357.5 209.45, 353 204.95, 348.5 209.45" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
+			<text x="386" y="205.45" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,410) scale(1,-1)">48 %</text>
+			<polyline points="171 208.35, 181.25 212.75, 191.5 216.6, 201.75 221, 212 224.3, 222.25 227.05, 232.5 230.35, 242.75 233.1, 253 236.4, 263.25 239.7, 273.5 243, 283.75 246.3, 294 249.05, 304.25 252.9, 314.5 256.75, 324.75 260.05, 335 263.9" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2.4; fill: None; fill-rule: evenodd; stroke-dasharray: 6, 3;"/>
+			<path d="M 362,239.7 L 362,290.3" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 357,239.7 L 367,239.7" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 357,290.3 L 367,290.3" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="362 268.4, 366.5 263.9, 362 259.4, 357.5 263.9" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="386" y="256.9" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(76%,34%,10%); stroke:none;" transform="translate(0,513) scale(1,-1)">58 %</text>
+			<polyline points="160.75 194.05, 171 199, 181.25 204.5, 191.5 210.55, 201.75 215.5, 212 221.55, 222.25 228.15, 232.5 234.2, 242.75 240.8, 253 247.95, 263.25 255.1, 273.5 262.25, 283.75 269.4, 294 276, 304.25 282.6, 314.5 288.1, 324.75 293.6, 335 298" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.4; fill: None; fill-rule: evenodd; stroke-dasharray: 6, 3;"/>
+			<path d="M 371,266.1 L 371,318.9" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<path d="M 366,266.1 L 376,266.1" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 366,318.9 L 376,318.9" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="371 302.5, 375.5 298, 371 293.5, 366.5 298" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="386" y="297.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,594) scale(1,-1)">64 %</text>
+			<polyline points="48 117.6, 58.25 116.5, 68.5 120.9, 78.75 126.4, 89 136.3, 99.25 140.15, 109.5 146.2, 119.75 144.55, 130 147.85, 140.25 152.25, 150.5 153.35, 160.75 155, 171 159.4, 181.25 163.8" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2.8; fill: None; fill-rule: evenodd;"/>
+			<text x="60.3" y="102.75" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,205) scale(1,-1)">měření</text>
+			<text x="60.3" y="196.25" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,392) scale(1,-1)">modely</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Pásmo a úsečky vpravo: nejnižší a nejvyšší model</text>
+		</g>
+	</g>
+</svg>
