@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="420" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 420" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Výnos pšenice v sedmi českých oblastech v letech 2012 a 2018 proti pěti předchozím rokům</title>
+	<desc>Jihovýchod: 2012 −27 %, 2018 −12 %, Střední Morava: 2012 −21 %, 2018 −15 %, Střední Čechy: 2012 −18 %, 2018 −14 %, Moravskoslezsko: 2012 −17 %, 2018 −11 %, Severozápad: 2012 −17 %, 2018 −14 %, Severovýchod: 2012 −16 %, 2018 −14 %, Jihozápad: 2012 −12 %, 2018 −6 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="420"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-420)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="420" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="396" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,792) scale(1,-1)" text-anchor="start">Suché roky v českých oblastech</text>
+			<text x="14" y="376" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,752) scale(1,-1)" text-anchor="start">Výnos pšenice proti průměru pěti předchozích let, v %</text>
+			<path d="M 142,56 L 142,360" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="142.0" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">−30</text>
+			<path d="M 236,56 L 236,360" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="236.0" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">−20</text>
+			<path d="M 330,56 L 330,360" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="330.0" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">−10</text>
+			<path d="M 424,56 L 424,360" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="424.0" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">0</text>
+			<text x="14" y="334" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,668) scale(1,-1)" text-anchor="start">Jihovýchod</text>
+			<path d="M 171.457785,338 L 311.054387,338" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="171.45778502387327" cy="338" r="7" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<rect x="305.05438733566604" y="332" width="12.0" height="12" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="160.45778502387327" y="334" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,668) scale(1,-1)" text-anchor="end">−27</text>
+			<text x="322.05438733566604" y="334" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,668) scale(1,-1)" text-anchor="start">−12</text>
+			<text x="14" y="292" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,584) scale(1,-1)" text-anchor="start">Střední Morava</text>
+			<path d="M 229.83793,296 L 283.614751,296" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="229.83793017545108" cy="296" r="7" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<rect x="277.61475129710766" y="290" width="12.0" height="12" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="218.83793017545108" y="292" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,584) scale(1,-1)" text-anchor="end">−21</text>
+			<text x="294.61475129710766" y="292" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,584) scale(1,-1)" text-anchor="start">−15</text>
+			<text x="14" y="250" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,500) scale(1,-1)" text-anchor="start">Střední Čechy</text>
+			<path d="M 257.22249,254 L 293.079704,254" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="257.2224896084007" cy="254" r="7" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<rect x="287.07970419063264" y="248" width="12.0" height="12" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="246.22248960840068" y="250" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,500) scale(1,-1)" text-anchor="end">−18</text>
+			<text x="304.07970419063264" y="250" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,500) scale(1,-1)" text-anchor="start">−14</text>
+			<text x="14" y="208" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,416) scale(1,-1)" text-anchor="start">Moravskoslezsko</text>
+			<path d="M 260.219489,212 L 324.696091,212" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="260.2194888301336" cy="212" r="7" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<rect x="318.6960911294876" y="206" width="12.0" height="12" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="249.21948883013363" y="208" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,416) scale(1,-1)" text-anchor="end">−17</text>
+			<text x="335.6960911294876" y="208" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,416) scale(1,-1)" text-anchor="start">−11</text>
+			<text x="14" y="166" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,332) scale(1,-1)" text-anchor="start">Severozápad</text>
+			<path d="M 268.547535,170 L 292.357822,170" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="268.54753469146726" cy="170" r="7" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<rect x="286.35782222643536" y="164" width="12.0" height="12" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="257.54753469146726" y="166" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,332) scale(1,-1)" text-anchor="end">−17</text>
+			<text x="303.35782222643536" y="166" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,332) scale(1,-1)" text-anchor="start">−14</text>
+			<text x="14" y="124" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,248) scale(1,-1)" text-anchor="start">Severovýchod</text>
+			<path d="M 272.084695,128 L 292.050101,128" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="272.08469467495263" cy="128" r="7" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<rect x="286.0501009065574" y="122" width="12.0" height="12" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="261.08469467495263" y="124" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,248) scale(1,-1)" text-anchor="end">−16</text>
+			<text x="303.0501009065574" y="124" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,248) scale(1,-1)" text-anchor="start">−14</text>
+			<text x="14" y="82" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,164) scale(1,-1)" text-anchor="start">Jihozápad</text>
+			<path d="M 314.875154,86 L 369.28,86" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="314.87515421657986" cy="86" r="7" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<rect x="363.2800000000001" y="80" width="12.0" height="12" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="303.87515421657986" y="82" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,164) scale(1,-1)" text-anchor="end">−12</text>
+			<text x="380.2800000000001" y="82" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,164) scale(1,-1)" text-anchor="start">−6</text>
+			<circle cx="22" cy="14" r="7" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="35" y="10" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,20) scale(1,-1)" text-anchor="start">rok 2012</text>
+			<rect x="116" y="8" width="12" height="12" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="135" y="10" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,20) scale(1,-1)" text-anchor="start">rok 2018</text>
+		</g>
+	</g>
+</svg>
