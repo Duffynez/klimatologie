@@ -2940,7 +2940,7 @@ test("links each projection topic and consequence to observations, a mechanism a
       "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-ustrice", "ledni-medvedi-na-sousi"],
     },
   };
-  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu"]);
+  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "snih-a-letni-prutoky", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
   const { consequenceAreas } = await import(
@@ -3195,6 +3195,54 @@ test("publishes the spruce drought article with felling records that readers can
   const values = [...table.matchAll(/<td>(\d{1,2}(?:\s\d{3}){2})<\/td>/g)].map(match => Number(match[1].replace(/\s/g, "")));
   const peak = [2018, 2019, 2020, 2021].map(insects);
   assert.deepEqual(values, [Math.round(usual), ...peak, peak.reduce((sum, value) => sum + value, 0)]);
+});
+
+test("publishes the winter snow and summer streamflow article with flows that readers can recompute", async () => {
+  const path = "/dusledky/snih-a-letni-prutoky/";
+  const assets = "/media/dusledky/snih-a-letni-prutoky/";
+  const [html, years, own, sources, directory, sitemap] = await Promise.all([
+    readFile(new URL("dist/client" + path + "index.html", root), "utf8"),
+    readFile(new URL("dist/client" + assets + "leta.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
+    readFile(new URL("dist/client/dusledky/index.html", root), "utf8"),
+    readFile(new URL("public/sitemap.xml", root), "utf8"),
+  ]);
+  assert.ok(html.includes("<h1>Zimní sníh a letní průtoky řek</h1>"));
+  assert.ok(directory.includes('href="' + path + '"'));
+  assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body && !html.includes("citation--missing"));
+  assert.doesNotMatch(body.replace(/&[a-z#0-9]+;/gi, ""), /;/, "Czech article text must not contain semicolons");
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(contents);
+  assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
+    [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
+  for (const match of body.matchAll(/href="\/zdroje#([^"]+)"/g)) {
+    assert.ok(sources.includes('id="' + match[1] + '"'), match[1]);
+  }
+  const graphs = ["vydra-2025", "vydra-leta", "mesice", "cesta", "povodi", "alpy", "dest-a-snih", "lipno", "vyvoj", "podil-cloveka", "vyhled"];
+  for (const file of [...graphs.map(name => name + ".svg"), "data.json", "leta.json", "vypocty.json", "priprav.py", "vypocet.py", "graf.py"]) {
+    assert.ok(body.includes(assets + file), file);
+  }
+  // Tabulka Vydry musí jít přepočítat z měsíčních průměrů a počtu dní.
+  const table = body.match(/<table aria-describedby="vypocet-podklad">([\s\S]*?)<\/table>/)?.[1];
+  const rows = [...table.matchAll(/<td>(\d+)<\/td><td>([\d,]+)<\/td><td>([\d,]+)<\/td><td>(\d+)\s%<\/td>/g)]
+    .map(match => match.slice(1).map(cell => Number(cell.replace(",", "."))));
+  assert.equal(rows.length, 4);
+  const summer = rows.pop();
+  for (const column of [1, 2]) {
+    const mean = rows.reduce((sum, row) => sum + row[0] * row[column], 0) / summer[0];
+    assert.ok(Math.abs(mean - summer[column]) < 0.002);
+  }
+  for (const [, year2025, normal, share] of [...rows, summer]) assert.equal(Math.round(100 * year2025 / normal), share);
+  const record = Object.entries(years.vydra_leta_m3s).sort((a, b) => a[1] - b[1]);
+  assert.equal(record.length, 87);
+  assert.deepEqual(record.slice(0, 3).map(([year]) => year), ["2025", "1950", "2015"]);
+  assert.equal(record[0][1].toFixed(3), summer[1].toFixed(3));
+  const groups = own.skupiny.vsechna_povodi;
+  assert.equal(Math.round(groups.q_4_5.zmena_procent), -51);
+  assert.equal(Math.round(own.pri_stejnem_desti.vsechna_povodi.q_6_8.snih_chuda_proti_bohate.zmena_procent), -12);
 });
 
 test("publishes the drought and wells article with levels that readers can recompute", async () => {
@@ -3520,6 +3568,7 @@ test("leaves local consequence fragments to the browser and other routes to the 
     ["/dusledky/povodne/", "clanek-povodne", ["#krnov", "#mapa-rozlivu", "#opava-a-opavice", "#vliv-oteplovani", "#shrnuti", ""]],
     ["/dusledky/jarni-mraz-v-sadech/", "clanek-jarni-mraz", ["#cesko", "#psenice", "#shrnuti", ""]],
     ["/dusledky/horko-sucho-a-vynos-psenice/", "clanek-horko-sucho-psenice", ["#ruzyne", "#teplota-porostu", "#shrnuti", ""]],
+    ["/dusledky/snih-a-letni-prutoky/", "clanek-snih-a-letni-prutoky", ["#vydra-2025", "#nadrze", "#podil-cloveka", "#shrnuti", ""]],
     ["/dusledky/sucho-a-voda-ve-studnich/", "clanek-sucho-a-voda-ve-studnich", ["#slatiny", "#kalifornie", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/sucho-a-odumirani-smrku/", "clanek-sucho-a-odumirani-smrku", ["#krajina", "#smiseny-les", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/beleni-a-obnova-koralu/", "clanek-beleni-koralu", ["#velky-utes", "#one-tree", "#doba-obnovy", "#podil-oteplovani", "#shrnuti", ""]],
