@@ -2940,7 +2940,7 @@ test("links each projection topic and consequence to observations, a mechanism a
       "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-ustrice", "ledni-medvedi-na-sousi"],
     },
   };
-  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "beleni-a-obnova-koralu"]);
+  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "beleni-a-obnova-koralu", "vytapeni-a-chlazeni-domu"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
   const { consequenceAreas } = await import(
@@ -3195,6 +3195,42 @@ test("publishes the spruce drought article with felling records that readers can
   const values = [...table.matchAll(/<td>(\d{1,2}(?:\s\d{3}){2})<\/td>/g)].map(match => Number(match[1].replace(/\s/g, "")));
   const peak = [2018, 2019, 2020, 2021].map(insects);
   assert.deepEqual(values, [Math.round(usual), ...peak, peak.reduce((sum, value) => sum + value, 0)]);
+});
+
+test("publishes the heating and cooling article with a gas estimate that readers can recompute", async () => {
+  const path = "/dusledky/vytapeni-a-chlazeni-domu/";
+  const assets = "/media/dusledky/vytapeni-a-chlazeni-domu/";
+  const [html, own, sources, sitemap] = await Promise.all([
+    readFile(new URL("dist/client" + path + "index.html", root), "utf8"),
+    readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
+    readFile(new URL("public/sitemap.xml", root), "utf8"),
+  ]);
+  assert.ok(html.includes("<h1>Vytápění a chlazení domů</h1>"));
+  assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body);
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(contents);
+  assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
+    [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
+  for (const match of body.matchAll(/href="\/zdroje#([^"]+)"/g)) {
+    assert.ok(sources.includes('id="' + match[1] + '"'), match[1]);
+  }
+  const graphs = ["unor", "mesice", "primka", "cesta", "spotreba", "skupiny", "evropa", "ochrana", "vyvoj", "podil-cloveka", "vyhled"];
+  for (const file of [...graphs.map(name => name + ".svg"), "data.json", "vypocty.json", "vypocet.py", "graf.py", "modely.py", "modely-vliv-cloveka.csv"]) {
+    assert.ok(body.includes(assets + file), file);
+    await access(new URL("dist/client" + assets + file, root));
+  }
+  // Tabulka v článku musí jít přepočítat z přímky a měsíčních hodnot, které si čtenář stáhne.
+  const { mesice, primka } = own.plyn;
+  const table = body.match(/<table aria-describedby="vypocet-podklad">([\s\S]*?)<\/table>/)?.[1];
+  const rows = [...table.matchAll(/<tr><th scope="row">[^<]+<\/th><td>(\d+)<\/td><td>[^=]+= ([\d\s]+)<\/td><td>([\d\s]+)<\/td><\/tr>/g)]
+    .map(match => match.slice(1).map(value => Number(value.replace(/\s/g, ""))));
+  assert.deepEqual(rows, ["2024-02", "2025-02", "2025-07"].map(month => {
+    const { denostupne, plyn_gwh } = mesice[month];
+    return [denostupne, Math.round(primka.zaklad_gwh + primka.gwh_na_denostupen * denostupne), plyn_gwh];
+  }));
 });
 
 test("publishes the harvest article from the existing frost tile with reproducible wheat yields", async () => {
@@ -3474,6 +3510,7 @@ test("leaves local consequence fragments to the browser and other routes to the 
     ["/dusledky/jarni-mraz-v-sadech/", "clanek-jarni-mraz", ["#cesko", "#psenice", "#shrnuti", ""]],
     ["/dusledky/horko-sucho-a-vynos-psenice/", "clanek-horko-sucho-psenice", ["#ruzyne", "#teplota-porostu", "#shrnuti", ""]],
     ["/dusledky/sucho-a-odumirani-smrku/", "clanek-sucho-a-odumirani-smrku", ["#krajina", "#smiseny-les", "#podil-oteplovani", "#shrnuti", ""]],
+    ["/dusledky/vytapeni-a-chlazeni-domu/", "clanek-vytapeni-a-chlazeni-domu", ["#vypocet", "#zatepleni", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/beleni-a-obnova-koralu/", "clanek-beleni-koralu", ["#velky-utes", "#one-tree", "#doba-obnovy", "#podil-oteplovani", "#shrnuti", ""]],
   ]) {
     const html = await readFile(new URL("dist/client" + page + "index.html", root), "utf8");

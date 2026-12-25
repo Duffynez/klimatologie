@@ -1,0 +1,66 @@
+{
+  "note": "Převzaté hodnoty použité v grafech a tabulkách článku Vytápění a chlazení domů. U každé skupiny je uvedené místo, odkud čísla pocházejí. Vlastní výpočty jsou v souboru vypocty.json, tam patří i všechny údaje z Eurostatu a ze stanic ČHMÚ.",
+  "licence": "Graf a tento soubor: CC BY 4.0, Klimatologie.eu. Data Eurostatu a ČHMÚ lze šířit s uvedením zdroje.",
+  "eurostat": {
+    "zdroj": "https://ec.europa.eu/eurostat/databrowser/",
+    "tabulky": {
+      "nrg_cb_gasm": "Měsíční spotřeba plynu, řádek FC_OTH (konečná spotřeba ostatních odvětví: domácnosti, služby, zemědělství), TJ ve spalném teple. Tento řádek je pro Česko vyplněný od května 2023.",
+      "nrg_chdd_m, nrg_chdd_a": "Měsíční a roční vytápěcí (HDD) a chladicí (CDD) denostupně od roku 1980.",
+      "nrg_d_hhq": "Energie domácností podle účelu, řádky FC_OTH_HH_E, FC_OTH_HH_E_SH a FC_OTH_HH_E_SC, TJ ve výhřevnosti.",
+      "ilc_mdes01": "Podíl lidí, kteří si nemohou dovolit doma dostatečně topit, procenta.",
+      "ilc_hcmp03": "Podíl lidí, jejichž byt není v létě příjemně chladný, procenta, jediný rok 2012.",
+      "demo_pjan": "Počet obyvatel k 1. lednu."
+    },
+    "stazeno": "2026-12-25"
+  },
+  "chmu": {
+    "zdroj": "https://opendata.chmi.cz/meteorology/climate/historical_csv/data/daily/temperature/",
+    "popis": "Denní průměrná teplota (T, AVG) z 13 stanic, které mají úplné měření za roky 1961–2025 a leží do 550 m n. m. Měření nejsou homogenizovaná, neopravujeme tedy vliv stěhování stanic ani výměny přístrojů."
+  },
+  "klimatizace_domacnosti_procent": {
+    "zdroj": "ČSÚ, ENERGO 2021, tab. 2-1, s. 30",
+    "url": "https://csu.gov.cz/produkty/spotreba-paliv-a-energii-v-domacnostech-energo-2021",
+    "roky": { "1997": 0.4, "2004": 0.3, "2015": 1.1, "2021": 3.8 }
+  },
+  "zatepleni_domacnosti_2021_procent": {
+    "zdroj": "ČSÚ, ENERGO 2021, tab. 2-3",
+    "steny": 52.7, "strecha": 33.6, "okna": 76.8, "bez_zatepleni": 15.0
+  },
+  "horko_v_byte_2012_procent": {
+    "zdroj": "Eurostat, ilc_hcmp03, Česko, 2012",
+    "vsichni": 21.8, "nejnizsi_petina_prijmu": 25.9, "nejvyssi_petina_prijmu": 19.6
+  },
+  "ochrana_uspora_energie_procent": {
+    "polsko_zmereno": {
+      "zdroj": "Życzyńska, Suchorab a Majerek 2020, https://doi.org/10.3390/en13184625",
+      "popis": "43 bytových domů, měřiče tepla před zateplením a po něm, přepočteno na stejné denostupně.",
+      "prumer": 30.2, "nejmene": 14.0, "nejvice": 43.9
+    },
+    "polsko_audit": {
+      "zdroj": "Tatáž studie, úspora předpovězená energetickým auditem.",
+      "prumer": 38.4, "nejmene": 29.1, "nejvice": 57.0
+    },
+    "anglie_dutina_steny": {
+      "zdroj": "Peñasco a Anadón 2023, https://doi.org/10.1016/j.eneco.2022.106435, tab. 2",
+      "popis": "Pokles spotřeby plynu po vyplnění dutiny ve zdi v roce instalace a v roce následujícím, 55 154 domácností v Anglii a Walesu.",
+      "rok_instalace": 6.9, "dalsi_rok": 2.7
+    },
+    "anglie_puda": { "zdroj": "Tatáž studie, zateplení půdy.", "rok_instalace": 4.0, "dalsi_rok": 1.8 },
+    "zaluzie_proti_zadnemu_stineni": {
+      "zdroj": "Hunt a Cort 2020, https://doi.org/10.2172/1785962",
+      "popis": "Dva stejné zkušební domy ve státě Washington, energie na chlazení s venkovními roletami.",
+      "uspora": 20
+    },
+    "zaluzie_proti_vnitrnim": { "zdroj": "Tatáž zpráva, srovnání s vnitřními žaluziemi.", "uspora": 10 }
+  },
+  "vyhled_larsen_cesko": {
+    "zdroj": "Larsen a kol. 2020, https://doi.org/10.1016/j.enbuild.2020.110397",
+    "popis": "Poměr průměrné potřeby energie v letech 2046–2055 a kolem roku 2010 při nezměněných budovách.",
+    "vytapeni": { "RCP2.6": 0.91, "RCP4.5": 0.91 },
+    "chlazeni": { "RCP2.6": 1.16, "RCP4.5": 1.69 }
+  },
+  "modely_cmip6": {
+    "podil_cloveka": "modely-vliv-cloveka.csv, připravil modely.py z archivu https://storage.googleapis.com/cmip6/",
+    "vyhled": "https://klimatologie.eu/media/projekce/otepleni-evropy/modely-obdobi.csv"
+  }
+}
