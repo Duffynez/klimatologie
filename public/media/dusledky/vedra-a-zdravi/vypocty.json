@@ -1,0 +1,96 @@
+{
+ "tropickeDny": {
+  "stanic": 68,
+  "prumer1961_1990": 6.0,
+  "prumer1991_2020": 12.8,
+  "roky": {
+   "2019": 19.7,
+   "2020": 9.2,
+   "2021": 8.5,
+   "2022": 16.6,
+   "2023": 17.1,
+   "2024": 24.7,
+   "2025": 12.9,
+   "2026": 26.3
+  },
+  "nejvyssiRoky": {
+   "2015": 31.0,
+   "2026": 26.3,
+   "2003": 25.1,
+   "2024": 24.7,
+   "1994": 24.7
+  },
+  "korelaceSVzp2019_2025": 0.83
+ },
+ "mosnov": {
+  "zaznamOd": 1961,
+  "cervnoveMaximum": 37.4,
+  "denCervnovehoMaxima": "2026-06-29",
+  "predchoziCervnoveMaximum": 35.2,
+  "tropickychDnu19az30Cervna": 9
+ },
+ "doksany": {
+  "maximum": 41.9,
+  "den": "2026-06-28"
+ },
+ "zachranka": {
+  "vyjezduRocne": 863464,
+  "vyjezduDenne": 2364,
+  "pripsanoHorkuRocne": {
+   "odhad": 20000.0,
+   "dolni": 18600.0,
+   "horni": 21300.0
+  }
+ },
+ "verona": {
+  "dnuHorkych": 75,
+  "dnuOstatnich": 173,
+  "navstevHorke": 12082,
+  "navstevOstatni": 24990,
+  "denneHorke": 161.1,
+  "denneOstatni": 144.5,
+  "vek": {
+   "0-14": {
+    "ostatni": 22.7,
+    "horke": 24.2
+   },
+   "15-64": {
+    "ostatni": 72.7,
+    "horke": 83.2
+   },
+   ">=65": {
+    "ostatni": 49.0,
+    "horke": 53.7
+   }
+  }
+ },
+ "severozapad": {
+  "podil25az30Cervna": 27.4,
+  "podil28Cervna": 27.1
+ },
+ "japonsko": {
+  "cervenecAzZari": {
+   "2008": 23071,
+   "2009": 12971,
+   "2010": 53843,
+   "2011": 39489,
+   "2012": 43864,
+   "2013": 54464,
+   "2014": 35414,
+   "2015": 49916,
+   "2016": 44066,
+   "2017": 46102,
+   "2018": 87441,
+   "2019": 62718,
+   "2020": 58533,
+   "2021": 41306,
+   "2022": 52392,
+   "2023": 80577,
+   "2024": 87504,
+   "2025": 80667,
+   "2026": 69398
+  },
+  "prumer2010_2014": 45415,
+  "prumer2022_2026": 74108
+ }
+}

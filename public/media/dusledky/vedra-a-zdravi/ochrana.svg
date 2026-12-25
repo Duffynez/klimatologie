@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="494" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 494" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Pohotovosti v Adelaide za veder v letech 2009 a 2014</title>
+	<desc>Lidé od 75 let: o 17 % víc návštěv v roce 2009, o 1 % méně v roce 2014. Nemoci ledvin +39 % a −2 %. Všechny návštěvy +2 % a −3 %. Návštěv kvůli horku bylo 332, z toho 304 navíc, a později 197, z toho 160 navíc.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="494"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-494)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="494" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="470" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,940) scale(1,-1)" text-anchor="start">Adelaide před výstrahami a po nich</text>
+			<text x="14" y="450" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,900) scale(1,-1)" text-anchor="start">Návštěvy za vlny veder proti ostatním dnům, v %</text>
+			<path d="M 150,216 L 150,432" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="150.0" y="199" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,398) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 220,216 L 220,432" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="220.0" y="199" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,398) scale(1,-1)" text-anchor="middle">+20</text>
+			<path d="M 290,216 L 290,432" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="290.0" y="199" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,398) scale(1,-1)" text-anchor="middle">+40</text>
+			<path d="M 360,216 L 360,432" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="360.0" y="199" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,398) scale(1,-1)" text-anchor="middle">+60</text>
+			<text x="14" y="388" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,776) scale(1,-1)" text-anchor="start">Všechny návštěvy</text>
+			<path d="M 153.5,402 L 164,402" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 153.5,398 L 153.5,406" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 164,398 L 164,406" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="157.0" cy="402" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,26%,12%); fill-rule: evenodd;"/>
+			<text x="174.0" y="398" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,796) scale(1,-1)" text-anchor="start">2009: +2</text>
+			<path d="M 132.5,376 L 143,376" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 132.5,372 L 132.5,380" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 143,372 L 143,380" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="139.5" cy="376" r="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="153.0" y="372" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,744) scale(1,-1)" text-anchor="start">2014: −3</text>
+			<text x="14" y="318" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,636) scale(1,-1)" text-anchor="start">Lidé od 75 let</text>
+			<path d="M 188.5,332 L 227,332" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 188.5,328 L 188.5,336" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 227,328 L 227,336" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="209.49999999999997" cy="332" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,26%,12%); fill-rule: evenodd;"/>
+			<text x="237.0" y="328" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,656) scale(1,-1)" text-anchor="start">2009: +17</text>
+			<path d="M 129,306 L 160.5,306" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 129,302 L 129,310" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 160.5,302 L 160.5,310" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="146.5" cy="306" r="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="170.5" y="302" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,604) scale(1,-1)" text-anchor="start">2014: −1</text>
+			<text x="14" y="248" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,496) scale(1,-1)" text-anchor="start">Nemoci ledvin</text>
+			<path d="M 230.5,262 L 353,262" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 230.5,258 L 230.5,266" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 353,258 L 353,266" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="286.5" cy="262" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,26%,12%); fill-rule: evenodd;"/>
+			<text x="363.0" y="258" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,516) scale(1,-1)" text-anchor="start">2009: +39</text>
+			<path d="M 97.5,236 L 195.5,236" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 97.5,232 L 97.5,240" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 195.5,232 L 195.5,240" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="143.0" cy="236" r="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="205.49999999999997" y="232" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="start">2014: −2</text>
+			<text x="14" y="166" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,332) scale(1,-1)" text-anchor="start">Návštěvy kvůli horku během vlny</text>
+			<text x="14" y="127" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,254) scale(1,-1)" text-anchor="start">2009</text>
+			<rect x="56" y="118" width="23.73600000000002" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,78%,77%); fill-rule: evenodd;"/>
+			<rect x="79.73600000000002" y="118" width="261.784" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 79.736,118 L 79.736,118" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 87.736,118 L 79.736,126" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 95.736,118 L 79.736,134" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 103.736,118 L 79.736,142" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 111.736,118 L 83.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 119.736,118 L 91.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 127.736,118 L 99.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 135.736,118 L 107.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 143.736,118 L 115.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 151.736,118 L 123.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 159.736,118 L 131.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 167.736,118 L 139.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 175.736,118 L 147.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 183.736,118 L 155.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 191.736,118 L 163.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 199.736,118 L 171.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 207.736,118 L 179.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 215.736,118 L 187.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 223.736,118 L 195.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 231.736,118 L 203.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 239.736,118 L 211.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 247.736,118 L 219.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 255.736,118 L 227.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 263.736,118 L 235.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 271.736,118 L 243.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 279.736,118 L 251.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 287.736,118 L 259.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 295.736,118 L 267.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 303.736,118 L 275.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 311.736,118 L 283.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 319.736,118 L 291.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 327.736,118 L 299.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 335.736,118 L 307.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 341.52,120.216 L 315.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 341.52,128.216 L 323.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 341.52,136.216 L 331.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 341.52,144.216 L 339.736,146" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="79.73600000000002" y="118" width="261.784" height="28" style="stroke: rgb(72%,26%,12%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<text x="349.52" y="127" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,254) scale(1,-1)" text-anchor="start">332</text>
+			<text x="14" y="79" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,158) scale(1,-1)" text-anchor="start">2014</text>
+			<rect x="56" y="70" width="32.164" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,78%,77%); fill-rule: evenodd;"/>
+			<rect x="88.164" y="70" width="137.25600000000003" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 88.164,70 L 88.164,70" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 96.164,70 L 88.164,78" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 104.164,70 L 88.164,86" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 112.164,70 L 88.164,94" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 120.164,70 L 92.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 128.164,70 L 100.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 136.164,70 L 108.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 144.164,70 L 116.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 152.164,70 L 124.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 160.164,70 L 132.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 168.164,70 L 140.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 176.164,70 L 148.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 184.164,70 L 156.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 192.164,70 L 164.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 200.164,70 L 172.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 208.164,70 L 180.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 216.164,70 L 188.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 224.164,70 L 196.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 225.42,76.744 L 204.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 225.42,84.744 L 212.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 225.42,92.744 L 220.164,98" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="88.164" y="70" width="137.25600000000003" height="28" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<text x="233.42" y="79" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,158) scale(1,-1)" text-anchor="start">197</text>
+			<rect x="14" y="26" width="24" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,78%,77%); fill-rule: evenodd;"/>
+			<text x="44" y="28" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="start">obvyklý počet</text>
+			<rect x="164" y="26" width="24" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 164,26 L 164,26" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 172,26 L 164,34" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 180,26 L 166,40" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 188,26 L 174,40" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 188,34 L 182,40" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="164" y="26" width="24" height="14" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1.8; fill: none; fill-rule: evenodd;"/>
+			<text x="194" y="28" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="start">odhad návštěv navíc</text>
+		</g>
+	</g>
+</svg>

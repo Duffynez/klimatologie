@@ -1,0 +1,83 @@
+{
+ "popis": "Hodnoty grafů článku Vedra a návštěvy pohotovostí převzaté z původních prací a evidencí. Vlastní výpočty z veřejných dat jsou v souboru vypocty.json a v souborech CSV.",
+ "ostravsko2026": {
+  "vysvetleni": "Pacienti záchranky v Moravskoslezském kraji s kolapsem, závratí nebo dehydratací, u nichž mluvčí spojil potíže s horkem. Záchranka zveřejnila součty za několik dnů zaokrouhlené slovy „přes“ a „téměř“. Denní průměr je podíl součtu a počtu dnů.",
+  "useky": [
+   { "od": "2026-06-19", "do": "2026-06-21", "pacientu": 100, "dnu": 3, "zapis": "přes 100 za tři dny", "zdroj": "POLAR, 22. 6. 2026, https://polar.cz/zpravy/moravskoslezsky-kraj/cely-ms-kraj/11000055390/tropicky-vikend-zamestnal-zachranare-vyjizdeli-ke-stovce-kolapsum-kvuli-horku" },
+   { "od": "2026-06-26", "do": "2026-06-28", "pacientu": 170, "dnu": 3, "zapis": "přes 170 za tři dny", "zdroj": "Moravskoslezský deník, 29. 6. 2026, https://moravskoslezsky.denik.cz/zpravy-region/ostrava-moravskoslezsky-kraj-zachranari-vyjezdy-kolaps-horko-vedro/" },
+   { "od": "2026-06-29", "do": "2026-06-29", "pacientu": 120, "dnu": 1, "zapis": "téměř 120 za den", "zdroj": "Tisková zpráva ZZS MSK z 29. 6. 2026 otištěná v Magazínu Město Albrechtice, https://www.mestoalbrechtice.org/2026/tropicke-pondeli-znamenalo-pro-zachranare-v-msk-rekordni-zatizeni/" }
+  ],
+  "bezneNejvyse": 10,
+  "bezneZdroj": "iROZHLAS, 27. 6. 2026: v běžný den nejvýše deset kolapsů",
+  "vsechnyUdalosti29Cervna": "více než 500, o 39 % nad dlouhodobým průměrem"
+ },
+ "seattle": {
+  "vysvetleni": "Návštěvy dospělých ve třech nemocnicích v Seattlu od soboty do pondělí. Srovnávací dny 5.–7. června, vedro 26.–28. června 2021.",
+  "zdroj": "10.1002/emp2.13098, příloha, tabulky S2 a S4",
+  "vsechny": [888, 909],
+  "horko": [33, 113],
+  "dny": [["5. 6.", 12], ["6. 6.", 12], ["7. 6.", 9], ["26. 6.", 20], ["27. 6.", 29], ["28. 6.", 64]]
+ },
+ "janos": {
+  "vysvetleni": "Relativní riziko výjezdu české záchranky při průměrné denní teplotě na 99. percentilu proti 7,9 °C s 95% intervalem, 2010–2019. Podíl horka jsou procenta všech výjezdů připsaná teplotám nad 7,9 °C.",
+  "zdroj": "10.1093/ije/dyaf051, příloha",
+  "vyjezdu": 8634643,
+  "let": 10,
+  "dnu": 3652,
+  "podilHorko": [2.32, 2.15, 2.47],
+  "vek": [
+   ["0–9", 1.395, 1.288, 1.51], ["10–19", 1.692, 1.563, 1.831], ["20–29", 1.457, 1.357, 1.564], ["30–39", 1.312, 1.241, 1.388],
+   ["40–49", 1.258, 1.191, 1.328], ["50–59", 1.239, 1.169, 1.312], ["60–69", 1.078, 1.032, 1.127], ["70–79", 1.03, 1.001, 1.059], ["80 a víc", 1.003, 0.986, 1.02]
+  ],
+  "celkem": [1.155, 1.128, 1.182]
+ },
+ "vzp": {
+  "vysvetleni": "Pojištěnci VZP léčení s diagnózou Účinky horka a světla a akutní hospitalizace v témže roce.",
+  "zdroj": "VZP, zprávy z let 2024, 2025 a 2026",
+  "leceni": { "2019": 1235, "2020": 744, "2021": 1096, "2022": 1384, "2023": 1457, "2024": 1665, "2025": 1277 },
+  "hospitalizace": { "2019": 56, "2020": 34, "2021": 48, "2022": 54, "2023": 65, "2024": 66, "2025": 61 }
+ },
+ "usa": {
+  "vysvetleni": "Změna rizika návštěvy pohotovosti v procentech při denním maximu na 95. percentilu (průměrně 34,4 °C) proti 1. percentilu (14,9 °C), dospělí pojištěnci v USA, květen až září 2010–2019, 95% interval.",
+  "zdroj": "10.1136/bmj-2021-065653, tabulka 1",
+  "hodnoty": [
+   ["Potíže z horka", 66.3, 60.2, 72.7], ["Nemoci ledvin", 30.4, 23.4, 37.8], ["Duševní poruchy", 7.9, 5.2, 10.7], ["Všechny návštěvy", 7.8, 7.3, 8.2],
+   ["Srdce a cévy", -2.2, -3.7, -0.6], ["Epilepsie", -3.3, -11.2, 5.3], ["Dýchací potíže", -5.0, -6.5, -3.4]
+  ]
+ },
+ "adelaide": {
+  "vysvetleni": "Poměr denního počtu návštěv pohotovostí za vlny veder a mimo ni s 95% intervalem. Vlna v roce 2009 před zavedením výstražného systému, vlna v roce 2014 po něm.",
+  "zdroj": "10.1136/bmjopen-2016-012125, tabulky výsledků",
+  "hodnoty": [
+   { "skupina": "Všechny návštěvy", "2009": [1.02, 1.01, 1.04], "2014": [0.97, 0.95, 0.98] },
+   { "skupina": "Lidé od 75 let", "2009": [1.17, 1.11, 1.22], "2014": [0.99, 0.94, 1.03] },
+   { "skupina": "Nemoci ledvin", "2009": [1.39, 1.23, 1.58], "2014": [0.98, 0.85, 1.13] }
+  ],
+  "primeUcinkyHorka": { "2009": { "pomer": [12.03, 9.23, 15.68], "zaznamenano": 332, "navic": 304.4 }, "2014": { "pomer": [5.27, 3.81, 7.3], "zaznamenano": 197, "navic": 159.6 } }
+ },
+ "japonsko": {
+  "vysvetleni": "Lidé převezení japonskou záchrankou s úpalem nebo přehřátím, v pořadí květen, červen, červenec, srpen, září. Null znamená, že se měsíc nesledoval.",
+  "zdroj": "Agentura pro zvládání požárů a katastrof (FDMA), 28. 10. 2026, https://www.soumu.go.jp/main_content/001098034.pdf",
+  "mesice": {
+   "2008": [null, null, 12747, 8857, 1467], "2009": [null, null, 5294, 6495, 1182], "2010": [null, 2276, 17750, 28448, 7645], "2011": [null, 6980, 17963, 17566, 3960],
+   "2012": [null, 1837, 21082, 18573, 4209], "2013": [null, 4265, 23699, 27632, 3133], "2014": [null, 4634, 18407, 15183, 1824], "2015": [2904, 3032, 24567, 23925, 1424],
+   "2016": [2788, 3558, 18671, 21383, 4012], "2017": [3401, 3481, 26702, 17302, 2098], "2018": [2427, 5269, 54220, 30410, 2811], "2019": [4448, 4151, 16431, 36755, 9532],
+   "2020": [null, 6336, 8388, 43060, 7085], "2021": [1626, 4945, 21372, 17579, 2355], "2022": [2668, 15969, 27209, 20252, 4931], "2023": [3655, 7235, 36549, 34835, 9193],
+   "2024": [2799, 7275, 43195, 32806, 11503], "2025": [2614, 17229, 39375, 31526, 9766], "2026": [4176, 4064, 41174, 24956, 3268]
+  }
+ },
+ "vyhled": {
+  "britanie": {
+   "vysvetleni": "Návštěvy pohotovostí připsané velmi horkým dnům za rok ve Spojeném království. Střední zadání: oteplení o 1,5 °C kolem roku 2030 a o 2 °C kolem roku 2050. Nejhorší zadání pro 50. léta: oteplení o 2,5 °C a nejnepříznivější z 16 klimatických výpočtů.",
+   "zdroj": "Edge Health a Greencroft Economics 2026 pro Climate Change Committee, oddíl 5.4",
+   "hodnoty": [["1991–2020", 16938], ["30. léta", 39000], ["50. léta", 53312]],
+   "nejhorsi50leta": 123000,
+   "rust50let": { "teplota": 34762, "obyvatelstvo": 4728 }
+  },
+  "rhodeIsland": {
+   "vysvetleni": "Změna počtu návštěv pohotovostí kvůli horku a dehydrataci od dubna do října v procentech, velmi vysoké emise (RCP8.5), střední hodnota a rozpětí 41 klimatických modelů, stejné obyvatelstvo jako v letech 2005–2012.",
+   "zdroj": "10.1289/ehp.1408826",
+   "hodnoty": [["2046–2053", 6.8, 1.5, 12.5], ["2092–2099", 24.4, 6.9, 41.8]]
+  }
+ }
+}

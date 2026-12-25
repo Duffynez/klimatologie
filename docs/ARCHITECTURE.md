@@ -53,7 +53,7 @@ Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržovan�
 | `/projekce/uzemi/[scope]/` | `app/projekce/uzemi/[scope]/page.tsx` | Tři statické výběry podle území. Stejný rozcestník v `ProjectionDirectory` zachovává tematické skupiny a čísla dlaždic. |
 | `/projekce/[slug]/` | `app/projekce/[slug]/page.tsx` | Popis tématu nebo celý článek s odkazy na pozorování, mechanismus a zdroj projekce. |
 | `/dusledky/` | `app/dusledky/page.tsx` | Tematické oblasti, otázky a příklady v `app/data/consequences.ts`. |
-| `/dusledky/vedra-a-zdravi/` | `app/dusledky/vedra-a-zdravi/page.tsx` | Článek o pohotovostech ve vlně veder, propojený s dlaždicí přes `articleHref`. |
+| `/dusledky/vedra-a-zdravi/` | `app/dusledky/vedra-a-zdravi/page.tsx` | Článek o návštěvách pohotovostí a výjezdech záchranky za veder s deseti obrazy ze složky `public/media/dusledky/vedra-a-zdravi/`, propojený s dlaždicí přes `articleHref`. |
 | `/dusledky/umrti-v-horkych-dnech/` | `app/dusledky/umrti-v-horkych-dnech/page.tsx` | Článek o úmrtnosti za veder od českých denních počtů z ÚZIS po Evropu, svět, vývoj v Praze a výhled. |
 | `/dusledky/povodne/` | `app/dusledky/povodne/page.tsx` | Povodně a jejich následky: září 2024 v Česku s oddílem o Krnově, české povodně od roku 1997 v cenách roku 2024, oběti a duševní zdraví, Evropa a svět, ochrana, vývoj od roku 1950, vliv oteplování a výhled. Data a skripty grafů jsou v `public/media/dusledky/povodne/`, mapa rozlivu v `public/media/dusledky/povoden-v-krnove/`. |
 | `/dusledky/priliv-v-pobreznich-ulicich/` | `app/dusledky/priliv-v-pobreznich-ulicich/page.tsx` | Zaplavování ulic při přílivu: Benátky od roku 1983, čidla na silnicích Severní Karolíny, doprava, obchody a domy, osm vodočtů světa, bariéry, podíl člověka a výhled. |

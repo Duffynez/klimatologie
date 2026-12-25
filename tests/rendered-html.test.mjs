@@ -3028,8 +3028,8 @@ test("publishes the heat and emergency visits article with checkable daily data 
   assert.ok(html.includes('href="/dusledky/#tema-vedra-a-zdravi"'));
   const legacyDetail = directory.match(/<article\b[^>]*\bid="vedra-a-zdravi"[^>]*>([\s\S]*?)<\/article>/)?.[1];
   assert.ok(legacyDetail?.includes('href="' + path + '"'));
-  assert.ok(legacyDetail.includes('href="/zdroje#WEB_MZCR_Vedra_Urgentni_Prijmy_2026"'));
-  assert.ok(legacyDetail.includes('href="/zdroje#DATA_UZIS_Urgentni_Prijmy_2025"'));
+  assert.ok(legacyDetail.includes('href="/zdroje#DOC_ZZSMSK_Rekord_Cerven_2026"'));
+  assert.ok(legacyDetail.includes('href="/zdroje#DATA_CHMU_Denni_Maxima"'));
   assert.ok(html.includes("Fakultní nemocnice Ostrava") && html.includes("Fakultní nemocnice Brno"));
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
 
@@ -3042,7 +3042,32 @@ test("publishes the heat and emergency visits article with checkable daily data 
   const headings = [...body.matchAll(/<h[23] id="([^"]+)">([^<]+)<\/h[23]>/g)].map(([, id, title]) => [id, title]);
   assert.equal(headings[0][0], "cesko");
   assert.deepEqual(sections, headings.filter(([id]) => listed.has(id)), "Contents must follow the article and use its headings");
-  for (const id of ["cesko", "diagnozy", "ledvinova-kolika", "bez-domova", "prehledove-studie", "podil-otepleni", "shrnuti"]) assert.ok(listed.has(id), id);
+  for (const id of [
+    "cesko", "ceska-evidence", "horko-a-zdravi", "tri-nemocnice", "diagnozy", "ledvinova-kolika", "bez-domova", "evropa",
+    "ochrana", "vyvoj", "prehledove-studie", "podil-otepleni", "vyhled", "nejistoty", "shrnuti",
+  ]) assert.ok(listed.has(id), id);
+  const introduction = body.slice(body.indexOf("</nav>"), body.indexOf('<h2 id="cesko"'));
+  assert.equal((introduction.match(/<p>/g) ?? []).length, 3, "The answer must stand before the first section");
+  assert.equal((body.match(/<details\b/g) ?? []).length, 3);
+  const media = "/media/dusledky/vedra-a-zdravi/";
+  const figures = [...body.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)].map(match => match[1]);
+  assert.deepEqual(figures, [
+    "ostravsko-2026", "cesko-roky", "cesta", "seattle-2021", "diagnozy-usa", "vek-cesko", "ochrana", "japonsko", "severozapad-2021", "vyhled",
+  ].map(name => media + name + ".svg"));
+  for (const file of [...figures.map(src => src.slice(media.length)), "data.json", "vypocty.json", "vypocet.py", "graf.py", "tropicke-dny.csv", "mosnov-2026.csv", "severozapad-2021.csv"]) {
+    assert.ok(body.includes(media + file), file);
+    assert.ok((await readFile(new URL("dist/client" + media + file, root))).length > 0, file);
+  }
+  const figureData = JSON.parse(await readFile(new URL("dist/client" + media + "data.json", root), "utf8"));
+  const calculations = JSON.parse(await readFile(new URL("dist/client" + media + "vypocty.json", root), "utf8"));
+  const text = body.replace(/<[^>]+>/g, "").replace(/\s+/g, " ");
+  assert.equal(calculations.mosnov.cervnoveMaximum, 37.4);
+  assert.ok(text.includes("průměrně 161,1 pacienta denně") && calculations.verona.denneHorke === 161.1);
+  assert.ok(text.includes("144,5") && calculations.verona.denneOstatni === 144.5);
+  assert.ok(text.includes("45 tisíc") && Math.round(calculations.japonsko.prumer2010_2014 / 1000) === 45);
+  assert.ok(text.includes("74 tisíc") && Math.round(calculations.japonsko.prumer2022_2026 / 1000) === 74);
+  assert.ok(text.includes("4 929") && Math.round(calculations.severozapad.podil28Cervna) === 27);
+  assert.deepEqual(figureData.seattle.horko, [33, 113]);
   assert.doesNotMatch(body, /<(?:h[23]|summary|caption)\b[^>]*>[^<]*\?/);
   const diagnosisTable = body.match(/<table aria-describedby="diagnozy-usa-podklady">([\s\S]*?)<\/table>/)?.[1];
   assert.ok(diagnosisTable);
@@ -3104,6 +3129,11 @@ test("publishes the heat and emergency visits article with checkable daily data 
     "DOI_10_1177_20101058241232182", "WEB_MINSAL_Chile_Urgencias_Calor_2026", "DOI_10_1111_1742_6723_14317",
     "DOI_10_1016_j_scitotenv_2025_178869", "DOI_10_3390_diseases14050176", "DOI_10_1016_j_joclim_2024_100335",
     "DOI_10_1093_pch_pxaa096", "DOI_10_1289_EHP8083",
+    "DATA_Dusledky_Vedra_Pohotovosti_2026", "DATA_CHMU_Denni_Maxima", "DOC_ZZSMSK_Rekord_Cerven_2026", "WEB_CT24_Zachranky_Cerven_2026",
+    "WEB_Denik_MSK_Kolapsy_Cerven_2026", "WEB_POLAR_Kolapsy_Cerven_2026", "WEB_iROZHLAS_Kolapsy_Cerven_2026", "WEB_VZP_Ucinky_Horka_2024",
+    "DOI_10_1136_bmjopen_2016_012125", "DOI_10_5694_mja2_52364", "DOI_10_1097_JOM_0000000000001639", "DOI_10_1093_aje_kwq231",
+    "DOI_10_5281_zenodo_22680804", "DATA_FDMA_Uzeh_2008_2026", "DATA_FDMA_Uzeh_2015", "DATA_STATJP_Seniori_2025",
+    "WEB_WWA_Evropa_Cerven_2026", "DOC_CCC_Extreme_Heat_Health_2026", "DOI_10_1289_ehp_1408826", "DOI_10_1136_bmjopen_2012_001842",
     "DATA_UZIS_Urgentni_Prijmy_2025", "WEB_VZP_Ucinky_Horka_2026", "WEB_SPF_Falola_Urgences_2023",
     "DOI_10_1136_bmj_2021_065653", "DOI_10_3346_jkms_2016_31_5_750", "DOI_10_1016_j_xkme_2025_101179",
     "DOI_10_2105_AJPH_2021_306557", "DOI_10_2105_AJPH_2023_307351", "DOI_10_1007_s11524_025_00968_x",
