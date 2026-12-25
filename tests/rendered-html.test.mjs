@@ -3272,7 +3272,7 @@ test("publishes the heating and cooling article with a gas estimate that readers
   // Tabulka v článku musí jít přepočítat z přímky a měsíčních hodnot, které si čtenář stáhne.
   const { mesice, primka } = own.plyn;
   const table = body.match(/<table aria-describedby="vypocet-podklad">([\s\S]*?)<\/table>/)?.[1];
-  const rows = [...table.matchAll(/<tr><th scope="row">[^<]+<\/th><td>(\d+)<\/td><td>[^=]+= ([\d\s]+)<\/td><td>([\d\s]+)<\/td><\/tr>/g)]
+  const rows = [...table.matchAll(/<tr><th scope="row">[^<]+<\/th><td>(\d+)<\/td><td>([\d\s]+)<\/td><td>([\d\s]+)<\/td><\/tr>/g)]
     .map(match => match.slice(1).map(value => Number(value.replace(/\s/g, ""))));
   assert.deepEqual(rows, ["2024-02", "2025-02", "2025-07"].map(month => {
     const { denostupne, plyn_gwh } = mesice[month];

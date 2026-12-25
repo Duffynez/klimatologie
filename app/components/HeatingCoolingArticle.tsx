@@ -346,9 +346,9 @@ export function HeatingCoolingArticle() {
                 </tr>
               </thead>
               <tbody>
-                <tr><th scope="row">únor 2024</th><td>342</td><td>102 + 6,16 × 342 = 2&nbsp;209</td><td>2&nbsp;338</td></tr>
-                <tr><th scope="row">únor 2025</th><td>510</td><td>102 + 6,16 × 510 = 3&nbsp;244</td><td>3&nbsp;288</td></tr>
-                <tr><th scope="row">červenec 2025</th><td>9</td><td>102 + 6,16 × 9 = 157</td><td>326</td></tr>
+                <tr><th scope="row">únor 2024</th><td>342</td><td> 2&nbsp;209</td><td>2&nbsp;338</td></tr>
+                <tr><th scope="row">únor 2025</th><td>510</td><td> 3&nbsp;244</td><td>3&nbsp;288</td></tr>
+                <tr><th scope="row">červenec 2025</th><td>9</td><td> 157</td><td>326</td></tr>
               </tbody>
             </table>
           </div>
@@ -404,8 +404,7 @@ export function HeatingCoolingArticle() {
           Pokles po roce 2021 vznikl ze dvou důvodů. Rok 2021 byl chladný a rok 2024 rekordně mírný. Kdyby
           domácnosti v roce 2024 topily stejně jako v roce 2021 a změnilo se jen počasí, spotřebovaly by
           asi 51,5 miliardy kilowatthodin. Ve skutečnosti to bylo ještě o necelých pět miliard méně.
-          Počasí tedy vysvětluje necelé tři čtvrtiny poklesu. Zbytek připadá na úspory v době drahých energií, na výměny kotlů, na zateplení a na
-          přesnost samotných odhadů.{" "}
+          Počasí tedy vysvětluje necelé tři čtvrtiny poklesu. Zbytek mohou tvořit úspory v době drahých energií, výměny kotlů, zateplení i nepřesnost samotných odhadů.{" "}
           <SourceLink id={households}>(Eurostat, domácnosti)</SourceLink>{" "}
           <SourceLink id={degreeDays}>(Eurostat, denostupně)</SourceLink>
         </p>
@@ -496,7 +495,7 @@ export function HeatingCoolingArticle() {
           <SourceLink id="DATA_Eurostat_ILC_MDES01">(Eurostat, nedostatečné topení)</SourceLink>
         </p>
         <p>
-          Zima roku 2023 přitom patřila k mírným. Podíl nevytopených bytů tedy zvedla cena, nikoli mráz.
+          Zima roku 2023 přitom patřila k mírným. Růst podílu nevytopených bytů se tedy časově shoduje se zdražením, nikoli s mrazem.
           Teplejší zimy těmto lidem účty zmenšují, protože stejně vytopený byt stojí méně. Změřený
           odhad, kolik českých domácností se díky tomu z nouze dostalo, jsme nenašli. Do roku 2025
           podíl klesl na 4,1&nbsp;%, stále je však skoro dvojnásobný proti roku 2021.{" "}
@@ -507,14 +506,12 @@ export function HeatingCoolingArticle() {
         <h3 id="prehrate-byty">Přehřáté byty</h3>
         <p>
           Letní horko v bytě trápilo už v roce 2012 víc než pětinu lidí v Česku, tedy mnohem víc, než kolik
-          jich má klimatizaci. Rozdíl mezi chudšími a bohatšími byl menší než u topení. Rozhoduje spíš sám
-          byt: v kterém je patře, kam vedou okna a zda se dá v noci vyvětrat.{" "}
+          jich má klimatizaci. Rozdíl mezi chudšími a bohatšími byl menší než u topení. Větší roli může hrát sám byt: v kterém je patře, kam vedou okna a zda se dá v noci vyvětrat.{" "}
           <SourceLink id="DATA_Eurostat_ILC_HCMP03">(Eurostat, letní horko v bytě)</SourceLink>
         </p>
         <p>
           Jak velký vliv mají tyto drobnosti, ukázalo měření v deseti panelových bytech v polském Lublinu
-          v červenci a srpnu 2023. Nejvyšší teploty se mezi byty lišily o čtyři stupně, z 26,4 na
-          30,3&nbsp;°C. Tři z nich měly stejný půdorys, a přesto v jednom bylo přehřátých 163 hodin a v jiném žádná. Lišily se větráním a stíněním. Nejhůř na tom byla
+          v červenci a srpnu 2023. Nejvyšší teploty se mezi byty lišily o čtyři stupně, od 26,4 do 30,3&nbsp;°C. Tři z nich měly stejný půdorys, a přesto v jednom bylo přehřátých 163 hodin a v jiném žádná. Lišily se větráním a stíněním. Nejhůř na tom byla
           horní patra a byty, které nejdou vyvětrat průvanem.{" "}
           <SourceLink id={lublin}>(Grudzińska a kol. 2024)</SourceLink>
         </p>
@@ -565,8 +562,7 @@ export function HeatingCoolingArticle() {
         <p>
           Podnebí samo rozdíly nevysvětlí. Česko a Maďarsko spotřebují na teplo podobně, i když je
           v Maďarsku denostupňů skoro o pětinu méně. Finsko jich má proti Česku téměř dvojnásobek,
-          tepla ale na osobu spotřebuje jen o dvě třetiny víc. Severské domy bývají lépe zateplené,
-          počítá se však i velikost bytů a to, kolik lidí v nich žije. Stejné oteplení proto v každé zemi
+          tepla ale na osobu spotřebuje jen o dvě třetiny víc. Rozdíl může tvořit lepší zateplení severských domů, ale také velikost bytů a počet lidí, kteří v nich žijí. Stejné oteplení proto v každé zemi
           ušetří jiné množství energie.{" "}
           <SourceLink id={households}>(Eurostat, domácnosti)</SourceLink>{" "}
           <SourceLink id={degreeDays}>(Eurostat, denostupně)</SourceLink>
@@ -590,8 +586,7 @@ export function HeatingCoolingArticle() {
         </p>
         <p>
           Z Mexika nelze převzít čísla pro Česko, protože má jiné podnebí i příjmy. Přenést lze pořadí
-          vlivů. Budoucí chlazení nezávisí jen na počtu horkých dní, ale hlavně na tom, v kolika bytech
-          bude přístroj, který se dá zapnout.
+          vlivů. Budoucí chlazení závisí nejvíc na tom, v kolika bytech bude přístroj, který se dá zapnout, a teprve potom na počtu horkých dní.
         </p>
 
         <h3 id="srovnani">Srovnání studií</h3>
@@ -719,9 +714,7 @@ export function HeatingCoolingArticle() {
           <SourceLink id="DOI_10_14746_quageo_2025_0005">(Szyga-Pluta a Piotrowicz 2025)</SourceLink>
         </p>
         <p>
-          Chladicích denostupňů je proti období 1961 až 1990 asi čtyřikrát víc. Zní to dramaticky, výchozí
-          hodnota však byla jen devět za rok. V součtu tedy mnohem víc energie ubylo na straně topení, než
-          přibylo na straně chlazení. Na počet bytů, jejich velikost ani cenu energie přitom denostupně
+          Chladicích denostupňů je proti období 1961 až 1990 asi čtyřikrát víc. Násobek je vysoký, výchozí hodnota však byla jen devět za rok. Na straně topení ubyly stovky denostupňů, na straně chlazení jich přibylo necelých třicet. Na počet bytů, jejich velikost ani cenu energie přitom denostupně
           nereagují. Ukazují pouze to, co se změnilo venku.{" "}
           <SourceLink id={ownData}>(vlastní výpočet z dat ČHMÚ)</SourceLink>
         </p>
@@ -751,8 +744,7 @@ export function HeatingCoolingArticle() {
           <SourceLink id={review}>(Campagna a Fiorito 2022)</SourceLink>
         </p>
         <p>
-          Přehled tak podporuje směr změny, o Česku ale říká málo. Zahrnuje převážně počítačové modely
-          budov, v nichž klimatizace běží vždy, když je horko. Většina českých bytů ji nemá. Rozhodovat by
+          Přehled tak podporuje směr změny, o Česku ale říká málo. Shromáždil výpočty potřeby energie, nikoli odečty z bytů, a potřeba chladu se ve spotřebu změní jen tam, kde je klimatizace. Většina českých bytů ji nemá. Rozhodovat by
           mohlo měření skutečné letní spotřeby v českých bytech po několik let, takové jsme však nenašli.
         </p>
 
@@ -822,7 +814,7 @@ export function HeatingCoolingArticle() {
         <h2 id="vyhled">Výhled do konce století</h2>
         <h3 id="vyhled-denostupne">Chlad a horko v Česku</h3>
         <p>
-          Topit budeme méně podle všech scénářů, o kolik, závisí na emisích. Scénář je předpoklad o tom,
+          Potřeba topit klesá ve všech scénářích a velikost poklesu závisí na emisích. Scénář je předpoklad o tom,
           kolik skleníkových plynů lidé vypustí. Vzali jsme čtyři a k denním teplotám z let 1995 až 2014
           přičetli oteplení, které pro Česko vypočítalo 27 až 31 modelů. Takový postup popisuje dnešní
           počasí posunuté k vyšším teplotám. Podrobný popis scénářů a modelů nabízí článek{" "}
@@ -863,7 +855,7 @@ export function HeatingCoolingArticle() {
         <p>
           Podobný pokles topení vyšel pro Česko i v nezávislé evropské studii. Kolem roku 2050 by budovy
           potřebovaly asi o 9&nbsp;% méně tepla než kolem roku 2010, a to při nízkých i středních emisích
-          (RCP2.6 a RCP4.5). Potřeba chladu by vzrostla o 16&nbsp;%, respektive o 69&nbsp;%. Autoři použili osm
+          (RCP2.6 a RCP4.5). Potřeba chladu by při nízkých emisích vzrostla o 16&nbsp;%, při středních o 69&nbsp;%. Autoři použili osm
           regionálních modelů a předpokládali, že se budovy nezmění. Denostupně počítali s jinými hranicemi než my, proto porovnáváme jen směr a řád.{" "}
           <SourceLink id={larsen}>(Larsen a kol. 2020)</SourceLink>
         </p>
@@ -871,8 +863,8 @@ export function HeatingCoolingArticle() {
           Celková spotřeba elektřiny se v Česku kvůli teplotě téměř nezmění, pokud lidé zůstanou u dnešního
           vybavení. Pro konec století vychází pokles o půl procenta při středních emisích a o jedno procento
           při velmi vysokých (RCP4.5 a RCP8.5). Úspory v zimě a růst v létě se skoro vyruší. V Řecku
-          a dalších jižních zemích naopak převáží léto. Výpočet ale vychází z let 2006 až 2012, kdy v Česku
-          klimatizaci skoro nikdo neměl.{" "}
+          a dalších jižních zemích naopak převáží léto. Výpočet ale vychází z let 2006 až 2012, kdy v Česku klimatizaci skoro nikdo neměl.{" "}
+          <SourceLink id={energo}>(ČSÚ, ENERGO 2021)</SourceLink>{" "}
           <SourceLink id={wenz}>(Wenz a kol. 2017)</SourceLink>
         </p>
         <p>
