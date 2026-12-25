@@ -1,0 +1,38 @@
+{
+  "about": "Hodnoty grafů článku O kolik se může zkrátit sněhová sezona v horách? (Klimatologie.eu, prosinec 2026). Zde jsou čísla převzatá ze studií, u každého je místo v původní práci. Žádné nebylo odečteno z obrázku. Vlastní výpočty z veřejných dat jsou v souboru vypocty.json, jejich postup v souboru vypocet.py. Licence CC BY 4.0.",
+  "scenarios": { "RCP2.6": "nízké emise", "RCP4.5": "střední emise", "RCP8.5": "velmi vysoké emise" },
+  "jenicek2021": {
+    "citation": "Jeníček M., Hnilica J., Nedělčev O., Šípek V. (2021): Future changes in snowpack will impact seasonal runoff and low flows in Czechia. Journal of Hydrology: Regional Studies 37, 100899. https://doi.org/10.1016/j.ejrh.2021.100899",
+    "definition": "počet dní v roce s vodní hodnotou sněhu nad 5 mm (tabulka 3)",
+    "referencePeriod": "1980–2005",
+    "futurePeriod": "2070–2099",
+    "catchments": 59,
+    "meanElevation_m": { "mean": 790, "min": 491, "max": 1297, "source": "tabulka 1" },
+    "chainsByScenario": { "RCP2.6": 1, "RCP4.5": 10, "RCP8.5": 6, "source": "tabulka 2" },
+    "snowDaysChange": { "RCP2.6": -22, "RCP8.5": -82, "source": "oddíl 3.1" },
+    "meltOutChange_days": { "RCP2.6": -17, "RCP8.5": -38, "source": "oddíl 3.1" },
+    "meanShorteningAllChains_days": { "range": [40, 60], "source": "oddíl 5" },
+    "boundaryChains": {
+      "source": "tabulka 4, výchozí období a 2070–2099",
+      "snowPoorDry": { "chain": "EC-EARTH / RCA4, RCP8.5", "snowDays": [131, 39], "coldSeasonTemp_C": [-0.8, 3.5], "snowfallFraction": [0.19, 0.05] },
+      "snowRichDry": { "chain": "MPI-ESM-LR / RCA4, RCP4.5", "snowDays": [131, 120], "coldSeasonTemp_C": [-0.7, 0.7], "snowfallFraction": [0.21, 0.20] }
+    },
+    "SWEmaxChange_percent": { "RCP2.6": -29, "RCP8.5": -68, "chainRange": [-76, -13], "source": "oddíly 3.1 a 5" },
+    "snowDaysChange_percent": {
+      "note": "Vlastní převod: změna ve dnech dělená 131 dny výchozího období, které tabulka 4 uvádí pro oba krajní řetězce.",
+      "RCP2.6": -17, "RCP8.5": -63
+    }
+  },
+  "matiuHanzer2022": {
+    "citation": "Matiu M., Hanzer F. (2022): Bias adjustment and downscaling of snow cover fraction projections from regional climate models using remote sensing for the European Alps. Hydrology and Earth System Sciences 26, 3037–3054. https://doi.org/10.5194/hess-26-3037-2022",
+    "source": "oddíl 4.3, celé Alpy a okolí, 2071–2100 proti 2001–2020, průměr a rozpětí výpočtů",
+    "band800to1000m": {
+      "RCP2.6": { "runs": 4, "days": { "mean": -9, "range": [-17, -3] }, "percent": -22 },
+      "RCP8.5": { "runs": 23, "days": { "mean": -26, "range": [-33, -19] }, "percent": -64 }
+    }
+  },
+  "monteiroMorin2023": {
+    "citation": "Monteiro D., Morin S. (2023): Multi-decadal analysis of past winter temperature, precipitation and snow cover data in the European Alps from reanalyses, climate models and observational datasets. The Cryosphere 17, 3617–3660. https://doi.org/10.5194/tc-17-3617-2023",
+    "observedTrend_daysPerDecade": { "lowAndIntermediate": -7, "high": -5, "period": "1968–2017", "source": "oddíl 3.3.3, obr. 14" }
+  }
+}
