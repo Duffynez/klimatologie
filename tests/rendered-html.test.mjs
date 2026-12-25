@@ -3723,13 +3723,18 @@ test("publishes the flood consequences article with Krnov as one of its sections
   assert.doesNotMatch(body.replace(/&[a-z#0-9]+;/gi, ""), /;/, "Czech article text must not contain semicolons");
   // Článek se jmenuje podle důsledku. Místní událost je oddíl s vlastními pododdíly.
   const sections = [...body.matchAll(/<h2 id="([^"]+)">/g)].map(match => match[1]);
-  assert.deepEqual(sections, ["zari-2024", "krnov", "ceske-povodne", "evropa", "obeti", "vyse-skod", "vyvoj",
-    "prehledove-studie", "vliv-oteplovani", "vyhled", "shrnuti"]);
+  assert.deepEqual(sections, ["zari-2024", "krnov", "cesta", "ceske-povodne", "skupiny", "evropa", "velikost-skod", "vyvoj",
+    "prehledove-studie", "vliv-oteplovani", "vyhled", "nejistoty", "shrnuti"]);
+  // Kotvy z předchozí verze článku zůstávají platné.
+  for (const id of ["skody-2024", "domacnosti-a-site", "srpen-2002-a-cerven-2013", "evropa-2024", "nemecko-2021", "obeti",
+    "vyse-skod", "dvojice-povodni", "nize-boris", "zapadni-evropa-2021", "podil-na-ztratach"]) {
+    assert.ok(body.includes('id="' + id + '"'), id);
+  }
   const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
   assert.ok(contents);
   const headings = [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]), headings);
-  const krnov = body.slice(body.indexOf('<h2 id="krnov">'), body.indexOf('<h2 id="ceske-povodne">'));
+  const krnov = body.slice(body.indexOf('<h2 id="krnov">'), body.indexOf('<h2 id="cesta">'));
   for (const id of ["mestske-domy", "mapa-rozlivu", "domy-v-zaplavenem-uzemi", "opava-a-opavice"]) {
     assert.ok(krnov.includes('<h3 id="' + id + '">'), id);
   }
@@ -3743,18 +3748,51 @@ test("publishes the flood consequences article with Krnov as one of its sections
   assert.ok(["Polygon", "MultiPolygon"].includes(feature.geometry.type));
   assert.equal(feature.properties.kategorie, 1);
 
-  const owners = body.match(/<table aria-describedby="skody-2024-podklady">([\s\S]*?)<\/table>/)?.[1];
-  const ownerSum = [...owners.matchAll(/<td>([\d,]+)<\/td>/g)].reduce((sum, [, cell]) => sum + Number(cell.replace(",", ".")), 0);
-  assert.equal(ownerSum.toFixed(1), "68.0");
-  const floods = body.match(/<table aria-describedby="ceske-povodne-podklady">([\s\S]*?)<\/table>/)?.[1];
-  assert.match(floods, /<th scope="row">1997<\/th><td>60<\/td><td>62,6<\/td>/);
-  assert.match(floods, /<th scope="row">2024<\/th><td>6<\/td><td>68,1<\/td>/);
-  assert.equal(Math.round(26914 / 3841), 7);
-  assert.equal(Math.round(100 * 1157 / 1936), 60);
+  // Čísla v tabulkách musí vyjít ze souborů, které si čtenář stáhne.
+  const assets = "media/dusledky/povodne/";
+  const [own, data] = await Promise.all(["vypocty.json", "data.json"]
+    .map(file => readFile(new URL("dist/client/" + assets + file, root), "utf8").then(JSON.parse)));
+  const graphs = ["vlastnici", "krnov", "cesta", "skody", "obeti-misto", "dusevni-zdravi", "opatreni", "vyvoj", "vlivy", "vliv-oteplovani", "vyhled"];
+  for (const file of [...graphs.map(name => name + ".svg"), "data.json", "vypocty.json", "graf.py", "krnov-hladina.csv", "krnov-srazky.csv", "krnov-prutoky-modely.csv"]) {
+    assert.ok(body.includes("/" + assets + file), file);
+    await access(new URL("dist/client/" + assets + file, root));
+  }
+  await access(new URL("dist/client/" + assets + "vypocet.py", root));
+  const number = cell => Number(cell.replace(",", "."));
+  const rowsOf = id => [...body.match(new RegExp('<table aria-describedby="' + id + '">([\\s\\S]*?)<\\/table>'))[1]
+    .matchAll(/<th scope="row">([^<]+)<\/th>((?:<td>[^<]*<\/td>)+)/g)]
+    .map(([, name, cells]) => [name, ...[...cells.matchAll(/<td>([^<]*)<\/td>/g)].map(([, cell]) => number(cell))]);
+  const floods = rowsOf("ceske-povodne-podklady");
+  assert.equal(floods.length, own.ceskeSkody.povodne.length);
+  const index = own.ceskeSkody.indexHicp;
+  own.ceskeSkody.povodne.forEach((flood, i) => {
+    const source = data.ceskePovodne.hodnoty[i];
+    assert.deepEqual(floods[i].slice(1), [source.zemreli, source.skodaMldKc, Math.round(flood.ceny2024), Number(flood.podilHdpProcent.toFixed(1))], floods[i][0]);
+    assert.ok(Math.abs(source.skodaMldKc * index[2024] / index[flood.rok] - flood.ceny2024) < 0.06, String(flood.rok));
+  });
+  for (const [region, before, after] of rowsOf("povodne-2002-2013-podklady")) {
+    assert.deepEqual([before, after], Object.values(own.ceskeSkody.krajeMldKc[region]), region);
+  }
+  assert.equal(data.skodyPodleVlastnika2024.hodnoty.reduce((sum, [, value]) => sum + value, 0).toFixed(1), "68.0");
+  const text = body.replace(/<!-- -->/g, "").replace(/\s+/g, " ");
+  const europe = own.evropskePovodne.zemreliRekyADeste;
+  for (const deaths of Object.values(europe)) assert.ok(text.includes(String(deaths).replace(/^(\d)/, "$1 ")), String(deaths));
+  const flows = Object.values(own.nazornyPrevodProOpavu).map(({ prutok }) => prutok).sort();
+  assert.ok(text.includes(flows.join(" až ")));
+
+  // Rozsah a stavba podle CONSEQUENCES.md, oddílů 5 a 6.
+  const words = value => value.replace(/<[^>]+>/g, " ").trim().split(/\s+/).length;
+  const main = body.replace(/<details[\s\S]*?<\/details>|<figure[\s\S]*?<\/figure>/g, " ");
+  assert.ok(words(body) >= 4500 && words(main) >= 3600, words(body) + " / " + words(main));
+  const collapsible = [...body.matchAll(/<summary>([^<]+)<\/summary>([\s\S]*?)<\/details>/g)];
+  assert.ok(collapsible.length <= 5);
+  const uncertainty = collapsible.find(([, summary]) => summary.startsWith("Rozbor nejistot"))?.[2];
+  assert.ok(uncertainty && words(uncertainty) <= 600, String(uncertainty && words(uncertainty)));
 
   const sourceIds = new Set([...html.matchAll(/href="\/zdroje#([^"]+)"/g)].map(match => match[1]));
   for (const id of ["DOC_MV_Povodne_2024_Vyhodnoceni", "DOC_MMR_Strategie_Obnovy_2024", "DOC_Krnov_Mestske_Domy_2024",
-    "DOC_Puncochar_2015_Prevence_Povodni", "DOI_10_3390_w11081682", "DOI_10_1002_2017EF000606",
+    "DOC_Puncochar_2015_Prevence_Povodni", "DOI_10_3390_w11081682", "DOI_10_1002_2017EF000606", "DATA_Dusledky_Povodne_2026",
+    "DOI_10_5194_essd_16_5145_2024", "DOI_10_5194_nhess_14_1731_2014", "DOI_10_1186_s12889_016_4000_2",
     "DOI_10_1038_s41467_018_04253_1", "DOI_10_1126_sciadv_adt7068", "DOI_10_1126_sciadv_aef7703",
     "DOI_10_1038_s41558_022_01540_0"]) {
     assert.ok(sourceIds.has(id), id);

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="380" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 380" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Duševní potíže rok po povodni podle zasažení</title>
+	<desc>Deprese: bez zásahu 5,8 %, narušený život v místě 9,6 %, voda v domě 20,1 %. Úzkost: bez zásahu 6,5 %, narušený život v místě 10,7 %, voda v domě 28,3 %. Posttraumatická stresová porucha: bez zásahu 7,9 %, narušený život v místě 15,2 %, voda v domě 36,2 %.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="380"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-380)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="380" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="356" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,712) scale(1,-1)" text-anchor="start">Duševní potíže rok po povodni</text>
+			<text x="14" y="336" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,672) scale(1,-1)" text-anchor="start">Podíl dotázaných v jižní Anglii (%)</text>
+			<path d="M 40,78 L 430,78" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="74" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,148) scale(1,-1)" text-anchor="end">0</text>
+			<path d="M 40,138 L 430,138" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="134" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,268) scale(1,-1)" text-anchor="end">10</text>
+			<path d="M 40,198 L 430,198" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="194" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,388) scale(1,-1)" text-anchor="end">20</text>
+			<path d="M 40,258 L 430,258" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="254" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,508) scale(1,-1)" text-anchor="end">30</text>
+			<path d="M 40,318 L 430,318" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34" y="314" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,628) scale(1,-1)" text-anchor="end">40</text>
+			<rect x="48" y="78" width="34" height="34.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(66%,74%,84%); fill-rule: evenodd;"/>
+			<text x="65" y="117.8" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,235) scale(1,-1)" text-anchor="middle">6</text>
+			<rect x="86" y="78" width="34" height="57.599999999999994" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="103" y="140.6" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,281) scale(1,-1)" text-anchor="middle">10</text>
+			<rect x="124" y="78" width="34" height="120.60000000000002" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="141" y="203.60000000000002" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,407) scale(1,-1)" text-anchor="middle">20</text>
+			<text x="103" y="60" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,120) scale(1,-1)" text-anchor="middle">Deprese</text>
+			<rect x="178" y="78" width="34" height="39.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(66%,74%,84%); fill-rule: evenodd;"/>
+			<text x="195" y="122.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,244) scale(1,-1)" text-anchor="middle">6</text>
+			<rect x="216" y="78" width="34" height="64.19999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="233" y="147.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,294) scale(1,-1)" text-anchor="middle">11</text>
+			<rect x="254" y="78" width="34" height="169.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="271" y="252.8" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,505) scale(1,-1)" text-anchor="middle">28</text>
+			<text x="233" y="60" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,120) scale(1,-1)" text-anchor="middle">Úzkost</text>
+			<rect x="308" y="78" width="34" height="47.400000000000006" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(66%,74%,84%); fill-rule: evenodd;"/>
+			<text x="325" y="130.4" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,260) scale(1,-1)" text-anchor="middle">8</text>
+			<rect x="346" y="78" width="34" height="91.19999999999999" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="363" y="174.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,348) scale(1,-1)" text-anchor="middle">15</text>
+			<rect x="384" y="78" width="34" height="217.20000000000005" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="401" y="300.20000000000005" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,600) scale(1,-1)" text-anchor="middle">36</text>
+			<text x="363" y="60" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,120) scale(1,-1)" text-anchor="middle">Posttraumatická</text>
+			<text x="363" y="45" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,90) scale(1,-1)" text-anchor="middle">stresová porucha</text>
+			<rect x="14" y="12" width="13" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(66%,74%,84%); fill-rule: evenodd;"/>
+			<text x="32" y="14" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,28) scale(1,-1)" text-anchor="start">bez zásahu</text>
+			<rect x="112" y="12" width="13" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="130" y="14" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,28) scale(1,-1)" text-anchor="start">narušený život v místě</text>
+			<rect x="290" y="12" width="13" height="13" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<text x="308" y="14" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,28) scale(1,-1)" text-anchor="start">voda v domě</text>
+		</g>
+	</g>
+</svg>

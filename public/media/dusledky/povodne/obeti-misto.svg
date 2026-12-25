@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="262" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 262" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Podíl úmrtí v budovách a venku</title>
+	<desc>Devět území Evropy a Středomoří: 35 % v budovách, 65 % venku. Údolí Ahru v roce 2021: 65 % v budovách, 35 % venku.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="262"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-262)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="262" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="238" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,476) scale(1,-1)" text-anchor="start">Kde lidé při povodních zemřeli</text>
+			<text x="14" y="218" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,436) scale(1,-1)" text-anchor="start">Podíl úmrtí se známým místem (%)</text>
+			<text x="14" y="181" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,362) scale(1,-1)" text-anchor="start">Devět území Evropy a Středomoří,</text>
+			<text x="14" y="165" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,330) scale(1,-1)" text-anchor="start">1980–2018, 1 270 úmrtí</text>
+			<rect x="14" y="128" width="144.20000000000002" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<rect x="158.20000000000002" y="128" width="267.79999999999995" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(66%,74%,84%); fill-rule: evenodd;"/>
+			<text x="22" y="137" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,274) scale(1,-1)" text-anchor="start">v budově 35</text>
+			<text x="418" y="137" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,274) scale(1,-1)" text-anchor="end">venku 65</text>
+			<text x="14" y="99" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,198) scale(1,-1)" text-anchor="start">Údolí Ahru v červenci 2021,</text>
+			<text x="14" y="83" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,166) scale(1,-1)" text-anchor="start">109 úmrtí</text>
+			<rect x="14" y="46" width="267.8" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<rect x="281.8" y="46" width="144.2" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(66%,74%,84%); fill-rule: evenodd;"/>
+			<text x="22" y="55" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,110) scale(1,-1)" text-anchor="start">v budově 65</text>
+			<text x="418" y="55" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,110) scale(1,-1)" text-anchor="end">venku 35</text>
+			<text x="14" y="16" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,32) scale(1,-1)" text-anchor="start">Mezi úmrtí venku patří i lidé v autech.</text>
+		</g>
+	</g>
+</svg>

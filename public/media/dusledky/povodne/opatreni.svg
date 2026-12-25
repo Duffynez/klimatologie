@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="470" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 470" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Snížení škody v domácnostech s opatřením proti povodni</title>
+	<desc>Méně cenné využití spodních pater: budova 14,4 a vybavení 6,7 tisíce eur. Vodě odolné vybavení interiéru: budova 11,3 a vybavení 5,2 tisíce eur. Zábrany proti vodě: budova 8,6 a vybavení −4,1 tisíce eur. Stavební úprava budovy: budova 3,0 a vybavení 1,7 tisíce eur.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="470"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-470)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="470" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="446" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,892) scale(1,-1)" text-anchor="start">O kolik opatření snížila škodu</text>
+			<text x="14" y="427" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,854) scale(1,-1)" text-anchor="start">v německých domech</text>
+			<text x="14" y="408" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,816) scale(1,-1)" text-anchor="start">Tisíce eur na domácnost, 2002 až 2006</text>
+			<path d="M 126,64 L 126,392" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="126.0" y="46" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)" text-anchor="middle">−10</text>
+			<path d="M 200,64 L 200,392" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<text x="200.0" y="46" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 274,64 L 274,392" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="274.0" y="46" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)" text-anchor="middle">10</text>
+			<path d="M 348,64 L 348,392" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="348.0" y="46" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)" text-anchor="middle">20</text>
+			<path d="M 422,64 L 422,392" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="422.0" y="46" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,92) scale(1,-1)" text-anchor="middle">30</text>
+			<rect x="14" y="364" width="250" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="370" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,740) scale(1,-1)" text-anchor="start">Méně cenné využití spodních pater</text>
+			<text x="14" y="344" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,688) scale(1,-1)" text-anchor="start">budova 14,4</text>
+			<path d="M 230.508957,348 L 382.389043,348" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="306.449" cy="348" r="5.5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="14" y="322" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,644) scale(1,-1)" text-anchor="start">vybavení 6,7</text>
+			<path d="M 222.94669,326 L 276.68691,326" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="249.8168" cy="326" r="5.5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<rect x="14" y="282" width="250" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="288" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,576) scale(1,-1)" text-anchor="start">Vodě odolné vybavení interiéru</text>
+			<text x="14" y="262" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,524) scale(1,-1)" text-anchor="start">budova 11,3</text>
+			<path d="M 223.799998,266 L 343.469602,266" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="283.6348" cy="266" r="5.5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="14" y="240" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,480) scale(1,-1)" text-anchor="start">vybavení 5,2</text>
+			<path d="M 208.561445,244 L 268.428155,244" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="238.4948" cy="244" r="5.5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
+			<rect x="14" y="200" width="250" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="206" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,412) scale(1,-1)" text-anchor="start">Zábrany proti vodě</text>
+			<text x="14" y="180" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,360) scale(1,-1)" text-anchor="start">budova 8,6</text>
+			<path d="M 191.041678,184 L 335.513122,184" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="263.2774" cy="184" r="5.5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="158" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,316) scale(1,-1)" text-anchor="start">vybavení −4,1</text>
+			<path d="M 124.900952,162 L 214.448648,162" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="169.6748" cy="162" r="5.5" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="14" y="118" width="250" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="124" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,248) scale(1,-1)" text-anchor="start">Stavební úprava budovy</text>
+			<text x="14" y="98" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,196) scale(1,-1)" text-anchor="start">budova 3,0</text>
+			<path d="M 128.027778,102 L 316.017022,102" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="222.0224" cy="102" r="5.5" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="76" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,152) scale(1,-1)" text-anchor="start">vybavení 1,7</text>
+			<path d="M 170.6146,80 L 254.7378,80" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="212.6762" cy="80" r="5.5" style="stroke: rgb(76%,34%,10%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="26" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,52) scale(1,-1)" text-anchor="start">Vpravo od nuly škoda klesla. Prázdný kroužek:</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,20) scale(1,-1)" text-anchor="start">rozpětí zahrnuje nulu a účinek není průkazný.</text>
+		</g>
+	</g>
+</svg>
