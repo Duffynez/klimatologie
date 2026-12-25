@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="400" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 400" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Hloubka letního rozmrznutí půdy s ochranou a bez ní</title>
+	<desc>V Pej-lu-che v Tibetu rozmrzala volná půda do 3,7 metru a pod domem se vzduchovou mezerou do 1,2 metru. V Prudhoe Bay sahalo rozmrznutí pod halou před opravou do 4,0 metru, po instalaci chladicích trubek nejvýš do 1,4 metru.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="400"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-400)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="400" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="376" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,752) scale(1,-1)" text-anchor="start">Hloubka letního rozmrznutí</text>
+			<text x="14" y="354" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,708) scale(1,-1)" text-anchor="start">V metrech pod povrchem, bez ochrany a s ochranou</text>
+			<path d="M 34,300 L 428,300" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<text x="27" y="296" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,592) scale(1,-1)" text-anchor="end">0</text>
+			<path d="M 34,246 L 428,246" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27" y="242" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,484) scale(1,-1)" text-anchor="end">1</text>
+			<path d="M 34,192 L 428,192" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27" y="188" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,376) scale(1,-1)" text-anchor="end">2</text>
+			<path d="M 34,138 L 428,138" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27" y="134" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,268) scale(1,-1)" text-anchor="end">3</text>
+			<path d="M 34,84 L 428,84" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="27" y="80" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)" text-anchor="end">4</text>
+			<text x="136" y="316" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,632) scale(1,-1)" text-anchor="middle">Pej-lu-che, Tibet, 2020</text>
+			<rect x="48" y="100.19999999999999" width="78" height="199.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="87" y="109.19999999999999" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,218) scale(1,-1)" text-anchor="middle">3,7 m</text>
+			<rect x="138" y="235.2" width="78" height="64.80000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="177" y="244.2" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,488) scale(1,-1)" text-anchor="middle">1,2 m</text>
+			<text x="48" y="52" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,104) scale(1,-1)" text-anchor="start">volná půda</text>
+			<text x="48" y="34" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,68) scale(1,-1)" text-anchor="start">pod domem s mezerou</text>
+			<text x="332" y="316" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,632) scale(1,-1)" text-anchor="middle">Prudhoe Bay, Aljaška</text>
+			<rect x="244" y="84.0" width="78" height="216.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="283" y="93.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,186) scale(1,-1)" text-anchor="middle">4,0 m</text>
+			<rect x="334" y="224.4" width="78" height="75.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<text x="373" y="233.4" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,466) scale(1,-1)" text-anchor="middle">1,4 m</text>
+			<text x="244" y="52" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,104) scale(1,-1)" text-anchor="start">před opravou 1983</text>
+			<text x="244" y="34" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,68) scale(1,-1)" text-anchor="start">s chladicími trubkami</text>
+			<text x="14" y="10" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,20) scale(1,-1)" text-anchor="start">Červeně bez ochrany, modře s ochranou.</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="560" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 560" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Schéma poruchy domu na permafrostu</title>
+	<desc>Vlevo proudí pod domem na pilotách studený vzduch a půda zůstává zmrzlá. Vpravo sníh a voda půdu ohřívají, hranice rozmrzání klesá, led taje, povrch se propadá a dům se naklání.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="560"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-560)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="560" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="536" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,1072) scale(1,-1)" text-anchor="start">Jak se dům na zmrzlé půdě nakloní</text>
+			<text x="111" y="506" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,1012) scale(1,-1)" text-anchor="middle">Půda zůstává zmrzlá</text>
+			<rect x="8" y="226" width="206" height="150" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(78%,71%,62%); fill-rule: evenodd;"/>
+			<text x="329" y="506" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,1012) scale(1,-1)" text-anchor="middle">Půda pod domem taje</text>
+			<rect x="226" y="226" width="206" height="150" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(78%,71%,62%); fill-rule: evenodd;"/>
+			<rect x="8" y="226" width="206" height="118" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(81%,87%,93%); fill-rule: evenodd;"/>
+			<polygon points="226 226, 432 226, 432 340, 400 330, 360 262, 300 258, 262 326, 226 338" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(81%,87%,93%); fill-rule: evenodd;"/>
+			<polygon points="28 336, 52 336, 40 240" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<polygon points="172 336, 196 336, 184 240" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<polygon points="240 330, 260 326, 250 240" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<polygon points="398 326, 420 332, 410 240" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<polygon points="298 376, 372 376, 352 352, 316 352" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polygon points="303 370, 367 370, 352 353, 317 353" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(49%,69%,81%); fill-rule: evenodd;"/>
+			<rect x="62" y="262" width="8" height="146" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<rect x="107" y="262" width="8" height="146" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<rect x="152" y="262" width="8" height="146" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<rect x="52" y="408" width="118" height="54" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,95%,92%); fill-rule: evenodd;"/>
+			<polygon points="44 462, 178 462, 111 492" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<text x="12" y="398" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,796) scale(1,-1)" text-anchor="start">vzduch</text>
+			<path d="M 14,388 L 42,388" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="42 388, 34 392, 34 384" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<path d="M 76,388 L 104,388" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="104 388, 96 392, 96 384" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<path d="M 121,388 L 149,388" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="149 388, 141 392, 141 384" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<path d="M 166,388 L 194,388" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="194 388, 186 392, 186 384" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<polygon points="280 262, 288 262, 288 402, 280 402" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<polygon points="325 262, 333 262, 333 392, 325 392" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<polygon points="370 262, 378 262, 378 382, 370 382" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,35%,16%); fill-rule: evenodd;"/>
+			<polygon points="270 405, 388 378, 400 431, 282 458" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,95%,92%); fill-rule: evenodd;"/>
+			<polygon points="274 460, 405 430, 346 473" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,36%,38%); fill-rule: evenodd;"/>
+			<polygon points="392 376, 432 376, 432 402, 416 398" style="stroke: rgb(68%,74%,75%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="430" y="406" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,812) scale(1,-1)" text-anchor="end">sníh</text>
+			<text x="351" y="338" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,676) scale(1,-1)" text-anchor="middle">voda</text>
+			<text x="111" y="232" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="middle">zmrzlá půda</text>
+			<text x="330" y="232" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,464) scale(1,-1)" text-anchor="middle">zmrzlá půda</text>
+			<circle cx="24" cy="190" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="24" y="185.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,371) scale(1,-1)" text-anchor="middle">1</text>
+			<text x="44" y="185.5" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,371) scale(1,-1)" text-anchor="start">Teplejší vzduch, dům, potrubí, sníh nebo voda půdu ohřejí.</text>
+			<circle cx="24" cy="152" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="24" y="147.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,295) scale(1,-1)" text-anchor="middle">2</text>
+			<text x="44" y="147.5" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,295) scale(1,-1)" text-anchor="start">Léto ji rozmrazí hlouběji a roztaje i led v ní.</text>
+			<circle cx="24" cy="114" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="24" y="109.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,219) scale(1,-1)" text-anchor="middle">3</text>
+			<text x="44" y="109.5" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,219) scale(1,-1)" text-anchor="start">Voda odteče a povrch klesne, nejvíc tam, kde ledu bylo nejvíc.</text>
+			<circle cx="24" cy="76" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,21%,23%); fill-rule: evenodd;"/>
+			<text x="24" y="71.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,143) scale(1,-1)" text-anchor="middle">4</text>
+			<text x="44" y="71.5" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,143) scale(1,-1)" text-anchor="start">Piloty ztratí oporu, dům se nakloní a popraská.</text>
+			<text x="14" y="34" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)" text-anchor="start">Tmavě modré klíny jsou podzemní led. Řez je zjednodušený,</text>
+			<text x="14" y="17" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,34) scale(1,-1)" text-anchor="start">rozměry neodpovídají skutečnosti.</text>
+		</g>
+	</g>
+</svg>

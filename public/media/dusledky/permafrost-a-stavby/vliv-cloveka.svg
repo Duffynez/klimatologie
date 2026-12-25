@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="350" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 350" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Oteplení vzduchu ve čtyřech sídlech připadající na lidský vliv</title>
+	<desc>Point Lay 2,9 °C s rozmezím 2,1 až 4,4, Longyearbyen 2,4 s rozmezím 1,5 až 5,5, Norilsk 2,1 s rozmezím 1,4 až 3,4 a Jakutsk 2,0 s rozmezím 1,5 až 3,0.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="350"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-350)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="350" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="326" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,652) scale(1,-1)" text-anchor="start">O kolik sídla oteplil lidský vliv</text>
+			<text x="14" y="304" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,608) scale(1,-1)" text-anchor="start">Průměr let 2011–2020 proti klimatu bez lidského vlivu, ve °C</text>
+			<path d="M 130,62 L 130,288" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="130" y="42" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 178,62 L 178,288" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="178" y="42" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="middle">+1</text>
+			<path d="M 226,62 L 226,288" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="226" y="42" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="middle">+2</text>
+			<path d="M 274,62 L 274,288" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="274" y="42" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="middle">+3</text>
+			<path d="M 322,62 L 322,288" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="322" y="42" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="middle">+4</text>
+			<path d="M 370,62 L 370,288" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="370" y="42" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="middle">+5</text>
+			<path d="M 418,62 L 418,288" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="418" y="42" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,84) scale(1,-1)" text-anchor="middle">+6</text>
+			<text x="118" y="255" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,510) scale(1,-1)" text-anchor="end">Point Lay</text>
+			<path d="M 230.8,260 L 341.2,260" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<circle cx="269.2" cy="260" r="6" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="269.2" y="272" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,544) scale(1,-1)" text-anchor="middle">2,9</text>
+			<text x="118" y="201" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,402) scale(1,-1)" text-anchor="end">Longyearbyen</text>
+			<path d="M 202,206 L 394,206" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<circle cx="245.2" cy="206" r="6" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="245.2" y="218" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,436) scale(1,-1)" text-anchor="middle">2,4</text>
+			<text x="118" y="147" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,294) scale(1,-1)" text-anchor="end">Norilsk</text>
+			<path d="M 197.2,152 L 293.2,152" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<circle cx="230.8" cy="152" r="6" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="230.8" y="164" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,328) scale(1,-1)" text-anchor="middle">2,1</text>
+			<text x="118" y="93" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,186) scale(1,-1)" text-anchor="end">Jakutsk</text>
+			<path d="M 202,98 L 274,98" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<circle cx="226.0" cy="98" r="6" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="226.0" y="110" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,220) scale(1,-1)" text-anchor="middle">2,0</text>
+			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)" text-anchor="start">Kroužek je medián 15 modelů, úsečka 10. až 90. percentil.</text>
+		</g>
+	</g>
+</svg>
