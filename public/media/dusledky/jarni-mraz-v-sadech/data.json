@@ -1,0 +1,70 @@
+{
+ "popis": "Hodnoty grafů článku Jarní mráz a úroda převzaté z původních prací a úředních evidencí. Vlastní výpočty z veřejných dat jsou v souboru vypocty.json, české úrody na strom v souboru urody-csu.csv.",
+ "jablkaProdukcniSady": {
+  "vysvetleni": "Roční sklizeň jablek z českých plodných produkčních sadů v tunách. Rok 2026 je odhad k 1. září 2026.",
+  "zdroj": "ÚKZÚZ, Odhady a skutečnost sklizní za roky 2016–2026, https://ukzuz.gov.cz/public/portal/ukzuz/-a101770---uQqHpz26/odhady-a-skutecnost-sklizni-za-roky-2016-2026-dle-oblasti-a-odrud",
+  "tuny": { "2016": 126434, "2017": 101844, "2018": 144888, "2019": 102847, "2020": 117801, "2021": 110006, "2022": 138150, "2023": 100604, "2024": 36040, "2025": 116741 },
+  "odhad2026": 48530
+ },
+ "druhy2024": {
+  "vysvetleni": "Sklizeň roku 2024 v tunách a průměr let 2019–2023 v českých produkčních sadech. Podíl v procentech počítá ÚKZÚZ z nezaokrouhlených hodnot.",
+  "zdroj": "ÚKZÚZ, Sklizeň ovoce 2024, strana 4",
+  "hodnoty": [
+   { "druh": "Třešně", "sklizen": 254, "prumer": 1460, "podil": 17 },
+   { "druh": "Višně", "sklizen": 1342, "prumer": 4853, "podil": 28 },
+   { "druh": "Jablka", "sklizen": 36040, "prumer": 113882, "podil": 32 },
+   { "druh": "Švestky", "sklizen": 3270, "prumer": 8115, "podil": 40 },
+   { "druh": "Meruňky", "sklizen": 865, "prumer": 1364, "podil": 63 },
+   { "druh": "Broskve", "sklizen": 229, "prumer": 350, "podil": 66 },
+   { "druh": "Hrušky", "sklizen": 5603, "prumer": 7276, "podil": 77 }
+  ]
+ },
+ "nahrada": {
+  "vysvetleni": "Výnos v roce s jarním mrazem a průměr uvedených předchozích let ve stejné jednotce. Procenta dopočítala Klimatologie.eu.",
+  "hodnoty": [
+   { "plodina": "Jabloně, Michigan 2012", "vynos": 3360, "obvykle": 22550, "jednotka": "libry na akr", "srovnani": "2010–2011", "nahrada": false, "zdroj": "USDA NASS, Noncitrus Fruits and Nuts, 25. 1. 2013, výnosy 16 300, 28 800 a 3 360" },
+   { "plodina": "Třešně, Česko 2024", "vynos": 0.59, "obvykle": 3.216, "jednotka": "kg na strom", "srovnani": "2019–2023", "nahrada": false, "zdroj": "ČSÚ, urody-csu.csv" },
+   { "plodina": "Jabloně, Štýrsko 2016", "vynos": 6.76, "obvykle": 33.07, "jednotka": "t na hektar", "srovnani": "2011–2015", "nahrada": false, "zdroj": "Statistik Austria a Landesstatistik Steiermark, 35 264 t z 5 216 ha, předchozí sklizně 190 911, 157 510, 131 306, 185 582 a 177 002 t z 4 801, 4 801, 5 493, 5 316 a 5 225 ha" },
+   { "plodina": "Jabloně, Česko 2024", "vynos": 3.96, "obvykle": 10.716, "jednotka": "kg na strom", "srovnani": "2019–2023", "nahrada": false, "zdroj": "ČSÚ, urody-csu.csv" },
+   { "plodina": "Réva, Česko 2024", "vynos": 4.32, "obvykle": 5.132, "jednotka": "t na hektar", "srovnani": "2019–2023", "nahrada": true, "zdroj": "ČSÚ, tabulka 1, výnosy 4,23, 5,60, 5,51, 5,59 a 4,73" },
+   { "plodina": "Cukrovka, Francie 2021", "vynos": 85.7, "obvykle": 82.4, "jednotka": "t na hektar", "srovnani": "2016–2020", "nahrada": true, "zdroj": "Agreste, sklizeň cukrovky 2021, výnos o 4 % nad průměrem, průměr dopočítán" }
+  ]
+ },
+ "psenice": {
+  "vysvetleni": "Výnos pšenice v tunách na hektar.",
+  "hodnoty": [
+   { "misto": "Horsham 2016", "zdroj": "10.1111/jac.12319, tabulky 3 a 4", "varianty": [["bez ochlazení", 6.822], ["jedna noc, −2,2 °C", 6.783], ["dvě noci, −2,6 a −1,6 °C", 4.679]] },
+   { "misto": "Dale 2019, setí v půli dubna", "zdroj": "10.3390/genes13040578, obrázek 4", "varianty": [["přihřívaná", 2.3], ["nechráněná", 0.8]] },
+   { "misto": "Dale 2019, setí v půli května", "zdroj": "10.3390/genes13040578, obrázek 4", "varianty": [["přihřívaná", 5.0], ["nechráněná", 4.5]] }
+  ]
+ },
+ "ochrana": {
+  "vysvetleni": "Sklizeň jablek odrůdy Idared v kg na strom po mrazu 16. května 2015 ve vsi Psy.",
+  "zdroj": "10.14597/infraeco.2017.3.2.086, obrázek 4",
+  "hodnoty": [
+   { "cast": "úrodnější část sadu", "kropene": 22.2, "nekropene": 3.3 },
+   { "cast": "méně úrodná část", "kropene": 8.3, "nekropene": 0.6 }
+  ]
+ },
+ "kritickeTeploty": {
+  "vysvetleni": "Teplota ve °C, při které zahyne asi 10 % a 90 % květních pupenů jabloně.",
+  "zdroj": "Ballard a kol. podle 10.1016/j.eja.2026.128288, tabulka 2",
+  "hodnoty": [["rašení, zelená špička", -7.8, -12.2], ["sevřená poupata", -2.8, -6.1], ["plný květ a plůdek", -2.2, -3.9]]
+ },
+ "francie2021": {
+  "vysvetleni": "Změna pravděpodobnosti mrazu síly z dubna 2021 po odhadnutém rašení révy vlivem oteplování od předprůmyslové doby, v procentech.",
+  "zdroj": "10.5194/nhess-23-1045-2023",
+  "stred": 50, "dolni": 10, "horni": 110
+ },
+ "vyhled": {
+  "vysvetleni": "Podíl let, v nichž mráz podle výpočtu zničí víc než 10 % nebo víc než 50 % květních pupenů jabloně. Prostřední místo z 3 350 německých lokalit. Rozdíl znamená prostřední odstup mezi nejpříznivějším a nejméně příznivým klimatickým modelem v procentních bodech, zveřejněný jen pro hranici 10 %.",
+  "zdroj": "10.1016/j.eja.2026.128288, CC BY 4.0",
+  "soucasnost": { "obdobi": "1993–2022", "nad10": 49, "nad50": 24 },
+  "hodnoty": [
+   { "scenar": "Nízké emise", "oznaceni": "SSP1-2.6", "nad10": 47, "nad50": 30, "rozdil": 9 },
+   { "scenar": "Střední emise", "oznaceni": "SSP2-4.5", "nad10": 42, "nad50": 26, "rozdil": 12 },
+   { "scenar": "Vysoké emise", "oznaceni": "SSP3-7.0", "nad10": 37, "nad50": 23, "rozdil": 18 },
+   { "scenar": "Velmi vysoké emise", "oznaceni": "SSP5-8.5", "nad10": 25, "nad50": 15, "rozdil": 24 }
+  ]
+ }
+}

@@ -5,7 +5,7 @@ import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 
 export const metadata: Metadata = {
   title: "Jarní mráz a úroda",
-  description: "Česká sklizeň ovoce a hroznů po mrazech v dubnu 2024, Štýrsko 2016, mráz v kvetoucí pšenici, francouzská cukrovka, účinek ochrany sadů, vývoj pozdních mrazů od roku 1959, vliv oteplování a výhled.",
+  description: "Po mrazech v dubnu 2024 sklidily české sady 35 % obvyklého množství ovoce. Kdy mráz úrodu zničí, které plodiny jej snesou, co pomáhá, jak se mrazy po rozkvětu vyvíjejí od roku 1961 a jaký je podíl oteplování a výhled.",
 };
 
 export default function SpringFrostHarvestPage() {

@@ -246,13 +246,14 @@ export const consequenceAreas: ConsequenceArea[] = [
             id: "jarni-mraz-v-sadech",
             title: "Jarní mráz a úroda",
             articleHref: "/dusledky/jarni-mraz-v-sadech/",
-            description: "Po mrazech v dubnu 2024 sklidily české sady 35 % obvyklého množství ovoce. Článek sleduje sady, vinice a pole v Česku i jinde, účinek ochrany a to, jak se riziko pozdních mrazů mění s oteplováním.",
+            question: "Kolik úrody vezme jarní mráz a co o tom rozhoduje?",
+            description: "Po mrazech v dubnu 2024 sklidily české sady 35 % obvyklého množství ovoce. O ztrátě rozhoduje, zda mráz zastihne otevřený květ a zda má plodina náhradu. Oteplování kvetení uspíšilo a zároveň zmírnilo mrazivé noci, v Česku se oba vlivy přibližně vyrovnaly.",
             observation: { href: "/pozorovani/fenologicke-posuny/#terenni-pozorovani", label: "Jak se zaznamenává doba kvetení" },
             mechanism: { href: "/mechanismy/biologicke-mechanismy-fenologickych-zmen/#jak-mechanismus-funguje", label: "Co určuje, kdy se pupen otevře" },
             study: {
-              title: "Kvetoucí pšenice u Horshamu",
-              summary: "V roce 2016 sklidili vědci z parcel vystavených dvěma mrazivým nocím 4 679 kilogramů zrna na hektar. Na kontrolních parcelách stejné odrůdy byl výnos 6 822 kilogramů na hektar.",
-              sources: [{ id: "DOI_10_1111_jac_12319", label: "Teplota v porostu a sklizeň jednotlivých variant" }],
+              title: "Kropený a nekropený sad v Polsku",
+              summary: "Po mrazu 16. května 2015 daly kropené jabloně v jednom sadu 22,2 a 8,3 kilogramu na strom. Nekropené stromy v témže sadu daly 3,3 a 0,6 kilogramu.",
+              sources: [{ id: "DOI_10_14597_infraeco_2017_3_2_086", label: "Průběh mrazu a sklizeň obou skupin stromů" }],
             },
           },
           {
