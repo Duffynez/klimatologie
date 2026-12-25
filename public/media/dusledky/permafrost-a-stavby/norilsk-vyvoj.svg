@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="330" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 330" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Počet budov v Norilsku, pod nimiž permafrost degradoval</title>
+	<desc>V roce 1989 šlo o 39 budov, v roce 1995 o 145 a v roce 2000 o 393.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="330"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-330)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="330" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="306" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)" text-anchor="start">Norilské budovy s tající půdou</text>
+			<text x="14" y="284" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,568) scale(1,-1)" text-anchor="start">Počet budov podle měření teploty pod nimi</text>
+			<path d="M 48,48 L 426,48" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="44.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,88) scale(1,-1)" text-anchor="end">0</text>
+			<path d="M 48,101 L 426,101" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="97.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,194) scale(1,-1)" text-anchor="end">100</text>
+			<path d="M 48,154 L 426,154" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="150.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,300) scale(1,-1)" text-anchor="end">200</text>
+			<path d="M 48,207 L 426,207" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="203.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,406) scale(1,-1)" text-anchor="end">300</text>
+			<path d="M 48,260 L 426,260" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="256.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,512) scale(1,-1)" text-anchor="end">400</text>
+			<rect x="64" y="48" width="52" height="20.67" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="90" y="74.67" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,149) scale(1,-1)" text-anchor="middle">39</text>
+			<text x="90" y="28" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">1989</text>
+			<rect x="214" y="48" width="52" height="76.85000000000001" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="240" y="130.85000000000002" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,261) scale(1,-1)" text-anchor="middle">145</text>
+			<text x="240" y="28" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">1995</text>
+			<rect x="339" y="48" width="52" height="208.29000000000002" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<text x="365" y="262.29" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,524) scale(1,-1)" text-anchor="middle">393</text>
+			<text x="365" y="28" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,56) scale(1,-1)" text-anchor="middle">2000</text>
+		</g>
+	</g>
+</svg>

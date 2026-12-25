@@ -2940,7 +2940,7 @@ test("links each projection topic and consequence to observations, a mechanism a
       "morsky-zivot": ["beleni-a-obnova-koralu", "okyselovani-more-a-schranky", "ledni-medvedi-na-sousi"],
     },
   };
-  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "snih-a-letni-prutoky", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu", "vytapeni-a-chlazeni-domu", "nizka-voda-a-ricni-plavba", "priliv-v-pobreznich-ulicich", "okyselovani-more-a-schranky", "posun-jara-a-souhra-druhu"]);
+  const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "snih-a-letni-prutoky", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu", "vytapeni-a-chlazeni-domu", "nizka-voda-a-ricni-plavba", "priliv-v-pobreznich-ulicich", "okyselovani-more-a-schranky", "posun-jara-a-souhra-druhu", "permafrost-a-stavby"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
   const { consequenceAreas } = await import(
@@ -2987,7 +2987,7 @@ test("links each projection topic and consequence to observations, a mechanism a
     .filter(([, id]) => !id.startsWith("tema-"));
   assert.equal(new Set(tileTargets).size, tileTargets.length);
   assert.deepEqual(details.map(([, id]) => id), tileTargets);
-  const studyIds = [...fullArticles, "permafrost-a-stavby", "snih-a-letni-prutoky", "ledni-medvedi-na-sousi"];
+  const studyIds = [...fullArticles, "snih-a-letni-prutoky", "ledni-medvedi-na-sousi"];
   for (const [, id, detail] of details) {
     assert.ok(detail.includes(`href="#tema-${id}"`), "Missing return link for " + id);
     assert.match(detail, /<h2\b[^>]*>[^<?]+<\/h2><p>[^<]/, id);
@@ -3412,6 +3412,57 @@ test("publishes the spring timing article with results that follow from the publ
   }
 });
 
+test("publishes the permafrost buildings article with shares that follow from the published data", async () => {
+  const path = "/dusledky/permafrost-a-stavby/";
+  const assets = "/media/dusledky/permafrost-a-stavby/";
+  const [html, own, data, models, sources, sitemap] = await Promise.all([
+    readFile(new URL("dist/client" + path + "index.html", root), "utf8"),
+    readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client" + assets + "data.json", root), "utf8").then(JSON.parse),
+    readFile(new URL("dist/client" + assets + "modely-vliv-cloveka.csv", root), "utf8"),
+    readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
+    readFile(new URL("public/sitemap.xml", root), "utf8"),
+  ]);
+  assert.ok(html.includes("<h1>Stavby na rozmrzající půdě</h1>"));
+  assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
+  const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(body);
+  const contents = body.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(contents);
+  assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
+    [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
+  for (const match of body.matchAll(/href="\/zdroje#([^"]+)"/g)) {
+    assert.ok(sources.includes('id="' + match[1] + '"'), match[1]);
+  }
+  const graphs = ["prehled-domu", "mapa-point-lay", "vzdalenost", "cesta", "sidla", "norilsk-povrch", "ochrana", "norilsk-vyvoj", "vliv-cloveka", "vyhled"];
+  for (const file of [...graphs.map(name => name + ".svg"), "data.json", "vypocty.json", "vypocet.py", "graf.py", "modely.py", "modely-vliv-cloveka.csv"]) {
+    assert.ok(body.includes(assets + file), file);
+    await access(new URL("dist/client" + assets + file, root));
+  }
+  const uncertainty = body.match(/<summary>Rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  assert.ok(uncertainty && uncertainty.replace(/<[^>]+>/g, " ").trim().split(/\s+/).length <= 600);
+  const text = body.replace(/<!-- -->/g, "");
+  const { domu, zavazne, mensi, bezPotizi } = data.prehledDomu;
+  assert.equal(zavazne + mensi + bezPotizi, domu);
+  assert.ok(text.includes("U " + (zavazne + mensi) + " z nich"));
+  const bands = own.pointLay.pasy;
+  assert.ok(text.includes("propadlo " + Math.round(bands[0]["2019"]) + " % povrchu, padesát až sto metrů od nich " + Math.round(bands[4]["2019"]) + " %"));
+  const { SSP245, SSP585 } = own.vyhled;
+  assert.ok(text.includes("vychází střední hodnota " + Math.round(SSP245.celkemMldUsd2024[1]) + " miliard"));
+  assert.ok(text.includes(Math.round(SSP585.celkemMldUsd2024[1]) + " miliard dolarů v cenách roku 2024"));
+  // Čtenář si z tabulky modelů spočítá, o kolik lidský vliv oteplil Point Lay v letech 2011–2020.
+  const means = {};
+  for (const row of models.trim().split(/\r?\n/).slice(1)) {
+    const [model, climate, site, year, temperature] = row.split(",");
+    if (site !== "Point Lay" || year < "2011") continue;
+    ((means[model] ??= {})[climate] ??= []).push(Number(temperature));
+  }
+  const mean = values => values.reduce((sum, value) => sum + value, 0) / values.length;
+  const differences = Object.values(means).map(model => mean(model["s vlivem člověka"]) - mean(model["bez vlivu člověka"])).sort((a, b) => a - b);
+  assert.equal(differences.length, 15);
+  assert.equal(Number(differences[7].toFixed(1)), own.vlivCloveka.mista["Point Lay"].teplota_c.rozdil[1]);
+});
+
 test("publishes the low water article with counts that follow from the published data", async () => {
   const path = "/dusledky/nizka-voda-a-ricni-plavba/";
   const assets = "/media/dusledky/nizka-voda-a-ricni-plavba/";
@@ -3767,6 +3818,7 @@ test("leaves local consequence fragments to the browser and other routes to the 
     ["/dusledky/umrti-v-horkych-dnech/", "clanek-umrti-v-horkych-dnech", ["#dve-vlny", "#vyvoj", "#podil-oteplovani", "#vyhled", "#shrnuti", ""]],
     ["/dusledky/priliv-v-pobreznich-ulicich/", "clanek-priliv-v-pobreznich-ulicich", ["#pocet-dnu", "#bariery", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/posun-jara-a-souhra-druhu/", "clanek-posun-jara-a-souhra-druhu", ["#jaro-2018", "#sykory", "#podil-oteplovani", "#shrnuti", ""]],
+    ["/dusledky/permafrost-a-stavby/", "clanek-permafrost-a-stavby", ["#mapa-propadu", "#ochrana", "#podil-oteplovani", "#shrnuti", ""]],
     ["/dusledky/povodne/", "clanek-povodne", ["#krnov", "#mapa-rozlivu", "#opava-a-opavice", "#vliv-oteplovani", "#shrnuti", ""]],
     ["/dusledky/jarni-mraz-v-sadech/", "clanek-jarni-mraz", ["#cesko", "#psenice", "#shrnuti", ""]],
     ["/dusledky/horko-sucho-a-vynos-psenice/", "clanek-horko-sucho-psenice", ["#ruzyne", "#teplota-porostu", "#shrnuti", ""]],

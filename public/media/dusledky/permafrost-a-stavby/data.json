@@ -1,0 +1,54 @@
+{
+ "popis": "Hodnoty grafů článku Stavby na rozmrzající půdě převzaté z původních prací. Vlastní výpočty z veřejných dat jsou v souboru vypocty.json, obrysy pro mapu v souboru mapa-point-lay.json.",
+ "prehledDomu": {
+  "zdroj": "Peirce 2023, Point Lay Housing Survey, s. 16 a tabulka 8 na s. 19",
+  "vysvetleni": "54 prohlédnutých domů ze 73, duben 2022. Potíže v bytech uvádí 48 domácností nebo správců.",
+  "domu": 54, "zavazne": 40, "mensi": 11, "bezPotizi": 3, "bytu": 48,
+  "potize": [
+   { "nazev": "dům se ve větru hýbe", "pocet": 38 },
+   { "nazev": "okna prasklá nebo nefunkční", "pocet": 37 },
+   { "nazev": "dveře nejdou zavřít", "pocet": 35 },
+   { "nazev": "plíseň nebo hniloba stěn", "pocet": 29 },
+   { "nazev": "praskliny ve stěnách či stropu", "pocet": 24 },
+   { "nazev": "v zimě zamrzá potrubí", "pocet": 24 },
+   { "nazev": "prasklá kanalizace", "pocet": 12 }
+  ]
+ },
+ "norilskPovrch": {
+  "zdroj": "Grebenets a kol. 2012, tabulka 2",
+  "vysvetleni": "Průměrná teplota povrchu půdy ve °C a rozmezí na různých plochách téhož typu v Norilsku.",
+  "hodnoty": [
+   { "nazev": "větraný dům bez závad", "od": -6.0, "do": -0.5, "prumer": -3.5 },
+   { "nazev": "dvory bez hromad sněhu", "od": -3.5, "do": -2.5, "prumer": -3.0 },
+   { "nazev": "větraný dům s poruchami", "od": -3.0, "do": 1.5, "prumer": -2.5 },
+   { "nazev": "dvory se svezeným sněhem", "od": -0.1, "do": 0.0, "prumer": -0.5, "poznamka": "Průměr leží mimo uvedené rozmezí už v původní tabulce." },
+   { "nazev": "kanály s teplým potrubím", "od": -0.1, "do": 5.0, "prumer": 3.0 },
+   { "nazev": "vytápěná podlaha na zemi", "od": 6.0, "do": 12.0, "prumer": 7.5 }
+  ]
+ },
+ "sidla": {
+  "zdroj": "Tanguy a kol. 2026, tabulka 4",
+  "vysvetleni": "Podíl měřených bodů na stavbách v procentech. Zbytek do 100 % tvoří body, u nichž pohyb nelze jednoznačně zařadit nebo stoupají.",
+  "hodnoty": [
+   { "misto": "Paulatuk", "zeme": "Kanada", "klesa": 74, "stabilni": 23 },
+   { "misto": "Bovaněnkovo", "zeme": "Rusko", "klesa": 63, "stabilni": 9 },
+   { "misto": "Inuvik", "zeme": "Kanada", "klesa": 47, "stabilni": 34 },
+   { "misto": "Longyearbyen", "zeme": "Norsko", "klesa": 42, "stabilni": 28 },
+   { "misto": "Kangerlussuaq", "zeme": "Grónsko", "klesa": 24, "stabilni": 47 },
+   { "misto": "Tuktoyaktuk", "zeme": "Kanada", "klesa": 21, "stabilni": 48 },
+   { "misto": "Aklavik", "zeme": "Kanada", "klesa": 18, "stabilni": 71 }
+  ]
+ },
+ "norilskVyvoj": {
+  "zdroj": "Shiklomanov 2020, s. 9",
+  "vysvetleni": "Počet budov v Norilsku, pod nimiž měření teploty ukázalo degradaci permafrostu.",
+  "hodnoty": [{ "rok": 1989, "budov": 39 }, { "rok": 1995, "budov": 145 }, { "rok": 2000, "budov": 393 }]
+ },
+ "ochrana": {
+  "vysvetleni": "Největší hloubka letního rozmrznutí v metrech.",
+  "hodnoty": [
+   { "misto": "Pej-lu-che, Tibet, 2020", "bezNazev": "volná půda", "bez": 3.7, "sNazev": "pod domem s mezerou", "s": 1.2, "zdroj": "Hou a kol. 2023, doi:10.1016/j.accre.2023.03.004" },
+   { "misto": "Prudhoe Bay, Aljaška", "bezNazev": "před opravou 1983", "bez": 4.0, "sNazev": "s chladicími trubkami", "s": 1.4, "zdroj": "Zarling, Hansen a Kozisek 1990" }
+  ]
+ }
+}

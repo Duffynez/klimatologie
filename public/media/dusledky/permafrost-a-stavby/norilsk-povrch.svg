@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="396" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 396" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Průměrná teplota povrchu půdy na různých plochách v Norilsku</title>
+	<desc>Větraný dům bez závad −3,5 °C, dvory bez hromad sněhu −3,0, větraný dům s poruchami −2,5, dvory se svezeným sněhem −0,5, kanály s teplým potrubím 3,0 a vytápěná podlaha na zemi 7,5 °C.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="396"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-396)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="396" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="372" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,744) scale(1,-1)" text-anchor="start">Teplota povrchu půdy v Norilsku</text>
+			<text x="14" y="350" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,700) scale(1,-1)" text-anchor="start">Bod je průměr, úsečka rozmezí různých míst, ve °C</text>
+			<path d="M 214,56 L 214,334" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="214.0" y="38" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">−6</text>
+			<path d="M 248.8,56 L 248.8,334" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="248.8" y="38" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">−3</text>
+			<path d="M 283.6,56 L 283.6,334" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="283.6" y="38" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">0</text>
+			<path d="M 318.4,56 L 318.4,334" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="318.4" y="38" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">3</text>
+			<path d="M 353.2,56 L 353.2,334" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="353.2" y="38" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">6</text>
+			<path d="M 388,56 L 388,334" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="388.0" y="38" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">9</text>
+			<path d="M 422.8,56 L 422.8,334" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="422.79999999999995" y="38" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)" text-anchor="middle">12</text>
+			<text x="200" y="307" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,614) scale(1,-1)" text-anchor="end">větraný dům bez závad</text>
+			<path d="M 214,312 L 277.8,312" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="243.0" cy="312" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<rect x="229.0" y="321" width="28.0" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="243.0" y="323" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,646) scale(1,-1)" text-anchor="middle">−3,5</text>
+			<text x="200" y="261" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,522) scale(1,-1)" text-anchor="end">dvory bez hromad sněhu</text>
+			<path d="M 243,266 L 254.6,266" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="248.8" cy="266" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<rect x="234.8" y="275" width="28.0" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="248.8" y="277" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,554) scale(1,-1)" text-anchor="middle">−3,0</text>
+			<text x="200" y="215" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,430) scale(1,-1)" text-anchor="end">větraný dům s poruchami</text>
+			<path d="M 248.8,220 L 301,220" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="254.6" cy="220" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(17%,37%,60%); fill-rule: evenodd;"/>
+			<rect x="240.6" y="229" width="28.00000000000003" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="254.6" y="231" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,462) scale(1,-1)" text-anchor="middle">−2,5</text>
+			<text x="200" y="169" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,338) scale(1,-1)" text-anchor="end">dvory se svezeným sněhem</text>
+			<path d="M 282.44,174 L 283.6,174" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="277.8" cy="174" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<rect x="263.8" y="183" width="28.0" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="277.8" y="185" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,370) scale(1,-1)" text-anchor="middle">−0,5</text>
+			<text x="200" y="123" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,246) scale(1,-1)" text-anchor="end">kanály s teplým potrubím</text>
+			<path d="M 282.44,128 L 341.6,128" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="318.4" cy="128" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<rect x="304.4" y="137" width="28.0" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="318.4" y="139" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,278) scale(1,-1)" text-anchor="middle">3,0</text>
+			<text x="200" y="77" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,154) scale(1,-1)" text-anchor="end">vytápěná podlaha na zemi</text>
+			<path d="M 353.2,82 L 422.8,82" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="370.6" cy="82" r="6" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(70%,25%,12%); fill-rule: evenodd;"/>
+			<rect x="356.6" y="91" width="28.0" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="370.6" y="93" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,186) scale(1,-1)" text-anchor="middle">7,5</text>
+			<text x="283.6" y="14" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)" text-anchor="start">nad nulou půda taje</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="440" height="420" preserveAspectRatio="xMinYMin meet" viewBox="0 0 440 420" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Odhad škod na budovách kvůli tání permafrostu v polovině století</title>
+	<desc>Při středních emisích 76 miliard dolarů celkem s rozmezím 3 až 260, z toho Rusko 69. Při velmi vysokých emisích 261 miliard s rozmezím 17 až 379, z toho Rusko 205, Aljaška 22 a Kanada 17.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="440" height="420"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-420)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="440" height="420" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="14" y="396" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,792) scale(1,-1)" text-anchor="start">Škody na budovách v Arktidě</text>
+			<text x="14" y="377" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,754) scale(1,-1)" text-anchor="start">do let 2055–2064</text>
+			<text x="14" y="354" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,708) scale(1,-1)" text-anchor="start">Miliardy dolarů v cenách roku 2024</text>
+			<path d="M 48,66 L 428,66" style="stroke: rgb(27%,36%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="62.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,124) scale(1,-1)" text-anchor="end">0</text>
+			<path d="M 48,132 L 428,132" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="128.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,256) scale(1,-1)" text-anchor="end">100</text>
+			<path d="M 48,198 L 428,198" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="194.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,388) scale(1,-1)" text-anchor="end">200</text>
+			<path d="M 48,264 L 428,264" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="260.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,520) scale(1,-1)" text-anchor="end">300</text>
+			<path d="M 48,330 L 428,330" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42" y="326.0" style="font-family: Arial, sans-serif; font-size: 12.5px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,652) scale(1,-1)" text-anchor="end">400</text>
+			<path d="M 72,67.914 L 72,237.27" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<path d="M 66,67.914 L 78,67.914" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 66,237.27 L 78,237.27" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="72" cy="115.962" r="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="62" y="110.962" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,221) scale(1,-1)" text-anchor="end">76</text>
+			<path d="M 108,77.22 L 108,316.206" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<path d="M 102,77.22 L 114,77.22" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 102,316.206 L 114,316.206" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="108" cy="237.996" r="6" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="118" y="232.996" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,465) scale(1,-1)" text-anchor="start">261</text>
+			<text x="90" y="46" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,92) scale(1,-1)" text-anchor="middle">Celkem</text>
+			<path d="M 168,67.716 L 168,233.112" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<path d="M 162,67.716 L 174,67.716" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 162,233.112 L 174,233.112" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="168" cy="111.606" r="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="158" y="106.606" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(17%,37%,60%); stroke:none;" transform="translate(0,213) scale(1,-1)" text-anchor="end">69</text>
+			<path d="M 204,77.022 L 204,254.826" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<path d="M 198,77.022 L 210,77.022" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 198,254.826 L 210,254.826" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="204" cy="201.56400000000002" r="6" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="214" y="196.56400000000002" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,393) scale(1,-1)" text-anchor="start">205</text>
+			<text x="186" y="46" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,92) scale(1,-1)" text-anchor="middle">Rusko</text>
+			<path d="M 264,66 L 264,74.514" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<path d="M 258,66 L 270,66" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 258,74.514 L 270,74.514" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="264" cy="66.264" r="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 300,66 L 300,119.328" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<path d="M 294,66 L 306,66" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 294,119.328 L 306,119.328" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="300" cy="80.52" r="6" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="310" y="75.52" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,151) scale(1,-1)" text-anchor="start">22</text>
+			<text x="282" y="46" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,92) scale(1,-1)" text-anchor="middle">Aljaška</text>
+			<path d="M 360,66 L 360,67.056" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<path d="M 354,66 L 366,66" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 354,67.056 L 366,67.056" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="360" cy="66.132" r="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 396,66 L 396,88.11" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5; stroke-dasharray: 5, 4;"/>
+			<path d="M 390,66 L 402,66" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<path d="M 390,88.11 L 402,88.11" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<circle cx="396" cy="77.418" r="6" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="406" y="72.418" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(70%,25%,12%); stroke:none;" transform="translate(0,144) scale(1,-1)" text-anchor="start">17</text>
+			<text x="378" y="46" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13.5px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,92) scale(1,-1)" text-anchor="middle">Kanada</text>
+			<circle cx="22" cy="20" r="6" style="stroke: rgb(17%,37%,60%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="34" y="16" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,32) scale(1,-1)" text-anchor="start">střední emise</text>
+			<circle cx="148" cy="20" r="6" style="stroke: rgb(70%,25%,12%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="160" y="16" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,32) scale(1,-1)" text-anchor="start">velmi vysoké emise</text>
+		</g>
+	</g>
+</svg>
