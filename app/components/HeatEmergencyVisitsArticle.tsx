@@ -20,6 +20,10 @@ const vzp2026 = "WEB_VZP_Ucinky_Horka_2026";
 const oecd = "DOI_10_1787_9119ebd1_en";
 const janos = "DOI_10_1093_ije_dyaf051";
 const niosh = "WEB_NIOSH_Heat_Related_Illnesses";
+const crandall = "DOI_10_1113_jphysiol_2007_143057";
+const wilson = "DOI_10_1152_ajpregu_00712_2005";
+const bates = "DOI_10_1186_1745_6673_3_4";
+const chapman = "DOI_10_1152_japplphysiol_00787_2019";
 const verona = "DOI_10_1371_journal_pone_0141054";
 const veronaData = "DOI_10_1371_journal_pone_0141054_s002";
 const palma = "DOI_10_1007_s00420_024_02082_y";
@@ -364,10 +368,44 @@ export function HeatEmergencyVisitsArticle() {
 
         <h2 id="horko-a-zdravi">Jak horko přivádí lidi k lékaři</h2>
         <p>
-          Tělo se v horku chladí dvěma způsoby. Posílá víc krve do kůže a potí se. Obojí ho zatěžuje. Srdce musí
-          přečerpat víc krve, krevní tlak klesá a člověk při dlouhém stání omdlí. S potem odcházejí voda
-          a soli, které pak chybějí svalům i ledvinám. Následuje slabost, bolest hlavy, křeče a nevolnost.
-          Když chlazení selže a tělesná teplota rychle roste, nastává úpal, který ohrožuje život.{" "}
+          Tělo se v horku chladí dvěma způsoby. Posílá víc krve do kůže a potí se. Obojí ho zatěžuje a
+          zátěž lze změřit na zdravých dobrovolnících.
+        </p>
+        <p>
+          Co ohřátí znamená pro srdce, sledoval Craig Crandall s kolegy. Deset zdravých mužů leželo v obleku
+          protkaném hadičkami s vodou teplou 46 až 48 °C, dokud jim teplota uvnitř těla nestoupla z 36,9 na
+          38,2 °C. Kůží na předloktí jim pak protékalo několikrát víc krve než předtím. V srdci jí proti
+          neohřívaným mužům ubylo o 18 % a v celém hrudníku o 14 %. Tep se zrychlil z 53 na 93 úderů za
+          minutu a střední krevní tlak klesl z 87 na 81 milimetrů rtuti. Srdce tedy tlouklo téměř dvakrát
+          rychleji, a přesto mělo k dispozici méně krve.{" "}
+          <SourceLink id={crandall}>(Crandall a kol. 2008, tabulka 1 a obrázek 3)</SourceLink>
+        </p>
+        <p>
+          Ohřátý člověk proto hůř snáší stání, při kterém krev klesá do nohou. Thad Wilson s kolegy to
+          napodobili podtlakem kolem dolní poloviny těla, který krev do nohou stahuje podobně. Osm
+          dobrovolníků prošlo čtyřmi stupni podtlaku po třech minutách. Bez ohřátí vydrželi celou zkoušku
+          všichni. Po ohřátí těla necelý stupeň ji bez příznaků blížících se mdlob dokončil jediný. Už
+          samotné ohřátí zpomalilo u všech patnácti účastníků studie proud krve ve střední mozkové tepně
+          v průměru z 62 na 53 centimetrů za sekundu a podtlak jej u ohřátých zpomalil dál.{" "}
+          <SourceLink id={wilson}>(Wilson a kol. 2006, výsledky a tabulka 1)</SourceLink>
+        </p>
+        <p>
+          S potem odcházejí voda a soli. Graham Bates a Veronica Millerová měřili pot 29 dělníků při
+          práci v komoře vyhřáté na 35 °C. Z naměřených hodnot odhadli, že za desetihodinovou směnu v horku
+          ztratí člověk 4,8 až 6 gramů sodíku. To odpovídá 12 až 15 gramům kuchyňské soli.{" "}
+          <SourceLink id={bates}>(Bates a Miller 2008, závěry)</SourceLink>{" "}
+          Jak ztráta vody a přehřátí doléhají na ledviny, zkoušel Christopher Chapman s kolegy. Třináct
+          zdravých dospělých chodilo asi dvě hodiny na běžeckém pásu při necelých 40 °C. Když nepili a nechladili
+          se, ztratili 2,4 % hmotnosti a teplota těla jim stoupla o 1,9 °C. Devíti z nich přitom v krvi
+          přibylo tolik kreatininu, odpadní látky, kterou ledviny z krve odvádějí, že splnili měřítko
+          prvního stupně náhlého poškození ledvin. Když pili vodu a zároveň je chladil oblek, nesplnil je
+          nikdo. Hodnoty se asi do osmnácti hodin upravily, a autoři proto soudí, že ke skutečnému
+          poškození ledvin nejspíš nedošlo.{" "}
+          <SourceLink id={chapman}>(Chapman a kol. 2020, výsledky a diskuse)</SourceLink>
+        </p>
+        <p>
+          Navenek se tato zátěž projevuje slabostí, bolestí hlavy, křečemi a nevolností. Když chlazení selže
+          a tělesná teplota rychle roste, nastává úpal, který ohrožuje život.{" "}
           <SourceLink id={niosh}>(NIOSH, přehled onemocnění z horka)</SourceLink>
         </p>
         <HeatFigure id="schema-cesta" file="cesta" height={620}

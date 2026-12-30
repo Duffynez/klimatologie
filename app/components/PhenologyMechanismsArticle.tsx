@@ -74,8 +74,14 @@ export function PhenologyMechanismsArticle() {
         <SourceLink id="1920_Garner_Allard">(Garner a Allard 1920, s. 603)</SourceLink> <SourceLink id="DOI_10_1104_pp_8_3_347">(Garner 1933, s. 347–348)</SourceLink>
       </p>
       <p>
-        Pták může rytmus ročních období udržovat i bez střídání dlouhých a krátkých dnů. V pokusech Eberharda Gwinnera v 60. letech 20. století se budníčkům za stálých podmínek opakovaně vracela období tahové aktivity.
-        Časem se však s kalendářním rokem rozešla. Jak vysvětlují Barbara Helm a Miriam Liedvogel, ptáci mají <strong>vnitřní roční rytmus</strong>, který v přírodě pomáhají seřizovat změny délky dne.{" "}
+        Pták může rytmus ročních období udržovat i bez střídání dlouhých a krátkých dnů. Německý ornitolog Eberhard Gwinner to zkoušel na budníčcích větších, drobných pěvcích, kteří na zimu odlétají do Afriky.
+        Dva z nich choval od února 1965 celkem 27 měsíců při dni stále dlouhém dvanáct hodin. Oba dál dvakrát do roka pelichali a mezi pelicháními se jim vracel noční neklid, kterým ptáci v kleci projevují tah.
+        U jednoho budníčka se celý koloběh opakoval přibližně po deseti měsících a s kalendářním rokem se postupně rozcházel. U druhého zůstal blízko dvanácti měsíců.
+        Vnější podnět, který by pokus přehlédl, by oba ptáky držel u dvanácti měsíců. Desetiměsíční koloběh proto podle Gwinnera vychází z ptáka samotného.{" "}
+        <SourceLink id="1972_Gwinner_Endogenous_Timing">(Gwinner 1972, s. 326–327 a obrázek 4)</SourceLink>
+      </p>
+      <p>
+        Barbara Helm a Miriam Liedvogel tyto a pozdější pokusy shrnují tak, že ptáci mají <strong>vnitřní roční rytmus</strong>, který v přírodě pomáhají seřizovat změny délky dne.{" "}
         <SourceLink id="DOI_10_1007_s00359_023_01688_w">(Helm a Liedvogel 2024)</SourceLink>
       </p>
       <p>
@@ -317,6 +323,7 @@ export function PhenologyMechanismsArticle() {
       <li><SourceLink id="DOI_10_1093_pcp_pcn154">Notaguchi a kol. (2008)</SourceLink> — roubovací test přenosu bílkoviny FT.</li>
       <li><SourceLink id="DOI_10_1093_aob_mcv032">Primack a kol. (2015)</SourceLink> — syntéza pokusů s větvemi, jejich možností a omezení.</li>
       <li><SourceLink id="DOI_10_3389_fpls_2018_00171">Fadón a kol. (2018)</SourceLink> — vývoj a zimní klid květních pupenů třešně.</li>
+      <li><SourceLink id="1972_Gwinner_Endogenous_Timing">Gwinner (1972)</SourceLink> — autorův popis pokusů s budníčky při stálé délce dne, veřejný sken.</li>
       <li><SourceLink id="DOI_10_1007_s00359_023_01688_w">Helm a Liedvogel (2024)</SourceLink> — syntéza řízení ptačí migrace a historie pokusů s vnitřním rytmem.</li>
     </ul>
     <h3>Pokusy a terénní zkoušky</h3>

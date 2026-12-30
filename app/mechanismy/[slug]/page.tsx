@@ -225,7 +225,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "biologicke-mechanismy-fenologickych-zmen") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="25. prosince 2026" />
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="30. prosince 2026" />
       <PhenologyMechanismsArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;
@@ -233,7 +233,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "mechanismy-vln-veder") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="25. prosince 2026" />
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="30. prosince 2026" />
       <HeatWaveMechanismsArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;

@@ -242,6 +242,12 @@ export function HeatWaveMechanismsArticle() {
       Tento podíl vzrostl přibližně o <strong>8,5 procentního bodu</strong>. Samotné skleníkové plyny by ho podle výpočtu zvýšily asi o 11,2 bodu, drobné částice z lidské činnosti však část růstu ztlumily. Vliv Slunce a sopek byl nepatrný. <SourceLink id="DOI_10_1088_1748_9326_ab8497">(Hu a kol. 2020, oddíl 3.5)</SourceLink>
     </p>
     <p>
+      Hu s kolegy počítali, jak často horké dny přicházejí. Sílu veder vyčíslil jiným postupem Francisco Estrada s kolegy. Vyšli z měření nejteplejšího dne každého roku na pevnině v letech 1901–2018.
+      Pro každé místo hledali statistický vztah mezi touto teplotou a tím, jak silně skleníkové plyny, drobné částice, Slunce a sopky v daném roce měnily energetickou bilanci Země. Výpočty klimatických modelů do srovnání nevstupovaly.
+      Sledovali teplotu, které nejteplejší den roku dosáhne v průměru jednou za deset let. Lidský vliv ji do roku 2018 zvýšil ve střední a východní Evropě, v severní Africe a v části východní Asie asi o <strong>2,5 °C</strong>.
+      V okolí Amazonie, u Arktidy a na severu Severní Ameriky to bylo 3 až 5 °C. Příspěvek Slunce a sopek vyšel blízký nule. <SourceLink id="DOI_10_1038_s41598_022_27220_9">(Estrada a kol. 2023, obrázek 2A a jeho popis)</SourceLink>
+    </p>
+    <p>
       Pro konkrétní oblast záleží také na směru větru, vodě v půdě, množství drobných částic v ovzduší a způsobu využívání krajiny.
       Zejména v západní Evropě zůstává otevřené, nakolik se bude dosavadní vliv změn proudění opakovat v dalších desetiletích.
     </p>
@@ -294,6 +300,7 @@ export function HeatWaveMechanismsArticle() {
         <li><SourceLink id="DOI_10_1038_ngeo2141">Miralles a kol. 2014: výšková měření a uchování tepla přes noc</SourceLink></li>
         <li><SourceLink id="DOI_10_1038_s41467_024_48280_7">Leach a kol. 2024: ověření pomocí předpovědního systému</SourceLink></li>
         <li><SourceLink id="DOI_10_1088_1748_9326_ab8497">Hu a kol. 2020: lidský vliv na četnost horkých dnů nad pevninou</SourceLink></li>
+        <li><SourceLink id="DOI_10_1038_s41598_022_27220_9">Estrada a kol. 2023: lidský vliv na teplotu nejteplejšího dne roku</SourceLink></li>
         <li><SourceLink id="DOI_10_1038_s41467_023_43121_5">Vanos a kol. 2023: vlhkost vzduchu a meze lidského těla v horku</SourceLink></li>
         <li><SourceLink id="DOI_10_1289_EHP11444">Kim a kol. 2023: horké noci a úmrtnost v Japonsku</SourceLink></li>
         <li><SourceLink id="DOI_10_1017_9781009157896_009">IPCC AR6, kapitola 7: energetická bilance Země</SourceLink></li>
