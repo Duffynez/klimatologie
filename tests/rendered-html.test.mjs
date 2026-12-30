@@ -5495,13 +5495,13 @@ test("publishes pressure and hydrostatic height with traceable calibration data 
   assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/, "Czech prose must not contain semicolons");
   for (const page of related) assert.match(page, /href="\/metody\/mereni-tlaku-a-hydrostaticke-vysky\/?(?:#[^"]+)?"/);
   const ids = [...new Set([...article.matchAll(/<SourceLink id="([^"]+)"/g)].map((m) => m[1]))];
-  assert.equal(ids.length, 20, "Eighteen method sources plus the photograph and NOAA reuse policy");
+  assert.equal(ids.length, 21, "Nineteen method sources plus the photograph and NOAA reuse policy");
   for (const id of ids) {
     const card = catalogue.match(new RegExp(`<article[^>]*id="${id}"[\\s\\S]*?<\\/article>`))?.[0];
     assert.ok(card, `Missing pressure source card: ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive button: ${id}`);
-    if (id === "2024_SeaBird_P0954_Calibration") assert.match(card, /vyžaduje přihlášení/);
-    else assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/, `Missing open access: ${id}`);
+    assert.doesNotMatch(card, /vyžaduje přihlášení/, `Source must stay public: ${id}`);
+    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/, `Missing open access: ${id}`);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -5521,17 +5521,19 @@ test("reproduces all pressure calibration residuals and detects incomplete or co
   const rows = parseCalibration(text);
   const result = summarizeCalibration(text);
   assert.equal(result.rowCount, 11);
-  assert.equal(metadata.sourceId, "2024_SeaBird_P0954_Calibration");
-  assert.equal(metadata.certificateDate, "2024-02-09");
-  assert.equal(metadata.instrumentSerialNumber, "0954");
-  assert.ok(metadata.sourceUrl.startsWith("https://misclab.umeoce.maine.edu/"));
-  assert.equal(result.selected.step, 10);
-  assert.ok(result.selected.afterDbar < 0, "The selected example must preserve the negative residual");
-  assert.equal(result.selected.frequencyHz, 34149.8);
-  assert.equal(result.selected.internalTemperatureC, 23.7);
-  assert.ok(Math.abs(result.maxAbsBeforeDbar - 0.847366004) < 1e-9);
-  assert.ok(Math.abs(result.maxAbsAfterDbar - 0.237179744) < 1e-9);
-  assert.ok(Math.abs(result.illustrativeResidualHeightM - 0.241856030347) < 1e-9);
+  assert.equal(metadata.sourceId, "2018_SeaBird_P0906_Calibration");
+  assert.equal(metadata.certificateDate, "2018-01-15");
+  assert.equal(metadata.instrumentSerialNumber, "0906");
+  assert.ok(metadata.sourceUrl.startsWith("https://oer.hpc.msstate.edu/okeanos/"));
+  assert.ok(metadata.sourceArchiveUrl.startsWith("https://data.ngdc.noaa.gov/"));
+  assert.equal(result.selected.step, 8);
+  assert.ok(result.selected.afterDbar > 0, "The selected example must preserve the positive residual");
+  assert.equal(result.selected.frequencyHz, 35150.8);
+  assert.equal(result.selected.internalTemperatureC, 20.7);
+  assert.ok(Math.abs(result.minBeforeDbar - 7.833826312) < 1e-9);
+  assert.ok(Math.abs(result.maxAbsBeforeDbar - 8.947330052) < 1e-9);
+  assert.ok(Math.abs(result.maxAbsAfterDbar - 0.47918582) < 1e-9);
+  assert.ok(Math.abs(result.illustrativeResidualHeightM - 0.488633549683) < 1e-9);
   for (let index = 0; index < rows.length; index++) {
     for (const key of ["referenceDbar", "beforeDbar", "afterDbar"]) {
       assert.ok(Math.abs(rows[index][key] - metadata.rows[index][key]) < 1e-8, "Rendered table must match recalculation");
@@ -5540,10 +5542,11 @@ test("reproduces all pressure calibration residuals and detects incomplete or co
   const lines = text.trim().split(/\r?\n/);
   assert.throws(() => parseCalibration(lines.slice(0, -1).join("\n")), /row count/);
   assert.throws(() => parseCalibration(text.replace("reference_psia", "reference_dbar")), /columns/);
-  assert.throws(() => parseCalibration(text.replace("11,13.278", "10,13.278")), /sequence/);
-  assert.throws(() => parseCalibration(text.replace("33326.90", "NaN")), /numerical/);
-  assert.throws(() => parseCalibration(text.replace("0.216", "-0.216")), /Residual/);
-  assert.throws(() => parseCalibration(text.replace("33326.90", "")), /numerical/);
+  assert.throws(() => parseCalibration(text.replace("11,14.618", "10,14.618")), /sequence/);
+  assert.throws(() => parseCalibration(text.replace("33074.20", "NaN")), /numerical/);
+  assert.throws(() => parseCalibration(text.replace("0.132", "-0.132")), /Residual/);
+  assert.throws(() => parseCalibration(text.replace("33074.20", "")), /numerical/);
+  assert.throws(() => parseCalibration(text.replace("26.554,14.752,0.132", "36.554,14.752,0.132")), /slope and offset/);
 });
 
 test("publishes conductometry with a reproducible signal conversion and open source cards", async () => {
@@ -5558,7 +5561,7 @@ test("publishes conductometry with a reproducible signal conversion and open sou
   assert.ok(body, "The full method must replace its catalogue fallback");
   assert.match(body, /class="method-flow"/);
   assert.match(body, /conductivity-temperature\.png/);
-  assert.match(body, /34,8049/);
+  assert.match(body, /34,6058/);
   assert.equal((body.match(/<tbody>[\s\S]*?<\/tbody>/)?.[0].match(/<tr>/g) ?? []).length, 6);
   assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/, "Czech prose must not contain semicolons");
   for (const page of related) assert.match(page, /href="\/metody\/konduktometrie\/?(?:#[^"]+)?"/);
@@ -5567,8 +5570,8 @@ test("publishes conductometry with a reproducible signal conversion and open sou
     const card = catalogue.match(new RegExp(`<article[^>]*id="${id}"[\\s\\S]*?<\\/article>`))?.[0];
     assert.ok(card, `Missing conductometry source: ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive button: ${id}`);
-    if (id === "2024_SeaBird_C3679_Calibration") assert.match(card, /vyžaduje přihlášení/);
-    else assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/, `Missing open access: ${id}`);
+    assert.doesNotMatch(card, /vyžaduje přihlášení/, `Source must stay public: ${id}`);
+    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/, `Missing open access: ${id}`);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -5605,12 +5608,12 @@ test("reproduces conductivity calibration and matches independent published PSS-
   assert.equal(result.selectedCount, 6);
   assert.equal(result.excludedStep, 1);
   assert.deepEqual(result.rows, metadata.rows, "The rendered results must agree with recalculation");
-  assert.ok(Math.abs(result.selected.calculatedSm - 4.270363372469723) < 1e-12);
-  assert.ok(Math.abs(result.selected.SP - 34.80490636171875) < 1e-10);
+  assert.ok(Math.abs(result.selected.calculatedSm - 4.248525886041351) < 1e-12);
+  assert.ok(Math.abs(result.selected.SP - 34.605820433861794) < 1e-10);
   assert.throws(() => parseCalibration(text.replace("frequency_khz", "frequency_hz")), /columns/);
   assert.throws(() => parseCalibration(text.trim().split(/\r?\n/).slice(0, -1).join("\n")), /row count/);
-  assert.throws(() => parseCalibration(text.replace("4.97822", "NaN")), /numerical/);
-  assert.throws(() => reproduceCalibration(text.replace("5.85359", "5853.59"), metadata));
+  assert.throws(() => parseCalibration(text.replace("4.93981", "NaN")), /numerical/);
+  assert.throws(() => reproduceCalibration(text.replace("5.81093", "5810.93"), metadata));
 });
 
 test("publishes rain gauges and disdrometers with open sources, data and an observation backlink", async () => {

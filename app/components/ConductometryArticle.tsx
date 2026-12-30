@@ -394,8 +394,8 @@ export function ConductometryArticle() {
             K nejistotě salinity přispívají vodivost, teplota, tlak i kalibrační
             reference. V klidné lázni odpadají rychlé přechody mezi vrstvami,
             v hluboké vodě roste význam tlakové opravy a při dlouhém nasazení
-            driftu. V přepisu <SourceLink id="2024_SeaBird_C3679_Calibration">protokolu
-            použitého níže</SourceLink> úplný rozpočet těchto příspěvků není.
+            driftu. V <SourceLink id="2018_SeaBird_C3455_Calibration">protokolu
+            použitém níže</SourceLink> úplný rozpočet těchto příspěvků není.
             Jeho body sloužily ke kalibraci, a nejsou proto nezávislou ověřovací
             sadou. Desetinná místa našeho přepočtu nevyjadřují nejistotu.
           </p>
@@ -414,7 +414,7 @@ export function ConductometryArticle() {
             opravili pomocí lodního profilu. Výsledný rozdíl menší než 0,004
             pod hladinou 500 dbar neurčuje absolutní chybu jednotlivých čidel,
             protože opravy sdílely referenci. Studie zkoušela jiné modely
-            než SBE 4C, a neověřuje tedy náš kus číslo 3679.
+            než SBE 4C, a neověřuje tedy náš kus číslo 3455.
           </p>
           <p>
             <SourceLink id="DOI_10_5194_essd_15_383_2023">Wongová, Gilson a Cabanesová
@@ -440,19 +440,24 @@ export function ConductometryArticle() {
 
         <h2>Skutečný příklad z kalibrace čidla</h2>
         <p>
-          <SourceLink id="2024_SeaBird_C3679_Calibration">Protokol čidla SBE 4C číslo 3679
-          z 16. ledna 2024</SourceLink> obsahuje šest bodů měření vody v lázni
-          a jeden nulový bod. Protokol vydal výrobce Sea-Bird GmbH.
+          <SourceLink id="2018_SeaBird_C3455_Calibration">Protokol čidla SBE 4C číslo 3455
+          z 12. ledna 2018</SourceLink> obsahuje šest bodů měření vody v lázni
+          a jeden nulový bod. Protokol vydal výrobce Sea-Bird Scientific.
           Převezmeme z něj frekvenci,
           teplotu a kalibrační koeficienty a zopakujeme převod na vodivost
           a praktickou salinitu.
         </p>
         <p>
-          Hodnoty jsme přepsali ze souboru v archivu expedice Tara Europa na Univerzitě
-          v Maine, který jsme otevřeli 5. listopadu 2026. Při kontrole 24. prosince 2026
-          server požadoval jméno a heslo, takže protokol nyní není veřejně dostupný.
-          Zveřejňujeme proto vlastní přepis. Čtenář podle něj může zopakovat výpočet,
-          shodu přepisu s originálem však bez přístupu k archivu ověřit nemůže.
+          Čidlo bylo součástí soupravy CTD na lodi Okeanos Explorer amerického Národního
+          úřadu pro oceán a atmosféru, NOAA. Konfigurační soubor jejího ponoru
+          z 29. dubna 2018 v Mexickém zálivu uvádí stejné číslo čidla, datum kalibrace
+          i koeficienty.{" "}
+          <SourceLink id="2018_NOAA_EX1803_CTD_Ancillary">(NOAA: data CTD z plavby EX1803)</SourceLink>{" "}
+          Protokol je volně dostupný jako PDF mezi daty této plavby na serveru
+          Mississippi State University. Stejný soubor obsahuje balík <code>ctd.tar.gz</code>
+          {" "}v archivu amerických Národních center pro informace o životním prostředí, NCEI.
+          Dostupnost jsme ověřili 30. prosince 2026. Čtenář tak může náš přepis porovnat
+          s originálem.
         </p>
         <p>
           Pro šest vodních bodů počítáme s referenčním atmosférickým tlakem,
@@ -465,38 +470,38 @@ export function ConductometryArticle() {
 
         <h3>Výpočet jednoho bodu</h3>
         <p>
-          Podrobně projdeme bod při 15,0000 °C na stupnici ITS-90.
-          Čidlo zaznamenalo frekvenci 5,85359 kHz. Tyto hodnoty a tlak
+          Podrobně projdeme bod při 15,0001 °C na stupnici ITS-90.
+          Čidlo zaznamenalo frekvenci 5,81093 kHz. Tyto hodnoty a tlak
           dosadíme do kalibrační rovnice vysvětlené výše.
           S koeficienty z protokolu dostaneme vodivost přibližně
-          <strong> 4,270363 S/m</strong>. Úplné koeficienty jsou v rozbalovacím
+          <strong> 4,248526 S/m</strong>. Úplné koeficienty jsou v rozbalovacím
           doplňku a souborech ke stažení.
         </p>
         <p>
-          Protokol uvádí vodivost 4,27036 S/m. Rozdíl našeho přepočtu je
-          přibližně +0,000003 S/m. Vstupní frekvence a koeficienty přebíráme
+          Protokol uvádí vodivost 4,24853 S/m. Rozdíl našeho přepočtu je
+          přibližně −0,000004 S/m. Vstupní frekvence a koeficienty přebíráme
           v jejich vytištěném, zaokrouhleném tvaru, který určuje přesnost
           zpětného přepočtu.
         </p>
         <p>
           Při převodu na salinitu nejprve vyjádříme teplotu na stupnici IPTS-68.
-          Vynásobením 15,0000 hodnotou 1,00024 dostaneme 15,0036 °C.
+          Vynásobením 15,0001 hodnotou 1,00024 dostaneme 15,0037 °C.
           Vodivost potom vydělíme referenční hodnotou 4,2914 S/m:
         </p>
-        <Equation tex={String.raw`R = \frac{4{,}270363\,\mathrm{S/m}}{4{,}2914\,\mathrm{S/m}} \approx 0{,}9950980`} />
+        <Equation tex={String.raw`R = \frac{4{,}248526\,\mathrm{S/m}}{4{,}2914\,\mathrm{S/m}} \approx 0{,}9900093`} />
         <p>
           <em>R</em> označuje poměr obou vodivostí. Jednotky se při dělení vykrátí
           a výsledek je o něco menší než jedna, protože vzorek má nižší vodivost
           než reference. Dále jej vydělíme tlakovým a teplotním faktorem.
           Při zvoleném nulovém tlaku je tlakový faktor roven jedné.
-          Po započtení teplotního faktoru dostaneme opravený poměr 0,9950159.
+          Po započtení teplotního faktoru dostaneme opravený poměr 0,9899254.
         </p>
         <p>
           Z jeho odmocniny a mocnin sestavíme polynom PSS-78 a přičteme
           teplotní opravu salinity. Postup i pevné koeficienty udává
           <SourceLink id="2015_TEOS10_SP_From_C"> příloha E dokumentace TEOS-10</SourceLink>.
-          Výsledek je <strong><InlineMath tex={String.raw`S_P \approx 34{,}8049`} /></strong>.
-          Referenční salinita lázně byla 34,8043, takže rozdíl činí asi +0,0006.
+          Výsledek je <strong><InlineMath tex={String.raw`S_P \approx 34{,}6058`} /></strong>.
+          Referenční salinita lázně byla 34,6056, takže rozdíl činí asi +0,0002.
           Tím jsme prošli celý výpočet od frekvence čidla k údaji o slanosti.
         </p>
 
@@ -520,7 +525,7 @@ export function ConductometryArticle() {
             </table>
           </div>
           <figcaption>
-            Vlastní přepočet šesti vodních bodů <SourceLink id="2024_SeaBird_C3679_Calibration">kalibrace SBE 4C 3679</SourceLink>.
+            Vlastní přepočet šesti vodních bodů <SourceLink id="2018_SeaBird_C3455_Calibration">kalibrace SBE 4C 3455</SourceLink>.
             Teplota, frekvence a referenční salinita pocházejí z našeho přepisu protokolu. Dva prostřední
             výsledkové sloupce vznikly naším výpočtem z jeho zaokrouhlených vstupů.
           </figcaption>
@@ -533,7 +538,7 @@ export function ConductometryArticle() {
         </p>
         <figure className="article-figure">
           <Image className="article-figure__media" src="/media/conductometry/conductivity-temperature.png"
-            alt="Šest kalibračních bodů. Při zvýšení teploty přibližně z −1 na 32,5 °C roste vodivost z 2,804 na 6,071 S/m, zatímco vypočtená praktická salinita všech bodů zůstává mezi 34,786 a 34,805."
+            alt="Šest kalibračních bodů. Při zvýšení teploty přibližně z −1 na 32,5 °C roste vodivost z 2,789 na 6,039 S/m, zatímco vypočtená praktická salinita všech bodů zůstává mezi 34,580 a 34,606."
             width={1600} height={1040} sizes="(max-width: 700px) 100vw, 770px" unoptimized />
           <figcaption>
             Vodorovná osa ukazuje teplotu lázně, svislá vypočtenou vodivost.
@@ -546,14 +551,14 @@ export function ConductometryArticle() {
         <details className="method-details">
           <summary>Koeficienty, data a zopakování výpočtu</summary>
           <p>
-            Z přepisu protokolu přebíráme <InlineMath tex={String.raw`g = -10{,}2053369`} />, <InlineMath tex={String.raw`h = 1{,}54002316`} />,{" "}
-            <InlineMath tex={String.raw`i = 0{,}0000536505431`} /> a <InlineMath tex={String.raw`j = 0{,}000112553032`} />.
+            Z protokolu přebíráme <InlineMath tex={String.raw`g = -10{,}0854904`} />, <InlineMath tex={String.raw`h = 1{,}55882337`} />,{" "}
+            <InlineMath tex={String.raw`i = -0{,}00153964843`} /> a <InlineMath tex={String.raw`j = 0{,}000208981321`} />.
             CTcor je 3,25 × 10⁻⁶ na °C a CPcor −9,57 × 10⁻⁸ na dbar.
             Tytéž dvě hodnoty uvádí i veřejný{" "}
             <SourceLink id="2025_SeaBird_SBE4_Datasheet">technický list SBE 4</SourceLink>.
             Hodnoty g až j jsou číselné koeficienty pro uvedené jednotky f a C.
             Nelze je použít beze změny s frekvencí zadanou v Hz.{" "}
-            <SourceLink id="2024_SeaBird_C3679_Calibration">(Sea-Bird: původní protokol, přístup vyžaduje přihlášení)</SourceLink>
+            <SourceLink id="2018_SeaBird_C3455_Calibration">(Sea-Bird: původní protokol)</SourceLink>
           </p>
           <p>
             Vzorec vytištěný v protokolu obsahuje faktor 10 ve jmenovateli
@@ -577,8 +582,8 @@ export function ConductometryArticle() {
             <li><a href={`${dataPath}/plot.py`} download>Skript grafu pro Python s knihovnou Matplotlib</a></li>
           </ul>
           <p>
-            Metadata uvádějí přístup 5. listopadu 2026 a kontrolní součty SHA-256 přepisu i původního
-            PDF pro rozpoznání změn souboru. Vstupní data, výběr i předpoklad <InlineMath tex={String.raw`p = 0`} /> jsou zachované.
+            Metadata uvádějí přístup 30. prosince 2026 a kontrolní součty SHA-256 přepisu, původního
+            PDF i balíku z archivu NCEI pro rozpoznání změn souboru. Vstupní data, výběr i předpoklad <InlineMath tex={String.raw`p = 0`} /> jsou zachované.
             Program znovu neodhaduje kalibrační koeficienty. Naše funkce přijímá vodivost v S/m,
             zatímco původní gsw_SP_from_C v mS/cm, tedy milisiemensech na centimetr.
             Před použitím původní funkce by se vodivost v S/m násobila deseti.

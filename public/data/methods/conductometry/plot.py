@@ -35,7 +35,7 @@ ax.annotate('Sₚ = ' + number(rows[-1]['SP']), (x[-1], y[-1]), xytext=(-8, 17),
 fig.text(.14, .94, 'Vodivost roste s teplotou lázně', fontsize=23, fontweight='bold', color='#243c35')
 fig.text(.14, .875, metadata['title'], fontsize=18)
 fig.text(.14, .07, 'Salinita všech bodů: ' + '–'.join(map(number, result['salinityRange'])), fontsize=18)
-fig.text(.14, .026, 'Zdroj: protokol Sea-Bird / University of Maine. Vlastní výpočet.', fontsize=14)
+fig.text(.14, .026, 'Zdroj: protokol Sea-Bird, archiv dat NOAA. Vlastní výpočet.', fontsize=14)
 output = Path(sys.argv[1]) if len(sys.argv) > 1 else base / 'conductivity-temperature.png'
 output.parent.mkdir(parents=True, exist_ok=True)
 fig.savefig(output, dpi=160, metadata={'Description': 'Conductivity recalculated from six calibration frequencies. Not an ocean time series or an uncertainty estimate.'})
