@@ -534,7 +534,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
         <PageLead
           eyebrow="Metody / Přímá měření"
           title="Konduktometrie"
-          meta="24. prosince 2026" />
+          meta="30. prosince 2026" />
         <ConductometryArticle />
         <Link className="text-link" href="/metody">&larr; Zpět na všechny metody</Link>
       </div>
@@ -547,7 +547,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
         <PageLead
           eyebrow="Metody / Přímá měření"
           title="Měření tlaku a hydrostatické výšky"
-          meta="24. prosince 2026" />
+          meta="30. prosince 2026" />
         <PressureHeightArticle />
         <Link className="text-link" href="/metody">
           &larr; Zpět na všechny metody

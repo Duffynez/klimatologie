@@ -6,6 +6,8 @@ import { pathToFileURL } from "node:url";
 // This reconstructs residuals from printed pressures, not the sensor polynomial.
 const header = "step,reference_psia,frequency_hz,internal_temperature_c,instrument_psia,corrected_psia,reported_residual_psi";
 export const psiToDbar = 0.689476; // Conversion used in the SBE 9plus manual.
+// Printed on the certificate of SBE 9plus 0906, 15 January 2018.
+export const correction = { slope: 0.99992, offsetDbar: -8.1366 };
 
 export function parseCalibration(text) {
   const [first, ...lines] = text.trim().split(/\r?\n/);
@@ -25,6 +27,10 @@ export function parseCalibration(text) {
     const afterPsi = correctedPsia - referencePsia;
     // Three pressure columns were printed to 0.001 psi. Allow their rounding.
     if (Math.abs(afterPsi - reportedResidualPsi) > 0.0015) throw new Error("Residual disagrees with certificate");
+    // The certificate prints slope and offset (offset in dbar). The slope has five decimals,
+    // so near 10 000 psia the check cannot be tighter than about 0.05 psi.
+    const slopeOffsetPsia = correction.slope * instrumentPsia + correction.offsetDbar / psiToDbar;
+    if (Math.abs(slopeOffsetPsia - correctedPsia) > 0.06) throw new Error("Corrected pressure disagrees with printed slope and offset");
     return { step, referencePsia, frequencyHz, internalTemperatureC, instrumentPsia, correctedPsia,
       reportedResidualPsi, referenceDbar: referencePsia * psiToDbar,
       beforeDbar: beforePsi * psiToDbar, afterDbar: afterPsi * psiToDbar };
@@ -37,10 +43,12 @@ export function summarizeCalibration(text) {
     rowCount: rows.length,
     maxAbsBeforeDbar: Math.max(...rows.map((row) => Math.abs(row.beforeDbar))),
     maxAbsAfterDbar: Math.max(...rows.map((row) => Math.abs(row.afterDbar))),
-    selected: rows[9],
+    minBeforeDbar: Math.min(...rows.map((row) => row.beforeDbar)),
+    maxBeforeDbar: Math.max(...rows.map((row) => row.beforeDbar)),
+    selected: rows[7],
     illustrativeHeightPerHpaM: 100 / (1000 * 9.80665),
     // Constant-density fresh water, illustrative equivalent only, not a measured depth.
-    illustrativeResidualHeightM: Math.abs(rows[9].afterDbar) * 10000 / (1000 * 9.80665),
+    illustrativeResidualHeightM: Math.abs(rows[7].afterDbar) * 10000 / (1000 * 9.80665),
   };
 }
 

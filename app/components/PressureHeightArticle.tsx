@@ -396,10 +396,10 @@ export function PressureHeightArticle() {
             podle verze zpracování, aby se atmosférický tlak neodečetl dvakrát.
           </p>
           <p>
-            <SourceLink id="2024_SeaBird_P0954_Calibration">Kalibrační protokol použitý níže</SourceLink>
+            <SourceLink id="2018_SeaBird_P0906_Calibration">Kalibrační protokol použitý níže</SourceLink>
             {" "}neuvádí úplný rozpočet nejistoty ani nedokládá vyhrazení bodů pro nezávislé
-            ověření. Po opravě se zmenšila největší absolutní odchylka v této zkoušce,
-            v některých jednotlivých bodech se však shoda zhoršila.
+            ověření. Oprava v něm odstranila téměř stálý posun přibližně o 8 dbar,
+            a rozdíl od reference se proto zmenšil ve všech jedenácti bodech.
             Počet desetinných míst v tabulce zachycuje přepočet, nikoli jeho nejistotu.
             Rozdíly mezi zvyšováním a snižováním tlaku nelze celé připsat mechanické paměti
             snímače, protože se měnila i teplota. Z protokolu neodvodíme celkovou nejistotu
@@ -416,18 +416,20 @@ export function PressureHeightArticle() {
 
         <h2>Skutečný příklad z kalibračního protokolu</h2>
         <p>
-          Na <SourceLink id="2024_SeaBird_P0954_Calibration">protokolu Sea-Bird GmbH
-          z 9. února 2024</SourceLink> si ukážeme, jak vyhodnotit rozdíly mezi tlakoměrem
-          a laboratorní referencí. Dokument patří soupravě <strong>SBE 9plus číslo 0954</strong>
-          {" "}s tlakovým snímačem 114729 a rozsahem 10 000 psia.
-          PDF uchovává univerzita v Maine v archivu laboratoře Marine In Situ Sound &amp; Color Lab
-          mezi kalibračními podklady expedice Tara Europa.
+          Na <SourceLink id="2018_SeaBird_P0906_Calibration">protokolu Sea-Bird Scientific
+          z 15. ledna 2018</SourceLink> si ukážeme, jak vyhodnotit rozdíly mezi tlakoměrem
+          a laboratorní referencí. Dokument patří soupravě <strong>SBE 9plus číslo 0906</strong>
+          {" "}s tlakovým snímačem 107068 a rozsahem 10 000 psia. Soupravu používala loď
+          Okeanos Explorer amerického Národního úřadu pro oceán a atmosféru, NOAA. Konfigurační soubor jejího ponoru
+          z 29. dubna 2018 v Mexickém zálivu uvádí stejné číslo, datum kalibrace i koeficienty.{" "}
+          <SourceLink id="2018_NOAA_EX1803_CTD_Ancillary">(NOAA: data CTD z plavby EX1803)</SourceLink>
         </p>
         <p>
-          Protokol jsme z archivu převzali 5. listopadu 2026, kdy byl volně přístupný.
-          Při kontrole 24. prosince 2026 už server žádal přihlášení. Čtenář si proto nyní může
-          zopakovat náš výpočet z přepsaných hodnot, samotný přepis však s originálem
-          bez přístupu do archivu neporovná.
+          Protokol je volně dostupný jako PDF mezi daty této plavby na serveru
+          Mississippi State University. Stejný soubor obsahuje balík <code>ctd.tar.gz</code>
+          {" "}v archivu amerických Národních center pro informace o životním prostředí, NCEI.
+          Dostupnost jsme ověřili 30. prosince 2026. Čtenář tak může náš přepis porovnat
+          s originálem řádek po řádku.
         </p>
         <p>
           Laboratoř tlak nejprve zvyšovala a potom snižovala. Protokol obsahuje jedenáct
@@ -435,7 +437,13 @@ export function PressureHeightArticle() {
           vnitřní teplotu a tlak přístroje před opravou i po ní. Přepočet začneme
           u těchto vytištěných tlaků. Od údaje přístroje odečteme referenci, takže
           kladný rozdíl znamená, že přístroj ukazoval více.{" "}
-          <SourceLink id="2024_SeaBird_P0954_Calibration">(Sea-Bird: původní protokol)</SourceLink>
+          <SourceLink id="2018_SeaBird_P0906_Calibration">(Sea-Bird: původní protokol)</SourceLink>
+        </p>
+        <p>
+          Oprava upravuje sklon a posun převodu, jak jsme popsali u kalibrace.
+          Protokol uvádí sklon 0,99992 a posun −8,1366 dbar. Údaj před opravou se vynásobí
+          sklonem a přičte se k němu posun.{" "}
+          <SourceLink id="2010_SeaBird_9plus_Manual">(Sea-Bird, s. 31–32)</SourceLink>
         </p>
         <p>
           Tabulka vyjadřuje všechny tlaky a rozdíly v decibarech. Původní hodnoty v psi
@@ -456,7 +464,7 @@ export function PressureHeightArticle() {
             </table>
           </div>
           <figcaption>
-            Vlastní výpočet z přepisu všech řádků <SourceLink id="2024_SeaBird_P0954_Calibration">protokolu</SourceLink>{" "}
+            Vlastní výpočet z přepisu všech řádků <SourceLink id="2018_SeaBird_P0906_Calibration">protokolu</SourceLink>{" "}
             v původním pořadí. Rozdíl je údaj přístroje minus reference. Kladné číslo znamená,
             že přístroj ukazuje více. Původní jednotky psi jsme převedli na dbar násobením 0,689476
             podle manuálu Sea-Bird.
@@ -464,37 +472,40 @@ export function PressureHeightArticle() {
         </figure>
         <figure className="article-figure">
           <Image className="article-figure__media" src="/media/pressure-height/calibration-residuals.png"
-            alt="Rozdíly mezi tlakoměrem a referencí v jedenácti kalibračních bodech. Oprava snižuje největší absolutní rozdíl přibližně z 0,847 na 0,237 dbar. Výsledky při rostoucím a klesajícím tlaku se zcela nepřekrývají."
+            alt="Rozdíly mezi tlakoměrem a referencí v jedenácti kalibračních bodech ve dvou částech grafu. Před opravou ukazuje přístroj o 7,8 až 8,9 dbar více než reference. Po opravě zůstávají rozdíly mezi −0,414 a 0,479 dbar. Výsledky při rostoucím a klesajícím tlaku se zcela nepřekrývají."
             width={1600} height={1216} sizes="(max-width: 700px) 100vw, 770px" unoptimized />
           <figcaption>
-            Vlastní graf stejných jedenácti bodů. Vodorovná osa je absolutní referenční tlak,
-            svislá rozdíl od reference. Oranžová znamená stav před opravou, zelená po opravě.
+            Vlastní graf stejných jedenácti bodů ve dvou částech. Společná vodorovná osa je
+            absolutní referenční tlak, svislé osy udávají rozdíl od reference. Horní oranžová
+            část ukazuje stav před opravou, dolní zelená po opravě. Svislé osy mají různý
+            rozsah, protože rozdíly před opravou jsou řádově větší.
             Kruhy a plné čáry sledují zvyšování tlaku, čtverce a přerušované čáry jeho snižování.
             Spojnice pouze vedou mezi měřenými body.
           </figcaption>
         </figure>
         <h3>Rozdíl mezi přístrojem a referencí</h3>
         <p>
-          Podívejme se na desátý řádek, zaznamenaný při snižování tlaku.
-          Frekvence byla 34 149,80 Hz a vnitřní teplota 23,7 °C.
-          Referenční tlak měl hodnotu 2 000,997 psia, údaj přístroje před opravou
-          2 001,366 psia a po opravě 2 000,653 psia.
+          Podívejme se na osmý řádek, zaznamenaný při snižování tlaku.
+          Frekvence byla 35 150,80 Hz a vnitřní teplota 20,7 °C.
+          Referenční tlak měl hodnotu 5 975,268 psia, údaj přístroje před opravou
+          5 988,245 psia a po opravě 5 975,963 psia.
           Od opraveného údaje odečteme referenci a výsledek převedeme na dbar:
         </p>
         <Equation tex={[
-          String.raw`(2\,000{,}653 - 2\,000{,}997)`,
-          String.raw`\times 0{,}689476 \approx -0{,}237\,\mathrm{dbar}`,
+          String.raw`(5\,975{,}963 - 5\,975{,}268)`,
+          String.raw`\times 0{,}689476 \approx 0{,}479\,\mathrm{dbar}`,
         ]} />
         <p>
-          Přístroj po opravě ukázal o 0,344 psi, tedy přibližně <strong>0,237 dbar</strong>,
-          méně než reference. Je to největší velikost rozdílu po opravě v celé tabulce.
-          Před opravou dosahovala největší odchylka přibližně 0,847 dbar.
+          Přístroj po opravě ukázal o 0,695 psi, tedy přibližně <strong>0,479 dbar</strong>,
+          více než reference. Je to největší velikost rozdílu po opravě v celé tabulce.
+          Před opravou činil rozdíl v témže bodě 12,977 psi, přibližně 8,947 dbar,
+          což je také největší hodnota před opravou.
           Stejný postup lze zopakovat pro všech jedenáct řádků a získat obě křivky v grafu.
         </p>
 
         <h3>Co by tlakový rozdíl znamenal pro výšku vody</h3>
         <p>
-          Pro představu převedeme velikost rozdílu 0,237 dbar na výšku vodního sloupce.
+          Pro představu převedeme velikost rozdílu, přesněji 0,4792 dbar, na výšku vodního sloupce.
           Jde o <strong>ilustrační výpočet</strong> pro zvolenou hustotu 1 000 kg/m³
           a standardní tíhové zrychlení 9,80665 m/s². Laboratorní protokol neposkytuje
           měření hloubky v oceánu. Ukazujeme, jak velká změna hloubky by za těchto podmínek
@@ -507,11 +518,11 @@ export function PressureHeightArticle() {
           v metrech:
         </p>
         <Equation tex={[
-          String.raw`|\Delta h| = \frac{|\Delta p|}{\rho g} = \frac{0{,}237\times10\,000}{1\,000\times9{,}80665}`,
-          String.raw`\approx 0{,}242\,\mathrm{m}`,
+          String.raw`|\Delta h| = \frac{|\Delta p|}{\rho g} = \frac{0{,}4792\times10\,000}{1\,000\times9{,}80665}`,
+          String.raw`\approx 0{,}489\,\mathrm{m}`,
         ]} />
         <p>
-          V takové vodě by tedy tlakový rozdíl odpovídal přibližně 24,2 cm výšky
+          V takové vodě by tedy tlakový rozdíl odpovídal přibližně 48,9 cm výšky
           vodního sloupce. Řecké písmeno <InlineMath tex={String.raw`\rho`} /> opět
           označuje hustotu v kg/m³ a <em>g</em> tíhové zrychlení v m/s².
           Skript ke stažení počítá s nezaokrouhleným tlakovým rozdílem z tabulky.
@@ -529,7 +540,9 @@ export function PressureHeightArticle() {
             Ukládáme vlastní přepis číselné tabulky ve formátu CSV, tedy s hodnotami oddělenými čárkami.
             Stáhněte první tři soubory do jedné složky a spusťte <code>node reproduce.mjs</code>{" "}
             v Node.js 22 nebo novějším. Skript ověří kontrolní součet CSV a vstupní hodnoty,
-            vypočítá rozdíly a vypíše použitý desátý řádek i oba ilustrační převody na výšku.
+            vypočítá rozdíly a vypíše použitý osmý řádek i oba ilustrační převody na výšku.
+            Kontroluje také, zda opravené tlaky odpovídají vytištěnému sklonu a posunu
+            v mezích jejich zaokrouhlení.
             Žádný řádek nevyřazuje, neprokládá křivku ani znovu neodhaduje kalibrační koeficienty.
           </p>
           <p>
@@ -544,11 +557,11 @@ export function PressureHeightArticle() {
             <li><a href={`${dataPath}/plot.py`} download>Samostatný skript grafu pro Python s knihovnou Matplotlib</a></li>
           </ul>
           <p>
-            Metadata obsahují datum přístupu 5. listopadu 2026 a kontrolní součty SHA-256 přepisu
-            i původního PDF. Ty pomáhají rozpoznat změnu souboru, samy však nepotvrzují správnost
-            přepisu. Tu by ověřilo porovnání s
-            <SourceLink id="2024_SeaBird_P0954_Calibration"> originálem v univerzitním archivu</SourceLink>,
-            který však 24. prosince 2026 vyžadoval přihlášení.
+            Metadata obsahují datum přístupu 30. prosince 2026, vytištěné koeficienty
+            a kontrolní součty SHA-256 přepisu, původního PDF i balíku z archivu NCEI.
+            Součty pomáhají rozpoznat změnu souboru, samy však nepotvrzují správnost
+            přepisu. Tu ověří porovnání s
+            <SourceLink id="2018_SeaBird_P0906_Calibration"> veřejně dostupným originálem</SourceLink>.
             Datum kalibrace i čísla přístroje a tlakového snímače přebíráme z dokumentu.
           </p>
         </details>
