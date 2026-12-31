@@ -92,9 +92,22 @@ skok teploty povrchu dT = D erfc(x), skok přísunu tepla dT = D sqrt(pi) ierfc(
 rovnoměrný růst teploty povrchu dT = D 4 i2erfc(x).
 Kontrola: s uvedenými vstupy dávají všechny tři průběhy ve 160 m 0.09 °C
 (článek: asi 0.1 °C) a v 50 m 0.8 až 1.0 °C (vrty: asi 1 °C).
-Plný text zprávy nebyl při přípravě pomůcky 31. 12. 2026 z pracovního prostředí
-dostupný. Tvar rovnic proto nebyl porovnán se zněním rovnic 13–20 ve zprávě.
-Opírá se o standardní řešení a o uvedenou číselnou shodu se třemi dobami z článku.
+Ověření proti plnému textu zprávy (https://pubs.usgs.gov/of/1982/0535/report.pdf,
+staženo a porovnáno 31. 12. 2026):
+s. 18: průměrná odchylka v 50 m asi 1 °C a dosah oteplení asi 160 m (tab. 2,
+sloupce 3 a 4, průměr devíti vrtů 0.97 ± 0.36 °C a 163 ± 16 m).
+s. 19: teplota povrchu z -10.9 na -9.1 °C, tedy o 1.8 °C. Rovnice 13: T(0,t) = D t^(n/2).
+s. 20: rovnice 14a–d, T(z,t)/T(0,t) = erfc(x) pro n = 0, sqrt(pi) ierfc(x) pro n = 1
+a 4 i2erfc(x) pro n = 2, kde x = z/sqrt(4 alpha t). Odpovídá třem tvarům výše.
+Podle s. 21 je n = 0 skok teploty povrchu, n = 1 skok toku tepla na povrchu
+a n = 2 rovnoměrný růst teploty povrchu.
+s. 21–22: rovnice 17 (1.8 °C), 18 (podíl odchylky ve 160 m a na povrchu, epsilon),
+19b (alpha = 0.016 cm2/s) a 20a–c (67, 90 a 117 let pro epsilon = 0.05,
+tedy pro odchylku asi 0.1 °C ve 160 m). Náš výpočet dává pro tyto tři doby
+epsilon 0.052, 0.048 a 0.049.
+Studie neuvádí měřený profil v číselné tabulce. Profily jsou jen v grafech
+(obr. 3 a příloha C), tab. 2 obsahuje pro každý z devíti vrtů odchylku v 50 m
+a hloubku dosahu.
 Čára „teplo zdola“ je kvalitativní: ustálený stav při větším toku tepla zdola
 a nezměněné teplotě povrchu, dT úměrné hloubce, sklon zvolen tak, aby v 50 m
 dával 1 °C. Naměřený profil se v grafu nekreslí, kroužky vyznačují jen dva

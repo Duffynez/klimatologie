@@ -46,6 +46,8 @@ test("tři průběhy z článku dávají asi 1 °C v 50 m a asi 0,1 °C ve 160 m
     const years = STUDY_YEARS[course];
     close(warmingAnomaly(course, 160, years, 1.8), 0.1, 0.015, `${course} 160 m`);
     close(warmingAnomaly(course, 50, years, 1.8), 1, 0.2, `${course} 50 m`);
+    // Rovnice 18 a 20 zprávy: doby platí pro podíl odchylky ve 160 m a na povrchu 0,05.
+    close(warmingAnomaly(course, 160, years, 1), 0.05, 0.003, `${course} epsilon`);
     close(reachDepth(course, years, 1.8), 160, 6, `${course} dosah`);
     assert.equal(warmingAnomaly(course, 0, years, 1.8), 1.8);
     assert.equal(warmingAnomaly(course, 50, 0, 1.8), 0);

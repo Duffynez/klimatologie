@@ -4,7 +4,7 @@
 // Parametry přebíráme z článku, který je cituje podle Lachenbrucha a kol. 1982
 // (DOI 10.3133/ofr82535): teplotní vodivost 0,016 cm²/s (rovnice 19b), oteplení
 // povrchu o 1,8 °C a doby 67, 90 a 117 let pro tři průběhy oteplování (s. 19–22).
-// Tvary řešení jsou standardní řešení rovnice vedení tepla pro poloprostor.
+// Tvary řešení odpovídají rovnicím 14b–d téže zprávy (s. 20), porovnáno s plným textem.
 
 export const ALPHA = 0.016 * 1e-4; // m²/s
 export const YEAR_SECONDS = 365.25 * 86400;
