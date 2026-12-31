@@ -53,3 +53,88 @@ Tabulka 3 obsahuje jednotlivé laboratorní výsledky, tabulka 4 průměrné
 relativní odchylky a jejich 95% intervaly spolehlivosti. Hranice rozsahu
 je fCO2 = 500 mikroatmosfér. Nad ní uvedená formulace vykazovala větší
 rozdíl. Nezaměňovat tento interval s jednou standardní chybou v grafu ALOHA.
+
+INTERAKTIVNÍ POMŮCKA „PŘIDEJTE CO2 NAD VZOREK VODY“
+Připraveno a ověřeno 31. prosince 2026. Druh pomůcky: zjednodušený model.
+Vlastní pomůcka Klimatologie.eu připravená s pomocí AI, kód a data CC BY 4.0.
+
+Co počítá
+Dva vzorky téže mořské vody při stejné teplotě, slanosti a celkové alkalinitě.
+Každý je v rovnováze se vzduchem o zadaném dílčím tlaku CO2 (tlak 1 atm).
+Rozpuštěný CO2 = K0 x fugacita. Hledá se pH, při kterém platí
+alkalinita = [HCO3-] + 2[CO3 2-] + [B(OH)4-] + [OH-] - [H+]
+(Dickson, Sabine a Christian 2007, kapitola 2). pH je na celkové stupnici.
+Výpočet: vzorek-vody.mjs (node vzorek-vody.mjs 340 372 25). Jde o kopii modulu
+webu app/lib/aids/phOceanu.ts bez typových anotací, vytváří ji
+scripts/prepare-ocean-ph-aid.mjs. Shodu hlídá tests/aids/phOceanu.test.mjs.
+
+Konstanty a odkud jsou opsány
+Koeficienty jsou opsány ze zdrojového kódu otevřeného programu PyCO2SYS 1.8.3.4
+(Humphreys a kol. 2022, https://doi.org/10.5194/gmd-15-15-2022, balíček z PyPI
+stažen 31. 12. 2026), který u každého vztahu uvádí původní práci:
+- K0 a oprava na fugacitu: Weiss 1974, Marine Chemistry 2, 203–215,
+  https://doi.org/10.1016/0304-4203(74)90015-2
+- K1 a K2: Lueker, Dickson a Keeling 2000 (viz výše), celková stupnice pH
+- KB: Dickson 1990, Deep-Sea Research 37, 755–766,
+  https://doi.org/10.1016/0198-0149(90)90004-F
+- celkový bor: Uppström 1974, Deep-Sea Research 21, 161–162,
+  https://doi.org/10.1016/0011-7471(74)90074-6
+- KW: Millero 1995, Geochimica et Cosmochimica Acta 59, 661–677,
+  https://doi.org/10.1016/0016-7037(94)00354-O
+DOI těchto prací jsme ověřili dotazem na Crossref. Jejich plné texty ani
+kapitolu 5 příručky Dicksona a kol. 2007 se při přípravě nepodařilo otevřít
+(síťové omezení pracovního prostředí). Koeficienty proto nejsou porovnány
+přímo s tiskem původních prací ani s kontrolními hodnotami příručky. Tuto
+kontrolu je třeba doplnit. Vzorce dávají při slanosti 35 a 25 °C:
+ln K0 = -3,5617, pK1 = 5,8472, pK2 = 8,9660, ln KB = -19,7964.
+
+Nezávislá kontrola
+kontrola-pyco2sys.py spočítá sedm bodů programem PyCO2SYS (volby jsou v záhlaví
+skriptu), výsledek je v pyco2sys-kontrola.csv. Náš výpočet se liší nejvýše
+o 0,0001 pH a 0,2 µmol/kg u hydrogenuhličitanu. K0, K1, K2, KB, celkový bor
+a oprava na fugacitu souhlasí na šest platných číslic.
+
+Zjednodušení
+- KW podle Millera 1995 je na stupnici mořské vody a používáme ho bez převodu
+  na celkovou stupnici (liší se asi o 2 %, vliv na pH pod 0,001).
+- Bez fosforečnanů a křemičitanů, bez volných síranových a fluoridových členů.
+- Okamžitá rovnováha se vzduchem, stálá alkalinita a slanost, žádné proudění
+  ani život v moři.
+- Konstanty K1 a K2 byly laboratorně ověřeny pro fugacitu pod 500 µatm
+  (Lueker a kol. 2000, tab. 4). Posuvník sahá do 560 µatm a nad 500 µatm
+  na to pomůcka upozorní. Program CO2SYS uvádí pro tyto konstanty rozsah
+  teplot 2–35 °C a slaností 19–43. Posuvník teploty má rozsah 20–30 °C.
+
+Vlastnosti vzorku: stanice ALOHA
+aloha-povrch-1988-2007.csv: 198 odběrů z horních 30 m od 31. 10. 1988
+do 21. 12. 2007. Sloupce: číslo plavby, datum, teplota, slanost, celková
+alkalinita, alkalinita přepočtená na slanost 35, pH vypočtené z uhlíku
+a alkalinity a pH změřené barvivem (obojí při teplotě odběru, celková stupnice).
+Zdroj: HOT_surface_CO2.txt, Hawaii Ocean Time-series, J. E. Dore, verze
+z 1. ledna 2026, https://hahana.soest.hawaii.edu/hot/hotco2/hotco2.html.
+Původní server nebyl z pracovního prostředí dostupný. Soubor jsme 31. 12. 2026
+stáhli z nezměněné archivní kopie v repozitáři
+https://github.com/datasets/ocean-ph-hawaii (archive/HOT_surface_CO2.txt,
+SHA-256 4356aa4650188b99f623ac2423e4d5a2af4b189077fd1efd1e2cfd8167161665).
+Zdroj neuvádí licenci a žádá citaci: adapted from Dore a kol. 2009 (viz výše).
+Výběr a převod: node scripts/prepare-ocean-ph-aid.mjs HOT_surface_CO2.txt
+Průměry: alkalinita při slanosti 35 je 2302,7 µmol/kg (směrodatná odchylka 4,7),
+slanost 35,05, teplota 24,87 °C. V pomůcce 2303 µmol/kg, 35 a 25 °C.
+Kontrola souboru proti studii: přímka proložená vypočteným pH má sklon
+-0,00185 ± 0,00018 za rok (Dore a kol. 2009: -0,0019 ± 0,0002), změřeným pH
+-0,00135 ± 0,00023 (studie: -0,0014 ± 0,0002).
+
+Havajská předvolba
+Růst dílčího tlaku CO2 ve vzduchu: 1,68 ± 0,03 µatm za rok (Dore a kol. 2009,
+s. 12236, vzduch nasycený vodní parou při teplotě hladiny). Délka záznamu
+19,14 roku, přírůstek tedy 32 µatm.
+Počáteční hodnotu studie v hlavním textu neuvádí a její doplňkové materiály se
+nepodařilo otevřít. Odhad 340 µatm: roční průměr Mauna Loa 1988 je 351,69 ppm
+v suchém vzduchu (NOAA GML, co2_annmean_mlo.txt, přečteno 31. 12. 2026 z kopie
+https://github.com/datasets/co2-ppm). Ve vzduchu nasyceném vodní parou při
+24,9 °C a slanosti 35 je dílčí tlak 0,9696krát nižší (vztah Weisse a Price
+1980 v PyCO2SYS, https://doi.org/10.1016/0304-4203(80)90024-9), tedy 341 µatm.
+Vypočtený sklon pH: -0,0165 za desetiletí. Při počáteční hodnotě 330–350 µatm,
+teplotě 20–30 °C a růstu 1,65–1,71 µatm za rok vychází -0,0160 až -0,0169.
+Dore a kol. 2009 uvádějí -0,016 ± 0,0003. Jejich přesný postup (tabulka S1)
+jsme nemohli porovnat.
