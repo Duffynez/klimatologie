@@ -60,3 +60,24 @@
 .studyTable :is(th, td) {
   vertical-align: top;
 }
+
+/* Na telefonu určuje šířku sloupce délka jeho textu, nejvýš 10rem, aby se text nelámal po jednom slově. */
+@media (max-width: 700px) {
+  .studyTable,
+  .tableScroll > .table:not(.pathwayTable) {
+    width: max-content;
+    min-width: 100%;
+    max-width: 52rem;
+  }
+
+  .studyTable :is(th, td),
+  .tableScroll > .table:not(.pathwayTable) :is(th, td) {
+    max-width: 10rem;
+    padding-inline: 8px;
+  }
+
+  .studyTable tbody th[scope="row"]:first-child,
+  .tableScroll > .table:not(.pathwayTable) tbody th[scope="row"]:first-child {
+    max-width: 8.5rem;
+  }
+}

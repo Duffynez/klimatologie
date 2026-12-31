@@ -6,8 +6,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/otepleni-evropy";
-const observation = "/pozorovani/gmst";
-const globalArticle = "/projekce/globalni-otepleni";
+const observation = "/pozorovani/gmst/";
+const globalArticle = "/projekce/globalni-otepleni/";
 const ownData = "DATA_Projekce_Otepleni_Evropy_2026";
 const berkeley = "DATA_Berkeley_Earth_LatLong1";
 const berkeleyMethod = "DOI_10_5194_essd_12_3469_2020";
@@ -182,7 +182,7 @@ export function EuropeWarmingProjectionArticle() {
         <p>
           Teplotu vzduchu měří meteorologické stanice ve výšce kolem dvou metrů nad zemí. Jejich údaje se očistí od
           vlivu stěhování stanic a výměny přístrojů a přepočtou se do pravidelné sítě. Postup popisuje
-          oddíl <Link className="text-link" href={`${observation}/#mereni-vzduchu`}>o měření teploty vzduchu</Link> v našem
+          oddíl <Link className="text-link" href={`${observation}#mereni-vzduchu`}>o měření teploty vzduchu</Link> v našem
           článku o pozorování. Pro Evropu jsme použili měsíční síť organizace Berkeley Earth s krokem jednoho stupně
           zeměpisné šířky a délky. <SourceLink id={berkeleyMethod}>(Rohde a Hausfather 2020)</SourceLink> <SourceLink id={berkeley}>(Berkeley Earth, měsíční síť)</SourceLink>
         </p>
@@ -213,7 +213,7 @@ export function EuropeWarmingProjectionArticle() {
         <p>
           O konečné teplotě rozhoduje především to, o kolik se oteplí celý svět. To závisí na množství vypuštěných
           skleníkových plynů a na citlivosti klimatu, jak vysvětluje
-          projekce <Link className="text-link" href={`${globalArticle}/#co-ridi`}>globálního oteplení</Link>. Evropa se
+          projekce <Link className="text-link" href={`${globalArticle}#co-ridi`}>globálního oteplení</Link>. Evropa se
           od světového průměru liší několika vlastnostmi, které její oteplení mění.
         </p>
         <p>
@@ -260,7 +260,7 @@ export function EuropeWarmingProjectionArticle() {
         <p>
           Zadáním výpočtu jsou čtyři scénáře emisí od nízkých po velmi vysoké. Každý předepisuje vývoj skleníkových
           plynů, aerosolů a využití půdy do roku 2100. Scénář je předpoklad a jeho pravděpodobnost se neudává. Podrobně
-          scénáře představuje oddíl <Link className="text-link" href={`${globalArticle}/#pet-scenaru`}>o pěti
+          scénáře představuje oddíl <Link className="text-link" href={`${globalArticle}#pet-scenaru`}>o pěti
           scénářích</Link> v článku o globálním oteplení. <SourceLink id={oneill}>(O’Neill a kol. 2016, abstrakt a oddíl 3)</SourceLink>
         </p>
         <p>
@@ -496,7 +496,7 @@ export function EuropeWarmingProjectionArticle() {
           oddíly. <SourceLink id={meitner}>(Meitner a kol. 2023, tab. 3)</SourceLink>
         </p>
         <p>
-          Článek o <Link className="text-link" href={`${globalArticle}/#cesko`}>globálním oteplení</Link> uvádí pro
+          Článek o <Link className="text-link" href={`${globalArticle}#cesko`}>globálním oteplení</Link> uvádí pro
           západní a střední Evropu při středních emisích 3,4 °C, zatímco zde pro tutéž oblast vychází 3,8 °C. Starší
           číslo vzniklo přímo z modelů, které dosavadní evropské oteplení podhodnocují. Zde je tato část nahrazena
           měřením. <SourceLink id={atlas}>(Atlas IPCC, vlastní výpočet)</SourceLink>

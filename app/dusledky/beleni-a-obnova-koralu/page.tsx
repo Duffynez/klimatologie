@@ -3,6 +3,7 @@ import { CoralBleachingArticle } from "../../components/CoralBleachingArticle";
 import { PageLead } from "../../components/PageLead";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 export const metadata: Metadata = pageMetadata({
   title: "Bělení a obnova korálových útesů",
@@ -20,6 +21,7 @@ export default function CoralBleachingPage() {
         title="Bělení a obnova korálových útesů"
         meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
       <CoralBleachingArticle />
+      <NextSteps section="dusledky" slug="beleni-a-obnova-koralu" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-beleni-a-obnova-koralu">
         ← Zpět na přehled důsledků
       </a>

@@ -6,8 +6,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/hmotnost-svetovych-ledovcu";
-const observation = "/pozorovani/ustup-ledovcu";
-const mechanism = "/mechanismy/hmotnostni-bilance-horskych-ledovcu";
+const observation = "/pozorovani/ustup-ledovcu/";
+const mechanism = "/mechanismy/hmotnostni-bilance-horskych-ledovcu/";
 const rounce = "DOI_10_1126_science_abo1324";
 const rounceSm = "DOI_10_1126_science_abo1324_SM";
 const marzeion = "DOI_10_1029_2019EF001470";
@@ -173,7 +173,7 @@ export function GlacierMassProjectionArticle() {
           změnu jeho objemu. Družicové výškoměry sledují změnu výšky povrchu a gravimetrické družice úbytek
           hmoty podle slábnoucí přitažlivosti. Jak se tyto postupy
           spojují do světového součtu, vysvětluje oddíl
-          o <Link className="text-link" href={`${observation}/#globalni-soucet`}>výpočtu globální změny hmotnosti
+          o <Link className="text-link" href={`${observation}#globalni-soucet`}>výpočtu globální změny hmotnosti
           ledovců</Link>. <SourceLink id={glambie}>(GlaMBIE Team 2025, úvod a Methods)</SourceLink>
         </p>
         <p>
@@ -211,14 +211,14 @@ export function GlacierMassProjectionArticle() {
           nebo se odlomí do moře. Tento rozdíl se nazývá hmotnostní bilance. V teplejším klimatu taje led déle
           do podzimu a výš na ledovci. Místo sněhu také častěji prší. Jak teplota a sněžení mění roční bilanci
           ledovce, vysvětluje
-          článek o <Link className="text-link" href={`${mechanism}/#rocni-bilance`}>hmotnostní bilanci
+          článek o <Link className="text-link" href={`${mechanism}#rocni-bilance`}>hmotnostní bilanci
           horských ledovců</Link>.
         </p>
         <p>
           Ledovec na zápornou bilanci neodpoví hned. Zmenšuje se postupně, dokud jeho plocha neodpovídá
           novému podnebí. Teprve menší ledovec, jehož nejnižší a nejteplejší části
           zmizely, se může dostat do rovnováhy. Jak dlouho tato odezva trvá, ukazuje oddíl
-          o <Link className="text-link" href={`${mechanism}/#test-odezva-cela`}>zpožděné odezvě čela
+          o <Link className="text-link" href={`${mechanism}#test-odezva-cela`}>zpožděné odezvě čela
           ledovce</Link>. Ledovce, které dnes vidíme, jsou proto pro dnešní teplotu příliš velké. Ztratily by
           led, i kdyby se Země už neoteplovala. <SourceLink id={glaciermip3}>(Zekollari, Schuster a kol. 2025, abstrakt)</SourceLink>
         </p>

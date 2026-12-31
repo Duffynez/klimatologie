@@ -14,7 +14,7 @@ export function PhenologyMonitoringArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak se sleduje sezónní vývoj rostlin a živočichů</h2>
+        <h2 id="postup">Jak se sleduje sezónní vývoj rostlin a živočichů</h2>
         <p className="article-prose__intro">
           Standardizované fenologické pozorování je opakované sledování vývojových fází rostlin
           a aktivity živočichů podle společných pravidel. Zjišťuje, kdy se objevují listy,
@@ -224,7 +224,7 @@ export function PhenologyMonitoringArticle() {
           <SourceLink id="DOI_10_3133_ofr20181060">metodika USA-NPN</SourceLink>.
         </p>
 
-        <h2>Nejistoty a ověření pozorování</h2>
+        <h2 id="nejistoty">Nejistoty a ověření pozorování</h2>
         <p>
           Výsledek ovlivňuje rozpoznání fáze, odstup návštěv a výběr sledovaných organismů.
           Datum prvního „ano“ může za skutečným nástupem zaostávat, zvláště při řídkém pozorování.
@@ -291,7 +291,7 @@ export function PhenologyMonitoringArticle() {
           </p>
         </details>
 
-        <h2>Skutečný příklad z Harvard Forest</h2>
+        <h2 id="priklad">Skutečný příklad z Harvard Forest</h2>
         <p>
           Použijeme záznamy tří javorů červených, <em>Acer rubrum</em>, z výzkumné lokality
           Harvard Forest v Massachusetts. Pocházejí z jara 2016 a do databáze USA-NPN je poskytla
@@ -333,7 +333,7 @@ export function PhenologyMonitoringArticle() {
           body „ano“. Oranžová spojnice označuje právě rozmezí, které jsme vypočítali.
         </p>
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" role="region" tabIndex={0} aria-label="Graf návštěv a nástupu rozvinutých listů, vodorovně posuvný">
+          <div className="article-figure__scroll">
             <Image className="article-figure__media" src={`${dataPath}/leaf-onset.png`} width={1800} height={792} unoptimized
               alt="Tři javory přecházejí ze zápisu ne na ano v různých dnech. Rozmezí nástupu je 11.–13. května, 27.–29. dubna a 22.–25. dubna 2016." />
           </div>
@@ -386,7 +386,7 @@ export function PhenologyMonitoringArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Společné definice a opakované návštěvy promění pozorování rostlin a

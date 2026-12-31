@@ -7,7 +7,7 @@ export function PollenAnalysisArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak pylová analýza funguje</h2>
+        <h2 id="postup">Jak pylová analýza funguje</h2>
         <p className="article-prose__intro">
           Pylová analýza je určování a počítání pylových zrn, podle kterých
           zjišťujeme složení vegetace. Pyl uchovaný v usazeninách umožňuje
@@ -61,7 +61,7 @@ export function PollenAnalysisArticle() {
           U každého tak víme, ze které části záznamu pochází.{" "}
           <SourceLink id="WEB_USGS_Palynology_Laboratory">(USGS: terénní odběr a evidence vzorků)</SourceLink>{" "}
           Celý postup odběru a propojení vrstev vysvětluje článek o{" "}
-          <Link href="/metody/sedimentarni-jadra-a-stratigrafie">sedimentárních jádrech a stratigrafii</Link>.
+          <Link href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentárních jádrech a stratigrafii</Link>.
         </p>
         <p>
           Pyl potřebujeme oddělit od hmoty, která jej obklopuje.
@@ -255,7 +255,7 @@ export function PollenAnalysisArticle() {
           <SourceLink id="WEB_USGS_Paleoclimate_Proxies">(USGS: mořské biologické ukazatele)</SourceLink>
         </p>
 
-        <h2>Nejistoty a omezení</h2>
+        <h2 id="nejistoty">Nejistoty a omezení</h2>
         <p>
           Výsledek ovlivňuje množství a doprava pylu, jeho uchování,
           datování i volba dnešních vzorků pro srovnání. Procento pylu
@@ -329,7 +329,7 @@ export function PollenAnalysisArticle() {
           </p>
         </details>
 
-        <h2>Proměna vegetace u jezera Elgygytgyn</h2>
+        <h2 id="priklad">Proměna vegetace u jezera Elgygytgyn</h2>
         <p>
           Použijeme veřejný soubor 19 vzorků ze sedimentárního jádra PG1351.
           Pro souvislou ukázku vybíráme všech 11 vzorků mladšího úseku,
@@ -377,7 +377,7 @@ export function PollenAnalysisArticle() {
           ve všech 11 vzorcích. Starší leží dole, mladší nahoře.
         </p>
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} role="region" aria-label="Pylový diagram, na úzké obrazovce lze posouvat vodorovně">
+          <div className="article-figure__scroll">
           <Image className="article-figure__media" src="/media/pollen/elgygytgyn-pollen.svg"
             width={780} height={680} unoptimized
             alt="Tři pylové křivky za dobu před 144 460 až 117 460 lety. V dolní starší části převládají trávy a pelyňky. V mladší části roste zastoupení bříz zakrslého typu a olší." />
@@ -388,7 +388,7 @@ export function PollenAnalysisArticle() {
             ukazují procenta ze stejné pylové sumy, svislá osa modelové
             stáří v tisících let před rokem 1950. Každý sloupec má stejné
             měřítko 0–100 %. Tři zobrazené podíly dohromady netvoří celý
-            vzorek. Na malé obrazovce lze graf posouvat vodorovně.{" "}
+            vzorek.{" "}
             <SourceLink id="DOI_10_1594_PANGAEA_915749">Data PANGAEA, CC BY 4.0</SourceLink>.
           </figcaption>
         </figure>
@@ -429,7 +429,7 @@ export function PollenAnalysisArticle() {
           </ul>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Pylová zrna uchovávají rozpoznatelné znaky rostlin,

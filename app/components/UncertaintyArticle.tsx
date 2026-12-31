@@ -7,7 +7,7 @@ export function UncertaintyArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak určujeme nejistotu výsledku</h2>
+        <h2 id="postup">Jak určujeme nejistotu výsledku</h2>
         <p className="article-prose__intro">
           Vyčíslení nejistoty popisuje, jak široký rozsah hodnot měřené veličiny
           připouštějí dostupné informace. Přenos nejistoty určuje, jak se nejistoty
@@ -326,7 +326,7 @@ export function UncertaintyArticle() {
           <SourceLink id="DOI_10_5194_essd_15_1597_2023">(Otosaka a kol. 2023, oddíl 3)</SourceLink>
         </p>
 
-        <h2>Spolehlivost odhadu a jeho ověření</h2>
+        <h2 id="nejistoty">Spolehlivost odhadu a jeho ověření</h2>
         <p>
           Výsledek závisí na tom, zda model zahrnul podstatné vlivy,
           správně popsal jejich velikost a zachoval jejich vzájemné vazby.
@@ -380,14 +380,14 @@ export function UncertaintyArticle() {
             Nejistotu stanovení určitého ročního průměru oddělujeme od kolísání
             těchto průměrů mezi roky. Statistické posouzení trendu z časového
             kolísání vysvětluje metoda{" "}
-            <Link href="/metody/analyza-casovych-zmen-a-extremu">analýza časových změn a extrémů</Link>.
+            <Link href="/metody/analyza-casovych-zmen-a-extremu/">analýza časových změn a extrémů</Link>.
             Zde počítáme nejistotu odvozeného teplotního údaje podle modelu
             pozorovacích nejistot HadCRUT5.{" "}
             <SourceLink id="DOI_10_1029_2019jd032361">(rozsah nejistoty HadCRUT5)</SourceLink>
           </p>
         </details>
 
-        <h2>Příklad na globální teplotě roku 2024</h2>
+        <h2 id="priklad">Příklad na globální teplotě roku 2024</h2>
         <p>
           Použijeme veřejné roční soubory HadCRUT.5.2.0.0 ve variantě
           <em> analysis</em>, stažené 30. října 2026. Vybereme všech 200
@@ -488,7 +488,7 @@ export function UncertaintyArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Nejistotu výsledku získáváme z nejistot jeho vstupů a ze vztahu,

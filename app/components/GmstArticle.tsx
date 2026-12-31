@@ -6,7 +6,7 @@ export function GmstArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Co pozorujeme</h2>
+        <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
           Globální teplota u povrchu vyjadřuje, jak se průměrná teplota v blízkosti povrchu Země změnila za
           určitý měsíc nebo rok. Nad pevninou vychází z teploty vzduchu měřené meteorologickými stanicemi, nad
@@ -52,7 +52,7 @@ export function GmstArticle() {
           rozdíly se spojují do mapy a globálního průměru.
         </p>
 
-        <h2>Historie globálního výpočtu</h2>
+        <h2 id="historie">Historie globálního výpočtu</h2>
         <p>
           Teplota vzduchu se na jednotlivých místech zapisovala dávno před vznikem globálního výpočtu.
           Meteorologické stanice se během 19. století rozšířily hlavně v Evropě a Severní Americe. Pozorování nad
@@ -87,7 +87,7 @@ export function GmstArticle() {
           opravené datum nebo lepší informace o stanici se mohou projevit i ve starší části nového vydání dat.
         </p>
 
-        <h2>Co se skutečně měří</h2>
+        <h2 id="co-se-meri">Co se skutečně měří</h2>
         <h3 id="mereni-vzduchu">Nad pevninou</h3>
         <p>
           Meteorologická stanice měří teplotu okolního vzduchu v ochranném krytu, který omezuje přímé sluneční
@@ -296,7 +296,7 @@ export function GmstArticle() {
           výpočet globální nejistoty krok za krokem.
         </p>
 
-        <h2>Zveřejňovaná data</h2>
+        <h2 id="data">Zveřejňovaná data</h2>
         <p>
           Níže jsou čtyři pravidelně používané globální produkty. Každý uvádí měsíční nebo roční rozdíly ve
           stupních Celsia, ale používá vlastní referenční období a vlastní způsob práce s prázdnými oblastmi.
@@ -437,7 +437,7 @@ export function GmstArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll" tabIndex={0} aria-label="Vodorovně posuvný graf globální teploty">
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/gmst/c3s-global-temperature-datasets-1850-2025.png"
@@ -550,7 +550,7 @@ export function GmstArticle() {
           <p>Jak venkovní teplota určuje spotřebu energie v domácnostech, sleduje článek <Link href="/dusledky/vytapeni-a-chlazeni-domu/">Vytápění a chlazení domů</Link>.</p>
         </aside>
 
-        <h2>Prameny, data a licence</h2>
+        <h2 id="prameny">Prameny, data a licence</h2>
         <p><SourceLink id="WEB_nsstc_uah_edu_Index_of_data_msu_9b9f4900">UAH TLS v6.1</SourceLink>: globální měsíční teploty spodní stratosféry pro společný graf kolem Pinatuba. <a href="/data/pinatubo/provenance.json">Verze, původ a přepočet obou datových řad</a>.</p>
         <div className="article-source-groups">
           <section>

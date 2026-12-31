@@ -7,7 +7,7 @@ export function PhotogrammetryArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak ze snímků určíme výšku povrchu</h2>
+        <h2 id="postup">Jak ze snímků určíme výšku povrchu</h2>
         <p className="article-prose__intro">
           Fotogrammetrie je metoda určování polohy, tvaru a rozměrů předmětů
           z fotografických snímků. Když stejné místo zachytíme z různých směrů,
@@ -25,7 +25,7 @@ export function PhotogrammetryArticle() {
           světlocitlivé prvky zaznamenají dopadající světlo a elektronika z jejich
           odezvy vytvoří číselný obraz. Každý jeho drobný prvek, pixel, popisuje
           jas v určité části snímku. Tento vznik obrazu podrobněji vysvětluje
-          článek o <Link href="/metody/opticke-a-multispektralni-snimkovani">optickém snímkování</Link>.
+          článek o <Link href="/metody/opticke-a-multispektralni-snimkovani/">optickém snímkování</Link>.
           Podobně pracuje i snímač družice Landsat 8, v němž světlo uvolní elektrony
           a elektronika převede jejich signál na čísla.{" "}
           <SourceLink id="DOI_10_3390_rs61110286">(Knight a Kvaran 2014, oddíl 2.1)</SourceLink>{" "}
@@ -215,7 +215,7 @@ export function PhotogrammetryArticle() {
           <SourceLink id="DOI_10_5194_tc_7_877_2013">(Huss 2013, oddíly 1 a 5)</SourceLink>
         </p>
         <p>
-          Sledování celého ledovce se tím doplňuje s <Link href="/metody/terenni-mereni-bilance-ledovcu">terénním měřením bilance</Link>.
+          Sledování celého ledovce se tím doplňuje s <Link href="/metody/terenni-mereni-bilance-ledovcu/">terénním měřením bilance</Link>.
           Měřicí tyče a sněhové sondy zachycují přírůstky a úbytky na vybraných
           místech, výškové modely poskytují prostorový obraz změny.
           Led zároveň proudí, a tak se výška na jednom místě mění také tím,
@@ -267,7 +267,7 @@ export function PhotogrammetryArticle() {
           <SourceLink id="DOI_10_1038_s41586_021_03436_z">(Hugonnet a kol. 2021)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňuje rozpoznatelnost povrchu, geometrie snímkování
           a připojení k souřadnicím. Ověření využívá body vynechané
@@ -328,7 +328,7 @@ export function PhotogrammetryArticle() {
           </p>
         </details>
 
-        <h2>Příklad: změna části ledovce Scott Turnerbreen</h2>
+        <h2 id="priklad">Příklad: změna části ledovce Scott Turnerbreen</h2>
         <p>
           Použijeme dva výškové modely z leteckých stereosnímků Norského
           polárního institutu. Zachycují okolí Longyearbyenu na Špicberkách.
@@ -359,9 +359,9 @@ export function PhotogrammetryArticle() {
           mapě označuje pokles povrchu, modrá jeho vzestup. Silný černý rámeček
           vymezuje plochu, pro kterou budeme počítat objem.
         </p>
-        <figure className="article-figure">
-          <div style={{ overflowX: "auto" }} tabIndex={0} role="region" aria-label="Mapa změny výšky na Scott Turnerbreen">
-          <Image src="/media/photogrammetry/scott-turnerbreen-change.png" width={1368} height={1260} unoptimized style={{ minWidth: "34rem" }}
+        <figure className="article-figure article-figure--scroll-mobile">
+          <div className="article-figure__scroll">
+          <Image src="/media/photogrammetry/scott-turnerbreen-change.png" width={1368} height={1260} unoptimized
             alt="Mapa výškových rozdílů na Scott Turnerbreen. Uvnitř vybraného čtverce převažuje pokles přibližně o 10 až 25 metrů. Tenká čára ukazuje hranici ledovce v roce 1990." />
           </div>
           <figcaption>
@@ -457,7 +457,7 @@ export function PhotogrammetryArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Různé pohledy na stejný bod umožňují určit jeho polohu v prostoru. Z husté

@@ -7,7 +7,7 @@ export function QualityHomogenizationArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak získáme srovnatelný klimatický záznam</h2>
+        <h2 id="postup">Jak získáme srovnatelný klimatický záznam</h2>
         <p className="article-prose__intro">
           Kontrola kvality prověřuje naměřené údaje a označuje hodnoty podezřelé
           z chyby. Homogenizace hledá a upravuje dlouhodobé posuny vzniklé změnou
@@ -60,7 +60,7 @@ export function QualityHomogenizationArticle() {
           z pevniny, jejichž délka i úplnost se mezi stanicemi liší. V tomto kroku
           tedy už pracujeme se sestavenými měsíčními hodnotami. Vznik samotného
           teplotního měření vysvětluje článek o{" "}
-          <Link href="/metody/odporova-termometrie-a-termistory">odporové termometrii</Link>.{" "}
+          <Link href="/metody/odporova-termometrie-a-termistory/">odporové termometrii</Link>.{" "}
           <SourceLink id="DOI_10_1175_jcli_d_18_0094_1">(vznik GHCN-M v4)</SourceLink>
         </p>
 
@@ -336,7 +336,7 @@ export function QualityHomogenizationArticle() {
           <SourceLink id="WEB_NOAA_Carbon_Cycle_Greenhouse_Gases_NOAA_Global_Monito_66691a03">(NOAA: měření a zpracování Mauna Loa)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek závisí hlavně na dostupnosti vhodných sousedů, délce společných
           měření a velikosti místního posunu. Krátké úseky a změny společné celé
@@ -400,7 +400,7 @@ export function QualityHomogenizationArticle() {
           </p>
         </details>
 
-        <h2>Příklad: kontrola a úpravy teplot v Ruzyni</h2>
+        <h2 id="priklad">Příklad: kontrola a úpravy teplot v Ruzyni</h2>
         <p>
           Použijeme stanici Ruzyně, označenou v GHCN-M jako
           <strong> EZM00011518</strong>. Vybereme leden 1961 až prosinec 2020
@@ -469,7 +469,7 @@ export function QualityHomogenizationArticle() {
           </ul>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Kontrola kvality určuje, které jednotlivé údaje vyžadují vyřazení

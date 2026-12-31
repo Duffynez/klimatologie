@@ -6,7 +6,7 @@ export function PrecipitationArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Co pozorujeme</h2>
+        <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
           Srážkový úhrn udává, jak vysoká vrstva vody dopadla za určenou dobu na vodorovnou plochu. Měří se v
           milimetrech a vždy k němu patří místo a délka intervalu: například hodina, den, měsíc nebo rok. Jeden milimetr
@@ -55,7 +55,7 @@ export function PrecipitationArticle() {
           </figcaption>
         </figure>
 
-        <h2>Historie měření</h2>
+        <h2 id="historie">Historie měření</h2>
         <p>
           V pražském Klementinu byly srážky zapisovány už v roce 1752, pravidelné a spolehlivé denní měření však začíná
           1. května 1804. Klementinský archiv tak ukazuje i praktický rozdíl mezi prvním dochovaným údajem a souvislým
@@ -79,7 +79,7 @@ export function PrecipitationArticle() {
           <SourceLink id="DOI_10_5067_gpm_imerg_3b_hh_07">katalog IMERG Final V07</SourceLink>
         </p>
 
-        <h2>Jak se srážky měří</h2>
+        <h2 id="jak-se-meri">Jak se srážky měří</h2>
         <h3 id="srazkomery">Sběrný a váhový srážkoměr</h3>
         <p>
           Sběrný srážkoměr zachytí vodu nálevkou se známou plochou a pozorovatel změří její objem. Denní úhrn odpovídá
@@ -172,7 +172,7 @@ export function PrecipitationArticle() {
           v odhadu chybět nebo být zachycená nepřesně.
         </p>
 
-        <h2>Jak vzniká zveřejněný záznam</h2>
+        <h2 id="vznik-zaznamu">Jak vzniká zveřejněný záznam</h2>
         <h3>1. Přístroj uloží přírůstky nebo celkový úhrn</h3>
         <p>
           Ručně odečítaná stanice obvykle hlásí součet za den. Automatický přístroj ukládá jednotlivá překlopení nebo
@@ -234,7 +234,7 @@ export function PrecipitationArticle() {
           <SourceLink id="DOI_10_1038_s41597_023_02238_4">Pritchard et al., 2023</SourceLink>
         </p>
 
-        <h2>Zveřejňovaná data</h2>
+        <h2 id="data">Zveřejňovaná data</h2>
         <p>
           Následující soubory nejsou vzájemnými kopiemi. Každý odpovídá jiné kombinaci prostoru, časového kroku a účelu.
           Odkazy vedou na původní dokumentaci a stažení.
@@ -332,7 +332,7 @@ export function PrecipitationArticle() {
           </section>
         </div>
 
-        <h2>Celkové roční úhrny nad pevninou</h2>
+        <h2 id="rocni-uhrny">Celkové roční úhrny nad pevninou</h2>
         <p>
           HadEX3 označuje celkový roční úhrn z mokrých dnů zkratkou PRCPTOT. Graf níže porovnává čtyři generace globálních
           pozemních souborů. Každá čára je plošně vážená odchylka od průměru let 1961–1990, nikoli množství vody na celé
@@ -383,7 +383,7 @@ export function PrecipitationArticle() {
           </figcaption>
         </figure>
 
-        <h2>Nejvyšší jednodenní úhrny</h2>
+        <h2 id="jednodenni-uhrny">Nejvyšší jednodenní úhrny</h2>
         <p>
           Ukazatel Rx1day vybírá z každého roku jediný nejvyšší denní úhrn. Neříká, jak často silně pršelo ani kolik vody
           spadlo za celý rok. Umožňuje však porovnávat stejnou, přesně definovanou část denního záznamu na tisících stanic.{" "}
@@ -437,7 +437,7 @@ export function PrecipitationArticle() {
           </figcaption>
         </figure>
 
-        <h2>Hodinové a několikahodinové srážky</h2>
+        <h2 id="hodinove-srazky">Hodinové a několikahodinové srážky</h2>
         <p>
           Krátké přívalové srážky vyžadují automatický záznam. GSDR-I vychází z hodinových měření 18 591 stanic, ale jejich
           délka a úplnost jsou velmi nerovnoměrné. Dlouhé záznamy se soustřeďují do Evropy, Severní Ameriky, východní Asie
@@ -471,7 +471,7 @@ export function PrecipitationArticle() {
           <SourceLink id="DOI_10_1038_s41558_018_0245_3">Guerreiro et al., 2018</SourceLink>
         </p>
 
-        <h2>Srovnání dat</h2>
+        <h2 id="srovnani">Srovnání dat</h2>
         <p>
           Celkové množství srážek lze porovnávat v GPCC, GPCP, GHCN-Daily, E-OBS a HadEX3, pokud se sjednotí oblast,
           období a délka intervalu. Nad pevninou se produkty opírají z velké části o stejné národní stanice, liší se však
@@ -547,7 +547,7 @@ export function PrecipitationArticle() {
 
         <p>Kde má srážek při dalším oteplení přibývat a kde ubývat, ukazuje projekce <Link href="/projekce/rozlozeni-srazek/">Kde ve světě bude s oteplováním přibývat srážek a kde ubývat?</Link> Nejvyšším denním úhrnům se věnuje projekce <Link href="/projekce/nejdestivejsi-den/">Kolik může ve střední Evropě napršet za nejdeštivější den roku?</Link></p>
 
-        <h2>Prameny, data a licence</h2>
+        <h2 id="prameny">Prameny, data a licence</h2>
         <p>Britský případ: <SourceLink id="DOI_10_1038_s41598_019_39306_y">Oueslatiová, Yiou a Jézéquelová (2019), rozbor ledna 2014</SourceLink>. Plný text a doplněk obsahují porovnání s E-OBS a oběma reanalýzami.</p>
         <p>
           K odborným pracím uvádíme veřejný plný text bez předplatného. Pokud má práce DOI, odkazujeme i na něj. U studie Gu a Adlera je veřejnou

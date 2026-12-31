@@ -7,7 +7,7 @@ export function SpatialAveragesArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak z měření sestavíme mapu a průměr území</h2>
+        <h2 id="postup">Jak z měření sestavíme mapu a průměr území</h2>
         <p className="article-prose__intro">
           Prostorové zpracování přiřazuje měřeným údajům místo a skládá je do mapy
           sledované veličiny. Plošné průměrování pak spojuje hodnoty z této mapy
@@ -34,7 +34,7 @@ export function SpatialAveragesArticle() {
           začíná v roce 1850, přičemž dostupné stanice se v čase mění.
           Část záznamů přebírá už s úpravami změn stanoviště či měření od národních
           služeb a výzkumných týmů. Přípravu takových vstupů rozebírá článek o{" "}
-          <Link href="/metody/kontrola-kvality-a-homogenizace">kontrole kvality a homogenizaci</Link>.{" "}
+          <Link href="/metody/kontrola-kvality-a-homogenizace/">kontrole kvality a homogenizaci</Link>.{" "}
           <SourceLink id="DOI_10_1029_2019jd032352">(původ a příprava staničních údajů)</SourceLink>
         </p>
 
@@ -300,7 +300,7 @@ export function SpatialAveragesArticle() {
           <SourceLink id="DOI_10_1029_2019jd032361">(varianty HadCRUT5)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření výsledku</h2>
+        <h2 id="nejistoty">Nejistoty a ověření výsledku</h2>
         <p>
           Výsledek nejvíce ovlivňuje pokrytí území, kvalita vstupů a způsob
           odhadu v mezerách. Osborn a kol. porovnali dvě prostorová uspořádání
@@ -353,7 +353,7 @@ export function SpatialAveragesArticle() {
           </p>
         </details>
 
-        <h2>Příklad na šestnácti buňkách nad Evropou</h2>
+        <h2 id="priklad">Příklad na šestnácti buňkách nad Evropou</h2>
         <p>
           Spočítáme průměr anomálií CRUTEM5 za leden 2024 pro buňky mezi
           45° a 65° severní šířky a mezi 5° a 25° východní délky.
@@ -457,7 +457,7 @@ export function SpatialAveragesArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Prostorové zpracování spojuje místní údaje do mapy. Plošný průměr

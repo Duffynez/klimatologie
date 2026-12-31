@@ -9,7 +9,7 @@ export function AbsorptionSpectroscopyArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak absorpční spektroskopie měří složení vzduchu</h2>
+        <h2 id="postup">Jak absorpční spektroskopie měří složení vzduchu</h2>
         <p className="article-prose__intro">
           Absorpční spektroskopie plynů je metoda, která určuje složení plynné směsi podle toho,
           jak pohlcuje světlo různých vlnových délek.{" "}
@@ -111,7 +111,7 @@ export function AbsorptionSpectroscopyArticle() {
           popisují tento postup u souboru laboratorních a terénních analyzátorů.
         </p>
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} role="region" aria-label="Schéma měření CRDS, na malé obrazovce posuvné">
+          <div className="article-figure__scroll">
             <Image src="/media/absorption-spectroscopy/crds-principle.svg" alt="Laser, zrcadla a detektor. Schéma ukazuje opakovaný průchod světla vzorkem a rychlejší pokles signálu při absorpci CO₂." width={1000} height={510} className="article-figure__media" unoptimized />
           </div>
           <figcaption>
@@ -293,7 +293,7 @@ export function AbsorptionSpectroscopyArticle() {
           CRDS místo toho vyhodnocuje dobu slábnutí světla v dutině.{" "}
           <SourceLink id="WEB_NIST_Greenhouse_Gas_Measurement">NIST</SourceLink> porovnává
           tato optická měření s dalšími způsoby sledování plynů. U{" "}
-          <Link href="/metody/plynova-chromatografie">plynové chromatografie</Link> se
+          <Link href="/metody/plynova-chromatografie/">plynové chromatografie</Link> se
           složky směsi nejprve fyzicky oddělí. Spektroskopie je rozlišuje podle absorpčního spektra.
         </p>
 
@@ -332,7 +332,7 @@ export function AbsorptionSpectroscopyArticle() {
           <SourceLink id="DOI_10_5194_amt_10_549_2017">(význam družicového XCO₂)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření výsledků</h2>
+        <h2 id="nejistoty">Nejistoty a ověření výsledků</h2>
         <p>
           Výsledek ovlivňuje stav vzorku, vodní pára, teplota a tlak komory i přiřazení
           referenčních hodnot. U vybrané čáry CO₂ záleží také na izotopovém složení.
@@ -373,7 +373,7 @@ export function AbsorptionSpectroscopyArticle() {
           </p>
         </details>
 
-        <h2>Příklad výpočtu z osmi měření</h2>
+        <h2 id="priklad">Příklad výpočtu z osmi měření</h2>
         <p>
           <SourceLink id="2021_NOAA_CO2_Analysis">Tabulka A1 metodiky NOAA</SourceLink> zachycuje
           osm opakovaných rozborů jednoho vzorku z 24. ledna 2017.
@@ -382,7 +382,7 @@ export function AbsorptionSpectroscopyArticle() {
           První rozbor vzorku je v tabulce mezi těmito dvěma měřeními reference:
         </p>
         <figure className="article-figure">
-          <div className="article-figure__scroll" tabIndex={0} role="region" aria-label="První tři odezvy z tabulky NOAA">
+          <div className="article-figure__scroll">
             <table className="article-data-table">
               <caption>Odezvy Sig v tabulce A1. Všechny jsou ve společných přístrojových jednotkách.</caption>
               <thead><tr><th>Čas v záznamu</th><th>Měřený plyn</th><th>Odezva</th></tr></thead>
@@ -418,7 +418,7 @@ export function AbsorptionSpectroscopyArticle() {
           potřeba připočíst ostatní izotopové podoby, jak bylo vysvětleno výše.
         </p>
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} role="region" aria-label="Graf osmi měření CO₂, na malé obrazovce posuvný">
+          <div className="article-figure__scroll">
             <Image src={`${dataPath}/repeat-measurements.png`} alt="Osm výsledků pro izotopovou podobu 626 mezi 386,725 a 386,733 ppm a vodorovná čára jejich průměru 386,728 ppm." width={1800} height={900} className="article-figure__media" unoptimized />
           </div>
           <figcaption>
@@ -458,7 +458,7 @@ export function AbsorptionSpectroscopyArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Plyny pohlcují světlo na charakteristických vlnových délkách. Absorpční

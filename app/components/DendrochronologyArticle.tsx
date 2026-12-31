@@ -7,7 +7,7 @@ export function DendrochronologyArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak čteme čas a růst v letokruzích</h2>
+        <h2 id="postup">Jak čteme čas a růst v letokruzích</h2>
         <p className="article-prose__intro">
           Dendrochronologie je metoda určování stáří a zkoumání růstu dřeva podle
           letokruhů. Jednotlivým přírůstkům přiřazuje kalendářní roky a umožňuje
@@ -248,7 +248,7 @@ export function DendrochronologyArticle() {
           jejichž vznik a prostorové skládání vysvětluje článek o{" "}
           <Link href="/pozorovani/gmst/#mereni-vzduchu">globální teplotě u povrchu</Link>.
           Jiný přírodní archiv představují{" "}
-          <Link href="/metody/sedimentarni-jadra-a-stratigrafie">sedimentární jádra</Link>,
+          <Link href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentární jádra</Link>,
           u nichž se časová osa obvykle sestavuje z datovacích opěrných bodů.
           Letokruhy umožňují při zachovaném a ověřeném ročním sledu přiřazovat
           přírůstky přímo ke kalendářním rokům.{" "}
@@ -280,13 +280,13 @@ export function DendrochronologyArticle() {
           zjišťuje poměry různých hmotnostních variant atomů.
           Datování přitom těmto rozborům poskytuje stejnou roční časovou osu.
           Obdobné spojení růstových vrstev a chemického rozboru využívá
-          v tropickém oceánu <Link href="/metody/koralova-sclerochronologie">korálová sclerochronologie</Link>.{" "}
+          v tropickém oceánu <Link href="/metody/koralova-sclerochronologie/">korálová sclerochronologie</Link>.{" "}
           <SourceLink id="DOI_10_1016_j_quascirev_2013_04_008">(Briffa a kol. 2013)</SourceLink>{" "}
           <SourceLink id="WEB_NCEI_ITRDB">(NOAA: typy letokruhových dat)</SourceLink>{" "}
           <SourceLink id="WEB_NCAR_Coral_Geochemistry_2023">(Lawmanová a NCAR 2023, korálové archivy)</SourceLink>
         </p>
 
-        <h2>Nejistoty a kontrola výsledku</h2>
+        <h2 id="nejistoty">Nejistoty a kontrola výsledku</h2>
         <p>
           Výsledek ovlivňuje správné datování, výběr stromů, odstranění
           věkového průběhu i proměnlivost vztahu růstu ke klimatu.
@@ -333,7 +333,7 @@ export function DendrochronologyArticle() {
           </p>
         </details>
 
-        <h2>Příklad: porovnání dvou záznamů z Jamalu</h2>
+        <h2 id="priklad">Příklad: porovnání dvou záznamů z Jamalu</h2>
         <p>
           Vezmeme první dva záznamy ze zveřejněného souboru lokality YAD
           na Jamalu, označené YAD011 a YAD021. Pocházejí z modřínu sibiřského.
@@ -419,7 +419,7 @@ export function DendrochronologyArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Letokruhy spojují zachované dřevo s konkrétními roky. Porovnání více stromů

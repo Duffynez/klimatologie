@@ -79,16 +79,22 @@ Tento příkaz nejprve znovu vytvoří produkční build (`pnpm build`) a potom 
 
 `tests/site-integrity.test.mjs` kontroluje celý sestavený web najednou:
 
-- každý vnitřní odkaz a každá kotva ve všech stránkách vede na existující stránku, soubor a `id`, včetně odkazů `/zdroje#ID`;
+- každý vnitřní odkaz a každá kotva ve všech stránkách vede na existující stránku, soubor a `id`, včetně odkazů `/zdroje/#ID`;
 - `public/sitemap.xml` odpovídá sestaveným stránkám. Každá adresa ze sitemapy existuje a každá sestavená stránka v sitemapě je. Záměrné výjimky, například přesměrování `/dusledky/povoden-v-krnove/` a chybová stránka, vyjmenovává seznam `pagesOutsideSitemap` na začátku souboru.
 
 `tests/accessibility.test.mjs` kontroluje odkaz „Přeskočit na obsah“ a jeho cíl, pravidlo pro omezený pohyb, kontrast barev `--coral`, `--source-book` a `--source-politics`, název značky v hlavičce, filtry Historie bez odlišného `aria-label` a jedinečné názvy oblastí `region` v článcích Mechanismů.
+
+`tests/dark-mode.test.mjs` kontroluje nad zdrojovým CSS tmavou sadu barev: že každá barevná proměnná palety má tmavou hodnotu, že textové barvy mají v tmavé sadě na všech plochách kontrast aspoň 4,5 : 1, že tmavý režim zapíná jediný blok v `app/globals.css`, že obrázky článků zůstávají na světlé kartě a že v souborech CSS nepřibývají pevné barvy mimo paletu.
 
 `tests/start-here.test.mjs` kontroluje stránku `/zacnete-tady/`: počet cest a kroků, že každý krok vede na hotový článek se stejným názvem, že cesty pokrývají všech pět odborných sekcí a že na stránku vede odkaz z úvodní stránky a z patičky.
 
 `tests/site-search.test.mjs` kontroluje hledání přes celý web: čisté funkce hledání (diakritika, tvary slov, pořadí výsledků), shodu `app/data/searchHeadings.json` s nadpisy v článcích, existenci všech adres a kotev z indexu v sestavení, stránku `/hledat/` a odkaz „Hledat“ v hlavičce. Když test hlásí zastaralý soubor nadpisů, spusťte `node scripts/build-search-index.mjs` a změněný JSON přidejte do commitu. Skript nepotřebuje sestavený web a běží pod sekundu.
 
+`tests/next-steps.test.mjs` kontroluje blok „Kam dál“ na konci článků: shodu `app/data/articleTextLinks.json` s odkazy v textu článků, přítomnost právě jednoho bloku aspoň s jednou skupinou v každém článku pěti sekcí, štítky a pořadí skupin, nejvýš čtyři odkazy ve skupině, existenci cílových článků a umístění bloku před odkazem zpět. Když test hlásí zastaralý soubor vazeb, spusťte `node scripts/build-article-links.mjs` a změněný JSON přidejte do commitu.
+
 `tests/chain-links.test.mjs` kontroluje odkazy v řetězci sekcí. Počítá jen odkazy uvnitř `<main>` článku. Hlídá, že na každou projekci a každý důsledek vede odkaz z textu jiného článku a že počet pozorování a mechanismů s odkazem do Projekcí, projekcí s odkazem do Důsledků a důsledků s odkazem do Projekcí neklesne pod dosažený stav zapsaný v testu.
+
+`tests/trailing-slash.test.mjs` kontroluje koncová lomítka vnitřních odkazů. V sestaveném webu nesmí žádný odkaz vést na stránku adresou bez lomítka; záměrné výjimky vyjmenovává seznam `allowedWithoutSlash` na začátku souboru. Zdrojové soubory kontroluje spuštěním `node scripts/fix-trailing-slashes.mjs --check`. Když test selže, spusťte stejný skript s přepínačem `--write` a adresy, které vypíše k ruční kontrole, opravte v kódu.
 
 Testy nejsou náhradou odborné kontroly. Mohou potvrdit přítomnost citace, ale ne to, že studie skutečně podporuje větu.
 
@@ -103,7 +109,7 @@ pnpm test
 
 `pnpm test` už build obsahuje. Samostatný `pnpm build` má smysl při diagnostice nebo když potřebujete pouze export.
 
-Po přidání článku nebo po změně nadpisů oddílů spusťte před těmito kontrolami `node scripts/build-search-index.mjs`, který obnoví `app/data/searchHeadings.json` pro stránku `/hledat/`.
+Po přidání článku nebo po změně nadpisů oddílů spusťte před těmito kontrolami `node scripts/build-search-index.mjs`, který obnoví `app/data/searchHeadings.json` pro stránku `/hledat/`. Po přidání článku nebo po změně odkazů mezi články spusťte také `node scripts/build-article-links.mjs`, který obnoví `app/data/articleTextLinks.json` pro blok „Kam dál“.
 
 Stejné čtyři kontroly spouští i workflow na GitHubu u každého pull requestu a před každým nasazením (oddíl 7). Místní spuštění chybu odhalí dřív, než nasazení zastaví.
 
@@ -139,9 +145,23 @@ Každou uživatelsky viditelnou změnu zkontrolujte v prohlížeči.
 - obrázky, popisky, zdrojové karty a tlačítka se vejdou;
 - nevzniká vodorovný posun celé stránky.
 
+### Tmavý režim
+
+Web se v zařízení s tmavým nastavením zobrazí v tmavé sadě barev ([docs/ARCHITECTURE.md, oddíl 10](ARCHITECTURE.md#paleta-a-tmavý-režim)). Každý nový nebo změněný článek, graf a komponentu proto zkontrolujte také v tmavém režimu. V prohlížeči ho zapnete v nástrojích pro vývojáře (Rendering, „Emulate CSS media feature prefers-color-scheme“), v Playwrightu volbou `colorScheme: "dark"` v kontextu.
+
+- text je všude čitelný: žádný tmavý text na tmavé ploše ani světlý text na světlé ploše;
+- graf, ilustrace a fotografie leží na světlé kartě s okrajem a mají stejné barvy jako ve světlém režimu, legenda zůstává čitelná;
+- graf SVG s průhledným pozadím má pod sebou bílou plochu. Obrázek mimo `.article-prose` a `.article-figure__media` ji sám nedostane a potřebuje třídu `light-island` na obalu;
+- interaktivní pomůcka s vlastními barvami je celá na světlém ostrově, nebo bere všechny barvy z proměnných palety;
+- tabulky, rozbalovací bloky, vzorce a zvýrazněné rámečky nemají bílé ani téměř bílé pozadí;
+- stisknutá tlačítka, fokus a najetí myší jsou vidět;
+- světlý režim se úpravou nezměnil.
+
+Kontrast v tmavém režimu ověřte nástrojem axe-core (pravidlo `color-contrast`) nad stránkou otevřenou s `colorScheme: "dark"`. Pevnou barvu v CSS modulu nahraďte proměnnou, jinak neprojde `tests/dark-mode.test.mjs`.
+
 ### Zdroje
 
-U každého nového či změněného zdroje ověřte kartu na `/zdroje#ID`:
+U každého nového či změněného zdroje ověřte kartu na `/zdroje/#ID`:
 
 - správné bibliografické údaje;
 - správnou barevnou kategorii;
@@ -159,7 +179,7 @@ Produkce nemůže spoléhat na běžící Node server. Proto:
 - vzdálená optimalizace obrázků je vypnutá;
 - vyhledávání ve zdrojích probíhá pouze v prohlížeči;
 - nová adresa musí být dostupná jako soubor statického exportu;
-- koncové lomítko adres je součástí konfigurace.
+- koncové lomítko adres je součástí konfigurace. Vnitřní odkazy se proto píší s lomítkem (`/metody/x/`, `/zdroje/#ID`), jinak je GitHub Pages přesměrovává kódem 301. Pravidlo popisuje [ARCHITECTURE.md, oddíl Vnitřní adresy](ARCHITECTURE.md#vnitřní-adresy).
 
 ## 7. Nasazení na GitHub Pages
 

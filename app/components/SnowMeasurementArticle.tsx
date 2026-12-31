@@ -11,7 +11,7 @@ export function SnowMeasurementArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak měříme zásobu vody ve sněhu</h2>
+        <h2 id="postup">Jak měříme zásobu vody ve sněhu</h2>
         <p className="article-prose__intro">
           Terénní měření sněhu zjišťuje výšku sněhové pokrývky, její hustotu
           a množství vody, které obsahuje. Výšku odečteme měřicí tyčí nebo
@@ -240,7 +240,7 @@ export function SnowMeasurementArticle() {
           Společné záznamy výšky a vodní hodnoty ukazují, jak se mění sněhová
           zásoba a jak se pokrývka zhutňuje. Změna zásoby mezi návštěvami je
           výsledkem sněžení, tání a odtoku vody, výparu i přenosu sněhu větrem.
-          Měření proto navazuje na <Link href="/metody/srazkomery-a-disdrometry">srážkoměry
+          Měření proto navazuje na <Link href="/metody/srazkomery-a-disdrometry/">srážkoměry
           a disdrometry</Link>. Dlouhodobé výsledky shrnuje článek
           o <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#vodni-hodnota">sněhové pokrývce a permafrostu</Link>.{" "}
           <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, kapitola 2 a oddíl 3.6.1)</SourceLink>
@@ -253,7 +253,7 @@ export function SnowMeasurementArticle() {
           Sněhoměrné trasy poskytují přímá měření SWE, s nimiž se odhady porovnávají.
           Ze soustavných rozdílů se určují opravy nadhodnocení či podhodnocení.
           Terénní hodnoty současně slouží k vyhodnocení shody výsledného produktu
-          s měřením. Družicový princip vysvětluje <Link href="/metody/pasivni-mikrovlnna-radiometrie">pasivní
+          s měřením. Družicový princip vysvětluje <Link href="/metody/pasivni-mikrovlnna-radiometrie/">pasivní
           mikrovlnná radiometrie</Link>.
         </p>
         <p>
@@ -263,7 +263,7 @@ export function SnowMeasurementArticle() {
           <SourceLink id="DOI_10_1002_grl_50193">(Laxon a kol. 2013)</SourceLink>{" "}
           Na <Link href="/pozorovani/ustup-ledovcu/#terenni-bilance">horských
           ledovcích</Link> se výška zimního sněhu pomocí hustoty převádí na
-          přírůstek hmotnosti. Na něj navazuje <Link href="/metody/terenni-mereni-bilance-ledovcu">terénní
+          přírůstek hmotnosti. Na něj navazuje <Link href="/metody/terenni-mereni-bilance-ledovcu/">terénní
           měření bilance ledovců</Link>, které zahrnuje i úbytek sněhu a ledu během roku.{" "}
           <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, kapitola 3)</SourceLink>
         </p>
@@ -356,7 +356,7 @@ export function SnowMeasurementArticle() {
           odběrů pak umožňují opakovat převod hustoty na vodní hodnotu.
         </p>
 
-        <h2>Nejistoty a omezení</h2>
+        <h2 id="nejistoty">Nejistoty a omezení</h2>
         <p>
           Výsledek závisí na úplnosti vzorku, jeho objemu, vážení a určení
           tloušťky. Pro větší území je podstatné i rozmístění odběrů.
@@ -452,7 +452,7 @@ export function SnowMeasurementArticle() {
           </p>
         </details>
 
-        <h2>Skutečný profil: 12 cm sněhu nad mořským ledem</h2>
+        <h2 id="priklad">Skutečný profil: 12 cm sněhu nad mořským ledem</h2>
         <p>
           Výpočet ukážeme na profilu změřeném při expedici MOSAiC
           <strong> 2. prosince 2019</strong>. Čtyři odběry pokrývají celých
@@ -500,7 +500,7 @@ export function SnowMeasurementArticle() {
           liší, jak ukazuje graf.
         </p>
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} aria-label="Posouvatelný graf hustoty a vodní hodnoty sněhu">
+          <div className="article-figure__scroll">
             <Image className="article-figure__media" src="/media/snow-measurements/snow-profile.png"
               alt="Čtyři intervaly sněhu od povrchu k ledu mají hustoty 174, 218, 288 a 270 kg na metr krychlový. Jejich vodní hodnoty jsou 5,22, 6,54, 8,64 a 8,10 mm, dohromady 28,5 mm."
               width={1600} height={1120} sizes="(max-width: 900px) 780px, 900px" unoptimized />
@@ -556,7 +556,7 @@ export function SnowMeasurementArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Výška sněhu určuje objem pokrývky a hustota říká, kolik hmotnosti v něm je.

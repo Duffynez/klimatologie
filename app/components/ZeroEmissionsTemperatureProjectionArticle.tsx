@@ -156,26 +156,6 @@ export function ZeroEmissionsTemperatureProjectionArticle() {
           <SourceLink id={zecmip}>(MacDougall a kol. 2020, oddíly 1 a 3.4)</SourceLink>
         </p>
 
-        <details className="method-details">
-          <summary>Obsah článku</summary>
-          <nav aria-label="Části článku">
-            <ul>
-              <li><a href="#vychozi-stav">Dokud emise trvají, teplota roste</a></li>
-              <li><a href="#co-ridi">Úbytek CO₂ povrch ochlazuje, prohřívání oceánu ho otepluje</a></li>
-              <li><a href="#vypocet">Jak se svět bez emisí počítá</a></li>
-              <li><a href="#vysledek">Po padesáti letech se teplota změní jen o desetiny stupně</a></li>
-              <li><a href="#mnozstvi">Čím víc CO₂ a tepla, tím větší riziko dalšího oteplování</a></li>
-              <li><a href="#staleti">Během staletí většina modelů mírně chladne</a></li>
-              <li><a href="#vsechny-emise">Když skončí všechny emise, teplota nejdřív stoupne</a></li>
-              <li><a href="#cesko">Ve střední Evropě je výsledek nejistější než pro celou Zemi</a></li>
-              <li><a href="#srovnani-s-merenim">Jak modely obstály proti měření</a></li>
-              <li><a href="#rozdily-studii">Různé postupy se shodují na hodnotě blízko nuly</a></li>
-              <li><a href="#nejistoty">Na čem spolehlivost odpovědi závisí</a></li>
-              <li><a href="#shrnuti">Shrnutí</a></li>
-            </ul>
-          </nav>
-        </details>
-
         <h2 id="vychozi-stav">Dokud emise trvají, teplota roste</h2>
         <p>
           Země je dnes výrazně teplejší než před rozmachem průmyslu. V průměru let 2016–2025 naměřily stanice, lodě

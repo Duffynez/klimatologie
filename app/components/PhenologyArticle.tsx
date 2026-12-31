@@ -6,7 +6,7 @@ export function PhenologyArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Co pozorujeme</h2>
+        <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
           <Link href="/metody/standardizovane-fenologicke-pozorovani/#definice-faze">Fenologické pozorování</Link>{" "}
           je datum nebo sled opakovaných záznamů o přesně vymezené, sezónně se opakující fázi
@@ -44,7 +44,7 @@ export function PhenologyArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} aria-label="Posouvatelný graf způsobů zápisu fenofází">
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/phenology/denny-event-status-intensity.png"
@@ -68,7 +68,7 @@ export function PhenologyArticle() {
           </figcaption>
         </figure>
 
-        <h2>Historie pozorování</h2>
+        <h2 id="historie">Historie pozorování</h2>
         <p>
           Nejstarší údaje často nevznikaly jako součást dnešní pozorovací sítě. V Kjótu lze dobu plného kvetení
           okrasných třešní odvozovat z datovaných dvorských deníků, kronik a záznamů o slavnostech. Nejstarší použitý
@@ -107,7 +107,7 @@ export function PhenologyArticle() {
           <SourceLink id="DOI_10_5194_essd_17_6531_2025">Young et al., 2025</SourceLink>
         </p>
 
-        <h2>Jak vzniká zveřejněný záznam</h2>
+        <h2 id="vznik-zaznamu">Jak vzniká zveřejněný záznam</h2>
         <h3 id="terenni-pozorovani">Jednotlivá rostlina</h3>
         <p>
           Pozorovatel nejprve určí druh, místo a konkrétní rostlinu. Pro každou návštěvu zapíše datum a stav přesně
@@ -192,7 +192,7 @@ export function PhenologyArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} aria-label="Posouvatelný graf kamerových ukazatelů">
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/phenology/phenocam-greenness-comparison.png"
@@ -254,7 +254,7 @@ export function PhenologyArticle() {
           <SourceLink id="WEB_Copernicus_HR_VPP_User_Manual_2025">Uživatelská příručka HR-VPP</SourceLink>
         </p>
 
-        <h2>Zveřejňovaná data</h2>
+        <h2 id="data">Zveřejňovaná data</h2>
         <p>
           Fenologická data mají různou základní jednotku. Terénní tabulka může obsahovat každý jednotlivý zápis
           „ano/ne/nejisté“, jiná pouze odvozené datum fáze. Kamerový soubor přidává obrazy, masku porostu, denní
@@ -417,7 +417,7 @@ export function PhenologyArticle() {
           </section>
         </div>
 
-        <h2>Srovnání pozorovacích postupů</h2>
+        <h2 id="srovnani">Srovnání pozorovacích postupů</h2>
         <p>
           Terénní pozorování označeného jedince přesně spojuje datum s druhem a fází, ale počet míst je omezený a
           výsledek závisí na četnosti návštěv. Záznam celé populace zachytí začátek, střed i konec jevu, vyžaduje však
@@ -486,7 +486,7 @@ export function PhenologyArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} aria-label="Posouvatelný graf britského kvetení">
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/phenology/buntgen-uk-flowering-1753-2019.jpg"
@@ -582,7 +582,7 @@ export function PhenologyArticle() {
 
         <p>Co se stane, když se jaro rostlin a živočichů posune různě, sleduje článek <Link href="/dusledky/posun-jara-a-souhra-druhu/">Posun jara a souhra druhů</Link>. Kolik úrody vezme mráz, který zastihne otevřený květ, ukazuje článek <Link href="/dusledky/jarni-mraz-v-sadech/">Jarní mráz a úroda</Link>.</p>
 
-        <h2>Prameny a data</h2>
+        <h2 id="prameny">Prameny a data</h2>
         <div className="article-source-groups">
           <section>
             <h3>Definice a terénní metody</h3>

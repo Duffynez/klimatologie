@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { PageLead } from "../components/PageLead";
-import { evidenceTopics } from "../data/evidence";
+import { QuestionTile } from "../components/QuestionTile";
+import { evidenceGroups } from "../data/evidence";
 import { pageMetadata } from "../lib/pageMetadata";
 
 export const metadata: Metadata = pageMetadata({
@@ -14,15 +14,26 @@ export default function EvidenceIndex() {
   return (
     <div className="page-shell">
       <PageLead eyebrow="Co pozorujeme" title="Měřitelné stopy změny klimatu." />
-      <div className="topic-grid topic-grid--full">
-        {evidenceTopics.map((topic) => (
-          <Link className="topic-card" href={`/pozorovani/${topic.slug}`} key={topic.slug} prefetch={false}>
-            <div className="topic-card__topline">
-              <span>{topic.category}</span>
+      {/* Skupiny a jejich pořadí určuje krajina na úvodní stránce (app/data/landscape.ts).
+          Název skupiny je v nadpisu, dlaždice ho proto neopakuje. */}
+      <div className="mechanism-catalog">
+        {evidenceGroups.map(({ id, title, topics }) => (
+          <section className="mechanism-catalog__group" aria-labelledby={id} key={id}>
+            <div className="mechanism-catalog__heading">
+              <h2 id={id}>{title}</h2>
+              <span>{topics.length}</span>
             </div>
-            <h2>{topic.title}</h2>
-            <p>{topic.summary}</p>
-          </Link>
+            <div className="mechanism-catalog__grid">
+              {topics.map((topic) => (
+                <QuestionTile
+                  key={topic.slug}
+                  title={topic.title}
+                  summary={topic.summary}
+                  href={`/pozorovani/${topic.slug}/`}
+                />
+              ))}
+            </div>
+          </section>
         ))}
       </div>
     </div>

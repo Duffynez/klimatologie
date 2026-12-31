@@ -69,10 +69,9 @@ export function PotentiometryArticle() {
           v milivoltech, tedy v tisícinách voltu. Uspořádání měřicího článku stanovuje také{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">oceánografický postup 6a</SourceLink>.
         </p>
-        <figure className="article-figure">
-          <div style={{ overflowX: "auto" }}>
+        <figure className="article-figure article-figure--scroll-mobile">
+          <div className="article-figure__scroll">
             <Image src="/media/potentiometry/electrode-principle.svg" width={900} height={560} unoptimized
-              style={{ minWidth: "36rem" }}
               alt="Skleněná a referenční elektroda ponořené do společného vzorku. Vodiče vedou k voltmetru. Ve spodní části schématu známý pufr a vzorek poskytují dvě napětí pro výpočet pH." />
           </div>
           <figcaption>
@@ -203,7 +202,7 @@ export function PotentiometryArticle() {
           a teplotou. Jeho instalaci, nastavení a soubory měření popisuje{" "}
           <SourceLink id="2019_NOC_Discovery_103">zpráva z plavby RRS Discovery 103</SourceLink>.
           Další cestu k měření stejné vlastnosti vody představuje{" "}
-          <Link href="/metody/spektrofotometrie">spektrofotometrie</Link>, která místo elektrického
+          <Link href="/metody/spektrofotometrie/">spektrofotometrie</Link>, která místo elektrického
           potenciálu využívá pohlcování světla indikátorovým barvivem.
         </p>
         <figure className="article-figure">
@@ -220,7 +219,7 @@ export function PotentiometryArticle() {
             <SourceLink id="2022_NORA_Reuse_Policy">podmínek repozitáře</SourceLink>.
           </figcaption>
         </figure>
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňují zejména referenční roztoky, teplota a změny potenciálu kapalného
           spoje. Při delším nasazení přibývá stárnutí a znečištění čidla. Laboratorní studie <SourceLink id="DOI_10_1515_pac_2020_0202">Stoicy a kolegyň</SourceLink>{" "}
@@ -268,7 +267,7 @@ export function PotentiometryArticle() {
             dodavatelem. Fotografie dokládá jeho nasazení, nikoli správnost všech získaných údajů.
           </p>
         </details>
-        <h2>Příklad kalibrace a kontroly výsledku</h2>
+        <h2 id="priklad">Příklad kalibrace a kontroly výsledku</h2>
         <h3>Třetí roztok ověří převod</h3>
         <p>
           Použijeme zveřejněný experiment <SourceLink id="DOI_10_1515_pac_2020_0202">Stoicy a kolegyň (2021)</SourceLink>.
@@ -338,7 +337,7 @@ export function PotentiometryArticle() {
             zachovávají počet desetinných míst zveřejněný v podkladech.
           </p>
         </details>
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Potenciometrie využívá vztah mezi chemickým prostředím a elektrickým

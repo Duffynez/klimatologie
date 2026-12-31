@@ -52,81 +52,6 @@ function Figure({ id, file, height, alt, ownCalculation = false, children }: {
   );
 }
 
-function Contents() {
-  return (
-    <details className="method-details">
-      <summary>Obsah článku</summary>
-      <nav aria-label="Části článku">
-        <ul>
-          <li>
-            <a href="#cesko-2026">Česko v roce 2026</a>
-            <ul>
-              <li><a href="#pokles">Tři decimetry pod obvyklou hladinou</a></li>
-              <li><a href="#slatiny">Déšť a hladina na Jičínsku</a></li>
-              <li><a href="#kontrola">Kontrola ve veřejných datech</a></li>
-              <li><a href="#zeretice">Vesnice bez vody</a></li>
-            </ul>
-          </li>
-          <li><a href="#starsi-sucha">Starší sucha v Česku</a></li>
-          <li>
-            <a href="#cesta">Jak sucho vyprázdní studnu</a>
-            <ul>
-              <li><a href="#doplnovani">Doplňování podzemní vody</a></li>
-              <li><a href="#zpozdeni">Zpoždění za deštěm</a></li>
-              <li><a href="#cerpani">Čerpání v okolí</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#rozdily">Které studny vysychají nejdřív</a>
-            <ul>
-              <li><a href="#hornina">Hloubka studny a hornina</a></li>
-              <li><a href="#prameny-a-vrty">Prameny, mělké a hluboké vrty</a></li>
-              <li><a href="#domy-bez-vodovodu">Domy bez vodovodu</a></li>
-            </ul>
-          </li>
-          <li><a href="#nasledky">Následky pro domácnost</a></li>
-          <li>
-            <a href="#evropa-a-svet">Evropa a svět</a>
-            <ul>
-              <li><a href="#nemecko">Německo</a></li>
-              <li><a href="#skotsko-stredomori">Skotsko a Středomoří</a></li>
-              <li><a href="#kalifornie">Kalifornie</a></li>
-              <li><a href="#srovnani">Srovnání studií</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#ochrana">Co výpadky zmenšuje</a>
-            <ul>
-              <li><a href="#vodovod">Vodovod a hlubší studna</a></li>
-              <li><a href="#udrzba">Udržovaná čerpadla v Etiopii</a></li>
-              <li><a href="#mene-cerpani">Méně čerpání</a></li>
-            </ul>
-          </li>
-          <li><a href="#vyvoj">Vývoj v čase</a></li>
-          <li><a href="#prehledove-studie">Přehledové studie</a></li>
-          <li>
-            <a href="#podil-oteplovani">Podíl oteplování</a>
-            <ul>
-              <li><a href="#puda-a-doplnovani">Sušší půda a slabší doplňování</a></li>
-              <li><a href="#dve-studny">Dva anglické vrty</a></li>
-              <li><a href="#konec-retezce">Chybějící krok ke studnám</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#vyhled">Výhled do konce století</a>
-            <ul>
-              <li><a href="#vyhled-doplnovani">Půda a doplňování</a></li>
-              <li><a href="#vyhled-hladiny">Hladiny v německých vrtech</a></li>
-            </ul>
-          </li>
-          <li><a href="#nejistoty">Nejistoty</a></li>
-          <li><a href="#shrnuti">Shrnutí</a></li>
-        </ul>
-      </nav>
-    </details>
-  );
-}
-
 function StudyTable() {
   return (
     <figure className="method-data-output">
@@ -231,7 +156,6 @@ export function DroughtWellsArticle() {
           oteplování a co čekat do konce století.
         </p>
 
-        <Contents />
 
         <h2 id="cesko-2026">Česko v roce 2026</h2>
         <h3 id="pokles">Tři decimetry pod obvyklou hladinou</h3>

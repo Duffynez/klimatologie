@@ -57,81 +57,6 @@ function Figure({ id, file, height, alt, ownCalculation = false, children }: {
   );
 }
 
-function Contents() {
-  return (
-    <details className="method-details">
-      <summary>Obsah článku</summary>
-      <nav aria-label="Části článku">
-        <ul>
-          <li>
-            <a href="#point-lay">Point Lay na Aljašce</a>
-            <ul>
-              <li><a href="#prohlidka-domu">Prohlídka 54 domů</a></li>
-              <li><a href="#mapa-propadu">Mapa propadů</a></li>
-              <li><a href="#vzdalenost-od-domu">Vzdálenost od domů</a></li>
-              <li><a href="#sousedni-obce">Sousední obce</a></li>
-            </ul>
-          </li>
-          <li><a href="#cesko">Česko</a></li>
-          <li>
-            <a href="#cesta">Proč se dům nakloní</a>
-            <ul>
-              <li><a href="#led-v-pude">Led v půdě</a></li>
-              <li><a href="#piloty">Piloty v teplejší půdě</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#dopady">Co se poškodí a koho to zasáhne</a>
-            <ul>
-              <li><a href="#bydleni">Bydlení</a></li>
-              <li><a href="#potrubi">Voda a kanalizace</a></li>
-              <li><a href="#silnice-a-letiste">Silnice a letiště</a></li>
-              <li><a href="#zasazeni-lide">Zasažení lidé</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#evropa-a-svet">Evropa a svět</a>
-            <ul>
-              <li><a href="#spicberky">Špicberky a další arktická sídla</a></li>
-              <li><a href="#alpy">Alpy</a></li>
-              <li><a href="#ruska-mesta">Ruská města</a></li>
-              <li><a href="#srovnani">Srovnání záznamů</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#ochrana">Co rozhoduje a co stavbu ochrání</a>
-            <ul>
-              <li><a href="#teplo-ve-meste">Teplo a sníh ve městě</a></li>
-              <li><a href="#vetrany-prostor">Vzduch pod domem</a></li>
-              <li><a href="#chladici-trubky">Chladicí trubky</a></li>
-              <li><a href="#udrzba">Údržba a měření</a></li>
-            </ul>
-          </li>
-          <li><a href="#vyvoj">Vývoj v čase</a></li>
-          <li><a href="#prehledove-studie">Přehledové studie a jejich rozpory</a></li>
-          <li>
-            <a href="#podil-oteplovani">Podíl oteplování</a>
-            <ul>
-              <li><a href="#teplota-permafrostu">Teplota permafrostu</a></li>
-              <li><a href="#vzduch-v-sidlech">Vzduch v sídlech</a></li>
-              <li><a href="#konec-retezce">Chybějící krok k domům</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#vyhled">Výhled do poloviny století</a>
-            <ul>
-              <li><a href="#skody-na-budovach">Škody na budovách</a></li>
-              <li><a href="#srovnani-odhadu">Srovnání odhadů</a></li>
-            </ul>
-          </li>
-          <li><a href="#nejistoty">Nejistoty</a></li>
-          <li><a href="#shrnuti">Shrnutí</a></li>
-        </ul>
-      </nav>
-    </details>
-  );
-}
-
 function RecordsTable() {
   return (
     <figure className="method-data-output">
@@ -221,7 +146,6 @@ export function PermafrostBuildingsArticle() {
           jaké škody hrozí v polovině století.
         </p>
 
-        <Contents />
 
         <h2 id="point-lay">Point Lay na Aljašce</h2>
         <p>

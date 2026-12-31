@@ -27,6 +27,7 @@ import { TropicalCycloneIntensityProjectionArticle } from "../../components/Trop
 import { ZeroEmissionsTemperatureProjectionArticle } from "../../components/ZeroEmissionsTemperatureProjectionArticle";
 import { projectionArticleSlugs, projectionBySlug, projections } from "../../data/projections";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 type ProjectionPageProps = { params: Promise<{ slug: string }> };
 
@@ -105,6 +106,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
           ))}
         </ul>
       </section>
+      <NextSteps section="projekce" slug={slug} />
       <Link className="text-link catalog-back-link" href={`/projekce/#${topic.slug}`}>
         &larr; Zpět na všechny projekce
       </Link>

@@ -11,7 +11,7 @@ export function GlacierBalanceArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak změříme přírůstek a úbytek na povrchu ledovce</h2>
+        <h2 id="postup">Jak změříme přírůstek a úbytek na povrchu ledovce</h2>
         <p className="article-prose__intro">
           Terénní měření bilance ledovce zjišťuje, kolik sněhu a ledu na jeho povrchu za určenou dobu
           přibylo nebo ubylo. Výsledkem je změna hmotnosti na jednotku plochy. K jejímu určení potřebujeme
@@ -133,7 +133,7 @@ export function GlacierBalanceArticle() {
           plochy, stejně jako předtím u ledu. Příspěvky všech vrstev sečteme a vydělením hustotou vody
           získáme vodní ekvivalent zimního přírůstku. Na konci léta stejným postupem určíme, kolik
           letošního sněhu zůstalo. Podrobnosti odběru a převodu rozvádí článek o
-          <Link href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu"> měření sněhu</Link>.{" "}
+          <Link href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/"> měření sněhu</Link>.{" "}
           <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíl 3.7)</SourceLink>
         </p>
 
@@ -235,7 +235,7 @@ export function GlacierBalanceArticle() {
           Po převodu pomocí odhadu hustoty dostaneme změnu hmotnosti. Tomuto výsledku říkáme
           <strong> geodetická bilance</strong>. Mapování pokrývá i ledovce bez terénních návštěv,
           zatímco tyče a měření sněhu přidávají podrobnosti o místních a sezonních změnách.
-          Postup rozvádí <Link href="/metody/fotogrammetrie-a-porovnavani-vyskovych-modelu">fotogrammetrie a porovnávání výškových modelů</Link>.
+          Postup rozvádí <Link href="/metody/fotogrammetrie-a-porovnavani-vyskovych-modelu/">fotogrammetrie a porovnávání výškových modelů</Link>.
           <SourceLink id="DOI_10_5194_tc_7_1227_2013"> Zemp et al., 2013</SourceLink>
         </p>
         <p>
@@ -269,7 +269,7 @@ export function GlacierBalanceArticle() {
           stavu povrchu.
         </p>
 
-        <h2>Nejistoty a kontrola výsledku</h2>
+        <h2 id="nejistoty">Nejistoty a kontrola výsledku</h2>
         <p>
           Nejistotu určuje přesnost místních odečtů a hustot, u celého ledovce navíc pokrytí měřením
           a odhad neměřených ploch. Výsledek se proto porovnává s geodetickou bilancí. Zemp a spoluautoři
@@ -348,7 +348,7 @@ export function GlacierBalanceArticle() {
         </details>
 
 
-        <h2>Příklad: bilance Griesgletscheru</h2>
+        <h2 id="priklad">Příklad: bilance Griesgletscheru</h2>
         <p>
           Na skutečných datech švýcarského Griesgletscheru si ukážeme dva kroky: převod úbytku u jedné
           tyče na hmotnost a výpočet průměru pro celý povrch. Použijeme vydání dat GLAMOS z roku 2021
@@ -418,7 +418,7 @@ export function GlacierBalanceArticle() {
           než u nízko položené tyče 22. Právě velká plocha těchto pásem posouvá celkový průměr blíže nule.
         </p>
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} aria-label="Graf bilance a plochy Griesgletscheru">
+          <div className="article-figure__scroll">
             <Image className="article-figure__media" src="/media/glacier-balance/gries-balance.png" alt="V dolní části Griesgletscheru převažují silně záporné bodové bilance. Největší plochu mají pásma mezi 2 900 a 3 100 metry s menším úbytkem." width={1792} height={1248} sizes="(max-width: 900px) 100vw, 900px" unoptimized />
           </div>
           <figcaption>
@@ -481,7 +481,7 @@ export function GlacierBalanceArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Tyče ukazují úbytek nebo přírůstek povrchu, rozbory sněhu doplní jeho

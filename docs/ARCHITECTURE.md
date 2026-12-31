@@ -44,11 +44,45 @@ Přístupnost hlídají tato společná místa:
 - Barvy `--coral`, `--source-book` a `--source-politics` v `app/globals.css` slouží i jako barva drobného textu. Vůči pozadí `--paper` i `--white` proto musí mít kontrast aspoň 4,5 : 1.
 - Pravidlo `@media (prefers-reduced-motion: reduce)` v `app/globals.css` vypíná plynulé rolování a zkracuje animace a přechody. Skript, který roluje s `behavior: "smooth"`, musí stejné nastavení respektovat sám.
 - Prvek s viditelným textem pojmenovává tento text. `aria-label` přidáváme jen tehdy, když viditelný text celý obsahuje. Čistě ozdobné znaky skrýváme pomocí `aria-hidden`.
-- Posuvná oblast grafu nebo tabulky má `tabIndex={0}`, roli a název. Roli `region` dostane jen tehdy, když je její název na stránce jedinečný. Opakovaný obecný název patří k roli `group`.
+- Posuvná oblast grafu nebo tabulky má `tabIndex={0}`, roli a název. Roli `region` dostane jen tehdy, když je její název na stránce jedinečný. Opakovaný obecný název patří k roli `group`. Oblastem, kterým článek tyto atributy nezapsal, je po načtení doplní `WideContent.tsx` (oddíl Široký obsah na telefonu).
 
 Tyto zásady kontroluje `tests/accessibility.test.mjs`.
 
-Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržované pole `navigation` v `app/components/SiteHeader.tsx`. Přidání nové hlavní sekce proto vyžaduje změnu routy i navigace. Odkaz „Hledat“ na `/hledat/` stojí v hlavičce mimo seznam navigace, aby osm odkazů na telefonu dál tvořilo mřížku 4 × 2. Na počítači je na konci řádku za navigací, do šířky 900 px vpravo vedle názvu webu s dotykovou výškou 40 px (třída `.site-search-link` v `app/globals.css`).
+Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržované pole `navigation` v `app/components/SiteHeader.tsx`. Přidání nové hlavní sekce proto vyžaduje změnu routy i navigace. Položka sekce, ve které čtenář je, má atribut `aria-current="page"` a tmavý text s podtržením. Platí to pro rozcestník i pro každou stránku pod ním, úvodní stránka označí Úvod. Stránky mimo sekce (`/zacnete-tady/`, `/hledat/`) a stránka 404 neoznačí nic. Adresu stránky zjišťuje `usePathname`, kterou Vinext 0.0.50 dovolí jen v klientské komponentě. `SiteHeader` je proto klientská komponenta. Při statickém exportu se předvykreslí, takže označení je už v HTML každé stránky. Stránku 404 hlavička pozná podle značky `data-not-found` z `app/not-found.tsx`, protože ji GitHub Pages zobrazí i na adrese uvnitř sekce. Označení hlídá `tests/directories.test.mjs`. Odkaz „Hledat“ na `/hledat/` stojí v hlavičce mimo seznam navigace, aby osm odkazů na telefonu dál tvořilo mřížku 4 × 2. Na počítači je na konci řádku za navigací, do šířky 900 px vpravo vedle názvu webu s dotykovou výškou 40 px (třída `.site-search-link` v `app/globals.css`).
+
+### Vnitřní adresy
+
+Vnitřní adresa stránky končí lomítkem, i když za ní následuje kotva nebo dotaz: `/pozorovani/`, `/metody/dendrochronologie/#kalibrace`, `/zdroje/#ID`, `/hledat/?q=permafrost`. Web se exportuje s `trailingSlash: true` a každá stránka je složka se souborem `index.html`. Adresu bez lomítka GitHub Pages přesměruje kódem 301, což je krok navíc při každém kliknutí i pro vyhledávače. Lomítko nemají adresy souborů (`/media/…/graf.svg`, `/data/…/data.csv`, `/sitemap.xml`).
+
+Adresy vznikají na těchto místech:
+
+- citace skládají `/zdroje/#ID` v `Citation.tsx`, `SourceLink.tsx` a v seznamu pramenů na ose v `app/historie/page.tsx`;
+- dlaždice skládají `/sekce/slug/` v `TopicCatalog.tsx` a v rozcestnících sekcí. Vlastnost `basePath` je předpona bez koncového lomítka (`/metody`);
+- hlavní menu má adresy v poli `navigation` v `SiteHeader.tsx`;
+- katalogy v `app/data` nesou hotové adresy v polích `href` a `articleHref`;
+- články mají doslovné adresy v atributech `href` a v konstantách na začátku souboru, například `const observation = "/pozorovani/gmst/";`. Kotva se ke konstantě připojuje bez dalšího lomítka: `` href={`${observation}#pinatubo`} ``.
+
+Skript `scripts/fix-trailing-slashes.mjs` projde `app/**/*.{ts,tsx}`. S přepínačem `--check` vypíše adresy bez lomítka a skončí kódem 1, s přepínačem `--write` je opraví. Opravuje jen doslovné adresy v atributech `href`, v datových polích adres a v konstantách, které se používají výhradně jako `href`. Adresy, jejichž cestu skládá kód z proměnných, vypíše k ruční kontrole a nemění je. Výsledek nad sestaveným webem hlídá `tests/trailing-slash.test.mjs`.
+
+### Široký obsah na telefonu
+
+Obrázek, graf ani tabulka nesmí na telefonu skončit oříznuté bez možnosti posunu. Platí tři pravidla:
+
+- **Obrázky, převzaté grafy a mapy se zmenší na šířku okna.** Stará se o to základní pravidlo `img { max-width: 100%; height: auto }` a třída `.article-figure__media`. Obrázku nedáváme pevnou šířku v pixelech ani `min-width` ve stylu prvku. Třída `article-figure--scroll-mobile` na `<figure>` dnes znamená „obrázek s drobnými popisky“: do šířky 700 px pod něj přidá větu „Ťuknutím obrázek otevřete v plné velikosti.“ Třída `article-figure--scroll-wide` a obal `.article-figure__scroll` zůstaly v článcích bez vlastního účinku, obal proto nemá `tabIndex`, roli ani název.
+- **Vysvětlující schémata s hustým textem zůstávají posuvná.** Jde o schémata v Mechanismech v obalech `figureScroll` s pevnou šířkou 680 až 980 px, která by po zmenšení nešla číst. Každé je odkazem na soubor v plné velikosti.
+- **Tabulky jsou v posuvném obalu.** Do šířky 700 px určuje šířku sloupce délka jeho textu, nejvýš 10rem (`.method-data-output` v `app/globals.css`, `.studyTable` a `.tableScroll > .table` v `ProjectionFigure.module.css`). Text se tak neláme po jednom slově a krátké číselné tabulky se vejdou bez posunu. Názvy řádků zapisujeme jako `<th scope="row">` v prvním sloupci, při posunu pak zůstávají na místě.
+
+Posuvné obaly jsou zapsané ručně v jednotlivých článcích a mají různé třídy. Společné chování proto dodává klientská komponenta `app/components/WideContent.tsx`, kterou vkládá `app/layout.tsx`. Po načtení, při změně šířky okna a po donačtení obrázků projde `<main>` a každému prvku, který se opravdu posouvá do stran:
+
+- nastaví `data-scroll-edge` na `start`, `middle` nebo `end`. Pravidla v `app/globals.css` podle něj maskou zeslabí okraj, za kterým obsah pokračuje. Na konci posunu náznak zmizí;
+- doplní `tabindex="0"`, roli `group` a název z nadpisu tabulky, popisku nebo alternativního textu, pokud je článek nezapsal sám;
+- nastaví proměnné `--scroll-window` (šířka okna obalu, na kterou se láme `<caption>`) a `--scroll-surface` (barva podkladu pro přilepený první sloupec).
+
+Když se obal posouvat přestane, doplněné atributy zase odebere. Na počítači proto nepřibývají zbytečné zastávky klávesnice.
+
+Stejná komponenta označí atributem `data-zoomable` každý obrázek ve `<figure>`, který není odkazem a je zobrazený menší než jeho plná velikost. Kliknutí nebo ťuknutí pak otevře soubor obrázku. Obrázek uvnitř ovládacího prvku lze z tohoto chování vyjmout atributem `data-no-zoom` na některém předkovi.
+
+Pravidla hlídá `tests/wide-content.test.mjs`.
 
 ### Přednačítání odkazů
 
@@ -60,7 +94,7 @@ Z toho plynou tři pravidla:
 
 - Společný vypínač `app/components/LinkPrefetchOff.tsx` je vložený v `app/layout.tsx`. Po hydrataci odstraní seznam tras `window.__VINEXT_LINK_PREFETCH_ROUTES__`, bez kterého Vinext nepřednačítá žádný odkaz. Platí pro všechny komponenty `Link` na webu včetně nově přidaných. Opírá se o vnitřní chování Vinextu, které hlídá `tests/prefetch.test.mjs`. Po aktualizaci Vinextu přenos znovu změřte.
 - Odkazy na velké cíle mají pojistku nezávislou na vypínači. Hlavní menu, značka v hlavičce a citační odkazy (`SourceLink`, `Citation`, prameny na historické ose) jsou obyčejné značky `<a>`. `Link` by při kliknutí nejdřív stáhl `.rsc` cílové stránky, u knihovny zdrojů 400 kB, a teprve potom načetl stránku. U odkazu na úvod by navíc žádal neexistující `/.rsc`. Dlaždice rozcestníků, patička, rozcestník na úvodu a stránka 404 používají `Link` s `prefetch={false}`.
-- Nový `Link` s adresou `/`, `/zdroje` nebo `/historie` musí mít `prefetch={false}`, jinak test selže. Pravidlo ESLintu `@next/next/no-html-link-for-pages` je proto v `eslint.config.mjs` vypnuté.
+- Nový `Link` s adresou `/`, `/zdroje/` nebo `/historie/` musí mít `prefetch={false}`, jinak test selže. Pravidlo ESLintu `@next/next/no-html-link-for-pages` je proto v `eslint.config.mjs` vypnuté.
 
 Přenos se měří v prohlížeči nad hotovým sestavením: počítají se požadavky na `.rsc` po načtení a odrolování stránky. Očekávaný počet je nula na každé stránce.
 
@@ -71,7 +105,7 @@ Přenos se měří v prohlížeči nad hotovým sestavením: počítají se pož
 | `/` | `app/page.tsx` | Klikací krajina klimatických pozorování, pod ní rozcestník všech sedmi sekcí (pole `paths` v `app/page.tsx`), zásady projektu a knihovna zdrojů. |
 | `/zacnete-tady/` | `app/zacnete-tady/page.tsx` | Čtenářské cesty přes hotové články z `app/data/readingPaths.ts`. Názvy a adresy kroků se berou z katalogů. |
 | `/hledat/` | `app/hledat/page.tsx` | Hledání přes celý web. Index sestavuje `app/hledat/searchIndex.ts` z katalogů a z nadpisů oddílů v `app/data/searchHeadings.json`. |
-| `/pozorovani/` | `app/pozorovani/page.tsx` | `app/data/evidence.ts`. |
+| `/pozorovani/` | `app/pozorovani/page.tsx` | `app/data/evidence.ts`. Dlaždice `QuestionTile` ve skupinách s nadpisem a počtem, skupiny určuje `app/data/landscape.ts`. |
 | `/pozorovani/[slug]/` | `app/pozorovani/[slug]/page.tsx` | Katalog `evidence.ts` a ručně připojené komponenty `*Article.tsx`. |
 | `/metody/` | `app/metody/page.tsx` | `app/data/methods.ts`. |
 | `/metody/[slug]/` | `app/metody/[slug]/page.tsx` | Katalog metod; hotové články se připojují ručně. |
@@ -120,6 +154,43 @@ Stránka předá index klientské komponentě `app/components/SiteSearch.tsx` ja
 
 Dotaz je v adrese jako `?q=…`. Komponenta ji přepisuje přes `history.replaceState`, takže výsledek lze sdílet a po návratu z článku tlačítkem Zpět se obnoví. Bez dotazu a u dotazu bez výsledku stránka nabízí sedm sekcí webu. Tento seznam je už ve statickém HTML spolu s větou v `noscript`, že hledání vyžaduje JavaScript. Pod výsledky je odkaz „Hledat ve zdrojích“ na `/zdroje/`, kde se hledají studie, autoři a DOI.
 
+### Blok „Kam dál“ na konci článku
+
+Každý článek pozorování, metod, mechanismů, projekcí a důsledků končí blokem „Kam dál“ před odkazem zpět na přehled sekce. Blok nabízí navazující články ve skupinách „Jak se to měří“ (metody), „Co se změnilo“ (pozorování), „Proč se to děje“ (mechanismy), „Co bude dál“ (projekce) a „Co to znamená“ (důsledky). Články stejné sekce tvoří poslední skupinu se štítkem „Související metody“ a obdobně. Zobrazí se jen skupiny, které pro článek existují, v každé nejvýš čtyři odkazy. Blok nepřináší žádné věcné tvrzení, jen štítky skupin a názvy článků z katalogu, a odkazuje vždy na celý článek, ne na kotvu oddílu.
+
+Vazby se nezapisují ručně v článcích. Modul `app/data/articleLinks.ts` skládá jeden obousměrný graf ze dvou zdrojů:
+
+1. Vazby z katalogů: pole `observation` a `mechanism` u projekcí (`projections.ts`) a u důsledků s článkem (`consequences.ts`) a pole `observations` u mechanismů (`mechanisms.ts`).
+2. Redakční odkazy v textu článků. Skript `scripts/build-article-links.mjs` je vytáhne ze zdrojových souborů `*Article.tsx` do verzovaného `app/data/articleTextLinks.json`. Ke každému článku ukládá adresy článků, na které jeho text odkazuje, v pořadí prvního výskytu. Článek k adrese přiřadí stejně jako skript pro hledání.
+
+Vazba zapsaná u jednoho článku se zobrazí u obou konců. Uzly grafu jsou jen hotové články: položky katalogů, u projekcí slugs z `projectionArticleSlugs` a u důsledků témata s `articleHref`. Odkaz na rozcestník po rozdělené položce se zahodí, původní ID důsledku se převede přes `legacyTopicIds`. Když má skupina víc než čtyři kandidáty, vybírá funkce `nextSteps` podle síly vazby: nejdřív vazba z katalogu, potom odkaz v textu oběma směry, potom pořadí, v jakém text článku na druhý článek odkazuje, a nakonec pořadí v katalogu.
+
+Komponenta `app/components/NextSteps.tsx` s modulem `NextSteps.module.css` blok vykreslí. Dostane sekci a slug, u důsledků název složky článku. Je vložená před odkaz zpět ve větvích rout `app/<sekce>/[slug]/page.tsx` a ve stránkách `app/dusledky/<id>/page.tsx`. Pro stránku, která není hotovým článkem (rozcestník po rozdělené položce, přesměrování), nevykreslí nic. Odkazy jsou obyčejné `<a>`. Dnes má blok všech 123 článků, celkem 387 skupin a 720 odkazů. Odkaz na předchozí a další článek v sekci blok nemá, protože katalogy řadí položky podle oblastí a kategorií, ne podle doporučeného pořadí čtení. To nabízí stránka „Začněte tady“.
+
+Po přidání článku nebo po změně odkazů v textu je potřeba spustit `node scripts/build-article-links.mjs` a změněný JSON uložit do stejného commitu. Volba `--check` soubor jen ověří. Zastaralý soubor i obsah bloku hlídá `tests/next-steps.test.mjs`: každý článek má právě jeden blok aspoň s jednou skupinou, blok neodkazuje sám na sebe a všechny jeho odkazy vedou na existující články. Test `tests/chain-links.test.mjs` blok při počítání redakčních odkazů vynechává.
+
+### Obsah článku
+
+Každý článek pozorování, metod, mechanismů, projekcí a důsledků má obsah sestavený z nadpisů oddílů. Článek ho nepíše. Komponenta `ArticleFrame` v `app/components/ArticleContents.tsx` čte nadpisy z verzovaného `app/data/searchHeadings.json`, tedy ze stejného souboru jako hledání. Obsah vypisuje nadpisy `h2` a pod nimi nadpisy `h3` těch oddílů, kde mají `id` všechny nadpisy `h3`. Oddíl s `id` jen u některých pododdílů se vypíše bez nich.
+
+Podmínkou je `id` u každého nadpisu `h2` v článku. Kotva je krátká, bez diakritiky a v článku jedinečná. Zveřejněnou kotvu neměníme, vedou na ni odkazy. Po změně nadpisu nebo kotvy je potřeba spustit `node scripts/build-search-index.mjs`, jinak obsah neodpovídá článku.
+
+Komponentu připojují rozvržení, stránky článků se nemění:
+
+- `app/pozorovani/[slug]/layout.tsx`, `app/metody/[slug]/layout.tsx`, `app/mechanismy/[slug]/layout.tsx` a `app/projekce/[slug]/layout.tsx` předají adresu složenou ze slugu. Rozvržení projekcí přidává oddíl Podklady k projekci, který za článek vkládá stránka.
+- každý článek důsledků má vlastní `app/dusledky/<id>/layout.tsx` s pevnou adresou.
+
+Stránka, která má v indexu méně než dva nadpisy s kotvou, se vykreslí beze změny. Tak se chovají zachované rozcestníky na původních adresách.
+
+`ArticleFrame` obalí stránku prvkem s třídou `page-shell` a s mřížkou z modulu `ArticleContents.module.css`. Vnitřní `.page-shell` ze stránky se rozpustí pomocí `display: contents`, takže blok obsahu stojí mezi hlavičkou článku a jeho textem, ačkoli je v HTML před nimi. Přímými potomky `.page-shell` ve stránce proto zůstávají `PageLead` a `<article className="article-layout">`. Obsah má dvě podoby se stejnými odkazy:
+
+- sbalený blok `details` „Obsah článku“ pod hlavičkou článku. Zobrazuje se do šířky okna 1 180 px a v prohlížeči bez JavaScriptu.
+- sloupec vpravo vedle textu od šířky 1 180 px, přilepený pod hlavičku webu, s odkazem „Nahoru“ na `#obsah`. Zapíná ho podmínka `@media (scripting: enabled)`. Klientská komponenta `ArticleContentsRail.tsx` v něm zvýrazní právě čtený oddíl pomocí `aria-current` a sloupec skryje, dokud vedle něj stojí obrázek nebo tabulka širší než sloupec textu. Od šířky 1 840 px se sloupec vejde vedle celé stránky a neskrývá se.
+
+Rozvržení vkládá také krátký skript, který změnu kotvy na stránce článku nechá prohlížeči. Bez něj by router Vinextu po kliknutí na odkaz obsahu znovu stahoval data téže stránky. Stránky důsledků mají stejný skript v `LocalFragmentNavigation`.
+
+Pravidla pro `.frame :is(h2, h3)[id]` v modulu nastavují odstup cíle kotvy: 106 px pod přilepenou hlavičkou webu, 16 px do šířky 620 px, kde hlavička přilepená není. Obsah hlídá `tests/article-contents.test.mjs`: každý článek má jeden sbalený obsah a jeden sloupec, každý odkaz vede na `id` téže stránky, každý nadpis `h2` článku má `id` a `id` se na stránce neopakují.
+
 ### Stránka 404
 
 Neexistující adresu i volání `notFound()` vykreslí `app/not-found.tsx` ve společné hlavičce a patičce z `app/layout.tsx`. Stránka obsahuje odkaz na úvod a dlaždice všech sedmi sekcí s jednou větou o každé. Styly má ve vlastním modulu `app/not-found.module.css`. Seznam sekcí je zapsaný přímo v souboru, při přidání nebo přejmenování sekce ho upravíme spolu s menu v `SiteHeader`.
@@ -134,7 +205,7 @@ To je nejdůležitější vlastnost současné architektury.
 
 ### Hlavička rozcestníků
 
-Hlavička `PageLead` na všech stránkách, tedy na rozcestnících, v článcích i na historické ose, obsahuje jen štítek sekce, nadpis a případně datum. Komponenta nepřijímá potomky, takže vysvětlující odstavec ani kotvové odkazy vedle nadpisu nelze přidat. Redakční pravidlo stanovuje [STYLE.md, oddíl 7](../STYLE.md#7-členění-příklady-obrazy-a-podrobnosti). Projekce bez vlastního článku zobrazují katalogový popis `description` jako běžný odstavec pod hlavičkou. Výběr projekcí podle území je samostatný řádek pod hlavičkou.
+Hlavička `PageLead` na všech stránkách, tedy na rozcestnících, v článcích i na historické ose, obsahuje jen štítek sekce, nadpis a případně datum. Štítek článku ve tvaru „Sekce / Skupina“ komponenta sama vykreslí jako odkazy: název sekce vede na rozcestník a název skupiny na nadpis skupiny v rozcestníku. Stránky štítek dál předávají jako text. Adresy sekcí a kotvy skupin sestavuje `app/lib/sectionLinks.ts` z katalogů. Kotvu skupiny odvozuje z jejího názvu funkce `groupAnchor` v `app/lib/groupAnchor.ts`, kterou používá i rozcestník pro `id` nadpisu. U důsledků se bere `id` oblasti nebo skupiny z katalogu. Skupina, kterou rozcestník jako nadpis nemá, zůstává textem. Platí to pro oblasti mechanismů, protože jejich rozcestník se dělí na Hlavní a Další otázky. Jiný štítek, například název sekce na rozcestníku, zůstává textem celý. Komponenta nepřijímá potomky, takže vysvětlující odstavec ani kotvové odkazy vedle nadpisu nelze přidat. Redakční pravidlo stanovuje [STYLE.md, oddíl 7](../STYLE.md#7-členění-příklady-obrazy-a-podrobnosti). Projekce bez vlastního článku zobrazují katalogový popis `description` jako běžný odstavec pod hlavičkou. Výběr projekcí podle území je samostatný řádek pod hlavičkou.
 
 ### Pozorování
 
@@ -142,9 +213,10 @@ Hlavička `PageLead` na všech stránkách, tedy na rozcestnících, v článcí
 
 - slug;
 - název;
-- oblast, například atmosféru nebo oceán;
 - krátké shrnutí;
 - stav položky.
+
+Skupinu pozorování katalog neobsahuje. Určuje ji krajina na úvodní stránce: `evidence.ts` přebírá pět skupin a pořadí pozorování z `app/data/landscape.ts` a vyváží je jako `evidenceGroups`. Pole `category` každé položky je název její skupiny. Stejné dělení tak používá krajina, rozcestník `/pozorovani/`, štítek nad nadpisem článku i hledání. Pozorování, které v krajině není, připadne poslední skupině „Další pozorování“. Název skupiny je nadpisem oddílu rozcestníku, dlaždice ho neopakuje.
 
 Záznam vytvoří dlaždici a statickou adresu, ale plný článek vznikne teprve tehdy, když:
 
@@ -206,6 +278,8 @@ Samotná článková komponenta obvykle obsahuje:
 - závěrečné shrnutí;
 - přehled použitých pramenů a dat.
 
+Vlastní obsah článek nepíše. Každý jeho nadpis `h2` má `id` a obsah z nadpisů sestaví společná komponenta, viz [Obsah článku](#obsah-článku).
+
 Články nejsou Markdown. Text, struktura i citace jsou JSX. Výhodou je přesná kontrola rozvržení a komponent; nevýhodou je nutnost při editaci zachovat validní TSX.
 
 Rovnice zapisujeme v TeXu přes `Equation` a `InlineMath` ze souboru `app/components/Equation.tsx`. KaTeX při sestavení vytvoří vizuální sazbu i sémantický MathML. Prohlížeč dostane hotové HTML, styly a lokálně přibalená písma. Samostatné rovnice jsou vystředěné bez rámečku a pozadí. Pole v atributu `tex` odděluje části dlouhé rovnice, mezi nimiž se může na menší obrazovce zalomit řádek. Čísla, zlomky ani jednotlivé členy se uvnitř části nelámou.
@@ -214,15 +288,19 @@ Rovnice zapisujeme v TeXu přes `Equation` a `InlineMath` ze souboru `app/compon
 
 | Soubor | Co je jeho zdrojem pravdy |
 | --- | --- |
-| `evidence.ts` | Seznam pozorování a jejich veřejné slugs. |
+| `evidence.ts` | Seznam pozorování a jejich veřejné slugs. Skupiny přebírá z `landscape.ts`. |
 | `methods.ts` | Seznam metod, jejich kategorií a slugs. |
 | `mechanisms.ts` | Seznam mechanismů, kategorií a rozlišujících důkazů. |
 | `history.ts` | Výběr milníků a jejich stručné vysvětlení. Bibliografii neduplikuje, odkazuje na ID zdroje. |
+| `projections.ts` | Seznam projekcí, jejich území, navázané pozorování a mechanismus, zdroje a seznam slugs s hotovým článkem. |
+| `consequences.ts` | Oblasti, skupiny a témata důsledků, navázané pozorování a mechanismus a adresa článku. |
+| `articleLinks.ts` | Graf vazeb mezi články pro blok „Kam dál“. Sám žádnou vazbu nezakládá, skládá je z katalogů a z `articleTextLinks.json`. |
+| `articleTextLinks.json` | Generovaný seznam redakčních odkazů z textu článků na jiné články. |
 | `sources.ts` | Typ `Source`, základní zdroje, spojení katalogů a funkce pro odkazy. |
 | `articleSources.ts` | Většina zdrojů odborných článků a jejich stav otevřeného přístupu. |
 | `sourceArchive.ts` | Generované mapování z ID zdroje na soubor na Google Drivu. |
 
-Slugs a ID jsou veřejná rozhraní. Změna slugu rozbije adresu a sitemapu. Změna ID zdroje rozbije citace, kotvy `/zdroje#ID`, historické milníky a případné archivní mapování.
+Slugs a ID jsou veřejná rozhraní. Změna slugu rozbije adresu a sitemapu. Změna ID zdroje rozbije citace, kotvy `/zdroje/#ID`, historické milníky a případné archivní mapování.
 
 ## 7. Systém zdrojů
 
@@ -293,6 +371,21 @@ Společný vzhled určuje `app/globals.css`, místní úpravy používají také
 
 Veřejná média jsou v `public`. Cesta `/media/sea-level/graf.png` odpovídá souboru `public/media/sea-level/graf.png`. Média jsou verzována spolu s webem a musí mít v článku popis, zdroj a oprávnění k použití podle redakčního standardu.
 
+### Paleta a tmavý režim
+
+Barvy rozvržení jsou proměnné v `app/globals.css` (`--paper`, `--white`, `--ink`, `--muted`, `--line`, `--sea`, `--coral`, barvy typů zdrojů `--source-*`, barvy časové osy `--history-*` a další). `--white` znamená plochu karty, ne bílou barvu: text na ploše vyplněné akcentem používá `--on-accent`, tmavý pruh se světlým textem `--band`, `--on-band` a `--on-band-muted`.
+
+Tmavý režim se řídí nastavením zařízení a nemá přepínač. Zapíná ho jediný blok `@media screen and (prefers-color-scheme: dark)` v `app/globals.css`, který předefinuje proměnné palety a nastaví `color-scheme: dark`. Smazáním nebo zakomentováním tohoto bloku se tmavý režim vypne celý. CSS moduly proto dotaz `prefers-color-scheme` nepoužívají a tmavé hodnoty berou jen z proměnných. Při tisku se tmavá sada nepoužije.
+
+Pravidla pro nové styly:
+
+- Barvu textu, pozadí, linky a stínu rozvržení zapisujeme proměnnou. Chybí-li vhodná, přidáme ji do světlé i tmavé sady v `app/globals.css`. Tmavá hodnota textu musí mít na všech plochách kontrast aspoň 4,5 : 1.
+- Grafy, ilustrace, fotografie a složité kresby se nepřebarvují. Zůstávají na světlém podkladu jako „světlý ostrov“: pravidlo se světlou paletou na začátku `app/globals.css` platí pro `:root` a znovu pro `.light-island`, `.article-figure__media` a obrázky a videa uvnitř `.article-prose`. Uvnitř ostrova mají proměnné světlé hodnoty, takže i SVG kreslené přes `currentColor` nebo `var(--ink)` zůstane čitelné. Obrázek v článku dostane v tmavém režimu bílou kartu s okrajem sám.
+- Interaktivní pomůcka nebo kresba v JSX, která má vlastní pevné barvy, dostane na obalu třídu `light-island`. Kresba krajiny na úvodu má pevné světlé barvy přímo ve svém modulu (scéna a detail), její okolí používá proměnné.
+- Průhledný nádech `rgba(29, 93, 88, 0.055)` pod nadpisy zkoušek v článcích Mechanismů je povolený, protože text nad ním bere barvu z `--ink`.
+
+Test `tests/dark-mode.test.mjs` hlídá úplnost tmavé sady, kontrast jejích dvojic, jediné místo zapnutí a počet pevných barev v jednotlivých souborech CSS. Nová pevná barva mimo paletu test shodí.
+
 ## 11. SEO, doména a analytika
 
 - `public/CNAME` připojuje GitHub Pages k `klimatologie.eu`.
@@ -316,11 +409,12 @@ Výchozí obrázek náhledu je `public/og.jpg` o rozměru 1200 × 630 px. Jeho a
 
 | Cesta | Režim |
 | --- | --- |
-| `app/**`, kromě `app/data/sourceArchive.ts` a `app/data/searchHeadings.json` | Ručně spravovaný zdroj webu. |
+| `app/**`, kromě `app/data/sourceArchive.ts`, `app/data/searchHeadings.json` a `app/data/articleTextLinks.json` | Ručně spravovaný zdroj webu. |
 | `public/**` | Ručně vybraná veřejná média a infrastrukturní soubory. |
 | `tests/**` | Ručně spravované pojistky. |
 | `app/data/sourceArchive.ts` | Generuje `pnpm sync:drive-archive`. |
-| `app/data/searchHeadings.json` | Generuje `node scripts/build-search-index.mjs` z nadpisů oddílů článků. Je verzovaný. |
+| `app/data/searchHeadings.json` | Generuje `node scripts/build-search-index.mjs` z nadpisů oddílů článků. Je verzovaný. Čte ho hledání i obsah článku. |
+| `app/data/articleTextLinks.json` | Generuje `node scripts/build-article-links.mjs` z odkazů v textu článků. Je verzovaný. |
 | `audits/**` | Výstupy konkrétního archivního auditu; jsou verzované jako záznam procesu. |
 | `source-archive/**` | Lokální stažené soubory; Git je ignoruje. |
 | `.vinext/**`, `dist/**`, `.next/**`, `outputs/**`, `work/**` | Dočasné nebo sestavené výstupy; Git je ignoruje. |

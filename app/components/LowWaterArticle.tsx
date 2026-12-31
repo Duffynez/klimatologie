@@ -48,84 +48,6 @@ function Figure({ id, file, height, alt, ownCalculation = false, children }: {
   );
 }
 
-function Contents() {
-  return (
-    <details className="method-details">
-      <summary>Obsah článku</summary>
-      <nav aria-label="Části článku">
-        <ul>
-          <li>
-            <a href="#labe-2018">Labe v roce 2018</a>
-            <ul>
-              <li><a href="#pocasi-a-prutok">Sucho a průtok</a></li>
-              <li><a href="#zastavena-plavba">Zastavená plavba</a></li>
-              <li><a href="#vypocet">Výpočet z denních měření</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#labe-od-1888">Nízká voda na Labi od roku 1888</a>
-            <ul>
-              <li><a href="#rok-2026">Rok 2026</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#cesta">Od sucha k méně naložené lodi</a>
-            <ul>
-              <li><a href="#voda-v-rece">Voda v řece</a></li>
-              <li><a href="#hloubka-a-ponor">Hloubka a ponor</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#dopady">Koho nízká voda zasáhne</a>
-            <ul>
-              <li><a href="#velikost-lodi">Velké a malé lodě</a></li>
-              <li><a href="#podniky">Podniky závislé na řece</a></li>
-              <li><a href="#lide">Cestující a obce u řeky</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#evropa-a-svet">Evropa a svět</a>
-            <ul>
-              <li><a href="#ryn">Rýn</a></li>
-              <li><a href="#dunaj">Dunaj</a></li>
-              <li><a href="#mississippi">Mississippi</a></li>
-              <li><a href="#tropy">Amazonie a Panamský průplav</a></li>
-              <li><a href="#srovnani">Srovnání případů</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#ochrana">Co omezení zmenšuje</a>
-            <ul>
-              <li><a href="#prehrady">Voda z přehrad</a></li>
-              <li><a href="#jezy">Jezy a úpravy koryta</a></li>
-              <li><a href="#melke-lode">Lodě s malým ponorem</a></li>
-            </ul>
-          </li>
-          <li><a href="#vyvoj">Úbytek nákladu a jeho příčiny</a></li>
-          <li><a href="#prehledove-studie">Přehledové studie</a></li>
-          <li>
-            <a href="#podil-oteplovani">Podíl oteplování</a>
-            <ul>
-              <li><a href="#prutok-2018-2026">Průtok v letech 2018–2026</a></li>
-              <li><a href="#konec-retezce">Chybějící krok k nákladu</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#vyhled">Výhled do konce století</a>
-            <ul>
-              <li><a href="#vyhled-labe">Labe</a></li>
-              <li><a href="#vyhled-ryn">Rýn</a></li>
-              <li><a href="#teplejsi-svet">Rok 2026 v teplejším světě</a></li>
-            </ul>
-          </li>
-          <li><a href="#nejistoty">Nejistoty</a></li>
-          <li><a href="#shrnuti">Shrnutí</a></li>
-        </ul>
-      </nav>
-    </details>
-  );
-}
-
 function CaseTable() {
   return (
     <figure className="method-data-output">
@@ -231,7 +153,6 @@ export function LowWaterArticle() {
           pomáhá. Závěr patří podílu oteplování a výhledu.
         </p>
 
-        <Contents />
 
         <h2 id="labe-2018">Labe v roce 2018</h2>
         <h3 id="pocasi-a-prutok">Sucho a průtok</h3>

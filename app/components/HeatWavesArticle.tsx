@@ -6,7 +6,7 @@ export function HeatWavesArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Co pozorujeme</h2>
+        <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
           Vlna veder je souvislé období několika dnů s neobvykle vysokou teplotou. Pro její vyhledání v měřeních
           se stanoví teplotní hranice a pravidlo trvání. Z denních měření lze určit, kolik takových událostí nastalo, kolik dnů dohromady trvaly a o kolik
@@ -102,7 +102,7 @@ export function HeatWavesArticle() {
           a jiné nejvyšší teploty.
         </p>
 
-        <h2>Historie měření</h2>
+        <h2 id="historie">Historie měření</h2>
         <p>
           Dlouhé záznamy denních maxim a minim vznikly později než měsíční průměry. Střední Anglie má souvislý
           soubor denní průměrné teploty od roku 1772, zatímco přímo použitelné denní maximum a minimum začíná rokem
@@ -133,7 +133,7 @@ export function HeatWavesArticle() {
           vydání 3.0.4 je nadále pevně vymezeným výzkumným souborem.
         </p>
 
-        <h2>Jak vzniká zveřejněný záznam</h2>
+        <h2 id="vznik-zaznamu">Jak vzniká zveřejněný záznam</h2>
         <h3 id="mereni-teploty">Měření denní maximální a minimální teploty</h3>
         <p>
           Meteorologická stanice měří teplotu vzduchu čidlem, které se s okolním vzduchem tepelně vyrovnává.
@@ -243,7 +243,7 @@ export function HeatWavesArticle() {
           <SourceLink id="DOI_10_1038_s41467_020_16970_7">Perkins-Kirkpatrick a Lewis, 2020</SourceLink>.
         </p>
 
-        <h2>Zveřejňovaná data</h2>
+        <h2 id="data">Zveřejňovaná data</h2>
         <p>
           Následující soubory nejsou zaměnitelné. První dva zveřejňují denní teplotu, z níž lze události vypočítat.
           HadEX3 už obsahuje hotové roční ukazatele. <Link href="/metody/asimilace-dat-a-reanalyzy/#era5">ERA5 doplňuje měření fyzikálně souvislou rekonstrukcí atmosféry</Link> a
@@ -354,7 +354,7 @@ export function HeatWavesArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} role="region" aria-label="Graf odchylek WSDI, na úzké obrazovce lze posouvat vodorovně">
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/heatwaves/hadex3-wsdi-timeseries.png"
@@ -379,7 +379,7 @@ export function HeatWavesArticle() {
           </figcaption>
         </figure>
 
-        <h2>Jaké výsledky lze srovnávat</h2>
+        <h2 id="srovnani">Jaké výsledky lze srovnávat</h2>
         <p>
           Přímé srovnání vyžaduje stejnou teplotní veličinu, hranici, referenční období, minimální délku, roční období,
           prostor a výslednou míru. Šestidenní WSDI nelze číselně zaměnit s počtem třídenních událostí. Počet
@@ -421,7 +421,7 @@ export function HeatWavesArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} role="region" aria-label="Mapa trendů WSDI, na úzké obrazovce lze posouvat vodorovně">
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/heatwaves/hadex3-wsdi-trend.png"
@@ -605,7 +605,7 @@ export function HeatWavesArticle() {
         <p>Jak horko při kvetení a růstu zrna ubírá úrodu, popisuje článek <Link href="/dusledky/horko-sucho-a-vynos-psenice/#cesta-k-zrnu">Horko, sucho a výnos pšenice</Link>.</p>
         <p>Jak často se mají mimořádně horké dny vracet při dalším oteplení, počítá projekce <Link href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</Link> O kolik se mohou vlny veder prodloužit, rozebírá projekce <Link href="/projekce/delka-vln-veder/">Jak dlouho mohou trvat vlny veder v Evropě?</Link></p>
 
-        <h2>Prameny a data</h2>
+        <h2 id="prameny">Prameny a data</h2>
         <div className="article-source-groups">
           <section>
             <h3>Definice a metodické práce</h3>

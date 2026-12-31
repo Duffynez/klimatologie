@@ -6,7 +6,7 @@ import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/pacificke-pasaty";
 const observation = "/pozorovani/tepelny-obsah-oceanu/#enso-pacifik";
-const mechanism = "/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu";
+const mechanism = "/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/";
 const ownData = "DATA_Projekce_Pacifik_2026";
 const era5 = "DOI_10_1002_qj_3803";
 const era5Data = "DOI_10_24381_cds_adbb2d47";
@@ -179,27 +179,6 @@ export function TropicalPacificProjectionArticle() {
           <SourceLink id={wills}>(Wills a kol. 2022)</SourceLink>
         </p>
 
-        <details className="method-details">
-          <summary>Obsah článku</summary>
-          <nav aria-label="Části článku">
-            <ul>
-              <li><a href="#vychozi-stav">Pasáty dosud zesilovaly</a></li>
-              <li><a href="#co-ridi">Oteplování pasáty tlumí i posiluje</a></li>
-              <li><a href="#vypocet">Jak se budoucnost Pacifiku počítá</a></li>
-              <li><a href="#vysledek">Rozdíl teplot i tlaku slábne při všech scénářích</a></li>
-              <li><a href="#prubeh">Slábnutí je zřetelné až v průběhu 21. století</a></li>
-              <li><a href="#podel-rovniku">Východ se ohřeje víc a déšť přibude nad středem oceánu</a></li>
-              <li><a href="#kolisani">Deště kolísají silněji, u teploty shoda chybí</a></li>
-              <li><a href="#vydatne-zimy">Zim s vydatným deštěm na východě Pacifiku přibývá</a></li>
-              <li><a href="#cesko">Co výsledek znamená pro Česko</a></li>
-              <li><a href="#srovnani-s-merenim">Modely dosavadní zesílení nezachytily</a></li>
-              <li><a href="#rozdily-studii">Proč studie docházejí k různým číslům</a></li>
-              <li><a href="#nejistoty">Na čem spolehlivost odpovědi závisí</a></li>
-              <li><a href="#shrnuti">Shrnutí</a></li>
-            </ul>
-          </nav>
-        </details>
-
         <h2 id="vychozi-stav">Pasáty dosud zesilovaly</h2>
         <p>
           Podél rovníku vanou nad Pacifikem stálé větry od Ameriky k Asii, kterým říkáme pasáty. Tlačí povrchovou
@@ -227,7 +206,7 @@ export function TropicalPacificProjectionArticle() {
           na východ a déšť jde za ní. Při La Niña je tomu opačně. Sílu události udává odchylka teploty hladiny
           v oblasti Niño3.4 uprostřed oceánu. Měřicí bóje a zásobu teplé vody pod hladinou popisuje{" "}
           <Link className="text-link" href={observation}>článek o teplu v oceánu</Link>, střídání obou fází{" "}
-          <Link className="text-link" href={`${mechanism}/#spolecne-vysvetleni`}>článek o vnitřní proměnlivosti</Link>.{" "}
+          <Link className="text-link" href={`${mechanism}#spolecne-vysvetleni`}>článek o vnitřní proměnlivosti</Link>.{" "}
           <SourceLink id="DOI_10_1029_2024RG000843">(Vialard a kol. 2025)</SourceLink>
         </p>
         <p>

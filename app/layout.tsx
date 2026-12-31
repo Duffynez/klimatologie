@@ -1,9 +1,10 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "katex/dist/katex-swap.min.css";
 import "./globals.css";
 import { LinkPrefetchOff } from "./components/LinkPrefetchOff";
 import { SiteFooter } from "./components/SiteFooter";
 import { SiteHeader } from "./components/SiteHeader";
+import { WideContent } from "./components/WideContent";
 import { defaultDescription, defaultTitle, shareImage, siteName, siteSlogan, siteUrl } from "./lib/pageMetadata";
 
 // Výchozí metadata. Stránky je nahrazují úplným objektem z `pageMetadata` (app/lib/pageMetadata.ts).
@@ -34,6 +35,14 @@ export const metadata: Metadata = {
   },
 };
 
+// Barva lišty prohlížeče odpovídá pozadí stránky (--paper) ve světlé i tmavé sadě v app/globals.css.
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f6f6f1" },
+    { media: "(prefers-color-scheme: dark)", color: "#121c1d" },
+  ],
+};
+
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="cs">
@@ -43,6 +52,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <main id="obsah" tabIndex={-1}>{children}</main>
         <SiteFooter />
         <LinkPrefetchOff />
+        <WideContent />
         <script
           type="module"
           defer

@@ -7,7 +7,7 @@ export function MicrowaveRadiometryArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak mikrovlny rozliší led a vodu</h2>
+        <h2 id="postup">Jak mikrovlny rozliší led a vodu</h2>
         <p className="article-prose__intro">
           Pasivní mikrovlnná radiometrie je měření přirozeného mikrovlnného záření,
           ze kterého odvozujeme vlastnosti povrchu a atmosféry. Přístroj toto záření
@@ -36,7 +36,7 @@ export function MicrowaveRadiometryArticle() {
           potřeboval, aby v měřeném pásmu vytvořil stejnou intenzitu záření. Uvádí se
           v kelvinech, na teplotní stupnici začínající absolutní nulou. Číslo je tedy
           způsobem, jak vyjádřit záření přicházející do přístroje. Se stejným pojmem
-          pracuje také <Link href="/metody/pasivni-infracervena-radiometrie">infračervená radiometrie</Link>.{" "}
+          pracuje také <Link href="/metody/pasivni-infracervena-radiometrie/">infračervená radiometrie</Link>.{" "}
           <SourceLink id="WEB_RSS_AMSR_Ocean_ATBD_2000">(Wentz a Meissner 2000, oddíl 2.2)</SourceLink>
         </p>
         <p>
@@ -369,7 +369,7 @@ export function MicrowaveRadiometryArticle() {
           <SourceLink id="WEB_NASA_SMAP_Passive_ATBD_2014">(O’Neill a kol. 2014: půdní vlhkost)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňují vlastnosti sněhu a ledu, letní tůně, počasí,
           blízkost pevniny i kalibrace. V původním ověření NASA Team měly podzimní
@@ -426,7 +426,7 @@ export function MicrowaveRadiometryArticle() {
           </p>
         </details>
 
-        <h2>Příklad: zimní měření severně od Aljašky</h2>
+        <h2 id="priklad">Příklad: zimní měření severně od Aljašky</h2>
         <p>
           Použijeme jedno měření SSM/I na družici DMSP F11 z 1. března 1992.
           Střed stopy ležel na 76,92° severní šířky a 157,84° západní délky,
@@ -530,7 +530,7 @@ export function MicrowaveRadiometryArticle() {
           Koncentrace je zde vstupem do výpočtu vývozu i do odhadu slunečního ohřevu vody mezi krami.
         </p>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Pasivní mikrovlnná radiometrie zachycuje přirozené záření povrchu a

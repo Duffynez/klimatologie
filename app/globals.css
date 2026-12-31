@@ -1,6 +1,16 @@
 @import "tailwindcss";
 
-:root {
+/*
+ * Světlá paleta. Platí pro celý web a znovu uvnitř „světlých ostrovů“: prvků, které i v tmavém
+ * režimu zůstávají na světlém podkladu (grafy, ilustrace, kresby). Seznam selektorů ostrovů je jen tady.
+ * Tmavou sadu týchž proměnných zapíná jediný blok @media (prefers-color-scheme: dark) níže.
+ */
+:root,
+.light-island,
+.article-figure__media,
+.article-prose img,
+.article-prose video {
+  color-scheme: light;
   --ink: #153235;
   --muted: #567174;
   --paper: #f6f6f1;
@@ -15,7 +25,120 @@
   --source-book: #8c6216;
   --source-politics: #a8513a;
   --source-organization: #506b96;
+  /* Text na ploše vyplněné akcentní barvou (stisknuté tlačítko, štítek). */
+  --on-accent: #ffffff;
+  /* Tmavý pruh se světlým textem. */
+  --band: #113f3b;
+  --on-band: #ffffff;
+  --on-band-muted: #d0dfdc;
+  /* Odstíněné plochy rozvržení. */
+  --paper-tint: #edf2ee;
+  --surface-inset: #f4f5f1;
+  --surface-selected: #edf5f2;
+  --field: #fdfcf5;
+  /* Stíny a záře. */
+  --shadow: rgba(21, 50, 53, 0.08);
+  --focus-glow: rgba(40, 92, 88, 0.14);
+  --target-glow: rgba(168, 81, 58, 0.16);
+  /* Barvy kategorií a větví časové osy Historie: akcent, plocha, rámeček. */
+  --history-observations: #176d78;
+  --history-observations-surface: #eaf5f5;
+  --history-observations-border: #9bc4c9;
+  --history-methods: #315f99;
+  --history-methods-surface: #edf2fa;
+  --history-methods-border: #a6bcda;
+  --history-mechanisms: #6f4d8e;
+  --history-mechanisms-surface: #f4eef9;
+  --history-mechanisms-border: #c8b5db;
+  --history-politics: #9b452f;
+  --history-politics-surface: #fff0e8;
+  --history-politics-border: #dfab95;
+  --history-culture: #855b21;
+  --history-culture-surface: #fbf2e5;
+  --history-culture-border: #d6ba90;
+  --history-book: #805a10;
+}
+
+:root {
   --max-width: 1180px;
+}
+
+/*
+ * TMAVÝ REŽIM. Jediné místo, které ho zapíná: smazáním nebo zakomentováním tohoto bloku se web
+ * vrátí ke světlému vzhledu i na zařízení s tmavým nastavením. Blok jen předefinuje proměnné palety
+ * a dá grafům světlou kartu. Při tisku se nepoužije (podmínka screen).
+ * Kontrast dvojic text/pozadí hlídá tests/dark-mode.test.mjs.
+ */
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --ink: #e4eae4;
+    --muted: #a2b3b1;
+    --paper: #121c1d;
+    --white: #1a2728;
+    --line: #334546;
+    --sea: #7fc6ba;
+    --sea-dark: #a8ddd3;
+    --sky: #4d8b91;
+    --coral: #e89a80;
+    --sun: #e6bb4b;
+    --source-science: #6fc4d0;
+    --source-book: #d8ad5a;
+    --source-politics: #e89a80;
+    --source-organization: #a0b6de;
+    --on-accent: #10201f;
+    --band: #17403c;
+    --on-band: #ffffff;
+    --on-band-muted: #d0dfdc;
+    --paper-tint: #172425;
+    --surface-inset: #223132;
+    --surface-selected: #1f3a37;
+    --field: #1a2728;
+    --shadow: rgba(0, 0, 0, 0.35);
+    --focus-glow: rgba(127, 198, 186, 0.3);
+    --target-glow: rgba(232, 154, 128, 0.3);
+    --history-observations: #6fc4d0;
+    --history-observations-surface: #17302f;
+    --history-observations-border: #2f5a5f;
+    --history-methods: #9db8e6;
+    --history-methods-surface: #1c2a3d;
+    --history-methods-border: #3a5378;
+    --history-mechanisms: #c3a6e0;
+    --history-mechanisms-surface: #2a2338;
+    --history-mechanisms-border: #54447a;
+    --history-politics: #e89a80;
+    --history-politics-surface: #33231e;
+    --history-politics-border: #6d4638;
+    --history-culture: #d8ad5a;
+    --history-culture-surface: #2e2719;
+    --history-culture-border: #6a5630;
+    --history-book: #d8ad5a;
+  }
+
+  /* Světlý ostrov použitý jako obal: vlastní světlý podklad a tmavý text. */
+  .light-island {
+    background-color: var(--white);
+    color: var(--ink);
+  }
+
+  /* Grafy, ilustrace a fotografie zůstávají na světlé kartě s okrajem; jejich barvy se nemění. */
+  .article-figure__media,
+  .article-prose img,
+  .article-prose video {
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: var(--ink);
+  }
+
+  .article-figure__media:not(video),
+  .article-prose img {
+    padding: 6px;
+  }
+
+  ::selection {
+    background: #2f6f69;
+    color: #ffffff;
+  }
 }
 
 * {
@@ -64,8 +187,8 @@ a {
   z-index: 20;
   padding: 10px 16px;
   border-radius: 6px;
-  background: var(--sea-dark);
-  color: var(--white);
+  background: var(--band);
+  color: var(--on-band);
   font-weight: 700;
   transform: translateY(-200%);
 }
@@ -152,6 +275,16 @@ main:focus {
   color: var(--coral);
 }
 
+/* Sekce, ve které čtenář právě je. */
+.site-nav a[aria-current="page"] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--coral);
+  text-decoration-thickness: 2px;
+  /* Větší odsazení by na počítači ořízla navigace, která má overflow-x: auto. */
+  text-underline-offset: 4px;
+}
+
 .eyebrow {
   margin: 0 0 13px;
   color: var(--coral);
@@ -159,6 +292,18 @@ main:focus {
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+/* Štítek článku vede na rozcestník sekce a na skupinu. Vzhled se nemění, odkaz prozradí podtržení. */
+.page-lead .eyebrow a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page-lead .eyebrow a:hover,
+.page-lead .eyebrow a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 h1,
@@ -215,7 +360,7 @@ h3 {
 }
 
 .home-purpose {
-  background: #edf2ee;
+  background: var(--paper-tint);
   scroll-margin-top: 104px;
 }
 
@@ -419,7 +564,7 @@ h3 {
 .topic-card:hover,
 .topic-card:focus-visible {
   border-color: var(--sea);
-  box-shadow: 0 10px 20px rgba(21, 50, 53, 0.08);
+  box-shadow: 0 10px 20px var(--shadow);
 }
 
 .topic-card__topline {
@@ -437,8 +582,8 @@ h3 {
 }
 
 .source-band {
-  background: var(--sea-dark);
-  color: var(--white);
+  background: var(--band);
+  color: var(--on-band);
 }
 
 .source-band__inner {
@@ -451,14 +596,14 @@ h3 {
 
 .source-band h2 {
   margin: 0 0 10px;
-  color: var(--white);
+  color: var(--on-band);
   font-size: clamp(1.8rem, 3vw, 2.6rem);
 }
 
 .source-band p {
   max-width: 580px;
   margin: 0;
-  color: #d0dfdc;
+  color: var(--on-band-muted);
 }
 
 .source-band .action {
@@ -502,7 +647,7 @@ h3 {
 
 .method-grid p,
 .method-grid li {
-  color: var(--muted);
+  color: var(--ink);
 }
 
 .method-grid ol {
@@ -546,6 +691,7 @@ h3 {
   font-weight: 700;
 }
 
+.method-catalog__heading h2,
 .mechanism-catalog__heading h2 {
   scroll-margin-top: 106px;
 }
@@ -675,7 +821,7 @@ h3 {
 .mechanism-tile:hover,
 .mechanism-tile:focus-visible {
   border-color: var(--sea);
-  box-shadow: 0 10px 20px rgba(21, 50, 53, 0.08);
+  box-shadow: 0 10px 20px var(--shadow);
   transform: translateY(-2px);
 }
 
@@ -692,7 +838,7 @@ h3 {
 
 .mechanism-detail-evidence > p:last-child {
   margin-bottom: 0;
-  color: var(--muted);
+  color: var(--ink);
   font-size: 1.05rem;
 }
 
@@ -759,7 +905,8 @@ h3 {
 
 .article-prose p {
   margin: 0 0 20px;
-  color: var(--muted);
+  /* Běžný text článku je tmavý. Tlumená barva patří jen druhotným prvkům (popisky, data, štítky). */
+  color: var(--ink);
 }
 
 .article-prose strong {
@@ -1077,7 +1224,7 @@ video.article-figure__media {
 .method-data-output td {
   padding: 10px 18px;
   border-top: 1px solid var(--line);
-  color: var(--muted);
+  color: var(--ink);
   text-align: right;
 }
 
@@ -1205,19 +1352,80 @@ video.article-figure__media {
     padding-left: 20px;
   }
 
-  .article-figure--scroll-mobile .article-figure__scroll {
-    overflow-x: auto;
-    overscroll-behavior-inline: contain;
+  /* Tabulky s měřenými daty na telefonu: šířku sloupce určuje délka jeho textu, nejvýš 10rem.
+     Věty se tak nelámou po jednom slově a krátké číselné tabulky se vejdou bez posunu.
+     Zhuštěná varianta (--compact) se do okna vejde sama a zůstává beze změny. */
+  .method-data-output:not(.method-data-output--compact) table {
+    width: max-content;
+    min-width: 100%;
+    max-width: 52rem;
   }
 
-  .article-figure--scroll-mobile .article-figure__media {
-    width: 720px;
-    max-width: none;
+  .method-data-output:not(.method-data-output--compact) :is(th, td) {
+    max-width: 10rem;
+    padding-inline: 12px;
   }
 
-  .article-figure--scroll-wide .article-figure__media {
-    width: 980px;
+  .method-data-output:not(.method-data-output--compact) tbody th[scope="row"]:first-child {
+    max-width: 8.5rem;
   }
+
+  /* Obrázek označený jako široký se na telefonu zmenší na šířku okna.
+     Plnou velikost otevře ťuknutí (WideContent.tsx nebo vlastní odkaz obrázku). */
+  .article-figure--scroll-mobile:has(img[data-zoomable], a > img)::after {
+    content: "Ťuknutím obrázek otevřete v plné velikosti.";
+    display: block;
+    margin-top: 6px;
+    color: var(--muted);
+    font-size: 0.8rem;
+    line-height: 1.4;
+  }
+}
+
+/* Široký obsah: společná pravidla pro všechny posuvné obaly a zvětšitelné obrázky.
+   Atributy doplňuje app/components/WideContent.tsx, popis je v docs/ARCHITECTURE.md. */
+img[data-zoomable] {
+  cursor: zoom-in;
+}
+
+[data-scroll-edge] {
+  --scroll-fade: 44px;
+  overscroll-behavior-inline: contain;
+}
+
+/* Náznak posunu: obsah se u okraje, za kterým pokračuje, ztrácí do průhledna. */
+[data-scroll-edge="start"],
+[data-scroll-edge="middle"]:has(tbody th[scope="row"]:first-child) {
+  -webkit-mask-image: linear-gradient(to right, black calc(100% - var(--scroll-fade)), transparent);
+  mask-image: linear-gradient(to right, black calc(100% - var(--scroll-fade)), transparent);
+}
+
+[data-scroll-edge="middle"]:not(:has(tbody th[scope="row"]:first-child)) {
+  -webkit-mask-image: linear-gradient(to right, transparent, black var(--scroll-fade), black calc(100% - var(--scroll-fade)), transparent);
+  mask-image: linear-gradient(to right, transparent, black var(--scroll-fade), black calc(100% - var(--scroll-fade)), transparent);
+}
+
+[data-scroll-edge="end"]:not(:has(tbody th[scope="row"]:first-child)) {
+  -webkit-mask-image: linear-gradient(to right, transparent, black var(--scroll-fade));
+  mask-image: linear-gradient(to right, transparent, black var(--scroll-fade));
+}
+
+/* Sloupec s názvy řádků zůstává při posunu na místě. Barvu podkladu zjišťuje WideContent.tsx. */
+[data-scroll-edge] tbody th[scope="row"]:first-child,
+[data-scroll-edge] table:has(tbody th[scope="row"]:first-child) thead th:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--scroll-surface, var(--paper));
+  box-shadow: inset -1px 0 0 var(--line);
+}
+
+/* Nadpis tabulky se láme na šířku okna, aby nebyl uříznutý za okrajem. */
+[data-scroll-edge] caption {
+  position: sticky;
+  left: 0;
+  box-sizing: border-box;
+  max-width: var(--scroll-window, 100%);
 }
 
 .source-filters {
@@ -1259,7 +1467,7 @@ video.article-figure__media {
 .source-filters__field input:focus-visible,
 .source-filters__field select:focus-visible {
   border-color: var(--sea);
-  outline: 3px solid rgba(40, 92, 88, 0.14);
+  outline: 3px solid var(--focus-glow);
   outline-offset: 1px;
 }
 
@@ -1314,7 +1522,7 @@ video.article-figure__media {
 
 .source-card:target {
   border-color: var(--coral);
-  box-shadow: 0 0 0 4px rgba(168, 81, 58, 0.16);
+  box-shadow: 0 0 0 4px var(--target-glow);
 }
 
 .source-card__meta {
@@ -1378,14 +1586,14 @@ video.article-figure__media {
 
 .source-card__actions a:last-child {
   background: var(--source-accent);
-  color: var(--white);
+  color: var(--on-accent);
 }
 
 .source-card__actions a:hover,
 .source-card__actions a:focus-visible {
   border-color: var(--source-accent);
   background: var(--source-accent);
-  color: var(--white);
+  color: var(--on-accent);
 }
 
 .timeline__head {

@@ -5,8 +5,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/letni-prutok";
-const observation = "/pozorovani/snehova-pokryvka-a-permafrost";
-const mechanism = "/mechanismy/vznik-a-zanik-snehove-pokryvky-na-sousi";
+const observation = "/pozorovani/snehova-pokryvka-a-permafrost/";
+const mechanism = "/mechanismy/vznik-a-zanik-snehove-pokryvky-na-sousi/";
 const jenicek2021 = "DOI_10_1016_j_ejrh_2021_100899";
 const jenicekLedvinka = "DOI_10_5194_hess_24_3475_2020";
 const jenicek2016 = "DOI_10_5194_hess_20_859_2016";
@@ -127,25 +127,6 @@ export function SummerRunoffProjectionArticle() {
           mezi modely. <SourceLink id={jenicek2021}>(Jeníček a kol. 2021, oddíl 2.3 a tabulka 2)</SourceLink>
         </p>
 
-        <details className="method-details">
-          <summary>Obsah článku</summary>
-          <nav aria-label="Části článku">
-            <ul>
-              <li><a href="#vychozi-stav">Co ukazují dosavadní měření</a></li>
-              <li><a href="#co-ridi">Sníh plní podzemní vodu, léto živí hlavně déšť</a></li>
-              <li><a href="#vypocet">Jak se projekce průtoku počítá</a></li>
-              <li><a href="#snih">V českých horách ubude sněhu a tání skončí dřív</a></li>
-              <li><a href="#cesko">Letní průtok v Česku závisí na letním dešti</a></li>
-              <li><a href="#alpy">Kde léto živí sníh a ledovce, průtok klesne</a></li>
-              <li><a href="#urovne-otepleni">Změna roste s globálním oteplením</a></li>
-              <li><a href="#srovnani-s-merenim">Jak výpočty obstály proti měření</a></li>
-              <li><a href="#rozdily-studii">V čem se studie liší</a></li>
-              <li><a href="#nejistoty">Na čem spolehlivost odpovědi závisí</a></li>
-              <li><a href="#shrnuti">Shrnutí</a></li>
-            </ul>
-          </nav>
-        </details>
-
         <h2 id="vychozi-stav">Co ukazují dosavadní měření</h2>
         <p>
           Průtok je objem vody, který proteče profilem řeky za sekundu. Vodoměrné stanice ho měří denně a z jejich
@@ -171,7 +152,7 @@ export function SummerRunoffProjectionArticle() {
         </p>
         <p>
           Zásobu sněhu vyjadřuje jeho vodní hodnota, tedy výška vody v milimetrech, která by vznikla roztáním celé
-          pokrývky. Jak se měří, popisuje <Link className="text-link" href={`${observation}/#vodni-hodnota`}>oddíl o vodní hodnotě sněhu</Link>.
+          pokrývky. Jak se měří, popisuje <Link className="text-link" href={`${observation}#vodni-hodnota`}>oddíl o vodní hodnotě sněhu</Link>.
           V českých povodích této studie se průměrná největší roční zásoba pohybuje od 35 do 664 mm podle polohy
           a výšky povodí. Celý článek vyjadřuje změny v procentech hodnoty výchozího období. Letním průtokem rozumíme
           průměrný průtok v červnu až srpnu. Nízké průtoky a nedostatek vody jsou jiné veličiny. Kde je studie
@@ -223,7 +204,7 @@ export function SummerRunoffProjectionArticle() {
           V níže položených švýcarských povodích stejný úbytek sněhu snížil červencové minimum jen o 2 až 5 %.
           V letech s podprůměrnou zásobou sněhu kleslo červencové minimum ve vyšších a středních polohách na 70 až
           90 % obvyklé hodnoty. Čím výš povodí leží, tím víc letní vody závisí na zimním sněhu. Proč se sníh
-          s oteplením mění, vysvětluje <Link className="text-link" href={`${mechanism}/#teplota-a-tani`}>článek o vzniku
+          s oteplením mění, vysvětluje <Link className="text-link" href={`${mechanism}#teplota-a-tani`}>článek o vzniku
           a zániku sněhové pokrývky</Link>. Cestu tající vody přes podzemí do řeky zatím samostatný článek v Mechanismech nemá.{" "}
           <SourceLink id={jenicek2016}>(Jeníček a kol. 2016, abstrakt a oddíl 4)</SourceLink>
         </p>

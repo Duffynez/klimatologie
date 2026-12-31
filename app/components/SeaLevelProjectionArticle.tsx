@@ -6,9 +6,9 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/vzestup-hladiny";
-const observation = "/pozorovani/gmsl";
-const mechanism = "/mechanismy/bilance-globalni-hladiny-more";
-const iceSheets = "/projekce/ledove-prikrovy";
+const observation = "/pozorovani/gmsl/";
+const mechanism = "/mechanismy/bilance-globalni-hladiny-more/";
+const iceSheets = "/projekce/ledove-prikrovy/";
 const garner = "DOI_10_5281_zenodo_6382554";
 const facts = "DOI_10_5194_gmd_16_7461_2023";
 const ipcc = "DOI_10_1017_9781009157896_011";
@@ -201,7 +201,7 @@ export function SeaLevelProjectionArticle() {
           se odvozovala z pobřežních stanic, které zapisují výšku vody vůči pevnině. Od roku 1993 ji měří
           také družice, které radarem zjišťují vzdálenost ke hladině téměř nad celým oceánem. Jak se z obou druhů
           měření stane jeden záznam, vysvětluje článek
-          o <Link className="text-link" href={`${observation}/#druzicova-mereni`}>měření hladiny
+          o <Link className="text-link" href={`${observation}#druzicova-mereni`}>měření hladiny
           moře</Link>. <SourceLink id={forster}>(Forster a kol. 2026, oddíl 12)</SourceLink>
         </p>
         <p>
@@ -226,7 +226,7 @@ export function SeaLevelProjectionArticle() {
           Hladina stoupá ze dvou příčin. Teplejší voda zabírá větší objem, takže oceán roste, i když do něj
           žádná voda nepřiteče. Druhou příčinou je voda z ledovců a ledových příkrovů, která dříve ležela na
           pevnině. Plovoucí led na moři se nepočítá, protože svou váhou vodu už vytlačuje. Oba děje podrobně
-          vykládá článek o <Link className="text-link" href={`${mechanism}/#mechanismus`}>bilanci světové hladiny
+          vykládá článek o <Link className="text-link" href={`${mechanism}#mechanismus`}>bilanci světové hladiny
           moře</Link>. <SourceLink id={frederikse}>(Frederikse a kol. 2020, abstrakt)</SourceLink>
         </p>
         <p>
@@ -393,7 +393,7 @@ export function SeaLevelProjectionArticle() {
           ledových útesů. Když se rozpadne plovoucí ledová deska, zůstane na okraji pevninského ledu vysoká stěna.
           Podle jednoho z modelů se taková stěna neudrží, láme se vlastní vahou a příkrov ustupuje mnohem
           rychleji. Děj vysvětluje
-          projekce <Link className="text-link" href={`${iceSheets}/#rychlejsi-rozpad`}>ledových
+          projekce <Link className="text-link" href={`${iceSheets}#rychlejsi-rozpad`}>ledových
           příkrovů</Link>. <SourceLink id={deconto}>(DeConto a kol. 2021, abstrakt)</SourceLink>
         </p>
         <p>
@@ -459,7 +459,7 @@ export function SeaLevelProjectionArticle() {
           příkrov svou hmotností přitahuje okolní moře. Když led ubude, přitažlivost zeslábne a voda se přesune
           dál. Tající Grónsko proto zvedá hladinu u evropských břehů méně než ve vzdálenějších oceánech.
           Celý děj popisuje
-          oddíl <Link className="text-link" href={`${mechanism}/#mistni-hladina`}>o místní
+          oddíl <Link className="text-link" href={`${mechanism}#mistni-hladina`}>o místní
           hladině</Link>. <SourceLink id={mitrovica}>(Mitrovica a kol. 2018, abstrakt)</SourceLink> <SourceLink id={larour}>(Larour a kol. 2017, abstrakt)</SourceLink>
         </p>
         <Figure id="graf-pristavy" file="pristavy" height={620}

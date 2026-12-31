@@ -3,6 +3,7 @@ import { PageLead } from "../../components/PageLead";
 import { ShellAcidificationArticle } from "../../components/ShellAcidificationArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 export const metadata: Metadata = pageMetadata({
   title: "Okyselování moře a život se schránkami",
@@ -20,6 +21,7 @@ export default function ShellAcidificationPage() {
         title="Okyselování moře a život se schránkami"
         meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
       <ShellAcidificationArticle />
+      <NextSteps section="dusledky" slug="okyselovani-more-a-schranky" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-okyselovani-more-a-schranky">
         ← Zpět na přehled důsledků
       </a>

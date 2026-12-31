@@ -7,8 +7,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/cetnost-mimoradne-horkych-dnu";
-const observation = "/pozorovani/vlny-veder";
-const mechanism = "/mechanismy/mechanismy-vln-veder";
+const observation = "/pozorovani/vlny-veder/";
+const mechanism = "/mechanismy/mechanismy-vln-veder/";
 const dataset = "DOI_10_5285_93d1b84fbb144901809eaf67b35eb5c4";
 const li = "DOI_10_1175_JCLI_D_19_1013_1";
 const spm = "DOI_10_1017_9781009157896_001";
@@ -232,7 +232,7 @@ export function HotDayFrequencyProjectionArticle() {
           Veličinou tohoto článku je teplota nejteplejšího dne roku. Z denních maxim teploty vzduchu se pro každý
           kalendářní rok vybere jediná hodnota, ta nejvyšší. V odborné literatuře má zkratku TXx. Jak stanice
           denní maximum zaznamenává, popisuje
-          oddíl <Link className="text-link" href={`${observation}/#mereni-teploty`}>o měření teploty</Link> v našem
+          oddíl <Link className="text-link" href={`${observation}#mereni-teploty`}>o měření teploty</Link> v našem
           pozorování vln veder. Roční maxima ze stanic shromažďuje soubor HadEX3, který pokrývá pevninu v letech
           1901 až 2018. <SourceLink id={kim}>(Kim a kol. 2020, oddíl 2.2)</SourceLink> <SourceLink id={estrada}>(Estrada a kol. 2023, oddíl Methods, Data)</SourceLink>
         </p>
@@ -301,7 +301,7 @@ export function HotDayFrequencyProjectionArticle() {
           málo. Stejný popis používá rozbor
           staničních měření: roční maxima dobře vystihuje rozdělení, které se jako celek posouvá s globální
           teplotou. Jak vyšší výchozí teplota mění průběh horkých dnů, vysvětluje
-          oddíl <Link className="text-link" href={`${mechanism}/#teplotni-posun`}>o teplotním posunu</Link> v našem
+          oddíl <Link className="text-link" href={`${mechanism}#teplotni-posun`}>o teplotním posunu</Link> v našem
           článku o mechanismech vln veder. <SourceLink id={kharin}>(Kharin a kol. 2018, oddíl 3.1)</SourceLink> <SourceLink id={oldenborgh}>(van Oldenborgh a kol. 2022, oddíl 2)</SourceLink>
         </p>
         <p>
@@ -323,7 +323,7 @@ export function HotDayFrequencyProjectionArticle() {
           s vlhkostí předepsanou podle let 1971–2000. Sušší letní půda odpaří méně vody, takže více energie ohřívá
           vzduch. Ve střední Evropě připadalo na tuto vazbu 75 % toho, o co se nejteplejší den roku oteplil navíc
           proti globálnímu průměru. Pokus podrobně rozebírá
-          oddíl <Link className="text-link" href={`${mechanism}/#pokus-s-pudou`}>o pokusu s půdou</Link>. <SourceLink id={vogel2017}>(Vogel a kol. 2017, oddíly 2.1 a 3.3)</SourceLink>
+          oddíl <Link className="text-link" href={`${mechanism}#pokus-s-pudou`}>o pokusu s půdou</Link>. <SourceLink id={vogel2017}>(Vogel a kol. 2017, oddíly 2.1 a 3.3)</SourceLink>
         </p>
         <p>
           Z těchto dějů plyne, proč výsledek závisí na emisích a proč se modely rozcházejí. Zvýšení teploty
@@ -569,7 +569,7 @@ export function HotDayFrequencyProjectionArticle() {
           Výpočty lze zkoušet na období, pro které existují měření. Srovnání 32 modelů CMIP6 se souborem HadEX3
           a s reanalýzami za roky 1981–2000 ukázalo, že modely dobře vystihují, kde je nejteplejší den roku
           teplejší a kde chladnější. Co je reanalýza, vysvětluje
-          oddíl <Link className="text-link" href={`${observation}/#era5`}>o reanalýze ERA5</Link>. Proti ní vycházejí modely v průměru chladnější ve vysokých severních šířkách a teplejší
+          oddíl <Link className="text-link" href={`${observation}#era5`}>o reanalýze ERA5</Link>. Proti ní vycházejí modely v průměru chladnější ve vysokých severních šířkách a teplejší
           na východě Spojených států, v západní Asii a v Jižní Americe. Stejné odchylky měla předchozí generace
           modelů, v nové jsou teplé odchylky většinou slabší. <SourceLink id={kim}>(Kim a kol. 2020, oddíly 2.1 a 3.1)</SourceLink>
         </p>
@@ -607,7 +607,7 @@ export function HotDayFrequencyProjectionArticle() {
           zkouška na nizozemské stanici De Bilt: naměřený růst teploty nejteplejšího dne tam převýšil všech 55
           výpočtů regionálních modelů i všech 30 běhů jednoho globálního modelu. Jak proudění evropská vedra
           ovlivňuje, popisuje
-          oddíl <Link className="text-link" href={`${mechanism}/#evropske-proudeni`}>o evropském
+          oddíl <Link className="text-link" href={`${mechanism}#evropske-proudeni`}>o evropském
           proudění</Link>. <SourceLink id={vautard}>(Vautard a kol. 2023, abstrakt a oddíl Results)</SourceLink> <SourceLink id={oldenborgh}>(van Oldenborgh a kol. 2022, oddíl 4)</SourceLink>
         </p>
         <p>

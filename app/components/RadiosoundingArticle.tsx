@@ -104,7 +104,7 @@ export function RadiosoundingArticle() {
           odečte odpor a podle kalibračního vztahu mu přiřadí teplotu čidla. Protože čidlo
           přijímá a odevzdává teplo okolnímu vzduchu, jeho teplota sleduje teplotu procházené
           vrstvy. Samotný princip podrobněji vysvětluje
-          <Link href="/metody/odporova-termometrie-a-termistory"> odporová termometrie</Link>,
+          <Link href="/metody/odporova-termometrie-a-termistory/"> odporová termometrie</Link>,
           provedení sondy <SourceLink id="2017_Vaisala_RS41">kapitola 2 dokumentace RS41</SourceLink>.
         </p>
         <p>
@@ -124,7 +124,7 @@ export function RadiosoundingArticle() {
           <strong> kapacitu</strong>, tedy množství náboje, které se v čidle uloží při daném napětí.
           Elektronika změnu kapacity odečte a kalibrační vztah ji převede na relativní vlhkost
           u povrchu čidla. Podrobnější vysvětlení nabízí
-          <Link href="/metody/hygrometrie"> hygrometrie</Link>.{" "}
+          <Link href="/metody/hygrometrie/"> hygrometrie</Link>.{" "}
           <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíl 2.1.3.2)</SourceLink>
         </p>
         <p>
@@ -234,7 +234,7 @@ export function RadiosoundingArticle() {
           <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO č. 8, svazek I, oddíl 12.5.4.1)</SourceLink>{" "}
           Tlaková hladina proto umožňuje porovnávat měření při stejném tlaku i tehdy, když se nacházejí
           v různých nadmořských výškách. Převody vysvětluje
-          <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky"> měření tlaku a hydrostatické výšky</Link>,
+          <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky/"> měření tlaku a hydrostatické výšky</Link>,
           výpočet tlaku z výšky sondy <SourceLink id="2023_GRUAN_RS41_TD8">dokumentace GRUAN v oddílu 4.4.2</SourceLink>.
         </p>
 
@@ -257,7 +257,7 @@ export function RadiosoundingArticle() {
           a kontroluje jejich kvalitu. Pro dlouhodobá porovnání na tuto kontrolu navazuje
           homogenizace. Ta pomocí historie stanic a porovnání měření hledá a upravuje skoky
           způsobené změnami přístrojů nebo provozu. Postup rozvádí
-          <Link href="/metody/kontrola-kvality-a-homogenizace"> kontrola kvality a homogenizace</Link>.
+          <Link href="/metody/kontrola-kvality-a-homogenizace/"> kontrola kvality a homogenizace</Link>.
         </p>
         <p>
           Konkrétní klimatické zpracování představili
@@ -327,7 +327,7 @@ export function RadiosoundingArticle() {
           jedno z tlakového čidla a druhé výpočtem z výšky a vlastností vzduchu.
         </p>
 
-        <h2>Nejistoty a ověření měření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření měření</h2>
         <p>
           Výsledek nejvíce ovlivňují ohřev čidel sluncem, rychlost jejich reakce a podmínky letu.
           Korekce tyto vlivy omezují, jemné přechody mezi vrstvami však mohou zůstat vyhlazené.
@@ -397,7 +397,7 @@ export function RadiosoundingArticle() {
           </p>
         </details>
 
-        <h2>Skutečný profil z Prahy-Libuše</h2>
+        <h2 id="priklad">Skutečný profil z Prahy-Libuše</h2>
         <p>
           Na měření z <strong>1. ledna 2025</strong> si ukážeme, jak číst teplotní profil
           a vypočítat změnu teploty ve vybrané vrstvě. Použijeme vzestupnou část letu
@@ -506,7 +506,7 @@ export function RadiosoundingArticle() {
             Graf lze stáhnout také jako <a href="/media/radiosounding/prague-temperature-profile.svg" download>vektorový obrázek</a>.
           </p>
         </details>
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Radiosonda měří okolní vzduch během výstupu balónu a odesílá údaje na zem.

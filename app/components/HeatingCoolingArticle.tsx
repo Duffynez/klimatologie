@@ -47,77 +47,6 @@ function Figure({ id, file, height, alt, children }: {
   );
 }
 
-function Contents() {
-  return (
-    <details className="method-details">
-      <summary>Obsah článku</summary>
-      <nav aria-label="Části článku">
-        <ul>
-          <li>
-            <a href="#dva-unory">Únor 2024 a únor 2025</a>
-            <ul>
-              <li><a href="#teplota-a-plyn">Teplota a plyn</a></li>
-              <li><a href="#evidence">Co počítá statistika plynu</a></li>
-              <li><a href="#denostupen">Denostupeň</a></li>
-              <li><a href="#vypocet">Výpočet z tabulek Eurostatu</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#cely-rok">České domácnosti za celý rok</a>
-            <ul>
-              <li><a href="#energie-domacnosti">Vytápění a chlazení</a></li>
-              <li><a href="#klimatizace">Klimatizace v bytech</a></li>
-            </ul>
-          </li>
-          <li><a href="#cesta">Jak počasí určuje spotřebu</a></li>
-          <li>
-            <a href="#lide">Zima a horko v bytě</a>
-            <ul>
-              <li><a href="#nevytopene-byty">Nevytopené byty</a></li>
-              <li><a href="#prehrate-byty">Přehřáté byty</a></li>
-              <li><a href="#spicky">Mrazivé dny a elektrická síť</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#evropa-a-svet">Evropa a svět</a>
-            <ul>
-              <li><a href="#sever-a-jih">Sever a jih Evropy</a></li>
-              <li><a href="#prijem">Teplo, příjem a klimatizace</a></li>
-              <li><a href="#srovnani">Srovnání studií</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#ochrana">Co spotřebu zmenšuje</a>
-            <ul>
-              <li><a href="#zatepleni">Zateplení</a></li>
-              <li><a href="#nastavena-teplota">Nastavená teplota</a></li>
-              <li><a href="#stineni">Stínění a noční větrání</a></li>
-            </ul>
-          </li>
-          <li><a href="#vyvoj">Vývoj v čase</a></li>
-          <li><a href="#prehledove-studie">Přehledové studie</a></li>
-          <li>
-            <a href="#podil-oteplovani">Podíl oteplování</a>
-            <ul>
-              <li><a href="#bez-vlivu-cloveka">Česko bez vlivu člověka</a></li>
-              <li><a href="#krok-ke-spotrebe">Krok ke spotřebě</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#vyhled">Výhled do konce století</a>
-            <ul>
-              <li><a href="#vyhled-denostupne">Chlad a horko v Česku</a></li>
-              <li><a href="#vyhled-spotreba">Spotřeba energie</a></li>
-            </ul>
-          </li>
-          <li><a href="#nejistoty">Nejistoty</a></li>
-          <li><a href="#shrnuti">Shrnutí</a></li>
-        </ul>
-      </nav>
-    </details>
-  );
-}
-
 function StudyTable() {
   return (
     <figure className="method-data-output">
@@ -225,7 +154,6 @@ export function HeatingCoolingArticle() {
           Výklad uzavírá podíl oteplování a výhled do konce století.
         </p>
 
-        <Contents />
 
         <h2 id="dva-unory">Únor 2024 a únor 2025</h2>
         <h3 id="teplota-a-plyn">Teplota a plyn</h3>

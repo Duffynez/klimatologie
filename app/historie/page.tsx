@@ -114,7 +114,7 @@ export default function HistoryPage() {
                 {sources.map(source => (
                   <li key={source.id}>
                     {source.author} ({source.yearLabel ?? source.year}).{" "}
-                    <a href={"/zdroje#" + source.id}>{source.title}</a>. {source.publication}
+                    <a href={"/zdroje/#" + source.id}>{source.title}</a>. {source.publication}
                   </li>
                 ))}
               </ul>

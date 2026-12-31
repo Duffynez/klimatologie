@@ -96,13 +96,12 @@ export function TitrationArticle() {
           zvýšení koncentrace vodíkových iontů vyvolá přibližně stejný přírůstek
           napětí, ať začínáme u nižší, nebo u vyšší koncentrace. Při stálé teplotě a téměř stálém solném
           prostředí lze tuto odezvu použít při výpočtu titrace. Podrobněji ji vysvětluje{" "}
-          <Link href="/metody/potenciometrie">článek o potenciometrii</Link>.{" "}
+          <Link href="/metody/potenciometrie/">článek o potenciometrii</Link>.{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 3b, oddíl 7.2)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <div style={{ overflowX: "auto" }}>
+        <figure className="article-figure article-figure--scroll-mobile">
+          <div className="article-figure__scroll">
             <Image src="/media/titration/open-cell.svg" width={900} height={540} unoptimized
-              style={{ minWidth: "36rem" }}
               alt="Byreta dávkuje kyselinu do míchané mořské vody. Elektroda měří napětí, teploměr teplotu a proud vzduchu odvádí oxid uhličitý. Počítač spojuje tyto údaje s přidaným objemem." />
           </div>
           <figcaption>
@@ -261,12 +260,12 @@ export function TitrationArticle() {
           Průběh titrace lze místo elektrody sledovat také opticky pomocí
           barviva citlivého na pH. Titrace označuje reakci se známými dávkami
           činidla, zatímco potenciometrie nebo{" "}
-          <Link href="/metody/spektrofotometrie">spektrofotometrie</Link>{" "}
+          <Link href="/metody/spektrofotometrie/">spektrofotometrie</Link>{" "}
           určuje, jak reakci sledujeme. Otevřené a uzavřené provedení popisují{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">postupy 3b a 3a měřicí příručky</SourceLink>.
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek nejvíce závisí na znalosti dávky a koncentrace kyseliny,
           hmotnosti vzorku a chování elektrody. U vod s neobvyklým složením
@@ -329,7 +328,7 @@ export function TitrationArticle() {
           </p>
         </details>
 
-        <h2>Příklad: přepočet zveřejněné titrace</h2>
+        <h2 id="priklad">Příklad: přepočet zveřejněné titrace</h2>
         <p>
           Měřicí příručka zveřejňuje celý záznam titrace vzorku mořské vody:
           22 dvojic přidaného objemu kyseliny a napětí elektrody.
@@ -367,10 +366,9 @@ export function TitrationArticle() {
           desetinásobnou koncentraci H⁺. Proložená přímka protne vodorovnou
           osu při hmotnosti kyseliny 3,161427 g, což odpovídá objemu asi 3,08754 ml.
         </p>
-        <figure className="article-figure">
-          <div style={{ overflowX: "auto" }}>
+        <figure className="article-figure article-figure--scroll-mobile">
+          <div className="article-figure__scroll">
             <Image src="/media/titration/gran-example.svg" width={900} height={510} unoptimized
-              style={{ minWidth: "36rem" }}
               alt="Granův graf z jednadvaceti zveřejněných odečtů. Body leží blízko přímky, která po prodloužení protíná osu hmotnosti kyseliny při 3,1614 gramu." />
           </div>
           <figcaption>
@@ -429,7 +427,7 @@ export function TitrationArticle() {
             <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(měřicí příručka, kap. 5 a SOP 3b)</SourceLink>
           </p>
         </details>
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Titrace určuje množství látky podle toho, kolik známého činidla s ní

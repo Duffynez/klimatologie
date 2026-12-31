@@ -5,9 +5,9 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/sucho-a-pudni-vlhkost";
-const observation = "/pozorovani/srazky-a-privalove-srazky";
-const mechanism = "/mechanismy/termodynamika-a-dynamika-srazek";
-const heatMechanism = "/mechanismy/mechanismy-vln-veder";
+const observation = "/pozorovani/srazky-a-privalove-srazky/";
+const mechanism = "/mechanismy/termodynamika-a-dynamika-srazek/";
+const heatMechanism = "/mechanismy/mechanismy-vln-veder/";
 const cook = "DOI_10_1029_2019EF001461";
 const lindenlaub = "DOI_10_5194_esd_17_81_2026";
 const lu = "DOI_10_1038_s41598_019_41196_z";
@@ -201,7 +201,7 @@ export function SoilMoistureDroughtProjectionArticle() {
           povrchem. Měřicí stanice jsou řídké a jejich řady krátké. Studie o dlouhodobých změnách proto vlhkost
           půdy většinou počítají. Hydrologický model vezme naměřené srážky a teploty a den po dni z nich
           počítá, kolik vody do půdy přibylo a kolik z ní odešlo. Náš článek o měření vlhkosti půdy zatím chybí.
-          Jak se měří srážky, které do výpočtu vstupují, ukazuje oddíl <Link className="text-link" href={`${observation}/#pozorovani`}>o pozorovaných srážkách</Link>.
+          Jak se měří srážky, které do výpočtu vstupují, ukazuje oddíl <Link className="text-link" href={`${observation}#pozorovani`}>o pozorovaných srážkách</Link>.
         </p>
         <p>
           Takto vypočítané řady sahají hluboko do minulosti. Oldřich Rakovec a jeho kolegové spočítali vodu
@@ -280,9 +280,9 @@ export function SoilMoistureDroughtProjectionArticle() {
         </p>
         <p>
           Odkud se bere menší úhrn srážek v některých oblastech, vysvětluje
-          oddíl <Link className="text-link" href={`${mechanism}/#oblasti-a-obdobi`}>o oblastech a obdobích se srážkami</Link>.
+          oddíl <Link className="text-link" href={`${mechanism}#oblasti-a-obdobi`}>o oblastech a obdobích se srážkami</Link>.
           Samostatný článek o tom, jak teplota zvyšuje odběr vody z půdy, zatím nemáme. Opačný směr, tedy jak suchá
-          půda zesiluje vedro, popisuje oddíl <Link className="text-link" href={`${heatMechanism}/#energie-a-voda`}>o energii a vodě na povrchu</Link>.
+          půda zesiluje vedro, popisuje oddíl <Link className="text-link" href={`${heatMechanism}#energie-a-voda`}>o energii a vodě na povrchu</Link>.
           Pro projekci sucha jsou podstatné oba směry, protože se navzájem posilují.
         </p>
 

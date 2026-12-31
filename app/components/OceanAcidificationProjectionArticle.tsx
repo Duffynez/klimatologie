@@ -5,8 +5,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/okyselovani-oceanu";
-const observation = "/pozorovani/acidifikace-oceanu";
-const mechanism = "/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie";
+const observation = "/pozorovani/acidifikace-oceanu/";
+const mechanism = "/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie/";
 const ownData = "DATA_Projekce_pH_Oceanu_2026";
 const cmip6 = "DATA_CMIP6_Google_Cloud";
 const kwiatkowski = "DOI_10_5194_bg_17_3439_2020";
@@ -171,26 +171,6 @@ export function OceanAcidificationProjectionArticle() {
           porovnává modely s měřením a hledá, co jejich nápadná shoda zakrývá.
         </p>
 
-        <details className="method-details">
-          <summary>Obsah článku</summary>
-          <nav aria-label="Části článku">
-            <ul>
-              <li><a href="#vychozi-stav">Jak se pH oceánu změnilo dosud</a></li>
-              <li><a href="#co-ridi">O pH u hladiny rozhoduje CO₂ ve vzduchu</a></li>
-              <li><a href="#vypocet">Jak se projekce pH počítá</a></li>
-              <li><a href="#vysledek">Rozdíl mezi scénáři je mnohem větší než rozdíl mezi modely</a></li>
-              <li><a href="#prubeh">Pokles do konce století zastaví jen nízké emise</a></li>
-              <li><a href="#oblasti">Nejvíc se změní Arktida, nejméně tropy</a></li>
-              <li><a href="#po-roce-2100">Po roce 2100 se pH zvedá jen tam, kde ubývá CO₂</a></li>
-              <li><a href="#cesko">Tři moře nejblíž Česku</a></li>
-              <li><a href="#srovnani-s-merenim">Jak výpočty obstály proti měření</a></li>
-              <li><a href="#rozdily-studii">Kde se studie rozcházejí</a></li>
-              <li><a href="#nejistoty">Na čem spolehlivost odpovědi závisí</a></li>
-              <li><a href="#shrnuti">Shrnutí</a></li>
-            </ul>
-          </nav>
-        </details>
-
         <h2 id="vychozi-stav">Jak se pH oceánu změnilo dosud</h2>
         <p>
           Stupnice pH vyjadřuje, kolik je ve vodě vodíkových iontů, tedy částic, které dělají roztok kyselým. Je
@@ -198,7 +178,7 @@ export function OceanAcidificationProjectionArticle() {
           asi o 26 %. Mořská voda u hladiny má pH kolem 8 a zůstává zásaditá ve všech projekcích
           tohoto článku. Slovo okyselování proto popisuje směr změny. Jak se pH mořské vody definuje a proč se
           u něj uvádí teplota, vykládá{" "}
-          <Link className="text-link" href={`${observation}/#stupnice-a-teplota`}>oddíl o stupnici pH</Link>.{" "}
+          <Link className="text-link" href={`${observation}#stupnice-a-teplota`}>oddíl o stupnici pH</Link>.{" "}
           <SourceLink id={dickson}>(Dickson a kol. 2007, postup SOP 6a)</SourceLink>
         </p>
         <p>
@@ -206,7 +186,7 @@ export function OceanAcidificationProjectionArticle() {
           vodě a statistický postup z těchto bodů dopočítá mapu celého oceánu. Podle takové rekonstrukce klesl
           průměr z 8,11 v roce 1985 na 8,05 v roce 2021. Tempo činilo 0,017 za desetiletí s nejistotou 0,004.
           Vznik map popisuje{" "}
-          <Link className="text-link" href={`${observation}/#prostorove-zpracovani`}>článek o měření acidifikace</Link>.{" "}
+          <Link className="text-link" href={`${observation}#prostorove-zpracovani`}>článek o měření acidifikace</Link>.{" "}
           <SourceLink id={chau}>(Chau a kol. 2024)</SourceLink>
         </p>
         <p>
@@ -239,7 +219,7 @@ export function OceanAcidificationProjectionArticle() {
           a uvolňuje vodíkové ionty. Část z nich zachytí uhličitanové ionty, které jsou ve vodě přirozeně
           přítomné, zbytek pH sníží. Více CO₂ ve vzduchu proto znamená více CO₂ ve vodě a nižší pH. Krok za krokem
           tuto reakci rozebírá{" "}
-          <Link className="text-link" href={`${mechanism}/#chemie`}>článek o uhličitanové chemii</Link>.{" "}
+          <Link className="text-link" href={`${mechanism}#chemie`}>článek o uhličitanové chemii</Link>.{" "}
           <SourceLink id={pyco2sys}>(Humphreys a kol. 2022)</SourceLink>
         </p>
         <p>

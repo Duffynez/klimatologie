@@ -6,7 +6,7 @@ export function MountainGlaciersArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Co pozorujeme</h2>
+        <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
           Horský ledovec je dlouhodobě přetrvávající masa ledu, která vznikla na souši ze sněhu a pod vlastní vahou
           pomalu teče. Pozorujeme polohu jeho čela, obrys, výšku povrchu a změnu hmotnosti. Výsledkem je záznam o tom, zda
@@ -101,7 +101,7 @@ export function MountainGlaciersArticle() {
           <SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant et al., 2025, oddíl 2.2</SourceLink>
         </p>
 
-        <h2>Jak vzniká zveřejněný záznam</h2>
+        <h2 id="vznik-zaznamu">Jak vzniká zveřejněný záznam</h2>
         <h3 id="plocha">Poloha čela a plocha</h3>
         <p>
           Poloha čela se určuje vůči pevnému bodu nebo podél předem stanovené osy. Starší záznamy vznikaly pásmem,
@@ -215,11 +215,7 @@ export function MountainGlaciersArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div
-            className="article-figure__scroll"
-            tabIndex={0}
-            aria-label="Vodorovně posuvná mapa míst terénního a družicového měření ledovců"
-          >
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/mountain-glaciers/copernicus-observation-locations-2026.png"
@@ -278,7 +274,7 @@ export function MountainGlaciersArticle() {
           rozdíly mezi metodami zůstávají předmětem srovnání. <SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE Team, 2025</SourceLink>
         </p>
 
-        <h2>Zveřejňovaná data</h2>
+        <h2 id="data">Zveřejňovaná data</h2>
         <div className="article-data-list">
           <section className="article-data-item">
             <p className="eyebrow">Jednotlivá pozorování</p>
@@ -361,7 +357,7 @@ export function MountainGlaciersArticle() {
         </div>
 
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} aria-label="Vodorovně posuvný graf roční změny hmotnosti ledovců">
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/mountain-glaciers/copernicus-annual-mass-1976-2025.png"
@@ -530,7 +526,7 @@ export function MountainGlaciersArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} aria-label="Vodorovně posuvný graf kumulované změny hmotnosti ledovců">
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/mountain-glaciers/copernicus-cumulative-mass-1976-2025.png"
@@ -574,7 +570,7 @@ export function MountainGlaciersArticle() {
 
         <p>Kolik ledu mohou ledovce ztratit při různém oteplení, počítá projekce <Link href="/projekce/hmotnost-svetovych-ledovcu/">Kolik ledu mohou do roku 2100 ztratit světové ledovce?</Link></p>
 
-        <h2>Prameny a data</h2>
+        <h2 id="prameny">Prameny a data</h2>
         <p>
           Karty zdrojů oddělují trvalý identifikátor DOI od veřejného plného textu nebo dat. U Hugonneta a kol.
           (2021) je dostupný recenzovaný autorský rukopis v institucionálním repozitáři. Práci WGMS (2026) ve vydané

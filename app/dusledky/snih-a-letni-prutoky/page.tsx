@@ -3,6 +3,7 @@ import { PageLead } from "../../components/PageLead";
 import { SnowRunoffConsequencesArticle } from "../../components/SnowRunoffConsequencesArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 export const metadata: Metadata = pageMetadata({
   title: "Zimní sníh a letní průtoky řek",
@@ -20,6 +21,7 @@ export default function SnowRunoffPage() {
         title="Zimní sníh a letní průtoky řek"
         meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
       <SnowRunoffConsequencesArticle />
+      <NextSteps section="dusledky" slug="snih-a-letni-prutoky" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-snih-a-letni-prutoky">
         ← Zpět na přehled důsledků
       </a>

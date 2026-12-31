@@ -36,8 +36,8 @@ test("header and citation links are plain anchors that never fetch RSC data", as
 
   const header = await read("app/components/SiteHeader.tsx");
   assert.match(header, /<a key=\{item\.href\} href=\{item\.href\}/, "Main navigation must render plain anchors");
-  assert.match(await read("app/components/Citation.tsx"), /<a\s[^>]*href=\{`\/zdroje#\$\{source\.id\}`\}/);
-  assert.match(await read("app/components/SourceLink.tsx"), /<a\s[^>]*href=\{`\/zdroje#\$\{source\.id\}`\}/);
+  assert.match(await read("app/components/Citation.tsx"), /<a\s[^>]*href=\{`\/zdroje\/#\$\{source\.id\}`\}/);
+  assert.match(await read("app/components/SourceLink.tsx"), /<a\s[^>]*href=\{`\/zdroje\/#\$\{source\.id\}`\}/);
 });
 
 test("shared tiles, footer, home directory and the 404 page switch prefetching off", async () => {
@@ -55,7 +55,8 @@ test("shared tiles, footer, home directory and the 404 page switch prefetching o
     }
   }
   assert.match(await read("app/page.tsx"), /<Link className="path-link"[^>]*prefetch=\{false\}/);
-  assert.match(await read("app/pozorovani/page.tsx"), /<Link className="topic-card"[^>]*prefetch=\{false\}/);
+  // Rozcestník pozorování skládá dlaždice z QuestionTile a vlastní Link nemá.
+  assert.ok(!usesNextLink(await read("app/pozorovani/page.tsx")), "app/pozorovani/page.tsx must render tiles through QuestionTile");
 });
 
 test("no Link with a literal address of the source library, history or home page prefetches", async () => {

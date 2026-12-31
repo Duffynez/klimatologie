@@ -25,7 +25,7 @@ export function InfraredRadiometryArticle() {
           délky, které lidské oko nevidí. Vlnová délka je vzdálenost mezi sousedními
           vrcholy elektromagnetické vlny. Povrch tak vyzařuje ve dne i v noci.
           Tepelný snímek využívá právě toto vlastní vyzařování. V článku o{" "}
-          <Link href="/metody/opticke-a-multispektralni-snimkovani">optickém a multispektrálním snímkování</Link>{" "}
+          <Link href="/metody/opticke-a-multispektralni-snimkovani/">optickém a multispektrálním snímkování</Link>{" "}
           jsme naproti tomu sledovali sluneční světlo odražené od povrchu.{" "}
           <SourceLink id="WEB_NASA_TIRS">(NASA: princip tepelného snímkování)</SourceLink>
         </p>
@@ -126,7 +126,7 @@ export function InfraredRadiometryArticle() {
           s vyzařováním vypočteným ze stejného směru a pro stejné pásmo.
           Pro určení celkového přenosu energie přes plochu bychom ještě museli
           sečíst příspěvky z příslušných směrů a vlnových délek. Tím se zabývá
-          <Link href="/metody/mereni-radiacnich-toku"> měření radiačních toků</Link>.{" "}
+          <Link href="/metody/mereni-radiacnich-toku/"> měření radiačních toků</Link>.{" "}
           <SourceLink id="2019_USGS_Landsat8_Handbook">(USGS: jednotky záře)</SourceLink>
         </p>
 
@@ -312,7 +312,7 @@ export function InfraredRadiometryArticle() {
           <SourceLink id="WEB_NASA_Algorithm_Theoretical_Basis_Document_79780237">(IMERG V07, oddíly 3.6–3.8)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňuje kalibrace přístroje, znalost emisivity a atmosféry,
           přítomnost oblaků i směs různě teplých povrchů uvnitř měřeného místa.
@@ -377,7 +377,7 @@ export function InfraredRadiometryArticle() {
           </p>
         </details>
 
-        <h2>Příklad: teplota jednoho místa u Aletschského ledovce</h2>
+        <h2 id="priklad">Příklad: teplota jednoho místa u Aletschského ledovce</h2>
         <p>
           Použijeme snímek Landsatu 8 z 20. srpna 2023, pořízený v 10:16:52 UTC
           nad švýcarskými Alpami. Vybereme stejné místo C s vegetačním pokryvem
@@ -389,10 +389,9 @@ export function InfraredRadiometryArticle() {
           <SourceLink id="2023_Landsat_Aletsch_Thermal_Window">Na kartě dat je ke stažení použitý tepelný výřez</SourceLink>.{" "}
           <SourceLink id="DOI_10_5066_P9OGBGM6">(Datová sada USGS)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <div style={{ overflowX: "auto" }} tabIndex={0} role="region" aria-label="Porovnání optického obrazu a teplotní mapy, na malém displeji posuvné">
+        <figure className="article-figure article-figure--scroll-mobile">
+          <div className="article-figure__scroll">
             <Image src="/media/infrared-radiometry/temperature-map.png" width={1440} height={1296} unoptimized
-              style={{ minWidth: "34rem" }}
               alt="Stejný výřez Aletschského ledovce a okolí v odraženém světle a v teplotě povrchu. Bod C leží v jižní vegetované části výřezu." />
           </div>
           <figcaption>
@@ -506,7 +505,7 @@ export function InfraredRadiometryArticle() {
 
 <p>Měření teploty a výšky oblaků má konkrétní využití v <Link href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/#test-vysky-druzice">družicovém testu oblačné zpětné vazby</Link>. Srovnání s radarem pomáhá ověřit, zda oblaky v teplejších obdobích vystupují.</p>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Teplota povrchu ovlivňuje jeho tepelné vyzařování. Infračervený radiometr

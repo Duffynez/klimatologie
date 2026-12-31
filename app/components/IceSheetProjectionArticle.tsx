@@ -7,8 +7,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/ledove-prikrovy";
-const observation = "/pozorovani/nestabilita-prikrovu";
-const mechanism = "/mechanismy/hmotnostni-bilance-a-dynamika-ledovych-prikrovu";
+const observation = "/pozorovani/nestabilita-prikrovu/";
+const mechanism = "/mechanismy/hmotnostni-bilance-a-dynamika-ledovych-prikrovu/";
 const goelzer = "DOI_10_5194_tc_14_3071_2020";
 const seroussi = "DOI_10_5194_tc_14_3033_2020";
 const payne = "DOI_10_1029_2020GL091741";
@@ -213,7 +213,7 @@ export function IceSheetProjectionArticle() {
           několik kilometrů. Na Zemi jsou dnes dva, grónský a antarktický. Jejich úbytek se měří z družic třemi
           nezávislými postupy, změnou výšky povrchu, změnou gravitačního pole a porovnáním sněžení s odtokem
           ledu do moře. Jak se tyto postupy spojují v jeden výsledek, vysvětluje
-          článek o <Link className="text-link" href={`${observation}/#spojeni-vysledku`}>měření
+          článek o <Link className="text-link" href={`${observation}#spojeni-vysledku`}>měření
           hmotnosti ledových příkrovů</Link>.
         </p>
         <p>
@@ -243,7 +243,7 @@ export function IceSheetProjectionArticle() {
           povrchu sníh přibývá a v létě taje. Rozdíl těchto dvou dějů se nazývá povrchová bilance. Led zároveň
           vlastní vahou teče k pobřeží, kde se z ledovců ústících do moře odlamují kry nebo kde led přechází
           v plovoucí desky, šelfové ledovce. Oba děje podrobně vysvětluje
-          článek o <Link className="text-link" href={`${mechanism}/#bilance`}>hmotnostní bilanci ledových
+          článek o <Link className="text-link" href={`${mechanism}#bilance`}>hmotnostní bilanci ledových
           příkrovů</Link>.
         </p>
         <p>
@@ -256,7 +256,7 @@ export function IceSheetProjectionArticle() {
           a silnější proudy zvyšují tání šelfových ledovců zespodu. Šelfy brzdí led, který na ně z pevniny tlačí.
           Když se ztenčí nebo rozpadnou, ledovce za nimi zrychlí a příkrov ztrácí hmotu rychleji. Jak tání šelfu
           zrychluje led na pevnině, vysvětluje
-          oddíl o <Link className="text-link" href={`${mechanism}/#opora-selfu`}>opoře šelfových ledovců</Link>. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíly 2.3 a 2.4)</SourceLink>
+          oddíl o <Link className="text-link" href={`${mechanism}#opora-selfu`}>opoře šelfových ledovců</Link>. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíly 2.3 a 2.4)</SourceLink>
         </p>
         <p>
           Oteplení ale Antarktidě led také přidává. V modelech nad kontinentem v teplejším klimatu přibývá
@@ -470,7 +470,7 @@ export function IceSheetProjectionArticle() {
           odtéká přes ně více ledu a ústup pokračuje. Teorie ukazuje, že na dně, které se směrem do vnitrozemí
           prohlubuje, nemůže takové místo trvale stát, pokud led nebrzdí opora šelfového ledovce. Ledovec Thwaites leží v hluboké podmořské pánvi západní
           Antarktidy a tento děj ho může postihnout. Výklad podává
-          oddíl o <Link className="text-link" href={`${mechanism}/#linie-ukotveni`}>ústupu po prohlubujícím se
+          oddíl o <Link className="text-link" href={`${mechanism}#linie-ukotveni`}>ústupu po prohlubujícím se
           dně</Link>. <SourceLink id={schoof}>(Schoof 2007, abstrakt a oddíly 4.2 a 5)</SourceLink> <SourceLink id={morlighem}>(Morlighem a kol. 2024, úvod)</SourceLink>
         </p>
         <p>

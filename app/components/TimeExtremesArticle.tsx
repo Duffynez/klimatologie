@@ -7,7 +7,7 @@ export function TimeExtremesArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak rozpoznáváme změny v čase</h2>
+        <h2 id="postup">Jak rozpoznáváme změny v čase</h2>
         <p className="article-prose__intro">
           Analýza časových změn zjišťuje, jak se sledovaná veličina vyvíjí,
           jaká část kolísání se pravidelně opakuje a zda se mění její dlouhodobá
@@ -37,7 +37,7 @@ export function TimeExtremesArticle() {
           roční cyklus. Záznam připravený tímto způsobem obsahuje jednu hodnotu
           za rok. Kontrolu jednotlivých údajů a změn měřicích podmínek vysvětluje
           samostatná metoda{" "}
-          <Link href="/metody/kontrola-kvality-a-homogenizace">kontrola kvality a homogenizace</Link>.{" "}
+          <Link href="/metody/kontrola-kvality-a-homogenizace/">kontrola kvality a homogenizace</Link>.{" "}
           <SourceLink id="DOI_10_1175_jtech_d_11_00103_1">(vstupy a jejich příprava)</SourceLink>
         </p>
 
@@ -254,7 +254,7 @@ export function TimeExtremesArticle() {
           <SourceLink id="BOOK_Hyndman_Athanasopoulos_2021">(varianty časového modelu)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek závisí na délce a výběru období, úplnosti měření a vhodnosti
           časového modelu. Změna přístroje či stanoviště může přidat umělý
@@ -320,7 +320,7 @@ export function TimeExtremesArticle() {
           </p>
         </details>
 
-        <h2>Příklad na denních teplotách z Blue Hill</h2>
+        <h2 id="priklad">Příklad na denních teplotách z Blue Hill</h2>
         <p>
           Použijeme stanici Blue Hill LCD v americkém Massachusetts,
           označenou v GHCN-Daily jako USW00014753. Ze staničního souboru
@@ -432,7 +432,7 @@ export function TimeExtremesArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Časová analýza nejprve vymezí srovnatelné údaje a oddělí pravidelný

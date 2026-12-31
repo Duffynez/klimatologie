@@ -5,8 +5,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/nejsilnejsi-tropicke-cyklony";
-const observation = "/pozorovani/tepelny-obsah-oceanu";
-const mechanism = "/mechanismy/termodynamika-a-dynamika-srazek";
+const observation = "/pozorovani/tepelny-obsah-oceanu/";
+const mechanism = "/mechanismy/termodynamika-a-dynamika-srazek/";
 const knutson20 = "DOI_10_1175_BAMS_D_18_0194_1";
 const knutson15 = "DOI_10_1175_JCLI_D_15_0129_1";
 const yoshida = "DOI_10_1002_2017GL075058";
@@ -142,31 +142,6 @@ export function TropicalCycloneIntensityProjectionArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <details className="method-details">
-          <summary>Obsah článku</summary>
-          <nav aria-label="Části článku">
-            <ul>
-              <li><a href="#vychozi-stav">Kolik silných bouří je dnes a jak se to měří</a></li>
-              <li><a href="#proc-silneji">Proč mají bouře v teplejším světě sílit</a></li>
-              <li><a href="#vypocet">Jak se síla budoucích bouří počítá</a></li>
-              <li>
-                <a href="#co-vychazi">Co vychází</a>
-                <ul>
-                  <li><a href="#podil">Podíl bouří 4. a 5. kategorie</a></li>
-                  <li><a href="#pocet">Méně bouří, ale silnějších</a></li>
-                  <li><a href="#kategorie">Které kategorie ubývají a které přibývají</a></li>
-                  <li><a href="#kdy">Kdy svět této úrovně dosáhne</a></li>
-                </ul>
-              </li>
-              <li><a href="#evropa">Česko a Evropa</a></li>
-              <li><a href="#srovnani-s-merenim">Jak výpočty odpovídají měření</a></li>
-              <li><a href="#studie">Kde se studie rozcházejí</a></li>
-              <li><a href="#nejistoty">Na čem spolehlivost odpovědi závisí</a></li>
-              <li><a href="#shrnuti">Shrnutí</a></li>
-            </ul>
-          </nav>
-        </details>
-
         <p>
           Při globálním oteplení o 2 °C proti letům 1986–2005 dosáhne čtvrté nebo páté kategorie podle mediánu
           dostupných modelových studií asi o 13 % větší podíl tropických cyklon než v tehdejším klimatu. Proti
@@ -205,7 +180,7 @@ export function TropicalCycloneIntensityProjectionArticle() {
           šest hodin a světový archiv IBTrACS je spojuje do jednoho souboru.{" "}
           <SourceLink id="DOI_10_25921_82ty_9e16">(NOAA: archiv IBTrACS)</SourceLink>{" "}
           Teplotu moře, ze které bouře čerpají energii, popisuje
-          oddíl <Link className="text-link" href={`${observation}/#mereni-profilu`}>o měření teploty oceánu</Link>.
+          oddíl <Link className="text-link" href={`${observation}#mereni-profilu`}>o měření teploty oceánu</Link>.
           {" "}<SourceLink id={kossin}>(Kossin a kol. 2020, oddíly Development of the ADT-HURSAT Data a Methods)</SourceLink>
         </p>
         <p>
@@ -262,7 +237,7 @@ export function TropicalCycloneIntensityProjectionArticle() {
           Tropická cyklona pracuje jako tepelný stroj. Energii získává výparem z teplého moře: vítr nad hladinou odebírá vodní páru. Pára
           v bouři vystoupá, zkondenzuje a předá vzduchu teplo, které se do ní dostalo při výparu. Teplo pohání
           proudění, které zpětně zesiluje vítr nad mořem a s ním i výpar. Jak výpar a kondenzace předávají teplo
-          vzduchu, vysvětluje oddíl <Link className="text-link" href={`${mechanism}/#energie`}>o energii srážek</Link>.
+          vzduchu, vysvětluje oddíl <Link className="text-link" href={`${mechanism}#energie`}>o energii srážek</Link>.
           {" "}<SourceLink id={emanuel99}>(Emanuel 1999)</SourceLink>
         </p>
         <p>

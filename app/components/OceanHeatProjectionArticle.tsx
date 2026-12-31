@@ -7,7 +7,7 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/ohrev-svetoveho-oceanu";
-const observation = "/pozorovani/tepelny-obsah-oceanu";
+const observation = "/pozorovani/tepelny-obsah-oceanu/";
 const vogt = "DOI_10_5194_esd_16_1453_2025";
 const vogtData = "DOI_10_5281_zenodo_15693980";
 const vogtEfficiency = "DOI_10_5194_os_21_1081_2025";
@@ -194,7 +194,7 @@ export function OceanHeatProjectionArticle() {
           Obsah tepla v oceánu se zjišťuje z teploty vody. Plováky, lodě a bóje měří teplotu v různých hloubkách
           a z její změny, hmotnosti vody a množství tepla potřebného k jejímu ohřátí se spočítá, kolik energie
           přibylo. Celý postup popisuje oddíl
-          o <Link className="text-link" href={`${observation}/#soucet-tepla`}>převodu teploty na teplo</Link>.
+          o <Link className="text-link" href={`${observation}#soucet-tepla`}>převodu teploty na teplo</Link>.
           Výsledkem je vždy změna proti zvolenému období, nikoli veškeré teplo, které voda obsahuje.
         </p>
         <p>

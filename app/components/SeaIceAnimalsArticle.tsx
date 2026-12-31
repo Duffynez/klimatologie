@@ -72,87 +72,6 @@ function Figure({ id, file, height, alt, ownCalculation = false, children }: {
   );
 }
 
-function Contents() {
-  return (
-    <details className="method-details">
-      <summary>Obsah článku</summary>
-      <nav aria-label="Části článku">
-        <ul>
-          <li>
-            <a href="#wapusk">Medvědi v parku Wapusk</a>
-            <ul>
-              <li><a href="#dvoji-vazeni">Dvojí vážení</a></li>
-              <li><a href="#potrava-na-sousi">Potrava na souši</a></li>
-              <li><a href="#leto-2021">Led v roce 2021</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#hudsonuv-zaliv">Hudsonův záliv od roku 1979</a>
-            <ul>
-              <li><a href="#doba-bez-ledu">Doba bez ledu</a></li>
-              <li><a href="#pocet-medvedu">Hmotnost a počet medvědů</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#cesta">Proč zvířata bez ledu strádají</a>
-            <ul>
-              <li><a href="#lov-z-ledu">Lov z ledu</a></li>
-              <li><a href="#materske-mleko">Mateřské mléko</a></li>
-              <li><a href="#odchov-na-ledu">Odchov na ledu</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#dalsi-zvirata">Další zvířata závislá na ledu</a>
-            <ul>
-              <li><a href="#tuleni">Mláďata tuleňů</a></li>
-              <li><a href="#mrozi">Mroži na břehu</a></li>
-              <li><a href="#tucnaci">Tučňáci císařští</a></li>
-              <li><a href="#ryby-a-ptaci">Ryby a mořští ptáci</a></li>
-              <li><a href="#lide">Medvědi v blízkosti lidí</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#oblasti">Rozdíly mezi oblastmi</a>
-            <ul>
-              <li><a href="#svalbard">Svalbard</a></li>
-              <li><a href="#baffin-a-beaufort">Baffinův záliv a Beaufortovo moře</a></li>
-              <li><a href="#cukotske-more">Čukotské moře</a></li>
-              <li><a href="#srovnani">Srovnání výsledků</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#ochrana">Co rozhoduje a co pomáhá</a>
-            <ul>
-              <li><a href="#nahradni-potrava">Náhradní potrava</a></li>
-              <li><a href="#umele-zaveje">Umělé závěje pro tuleně</a></li>
-              <li><a href="#zakaz-lovu">Zákaz lovu mrožů</a></li>
-              <li><a href="#zahaneni-medvedu">Zahánění medvědů</a></li>
-            </ul>
-          </li>
-          <li><a href="#vyvoj">Vývoj v čase</a></li>
-          <li><a href="#prehledove-studie">Přehledové studie a jejich rozpory</a></li>
-          <li>
-            <a href="#podil-cloveka">Podíl člověka na ztrátě ledu</a>
-            <ul>
-              <li><a href="#modely-bez-cloveka">Záliv bez lidského vlivu</a></li>
-              <li><a href="#konec-retezce">Chybějící krok ke zvířatům</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#vyhled">Výhled</a>
-            <ul>
-              <li><a href="#vyhled-hudsonuv-zaliv">Medvědi v Hudsonově zálivu</a></li>
-              <li><a href="#vyhled-svet">Medvědi v celé Arktidě a další druhy</a></li>
-            </ul>
-          </li>
-          <li><a href="#nejistoty">Nejistoty</a></li>
-          <li><a href="#shrnuti">Shrnutí</a></li>
-        </ul>
-      </nav>
-    </details>
-  );
-}
-
 function RecordsTable() {
   return (
     <figure className="method-data-output">
@@ -244,7 +163,6 @@ export function SeaIceAnimalsArticle() {
           doložený vliv člověka a co je čeká při dalším oteplování.
         </p>
 
-        <Contents />
 
         <h2 id="wapusk">Medvědi v parku Wapusk</h2>
         <p>

@@ -5,8 +5,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/nejdestivejsi-den";
-const observation = "/pozorovani/srazky-a-privalove-srazky";
-const mechanism = "/mechanismy/termodynamika-a-dynamika-srazek";
+const observation = "/pozorovani/srazky-a-privalove-srazky/";
+const mechanism = "/mechanismy/termodynamika-a-dynamika-srazek/";
 const hauser = "DOI_10_5281_zenodo_4603427";
 const warmingLevels = "DOI_10_5281_zenodo_3591806";
 const atlas = "DOI_10_1038_s41597_022_01739_y";
@@ -142,33 +142,12 @@ export function HeaviestDayProjectionArticle() {
           <SourceLink id={myhre}>(Myhre a kol. 2019)</SourceLink>
         </p>
 
-        <details className="method-details">
-          <summary>Obsah článku</summary>
-          <nav aria-label="Části článku">
-            <ul>
-              <li><a href="#vychozi-stav">Co dosud ukazují srážkoměry</a></li>
-              <li><a href="#co-ridi">Teplejší vzduch nese víc páry, proudění rozhoduje, kde zaprší</a></li>
-              <li><a href="#vypocet">Jak se projekce nejdeštivějšího dne počítá</a></li>
-              <li><a href="#vysledek">Každý stupeň oteplení přidá zhruba pět procent</a></li>
-              <li><a href="#scenare">Na scénáři záleží přes to, o kolik se Země oteplí</a></li>
-              <li><a href="#prumer-a-extrem">Průměrný úhrn roste málo, nejdeštivější den víc</a></li>
-              <li><a href="#cetnost">Vzácně vydatné dny přicházejí častěji</a></li>
-              <li><a href="#oblasti">Na sever víc, ke Středomoří méně</a></li>
-              <li><a href="#cesko">Co výsledek znamená pro Česko</a></li>
-              <li><a href="#srovnani-s-merenim">Jak výpočty obstály proti měření</a></li>
-              <li><a href="#rozdily-studii">V čem se studie liší</a></li>
-              <li><a href="#nejistoty">Na čem spolehlivost odpovědi závisí</a></li>
-              <li><a href="#shrnuti">Shrnutí</a></li>
-            </ul>
-          </nav>
-        </details>
-
         <h2 id="vychozi-stav">Co dosud ukazují srážkoměry</h2>
         <p>
           Nejdeštivější den roku je den, kdy srážkoměr na daném místě za 24 hodin zachytil nejvíc vody. Z denních
           záznamů se pro každý rok vybere jediná nejvyšší hodnota v milimetrech. Milimetr srážek znamená jeden litr
           vody na metr čtvereční. Klimatologové tento ukazatel označují zkratkou Rx1day. Jak se z denních měření
-          sestavuje, popisuje <Link className="text-link" href={`${observation}/#ukazatele`}>oddíl o srážkových ukazatelích</Link>{" "}
+          sestavuje, popisuje <Link className="text-link" href={`${observation}#ukazatele`}>oddíl o srážkových ukazatelích</Link>{" "}
           v článku o měření srážek. <SourceLink id="DOI_10_1029_2019jd032263">(Dunn a kol. 2020)</SourceLink>
         </p>
         <p>
@@ -208,7 +187,7 @@ export function HeaviestDayProjectionArticle() {
           Nejvíc vody spadne tam, kde vlhký vzduch rychle stoupá, chladne a pára v něm kondenzuje. Teplejší vzduch
           může při stejné relativní vlhkosti obsahovat víc páry. Tlak nasycené páry roste s teplotou zhruba
           o 7 % na 1 °C. Tento vztah se nazývá Clausiův–Clapeyronův a podrobně ho vykládá{" "}
-          <Link className="text-link" href={`${mechanism}/#vodni-para`}>článek o termodynamice a dynamice srážek</Link>.{" "}
+          <Link className="text-link" href={`${mechanism}#vodni-para`}>článek o termodynamice a dynamice srážek</Link>.{" "}
           <SourceLink id={heldSoden}>(Held a Soden 2006, oddíly 1 a 2)</SourceLink>
         </p>
         <p>
@@ -225,7 +204,7 @@ export function HeaviestDayProjectionArticle() {
           nejdeštivější den roste méně. V nejdeštivějším letním dni se výstup oslabuje hlavně nad Evropou
           a Severní Amerikou. Právě změny proudění jsou podle autorů hlavním zdrojem rozdílů mezi modely.{" "}
           <SourceLink id={pfahl}>(Pfahl a kol. 2017, obr. 3b a závěry)</SourceLink> Jak proudění rozhoduje
-          o místním úhrnu, ukazuje <Link className="text-link" href={`${mechanism}/#proudeni`}>oddíl o proudění</Link>.
+          o místním úhrnu, ukazuje <Link className="text-link" href={`${mechanism}#proudeni`}>oddíl o proudění</Link>.
         </p>
         <p>
           Průměrné srážky za rok omezuje jiný děj. Při kondenzaci se uvolňuje teplo a atmosféra ho musí vyzářit.

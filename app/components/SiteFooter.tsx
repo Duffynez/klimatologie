@@ -10,7 +10,7 @@ export function SiteFooter() {
         </div>
         <div className="site-footer__links">
           <Link href="/zacnete-tady/" prefetch={false}>Začněte tady</Link>
-          <Link href="/zdroje" prefetch={false}>Databáze zdrojů</Link>
+          <Link href="/zdroje/" prefetch={false}>Databáze zdrojů</Link>
         </div>
       </div>
     </footer>

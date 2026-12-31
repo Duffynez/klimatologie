@@ -5,8 +5,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/snih-v-ceskych-horach";
-const observation = "/pozorovani/snehova-pokryvka-a-permafrost";
-const mechanism = "/mechanismy/vznik-a-zanik-snehove-pokryvky-na-sousi";
+const observation = "/pozorovani/snehova-pokryvka-a-permafrost/";
+const mechanism = "/mechanismy/vznik-a-zanik-snehove-pokryvky-na-sousi/";
 const jenicek = "DOI_10_1016_j_ejrh_2021_100899";
 const own = "DATA_Projekce_Snehova_Sezona_2026";
 const stations = "DOI_10_5281_zenodo_5109574";
@@ -123,32 +123,12 @@ export function SnowSeasonProjectionArticle() {
           pro vrchoviny těsně za českou hranicí. Nakonec prověříme, jak dobře modely vystihují zimy, které už proběhly.
         </p>
 
-        <details className="method-details">
-          <summary>Obsah článku</summary>
-          <nav aria-label="Části článku">
-            <ul>
-              <li><a href="#vychozi-stav">Sněhová sezona se zkracuje už dnes</a></li>
-              <li><a href="#co-ridi">O délce sezony rozhoduje teplota kolem nuly</a></li>
-              <li><a href="#vypocet">Jak se počítají budoucí dny se sněhem</a></li>
-              <li><a href="#vysledek">V českých horách ubude 22 až 82 dní</a></li>
-              <li><a href="#konce-sezony">Sníh zmizí dřív a zima se přeruší</a></li>
-              <li><a href="#vyska">Výš v horách ubude víc dní, ale menší podíl</a></li>
-              <li><a href="#prubeh">Scénáře se rozejdou v druhé polovině století</a></li>
-              <li><a href="#cesko">Co výpočty říkají o jednotlivých českých horách</a></li>
-              <li><a href="#srovnani-s-merenim">Jak modely vystihují minulé zimy</a></li>
-              <li><a href="#rozdily-studii">Počty dní se liší, podíl úbytku je podobný</a></li>
-              <li><a href="#nejistoty">Na čem spolehlivost odpovědi závisí</a></li>
-              <li><a href="#shrnuti">Shrnutí</a></li>
-            </ul>
-          </nav>
-        </details>
-
         <h2 id="vychozi-stav">Sněhová sezona se zkracuje už dnes</h2>
         <p>
           Délku sezony měříme počtem dní, kdy na zemi leží sníh. Na meteorologické stanici ho každé ráno odečte
           pozorovatel nebo přístroj jako výšku pokrývky. Den se počítá, když sníh dosáhne aspoň 1 cm. Tak vzniká
           údaj, který lze srovnávat od zimy k zimě po celá desetiletí. Jak se sleduje plocha, trvání a množství sněhu, popisuje{" "}
-          <Link className="text-link" href={`${observation}/#vlastnosti-snehu`}>článek o sněhové pokrývce</Link>.{" "}
+          <Link className="text-link" href={`${observation}#vlastnosti-snehu`}>článek o sněhové pokrývce</Link>.{" "}
           <SourceLink id={matiu2021}>(Matiu a kol. 2021, oddíl 2)</SourceLink>
         </p>
         <p>
@@ -204,7 +184,7 @@ export function SnowSeasonProjectionArticle() {
           Sníh na zemi zůstává, dokud ho za zimu napadne víc, než roztaje. Oteplení mění obě strany tohoto účtu. Část srážek,
           které dřív padaly jako sníh, spadne jako déšť. Sníh, který už leží, zároveň dostává víc tepla a taje
           i během zimy. Podrobný výklad obou dějů nabízí{" "}
-          <Link className="text-link" href={`${mechanism}/#teplota-a-tani`}>článek o vzniku a zániku sněhové pokrývky</Link>.
+          <Link className="text-link" href={`${mechanism}#teplota-a-tani`}>článek o vzniku a zániku sněhové pokrývky</Link>.
         </p>
         <p>
           Hranice mezi sněžením a deštěm leží jen kousek nad nulou. Z milionů hlášení pozemních stanic severní polokoule vychází, že při teplotě

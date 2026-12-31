@@ -32,7 +32,7 @@ export function CoulometryArticle() {
           až vznikne rozpuštěný CO₂ a voda. Každá původní částice obsahovala jeden
           atom uhlíku a poskytne jednu molekulu CO₂. Když tento plyn celý zachytíme
           a změříme, zjistíme původní součet uhlíku. Chemické reakce podrobněji
-          vysvětluje <Link href="/metody/titrace">článek o titraci</Link>.{" "}
+          vysvětluje <Link href="/metody/titrace/">článek o titraci</Link>.{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kap. 2 a SOP 2, oddíly 2–3)</SourceLink>
         </p>
         <h3>Jak připravíme vzorek a uvolníme CO₂</h3>
@@ -107,10 +107,9 @@ export function CoulometryArticle() {
           reakce se zachyceným CO₂ potřebuje.{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 2, oddíl 3)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <div style={{ overflowX: "auto" }}>
+        <figure className="article-figure article-figure--scroll-mobile">
+          <div className="article-figure__scroll">
             <Image src="/media/coulometry/principle.svg" width={900} height={630} unoptimized
-              style={{ minWidth: "36rem" }}
               alt="Známá dávka vody se okyselí a CO₂ přejde nosným plynem do měřicí nádoby. Světelný detektor řídí proud vytvářející OH⁻ a přístroj sčítá prošlý náboj." />
           </div>
           <figcaption>
@@ -283,7 +282,7 @@ export function CoulometryArticle() {
           se mění podle úlohy.
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Rozhodující jsou zachování vzorku, úplné oddělení CO₂, známá hmotnost
           vody a stálá odezva coulometru. Opakovatelnost měření při průzkumu
@@ -333,7 +332,7 @@ export function CoulometryArticle() {
           </p>
         </details>
 
-        <h2>Příklad: dva rozbory z původního výpisu přístroje</h2>
+        <h2 id="priklad">Příklad: dva rozbory z původního výpisu přístroje</h2>
         <p>
           <SourceLink id="DOI_10_2172_10194787">Johnsonův manuál</SourceLink> zveřejňuje skutečný
           výpis dvou opakovaných rozborů jednoho vzorku. Karta vede na obrázek 10
@@ -347,10 +346,9 @@ export function CoulometryArticle() {
           28,70801 ml vody o hustotě 1,026871 g/ml, tedy přibližně 0,0294794 kg.
           Pro první rozbor přístroj zaznamenal následující průběh:
         </p>
-        <figure className="article-figure">
-          <div style={{ overflowX: "auto" }}>
+        <figure className="article-figure article-figure--scroll-mobile">
+          <div className="article-figure__scroll">
             <Image src="/media/coulometry/record.svg" width={900} height={490} unoptimized
-              style={{ minWidth: "36rem" }}
               alt="Deset kumulativních odečtů prvního rozboru. Počet impulzů rychle roste během prvních čtyř minut a potom se ustálí na 301133." />
           </div>
           <figcaption>
@@ -445,7 +443,7 @@ export function CoulometryArticle() {
             <SourceLink id="DOI_10_2172_10194787">(Johnson, oddíly 4.1–4.2 a obr. 10)</SourceLink>
           </p>
         </details>
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Coulometrie spojuje množství stanovované látky s elektrickým nábojem

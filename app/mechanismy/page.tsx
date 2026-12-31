@@ -43,7 +43,7 @@ export default function MechanismsPage() {
                   title={mechanism.title}
                   summary={mechanism.cardSummary}
                   category={mechanism.category}
-                  href={`/mechanismy/${mechanism.slug}`}
+                  href={`/mechanismy/${mechanism.slug}/`}
                 >
                   {mechanism.observations?.length ? (
                     <div className="mechanism-tile__observations">

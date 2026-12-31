@@ -6,7 +6,7 @@ export function GlobalMeanSeaLevelArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Co pozorujeme</h2>
+        <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
           Globální střední hladina moře vyjadřuje průměrnou změnu výšky světového oceánu. Jednotlivá pobřeží a jednotlivé
           části oceánu se mohou vyvíjet odlišně. Globální hodnota vzniká plošným průměrem přes oceán. Výsledek se uvádí v
@@ -60,7 +60,7 @@ export function GlobalMeanSeaLevelArticle() {
           </figcaption>
         </figure>
 
-        <h2>Historie měření</h2>
+        <h2 id="historie">Historie měření</h2>
         <p>
           Nejstarší dlouhé záznamy vznikaly kvůli plavbě, stavbě přístavů a předpovědi přílivu. V Amsterdamu se dochovaly
           pravidelné odečty od roku 1682. Ve Stockholmu začala měření v roce 1774 u Slussenu, od roku 1889 na ně
@@ -130,7 +130,7 @@ export function GlobalMeanSeaLevelArticle() {
           </figcaption>
         </figure>
 
-        <h2>Jak se hladina měří</h2>
+        <h2 id="jak-se-meri">Jak se hladina měří</h2>
         <h3 id="pobrezni-mereni">Pobřežní stanice</h3>
         <p>
           Klasický přístroj vedl vodu úzkým otvorem do šachty, kde vlny zeslábly a plovák sledoval pomalejší pohyb hladiny.
@@ -209,7 +209,7 @@ export function GlobalMeanSeaLevelArticle() {
           <SourceLink id="DOI_10_5194_essd_11_1189_2019">Ablain et al., 2019</SourceLink>
         </p>
 
-        <h2>Jak vzniká globální výsledek</h2>
+        <h2 id="vznik-vysledku">Jak vzniká globální výsledek</h2>
         <h3 id="rekonstrukce">Z pobřežních stanic</h3>
         <p>
           Archiv nejprve převede jednotlivé odečty na měsíční průměry a zachová značky chybějících nebo podezřelých dat.
@@ -304,7 +304,7 @@ export function GlobalMeanSeaLevelArticle() {
           </figcaption>
         </figure>
 
-        <h2>Zveřejňovaná data</h2>
+        <h2 id="data">Zveřejňovaná data</h2>
         <h3>PSMSL: jednotlivé pobřežní stanice</h3>
         <p>
           PSMSL zveřejňuje měsíční a roční průměry, souřadnice, historii místní nuly i poznámky ke každé stanici. Pro
@@ -358,7 +358,7 @@ export function GlobalMeanSeaLevelArticle() {
           začátek období.
         </p>
 
-        <h2>Srovnání výsledků</h2>
+        <h2 id="srovnani">Srovnání výsledků</h2>
         <p>
           Pobřežní rekonstrukce a družice se překrývají od roku 1993. Church a White pro období 1993–2009 odhadli z
           družic 3,2 ± 0,4 mm za rok a z pobřežních dat 2,8 ± 0,8 mm za rok. Rozpětí se překrývají. Shoda je důležitá,
@@ -540,12 +540,12 @@ export function GlobalMeanSeaLevelArticle() {
         </div>
 
         <aside className="article-related" aria-label="Související mechanismus">
-          <p>Jak rozlišujeme příčiny změny vysvětluje článek <Link href="/mechanismy/bilance-globalni-hladiny-more">Proč stoupá globální hladina moře?</Link> Porovnává rozpínání vody a její přísun z pevniny s měřenou výškou hladiny.</p>
+          <p>Jak rozlišujeme příčiny změny vysvětluje článek <Link href="/mechanismy/bilance-globalni-hladiny-more/">Proč stoupá globální hladina moře?</Link> Porovnává rozpínání vody a její přísun z pevniny s měřenou výškou hladiny.</p>
           <p>Laboratorní základ objemového přepočtu rozebírá článek <Link href="/mechanismy/tepelna-roztaznost-morske-vody/">Proč se objem mořské vody mění s teplotou a slaností?</Link> Ukazuje kontrolovaná srovnání, přesnost rovnice hustoty i její použití po vrstvách oceánu.</p>
           <p>Další vzestup při různých emisích počítá projekce <Link href="/projekce/vzestup-hladiny/">O kolik může hladina moře stoupnout do roku 2150?</Link> Co vyšší hladina znamená pro pobřežní města při vysokém přílivu, sleduje článek <Link href="/dusledky/priliv-v-pobreznich-ulicich/">Příliv v pobřežních ulicích</Link>.</p>
         </aside>
 
-        <h2>Prameny, data a licence</h2>
+        <h2 id="prameny">Prameny, data a licence</h2>
         <p>
           K odborným pracím uvádíme DOI a veřejný plný text bez předplatného. Článek Ablaina a kol. z roku 2017
           je v univerzitním repozitáři součástí disertace, na stranách PDF 153–177. Datové portály vedou

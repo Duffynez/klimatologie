@@ -8,7 +8,7 @@ export function OceanHeatArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Co pozorujeme</h2>
+        <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
           Obsah tepla v oceánu vyjadřuje, jak se vůči zvolenému základu změnilo množství tepla ve vymezeném
           objemu mořské vody. Vychází z teplot vody změřených na mnoha místech a v mnoha hloubkách. Výsledek v
@@ -55,7 +55,7 @@ export function OceanHeatArticle() {
           určenému základu a globální číslo je součtem přes přesně uvedenou hloubku.
         </p>
 
-        <h2>Historie měření</h2>
+        <h2 id="historie">Historie měření</h2>
         <p>
           Jeden z prvních systematických souborů s velkým geografickým rozsahem vznikl během expedice lodi HMS
           <em> Challenger</em>. Její posádka v letech 1873–1876 zapisovala teplotu hlubokého oceánu na jednotlivých
@@ -153,7 +153,7 @@ export function OceanHeatArticle() {
           zpracovaným výsledkem, nikoli odečtem jediného přístroje.
         </p>
 
-        <h2>Jak vzniká globální výpočet</h2>
+        <h2 id="vznik-vypoctu">Jak vzniká globální výpočet</h2>
 
         <h3 id="kontrola-dat">1. Profil dostane místo, čas a původ</h3>
         <p>
@@ -236,7 +236,7 @@ export function OceanHeatArticle() {
           i seznam zahrnutých a nezahrnutých zdrojů chyby. Při porovnávání dvou grafů je potřeba číst obojí.
         </p>
 
-        <h2>Zveřejňovaná data</h2>
+        <h2 id="data">Zveřejňovaná data</h2>
         <p>
           Veřejně dostupné zdroje mají dvě odlišné úrovně. Archivy WOD a Argo obsahují jednotlivé profily.
           Produkty NOAA a IAP už poskytují zkontrolované, prostorově doplněné hodnoty a globální součty. Stažení
@@ -380,11 +380,7 @@ export function OceanHeatArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile">
-          <div
-            className="article-figure__scroll"
-            tabIndex={0}
-            aria-label="Časový graf obsahu tepla, na úzké obrazovce vodorovně posuvný"
-          >
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/ocean-heat/pan-2026-ohc-upper-2000m.png"
@@ -625,7 +621,7 @@ export function OceanHeatArticle() {
           <p>Rozdíl mezi místem příjmu a ukládání tepla rozebírá mechanismus <Link href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/">Proč se teplo v Jižním oceánu ukládá jinde, než přichází?</Link> Porovnává místní promíchávání s přenosem energie prouděním.</p>
         </aside>
 
-        <h2>Prameny, data a licence</h2>
+        <h2 id="prameny">Prameny, data a licence</h2>
         <p>Rovníkový Pacifik dokládají <SourceLink id="DOI_10_1126_science_283_5404_950">McPhaden 1999</SourceLink>, <SourceLink id="DOI_10_1175_MEINEN_MCPHADEN_2000">Meinen a McPhaden 2000</SourceLink>, <SourceLink id="WEB_NOAA_ONI_ERSSTV6">NOAA ONI</SourceLink> a <SourceLink id="WEB_NOAA_PACIFIC_WWV">NOAA WWV</SourceLink>. <SourceLink id="MEDIA_ENSO_MECHANISM_2026">Podklady grafu a licence</SourceLink>.</p>
         <p>Regionální rozbor doplňují <SourceLink id="DOI_10_1038_ngeo2731">Armour a kol. 2016</SourceLink> a <SourceLink id="DOI_10_1002_jgrc_20157">Sallée a kol. 2013</SourceLink>. Vstupní údaje zpřístupňují <SourceLink id="DATA_NOAA_ERSST_V3B">NOAA ERSST v3b</SourceLink>, <SourceLink id="DATA_METOFFICE_EN4">Met Office EN4</SourceLink> a <SourceLink id="DATA_WHOI_OAFLUX">WHOI OAFlux</SourceLink>.</p>
         <p>

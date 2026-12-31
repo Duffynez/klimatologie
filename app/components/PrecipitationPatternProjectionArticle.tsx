@@ -5,8 +5,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/rozlozeni-srazek";
-const observation = "/pozorovani/srazky-a-privalove-srazky";
-const mechanism = "/mechanismy/termodynamika-a-dynamika-srazek";
+const observation = "/pozorovani/srazky-a-privalove-srazky/";
+const mechanism = "/mechanismy/termodynamika-a-dynamika-srazek/";
 const ownData = "DATA_Projekce_Rozlozeni_Srazek_2026";
 const atlas = "DOI_10_1038_s41597_022_01739_y";
 const rawModels = "DATA_CMIP6_Google_Cloud_Pangeo";
@@ -197,35 +197,13 @@ export function PrecipitationPatternProjectionArticle() {
           se dá věřit víc a kterým méně.
         </p>
 
-        <details className="method-details">
-          <summary>Obsah článku</summary>
-          <nav aria-label="Části článku">
-            <ul>
-              <li><a href="#vychozi-stav">Kolik srážek padá dnes a co se už změnilo</a></li>
-              <li><a href="#co-ridi">Páry přibývá všude, ale vítr ji roznáší nerovnoměrně</a></li>
-              <li><a href="#vypocet">Jak vzniká mapa budoucích srážek</a></li>
-              <li><a href="#vysledek">Kde srážek přibude a kde ubude při oteplení o 2 °C</a></li>
-              <li><a href="#oblasti">Arktida získá nejvíc, Středomoří nejvíc ztratí</a></li>
-              <li><a href="#procenta">Velké procento nemusí být hodně vody</a></li>
-              <li><a href="#urovne">Větší oteplení prohloubí stejný obrazec</a></li>
-              <li><a href="#scenare">O velikosti změn rozhodnou emise</a></li>
-              <li><a href="#sezony">Roční úhrn skrývá rozdíl mezi zimou a létem</a></li>
-              <li><a href="#cesko">Česko leží na rozhraní vlhčího severu a suššího jihu</a></li>
-              <li><a href="#srovnani-s-merenim">Jak modely obstály proti měření</a></li>
-              <li><a href="#rozdily-studii">Kde se studie shodují a kde ne</a></li>
-              <li><a href="#nejistoty">Na čem spolehlivost mapy závisí</a></li>
-              <li><a href="#shrnuti">Shrnutí</a></li>
-            </ul>
-          </nav>
-        </details>
-
         <h2 id="vychozi-stav">Kolik srážek padá dnes a co se už změnilo</h2>
         <p>
           Na každý metr čtvereční Země spadne za rok v průměru asi 980 litrů vody. Meteorologové to vyjadřují jako
           980 milimetrů, protože jeden litr rozlitý na metr čtvereční vytvoří vrstvu vysokou jeden milimetr. Do
           úhrnu patří déšť i roztátý sníh. Hodnota pochází z databáze GPCP, která od roku 1979 spojuje
           srážkoměry na pevnině s družicovými odhady nad oceánem. Jak taková mapa vzniká, popisuje{" "}
-          <Link className="text-link" href={`${observation}/#prostorove-zpracovani`}>oddíl o převodu stanic do mapy</Link>.{" "}
+          <Link className="text-link" href={`${observation}#prostorove-zpracovani`}>oddíl o převodu stanic do mapy</Link>.{" "}
           <SourceLink id={adler}>(Adler a kol. 2018, tabulka 1, denní průměr 2,69 mm přepočtený na rok)</SourceLink>
         </p>
         <p>
@@ -272,7 +250,7 @@ export function PrecipitationPatternProjectionArticle() {
           přesun i při stejném větru. Suché subtropické oceány tak ztrácejí víc vody a vlhké pásy u rovníku
           a ve vyšších šířkách jí víc dostávají.{" "}
           <SourceLink id={heldSoden}>(Held a Soden 2006, oddíl 5)</SourceLink> Podrobněji tento děj vykládá{" "}
-          <Link className="text-link" href={`${mechanism}/#proudeni`}>článek o termodynamice a dynamice srážek</Link>.
+          <Link className="text-link" href={`${mechanism}#proudeni`}>článek o termodynamice a dynamice srážek</Link>.
         </p>
         <p>
           Zkratka „kde je vlhko, tam přibude, kde sucho, tam ubude“ platí nad oceánem, na pevnině ne. Pevnina se

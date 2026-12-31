@@ -11,7 +11,7 @@ export function ThawDepthArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak se měří hloubka rozmrzlé půdy</h2>
+        <h2 id="postup">Jak se měří hloubka rozmrzlé půdy</h2>
         <p className="article-prose__intro">
           Měření hloubky sezónního rozmrzání zjišťuje vzdálenost od povrchu půdy k hranici,
           pod kterou půda zůstává zmrzlá. Tuto hranici lze v jemnozrnné vlhké půdě nahmatat
@@ -198,7 +198,7 @@ export function ThawDepthArticle() {
           <strong>přímková interpolace</strong>. WMO uvádí v okolí rozhraní rozestupy čidel
           přibližně 2–20 cm podle podmínek a požadované přesnosti. Bližší čidla zkracují úsek,
           pro který průběh teploty dopočítáváme. Samotný převod elektrického signálu čidla na teplotu
-          vysvětluje <Link href="/metody/odporova-termometrie-a-termistory">odporová termometrie</Link>.{" "}
+          vysvětluje <Link href="/metody/odporova-termometrie-a-termistory/">odporová termometrie</Link>.{" "}
           <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíl 4.3.6)</SourceLink>
         </p>
 
@@ -222,12 +222,12 @@ export function ThawDepthArticle() {
           takto analyzovali záznamy CALM z let 2000–2024. Terénní měření poskytla hloubky
           a jejich místní proměnlivost. Autoři pak vybrali dostatečně dlouhé řady, vypočítali
           jejich trendy a porovnali je s klimatickými podmínkami. Spolu s teplotou půdy
-          a <Link href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu">měřením sněhu</Link>{" "}
+          a <Link href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/">měřením sněhu</Link>{" "}
           pomáhají tyto údaje zkoumat příčiny změn. Výsledky a širší souvislosti shrnuje pozorování{" "}
           <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#aktivni-vrstva">Sněhová pokrývka a permafrost</Link>.
         </p>
 
-        <h2>Co ovlivňuje přesnost měření</h2>
+        <h2 id="nejistoty">Co ovlivňuje přesnost měření</h2>
         <p>
           U sondy rozhoduje rozpoznání zmrzlé půdy a určení povrchu, u celoročního výsledku také
           načasování návštěv a rozmístění bodů. WMO uvádí pro jemnozrnnou půdu s jasnou hranicí
@@ -308,7 +308,7 @@ export function ThawDepthArticle() {
           </p>
         </details>
 
-        <h2>Příklady z měřicích sítí</h2>
+        <h2 id="priklad">Příklady z měřicích sítí</h2>
         <h3>Průměrná hloubka v Barrow 18. srpna 1996</h3>
         <p>
           Lokalita U1 Barrow na pobřeží Aljašky má síť o straně 1 km. Body jsou rozmístěné
@@ -355,7 +355,7 @@ export function ThawDepthArticle() {
           protože by výpočet započítal i dvě nulové hloubky, které nikdo nezměřil.
         </p>
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} aria-label="Mapa měřených bodů, na malém displeji posuvná do stran">
+          <div className="article-figure__scroll">
             <Image className="article-figure__media" src="/media/thaw-depth/barrow-grid.png" width={1728} height={1512} unoptimized
               alt="Síť 11 krát 11 bodů na ploše jednoho kilometru čtverečního. Barva ukazuje hloubku 19 až 68 cm, dva body v pravém dolním rohu nemají měření kvůli vodě." />
           </div>
@@ -417,7 +417,7 @@ export function ThawDepthArticle() {
           vysvětluje článek <Link href="/mechanismy/prenos-tepla-do-pudy-a-tani-permafrostu/">Proč rozmrzá permafrost?</Link>
         </p>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Sonda, mrazová trubice nebo teplotní profil určují polohu rozhraní mezi
