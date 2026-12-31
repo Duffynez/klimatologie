@@ -7,7 +7,9 @@
 // zadanou alkalinitu. Postup a značení odpovídají kapitole 2 příručky
 // Dickson, Sabine a Christian (2007). Číselné koeficienty jsou opsány z otevřeného
 // programu PyCO2SYS 1.8.3.4 (Humphreys a kol. 2022), který u každého uvádí
-// původní práci. Původ jednotlivých hodnot popisuje
+// původní práci. Dne 31. 12. 2026 jsme je číslo po čísle porovnali s kapitolou 5
+// téže příručky (rovnice 25, 27, 30, 37, 40, 43 a 62, tabulka 2) a s jejími
+// kontrolními hodnotami. Původ jednotlivých hodnot popisuje
 // public/media/okyselovani-oceanu-mechanismus/podklady.txt.
 
 const KELVIN_OFFSET = 273.15;
@@ -58,7 +60,7 @@ export type EquilibriumConstants = {
   k2: number;
   /** Disociační konstanta kyseliny borité, celková stupnice pH. Dickson 1990. */
   kB: number;
-  /** Iontový součin vody. Millero 1995, stupnice mořské vody, viz poznámku u funkce. */
+  /** Iontový součin vody. Millero 1995, přibližně převedený na celkovou stupnici, viz poznámku u funkce. */
   kW: number;
   /** Celkový bor, mol/kg. Uppström 1974. */
   totalBoron: number;
@@ -68,9 +70,11 @@ export type EquilibriumConstants = {
  * Rovnovážné konstanty pro danou teplotu (°C) a slanost při tlaku jedné atmosféry.
  * Jednotky: mol na kilogram mořské vody.
  *
- * Zjednodušení: iontový součin vody podle Millera (1995) je vyjádřen na stupnici
- * mořské vody a zde ho bez převodu používáme na celkové stupnici. Převod by vyžadoval
- * rovnováhy síranů a fluoridů. Vypočtené pH se tím změní o méně než 0,001.
+ * Iontový součin vody podle Millera (1995) je v původní práci vyjádřen na stupnici
+ * mořské vody. Na celkovou stupnici ho převádíme přibližně stejně jako příručka
+ * Dicksona a kol. (2007, kap. 5, rovnice 62 a poznámka 5): od stálého členu
+ * 148,9802 odečítáme 0,015. Přesný převod by vyžadoval rovnováhy síranů a fluoridů.
+ * Od PyCO2SYS, který převádí přesně, se KW liší nejvýše o 0,9 % a pH o méně než 0,0001.
  */
 export function equilibriumConstants(temperatureC: number, salinity: number): EquilibriumConstants {
   const t = temperatureC + KELVIN_OFFSET;
@@ -94,7 +98,7 @@ export function equilibriumConstants(temperatureC: number, salinity: number): Eq
     + (-24.4344 - 25.085 * sqrtS - 0.2474 * s) * lnT
     + 0.053105 * sqrtS * t;
 
-  const lnKW = 148.9802 - 13847.26 / t - 23.6521 * lnT
+  const lnKW = 148.9652 - 13847.26 / t - 23.6521 * lnT
     + (-5.977 + 118.67 / t + 1.0495 * lnT) * sqrtS - 0.01615 * s;
 
   return {

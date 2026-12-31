@@ -81,22 +81,47 @@ stažen 31. 12. 2026), který u každého vztahu uvádí původní práci:
   https://doi.org/10.1016/0011-7471(74)90074-6
 - KW: Millero 1995, Geochimica et Cosmochimica Acta 59, 661–677,
   https://doi.org/10.1016/0016-7037(94)00354-O
-DOI těchto prací jsme ověřili dotazem na Crossref. Jejich plné texty ani
-kapitolu 5 příručky Dicksona a kol. 2007 se při přípravě nepodařilo otevřít
-(síťové omezení pracovního prostředí). Koeficienty proto nejsou porovnány
-přímo s tiskem původních prací ani s kontrolními hodnotami příručky. Tuto
-kontrolu je třeba doplnit. Vzorce dávají při slanosti 35 a 25 °C:
-ln K0 = -3,5617, pK1 = 5,8472, pK2 = 8,9660, ln KB = -19,7964.
+DOI těchto prací jsme ověřili dotazem na Crossref.
+
+Ověření koeficientů proti příručce (31. 12. 2026)
+Koeficienty jsme číslo po čísle porovnali s kapitolou 5 příručky Dicksona,
+Sabina a Christiana 2007 (Physical and thermodynamic data, verze z 12. 10. 2007,
+soubor Guide_all_in_one.pdf z adresy uvedené výše):
+- K0: rovnice 30. Shoduje se. Kontrolní hodnota ln K0 = -3,5617.
+- viriálové koeficienty pro opravu na fugacitu: rovnice 25 a 27. Shodují se.
+  Kontrolní hodnoty B = -123,2 a delta = 22,5 cm3/mol při 25 °C.
+- KB: rovnice 37. Shoduje se. Kontrolní hodnota ln KB = -19,7964.
+- K1 a K2: rovnice 40 a 43. Shodují se. Kontrolní hodnoty log10 K1 = -5,8472
+  a log10 K2 = -8,9660.
+- celkový bor: tabulka 2 uvádí 0,000416 mol/kg při slanosti 35 (poměr boru
+  k chlorinitě 0,000232 podle Uppströma 1974). Počítáme s 0,0004157 mol/kg,
+  po zaokrouhlení totéž.
+- KW: rovnice 62. Příručka má stálý člen 148,9652, tedy Millerových 148,9802
+  zmenšených o 0,015 kvůli přibližnému převodu ze stupnice mořské vody na
+  celkovou stupnici (poznámka 5 příručky). Původní verze pomůcky tento převod
+  vynechávala. Výpočet jsme 31. 12. 2026 opravili na hodnotu z příručky.
+  Kontrolní hodnota ln KW = -30,434. Vypočtené pH se opravou změnilo nejvýše
+  o 0,00003 a koncentrace nejvýše o 0,2 µmol/kg. Některá zobrazená hodnota
+  se proto liší o jednotku na posledním místě. V havajské předvolbě (340
+  a 372 µatm, 25 °C) je to jen hydrogenuhličitan druhého vzorku, nově 1756
+  místo 1755 µmol/kg (PyCO2SYS dává 1755,56). Počáteční pH při 20 °C je nově
+  8,11 místo 8,10 (PyCO2SYS dává 8,1050). Sklon pH se nezměnil.
+Všech šest kontrolních hodnot při slanosti 35 a 25 °C výpočet dává na všechny
+číslice, které příručka uvádí. Hlídá to tests/aids/phOceanu.test.mjs.
+S tiskem původních prací (Weiss 1974, Dickson 1990, Uppström 1974, Millero
+1995) jsme koeficienty přímo neporovnávali. Příručka je přebírá z nich.
 
 Nezávislá kontrola
 kontrola-pyco2sys.py spočítá sedm bodů programem PyCO2SYS (volby jsou v záhlaví
 skriptu), výsledek je v pyco2sys-kontrola.csv. Náš výpočet se liší nejvýše
-o 0,0001 pH a 0,2 µmol/kg u hydrogenuhličitanu. K0, K1, K2, KB, celkový bor
-a oprava na fugacitu souhlasí na šest platných číslic.
+o 0,00002 pH a 0,07 µmol/kg u hydrogenuhličitanu. K0, K1, K2, KB, celkový bor
+a oprava na fugacitu souhlasí na šest platných číslic. KW se liší nejvýše
+o 0,9 %, protože PyCO2SYS převádí mezi stupnicemi pH přesně.
 
 Zjednodušení
-- KW podle Millera 1995 je na stupnici mořské vody a používáme ho bez převodu
-  na celkovou stupnici (liší se asi o 2 %, vliv na pH pod 0,001).
+- KW podle Millera 1995 převádíme ze stupnice mořské vody na celkovou jen
+  přibližně, odečtením 0,015 jako příručka (od přesného převodu se liší
+  nejvýše o 0,9 %, vliv na pH pod 0,0001).
 - Bez fosforečnanů a křemičitanů, bez volných síranových a fluoridových členů.
 - Okamžitá rovnováha se vzduchem, stálá alkalinita a slanost, žádné proudění
   ani život v moři.

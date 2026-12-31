@@ -119,10 +119,10 @@ export function OceanAcidificationMechanismArticle() {
           Výpočet rovnováhy mořské vody se vzduchem při stálé alkalinitě 2 303 µmol/kg a slanosti 35. Hledá pH, při kterém hydrogenuhličitany, uhličitany, boritany, hydroxidové a vodíkové ionty dají dohromady právě tuto alkalinitu.
           Rovnice podle <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">Dicksona a kol. 2007, kap. 2</SourceLink>,
           konstanty kyseliny uhličité podle <SourceLink id="DOI_10_1016_s0304_4203_00_00022_0">Luekera a kol. 2000</SourceLink>.
-          Číselné koeficienty jsme opsali z otevřeného programu <SourceLink id="DOI_10_5194_gmd_15_15_2022">PyCO2SYS (Humphreys a kol. 2022)</SourceLink> a výsledek jsme s ním porovnali. Od něj se pH liší nejvýše o 0,001.
+          Číselné koeficienty jsme opsali z otevřeného programu <SourceLink id="DOI_10_5194_gmd_15_15_2022">PyCO2SYS (Humphreys a kol. 2022)</SourceLink> a 31. prosince 2026 jsme je porovnali s kapitolou 5 téže příručky. Výpočet dává její kontrolní hodnoty a od programu PyCO2SYS se pH liší nejvýše o 0,0001.
           Alkalinita, slanost a teplota 25 °C jsou průměry odběrů na stanici ALOHA z <SourceLink id="WEB_HOT_Surface_CO2_Readme_2026">datového souboru programu HOT</SourceLink>.
           Růst CO₂ o 1,68 µatm za rok a tři sklony pH pocházejí z <SourceLink id="DOI_10_1073_pnas_0906044106">Dorea a kol. 2009, s. 12236</SourceLink>.
-          Počáteční hodnotu 340 µatm jsme odhadli z ročního průměru <SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_8f52d95b">měření na Mauna Loa</SourceLink> za rok 1988 po přepočtu na vlhký vzduch.
+          Počáteční hodnotu 340 µatm jsme odhadli z ročního průměru <SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_8f52d95b">měření na Mauna Loa</SourceLink> za rok 1988 po přepočtu na vlhký vzduch. Ze studie Dorea a kol. tato hodnota nepochází.
           Při počáteční hodnotě 330 až 350 µatm a teplotě 20 až 30 °C vychází sklon 0,016 až 0,017 jednotky pH za desetiletí.
           Model předpokládá, že se voda se vzduchem vyrovná okamžitě. Nepočítá s prouděním, se změnami alkalinity a slanosti ani s životem v moři. Vynechává fosforečnany a křemičitany.
           Konstanty byly laboratorně ověřeny do 500 µatm, nad touto hranicí je výpočet méně spolehlivý.
@@ -319,8 +319,8 @@ export function OceanAcidificationMechanismArticle() {
       <section><h3>Chemie a laboratorní ověření</h3><ul>
         <li><SourceLink id="DOI_10_1111_j_2153_3490_1957_tb01849_x">Revelle a Suess 1957</SourceLink> – původní rozbor výměny uhlíku, veřejný sken, zejména s. 20 a 24–26.</li>
         <li><SourceLink id="DOI_10_1016_s0304_4203_00_00022_0">Lueker, Dickson a Keeling 2000</SourceLink> – plný text u UC San Diego, postup pokusu a jednotlivé výsledky v tabulkách 3–4.</li>
-        <li><SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">Dickson a kol. 2007</SourceLink> – veřejná příručka, chemické vztahy v kapitole 2 a měřicí postupy v kapitole 4.</li>
-        <li><SourceLink id="DOI_10_5194_gmd_15_15_2022">Humphreys a kol. 2022</SourceLink> – otevřený článek o programu PyCO2SYS. Z jeho kódu pocházejí koeficienty interaktivní pomůcky a kontrolní výpočet.</li>
+        <li><SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">Dickson a kol. 2007</SourceLink> – veřejná příručka, chemické vztahy v kapitole 2, měřicí postupy v kapitole 4 a rovnovážné konstanty s kontrolními hodnotami v kapitole 5.</li>
+        <li><SourceLink id="DOI_10_5194_gmd_15_15_2022">Humphreys a kol. 2022</SourceLink> – otevřený článek o programu PyCO2SYS. Z jeho kódu jsme opsali koeficienty interaktivní pomůcky a pochází z něj kontrolní výpočet.</li>
       </ul></section>
       <section><h3>Oceánská měření a příčiny</h3><ul>
         <li><SourceLink id="DOI_10_1073_pnas_0906044106">Dore a kol. 2009</SourceLink> – veřejný plný text, havajská měření a jejich porovnání s očekáváním.</li>

@@ -35,27 +35,42 @@ test("rovnovážné konstanty souhlasí s PyCO2SYS (Weiss 1974, Lueker 2000, Dic
     assert.ok(relative(k.kB, row.k_borate) < 1e-6, "KB");
     assert.ok(relative(k.fugacityFactor, row.fugacity_factor) < 1e-6, "fugacita");
     assert.ok(relative(k.totalBoron * 1e6, row.total_borate) < 1e-6, "celkový bor");
-    // KW bereme na stupnici mořské vody bez převodu na celkovou, proto se liší asi o 2 %.
-    assert.ok(relative(k.kW, row.k_water) < 0.03, "KW");
+    // KW převádíme na celkovou stupnici přibližně (−0,015 podle příručky Dicksona a kol. 2007), PyCO2SYS přesně.
+    assert.ok(relative(k.kW, row.k_water) < 0.01, "KW");
   }
 });
 
-test("konstanty při S = 35 a 25 °C: hodnoty vypočtené z opsaných vzorců", () => {
+test("konstanty při S = 35 a 25 °C dávají kontrolní hodnoty příručky Dicksona a kol. 2007, kap. 5", () => {
   const k = equilibriumConstants(25, 35);
+  // Rovnice 30 (Weiss 1974): ln K0 = −3,5617.
   assert.equal(Math.log(k.k0).toFixed(4), "-3.5617");
-  assert.equal((-Math.log10(k.k1)).toFixed(4), "5.8472");
-  assert.equal((-Math.log10(k.k2)).toFixed(4), "8.9660");
+  // Rovnice 40 a 43 (Lueker a kol. 2000): log10 K1 = −5,8472, log10 K2 = −8,9660.
+  assert.equal(Math.log10(k.k1).toFixed(4), "-5.8472");
+  assert.equal(Math.log10(k.k2).toFixed(4), "-8.9660");
+  // Rovnice 37 (Dickson 1990): ln KB = −19,7964.
   assert.equal(Math.log(k.kB).toFixed(4), "-19.7964");
+  // Rovnice 62 (Millero 1995, stálý člen snížený o 0,015): ln KW = −30,434.
+  assert.equal(Math.log(k.kW).toFixed(3), "-30.434");
+  // Tabulka 2 (Uppström 1974): celkový bor 0,000416 mol/kg při slanosti 35.
+  assert.equal(k.totalBoron.toFixed(6), "0.000416");
 });
 
-test("celý výpočet souhlasí s PyCO2SYS na 0,001 pH a 0,5 µmol/kg", () => {
+test("oprava na fugacitu: viriálové koeficienty dávají kontrolní hodnoty příručky (rovnice 25 a 27)", () => {
+  // Příručka: B(CO2, 298,15 K) = −123,2 cm³/mol, δ(CO2–vzduch) = 22,5 cm³/mol.
+  const t = 298.15;
+  const expected = Math.exp((-123.2 + 2 * 22.5) * 1.01325 / (83.1451 * t));
+  // Kontrolní hodnoty jsou zaokrouhlené na desetinu cm³/mol, proto volnější mez.
+  assert.ok(relative(equilibriumConstants(25, 35).fugacityFactor, expected) < 1e-5);
+});
+
+test("celý výpočet souhlasí s PyCO2SYS na 0,0001 pH a 0,1 µmol/kg", () => {
   for (const row of reference) {
     const state = solveSeawater({ pCO2: row.pco2, temperature: row.temperature, salinity: row.salinity, alkalinity: row.alkalinity });
-    assert.ok(Math.abs(state.pH - row.pH_total) < 0.001, `pH ${state.pH} proti ${row.pH_total}`);
+    assert.ok(Math.abs(state.pH - row.pH_total) < 0.0001, `pH ${state.pH} proti ${row.pH_total}`);
     assert.ok(Math.abs(state.dissolvedCO2 - row.aqueous_CO2) < 0.01);
-    assert.ok(Math.abs(state.bicarbonate - row.bicarbonate) < 0.5);
-    assert.ok(Math.abs(state.carbonate - row.carbonate) < 0.5);
-    assert.ok(Math.abs(state.totalCarbon - row.dic) < 0.5);
+    assert.ok(Math.abs(state.bicarbonate - row.bicarbonate) < 0.1);
+    assert.ok(Math.abs(state.carbonate - row.carbonate) < 0.1);
+    assert.ok(Math.abs(state.totalCarbon - row.dic) < 0.1);
   }
 });
 
