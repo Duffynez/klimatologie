@@ -1,0 +1,66 @@
+/* Doplňky k InteractiveAid.module.css pro pomůcku „Přidejte CO₂ nad vzorek vody“. */
+svg.chartNarrow {
+  display: none;
+}
+
+.tableWrap {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.tableWrap th[scope="col"] {
+  font-size: 0.86rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.tableWrap td:not(:first-child),
+.tableWrap th[scope="col"]:not(:first-child) {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.tableWrap th[scope="row"] {
+  font-weight: 400;
+}
+
+.unit {
+  color: var(--muted);
+  font-size: 0.86em;
+}
+
+.presetRow {
+  align-items: center;
+}
+
+@media (max-width: 640px) {
+  svg.chartWide {
+    display: none;
+  }
+
+  svg.chartNarrow {
+    display: block;
+  }
+
+  .tableWrap table {
+    font-size: 0.82rem;
+  }
+
+  .tableWrap th,
+  .tableWrap td {
+    padding: 5px 3px;
+  }
+
+  .tableWrap th[scope="col"] {
+    font-size: 0.76rem;
+  }
+
+  .tableWrap th[scope="col"]:not(:first-child) {
+    white-space: normal;
+  }
+
+  .unit {
+    display: block;
+  }
+}

@@ -3,6 +3,8 @@ import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
+import { InteractiveAid } from "./InteractiveAid";
+import { InternalVariabilityAid } from "./InternalVariabilityAid";
 import styles from "./InternalVariabilityArticle.module.css";
 
 const media = "/media/enso-mechanismus";
@@ -188,6 +190,56 @@ export function InternalVariabilityArticle() {
         tak rozšiřuje obraz z bójí za roky 1997–1998 o další události, ale část údajů mají obě studie společnou.{" "}
         <SourceLink id="DOI_10_1175_MEINEN_MCPHADEN_2000">(Meinen a McPhaden 2000, oddíly 3 až 5 a obrázek 4)</SourceLink>
       </p>
+      <p>
+        Stejné porovnání lze zopakovat na veřejných datech, která sahají od ledna 1980 do října 2026. Pomůcka pod
+        tímto odstavcem zakresluje měsíční odchylky zásoby teplé vody a teploty hladiny v oblasti Niño3 a zásobu
+        dovoluje posouvat v čase. Zkuste najít posun, při kterém se oba průběhy kryjí nejlépe. V letech 1980–1999
+        vychází nejvyšší korelace při sedmi měsících, stejně jako ve studii. Její hodnota 0,60 je nižší než 0,70 ze
+        studie. Pomůcka totiž vychází z jiného zpracování měření pod hladinou i z jiného souboru teplot hladiny
+        a měsíční hodnoty nevyhlazuje. Vrchol je navíc plochý, při posunu o šest až devět měsíců se korelace téměř
+        nemění.{" "}
+        <SourceLink id="WEB_NOAA_PACIFIC_WWV">(NOAA, dokumentace WWV)</SourceLink>{" "}<SourceLink id="DOI_10_1175_JCLI_D_16_0836_1">(Huang a kol. 2017)</SourceLink>
+      </p>
+      <InteractiveAid
+        id="pomucka-predstih-zasoby"
+        title="Posuňte zásobu teplé vody proti teplotě hladiny"
+        kind="data"
+        instructions={<>Posuvníkem zakreslíte zásobu teplé vody o zvolený počet měsíců později. Tlačítky vyberete období. Korelace vyjadřuje, jak dobře se oba průběhy kryjí: hodnota 1 by znamenala, že stoupají a klesají zcela shodně, hodnota 0, že spolu nesouvisejí.</>}
+        caption={<>
+          Horní graf ukazuje měsíční odchylky od průměru téhož kalendářního měsíce v letech 1981–2010. Plná čára je
+          teplota hladiny v oblasti Niño3 (5° j. š. až 5° s. š., 150° až 90° z. d.), vlastní plošný průměr
+          z měsíčních polí ERSSTv5. <SourceLink id="DOI_10_1175_JCLI_D_16_0836_1">(Huang a kol. 2017)</SourceLink>{" "}
+          Do června 2026 jej lze porovnat s tabulkou indexů NOAA CPC ze stejných teplot. Polovina měsíčních hodnot
+          se liší nejvýše o 0,003 °C, největší rozdíl je 0,11 °C. <SourceLink id="WEB_NOAA_CPC_NINO_ERSSTV5">(NOAA CPC, měsíční indexy)</SourceLink>{" "}
+          Vybarvená plocha je objem vody teplejší než 20 °C v pásu 5° j. š. až 5° s. š., 120° v. d. až 80° z. d.,
+          jak jej NOAA PMEL počítá z rozboru GODAS. <SourceLink id="WEB_NOAA_PACIFIC_WWV">(NOAA, dokumentace WWV)</SourceLink>{" "}
+          Svislé osy mají společnou nulu a jednomu stupni odpovídá 1,5 × 10¹⁴ m³. Dolní graf ukazuje korelaci zásoby
+          v daném měsíci s teplotou o zvolený počet měsíců později. Do výpočtu vstupují jen dvojice měsíců, které oba
+          leží ve vybraném období. Původní studie použila rozbor BMRC, jiný soubor teplot hladiny a pětiměsíční
+          klouzavé průměry, výsledky se proto shodují jen přibližně.{" "}
+          <SourceLink id="DOI_10_1175_MEINEN_MCPHADEN_2000">(Meinen a McPhaden 2000, oddíl 3)</SourceLink>{" "}
+          Sousední měsíce na sobě silně závisejí, korelace z několika událostí je proto méně jistá, než by napovídal
+          počet měsíců. Korelace sama neurčuje příčinu. Data pomůcky jsou v{" "}
+          <a href={media + "/wwv-nino3-1980-2026.csv"}>souboru CSV</a>, korelace přepočítá{" "}
+          <a href={media + "/korelace-s-posunem.mjs"}>krátký skript</a>, přípravu dat ze zdrojových souborů popisuje{" "}
+          <a href={media + "/priprava-dat-pomucky.py"}>druhý skript</a>. Vlastní zpracování a graf CC BY 4.0, výpočet
+          a graf vznikly s pomocí AI. <SourceLink id="MEDIA_ENSO_MECHANISM_2026">Původ dat a postup</SourceLink>.
+        </>}
+      >
+        <InternalVariabilityAid />
+      </InteractiveAid>
+      <p>
+        Po přepnutí na roky 2000–2010 se nejvyšší korelace přesune k posunu o dva až tři měsíce. Michael McPhaden
+        popsal tutéž změnu v roce 2012 na datech z let 1980–2010. V 80. a 90. letech předcházela zásoba teplé vody
+        teplotě hladiny o dvě až tři roční období, tedy zhruba o půl až tři čtvrtě roku, v prvním desetiletí
+        21. století jen o jedno. Zkrácení spojil
+        s tím, že se oteplení při tehdejších událostech El Niño častěji soustředilo do střední části Pacifiku než
+        na východ. V letech 2011–2026 vychází v pomůcce nejvyšší korelace při čtyřech měsících a je slabší než
+        v obou dřívějších obdobích. Předstih zásoby se tedy v datech opakuje, jeho délka se však mezi obdobími
+        mění. Že za ním stojí odtok a doplňování teplé vody, dokládá výklad mechanismu a měření pod hladinou.
+        Korelace ukazuje jen to, že pozorované pořadí změn tomuto výkladu odpovídá.{" "}
+        <SourceLink id="DOI_10_1029_2012GL051826">(McPhaden 2012, shrnutí)</SourceLink>
+      </p>
     </HypothesisStory>
 
     <HypothesisStory id="vetrne-impulzy" number={3} title="Krátké změny větru ovlivňují sílu události">
@@ -331,6 +383,8 @@ export function InternalVariabilityArticle() {
       <li><SourceLink id="DOI_10_1175_JIN_1997_RECHARGE">Jin 1997</SourceLink>: teorie pomalého doplňování a úbytku zásoby teplé vody.</li>
       <li><SourceLink id="DOI_10_1126_science_283_5404_950">McPhaden 1999</SourceLink>: měřený vývoj události 1997–1998.</li>
       <li><SourceLink id="DOI_10_1175_MEINEN_MCPHADEN_2000">Meinen a McPhaden 2000</SourceLink>: pozorovací test objemu teplé vody v období 1980–1999.</li>
+      <li><SourceLink id="DOI_10_1029_2012GL051826">McPhaden 2012</SourceLink>: zkrácení předstihu zásoby teplé vody před teplotou hladiny v letech 2000–2010. Volně čitelný plný text jsme neověřili, článek přebírá jen údaje z veřejného shrnutí.</li>
+      <li><SourceLink id="DOI_10_1175_JCLI_D_16_0836_1">Huang a kol. 2017</SourceLink>: popis teplot mořské hladiny ERSSTv5, z nichž pomůcka počítá průměr oblasti Niño3.</li>
       <li><SourceLink id="DOI_10_1073_pnas_1514182113">Hu a Fedorov 2016</SourceLink>: pozorování roku 2014 a řízené změny větrných impulzů v modelu CESM.</li>
       <li><SourceLink id="DOI_10_1038_s41598_018_29130_1">Ineson a kol. 2018</SourceLink>: předpovědní soubory Met Office a ECMWF pro roky 2014 a 2015.</li>
       <li><SourceLink id="DOI_10_1029_2024RG000843">Vialard a kol. 2025</SourceLink>: současná syntéza mechanismu, modelů a otevřených otázek.</li>
@@ -339,8 +393,9 @@ export function InternalVariabilityArticle() {
       <li><SourceLink id="DOI_10_1038_s41467_022_31516_9">Ding a kol. 2022</SourceLink>: pozorování a modelové pokusy k víceletým událostem El Niño.</li>
       <li><SourceLink id="DOI_10_5194_esd_14_413_2023">Maher a kol. 2023</SourceLink>: vývoj ENSO při oteplování ve čtrnácti souborech modelových výpočtů.</li>
       <li><SourceLink id="WEB_NOAA_ONI_ERSSTV6">NOAA, ONI z ERSSTv6</SourceLink>: veřejné tříměsíční teplotní odchylky oblasti Niño3.4.</li>
-      <li><SourceLink id="WEB_NOAA_PACIFIC_WWV">NOAA, objem teplé vody</SourceLink>: data GODAS a odkaz na historický archiv BMRC.</li>
-      <li><SourceLink id="MEDIA_ENSO_MECHANISM_2026">Obrazové a číselné podklady</SourceLink>: licence, úplná zadání tří AI ilustrací a data grafu v navázaném pozorování.</li>
+      <li><SourceLink id="WEB_NOAA_CPC_NINO_ERSSTV5">NOAA CPC, měsíční indexy z ERSSTv5</SourceLink>: tabulka teplot oblasti Niño3 použitá ke kontrole plošného průměru v pomůcce.</li>
+      <li><SourceLink id="WEB_NOAA_PACIFIC_WWV">NOAA, objem teplé vody</SourceLink>: data GODAS použitá v pomůcce a odkaz na historický archiv BMRC.</li>
+      <li><SourceLink id="MEDIA_ENSO_MECHANISM_2026">Obrazové a číselné podklady</SourceLink>: licence, úplná zadání tří AI ilustrací, data a skripty interaktivní pomůcky a data grafu v navázaném pozorování.</li>
     </ul>
   </div></article>;
 }

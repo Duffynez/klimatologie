@@ -1,7 +1,9 @@
 import { HypothesisStory } from "./HypothesisStory";
 import Image from "next/image";
 import Link from "next/link";
+import { GreenhouseRadiationAid } from "./GreenhouseRadiationAid";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
+import { InteractiveAid } from "./InteractiveAid";
 import { SourceLink } from "./SourceLink";
 import styles from "./GreenhouseRadiationArticle.module.css";
 
@@ -372,6 +374,59 @@ export function GreenhouseRadiationArticle() {
           <SourceLink id="DOI_10_1063_1_3653855">(Pierrehumbert 2011, obr. 3)</SourceLink>{' '}
           <SourceLink id="DOI_10_1029_2023GL103947">(Raghuraman a kol. 2023, obr. 1–2)</SourceLink>
         </p>
+        <p>
+          Posun výšky, ze které záření uniká, si lze spočítat pro skutečný sloupec vzduchu. Pomůcka pod tímto odstavcem používá teploty a tlaky,
+          které 1. ledna 2025 naměřila meteorologická sonda nad Prahou, a rozděluje vzduch do vrstev vysokých 1,5 kilometru.
+          Pro každou vrstvu počítá, kolik záření jedné vlnové délky propustí a kolik ho při své teplotě sama vyšle.
+          Na okraji pásma projde při výchozím množství CO₂ od povrchu až do vesmíru 14 % záření. Typická výška úniku,
+          pod kterou i nad kterou vzniká polovina uniklého záření, leží mezi 3,3 a 4,8 kilometru, kde má vzduch −10 °C.
+          Po zdvojnásobení CO₂ se posune do vrstvy mezi 7,8 a 9,3 kilometru s teplotou −40 °C a do vesmíru odchází méně záření.
+          Ve středu pásma neprojde od povrchu téměř nic už při výchozím množství. Typická výška úniku tam leží ve stratosféře
+          a s přibývajícím CO₂ stoupá do teplejšího vzduchu, takže záření do vesmíru přibývá.{' '}
+          <SourceLink id="DOI_10_1063_1_3653855">(Pierrehumbert 2011, přenos po vrstvách a obr. 3)</SourceLink>{' '}
+          <SourceLink id="2025_CHMU_Prague_Radiosonde_January">(ČHMÚ: Praha-Libuš, 1. ledna 2025)</SourceLink>
+        </p>
+        <p>
+          Stejný výpočet lze obrátit směrem k zemi. Na okraji pásma pak s přibývajícím CO₂ přichází k povrchu víc záření z nižších, teplejších vrstev.
+          Takovou změnu hledal <a href="#prenos-pozemni-test">pozemní test</a>, zatímco <a href="#prenos-druzicovy-test">družicový test</a> sledoval
+          úbytek záření odcházejícího do vesmíru. Sílu pohlcování na třech místech spektra jsme pro pomůcku zvolili sami a teploty vrstev se v ní nemění.
+          Ukazuje proto směr změny a její příčinu. Skutečnou velikost změny určují výpočty přes celé spektrum, které oba testy porovnávaly s měřením.
+        </p>
+        <InteractiveAid
+          id="vyska-uniku-pomucka"
+          title="Odkud záření uniká do vesmíru"
+          kind="model"
+          instructions={<>
+            Vyberte místo ve spektru a posuvníkem měňte množství CO₂. Pruhy ukazují, jak velká část záření u přístroje pochází z jednotlivých vrstev.
+            Přepnutím směru pohledu zjistíte, odkud pochází záření, které dopadne na zem.
+          </>}
+          caption={<>
+            Levý graf ukazuje teplotu vzduchu podle výšky nad mořem. Pravý graf udává pro každou vrstvu vysokou 1,5 km její podíl na záření,
+            které dorazí k družici nebo k přístroji na zemi. Čárkovaná vodorovná čára a zvýrazněný pruh označují typickou výšku: polovina záření
+            vzniká pod ní a polovina nad ní. Čárkovaný obrys připomíná výchozí množství CO₂. Model počítá přenos záření po vrstvách:
+            vrstva propustí podíl exp(−Δτ) záření, které do ní vstoupí, a sama vyšle (1 − exp(−Δτ)) · B(T). Optická tloušťka Δτ
+            je úměrná množství CO₂ ve vrstvě, tedy rozdílu tlaku mezi jejími hranicemi, a B(T) je záření černého tělesa o teplotě vrstvy
+            na vlnové délce 15 µm. Postup podle{' '}
+            <SourceLink id="DOI_10_1063_1_3653855">Pierrehumberta (2011)</SourceLink>, vztah pro záření černého tělesa podle{' '}
+            <SourceLink id="DOI_10_1002_andp_19013090310">Plancka (1901)</SourceLink> s konstantami z{' '}
+            <SourceLink id="2019_BIPM_SI_Brochure">příručky SI</SourceLink>. Teploty a tlaky 23 vrstev jsou průměry z radiosondážního
+            výstupu <SourceLink id="2025_CHMU_Prague_Radiosonde_January">ČHMÚ z Prahy-Libuše 1. ledna 2025</SourceLink>, který skončil
+            ve výšce 34,8 km. Předpoklady: povrch vyzařuje jako černé těleso o teplotě 7,8 °C naměřené při vypuštění sondy.
+            Vzduchu nad dosahem sondy, asi 0,5 % hmotnosti atmosféry, přisuzujeme teplotu nejvyšší změřené vrstvy, −38 °C.
+            Tři síly pohlcování jsou ilustrační volba, nikoli hodnoty odečtené ze spektra CO₂: celý sloupec má při výchozím množství
+            optickou tloušťku 0,02 v průhledném okně, 2 na okraji pásma a 20 v jeho středu. Výchozí množství proto neodpovídá určité koncentraci v ppm.
+            Model zanedbává ostatní vlnové délky, vodní páru, oblaka, závislost pohlcování na tlaku a teplotě a šikmé dráhy záření.
+            Teploty vrstev se s množstvím CO₂ nemění. Procenta a teploty proto ukazují směr změny, ne velikost radiačního působení.
+            Jasovou teplotu, tedy teplotu odvozenou ze záření, vysvětluje{' '}
+            <Link href="/metody/pasivni-infracervena-radiometrie/">infračervená radiometrie</Link>.
+            Vlastní výpočet a grafika Klimatologie.eu vytvořené pomocí AI, CC BY 4.0, data ČHMÚ pod licencí CC BY 4.0.{' '}
+            <a href="/media/radiacni-pusobeni-sklenikovych-plynu/vrstvy-atmosfery-praha-2025-01-01.csv" download>Vrstvy použité ve výpočtu (CSV)</a>.{' '}
+            <a href="/media/radiacni-pusobeni-sklenikovych-plynu/vyska-uniku-zareni.mjs" download>Spustitelný výpočet</a>.{' '}
+            <a href="/media/radiacni-pusobeni-sklenikovych-plynu/podklady.txt">Podklady a licence</a>.
+          </>}
+        >
+          <GreenhouseRadiationAid />
+        </InteractiveAid>
 
         <h3 id="pusobeni-a-odezva">Jak se změna záření promítne do oteplování</h3>
         <p>
@@ -493,6 +548,7 @@ export function GreenhouseRadiationArticle() {
               <li><SourceLink id="DOI_10_1002_2016GL071930">Etminan a kol. 2016</SourceLink>: podrobný výpočet radiačního působení CO₂ a jeho nejistoty.</li>
               <li><SourceLink id="DOI_10_5194_acp_20_9591_2020">Smith a kol. 2020</SourceLink>: účinné radiační působení CO₂ v klimatických modelech.</li>
               <li><SourceLink id="DOI_10_1175_2007JCLI2110_1">Soden a kol. 2008</SourceLink>: vliv změn vodní páry a oblačnosti na energetickou bilanci v modelech.</li>
+              <li><SourceLink id="DOI_10_1002_andp_19013090310">Planck 1901</SourceLink> a <SourceLink id="2019_BIPM_SI_Brochure">příručka SI</SourceLink>: vztah pro záření černého tělesa a hodnoty konstant, které používá pomůcka o výšce úniku záření.</li>
             </ul>
           </section>
           <section>
@@ -507,6 +563,7 @@ export function GreenhouseRadiationArticle() {
             <h3>Podklady vysvětlující grafiky</h3>
             <ul>
               <li><a href="/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.png">Nasycení pohlcování a oba testy</a>, <a href="/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.csv" download>číselné podklady</a> a <a href="/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.txt">popis a licence</a>. Vlastní grafika vytvořená pomocí AI, CC BY 4.0. Křivka ilustruje princip. Čísla přebírají publikované výsledky Ångströma (1900) a Feldmana a kol. (2015).</li>
+              <li><a href="#vyska-uniku-pomucka">Pomůcka o výšce úniku záření</a>: <a href="/media/radiacni-pusobeni-sklenikovych-plynu/vrstvy-atmosfery-praha-2025-01-01.csv" download>vrstvy použité ve výpočtu</a>, <a href="/media/radiacni-pusobeni-sklenikovych-plynu/vyska-uniku-zareni.mjs" download>spustitelný výpočet</a> a <a href="/media/radiacni-pusobeni-sklenikovych-plynu/podklady.txt">popis a licence</a>. Teploty a tlaky pocházejí z radiosondážního výstupu <SourceLink id="2025_CHMU_Prague_Radiosonde_January">ČHMÚ z Prahy-Libuše 1. ledna 2025</SourceLink>, CC BY 4.0. Síly pohlcování jsou ilustrační volba.</li>
               <li><a href="/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.png">Přenos záření při růstu CO₂ a oba testy</a>, <a href="/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.csv" download>číselné podklady</a> a <a href="/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.txt">popis a licence</a>. Vlastní grafika vytvořená pomocí AI, CC BY 4.0. Horní část ilustruje princip. Pozemní hodnoty přebírá z Feldmana a kol. (2015), směry družicových změn z Raghuramana a kol. (2023).</li>
             </ul>
           </section>

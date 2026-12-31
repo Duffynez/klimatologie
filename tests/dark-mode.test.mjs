@@ -130,6 +130,10 @@ test("the browser bar colour follows the page background in both sets", async ()
 // Pevné barvy mimo paletu. Nová barva rozvržení patří do proměnné v globals.css se světlou i tmavou hodnotou.
 // Kresba s pevnými barvami musí být světlým ostrovem (viz docs/ARCHITECTURE.md, oddíl 10) a dostat tu řádek.
 const fixedColourBudget = {
+  // Interaktivní pomůcky: celý rámec pomůcky je světlý ostrov (InteractiveAid.tsx), barvy štítků a kresby se nemění.
+  "app/components/InteractiveAid.module.css": 6,
+  "app/components/GreenhouseRadiationAid.module.css": 2,
+  "app/components/InternalVariabilityAid.module.css": 3,
   // Kresba krajiny na úvodu: scéna a detail mají vlastní světlý podklad.
   "app/components/ObservationLandscape.module.css": 39,
   // Barvy čtyř hodnocení hypotéz (jen horní linka dlaždice).

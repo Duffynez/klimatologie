@@ -1,0 +1,208 @@
+/* Společný vzhled interaktivních pomůcek. Klientské ostrovy importují tytéž třídy. */
+.aid {
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--sea);
+  border-radius: 10px;
+  background: var(--white);
+  padding: 20px 22px 16px;
+}
+
+.header {
+  display: grid;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--sea);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+
+.kind {
+  justify-self: start;
+  margin: 4px 0 0;
+  border-radius: 999px;
+  padding: 3px 12px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.kindPrefix {
+  font-weight: 400;
+}
+
+.kind_data {
+  background: #dcefe3;
+  color: #17502b;
+}
+
+.kind_model {
+  background: #fbf0cf;
+  color: #5c4405;
+}
+
+.kind_example {
+  background: #f6ded6;
+  color: #6e2c1b;
+}
+
+.instructions {
+  margin: 0 0 14px;
+  color: var(--ink);
+}
+
+.body {
+  display: grid;
+  gap: 14px;
+}
+
+/* Graf: SVG s viewBox, šířka podle sloupce, bez vodorovného posunu stránky. */
+.chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px 20px;
+}
+
+.control {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.control label,
+.controlLabel {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.controlValue {
+  font-variant-numeric: tabular-nums;
+  color: var(--sea-dark);
+}
+
+.control input[type="range"] {
+  width: 100%;
+  min-height: 44px;
+  accent-color: var(--sea);
+}
+
+.control select {
+  min-height: 44px;
+  font: inherit;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--ink);
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.button {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--sea);
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--sea-dark);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button[aria-pressed="true"],
+.button[aria-checked="true"] {
+  background: var(--sea);
+  color: var(--white);
+}
+
+.button:focus-visible,
+.control input:focus-visible,
+.control select:focus-visible {
+  outline: 3px solid var(--sun);
+  outline-offset: 2px;
+}
+
+/* Výsledek větou: element <output aria-live="polite">. */
+.readout {
+  display: block;
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: var(--sky);
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+.readout strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+}
+
+.swatch {
+  display: inline-block;
+  width: 22px;
+  height: 0;
+  margin-right: 6px;
+  vertical-align: middle;
+  border-top: 4px solid currentColor;
+}
+
+.note {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.valueTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.valueTable th,
+.valueTable td {
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+@media (max-width: 640px) {
+  .aid {
+    padding: 16px 14px 12px;
+  }
+}

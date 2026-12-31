@@ -52,6 +52,105 @@ zaokrouhlené na 0,1 °C. Nepřidáváme další vyhlazování ani odstraňován
 Tabulka neobsahuje interval spolehlivosti pro jednotlivé body.
 https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/oni/v6/
 
+Interaktivní pomůcka „Posuňte zásobu teplé vody proti teplotě hladiny“
+wwv-nino3-1980-2026.csv: 562 měsíců od ledna 1980 do října 2026. Sloupce:
+month (rok a měsíc), wwv_anomaly_1e14_m3 (odchylka objemu vody teplejší než
+20 °C v pásu 5° j. š. až 5° s. š., 120° v. d. až 80° z. d., v 10^14 m³),
+nino3_sst_c (průměrná teplota hladiny v oblasti Niño3 ve °C),
+nino3_anomaly_c (její odchylka ve °C). Obě odchylky se vztahují k průměru
+téhož kalendářního měsíce v letech 1981–2010.
+priprava-dat-pomucky.py: skript Python 3 (numpy, netCDF4), který z obou
+zdrojových souborů vytvoří CSV a modul app/data/aids/warmWaterLead.ts
+a vlastní plošný průměr teploty porovná s tabulkou indexů NOAA CPC.
+korelace-s-posunem.mjs: skript pro Node.js bez dalších závislostí, který
+z CSV vypíše korelace pro posuny 0 až 12 měsíců. Stejný výpočet má pomůcka
+v app/lib/aids/warmWaterLead.ts a ověřuje jej tests/aids/warmWaterLead.test.mjs.
+
+Zdroj objemu teplé vody: soubor wwv.dat, NOAA PMEL, GTMBA Project Office.
+Podle průvodního souboru readme.txt jej PMEL počítá z rozboru NCEP GODAS,
+odchylky od sezonního průběhu 1981–2010 jsou součástí souboru a přebíráme je
+beze změny, jen převedené na 10^14 m³ a zaokrouhlené na dvě desetinná místa.
+Adresa: https://www.pmel.noaa.gov/tao/wwv/data/wwv.dat
+Popis: https://www.pmel.noaa.gov/tao/wwv/data/readme.txt
+Staženo 31. prosince 2026 přímo ze serveru PMEL, soubor ve stavu
+z 20. prosince 2026 sahá do listopadu 2026.
+SHA-256 e2955bb586667508b3db9a56d4527263dea29c04fea57a58f3c926da3a61cf19
+PMEL soubor každý měsíc doplňuje, pozdější stažení proto bude mít jiný otisk.
+Pomůcka používá měsíce do října 2026, kde končí použitý záznam teplot.
+Zdroj teploty hladiny: NOAA ERSSTv5 (Huang a kol. 2017), měsíční soubor
+sst.mnmean.nc, který z dat NOAA NCEI sestavuje NOAA PSL. Stav 3. listopadu 2026.
+Původní adresa: https://downloads.psl.noaa.gov/Datasets/noaa.ersst.v5/sst.mnmean.nc
+https://doi.org/10.7289/V5T72FNM
+https://doi.org/10.1175/JCLI-D-16-0836.1
+
+Způsob stažení teplot: 31. prosince 2026 z prostředí bez přístupu k serveru
+NOAA PSL. Použili jsme proto nezměněnou kopii souboru, kterou na Zenodo
+uložil projekt Hoosier Model (Indiana University):
+ersst_v5_sst.mnmean.nc, https://doi.org/10.5281/zenodo.24692075
+SHA-256 952fad739abab3e3c33c955b168f298b9884d2fe48ab259ebf19ac531d8d8386
+Otisk staženého souboru se shoduje s otiskem uvedeným v záznamu Zenoda.
+Shodu kopie s dnešním souborem na serveru NOAA PSL jsme přímo neověřili.
+
+Kontrola objemu: pomůcka původně vycházela z kopie wwv.dat na Zenodu
+(stav z 29. listopadu 2026, https://doi.org/10.5281/zenodo.24692146,
+SHA-256 f24d9e2af02475a25ead49bbd70a20bf3bee1f3434a9ea7f42d583dc0cb9e3c2).
+Soubor ze serveru PMEL dává pro všech 562 měsíců od ledna 1980 do října 2026
+stejné hodnoty, CSV se po přechodu na původní soubor nezměnilo.
+
+Kontrola teplot proti tabulce měsíčních indexů NOAA CPC z ERSSTv5:
+https://www.cpc.ncep.noaa.gov/data/indices/ersst5.nino.mth.91-20.ascii
+Staženo 31. prosince 2026, soubor ve stavu z 5. srpna 2026 končí červnem 2026.
+SHA-256 bedcd0683c07f7ccb2ae358a90cb39d57413dcc8881027e0c30a1811f6d58012
+V 558 společných měsících od ledna 1980 do června 2026 se náš plošný průměr
+oblasti Niño3 liší od sloupce NINO3 v průměru o 0,000 °C, polovina rozdílů je
+do 0,003 °C a největší rozdíl je 0,11 °C v červnu 2026, posledním měsíci
+tabulky. Odchylky od průměru 1981–2010 spočtené z obou řad mají korelaci
+1,0000. Korelace s objemem teplé vody vycházejí z obou řad stejně, vrcholy
+leží při stejném posunu a hodnoty se liší nejvýše o 0,002.
+Tabulku CPC jsme jako zdroj pomůcky nepoužili, protože nepokrývá červenec až
+říjen 2026 a její odchylky se vztahují k letům 1991–2020, kdežto odchylky
+objemu k letům 1981–2010. Teploty za červenec až říjen 2026 tak touto
+tabulkou ověřené nejsou.
+Další nepřímá kontrola: průměr oblasti Niño3.4 spočtený stejným postupem
+dává za listopad 1997 až leden 1998 odchylku 2,40 °C, tabulka ONI uvádí 2,4 °C.
+
+Zpracování teploty: plošný průměr buněk 2° × 2° mezi 5° j. š. a 5° s. š.,
+150° až 90° z. d., vážený kosinem zeměpisné šířky. Krajní buňky v délce
+zasahují do oblasti polovinou a mají poloviční váhu. Od každé měsíční
+hodnoty odečítáme průměr téhož kalendářního měsíce z let 1981–2010.
+Nevyhlazujeme a neodstraňujeme dlouhodobý trend.
+
+Korelace: Pearsonův koeficient mezi objemem v měsíci t a teplotou v měsíci
+t + posun. Započítáváme jen dvojice, jejichž oba měsíce leží ve zvoleném období.
+Výsledky pro oblast Niño3 a měsíční hodnoty (posun s nejvyšší korelací):
+1980–1999: 7 měsíců, r = 0,60 (bez posunu 0,09, při 6 až 9 měsících 0,58 až 0,60)
+2000–2010: 2 měsíce, r = 0,67 (při 3 měsících rovněž 0,67)
+2011–2026: 4 měsíce, r = 0,44
+1980–2026: 5 měsíců, r = 0,48
+Poslední období je citlivé na svůj konec. Se záznamem jen do června 2026
+vychází pro 2011–2026 vrchol při 4 měsících a r = 0,36, pro 1980–2026
+při 5 měsících a r = 0,47.
+Meinen a McPhaden (2000) uvádějí pro leden 1980 až květen 1999 předstih
+7 měsíců a r = 0,70 (oddíl 4 a obrázek 5). Použili rozbor BMRC, jiný soubor
+teplot hladiny a pětiměsíční klouzavé průměry (oddíl 3). Údaje jsme
+31. prosince 2026 ověřili v plném textu na serveru PMEL.
+S pětiměsíčním klouzavým průměrem dávají naše data pro 1980–1999 vrchol při
+8 měsících a r = 0,63, s oblastí Niño3.4 místo Niño3 vrchol při 7 měsících
+a r = 0,63. Tyto varianty vypisuje priprava-dat-pomucky.py, pomůcka je neukazuje.
+McPhaden (2012) popisuje zkrácení předstihu v letech 2000–2010 na jedno roční
+období, https://doi.org/10.1029/2012GL051826. Z této práce jsme měli
+k dispozici jen shrnutí, které zveřejňuje také NOAA PMEL:
+https://www.pmel.noaa.gov/public/pmel/publications-search/search_abstract.php?fmContributionNum=3788
+Volně čitelný plný text jsme neověřili. Článek z práce přebírá jen údaje
+uvedené ve shrnutí.
+Meze: sousední měsíce jsou silně závislé a každé období obsahuje jen několik
+událostí, korelace proto nemají interval spolehlivosti a rozdíly o setiny
+nejsou průkazné. Korelace neurčuje příčinu.
+Licence: data NOAA jsou veřejná data americké federální instituce, soubor
+ERSSTv5 uvádí „No constraints on data access or use“. PMEL žádá o uvedení
+„GTMBA Project Office, NOAA/PMEL“. Vlastní zpracování, skripty a graf CC BY 4.0.
+Výpočet, skripty a graf vznikly s pomocí AI (Claude).
+
 Veřejné další podklady
 Současné indexy objemu teplé vody GODAS a historické BMRC jsou rozdílná
 datová zpracování, záměnu v článku výslovně vylučujeme.

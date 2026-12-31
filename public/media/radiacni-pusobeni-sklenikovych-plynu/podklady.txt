@@ -1,0 +1,94 @@
+Odkud záření uniká do vesmíru: podklady interaktivní pomůcky
+Klimatologie.eu, 31. prosince 2026
+
+Soubory
+vrstvy-atmosfery-praha-2025-01-01.csv: 23 vrstev vzduchu použitých ve výpočtu.
+vyska-uniku-zareni.mjs: samostatný spustitelný výpočet (Node.js 22), vypíše všechny stavy pomůcky.
+Zdrojový kód webu: app/lib/aids/greenhouseRadiation.ts (výpočet),
+app/data/aids/greenhouseRadiation.ts (generovaná data), app/components/GreenhouseRadiationAid.tsx
+(graf), scripts/prepare-greenhouse-radiation-aid.mjs (příprava dat), tests/aids/greenhouseRadiation.test.mjs.
+
+Druh pomůcky
+Zjednodušený model. Teploty a tlaky vrstev jsou naměřené. Síly pohlcování jsou
+ilustrační volba. Výsledky ukazují směr změny, ne velikost radiačního působení.
+
+Původ dat
+Český hydrometeorologický ústav (ČHMÚ), opendata.chmi.cz. Radiosondážní výstup
+Praha-Libuš, 1. ledna 2025, start 11:15:10 UTC, termín 12 UTC.
+Archiv: https://opendata.chmi.cz/meteorology/weather/radiosounding/Praha/historical/ascent/202501_Praha_ascent_profil.zip
+Soubor v archivu: 25010112_Praha_ascent_111510.csv, stažen 4. října 2026 pro článek
+o radiosondáži. Web jej zveřejňuje beze změny na adrese
+/data/methods/radiosounding/25010112_Praha_ascent_111510.csv
+SHA-256 souboru: 768e98bee90ac4ac304e07101014600a06808fe9d2397c96a2635872ad376621
+Licence dat: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Pro pomůcku jsme 31. prosince 2026 nic nového nestahovali.
+
+Zpracování dat (scripts/prepare-greenhouse-radiation-aid.mjs)
+Skript ověří kontrolní součet vstupu. Sloupec od místa vypuštění (304,1 gpm, 984,28 hPa,
+7,8 °C) rozdělí do 23 vrstev po 1 500 geopotenciálních metrech, poslední končí
+v 34 804,1 gpm. Výstup sondy skončil v 34 806,7 gpm při tlaku 4,60 hPa.
+Teplota vrstvy je aritmetický průměr všech záznamů, jejichž výška do vrstvy spadá
+(100 až 296 záznamů na vrstvu), zaokrouhlený na 0,1 °C. Tlak na hranici vrstvy je tlak
+prvního záznamu, který hranice dosáhl. Hodnoty neinterpolujeme ani nevyhlazujeme.
+Výšky jsou geopotenciální metry nad mořem, v pomůcce je uvádíme jako kilometry.
+
+Výpočet
+Jednovlnový přenos záření po vrstvách bez rozptylu ve svislém směru:
+  propustnost vrstvy t = exp(−Δτ)
+  optická tloušťka Δτ = τ₀ · násobek CO₂ · Δp / p_celkem
+  vyzařování vrstvy (1 − t) · B(T)
+  příspěvek vrstvy u přístroje = vyzařování × součin propustností vrstev mezi ní a přístrojem
+  záření povrchu u družice = B(T_povrch) × součin propustností všech vrstev
+Δp je rozdíl tlaku mezi hranicemi vrstvy. U dobře promíchaného plynu je mu množství
+CO₂ ve vrstvě úměrné. B(T) je Planckova funkce pro vlnovou délku 15 µm. Konstanty
+h = 6,62607015e-34 J·s, c = 299 792 458 m/s, k = 1,380649e-23 J/K jsou definiční hodnoty SI.
+Jasová teplota je teplota černého tělesa, které by na 15 µm vydávalo stejné záření.
+Typická výška: postupujeme odspodu a hledáme vrstvu, ve které součet příspěvků
+přesáhne polovinu záření u přístroje. Pomůcka uvádí hranice této vrstvy.
+Procento v pomůcce je záření u přístroje dělené zářením černého tělesa o teplotě povrchu.
+
+Zvolené hodnoty a předpoklady
+Optická tloušťka celého sloupce při výchozím množství CO₂ (τ₀): 0,02 pro průhledné
+okno, 2 pro okraj pásma, 20 pro střed pásma. Jde o naši ilustrační volbu. Nejsou to
+hodnoty odečtené ze spektra CO₂ a výchozí množství neodpovídá určité koncentraci
+v ppm. Skutečná optická tloušťka ve středu pásma 15 µm je mnohem větší a záření tam
+uniká z větších výšek, než kam sonda dosáhla.
+Násobky CO₂: 0,5, 1, 2 a 4.
+Povrch je černé těleso s teplotou 7,8 °C, tedy s teplotou vzduchu při vypuštění sondy.
+Vzduch nad 34,8 km (tlak 4,60 hPa, asi 0,5 % hmotnosti atmosféry) tvoří jednu vrstvu
+s teplotou nejvyšší změřené vrstvy, −38,0 °C. Skutečnou teplotu sonda nezměřila.
+Na tomto předpokladu závisí velikost růstu ve středu pásma. Podíl této vrstvy na záření
+do vesmíru tam činí 15 % při výchozím množství a 40 % při čtyřnásobku.
+Kontrola citlivosti (záření do vesmíru ve středu pásma v procentech záření povrchu
+pro 0,5×, 1×, 2× a 4× CO₂):
+  teplota horní vrstvy −38 °C (pomůcka): 30,0, 30,4, 34,0, 39,2
+  teplota horní vrstvy −72 °C: 28,8, 28,1, 29,7, 31,2
+  bez vzduchu nad sondou: 29,0, 28,4, 30,6, 34,0
+Růst mezi 1×, 2× a 4× tedy na předpokladu nezávisí. Rozdíl mezi 0,5× a 1× je malý
+a jeho znaménko na předpokladu závisí, pomůcka jej hlásí jako prakticky stejný stav.
+
+Co model zanedbává
+Počítá jedinou vlnovou délku, nikoli součet přes spektrum. Nepočítá vodní páru,
+oblaka, rozptyl ani šikmé dráhy záření. Síla pohlcování v něm nezávisí na tlaku
+a teplotě, ve skutečnosti se čáry s tlakem rozšiřují. Teploty vrstev se při změně CO₂
+nemění, model tedy nepočítá ochlazování stratosféry ani oteplování povrchu.
+Profil pochází z jednoho zimního dne nad jedním místem a není průměrem podnebí.
+
+Kontrola
+node --test tests/aids/greenhouseRadiation.test.mjs ověřuje zachování energie
+(příspěvky vrstev a povrchu dávají celek), nezávislost na CO₂ při stejné teplotě všech
+vrstev a povrchu, směry změn na třech místech spektra, shodu s čísly v článku
+a shodu samostatného skriptu s výpočtem webu.
+
+Odborné podklady
+Pierrehumbert, R. T. (2011): Infrared Radiation and Planetary Temperature.
+AIP Conference Proceedings 1401, 232–244. https://doi.org/10.1063/1.3653855
+Planck, M. (1901): Ueber das Gesetz der Energieverteilung im Normalspectrum.
+Annalen der Physik 309(3), 553–563. https://doi.org/10.1002/andp.19013090310
+BIPM (2019): The International System of Units (SI), 9. vydání.
+ČHMÚ (2025): Praha-Libuš, validované vzestupné radiosondážní profily, leden 2025.
+
+Licence
+Vlastní výpočet a grafika Klimatologie.eu vytvořené pomocí AI, CC BY 4.0.
+Doporučené uvedení původu: Klimatologie.eu, Odkud záření uniká do vesmíru, 2026,
+s využitím dat ČHMÚ (CC BY 4.0).

@@ -4,6 +4,9 @@ import type { ReactNode } from "react";
 import { Equation, InlineMath } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
+import { InteractiveAid } from "./InteractiveAid";
+import { PermafrostProfileAid } from "./PermafrostProfileAid";
+import { PermafrostWaveAid } from "./PermafrostWaveAid";
 import { SourceLink } from "./SourceLink";
 import styles from "./PermafrostMechanismsArticle.module.css";
 
@@ -142,6 +145,25 @@ export function PermafrostMechanismsArticle() {
         <SourceLink id="DOI_10_3133_ofr82535"> (Lachenbruch a kol. 1982, s. 19–22)</SourceLink>
       </p>
       <p>
+        Tento výpočet si můžete zopakovat v pomůcce pod tímto odstavcem. Začíná u náhlého skoku teploty před 67 lety. Když dobu zkrátíte, odchylka skončí mělčeji, než kde ji vrty ještě zachytily. Když ji prodloužíte, sahá naopak příliš hluboko.
+        Hloubka, do které oteplení dosáhne, roste s odmocninou uplynulého času. Za čtyřnásobnou dobu se tedy dostane jen dvakrát hlouběji. Z hloubky odchylky proto lze zpětně odhadnout, jak dávno oteplování začalo.
+      </p>
+      <p>
+        Zkuste také přepnout směr, odkud teplo přišlo. Kdyby ho přibývalo zdola, odchylka by s hloubkou rostla. Vrty ukázaly opak. Jiný průběh oteplování povrchu naproti tomu tvar křivky změní jen málo: s dobou, kterou pro něj uvádí studie, prochází křivka téměř stejnými místy.
+      </p>
+      <InteractiveAid id="pomucka-profil-vrtu" title="Jak hluboko už oteplení došlo?" kind="model"
+        instructions="Posuvníky změňte dobu od začátku oteplování a velikost oteplení povrchu. Tlačítky vyberte průběh oteplování a směr, odkud teplo přišlo. Sledujte, zda křivka prochází kroužky, které vyznačují výsledek z vrtů."
+        caption={<>
+          Výpočet vedení tepla ve stejnorodém podloží pro tři průběhy oteplování povrchu, které porovnali <SourceLink id="DOI_10_3133_ofr82535">Lachenbruch a kol. (1982, rovnice 13–20 a s. 18–22)</SourceLink>.
+          Z téže studie přebíráme teplotní vodivost 0,0000016 m²/s, oteplení povrchu o 1,8 °C, doby 67, 90 a 117 let i oba údaje z vrtů. Kroužky vyznačují jen tyto dva údaje, naměřený teplotní profil v grafu není.
+          Model počítá pouze se svislým vedením tepla a se stálou teplotní vodivostí. Zanedbává tání ledu a skupenské teplo, sníh, vegetaci i vrstvy s různými vlastnostmi. Hodnoty proto uvádíme nejvýše na desetinu stupně a hloubku dosahu na pět metrů.
+          Čára pro teplo zdola ukazuje pouze tvar. Odpovídá ustálenému stavu při větším přísunu tepla z hloubky a nezměněné teplotě povrchu. Její sklon jsme zvolili tak, aby v 50 metrech souhlasila s vrty.
+          {" "}<a href={`${media}/profil-vrtu.csv`}>Tabulka hodnot</a> a <a href={`${media}/profil-vrtu.mjs`}>spustitelný výpočet s rovnicemi</a>, <a href={`${media}/podklady.txt`}>popis podkladů</a>.
+          Vlastní zpracování Klimatologie.eu připravené s pomocí AI, CC BY 4.0.
+        </>}>
+        <PermafrostProfileAid />
+      </InteractiveAid>
+      <p>
         Výpočet i první odhad toku tepla vycházely z týchž vrtů. Dokládají, že oteplování od povrchu dokáže vysvětlit naměřený tvar profilu. Podobný výsledek ale daly různé průběhy oteplování.
         Při <Link href="/metody/rekonstrukce-teploty-z-vrtu/">rekonstrukci teploty z vrtů</Link> proto můžeme odhadnout dlouhodobé změny teploty půdy. Jednotlivá teplá léta už v takové hloubce nerozeznáme.
       </p>
@@ -194,6 +216,20 @@ export function PermafrostMechanismsArticle() {
       Výpočet předpokládá stejnorodé podloží, ve kterém se teplo šíří pouze vedením a led netaje.
       <SourceLink id="DOI_10_3133_ofr82535"> (Parametr podle Lachenbrucha a kol. 1982, rovnice 19b)</SourceLink>
     </p>
+    <p>
+      V pomůcce pod tímto odstavcem můžete hloubku měnit. Každý další metr ubere z výkyvu stejný podíl a přidá stejné zpoždění. Když roční výkyv vyměníte za desetidenní nebo denní, zeslábne už v mnohem menší hloubce.
+      Krátká teplá období se proto projeví jen u povrchu. Do hloubek, ve kterých vrty v Prudhoe Bay zachytily teplotní odchylku, se dostanou až změny trvající desítky let.
+    </p>
+    <InteractiveAid id="pomucka-teplotni-vlna" title="Kolik z výkyvu teploty zbude v hloubce?" kind="model"
+      instructions="Posuvníkem změňte hloubku a tlačítky délku jednoho výkyvu. Porovnejte výšku obou křivek a polohu jejich vrcholů."
+      caption={<>
+        Pravidelný výkyv teploty povrchu o 10 °C nad průměr a pod něj a jeho průběh ve zvolené hloubce. Teplotní vodivost 0,0000016 m²/s pochází z práce <SourceLink id="DOI_10_3133_ofr82535">Lachenbrucha a kol. (1982, rovnice 19b)</SourceLink>, vztahy uvádí rozbalovací výpočet pod pomůckou.
+        Model předpokládá stejnorodé podloží se stálou teplotní vodivostí a pouze svislé vedení tepla. Zanedbává tání ledu a skupenské teplo, sníh a vegetaci. Skutečná teplota povrchu se navíc nemění podle přesné sinusoidy.
+        {" "}<a href={`${media}/vypocty.csv`}>Číselné vstupy a výsledky</a> a <a href={`${media}/vypocty.mjs`}>spustitelný výpočet</a> pro roční výkyv.
+        Vlastní zpracování Klimatologie.eu připravené s pomocí AI, CC BY 4.0.
+      </>}>
+      <PermafrostWaveAid />
+    </InteractiveAid>
     <details className="article-details">
       <summary>Výpočet zeslabení a zpoždění ročního cyklu</summary>
       <p>

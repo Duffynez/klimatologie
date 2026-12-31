@@ -1,0 +1,162 @@
+/* Doplňky ke společnému rámci pomůcek pro článek o permafrostu. */
+.profileChart {
+  --chart-font: 14px;
+  max-width: 560px;
+  margin-inline: auto;
+}
+
+.waveChart {
+  --chart-font: 13px;
+  max-width: 680px;
+  margin-inline: auto;
+}
+
+.tick {
+  fill: var(--muted);
+  font-size: var(--chart-font);
+  font-variant-numeric: tabular-nums;
+}
+
+.axisTitle {
+  fill: var(--ink);
+  font-size: var(--chart-font);
+  font-weight: 700;
+}
+
+.grid {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.axis {
+  stroke: var(--muted);
+  stroke-width: 1.5;
+}
+
+.label {
+  fill: var(--ink);
+  font-size: var(--chart-font);
+  paint-order: stroke;
+  stroke: var(--paper);
+  stroke-width: 5px;
+  stroke-linejoin: round;
+}
+
+.labelStrong {
+  font-weight: 700;
+}
+
+.fromAbove {
+  fill: none;
+  stroke: var(--coral);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.fromAboveQuiet {
+  stroke-width: 2.5;
+  opacity: 0.55;
+}
+
+.fromBelow {
+  fill: none;
+  stroke: var(--sea);
+  stroke-width: 4;
+  stroke-dasharray: 11 7;
+}
+
+.measured {
+  fill: var(--white);
+  stroke: var(--ink);
+  stroke-width: 3;
+}
+
+.reach {
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-dasharray: 3 4;
+}
+
+.surfaceWave {
+  fill: none;
+  stroke: var(--coral);
+  stroke-width: 3;
+  stroke-dasharray: 9 6;
+}
+
+.depthWave {
+  fill: none;
+  stroke: var(--sea);
+  stroke-width: 4;
+  stroke-linejoin: round;
+}
+
+.peakLine {
+  stroke: var(--ink);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 4;
+}
+
+.lagLine {
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+
+.surfaceDot {
+  fill: var(--coral);
+}
+
+.depthDot {
+  fill: var(--sea);
+}
+
+.colorAbove {
+  color: var(--coral);
+}
+
+.colorBelow {
+  color: var(--sea);
+}
+
+.dashed {
+  border-top-style: dashed;
+}
+
+.ring {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+  vertical-align: middle;
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  background: var(--white);
+  box-sizing: border-box;
+}
+
+.group {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.group legend {
+  padding: 0;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+/* Na úzké obrazovce se graf zmenší, písmo v něm proto zvětšíme. */
+@media (max-width: 640px) {
+  .profileChart {
+    --chart-font: 17px;
+  }
+
+  .waveChart {
+    --chart-font: 18px;
+  }
+}
