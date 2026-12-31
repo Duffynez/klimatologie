@@ -1,0 +1,126 @@
+/* Graf pomůcky má dvě sazby: širokou a úzkou pro telefon, aby popisky zůstaly čitelné. */
+.narrow {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .wide {
+    display: none;
+  }
+
+  .narrow {
+    display: block;
+  }
+}
+
+.periodLabel {
+  margin: 0 0 6px;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.chartTitle {
+  margin: 0 0 6px;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.grid {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.zero {
+  stroke: var(--muted);
+  stroke-width: 1;
+}
+
+.tick {
+  fill: var(--muted);
+}
+
+.axisTemperature {
+  fill: #8f4026;
+  font-weight: 700;
+}
+
+.axisVolume {
+  fill: var(--sea-dark);
+  font-weight: 700;
+}
+
+.temperature {
+  fill: none;
+  stroke: var(--coral);
+  stroke-width: 2.2;
+  stroke-linejoin: round;
+}
+
+.volumeArea {
+  fill: var(--sea);
+  fill-opacity: 0.22;
+  stroke: none;
+}
+
+.volumeLine {
+  fill: none;
+  stroke: var(--sea);
+  stroke-width: 1.2;
+  stroke-linejoin: round;
+}
+
+.curve {
+  fill: none;
+  stroke: var(--sea);
+  stroke-width: 1.6;
+}
+
+.dot {
+  fill: var(--sea);
+}
+
+.current {
+  fill: var(--coral);
+  stroke: var(--white);
+  stroke-width: 2;
+}
+
+.currentGuide {
+  stroke: var(--coral);
+  stroke-width: 1.5;
+  stroke-dasharray: 5 4;
+}
+
+.currentLabel {
+  fill: #8f4026;
+  font-weight: 700;
+}
+
+.bestRing {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.6;
+}
+
+.bestLeader {
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+
+.bestLabel {
+  fill: var(--ink);
+}
+
+.areaSwatch {
+  display: inline-block;
+  width: 22px;
+  height: 12px;
+  margin-right: 6px;
+  vertical-align: middle;
+  background: rgba(29, 93, 88, 0.22);
+  border-top: 2px solid var(--sea);
+}
+
+.lineSwatch {
+  color: var(--coral);
+}
