@@ -1,0 +1,165 @@
+/* Doplňky ke společnému rámci pomůcek pro článek o horských ledovcích. */
+.lagChart {
+  --chart-font: 14px;
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.tick {
+  fill: var(--muted);
+  font-size: var(--chart-font);
+  font-variant-numeric: tabular-nums;
+}
+
+.axisTitle {
+  fill: var(--ink);
+  font-size: var(--chart-font);
+  font-weight: 700;
+}
+
+.grid {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.axis {
+  stroke: var(--muted);
+  stroke-width: 1.5;
+}
+
+.label {
+  fill: var(--ink);
+  font-size: var(--chart-font);
+  paint-order: stroke;
+  stroke: var(--paper);
+  stroke-width: 5px;
+  stroke-linejoin: round;
+}
+
+.labelStrong {
+  font-weight: 700;
+}
+
+.climate {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+.zeroLine {
+  stroke: var(--ink);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 4;
+}
+
+.threeStage {
+  fill: none;
+  stroke: var(--sea);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.oneStage {
+  fill: none;
+  stroke: var(--coral);
+  stroke-width: 3;
+  stroke-dasharray: 9 6;
+}
+
+.shareLine {
+  stroke: var(--muted);
+  stroke-width: 1.5;
+  stroke-dasharray: 2 5;
+}
+
+.firstTurn {
+  fill: var(--sun);
+  opacity: 0.3;
+}
+
+.firstTurnEdge {
+  stroke: var(--ink);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+}
+
+.measuredBar {
+  fill: var(--sun);
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+
+.measuredArrow {
+  stroke: var(--ink);
+  stroke-width: 2.5;
+}
+
+.measuredArrowHead {
+  fill: var(--ink);
+}
+
+.threeStageDot {
+  fill: var(--sea);
+  stroke: var(--paper);
+  stroke-width: 2;
+}
+
+.oneStageDot {
+  fill: var(--coral);
+  stroke: var(--paper);
+  stroke-width: 2;
+}
+
+.dropLine {
+  stroke: var(--sea);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 4;
+}
+
+.colorThree {
+  color: var(--sea);
+}
+
+.colorOne {
+  color: var(--coral);
+}
+
+.dashed {
+  border-top-style: dashed;
+}
+
+.box {
+  display: inline-block;
+  width: 22px;
+  height: 12px;
+  margin-right: 6px;
+  vertical-align: middle;
+  border: 2px solid var(--ink);
+  background: var(--sun);
+  box-sizing: border-box;
+}
+
+.group {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  grid-column: 1 / -1;
+}
+
+.group legend {
+  padding: 0;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+/* Na úzké obrazovce se graf zmenší, písmo v něm proto zvětšíme. */
+@media (max-width: 640px) {
+  .lagChart {
+    --chart-font: 19px;
+  }
+}
