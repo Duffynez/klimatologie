@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { ProjectionStudyFigure } from "./ProjectionStudyFigure";
 import { SourceLink } from "./SourceLink";
@@ -134,7 +133,7 @@ export function HeatMortalityArticle() {
           nejméně tři dny za sebou, kdy průměrná denní teplota českých stanic dosáhne 21,2 °C a alespoň
           jednou překročí 23,2 °C. Nižší hranici překonalo v letech 1994–2015 jen asi pět procent dnů.
           Pravidlo zavedl tým Aleše Urbana z Ústavu fyziky atmosféry. Jiná pravidla
-          porovnává <Link href="/pozorovani/vlny-veder/#hranice-a-trvani">článek o vlnách veder</Link>. V
+          porovnává <a href="/pozorovani/vlny-veder/#hranice-a-trvani">článek o vlnách veder</a>. V
           grafu si všimněte, kdy počet úmrtí začal růst a jak rychle po ochlazení
           klesl. <SourceLink id={urban2017}>(Urban a kol. 2017, oddíl 2)</SourceLink>
         </p>
@@ -400,8 +399,8 @@ export function HeatMortalityArticle() {
           odhadla starší práce pro 35 zemí 11 637 úmrtí (7 639–15 970). Obě studie sledují zčásti stejné
           obyvatele, takže nejde o dva nezávislé doklady. Pro zdravotnictví z toho plyne, že rozhodující
           zátěž přichází naráz. Co přinášejí vedra ambulancím,
-          popisuje <Link href="/dusledky/vedra-a-zdravi/">článek o
-          pohotovostech</Link>. <SourceLink id={ballester}>(Ballester a kol. 2023, obrázek 2)</SourceLink>
+          popisuje <a href="/dusledky/vedra-a-zdravi/">článek o
+          pohotovostech</a>. <SourceLink id={ballester}>(Ballester a kol. 2023, obrázek 2)</SourceLink>
         </p>
 
         <h2 id="svet">Svět mimo Evropu</h2>
@@ -768,11 +767,11 @@ export function HeatMortalityArticle() {
           stouplo by toto číslo na konci století na 50 při středních a na 90 při velmi vysokých
           emisích. <SourceLink id={naz}>(Naz a kol. 2026, tabulka 1)</SourceLink>{" "}
           Proč s oteplením přibývá horkých dnů za sebou, vysvětluje{" "}
-          <Link href="/mechanismy/mechanismy-vln-veder/#teplotni-posun">článek o mechanismech vln veder</Link>. O kolik se mohou vlny
+          <a href="/mechanismy/mechanismy-vln-veder/#teplotni-posun">článek o mechanismech vln veder</a>. O kolik se mohou vlny
           veder prodloužit, rozebírá projekce{" "}
-          <Link href="/projekce/delka-vln-veder/">Jak dlouho mohou trvat vlny veder v Evropě?</Link>{" "}
+          <a href="/projekce/delka-vln-veder/">Jak dlouho mohou trvat vlny veder v Evropě?</a>{" "}
           Četnost mimořádně horkých dnů počítá projekce{" "}
-          <Link href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</Link>
+          <a href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</a>
         </p>
         <HeatFigure id="graf-vyhled" file="vyhled" height={552} alt="Úmrtí připsaná horku v Česku na milion obyvatel za rok. Výchozí období 1994 až 2005 má 20. Při středních emisích vychází pro roky 2085 až 2096 bez změny obyvatelstva 50 a se stárnutím 100. Při velmi vysokých emisích 90 a 200.">
           <b>Výhled pro Česko.</b> Svislá osa udává úmrtí připsaná horku na milion obyvatel za rok. Všechny

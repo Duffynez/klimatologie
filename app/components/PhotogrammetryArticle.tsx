@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -25,7 +24,7 @@ export function PhotogrammetryArticle() {
           světlocitlivé prvky zaznamenají dopadající světlo a elektronika z jejich
           odezvy vytvoří číselný obraz. Každý jeho drobný prvek, pixel, popisuje
           jas v určité části snímku. Tento vznik obrazu podrobněji vysvětluje
-          článek o <Link href="/metody/opticke-a-multispektralni-snimkovani/">optickém snímkování</Link>.
+          článek o <a href="/metody/opticke-a-multispektralni-snimkovani/">optickém snímkování</a>.
           Podobně pracuje i snímač družice Landsat 8, v němž světlo uvolní elektrony
           a elektronika převede jejich signál na čísla.{" "}
           <SourceLink id="DOI_10_3390_rs61110286">(Knight a Kvaran 2014, oddíl 2.1)</SourceLink>{" "}
@@ -215,7 +214,7 @@ export function PhotogrammetryArticle() {
           <SourceLink id="DOI_10_5194_tc_7_877_2013">(Huss 2013, oddíly 1 a 5)</SourceLink>
         </p>
         <p>
-          Sledování celého ledovce se tím doplňuje s <Link href="/metody/terenni-mereni-bilance-ledovcu/">terénním měřením bilance</Link>.
+          Sledování celého ledovce se tím doplňuje s <a href="/metody/terenni-mereni-bilance-ledovcu/">terénním měřením bilance</a>.
           Měřicí tyče a sněhové sondy zachycují přírůstky a úbytky na vybraných
           místech, výškové modely poskytují prostorový obraz změny.
           Led zároveň proudí, a tak se výška na jednom místě mění také tím,
@@ -263,7 +262,7 @@ export function PhotogrammetryArticle() {
           tedy snímkování stejného území z různých směrů, rozšířila tento
           postup na ledovce celého světa. Hugonnet a kolegové využili
           opakovaná družicová měření k výpočtu jejich změn v letech 2000–2019.
-          Návazné výsledky vysvětluje článek o <Link href="/pozorovani/ustup-ledovcu/#vyskove-mapy">ústupu ledovců</Link>.{" "}
+          Návazné výsledky vysvětluje článek o <a href="/pozorovani/ustup-ledovcu/#vyskove-mapy">ústupu ledovců</a>.{" "}
           <SourceLink id="DOI_10_1038_s41586_021_03436_z">(Hugonnet a kol. 2021)</SourceLink>
         </p>
 

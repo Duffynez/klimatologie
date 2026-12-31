@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/conductometry/example.json";
@@ -27,8 +26,8 @@ export function ConductometryArticle() {
           soupravách CTD. Zkratka pochází z anglického <em>Conductivity, Temperature,
           Depth</em>, tedy vodivost, teplota a hloubka. Souprava měří vodivost, teplotu
           a tlak, z něhož se hloubka počítá. Výklad navazuje na
-          <Link href="/metody/odporova-termometrie-a-termistory/"> termometrii</Link> a
-          <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky/"> měření tlaku</Link>.
+          <a href="/metody/odporova-termometrie-a-termistory/"> termometrii</a> a
+          <a href="/metody/mereni-tlaku-a-hydrostaticke-vysky/"> měření tlaku</a>.
         </p>
 
         <h3>Proč slaná voda vede proud</h3>
@@ -273,20 +272,20 @@ export function ConductometryArticle() {
         </p>
         <p>
           Salinita pak doplňuje teplotu a tlak při určování
-          <Link href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu"> obsahu tepla v oceánu</Link>.{" "}
+          <a href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu"> obsahu tepla v oceánu</a>.{" "}
           <SourceLink id="TEOS10_MANUAL_2010">(Manuál TEOS-10, oddíly 2.6 a 2.8)</SourceLink>{" "}
-          Při sledování <Link href="/pozorovani/gmsl/#bilance-hladiny">výšky mořské hladiny</Link>
+          Při sledování <a href="/pozorovani/gmsl/#bilance-hladiny">výšky mořské hladiny</a>
           {" "}pomáhá určit změny objemu související s hustotou vody. V celosvětovém součtu
           u nich převažuje vliv teploty, v jednotlivých oblastech může být důležitá i slanost.{" "}
           <SourceLink id="DOI_10_1175_2011jtecho831_1">(Barker a kol. 2011, úvod)</SourceLink>
-          U <Link href="/pozorovani/acidifikace-oceanu/#vypocet-chemie">acidifikace oceánu</Link>
+          U <a href="/pozorovani/acidifikace-oceanu/#vypocet-chemie">acidifikace oceánu</a>
           {" "}patří k podmínkám chemických přepočtů. Měření pH a množství uhlíku
           dodávají další metody, které se s údaji o salinitě propojují.{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kapitola 2)</SourceLink>
         </p>
         <p>
           Jak se ze změny slanosti stane změna hustoty a objemu vysvětluje
-          <Link href="/mechanismy/tepelna-roztaznost-morske-vody/#slanost"> mechanismus teplotní roztažnosti a slanostního smrštění</Link>.
+          <a href="/mechanismy/tepelna-roztaznost-morske-vody/#slanost"> mechanismus teplotní roztažnosti a slanostního smrštění</a>.
           Rozlišuje kontrolované porovnání stejně těžkých vzorků od přítoku další vody do oceánu.
         </p>
         <p>
@@ -591,7 +590,7 @@ export function ConductometryArticle() {
         </details>
         <aside className="article-related-mechanism" aria-label="Navazující vysvětlení oceánského přenosu tepla">
           <p className="eyebrow">Navazující vysvětlení</p>
-          <p>Profily teploty a slanosti pomáhají rozlišit místní promíchávání od přenosu energie proudy. Jak tato měření používáme, ukazuje mechanismus <Link href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#test-promichavani">nerovnoměrného oteplování Jižního oceánu</Link>.</p>
+          <p>Profily teploty a slanosti pomáhají rozlišit místní promíchávání od přenosu energie proudy. Jak tato měření používáme, ukazuje mechanismus <a href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#test-promichavani">nerovnoměrného oteplování Jižního oceánu</a>.</p>
         </aside>
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">

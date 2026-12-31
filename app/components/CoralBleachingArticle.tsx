@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { ProjectionStudyFigure } from "./ProjectionStudyFigure";
 import { SourceLink } from "./SourceLink";
@@ -256,7 +255,7 @@ export function CoralBleachingArticle() {
           součtu vstoupí dny, kdy je voda aspoň o 1 °C nad touto hranicí. Sečte se překročení za posledních dvanáct
           týdnů. Jednotkou je stupňotýden, tedy jeden týden s vodou o jeden stupeň teplejší.{" "}
           <SourceLink id={skirving}>(Skirving a kol. 2020)</SourceLink>{" "}
-          <Link href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu">Jak se měří teplota vody v různých hloubkách</Link>
+          <a href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu">Jak se měří teplota vody v různých hloubkách</a>
         </p>
         <p>
           Vezměme místo, kde má nejteplejší měsíc v průměru 28 °C. Čtyři týdny s vodou o teplotě 30 °C tam přinesou osm
@@ -667,7 +666,7 @@ export function CoralBleachingArticle() {
           od let 1850–1900. O tento posun badatelé skutečné teploty snížili. Střídání teplých a chladných let, například
           při El Niñu, v upraveném záznamu zůstalo. Stupňotýdny potom spočítali podruhé stejným postupem jako z původních
           teplot. <SourceLink id={pershing}>(Pershing a kol. 2026, postup)</SourceLink>{" "}
-          <Link href="/pozorovani/tepelny-obsah-oceanu/#enso-pacifik">El Niño a teplo v Tichém oceánu</Link>
+          <a href="/pozorovani/tepelny-obsah-oceanu/#enso-pacifik">El Niño a teplo v Tichém oceánu</a>
         </p>
         <CoralFigure
           id="graf-podil"
@@ -687,7 +686,7 @@ export function CoralBleachingArticle() {
           nejtepleji za čtyři sta let, o 1,73 °C nad průměrem let 1618–1899. Modely bez lidského vlivu žádné dlouhodobé
           oteplování tohoto moře nedávají, se započteným lidským vlivem ano.{" "}
           <SourceLink id={henley}>(Henley a kol. 2024)</SourceLink>{" "}
-          <Link href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#pres-hladinu">Jak oceán přijímá teplo přes hladinu</Link>
+          <a href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#pres-hladinu">Jak oceán přijímá teplo přes hladinu</a>
         </p>
         <p>
           Doložená cesta končí u tepla ve vodě. Žádná z použitých prací nevyčíslila, kolik ze ztráty čtvrtiny korálů na
@@ -714,7 +713,7 @@ export function CoralBleachingArticle() {
           klimatických modelů. Rozpětí je velmi široké a sahá od téměř mrtvého útesu po dnešní stav.{" "}
           <SourceLink id={bozec}>(Bozec a kol. 2025)</SourceLink>{" "}
           Kolik tepla může oceán pohltit při různých emisích, počítá projekce{" "}
-          <Link href="/projekce/ohrev-svetoveho-oceanu/">Kolik dalšího tepla může oceán pohltit do roku 2100?</Link>
+          <a href="/projekce/ohrev-svetoveho-oceanu/">Kolik dalšího tepla může oceán pohltit do roku 2100?</a>
         </p>
         <CoralFigure
           id="graf-vyhled"

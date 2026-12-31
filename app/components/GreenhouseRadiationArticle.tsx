@@ -1,6 +1,5 @@
 import { HypothesisStory } from "./HypothesisStory";
 import Image from "next/image";
-import Link from "next/link";
 import { GreenhouseRadiationAid } from "./GreenhouseRadiationAid";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { InteractiveAid } from "./InteractiveAid";
@@ -40,7 +39,7 @@ export function GreenhouseRadiationArticle() {
           V záznamech se projevily změny teploty i vlhkosti vzduchu. I po jejich započtení na obou místech v letech 2000–2010
           přibývalo záření na vlnových délkách typických pro oxid uhličitý (CO₂). Podle tohoto přírůstku vědci určili,
           jak rostl příspěvek CO₂ k záření oblohy.
-          Obě měření popisuje <Link href="/pozorovani/atmosfericka-koncentrace-co2/#zmena-infracerveneho-zareni">pozorování CO₂ a infračerveného záření</Link>.{' '}
+          Obě měření popisuje <a href="/pozorovani/atmosfericka-koncentrace-co2/#zmena-infracerveneho-zareni">pozorování CO₂ a infračerveného záření</a>.{' '}
           <SourceLink id="DOI_10_1038_nature14240">(Feldman a kol. 2015)</SourceLink>
         </p>
         <p>
@@ -246,7 +245,7 @@ export function GreenhouseRadiationArticle() {
             Výpočet s rostoucím CO₂ vystihl na obou stanicích rozložení přírůstku ve spektru za jasné oblohy a přibližně i jeho velikost.
             Přidání růstu CO₂ odhadnutého systémem CarbonTracker tak vysvětlilo právě tu změnu, která ve výpočtu se stálou koncentrací chyběla.
             Jak lze rozeznat plyn podle vlnových délek, na nichž pohlcuje záření, vysvětluje{' '}
-            <Link href="/metody/absorpcni-spektroskopie/">absorpční spektroskopie</Link>.{' '}
+            <a href="/metody/absorpcni-spektroskopie/">absorpční spektroskopie</a>.{' '}
             <SourceLink id="DOI_10_1038_nature14240">(Feldman a kol. 2015, obr. 2–4)</SourceLink>
           </p>
 
@@ -274,7 +273,7 @@ export function GreenhouseRadiationArticle() {
           <p>
             Autoři použili dva postupy výpočtu přenosu záření. Celkový tok získaný sečtením příspěvků přes spektrum AIRS navíc
             porovnali s měřením přístroje CERES, který zachycuje záření v širokých pásmech. Oba postupy měření dávaly slučitelný celkový výdej.
-            Naměřené a dopočtené části záznamu rozlišuje <Link href="/pozorovani/atmosfericka-koncentrace-co2/#odchazejici-spektrum">pozorování odcházejícího spektra</Link>.{' '}
+            Naměřené a dopočtené části záznamu rozlišuje <a href="/pozorovani/atmosfericka-koncentrace-co2/#odchazejici-spektrum">pozorování odcházejícího spektra</a>.{' '}
             <SourceLink id="DOI_10_1029_2023GL103947">(Raghuraman a kol. 2023, oddíly 2–4 a doplňkový obr. S3)</SourceLink>
           </p>
         </HypothesisStory>
@@ -418,7 +417,7 @@ export function GreenhouseRadiationArticle() {
             Model zanedbává ostatní vlnové délky, vodní páru, oblaka, závislost pohlcování na tlaku a teplotě a šikmé dráhy záření.
             Teploty vrstev se s množstvím CO₂ nemění. Procenta a teploty proto ukazují směr změny, ne velikost radiačního působení.
             Jasovou teplotu, tedy teplotu odvozenou ze záření, vysvětluje{' '}
-            <Link href="/metody/pasivni-infracervena-radiometrie/">infračervená radiometrie</Link>.
+            <a href="/metody/pasivni-infracervena-radiometrie/">infračervená radiometrie</a>.
             Vlastní výpočet a grafika Klimatologie.eu vytvořené pomocí AI, CC BY 4.0, data ČHMÚ pod licencí CC BY 4.0.{' '}
             <a href="/media/radiacni-pusobeni-sklenikovych-plynu/vrstvy-atmosfery-praha-2025-01-01.csv" download>Vrstvy použité ve výpočtu (CSV)</a>.{' '}
             <a href="/media/radiacni-pusobeni-sklenikovych-plynu/vyska-uniku-zareni.mjs" download>Spustitelný výpočet</a>.{' '}
@@ -458,8 +457,8 @@ export function GreenhouseRadiationArticle() {
           Velikost oteplení závisí i na tom, jak se přitom změní vlhkost a oblačnost.{' '}
           <SourceLink id="DOI_10_1175_2007JCLI2110_1">(Soden a kol. 2008, s. 3515–3516)</SourceLink>{' '}
           Souvislost mezi ukládáním energie a teplotou
-          rozebírá článek o <Link href="/mechanismy/energeticka-bilance-zeme/#nerovnovaha-a-teplota">energetické bilanci Země</Link>.
-          Příjem a výdej energie lze sledovat <Link href="/metody/mereni-radiacnich-toku/#druzicova-bilance">měřením radiačních toků</Link>.{' '}
+          rozebírá článek o <a href="/mechanismy/energeticka-bilance-zeme/#nerovnovaha-a-teplota">energetické bilanci Země</a>.
+          Příjem a výdej energie lze sledovat <a href="/metody/mereni-radiacnich-toku/#druzicova-bilance">měřením radiačních toků</a>.{' '}
           <SourceLink id="WEB_NASA_Earth_Energy_Budget">(NASA: energetická bilance)</SourceLink>
         </p>
         <p>
@@ -521,7 +520,7 @@ export function GreenhouseRadiationArticle() {
 
         <p>
           Jak teplejší klima, proudění vzduchu a množství vody v půdě ovlivňují jednotlivá horká období,
-          ukazuje <Link href="/mechanismy/mechanismy-vln-veder/#teplejsi-klima">vysvětlení vln veder</Link>.
+          ukazuje <a href="/mechanismy/mechanismy-vln-veder/#teplejsi-klima">vysvětlení vln veder</a>.
         </p>
 
         <h2 id="prameny">Prameny a veřejná data</h2>

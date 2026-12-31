@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
@@ -147,7 +146,7 @@ export function HeaviestDayProjectionArticle() {
           Nejdeštivější den roku je den, kdy srážkoměr na daném místě za 24 hodin zachytil nejvíc vody. Z denních
           záznamů se pro každý rok vybere jediná nejvyšší hodnota v milimetrech. Milimetr srážek znamená jeden litr
           vody na metr čtvereční. Klimatologové tento ukazatel označují zkratkou Rx1day. Jak se z denních měření
-          sestavuje, popisuje <Link className="text-link" href={`${observation}#ukazatele`}>oddíl o srážkových ukazatelích</Link>{" "}
+          sestavuje, popisuje <a className="text-link" href={`${observation}#ukazatele`}>oddíl o srážkových ukazatelích</a>{" "}
           v článku o měření srážek. <SourceLink id="DOI_10_1029_2019jd032263">(Dunn a kol. 2020)</SourceLink>
         </p>
         <p>
@@ -187,7 +186,7 @@ export function HeaviestDayProjectionArticle() {
           Nejvíc vody spadne tam, kde vlhký vzduch rychle stoupá, chladne a pára v něm kondenzuje. Teplejší vzduch
           může při stejné relativní vlhkosti obsahovat víc páry. Tlak nasycené páry roste s teplotou zhruba
           o 7 % na 1 °C. Tento vztah se nazývá Clausiův–Clapeyronův a podrobně ho vykládá{" "}
-          <Link className="text-link" href={`${mechanism}#vodni-para`}>článek o termodynamice a dynamice srážek</Link>.{" "}
+          <a className="text-link" href={`${mechanism}#vodni-para`}>článek o termodynamice a dynamice srážek</a>.{" "}
           <SourceLink id={heldSoden}>(Held a Soden 2006, oddíly 1 a 2)</SourceLink>
         </p>
         <p>
@@ -204,7 +203,7 @@ export function HeaviestDayProjectionArticle() {
           nejdeštivější den roste méně. V nejdeštivějším letním dni se výstup oslabuje hlavně nad Evropou
           a Severní Amerikou. Právě změny proudění jsou podle autorů hlavním zdrojem rozdílů mezi modely.{" "}
           <SourceLink id={pfahl}>(Pfahl a kol. 2017, obr. 3b a závěry)</SourceLink> Jak proudění rozhoduje
-          o místním úhrnu, ukazuje <Link className="text-link" href={`${mechanism}#proudeni`}>oddíl o proudění</Link>.
+          o místním úhrnu, ukazuje <a className="text-link" href={`${mechanism}#proudeni`}>oddíl o proudění</a>.
         </p>
         <p>
           Průměrné srážky za rok omezuje jiný děj. Při kondenzaci se uvolňuje teplo a atmosféra ho musí vyzářit.
@@ -322,7 +321,7 @@ export function HeaviestDayProjectionArticle() {
         </p>
         <p>
           Jaké oteplení přinese který scénář do konce století, vykládá{" "}
-          <Link className="text-link" href="/projekce/globalni-otepleni/">projekce globálního oteplení</Link>.
+          <a className="text-link" href="/projekce/globalni-otepleni/">projekce globálního oteplení</a>.
           Při středních emisích vychází pro roky 2081–2100 oteplení o 2,7 °C. Tento odhad IPCC už bere ohled na
           měření, samotné modely CMIP6 dávají v průměru asi 3,0 °C. Nejdeštivější den by pak v západní
           a střední Evropě ležel mezi výsledky pro 2 a 3 °C, tedy zhruba o 9 až 14 % nad výchozím stavem.{" "}
@@ -471,7 +470,7 @@ export function HeaviestDayProjectionArticle() {
 
         <p>
           Jak se z vydatného deště stává povodeň a škoda, sleduje mezi důsledky článek{" "}
-          <Link className="text-link" href="/dusledky/povodne/#cesta">Povodně a jejich následky</Link>. Tento článek zůstává u samotných srážek.
+          <a className="text-link" href="/dusledky/povodne/#cesta">Povodně a jejich následky</a>. Tento článek zůstává u samotných srážek.
         </p>
 
         <h2 id="srovnani-s-merenim">Jak výpočty obstály proti měření</h2>

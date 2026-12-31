@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -215,16 +214,16 @@ export function IsotopeMassSpectrometryArticle() {
           zpracovala měření světové sítě Mezinárodní agentury pro atomovou energii
           a Světové meteorologické organizace převážně z let 1961–1962. Ukázala souvislosti
           izotopového složení s teplotou, množstvím srážek a polohou stanice.
-          K <Link href="/pozorovani/srazky-a-privalove-srazky/#srazkomery">záznamům srážkových úhrnů</Link>{" "}
+          K <a href="/pozorovani/srazky-a-privalove-srazky/#srazkomery">záznamům srážkových úhrnů</a>{" "}
           tak přibývá informace o cestě vody atmosférou. Izotopové měření a měření množství
           srážek se navzájem doplňují.
         </p>
         <p>
           Ve sněhu, který se později změní v led, zůstává izotopový záznam minulých srážek.
-          Rozbory postupných úseků <Link href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu/">ledového
-          jádra</Link> vytvoří řadu hodnot podle hloubky. Určení stáří vrstev ji převede na časovou řadu.
+          Rozbory postupných úseků <a href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu/">ledového
+          jádra</a> vytvoří řadu hodnot podle hloubky. Určení stáří vrstev ji převede na časovou řadu.
           Vztah k tehdejší teplotě a pohybu vlhkosti je následná interpretace, kterou rozvíjí{" "}
-          <Link href="/metody/izotopova-paleotermometrie/">izotopová paleotermometrie</Link>.
+          <a href="/metody/izotopova-paleotermometrie/">izotopová paleotermometrie</a>.
           Hmotnostní spektrometr k ní dodává změřené izotopové složení.{" "}
           <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard, oddíl 2.3.1)</SourceLink>
         </p>
@@ -242,7 +241,7 @@ export function IsotopeMassSpectrometryArticle() {
           Vedle dvojího vstupu se používá <strong>průtokové IRMS</strong>.
           Plyn vzniklý ze vzorku unáší helium do spektrometru. Předřazený přístroj může
           organický materiál spálit a jeho uhlík převést na CO₂, nebo může{" "}
-          <Link href="/metody/plynova-chromatografie/">plynová chromatografie</Link> nejprve
+          <a href="/metody/plynova-chromatografie/">plynová chromatografie</a> nejprve
           oddělit složky směsi. Oddělené látky se před měřením převedou na jednoduchý
           plyn, například CO₂. Spektrometr pak určuje izotopové složení jednotlivých
           přivedených plynů. Tato uspořádání a jejich návaznost popisuje{" "}
@@ -389,7 +388,7 @@ export function IsotopeMassSpectrometryArticle() {
         </details>
 
         <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
-          <p>Izotopové složení uhlíku využívá také článek <Link href="/mechanismy/puvod-rustu-atmosferickeho-co2/#fosilni-uhlik">Proč v atmosféře přibývá CO₂?</Link> Ukazuje, jak rozbory přispívají k určení původu atmosférického uhlíku. Naměřený vývoj jeho izotopového složení uvádí <Link href="/pozorovani/atmosfericka-koncentrace-co2/#uhlik-a-kyslik">pozorování atmosférického CO₂</Link>.</p>
+          <p>Izotopové složení uhlíku využívá také článek <a href="/mechanismy/puvod-rustu-atmosferickeho-co2/#fosilni-uhlik">Proč v atmosféře přibývá CO₂?</a> Ukazuje, jak rozbory přispívají k určení původu atmosférického uhlíku. Naměřený vývoj jeho izotopového složení uvádí <a href="/pozorovani/atmosfericka-koncentrace-co2/#uhlik-a-kyslik">pozorování atmosférického CO₂</a>.</p>
         </aside>
 
         <h2 id="shrnuti">Shrnutí</h2>

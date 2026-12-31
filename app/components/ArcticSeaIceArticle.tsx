@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 
 export function ArcticSeaIceArticle() {
@@ -151,7 +150,7 @@ export function ArcticSeaIceArticle() {
         <p>
           Jednotlivé kroky tohoto převodu, od přijímací antény přes kalibraci
           a referenční povrchy až po výpočet koncentrace, vysvětluje článek o{" "}
-          <Link href="/metody/pasivni-mikrovlnna-radiometrie/#koncentrace-ledu">pasivní mikrovlnné radiometrii</Link>.
+          <a href="/metody/pasivni-mikrovlnna-radiometrie/#koncentrace-ledu">pasivní mikrovlnné radiometrii</a>.
           Obsahuje také skutečné měření a stažitelný výpočet.
         </p>
 
@@ -180,13 +179,13 @@ export function ArcticSeaIceArticle() {
 
         <h3 id="rozsah-a-cas">Výpočet měsíčních hodnot, minima a trendu</h3>
         <p>
-          Denní rozsah vznikne <Link href="/metody/prostorove-zpracovani-a-plosne-prumery/#rozsah-ledu">součtem ploch všech buněk s koncentrací alespoň 15 %</Link>. Měsíční rozsah se počítá jako průměr denních
+          Denní rozsah vznikne <a href="/metody/prostorove-zpracovani-a-plosne-prumery/#rozsah-ledu">součtem ploch všech buněk s koncentrací alespoň 15 %</a>. Měsíční rozsah se počítá jako průměr denních
           součtů. Naproti tomu měsíční mapa koncentrace nejprve průměruje jednotlivé dny v každé buňce. Buňka s
           průměrnou koncentrací 50 % tak mohla mít polovinu měsíce plný led a polovinu otevřenou vodu, nebo mohla být
           po celý měsíc pokryta z poloviny. Mapa sama tyto dvě situace nerozliší. Pro dlouhodobé srovnání doporučuje
           NSIDC měsíční hodnoty, protože část denních chyb a krátkých přesunů ledu se v nich zprůměruje.
           Jak se z řady měsíčních hodnot určí dlouhodobý trend,
-          vysvětluje <Link href="/metody/analyza-casovych-zmen-a-extremu/#trend">analýza časových změn</Link>.
+          vysvětluje <a href="/metody/analyza-casovych-zmen-a-extremu/#trend">analýza časových změn</a>.
         </p>
 
         <p>
@@ -243,9 +242,9 @@ export function ArcticSeaIceArticle() {
 
         <h3 id="tloustka">Jak se měří tloušťka a odhaduje objem</h3>
         <p>
-          Sonar pod ledem měří ponor, tedy vzdálenost od hladiny ke spodní straně ledu. <Link href="/metody/radarova-a-laserova-altimetrie/#morsky-led">Družicový výškoměr</Link> měří opačnou
+          Sonar pod ledem měří ponor, tedy vzdálenost od hladiny ke spodní straně ledu. <a href="/metody/radarova-a-laserova-altimetrie/#morsky-led">Družicový výškoměr</a> měří opačnou
           část: volný bok, tedy malou výšku sněhu nebo ledu nad okolní hladinou. Tloušťka se z ní vypočte z rovnováhy
-          plovoucí kry. K výpočtu je nutné znát nebo odhadnout <Link href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/#vyska-a-hustota">hloubku a hustotu sněhu</Link> a hustotu ledu i mořské vody.
+          plovoucí kry. K výpočtu je nutné znát nebo odhadnout <a href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/#vyska-a-hustota">hloubku a hustotu sněhu</a> a hustotu ledu i mořské vody.
           Laser ICESat-2 zachycuje povrch sněhu. U radaru CryoSat-2 se v zimních podmínkách předpokládá hlavní
           odraz na rozhraní sněhu a ledu. Počítá se i se zpomalením signálu ve sněhu. Odchylka od tohoto předpokladu
           mění vypočtenou tloušťku. Zveřejněná tloušťka je proto odhad
@@ -268,7 +267,7 @@ export function ArcticSeaIceArticle() {
           Objem vznikne vynásobením plochy každé buňky její koncentrací a tloušťkou a následným součtem. Přímé
           celoroční mapy tloušťky pro celou Arktidu nejsou k dispozici, a proto souvislé denní údaje o objemu často
           pocházejí z modelu, který přijímá pozorovanou koncentraci a dopočítává pohyb, růst a tání ledu. Příkladem je{" "}
-          <Link href="/metody/asimilace-dat-a-reanalyzy/#piomas">PIOMAS</Link>{" "}
+          <a href="/metody/asimilace-dat-a-reanalyzy/#piomas">PIOMAS</a>{" "}
           od roku 1979, systém modelování arktického oceánu a ledu, do něhož se průběžně vkládají měření.
           Jeho výsledek je modelový odhad omezený pozorováními, nikoli samostatné družicové měření
           objemu. Model ledu, z něhož PIOMAS vychází, popsali{" "}
@@ -295,7 +294,7 @@ export function ArcticSeaIceArticle() {
         <p>
           Wernecke a kol. přenesli do celkového rozsahu také místní nejistoty koncentrace a jejich prostorovou a
           časovou souvislost: chyby sousedních buněk a po sobě jdoucích dnů nejsou zcela nezávislé.
-          Tento postup vysvětluje metoda <Link href="/metody/vycisleni-a-prenos-nejistoty/#morsky-led">přenosu nejistoty z map do celkového rozsahu</Link>. Pro soubor
+          Tento postup vysvětluje metoda <a href="/metody/vycisleni-a-prenos-nejistoty/#morsky-led">přenosu nejistoty z map do celkového rozsahu</a>. Pro soubor
           koncentrace z klimatické iniciativy Evropské kosmické agentury (ESA CCI v2.1) a rok 2015 dostali
           průměrnou nejistotu denního arktického rozsahu 296 000 km² a
           měsíčního 156 000 km². Tato čísla jsou větší, protože zahrnují jinou část měřicí nejistoty než předchozí
@@ -640,7 +639,7 @@ export function ArcticSeaIceArticle() {
           Použili měsíční toky záření z produktu SSF Edition 2.6 v síti 1° pro roky 2000–2011 a koncentraci ledu Bootstrap verze 2 v síti 25 km.
           Tok je rychlost přenosu energie na jednotku plochy, vyjádřená ve W/m². Z poměru odraženého a dopadajícího slunečního toku odvodili albedo,
           tedy podíl vráceného záření. Družice měří nad atmosférou, takže výsledek zahrnuje také oblaka a vzduch, nikoli pouze odraz povrchu.
-          Převod družicového měření na tok vysvětluje <Link href="/metody/mereni-radiacnich-toku/#druzicova-bilance">metoda měření záření</Link>.
+          Převod družicového měření na tok vysvětluje <a href="/metody/mereni-radiacnich-toku/#druzicova-bilance">metoda měření záření</a>.
           <SourceLink id="DOI_10_1073_pnas_1318201111"> (Pistone a kol. 2014, metody a doplněk)</SourceLink>
         </p>
         <p>
@@ -687,15 +686,15 @@ export function ArcticSeaIceArticle() {
         </div>
 
         <p>
-          Navazující vysvětlení <Link href="/mechanismy/vznik-tani-a-pohyb-morskeho-ledu/">proč arktický mořský led ubývá a tenčí se</Link>{" "}
+          Navazující vysvětlení <a href="/mechanismy/vznik-tani-a-pohyb-morskeho-ledu/">proč arktický mořský led ubývá a tenčí se</a>{" "}
           porovnává odvoz ker, tepelnou bilanci a příčiny dlouhodobých změn.
         </p>
         <p>
-          <Link href="/mechanismy/odrazivost-snehu-a-ledu-jako-zpetna-vazba/">Jak úbytek sněhu a ledu mění příjem sluneční energie?</Link>{" "}
+          <a href="/mechanismy/odrazivost-snehu-a-ledu-jako-zpetna-vazba/">Jak úbytek sněhu a ledu mění příjem sluneční energie?</a>{" "}
           Navazující mechanismus zkoumá vztah odrazivosti, energetické bilance a dalšího tání.
         </p>
 
-        <p>Další úbytek zářijového ledu rozebírá projekce <Link href="/projekce/arkticke-zari/">Kdy může být Arktida v září poprvé téměř bez mořského ledu?</Link> Co úbytek ledu znamená pro lední medvědy a další živočichy, sleduje článek <Link href="/dusledky/zvirata-bez-morskeho-ledu/">Lední medvědi a další zvířata bez mořského ledu</Link>.</p>
+        <p>Další úbytek zářijového ledu rozebírá projekce <a href="/projekce/arkticke-zari/">Kdy může být Arktida v září poprvé téměř bez mořského ledu?</a> Co úbytek ledu znamená pro lední medvědy a další živočichy, sleduje článek <a href="/dusledky/zvirata-bez-morskeho-ledu/">Lední medvědi a další zvířata bez mořského ledu</a>.</p>
 
         <h2 id="prameny">Prameny a data</h2>
         <p>

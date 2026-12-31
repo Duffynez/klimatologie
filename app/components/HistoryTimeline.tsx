@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState, useSyncExternalStore, type ReactNode } from "react";
-import Link from "next/link";
 import type { HistoryBranch, HistoryCategory, HistoryImportance, HistoryPeriod } from "../data/history";
 import { allHistoryFilters, defaultHistoryFilters, historyFiltersForAnchor, historyFiltersFromSearch, historySearchForFilters, matchesHistoryFilters, toggleHistoryImportance, type HistoryFilters } from "./historyFilters";
 import styles from "./HistoryTimeline.module.css";
@@ -174,9 +173,9 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
         </p>
         <button type="button" className={styles.reset} onClick={reset}>Zobrazit celou osu</button>
         {activeCategory?.href && (
-          <Link className={styles.categoryLink} href={activeCategory.href}>
+          <a className={styles.categoryLink} href={activeCategory.href}>
             Prozkoumat {activeCategory.label.toLocaleLowerCase("cs")} →
-          </Link>
+          </a>
         )}
         </div>
       </div>

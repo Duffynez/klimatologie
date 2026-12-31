@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/tide-gauges/example.json";
@@ -302,11 +301,11 @@ export function TideGaugeArticle() {
           <SourceLink id="DOI_10_1038_s41586_020_2591_3">(Frederikse a kol., metody)</SourceLink>
         </p>
         <p>
-          Pobřežní záznamy slouží také k porovnávání s <Link href="/metody/radarova-a-laserova-altimetrie/">družicovou
-          altimetrií</Link>, která měří výšku hladiny z oběžné dráhy.
+          Pobřežní záznamy slouží také k porovnávání s <a href="/metody/radarova-a-laserova-altimetrie/">družicovou
+          altimetrií</a>, která měří výšku hladiny z oběžné dráhy.
           Při porovnání se sladí výškový systém, období a oblast, ke které se údaje vztahují.
           Výsledky dlouhodobých měření a jejich prostorové pokrytí rozebírá článek
-          o <Link href="/pozorovani/gmsl/#pobrezni-mereni">globální střední hladině moře</Link>.{" "}
+          o <a href="/pozorovani/gmsl/#pobrezni-mereni">globální střední hladině moře</a>.{" "}
           <SourceLink id="DOI_10_1002_2015rg000502">(Wöppelmann a Marcos, porovnání s altimetrií)</SourceLink>
         </p>
 
@@ -331,8 +330,8 @@ export function TideGaugeArticle() {
           provedení se měří tlak plynu potřebný k jeho vytlačování trubicí do vody.
           Pro převod na výšku vodního sloupce potřebujeme hustotu vody.
           Podle konstrukce také odečítáme atmosférický tlak, aby zůstal tlak
-          způsobený vodou. Postup vysvětluje <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky/">měření
-          tlaku a hydrostatické výšky</Link>.{" "}
+          způsobený vodou. Postup vysvětluje <a href="/metody/mereni-tlaku-a-hydrostaticke-vysky/">měření
+          tlaku a hydrostatické výšky</a>.{" "}
           <SourceLink id="2006_IOC_Sea_Level_Manual_IV">(IOC, 2006, oddíl 3.3)</SourceLink>
         </p>
         <p>
@@ -586,6 +585,7 @@ export function TideGaugeArticle() {
             <SourceLink id="2013_NOAA_Radar_Installation">(NOAA, 2013: instalace radarového vodočtu)</SourceLink>
           </p>
         </div>
+        <p>Další vzestup hladiny při různých emisích počítá projekce <a href="/projekce/vzestup-hladiny/">O kolik může hladina moře stoupnout do roku 2150?</a></p>
       </div>
     </article>
   );

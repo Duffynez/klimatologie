@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import Image from "next/image";
 import { Citation } from "../components/Citation";
 import { PageLead } from "../components/PageLead";
@@ -121,7 +120,7 @@ export default function HistoryPage() {
             </details>
             {event.relatedLinks.length > 0 && (
               <nav className={styles.related} aria-label={"Související vysvětlení: " + event.title}>
-                {event.relatedLinks.map(link => <Link key={link.href} href={link.href}>{link.label} →</Link>)}
+                {event.relatedLinks.map(link => <a key={link.href} href={link.href}>{link.label} →</a>)}
               </nav>
             )}
           </div>

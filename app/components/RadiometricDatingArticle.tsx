@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -94,7 +93,7 @@ export function RadiometricDatingArticle() {
           Z obou údajů získáme poměr radioaktivního a stabilního uhlíku.{" "}
           <SourceLink id="WEB_NOSAMS_14C_Calculations">(NOSAMS, měření a zpracování signálu)</SourceLink>{" "}
           Rozdělování iontů podrobněji vysvětluje článek o{" "}
-          <Link href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní a izotopové spektrometrii</Link>.
+          <a href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní a izotopové spektrometrii</a>.
         </p>
         <p>
           Společně se vzorkem měříme referenční materiál se známým obsahem ¹⁴C.
@@ -142,7 +141,7 @@ export function RadiometricDatingArticle() {
           s materiálem, jehož dobu vzniku známe jiným způsobem. Významnou
           část této časové opory tvoří letokruhy datované jejich překrývajícími
           se posloupnostmi. Postup popisuje{" "}
-          <Link href="/metody/dendrochronologie/">dendrochronologie</Link>.{" "}
+          <a href="/metody/dendrochronologie/">dendrochronologie</a>.{" "}
           <SourceLink id="DOI_10_1017_RDC_2020_41">(Reimerová a kol. 2020)</SourceLink>
         </p>
         <p>
@@ -183,7 +182,7 @@ export function RadiometricDatingArticle() {
         <p>
           V sedimentárním jádře přiřadíme vypočtené stáří k hloubce odebraného
           vzorku. Několik takových bodů vytvoří časovou oporu pro další vrstvy.
-          Rekonstrukce z <Link href="/metody/chemicke-a-biologicke-paleoteplomery/">chemických paleoteploměrů</Link>,
+          Rekonstrukce z <a href="/metody/chemicke-a-biologicke-paleoteplomery/">chemických paleoteploměrů</a>,
           pylu nebo dalších ukazatelů pak můžeme číst jako posloupnost
           změn v čase a porovnávat je se záznamy odjinud.{" "}
           <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020, chronologie mořských záznamů)</SourceLink>
@@ -277,7 +276,7 @@ export function RadiometricDatingArticle() {
           po započtení případného počátečního thoria, určujeme dobu od vzniku
           dané vrstvy. U vhodně zachovaného materiálu sahá tato metoda přibližně
           do 600 000 let. Její využití rozvádí článek o{" "}
-          <Link href="/metody/krapniky-a-jeskynni-sedimenty/">krápnících a jeskynních sedimentech</Link>.{" "}
+          <a href="/metody/krapniky-a-jeskynni-sedimenty/">krápnících a jeskynních sedimentech</a>.{" "}
           <SourceLink id="DOI_10_3285_eg_57_1_2_3">(Scholz a Hoffmann 2008, princip)</SourceLink>{" "}
           <SourceLink id="DOI_10_5194_gchron_7_335_2025">(Pollard a kol. 2025, datování krápníků starých až přes 600 000 let)</SourceLink>
         </p>
@@ -429,7 +428,7 @@ export function RadiometricDatingArticle() {
           prostřednictvím svého stáří a místa původu.{" "}
           <SourceLink id="DOI_10_1191_0959683606hl964rp">(Joerin a kol. 2006, interpretace souboru)</SourceLink>{" "}
           Takto získaná historie doplňuje novodobá pozorování{" "}
-          <Link href="/pozorovani/ustup-ledovcu/#historie">ústupu horských ledovců</Link>.
+          <a href="/pozorovani/ustup-ledovcu/#historie">ústupu horských ledovců</a>.
         </p>
         <details className="article-details">
           <summary>Data a přesný postup pro zopakování</summary>

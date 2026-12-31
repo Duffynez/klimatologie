@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -32,7 +31,7 @@ export function CoulometryArticle() {
           až vznikne rozpuštěný CO₂ a voda. Každá původní částice obsahovala jeden
           atom uhlíku a poskytne jednu molekulu CO₂. Když tento plyn celý zachytíme
           a změříme, zjistíme původní součet uhlíku. Chemické reakce podrobněji
-          vysvětluje <Link href="/metody/titrace/">článek o titraci</Link>.{" "}
+          vysvětluje <a href="/metody/titrace/">článek o titraci</a>.{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kap. 2 a SOP 2, oddíly 2–3)</SourceLink>
         </p>
         <h3>Jak připravíme vzorek a uvolníme CO₂</h3>
@@ -253,7 +252,7 @@ export function CoulometryArticle() {
           <SourceLink id="DOI_10_1073_pnas_0906044106">Dore a kolegové (2009)</SourceLink>{" "}
           z opakovaných měření na stanici ALOHA u Havaje vyhodnotili acidifikaci
           v letech 1988–2007. Návaznost těchto měření vysvětluje{" "}
-          <Link href="/pozorovani/acidifikace-oceanu/#vypocet-chemie">článek o acidifikaci oceánu</Link>.
+          <a href="/pozorovani/acidifikace-oceanu/#vypocet-chemie">článek o acidifikaci oceánu</a>.
         </p>
         <h3>Historie a další provedení</h3>
         <p>

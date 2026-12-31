@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
@@ -205,8 +204,8 @@ export function TropicalPacificProjectionArticle() {
           Tento systém se střídavě vychyluje dvěma směry. Při El Niño pasáty na několik měsíců povolí, teplá voda se rozšíří
           na východ a déšť jde za ní. Při La Niña je tomu opačně. Sílu události udává odchylka teploty hladiny
           v oblasti Niño3.4 uprostřed oceánu. Měřicí bóje a zásobu teplé vody pod hladinou popisuje{" "}
-          <Link className="text-link" href={observation}>článek o teplu v oceánu</Link>, střídání obou fází{" "}
-          <Link className="text-link" href={`${mechanism}#spolecne-vysvetleni`}>článek o vnitřní proměnlivosti</Link>.{" "}
+          <a className="text-link" href={observation}>článek o teplu v oceánu</a>, střídání obou fází{" "}
+          <a className="text-link" href={`${mechanism}#spolecne-vysvetleni`}>článek o vnitřní proměnlivosti</a>.{" "}
           <SourceLink id="DOI_10_1029_2024RG000843">(Vialard a kol. 2025)</SourceLink>
         </p>
         <p>
@@ -290,7 +289,7 @@ export function TropicalPacificProjectionArticle() {
           (SSP5-8.5). Scénáře vznikly pro mezinárodní srovnání modelů a autoři jim pravděpodobnost nepřisoudili.
           Hlavní čísla uvádíme pro střední emise. Oteplení Země při nich v použitých modelech dosáhne do konce
           století v mediánu 3,0 °C. Úplný obraz podává{" "}
-          <Link className="text-link" href="/projekce/globalni-otepleni/">projekce globálního oteplení</Link>.{" "}
+          <a className="text-link" href="/projekce/globalni-otepleni/">projekce globálního oteplení</a>.{" "}
           <SourceLink id={scenarioMip}>(O’Neill a kol. 2016)</SourceLink>{" "}
           <SourceLink id={ownData}>(vlastní výpočet)</SourceLink>
         </p>
@@ -408,7 +407,7 @@ export function TropicalPacificProjectionArticle() {
           přibývají tam, kde se hladina ohřála víc než průměr tropů. V modelech proto u rovníku přibývá srážek.
           Nejvíc jich přibude kolem 180. poledníku, asi 1,5 mm za den, zatímco u Indonésie se medián téměř nemění a modely se
           rozcházejí. Širší souvislosti podává{" "}
-          <Link className="text-link" href="/projekce/rozlozeni-srazek/">projekce světového rozložení srážek</Link>.{" "}
+          <a className="text-link" href="/projekce/rozlozeni-srazek/">projekce světového rozložení srážek</a>.{" "}
           <SourceLink id={xie}>(Xie a kol. 2010, oddíly 7 a 9)</SourceLink>{" "}
           <SourceLink id={ownData}>(vlastní výpočet)</SourceLink>
         </p>
@@ -440,7 +439,7 @@ export function TropicalPacificProjectionArticle() {
           strměji. Stejně velký výkyv teploty proto v teplejším světě přinese větší výkyv deště. Samostatný rozbor
           34 modelů CMIP6 zjistil, že kolísání deště sílí i v těch modelech, kde výkyvy teploty slábnou.
           V našem souboru je takových modelů osm. Fyziku páry a deště rozvádí{" "}
-          <Link className="text-link" href="/mechanismy/termodynamika-a-dynamika-srazek/#vodni-para">článek o termodynamice srážek</Link>.{" "}
+          <a className="text-link" href="/mechanismy/termodynamika-a-dynamika-srazek/#vodni-para">článek o termodynamice srážek</a>.{" "}
           <SourceLink id={yun}>(Yun a kol. 2021)</SourceLink>{" "}
           <SourceLink id={ownData}>(vlastní výpočet, střední emise)</SourceLink>
         </p>

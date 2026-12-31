@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { Equation, InlineMath } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
@@ -56,13 +55,13 @@ export function PermafrostMechanismsArticle() {
   return <article className="article-layout"><div className="article-prose">
     <h2 id="co-vysvetlujeme">Co se děje pod vrstvou, která v létě rozmrzá?</h2>
     <p className="article-prose__intro">
-      Na konci léta vědci na tundře měří sondou, jak hluboko půda rozmrzla. Vrstva, která v létě rozmrzá a v zimě znovu promrzá, se nazývá <Link href="/metody/mereni-hloubky-sezonniho-rozmrzani/">aktivní vrstva</Link>.
+      Na konci léta vědci na tundře měří sondou, jak hluboko půda rozmrzla. Vrstva, která v létě rozmrzá a v zimě znovu promrzá, se nazývá <a href="/metody/mereni-hloubky-sezonniho-rozmrzani/">aktivní vrstva</a>.
       Pod ní bývá permafrost, tedy zemina nebo hornina, která zůstává nejméně dva roky po sobě při teplotě 0 °C nebo nižší. <SourceLink id="DOI_10_1038_s41467_018_08240_4">(Biskaborn a kol. 2019, úvod)</SourceLink> Tuto podmínku může splnit i suchá skála.
     </p>
     <p>
       Jak se mění teplota hlouběji? Tým Borise Biskaborna porovnal roční průměry teploty ve 123 vrtech s dostatečně dlouhým záznamem. Při výpočtu světového průměru dostaly větší váhu oblasti, kde permafrost zabírá větší plochu.
       Za období 2007–2016 vyšlo průměrné oteplení o <strong>0,29 °C za desetiletí</strong>. Nejistotu tohoto odhadu autoři vyjádřili 95% intervalem spolehlivosti od 0,17 do 0,41 °C za desetiletí.
-      V pěti vrtech teplota v hloubce deseti metrů překročila 0 °C. Na těchto místech tak <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#teplota-permafrostu">měření teploty podloží</Link> doložilo i rozmrznutí v hloubce čidla. Odkud může potřebné teplo přicházet? <SourceLink id="DOI_10_1038_s41467_018_08240_4">(Biskaborn a kol. 2019)</SourceLink>
+      V pěti vrtech teplota v hloubce deseti metrů překročila 0 °C. Na těchto místech tak <a href="/pozorovani/snehova-pokryvka-a-permafrost/#teplota-permafrostu">měření teploty podloží</a> doložilo i rozmrznutí v hloubce čidla. Odkud může potřebné teplo přicházet? <SourceLink id="DOI_10_1038_s41467_018_08240_4">(Biskaborn a kol. 2019)</SourceLink>
     </p>
 
     <h2 id="hypotezy">Dvě hypotézy a jejich předpovědi</h2>
@@ -165,7 +164,7 @@ export function PermafrostMechanismsArticle() {
       </InteractiveAid>
       <p>
         Výpočet i první odhad toku tepla vycházely z týchž vrtů. Dokládají, že oteplování od povrchu dokáže vysvětlit naměřený tvar profilu. Podobný výsledek ale daly různé průběhy oteplování.
-        Při <Link href="/metody/rekonstrukce-teploty-z-vrtu/">rekonstrukci teploty z vrtů</Link> proto můžeme odhadnout dlouhodobé změny teploty půdy. Jednotlivá teplá léta už v takové hloubce nerozeznáme.
+        Při <a href="/metody/rekonstrukce-teploty-z-vrtu/">rekonstrukci teploty z vrtů</a> proto můžeme odhadnout dlouhodobé změny teploty půdy. Jednotlivá teplá léta už v takové hloubce nerozeznáme.
       </p>
 
       <h4 id="test-opakovane-vrty" className={styles.testHeading}>Test 3 · Návrat do stejných vrtů</h4>
@@ -176,7 +175,7 @@ export function PermafrostMechanismsArticle() {
       </p>
       <p>
         Pro toto srovnání bylo důležité, že přebytečné teplo vnesené vrtáním postupně uniká do okolí. Do roku 1989 už u většiny vrtů zvyšovalo měřenou teplotu jen asi o 0,1 °C nebo méně. Pozdější naměřené oteplení bylo podstatně větší.
-        U novějších přístrojů činila standardní nejistota teplotního měření asi 0,003 °C. K ní se může přidat například vliv proudění kapaliny uvnitř vrtu, která přenáší teplo mezi hloubkami. Jak čidlo měří teplotu, popisuje článek o <Link href="/metody/odporova-termometrie-a-termistory/">odporové termometrii</Link>.
+        U novějších přístrojů činila standardní nejistota teplotního měření asi 0,003 °C. K ní se může přidat například vliv proudění kapaliny uvnitř vrtu, která přenáší teplo mezi hloubkami. Jak čidlo měří teplotu, popisuje článek o <a href="/metody/odporova-termometrie-a-termistory/">odporové termometrii</a>.
         <SourceLink id="DOI_10_5194_essd_6_201_2014"> (Clow 2014, oddíly 2–3)</SourceLink>
       </p>
 
@@ -187,7 +186,7 @@ export function PermafrostMechanismsArticle() {
       </p>
       <p>
         Pod závějemi byla půda v zimě o 2 až 14 °C teplejší než na okolní tundře. Na jaře však sníh u plotu ležel o čtyři až osm týdnů déle. V létě tak půda pod závějemi bývala o 2 až 3 °C chladnější než půda na srovnávacích místech.
-        Za celý rok převažoval vliv zimní sněhové izolace. V hloubce 50 centimetrů půda zpočátku zůstávala zmrzlá i v létě. Během šesti let začala v této hloubce na většině míst ovlivněných závějemi v létě rozmrzat. Někde také poklesl povrch a vznikly tůně. Rozdíly mezi místy zachycují <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#snih-a-teplota-pudy">záznamy pokusu</Link>.
+        Za celý rok převažoval vliv zimní sněhové izolace. V hloubce 50 centimetrů půda zpočátku zůstávala zmrzlá i v létě. Během šesti let začala v této hloubce na většině míst ovlivněných závějemi v létě rozmrzat. Někde také poklesl povrch a vznikly tůně. Rozdíly mezi místy zachycují <a href="/pozorovani/snehova-pokryvka-a-permafrost/#snih-a-teplota-pudy">záznamy pokusu</a>.
         <SourceLink id="DOI_10_1657_Hinkel_Hurd_2006"> (Hinkel a Hurd 2006, obr. 4 a 8)</SourceLink>
       </p>
       <p>
@@ -277,7 +276,7 @@ export function PermafrostMechanismsArticle() {
     </p>
     <p>
       Proudící voda přenáší teplo i do míst, kam by samotným vedením dorazilo později. Po roztání ledu může půda sednout a v prohlubni může vzniknout tůň, jako u aljašského plotu. Na svahu může voda z rozmrzlé vrstvy naopak odtéct.
-      Sesedání má důsledek i pro měření. Pokud povrch i hranice rozmrzlé vrstvy poklesnou stejně, sonda zarazená od povrchu naměří stejnou hloubku jako dřív. <SourceLink id="DOI_10_1657_Hinkel_Hurd_2006">(Hinkel a Hurd 2006, měření poklesu)</SourceLink> Teprve <Link href="/metody/mereni-hloubky-sezonniho-rozmrzani/">měření vůči pevné výškové značce</Link> ukáže, že rozmrzání postoupilo níž.
+      Sesedání má důsledek i pro měření. Pokud povrch i hranice rozmrzlé vrstvy poklesnou stejně, sonda zarazená od povrchu naměří stejnou hloubku jako dřív. <SourceLink id="DOI_10_1657_Hinkel_Hurd_2006">(Hinkel a Hurd 2006, měření poklesu)</SourceLink> Teprve <a href="/metody/mereni-hloubky-sezonniho-rozmrzani/">měření vůči pevné výškové značce</a> ukáže, že rozmrzání postoupilo níž.
       <SourceLink id="DOI_10_3133_ofr94694"> (Přenos vody a tepla: Lachenbruch 1994)</SourceLink>
     </p>
 
@@ -302,7 +301,7 @@ export function PermafrostMechanismsArticle() {
       Kde je v zemi hodně ledu, velká část dodaného tepla se spotřebuje na jeho tání. Teplota pak může zůstávat blízko nuly, i když ledu ubývá a povrch terénu klesá. Vedle teplot z vrtů proto záleží i na tom, kam se posunula hranice rozmrzlé půdy vůči pevné výškové značce.
     </p></div>
 
-    <p>Množství uhlíku z rozmrzající půdy odhaduje projekce <Link href="/projekce/permafrost-a-uhlik/">Kolik uhlíku se může uvolnit z rozmrzajícího permafrostu?</Link> Jak rozmrzání půdy poškozuje domy, silnice a potrubí, ukazuje článek <Link href="/dusledky/permafrost-a-stavby/">Stavby na rozmrzající půdě</Link>.</p>
+    <p>Množství uhlíku z rozmrzající půdy odhaduje projekce <a href="/projekce/permafrost-a-uhlik/">Kolik uhlíku se může uvolnit z rozmrzajícího permafrostu?</a> Jak rozmrzání půdy poškozuje domy, silnice a potrubí, ukazuje článek <a href="/dusledky/permafrost-a-stavby/">Stavby na rozmrzající půdě</a>.</p>
 
     <h2 id="prameny">Prameny a veřejné podklady</h2>
     <div className="article-reference-groups">

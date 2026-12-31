@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AirborneFractionProjectionArticle } from "../../components/AirborneFractionProjectionArticle";
 import { ArcticSeptemberProjectionArticle } from "../../components/ArcticSeptemberProjectionArticle";
@@ -97,8 +96,8 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">
         <h2 id="podklady">Podklady k projekci</h2>
         <ul className="grid gap-2">
-          <li><Link className="text-link" href={topic.observation.href}>{topic.observation.label}</Link></li>
-          <li><Link className="text-link" href={topic.mechanism.href}>{topic.mechanism.label}</Link></li>
+          <li><a className="text-link" href={topic.observation.href}>{topic.observation.label}</a></li>
+          <li><a className="text-link" href={topic.mechanism.href}>{topic.mechanism.label}</a></li>
           <li><SourceLink id={topic.source.id}>{topic.source.label}</SourceLink></li>
           {topic.dataSource && <li><SourceLink id={topic.dataSource.id}>{topic.dataSource.label}</SourceLink></li>}
           {topic.furtherSources?.map(source => (
@@ -107,9 +106,9 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
         </ul>
       </section>
       <NextSteps section="projekce" slug={slug} />
-      <Link className="text-link catalog-back-link" href={`/projekce/#${topic.slug}`}>
+      <a className="text-link catalog-back-link" href={`/projekce/#${topic.slug}`}>
         &larr; Zpět na všechny projekce
-      </Link>
+      </a>
     </div>
   );
 }

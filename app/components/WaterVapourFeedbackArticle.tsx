@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -47,7 +46,7 @@ export function WaterVapourFeedbackArticle() {
       na metr čtvereční za desetiletí. To odpovídá růstu o 1,49 % za desetiletí. Měření zahrnuje páru v celém
       sloupci vzduchu nad mořskou hladinou. Také u některých stanic na souši páry přibývalo, i když relativní
       vlhkost klesala a vzduch měl k nasycení dál. Výsledky družic i pozemních stanic shrnuje{" "}
-      <Link href="/pozorovani/narust-vlhkosti/#pozorovani">přehled měření vlhkosti atmosféry</Link>.{" "}
+      <a href="/pozorovani/narust-vlhkosti/#pozorovani">přehled měření vlhkosti atmosféry</a>.{" "}
       <SourceLink id="DOI_10_1002_2018ea000363">(Mears a kol. 2018)</SourceLink>{" "}<SourceLink id="DOI_10_1073_pnas_1722312115">(Byrne a O’Gorman 2018)</SourceLink>
     </p>
     <p>
@@ -103,12 +102,12 @@ export function WaterVapourFeedbackArticle() {
       <p>
         Zda podobný vývoj zachytí družice i v delším období a v globálním průměru, zkoumal tým Eui-Seoka Chunga.
         Mikrovlnné měření mu poskytlo údaje o teplotě vzduchu. Intenzita{" "}
-        <Link href="/metody/pasivni-infracervena-radiometrie/#teplota-atmosfery">infračerveného záření</Link>{" "}
+        <a href="/metody/pasivni-infracervena-radiometrie/#teplota-atmosfery">infračerveného záření</a>{" "}
         v pásmu, kde záření pohlcuje pára, závisí i na množství vody ve výšce. V letech 1979–2005 rostl
         mikrovlnný signál rychleji než infračervený. Autoři spočítali, jak by se při stejném oteplování vyvíjel
         rozdíl obou signálů, kdyby ve výšce páry přibývalo nebo kdyby její množství zůstalo stejné. Naměřený směr
         změny vystihl pouze výpočet s přibývající párou. Hodnoty i jejich nejistoty uvádí{" "}
-        <Link href="/pozorovani/narust-vlhkosti/#horni-troposfera">pozorování horní troposféry</Link>.{" "}
+        <a href="/pozorovani/narust-vlhkosti/#horni-troposfera">pozorování horní troposféry</a>.{" "}
         <SourceLink id="DOI_10_1073_pnas_1409659111">(Chung a kol. 2014, obrázek 1)</SourceLink>
       </p>
       <p>
@@ -126,7 +125,7 @@ export function WaterVapourFeedbackArticle() {
         V roce 1860 měřil John Tyndall, kolik tepelného záření projde trubicí naplněnou vzduchem. Když vysušený
         vzduch nahradil vlhkým, na druhý konec trubice dorazilo méně záření. Pokusem tak oddělil vliv vodní páry
         od vlivu ostatních plynů ve vzduchu. Na tomto principu stojí i dnešní{" "}
-        <Link href="/metody/absorpcni-spektroskopie/#pohlcovani-svetla">absorpční spektroskopie</Link>. O kolik by
+        <a href="/metody/absorpcni-spektroskopie/#pohlcovani-svetla">absorpční spektroskopie</a>. O kolik by
         se zesílilo oteplení, kdyby páry v atmosféře přibylo?{" "}
         <SourceLink id="1862_Tyndall">(Tyndall 1861)</SourceLink>
       </p>
@@ -163,7 +162,7 @@ export function WaterVapourFeedbackArticle() {
       </p>
       <figure className="article-figure article-figure--scroll-mobile">
         <div className="article-figure__scroll"><a href={`${media}/pinatubo.png`} aria-label="Otevřít graf ochlazení v plné velikosti"><Image className="article-figure__media" src={`${media}/pinatubo.png`} width={1400} height={760} alt="Průměrná velikost ochlazení dolní troposféry od června 1991 do prosince 1995: družicový odhad 0,30 °C, model s vlhkostní zpětnou vazbou 0,31 °C a model s potlačenou dlouhovlnnou odezvou páry 0,19 °C." unoptimized /></a></div>
-        <figcaption>Vlastní přepis tří souhrnných hodnot z textu <SourceLink id="DOI_10_1126_science_296_5568_727">Sodena a kol. (2002, s. 729)</SourceLink>. Pozorování používá odchylku vůči lednu až květnu 1991, model rozdíl sopečného a kontrolního pokusu. Zobrazený pozorovací odhad nemá odstraněný vliv El Niño. Pro tuto trojici článek neuvádí společné intervaly nejistoty, proto je do grafu nedoplňujeme. <Link href={`${media}/pinatubo.csv`}>CSV</Link>{" · "}<Link href={`${media}/plot.py`}>reprodukční skript</Link>. Graf CC BY 4.0.</figcaption>
+        <figcaption>Vlastní přepis tří souhrnných hodnot z textu <SourceLink id="DOI_10_1126_science_296_5568_727">Sodena a kol. (2002, s. 729)</SourceLink>. Pozorování používá odchylku vůči lednu až květnu 1991, model rozdíl sopečného a kontrolního pokusu. Zobrazený pozorovací odhad nemá odstraněný vliv El Niño. Pro tuto trojici článek neuvádí společné intervaly nejistoty, proto je do grafu nedoplňujeme. <a href={`${media}/pinatubo.csv`}>CSV</a>{" · "}<a href={`${media}/plot.py`}>reprodukční skript</a>. Graf CC BY 4.0.</figcaption>
       </figure>
       <p>
         Podobnou teplotu mohou dát i výpočty, které změnu vlhkosti vystihnou špatně. Autoři proto ověřili také to,
@@ -189,7 +188,7 @@ export function WaterVapourFeedbackArticle() {
         Ve všech pěti teplejších lednech změna množství páry podle výpočtu zvýšila čistý příjem energie Země.
         V přepočtu na jeden stupeň rozdílu v globální povrchové teplotě činil tento příspěvek v průměru 2,04 wattu
         na metr čtvereční. Jednotlivé odhady sahaly od 0,94 do 2,69 W/m² na stupeň. Rozpětí ukazuje, jak se od sebe
-        lišilo pět lednových srovnání. Hodnoty najdete v <Link href={`${media}/dessler2008.csv`}>přepisu tabulky 1 v CSV</Link>.{" "}
+        lišilo pět lednových srovnání. Hodnoty najdete v <a href={`${media}/dessler2008.csv`}>přepisu tabulky 1 v CSV</a>.{" "}
         <SourceLink id="DOI_10_1029_2008GL035333">(Dessler a kol. 2008)</SourceLink>
       </p>
       <p>
@@ -230,7 +229,7 @@ export function WaterVapourFeedbackArticle() {
       <InlineMath tex={String.raw`e_{\mathrm{s}}(T)`} /> při teplotě <InlineMath tex="T" />. Oba tlaky vyjadřujeme
       ve stejných jednotkách, například v pascalech. Když po oteplení stoupne tlak v čitateli pomaleji než ve
       jmenovateli, relativní vlhkost klesne. Jak ji v praxi určíme, vysvětluje článek o{" "}
-      <Link href="/metody/hygrometrie/#princip">měření vlhkosti vzduchu</Link>.{" "}
+      <a href="/metody/hygrometrie/#princip">měření vlhkosti vzduchu</a>.{" "}
       <SourceLink id="2013_NPL_Humidity">(Bell 2013)</SourceLink>
     </p>
     <h3 id="sous-a-ocean">Proč nad souší může relativní vlhkost klesat</h3>
@@ -336,7 +335,7 @@ export function WaterVapourFeedbackArticle() {
       <li><SourceLink id="2013_NPL_Humidity">Bell 2013, NPL</SourceLink>: definice, nasycení a převody vlhkostních veličin.</li>
       <li><SourceLink id="DOI_10_1017_9781009157896_009">IPCC 2021, kapitola 7</SourceLink>: současná odborná syntéza, zejména oddíl 7.4.2.2.</li>
       <li><SourceLink id="DATA_NOAA_HIRS_UTH_V4">NOAA IR Sounder UTH v4</SourceLink>: veřejná měsíční data a dokumentace. Současná verze rozšiřuje původní záznam, není totožná s verzí použitou v roce 2014.</li>
-      <li><SourceLink id="MEDIA_WATER_VAPOUR_2026">Obrazové a číselné podklady článku</SourceLink>: <Link href={`${media}/pinatubo.csv`}>ochlazení po Pinatubu</Link>, <Link href={`${media}/dessler2008.csv`}>pět odhadů AIRS</Link>, <Link href={`${media}/chung2014.csv`}>družicové trendy</Link>, <Link href={`${media}/plot.py`}>skript grafu</Link> a <Link href={`${media}/prompts.json`}>zadání AI ilustrací</Link>. CSV přepisují publikované souhrny, ne jednotlivá původní měření.</li>
+      <li><SourceLink id="MEDIA_WATER_VAPOUR_2026">Obrazové a číselné podklady článku</SourceLink>: <a href={`${media}/pinatubo.csv`}>ochlazení po Pinatubu</a>, <a href={`${media}/dessler2008.csv`}>pět odhadů AIRS</a>, <a href={`${media}/chung2014.csv`}>družicové trendy</a>, <a href={`${media}/plot.py`}>skript grafu</a> a <a href={`${media}/prompts.json`}>zadání AI ilustrací</a>. CSV přepisují publikované souhrny, ne jednotlivá původní měření.</li>
     </ul>
   </div></article>;
 }

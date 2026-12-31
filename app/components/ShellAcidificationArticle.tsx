@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 
@@ -289,9 +288,9 @@ export function ShellAcidificationArticle() {
           Živočichovi vadí hlavně úbytek uhličitanů, který kyselost doprovází. Oxid uhličitý se v moři mění
           na slabou kyselinu. Ta uvolní vodíkové ionty a ty se spojí s uhličitany, takže jich pro stavbu schránky
           zbude méně. Chemii podrobně vysvětluje článek{" "}
-          <Link href="/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie/">o pohlcování oxidu uhličitého oceánem</Link>.
+          <a href="/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie/">o pohlcování oxidu uhličitého oceánem</a>.
           Že se to skutečně děje, dokládá{" "}
-          <Link href="/pozorovani/acidifikace-oceanu/">dlouhodobé měření kyselosti</Link>.
+          <a href="/pozorovani/acidifikace-oceanu/">dlouhodobé měření kyselosti</a>.
         </p>
         <p>
           U pobřeží se k této pomalé změně přidávají rychlejší vlivy. Říční voda kyselost hůř tlumí, rozkládající se řasy vodu dál okyselují a voda vystupující z hloubky
@@ -403,7 +402,7 @@ export function ShellAcidificationArticle() {
           vápence používá. {" "}
           <SourceLink id={species}>(Ries a kol. 2009)</SourceLink>{" "}
           Korály navíc ohrožuje teplo, kterému se věnuje článek{" "}
-          <Link href="/dusledky/beleni-a-obnova-koralu/">Bělení a obnova korálových útesů</Link>.
+          <a href="/dusledky/beleni-a-obnova-koralu/">Bělení a obnova korálových útesů</a>.
         </p>
 
         <h3 id="plovouci-plzi">Plovoucí plži</h3>
@@ -461,7 +460,7 @@ export function ShellAcidificationArticle() {
           <SourceLink id={baltic}>(Thomsen a kol. 2017)</SourceLink>{" "}
           Proto z něj nejde odečíst, jak budou slávky žít jinde. Jak se
           pH má měnit v mořích nejblíž Česku, ukazuje{" "}
-          <Link href="/projekce/okyselovani-oceanu/#cesko">projekce okyselování oceánu</Link>.
+          <a href="/projekce/okyselovani-oceanu/#cesko">projekce okyselování oceánu</a>.
         </p>
 
         <h3 id="pacifik">Pobřeží Severní Ameriky</h3>
@@ -739,7 +738,7 @@ export function ShellAcidificationArticle() {
           Při velmi vysokých emisích (scénář SSP5-8.5) klesne pH hladiny do let 2080 až 2099 o 0,44 proti konci
           19. století. Při nízkých (SSP1-2.6) o 0,16, takže velká část poklesu už proběhla. Rozdíl mezi oběma cestami
           je větší než celá dosavadní změna. Podrobnosti včetně rozpětí modelů rozebírá projekce{" "}
-          <Link href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</Link>{" "}
+          <a href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</a>{" "}
           <SourceLink id={phProjection}>(vlastní projekce pH)</SourceLink>
         </p>
         <p>

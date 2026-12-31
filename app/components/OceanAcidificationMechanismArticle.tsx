@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -29,7 +28,7 @@ export function OceanAcidificationMechanismArticle() {
     <h2 id="co-vysvetlujeme">Jak se změnila voda u hladiny</h2>
     <p className="article-prose__intro">
       Mezi lety 1982 a 2021 kleslo průměrné pH povrchové mořské vody přibližně o 0,06 jednotky.
-      Tento odhad vychází z <Link href="/pozorovani/acidifikace-oceanu/#globalni-povrch">map sestavených z oceánských měření</Link>, které pokrývají 96 % povrchu oceánu bez trvalého ledu.
+      Tento odhad vychází z <a href="/pozorovani/acidifikace-oceanu/#globalni-povrch">map sestavených z oceánských měření</a>, které pokrývají 96 % povrchu oceánu bez trvalého ledu.
       Nižší pH znamená, že ve vodě přibylo vodíkových iontů, částic s kladným elektrickým nábojem. Voda se tak okyseluje, i když dál zůstává mírně zásaditá.
       <SourceLink id="DOI_10_1029_2023gb007765"> (Ma a kol. 2023, tab. 1 a obr. 2)</SourceLink>
     </p>
@@ -137,7 +136,7 @@ export function OceanAcidificationMechanismArticle() {
       <p>
         Známe-li teplotu a slanost vody, stačí k výpočtu rovnováhy dvě chemická měření.
         Jedním zjistíme, kolik uhlíku voda obsahuje dohromady v rozpuštěném CO₂, hydrogenuhličitanech a uhličitanech. Této veličině říkáme <strong>celkový rozpuštěný anorganický uhlík</strong>.
-        Druhým měřením určíme <strong>alkalinitu</strong>, tedy schopnost vody neutralizovat přidanou kyselinu. Při <Link href="/pozorovani/acidifikace-oceanu/#mereni-alkalinity">měření alkalinity</Link> se ke vzorku přidává přesně odměřená kyselina. Podle změny pH se určí, kolik jí voda zneutralizovala.
+        Druhým měřením určíme <strong>alkalinitu</strong>, tedy schopnost vody neutralizovat přidanou kyselinu. Při <a href="/pozorovani/acidifikace-oceanu/#mereni-alkalinity">měření alkalinity</a> se ke vzorku přidává přesně odměřená kyselina. Podle změny pH se určí, kolik jí voda zneutralizovala.
         Samotné rozpuštění dalšího CO₂ zvyšuje množství uhlíku a mění poměr mezi jeho rozpuštěnými formami. Alkalinita přitom zůstává stejná.
         <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a"> (Dickson a kol. 2007, kap. 2 a postup 3b)</SourceLink>
       </p>
@@ -165,7 +164,7 @@ export function OceanAcidificationMechanismArticle() {
       </p>
       <p>
         Z naměřeného obsahu uhlíku a alkalinity vody vyšel pokles o 0,019 ± 0,002 jednotky pH za desetiletí.
-        V letech 1992–1998 a 2003–2007 vědci navíc měřili pH pomocí barviva. Barvivo při různém pH mění barvu. Při <Link href="/metody/spektrofotometrie/#princip">optickém měření</Link> proto lze pH určit podle toho, kolik světla vzorek pohltí na dvou vybraných vlnových délkách.
+        V letech 1992–1998 a 2003–2007 vědci navíc měřili pH pomocí barviva. Barvivo při různém pH mění barvu. Při <a href="/metody/spektrofotometrie/#princip">optickém měření</a> proto lze pH určit podle toho, kolik světla vzorek pohltí na dvou vybraných vlnových délkách.
         Měřili při 25 °C a výsledky přepočítali na teplotu při odběru. Z těchto měření vyšel pokles o 0,014 ± 0,002 jednotky za desetiletí.
         <SourceLink id="DOI_10_1073_pnas_0906044106"> (Dore a kol. 2009, s. 12236)</SourceLink>
       </p>
@@ -186,7 +185,7 @@ export function OceanAcidificationMechanismArticle() {
         Autoři ve svém porovnání nezjistili průkazný rozdíl mezi třemi odhady. Růst CO₂ ve vzduchu tak u Havaje vystihl i rychlost, jakou pH klesalo.
         Barvivo poskytlo samostatnou kontrolu, protože k odečtení pH z barvy vzorku vědci nepotřebovali znát jeho obsah uhlíku ani alkalinitu.
         Přepočet optického měření na teplotu v oceánu ovšem využívá empirické vztahy, tedy závislosti zjištěné dřívějším měřením. Také výpočet pH z uhlíku a alkalinity se opírá o konstanty určené pokusem.
-        <Link href="/pozorovani/acidifikace-oceanu/#aloha-povrch">Havajská pozorování</Link> a <SourceLink id="WEB_hahana_soest_hawaii_edu_HOT_the_Hawaii_Ocean_Time_series_d7da8037">data programu Hawaii Ocean Time-series</SourceLink> uvádějí také období jednotlivých odběrů.
+        <a href="/pozorovani/acidifikace-oceanu/#aloha-povrch">Havajská pozorování</a> a <SourceLink id="WEB_hahana_soest_hawaii_edu_HOT_the_Hawaii_Ocean_Time_series_d7da8037">data programu Hawaii Ocean Time-series</SourceLink> uvádějí také období jednotlivých odběrů.
         <SourceLink id="DOI_10_1073_pnas_0906044106"> (Dore a kol. 2009)</SourceLink>
       </p>
 
@@ -211,7 +210,7 @@ export function OceanAcidificationMechanismArticle() {
         <SourceLink id="DOI_10_1073_pnas_0906044106"> (Dore a kol. 2009, s. 12237 a 12239)</SourceLink>
       </p>
       <p>
-        Velikost jednotlivých vlivů odhadli Danling Ma, Luke Gregor a Nicolas Gruber z <Link href="/pozorovani/acidifikace-oceanu/#prostorove-zpracovani">měsíčních map povrchového oceánu</Link> OceanSODA-ETHZ za roky 1982–2021.
+        Velikost jednotlivých vlivů odhadli Danling Ma, Luke Gregor a Nicolas Gruber z <a href="/pozorovani/acidifikace-oceanu/#prostorove-zpracovani">měsíčních map povrchového oceánu</a> OceanSODA-ETHZ za roky 1982–2021.
         Mapy vycházejí z měření CO₂ a alkalinity z lodí. V místech bez odběrů se tyto veličiny odhadují podle vztahů k teplotě, slanosti a dalším vlastnostem, které známe z proměřených míst.
         Z takto doplněných údajů lze pro každé místo vypočítat pH. V průměru za celý zmapovaný oceán vyšel pokles o 0,0166 ± 0,0010 jednotky pH za desetiletí.
         <SourceLink id="DOI_10_1029_2023gb007765"> (Ma a kol. 2023, oddíl 2.1 a tab. 1)</SourceLink>
@@ -249,7 +248,7 @@ export function OceanAcidificationMechanismArticle() {
     <p>
       Například pokles z 8,2 na 8,1 dává rozdíl 0,1. Deset na mocninu 0,1 je přibližně 1,26, takže koncentrace vodíkových iontů po takovém poklesu vzroste asi o 26 %.
       Obě hodnoty pH přitom musí být na stejné stupnici. U mořské vody se používá několik stupnic podle toho, které vodíkové ionty se do koncentrace započítávají.
-      Jak při porovnání vzorků zohlednit i teplotu, vysvětluje <Link href="/pozorovani/acidifikace-oceanu/#stupnice-a-teplota">pozorování o stupnicích pH a teplotě vody</Link>.
+      Jak při porovnání vzorků zohlednit i teplotu, vysvětluje <a href="/pozorovani/acidifikace-oceanu/#stupnice-a-teplota">pozorování o stupnicích pH a teplotě vody</a>.
       <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a"> (Dickson a kol. 2007, kap. 2, oddíl 4.4)</SourceLink>
     </p>
 
@@ -257,7 +256,7 @@ export function OceanAcidificationMechanismArticle() {
     <p>
       Pokles pH provází úbytek uhličitanových iontů, protože část z nich navázala vodíkový ion a změnila se na hydrogenuhličitan.
       Méně uhličitanových iontů je tak k dispozici pro vznik aragonitu, jedné z forem uhličitanu vápenatého, z níž některé mořské organismy tvoří schránky.
-      Tento posun chemické rovnováhy zachycují vedle pH také <Link href="/pozorovani/acidifikace-oceanu/">údaje o nasycení vody aragonitem</Link>.
+      Tento posun chemické rovnováhy zachycují vedle pH také <a href="/pozorovani/acidifikace-oceanu/">údaje o nasycení vody aragonitem</a>.
       <SourceLink id="DOI_10_1029_2023gb007765"> (Ma a kol. 2023, oddíl 1 a obr. 2)</SourceLink>
       <SourceLink id="DOI_10_1017_9781009157896_007"> (IPCC 2021, oddíl 5.3.2.2)</SourceLink>
     </p>
@@ -314,7 +313,7 @@ export function OceanAcidificationMechanismArticle() {
       U Havaje růst atmosférického CO₂ vysvětlil i přibližnou rychlost poklesu. V globálním průměru byl přísun CO₂ v letech 1982–2021 hlavní příčinou okyselování povrchové vody. Na jednotlivých místech jeho účinek měnily i teplota, proudění a život v moři.
     </p></div>
 
-    <p>Další vývoj pH při různých emisích počítá projekce <Link href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</Link> Jak nižší pH působí na živočichy se schránkami, sleduje článek <Link href="/dusledky/okyselovani-more-a-schranky/">Okyselování moře a život se schránkami</Link>.</p>
+    <p>Další vývoj pH při různých emisích počítá projekce <a href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</a> Jak nižší pH působí na živočichy se schránkami, sleduje článek <a href="/dusledky/okyselovani-more-a-schranky/">Okyselování moře a život se schránkami</a>.</p>
 
     <h2 id="prameny">Prameny a veřejné podklady</h2>
     <div className="article-sources">

@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 
 export function PhenologyArticle() {
@@ -8,7 +7,7 @@ export function PhenologyArticle() {
       <div className="article-prose">
         <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
-          <Link href="/metody/standardizovane-fenologicke-pozorovani/#definice-faze">Fenologické pozorování</Link>{" "}
+          <a href="/metody/standardizovane-fenologicke-pozorovani/#definice-faze">Fenologické pozorování</a>{" "}
           je datum nebo sled opakovaných záznamů o přesně vymezené, sezónně se opakující fázi
           organismu či porostu. U rostlin může jít o rašení listů, otevření květů, dozrávání plodů, zbarvení listů nebo
           jejich opad. U živočichů se zaznamenává například začátek a průběh tahu, snášení vajec, líhnutí nebo doba, kdy
@@ -153,7 +152,7 @@ export function PhenologyArticle() {
         </p>
 
         <p id="radarova-migrace">
-          <Link href="/metody/aktivni-radarove-mereni/#migrace-ptaku">Meteorologický radar</Link>{" "}
+          <a href="/metody/aktivni-radarove-mereni/#migrace-ptaku">Meteorologický radar</a>{" "}
           zachycuje záření rozptýlené objekty ve vzduchu. Z intenzity a změny frekvence
           vráceného signálu se odvozuje množství a pohyb rozptylujících objektů. Nejdříve se musí oddělit srážky:
           postup MistNet například využívá algoritmus naučený na radarových obrazech a ověřený proti ručnímu
@@ -218,7 +217,7 @@ export function PhenologyArticle() {
         <h3 id="druzice">Družice</h3>
         <p>
           Jak z odraženého světla vzniká odrazivost a vegetační index, vysvětluje metoda{" "}
-          <Link href="/metody/opticke-a-multispektralni-snimkovani/#fenologie">optického a multispektrálního snímkování</Link>.
+          <a href="/metody/opticke-a-multispektralni-snimkovani/#fenologie">optického a multispektrálního snímkování</a>.
         </p>
         <p>
           Družicový přístroj měří záření, které k němu přichází v několika pásmech vlnových délek. Po korekcích
@@ -576,11 +575,11 @@ export function PhenologyArticle() {
 
         <p>
           Jak teplota, délka dne, zimní chlad a potrava mohou měnit průběh těchto událostí,
-          rozebírá článek <Link href="/mechanismy/biologicke-mechanismy-fenologickych-zmen/">Proč se mění doba kvetení rostlin a tahu ptáků?</Link>
+          rozebírá článek <a href="/mechanismy/biologicke-mechanismy-fenologickych-zmen/">Proč se mění doba kvetení rostlin a tahu ptáků?</a>
           Porovnává terénní řady s pokusy, které oddělují jednotlivé vlivy.
         </p>
 
-        <p>Co se stane, když se jaro rostlin a živočichů posune různě, sleduje článek <Link href="/dusledky/posun-jara-a-souhra-druhu/">Posun jara a souhra druhů</Link>. Kolik úrody vezme mráz, který zastihne otevřený květ, ukazuje článek <Link href="/dusledky/jarni-mraz-v-sadech/">Jarní mráz a úroda</Link>.</p>
+        <p>Co se stane, když se jaro rostlin a živočichů posune různě, sleduje článek <a href="/dusledky/posun-jara-a-souhra-druhu/">Posun jara a souhra druhů</a>. Kolik úrody vezme mráz, který zastihne otevřený květ, ukazuje článek <a href="/dusledky/jarni-mraz-v-sadech/">Jarní mráz a úroda</a>.</p>
 
         <h2 id="prameny">Prameny a data</h2>
         <div className="article-source-groups">

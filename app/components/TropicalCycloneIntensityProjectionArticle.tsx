@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
@@ -180,7 +179,7 @@ export function TropicalCycloneIntensityProjectionArticle() {
           šest hodin a světový archiv IBTrACS je spojuje do jednoho souboru.{" "}
           <SourceLink id="DOI_10_25921_82ty_9e16">(NOAA: archiv IBTrACS)</SourceLink>{" "}
           Teplotu moře, ze které bouře čerpají energii, popisuje
-          oddíl <Link className="text-link" href={`${observation}#mereni-profilu`}>o měření teploty oceánu</Link>.
+          oddíl <a className="text-link" href={`${observation}#mereni-profilu`}>o měření teploty oceánu</a>.
           {" "}<SourceLink id={kossin}>(Kossin a kol. 2020, oddíly Development of the ADT-HURSAT Data a Methods)</SourceLink>
         </p>
         <p>
@@ -237,7 +236,7 @@ export function TropicalCycloneIntensityProjectionArticle() {
           Tropická cyklona pracuje jako tepelný stroj. Energii získává výparem z teplého moře: vítr nad hladinou odebírá vodní páru. Pára
           v bouři vystoupá, zkondenzuje a předá vzduchu teplo, které se do ní dostalo při výparu. Teplo pohání
           proudění, které zpětně zesiluje vítr nad mořem a s ním i výpar. Jak výpar a kondenzace předávají teplo
-          vzduchu, vysvětluje oddíl <Link className="text-link" href={`${mechanism}#energie`}>o energii srážek</Link>.
+          vzduchu, vysvětluje oddíl <a className="text-link" href={`${mechanism}#energie`}>o energii srážek</a>.
           {" "}<SourceLink id={emanuel99}>(Emanuel 1999)</SourceLink>
         </p>
         <p>

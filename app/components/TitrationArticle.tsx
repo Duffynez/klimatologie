@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -96,7 +95,7 @@ export function TitrationArticle() {
           zvýšení koncentrace vodíkových iontů vyvolá přibližně stejný přírůstek
           napětí, ať začínáme u nižší, nebo u vyšší koncentrace. Při stálé teplotě a téměř stálém solném
           prostředí lze tuto odezvu použít při výpočtu titrace. Podrobněji ji vysvětluje{" "}
-          <Link href="/metody/potenciometrie/">článek o potenciometrii</Link>.{" "}
+          <a href="/metody/potenciometrie/">článek o potenciometrii</a>.{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 3b, oddíl 7.2)</SourceLink>
         </p>
         <figure className="article-figure article-figure--scroll-mobile">
@@ -241,7 +240,7 @@ export function TitrationArticle() {
           výpočtem. Program zveřejňuje{" "}
           <SourceLink id="2026_HOT_Alkalinity_Method">popis měření, kontroly i odkazy na data</SourceLink>.
           Širší souvislosti rozebírá{" "}
-          <Link href="/pozorovani/acidifikace-oceanu/#vypocet-chemie">pozorování acidifikace oceánu</Link>.
+          <a href="/pozorovani/acidifikace-oceanu/#vypocet-chemie">pozorování acidifikace oceánu</a>.
         </p>
         <h3>Jak se postup vyvíjel a jaké má varianty</h3>
         <p>
@@ -260,7 +259,7 @@ export function TitrationArticle() {
           Průběh titrace lze místo elektrody sledovat také opticky pomocí
           barviva citlivého na pH. Titrace označuje reakci se známými dávkami
           činidla, zatímco potenciometrie nebo{" "}
-          <Link href="/metody/spektrofotometrie/">spektrofotometrie</Link>{" "}
+          <a href="/metody/spektrofotometrie/">spektrofotometrie</a>{" "}
           určuje, jak reakci sledujeme. Otevřené a uzavřené provedení popisují{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">postupy 3b a 3a měřicí příručky</SourceLink>.
         </p>

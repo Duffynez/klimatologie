@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
 import { SourceLink } from "./SourceLink";
@@ -42,7 +41,7 @@ export function AnthropogenicAerosolsArticle() {
       Při průletech takovými pruhy naměřili vědci v krychlovém centimetru vzduchu více kapek než ve stejném objemu okolního oblaku.
       Kapky ve stopě bývají také menší.
       Podobné pruhy lze sledovat i po větru od továren.
-      Snímky a měření obou druhů stop ukazuje <Link href="/pozorovani/stopy-v-oblacich/">článek o pozorování oblaků za loděmi a průmyslovými zdroji</Link>.{" "}
+      Snímky a měření obou druhů stop ukazuje <a href="/pozorovani/stopy-v-oblacich/">článek o pozorování oblaků za loděmi a průmyslovými zdroji</a>.{" "}
       <SourceLink id="DOI_10_1175_Durkee_2000_TIOSPA">(Durkee a kol. 2000)</SourceLink>{" "}
       <SourceLink id="DOI_10_1038_s41586_019_1423_9">(Toll a kol. 2019)</SourceLink>
     </p>
@@ -202,7 +201,7 @@ export function AnthropogenicAerosolsArticle() {
         Po změně paliva se rozdíl zmenšil na 0,36 procentního bodu.
         U tohoto posledního odhadu zahrnuje 95% interval spolehlivosti i nulu.
         Změna účinku lodí se tedy ve velikosti kapek projevila zřetelněji než v jasu oblaků.
-        Obě srovnání i jejich nejistoty zachycuje <Link href="/pozorovani/stopy-v-oblacich/#vysledky">graf v článku o pozorování</Link>.{" "}
+        Obě srovnání i jejich nejistoty zachycuje <a href="/pozorovani/stopy-v-oblacich/#vysledky">graf v článku o pozorování</a>.{" "}
         <SourceLink id="DOI_10_5194_acp_23_8259_2023">(Diamond 2023, oddíl A1)</SourceLink>{" "}
         <SourceLink id="DOI_10_5194_acp_23_8259_2023_supplement">(Diamond 2023, tabulky S1 a S2)</SourceLink>
       </p>
@@ -305,7 +304,7 @@ export function AnthropogenicAerosolsArticle() {
       Mezi podklady tohoto hodnocení patří porovnání sedmnácti klimatických modelů.
       Pro rok 2014 vůči roku 1850 vyšel jejich průměr na −1,01 W/m², jednotlivé modely dávaly −0,63 až −1,37 W/m².{" "}
       <SourceLink id="DOI_10_5194_acp_20_9591_2020">(Smith a kol. 2020)</SourceLink>{" "}
-      Tento účinek částečně tlumí oteplování skleníkovými plyny, které vysvětluje <Link href="/mechanismy/energeticka-bilance-zeme/">článek o energetické bilanci Země</Link>.
+      Tento účinek částečně tlumí oteplování skleníkovými plyny, které vysvětluje <a href="/mechanismy/energeticka-bilance-zeme/">článek o energetické bilanci Země</a>.
     </p>
     <p>
       Počet kapek v jedné stopě lze ověřit průletem.
@@ -377,8 +376,8 @@ export function AnthropogenicAerosolsArticle() {
       </ul></section>
       <section><h3>Možnost vlastní kontroly</h3><ul>
         <li><SourceLink id="DATA_Diamond_2023_7864530">Družicová data a výsledky analýzy</SourceLink> a <SourceLink id="CODE_Diamond_2023_8165409">výpočetní kód studie Diamond 2023</SourceLink></li>
-        <li><Link href="/pozorovani/stopy-v-oblacich/#data">Pozorování: snímek, datové archivy, graf a jeho reprodukce</Link></li>
-        <li><Link href="/metody/opticke-a-multispektralni-snimkovani/">Optické a multispektrální snímkování</Link> a <Link href="/metody/mereni-radiacnich-toku/">měření radiačních toků</Link></li>
+        <li><a href="/pozorovani/stopy-v-oblacich/#data">Pozorování: snímek, datové archivy, graf a jeho reprodukce</a></li>
+        <li><a href="/metody/opticke-a-multispektralni-snimkovani/">Optické a multispektrální snímkování</a> a <a href="/metody/mereni-radiacnich-toku/">měření radiačních toků</a></li>
         <li><a href={media + "/podklady.txt"}>Věcné podklady ilustrací</a> a <a href={media + "/prompts.json"}>zadání pro jejich vytvoření</a>. Ilustrace ani geometrický příklad nepředstavují naměřená data.</li>
       </ul></section>
     </div>

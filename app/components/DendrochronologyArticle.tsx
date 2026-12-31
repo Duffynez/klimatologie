@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -246,9 +245,9 @@ export function DendrochronologyArticle() {
           přibližně od roku 96 př. n. l. do roku 2005.
           Jde o regionální sezónní záznam. Navazuje na přístrojová měření,
           jejichž vznik a prostorové skládání vysvětluje článek o{" "}
-          <Link href="/pozorovani/gmst/#mereni-vzduchu">globální teplotě u povrchu</Link>.
+          <a href="/pozorovani/gmst/#mereni-vzduchu">globální teplotě u povrchu</a>.
           Jiný přírodní archiv představují{" "}
-          <Link href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentární jádra</Link>,
+          <a href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentární jádra</a>,
           u nichž se časová osa obvykle sestavuje z datovacích opěrných bodů.
           Letokruhy umožňují při zachovaném a ověřeném ročním sledu přiřazovat
           přírůstky přímo ke kalendářním rokům.{" "}
@@ -280,7 +279,7 @@ export function DendrochronologyArticle() {
           zjišťuje poměry různých hmotnostních variant atomů.
           Datování přitom těmto rozborům poskytuje stejnou roční časovou osu.
           Obdobné spojení růstových vrstev a chemického rozboru využívá
-          v tropickém oceánu <Link href="/metody/koralova-sclerochronologie/">korálová sclerochronologie</Link>.{" "}
+          v tropickém oceánu <a href="/metody/koralova-sclerochronologie/">korálová sclerochronologie</a>.{" "}
           <SourceLink id="DOI_10_1016_j_quascirev_2013_04_008">(Briffa a kol. 2013)</SourceLink>{" "}
           <SourceLink id="WEB_NCEI_ITRDB">(NOAA: typy letokruhových dat)</SourceLink>{" "}
           <SourceLink id="WEB_NCAR_Coral_Geochemistry_2023">(Lawmanová a NCAR 2023, korálové archivy)</SourceLink>

@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -57,7 +56,7 @@ export function CarbonDioxideOriginArticle() {
         <p className="article-prose__intro">
           Na havajské stanici Mauna Loa naměřili v roce 1959 průměrnou roční koncentraci oxidu uhličitého
           315,98 ppm. V roce 2025 už to bylo 427,35 ppm. Jednotka ppm udává, kolik molekul CO₂ připadá na milion
-          molekul suchého vzduchu. Tentýž dlouhodobý růst zachycují i <Link href="/pozorovani/atmosfericka-koncentrace-co2/#pozorovani">měření z jiných stanic a rozbory vzduchu uchovaného v ledu</Link>.{" "}
+          molekul suchého vzduchu. Tentýž dlouhodobý růst zachycují i <a href="/pozorovani/atmosfericka-koncentrace-co2/#pozorovani">měření z jiných stanic a rozbory vzduchu uchovaného v ledu</a>.{" "}
           <SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_8f52d95b">(NOAA, záznam Mauna Loa)</SourceLink>
         </p>
         <p>
@@ -117,7 +116,7 @@ export function CarbonDioxideOriginArticle() {
             a z následujícího desetiletí. Vědci měřili anorganický uhlík rozpuštěný
             ve vodě, který zahrnuje CO₂ i jeho další chemické formy. Z dalších vlastností vody odhadli, jakou část
             změny lze připsat proudění a rozkladu organických zbytků. Tak mohli odlišit{" "}
-            <Link href="/pozorovani/acidifikace-oceanu/#zasoba-uhliku">přírůstek zásoby uhlíku z lidských emisí</Link>.{" "}
+            <a href="/pozorovani/acidifikace-oceanu/#zasoba-uhliku">přírůstek zásoby uhlíku z lidských emisí</a>.{" "}
             <SourceLink id="DOI_10_1126_science_aau5153">(Gruber a kol. 2019)</SourceLink>
           </p>
           <p>
@@ -175,7 +174,7 @@ export function CarbonDioxideOriginArticle() {
             Ralph Keeling a Stephen Shertz v roce 1992 ukázali, že přesná měření poměru kyslíku k dusíku ve vzduchu
             dokážou rozlišit nepatrný dlouhodobý pokles kyslíku i při jeho sezónním kolísání.{" "}
             <SourceLink id="DOI_10_1038_358723a0">(Keeling a Shertz 1992)</SourceLink> V roce 1996 pak Keeling, Stephen Piper a Martin Heimann porovnali{" "}
-            <Link href="/pozorovani/atmosfericka-koncentrace-co2/#uhlik-a-kyslik">změny CO₂ a kyslíku</Link> ve vzorcích z Alertu, La Jolly a mysu Grim. Ze spotřeby jednotlivých paliv
+            <a href="/pozorovani/atmosfericka-koncentrace-co2/#uhlik-a-kyslik">změny CO₂ a kyslíku</a> ve vzorcích z Alertu, La Jolly a mysu Grim. Ze spotřeby jednotlivých paliv
             spočítali, kolik kyslíku by při jejich spálení mělo ubýt a kolik CO₂ by mělo přibýt. Pak hledali,
             jak velký příjem uhlíku na souši a v moři odpovídá naměřeným změnám obou plynů.{" "}
             <SourceLink id="DOI_10_1038_381218a0">(Keeling a kol. 1996)</SourceLink>
@@ -239,7 +238,7 @@ export function CarbonDioxideOriginArticle() {
             Suess porovnáním uhlíku v letokruzích. Dřevo z let 1936–1953 obsahovalo i po opravě o radioaktivní
             rozpad v průměru asi o 1,7 % méně uhlíku 14 než dřevo z 19. století.{" "}
             <SourceLink id="DOI_10_1111_j_2153_3490_1957_tb01849_x">(Revelle a Suess 1957, s. 22–23 a tab. 5)</SourceLink>{" "}<SourceLink id="DOI_10_1029_2019GB006170">(Graven a kol. 2020, oddíl 2)</SourceLink> Poměr izotopů lze měřit pomocí{" "}
-            <Link href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní spektrometrie</Link>.
+            <a href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní spektrometrie</a>.
           </p>
           <Graphic name="fosilni-uhlik" alt="Původ uhlíku z fosilních paliv a dvě zkoušky. Fosilní uhlík má rostlinnou izotopovou stopu a téměř neobsahuje radiouhlík. Test USA za rok 2010 odhadl 1,653 ± 0,030 miliardy tun uhlíku z fosilních zdrojů a cementu. Globální bilance 2015–2024 porovnává emise 9,8 a 1,4 s pohlcováním 3,2 a 2,4 a atmosférickým přírůstkem 5,6 miliardy tun uhlíku ročně.">
             Horní část vysvětluje přísun a mísení. Barevné oblaky znázorňují vzorky plynu, nejsou viditelným CO₂.
@@ -353,7 +352,7 @@ export function CarbonDioxideOriginArticle() {
           více uhlíku, než kdyby všechen zůstával v podobě CO₂. Jak ale přibývá rozpuštěného CO₂, stoupá i jeho
           parciální tlak na straně vody a další příjem zpomaluje. Proudění může část uhlíku odnést do hloubky,
           takže povrchová voda může dál přijímat CO₂ ze vzduchu. Změny složení vody zachycují také{" "}
-          <Link href="/pozorovani/acidifikace-oceanu/">měření kyselosti oceánu</Link>.{" "}
+          <a href="/pozorovani/acidifikace-oceanu/">měření kyselosti oceánu</a>.{" "}
           <SourceLink id="DOI_10_1111_j_2153_3490_1957_tb01849_x">(Revelle a Suess 1957)</SourceLink>{" "}<SourceLink id="DOI_10_1017_9781009157896_007">(IPCC AR6, oddíl 5.2.1.3)</SourceLink>
         </p>
         <p>
@@ -430,8 +429,8 @@ export function CarbonDioxideOriginArticle() {
         </div>
 
         <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
-          <p>Co přibývající CO₂ dělá se zářením, vysvětluje článek <Link href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/">Proč další CO₂ mění tepelné záření Země?</Link></p>
-          <p>Kolik z vypuštěného CO₂ zůstane ve vzduchu při různých emisích, rozebírá projekce <Link href="/projekce/podil-co2-v-atmosfere/">Jaká část vypuštěného CO₂ zůstane v atmosféře?</Link></p>
+          <p>Co přibývající CO₂ dělá se zářením, vysvětluje článek <a href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/">Proč další CO₂ mění tepelné záření Země?</a></p>
+          <p>Kolik z vypuštěného CO₂ zůstane ve vzduchu při různých emisích, rozebírá projekce <a href="/projekce/podil-co2-v-atmosfere/">Jaká část vypuštěného CO₂ zůstane v atmosféře?</a></p>
         </aside>
 
         <h2 id="prameny">Prameny a veřejná data</h2>

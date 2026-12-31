@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import data from "../../public/media/projekce/atlanticka-cirkulace/data.json";
 import { SourceLink } from "./SourceLink";
@@ -180,7 +179,7 @@ export function AtlanticCirculationProjectionArticle() {
           oceánem stojí kotvy s čidly teploty a slanosti, z jejichž rozdílů hustoty se dopočítá proudění.
           Tenkou vrstvu u hladiny, kterou žene vítr, doplňuje výpočet z větrů reanalýzy. Jak se teplota
           a slanost vody v hloubce měří, popisuje
-          oddíl <Link className="text-link" href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu">o měření profilů</Link> v našem
+          oddíl <a className="text-link" href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu">o měření profilů</a> v našem
           pozorování tepla v oceánu. Samostatný článek o měření síly AMOC web zatím nemá. <SourceLink id={smeed}>(Smeed a kol. 2018, oddíl 2)</SourceLink>
         </p>
         <p>
@@ -270,8 +269,8 @@ export function AtlanticCirculationProjectionArticle() {
           hlavní příčinou zániku hlubokého zimního promíchávání v severním Atlantiku. Proces ale podle autorů
           nejspíš spouští oteplení hladiny. Kvůli této zpětné vazbě se vědci ptají, zda proudění může překročit bod
           zvratu, za kterým by se samo neobnovilo. <SourceLink id={drijfhout}>(Drijfhout a kol. 2025, abstrakt a oddíl 3.2)</SourceLink> Obecně,
-          jak proudění v oceánu přenáší teplo, vysvětluje oddíl <Link className="text-link" href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#prenos-proudenim">o přenosu
-          tepla prouděním</Link>. Samostatný článek o mechanismu slábnutí AMOC web zatím nemá.
+          jak proudění v oceánu přenáší teplo, vysvětluje oddíl <a className="text-link" href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#prenos-proudenim">o přenosu
+          tepla prouděním</a>. Samostatný článek o mechanismu slábnutí AMOC web zatím nemá.
         </p>
 
         <h2 id="vypocet">Modely počítají sílu jako největší součet přenosu na sever a měření jejich výsledek zužuje</h2>
@@ -300,7 +299,7 @@ export function AtlanticCirculationProjectionArticle() {
           a využití půdy. Článek používá čtyři scénáře: nízké emise (SSP1-2.6), střední emise (SSP2-4.5), vysoké
           emise (SSP3-7.0) a velmi vysoké emise (SSP5-8.5). Scénář je předpoklad, nikoli odhad pravděpodobného
           vývoje, a žádná z citovaných prací scénářům pravděpodobnost nepřisuzuje. Podrobněji je představuje
-          oddíl <Link className="text-link" href="/projekce/globalni-otepleni/#pet-scenaru">o pěti scénářích</Link> v projekci
+          oddíl <a className="text-link" href="/projekce/globalni-otepleni/#pet-scenaru">o pěti scénářích</a> v projekci
           globálního oteplení.
         </p>
         <p>
@@ -484,7 +483,7 @@ export function AtlanticCirculationProjectionArticle() {
           Původní práci, která by počítala vliv slábnoucí AMOC na teplotu nebo srážky v Česku či ve střední
           Evropě, se nám nepodařilo dohledat v otevřeně dostupné podobě. Pro naše území proto lze uvést jen to, co
           plyne z evropských a celosvětových rozborů. Dosavadní oteplení Evropy a jeho projekce popisuje
-          samostatná <Link className="text-link" href="/projekce/otepleni-evropy/">projekce oteplení Evropy</Link>.
+          samostatná <a className="text-link" href="/projekce/otepleni-evropy/">projekce oteplení Evropy</a>.
         </p>
         <p>
           Jeden takový rozbor rozdělil 30 modelů po náhlém zčtyřnásobení CO₂ podle toho, jak výrazně v nich slábne

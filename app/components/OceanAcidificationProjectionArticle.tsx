@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
@@ -178,7 +177,7 @@ export function OceanAcidificationProjectionArticle() {
           asi o 26 %. Mořská voda u hladiny má pH kolem 8 a zůstává zásaditá ve všech projekcích
           tohoto článku. Slovo okyselování proto popisuje směr změny. Jak se pH mořské vody definuje a proč se
           u něj uvádí teplota, vykládá{" "}
-          <Link className="text-link" href={`${observation}#stupnice-a-teplota`}>oddíl o stupnici pH</Link>.{" "}
+          <a className="text-link" href={`${observation}#stupnice-a-teplota`}>oddíl o stupnici pH</a>.{" "}
           <SourceLink id={dickson}>(Dickson a kol. 2007, postup SOP 6a)</SourceLink>
         </p>
         <p>
@@ -186,7 +185,7 @@ export function OceanAcidificationProjectionArticle() {
           vodě a statistický postup z těchto bodů dopočítá mapu celého oceánu. Podle takové rekonstrukce klesl
           průměr z 8,11 v roce 1985 na 8,05 v roce 2021. Tempo činilo 0,017 za desetiletí s nejistotou 0,004.
           Vznik map popisuje{" "}
-          <Link className="text-link" href={`${observation}#prostorove-zpracovani`}>článek o měření acidifikace</Link>.{" "}
+          <a className="text-link" href={`${observation}#prostorove-zpracovani`}>článek o měření acidifikace</a>.{" "}
           <SourceLink id={chau}>(Chau a kol. 2024)</SourceLink>
         </p>
         <p>
@@ -219,7 +218,7 @@ export function OceanAcidificationProjectionArticle() {
           a uvolňuje vodíkové ionty. Část z nich zachytí uhličitanové ionty, které jsou ve vodě přirozeně
           přítomné, zbytek pH sníží. Více CO₂ ve vzduchu proto znamená více CO₂ ve vodě a nižší pH. Krok za krokem
           tuto reakci rozebírá{" "}
-          <Link className="text-link" href={`${mechanism}#chemie`}>článek o uhličitanové chemii</Link>.{" "}
+          <a className="text-link" href={`${mechanism}#chemie`}>článek o uhličitanové chemii</a>.{" "}
           <SourceLink id={pyco2sys}>(Humphreys a kol. 2022)</SourceLink>
         </p>
         <p>
@@ -281,7 +280,7 @@ export function OceanAcidificationProjectionArticle() {
         <p>
           Scénář je předpoklad a jeho autoři mu žádnou pravděpodobnost nepřisuzují. Jak scénáře vznikly
           a co znamená jejich označení, vysvětluje{" "}
-          <Link className="text-link" href="/projekce/globalni-otepleni/#pet-scenaru">projekce globálního oteplení</Link>.
+          <a className="text-link" href="/projekce/globalni-otepleni/#pet-scenaru">projekce globálního oteplení</a>.
           Pro pH je podstatný hned následující krok, převod emisí na koncentraci.{" "}
           <SourceLink id={spm}>(IPCC 2021, rámeček SPM.1)</SourceLink>
         </p>
@@ -521,7 +520,7 @@ export function OceanAcidificationProjectionArticle() {
         </p>
         <p>
           Jak nižší pH působí na živočichy se schránkami, sleduje část{" "}
-          <Link className="text-link" href="/dusledky/okyselovani-more-a-schranky/">Okyselování moře a život se schránkami</Link>{" "}
+          <a className="text-link" href="/dusledky/okyselovani-more-a-schranky/">Okyselování moře a život se schránkami</a>{" "}
           mezi důsledky. Tento článek zůstává u samotné vody.
         </p>
 
@@ -656,7 +655,7 @@ export function OceanAcidificationProjectionArticle() {
         <p>
           Na odpovědi to mění šířku rozpětí, nikoli pořadí scénářů. I krajní výsledek s předepsanými emisemi,
           pokles o 0,39, je mnohem větší než pokles při středních emisích. Jak velká část CO₂ z emisí v ovzduší zůstává, rozebírá{" "}
-          <Link className="text-link" href="/projekce/podil-co2-v-atmosfere/">projekce podílu CO₂ v atmosféře</Link>.
+          <a className="text-link" href="/projekce/podil-co2-v-atmosfere/">projekce podílu CO₂ v atmosféře</a>.
         </p>
 
         <h2 id="nejistoty">Na čem spolehlivost odpovědi závisí</h2>

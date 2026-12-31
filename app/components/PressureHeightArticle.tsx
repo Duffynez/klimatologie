@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/pressure-height/example.json";
@@ -241,14 +240,14 @@ export function PressureHeightArticle() {
           <SourceLink id="2010_SeaBird_9plus_Manual">(Sea-Bird, technické parametry)</SourceLink>
         </p>
         <p>
-          Takové profily tvoří podklad pro <Link href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu">měření
-          obsahu tepla v oceánu</Link>. Potřebujeme při něm vědět, jaká teplota patří ke které
+          Takové profily tvoří podklad pro <a href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu">měření
+          obsahu tepla v oceánu</a>. Potřebujeme při něm vědět, jaká teplota patří ke které
           vrstvě a kolik vody tato vrstva obsahuje. Teplotní údaje dodává
-          <Link href="/metody/odporova-termometrie-a-termistory/"> termometrie</Link>.
+          <a href="/metody/odporova-termometrie-a-termistory/"> termometrie</a>.
           Hustota závisí také na salinitě, která vyjadřuje obsah solí.{" "}
           <SourceLink id="TEOS10_MANUAL_2010">(TEOS-10, oddíl 2.8)</SourceLink>{" "}
           Salinita se odvozuje
-          <Link href="/metody/konduktometrie/"> z elektrické vodivosti</Link> spolu s teplotou
+          <a href="/metody/konduktometrie/"> z elektrické vodivosti</a> spolu s teplotou
           a tlakem.{" "}
           <SourceLink id="2015_TEOS10_SP_From_C">(TEOS-10, gsw_SP_from_C)</SourceLink>{" "}
           Lodní soupravy CTD i samostatně se pohybující plováky programu Argo
@@ -270,7 +269,7 @@ export function PressureHeightArticle() {
           sledování teplotních změn potřebujeme také správné přiřazení hloubky.
         </p>
         <p>
-          Při výzkumu <Link href="/pozorovani/acidifikace-oceanu/#odber-a-podminky">acidifikace oceánu</Link>
+          Při výzkumu <a href="/pozorovani/acidifikace-oceanu/#odber-a-podminky">acidifikace oceánu</a>
           {" "}tlak pomáhá určit, ze které vrstvy pochází odebraný vzorek. Souprava SBE 9plus
           s přídavným modulem například podle změřeného tlaku uzavírá při výstupu jednotlivé
           odběrové láhve v předem zadaných hodnotách.{" "}
@@ -317,9 +316,9 @@ export function PressureHeightArticle() {
           polohu čidla vůči pevnému výškovému bodu.{" "}
           <SourceLink id="DOI_10_3133_twri08a3">(USGS, instalace a výšková reference)</SourceLink>{" "}
           Tuto návaznost rozvíjí
-          <Link href="/metody/pobrezni-mereni-hladiny-a-vyskova-reference/"> pobřežní měření
-          hladiny a výšková reference</Link>. Tak vzniká místní záznam využitelný při
-          sledování <Link href="/pozorovani/gmsl/#pobrezni-mereni">změn výšky mořské hladiny</Link>.
+          <a href="/metody/pobrezni-mereni-hladiny-a-vyskova-reference/"> pobřežní měření
+          hladiny a výšková reference</a>. Tak vzniká místní záznam využitelný při
+          sledování <a href="/pozorovani/gmsl/#pobrezni-mereni">změn výšky mořské hladiny</a>.
           Globální průměr pak vyžaduje spojení měření z více míst a další prostorové zpracování.{" "}
           <SourceLink id="DOI_10_1007_s10712_011_9119_1">(Church a White 2011, oddíl 1)</SourceLink>
         </p>
@@ -327,14 +326,14 @@ export function PressureHeightArticle() {
           Hydrostatický vztah platí také v atmosféře. Směrem vzhůru tlak klesá, protože
           nad daným místem ubývá vzduchu. Jeho hustota se výrazně mění s tlakem, teplotou
           a vlhkostí, proto při určování výšky postupujeme po vrstvách.
-          <Link href="/metody/radiosondaz/"> Radiosondáž</Link> vysvětluje i opačný výpočet,
+          <a href="/metody/radiosondaz/"> Radiosondáž</a> vysvětluje i opačný výpočet,
           kdy známe výšku z družicové navigace a dopočítáváme tlak.
           <SourceLink id="2023_GRUAN_RS41_TD8"> Dokumentace referenční sítě výškových měření
           GRUAN, oddíl 4.4.2</SourceLink>, uvádí potřebné vstupy: počáteční tlak na stanici,
           teplotu, vlhkost a tíhové zrychlení. Místa se stejnou hodnotou tlaku tvoří
           tlakovou hladinu. Na těchto hladinách pak můžeme porovnávat
-          výšková měření <Link href="/pozorovani/stratosfericke-ochlazovani/#radiosondy">teploty</Link>
-          {" "}a <Link href="/pozorovani/narust-vlhkosti/#radiosondy">vlhkosti atmosféry</Link>.
+          výšková měření <a href="/pozorovani/stratosfericke-ochlazovani/#radiosondy">teploty</a>
+          {" "}a <a href="/pozorovani/narust-vlhkosti/#radiosondy">vlhkosti atmosféry</a>.
         </p>
 
         <h2 id="nejistoty">Nejistoty a ověření měření</h2>

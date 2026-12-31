@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { ProjectionStudyFigure } from "./ProjectionStudyFigure";
 import { SourceLink } from "./SourceLink";
@@ -144,7 +143,7 @@ export function FloodConsequencesArticle() {
           jen 14. září zaznamenala 385,6 mm. Jeden milimetr znamená litr vody na metr
           čtvereční. Předchozí český rekord, 345,1 mm za den, vydržel od roku 1897.{" "}
           <SourceLink id={chmuEarly}>(předběžná zpráva, oddíl 1.3.2)</SourceLink>{" "}
-          <Link href="/pozorovani/srazky-a-privalove-srazky/#pozorovani">Měření a mapování srážek</Link>
+          <a href="/pozorovani/srazky-a-privalove-srazky/#pozorovani">Měření a mapování srážek</a>
         </p>
         <p>
           Řeky na déšť odpověděly na velké části Moravy a Slezska. Hydrologové je sledují
@@ -401,7 +400,7 @@ export function FloodConsequencesArticle() {
           a dalších domů zasáhne málo. Podíl zjištěný pro déšť proto neplatí pro
           průtok a podíl zjištěný pro průtok neplatí pro domy.{" "}
           <SourceLink id={miersch}>(srovnání změny srážek a průtoků)</SourceLink>{" "}
-          <Link href="/mechanismy/termodynamika-a-dynamika-srazek/#mechanismus">Vodní pára, proudění a intenzita deště</Link>
+          <a href="/mechanismy/termodynamika-a-dynamika-srazek/#mechanismus">Vodní pára, proudění a intenzita deště</a>
         </p>
 
         <h2 id="ceske-povodne">České povodně od roku 1997</h2>
@@ -854,7 +853,7 @@ export function FloodConsequencesArticle() {
           dvou výpočtů. Jeden popisuje dnešní klima, druhý klima bez skleníkových plynů, které
           přidal člověk. Dráha tlakové níže zůstává v obou stejná.{" "}
           <SourceLink id={athanase}>(Athanaseová a kol. 2024, metody)</SourceLink>{" "}
-          <Link href="/mechanismy/termodynamika-a-dynamika-srazek/#mechanismus">Vodní pára, proudění a intenzita deště</Link>
+          <a href="/mechanismy/termodynamika-a-dynamika-srazek/#mechanismus">Vodní pára, proudění a intenzita deště</a>
         </p>
 
         <h3 id="nize-boris">Déšť a řeky v září 2024</h3>
@@ -962,7 +961,7 @@ export function FloodConsequencesArticle() {
           roky, v jednotlivém roce tedy obvykle nenastane.{" "}
           <SourceLink id={dottori}>(Dottori a kol. 2023, metody)</SourceLink>{" "}
           Jak se mají ve střední Evropě měnit nejvyšší denní úhrny srážek, rozebírá projekce{" "}
-          <Link href="/projekce/nejdestivejsi-den/">Kolik může ve střední Evropě napršet za nejdeštivější den roku?</Link>
+          <a href="/projekce/nejdestivejsi-den/">Kolik může ve střední Evropě napršet za nejdeštivější den roku?</a>
         </p>
         <FloodFigure
           id="graf-vyhled"

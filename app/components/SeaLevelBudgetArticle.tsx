@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -44,7 +43,7 @@ export function SeaLevelBudgetArticle() {
   return <article className="article-layout"><div className="article-prose">
     <h2 id="co-vysvetlujeme">Co prozradí samotná výška hladiny?</h2>
     <p className="article-prose__intro">
-      V letech 1993–2018 stoupala podle družic <Link href="/pozorovani/gmsl/#bilance-hladiny">globální hladina moře</Link> v průměru o 3,32 milimetru za rok.
+      V letech 1993–2018 stoupala podle družic <a href="/pozorovani/gmsl/#bilance-hladiny">globální hladina moře</a> v průměru o 3,32 milimetru za rok.
       Část vzestupu způsobuje voda, která už v oceánu je a při ohřevu zvětšuje svůj objem.
       Další část připadá na vodu přitékající z pevniny.
       Ta zvyšuje objem i hmotnost oceánu.
@@ -98,14 +97,14 @@ export function SeaLevelBudgetArticle() {
       <p>
         Po těchto úpravách se vyhlazené výsledky obou pracovišť lišily nejvýše asi o 0,005 kg/m³.<SourceLink id="DOI_10_1016_0198_0149_81_90122_9"> (Millero a Poisson 1981, s. 626–629)</SourceLink> V hlubinách oceánu je však voda pod mnohem vyšším tlakem než v tomto pokusu.
         Dnešní výpočty proto vycházejí z mezinárodního standardu pro výpočet vlastností mořské vody (TEOS-10), který zahrnuje i účinek tlaku a složení rozpuštěných solí.
-        Jak se <Link href="/mechanismy/tepelna-roztaznost-morske-vody/">hustota mění při ohřevu a při změně slanosti</Link>, lze podle něj spočítat pro každou hloubku zvlášť.<SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 1–2)</SourceLink>
+        Jak se <a href="/mechanismy/tepelna-roztaznost-morske-vody/">hustota mění při ohřevu a při změně slanosti</a>, lze podle něj spočítat pro každou hloubku zvlášť.<SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 1–2)</SourceLink>
       </p>
 
       <h4 className={styles.testHeading} id="test-profily">2. Kolik ke vzestupu přidal ohřev jednotlivých vrstev?</h4>
       <p>
         Teplota hladiny sama neukáže, zda se oteplila jen mělká vrstva, nebo také stovky metrů vody pod ní.
         Thomas Frederikse a jeho kolegové proto v roce 2020 vyšli z map sestavených z měření přímo v oceánu.
-        Základem takových map jsou záznamy <Link href="/pozorovani/gmsl/#bilance-hladiny">teploty a slanosti v různých hloubkách</Link> na jednom místě, takzvané profily.
+        Základem takových map jsou záznamy <a href="/pozorovani/gmsl/#bilance-hladiny">teploty a slanosti v různých hloubkách</a> na jednom místě, takzvané profily.
         Teplotu a slanost autoři převedli podle standardu TEOS-10 na změny výšky hladiny.<SourceLink id="DOI_10_1038_s41586_020_2591_3"> (Frederikse a kol. 2020, Methods: Steric changes)</SourceLink> Při takovém výpočtu se ze změny hustoty zjistí, o kolik se při stejné hmotnosti změní tloušťka každé vrstvy.
         Příspěvky vrstev pod sebou se sečtou.
         V celosvětovém průměru má pak každá oblast váhu podle své plochy.<SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019, N16–N17)</SourceLink>
@@ -149,7 +148,7 @@ export function SeaLevelBudgetArticle() {
         Právě takové měření dříve chybělo.
         V roce 2002 ukázal Walter Munk, že tehdejší odhady rozpínání a úbytku pevninského ledu dohromady nestačí na rekonstruovaný vzestup ve 20. století.
         Zvažoval, zda je problém v odhadu samotné hladiny, v podcenění ohřevu nebo v tom, kolik úbytku ledu tehdy připouštěly údaje o rotaci Země.<SourceLink id="DOI_10_1073_pnas_092704599"> (Munk 2002)</SourceLink> V témže roce odstartovala dvojice družic GRACE.
-        Družice během letu zaznamenávaly drobné změny své vzájemné vzdálenosti způsobené tím, jak silně je přitahovala hmota pod nimi.<SourceLink id="DOI_10_1038_s41558_019_0456_2"> (Tapley a kol. 2019)</SourceLink> Z opakovaných přeletů lze pomocí <Link href="/metody/druzicova-gravimetrie/#hmotnost-oceanu">družicové gravimetrie</Link> odhadnout přesun vody i bez měření výšky hladiny.<SourceLink id="DOI_10_1029_2012gl053055"> (Boening a kol. 2012, oddíl 2)</SourceLink>
+        Družice během letu zaznamenávaly drobné změny své vzájemné vzdálenosti způsobené tím, jak silně je přitahovala hmota pod nimi.<SourceLink id="DOI_10_1038_s41558_019_0456_2"> (Tapley a kol. 2019)</SourceLink> Z opakovaných přeletů lze pomocí <a href="/metody/druzicova-gravimetrie/#hmotnost-oceanu">družicové gravimetrie</a> odhadnout přesun vody i bez měření výšky hladiny.<SourceLink id="DOI_10_1029_2012gl053055"> (Boening a kol. 2012, oddíl 2)</SourceLink>
       </p>
       <figure className={`article-figure ${styles.explanatoryFigure}`}>
         <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Schéma přesunu vody, na úzké obrazovce posuvné do stran">
@@ -183,7 +182,7 @@ export function SeaLevelBudgetArticle() {
         Měření GRACE zároveň ukázala, kde na pevnině vody přibylo.
         Zadržela se zejména v Austrálii, na severu Jižní Ameriky a v jihovýchodní Asii.
         Odhady pro souš i oceán využívají stejné družice.
-        Samostatnou kontrolu poskytly radarové výškoměry a plováky, jejichž <Link href="/pozorovani/gmsl/#pokles-2010-2011">měření lze pro toto období přímo porovnat</Link>.<SourceLink id="DOI_10_1029_2012gl053055"> (Boening a kol. 2012, obr. 2–3)</SourceLink>
+        Samostatnou kontrolu poskytly radarové výškoměry a plováky, jejichž <a href="/pozorovani/gmsl/#pokles-2010-2011">měření lze pro toto období přímo porovnat</a>.<SourceLink id="DOI_10_1029_2012gl053055"> (Boening a kol. 2012, obr. 2–3)</SourceLink>
       </p>
 
     </HypothesisStory>
@@ -293,7 +292,7 @@ export function SeaLevelBudgetArticle() {
       </p>
     </div>
 
-    <p>Další vzestup při různých emisích počítá projekce <Link href="/projekce/vzestup-hladiny/">O kolik může hladina moře stoupnout do roku 2150?</Link> Co vyšší hladina znamená pro pobřežní města při vysokém přílivu, sleduje článek <Link href="/dusledky/priliv-v-pobreznich-ulicich/">Příliv v pobřežních ulicích</Link>.</p>
+    <p>Další vzestup při různých emisích počítá projekce <a href="/projekce/vzestup-hladiny/">O kolik může hladina moře stoupnout do roku 2150?</a> Co vyšší hladina znamená pro pobřežní města při vysokém přílivu, sleduje článek <a href="/dusledky/priliv-v-pobreznich-ulicich/">Příliv v pobřežních ulicích</a>.</p>
 
     <h2 id="prameny">Prameny a veřejné podklady</h2>
     <div className="article-sources">

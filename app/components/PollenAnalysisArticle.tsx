@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -61,7 +60,7 @@ export function PollenAnalysisArticle() {
           U každého tak víme, ze které části záznamu pochází.{" "}
           <SourceLink id="WEB_USGS_Palynology_Laboratory">(USGS: terénní odběr a evidence vzorků)</SourceLink>{" "}
           Celý postup odběru a propojení vrstev vysvětluje článek o{" "}
-          <Link href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentárních jádrech a stratigrafii</Link>.
+          <a href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentárních jádrech a stratigrafii</a>.
         </p>
         <p>
           Pyl potřebujeme oddělit od hmoty, která jej obklopuje.

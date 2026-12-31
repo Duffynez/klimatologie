@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 
 export function GlobalMeanSeaLevelArticle() {
@@ -145,7 +144,7 @@ export function GlobalMeanSeaLevelArticle() {
 
         <p>
           Jinou možností je odvodit místní hladinu z tlaku vody nad ponořeným čidlem. Převod a potřebné opravy
-          vysvětluje <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky/#hladina">měření tlaku a hydrostatické výšky</Link>.
+          vysvětluje <a href="/metody/mereni-tlaku-a-hydrostaticke-vysky/#hladina">měření tlaku a hydrostatické výšky</a>.
         </p>
 
         <p>
@@ -172,7 +171,7 @@ export function GlobalMeanSeaLevelArticle() {
 
         <p>
           Cestu od radarového signálu přes kalibraci a výškové body až k porovnání údajů podrobně vysvětluje
-          <Link href="/metody/pobrezni-mereni-hladiny-a-vyskova-reference/#princip"> pobřežní měření hladiny a výšková reference</Link>.
+          <a href="/metody/pobrezni-mereni-hladiny-a-vyskova-reference/#princip"> pobřežní měření hladiny a výšková reference</a>.
           Součástí je výpočet se skutečnými daty ze San Franciska a rozlišení pohybu vody od pohybu pevniny.
         </p>
 
@@ -187,7 +186,7 @@ export function GlobalMeanSeaLevelArticle() {
           <SourceLink id="DOI_10_5194_os_19_431_2023">Guérou et al., 2023, úvod</SourceLink> a{" "}
           <SourceLink id="DOI_10_5194_essd_11_1189_2019">Ablain et al., 2019, tab. 1</SourceLink>{" "}
           Podrobný postup včetně skutečného výpočtu z dat Jasonu-3 vysvětluje
-          <Link href="/metody/radarova-a-laserova-altimetrie/#vyska-hladiny"> radarová a laserová altimetrie</Link>.
+          <a href="/metody/radarova-a-laserova-altimetrie/#vyska-hladiny"> radarová a laserová altimetrie</a>.
         </p>
 
         <p>
@@ -239,8 +238,8 @@ export function GlobalMeanSeaLevelArticle() {
         <h3 id="plosne-vazeni">Z družicových měření</h3>
         <p>
           Družice během přibližně desetidenního cyklu opakovaně protne oceán po předem určených drahách. Z opravených
-          výšek se vytvoří mapa odchylek hladiny. <Link href="/metody/prostorove-zpracovani-a-plosne-prumery/#ocean">Hodnota každé buňky se při průměrování násobí plochou oceánu, kterou
-          zastupuje</Link>. NASA ve svém ukazateli používá měření zhruba mezi 66° jižní a 66° severní šířky. Polární oblasti mimo
+          výšek se vytvoří mapa odchylek hladiny. <a href="/metody/prostorove-zpracovani-a-plosne-prumery/#ocean">Hodnota každé buňky se při průměrování násobí plochou oceánu, kterou
+          zastupuje</a>. NASA ve svém ukazateli používá měření zhruba mezi 66° jižní a 66° severní šířky. Polární oblasti mimo
           dráhu družic nejsou přímo pokryty.{" "}
           <SourceLink id="DOI_10_5067_nsind_gmsv1">NASA SSH: popis globálního výpočtu</SourceLink>
         </p>
@@ -270,7 +269,7 @@ export function GlobalMeanSeaLevelArticle() {
           oceánu. Celý záznam může ovlivnit pomalý posun dráhy, radiometru nebo propojení dvou misí. Výpočet dlouhodobého
           sklonu navíc závisí na délce zvoleného období. Proto nestačí připojit ke každému měsíci stejnou chybovou úsečku.
           Je nutné popsat také chyby, které spolu v čase souvisejí.{" "}
-          Přenos společných vlivů do výsledku vysvětluje <Link href="/metody/vycisleni-a-prenos-nejistoty/#spolecne-vlivy">metoda vyčíslování nejistoty</Link>.
+          Přenos společných vlivů do výsledku vysvětluje <a href="/metody/vycisleni-a-prenos-nejistoty/#spolecne-vlivy">metoda vyčíslování nejistoty</a>.
         </p>
 
         <p>
@@ -404,11 +403,11 @@ export function GlobalMeanSeaLevelArticle() {
         <h3 id="bilance-hladiny">Kontrola pomocí hmotnosti a objemu vody</h3>
         <p>
           Změnu hladiny lze porovnat také se součtem jejích příspěvků.
-          <Link href="/metody/druzicova-gravimetrie/#hmotnost-oceanu"> Družicová gravimetrie</Link>{" "}
+          <a href="/metody/druzicova-gravimetrie/#hmotnost-oceanu"> Družicová gravimetrie</a>{" "}
           určuje změnu hmotnosti oceánu. Další část vzestupu vzniká rozpínáním vody při oteplování.
           K jejímu výpočtu slouží profily
-          <Link href="/metody/odporova-termometrie-a-termistory/#termistory"> teploty</Link>{" "}
-          a <Link href="/metody/konduktometrie/#salinita">salinity</Link>, z nichž se odvodí hustota vody.
+          <a href="/metody/odporova-termometrie-a-termistory/#termistory"> teploty</a>{" "}
+          a <a href="/metody/konduktometrie/#salinita">salinity</a>, z nichž se odvodí hustota vody.
           V globálním součtu této objemové změně dominuje teplota,
           zatímco změny salinity jsou důležité také pro rozdíly mezi oblastmi.{" "}
           <SourceLink id="DOI_10_1038_s41586_020_2591_3">(Frederikse a kol. 2020)</SourceLink>
@@ -540,9 +539,9 @@ export function GlobalMeanSeaLevelArticle() {
         </div>
 
         <aside className="article-related" aria-label="Související mechanismus">
-          <p>Jak rozlišujeme příčiny změny vysvětluje článek <Link href="/mechanismy/bilance-globalni-hladiny-more/">Proč stoupá globální hladina moře?</Link> Porovnává rozpínání vody a její přísun z pevniny s měřenou výškou hladiny.</p>
-          <p>Laboratorní základ objemového přepočtu rozebírá článek <Link href="/mechanismy/tepelna-roztaznost-morske-vody/">Proč se objem mořské vody mění s teplotou a slaností?</Link> Ukazuje kontrolovaná srovnání, přesnost rovnice hustoty i její použití po vrstvách oceánu.</p>
-          <p>Další vzestup při různých emisích počítá projekce <Link href="/projekce/vzestup-hladiny/">O kolik může hladina moře stoupnout do roku 2150?</Link> Co vyšší hladina znamená pro pobřežní města při vysokém přílivu, sleduje článek <Link href="/dusledky/priliv-v-pobreznich-ulicich/">Příliv v pobřežních ulicích</Link>.</p>
+          <p>Jak rozlišujeme příčiny změny vysvětluje článek <a href="/mechanismy/bilance-globalni-hladiny-more/">Proč stoupá globální hladina moře?</a> Porovnává rozpínání vody a její přísun z pevniny s měřenou výškou hladiny.</p>
+          <p>Laboratorní základ objemového přepočtu rozebírá článek <a href="/mechanismy/tepelna-roztaznost-morske-vody/">Proč se objem mořské vody mění s teplotou a slaností?</a> Ukazuje kontrolovaná srovnání, přesnost rovnice hustoty i její použití po vrstvách oceánu.</p>
+          <p>Další vzestup při různých emisích počítá projekce <a href="/projekce/vzestup-hladiny/">O kolik může hladina moře stoupnout do roku 2150?</a> Co vyšší hladina znamená pro pobřežní města při vysokém přílivu, sleduje článek <a href="/dusledky/priliv-v-pobreznich-ulicich/">Příliv v pobřežních ulicích</a>.</p>
         </aside>
 
         <h2 id="prameny">Prameny, data a licence</h2>

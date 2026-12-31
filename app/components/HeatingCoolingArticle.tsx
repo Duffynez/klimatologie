@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 
@@ -165,7 +164,7 @@ export function HeatingCoolingArticle() {
           <SourceLink id={stations}>(ČHMÚ, denní teploty)</SourceLink>{" "}
           <SourceLink id={ownData}>(vlastní výpočet)</SourceLink>{" "}
           Jak stanice teplotu vzduchu měří, popisuje{" "}
-          <Link href="/pozorovani/gmst/#mereni-vzduchu">článek o globální teplotě</Link>.
+          <a href="/pozorovani/gmst/#mereni-vzduchu">článek o globální teplotě</a>.
         </p>
         <p>
           Následující graf ukazuje, kolik plynu se v obou únorech spotřebovalo. Třetí, čárkovaný sloupec
@@ -374,7 +373,7 @@ export function HeatingCoolingArticle() {
           zvenku. Tím ale spotřeba ještě nevzniká. Lidé mohou zatáhnout žaluzie, větrat v noci nebo horko
           vydržet. Elektřina se spotřebuje až tam, kde je klimatizace. Schéma klade obě cesty vedle sebe.
           Jak se mění samotná vedra, popisuje článek{" "}
-          <Link href="/mechanismy/mechanismy-vln-veder/#mechanismus">Mechanismy vln veder</Link>.
+          <a href="/mechanismy/mechanismy-vln-veder/#mechanismus">Mechanismy vln veder</a>.
         </p>
         <Figure
           id="graf-cesta"
@@ -449,7 +448,7 @@ export function HeatingCoolingArticle() {
           Stejný typ panelových domů stojí i v českých městech, podobné měření z Česka jsme však v otevřených zdrojích
           nenašli. Přehřátý byt je přitom víc než nepohodlí. Kolik lidí v Česku během veder umírá a kdo je
           nejvíc ohrožený, vysvětluje článek{" "}
-          <Link href="/dusledky/umrti-v-horkych-dnech/">Úmrtí v horkých dnech</Link>.
+          <a href="/dusledky/umrti-v-horkych-dnech/">Úmrtí v horkých dnech</a>.
         </p>
 
         <h3 id="spicky">Mrazivé dny a elektrická síť</h3>
@@ -738,7 +737,7 @@ export function HeatingCoolingArticle() {
           teplejším létům a kolik proto, že zlevnily a lidé si je mohou dovolit. Úspora na topení také
           neznamená, že je oteplování celkově výhodné. Tento článek sleduje jen energii v domech. Další
           následky, například pro zdraví nebo úrodu, mají na webu{" "}
-          <Link href="/dusledky/">vlastní články</Link>.
+          <a href="/dusledky/">vlastní články</a>.
         </p>
 
         <h2 id="vyhled">Výhled do konce století</h2>
@@ -748,7 +747,7 @@ export function HeatingCoolingArticle() {
           kolik skleníkových plynů lidé vypustí. Vzali jsme čtyři a k denním teplotám z let 1995 až 2014
           přičetli oteplení, které pro Česko vypočítalo 27 až 31 modelů. Takový postup popisuje dnešní
           počasí posunuté k vyšším teplotám. Podrobný popis scénářů a modelů nabízí článek{" "}
-          <Link href="/projekce/otepleni-evropy/">Oteplení Evropy</Link>.{" "}
+          <a href="/projekce/otepleni-evropy/">Oteplení Evropy</a>.{" "}
           <SourceLink id="DATA_Projekce_Otepleni_Evropy_2026">(oteplení Česka v jednotlivých modelech)</SourceLink>
         </p>
         <Figure

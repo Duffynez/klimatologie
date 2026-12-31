@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -185,7 +184,7 @@ export function RadiativeFluxArticle() {
           kopulky, protože i ona část záření pohltí, vydává vlastní záření a ovlivňuje
           výměnu s přijímačem. Zpracování tak spojuje tři měřené údaje: napětí,
           teplotu těla a teplotu kopulky. Teploty se získávají pomocí termistorů,
-          jejichž princip vysvětluje <Link href="/metody/odporova-termometrie-a-termistory/">článek o odporové termometrii</Link>.{" "}
+          jejichž princip vysvětluje <a href="/metody/odporova-termometrie-a-termistory/">článek o odporové termometrii</a>.{" "}
           <SourceLink id="DOI_10_5194_amt_19_983_2026">(Michalsky a kol. 2026, rovnice 1–3)</SourceLink>
         </p>
         <p>
@@ -260,7 +259,7 @@ export function RadiativeFluxArticle() {
         </p>
 
         <h3 id="druzicova-bilance">Historie a měření z družic</h3>
-        <p>Samostatné sledování příchozího slunečního příkonu nad atmosférou ukazuje <Link href="/pozorovani/slunecni-zareni/#mereni">pozorování slunečního záření</Link>. Obsahuje vysvětlení elektrického porovnání v dutinovém radiometru i graf z dat SORCE TIM. Jeho klimatický význam rozebírá <Link href="/mechanismy/slunecni-promenlivost/#prikon">výpočet slunečního příkonu pro celou Zemi</Link>.</p>
+        <p>Samostatné sledování příchozího slunečního příkonu nad atmosférou ukazuje <a href="/pozorovani/slunecni-zareni/#mereni">pozorování slunečního záření</a>. Obsahuje vysvětlení elektrického porovnání v dutinovém radiometru i graf z dat SORCE TIM. Jeho klimatický význam rozebírá <a href="/mechanismy/slunecni-promenlivost/#prikon">výpočet slunečního příkonu pro celou Zemi</a>.</p>
         <p>
           Srovnávání ohřevu zářením s elektrickým ohřevem má dlouhou historii.
           Knut Ångström v práci z roku 1899 popsal kompenzační pyrheliometr
@@ -297,7 +296,7 @@ export function RadiativeFluxArticle() {
         <p>
           Tato bilance zahrnuje Zemi jako celek. Její dlouhodobý přebytek souvisí
           s ukládáním energie v klimatickém systému, zejména s růstem{" "}
-          <Link href="/pozorovani/tepelny-obsah-oceanu/#srovnani">obsahu tepla v oceánu</Link>.
+          <a href="/pozorovani/tepelny-obsah-oceanu/#srovnani">obsahu tepla v oceánu</a>.
           Absolutní průměr bilance produktu EBAF autoři nastavují pomocí
           nezávislého odhadu ukládání tepla, zatímco družice poskytují její
           prostorové a časové změny. Získání toků přímo u povrchu navíc vyžaduje
@@ -483,15 +482,15 @@ export function RadiativeFluxArticle() {
           </p>
         </details>
 
-        <p>Souvislost měřených toků s ohříváním planety a s rostoucím výdejem tepelného záření rozvíjí článek <Link href="/mechanismy/energeticka-bilance-zeme/#toky-energie">Proč v klimatickém systému přibývá energie</Link>. Pohlcování a vyzařování jednotlivých vrstev atmosféry vysvětluje článek <Link href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/#vyska-vyzarovani">Proč další CO₂ mění tepelné záření Země</Link>.</p>
+        <p>Souvislost měřených toků s ohříváním planety a s rostoucím výdejem tepelného záření rozvíjí článek <a href="/mechanismy/energeticka-bilance-zeme/#toky-energie">Proč v klimatickém systému přibývá energie</a>. Pohlcování a vyzařování jednotlivých vrstev atmosféry vysvětluje článek <a href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/#vyska-vyzarovani">Proč další CO₂ mění tepelné záření Země</a>.</p>
 
-        <p>Samostatné měření odraženého slunečního a odcházejícího tepelného záření umožnilo ověřit také <Link href="/mechanismy/sopecne-aerosoly/#test-zareni">změnu energetické bilance po erupci Pinatuba</Link>.</p>
+        <p>Samostatné měření odraženého slunečního a odcházejícího tepelného záření umožnilo ověřit také <a href="/mechanismy/sopecne-aerosoly/#test-zareni">změnu energetické bilance po erupci Pinatuba</a>.</p>
 
-        <p>Další použití družicových radiačních měření ukazuje <Link href="/pozorovani/stopy-v-oblacich/#mereni">pozorování stop lodí a průmyslu v oblacích</Link>. Na ně navazuje vysvětlení, <Link href="/mechanismy/prumyslove-aerosoly-a-oblaka/#rozptyl-svetla">proč menší kapky mění odraz slunečního záření</Link>.</p>
+        <p>Další použití družicových radiačních měření ukazuje <a href="/pozorovani/stopy-v-oblacich/#mereni">pozorování stop lodí a průmyslu v oblacích</a>. Na ně navazuje vysvětlení, <a href="/mechanismy/prumyslove-aerosoly-a-oblaka/#rozptyl-svetla">proč menší kapky mění odraz slunečního záření</a>.</p>
 
-        <p>Konkrétní použití družicových toků ukazuje <Link href="/pozorovani/ubytek-arktickeho-ledu/#odrazivost-arktidy">pozorování odrazivosti arktického oceánu</Link>. Rozlišuje měřený úsek CERES a starší rekonstrukci podle map ledu.</p>
-        <p><Link href="/mechanismy/odrazivost-snehu-a-ledu-jako-zpetna-vazba/">Jak úbytek sněhu a ledu mění příjem sluneční energie?</Link> Navazující mechanismus využívá měření odraženého záření k ověření zpětné vazby povrchové odrazivosti.</p>
-<p>Globální využití těchto měření ukazuje <Link href="/pozorovani/oblaka-a-radiacni-bilance/#mereni">pozorování radiačního účinku oblaků</Link>. Navazující mechanismus vysvětluje, <Link href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/">jak změny oblaků zesilují nebo tlumí oteplování</Link>.</p>
+        <p>Konkrétní použití družicových toků ukazuje <a href="/pozorovani/ubytek-arktickeho-ledu/#odrazivost-arktidy">pozorování odrazivosti arktického oceánu</a>. Rozlišuje měřený úsek CERES a starší rekonstrukci podle map ledu.</p>
+        <p><a href="/mechanismy/odrazivost-snehu-a-ledu-jako-zpetna-vazba/">Jak úbytek sněhu a ledu mění příjem sluneční energie?</a> Navazující mechanismus využívá měření odraženého záření k ověření zpětné vazby povrchové odrazivosti.</p>
+<p>Globální využití těchto měření ukazuje <a href="/pozorovani/oblaka-a-radiacni-bilance/#mereni">pozorování radiačního účinku oblaků</a>. Navazující mechanismus vysvětluje, <a href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/">jak změny oblaků zesilují nebo tlumí oteplování</a>.</p>
 
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { PageLead } from "../components/PageLead";
 import { QuestionTile } from "../components/QuestionTile";
 import { climateMechanisms } from "../data/mechanisms";
@@ -50,7 +49,7 @@ export default function MechanismsPage() {
                       <p className="mechanism-tile__observation-label">Pozorování</p>
                       <ul>
                         {mechanism.observations.map(({ href, label }) => (
-                          <li key={href}><Link className="text-link" href={href}>{label}</Link></li>
+                          <li key={href}><a className="text-link" href={href}>{label}</a></li>
                         ))}
                       </ul>
                     </div>

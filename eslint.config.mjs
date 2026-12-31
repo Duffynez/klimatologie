@@ -7,9 +7,10 @@ const eslintConfig = defineConfig([
   ...nextTs,
   {
     // Obyčejné odkazy <a> na vnitřní stránky jsou záměr: na statickém hostingu komponenta Link
-    // jen stahuje data cílové stránky navíc. Viz docs/ARCHITECTURE.md, oddíl Přednačítání odkazů.
+    // jen stahuje data cílové stránky navíc. Viz docs/ARCHITECTURE.md, oddíl Odkazy bez přednačítání.
     rules: {
       "@next/next/no-html-link-for-pages": "off",
+      "no-restricted-imports": ["error", { paths: [{ name: "next/link", message: "Použijte obyčejný odkaz <a>. Viz docs/ARCHITECTURE.md, oddíl Odkazy bez přednačítání." }] }],
     },
   },
   // Override default ignores of eslint-config-next.

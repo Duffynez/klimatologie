@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "katex/dist/katex-swap.min.css";
 import "./globals.css";
-import { LinkPrefetchOff } from "./components/LinkPrefetchOff";
 import { SiteFooter } from "./components/SiteFooter";
 import { SiteHeader } from "./components/SiteHeader";
 import { WideContent } from "./components/WideContent";
@@ -51,7 +50,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <SiteHeader />
         <main id="obsah" tabIndex={-1}>{children}</main>
         <SiteFooter />
-        <LinkPrefetchOff />
         <WideContent />
         <script
           type="module"

@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -71,7 +70,7 @@ export function IsotopePaleothermometryArticle() {
           a z usušeného zbytku vybereme schránky jednoho určeného druhu a vhodné
           velikosti. Jejich podobu zkontrolujeme pod mikroskopem. Každý vzorek tak představuje vymezenou část záznamu.
           Odběr vrstev a sestavení jejich časové osy vysvětluje článek o{" "}
-          <Link href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentárních jádrech</Link>.{" "}
+          <a href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentárních jádrech</a>.{" "}
           <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020, původ vzorků a časové osy)</SourceLink>{" "}
           <SourceLink id="DOI_10_5194_bg_16_643_2019">(Pracht a kol. 2019, oddíl 2.1, příprava schránek)</SourceLink>{" "}
           <SourceLink id="DOI_10_1016_j_gca_2013_12_034">(Marchitto a kol. 2014, výběr druhu a velikosti)</SourceLink>
@@ -95,7 +94,7 @@ export function IsotopePaleothermometryArticle() {
           přivedeme do hmotnostního spektrometru. Přístroj oddělí různě těžké
           ionty plynu a porovná velikost jejich signálů. Z toho se určí poměr
           těžkého a lehkého kyslíku. Celý přístrojový postup rozvíjí{" "}
-          <Link href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní a izotopová spektrometrie</Link>.{" "}
+          <a href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní a izotopová spektrometrie</a>.{" "}
           <SourceLink id="DOI_10_3133_ofr01257">(Révészová a kol. 2001, příprava uhličitanu a měření)</SourceLink>
         </p>
         <p>
@@ -253,7 +252,7 @@ export function IsotopePaleothermometryArticle() {
           přímo ve vrtu, protože led si část informace o dávném chladu uchovává.{" "}
           <SourceLink id="DOI_10_3402_tellusb_v47i5_16077">(Johnsen a kol. 1995)</SourceLink>{" "}
           Odběr a datování rozebírá článek o{" "}
-          <Link href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu/">ledových jádrech</Link>.
+          <a href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu/">ledových jádrech</a>.
         </p>
         <p>
           U uhličitanů lze také měřit, jak často se těžký uhlík ¹³C a těžký

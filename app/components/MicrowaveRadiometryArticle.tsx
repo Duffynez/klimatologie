@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -36,7 +35,7 @@ export function MicrowaveRadiometryArticle() {
           potřeboval, aby v měřeném pásmu vytvořil stejnou intenzitu záření. Uvádí se
           v kelvinech, na teplotní stupnici začínající absolutní nulou. Číslo je tedy
           způsobem, jak vyjádřit záření přicházející do přístroje. Se stejným pojmem
-          pracuje také <Link href="/metody/pasivni-infracervena-radiometrie/">infračervená radiometrie</Link>.{" "}
+          pracuje také <a href="/metody/pasivni-infracervena-radiometrie/">infračervená radiometrie</a>.{" "}
           <SourceLink id="WEB_RSS_AMSR_Ocean_ATBD_2000">(Wentz a Meissner 2000, oddíl 2.2)</SourceLink>
         </p>
         <p>
@@ -248,7 +247,7 @@ export function MicrowaveRadiometryArticle() {
           Z denních map vypočítali rozsahy a porovnali jejich měsíční a sezónní
           průběhy. Ukázali tak celkový úbytek i rozdíly mezi oblastmi a ročními
           obdobími. Na současné soubory a jejich výsledky navazuje článek o{" "}
-          <Link href="/pozorovani/ubytek-arktickeho-ledu/#koncentrace">arktickém mořském ledu</Link>.{" "}
+          <a href="/pozorovani/ubytek-arktickeho-ledu/#koncentrace">arktickém mořském ledu</a>.{" "}
           <SourceLink id="DOI_10_3189_172756402781817725">(Parkinson a Cavalieri 2002)</SourceLink>
         </p>
 
@@ -275,7 +274,7 @@ export function MicrowaveRadiometryArticle() {
           50–60 GHz. Různé kanály přijímají různé podíly záření z jednotlivých
           výškových vrstev, a proto jejich společné vyhodnocení poskytuje informaci
           o teplotě atmosféry. Na toto použití navazuje pozorování{" "}
-          <Link href="/pozorovani/stratosfericke-ochlazovani/#druzicove-vrstvy">teploty stratosféry</Link>.{" "}
+          <a href="/pozorovani/stratosfericke-ochlazovani/#druzicove-vrstvy">teploty stratosféry</a>.{" "}
           <SourceLink id="WEB_NOAA_SSMT_Temperature">(NOAA: přístroj SSM/T)</SourceLink>{" "}
           a <SourceLink id="WEB_NASA_CLIMCAPS_Temperature">(NASA/JPL: teplotní sondování)</SourceLink>
         </p>
@@ -316,7 +315,7 @@ export function MicrowaveRadiometryArticle() {
           Z opakovaných měření vznikají mapy celkového množství vodní páry.
           RSS spojuje několik radiometrů do měsíčního záznamu od ledna 1988
           na mřížce 1° × 1°. Jeho použití a porovnání s pozemními měřeními
-          rozebírá článek o <Link href="/pozorovani/narust-vlhkosti/#mikrovlnna-mereni">vlhkosti atmosféry</Link>.{" "}
+          rozebírá článek o <a href="/pozorovani/narust-vlhkosti/#mikrovlnna-mereni">vlhkosti atmosféry</a>.{" "}
           <SourceLink id="WEB_Remote_Sensing_Systems_Remote_Sensing_Systems_e8e6fee6">(RSS TPW, popis souboru)</SourceLink>{" "}
           a <SourceLink id="DOI_10_1002_2018ea000363">(Mears a kol. 2018, konstrukce společného záznamu)</SourceLink>
         </p>
@@ -345,7 +344,7 @@ export function MicrowaveRadiometryArticle() {
         <p>
           Tyto odhady lze spojovat v čase a prostoru s dalšími družicovými údaji.
           Vznik půlhodinových map z takového společného zpracování
-          popisuje pozorování <Link href="/pozorovani/srazky-a-privalove-srazky/#druzice">srážek a přívalových srážek</Link>.{" "}
+          popisuje pozorování <a href="/pozorovani/srazky-a-privalove-srazky/#druzice">srážek a přívalových srážek</a>.{" "}
           <SourceLink id="WEB_NASA_Algorithm_Theoretical_Basis_Document_79780237">(IMERG V07, oddíl 3.2)</SourceLink>
         </p>
 
@@ -356,7 +355,7 @@ export function MicrowaveRadiometryArticle() {
           odhadnout množství sněhu. Datový soubor GlobSnow tuto informaci spojuje
           s pozemními měřeními jeho výšky a modelem vyzařování. Výsledkem je odhad
           množství vody obsažené ve sněhové pokrývce. Vznik map a jejich ověření
-          popisuje pozorování <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#vodni-hodnota">vodní hodnoty sněhu</Link>.{" "}
+          popisuje pozorování <a href="/pozorovani/snehova-pokryvka-a-permafrost/#vodni-hodnota">vodní hodnoty sněhu</a>.{" "}
           <SourceLink id="DOI_10_1038_s41597_021_00939_2">(Luojus a kol. 2021: GlobSnow v3)</SourceLink>
         </p>
         <p>
@@ -526,7 +525,7 @@ export function MicrowaveRadiometryArticle() {
 
         <p>
           Použití těchto map při rozlišení odnášení ker a jejich tání ukazuje článek
-          <Link href="/mechanismy/vznik-tani-a-pohyb-morskeho-ledu/"> proč arktický mořský led ubývá a tenčí se</Link>.
+          <a href="/mechanismy/vznik-tani-a-pohyb-morskeho-ledu/"> proč arktický mořský led ubývá a tenčí se</a>.
           Koncentrace je zde vstupem do výpočtu vývozu i do odhadu slunečního ohřevu vody mezi krami.
         </p>
 
@@ -547,6 +546,7 @@ export function MicrowaveRadiometryArticle() {
             <SourceLink id="WEB_NASA_SSMI_Validation_1992">(Cavalieri, ed., 1992)</SourceLink>
           </p>
         </div>
+        <p>Jak se může rozsah arktického mořského ledu vyvíjet dál, počítá projekce <a href="/projekce/arkticke-zari/">Kdy může být Arktida v září poprvé téměř bez mořského ledu?</a></p>
       </div>
     </article>
   );

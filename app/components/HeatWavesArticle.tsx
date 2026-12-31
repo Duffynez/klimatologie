@@ -1,4 +1,3 @@
-import Link from "next/link";
 import Image from "next/image";
 import { SourceLink } from "./SourceLink";
 
@@ -146,7 +145,7 @@ export function HeatWavesArticle() {
           </SourceLink>.
         </p>
         <p>
-          Převod odporu čidla na teplotu a vznik staničního záznamu podrobně vysvětluje <Link href="/metody/odporova-termometrie-a-termistory/#princip">odporová termometrie</Link>.
+          Převod odporu čidla na teplotu a vznik staničního záznamu podrobně vysvětluje <a href="/metody/odporova-termometrie-a-termistory/#princip">odporová termometrie</a>.
         </p>
 
         <p>
@@ -164,7 +163,7 @@ export function HeatWavesArticle() {
           denních měření GHCN-Daily vybírá při překryvu zdrojů jednu
           preferovanou hodnotu a používá automatické kontroly rozsahu, vnitřní shody, opakovaných hodnot i neobvyklých
           rozdílů vůči okolním stanicím. Podezřelé údaje dostanou příznak kvality a původní hodnota zůstává dohledatelná.
-          <Link href="/metody/kontrola-kvality-a-homogenizace/#denni-a-hodinova-data">Automatická kontrola jednotlivých chyb</Link> se liší od homogenizace, tedy opravy dlouhodobých změn
+          <a href="/metody/kontrola-kvality-a-homogenizace/#denni-a-hodinova-data">Automatická kontrola jednotlivých chyb</a> se liší od homogenizace, tedy opravy dlouhodobých změn
           způsobených například přesunem stanice. GHCN-Daily takovou jednotnou globální opravu neprovádí.
           Pro analýzu trendu je nutné ověřit, jak s těmito změnami naložil navazující výzkum.{" "}
           <SourceLink id="DOI_10_1175_jtech_d_11_00103_1">Menne et al., 2012</SourceLink>
@@ -207,7 +206,7 @@ export function HeatWavesArticle() {
           <SourceLink id="WEB_Met_Office_uzivatelska_prirucka_HadEX3_6eb86927">HadEX3 Product User Guide</SourceLink>
         </p>
         <p>
-          Jak se liší odhad hodnoty v buňce od průměrování celého území, vysvětluje <Link href="/metody/prostorove-zpracovani-a-plosne-prumery/#interpolace">prostorové zpracování</Link>. Zde vstupují do mapy hotové roční ukazatele z jednotlivých stanic.
+          Jak se liší odhad hodnoty v buňce od průměrování celého území, vysvětluje <a href="/metody/prostorove-zpracovani-a-plosne-prumery/#interpolace">prostorové zpracování</a>. Zde vstupují do mapy hotové roční ukazatele z jednotlivých stanic.
         </p>
 
         <p>
@@ -228,7 +227,7 @@ export function HeatWavesArticle() {
 
         <p>
           Výběr ukazatele z denních měření a vztah mezi sklonem trendu a jeho intervalem
-          vysvětluje metoda <Link href="/metody/analyza-casovych-zmen-a-extremu/#trend">analýza časových změn a extrémů</Link>.
+          vysvětluje metoda <a href="/metody/analyza-casovych-zmen-a-extremu/#trend">analýza časových změn a extrémů</a>.
           Podrobně ukazuje proložení přímky metodou nejmenších čtverců,
           zatímco zde popsané mapy HadEX3 používají medián sklonů mezi dvojicemi let.
         </p>
@@ -246,7 +245,7 @@ export function HeatWavesArticle() {
         <h2 id="data">Zveřejňovaná data</h2>
         <p>
           Následující soubory nejsou zaměnitelné. První dva zveřejňují denní teplotu, z níž lze události vypočítat.
-          HadEX3 už obsahuje hotové roční ukazatele. <Link href="/metody/asimilace-dat-a-reanalyzy/#era5">ERA5 doplňuje měření fyzikálně souvislou rekonstrukcí atmosféry</Link> a
+          HadEX3 už obsahuje hotové roční ukazatele. <a href="/metody/asimilace-dat-a-reanalyzy/#era5">ERA5 doplňuje měření fyzikálně souvislou rekonstrukcí atmosféry</a> a
           GHWR nabízí mnoho hotových definic vedle sebe.
         </p>
 
@@ -542,7 +541,7 @@ export function HeatWavesArticle() {
         </p>
         <p>
           Vstupem jsou měření teploty, tlaku a vlhkosti sondou nesenou balonem. Vznik profilu a jeho chyby popisuje{" "}
-          <Link href="/metody/radiosondaz/#hotovy-profil">metoda radiosondáže</Link>.
+          <a href="/metody/radiosondaz/#hotovy-profil">metoda radiosondáže</a>.
           Porovnání vychází z opakovaných měření dvou stanic, takže nepopisuje každé místo zasažených oblastí.
           Původní studie použila <SourceLink id="WEB_Wyoming_Upper_Air_Archive">archiv University of Wyoming</SourceLink>.
         </p>
@@ -592,18 +591,18 @@ export function HeatWavesArticle() {
         </div>
 
         <p>
-          Navazující vysvětlení <Link href="/mechanismy/mechanismy-vln-veder/#hypotezy">Proč jsou vlny veder častější a silnější?</Link>{" "}
+          Navazující vysvětlení <a href="/mechanismy/mechanismy-vln-veder/#hypotezy">Proč jsou vlny veder častější a silnější?</a>{" "}
           porovnává příspěvek proudění, oteplování a půdní vody. Zde uvedená měření jsou podkladem jeho testů.
         </p>
         <p>
           Co během veder v červnu 2021 zaznamenaly nemocnice, ukazuje článek{" "}
-          <Link href="/dusledky/vedra-a-zdravi/">Vedra a návštěvy pohotovostí</Link>. Jak se poznala srpnová
+          <a href="/dusledky/vedra-a-zdravi/">Vedra a návštěvy pohotovostí</a>. Jak se poznala srpnová
           vedra roku 2015 v české evidenci zemřelých, ukazuje článek{" "}
-          <Link href="/dusledky/umrti-v-horkych-dnech/">Úmrtí v horkých dnech</Link>.
+          <a href="/dusledky/umrti-v-horkych-dnech/">Úmrtí v horkých dnech</a>.
         </p>
 
-        <p>Jak horko při kvetení a růstu zrna ubírá úrodu, popisuje článek <Link href="/dusledky/horko-sucho-a-vynos-psenice/#cesta-k-zrnu">Horko, sucho a výnos pšenice</Link>.</p>
-        <p>Jak často se mají mimořádně horké dny vracet při dalším oteplení, počítá projekce <Link href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</Link> O kolik se mohou vlny veder prodloužit, rozebírá projekce <Link href="/projekce/delka-vln-veder/">Jak dlouho mohou trvat vlny veder v Evropě?</Link></p>
+        <p>Jak horko při kvetení a růstu zrna ubírá úrodu, popisuje článek <a href="/dusledky/horko-sucho-a-vynos-psenice/#cesta-k-zrnu">Horko, sucho a výnos pšenice</a>.</p>
+        <p>Jak často se mají mimořádně horké dny vracet při dalším oteplení, počítá projekce <a href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</a> O kolik se mohou vlny veder prodloužit, rozebírá projekce <a href="/projekce/delka-vln-veder/">Jak dlouho mohou trvat vlny veder v Evropě?</a></p>
 
         <h2 id="prameny">Prameny a data</h2>
         <div className="article-source-groups">

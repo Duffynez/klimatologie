@@ -2,7 +2,7 @@ import { sourceById } from "../data/sources";
 
 // Citační odkaz je obyčejný odkaz, ne komponenta Link. Link by při zobrazení
 // i při kliknutí stahoval data celé knihovny zdrojů (zdroje.rsc, asi 400 kB
-// po kompresi). Viz docs/ARCHITECTURE.md, oddíl Přednačítání odkazů.
+// po kompresi). Viz docs/ARCHITECTURE.md, oddíl Odkazy bez přednačítání.
 export function Citation({ id }: { id: string }) {
   const source = sourceById(id);
 

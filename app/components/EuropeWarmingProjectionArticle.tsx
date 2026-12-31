@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import estimate from "../../public/media/projekce/otepleni-evropy/odhad.json";
 import { SourceLink } from "./SourceLink";
@@ -182,7 +181,7 @@ export function EuropeWarmingProjectionArticle() {
         <p>
           Teplotu vzduchu měří meteorologické stanice ve výšce kolem dvou metrů nad zemí. Jejich údaje se očistí od
           vlivu stěhování stanic a výměny přístrojů a přepočtou se do pravidelné sítě. Postup popisuje
-          oddíl <Link className="text-link" href={`${observation}#mereni-vzduchu`}>o měření teploty vzduchu</Link> v našem
+          oddíl <a className="text-link" href={`${observation}#mereni-vzduchu`}>o měření teploty vzduchu</a> v našem
           článku o pozorování. Pro Evropu jsme použili měsíční síť organizace Berkeley Earth s krokem jednoho stupně
           zeměpisné šířky a délky. <SourceLink id={berkeleyMethod}>(Rohde a Hausfather 2020)</SourceLink> <SourceLink id={berkeley}>(Berkeley Earth, měsíční síť)</SourceLink>
         </p>
@@ -213,7 +212,7 @@ export function EuropeWarmingProjectionArticle() {
         <p>
           O konečné teplotě rozhoduje především to, o kolik se oteplí celý svět. To závisí na množství vypuštěných
           skleníkových plynů a na citlivosti klimatu, jak vysvětluje
-          projekce <Link className="text-link" href={`${globalArticle}#co-ridi`}>globálního oteplení</Link>. Evropa se
+          projekce <a className="text-link" href={`${globalArticle}#co-ridi`}>globálního oteplení</a>. Evropa se
           od světového průměru liší několika vlastnostmi, které její oteplení mění.
         </p>
         <p>
@@ -224,8 +223,8 @@ export function EuropeWarmingProjectionArticle() {
         </p>
         <p>
           Na severu a východě Evropy přispívá v zimě sníh. Když ho ubude, tmavší povrch pohltí víc slunečního záření
-          a vzduch se ohřeje dál. Děj rozebírá článek o <Link className="text-link" href="/mechanismy/odrazivost-snehu-a-ledu-jako-zpetna-vazba/">odrazivosti
-          sněhu a ledu</Link>. Autoři podrobných výpočtů pro Evropu uvádějí úbytek sněhu a rychlé oteplování Arktidy
+          a vzduch se ohřeje dál. Děj rozebírá článek o <a className="text-link" href="/mechanismy/odrazivost-snehu-a-ledu-jako-zpetna-vazba/">odrazivosti
+          sněhu a ledu</a>. Autoři podrobných výpočtů pro Evropu uvádějí úbytek sněhu a rychlé oteplování Arktidy
           jako možná vysvětlení, proč se severovýchod v zimě otepluje nejvíc. Jejich podíl
           nevyčíslují. <SourceLink id={kuma}>(Kuma a kol. 2026, preprint, oddíl 4.1)</SourceLink>
         </p>
@@ -233,7 +232,7 @@ export function EuropeWarmingProjectionArticle() {
           V létě oteplení zesiluje vyschlá půda. Suchá půda odpaří méně vody a větší část slunečního tepla ohřeje
           vzduch. V pokusu s pěti modely připadlo na tuto vazbu ve střední Evropě 75 % toho, o co se nejteplejší den
           roku oteplil víc než svět. Pokus popisuje
-          oddíl <Link className="text-link" href="/mechanismy/mechanismy-vln-veder/#pokus-s-pudou">o pokusu s půdou</Link>. Výsledek
+          oddíl <a className="text-link" href="/mechanismy/mechanismy-vln-veder/#pokus-s-pudou">o pokusu s půdou</a>. Výsledek
           platí pro nejteplejší den, nikoli pro průměr celého léta. <SourceLink id={vogel}>(Vogel a kol. 2017, oddíl 3.3)</SourceLink>
         </p>
         <p>
@@ -241,8 +240,8 @@ export function EuropeWarmingProjectionArticle() {
           odrážejí sluneční záření a povrch ochlazují. Od 80. let jich nad Evropou výrazně ubylo a dříve zakryté
           oteplení se projevilo. Ve středomořské oblasti připadla na úbytek aerosolů přibližně polovina oteplení mezi
           70. lety 20. století a desetiletím 2005–2014, v osmi modelech 0,66 z 1,34 °C. Jak částice sluneční záření
-          odrážejí, vysvětluje článek o <Link className="text-link" href="/mechanismy/prumyslove-aerosoly-a-oblaka/#rozptyl-svetla">průmyslových
-          aerosolech</Link>. <SourceLink id={kalisoras}>(Kalisoras a kol. 2026, oddíl 3.5 a tab. 7)</SourceLink>
+          odrážejí, vysvětluje článek o <a className="text-link" href="/mechanismy/prumyslove-aerosoly-a-oblaka/#rozptyl-svetla">průmyslových
+          aerosolech</a>. <SourceLink id={kalisoras}>(Kalisoras a kol. 2026, oddíl 3.5 a tab. 7)</SourceLink>
         </p>
         <p>
           Posledním vlivem je proudění vzduchu. V západní polovině západní a střední Evropy se léta mezi roky 1980
@@ -260,8 +259,8 @@ export function EuropeWarmingProjectionArticle() {
         <p>
           Zadáním výpočtu jsou čtyři scénáře emisí od nízkých po velmi vysoké. Každý předepisuje vývoj skleníkových
           plynů, aerosolů a využití půdy do roku 2100. Scénář je předpoklad a jeho pravděpodobnost se neudává. Podrobně
-          scénáře představuje oddíl <Link className="text-link" href={`${globalArticle}#pet-scenaru`}>o pěti
-          scénářích</Link> v článku o globálním oteplení. <SourceLink id={oneill}>(O’Neill a kol. 2016, abstrakt a oddíl 3)</SourceLink>
+          scénáře představuje oddíl <a className="text-link" href={`${globalArticle}#pet-scenaru`}>o pěti
+          scénářích</a> v článku o globálním oteplení. <SourceLink id={oneill}>(O’Neill a kol. 2016, abstrakt a oddíl 3)</SourceLink>
         </p>
         <p>
           Teplotu pro tyto scénáře spočítaly globální klimatické modely ve společném srovnání CMIP6. Stáhli jsme
@@ -439,8 +438,8 @@ export function EuropeWarmingProjectionArticle() {
           Úplné zhroucení proudění v našich číslech zahrnuto není. V pokusu s jedním modelem se při něm severozápadní
           Evropa ochlazovala o více než 1 °C za desetiletí. Pokus ale probíhal bez současného globálního oteplení, takže ukazuje
           směr a možnou rychlost změny, nikoli výslednou teplotu Evropy. Jak pravděpodobné takové zhroucení je,
-          rozebírá projekce <Link className="text-link" href="/projekce/atlanticka-cirkulace/">atlantické
-          cirkulace</Link>. <SourceLink id={westen}>(van Westen a kol. 2024, oddíl Results)</SourceLink>
+          rozebírá projekce <a className="text-link" href="/projekce/atlanticka-cirkulace/">atlantické
+          cirkulace</a>. <SourceLink id={westen}>(van Westen a kol. 2024, oddíl Results)</SourceLink>
         </p>
 
         <h2 id="cesko">Česko se při středních emisích oteplí asi o 3,6 °C</h2>
@@ -496,7 +495,7 @@ export function EuropeWarmingProjectionArticle() {
           oddíly. <SourceLink id={meitner}>(Meitner a kol. 2023, tab. 3)</SourceLink>
         </p>
         <p>
-          Článek o <Link className="text-link" href={`${globalArticle}#cesko`}>globálním oteplení</Link> uvádí pro
+          Článek o <a className="text-link" href={`${globalArticle}#cesko`}>globálním oteplení</a> uvádí pro
           západní a střední Evropu při středních emisích 3,4 °C, zatímco zde pro tutéž oblast vychází 3,8 °C. Starší
           číslo vzniklo přímo z modelů, které dosavadní evropské oteplení podhodnocují. Zde je tato část nahrazena
           měřením. <SourceLink id={atlas}>(Atlas IPCC, vlastní výpočet)</SourceLink>
@@ -504,7 +503,7 @@ export function EuropeWarmingProjectionArticle() {
 
         <p>
           Jak teplota určuje spotřebu energie na vytápění a chlazení, sleduje mezi důsledky článek{" "}
-          <Link className="text-link" href="/dusledky/vytapeni-a-chlazeni-domu/">Vytápění a chlazení domů</Link>. Tento článek zůstává u samotné teploty.
+          <a className="text-link" href="/dusledky/vytapeni-a-chlazeni-domu/">Vytápění a chlazení domů</a>. Tento článek zůstává u samotné teploty.
         </p>
 
         <h2 id="srovnani-s-merenim">Globální modely tempo Evropy vystihují, regionální zaostávají</h2>

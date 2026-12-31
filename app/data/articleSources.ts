@@ -1090,7 +1090,7 @@ const rawArticleSources: Source[] = [
   },
   {
     id: "DOI_10_25921_82ty_9e16",
-    title: "International Best Track Archive for Climate Stewardship (IBTrACS), Version 4.01",
+    title: "International Best Track Archive for Climate Stewardship (IBTrACS) Project, Version 4r01",
     author: "Jennifer Gahtan, Kenneth R. Knapp, Carl J. Schreck III a kolektiv",
     year: 2024, category: "organization", type: "Světový archiv záznamů tropických cyklon",
     publication: "NOAA National Centers for Environmental Information. Archiv spojuje záznamy meteorologických služeb o poloze, tlaku a nejvyšší rychlosti větru jednotlivých bouří. Dokumentace uvádí rozdíly v měření větru mezi oblastmi.",

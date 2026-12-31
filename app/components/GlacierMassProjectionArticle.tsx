@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import data from "../../public/media/projekce/hmotnost-svetovych-ledovcu/data.json";
 import { SourceLink } from "./SourceLink";
@@ -165,7 +164,7 @@ export function GlacierMassProjectionArticle() {
           článek sleduje všechny takové ledovce kromě dvou ledových příkrovů, které pokrývají Grónsko
           a Antarktidu. Patří k nim horské ledovce Alp, Himálaje nebo And, ale také ledové čepice arktických
           ostrovů a ledovce na okrajích Grónska a Antarktidy, které nejsou s příkrovem spojené. Příkrovy mají
-          vlastní <Link className="text-link" href="/projekce/ledove-prikrovy/">projekci příspěvku k hladině moře</Link>.
+          vlastní <a className="text-link" href="/projekce/ledove-prikrovy/">projekci příspěvku k hladině moře</a>.
         </p>
         <p>
           Úbytek ledu se měří čtyřmi hlavními postupy. Glaciologové zatloukají do ledovce tyče a sledují,
@@ -173,8 +172,8 @@ export function GlacierMassProjectionArticle() {
           změnu jeho objemu. Družicové výškoměry sledují změnu výšky povrchu a gravimetrické družice úbytek
           hmoty podle slábnoucí přitažlivosti. Jak se tyto postupy
           spojují do světového součtu, vysvětluje oddíl
-          o <Link className="text-link" href={`${observation}#globalni-soucet`}>výpočtu globální změny hmotnosti
-          ledovců</Link>. <SourceLink id={glambie}>(GlaMBIE Team 2025, úvod a Methods)</SourceLink>
+          o <a className="text-link" href={`${observation}#globalni-soucet`}>výpočtu globální změny hmotnosti
+          ledovců</a>. <SourceLink id={glambie}>(GlaMBIE Team 2025, úvod a Methods)</SourceLink>
         </p>
         <p>
           Společné vyhodnocení GlaMBIE (Glacier Mass Balance Intercomparison Exercise) tyto postupy porovnalo
@@ -211,15 +210,15 @@ export function GlacierMassProjectionArticle() {
           nebo se odlomí do moře. Tento rozdíl se nazývá hmotnostní bilance. V teplejším klimatu taje led déle
           do podzimu a výš na ledovci. Místo sněhu také častěji prší. Jak teplota a sněžení mění roční bilanci
           ledovce, vysvětluje
-          článek o <Link className="text-link" href={`${mechanism}#rocni-bilance`}>hmotnostní bilanci
-          horských ledovců</Link>.
+          článek o <a className="text-link" href={`${mechanism}#rocni-bilance`}>hmotnostní bilanci
+          horských ledovců</a>.
         </p>
         <p>
           Ledovec na zápornou bilanci neodpoví hned. Zmenšuje se postupně, dokud jeho plocha neodpovídá
           novému podnebí. Teprve menší ledovec, jehož nejnižší a nejteplejší části
           zmizely, se může dostat do rovnováhy. Jak dlouho tato odezva trvá, ukazuje oddíl
-          o <Link className="text-link" href={`${mechanism}#test-odezva-cela`}>zpožděné odezvě čela
-          ledovce</Link>. Ledovce, které dnes vidíme, jsou proto pro dnešní teplotu příliš velké. Ztratily by
+          o <a className="text-link" href={`${mechanism}#test-odezva-cela`}>zpožděné odezvě čela
+          ledovce</a>. Ledovce, které dnes vidíme, jsou proto pro dnešní teplotu příliš velké. Ztratily by
           led, i kdyby se Země už neoteplovala. <SourceLink id={glaciermip3}>(Zekollari, Schuster a kol. 2025, abstrakt)</SourceLink>
         </p>
         <p>
@@ -246,8 +245,8 @@ export function GlacierMassProjectionArticle() {
           Zadání výpočtu tvoří scénáře emisí. Hlavní výsledek používá novější scénáře SSP (Shared Socioeconomic
           Pathways, sdílené socioekonomické cesty). Nízké emise (SSP1-2.6) předpokládají rychlé snižování emisí,
           střední emise (SSP2-4.5) jejich pozvolný pokles po polovině století a velmi vysoké emise (SSP5-8.5)
-          jejich další růst. Scénáře podrobně představuje <Link className="text-link" href="/projekce/globalni-otepleni/#vypocet">projekce
-          globálního oteplení</Link>. Teplotu a srážky dodalo 12 klimatických modelů pro scénáře SSP a 10 modelů
+          jejich další růst. Scénáře podrobně představuje <a className="text-link" href="/projekce/globalni-otepleni/#vypocet">projekce
+          globálního oteplení</a>. Teplotu a srážky dodalo 12 klimatických modelů pro scénáře SSP a 10 modelů
           pro starší scénáře RCP. Dohromady jde o 82 klimatických projekcí. <SourceLink id={rounceSm}>(Rounce a kol. 2023, doplňkové materiály, tabulka S3)</SourceLink>
         </p>
         <p>
@@ -433,7 +432,7 @@ export function GlacierMassProjectionArticle() {
           Pro Česko z toho plyne hlavně nepřímý dopad. Ledovce zvedají hladinu moře, která české území nezasahuje.
           Vliv tání alpských ledovců na průtok řek, jež tečou z Alp do Dunaje a Rýna, tato projekce
           nepočítá. České řeky ledovcovou vodu nemají a pro ně je důležitější
-          <Link className="text-link" href="/projekce/snih-v-ceskych-horach/"> projekce sněhové sezony v českých horách</Link>.
+          <a className="text-link" href="/projekce/snih-v-ceskych-horach/"> projekce sněhové sezony v českých horách</a>.
         </p>
 
         <h2 id="srovnani-s-merenim">Měření se drží spodní poloviny starších projekcí</h2>

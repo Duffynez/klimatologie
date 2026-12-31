@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -135,7 +134,7 @@ export function IceCoreArticle() {
           Jeho průchod vyvolá krátký elektrický signál. Velikost tohoto signálu
           se porovná se signály referenčních směsí o známém složení.
           Podrobněji vznik a převod signálu vysvětluje metoda{" "}
-          <Link href="/metody/plynova-chromatografie/">plynové chromatografie</Link>.{" "}
+          <a href="/metody/plynova-chromatografie/">plynové chromatografie</a>.{" "}
           <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíl 2.3)</SourceLink>
         </p>
         <p>
@@ -212,7 +211,7 @@ export function IceCoreArticle() {
           Tím prodlužuje přístrojová pozorování do doby před jejich začátkem.{" "}
           <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019)</SourceLink>{" "}
           Celkový průběh rozebírá článek{" "}
-          <Link href="/pozorovani/atmosfericka-koncentrace-co2/#vzduch-v-ledu">Oxid uhličitý v atmosféře</Link>.
+          <a href="/pozorovani/atmosfericka-koncentrace-co2/#vzduch-v-ledu">Oxid uhličitý v atmosféře</a>.
         </p>
         <p>
           Z jiných částí jádra lze měřit například prach nebo izotopové složení
@@ -232,7 +231,7 @@ export function IceCoreArticle() {
         <p>
           Záznam prostředí oceánu doplňují také usazeniny na jeho dně.
           Jejich odběr, spojování vrstev z více vrtů a přiřazení stáří vysvětluje
-          metoda <Link href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentárních jader a stratigrafie</Link>.
+          metoda <a href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentárních jader a stratigrafie</a>.
         </p>
 
         <h3>Vývoj metody a další provedení</h3>

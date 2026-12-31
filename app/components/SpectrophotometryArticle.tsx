@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -30,7 +29,7 @@ export function SpectrophotometryArticle() {
           <SourceLink id="DOI_10_1073_pnas_0906044106">(Dore a kol. 2009)</SourceLink>{" "}
           Pro sledování této změny potřebujeme zachytit i malé
           rozdíly mezi jednotlivými odběry. Souvislosti vysvětluje článek o{" "}
-          <Link href="/pozorovani/acidifikace-oceanu/#mereni-ph">acidifikaci oceánu</Link>.
+          <a href="/pozorovani/acidifikace-oceanu/#mereni-ph">acidifikaci oceánu</a>.
         </p>
 
         <h3>Proč barvivo reaguje na pH</h3>
@@ -156,7 +155,7 @@ export function SpectrophotometryArticle() {
           434 a 578 nanometrech. Tyto dva poměry zohledňují překryv spekter.
           Všechny tři parametry jsou bezrozměrné a vybírají se pro teplotu a salinitu vzorku.
           Salinita vyjadřuje jeho slanost, jejíž měření popisuje{" "}
-          <Link href="/metody/konduktometrie/">konduktometrie</Link>.{" "}
+          <a href="/metody/konduktometrie/">konduktometrie</a>.{" "}
           <SourceLink id="DOI_10_1021_es200665d">(Liu a kol., 2011, rovnice 1–4)</SourceLink>
         </p>
         <p>
@@ -209,7 +208,7 @@ export function SpectrophotometryArticle() {
           Porovnání více chemických veličin pomáhá rozlišit dlouhodobou acidifikaci od
           změn spojených s teplotou, promícháváním a činností organismů. Podrobnosti
           a veřejné podklady uvádí <SourceLink id="DOI_10_1073_pnas_0906044106">původní studie</SourceLink> a{" "}
-          <Link href="/pozorovani/acidifikace-oceanu/#mereni-ph">navazující pozorování</Link>.
+          <a href="/pozorovani/acidifikace-oceanu/#mereni-ph">navazující pozorování</a>.
         </p>
 
         <h3>Jak se metoda rozvíjela</h3>
@@ -380,8 +379,9 @@ export function SpectrophotometryArticle() {
           </p>
         </div>
         <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
-          <p>Jak samostatné optické měření ověřuje chemické vysvětlení změny oceánu, ukazuje článek <Link href="/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie/#test-havaj">Proč klesá pH povrchového oceánu?</Link></p>
+          <p>Jak samostatné optické měření ověřuje chemické vysvětlení změny oceánu, ukazuje článek <a href="/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie/#test-havaj">Proč klesá pH povrchového oceánu?</a></p>
         </aside>
+        <p>Další vývoj pH mořské vody při různých emisích počítá projekce <a href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</a></p>
       </div>
     </article>
   );

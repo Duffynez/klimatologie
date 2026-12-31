@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
 
 type QuestionTileProps = {
@@ -27,7 +26,7 @@ export function QuestionTile({ title, summary, category, categoryId, href, id, c
       {href ? (
         localFragment
           ? <a className="mechanism-tile__content" href={href}>{content}</a>
-          : <Link className="mechanism-tile__content" href={href} prefetch={false}>{content}</Link>
+          : <a className="mechanism-tile__content" href={href}>{content}</a>
       ) : (
         <div className="mechanism-tile__content">{content}</div>
       )}

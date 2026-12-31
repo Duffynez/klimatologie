@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { czechPlural, prepareSearchIndex, searchSections, searchSite, type SearchEntry, type SearchResult } from "./siteSearch";
 import styles from "./SiteSearch.module.css";
@@ -41,10 +40,10 @@ function SectionLinks() {
   return (
     <nav className={styles.sections} aria-label="Sekce webu">
       {sections.map(({ href, title, text }) => (
-        <Link className={styles.sectionCard} href={href} key={href} prefetch={false}>
+        <a className={styles.sectionCard} href={href} key={href}>
           <strong>{title}</strong>
           <span>{text}</span>
-        </Link>
+        </a>
       ))}
     </nav>
   );
@@ -56,7 +55,7 @@ function ResultItem({ result }: { result: SearchResult }) {
   return (
     <li className={styles.result}>
       <h3>
-        <Link href={entry.u} prefetch={false}>{entry.t}</Link>
+        <a href={entry.u}>{entry.t}</a>
       </h3>
       <p className={styles.resultMeta}>
         {searchSections[entry.s].label}{entry.y === undefined ? "" : ", rok " + entry.y}
@@ -66,7 +65,7 @@ function ResultItem({ result }: { result: SearchResult }) {
         <ul className={styles.headings} aria-label={"Oddíly článku " + entry.t}>
           {headings.slice(0, shownHeadings).map(([anchor, text], index) => (
             <li key={anchor || index + text}>
-              <Link href={anchor ? entry.u + "#" + anchor : entry.u} prefetch={false}>{text}</Link>
+              <a href={anchor ? entry.u + "#" + anchor : entry.u}>{text}</a>
             </li>
           ))}
           {more > 0 && (
@@ -154,7 +153,7 @@ export function SiteSearch({ entries }: { entries: SearchEntry[] }) {
       {searching && (
         <p className={styles.sources}>
           Studie, autory a DOI najdete v knihovně zdrojů.{" "}
-          <Link href="/zdroje/" prefetch={false}>Hledat ve zdrojích</Link>
+          <a href="/zdroje/">Hledat ve zdrojích</a>
         </p>
       )}
 

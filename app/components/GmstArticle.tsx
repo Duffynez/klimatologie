@@ -1,4 +1,3 @@
-import Link from "next/link";
 import Image from "next/image";
 import { SourceLink } from "./SourceLink";
 
@@ -100,7 +99,7 @@ export function GmstArticle() {
           </SourceLink>
         </p>
         <p>
-          Jak změna odporu čidla poskytne teplotu a jak z opakovaných odečtů vznikne staniční údaj, vysvětluje <Link href="/metody/odporova-termometrie-a-termistory/#princip">odporová termometrie</Link>.
+          Jak změna odporu čidla poskytne teplotu a jak z opakovaných odečtů vznikne staniční údaj, vysvětluje <a href="/metody/odporova-termometrie-a-termistory/#princip">odporová termometrie</a>.
         </p>
 
         <p>
@@ -178,7 +177,7 @@ export function GmstArticle() {
         </figure>
 
         <p>
-          <Link href="/metody/pasivni-infracervena-radiometrie/#teplota-oceanu">Pasivní infračervená radiometrie</Link>{" "}
+          <a href="/metody/pasivni-infracervena-radiometrie/#teplota-oceanu">Pasivní infračervená radiometrie</a>{" "}
           umožňuje družicím mapovat teplotu velmi tenké vrstvy na samotném povrchu oceánu. Její princip,
           převod záření na teplotu a návaznost na družicové klimatické záznamy vysvětluje samostatný článek.{" "}
           <SourceLink id="DOI_10_1038_s41597_019_0236_x">Merchant a kol., 2019</SourceLink>
@@ -216,7 +215,7 @@ export function GmstArticle() {
           </SourceLink>{" "}
           Porovnávání dvojic stanic, určení místního posunu a zachování původních údajů
           podrobně vysvětluje metoda{" "}
-          <Link href="/metody/kontrola-kvality-a-homogenizace/#porovnani-stanic">kontrola kvality a homogenizace</Link>.
+          <a href="/metody/kontrola-kvality-a-homogenizace/#porovnani-stanic">kontrola kvality a homogenizace</a>.
         </p>
 
         <p>
@@ -268,7 +267,7 @@ export function GmstArticle() {
           přímo s plošnými vahami jednotlivých buněk. Hustota stanic ovlivní, jak dobře je oblast popsána, ale
           konečný příspěvek oblasti určuje její plocha, nikoli počet teploměrů.
           Výběr buněk, jejich váhy a výpočet ze skutečné mapy podrobně rozebírá metoda{" "}
-          <Link href="/metody/prostorove-zpracovani-a-plosne-prumery/#plosne-vazeni">prostorové zpracování a plošné průměry</Link>.
+          <a href="/metody/prostorove-zpracovani-a-plosne-prumery/#plosne-vazeni">prostorové zpracování a plošné průměry</a>.
         </p>
 
         <h3 id="nejistota">7. K výsledku se připojí nejistota</h3>
@@ -291,7 +290,7 @@ export function GmstArticle() {
         <p>
           Jak se jednotlivé příspěvky skládají a jak z rozptýlení realizací
           vzniká výsledný interval, vysvětluje metoda{" "}
-          <Link href="/metody/vycisleni-a-prenos-nejistoty/#klimaticke-zaznamy">vyčíslení a přenos nejistoty</Link>.
+          <a href="/metody/vycisleni-a-prenos-nejistoty/#klimaticke-zaznamy">vyčíslení a přenos nejistoty</a>.
           Na veřejných datech HadCRUT5 pro rok 2024 umožňuje zopakovat
           výpočet globální nejistoty krok za krokem.
         </p>
@@ -433,7 +432,7 @@ export function GmstArticle() {
           jedinou otázku: jak podobně vycházejí roční globální hodnoty po sjednocení referenčního období. Jak
           měření a fyzikální model vytvářejí souvislou rekonstrukci atmosféry,
           vysvětluje článek o{" "}
-          <Link href="/metody/asimilace-dat-a-reanalyzy/#era5">asimilaci dat a reanalýzách</Link>.
+          <a href="/metody/asimilace-dat-a-reanalyzy/#era5">asimilaci dat a reanalýzách</a>.
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
@@ -514,7 +513,7 @@ export function GmstArticle() {
           <Image className="article-figure__media" src="/data/pinatubo/temperatures.png" width={1760} height={1248} alt="Měsíční teplota povrchu a spodní stratosféry v letech 1988–1996. Po červnu 1991 se dolní stratosféra prudce otepluje, zatímco u povrchu přichází pokles později." unoptimized />
           <figcaption>Každý záznam je vztažen ke svému průměru 1988–1990. Graf neodečítá El Niño, sluneční cyklus ani dlouhodobý vývoj. Osy teplot mají různá měřítka. TLS představuje teplotu široké výškové vrstvy, nikoli jediného bodu. Čárkovaná čára označuje 15. červen 1991, den hlavní erupce Pinatuba. <SourceLink id="WEB_NASA_Data_GISS_GISS_Surface_Temperature_Analysis_GIST_4f73fdd3">(GISTEMP v4)</SourceLink>{" "}<SourceLink id="WEB_nsstc_uah_edu_Index_of_data_msu_9b9f4900">(UAH TLS v6.1)</SourceLink>. Vlastní graf z veřejných dat, CC BY 4.0.</figcaption>
         </figure>
-        <p>Pro kontrolu jsou dostupné <a href="/data/pinatubo/gistemp-input.csv">nezměněné vstupy GISTEMP</a>, <a href="/data/pinatubo/uah-tls-input.txt">vstupy UAH</a>, <a href="/data/pinatubo/temperatures.csv">vybrané měsíce a přepočet</a>, <a href="/data/pinatubo/provenance.json">původ dat</a> a <a href="/data/pinatubo/reproduce.py">skript pro zopakování grafu</a>. Výškový záznam rozebírá <Link href="/pozorovani/stratosfericke-ochlazovani/#pinatubo">pozorování teploty stratosféry</Link>.</p>
+        <p>Pro kontrolu jsou dostupné <a href="/data/pinatubo/gistemp-input.csv">nezměněné vstupy GISTEMP</a>, <a href="/data/pinatubo/uah-tls-input.txt">vstupy UAH</a>, <a href="/data/pinatubo/temperatures.csv">vybrané měsíce a přepočet</a>, <a href="/data/pinatubo/provenance.json">původ dat</a> a <a href="/data/pinatubo/reproduce.py">skript pro zopakování grafu</a>. Výškový záznam rozebírá <a href="/pozorovani/stratosfericke-ochlazovani/#pinatubo">pozorování teploty stratosféry</a>.</p>
 
         <h3 id="zpomaleni-2002-2012">Dočasné zpomalení a rozdíly mezi sezónami</h3>
         <p>
@@ -541,13 +540,13 @@ export function GmstArticle() {
         </div>
 
         <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
-          <p>Teplotní výkyv po roce 1991 a testování jeho příčiny vysvětluje článek <Link href="/mechanismy/sopecne-aerosoly/">Proč mohou velké sopečné erupce ochladit Zemi?</Link></p>
+          <p>Teplotní výkyv po roce 1991 a testování jeho příčiny vysvětluje článek <a href="/mechanismy/sopecne-aerosoly/">Proč mohou velké sopečné erupce ochladit Zemi?</a></p>
           <p className="eyebrow">Navazující vysvětlení</p>
-          <p>Vznik oceánských výkyvů, které se promítají i do atmosféry, vysvětluje mechanismus <Link href="/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/">El Niño a La Niña</Link>.</p>
-          <p>Proč přebytek energie vede k ohřívání Země a jak oteplení ovlivňuje její další vyzařování, vysvětluje článek <Link href="/mechanismy/energeticka-bilance-zeme/#nerovnovaha-a-teplota">Proč v klimatickém systému přibývá energie</Link>.</p>
-          <p>Proč se rychlost oteplování u povrchu mění, rozebírá <Link href="/mechanismy/energeticka-bilance-zeme/#prirozena-hypoteza">příběh přirozeného kolísání</Link>, včetně pokusu s teplotou rovníkového Pacifiku.</p>
-          <p>Další oteplení při různých emisích počítá projekce <Link href="/projekce/globalni-otepleni/">O kolik se může Země oteplit do poloviny a konce století?</Link> Evropě se věnuje projekce <Link href="/projekce/otepleni-evropy/">O kolik se může do konce století oteplit Evropa?</Link></p>
-          <p>Jak venkovní teplota určuje spotřebu energie v domácnostech, sleduje článek <Link href="/dusledky/vytapeni-a-chlazeni-domu/">Vytápění a chlazení domů</Link>.</p>
+          <p>Vznik oceánských výkyvů, které se promítají i do atmosféry, vysvětluje mechanismus <a href="/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/">El Niño a La Niña</a>.</p>
+          <p>Proč přebytek energie vede k ohřívání Země a jak oteplení ovlivňuje její další vyzařování, vysvětluje článek <a href="/mechanismy/energeticka-bilance-zeme/#nerovnovaha-a-teplota">Proč v klimatickém systému přibývá energie</a>.</p>
+          <p>Proč se rychlost oteplování u povrchu mění, rozebírá <a href="/mechanismy/energeticka-bilance-zeme/#prirozena-hypoteza">příběh přirozeného kolísání</a>, včetně pokusu s teplotou rovníkového Pacifiku.</p>
+          <p>Další oteplení při různých emisích počítá projekce <a href="/projekce/globalni-otepleni/">O kolik se může Země oteplit do poloviny a konce století?</a> Evropě se věnuje projekce <a href="/projekce/otepleni-evropy/">O kolik se může do konce století oteplit Evropa?</a></p>
+          <p>Jak venkovní teplota určuje spotřebu energie v domácnostech, sleduje článek <a href="/dusledky/vytapeni-a-chlazeni-domu/">Vytápění a chlazení domů</a>.</p>
         </aside>
 
         <h2 id="prameny">Prameny, data a licence</h2>

@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -29,12 +28,12 @@ export function AlbedoFeedbackArticle() {
     <p className="article-prose__intro">
       V letech 2000–2011 ubývalo v arktickém oceánu mořského ledu. Družice zároveň zaznamenaly, že se z této oblasti vrací do vesmíru méně slunečního záření.
       Z rozdílu mezi dopadajícím a odraženým zářením vyšlo, že oceán a atmosféra nad ním dohromady pohlcovaly více sluneční energie.
-      Pro <Link href="/pozorovani/ubytek-arktickeho-ledu/#odrazivost-arktidy">oceán severně od 60° severní šířky</Link> činil nárůst v průměru 4,2 wattu na metr čtvereční (W/m²). Jeden watt odpovídá jednomu joulu energie za sekundu.
+      Pro <a href="/pozorovani/ubytek-arktickeho-ledu/#odrazivost-arktidy">oceán severně od 60° severní šířky</a> činil nárůst v průměru 4,2 wattu na metr čtvereční (W/m²). Jeden watt odpovídá jednomu joulu energie za sekundu.
       <SourceLink id="DOI_10_1073_pnas_1318201111"> (Pistone a kol. 2014, obr. 1 a 4)</SourceLink>
     </p>
     <p>
       Podíl slunečního záření, který se odrazí, se nazývá <strong>albedo</strong>. Sníh s albedem 0,8 odráží 80 % záření, které na něj dopadá.
-      Při <Link href="/metody/mereni-radiacnich-toku/">měření nad sněhem</Link> můžeme zjistit odrazivost samotného povrchu. Družice zachytí navíc světlo odražené oblaky a rozptýlené vzduchem.
+      Při <a href="/metody/mereni-radiacnich-toku/">měření nad sněhem</a> můžeme zjistit odrazivost samotného povrchu. Družice zachytí navíc světlo odražené oblaky a rozptýlené vzduchem.
       Podílu dopadajícího záření, který se vrátí až do vesmíru, říkáme <strong>planetární albedo</strong>. Jak velkou část záření tedy po ústupu sněhu a ledu pohltí Země navíc?
     </p>
 
@@ -128,7 +127,7 @@ export function AlbedoFeedbackArticle() {
       <h4 className={styles.testHeading} id="test-druzice">Zkouška 3. Je změna odrazu patrná i nad atmosférou?</h4>
       <p>
         Oblaka odrážejí část slunečního světla ještě předtím, než dopadne na sníh nebo vodu. Ovlivňují také to, kolik světla odraženého povrchem projde zpět do vesmíru. Změna odrazu se proto nad oblaky obvykle projeví slaběji než přímo nad povrchem.
-        Mark Flanner a kolegové vyšli z <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#odrazivost-snehu-a-ledu">měsíčních map sněhu a mořského ledu</Link> z let 1979–2008. Pro každou změnu pokrývky počítali, jak se změní množství světla vracejícího se do vesmíru.
+        Mark Flanner a kolegové vyšli z <a href="/pozorovani/snehova-pokryvka-a-permafrost/#odrazivost-snehu-a-ledu">měsíčních map sněhu a mořského ledu</a> z let 1979–2008. Pro každou změnu pokrývky počítali, jak se změní množství světla vracejícího se do vesmíru.
         Přenos světla atmosférou s oblaky popsali čtyřmi způsoby. Dva vycházely z klimatických modelů a dva z družicových údajů o oblacích. Další dva výpočty pro oblohu bez oblaků zde neukazujeme.
         <SourceLink id="DOI_10_1038_ngeo1062"> (Flanner a kol. 2011, tab. 2)</SourceLink>
       </p>
@@ -178,7 +177,7 @@ export function AlbedoFeedbackArticle() {
       <p>
         Donald Perovich a kolegové v létě 2008 u sedmi arktických bójí porovnali odhad energie pohlcené okolní otevřenou vodou s táním zespodu a odhad energie pohlcené ledem s táním shora.
         Těsný vztah vyšel jen mezi ohřevem vody a táním na spodní straně ker, právě tam, kde se voda ledu dotýká. Tání shora souviselo s energií pohlcenou v ledu jen slabě.
-        Podrobnosti ukazuje <Link href="/mechanismy/vznik-tani-a-pohyb-morskeho-ledu/#test-boje">porovnání tání u jednotlivých bójí</Link>.
+        Podrobnosti ukazuje <a href="/mechanismy/vznik-tani-a-pohyb-morskeho-ledu/#test-boje">porovnání tání u jednotlivých bójí</a>.
         <SourceLink id="DOI_10_3189_172756411795931714"> (Perovich a kol. 2011, obr. 3)</SourceLink>
       </p>
 

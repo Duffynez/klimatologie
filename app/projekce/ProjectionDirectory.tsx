@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { PageLead } from "../components/PageLead";
 import { TopicCatalog } from "../components/TopicCatalog";
 import { projectionCategories, projectionScopes, projections, scopeByArea, type ProjectionScope } from "../data/projections";
@@ -17,11 +16,11 @@ export function ProjectionDirectory({ scope }: { scope?: ProjectionScope }) {
     <div className="page-shell">
       <PageLead eyebrow="Projekce" title="Jak se může změnit klima?" />
       <nav className="mechanism-catalog__nav projection-scope-nav" aria-label="Projekce podle území">
-        <Link className="text-link" href="/projekce/" aria-current={scope === undefined ? "page" : undefined}>Všechna území</Link>
+        <a className="text-link" href="/projekce/" aria-current={scope === undefined ? "page" : undefined}>Všechna území</a>
         {projectionScopes.map(({ slug, label }) => (
-          <Link className="text-link" href={`/projekce/uzemi/${slug}/`} aria-current={scope === slug ? "page" : undefined} key={slug}>
+          <a className="text-link" href={`/projekce/uzemi/${slug}/`} aria-current={scope === slug ? "page" : undefined} key={slug}>
             {label}
-          </Link>
+          </a>
         ))}
       </nav>
       <TopicCatalog

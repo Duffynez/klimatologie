@@ -22,6 +22,7 @@ const notArticles = new Map([
 // Po přidání dalších odkazů číslo zvyšte, při poklesu odkaz vraťte.
 const minimum = {
   "pozorovani → projekce": 11,
+  "metody → projekce": 14,
   "mechanismy → projekce": 14,
   "projekce → dusledky": 13,
   "dusledky → projekce": 14,

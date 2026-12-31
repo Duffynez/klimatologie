@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -39,7 +38,7 @@ export function LidarArticle() {
           v metrech za sekundu. Ve vzduchu je přibližně 300 milionů metrů za sekundu.
           Dělíme dvěma, protože světlo urazilo cestu k rozptylujícímu místu i zpět.
           Přesný výpočet započítává zpomalení světla v atmosféře. Stejný princip
-          času letu používá také <Link href="/metody/aktivni-radarove-mereni/">radar</Link>,
+          času letu používá také <a href="/metody/aktivni-radarove-mereni/">radar</a>,
           který vysílá rádiové vlny.{" "}
           <SourceLink id="WEB_GEDI_Geolocation_ATBD_2019">(Luthcke a kol. 2019, oddíly 2 a 4)</SourceLink>
         </p>
@@ -295,7 +294,7 @@ export function LidarArticle() {
           vlnovou délku. Přijímač může oddělit návraty charakteristické pro
           vodní páru a pro dusík. Jejich poměr po kalibraci a započtení průchodu
           atmosférou poskytne výškový profil vodní páry. Tím lidar doplňuje
-          postupy popsané v článku o <Link href="/pozorovani/narust-vlhkosti/#ramanuv-lidar">vlhkosti atmosféry</Link>.
+          postupy popsané v článku o <a href="/pozorovani/narust-vlhkosti/#ramanuv-lidar">vlhkosti atmosféry</a>.
           Davidová a kolegové například zkoumali kalibraci a stabilitu
           pozemního přístroje Rameau.{" "}
           <SourceLink id="DOI_10_5194_amt_10_2745_2017">(Davidová a kol. 2017)</SourceLink>

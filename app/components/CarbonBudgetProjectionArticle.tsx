@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
@@ -192,7 +191,7 @@ export function CarbonBudgetProjectionArticle() {
         <p>
           Teplota Země mezitím stoupla. V letech 2016–2025 byla v průměru o 1,26 °C vyšší než v letech 1850–1900,
           pravděpodobné rozpětí je 1,13 až 1,36 °C. Jak se z tisíců teploměrů na pevnině a v oceánu skládá jedno číslo,
-          popisuje <Link className="text-link" href="/pozorovani/gmst/#globalni-vypocet">článek o globální teplotě</Link>.{" "}
+          popisuje <a className="text-link" href="/pozorovani/gmst/#globalni-vypocet">článek o globální teplotě</a>.{" "}
           <SourceLink id={forster}>(Forster a kol. 2026, oddíl 7, tabulka 6)</SourceLink>
         </p>
         <p>
@@ -216,7 +215,7 @@ export function CarbonBudgetProjectionArticle() {
           a jen málo na tom, jak byly emise rozložené v čase.{" "}
           <SourceLink id={allen}>(Allen a kol. 2009)</SourceLink> Kudy se uhlík mezi ovzduším, souší a oceánem
           pohybuje, vykládá{" "}
-          <Link className="text-link" href="/mechanismy/puvod-rustu-atmosferickeho-co2/#mechanismus">článek o původu růstu CO₂</Link>.
+          <a className="text-link" href="/mechanismy/puvod-rustu-atmosferickeho-co2/#mechanismus">článek o původu růstu CO₂</a>.
         </p>
         <p>
           Vztah je přibližně přímá úměra. Na každých 1 000 miliard tun CO₂ připadá podle nejlepšího odhadu 0,45 °C oteplení.
@@ -241,7 +240,7 @@ export function CarbonBudgetProjectionArticle() {
           pohybovaly mezi −0,36 a +0,29 °C. Oceán se sice dál prohřívá, ale zároveň pohlcuje CO₂ ze vzduchu
           a oba vlivy se přibližně vyruší.{" "}
           <SourceLink id={macDougall}>(MacDougall a kol. 2020)</SourceLink> Podrobněji se tomu věnuje{" "}
-          <Link className="text-link" href="/projekce/teplota-po-zastaveni-emisi-co2/">projekce teploty po zastavení emisí</Link>.
+          <a className="text-link" href="/projekce/teplota-po-zastaveni-emisi-co2/">projekce teploty po zastavení emisí</a>.
         </p>
         <p>
           Teplotu mění i další látky. Metan a oxid dusný otepluje podobně jako CO₂. Drobné částice síranů, které
@@ -249,7 +248,7 @@ export function CarbonBudgetProjectionArticle() {
           čistí, jejich chladivý účinek slábne a část skrytého oteplení se projeví. Rozpočet pro CO₂ proto nelze určit bez předpokladu
           o těchto látkách.{" "}
           <SourceLink id={rogeljLamboll}>(Rogelj a Lamboll 2024)</SourceLink> Jak částice působí na oblaka, popisuje{" "}
-          <Link className="text-link" href="/mechanismy/prumyslove-aerosoly-a-oblaka/#klimaticky-ucinek">článek o průmyslových aerosolech</Link>.
+          <a className="text-link" href="/mechanismy/prumyslove-aerosoly-a-oblaka/#klimaticky-ucinek">článek o průmyslových aerosolech</a>.
         </p>
 
         <h2 id="vypocet">Jak se zbývající rozpočet počítá</h2>
@@ -469,8 +468,8 @@ export function CarbonBudgetProjectionArticle() {
           Záporné číslo je výsledkem zvoleného pravidla, nikoli měřením. Říká, že Česko už při tomto dělení vypustilo víc,
           než na ně připadalo. Volba roku 1990 je podle samotných autorů hodnotový úsudek a dřívější začátek by dluh zvětšil. Co celosvětové oteplení o 1,5 nebo
           2 °C znamená pro počasí ve střední Evropě, ukazují projekce{" "}
-          <Link className="text-link" href="/projekce/cetnost-mimoradne-horkych-dnu/">mimořádně horkých dnů</Link> a{" "}
-          <Link className="text-link" href="/projekce/nejdestivejsi-den/">nejdeštivějšího dne roku</Link>.{" "}
+          <a className="text-link" href="/projekce/cetnost-mimoradne-horkych-dnu/">mimořádně horkých dnů</a> a{" "}
+          <a className="text-link" href="/projekce/nejdestivejsi-den/">nejdeštivějšího dne roku</a>.{" "}
           <SourceLink id={weber}>(Weber, Brunner a Knutti 2026, diskuse)</SourceLink>
         </p>
 
@@ -481,7 +480,7 @@ export function CarbonBudgetProjectionArticle() {
           Za roky 1950–2025 přímka vysvětluje 92 % rozdílů mezi jednotlivými roky. Zbytek tvoří přirozené kolísání
           a vliv jiných látek. Souběh dvou rostoucích veličin sám příčinu neprokazuje. Tu dokládají měření toku energie,
           která vykládá{" "}
-          <Link className="text-link" href="/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni-princip">článek o energetické bilanci Země</Link>.{" "}
+          <a className="text-link" href="/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni-princip">článek o energetické bilanci Země</a>.{" "}
           <SourceLink id={forsterData}>(Forster a kol. 2026, datový soubor teplot)</SourceLink>{" "}
           <SourceLink id={ownData}>(vlastní výpočet ze 76 ročních hodnot)</SourceLink>
         </p>
@@ -629,7 +628,7 @@ export function CarbonBudgetProjectionArticle() {
             v modelové studii zvýšilo sklon TCRE asi o 4 %. Náhlé rozpady půdy, požáry a vysychání rašelin většina výpočtů neobsahuje.{" "}
             <SourceLink id={steinert}>(Steinert a Sanderson 2025)</SourceLink>{" "}
             <SourceLink id={schleussner}>(Schleussner a kol. 2024)</SourceLink> Podrobnosti uvádí{" "}
-            <Link className="text-link" href="/projekce/permafrost-a-uhlik/">projekce uhlíku z permafrostu</Link>.
+            <a className="text-link" href="/projekce/permafrost-a-uhlik/">projekce uhlíku z permafrostu</a>.
           </p>
           <p>
             <strong>Dosavadní emise.</strong> Zpráva IPCC z roku 2021 uváděla za roky 1850–2019 emise 2 390 miliard

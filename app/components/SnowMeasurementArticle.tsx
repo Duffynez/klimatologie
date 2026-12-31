@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/snow-measurements/example.json";
@@ -240,9 +239,9 @@ export function SnowMeasurementArticle() {
           Společné záznamy výšky a vodní hodnoty ukazují, jak se mění sněhová
           zásoba a jak se pokrývka zhutňuje. Změna zásoby mezi návštěvami je
           výsledkem sněžení, tání a odtoku vody, výparu i přenosu sněhu větrem.
-          Měření proto navazuje na <Link href="/metody/srazkomery-a-disdrometry/">srážkoměry
-          a disdrometry</Link>. Dlouhodobé výsledky shrnuje článek
-          o <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#vodni-hodnota">sněhové pokrývce a permafrostu</Link>.{" "}
+          Měření proto navazuje na <a href="/metody/srazkomery-a-disdrometry/">srážkoměry
+          a disdrometry</a>. Dlouhodobé výsledky shrnuje článek
+          o <a href="/pozorovani/snehova-pokryvka-a-permafrost/#vodni-hodnota">sněhové pokrývce a permafrostu</a>.{" "}
           <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, kapitola 2 a oddíl 3.6.1)</SourceLink>
         </p>
         <p>
@@ -253,22 +252,22 @@ export function SnowMeasurementArticle() {
           Sněhoměrné trasy poskytují přímá měření SWE, s nimiž se odhady porovnávají.
           Ze soustavných rozdílů se určují opravy nadhodnocení či podhodnocení.
           Terénní hodnoty současně slouží k vyhodnocení shody výsledného produktu
-          s měřením. Družicový princip vysvětluje <Link href="/metody/pasivni-mikrovlnna-radiometrie/">pasivní
-          mikrovlnná radiometrie</Link>.
+          s měřením. Družicový princip vysvětluje <a href="/metody/pasivni-mikrovlnna-radiometrie/">pasivní
+          mikrovlnná radiometrie</a>.
         </p>
         <p>
-          Na <Link href="/pozorovani/ubytek-arktickeho-ledu/#tloustka">arktickém mořském ledu</Link>{" "}
+          Na <a href="/pozorovani/ubytek-arktickeho-ledu/#tloustka">arktickém mořském ledu</a>{" "}
           sněhový profil určuje, jaká hmotnost led zatěžuje. Tento údaj pomáhá
           vykládat družicová měření jeho výšky.{" "}
           <SourceLink id="DOI_10_1002_grl_50193">(Laxon a kol. 2013)</SourceLink>{" "}
-          Na <Link href="/pozorovani/ustup-ledovcu/#terenni-bilance">horských
-          ledovcích</Link> se výška zimního sněhu pomocí hustoty převádí na
-          přírůstek hmotnosti. Na něj navazuje <Link href="/metody/terenni-mereni-bilance-ledovcu/">terénní
-          měření bilance ledovců</Link>, které zahrnuje i úbytek sněhu a ledu během roku.{" "}
+          Na <a href="/pozorovani/ustup-ledovcu/#terenni-bilance">horských
+          ledovcích</a> se výška zimního sněhu pomocí hustoty převádí na
+          přírůstek hmotnosti. Na něj navazuje <a href="/metody/terenni-mereni-bilance-ledovcu/">terénní
+          měření bilance ledovců</a>, které zahrnuje i úbytek sněhu a ledu během roku.{" "}
           <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, kapitola 3)</SourceLink>
         </p>
         <p>
-          Na <Link href="/pozorovani/nestabilita-prikrovu/#vyska">ledovcových příkrovech</Link>{" "}
+          Na <a href="/pozorovani/nestabilita-prikrovu/#vyska">ledovcových příkrovech</a>{" "}
           se sníh postupně zhutňuje do firnu. Firn je starší zrnitý materiál,
           mezistupeň mezi sněhem a kompaktním ledem.{" "}
           <SourceLink id="2009_Fierz_Snow_Classification">(Klasifikace sněhu, příloha E)</SourceLink>{" "}
@@ -575,9 +574,10 @@ export function SnowMeasurementArticle() {
           </p>
         </div>
         <p>
-          <Link href="/mechanismy/vznik-a-zanik-snehove-pokryvky-na-sousi/">Proč se mění množství sněhu a délka sněhové sezóny?</Link>{" "}
+          <a href="/mechanismy/vznik-a-zanik-snehove-pokryvky-na-sousi/">Proč se mění množství sněhu a délka sněhové sezóny?</a>{" "}
           Navazující článek používá měření vodní hodnoty k rozlišení vlivu srážek a tání.
         </p>
+        <p>Jak se může měnit délka sněhové sezóny, počítá projekce <a href="/projekce/snih-v-ceskych-horach/">O kolik se může zkrátit sněhová sezona v horách?</a></p>
       </div>
     </article>
   );

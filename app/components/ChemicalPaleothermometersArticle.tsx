@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -77,11 +76,11 @@ export function ChemicalPaleothermometersArticle() {
           {" "}
           <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(Fujine a kol. 2003, odběr vzorků)</SourceLink>{" "}
           Samotné získání jádra podrobně popisuje článek o{" "}
-          <Link href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentárních jádrech a stratigrafii</Link>.
+          <a href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentárních jádrech a stratigrafii</a>.
         </p>
         <p>
           Hloubku vzorku potřebujeme spojit také s jeho stářím. K tomu slouží
-          samostatné <Link href="/metody/radiometricke-a-expozicni-datovani/">radiometrické datování</Link>: například radiouhlíkové stáří schránek
+          samostatné <a href="/metody/radiometricke-a-expozicni-datovani/">radiometrické datování</a>: například radiouhlíkové stáří schránek
           v mladších usazeninách nebo rozpoznání vrstev se známým stářím.
           Tato datovaná místa umožní sestavit vztah mezi hloubkou a časem
           a přiřadit stáří i mezilehlým vzorkům. Chemický rozbor určí teplotu,
@@ -131,7 +130,7 @@ export function ChemicalPaleothermometersArticle() {
         </p>
         <p>
           Princip rozdělení směsi a vzniku signálu rozvádí také článek o{" "}
-          <Link href="/metody/plynova-chromatografie/">plynové chromatografii</Link>.
+          <a href="/metody/plynova-chromatografie/">plynové chromatografii</a>.
           Zde již máme dva údaje ze stejného vzorku: množství C₃₇:₂
           a množství C₃₇:₃. Dalším krokem je vyjádřit, jak velký díl jejich
           součtu připadá na první z nich.
@@ -264,7 +263,7 @@ export function ChemicalPaleothermometersArticle() {
           Hořčík ve schránce lze navíc spojit s rozborem jejích izotopů kyslíku.
           Vlastní teplotní odhad z Mg/Ca pomáhá při vyhodnocení izotopů určit
           i složení někdejší mořské vody. Tuto návaznost vysvětluje článek o{" "}
-          <Link href="/metody/izotopova-paleotermometrie/">izotopové paleotermometrii</Link>.{" "}
+          <a href="/metody/izotopova-paleotermometrie/">izotopové paleotermometrii</a>.{" "}
           <SourceLink id="DOI_10_1029_2002PA000846">(Anand a kol. 2003, společné využití obou měření)</SourceLink>
         </p>
 

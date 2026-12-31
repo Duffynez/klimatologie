@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { PageLead } from "../components/PageLead";
 import { QuestionTile } from "../components/QuestionTile";
 import { SourceLink } from "../components/SourceLink";
@@ -40,11 +39,11 @@ function TopicDetail({ topic }: { topic: ConsequenceTopic }) {
       <dl className={styles.related}>
         <div>
           <dt>Pozorování</dt>
-          <dd><Link className="text-link" href={topic.observation.href}>{topic.observation.label}</Link></dd>
+          <dd><a className="text-link" href={topic.observation.href}>{topic.observation.label}</a></dd>
         </div>
         <div>
           <dt>Mechanismus</dt>
-          <dd><Link className="text-link" href={topic.mechanism.href}>{topic.mechanism.label}</Link></dd>
+          <dd><a className="text-link" href={topic.mechanism.href}>{topic.mechanism.label}</a></dd>
         </div>
       </dl>
     </article>

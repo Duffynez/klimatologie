@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import data from "../../public/media/projekce/permafrost-a-uhlik/data.json";
 import { SourceLink } from "./SourceLink";
@@ -203,8 +202,8 @@ export function PermafrostCarbonProjectionArticle() {
         <p>
           Zmrzlá půda se už otepluje. Ve vrtech po celém světě stoupla její teplota mezi lety 2007 a 2016
           v průměru o 0,29 ± 0,12 °C. Měření popisuje oddíl
-          o <Link className="text-link" href={`${observation}#teplota-permafrostu`}>teplotě permafrostu ve
-          vrtech</Link>. Na více než polovině sledovaných míst v Arktidě se od roku 2000 průkazně prohlubuje také
+          o <a className="text-link" href={`${observation}#teplota-permafrostu`}>teplotě permafrostu ve
+          vrtech</a>. Na více než polovině sledovaných míst v Arktidě se od roku 2000 průkazně prohlubuje také
           aktivní vrstva. <SourceLink id={biskaborn}>(Biskaborn a kol. 2019, abstrakt)</SourceLink> <SourceLink id={streletskiy}>(Streletskiy a kol. 2026)</SourceLink>
         </p>
         <p>
@@ -217,8 +216,8 @@ export function PermafrostCarbonProjectionArticle() {
           Teplejší vzduch předává půdě během roku víc tepla. Léto rozmrazí silnější vrstvu a hranice permafrostu
           klesá. Na okrajích dnešního rozšíření může permafrost zmizet celý. Jak teplo postupuje do hloubky a proč
           tání ledu v půdě tento postup zpomaluje, vysvětluje
-          článek o <Link className="text-link" href={`${mechanism}#jak-mechanismus-funguje`}>přenosu tepla do
-          půdy a tání permafrostu</Link>.
+          článek o <a className="text-link" href={`${mechanism}#jak-mechanismus-funguje`}>přenosu tepla do
+          půdy a tání permafrostu</a>.
         </p>
         <p>
           Jakmile zbytky rostlin rozmrznou, začnou je rozkládat mikroorganismy. Kde má půda dost kyslíku,
@@ -244,8 +243,8 @@ export function PermafrostCarbonProjectionArticle() {
           Zadání tvoří scénáře emisí RCP (Representative Concentration Pathways, reprezentativní vývoje koncentrací). Nízké
           emise (RCP2.6) počítají s rychlým omezením emisí, střední emise (RCP4.5) s jejich poklesem od poloviny
           století a velmi vysoké emise (RCP8.5) s růstem do roku 2100. Novější práce používají scénáře SSP. Co
-          jednotlivé scénáře předpokládají, popisuje <Link className="text-link" href="/projekce/globalni-otepleni/#vypocet">projekce
-          globálního oteplení</Link>. <SourceLink id={schneider}>(Schneider von Deimling a kol. 2015, oddíl 3.1)</SourceLink>
+          jednotlivé scénáře předpokládají, popisuje <a className="text-link" href="/projekce/globalni-otepleni/#vypocet">projekce
+          globálního oteplení</a>. <SourceLink id={schneider}>(Schneider von Deimling a kol. 2015, oddíl 3.1)</SourceLink>
         </p>
         <p>
           Hlavní výsledek pochází ze zjednodušeného modelu, který popisuje půdu severu několika typy a severojižními
@@ -459,12 +458,12 @@ export function PermafrostCarbonProjectionArticle() {
         <p>
           Na Česko permafrost působí přes celou Zemi. CO₂ se v ovzduší promíchá, a tak se dodatečné oteplení
           z Arktidy projeví i tady. V porovnání s oteplením, které způsobí přímo lidské emise, je malé. Celkový vývoj teploty
-          ukazuje <Link className="text-link" href="/projekce/globalni-otepleni/">projekce globálního oteplení</Link>. <SourceLink id={schneider}>(Schneider von Deimling a kol. 2015, tabulka 2)</SourceLink>
+          ukazuje <a className="text-link" href="/projekce/globalni-otepleni/">projekce globálního oteplení</a>. <SourceLink id={schneider}>(Schneider von Deimling a kol. 2015, tabulka 2)</SourceLink>
         </p>
 
         <p>
           Jak rozmrzání půdy poškozuje domy, silnice a potrubí, ukazuje mezi důsledky článek{" "}
-          <Link className="text-link" href="/dusledky/permafrost-a-stavby/">Stavby na rozmrzající půdě</Link>. Tento článek zůstává u uhlíku.
+          <a className="text-link" href="/dusledky/permafrost-a-stavby/">Stavby na rozmrzající půdě</a>. Tento článek zůstává u uhlíku.
         </p>
 
         <h2 id="srovnani-s-merenim">Modely v zimě počítají menší únik, než ukazují měření</h2>

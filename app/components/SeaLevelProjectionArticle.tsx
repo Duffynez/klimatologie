@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import data from "../../public/media/projekce/vzestup-hladiny/data.json";
 import { SourceLink } from "./SourceLink";
@@ -201,8 +200,8 @@ export function SeaLevelProjectionArticle() {
           se odvozovala z pobřežních stanic, které zapisují výšku vody vůči pevnině. Od roku 1993 ji měří
           také družice, které radarem zjišťují vzdálenost ke hladině téměř nad celým oceánem. Jak se z obou druhů
           měření stane jeden záznam, vysvětluje článek
-          o <Link className="text-link" href={`${observation}#druzicova-mereni`}>měření hladiny
-          moře</Link>. <SourceLink id={forster}>(Forster a kol. 2026, oddíl 12)</SourceLink>
+          o <a className="text-link" href={`${observation}#druzicova-mereni`}>měření hladiny
+          moře</a>. <SourceLink id={forster}>(Forster a kol. 2026, oddíl 12)</SourceLink>
         </p>
         <p>
           Mezi roky 1901 a 2025 hladina stoupla o 23 cm, s nejistotou od 18 do 28 cm. V průměru za celé
@@ -226,8 +225,8 @@ export function SeaLevelProjectionArticle() {
           Hladina stoupá ze dvou příčin. Teplejší voda zabírá větší objem, takže oceán roste, i když do něj
           žádná voda nepřiteče. Druhou příčinou je voda z ledovců a ledových příkrovů, která dříve ležela na
           pevnině. Plovoucí led na moři se nepočítá, protože svou váhou vodu už vytlačuje. Oba děje podrobně
-          vykládá článek o <Link className="text-link" href={`${mechanism}#mechanismus`}>bilanci světové hladiny
-          moře</Link>. <SourceLink id={frederikse}>(Frederikse a kol. 2020, abstrakt)</SourceLink>
+          vykládá článek o <a className="text-link" href={`${mechanism}#mechanismus`}>bilanci světové hladiny
+          moře</a>. <SourceLink id={frederikse}>(Frederikse a kol. 2020, abstrakt)</SourceLink>
         </p>
         <p>
           Obě příčiny lze měřit odděleně a jejich součet porovnat se samotnou hladinou. V letech 1993 až 2018
@@ -263,8 +262,8 @@ export function SeaLevelProjectionArticle() {
           (SSP2-4.5) se do poloviny století drží přibližně na dnešní úrovni a potom klesají. Velmi vysoké emise
           počítají s dalším růstem spotřeby uhlí, ropy a plynu. Scénáře jsou předpoklady a jejich autoři
           jim nepřisuzují pravděpodobnost. Podrobněji je představuje
-          projekce <Link className="text-link" href="/projekce/globalni-otepleni/#vypocet">globálního
-          oteplení</Link>. <SourceLink id={scenarios}>(O’Neill a kol. 2016, oddíly 2 a 3)</SourceLink>
+          projekce <a className="text-link" href="/projekce/globalni-otepleni/#vypocet">globálního
+          oteplení</a>. <SourceLink id={scenarios}>(O’Neill a kol. 2016, oddíly 2 a 3)</SourceLink>
         </p>
         <p>
           Nejprve se z emisí spočítá teplota Země a teplo uložené v oceánu. Slouží k tomu jednoduchý klimatický
@@ -377,8 +376,8 @@ export function SeaLevelProjectionArticle() {
           Horské ledovce mají příspěvek shora omezený. Při velmi vysokých emisích se střední odhad 31 cm téměř
           dotýká horní meze, protože ledovcům mimo oba příkrovy v té době dochází led. Na všech je ho
           podle zadání výpočtu tolik, že by hladinu zvedl asi o 32 cm. Kolik ledu z nich zmizí při různém oteplení,
-          rozvádí projekce <Link className="text-link" href="/projekce/hmotnost-svetovych-ledovcu/">hmotnosti
-          světových ledovců</Link>. <SourceLink id={palmer}>(Palmer a kol. 2020, oddíl 3.1)</SourceLink> <SourceLink id={garner}>(Garner a kol. 2021)</SourceLink>
+          rozvádí projekce <a className="text-link" href="/projekce/hmotnost-svetovych-ledovcu/">hmotnosti
+          světových ledovců</a>. <SourceLink id={palmer}>(Palmer a kol. 2020, oddíl 3.1)</SourceLink> <SourceLink id={garner}>(Garner a kol. 2021)</SourceLink>
         </p>
         <p>
           Antarktida se chová jinak než ostatní složky. Její střední odhad se mezi scénáři téměř nemění, protože
@@ -393,8 +392,8 @@ export function SeaLevelProjectionArticle() {
           ledových útesů. Když se rozpadne plovoucí ledová deska, zůstane na okraji pevninského ledu vysoká stěna.
           Podle jednoho z modelů se taková stěna neudrží, láme se vlastní vahou a příkrov ustupuje mnohem
           rychleji. Děj vysvětluje
-          projekce <Link className="text-link" href={`${iceSheets}#rychlejsi-rozpad`}>ledových
-          příkrovů</Link>. <SourceLink id={deconto}>(DeConto a kol. 2021, abstrakt)</SourceLink>
+          projekce <a className="text-link" href={`${iceSheets}#rychlejsi-rozpad`}>ledových
+          příkrovů</a>. <SourceLink id={deconto}>(DeConto a kol. 2021, abstrakt)</SourceLink>
         </p>
         <p>
           FACTS umí spočítat hladinu i s takovým modelem Antarktidy, a také s odhady, které pro oba příkrovy
@@ -459,8 +458,8 @@ export function SeaLevelProjectionArticle() {
           příkrov svou hmotností přitahuje okolní moře. Když led ubude, přitažlivost zeslábne a voda se přesune
           dál. Tající Grónsko proto zvedá hladinu u evropských břehů méně než ve vzdálenějších oceánech.
           Celý děj popisuje
-          oddíl <Link className="text-link" href={`${mechanism}#mistni-hladina`}>o místní
-          hladině</Link>. <SourceLink id={mitrovica}>(Mitrovica a kol. 2018, abstrakt)</SourceLink> <SourceLink id={larour}>(Larour a kol. 2017, abstrakt)</SourceLink>
+          oddíl <a className="text-link" href={`${mechanism}#mistni-hladina`}>o místní
+          hladině</a>. <SourceLink id={mitrovica}>(Mitrovica a kol. 2018, abstrakt)</SourceLink> <SourceLink id={larour}>(Larour a kol. 2017, abstrakt)</SourceLink>
         </p>
         <Figure id="graf-pristavy" file="pristavy" height={620}
           alt="Vzestup hladiny do roku 2150 při nízkých, středních a velmi vysokých emisích: Cuxhaven 72, 99 a 137 cm, Hoek van Holland 75, 101 a 139 cm, Świnoujście 61, 90 a 129 cm, Terst 58, 77 a 113 cm, Stockholm −12, 16 a 54 cm. Světový průměr je 68, 93 a 133 cm.">
@@ -480,7 +479,7 @@ export function SeaLevelProjectionArticle() {
 
         <p>
           Co vyšší hladina znamená pro pobřežní města při vysokém přílivu, sleduje mezi důsledky článek{" "}
-          <Link className="text-link" href="/dusledky/priliv-v-pobreznich-ulicich/">Příliv v pobřežních ulicích</Link>. Tento článek zůstává u výšky hladiny.
+          <a className="text-link" href="/dusledky/priliv-v-pobreznich-ulicich/">Příliv v pobřežních ulicích</a>. Tento článek zůstává u výšky hladiny.
         </p>
 
         <h2 id="srovnani-s-merenim">Dosavadní projekce se s měřením shodly, nejstarší ale podcenila úbytek ledu</h2>

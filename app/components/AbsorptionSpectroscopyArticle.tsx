@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -263,8 +262,8 @@ export function AbsorptionSpectroscopyArticle() {
           a sezónní proměnlivost i dlouhodobý růst CO₂. <SourceLink id="WEB_NOAA_Carbon_Cycle_Greenhouse_Gases_NOAA_Global_Monito_66691a03">NOAA
           popisuje měření na Mauna Loa</SourceLink> včetně přechodu na CRDS v dubnu 2019,
           výběru vzduchu málo ovlivněného místními zdroji a veřejných hodinových až měsíčních dat.
-          Na samotné <Link href="/pozorovani/atmosfericka-koncentrace-co2/#stanicni-mereni">pozorování změn
-          atmosférického CO₂</Link> navazuje samostatný článek.
+          Na samotné <a href="/pozorovani/atmosfericka-koncentrace-co2/#stanicni-mereni">pozorování změn
+          atmosférického CO₂</a> navazuje samostatný článek.
         </p>
         <p>
           Při měření z letadla vzniká záznam podél letové dráhy a v různých výškách.
@@ -293,14 +292,14 @@ export function AbsorptionSpectroscopyArticle() {
           CRDS místo toho vyhodnocuje dobu slábnutí světla v dutině.{" "}
           <SourceLink id="WEB_NIST_Greenhouse_Gas_Measurement">NIST</SourceLink> porovnává
           tato optická měření s dalšími způsoby sledování plynů. U{" "}
-          <Link href="/metody/plynova-chromatografie/">plynové chromatografie</Link> se
+          <a href="/metody/plynova-chromatografie/">plynové chromatografie</a> se
           složky směsi nejprve fyzicky oddělí. Spektroskopie je rozlišuje podle absorpčního spektra.
         </p>
 
         <h3 id="co2-v-morske-vode">CO₂ v rovnováze s mořskou vodou</h3>
         <p>
           Infračervený analyzátor se používá také při
-          <Link href="/pozorovani/acidifikace-oceanu/#mereni-co2"> měření CO₂ v povrchovém oceánu</Link>.
+          <a href="/pozorovani/acidifikace-oceanu/#mereni-co2"> měření CO₂ v povrchovém oceánu</a>.
           Loď čerpá vodu do vyrovnávací nádoby, kde si voda a obíhající vzduch
           vyměňují CO₂, až se přiblíží rovnováze. Analyzátor typu NDIR změří
           podíl CO₂ v tomto vzduchu podle zeslabení infračerveného záření.
@@ -326,7 +325,7 @@ export function AbsorptionSpectroscopyArticle() {
         <p>
           Výsledná veličina XCO₂ vyjadřuje podíl CO₂ průměrovaný přes sloupec
           suchého vzduchu. Její vztah ke staničním měřením vysvětluje
-          <Link href="/pozorovani/atmosfericka-koncentrace-co2/#druzicova-mereni"> pozorování atmosférického CO₂</Link>.
+          <a href="/pozorovani/atmosfericka-koncentrace-co2/#druzicova-mereni"> pozorování atmosférického CO₂</a>.
           Staniční přístroj zachycuje vzduch nasátý v místě odběru,
           zatímco družicový údaj popisuje průměrný molární zlomek CO₂ v pozorovaném sloupci vzduchu.{" "}
           <SourceLink id="DOI_10_5194_amt_10_549_2017">(význam družicového XCO₂)</SourceLink>
@@ -478,12 +477,13 @@ export function AbsorptionSpectroscopyArticle() {
         <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
           <p>
             <strong>Navazující vysvětlení:</strong>{" "}
-            <Link href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/#jadra-a-okraje">Proč další CO₂ mění tepelné záření Země</Link>
+            <a href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/#jadra-a-okraje">Proč další CO₂ mění tepelné záření Země</a>
             {" "}ukazuje, jak naměřené absorpční vlastnosti souvisejí s přenosem
             energie v atmosféře a proč silné pohlcování části spektra účinek nezastaví.
           </p>
-          <p>Laboratorní měření pohlcování ozonu využívá také vysvětlení <Link href="/mechanismy/zmeny-ozonu-ve-stratosfere/#pohlcovani-a-teplo">jarního ochlazení stratosféry nad Antarktidou</Link>.</p>
+          <p>Laboratorní měření pohlcování ozonu využívá také vysvětlení <a href="/mechanismy/zmeny-ozonu-ve-stratosfere/#pohlcovani-a-teplo">jarního ochlazení stratosféry nad Antarktidou</a>.</p>
         </aside>
+        <p>Jak se může podíl CO₂ ve vzduchu vyvíjet při různých emisích, počítá projekce <a href="/projekce/podil-co2-v-atmosfere/">Jaká část vypuštěného CO₂ zůstane v atmosféře?</a></p>
       </div>
     </article>
   );

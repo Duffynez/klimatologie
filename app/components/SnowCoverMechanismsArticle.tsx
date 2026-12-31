@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { Equation, InlineMath } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
@@ -54,7 +53,7 @@ export function SnowCoverMechanismsArticle() {
   return <article className="article-layout"><div className="article-prose">
     <h2 id="co-vysvetlujeme">Kolik sněhu vydrží v Arktidě do června?</h2>
     <p className="article-prose__intro">
-      <Link href={`${observation}#jarni-rozsah-snehu`}>Mapy sněhové pokrývky</Link> ukazují, kde na arktické pevnině ještě v červnu leží sníh.
+      <a href={`${observation}#jarni-rozsah-snehu`}>Mapy sněhové pokrývky</a> ukazují, kde na arktické pevnině ještě v červnu leží sníh.
       Severně od 60° severní šířky, s výjimkou Grónska, se podle trendu za roky 1967–2025 červnová zasněžená plocha zmenšila přibližně o polovinu.
       V dubnu, kdy bývá sněhu nejvíc, vychází za období 1981–2025 pokles jeho celkové hmotnosti jen asi o tři procenta.
       Tak malý pokles nelze v těchto datech spolehlivě odlišit od kolísání mezi roky.
@@ -62,7 +61,7 @@ export function SnowCoverMechanismsArticle() {
     </p>
     <p>
       Když čerstvý sníh slehne, jeho vrstva se ztenčí, i když v ní zůstává všechna voda.
-      Při <Link href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/#vyska-a-hustota">měření sněhové zásoby</Link> sleduje vedle výšky také hustota.
+      Při <a href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/#vyska-a-hustota">měření sněhové zásoby</a> sleduje vedle výšky také hustota.
       Z obou hodnot lze určit <strong>vodní hodnotu sněhu</strong>, tedy jak hluboká vrstva vody by na dané ploše vznikla, kdyby všechen sníh roztál.
       Jeden milimetr vodní hodnoty znamená kilogram vody na metr čtvereční. V těchto jednotkách lze přímo porovnat, kolik vody za zimu spadlo a kolik jí ve sněhu zůstalo do jara.
     </p>
@@ -90,7 +89,7 @@ export function SnowCoverMechanismsArticle() {
       <h4 id="test-srazky" className={styles.testHeading}>Test 1 · Srážky a horská zásoba</h4>
       <p>
         Vědci porovnali úhrn deště a sněhu od listopadu do března s množstvím vody, které kolem 1. dubna zjistili
-        v <Link href={`${observation}#horske-snehove-zasoby`}>terénních profilech</Link>.
+        v <a href={`${observation}#horske-snehove-zasoby`}>terénních profilech</a>.
         V každé oblasti srovnali průměry obou veličin za roky 1945–1955 s průměry za roky 1990–1997.
         Ve vnitrozemí přibylo zimních srážek o 2,1 %, ale na začátku dubna bylo ve sněhu o 21,6 % méně vody.
         Také ve Skalnatých horách se při mírném růstu srážek jarní zásoba zmenšila.
@@ -144,7 +143,7 @@ export function SnowCoverMechanismsArticle() {
         V sušším vzduchu se část ledu na padající vločce může měnit přímo ve vodní páru (sublimovat) a voda z tající vločky se může odpařovat.
         Obojí vločku ochlazuje, takže někdy dosáhne země jako sníh, i když teploměr ukazuje víc než 0 °C.
         Keith Jennings a jeho kolegové zkoumali, při jaké teplotě hlásí pozorovatelé stejně často déšť jako sníh.
-        Použili 17,8 milionu <Link href={`${observation}#skupenstvi-srazek`}>hlášení z 11 924 stanic</Link> severní polokoule od ledna 1978 do února 2007.
+        Použili 17,8 milionu <a href={`${observation}#skupenstvi-srazek`}>hlášení z 11 924 stanic</a> severní polokoule od ledna 1978 do února 2007.
         Smíšené srážky vyřadili a u ostatních počítali četnost deště a sněhu při různých teplotách. Množství spadlé vody hlášení neobsahovala.
         <SourceLink id="DOI_10_1038_s41467_018_03629_7"> (Jennings a kol. 2018)</SourceLink>
       </p>
@@ -178,7 +177,7 @@ export function SnowCoverMechanismsArticle() {
         Jak se tyto přenosy energie projeví za skutečného počasí, zkoumali Keith Musselman a jeho kolegové v povodí řeky Kaweah v kalifornské Sierra Nevadě.
         V modelu Alpine3D rozdělili povodí na čtverce o straně 100 metrů. Z měření počasí v nich počítali přírůstky a tání sněhu pro tři sezony z let 2008–2010, jednu srážkově obvyklou, jednu sušší a jednu vlhčí.
         <SourceLink id="DOI_10_5194_tc_11_2847_2017"> (Musselman a kol. 2017)</SourceLink>{" "}
-        Výpočet ověřili <Link href={`${observation}#mereni-kaweah`}>měřením přímo ve sněhu</Link>. Zásobu měřili ručními odběry a poduškami, které sníh váží, jeho výšku sledovali zvláštními čidly.
+        Výpočet ověřili <a href={`${observation}#mereni-kaweah`}>měřením přímo ve sněhu</a>. Zásobu měřili ručními odběry a poduškami, které sníh váží, jeho výšku sledovali zvláštními čidly.
         V sezonách 2008 a 2010 nepřesáhla typická chyba na třech automatických stanicích 100 mm vodní hodnoty. V suchém roce 2009 model na výše položených stanicích zásobu podhodnocoval.
         <SourceLink id="DOI_10_5194_tc_11_2847_2017"> (Musselman a kol. 2017, obr. 3–4)</SourceLink>
       </p>
@@ -198,7 +197,7 @@ export function SnowCoverMechanismsArticle() {
       <h4 id="test-prisouzeni" className={styles.testHeading}>Test 4 · Dlouhodobé změny povodí</h4>
       <p>
         Pokus v horách ukazuje, jak sníh reaguje na zadané oteplení. Jinou otázku si položili Alexander Gottlieb a Justin Mankin při rozboru 169 povodí severní polokoule. Jak se v březnové zásobě sněhu projevil vliv člověka na klima?
-        Pro roky 1981–2020 spojili <Link href={`${observation}#zasoba-v-povodich`}>údaje o březnové zásobě vody ve sněhu</Link> s teplotou a srážkami od listopadu do března.
+        Pro roky 1981–2020 spojili <a href={`${observation}#zasoba-v-povodich`}>údaje o březnové zásobě vody ve sněhu</a> s teplotou a srážkami od listopadu do března.
         Z minulých zim tak odvodili vztah mezi počasím a březnovou zásobou. Získali 120 variant odhadu podle toho, které soubory údajů použili. Jednotlivé varianty část dat sdílejí.
         <SourceLink id="DOI_10_1038_s41586_023_06794_y"> (Gottlieb a Mankin 2024)</SourceLink>
       </p>
@@ -282,7 +281,7 @@ export function SnowCoverMechanismsArticle() {
       </p>
     </div>
 
-    <p>Výhled sněhové pokrývky počítá projekce <Link href="/projekce/snih-v-ceskych-horach/">O kolik se může zkrátit sněhová sezona v horách?</Link> Řekám, které sníh zásobuje, se věnuje projekce <Link href="/projekce/letni-prutok/">Jak se do konce století změní letní průtok řek napájených sněhem?</Link> Co menší zásoba sněhu znamená pro řeky v létě, sleduje článek <Link href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</Link>.</p>
+    <p>Výhled sněhové pokrývky počítá projekce <a href="/projekce/snih-v-ceskych-horach/">O kolik se může zkrátit sněhová sezona v horách?</a> Řekám, které sníh zásobuje, se věnuje projekce <a href="/projekce/letni-prutok/">Jak se do konce století změní letní průtok řek napájených sněhem?</a> Co menší zásoba sněhu znamená pro řeky v létě, sleduje článek <a href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</a>.</p>
 
     <h2 id="prameny">Prameny a data</h2>
     <div className="article-source-groups">
@@ -302,7 +301,7 @@ export function SnowCoverMechanismsArticle() {
       <section><h3>Samostatná kontrola</h3><ul>
         <li><SourceLink id="DOI_10_5061_dryad_c9h35">Jennings a kol., 2019: staniční údaje, vypočtené teplotní prahy a kód v Dryadu.</SourceLink></li>
         <li><SourceLink id="MEDIA_SNOW_COVER_MECHANISMS_2026">Přepis regionálních výsledků, výpočty, schémata a návod k použití původních dat.</SourceLink></li>
-        <li><Link href={`${observation}#horske-snehove-zasoby`}>Pozorování: výběr stanic, zpracování a meze měření sněhu.</Link></li>
+        <li><a href={`${observation}#horske-snehove-zasoby`}>Pozorování: výběr stanic, zpracování a meze měření sněhu.</a></li>
       </ul></section>
     </div>
   </div></article>;

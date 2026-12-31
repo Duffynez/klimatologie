@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -25,7 +24,7 @@ export function InfraredRadiometryArticle() {
           délky, které lidské oko nevidí. Vlnová délka je vzdálenost mezi sousedními
           vrcholy elektromagnetické vlny. Povrch tak vyzařuje ve dne i v noci.
           Tepelný snímek využívá právě toto vlastní vyzařování. V článku o{" "}
-          <Link href="/metody/opticke-a-multispektralni-snimkovani/">optickém a multispektrálním snímkování</Link>{" "}
+          <a href="/metody/opticke-a-multispektralni-snimkovani/">optickém a multispektrálním snímkování</a>{" "}
           jsme naproti tomu sledovali sluneční světlo odražené od povrchu.{" "}
           <SourceLink id="WEB_NASA_TIRS">(NASA: princip tepelného snímkování)</SourceLink>
         </p>
@@ -126,7 +125,7 @@ export function InfraredRadiometryArticle() {
           s vyzařováním vypočteným ze stejného směru a pro stejné pásmo.
           Pro určení celkového přenosu energie přes plochu bychom ještě museli
           sečíst příspěvky z příslušných směrů a vlnových délek. Tím se zabývá
-          <Link href="/metody/mereni-radiacnich-toku/"> měření radiačních toků</Link>.{" "}
+          <a href="/metody/mereni-radiacnich-toku/"> měření radiačních toků</a>.{" "}
           <SourceLink id="2019_USGS_Landsat8_Handbook">(USGS: jednotky záře)</SourceLink>
         </p>
 
@@ -233,7 +232,7 @@ export function InfraredRadiometryArticle() {
           <SourceLink id="DOI_10_1088_1748_9326_5_4_044004">(Jin a Dickinson 2010, oddíly 2, 4.6 a 6)</SourceLink>{" "}
           Nad vodou údaj patří tenké povrchové vrstvě, ze které infračervené záření uniká.{" "}
           <SourceLink id="DOI_10_1038_s41597_019_0236_x">(Merchant a kol. 2019: teplota povrchové vrstvy oceánu)</SourceLink>{" "}
-          Pro rozlišení těchto údajů je užitečný článek o <Link href="/pozorovani/gmst/#mereni-oceanu">globální teplotě u povrchu</Link>.
+          Pro rozlišení těchto údajů je užitečný článek o <a href="/pozorovani/gmst/#mereni-oceanu">globální teplotě u povrchu</a>.
         </p>
         <p>
           Opakované teplotní mapy ukazují prostorové rozdíly v ohřívání krajiny
@@ -294,7 +293,7 @@ export function InfraredRadiometryArticle() {
           stratosféry. Při navázání novějšími mikrovlnnými přístroji bylo
           potřeba sjednotit také jejich citlivost k výšce, aby pokračoval
           záznam téže vrstvy. Tuto návaznost a výsledné záznamy představuje
-          pozorování <Link href="/pozorovani/stratosfericke-ochlazovani/#druzicove-vrstvy">teploty stratosféry</Link>.{" "}
+          pozorování <a href="/pozorovani/stratosfericke-ochlazovani/#druzicove-vrstvy">teploty stratosféry</a>.{" "}
           <SourceLink id="DOI_10_1175_jtech_d_16_0018_1">(Zou a Qian 2016, oddíly 1 a 3)</SourceLink>
         </p>
 
@@ -308,7 +307,7 @@ export function InfraredRadiometryArticle() {
           Časté infračervené snímky potom pomáhají
           doplnit čas mezi přelety mikrovlnných radiometrů. Hotové mapy a jejich
           spojení se srážkoměry popisuje pozorování
-          <Link href="/pozorovani/srazky-a-privalove-srazky/#druzice"> srážek a přívalových srážek</Link>.{" "}
+          <a href="/pozorovani/srazky-a-privalove-srazky/#druzice"> srážek a přívalových srážek</a>.{" "}
           <SourceLink id="WEB_NASA_Algorithm_Theoretical_Basis_Document_79780237">(IMERG V07, oddíly 3.6–3.8)</SourceLink>
         </p>
 
@@ -501,9 +500,9 @@ export function InfraredRadiometryArticle() {
           </p>
         </details>
 
-        <p>Porovnání infračerveného a mikrovlnného záření umožňuje testovat <Link href="/mechanismy/vodni-para-jako-zpetna-vazba/#test-vysusovani">změny vodní páry v horní troposféře</Link>. Konkrétní naměřené trendy uvádí <Link href="/pozorovani/narust-vlhkosti/#horni-troposfera">pozorování vlhkosti</Link>. Navazující mechanismus vysvětluje, jak se z těchto měření posuzuje její vliv na oteplování.</p>
+        <p>Porovnání infračerveného a mikrovlnného záření umožňuje testovat <a href="/mechanismy/vodni-para-jako-zpetna-vazba/#test-vysusovani">změny vodní páry v horní troposféře</a>. Konkrétní naměřené trendy uvádí <a href="/pozorovani/narust-vlhkosti/#horni-troposfera">pozorování vlhkosti</a>. Navazující mechanismus vysvětluje, jak se z těchto měření posuzuje její vliv na oteplování.</p>
 
-<p>Měření teploty a výšky oblaků má konkrétní využití v <Link href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/#test-vysky-druzice">družicovém testu oblačné zpětné vazby</Link>. Srovnání s radarem pomáhá ověřit, zda oblaky v teplejších obdobích vystupují.</p>
+<p>Měření teploty a výšky oblaků má konkrétní využití v <a href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/#test-vysky-druzice">družicovém testu oblačné zpětné vazby</a>. Srovnání s radarem pomáhá ověřit, zda oblaky v teplejších obdobích vystupují.</p>
 
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">

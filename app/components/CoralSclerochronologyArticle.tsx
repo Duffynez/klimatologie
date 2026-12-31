@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -253,10 +252,10 @@ export function CoralSclerochronologyArticle() {
           záznamy a porovnali vývoj teploty s centrální částí Pacifiku.
           Mohli tak sledovat, jak se mezi oblastmi měnil teplotní rozdíl
           během desetiletí a staletí. Korály doplňují{" "}
-          <Link href="/metody/dendrochronologie/">letokruhy stromů</Link>{" "}
+          <a href="/metody/dendrochronologie/">letokruhy stromů</a>{" "}
           o záznam z tropického oceánu. Přístrojové sledování novějšího
           období popisuje článek o{" "}
-          <Link href="/pozorovani/gmst/#mereni-oceanu">globální povrchové teplotě</Link>.
+          <a href="/pozorovani/gmst/#mereni-oceanu">globální povrchové teplotě</a>.
           Korálová rekonstrukce přispívá především poznáním konkrétní mořské oblasti.{" "}
           <SourceLink id="DOI_10_1126_sciadv_ado5107">(D’Olivo a kol. 2024, regionální použití)</SourceLink>{" "}
           <SourceLink id="WEB_NCAR_Coral_Geochemistry_2023">(geografické doplnění přírodních archivů)</SourceLink>
@@ -284,7 +283,7 @@ export function CoralSclerochronologyArticle() {
           <SourceLink id="DOI_10_5194_cp_18_1453_2022">(Zinke a kol. 2022, oddíl 2.4)</SourceLink> Ty mohou souviset se srážkami,
           výparem nebo přítokem jiné vodní masy.
           Princip měření izotopů vysvětluje{" "}
-          <Link href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní a izotopová spektrometrie</Link>.
+          <a href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní a izotopová spektrometrie</a>.
           Mladé i fosilní korály, tedy zachované kostry již odumřelých kolonií,
           se shromažďují do veřejných souborů, například CoralHydro2k.{" "}
           <SourceLink id="WEB_NCAR_Coral_Geochemistry_2023">(Lawmanová a NCAR 2023, spojené analýzy)</SourceLink>{" "}
@@ -307,7 +306,7 @@ export function CoralSclerochronologyArticle() {
         <p>
           Jak se izotopové složení vody promítá do minerálu rostoucího
           v jeskyni, vysvětluje navazující článek o{" "}
-          <Link href="/metody/krapniky-a-jeskynni-sedimenty/">krápnících a jeskynních sedimentech</Link>.
+          <a href="/metody/krapniky-a-jeskynni-sedimenty/">krápnících a jeskynních sedimentech</a>.
           Ukazuje také další využití uranového datování.
         </p>
 

@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { Fragment, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore, type MouseEvent, type ReactNode } from "react";
 import { landscapeGroups, type LandscapeGroup, type LandscapeObservation, type LandscapePoint } from "../data/landscape";
 import styles from "./ObservationLandscape.module.css";
@@ -150,7 +149,7 @@ function LandscapeMap({ shown, active, onPick, onOpenDetail }: {
             <span>{observation.metric.context} · {observation.metric.period}</span>
           </span>
           <span className={styles.chosenLinks}>
-            <Link href={articleHref(observation)} aria-label={`Celé pozorování: ${observation.title}`}>Celé pozorování →</Link>
+            <a href={articleHref(observation)} aria-label={`Celé pozorování: ${observation.title}`}>Celé pozorování →</a>
             <a href="#detail-pozorovani" onClick={onOpenDetail}>Jak se to měří ↓</a>
           </span>
         </span>
@@ -233,7 +232,7 @@ export function ObservationLandscape({ sourceLinks }: { sourceLinks: Record<stri
         <section id="ledovce" className={styles.explorer} aria-labelledby="vyber-pozorovani">
           <div className={styles.heading}>
             <h2 id="vyber-pozorovani">Co v krajině sledujeme?</h2>
-            <Link href="/pozorovani/">Všechna pozorování →</Link>
+            <a href="/pozorovani/">Všechna pozorování →</a>
           </div>
           <div className={styles.groups} role="group" aria-label="Oblast pozorování">
             {shown.map(({ group: area, observation: item }) => (
@@ -253,13 +252,13 @@ export function ObservationLandscape({ sourceLinks }: { sourceLinks: Record<stri
               <h3 id="nazev-pozorovani">{observation.title}</h3>
               <p>{observation.description}</p>
               <div className={styles.links}>
-                <Link href={articleHref(observation)}>Celé pozorování →</Link>
+                <a href={articleHref(observation)}>Celé pozorování →</a>
                 {sourceLinks[observation.slug]}
               </div>
               {observation.slug === "ustup-ledovcu" && (
                 <div className={styles.related}>
-                  <Link href="/metody/terenni-mereni-bilance-ledovcu/#terenni-odecty">Terénní měření ledovců</Link>
-                  <Link href="/mechanismy/hmotnostni-bilance-horskych-ledovcu/">Proč ledovce ztrácejí hmotu</Link>
+                  <a href="/metody/terenni-mereni-bilance-ledovcu/#terenni-odecty">Terénní měření ledovců</a>
+                  <a href="/mechanismy/hmotnostni-bilance-horskych-ledovcu/">Proč ledovce ztrácejí hmotu</a>
                 </div>
               )}
             </div>

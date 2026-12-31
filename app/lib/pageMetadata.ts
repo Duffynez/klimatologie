@@ -16,7 +16,7 @@ export const shareImage = {
   width: 1200,
   height: 630,
   type: "image/jpeg",
-  alt: "Klimatologie.eu. Data, souvislosti, zdroje. Vpravo Země při pohledu z vesmíru.",
+  alt: "Klimatologie.eu. Klima, které můžete zkoumat sami. Vpravo Země při pohledu z vesmíru.",
 };
 
 type PageMetadataInput = {
