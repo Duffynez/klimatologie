@@ -3,6 +3,8 @@ import Link from "next/link";
 import { Equation } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
+import { InteractiveAid } from "./InteractiveAid";
+import { CarbonDioxideOriginAid } from "./CarbonDioxideOriginAid";
 import { SourceLink } from "./SourceLink";
 import styles from "./CarbonDioxideOriginArticle.module.css";
 
@@ -299,6 +301,35 @@ export function CarbonDioxideOriginArticle() {
             5,6 ± 0,02 miliardy tun uhlíku ročně.{" "}
             <SourceLink id="DOI_10_5194_essd_18_3211_2026">(Friedlingstein a kol. 2026)</SourceLink>
           </p>
+          <p>
+            Stejné porovnání lze udělat pro každý rok od roku 1959, kterým roční tabulka bilance začíná. V pomůcce
+            pod tímto odstavcem si můžete zvolit vlastní období. Za celých 66 let zůstalo v atmosféře asi 44 %
+            vypuštěného uhlíku, v desetiletí z tabulky přibližně polovina. Zkuste období zkrátit na jediný rok.
+            Podíl pak kolísá zhruba od pětiny do tří čtvrtin. V žádném roce však v atmosféře nepřibylo víc uhlíku,
+            než kolik lidé vypustili.{" "}
+            <SourceLink id="DATA_GCB_2025">(globální datová tabulka, verze 1.1, list Global Carbon Budget)</SourceLink>
+          </p>
+          <p>
+            Tento rozdíl ukazuje směr čistého toku. Kdyby oceán a pevnina dohromady uhlík do vzduchu přidávaly,
+            muselo by ho v atmosféře přibývat víc, než odpovídá lidským emisím. Přibývá ho méně, a to i ve srovnání
+            se samotnými emisemi z fosilních paliv a průmyslu. Oceán a pevnina si s atmosférou vyměňují velká
+            množství uhlíku oběma směry. Po sečtení ho však z atmosféry odebírají.
+          </p>
+          <InteractiveAid id="pomucka-bilance-po-letech" title="Kolik jsme vypustili a kolik zůstalo ve vzduchu?" kind="data"
+            instructions="Posuvníky vyberte první a poslední rok období. Tlačítky se vrátíte k celému záznamu nebo k desetiletí z tabulky a přepnete mezi ročními hodnotami a součtem za období. Sledujte, jak vysoko leží změřený přírůstek proti emisím."
+            caption={<>
+              Roční hodnoty světové uhlíkové bilance za roky 1959–2024 z <SourceLink id="DATA_GCB_2025">globální tabulky Global Carbon Budget 2025 (verze 1.1, list Global Carbon Budget)</SourceLink>.
+              Postup popisují <SourceLink id="DOI_10_5194_essd_18_3211_2026">Friedlingstein a kol. (2026, oddíl 2)</SourceLink>.
+              Emise z fosilních paliv a průmyslu vycházejí ze statistik spotřeby paliv a průmyslové výroby. Stejně jako v tabulce nad pomůckou je od nich odečten CO₂ vázaný karbonatací cementu. Emise ze změn využití půdy jsou průměrem tří výpočtů, které ze záznamů o změnách krajiny sčítají úbytky a přírůstky zásob uhlíku.
+              Přírůstek v atmosféře není výsledkem modelu. Zdroj ho určuje ze změřené koncentrace CO₂: do roku 1980 ze stanic Mauna Loa a jižní pól, kde měřil program Scrippsova oceánografického ústavu, od roku 1980 z celosvětového průměru stanic úřadu NOAA.
+              Změna koncentrace o 1 ppm v něm odpovídá 2,124 miliardy tun uhlíku.
+              Nejistoty podle zdroje odpovídají jedné směrodatné odchylce: fosilní emise ±5 %, změny využití půdy ±0,7 miliardy tun uhlíku ročně, přírůstek v atmosféře od roku 1980 kolem ±0,2, pohlcování oceánem v průměru ±0,4 a pevninou ±0,5 miliardy tun ročně.
+              Graf nejistoty nezobrazuje. Součty proto uvádíme na celé miliardy tun, u období do pěti let na desetiny.
+              {" "}<a href={`${media}/bilance-1959-2024.csv`}>Tabulka ročních hodnot</a> a <a href={`${media}/bilance-obdobi.mjs`}>spustitelný výpočet součtů za období</a>, <a href={`${media}/podklady.txt`}>popis podkladů</a>.
+              Vlastní zpracování Klimatologie.eu připravené s pomocí AI, CC BY 4.0.
+            </>}>
+            <CarbonDioxideOriginAid />
+          </InteractiveAid>
         </HypothesisStory>
 
         <h2 id="mechanismus">Proč část emisí zůstává v atmosféře</h2>
@@ -430,6 +461,7 @@ export function CarbonDioxideOriginArticle() {
             <li><SourceLink id="DATA_GCB_2025">Datový doplněk Global Carbon Budget 2025</SourceLink>. Karta odkazuje na globální tabulku ve verzi 1.1 a na celé vydání s národními bilancemi.</li>
             <li><SourceLink id="DATA_GRUBER_2019_OCEAN">NOAA: oceánský uhlík 1994–2007</SourceLink>: původní zpracované výsledky Gruberova týmu a dokumentace.</li>
             <li><SourceLink id="DATA_SCRIPPS_O2">Scripps O₂: veřejná měření</SourceLink>: současné staniční záznamy CO₂ a poměru kyslíku k dusíku.</li>
+            <li><a href={`${media}/bilance-1959-2024.csv`}>Roční hodnoty světové bilance 1959–2024</a> převzaté z globální tabulky Global Carbon Budget 2025 pro pomůcku u testu světové bilance, <a href={`${media}/bilance-obdobi.mjs`}>spustitelný výpočet součtů za období</a>.</li>
             <li><a href={`${media}/podklady.csv`}>Přepis čísel použitých v článku a grafikách</a>, <a href={`${media}/podklady.txt`}>význam údajů, prameny a licence</a>. Přepis souhrnných výsledků nenahrazuje původní měření.</li>
             <li>Vlastní grafiky: <a href={`${media}/ocean.png`}>oceán</a>, <a href={`${media}/pevnina.png`}>pevnina</a>, <a href={`${media}/fosilni-uhlik.png`}>fosilní uhlík</a>. Vytvořeno pomocí AI, CC BY 4.0.</li>
           </ul></section>

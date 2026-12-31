@@ -47,3 +47,72 @@ https://www.icos-cp.eu/impact/science/global-carbon-budget/2025
 
 Další historické a syntetické prameny jsou připojené k jednotlivým odstavcům článku a uvedené v jeho bibliografii. Zdroje mají vlastní podmínky užití. Licence vlastních grafik a redakčního CSV není změnou licence původních článků nebo datasetů.
 
+
+INTERAKTIVNÍ POMŮCKA „KOLIK JSME VYPUSTILI A KOLIK ZŮSTALO VE VZDUCHU?“
+Doplněno 31. prosince 2026. Druh pomůcky: naměřená data.
+
+Soubory:
+bilance-1959-2024.csv – roční hodnoty světové uhlíkové bilance 1959–2024, GtC za rok
+(miliardy tun samotného uhlíku), desetinná tečka, čtyři desetinná místa.
+bilance-obdobi.mjs – spustitelný výpočet součtů za období (node bilance-obdobi.mjs 1990 1999).
+Přípravný skript v repozitáři webu: scripts/prepare-co2-origin-aid.py. Výpočet pomůcky:
+app/lib/aids/co2Origin.ts, test tests/aids/co2Origin.test.mjs.
+
+Původ dat: Supplemental data of the Global Carbon Budget 2025, version 1.1, globální
+tabulka (XLSX), list „Global Carbon Budget“.
+https://globalcarbonbudget.org/download/2341/ (DOI vydání https://doi.org/10.18160/GCP-2025)
+Staženo 31. 12. 2026, 425 370 bajtů,
+SHA-256 84c87f882fb6281d46c1463ac79db12d5f198719325bddfaab34ec3034702d02.
+Licence zdroje CC BY 4.0. Tabulka žádá citovat Friedlingsteina a kol. (Global Carbon
+Budget 2025, https://doi.org/10.5194/essd-18-3211-2026) a u atmosférického přírůstku
+Lan a kol. 2025 (NOAA, Trends in atmospheric carbon dioxide).
+
+Sloupce CSV a sloupce zdroje:
+fosilni_bez_karbonatace = fossil emissions excluding carbonation
+karbonatace_cementu = cement carbonation sink
+fosilni_po_karbonataci = rozdíl obou předchozích, jediný dopočtený sloupec. Odpovídá
+  položce 9,8 GtC/rok v tabulce 7 studie a v tabulce článku. Průměr 2015–2024: bez
+  odečtu 10,01, karbonatace 0,21, po odečtu 9,80 GtC/rok.
+zmeny_vyuziti_pudy = land-use change emissions
+prirustek_v_atmosfere = atmospheric growth
+pohlcovani_oceanem = ocean sink
+pohlcovani_pevninou = land sink
+neuzavreni_bilance = budget imbalance. Skript ověřuje, že se rovná emisím minus
+  přírůstku, oběma pohlcováním a karbonataci.
+Jiná úprava než zaokrouhlení na čtyři desetinná místa neproběhla.
+
+Co je změřeno: podle záhlaví listu se přírůstek v atmosféře určuje přímo z měření
+koncentrace CO₂. Roky 1959–1980 vycházejí ze stanic Mauna Loa a jižní pól programu CO₂
+Scrippsova oceánografického ústavu, od roku 1980 jde o celosvětový průměr z více stanic
+NOAA. Emise z fosilních paliv a průmyslu jsou soupisem ze statistik, emise ze změn využití
+půdy průměrem tří účetních modelů (BLUE, OSCAR, LUCE). Pohlcování oceánem je průměr
+deseti oceánských modelů a devíti produktů z měření CO₂ v povrchové vodě, pohlcování
+pevninou průměr 22 modelů vegetace. Pomůcka je proto označena jako naměřená data kvůli
+přírůstku v atmosféře a emisním soupisům. Odhady pohlcování uvádí jen ve větě pod grafem
+a výslovně jako odhady.
+
+Přepočet koncentrace na hmotnost: 1 ppm CO₂ odpovídá 2,124 GtC. Ověřeno v datech:
+každá ze 66 hodnot sloupce atmospheric growth dělená 2,124 dává přírůstek v ppm přesně
+na dvě desetinná místa (například 2024: 7,92252 / 2,124 = 3,73 ppm). Stejný činitel
+uvádí s odkazem na Global Carbon Budget článek webu o podílu emisí v ovzduší. Znění
+příslušné věty ve studii Friedlingsteina a kol. 2026 se při přípravě pomůcky nepodařilo
+otevřít (essd.copernicus.org nebyl z pracovního prostředí dostupný).
+
+Nejistoty podle záhlaví listu (±1 sigma): fosilní emise ±5 %, změny využití půdy
+±0,7 GtC/rok, přírůstek v atmosféře proměnlivá nejistota kolem 0,2 GtC/rok od roku 1980
+(pro starší roky ji záhlaví neuvádí), pohlcování oceánem v průměru ±0,4 GtC/rok,
+pevninou v průměru ±0,5 GtC/rok. Pomůcka je v grafu nekreslí. Součty uvádí na celé
+miliardy tun, u období do pěti let na desetiny.
+
+Kontrola proti článku (test tests/aids/co2Origin.test.mjs):
+průměry 2015–2024: fosilní po karbonataci 9,80, využití půdy 1,37, přírůstek 5,57,
+oceán 3,22, pevnina 2,36 GtC/rok, tedy po zaokrouhlení 9,8, 1,4, 5,6, 3,2 a 2,4 jako
+v tabulce 7. Emise celkem 11,17 (článek 11,2).
+Součty 1959–2024: emise 531,5, přírůstek 231,7 GtC, podíl 43,6 % (článek: asi 44 %),
+zbytek 299,8, odhady pohlcování 264,2 (oceán 146,0, pevnina 118,1), neuzavření 35,6 GtC.
+Rok 2024: neuzavření −1,69 GtC (článek: asi 1,7).
+Roční podíl přírůstku na emisích leží mezi 20 % (1991, 1992) a 75 % (1987). V každém
+roce je přírůstek menší než samotné emise z fosilních paliv a průmyslu.
+
+Vlastní zpracování Klimatologie.eu připravené s pomocí AI, CC BY 4.0. Licence
+vlastního zpracování nemění licenci zdrojových dat.
