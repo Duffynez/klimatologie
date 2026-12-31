@@ -287,6 +287,16 @@ Většina webu je serverově vyrenderovaný statický obsah. Hlavní klientskou 
 
 Filtrování nemění databázi ani URL a nic neodesílá na server.
 
+### Interaktivní pomůcky v článcích
+
+Pomůcky v odborných článcích mají společný rámec `InteractiveAid.tsx` s CSS modulem `InteractiveAid.module.css`. Rámec je serverová komponenta. Vykreslí nadpis, označení druhu (`data`, `model`, `example`), návod a popisek se zdroji. Dovnitř patří malý klientský ostrov označený `"use client"`, pojmenovaný podle článku a končící na `Aid.tsx`. Obsahové požadavky stanovuje [MECHANISMS.md, bod 7 oddílu o grafice](../MECHANISMS.md#vysvětlující-grafika-a-orientace-v-příběhu).
+
+- Výpočet je čistá funkce v samostatném modulu `app/lib/aids/<název>.ts` bez Reactu. Jednotkový test v `tests/aids/` ji porovná s hodnotami z původní práce nebo z článku.
+- Data pomůcky leží v `public/media/<slug>/` jako CSV spolu s `podklady.txt` a skriptem, který je ze zdroje připravil. Komponenta je importuje z generovaného modulu v `app/data/aids/`, stránka je nestahuje za běhu.
+- Ostrov vykreslí výchozí stav už na serveru: graf jako SVG s `viewBox` kreslené přímo v Reactu a výsledek větou v `<output aria-live="polite">`. Bez JavaScriptu zůstane čitelný graf i věta.
+- Ovládání používá nativní `<input type="range">`, `<select>` a `<button aria-pressed>` se štítky. Dotykové plochy mají aspoň 44 px. Barvu doplňuje text nebo tvar čáry. Nic nezávisí na najetí myší.
+- Pomůcka nic nespouští sama, nemění URL, nic neukládá a neodesílá.
+
 ## 10. Vzhled a média
 
 Společný vzhled určuje `app/globals.css`, místní úpravy používají také CSS moduly u komponent, například diagramů hypotéz a obrázku slunečního ohřevu. Globální třída může ovlivnit více stránek, proto po její změně kontrolujeme všechny dotčené typy obrazovek. Článkový CSS modul omezuje změnu na příslušný článek.

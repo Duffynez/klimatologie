@@ -1,0 +1,168 @@
+/* Doplňky ke společnému rámci pomůcek pro článek o původu CO₂ v atmosféře. */
+.budgetChart {
+  --chart-font: 14px;
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.tick {
+  fill: var(--muted);
+  font-size: var(--chart-font);
+  font-variant-numeric: tabular-nums;
+}
+
+.axisTitle {
+  fill: var(--ink);
+  font-size: var(--chart-font);
+  font-weight: 700;
+}
+
+.grid {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.axis {
+  stroke: var(--muted);
+  stroke-width: 1.5;
+}
+
+.window {
+  fill: var(--white);
+}
+
+.windowEdge {
+  stroke: var(--muted);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 4;
+}
+
+.fossil {
+  fill: var(--coral);
+}
+
+.landUse {
+  fill: var(--sun);
+}
+
+.outside {
+  opacity: 0.3;
+}
+
+.growthHalo {
+  fill: none;
+  stroke: var(--white);
+  stroke-width: 6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  opacity: 0.85;
+}
+
+.growthLine {
+  fill: none;
+  stroke: var(--sea-dark);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.growthDot {
+  fill: var(--sea-dark);
+  stroke: var(--white);
+  stroke-width: 1.2;
+}
+
+.absorbed {
+  fill: var(--sky);
+  opacity: 0.75;
+}
+
+.emittedLine {
+  fill: none;
+  stroke: var(--coral);
+  stroke-width: 4;
+  stroke-dasharray: 11 7;
+  stroke-linejoin: round;
+}
+
+.cumulativeGrowth {
+  stroke-width: 4;
+}
+
+.endLabel {
+  font-size: var(--chart-font);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  paint-order: stroke;
+  stroke: var(--paper);
+  stroke-width: 5px;
+  stroke-linejoin: round;
+}
+
+.endEmitted {
+  fill: var(--coral);
+}
+
+.endGrowth {
+  fill: var(--sea-dark);
+}
+
+.colorFossil {
+  color: var(--coral);
+}
+
+.colorLandUse {
+  color: var(--sun);
+}
+
+.colorGrowth {
+  color: var(--sea-dark);
+}
+
+.colorAbsorbed {
+  color: var(--sky);
+}
+
+.box {
+  width: 16px;
+  height: 12px;
+  border-top: 0;
+  background: currentColor;
+}
+
+.dashed {
+  border-top-style: dashed;
+}
+
+.sentence {
+  display: block;
+}
+
+.sentence + .sentence {
+  margin-top: 8px;
+}
+
+.group {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.group legend {
+  padding: 0;
+  margin-bottom: 4px;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+/* Na úzké obrazovce se graf zmenší, písmo v něm proto zvětšíme. */
+@media (max-width: 640px) {
+  .budgetChart {
+    --chart-font: 22px;
+  }
+
+  .growthLine {
+    stroke-width: 4;
+  }
+}
