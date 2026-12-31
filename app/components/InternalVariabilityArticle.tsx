@@ -209,6 +209,8 @@ export function InternalVariabilityArticle() {
           Horní graf ukazuje měsíční odchylky od průměru téhož kalendářního měsíce v letech 1981–2010. Plná čára je
           teplota hladiny v oblasti Niño3 (5° j. š. až 5° s. š., 150° až 90° z. d.), vlastní plošný průměr
           z měsíčních polí ERSSTv5. <SourceLink id="DOI_10_1175_JCLI_D_16_0836_1">(Huang a kol. 2017)</SourceLink>{" "}
+          Do června 2026 jej lze porovnat s tabulkou indexů NOAA CPC ze stejných teplot. Polovina měsíčních hodnot
+          se liší nejvýše o 0,003 °C, největší rozdíl je 0,11 °C. <SourceLink id="WEB_NOAA_CPC_NINO_ERSSTV5">(NOAA CPC, měsíční indexy)</SourceLink>{" "}
           Vybarvená plocha je objem vody teplejší než 20 °C v pásu 5° j. š. až 5° s. š., 120° v. d. až 80° z. d.,
           jak jej NOAA PMEL počítá z rozboru GODAS. <SourceLink id="WEB_NOAA_PACIFIC_WWV">(NOAA, dokumentace WWV)</SourceLink>{" "}
           Svislé osy mají společnou nulu a jednomu stupni odpovídá 1,5 × 10¹⁴ m³. Dolní graf ukazuje korelaci zásoby
@@ -379,7 +381,7 @@ export function InternalVariabilityArticle() {
       <li><SourceLink id="DOI_10_1175_JIN_1997_RECHARGE">Jin 1997</SourceLink>: teorie pomalého doplňování a úbytku zásoby teplé vody.</li>
       <li><SourceLink id="DOI_10_1126_science_283_5404_950">McPhaden 1999</SourceLink>: měřený vývoj události 1997–1998.</li>
       <li><SourceLink id="DOI_10_1175_MEINEN_MCPHADEN_2000">Meinen a McPhaden 2000</SourceLink>: pozorovací test objemu teplé vody v období 1980–1999.</li>
-      <li><SourceLink id="DOI_10_1029_2012GL051826">McPhaden 2012</SourceLink>: zkrácení předstihu zásoby teplé vody před teplotou hladiny v letech 2000–2010.</li>
+      <li><SourceLink id="DOI_10_1029_2012GL051826">McPhaden 2012</SourceLink>: zkrácení předstihu zásoby teplé vody před teplotou hladiny v letech 2000–2010. Volně čitelný plný text jsme neověřili, článek přebírá jen údaje z veřejného shrnutí.</li>
       <li><SourceLink id="DOI_10_1175_JCLI_D_16_0836_1">Huang a kol. 2017</SourceLink>: popis teplot mořské hladiny ERSSTv5, z nichž pomůcka počítá průměr oblasti Niño3.</li>
       <li><SourceLink id="DOI_10_1073_pnas_1514182113">Hu a Fedorov 2016</SourceLink>: pozorování roku 2014 a řízené změny větrných impulzů v modelu CESM.</li>
       <li><SourceLink id="DOI_10_1038_s41598_018_29130_1">Ineson a kol. 2018</SourceLink>: předpovědní soubory Met Office a ECMWF pro roky 2014 a 2015.</li>
@@ -389,6 +391,7 @@ export function InternalVariabilityArticle() {
       <li><SourceLink id="DOI_10_1038_s41467_022_31516_9">Ding a kol. 2022</SourceLink>: pozorování a modelové pokusy k víceletým událostem El Niño.</li>
       <li><SourceLink id="DOI_10_5194_esd_14_413_2023">Maher a kol. 2023</SourceLink>: vývoj ENSO při oteplování ve čtrnácti souborech modelových výpočtů.</li>
       <li><SourceLink id="WEB_NOAA_ONI_ERSSTV6">NOAA, ONI z ERSSTv6</SourceLink>: veřejné tříměsíční teplotní odchylky oblasti Niño3.4.</li>
+      <li><SourceLink id="WEB_NOAA_CPC_NINO_ERSSTV5">NOAA CPC, měsíční indexy z ERSSTv5</SourceLink>: tabulka teplot oblasti Niño3 použitá ke kontrole plošného průměru v pomůcce.</li>
       <li><SourceLink id="WEB_NOAA_PACIFIC_WWV">NOAA, objem teplé vody</SourceLink>: data GODAS použitá v pomůcce a odkaz na historický archiv BMRC.</li>
       <li><SourceLink id="MEDIA_ENSO_MECHANISM_2026">Obrazové a číselné podklady</SourceLink>: licence, úplná zadání tří AI ilustrací, data a skripty interaktivní pomůcky a data grafu v navázaném pozorování.</li>
     </ul>

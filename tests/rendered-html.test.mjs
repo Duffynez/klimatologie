@@ -8268,12 +8268,22 @@ test("ENSO connects six causal tests, open sources, observed data and reciprocal
   const bibliography = body.slice(body.indexOf('<h2 id="prameny"'));
   const catalogue = await readFile(new URL("dist/client/zdroje/index.html", root), "utf8");
   const ids = new Set([...body.matchAll(/href="\/zdroje#([^"]+)"/g)].map(m => m[1]));
-  assert.equal(ids.size, 17);
+  assert.equal(ids.size, 18);
+  // McPhaden (2012): volně čitelný plný text není ověřený. Karta proto smí nabízet jen shrnutí
+  // a článek z práce přebírá jen údaje ze shrnutí. Po ověření plného textu výjimku zrušte.
+  const abstractOnly = new Set(["DOI_10_1029_2012GL051826"]);
   for (const id of ids) {
     assert.ok(bibliography.includes('href="/zdroje#' + id + '"'), "Missing bibliography entry " + id);
     const card = catalogue.match(new RegExp('<article[^>]+id="' + id + '"[\\s\\S]*?</article>'))?.[0];
     assert.ok(card, "Missing source " + id);
-    assert.match(card, /Otevřít (plný text|veřejn[áý])/);
+    if (abstractOnly.has(id)) {
+      assert.match(card, /Číst shrnutí u NOAA PMEL/);
+      assert.match(card, /Volně čitelný plný text jsme neověřili/);
+      assert.doesNotMatch(card, /Otevřít plný text/);
+      assert.match(bibliography, /článek přebírá jen údaje z veřejného shrnutí/);
+    } else {
+      assert.match(card, /Otevřít (plný text|veřejn[áý])/);
+    }
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) assert.match(card, /doi\.org/);
   }

@@ -94,6 +94,25 @@ test("po roce 2000 je předstih kratší, jak popsal McPhaden (2012)", () => {
   assert.equal(whole.r.toFixed(2), "0.48");
 });
 
+test("připravený záznam odpovídá původním souborům NOAA", async () => {
+  // Hodnoty opsané 31. prosince 2026 ze souboru wwv.dat (NOAA PMEL, sloupec odchylek v m³)
+  // a z tabulky ersst5.nino.mth.91-20.ascii (NOAA CPC, sloupec NINO3 ve °C).
+  const pmelAnomaly = { "2026-09": 0.3160452e15, "2026-10": 0.2841e15 };
+  for (const [month, value] of Object.entries(pmelAnomaly)) {
+    const [year, m] = month.split("-").map(Number);
+    assert.equal(warmWaterVolumeAnomaly[index(year, m)], Math.round(value / 1e12) / 100);
+  }
+  const csv = (await readFile(new URL("public/media/enso-mechanismus/wwv-nino3-1980-2026.csv", root), "utf8")).trim().split("\n");
+  const temperature = new Map(csv.slice(1).map((line) => [line.split(",")[0], Number(line.split(",")[2])]));
+  const cpcNino3 = { "2026-01": 25.02, "2026-02": 26.31, "2026-03": 27.41, "2026-04": 28.01, "2026-05": 28.41 };
+  for (const [month, value] of Object.entries(cpcNino3)) {
+    assert.ok(Math.abs(temperature.get(month) - value) <= 0.02, `${month}: ${temperature.get(month)} proti ${value}`);
+  }
+  const podklady = await readFile(new URL("public/media/enso-mechanismus/podklady.txt", root), "utf8");
+  assert.match(podklady, /https:\/\/www\.pmel\.noaa\.gov\/tao\/wwv\/data\/wwv\.dat/);
+  assert.match(podklady, /e2955bb586667508b3db9a56d4527263dea29c04fea57a58f3c926da3a61cf19/);
+});
+
 test("kontrola plošného průměru: Niño3 za El Niño 1997–1998", () => {
   const peak = Math.max(...nino3TemperatureAnomaly.slice(index(1997, 1), index(1998, 12) + 1));
   assert.ok(peak > 3 && peak < 4, `vrchol ${peak} °C`);

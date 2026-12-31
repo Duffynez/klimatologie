@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """Připraví data interaktivní pomůcky „Posuňte zásobu teplé vody proti teplotě hladiny“.
 
-Vstupy (nezměněné kopie původních souborů NOAA uložené na Zenodu, viz podklady.txt):
-  wwv.dat                 NOAA PMEL, objem teplé vody (GODAS), https://doi.org/10.5281/zenodo.24692146
-  ersst_v5_sst.mnmean.nc  NOAA ERSSTv5 v měsíčním souboru NOAA PSL, https://doi.org/10.5281/zenodo.24692075
+Vstupy (viz podklady.txt):
+  wwv.dat                 NOAA PMEL, objem teplé vody (GODAS), přímo ze serveru PMEL:
+                          https://www.pmel.noaa.gov/tao/wwv/data/wwv.dat
+  ersst_v5_sst.mnmean.nc  NOAA ERSSTv5 v měsíčním souboru NOAA PSL, nezměněná kopie na Zenodu:
+                          https://doi.org/10.5281/zenodo.24692075
+  ersst5.nino.mth.91-20.ascii  tabulka indexů NOAA CPC, jen pro kontrolu vlastního plošného průměru:
+                          https://www.cpc.ncep.noaa.gov/data/indices/ersst5.nino.mth.91-20.ascii
 
 Výstupy:
   public/media/enso-mechanismus/wwv-nino3-1980-2026.csv
@@ -12,7 +16,9 @@ Výstupy:
 Spuštění z kořene repozitáře (Python 3 s balíčky numpy a netCDF4):
   python3 public/media/enso-mechanismus/priprava-dat-pomucky.py [--cache ADRESÁŘ]
 Soubory se stáhnou do adresáře --cache (výchozí .cache/enso-aid), pokud tam ještě nejsou,
-a ověří se jejich otisk SHA-256.
+a porovná se jejich otisk SHA-256. Kopie na Zenodu se nemění, odlišný otisk proto výpočet zastaví.
+Soubory PMEL a CPC se průběžně doplňují o nové měsíce. Odlišný otisk u nich skript jen ohlásí,
+použije měsíce do konce záznamu teplot a vypíše, zda se výsledné CSV změnilo.
 """
 import argparse
 import hashlib
@@ -24,14 +30,22 @@ import urllib.request
 import numpy as np
 import netCDF4
 
+# Název souboru: adresa, otisk SHA-256 ve stavu z 31. prosince 2026, zda se soubor už nemění.
 SOURCES = {
     "wwv.dat": (
-        "https://zenodo.org/api/records/24692146/files/wwv.dat/content",
-        "f24d9e2af02475a25ead49bbd70a20bf3bee1f3434a9ea7f42d583dc0cb9e3c2",
+        "https://www.pmel.noaa.gov/tao/wwv/data/wwv.dat",
+        "e2955bb586667508b3db9a56d4527263dea29c04fea57a58f3c926da3a61cf19",
+        False,
     ),
     "ersst_v5_sst.mnmean.nc": (
         "https://zenodo.org/api/records/24692075/files/ersst_v5_sst.mnmean.nc/content",
         "952fad739abab3e3c33c955b168f298b9884d2fe48ab259ebf19ac531d8d8386",
+        True,
+    ),
+    "ersst5.nino.mth.91-20.ascii": (
+        "https://www.cpc.ncep.noaa.gov/data/indices/ersst5.nino.mth.91-20.ascii",
+        "bedcd0683c07f7ccb2ae358a90cb39d57413dcc8881027e0c30a1811f6d58012",
+        False,
     ),
 }
 FIRST = (1980, 1)
@@ -45,7 +59,7 @@ PERIODS = [("1980-1999", 1980, 1999), ("2000-2010", 2000, 2010), ("2011-2026", 2
 
 
 def fetch(name, cache):
-    url, digest = SOURCES[name]
+    url, digest, fixed = SOURCES[name]
     path = cache / name
     if not path.exists():
         for attempt in range(8):
@@ -60,8 +74,20 @@ def fetch(name, cache):
             raise SystemExit(f"Soubor {name} se nepodařilo stáhnout.")
     actual = hashlib.sha256(path.read_bytes()).hexdigest()
     if actual != digest:
-        raise SystemExit(f"{name}: otisk {actual} neodpovídá očekávanému {digest}.")
+        if fixed:
+            raise SystemExit(f"{name}: otisk {actual} neodpovídá očekávanému {digest}.")
+        print(f"{name}: otisk {actual} se liší od stavu z 31. 12. 2026, zdroj byl zřejmě doplněn.", file=sys.stderr)
     return path
+
+
+def read_cpc_nino3(path):
+    """Tabulka NOAA CPC: rok, měsíc a pro každou oblast teplota a odchylka. Vrací teplotu Niño3 ve °C."""
+    rows = {}
+    for line in path.read_text().splitlines():
+        parts = line.split()
+        if len(parts) == 10 and parts[0].isdigit():
+            rows[(int(parts[0]), int(parts[1]))] = float(parts[4])
+    return rows
 
 
 def read_wwv(path):
@@ -129,8 +155,8 @@ def main():
     for (y0, m0), (y1, m1) in zip(months, months[1:]):
         if (y1 * 12 + m1) - (y0 * 12 + m0) != 1:
             raise SystemExit("Měsíce na sebe nenavazují.")
-    if len(months) != len(wwv):
-        raise SystemExit("Záznam objemu a teploty nepokrývají stejné měsíce.")
+    if months[0] != FIRST or months[-1] != min(all_months[-1], max(wwv)):
+        raise SystemExit("Záznam objemu a teploty se nepřekrývají v očekávaném období.")
     lat = np.asarray(data["lat"][:], dtype=float)
     lon = np.asarray(data["lon"][:], dtype=float)
     sst = data["sst"][keep[0]:keep[-1] + 1, :, :]
@@ -141,6 +167,7 @@ def main():
     wwv_anomaly = np.round(np.array([wwv[key][1] for key in months]) / WWV_UNIT, 2)
 
     csv_path = root / "public/media/enso-mechanismus/wwv-nino3-1980-2026.csv"
+    previous_csv = csv_path.read_text() if csv_path.exists() else ""
     with csv_path.open("w", newline="\n") as handle:
         handle.write("month,wwv_anomaly_1e14_m3,nino3_sst_c,nino3_anomaly_c\n")
         for i, (year, month) in enumerate(months):
@@ -189,6 +216,28 @@ export const nino3TemperatureAnomaly: readonly number[] = [
                       f"vrchol {best} měs., r = {rs[best]:.2f} | " + " ".join(f"{r:.2f}" for r in rs))
     check = [nino34[index[key]] for key in ((1997, 11), (1997, 12), (1998, 1))]
     print(f"kontrola Niño3.4, průměr XI 1997 až I 1998: {np.mean(check):.2f} °C (tabulka ONI uvádí 2,4)")
+    cpc = read_cpc_nino3(fetch("ersst5.nino.mth.91-20.ascii", cache))
+    common = [key for key in months if key in cpc]
+    own_sst = np.array([nino3_sst[index[key]] for key in common])
+    cpc_sst = np.array([cpc[key] for key in common])
+    cpc_anomaly = anomalies(cpc_sst, common)
+    own_anomaly = np.array([nino3[index[key]] for key in common])
+    print(f"kontrola Niño3 proti tabulce NOAA CPC, {len(common)} měsíců, {common[0]} až {common[-1]}: "
+          f"střední rozdíl teplot {np.mean(own_sst - cpc_sst):+.3f} °C, "
+          f"polovina rozdílů do {np.median(np.abs(own_sst - cpc_sst)):.3f} °C, "
+          f"největší {np.max(np.abs(own_sst - cpc_sst)):.2f} °C "
+          f"({common[int(np.argmax(np.abs(own_sst - cpc_sst)))]}), "
+          f"korelace odchylek {np.corrcoef(own_anomaly, cpc_anomaly)[0, 1]:.4f}")
+    for name, first, last in PERIODS:
+        start = common.index((first, 1))
+        end = common.index((last, 12)) if (last, 12) in common else len(common) - 1
+        volume = np.array([wwv_anomaly[index[key]] for key in common])
+        ours = [lagged_correlation(volume, own_anomaly, lag, start, end) for lag in range(0, 13)]
+        theirs = [lagged_correlation(volume, cpc_anomaly, lag, start, end) for lag in range(0, 13)]
+        print(f"  {name} do {common[end]}: vlastní průměr vrchol {int(np.argmax(ours))} měs., r = {max(ours):.2f}, "
+              f"tabulka CPC vrchol {int(np.argmax(theirs))} měs., r = {max(theirs):.2f}, "
+              f"největší rozdíl korelací {max(abs(a - b) for a, b in zip(ours, theirs)):.3f}")
+    print("CSV se " + ("nezměnilo" if csv_path.read_text() == previous_csv else "změnilo"))
     print(f"Niño3 XII 1997: {nino3[index[(1997, 12)]]:.2f} °C")
     print(f"rozsahy: objem {wwv_anomaly.min():.2f} až {wwv_anomaly.max():.2f}, Niño3 {nino3.min():.2f} až {nino3.max():.2f}")
 
