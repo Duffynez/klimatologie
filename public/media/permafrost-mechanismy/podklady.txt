@@ -72,3 +72,36 @@ Lv = 73 cal/cm3 = 305.432 MJ/m3 podle stejné studie, rovnice 31c.
 E/S = h theta Lv = 61.0864 MJ/m2, pouze na tání ledu již na bodu tání.
 Převod geotermálního toku z tab. 2: (1.3 ± 0.2) HFU = (0.054392 ± 0.008368) W/m2.
 Zaokrouhlení v článku se nevydává za přesnost měření.
+
+Interaktivní pomůcky (doplněno 31. prosince 2026)
+Obě pomůcky jsou zjednodušené modely vedení tepla, nikoli naměřená data. Nic se
+nestahovalo, všechny vstupy pocházejí z článku a z vypocty.mjs. Výpočet pro web
+je v app/lib/aids/permafrost.ts, kontrola v tests/aids/permafrost.test.mjs.
+Vlastní zpracování Klimatologie.eu s pomocí AI, licence CC BY 4.0.
+
+Pomůcka „Jak hluboko už oteplení došlo?“
+profil-vrtu.mjs je samostatný skript pro Node.js bez závislostí, který vypíše
+profil-vrtu.csv (průběh, roky, hloubka, odchylka teploty ve °C).
+Vstupy podle Lachenbruch et al. 1982, DOI https://doi.org/10.3133/ofr82535,
+tak jak je cituje článek: alpha = 0.016 cm2/s (rovnice 19b), oteplení povrchu
+1.8 °C, doby 67, 90 a 117 let pro tři průběhy oteplování (rovnice 13–20, s. 19–22),
+odchylka asi 1 °C v 50 m a sotva patrná kolem 160 m (s. 18–19).
+Řešení rovnice vedení tepla pro stejnorodý poloprostor, x = z/(2 sqrt(alpha t)),
+D = oteplení povrchu dosažené v čase t:
+skok teploty povrchu dT = D erfc(x), skok přísunu tepla dT = D sqrt(pi) ierfc(x),
+rovnoměrný růst teploty povrchu dT = D 4 i2erfc(x).
+Kontrola: s uvedenými vstupy dávají všechny tři průběhy ve 160 m 0.09 °C
+(článek: asi 0.1 °C) a v 50 m 0.8 až 1.0 °C (vrty: asi 1 °C).
+Plný text zprávy nebyl při přípravě pomůcky 31. 12. 2026 z pracovního prostředí
+dostupný. Tvar rovnic proto nebyl porovnán se zněním rovnic 13–20 ve zprávě.
+Opírá se o standardní řešení a o uvedenou číselnou shodu se třemi dobami z článku.
+Čára „teplo zdola“ je kvalitativní: ustálený stav při větším toku tepla zdola
+a nezměněné teplotě povrchu, dT úměrné hloubce, sklon zvolen tak, aby v 50 m
+dával 1 °C. Naměřený profil se v grafu nekreslí, kroužky vyznačují jen dva
+údaje uvedené v článku.
+Zanedbáno: vrstvy s různými vlastnostmi, tání ledu a skupenské teplo, sníh,
+vegetace, vodorovný přenos tepla a pohyb vody.
+
+Pomůcka „Kolik z výkyvu teploty zbude v hloubce?“
+Stejné vztahy a alpha jako vypocty.mjs, výkyv povrchu 10 °C podle příkladu
+v článku. Periody 1 den, 10 dní a 365.25 dne jsou zvolené hodnoty.
