@@ -42,7 +42,7 @@ Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržovan�
 
 | Adresa | Zdroj stránky | Zdroj obsahu |
 | --- | --- | --- |
-| `/` | `app/page.tsx` | Klikací krajina klimatických pozorování, zásady projektu, rozcestník a knihovna zdrojů. |
+| `/` | `app/page.tsx` | Klikací krajina klimatických pozorování, pod ní rozcestník všech sedmi sekcí (pole `paths` v `app/page.tsx`), zásady projektu a knihovna zdrojů. |
 | `/pozorovani/` | `app/pozorovani/page.tsx` | `app/data/evidence.ts`. |
 | `/pozorovani/[slug]/` | `app/pozorovani/[slug]/page.tsx` | Katalog `evidence.ts` a ručně připojené komponenty `*Article.tsx`. |
 | `/metody/` | `app/metody/page.tsx` | `app/data/methods.ts`. |
@@ -72,6 +72,14 @@ Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržovan�
 | `/zdroje/` | `app/zdroje/page.tsx` | Spojené pole `sources` z `app/data/sources.ts`. |
 
 `generateStaticParams` u pozorování, metod, mechanismů a projekcí vytvoří adresy pro všechny položky příslušného katalogu už při buildu. Neznámý slug skončí přes `notFound()`.
+
+### Stránka 404
+
+Neexistující adresu i volání `notFound()` vykreslí `app/not-found.tsx` ve společné hlavičce a patičce z `app/layout.tsx`. Stránka obsahuje odkaz na úvod a dlaždice všech sedmi sekcí s jednou větou o každé. Styly má ve vlastním modulu `app/not-found.module.css`. Seznam sekcí je zapsaný přímo v souboru, při přidání nebo přejmenování sekce ho upravíme spolu s menu v `SiteHeader`.
+
+Vinext z této stránky při statickém exportu sám vytvoří `dist/client/404.html`. Samostatný krok po sestavení není potřeba. GitHub Pages tento soubor vrací se stavem 404 na každé neexistující adrese v libovolné hloubce, proto musí všechny odkazy i cesty ke stylům a skriptům začínat lomítkem.
+
+Vinext 0.0.50 u `not-found.tsx` nečte export `metadata`. Hlavičku převezme z kořenového layoutu a sám doplní `<meta name="robots" content="noindex">`. Titulek záložky proto po načtení nastaví klientská komponenta `app/components/DocumentTitle.tsx`. Stránka 404 nemá vlastní adresu a do sitemapy nepatří. Výsledný soubor kontroluje `tests/not-found.test.mjs`.
 
 ## 4. Katalog není totéž co článek
 
@@ -266,19 +274,23 @@ Auditní JSON není automaticky živým obrazem současného katalogu. Obsahuje 
 
 ## 13. Build a nasazení
 
-`pnpm build` vytvoří statický export všech známých tras. Workflow `.github/workflows/deploy-pages.yml` se spouští při pushi do `main`:
+`pnpm build` vytvoří statický export všech známých tras. Workflow `.github/workflows/deploy-pages.yml` se spouští při pushi do `main` a u každého pull requestu:
 
 ```text
 checkout
   -> pnpm 10
   -> Node 22
   -> pnpm install --frozen-lockfile
+  -> pnpm lint
+  -> pnpm typecheck
+  -> pnpm audit:sources
   -> pnpm build
-  -> upload dist/client
-  -> deploy-pages
+  -> pnpm test:built (testy nad hotovým sestavením)
+  -> upload dist/client (ne u pull requestu)
+  -> deploy-pages (ne u pull requestu)
 ```
 
-Workflow záměrně neprovádí `pnpm lint`, `pnpm audit:sources` ani celou testovací sadu. Tyto kontroly musí proběhnout před pushem. Podrobnosti jsou v `docs/DEVELOPMENT.md`.
+Selhání kterékoli kontroly nasazení zastaví. Běh z pull requestu kontroly jen provede a nic nenasazuje. Podrobnosti jsou v `docs/DEVELOPMENT.md`.
 
 ## 14. Známé konstrukční dluhy
 

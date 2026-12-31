@@ -4,7 +4,7 @@ import { PageLead } from "../../components/PageLead";
 const target = "/dusledky/povodne/";
 
 export const metadata: Metadata = {
-  title: "Povodně a jejich následky",
+  title: "Povodeň v Krnově v září 2024",
   description: "Krnovská povodeň ze září 2024 je součástí článku Povodně a jejich následky.",
   alternates: { canonical: target },
   robots: { index: false, follow: true },

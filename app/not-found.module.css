@@ -1,0 +1,53 @@
+.text {
+  max-width: 720px;
+  margin: 40px 0 34px;
+  color: var(--ink);
+  font-size: 1.08rem;
+}
+
+.text a {
+  color: var(--sea);
+  font-weight: 800;
+}
+
+.sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  position: relative;
+  display: block;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--white);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.card h2 {
+  margin: 0 26px 9px 0;
+  font-size: 1.5rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.card > span {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  color: var(--sea);
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.card:hover,
+.card:focus-visible {
+  border-color: var(--sea);
+}

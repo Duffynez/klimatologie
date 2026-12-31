@@ -14,7 +14,9 @@
     "download:sources": "node scripts/download-source-archive.mjs",
     "sync:drive-archive": "node scripts/sync-google-drive-archive.mjs",
     "verify:source-archive": "node scripts/verify-source-archive.mjs",
-    "test": "vinext build && node --test tests/rendered-html.test.mjs",
+    "test": "pnpm build && pnpm test:built",
+    "test:built": "node --test \"tests/*.test.mjs\"",
+    "typecheck": "tsc --noEmit",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next"
   },
   "dependencies": {

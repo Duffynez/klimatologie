@@ -1,4 +1,5 @@
 import { CloudRadiationArticle } from "../../components/CloudRadiationArticle";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { CloudTracksArticle } from "../../components/CloudTracksArticle";
 import { notFound } from "next/navigation";
@@ -22,6 +23,20 @@ import { evidenceBySlug, evidenceTopics } from "../../data/evidence";
 
 export function generateStaticParams() {
   return evidenceTopics.map((topic) => ({ slug: topic.slug }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const topic = evidenceBySlug(slug);
+
+  if (!topic) {
+    return {};
+  }
+
+  return {
+    title: topic.title,
+    description: topic.summary,
+  };
 }
 
 export default async function EvidenceDetail({ params }: { params: Promise<{ slug: string }> }) {

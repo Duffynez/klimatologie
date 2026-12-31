@@ -406,7 +406,8 @@ export function SnowRunoffConsequencesArticle() {
           sníh vyšel letní přítok podzemní vody do řek nižší ve 42 z nich. Rozdíl větší než 5 mm vody mělo
           jen 26 povodí. Oba výsledky spoléhají na měření ČHMÚ, liší se však postupem i výběrem
           řek.{" "}
-          <SourceLink id={jenicek2020}>(Jeníček a Ledvinka 2020)</SourceLink>
+          <SourceLink id={jenicek2020}>(Jeníček a Ledvinka 2020)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5281_zenodo_3894699">(výstupy modelu)</SourceLink>
         </p>
 
         <h2 id="cesta">Jak sníh zásobuje letní řeku</h2>

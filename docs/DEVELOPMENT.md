@@ -35,6 +35,14 @@ pnpm lint
 
 Spustí ESLint s pravidly Next.js Core Web Vitals a TypeScriptu. Adresáře s buildem jsou ignorované.
 
+### Kontrola typů
+
+```bash
+pnpm typecheck
+```
+
+Spustí `tsc --noEmit` nad celým projektem. Soubory nevytváří, jen hlásí typové chyby.
+
 ### Strukturální audit zdrojů
 
 ```bash
@@ -57,7 +65,9 @@ Vinext analyzuje klientské a serverové části, předvykreslí známé adresy 
 pnpm test
 ```
 
-Tento příkaz nejprve znovu vytvoří produkční build a potom spustí `tests/rendered-html.test.mjs`. Testy kontrolují například:
+Tento příkaz nejprve znovu vytvoří produkční build (`pnpm build`) a potom spustí všechny soubory `tests/*.test.mjs`. Nad už hotovým sestavením lze testy pustit samostatně příkazem `pnpm test:built`, jeden soubor příkazem `node --test tests/<soubor>.test.mjs`. Nový okruh testů patří do vlastního souboru `tests/<téma>.test.mjs`, spustí se automaticky.
+
+`tests/rendered-html.test.mjs` obsahuje pojistky jednotlivých článků a katalogů. Testy kontrolují například:
 
 - existenci katalogů a hlavních sekcí;
 - počet a strukturu pozorování, metod a mechanismů;
@@ -67,17 +77,25 @@ Tento příkaz nejprve znovu vytvoří produkční build a potom spustí `tests/
 - pravidla závěrečného shrnutí pozorování;
 - zdrojové a obrazové vazby důležitých článků.
 
+`tests/site-integrity.test.mjs` kontroluje celý sestavený web najednou:
+
+- každý vnitřní odkaz a každá kotva ve všech stránkách vede na existující stránku, soubor a `id`, včetně odkazů `/zdroje#ID`;
+- `public/sitemap.xml` odpovídá sestaveným stránkám. Každá adresa ze sitemapy existuje a každá sestavená stránka v sitemapě je. Záměrné výjimky, například přesměrování `/dusledky/povoden-v-krnove/` a chybová stránka, vyjmenovává seznam `pagesOutsideSitemap` na začátku souboru.
+
 Testy nejsou náhradou odborné kontroly. Mohou potvrdit přítomnost citace, ale ne to, že studie skutečně podporuje větu.
 
 ## 4. Doporučené pořadí před commitem
 
 ```bash
 pnpm lint
+pnpm typecheck
 pnpm audit:sources
 pnpm test
 ```
 
 `pnpm test` už build obsahuje. Samostatný `pnpm build` má smysl při diagnostice nebo když potřebujete pouze export.
+
+Stejné čtyři kontroly spouští i workflow na GitHubu u každého pull requestu a před každým nasazením (oddíl 7). Místní spuštění chybu odhalí dřív, než nasazení zastaví.
 
 Potom zkontrolujte:
 
@@ -105,7 +123,8 @@ Každou uživatelsky viditelnou změnu zkontrolujte v prohlížeči.
 ### Mobil
 
 - nejdelší nadpis se vejde do šířky;
-- navigace zůstává ovladatelná;
+- do šířky 620 px má navigace dva řádky po čtyřech odkazech, žádný není za okrajem a hlavička není přilepená, od 621 do 900 px je navigace v jednom řádku pod názvem webu;
+- odkazy navigace jsou vysoké aspoň 40 px;
 - nadpis, datum a začátek výkladu mají přiměřené rozestupy;
 - obrázky, popisky, zdrojové karty a tlačítka se vejdou;
 - nevzniká vodorovný posun celé stránky.
@@ -139,16 +158,21 @@ Každá hotová změna webu, včetně změny dokumentace, se po kontrolách podl
 Workflow `.github/workflows/deploy-pages.yml` se spouští:
 
 - automaticky po pushi do `main`;
+- u každého pull requestu, jen jako kontrola bez nasazení;
 - ručně přes `workflow_dispatch`.
 
-Build job používá Ubuntu, Node 22 a pnpm 10. Po `pnpm install --frozen-lockfile` spustí `pnpm build` a nahraje `dist/client`. Na konci sestavení zjistí aktuální revizi větve `main`. Jen pokud se shoduje se sestavenou revizí, předá job `deploy` artefakt GitHub Pages. Opožděný běh se starší revizí tak nepřepíše novější vydání.
+Build job používá Ubuntu, Node 22 a pnpm 10. Po `pnpm install --frozen-lockfile` spustí postupně `pnpm lint`, `pnpm typecheck`, `pnpm audit:sources`, `pnpm build` a nad hotovým sestavením `pnpm test:built`. Web se sestavuje jen jednou. Když kterýkoli krok selže, job skončí chybou, artefakt se nenahraje a nasazení neproběhne. Na živém webu zůstane předchozí verze.
 
-Důležité: workflow v současnosti nespouští lint ani testy. Úspěšné nasazení znamená, že web šel sestavit, nikoliv že prošly všechny redakční pojistky.
+Po úspěšných kontrolách job nahraje `dist/client` a zjistí aktuální revizi větve `main`. Jen pokud se shoduje se sestavenou revizí, předá job `deploy` artefakt GitHub Pages. Opožděný běh se starší revizí tak nepřepíše novější vydání.
+
+Běh z pull requestu provede stejné kontroly a sestavení, ale artefakt nenahrává a job `deploy` přeskočí. Oprávnění k zápisu do GitHub Pages má pouze job `deploy`. Výsledek kontrol je vidět u pull requestu ještě před sloučením.
+
+Úspěšné nasazení znamená, že prošel lint, kontrola typů, strukturální audit zdrojů, sestavení a testy. Neznamená, že proběhla odborná kontrola obsahu ani vizuální kontrola podle oddílu 5.
 
 Po pushi:
 
 1. ověřte, že workflow běží pro správný commit;
-2. počkejte na dokončení jobů `build` a `deploy`;
+2. počkejte na dokončení jobů `build` a `deploy`; když `build` selže, nasazení neproběhlo, opravte chybu podle výpisu selhaného kroku a pushněte opravu;
 3. otevřete přesnou živou adresu;
 4. ověřte nový text nebo funkci, nikoliv jen HTTP 200;
 5. zkontrolujte odpovídající zdrojové karty a obrázky;
@@ -158,7 +182,7 @@ Po pushi:
 
 `public/CNAME` obsahuje `klimatologie.eu`. DNS je spravované mimo Git a nesmí se měnit kvůli běžnému nasazení obsahu.
 
-`public/sitemap.xml` je statický soubor. Při nové veřejné adrese:
+`public/sitemap.xml` je statický soubor. Test `tests/site-integrity.test.mjs` hlídá, že odpovídá sestaveným stránkám, takže zapomenutá adresa zastaví testy i nasazení. Při nové veřejné adrese:
 
 1. přidejte absolutní URL s koncovým lomítkem;
 2. spusťte build;

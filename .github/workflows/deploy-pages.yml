@@ -3,16 +3,19 @@ name: Deploy GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
+# Výchozí oprávnění jsou jen pro čtení. Zápis do GitHub Pages dostává
+# výhradně job deploy, který se u pull requestu nikdy nespustí.
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
+# Nasazení se řadí za sebe a neruší se. Kontroly pull requestu mají vlastní
+# skupinu podle větve, aby nečekaly na nasazení a novější běh nahradil starší.
 concurrency:
-  group: github-pages
-  cancel-in-progress: false
+  group: ${{ github.event_name == 'pull_request' && format('checks-{0}', github.ref) || 'github-pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
@@ -30,12 +33,25 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm build
+      # Kontroly. Selhání kteréhokoli kroku ukončí job, artefakt se nenahraje
+      # a job deploy se nespustí.
+      - name: Lint
+        run: pnpm lint
+      - name: Type check
+        run: pnpm typecheck
+      - name: Structural source audit
+        run: pnpm audit:sources
+      - name: Build
+        run: pnpm build
+      - name: Tests on the finished build
+        run: pnpm test:built
       - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
         with:
           path: dist/client
       - name: Read current main revision
         id: main_head
+        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -44,8 +60,11 @@ jobs:
 
   deploy:
     needs: build
-    if: needs.build.outputs.main_sha == github.sha
+    if: github.event_name != 'pull_request' && needs.build.outputs.main_sha == github.sha
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
