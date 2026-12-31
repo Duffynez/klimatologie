@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { HeatMortalityArticle } from "../../components/HeatMortalityArticle";
 import { PageLead } from "../../components/PageLead";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
+import { pageMetadata } from "../../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Úmrtí v horkých dnech",
   description: "Kolik lidí umírá v Česku kvůli horku a co o tom rozhoduje. Srpen 2015, rozdíly podle věku a pohlaví, Evropa a svět, účinek ochrany, vývoj od roku 1994, podíl oteplování způsobeného člověkem a výhled do konce století.",
-};
+  path: "/dusledky/umrti-v-horkych-dnech/",
+  type: "article",
+});
 
 export default function HeatMortalityPage() {
   return (

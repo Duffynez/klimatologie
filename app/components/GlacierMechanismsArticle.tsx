@@ -34,7 +34,7 @@ const hypotheses: readonly MechanismHypothesis[] = [
 type TestPanel = { title: string; prediction: string; test: string; result: string };
 function Graphic({ name, alt, tests, children }: { name: string; alt: string; tests: TestPanel[]; children: ReactNode }) {
   return <figure className={`article-figure ${styles.explanatoryFigure}`}>
-    <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Schéma ledovce, na úzké obrazovce posuvné do stran">
+    <div className={styles.figureScroll} tabIndex={0} role="group" aria-label="Schéma ledovce, na úzké obrazovce posuvné do stran">
       <a href={`${media}/${name}.svg`} aria-label="Otevřít schéma v plné velikosti">
         <Image className="article-figure__media" src={`${media}/${name}.svg`} width={1100} height={660} alt={alt} unoptimized />
       </a>
@@ -325,6 +325,8 @@ export function GlacierMechanismsArticle() {
       {" "}I po vydatnějších zimách může v létě odtát víc sněhu a ledu, než v zimě přibylo, jak ukazují měření na francouzském ledovci Sarennes.
       Čelo začne ustupovat, když místní tání překoná přísun ledu shora. Proto mohou dva ledovce po stejném teplém létě ztratit hmotu, ale jejich čela se pohnou v různých letech.
     </p></div>
+
+    <p>Kolik ledu mohou ledovce ztratit při různém oteplení, počítá projekce <Link href="/projekce/hmotnost-svetovych-ledovcu/">Kolik ledu mohou do roku 2100 ztratit světové ledovce?</Link></p>
 
     <h2 id="prameny">Prameny a veřejná data</h2>
     <ul>

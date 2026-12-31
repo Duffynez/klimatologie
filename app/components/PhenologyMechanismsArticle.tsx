@@ -33,7 +33,7 @@ const hypotheses: readonly MechanismHypothesis[] = [
 type TestPanel = { title: string; prediction: string; test: string; result: string };
 function Graphic({ name, alt, tests, children }: { name: string; alt: string; tests: TestPanel[]; children: ReactNode }) {
   return <figure className={`article-figure ${styles.explanatoryFigure}`}>
-    <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Schéma, na úzké obrazovce posuvné do stran">
+    <div className={styles.figureScroll} tabIndex={0} role="group" aria-label="Schéma, na úzké obrazovce posuvné do stran">
       <a href={`${media}/${name}.svg`} aria-label="Otevřít schéma v plné velikosti">
         <Image className="article-figure__media" src={`${media}/${name}.svg`} width={1100} height={660} alt={alt} unoptimized />
       </a>
@@ -314,6 +314,8 @@ export function PhenologyMechanismsArticle() {
         Proto mohou i druhy, které zažívají stejné jaro, posunout kvetení nebo tah o různý počet dnů.
       </p>
     </section>
+
+    <p>Co se stane, když se jaro rostlin a živočichů posune různě, sleduje článek <Link href="/dusledky/posun-jara-a-souhra-druhu/">Posun jara a souhra druhů</Link>. Kolik úrody vezme mráz, který zastihne otevřený květ, ukazuje článek <Link href="/dusledky/jarni-mraz-v-sadech/">Jarní mráz a úroda</Link>.</p>
 
     <h2 id="prameny">Prameny a veřejná data</h2>
     <h3>Vývoj vysvětlení a biologické řízení</h3>

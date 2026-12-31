@@ -27,7 +27,7 @@ const hypotheses: readonly MechanismHypothesis[] = [
 
 function Graphic({ name, alt, children }: { name: string; alt: string; children: React.ReactNode }) {
   return <figure id={`${name}-schema`} className={`article-figure ${styles.explanatoryFigure}`}>
-    <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Vysvětlující grafika, na úzké obrazovce posuvná do stran">
+    <div className={styles.figureScroll} tabIndex={0} role="group" aria-label="Vysvětlující grafika, na úzké obrazovce posuvná do stran">
       <a href={`${media}/${name}.png`} aria-label="Otevřít grafiku v plné velikosti">
         <Image className="article-figure__media" src={`${media}/${name}.png`} width={name === "kosmicke-zareni" ? 1199 : 1122} height={name === "kosmicke-zareni" ? 1312 : 1402} alt={alt} unoptimized />
       </a>

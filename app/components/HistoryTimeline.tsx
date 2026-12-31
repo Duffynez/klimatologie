@@ -37,7 +37,7 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
   periods: HistoryPeriod[];
   branches: { value: HistoryBranch; label: string }[];
   categories: { value: HistoryCategory; branch: HistoryBranch; label: string; description: string; href: string | null }[];
-  importances: { value: HistoryImportance; label: string; description: string; filterLabel: string }[];
+  importances: { value: HistoryImportance; label: string; description: string }[];
 }) {
   // The URL is the client state, including on Back/Forward and on a shared link.
   // Static HTML remains complete and does not depend on query parameters.
@@ -102,7 +102,7 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
               <label key={option.value} className={styles.importanceChoice}
                 data-selected={selectedImportances.includes(option.value)}>
                 <input type="checkbox" className={styles.importanceCheckbox}
-                  data-history-importance-option={option.value} aria-label={option.filterLabel}
+                  data-history-importance-option={option.value}
                   checked={selectedImportances.includes(option.value)}
                   onChange={() => setSelection(toggleHistoryImportance(filters, option.value))} />
                 <span>{option.value} · {option.label}</span>
@@ -120,12 +120,12 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
           <legend>Část historie</legend>
           <div className={styles.branchChoices}>
             <button type="button" className={styles.branchChoice} data-history-branch="all"
-              aria-label="Všechny" aria-pressed={branch === "all"} onClick={() => selectBranch("all")}>
+              aria-pressed={branch === "all"} onClick={() => selectBranch("all")}>
               Všechny <span className={styles.choiceCount} aria-hidden="true">{countFor({ branch: "all", category: "all" })}</span>
             </button>
             {branches.map(option => (
               <button key={option.value} type="button" className={styles.branchChoice}
-                data-history-branch={option.value} aria-label={option.label}
+                data-history-branch={option.value}
                 aria-pressed={branch === option.value} onClick={() => selectBranch(option.value)}>
                 {option.label}{" "}
                 <span className={styles.choiceCount} aria-hidden="true">
@@ -139,7 +139,7 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
           <legend>Oblast vědy</legend>
           <div className={styles.categoryChoices}>
             <button type="button" className={styles.categoryChoice} data-history-category="all"
-              aria-label="Všechny oblasti" aria-pressed={category === "all"}
+              aria-pressed={category === "all"}
               onClick={() => setSelection({ ...filters, category: "all" })}>
               <span className={styles.choiceHeading}>
                 <span>Všechny oblasti</span>
@@ -151,8 +151,7 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
             </button>
             {categories.filter(option => option.branch === "science").map(option => (
               <button key={option.value} type="button" className={styles.categoryChoice}
-                data-history-category={option.value} aria-label={option.label}
-                aria-describedby={`history-area-${option.value}-description`}
+                data-history-category={option.value}
                 aria-pressed={category === option.value}
                 onClick={() => setSelection({ ...filters, category: option.value })}>
                 <span className={styles.choiceHeading}>
@@ -161,7 +160,7 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
                     {countFor({ branch: "science", category: option.value })}
                   </span>
                 </span>
-                <span id={`history-area-${option.value}-description`} className={styles.choiceDescription}>
+                <span className={styles.choiceDescription}>
                   {option.description}
                 </span>
               </button>

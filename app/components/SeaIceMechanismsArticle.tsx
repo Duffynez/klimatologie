@@ -33,7 +33,7 @@ const hypotheses: readonly MechanismHypothesis[] = [
 type TestPanel = { title: string; prediction: string; test: string; result: string };
 function Graphic({ name, alt, tests, children }: { name: string; alt: string; tests: TestPanel[]; children: ReactNode }) {
   return <figure className={`article-figure ${styles.explanatoryFigure}`}>
-    <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Schéma mořského ledu, na úzké obrazovce posuvné do stran">
+    <div className={styles.figureScroll} tabIndex={0} role="group" aria-label="Schéma mořského ledu, na úzké obrazovce posuvné do stran">
       <a href={`${media}/${name}.svg`} aria-label="Otevřít schéma v plné velikosti">
         <Image className="article-figure__media" src={`${media}/${name}.svg`} width={1100} height={660} alt={alt} unoptimized />
       </a>
@@ -376,6 +376,8 @@ export function SeaIceMechanismsArticle() {
         působení skleníkových plynů. Jejich příspěvek byl patrný ve všech měsících.
       </p>
     </div>
+    <p>Další úbytek zářijového ledu rozebírá projekce <Link href="/projekce/arkticke-zari/">Kdy může být Arktida v září poprvé téměř bez mořského ledu?</Link> Co úbytek ledu znamená pro lední medvědy a další živočichy, sleduje článek <Link href="/dusledky/zvirata-bez-morskeho-ledu/">Lední medvědi a další zvířata bez mořského ledu</Link>.</p>
+
     <h2 id="prameny">Prameny, data a schémata</h2>
     <p>Citované studie mají veřejný plný text. Datové soubory rozlišují odvozené ukazatele od původních měření a modelových výsledků.</p>
     <ul>

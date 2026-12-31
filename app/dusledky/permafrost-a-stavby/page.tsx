@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { PageLead } from "../../components/PageLead";
 import { PermafrostBuildingsArticle } from "../../components/PermafrostBuildingsArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
+import { pageMetadata } from "../../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Stavby na rozmrzající půdě",
   description: "Proč se na tajícím permafrostu naklánějí domy a praskají potrubí a silnice. Prohlídka domů a mapa propadů v Point Lay, Špicberky, Alpy a ruská města, co stavbu ochrání, podíl oteplování a výhled do poloviny století.",
-};
+  path: "/dusledky/permafrost-a-stavby/",
+  type: "article",
+});
 
 export default function PermafrostBuildingsPage() {
   return (

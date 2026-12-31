@@ -1,5 +1,5 @@
-import Link from "next/link";
-
+// Hlavička používá obyčejné odkazy, ne komponentu Link: na statickém hostingu by Link
+// jen stahoval data cílové stránky navíc. Viz docs/ARCHITECTURE.md, oddíl Přednačítání odkazů.
 const navigation = [
   { href: "/", label: "Úvod" },
   { href: "/pozorovani", label: "Pozorování" },
@@ -15,17 +15,24 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <div className="site-header__inner">
-        <Link className="brand" href="/" aria-label="Klimatologie.eu - úvod">
-          <span className="brand__mark">K</span>
+        <a className="brand" href="/">
+          <span className="brand__mark" aria-hidden="true">K</span>
           <span>Klimatologie.eu</span>
-        </Link>
+        </a>
         <nav className="site-nav" aria-label="Hlavní navigace">
           {navigation.map((item) => (
-            <Link key={item.href} href={item.href}>
+            <a key={item.href} href={item.href}>
               {item.label}
-            </Link>
+            </a>
           ))}
         </nav>
+        <a className="site-search-link" href="/hledat/">
+          <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true" focusable="false">
+            <circle cx="6.8" cy="6.8" r="4.6" />
+            <path d="m10.4 10.4 3.8 3.8" />
+          </svg>
+          <span>Hledat</span>
+        </a>
       </div>
     </header>
   );

@@ -14,7 +14,7 @@ test("404.html is a full page in the site design that works at any URL depth", a
   assert.match(html, /<h1>Stránka nenalezena<\/h1>/);
   assert.match(html, /<meta content="noindex" name="robots"\/>/);
 
-  const main = html.match(/<main>([\s\S]*?)<\/main>/)?.[1];
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
   assert.ok(main, "404.html must have main content");
   assert.match(main, /href="\/"/, "Missing link to the home page");
   for (const section of sections) {

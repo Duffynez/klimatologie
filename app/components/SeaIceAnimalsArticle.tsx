@@ -760,7 +760,9 @@ export function SeaIceAnimalsArticle() {
         <p>
           Výhled pro Česko sestavit nelze, protože tu žádné zvíře závislé na mořském ledu nežije. Projekce proto popisují polární oblasti a Evropy se týkají u Svalbardu a Finska. Vyjadřujeme je buď
           podle oteplení celé Země proti letům 1850–1900, nebo podle množství emisí. Žádný z výpočtů nepočítá s
-          tím, že by se zvířata naučila lovit úplně jinak.
+          tím, že by se zvířata naučila lovit úplně jinak.{" "}
+          Další úbytek arktického ledu rozebírá projekce{" "}
+          <Link className="text-link" href="/projekce/arkticke-zari/">Kdy může být Arktida v září poprvé téměř bez mořského ledu?</Link>
         </p>
 
         <h3 id="vyhled-hudsonuv-zaliv">Medvědi v Hudsonově zálivu</h3>

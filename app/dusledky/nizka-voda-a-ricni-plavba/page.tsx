@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { PageLead } from "../../components/PageLead";
 import { LowWaterArticle } from "../../components/LowWaterArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
+import { pageMetadata } from "../../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Nízká voda a říční plavba",
   description: "Jak nízká voda omezuje lodě na Labi, Rýně, Dunaji, Mississippi a v Amazonii. Labe v roce 2018 a měření od roku 1888, náklad při malém ponoru, účinek přehrad, jezů a mělkých lodí, podíl oteplování a výhled do konce století.",
-};
+  path: "/dusledky/nizka-voda-a-ricni-plavba/",
+  type: "article",
+});
 
 export default function LowWaterPage() {
   return (

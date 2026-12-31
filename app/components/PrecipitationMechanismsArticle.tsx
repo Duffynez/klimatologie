@@ -41,7 +41,7 @@ const hypotheses: readonly MechanismHypothesis[] = [
 
 function Graphic({ name, alt, children }: { name: string; alt: string; children: React.ReactNode }) {
   return <figure className={"article-figure " + styles.explanatoryFigure}>
-    <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Vysvětlující grafika, na úzké obrazovce posuvná do stran">
+    <div className={styles.figureScroll} tabIndex={0} role="group" aria-label="Vysvětlující grafika, na úzké obrazovce posuvná do stran">
       <a href={media + "/" + name + ".png"} aria-label="Otevřít grafiku v plné velikosti"><Image className="article-figure__media" src={media + "/" + name + ".png"} width={1536} height={1024} alt={alt} unoptimized /></a>
     </div>
     <figcaption>{children} Vlastní ilustrace vytvořená pomocí AI, CC BY 4.0. Šipky, kapky a vyobrazené přístroje jsou schematické. Nejde o naměřený profil, datový graf ani mapu události. <SourceLink id="MEDIA_PRECIPITATION_MECHANISMS_2026">Podklady a zadání grafik</SourceLink>.</figcaption>
@@ -120,6 +120,8 @@ export function PrecipitationMechanismsArticle() {
       <p>Na konkrétním místě rozhoduje i to, kudy vlhký vzduch proudí, jak rychle stoupá a jak dlouho nad místem prší. Nejsilnější liják roku proto může zesílit, i když mezi dešti přibude suchých dnů a za celý rok spadne vody méně.</p>
     </div>
     <p>Při tlakové níži Boris v září 2024 vědci vyčíslili také to, jak by se změnou množství deště zeslábly povodňové průtoky. <Link href="/dusledky/povodne/#vliv-oteplovani">Vliv oteplování na povodně</Link></p>
+    <p>Kde má srážek při dalším oteplení přibývat a kde ubývat, ukazuje projekce <Link href="/projekce/rozlozeni-srazek/">Kde ve světě bude s oteplováním přibývat srážek a kde ubývat?</Link> Nejvyšším denním úhrnům se věnuje projekce <Link href="/projekce/nejdestivejsi-den/">Kolik může ve střední Evropě napršet za nejdeštivější den roku?</Link> Vysychání půdy rozebírá projekce <Link href="/projekce/sucho-a-pudni-vlhkost/">Kde bude s oteplováním častěji vysychat půda?</Link> Na výklad o teple, které pára uvolní při kondenzaci, navazuje projekce <Link href="/projekce/nejsilnejsi-tropicke-cyklony/">Jaká část tropických cyklon dosáhne v teplejším světě nejvyšších kategorií?</Link></p>
+
     <h2 id="prameny">Prameny, data a grafiky</h2>
     <ul>
       <li>Vlhkost a globální koloběh: <SourceLink id="DOI_10_1175_JCLI3990_1">Held a Soden 2006</SourceLink>. Extrémy a výstup vzduchu: <SourceLink id="DOI_10_1073_pnas_0907610106">O’Gorman a Schneider 2009</SourceLink> a <SourceLink id="DOI_10_1038_nclimate3287">Pfahl a kol. 2017</SourceLink>. Nasycení a relativní vlhkost: <SourceLink id="2013_NPL_Humidity">Bell 2013</SourceLink>.</li>

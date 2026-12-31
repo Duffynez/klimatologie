@@ -248,6 +248,8 @@ export function ThermalExpansionArticle() {
       V oceánu se změny objemu jednotlivých vrstev sčítají, takže hladina může stoupnout i bez přítoku vody. Z údajů plováků o teplotě, slanosti a tlaku lze odhadnout, jak velký tento vzestup byl. Výpočet pak můžeme ověřit podle toho, jak se současně změnily výška hladiny a hmotnost oceánu.
     </p></div>
 
+    <p>Kolik má rozpínání vody přidat k budoucímu vzestupu hladiny, ukazuje projekce <Link href="/projekce/vzestup-hladiny/#slozky">O kolik může hladina moře stoupnout do roku 2150?</Link></p>
+
     <h2 id="prameny">Prameny a veřejné podklady</h2>
     <div className="article-sources">
       <section><h3>Laboratorní měření a vlastnosti vody</h3><ul>

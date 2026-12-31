@@ -793,7 +793,9 @@ export function HighTideFloodingArticle() {
           velmi vysokých emisí (RCP8.5) s 81&nbsp;centimetry. Obojí se měří proti průměru let 1986 až 2005
           a zahrnuje pokles země o milimetr za rok.{" "}
           <SourceLink id={zanchettin}>(Zanchettin a kol. 2021)</SourceLink>{" "}
-          <SourceLink id={veniceData}>(data výhledu)</SourceLink>
+          <SourceLink id={veniceData}>(data výhledu)</SourceLink>{" "}
+          Vzestup světové hladiny při různých emisích rozebírá projekce{" "}
+          <Link className="text-link" href="/projekce/vzestup-hladiny/">O kolik může hladina moře stoupnout do roku 2150?</Link>
         </p>
         <p>
           Graf má dvě části. Horní ukazuje dny, kdy by moře dosáhlo výšky zaplavující náměstí svatého Marka.

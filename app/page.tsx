@@ -1,8 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { SourceLink } from "./components/SourceLink";
 import { ObservationLandscape } from "./components/ObservationLandscape";
 import { landscapeGroups } from "./data/landscape";
 import { sources } from "./data/sources";
+import { pageMetadata } from "./lib/pageMetadata";
+
+// Titulek a popis úvodní stránky zůstávají výchozí z app/layout.tsx, přibývá kanonická adresa a og:url.
+export const metadata: Metadata = pageMetadata({ path: "/" });
 
 const paths = [
   {
@@ -69,11 +74,12 @@ export default function Home() {
             <h2 id="rozcestnik-nadpis">Rozcestník</h2>
             <p>
               Sekce webu postupují od měření přes jejich vysvětlení k důsledkům. Historie a Zdroje ukazují,
-              jak poznání vznikalo a kde si je můžete ověřit.
+              jak poznání vznikalo a kde si je můžete ověřit. Doporučené pořadí čtení nabízí
+              stránka <Link className="text-link" href="/zacnete-tady/">Začněte tady</Link>.
             </p>
           </div>
           {paths.map(({ href, section, question, text }) => (
-            <Link className="path-link" href={href} key={href}>
+            <Link className="path-link" href={href} key={href} prefetch={false}>
               <p className="path-link__section">{section}</p>
               <h3>{question}</h3>
               <p>{text}</p>
@@ -124,7 +130,7 @@ export default function Home() {
             <h2 id="knihovna-nadpis">Knihovna zdrojů</h2>
             <p>V katalogu je {sources.length.toLocaleString("cs-CZ")} záznamů o studiích, datech a dalších dokumentech.</p>
           </div>
-          <Link className="action action--primary" href="/zdroje/">Otevřít katalog</Link>
+          <Link className="action action--primary" href="/zdroje/" prefetch={false}>Otevřít katalog</Link>
         </div>
       </section>
     </>

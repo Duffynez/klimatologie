@@ -572,6 +572,8 @@ export function MountainGlaciersArticle() {
           <Link href="/mechanismy/hmotnostni-bilance-horskych-ledovcu/"> Proč horské ledovce ztrácejí hmotu a ustupují?</Link>
         </p>
 
+        <p>Kolik ledu mohou ledovce ztratit při různém oteplení, počítá projekce <Link href="/projekce/hmotnost-svetovych-ledovcu/">Kolik ledu mohou do roku 2100 ztratit světové ledovce?</Link></p>
+
         <h2>Prameny a data</h2>
         <p>
           Karty zdrojů oddělují trvalý identifikátor DOI od veřejného plného textu nebo dat. U Hugonneta a kol.

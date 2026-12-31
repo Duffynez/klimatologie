@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { PageLead } from "../../components/PageLead";
 import { ShellAcidificationArticle } from "../../components/ShellAcidificationArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
+import { pageMetadata } from "../../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Okyselování moře a život se schránkami",
   description: "Jak kyselejší mořská voda škodí ústřicím, slávkám, plovoucím plžům a dalším živočichům se schránkou. Úhyn larev v oregonské líhni, rozdíly mezi druhy, Balt a Severní moře, ochrana chovů, podíl lidských emisí a výhled do konce století.",
-};
+  path: "/dusledky/okyselovani-more-a-schranky/",
+  type: "article",
+});
 
 export default function ShellAcidificationPage() {
   return (

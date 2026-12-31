@@ -942,7 +942,9 @@ export function HeatEmergencyVisitsArticle() {
           Počítá návštěvy způsobené dny,
           kdy maximum překročí místní hranici 25 až 28 °C, a s oteplením myslí oteplení celé planety proti
           předprůmyslové době.{" "}
-          <SourceLink id={britain}>(Edge Health a Greencroft 2026, oddíl 3)</SourceLink>
+          <SourceLink id={britain}>(Edge Health a Greencroft 2026, oddíl 3)</SourceLink>{" "}
+          Jak často se mají mimořádně horké dny vracet při dalším oteplení, počítá projekce{" "}
+          <Link href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</Link>
         </p>
         <p>
           Do poloviny století by se tam takové návštěvy asi ztrojnásobily. V letech 1991–2020

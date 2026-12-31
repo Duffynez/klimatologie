@@ -34,7 +34,7 @@ const hypotheses: readonly MechanismHypothesis[] = [
 type TestPanel = { title: string; prediction: string; test: string; result: string };
 function Graphic({ name, alt, tests, children }: { name: string; alt: string; tests: TestPanel[]; children: ReactNode }) {
   return <figure className={`article-figure ${styles.explanatoryFigure}`}>
-    <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Schéma, na úzké obrazovce posuvné do stran">
+    <div className={styles.figureScroll} tabIndex={0} role="group" aria-label="Schéma, na úzké obrazovce posuvné do stran">
       <a href={`${media}/${name}.svg`} aria-label="Otevřít schéma v plné velikosti">
         <Image className="article-figure__media" src={`${media}/${name}.svg`} width={1100} height={660} alt={alt} unoptimized />
       </a>
@@ -265,6 +265,8 @@ export function PermafrostMechanismsArticle() {
       <strong>Když půda v létě přijímá více tepla nebo ho v zimě méně ztrácí, může rozmrzání časem postoupit až pod aktivní vrstvu.</strong> V Prudhoe Bay ukázaly teploty v různých hloubkách, že se podloží ohřívalo od povrchu. U sněhového plotu vědci pozorovali i změnu v půlmetrové hloubce. Závěj půdu chránila před zimními mrazy natolik, že tam časem začala v létě rozmrzat.
       Kde je v zemi hodně ledu, velká část dodaného tepla se spotřebuje na jeho tání. Teplota pak může zůstávat blízko nuly, i když ledu ubývá a povrch terénu klesá. Vedle teplot z vrtů proto záleží i na tom, kam se posunula hranice rozmrzlé půdy vůči pevné výškové značce.
     </p></div>
+
+    <p>Množství uhlíku z rozmrzající půdy odhaduje projekce <Link href="/projekce/permafrost-a-uhlik/">Kolik uhlíku se může uvolnit z rozmrzajícího permafrostu?</Link> Jak rozmrzání půdy poškozuje domy, silnice a potrubí, ukazuje článek <Link href="/dusledky/permafrost-a-stavby/">Stavby na rozmrzající půdě</Link>.</p>
 
     <h2 id="prameny">Prameny a veřejné podklady</h2>
     <div className="article-reference-groups">

@@ -542,6 +542,7 @@ export function GlobalMeanSeaLevelArticle() {
         <aside className="article-related" aria-label="Související mechanismus">
           <p>Jak rozlišujeme příčiny změny vysvětluje článek <Link href="/mechanismy/bilance-globalni-hladiny-more">Proč stoupá globální hladina moře?</Link> Porovnává rozpínání vody a její přísun z pevniny s měřenou výškou hladiny.</p>
           <p>Laboratorní základ objemového přepočtu rozebírá článek <Link href="/mechanismy/tepelna-roztaznost-morske-vody/">Proč se objem mořské vody mění s teplotou a slaností?</Link> Ukazuje kontrolovaná srovnání, přesnost rovnice hustoty i její použití po vrstvách oceánu.</p>
+          <p>Další vzestup při různých emisích počítá projekce <Link href="/projekce/vzestup-hladiny/">O kolik může hladina moře stoupnout do roku 2150?</Link> Co vyšší hladina znamená pro pobřežní města při vysokém přílivu, sleduje článek <Link href="/dusledky/priliv-v-pobreznich-ulicich/">Příliv v pobřežních ulicích</Link>.</p>
         </aside>
 
         <h2>Prameny, data a licence</h2>

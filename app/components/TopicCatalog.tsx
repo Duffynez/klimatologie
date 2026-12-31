@@ -31,7 +31,7 @@ export function TopicCatalog<T extends CatalogTopic>({ basePath, categories, top
             </div>
             <div className="method-catalog__grid">
               {group.map((topic) => (
-                <Link className="method-tile" id={topic.slug} href={`${basePath}/${topic.slug}`} key={topic.slug}>
+                <Link className="method-tile" id={topic.slug} href={`${basePath}/${topic.slug}`} key={topic.slug} prefetch={false}>
                   <span>{String(topics.indexOf(topic) + 1).padStart(2, "0")}</span>
                   <div>
                     {renderLabel?.(topic)}

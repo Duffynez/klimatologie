@@ -41,7 +41,7 @@ const hypotheses: readonly MechanismHypothesis[] = [
 
 function Graphic({ name, alt, children }: { name: string; alt: string; children: React.ReactNode }) {
   return <figure className={"article-figure " + styles.explanatoryFigure}>
-    <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Vysvětlující grafika, na úzké obrazovce posuvná do stran">
+    <div className={styles.figureScroll} tabIndex={0} role="group" aria-label="Vysvětlující grafika, na úzké obrazovce posuvná do stran">
       <a href={media + "/" + name + ".png"} aria-label="Otevřít grafiku v plné velikosti"><Image className="article-figure__media" src={media + "/" + name + ".png"} width={1536} height={1024} alt={alt} unoptimized /></a>
     </div>
     <figcaption>{children} Vlastní ilustrace vytvořená pomocí AI, CC BY 4.0. Rozměry vrstev a šipky jsou schematické. Nejde o naměřený profil ani výstup modelu. <SourceLink id="MEDIA_ENSO_MECHANISM_2026">Podklady a zadání grafik</SourceLink>.</figcaption>
@@ -322,6 +322,8 @@ export function InternalVariabilityArticle() {
         vystřídá chladná, tak spolurozhoduje hloubka teplé vrstvy i průběh větru nad ní.
       </p>
     </div>
+    <p>Jak se El Niño a pasáty mohou měnit s oteplováním, rozebírá projekce <Link href="/projekce/pacificke-pasaty/">Jak se může změnit El Niño a proudění nad rovníkovým Pacifikem?</Link></p>
+
     <h2 id="prameny">Prameny, data a licence</h2>
     <ul>
       <li><SourceLink id="DOI_10_1175_BJERKNES_1969">Bjerknes 1969</SourceLink>: historická formulace vzájemného působení rovníkového Pacifiku a atmosféry.</li>

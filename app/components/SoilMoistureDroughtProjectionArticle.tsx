@@ -527,6 +527,13 @@ export function SoilMoistureDroughtProjectionArticle() {
           i v dubnu až červnu. Výsledek tedy citlivě závisí na tom, které modely a jaký postup převodu se použijí. <SourceLink id={trnka}>(Trnka a kol. 2022, doplňkový obr. 2)</SourceLink>
         </p>
 
+        <p>
+          Co sucho znamená pro úrodu, lesy a studny, sledují mezi důsledky články{" "}
+          <Link className="text-link" href="/dusledky/horko-sucho-a-vynos-psenice/">Horko, sucho a výnos pšenice</Link>,{" "}
+          <Link className="text-link" href="/dusledky/sucho-a-odumirani-smrku/">Sucho a odumírání smrků</Link> a{" "}
+          <Link className="text-link" href="/dusledky/sucho-a-voda-ve-studnich/">Sucho a voda ve studních</Link>. Tento článek zůstává u vody v půdě.
+        </p>
+
         <h2 id="srovnani-s-merenim">Jak modely obstojí ve srovnání s měřením</h2>
         <p>
           Projekci lze ověřit jen nepřímo. Zkoumá se, zda modely správně vystihují dnešní klima a dosavadní změny.

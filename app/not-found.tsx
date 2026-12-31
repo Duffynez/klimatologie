@@ -26,11 +26,11 @@ export default function NotFound() {
       <PageLead eyebrow="Chyba 404" title="Stránka nenalezena" />
       <p className={styles.text}>
         Na této adrese žádná stránka není. Možná se změnila adresa článku, nebo je v odkazu překlep.
-        Pokračovat můžete na <Link href="/">úvodní stránku</Link> nebo do jedné ze sedmi sekcí webu.
+        Pokračovat můžete na <a href="/">úvodní stránku</a> nebo do jedné ze sedmi sekcí webu.
       </p>
       <nav className={styles.sections} aria-label="Sekce webu">
         {sections.map(({ href, title, text }) => (
-          <Link className={styles.card} href={href} key={href}>
+          <Link className={styles.card} href={href} key={href} prefetch={false}>
             <h2>{title}</h2>
             <p>{text}</p>
             <span aria-hidden="true">&rarr;</span>

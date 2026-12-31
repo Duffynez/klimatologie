@@ -20,6 +20,7 @@ import { StratosphericCoolingArticle } from "../../components/StratosphericCooli
 import { PageLead } from "../../components/PageLead";
 import { SolarIrradianceArticle } from "../../components/SolarIrradianceArticle";
 import { evidenceBySlug, evidenceTopics } from "../../data/evidence";
+import { pageMetadata } from "../../lib/pageMetadata";
 
 export function generateStaticParams() {
   return evidenceTopics.map((topic) => ({ slug: topic.slug }));
@@ -33,10 +34,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return {};
   }
 
-  return {
+  return pageMetadata({
     title: topic.title,
     description: topic.summary,
-  };
+    path: `/pozorovani/${topic.slug}/`,
+    type: "article",
+  });
 }
 
 export default async function EvidenceDetail({ params }: { params: Promise<{ slug: string }> }) {

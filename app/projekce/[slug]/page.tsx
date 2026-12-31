@@ -26,6 +26,7 @@ import { SummerRunoffProjectionArticle } from "../../components/SummerRunoffProj
 import { TropicalCycloneIntensityProjectionArticle } from "../../components/TropicalCycloneIntensityProjectionArticle";
 import { ZeroEmissionsTemperatureProjectionArticle } from "../../components/ZeroEmissionsTemperatureProjectionArticle";
 import { projectionArticleSlugs, projectionBySlug, projections } from "../../data/projections";
+import { pageMetadata } from "../../lib/pageMetadata";
 
 type ProjectionPageProps = { params: Promise<{ slug: string }> };
 
@@ -38,7 +39,12 @@ export async function generateMetadata({ params }: ProjectionPageProps): Promise
   const topic = projectionBySlug(slug);
   if (!topic) notFound();
 
-  return { title: topic.title, description: topic.summary };
+  return pageMetadata({
+    title: topic.title,
+    description: topic.summary,
+    path: `/projekce/${topic.slug}/`,
+    type: "article",
+  });
 }
 
 export default async function ProjectionPage({ params }: ProjectionPageProps) {
