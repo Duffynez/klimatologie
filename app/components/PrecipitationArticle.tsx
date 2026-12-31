@@ -545,6 +545,8 @@ export function PrecipitationArticle() {
 
         <p>V povodí Opavy nad Krnovem napršelo za povodeň v červenci 1997 celkem víc než za povodeň v září 2024. Větší průtok přitom v Krnově nastal v roce 2024. <Link href="/dusledky/povodne/#opava-a-opavice">Srovnání obou povodní v Krnově</Link></p>
 
+        <p>Kde má srážek při dalším oteplení přibývat a kde ubývat, ukazuje projekce <Link href="/projekce/rozlozeni-srazek/">Kde ve světě bude s oteplováním přibývat srážek a kde ubývat?</Link> Nejvyšším denním úhrnům se věnuje projekce <Link href="/projekce/nejdestivejsi-den/">Kolik může ve střední Evropě napršet za nejdeštivější den roku?</Link></p>
+
         <h2>Prameny, data a licence</h2>
         <p>Britský případ: <SourceLink id="DOI_10_1038_s41598_019_39306_y">Oueslatiová, Yiou a Jézéquelová (2019), rozbor ledna 2014</SourceLink>. Plný text a doplněk obsahují porovnání s E-OBS a oběma reanalýzami.</p>
         <p>

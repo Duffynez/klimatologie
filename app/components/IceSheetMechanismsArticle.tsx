@@ -34,7 +34,7 @@ const hypotheses: readonly MechanismHypothesis[] = [
 type TestPanel = { title: string; prediction: string; test: string; result: string };
 function Graphic({ name, alt, tests, children }: { name: string; alt: string; tests: TestPanel[]; children: ReactNode }) {
   return <figure className={`article-figure ${styles.explanatoryFigure}`}>
-    <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Schéma, na úzké obrazovce posuvné do stran">
+    <div className={styles.figureScroll} tabIndex={0} role="group" aria-label="Schéma, na úzké obrazovce posuvné do stran">
       <a href={`${media}/${name}.svg`} aria-label="Otevřít schéma v plné velikosti">
         <Image className="article-figure__media" src={`${media}/${name}.svg`} width={1100} height={660} alt={alt} unoptimized />
       </a>
@@ -336,6 +336,8 @@ export function IceSheetMechanismsArticle() {
         Poměr obou příspěvků se mění podle místa i období.
       </p>
     </div>
+
+    <p>Příspěvek obou příkrovů k budoucí hladině moře počítá projekce <Link href="/projekce/ledove-prikrovy/">O kolik zvednou Grónsko a Antarktida hladinu moře do roku 2100?</Link></p>
 
     <h2 id="prameny">Prameny a veřejná data</h2>
     <ul className="article-resource-list">

@@ -21,6 +21,7 @@ Při změně:
 - neponechávejte v databázi odstraněný zdroj, pokud jej nepoužívá jiný článek, historie nebo stránka.
 - při změně obrázku upravte soubor v `public/media`, alternativní text, popisek, zdroj a licenci.
 - při změně názvu nebo shrnutí ověřte také katalogový záznam v `app/data`.
+- po přidání článku nebo po změně nadpisu či kotvy oddílu spusťte `node scripts/build-search-index.mjs`. Skript obnoví nadpisy pro hledání v `app/data/searchHeadings.json`, soubor patří do stejného commitu. Platí pro články všech sekcí.
 - při každé úpravě článku aktualizujte datum v route podle [STYLE.md, oddílu 7](../STYLE.md#7-členění-příklady-obrazy-a-podrobnosti), včetně změn vysvětlení a jazyka.
 
 ## 3. Nové pozorování
@@ -63,7 +64,7 @@ V `app/pozorovani/[slug]/page.tsx`:
 
 ### Krok 6: vyhledávání a testy
 
-- Přidejte veřejnou adresu do `public/sitemap.xml`.
+- Přidejte veřejnou adresu do `public/sitemap.xml`. Shodu sitemapy se sestavenými stránkami hlídá `tests/site-integrity.test.mjs`.
 - Přidejte nebo rozšiřte obsahový test v `tests/rendered-html.test.mjs`.
 - Spusťte povinné kontroly z `docs/DEVELOPMENT.md`.
 - Zkontrolujte stránku na počítači a mobilu.
@@ -120,7 +121,7 @@ Autor, název a rok vydání publikace zůstávají pouze v katalogu zdrojů. Da
 
 Téma projekce přidejte do `app/data/projections.ts`. Kategorie, název otázky a krátký popis se zobrazí ve stejné dlaždici jako u metod. Na stránce tématu se zobrazí delší popis a odkazy na pozorování, mechanismus a zdroj projekce. Adresu `/projekce/[slug]/` doplňte do `public/sitemap.xml`. Slug již publikovaného tématu zachovejte také kvůli odkazům na kotvu dlaždice.
 
-Plný článek zpracujte podle [standardu pro projekce](../PROJECTIONS.md). Text článku připojte na stávající stránce podle slugu. Slug hotového článku zapište do `projectionArticleSlugs` v `app/data/projections.ts`. Stránka tématu podle něj skryje stručný popis a rozcestník označí dlaždici zeleným puntíkem. V katalogu upravte popis v poli `description` (u projekce bez článku se zobrazuje pod hlavičkou) a datum poslední úpravy v poli `updated`. Popis, odkazy `observation` a `mechanism` i seznam zdrojů v `source`, `dataSource` a `furtherSources` upravte až podle hotového textu, jak žádá [PROJECTIONS.md, oddíl 5.11](../PROJECTIONS.md#511-podklady-a-propojení).
+Plný článek zpracujte podle [standardu pro projekce](../PROJECTIONS.md). Text článku připojte na stávající stránce podle slugu. Slug hotového článku zapište do `projectionArticleSlugs` v `app/data/projections.ts`. Stránka tématu podle něj skryje stručný popis. V katalogu upravte popis v poli `description` (u projekce bez článku se zobrazuje pod hlavičkou) a datum poslední úpravy v poli `updated`. Popis, odkazy `observation` a `mechanism` i seznam zdrojů v `source`, `dataSource` a `furtherSources` upravte až podle hotového textu, jak žádá [PROJECTIONS.md, oddíl 5.11](../PROJECTIONS.md#511-podklady-a-propojení).
 
 Grafy jsou u projekce povinné podle [PROJECTIONS.md, oddílu 8](../PROJECTIONS.md#8-grafy-a-grafiky-jsou-povinné). Podklady každého vlastního grafu ukládejte do `public/media/projekce/<slug>/`: číselná data s původem každé hodnoty (JSON nebo CSV), skript, který graf vykreslil, a výsledný soubor SVG. Graf vložte přes `ProjectionStudyFigure` nebo značkou `figure` s třídou `article-figure` a v popisku nabídněte stažení dat i skriptu. Shrnutí vysázejte v bloku `method-conclusion` pod nadpisem „Shrnutí“ a rozbor nejistot v bloku `details` s třídou `method-details`.
 
@@ -132,7 +133,11 @@ Plný článek zpracujte podle [standardu pro důsledky](../CONSEQUENCES.md). Te
 
 Grafy jsou povinné i u důsledku podle [CONSEQUENCES.md, oddílu 9](../CONSEQUENCES.md#9-grafy-a-mapy-jsou-povinné). Podklady každého vlastního grafu nebo mapy ukládejte do `public/media/dusledky/<id>/`: číselná data s původem každé hodnoty (CSV, JSON nebo GeoJSON), skript, který graf vykreslil, a výsledný soubor SVG nebo PNG. Graf vložte značkou `figure` s třídou `article-figure` a v popisku nabídněte stažení dat i skriptu. Shrnutí vysázejte v bloku `method-conclusion` pod nadpisem „Shrnutí“ a rozbor nejistot v bloku `details` s třídou `method-details`. Popis tématu, příklad a odkazy v `app/data/consequences.ts` upravte až podle hotového textu, jak žádá [CONSEQUENCES.md, oddíl 6.14](../CONSEQUENCES.md#614-dlaždice-a-propojení).
 
-Název a adresa článku pojmenují důsledek, nikoli jednu místní událost. Pravidlo stanovuje [CONSEQUENCES.md, oddíl 1](../CONSEQUENCES.md#1-téma-a-pořadí-výkladu). Když se dříve zveřejněný článek stane podčástí širšího článku, původní adresa zůstane ve statickém exportu jako stránka, která přesměruje na nový článek a zachová kotvu. Vzorem je `app/dusledky/povoden-v-krnove/page.tsx`. Kotvy převzatých oddílů v novém článku zachovejte. Původní ID tématu zapište do `legacyTopicIds` v `app/data/consequences.ts`, aby dál fungovaly odkazy `/dusledky/#id` a `/dusledky/#tema-id`. Přesměrovací adresu do sitemapy nezapisujte.
+Název a adresa článku pojmenují důsledek, nikoli jednu místní událost. Pravidlo stanovuje [CONSEQUENCES.md, oddíl 1](../CONSEQUENCES.md#1-téma-a-pořadí-výkladu). Když se dříve zveřejněný článek stane podčástí širšího článku, původní adresa zůstane ve statickém exportu jako stránka, která přesměruje na nový článek a zachová kotvu. Vzorem je `app/dusledky/povoden-v-krnove/page.tsx`. Kotvy převzatých oddílů v novém článku zachovejte. Původní ID tématu zapište do `legacyTopicIds` v `app/data/consequences.ts`, aby dál fungovaly odkazy `/dusledky/#id` a `/dusledky/#tema-id`. Přesměrovací adresu do sitemapy nezapisujte a doplňte ji do seznamu výjimek `pagesOutsideSitemap` v `tests/site-integrity.test.mjs`.
+
+### Čtenářské cesty
+
+Stránka `/zacnete-tady/` vede čtenáře přes hotové články. Po dokončení nového článku zvažte, zda patří do některé cesty v `app/data/readingPaths.ts` nebo zda s ním vznikl úplný řetězec pro novou cestu. Stránka má čtyři až šest cest a každá má nejméně čtyři kroky. Do kroku zapište sekci, slug a jednu větu o tom, co se čtenář v článku dozví. Věta popisuje obsah článku podle jeho hotového textu a nepřináší nové věcné tvrzení ani číslo, které by potřebovalo citaci. Název článku se bere z katalogu. Při změně názvu cesty zachovejte její `id`, protože je kotvou na stránce.
 
 ## 8. Citace v textu
 

@@ -733,6 +733,8 @@ export function EarthEnergyBalanceArticle() {
           </p>
         </div>
 
+        <p>Další oteplení při různých emisích počítá projekce <Link href="/projekce/globalni-otepleni/">O kolik se může Země oteplit do poloviny a konce století?</Link> Kolik tepla přitom pohltí oceán, rozebírá projekce <Link href="/projekce/ohrev-svetoveho-oceanu/">Kolik dalšího tepla může oceán pohltit do roku 2100?</Link></p>
+
         <h2 id="prameny">Prameny, data a obrázky</h2>
         <p>
           Plné texty jsou dostupné bez předplatného přes karty zdrojů.

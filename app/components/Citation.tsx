@@ -1,6 +1,8 @@
-import Link from "next/link";
 import { sourceById } from "../data/sources";
 
+// Citační odkaz je obyčejný odkaz, ne komponenta Link. Link by při zobrazení
+// i při kliknutí stahoval data celé knihovny zdrojů (zdroje.rsc, asi 400 kB
+// po kompresi). Viz docs/ARCHITECTURE.md, oddíl Přednačítání odkazů.
 export function Citation({ id }: { id: string }) {
   const source = sourceById(id);
 
@@ -9,12 +11,12 @@ export function Citation({ id }: { id: string }) {
   }
 
   return (
-    <Link
+    <a
       className={`citation citation--${source.category}`}
       href={`/zdroje#${source.id}`}
       title={`${source.author} (${source.yearLabel ?? source.year})`}
     >
       [{source.citationLabel ?? `${source.author.split(" ").at(-1)} ${source.year}`}]
-    </Link>
+    </a>
   );
 }

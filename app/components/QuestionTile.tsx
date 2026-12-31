@@ -20,12 +20,14 @@ export function QuestionTile({ title, summary, category, categoryId, href, id, c
     </>
   );
   // Nativní odkaz na fragment otevře i sbalený příklad, ve kterém leží jeho cíl.
-  const ContentLink = href?.startsWith("#") ? "a" : Link;
+  const localFragment = href?.startsWith("#");
 
   return (
     <article className="mechanism-tile" id={id}>
       {href ? (
-        <ContentLink className="mechanism-tile__content" href={href}>{content}</ContentLink>
+        localFragment
+          ? <a className="mechanism-tile__content" href={href}>{content}</a>
+          : <Link className="mechanism-tile__content" href={href} prefetch={false}>{content}</Link>
       ) : (
         <div className="mechanism-tile__content">{content}</div>
       )}

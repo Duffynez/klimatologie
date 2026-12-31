@@ -449,6 +449,11 @@ export function OceanHeatProjectionArticle() {
           nenašli. <SourceLink id={volosciuk}>(Volosciuk a kol. 2016)</SourceLink>
         </p>
 
+        <p>
+          Co teplejší moře působí korálům, včetně středomořských, sleduje mezi důsledky článek{" "}
+          <Link className="text-link" href="/dusledky/beleni-a-obnova-koralu/">Bělení a obnova korálových útesů</Link>. Tento článek zůstává u tepla uloženého ve vodě.
+        </p>
+
         <h2 id="srovnani-s-merenim">Modely dosavadní ohřev celého oceánu vystihují, hloubku už méně</h2>
         <p>
           Projekci lze věřit tím víc, čím lépe stejné modely popsaly minulost. Srovnali jsme proto 28 modelů hlavní

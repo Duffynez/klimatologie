@@ -25,6 +25,7 @@ app/layout.tsx
   -> SiteHeader
   -> konkrétní route z app/**/page.tsx
   -> SiteFooter
+  -> LinkPrefetchOff (vypínač přednačítání odkazů)
   -> Cloudflare Web Analytics beacon
 ```
 
@@ -36,13 +37,40 @@ app/layout.tsx
 - favicon;
 - základní adresu `https://klimatologie.eu`.
 
-Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržované pole `navigation` v `app/components/SiteHeader.tsx`. Přidání nové hlavní sekce proto vyžaduje změnu routy i navigace.
+Prvním prvkem každé stránky je odkaz „Přeskočit na obsah“ (`.skip-link`). Je vidět až při zaměření klávesnicí a vede na `<main id="obsah">`, který kořenové rozvržení vykresluje jednou pro celý web. Stránky proto vlastní `<main>` nepřidávají a `id="obsah"` jinde nepoužívají.
+
+Přístupnost hlídají tato společná místa:
+
+- Barvy `--coral`, `--source-book` a `--source-politics` v `app/globals.css` slouží i jako barva drobného textu. Vůči pozadí `--paper` i `--white` proto musí mít kontrast aspoň 4,5 : 1.
+- Pravidlo `@media (prefers-reduced-motion: reduce)` v `app/globals.css` vypíná plynulé rolování a zkracuje animace a přechody. Skript, který roluje s `behavior: "smooth"`, musí stejné nastavení respektovat sám.
+- Prvek s viditelným textem pojmenovává tento text. `aria-label` přidáváme jen tehdy, když viditelný text celý obsahuje. Čistě ozdobné znaky skrýváme pomocí `aria-hidden`.
+- Posuvná oblast grafu nebo tabulky má `tabIndex={0}`, roli a název. Roli `region` dostane jen tehdy, když je její název na stránce jedinečný. Opakovaný obecný název patří k roli `group`.
+
+Tyto zásady kontroluje `tests/accessibility.test.mjs`.
+
+Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržované pole `navigation` v `app/components/SiteHeader.tsx`. Přidání nové hlavní sekce proto vyžaduje změnu routy i navigace. Odkaz „Hledat“ na `/hledat/` stojí v hlavičce mimo seznam navigace, aby osm odkazů na telefonu dál tvořilo mřížku 4 × 2. Na počítači je na konci řádku za navigací, do šířky 900 px vpravo vedle názvu webu s dotykovou výškou 40 px (třída `.site-search-link` v `app/globals.css`).
+
+### Přednačítání odkazů
+
+Web žádná data na pozadí nepřednačítá. Komponenta `Link` z Vinextu 0.0.50 by jinak stáhla soubor `.rsc` každé statické stránky, na kterou vede odkaz viditelný v okně. Před vypnutím to na každé stránce znamenalo 2 MB dat navíc, po kompresi asi 490 kB. Z toho 400 kB tvořila knihovna zdrojů. Rozcestník Důsledků stáhl po odrolování 947 kB.
+
+Stažená data se přitom nikdy nepoužila. GitHub Pages posílá soubory `.rsc` s hlavičkou `content-type: application/octet-stream`. Vinext vyžaduje `text/x-component`, jinou odpověď zahodí a načte celou stránku znovu. Každé kliknutí na `Link` proto na živém webu končí běžným načtením stránky. Navigace bez načtení stránky funguje jen na vývojovém serveru.
+
+Z toho plynou tři pravidla:
+
+- Společný vypínač `app/components/LinkPrefetchOff.tsx` je vložený v `app/layout.tsx`. Po hydrataci odstraní seznam tras `window.__VINEXT_LINK_PREFETCH_ROUTES__`, bez kterého Vinext nepřednačítá žádný odkaz. Platí pro všechny komponenty `Link` na webu včetně nově přidaných. Opírá se o vnitřní chování Vinextu, které hlídá `tests/prefetch.test.mjs`. Po aktualizaci Vinextu přenos znovu změřte.
+- Odkazy na velké cíle mají pojistku nezávislou na vypínači. Hlavní menu, značka v hlavičce a citační odkazy (`SourceLink`, `Citation`, prameny na historické ose) jsou obyčejné značky `<a>`. `Link` by při kliknutí nejdřív stáhl `.rsc` cílové stránky, u knihovny zdrojů 400 kB, a teprve potom načetl stránku. U odkazu na úvod by navíc žádal neexistující `/.rsc`. Dlaždice rozcestníků, patička, rozcestník na úvodu a stránka 404 používají `Link` s `prefetch={false}`.
+- Nový `Link` s adresou `/`, `/zdroje` nebo `/historie` musí mít `prefetch={false}`, jinak test selže. Pravidlo ESLintu `@next/next/no-html-link-for-pages` je proto v `eslint.config.mjs` vypnuté.
+
+Přenos se měří v prohlížeči nad hotovým sestavením: počítají se požadavky na `.rsc` po načtení a odrolování stránky. Očekávaný počet je nula na každé stránce.
 
 ## 3. Přehled adres
 
 | Adresa | Zdroj stránky | Zdroj obsahu |
 | --- | --- | --- |
-| `/` | `app/page.tsx` | Klikací krajina klimatických pozorování, zásady projektu, rozcestník a knihovna zdrojů. |
+| `/` | `app/page.tsx` | Klikací krajina klimatických pozorování, pod ní rozcestník všech sedmi sekcí (pole `paths` v `app/page.tsx`), zásady projektu a knihovna zdrojů. |
+| `/zacnete-tady/` | `app/zacnete-tady/page.tsx` | Čtenářské cesty přes hotové články z `app/data/readingPaths.ts`. Názvy a adresy kroků se berou z katalogů. |
+| `/hledat/` | `app/hledat/page.tsx` | Hledání přes celý web. Index sestavuje `app/hledat/searchIndex.ts` z katalogů a z nadpisů oddílů v `app/data/searchHeadings.json`. |
 | `/pozorovani/` | `app/pozorovani/page.tsx` | `app/data/evidence.ts`. |
 | `/pozorovani/[slug]/` | `app/pozorovani/[slug]/page.tsx` | Katalog `evidence.ts` a ručně připojené komponenty `*Article.tsx`. |
 | `/metody/` | `app/metody/page.tsx` | `app/data/methods.ts`. |
@@ -72,6 +100,33 @@ Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržovan�
 | `/zdroje/` | `app/zdroje/page.tsx` | Spojené pole `sources` z `app/data/sources.ts`. |
 
 `generateStaticParams` u pozorování, metod, mechanismů a projekcí vytvoří adresy pro všechny položky příslušného katalogu už při buildu. Neznámý slug skončí přes `notFound()`.
+
+### Stránka „Začněte tady“
+
+Stránka `/zacnete-tady/` nabízí novému čtenáři šest cest přes hotové články. Každá cesta drží pořadí metoda, pozorování, mechanismus, projekce a důsledek. Data jsou v `app/data/readingPaths.ts`: cesta má kotvu `id`, název, úvodní větu a kroky. Krok obsahuje jen sekci, slug položky katalogu (u důsledků ID tématu) a jednu větu o obsahu článku. Název a adresu doplní funkce `resolveReadingStep` z katalogu. Když položka neexistuje nebo nemá hotový článek, funkce vyhodí chybu a sestavení se zastaví.
+
+Vzhled seznamu kroků je v modulu `app/zacnete-tady/page.module.css`. Kroky jsou obyčejné odkazy `<a>`, aby stránka nepřednačítala data desítek článků. Stránka není v hlavní navigaci. Odkaz na ni je v úvodním textu rozcestníku na úvodní stránce a v patičce. Obsah hlídá `tests/start-here.test.mjs`.
+
+### Hledání přes celý web
+
+Stránka `/hledat/` hledá v prohlížeči, bez serveru. Index má jeden záznam pro každou položku katalogů pozorování, metod, mechanismů, projekcí a důsledků a pro každý milník historie, dnes 188 záznamů a asi 160 kB. Vzniká při sestavení ve dvou krocích:
+
+1. `app/hledat/searchIndex.ts` vezme z katalogů `app/data/*.ts` adresu, název a popis, který se ve výsledku zobrazí. Z dalších polí (kategorie, delší shrnutí, rozlišující důkazy, otázka a příklad důsledku, odstavce milníku) uloží jen slova, která v názvu a popisu ještě nejsou. Podle nich se hledá, ale nezobrazují se.
+2. Nadpisy oddílů článků nejsou v katalozích, ale v komponentách `*Article.tsx`. Skript `scripts/build-search-index.mjs` je vytáhne ze zdrojových souborů do verzovaného `app/data/searchHeadings.json`. Článek k adrese přiřadí podle větví `slug === "…"` v routách `app/<sekce>/[slug]/page.tsx` a podle složek `app/dusledky/<id>/page.tsx`. Do indexu se dostanou nadpisy `h2` a ty nadpisy `h3`, které mají kotvu. Nadpisy opakované ve čtyřech a více článcích (Shrnutí, Nejistoty a ověření) se vynechají.
+
+Po přidání článku nebo po změně nadpisu či kotvy oddílu je potřeba spustit `node scripts/build-search-index.mjs` a změněný JSON uložit do stejného commitu. Volba `--check` soubor jen ověří. Zastaralý soubor zachytí `tests/site-search.test.mjs`.
+
+Stránka předá index klientské komponentě `app/components/SiteSearch.tsx` jako vlastnost, takže se stahuje jen na stránce hledání. Čisté funkce hledání jsou v `app/components/siteSearch.ts`, který nemá žádné importy, aby šel načíst v testech bez sestavení. Hledání nerozlišuje velikost písmen ani diakritiku a dolní a horní indexy převádí na číslice (CO₂ odpovídá CO2). Slovo dotazu se shodne se slovem textu, které jím začíná, nebo se slovem se stejným zkráceným tvarem (ledovec, ledovce i ledovců dají `ledovc`). Všechna slova dotazu musí být nalezena. Výsledky se seskupují podle sekcí a uvnitř sekce se řadí shoda v názvu, pak v popisu, v dalších slovech a v nadpisu oddílu. U shody v nadpisu oddílu vede odkaz na jeho kotvu, milník historie na `/historie/#milnik-<id>`.
+
+Dotaz je v adrese jako `?q=…`. Komponenta ji přepisuje přes `history.replaceState`, takže výsledek lze sdílet a po návratu z článku tlačítkem Zpět se obnoví. Bez dotazu a u dotazu bez výsledku stránka nabízí sedm sekcí webu. Tento seznam je už ve statickém HTML spolu s větou v `noscript`, že hledání vyžaduje JavaScript. Pod výsledky je odkaz „Hledat ve zdrojích“ na `/zdroje/`, kde se hledají studie, autoři a DOI.
+
+### Stránka 404
+
+Neexistující adresu i volání `notFound()` vykreslí `app/not-found.tsx` ve společné hlavičce a patičce z `app/layout.tsx`. Stránka obsahuje odkaz na úvod a dlaždice všech sedmi sekcí s jednou větou o každé. Styly má ve vlastním modulu `app/not-found.module.css`. Seznam sekcí je zapsaný přímo v souboru, při přidání nebo přejmenování sekce ho upravíme spolu s menu v `SiteHeader`.
+
+Vinext z této stránky při statickém exportu sám vytvoří `dist/client/404.html`. Samostatný krok po sestavení není potřeba. GitHub Pages tento soubor vrací se stavem 404 na každé neexistující adrese v libovolné hloubce, proto musí všechny odkazy i cesty ke stylům a skriptům začínat lomítkem.
+
+Vinext 0.0.50 u `not-found.tsx` nečte export `metadata`. Hlavičku převezme z kořenového layoutu a sám doplní `<meta name="robots" content="noindex">`. Titulek záložky proto po načtení nastaví klientská komponenta `app/components/DocumentTitle.tsx`. Stránka 404 nemá vlastní adresu a do sitemapy nepatří. Výsledný soubor kontroluje `tests/not-found.test.mjs`.
 
 ## 4. Katalog není totéž co článek
 
@@ -220,7 +275,7 @@ Na mobilu je ovládání filtrů po hydrataci sbalené. Tlačítko s `aria-expan
 
 ## 9. Interaktivní části
 
-Úvodní `ObservationLandscape.tsx` propojuje místa v krajině s nákresy jednotlivých měření. Soubor `app/data/landscape.ts` přiřazuje pozorováním z katalogu jejich polohu, výsledek s obdobím, popisky nákresu a ID zdrojů. Obě vektorové kresby jsou v `public/media/krajina-pozorovani/`. Stránka vykreslí výchozí pozorování ledovců už do statického HTML. Po výběru dalšího tématu si prohlížeč pro danou kartu pamatuje poslední pozorování v každé oblasti.
+Úvodní `ObservationLandscape.tsx` propojuje místa v krajině s nákresy jednotlivých měření. Soubor `app/data/landscape.ts` přiřazuje pozorováním z katalogu jejich polohu, výsledek s obdobím, popisky nákresu a ID zdrojů. Obě vektorové kresby jsou v `public/media/krajina-pozorovani/`. Stránka vykreslí výchozí pozorování ledovců už do statického HTML. Po výběru dalšího tématu si prohlížeč pro danou kartu pamatuje poslední pozorování v každé oblasti. Karta, značka i nabídka pozorování jen vybírají a stránku neposouvají. Pod kresbou se u vybraného výsledku zobrazí odkaz na celé pozorování a odkaz na detail s nákresem měření (`#detail-pozorovani`). Změnu výběru oznamuje čtečkám skrytá oblast `role="status"`.
 
 Většina webu je serverově vyrenderovaný statický obsah. Hlavní klientskou komponentou je `SourceLibrary.tsx`, označená `"use client"`. V prohlížeči udržuje:
 
@@ -259,14 +314,23 @@ Veřejná média jsou v `public`. Cesta `/media/sea-level/graf.png` odpovídá s
 
 Přidání nové veřejné detailní adresy vyžaduje aktualizaci sitemap XML. Samotné `generateStaticParams` sitemapu neupraví.
 
+### Metadata stránky a náhled při sdílení
+
+Metadata každé stránky vyrábí funkce `pageMetadata` v `app/lib/pageMetadata.ts`. Z titulku, popisu a cesty sestaví titulek a popis stránky, kanonickou adresu s koncovým lomítkem, značky Open Graph (`og:title`, `og:description`, `og:url`, `og:type`, `og:site_name`, `og:image`) a kartu `summary_large_image`. Náhled nese titulek stránky bez přípony webu a stejný popis jako stránka. Články předávají `type: "article"`, rozcestníky a přehledy zůstávají `website`. Úvodní stránka předává jen cestu a ponechává výchozí titulek a popis z `app/layout.tsx`.
+
+Vinext 0.0.50 skládá metadata layoutu a stránky po celých klíčích. Objekt `openGraph`, `twitter` nebo `alternates` ze stránky nahradí stejnojmenný objekt z layoutu celý. Stránka, která by zapsala jen část objektu `openGraph`, by proto ztratila obrázek náhledu. Každá nová routa volá `pageMetadata` a tyto objekty ručně neskládá. Kořenový layout kanonickou adresu ani `og:url` nenastavuje, protože by je zdědila stránka 404.
+
+Výchozí obrázek náhledu je `public/og.jpg` o rozměru 1200 × 630 px. Jeho adresu, rozměry a alternativní text drží konstanta `shareImage` ve stejném souboru. Vlastní obrázek jednotlivých článků se nepoužívá, katalogy hlavní obrázek článku neevidují. Přesměrovací stránka `/dusledky/povoden-v-krnove/` má kanonickou adresu i `og:url` cílového článku a značku `noindex`. Výsledek na všech sestavených stránkách kontroluje `tests/share-preview.test.mjs`.
+
 ## 12. Co se edituje ručně a co se generuje
 
 | Cesta | Režim |
 | --- | --- |
-| `app/**`, kromě `app/data/sourceArchive.ts` | Ručně spravovaný zdroj webu. |
+| `app/**`, kromě `app/data/sourceArchive.ts` a `app/data/searchHeadings.json` | Ručně spravovaný zdroj webu. |
 | `public/**` | Ručně vybraná veřejná média a infrastrukturní soubory. |
 | `tests/**` | Ručně spravované pojistky. |
 | `app/data/sourceArchive.ts` | Generuje `pnpm sync:drive-archive`. |
+| `app/data/searchHeadings.json` | Generuje `node scripts/build-search-index.mjs` z nadpisů oddílů článků. Je verzovaný. |
 | `audits/**` | Výstupy konkrétního archivního auditu; jsou verzované jako záznam procesu. |
 | `source-archive/**` | Lokální stažené soubory; Git je ignoruje. |
 | `.vinext/**`, `dist/**`, `.next/**`, `outputs/**`, `work/**` | Dočasné nebo sestavené výstupy; Git je ignoruje. |
@@ -276,19 +340,23 @@ Auditní JSON není automaticky živým obrazem současného katalogu. Obsahuje 
 
 ## 13. Build a nasazení
 
-`pnpm build` vytvoří statický export všech známých tras. Workflow `.github/workflows/deploy-pages.yml` se spouští při pushi do `main`:
+`pnpm build` vytvoří statický export všech známých tras. Workflow `.github/workflows/deploy-pages.yml` se spouští při pushi do `main` a u každého pull requestu:
 
 ```text
 checkout
   -> pnpm 10
   -> Node 22
   -> pnpm install --frozen-lockfile
+  -> pnpm lint
+  -> pnpm typecheck
+  -> pnpm audit:sources
   -> pnpm build
-  -> upload dist/client
-  -> deploy-pages
+  -> pnpm test:built (testy nad hotovým sestavením)
+  -> upload dist/client (ne u pull requestu)
+  -> deploy-pages (ne u pull requestu)
 ```
 
-Workflow záměrně neprovádí `pnpm lint`, `pnpm audit:sources` ani celou testovací sadu. Tyto kontroly musí proběhnout před pushem. Podrobnosti jsou v `docs/DEVELOPMENT.md`.
+Selhání kterékoli kontroly nasazení zastaví. Běh z pull requestu kontroly jen provede a nic nenasazuje. Podrobnosti jsou v `docs/DEVELOPMENT.md`.
 
 ## 14. Známé konstrukční dluhy
 

@@ -580,6 +580,8 @@ export function PhenologyArticle() {
           Porovnává terénní řady s pokusy, které oddělují jednotlivé vlivy.
         </p>
 
+        <p>Co se stane, když se jaro rostlin a živočichů posune různě, sleduje článek <Link href="/dusledky/posun-jara-a-souhra-druhu/">Posun jara a souhra druhů</Link>. Kolik úrody vezme mráz, který zastihne otevřený květ, ukazuje článek <Link href="/dusledky/jarni-mraz-v-sadech/">Jarní mráz a úroda</Link>.</p>
+
         <h2>Prameny a data</h2>
         <div className="article-source-groups">
           <section>

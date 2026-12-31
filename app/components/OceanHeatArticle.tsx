@@ -615,6 +615,9 @@ export function OceanHeatArticle() {
           <p className="eyebrow">Navazující vysvětlení</p>
           <p>Proč se rovníkový Pacifik střídavě otepluje a ochlazuje a proč záleží na vodě pod hladinou, vysvětluje mechanismus <Link href="/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/">El Niño a La Niña</Link>.</p>
           <p>Jak přibývání tepla v oceánu souvisí s rozdílem mezi přijatým a odevzdaným zářením Země, vysvětluje článek <Link href="/mechanismy/energeticka-bilance-zeme/#porovnani">Proč v klimatickém systému přibývá energie</Link>.</p>
+          <p>Kolik tepla může oceán pohltit při různých emisích, počítá projekce <Link href="/projekce/ohrev-svetoveho-oceanu/">Kolik dalšího tepla může oceán pohltit do roku 2100?</Link> Budoucnost rovníkového Pacifiku rozebírá projekce <Link href="/projekce/pacificke-pasaty/">Jak se může změnit El Niño a proudění nad rovníkovým Pacifikem?</Link></p>
+          <p>Na měření teploty moře navazují také projekce <Link href="/projekce/atlanticka-cirkulace/">Jak může zeslábnout proudění, které v Atlantiku přenáší teplo na sever?</Link> a <Link href="/projekce/nejsilnejsi-tropicke-cyklony/">Jaká část tropických cyklon dosáhne v teplejším světě nejvyšších kategorií?</Link></p>
+          <p>Co mořské teplo působí korálům, sleduje článek <Link href="/dusledky/beleni-a-obnova-koralu/">Bělení a obnova korálových útesů</Link>.</p>
         </aside>
 
         <aside className="article-related-mechanism" aria-label="Vysvětlení prostorového rozložení tepla">

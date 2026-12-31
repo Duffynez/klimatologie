@@ -1462,7 +1462,7 @@ test("keeps the source library, categories, and its download model in the site",
   assert.match(sourceLibrary, /Všechna období/);
   assert.match(sourceLibrary, /Od nejnovějších/);
   assert.match(sourceLibrary, /Hledat ve zdrojích/);
-  assert.match(sourceLibrary, /normalizeSearchText/);
+  assert.match(sourceLibrary, /matchesSourceQuery/);
   assert.match(sourceLibrary, /aria-live="polite"/);
   assert.match(sourcePage, /<SourceLibrary sources=\{sources\}/);
   assert.match(styles, /\.source-filters/);
@@ -1496,7 +1496,7 @@ test("publishes the interactive landscape with every observation and its measure
   ]);
 
   assert.match(home, /<h1>Klima, které můžete zkoumat sami\.<\/h1>/);
-  assert.doesNotMatch(home, /href="#detail-pozorovani"/);
+  assert.match(home, /href="#detail-pozorovani"/);
   assert.match(home, /Co v krajině sledujeme\?/);
   assert.doesNotMatch(home, /<img\b[^>]*earth-europe|usgs-grinnell-1938-2019/);
   const [evidence, landscape, panorama, drawings, library] = await Promise.all([
@@ -1536,7 +1536,7 @@ test("publishes the interactive landscape with every observation and its measure
   ]) assert.ok(glacierExample.includes('href="' + href + '"'), "Missing example link " + href);
   const directory = home.match(/<section[^>]*aria-labelledby="rozcestnik-nadpis"[\s\S]*?<\/section>/)?.[0];
   assert.ok(directory && hasArticleLink(directory, "/mechanismy/"));
-  assert.match(layout, /Klimatologie\.eu/);
+  assert.match(layout, /siteName/);
   assert.match(layout, /static\.cloudflareinsights\.com\/beacon\.min\.js/);
   assert.match(layout, /5e5e8b07ed9f445d82e999e0de1c8f65/);
   assert.match(header, /label: "Úvod"[\s\S]*label: "Pozorování"[\s\S]*label: "Metody"[\s\S]*label: "Mechanismy"[\s\S]*label: "Projekce"[\s\S]*label: "Důsledky"[\s\S]*label: "Historie"[\s\S]*label: "Zdroje"/);
@@ -2842,16 +2842,6 @@ test("links each projection topic and consequence to observations, a mechanism a
   const topics = [];
   const tilePattern = /<a\b([^>]*class="method-tile"[^>]*)><span>(\d+)<\/span><div><span class="projection-area">([\s\S]*?)<\/span><h3>([^<]+\?)<\/h3><p>[^<]+<\/p><\/div><\/a>/g;
   const areas = new Map();
-  const doneProjections = new Set([
-    "globalni-otepleni", "otepleni-evropy", "teplota-po-zastaveni-emisi-co2", "cetnost-mimoradne-horkych-dnu", "delka-vln-veder", "nejdestivejsi-den",
-    "letni-prutok", "sucho-a-pudni-vlhkost", "nejsilnejsi-tropicke-cyklony", "hmotnost-svetovych-ledovcu",
-    "arkticke-zari", "ledove-prikrovy", "atlanticka-cirkulace", "okyselovani-oceanu", "permafrost-a-uhlik", "rozlozeni-srazek",
-    "zbyvajici-uhlikovy-rozpocet", "snih-v-ceskych-horach",
-    "ohrev-svetoveho-oceanu",
-    "podil-co2-v-atmosfere",
-    "vzestup-hladiny",
-    "pacificke-pasaty",
-  ]);
   for (const [, name, count, group] of projectionGroups) {
     const tiles = [...group.matchAll(tilePattern)];
     assert.equal(tiles.length, Number(count), name);
@@ -2863,7 +2853,6 @@ test("links each projection topic and consequence to observations, a mechanism a
       assert.equal(areaMarkup.includes('class="projection-area__map"'), area === "Česko", slug);
       if (area === "Česko") assert.match(areaMarkup, /<svg\b[^>]*aria-hidden="true"[^>]*><path\b/);
       areas.set(slug, { area, number });
-      assert.equal(areaMarkup.includes('class="projection-done"'), doneProjections.has(slug), "Done marker " + slug);
       assert.ok(attributes.includes(`id="${slug}"`), "Missing original topic anchor " + slug);
       assert.equal(number, String(topics.length + 1).padStart(2, "0"));
       const html = await readFile(new URL(`dist/client/projekce/${slug}/index.html`, root), "utf8");
@@ -4082,7 +4071,7 @@ test("leaves local consequence fragments to the browser and other routes to the 
     ["/dusledky/beleni-a-obnova-koralu/", "clanek-beleni-koralu", ["#velky-utes", "#one-tree", "#doba-obnovy", "#podil-oteplovani", "#shrnuti", ""]],
   ]) {
     const html = await readFile(new URL("dist/client" + page + "index.html", root), "utf8");
-    const beforeFirstHeading = html.slice(html.indexOf("<main>"), html.indexOf("<h1>"));
+    const beforeFirstHeading = html.slice(html.indexOf("<main"), html.indexOf("<h1>"));
     const guard = beforeFirstHeading.match(/<script>([\s\S]*?)<\/script>/)?.[1];
     assert.ok(guard && html.includes('id="' + marker + '"'), page);
     const location = new URL(page, "https://klimatologie.eu");
@@ -4207,7 +4196,7 @@ test("keeps science and politics above scientific areas and hides unpopulated br
     "data:text/javascript;base64," + Buffer.from(stripTypeScriptTypes(eventsText)).toString("base64")
   );
   assert.match(html, /aria-label="Filtry historické osy"/);
-  assert.match(html, /<button\b[^>]*aria-label="Všechny"[^>]*aria-pressed="true"/);
+  assert.match(html, /<button\b[^>]*data-history-branch="all"[^>]*aria-pressed="true"/);
   assert.doesNotMatch(html, /<select id="history-kind"|data-history-lane=/);
   assert.match(html, /role="status" aria-live="polite" aria-atomic="true"/);
   assert.match(html, /<noscript>/);
@@ -4219,7 +4208,7 @@ test("keeps science and politics above scientific areas and hides unpopulated br
   assert.match(science[1], /\bhidden\b/, "Choose science before offering its subareas");
   const buttons = [...branches[2].matchAll(/<button\b[^>]*>([\s\S]*?)<\/button>/g)].map(match => match[0]);
   for (const [value, label] of Object.entries(historyBranches)) {
-    const button = buttons.find(button => button.includes('aria-label="' + label + '"'));
+    const button = buttons.find(button => button.includes('data-history-branch="' + value + '"') && button.includes(">" + label));
     if (historyEvents.some(event => historyCategories[event.category].branch === value)) {
       assert.ok(button, "Missing top-level filter " + label);
       assert.ok(button.includes('aria-pressed="false"'));
@@ -4230,12 +4219,14 @@ test("keeps science and politics above scientific areas and hides unpopulated br
   for (const value of ["observations", "methods", "mechanisms"]) {
     const category = historyCategories[value];
     assert.equal(category.branch, "science");
-    assert.ok(science[2].includes('aria-label="' + category.label + '"'));
+    assert.ok(science[2].includes('data-history-category="' + value + '"'));
+    assert.ok(science[2].includes("<span>" + category.label + "</span>"));
     assert.ok(science[2].includes(category.description));
-    assert.ok(!branches[2].includes('aria-label="' + category.label + '"'));
+    assert.ok(!branches[2].includes('data-history-category="' + value + '"'));
   }
-  assert.ok(science[2].includes('aria-label="Všechny oblasti"'));
-  assert.ok(!science[2].includes('aria-label="Politika"'));
+  assert.ok(science[2].includes('data-history-category="all"'));
+  assert.ok(!science[2].includes('data-history-branch="politics"'));
+  assert.doesNotMatch(branches[2] + science[2], /<button\b[^>]*aria-label=/, "Filter names come from their visible text");
   for (const period of historyPeriods) {
     assert.ok(html.includes('href="#' + period.id + '"'));
     assert.ok(html.includes('id="' + period.id + '"'));
@@ -4305,7 +4296,7 @@ test("publishes accessible importance controls and complete content without Java
     const control = html.match(new RegExp('<input\\b[^>]*data-history-importance-option="' + value + '"[^>]*>'))?.[0];
     assert.ok(control, value);
     assert.ok(control.includes('type="checkbox"'));
-    assert.ok(control.includes('aria-label="' + importance.filterLabel + '"'));
+    assert.ok(!control.includes("aria-label"), "The visible label names the checkbox: " + importance.label);
     assert.match(control, /\schecked(?:=|\s|\/?>)/, "Static view includes every level");
   }
   assert.ok(html.includes("Zaškrtněte libovolnou kombinaci"));

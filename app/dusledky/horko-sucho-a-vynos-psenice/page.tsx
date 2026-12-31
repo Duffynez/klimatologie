@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { PageLead } from "../../components/PageLead";
 import { WheatHeatDroughtArticle } from "../../components/WheatHeatDroughtArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
+import { pageMetadata } from "../../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Horko, sucho a výnos pšenice",
   description: "Pokus se suchem a závlahou v Praze-Ruzyni, české výnosy pšenice 1961 až 2026 podle počasí května a června, horko při kvetení, rozdíly mezi půdami, ochrana, podíl změny klimatu a výhled.",
-};
+  path: "/dusledky/horko-sucho-a-vynos-psenice/",
+  type: "article",
+});
 
 export default function WheatHeatDroughtPage() {
   return (

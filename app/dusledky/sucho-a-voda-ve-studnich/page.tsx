@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { DroughtWellsArticle } from "../../components/DroughtWellsArticle";
 import { PageLead } from "../../components/PageLead";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
+import { pageMetadata } from "../../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Sucho a voda ve studních",
   description: "Kdy sucho vyprázdní studnu a kdo přijde o vodu první. Česká měření z let 1971–2026, Německo, Skotsko, Kalifornie a Etiopie, účinek vodovodu a menšího čerpání, podíl oteplování a výhled.",
-};
+  path: "/dusledky/sucho-a-voda-ve-studnich/",
+  type: "article",
+});
 
 export default function DroughtWellsPage() {
   return (

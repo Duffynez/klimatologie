@@ -34,7 +34,7 @@ type TestPanel = { title: string; prediction: string; test: string; result: stri
 
 function Graphic({ name, alt, tests, children }: { name: string; alt: string; tests: TestPanel[]; children: ReactNode }) {
   return <figure className={`article-figure ${styles.explanatoryFigure}`}>
-    <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Schéma, na úzké obrazovce posuvné do stran">
+    <div className={styles.figureScroll} tabIndex={0} role="group" aria-label="Schéma, na úzké obrazovce posuvné do stran">
       <a href={`${media}/${name}.svg`} aria-label="Otevřít schéma v plné velikosti">
         <Image className="article-figure__media" src={`${media}/${name}.svg`} width={1100} height={660} alt={alt} unoptimized />
       </a>
@@ -284,6 +284,8 @@ export function HeatWaveMechanismsArticle() {
       připsat oteplování způsobenému člověkem, rozebírá článek{" "}
       <Link href="/dusledky/umrti-v-horkych-dnech/#podil-oteplovani">Úmrtí v horkých dnech</Link>.
     </p>
+
+    <p>Jak často se mají mimořádně horké dny vracet při dalším oteplení, počítá projekce <Link href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</Link> O kolik se mohou vlny veder prodloužit, rozebírá projekce <Link href="/projekce/delka-vln-veder/">Jak dlouho mohou trvat vlny veder v Evropě?</Link></p>
 
     <h2 id="prameny">Prameny, data a vlastní podklady</h2>
     <div className="article-source-groups">

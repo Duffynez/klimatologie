@@ -165,7 +165,7 @@ export const consequenceAreas: ConsequenceArea[] = [
             articleHref: "/dusledky/nizka-voda-a-ricni-plavba/",
             question: "Kolik nákladu lodě uvezou, když v řece klesne voda?",
             description: "V roce 2018 ležela hladina Labe v Ústí nad Labem 226 dnů na úrovni, při které velké lodě přestávají jezdit. Článek sleduje nízkou vodu na Labi od roku 1888, následky na Rýně, Dunaji, Mississippi a v Amazonii, účinek přehrad a podíl oteplování.",
-            observation: { href: "/pozorovani/snehova-pokryvka-a-permafrost/#zasoba-v-povodich", label: "Zimní zásoba vody v českých povodích" },
+            observation: { href: "/pozorovani/snehova-pokryvka-a-permafrost/#zasoba-v-povodich", label: "Březnová zásoba vody ve sněhu v povodích severní polokoule" },
             mechanism: rainDistribution,
             study: {
               title: "Kolik unese loď při malém ponoru",

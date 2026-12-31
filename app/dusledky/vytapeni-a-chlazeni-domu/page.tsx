@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { HeatingCoolingArticle } from "../../components/HeatingCoolingArticle";
 import { PageLead } from "../../components/PageLead";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
+import { pageMetadata } from "../../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Vytápění a chlazení domů",
   description: "Kolik energie české domácnosti potřebují na topení a chlazení a jak to závisí na počasí. Plyn v teplém a obvyklém únoru, nevytopené a přehřáté byty, Evropa, zateplení a stínění, podíl oteplování a výhled do konce století.",
-};
+  path: "/dusledky/vytapeni-a-chlazeni-domu/",
+  type: "article",
+});
 
 export default function HeatingCoolingPage() {
   return (

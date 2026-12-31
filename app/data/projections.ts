@@ -341,6 +341,7 @@ export const projections: Projection[] = [
       { id: "DOI_10_1073_pnas_1301293110", label: "Statisticko-dynamické zjemnění pěti klimatických modelů (Emanuel 2013)" },
       { id: "DOI_10_1038_44326", label: "Potenciální intenzita jako horní mez síly bouře (Emanuel 1999)" },
       { id: "DOI_10_1073_pnas_1920849117", label: "Naměřený podíl silných hurikánů 1979–2017 v jednotném družicovém záznamu (Kossin a kol. 2020)" },
+      { id: "DOI_10_25921_82ty_9e16", label: "Světový archiv drah a síly tropických cyklon IBTrACS (NOAA)" },
       { id: "DOI_10_1038_s41467_019_08471_z", label: "Rychlé zesilování bouří v měřeních a v modelu (Bhatia a kol. 2019)" },
       { id: "DOI_10_1002_grl_50360", label: "Bouře tropického původu u západní Evropy (Haarsma a kol. 2013)" },
       { id: "WEB_NOAA_NHC_SSHWS", label: "Saffirova–Simpsonova stupnice (NOAA, Národní středisko pro hurikány)" },
@@ -764,7 +765,7 @@ export const projections: Projection[] = [
 export const projectionCategories = [...new Set(projections.map((topic) => topic.category))];
 
 // Projekce s vlastním článkem podle PROJECTIONS.md. Ostatní zatím zobrazují jen stručný popis
-// pod hlavičkou. Rozcestník hotové články označuje zeleným puntíkem.
+// pod hlavičkou.
 export const projectionArticleSlugs: ReadonlySet<string> = new Set([
   "vzestup-hladiny",
   "globalni-otepleni",

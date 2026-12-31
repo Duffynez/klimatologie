@@ -202,7 +202,9 @@ export function TropicalCycloneIntensityProjectionArticle() {
           popíšeme zde. Ve všech oblastech, kde tropické cyklony vznikají, se jejich síla už
           přes 40 let odhaduje ze snímků z geostacionárních družic Dvorakovou metodou, podle uspořádání oblačnosti
           a teploty vrcholků oblaků. Meteorologické služby jednotlivých oblastí ukládají odhady polohy a síly každých
-          šest hodin a světový archiv IBTrACS je spojuje do jednoho souboru. Teplotu moře, ze které bouře čerpají energii, popisuje
+          šest hodin a světový archiv IBTrACS je spojuje do jednoho souboru.{" "}
+          <SourceLink id="DOI_10_25921_82ty_9e16">(NOAA: archiv IBTrACS)</SourceLink>{" "}
+          Teplotu moře, ze které bouře čerpají energii, popisuje
           oddíl <Link className="text-link" href={`${observation}/#mereni-profilu`}>o měření teploty oceánu</Link>.
           {" "}<SourceLink id={kossin}>(Kossin a kol. 2020, oddíly Development of the ADT-HURSAT Data a Methods)</SourceLink>
         </p>

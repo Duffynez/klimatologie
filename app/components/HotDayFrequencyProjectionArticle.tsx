@@ -557,6 +557,13 @@ export function HotDayFrequencyProjectionArticle() {
           projekce. <SourceLink id={chapter}>(IPCC 2021, kapitola 11, tab. 11.16, řádek WCE)</SourceLink> <SourceLink id={li}>(Li a kol. 2021)</SourceLink>
         </p>
 
+        <p>
+          Co horké dny znamenají pro lidské zdraví, sledují mezi důsledky články{" "}
+          <Link className="text-link" href="/dusledky/vedra-a-zdravi/">Vedra a návštěvy pohotovostí</Link> a{" "}
+          <Link className="text-link" href="/dusledky/umrti-v-horkych-dnech/">Úmrtí v horkých dnech</Link>. Jak horko při kvetení a růstu zrna ubírá úrodu, popisuje článek{" "}
+          <Link className="text-link" href="/dusledky/horko-sucho-a-vynos-psenice/#cesta-k-zrnu">Horko, sucho a výnos pšenice</Link>. Tento článek zůstává u samotné teploty.
+        </p>
+
         <h2 id="srovnani-s-merenim">Modely vystihují rozložení veder, v západní Evropě ale teploty rostou rychleji než ve výpočtech</h2>
         <p>
           Výpočty lze zkoušet na období, pro které existují měření. Srovnání 32 modelů CMIP6 se souborem HadEX3

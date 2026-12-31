@@ -439,6 +439,11 @@ export function SnowSeasonProjectionArticle() {
           <SourceLink id={jenicek}>(Jeníček a kol. 2021, oddíly 3.1 a 3.2)</SourceLink>
         </p>
 
+        <p>
+          Jak zimní sníh zásobuje řeky v létě, sleduje mezi důsledky článek{" "}
+          <Link className="text-link" href="/dusledky/snih-a-letni-prutoky/#cesta">Zimní sníh a letní průtoky řek</Link>. Tento článek zůstává u počtu dní se sněhem.
+        </p>
+
         <h2 id="srovnani-s-merenim">Jak modely vystihují minulé zimy</h2>
         <p>
           Projekci lze zkoušet na zimách, které už proběhly. První otázka zní, zda model sněhu poháněný skutečným počasím

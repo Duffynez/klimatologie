@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Fragment, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
+import { Fragment, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore, type MouseEvent, type ReactNode } from "react";
 import { landscapeGroups, type LandscapeGroup, type LandscapeObservation, type LandscapePoint } from "../data/landscape";
 import styles from "./ObservationLandscape.module.css";
 
@@ -52,6 +52,10 @@ function restoreSelection(saved: string | null): Selection {
   }
 }
 
+function articleHref(observation: LandscapeObservation) {
+  return `/pozorovani/${observation.slug}/#${observation.articleSection ?? "pozorovani"}`;
+}
+
 function pointStyle([x, y]: LandscapePoint) {
   return { left: `${100 * x / 960}%`, top: `${100 * y / 342}%` };
 }
@@ -76,7 +80,7 @@ function LandscapeMap({ shown, active, onPick, onOpenDetail }: {
   shown: Location[];
   active: Location;
   onPick: (slug: string) => void;
-  onOpenDetail: () => void;
+  onOpenDetail: (event: MouseEvent<HTMLAnchorElement>) => void;
 }) {
   const stage = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
@@ -100,10 +104,6 @@ function LandscapeMap({ shown, active, onPick, onOpenDetail }: {
   }, [shown]);
 
   const { group, observation } = active;
-  function activate(slug: string) {
-    if (slug === observation.slug) onOpenDetail();
-    else onPick(slug);
-  }
 
   return (
     <figure aria-label="Krajina klimatických pozorování">
@@ -118,7 +118,7 @@ function LandscapeMap({ shown, active, onPick, onOpenDetail }: {
             {shown.map(({ group: area, observation: item }) => (
               <button key={area.id} type="button" className={styles.pin} data-main-pin=""
                 style={pointStyle(item.point)} aria-label={item.title} aria-pressed={item.slug === observation.slug}
-                aria-controls="detail-pozorovani" onClick={() => activate(item.slug)} />
+                aria-controls="detail-pozorovani" onClick={() => onPick(item.slug)} />
             ))}
             {group.observations.filter(item => item.slug !== observation.slug).map(item => (
               <button key={item.slug} type="button" className={styles.minorPin} style={pointStyle(item.point)}
@@ -132,7 +132,7 @@ function LandscapeMap({ shown, active, onPick, onOpenDetail }: {
         <div role="group" aria-label="Výsledky vybraných měření">
           {shown.map(({ group: area, observation: item }) => (
             <button type="button" key={area.id} className={styles.callout} data-map-card={area.id}
-              aria-pressed={area.id === group.id} aria-controls="detail-pozorovani" onClick={() => activate(item.slug)}
+              aria-pressed={area.id === group.id} aria-controls="detail-pozorovani" onClick={() => onPick(item.slug)}
               aria-label={[item.metric.title, item.metric.value, item.metric.context, item.metric.period].join(". ")}>
               <span className={styles.shortName}>{area.shortTitle}</span>
               <span className={styles.metricTitle}>{item.metric.title}</span>
@@ -143,11 +143,18 @@ function LandscapeMap({ shown, active, onPick, onOpenDetail }: {
         </div>
       </div>
       <figcaption className={styles.caption}>
-        <span className={styles.scope}>Kresba spojuje místa měření z různých částí světa.</span>
-        <span className={styles.mobileMetric}>
-          <b>{observation.metric.title}</b><strong>{observation.metric.value}</strong>
-          <span>{observation.metric.context} · {observation.metric.period}</span>
+        <span className={styles.hint}>Karty a značky v kresbě přepínají pozorování.</span>
+        <span className={styles.chosen} data-landscape-choice={observation.slug}>
+          <span className={styles.chosenMetric}>
+            <b>{observation.metric.title}</b><strong>{observation.metric.value}</strong>
+            <span>{observation.metric.context} · {observation.metric.period}</span>
+          </span>
+          <span className={styles.chosenLinks}>
+            <Link href={articleHref(observation)} aria-label={`Celé pozorování: ${observation.title}`}>Celé pozorování →</Link>
+            <a href="#detail-pozorovani" onClick={onOpenDetail}>Jak se to měří ↓</a>
+          </span>
         </span>
+        <span className={styles.scope}>Kresba spojuje místa měření z různých částí světa.</span>
       </figcaption>
     </figure>
   );
@@ -195,9 +202,15 @@ export function ObservationLandscape({ sourceLinks }: { sourceLinks: Record<stri
     } catch { /* The controls also work with in-memory state. */ }
   }
 
-  function openDetail() {
-    detail.current?.focus({ preventScroll: true });
-    detail.current?.scrollIntoView({ block: "start" });
+  // The link works as a plain anchor without JavaScript. With it, focus follows
+  // the reader to the detail and the address keeps no fragment.
+  function openDetail(event: MouseEvent<HTMLAnchorElement>) {
+    const panel = detail.current;
+    if (!panel) return;
+    event.preventDefault();
+    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    panel.focus({ preventScroll: true });
+    panel.scrollIntoView({ block: "start", behavior: still ? "instant" : "smooth" });
   }
 
   return (
@@ -240,7 +253,7 @@ export function ObservationLandscape({ sourceLinks }: { sourceLinks: Record<stri
               <h3 id="nazev-pozorovani">{observation.title}</h3>
               <p>{observation.description}</p>
               <div className={styles.links}>
-                <Link href={`/pozorovani/${observation.slug}/#${observation.articleSection ?? "pozorovani"}`}>Celé pozorování →</Link>
+                <Link href={articleHref(observation)}>Celé pozorování →</Link>
                 {sourceLinks[observation.slug]}
               </div>
               {observation.slug === "ustup-ledovcu" && (
@@ -251,7 +264,7 @@ export function ObservationLandscape({ sourceLinks }: { sourceLinks: Record<stri
               )}
             </div>
           </section>
-          <span className="sr-only" role="status">{observation.title}. {observation.description}</span>
+          <span className={styles.announcement} role="status">{observation.title}. {observation.description}</span>
         </section>
       </div>
     </section>

@@ -699,6 +699,7 @@ export function AtmosphericCo2Article() {
             Význam pro celkové oteplování vysvětluje{' '}
             <Link href="/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni">příběh lidského působení na energetickou bilanci</Link>.
           </p>
+          <p>Kolik z vypuštěného CO₂ zůstane ve vzduchu při různých emisích, rozebírá projekce <Link href="/projekce/podil-co2-v-atmosfere/">Jaká část vypuštěného CO₂ zůstane v atmosféře?</Link></p>
         </aside>
 
         <h2>Prameny, data a licence</h2>

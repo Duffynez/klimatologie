@@ -26,6 +26,7 @@ import { OceanAcidificationMechanismArticle } from "../../components/OceanAcidif
 import { SeaLevelBudgetArticle } from "../../components/SeaLevelBudgetArticle";
 import { ThermalExpansionArticle } from "../../components/ThermalExpansionArticle";
 import { climateMechanisms, mechanismBySlug } from "../../data/mechanisms";
+import { pageMetadata } from "../../lib/pageMetadata";
 
 const combinedCryosphereSlug = "energeticka-bilance-snehu-a-morskeho-ledu";
 const cryosphereSuccessors = ["vznik-tani-a-pohyb-morskeho-ledu", "vznik-a-zanik-snehove-pokryvky-na-sousi"];
@@ -37,10 +38,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   if (slug === combinedCryosphereSlug) {
-    return {
+    return pageMetadata({
       title: "Sníh a mořský led",
       description: "Samostatná témata o vzniku, tání a pohybu mořského ledu a o sněhové pokrývce na souši.",
-    };
+      path: `/mechanismy/${combinedCryosphereSlug}/`,
+    });
   }
   const mechanism = mechanismBySlug(slug);
 
@@ -48,10 +50,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return {};
   }
 
-  return {
+  return pageMetadata({
     title: mechanism.title,
     description: mechanism.summary,
-  };
+    path: `/mechanismy/${mechanism.slug}/`,
+    type: "article",
+  });
 }
 
 export default async function MechanismDetail({ params }: { params: Promise<{ slug: string }> }) {

@@ -48,6 +48,7 @@ import { ConductometryArticle } from "../../components/ConductometryArticle";
 import { RainGaugeArticle } from "../../components/RainGaugeArticle";
 import { TideGaugeArticle } from "../../components/TideGaugeArticle";
 import { measurementMethods, methodBySlug } from "../../data/methods";
+import { pageMetadata } from "../../lib/pageMetadata";
 
 const combinedAnalysisSlug = "titrace-a-coulometrie";
 
@@ -61,10 +62,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   if (slug === combinedAnalysisSlug) {
-    return {
+    return pageMetadata({
       title: "Titrace a coulometrie",
       description: "Dvě analytické metody používané při rozboru mořské vody.",
-    };
+      path: `/metody/${combinedAnalysisSlug}/`,
+    });
   }
   const method = methodBySlug(slug);
 
@@ -72,10 +74,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return {};
   }
 
-  return {
+  return pageMetadata({
     title: method.title,
     description: method.summary,
-  };
+    path: `/metody/${method.slug}/`,
+    type: "article",
+  });
 }
 
 export default async function MethodDetail({ params }: { params: Promise<{ slug: string }> }) {

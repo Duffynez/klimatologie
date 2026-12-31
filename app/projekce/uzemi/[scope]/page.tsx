@@ -1,9 +1,26 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { projectionScopes } from "../../../data/projections";
+import { projectionScopes, type ProjectionScope } from "../../../data/projections";
 import { ProjectionDirectory } from "../../ProjectionDirectory";
+import { pageMetadata } from "../../../lib/pageMetadata";
 
 type ScopePageProps = { params: Promise<{ scope: string }> };
+
+// Titulek a popis pro vyhledávače. Na stránce se nezobrazují.
+const scopeMetadata: Record<ProjectionScope, { title: string; description: string }> = {
+  svet: {
+    title: "Projekce klimatu pro celý svět",
+    description: "Projekce pro celou planetu, například globální teplota, srážky, vysychání půdy, hladina moře a ledové příkrovy. S odkazy na měření a data.",
+  },
+  regiony: {
+    title: "Projekce klimatu pro regiony světa",
+    description: "Projekce pro Evropu, střední Evropu, Arktidu a rovníkový Pacifik, například oteplení Evropy, délka vln veder a arktický mořský led v září.",
+  },
+  cesko: {
+    title: "Projekce klimatu pro Česko",
+    description: "Projekce pro území Česka: délka sněhové sezony v horách a letní průtok řek napájených sněhem. S odkazy na měření a data.",
+  },
+};
 
 export function generateStaticParams() {
   return projectionScopes.map(({ slug }) => ({ scope: slug }));
@@ -15,8 +32,8 @@ async function selectedScope({ params }: ScopePageProps) {
 }
 
 export async function generateMetadata(props: ScopePageProps): Promise<Metadata> {
-  const { label } = await selectedScope(props);
-  return { title: `Projekce klimatu | ${label}` };
+  const { slug } = await selectedScope(props);
+  return pageMetadata({ ...scopeMetadata[slug], path: `/projekce/uzemi/${slug}/` });
 }
 
 export default async function ProjectionScopePage(props: ScopePageProps) {

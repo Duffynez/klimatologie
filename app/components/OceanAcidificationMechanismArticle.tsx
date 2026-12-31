@@ -314,6 +314,8 @@ export function OceanAcidificationMechanismArticle() {
       U Havaje růst atmosférického CO₂ vysvětlil i přibližnou rychlost poklesu. V globálním průměru byl přísun CO₂ v letech 1982–2021 hlavní příčinou okyselování povrchové vody. Na jednotlivých místech jeho účinek měnily i teplota, proudění a život v moři.
     </p></div>
 
+    <p>Další vývoj pH při různých emisích počítá projekce <Link href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</Link> Jak nižší pH působí na živočichy se schránkami, sleduje článek <Link href="/dusledky/okyselovani-more-a-schranky/">Okyselování moře a život se schránkami</Link>.</p>
+
     <h2 id="prameny">Prameny a veřejné podklady</h2>
     <div className="article-sources">
       <section><h3>Chemie a laboratorní ověření</h3><ul>

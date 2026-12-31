@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { CoralBleachingArticle } from "../../components/CoralBleachingArticle";
 import { PageLead } from "../../components/PageLead";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
+import { pageMetadata } from "../../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Bělení a obnova korálových útesů",
   description: "Ztráta čtvrtiny živých korálů na severu Velkého bariérového útesu po vedru roku 2024, vztah mezi teplem a úhynem, doba obnovy, účinek ochrany, vývoj ve světě, podíl oteplování a výhled.",
-};
+  path: "/dusledky/beleni-a-obnova-koralu/",
+  type: "article",
+});
 
 export default function CoralBleachingPage() {
   return (

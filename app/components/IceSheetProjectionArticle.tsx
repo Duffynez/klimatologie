@@ -521,6 +521,11 @@ export function IceSheetProjectionArticle() {
           hladiny moře</Link>. <SourceLink id={larour}>(Larour a kol. 2017, abstrakt a tab. 1)</SourceLink>
         </p>
 
+        <p>
+          Co vyšší hladina znamená pro pobřežní města při vysokém přílivu, sleduje mezi důsledky článek{" "}
+          <Link className="text-link" href="/dusledky/priliv-v-pobreznich-ulicich/">Příliv v pobřežních ulicích</Link>.
+        </p>
+
         <h2 id="srovnani-s-merenim">Výpočty dosavadní úbytek grónského ledu podceňují</h2>
         <p>
           Projekci lze zkoušet dvěma způsoby. Starší projekci lze porovnat s tím, co se od jejího zveřejnění

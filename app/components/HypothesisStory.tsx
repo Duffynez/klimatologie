@@ -84,9 +84,8 @@ export function HypothesisStory({ id, number, title, children }: Props) {
       </summary>
       <div className={styles.body}>
         {children}
-        <button type="button" className={styles.collapse} onClick={collapse}
-          aria-label={`Sbalit hypotézu ${number} a vrátit se k jejímu nadpisu`}>
-          Sbalit hypotézu a vrátit se k nadpisu ↑
+        <button type="button" className={styles.collapse} onClick={collapse}>
+          Sbalit hypotézu a vrátit se k nadpisu <span aria-hidden="true">↑</span>
         </button>
       </div>
     </details>

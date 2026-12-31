@@ -780,7 +780,9 @@ export function CoralBleachingArticle() {
           směrem se emise vydají. Do té doby se totiž scénáře v teplotě málo liší. Model sleduje růst, rozmnožování
           a úhyn korálů na víc než 3 800 útesech při vedrech, cyklonách a přemnožení hvězdic. Teplotu mu dodalo deset
           klimatických modelů. Rozpětí je velmi široké a sahá od téměř mrtvého útesu po dnešní stav.{" "}
-          <SourceLink id={bozec}>(Bozec a kol. 2025)</SourceLink>
+          <SourceLink id={bozec}>(Bozec a kol. 2025)</SourceLink>{" "}
+          Kolik tepla může oceán pohltit při různých emisích, počítá projekce{" "}
+          <Link href="/projekce/ohrev-svetoveho-oceanu/">Kolik dalšího tepla může oceán pohltit do roku 2100?</Link>
         </p>
         <CoralFigure
           id="graf-vyhled"

@@ -7,11 +7,13 @@ import { HistoryTimeline, type HistoryTimelineItem } from "../components/History
 import styles from "../components/HistoryTimeline.module.css";
 import { historyBranches, historyCategories, historyEvents, historyImportances, historyLegacyLinks, historyPeriods, type HistoryBranch, type HistoryCategory, type HistoryImportance, type HistoryParagraph } from "../data/history";
 import { sourceById } from "../data/sources";
+import { pageMetadata } from "../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Historie",
   description: "Milníky poznání změny klimatu, klimatické politiky a společenského vnímání. Chronologická osa se třemi stupni důležitosti, filtry a prameny.",
-};
+  path: "/historie/",
+});
 
 function MilestoneParagraph({ paragraph, lead = false }: { paragraph: HistoryParagraph; lead?: boolean }) {
   return (
@@ -112,7 +114,7 @@ export default function HistoryPage() {
                 {sources.map(source => (
                   <li key={source.id}>
                     {source.author} ({source.yearLabel ?? source.year}).{" "}
-                    <Link href={"/zdroje#" + source.id}>{source.title}</Link>. {source.publication}
+                    <a href={"/zdroje#" + source.id}>{source.title}</a>. {source.publication}
                   </li>
                 ))}
               </ul>

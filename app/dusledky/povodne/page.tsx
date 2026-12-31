@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { FloodConsequencesArticle } from "../../components/FloodConsequencesArticle";
 import { PageLead } from "../../components/PageLead";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
+import { pageMetadata } from "../../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Povodně a jejich následky",
   description: "Kolik lidí a majetku zasáhla povodeň v září 2024 v Česku a v Krnově, srovnání s povodněmi od roku 1997 ve stejných cenách, co následky zmenšuje, jak se v Evropě vyvíjejí, vliv oteplování a výhled.",
-};
+  path: "/dusledky/povodne/",
+  type: "article",
+});
 
 export default function FloodConsequencesPage() {
   return (

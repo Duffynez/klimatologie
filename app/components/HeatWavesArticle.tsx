@@ -602,6 +602,9 @@ export function HeatWavesArticle() {
           <Link href="/dusledky/umrti-v-horkych-dnech/">Úmrtí v horkých dnech</Link>.
         </p>
 
+        <p>Jak horko při kvetení a růstu zrna ubírá úrodu, popisuje článek <Link href="/dusledky/horko-sucho-a-vynos-psenice/#cesta-k-zrnu">Horko, sucho a výnos pšenice</Link>.</p>
+        <p>Jak často se mají mimořádně horké dny vracet při dalším oteplení, počítá projekce <Link href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</Link> O kolik se mohou vlny veder prodloužit, rozebírá projekce <Link href="/projekce/delka-vln-veder/">Jak dlouho mohou trvat vlny veder v Evropě?</Link></p>
+
         <h2>Prameny a data</h2>
         <div className="article-source-groups">
           <section>

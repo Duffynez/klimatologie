@@ -848,7 +848,13 @@ export function HeatMortalityArticle() {
           dva průběhy budoucích emisí, střední (RCP4.5) a velmi vysoké (RCP8.5). Výchozím stavem jsou roky
           1994–2005 s 20 úmrtími na milion obyvatel za rok. Kdyby obyvatel ani jejich věku nepřibylo,
           stouplo by toto číslo na konci století na 50 při středních a na 90 při velmi vysokých
-          emisích. <SourceLink id={naz}>(Naz a kol. 2026, tabulka 1)</SourceLink>
+          emisích. <SourceLink id={naz}>(Naz a kol. 2026, tabulka 1)</SourceLink>{" "}
+          Proč s oteplením přibývá horkých dnů za sebou, vysvětluje{" "}
+          <Link href="/mechanismy/mechanismy-vln-veder/#teplotni-posun">článek o mechanismech vln veder</Link>. O kolik se mohou vlny
+          veder prodloužit, rozebírá projekce{" "}
+          <Link href="/projekce/delka-vln-veder/">Jak dlouho mohou trvat vlny veder v Evropě?</Link>{" "}
+          Četnost mimořádně horkých dnů počítá projekce{" "}
+          <Link href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</Link>
         </p>
         <HeatFigure id="graf-vyhled" file="vyhled" height={552} alt="Úmrtí připsaná horku v Česku na milion obyvatel za rok. Výchozí období 1994 až 2005 má 20. Při středních emisích vychází pro roky 2085 až 2096 bez změny obyvatelstva 50 a se stárnutím 100. Při velmi vysokých emisích 90 a 200.">
           <b>Výhled pro Česko.</b> Svislá osa udává úmrtí připsaná horku na milion obyvatel za rok. Všechny

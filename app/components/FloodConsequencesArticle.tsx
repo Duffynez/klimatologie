@@ -1029,7 +1029,9 @@ export function FloodConsequencesArticle() {
           pro střední a velmi vysoké emise (RCP4.5 a RCP8.5) s modelem odtoku, mapami záplav
           a odhadem majetku. Průměrná roční škoda rozkládá vzácné velké povodně na všechny
           roky, v jednotlivém roce tedy obvykle nenastane.{" "}
-          <SourceLink id={dottori}>(Dottori a kol. 2023, metody)</SourceLink>
+          <SourceLink id={dottori}>(Dottori a kol. 2023, metody)</SourceLink>{" "}
+          Jak se mají ve střední Evropě měnit nejvyšší denní úhrny srážek, rozebírá projekce{" "}
+          <Link href="/projekce/nejdestivejsi-den/">Kolik může ve střední Evropě napršet za nejdeštivější den roku?</Link>
         </p>
         <FloodFigure
           id="graf-vyhled"
