@@ -3,6 +3,7 @@ import { PageLead } from "../../components/PageLead";
 import { SpruceDroughtArticle } from "../../components/SpruceDroughtArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 export const metadata: Metadata = pageMetadata({
   title: "Sucho a odumírání smrků",
@@ -20,6 +21,7 @@ export default function SpruceDroughtPage() {
         title="Sucho a odumírání smrků"
         meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
       <SpruceDroughtArticle />
+      <NextSteps section="dusledky" slug="sucho-a-odumirani-smrku" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-sucho-a-odumirani-smrku">
         ← Zpět na přehled důsledků
       </a>

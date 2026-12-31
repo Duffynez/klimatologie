@@ -7,7 +7,7 @@ export function RadarArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak radar měří déšť a rozpoznává vrstvy ledu</h2>
+        <h2 id="postup">Jak radar měří déšť a rozpoznává vrstvy ledu</h2>
         <p className="article-prose__intro">
           Radarové měření využívá vlastní vyslané rádiové vlny a jejich návrat
           od sledovaného prostředí. Z doby návratu zjistíme vzdálenost, ze síly
@@ -189,7 +189,7 @@ export function RadarArticle() {
         </p>
         <p>
           Takové vztahy se stanovují z měření. Rozdělení velikostí kapek a jejich
-          pádu zachycují <Link href="/metody/srazkomery-a-disdrometry">disdrometry</Link>,
+          pádu zachycují <Link href="/metody/srazkomery-a-disdrometry/">disdrometry</Link>,
           množství dopadlé vody měří srážkoměry. Z naměřených souborů lze určit
           závislost mezi odrazivostí a intenzitou deště. Často se zapisuje jako
           mocninný vztah Z–R, podle značek obou veličin. Jeho koeficienty
@@ -345,7 +345,7 @@ export function RadarArticle() {
           <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015, oddíl 3.3.1)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Odhad deště ovlivňuje velikost a skupenství částic, kalibrace i výška,
           ve které radar srážky sleduje. Pod ním se déšť může změnit dříve,
@@ -413,7 +413,7 @@ export function RadarArticle() {
           </p>
         </details>
 
-        <h2>Příklad: radarové měření u Houstonu</h2>
+        <h2 id="priklad">Příklad: radarové měření u Houstonu</h2>
         <p>
           Použijeme veřejný záznam radaru KHGX u Houstonu z 27. srpna 2017.
           V jednom měřeném objemu přibližně 30 kilometrů jižně až jihozápadně
@@ -497,7 +497,7 @@ export function RadarArticle() {
 
 <p>Radarové profily CloudSatu doplňují infračervené měření v <Link href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/#test-vysky-druzice">testu změn výšky vysokých oblaků</Link>. Sledují svislou polohu oblačných částic a umožňují porovnat dva různé měřicí principy.</p>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Radar z doby návratu vyslané vlny určí vzdálenost a ze síly i dalších

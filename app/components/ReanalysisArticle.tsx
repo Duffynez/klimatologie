@@ -7,7 +7,7 @@ export function ReanalysisArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak měření a model společně rekonstruují atmosféru</h2>
+        <h2 id="postup">Jak měření a model společně rekonstruují atmosféru</h2>
         <p className="article-prose__intro">
           Asimilace dat je postup, který spojuje měření s fyzikálním modelem
           a průběžně upřesňuje odhad stavu atmosféry. Reanalýza tento postup
@@ -181,8 +181,8 @@ export function ReanalysisArticle() {
           časových okamžiků získáme jejich průměr součtem hodnot a dělením
           jejich počtem. Pro průměr území potřebujeme zohlednit plochy, které
           jednotlivé části sítě zastupují. Navazují na to metody{" "}
-          <Link href="/metody/prostorove-zpracovani-a-plosne-prumery">plošného průměrování</Link>{" "}
-          a <Link href="/metody/analyza-casovych-zmen-a-extremu">analýzy časových změn</Link>.
+          <Link href="/metody/prostorove-zpracovani-a-plosne-prumery/">plošného průměrování</Link>{" "}
+          a <Link href="/metody/analyza-casovych-zmen-a-extremu/">analýzy časových změn</Link>.
           Reanalýza tím spojuje jednotlivé historické záznamy s popisem
           atmosférické cirkulace, tedy uspořádání a proměn proudění vzduchu.{" "}
           <SourceLink id="DOI_10_1175_JCLI_D_20_0505_1">(vyhodnocení počasí a dlouhodobé proměnlivosti)</SourceLink>
@@ -290,7 +290,7 @@ export function ReanalysisArticle() {
           <SourceLink id="DOI_10_1029_2011jc007084">(Schweiger a kol. 2011, vyhodnocení PIOMAS)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření reanalýzy</h2>
+        <h2 id="nejistoty">Nejistoty a ověření reanalýzy</h2>
         <p>
           Výsledek závisí na dostupnosti měření, jejich chybách i schopnosti
           modelu popsat sledované děje. Rozptýlení realizací zachycuje část
@@ -351,11 +351,11 @@ export function ReanalysisArticle() {
             ovlivňuje souvislost chyb mezi nimi, kterou nelze zjistit
             ze samotné tabulky jednotlivých směrodatných odchylek.
             Tento vztah vysvětluje článek o{" "}
-            <Link href="/metody/vycisleni-a-prenos-nejistoty">přenosu nejistoty</Link>.
+            <Link href="/metody/vycisleni-a-prenos-nejistoty/">přenosu nejistoty</Link>.
           </p>
         </details>
 
-        <h2>Příklad tlaku u New Yorku v březnu 1888</h2>
+        <h2 id="priklad">Příklad tlaku u New Yorku v březnu 1888</h2>
         <p>
           Během velké sněhové bouře v březnu 1888 zasáhla severovýchod Spojených
           států výrazná tlaková níže. Vyhodnocení 20CRv3 porovnalo její
@@ -465,7 +465,7 @@ export function ReanalysisArticle() {
 
         <p>Jak reanalýzy propojují srážky s pohybem vzduchu, ukazuje <Link href="/mechanismy/termodynamika-a-dynamika-srazek/#test-britanie">rozbor mimořádně deštivého ledna 2014 v jižní Británii</Link>. Porovnání s měřenými úhrny umožňuje ověřit, zda rekonstruovaný výstup a přenos vlhkosti odpovídají průběhu události.</p>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Asimilace využívá měření k průběžné opravě fyzikálního modelu.

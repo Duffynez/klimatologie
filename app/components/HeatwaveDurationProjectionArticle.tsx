@@ -6,8 +6,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/delka-vln-veder";
-const observation = "/pozorovani/vlny-veder";
-const mechanism = "/mechanismy/mechanismy-vln-veder";
+const observation = "/pozorovani/vlny-veder/";
+const mechanism = "/mechanismy/mechanismy-vln-veder/";
 const gibson = "DOI_10_1038_s41598_017_12520_2";
 const lewis = "DOI_10_1038_s41467_020_16970_7";
 const ruosteenoja = "DOI_10_1007_s00382_023_06798_4";
@@ -121,31 +121,6 @@ export function HeatwaveDurationProjectionArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <details className="method-details">
-          <summary>Obsah článku</summary>
-          <nav aria-label="Části článku">
-            <ul>
-              <li><a href="#vychozi-stav">Jak dlouhé jsou vlny veder dnes</a></li>
-              <li><a href="#proc-se-prodluzuji">Proč se vlny veder prodlužují</a></li>
-              <li><a href="#vypocet">Jak se délka vln počítá</a></li>
-              <li>
-                <a href="#co-vychazi">Co vychází</a>
-                <ul>
-                  <li><a href="#nejdelsi-vlna">Nejdelší vlna sezóny</a></li>
-                  <li><a href="#dny-a-vlny">Dny ve vlnách a počet vln</a></li>
-                  <li><a href="#kdy">Kdy svět těchto úrovní dosáhne</a></li>
-                  <li><a href="#nejsilnejsi-vlna">Nejsilnější vlna roku</a></li>
-                </ul>
-              </li>
-              <li><a href="#cesko">Česko a střední Evropa</a></li>
-              <li><a href="#srovnani-s-merenim">Jak výpočty odpovídají měření</a></li>
-              <li><a href="#studie">Kde se studie rozcházejí</a></li>
-              <li><a href="#nejistoty">Na čem spolehlivost odpovědi závisí</a></li>
-              <li><a href="#shrnuti">Shrnutí</a></li>
-            </ul>
-          </nav>
-        </details>
-
         <p>
           Při globálním oteplení o 2 °C oproti letům 1861–1890 vychází nejdelší vlna veder léta ve střední
           a severní Evropě asi o 6 dní delší, než byla v tehdejším klimatu. Ve Středomoří je delší asi o 7 dní.
@@ -172,7 +147,7 @@ export function HeatwaveDurationProjectionArticle() {
           v deseti procentech dnů. Statistika jí říká 90. percentil. Vlnou veder jsou nejméně tři dny po sobě nad
           touto hranicí a délkou vlny počet těchto dnů. Za sezónu se počítá květen až září a článek sleduje
           nejdelší vlnu každé sezóny. Jak se taková hranice z měření stanovuje, vysvětluje
-          oddíl <Link className="text-link" href={`${observation}/#hranice-a-trvani`}>o místních hranicích a souvislých událostech</Link>.
+          oddíl <Link className="text-link" href={`${observation}#hranice-a-trvani`}>o místních hranicích a souvislých událostech</Link>.
           {" "}<SourceLink id={lewis}>(Perkins-Kirkpatrick a Lewis 2020, oddíl Methods)</SourceLink>
         </p>
         <p>
@@ -220,7 +195,7 @@ export function HeatwaveDurationProjectionArticle() {
           stejná, dostanou se nad ni i dny, které ji dříve jen těsně nedosáhly. Často leží na začátku a na konci
           horkého období a spojí dvě krátké vlny do jedné dlouhé nebo prodlouží vlnu o několik dní. Na
           vymyšlené řadě teplot to ukazuje
-          oddíl <Link className="text-link" href={`${mechanism}/#teplotni-posun`}>Jak se ze tří horkých dnů stane šest</Link> v článku
+          oddíl <Link className="text-link" href={`${mechanism}#teplotni-posun`}>Jak se ze tří horkých dnů stane šest</Link> v článku
           o mechanismech vln veder.
         </p>
         <p>
@@ -228,7 +203,7 @@ export function HeatwaveDurationProjectionArticle() {
           ohřívá vzduch. V pokusu, kde pět modelů spočítalo roky 1951–2100 jednou s volně se měnící půdní vlhkostí
           a jednou s vlhkostí předepsanou podle let 1971–2000, připadlo ve střední Evropě na tuto vazbu 75 % toho,
           o co se nejteplejší den roku oteplil navíc proti globálnímu průměru. Podrobně pokus rozebírá
-          oddíl <Link className="text-link" href={`${mechanism}/#pokus-s-pudou`}>o pokusu s půdou</Link>. <SourceLink id={vogel}>(Vogel a kol. 2017, oddíly 2.1 a 3.3)</SourceLink>
+          oddíl <Link className="text-link" href={`${mechanism}#pokus-s-pudou`}>o pokusu s půdou</Link>. <SourceLink id={vogel}>(Vogel a kol. 2017, oddíly 2.1 a 3.3)</SourceLink>
         </p>
         <p>
           Délku vlny řídí také proudění vzduchu. Vlna trvá, dokud nad oblastí setrvává tlaková výše, která brání
@@ -236,7 +211,7 @@ export function HeatwaveDurationProjectionArticle() {
           a delším stavem, kdy se nad Eurasií rozdělí tryskové proudění do dvou větví. Setrvání tohoto stavu
           vysvětlilo až 35 % kolísání souhrnné intenzity veder v částech západní Evropy. Jak proudění evropská
           vedra ovlivňuje, popisuje
-          oddíl <Link className="text-link" href={`${mechanism}/#evropske-proudeni`}>o evropském proudění</Link>. <SourceLink id={rousi}>(Rousi a kol. 2022, abstrakt a oddíl Results)</SourceLink>
+          oddíl <Link className="text-link" href={`${mechanism}#evropske-proudeni`}>o evropském proudění</Link>. <SourceLink id={rousi}>(Rousi a kol. 2022, abstrakt a oddíl Results)</SourceLink>
         </p>
         <p>
           Z těchto dějů plyne, proč výsledek závisí na emisích a proč se modely rozcházejí. Posun rozdělení
@@ -446,7 +421,7 @@ export function HeatwaveDurationProjectionArticle() {
         <p>
           Na jedné stanici, ve Strážnici, bylo v tomto období nejvíc 14 tropických dnů po sobě. Pevná hranice
           30 °C se liší od místního 90. percentilu, takže tato čísla nelze přímo srovnávat s výsledky modelů.
-          Ukazují ale, jak dlouhé vlny Česko už zažilo. Vznik českých měření popisuje oddíl <Link className="text-link" href={`${observation}/#vedra-v-cesku`}>o vedrech v Česku</Link>. <SourceLink id={chmi}>(ČHMÚ 2026)</SourceLink>
+          Ukazují ale, jak dlouhé vlny Česko už zažilo. Vznik českých měření popisuje oddíl <Link className="text-link" href={`${observation}#vedra-v-cesku`}>o vedrech v Česku</Link>. <SourceLink id={chmi}>(ČHMÚ 2026)</SourceLink>
         </p>
 
         <p>

@@ -6,7 +6,7 @@ export function AtmosphericCo2Article() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Co pozorujeme</h2>
+        <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
           Atmosférický oxid uhličitý popisujeme podílem molekul CO₂ v suchém vzduchu. Měří se v odebraných vzorcích,
           průběžně v nasávaném vzduchu a z dálky podle pohlcování světla. Výsledek v ppm udává, kolik molekul CO₂
@@ -66,7 +66,7 @@ export function AtmosphericCo2Article() {
           <SourceLink id="DOI_10_5194_amt_10_2209_2017">Wunch et al., 2017</SourceLink>
         </p>
 
-        <h2>Historie měření</h2>
+        <h2 id="historie">Historie měření</h2>
         <p>
           V 19. století se CO₂ zachycoval v zásaditém roztoku a jeho množství se určovalo chemickou analýzou. Jules
           Reiset odebíral v letech 1871–1880 vzduch u severního pobřeží Francie a v roce 1880 popsal použitý postup
@@ -162,7 +162,7 @@ export function AtmosphericCo2Article() {
           </SourceLink>
         </p>
 
-        <h2>Co se skutečně měří</h2>
+        <h2 id="co-se-meri">Co se skutečně měří</h2>
         <h3 id="stanicni-mereni">Vzduch nasávaný na stanici</h3>
         <p>
           Stanice vede okolní vzduch potrubím do analyzátoru. Současný systém NOAA na Mauna Loa používá{" "}
@@ -245,7 +245,7 @@ export function AtmosphericCo2Article() {
           <SourceLink id="DOI_10_5194_amt_10_549_2017">Eldering et al., 2017</SourceLink>
         </p>
 
-        <h2>Jak vzniká zveřejněný záznam</h2>
+        <h2 id="vznik-zaznamu">Jak vzniká zveřejněný záznam</h2>
         <h3>1. Každé měření dostane místo, čas a způsob odběru</h3>
         <p>
           Datový záznam začíná údajem analyzátoru nebo výsledkem laboratorního rozboru. Spolu s hodnotou se ukládá
@@ -312,7 +312,7 @@ export function AtmosphericCo2Article() {
           Vliv rozmístění stanic a opakování výpočtu s pozměněnými vstupy vysvětluje <Link href="/metody/vycisleni-a-prenos-nejistoty/#atmosfericky-co2">metoda přenosu nejistoty</Link>. <SourceLink id="WEB_NOAA_MBL_Reference_Method">(NOAA: nejistota referenčního záznamu)</SourceLink>
         </p>
 
-        <h2>Zveřejňovaná data</h2>
+        <h2 id="data">Zveřejňovaná data</h2>
         <p>
           Následující zdroje zpřístupňují odlišné části pozorování. Pro graf jedné stanice je vhodný Mauna Loa,
           pro globální průměr produkt z více povrchových míst, pro jednotlivé vzorky ObsPack a pro starou atmosféru
@@ -425,7 +425,7 @@ export function AtmosphericCo2Article() {
           </section>
         </div>
 
-        <h2>Srovnání dat</h2>
+        <h2 id="srovnani">Srovnání dat</h2>
         <p>
           Záznam Mauna Loa odpovídá jedné přesně udržované stanici. Jeho výhodou je délka, časté měření a souběh
           dvou nezávislých programů. Jeho číslo však zastupuje vzduch zachycený nad subtropickým severním Tichým
@@ -702,7 +702,7 @@ export function AtmosphericCo2Article() {
           <p>Kolik z vypuštěného CO₂ zůstane ve vzduchu při různých emisích, rozebírá projekce <Link href="/projekce/podil-co2-v-atmosfere/">Jaká část vypuštěného CO₂ zůstane v atmosféře?</Link></p>
         </aside>
 
-        <h2>Prameny, data a licence</h2>
+        <h2 id="prameny">Prameny, data a licence</h2>
         <p>
           Všechny odborné práce, metodické dokumenty a datové soubory použité v tomto článku lze otevřít bez
           předplatného. U studií vede záznam v databázi na DOI i na veřejný plný text a u dat a institucionálních

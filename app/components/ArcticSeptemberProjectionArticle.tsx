@@ -6,8 +6,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/arkticke-zari";
-const observation = "/pozorovani/ubytek-arktickeho-ledu";
-const mechanism = "/mechanismy/vznik-tani-a-pohyb-morskeho-ledu";
+const observation = "/pozorovani/ubytek-arktickeho-ledu/";
+const mechanism = "/mechanismy/vznik-tani-a-pohyb-morskeho-ledu/";
 const notz = "DOI_10_1029_2019GL086749";
 const kim = "DOI_10_1038_s41467_023_38511_8";
 const bonan = "DOI_10_1029_2021GL094309";
@@ -138,7 +138,7 @@ export function ArcticSeptemberProjectionArticle() {
           Plochu arktického mořského ledu sledují od roku 1979 družice, které zaznamenávají mikrovlnné záření
           povrchu. Z něj se pro každou buňku mapové sítě odhaduje koncentrace ledu, tedy podíl hladiny, který led
           pokrývá. Postup popisuje
-          oddíl <Link className="text-link" href={`${observation}/#koncentrace`}>o výpočtu koncentrace ledu</Link> v našem
+          oddíl <Link className="text-link" href={`${observation}#koncentrace`}>o výpočtu koncentrace ledu</Link> v našem
           článku o pozorování. Z koncentrace vznikají dvě různé veličiny. Rozsah ledu sečte celou plochu všech
           buněk, ve kterých led pokrývá alespoň 15 % hladiny. Plocha ledu vynásobí koncentraci plochou buňky
           a součiny sečte, takže započítá jen tu část každé buňky, kterou led kryje. Pro posledních deset let
@@ -167,7 +167,7 @@ export function ArcticSeptemberProjectionArticle() {
           zpracováních na −0,35 a −0,29 milionu km² za desetiletí a ani jeden se na 95% hladině spolehlivosti
           průkazně neliší od nuly. Po rychlém poklesu na začátku století se tedy úbytek letního ledu zpomalil. Jak
           se z měsíčních hodnot počítá dlouhodobý trend, vysvětluje
-          oddíl <Link className="text-link" href={`${observation}/#rozsah-a-cas`}>o měsíčních hodnotách, minimu
+          oddíl <Link className="text-link" href={`${observation}#rozsah-a-cas`}>o měsíčních hodnotách, minimu
           a trendu</Link>. Význam tohoto zpomalení pro projekce rozebírá oddíl o srovnání výpočtů
           s měřením. <SourceLink id={england}>(England a kol. 2025, úvod a oddíl 3.1)</SourceLink>
         </p>
@@ -179,7 +179,7 @@ export function ArcticSeptemberProjectionArticle() {
           úbytek 2,73 ± 1,37 m² zářijového ledu na tunu vypuštěného CO₂ a 4,01 ± 1,28 milionu km² na stupeň
           globálního oteplení. Rozpětí za znaménkem ± zahrnuje přirozené kolísání a nejistotu měření. U druhé hodnoty studie tiskne jednotku m², z řádu veličiny i ze starší práce stejných autorů ale plyne km². Jedna tuna
           CO₂ tak odpovídá zhruba třem metrům čtverečním letního ledu. Proč teplejší Arktida led ztrácí, vysvětluje
-          oddíl <Link className="text-link" href={`${mechanism}/#jak-mechanismus-funguje`}>o tom, jak v teplejší
+          oddíl <Link className="text-link" href={`${mechanism}#jak-mechanismus-funguje`}>o tom, jak v teplejší
           Arktidě ubývá ledu</Link>. <SourceLink id={notz}>(Notz a tým SIMIP 2020, oddíly 2 a 3.2)</SourceLink> <SourceLink id={trajectory}>(Notz a Stroeve 2018, oddíly o dosavadním a budoucím vývoji)</SourceLink>
         </p>
         <p>

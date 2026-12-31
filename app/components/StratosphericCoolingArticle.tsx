@@ -6,7 +6,7 @@ export function StratosphericCoolingArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Co pozorujeme</h2>
+        <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
           Teplotou stratosféry označujeme teplotu vzduchu mezi tropopauzou a stratopauzou, přibližně od 10 do
           50 kilometrů nad zemským povrchem. Zjišťuje se balóny a družicemi v několika výškách nebo jako průměr
@@ -65,7 +65,7 @@ export function StratosphericCoolingArticle() {
           <SourceLink id="DOI_10_1175_jcli_d_19_0998_1">Steiner et al., 2020</SourceLink>
         </p>
 
-        <h2>Historie měření</h2>
+        <h2 id="historie">Historie měření</h2>
         <p>
           První přímé teplotní profily vysoké atmosféry vznikly pomocí registračních přístrojů zavěšených pod
           bezpilotními balóny. Už v roce 1893 některé výstupy ukázaly, že teplota nad určitou výškou přestává
@@ -163,7 +163,7 @@ export function StratosphericCoolingArticle() {
           </SourceLink>
         </p>
 
-        <h2>Co se skutečně měří</h2>
+        <h2 id="co-se-meri">Co se skutečně měří</h2>
         <h3 id="radiosondy">Radiosonda: teplota během jednoho výstupu</h3>
         <p>
           Současná radiosonda je malá jednorázová měřicí souprava zavěšená pod balónem naplněným heliem nebo
@@ -310,7 +310,7 @@ export function StratosphericCoolingArticle() {
           </SourceLink>
         </p>
 
-        <h2>Jak vzniká zveřejněný záznam</h2>
+        <h2 id="vznik-zaznamu">Jak vzniká zveřejněný záznam</h2>
         <h3>1. Jednotlivé profily projdou kontrolou</h3>
         <p>
           U radiosond se kontrolují souřadnice, čas, tlak, výška a fyzikálně možné změny mezi sousedními body.
@@ -411,7 +411,7 @@ export function StratosphericCoolingArticle() {
           <SourceLink id="DOI_10_1175_jcli_d_19_0998_1">Steiner et al., 2020</SourceLink>
         </p>
 
-        <h2>Zveřejňovaná data</h2>
+        <h2 id="data">Zveřejňovaná data</h2>
         <p>
           Níže jsou hlavní veřejné produkty, z nichž lze převzít hodnoty nebo provést vlastní výpočet. Název
           vrstvy, verze a období musí zůstat u každého grafu, protože stejně pojmenované soubory se při nové
@@ -532,7 +532,7 @@ export function StratosphericCoolingArticle() {
           </section>
         </div>
 
-        <h2>Srovnání družicových dat</h2>
+        <h2 id="srovnani">Srovnání družicových dat</h2>
         <p>
           Následující graf spojuje čtyři výškové oblasti do jednoho obrazu. Každá křivka zobrazuje globální
           měsíční odchylku po odečtení obvyklého ročního chodu. Dolní stopa patří TLS, tři vyšší stopy postupně
@@ -548,11 +548,7 @@ export function StratosphericCoolingArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div
-            className="article-figure__scroll"
-            tabIndex={0}
-            aria-label="Vodorovně posuvný graf globální teploty dolní, střední a horní stratosféry"
-          >
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/stratosphere/ncar-stratospheric-temperature-1979-2024.png"
@@ -726,7 +722,7 @@ export function StratosphericCoolingArticle() {
           <p>Jak souběh oteplování troposféry a ochlazování stratosféry pomáhá rozlišit příčiny změn, vysvětluje <Link href="/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni">příběh testování lidského vlivu na klima</Link>.</p>
           <p><Link href="/mechanismy/zmeny-ozonu-ve-stratosfere/#test-profily">Proč se nad Antarktidou ochladila jarní stratosféra?</Link> porovnává vliv CO₂ a ozonu a odděluje jejich účinek od proudění.</p>
         </aside>
-        <h2>Prameny, data a licence</h2>
+        <h2 id="prameny">Prameny, data a licence</h2>
         <p><SourceLink id="DOI_10_1175_Randel_Wu_1999_COTAAA">Randel a Wu 1999</SourceLink>: antarktické radiosondy, družice a měsíční rozdíly v tabulce. <SourceLink id="DOI_10_1002_2017JD026719">Solomon a kol. 2017</SourceLink>: navazující ozonové a teplotní trendy. <SourceLink id="WEB_NOAA_OZONESONDES_PROFILES">NOAA: ozonové sondy a veřejný archiv</SourceLink> zpřístupňuje jednotlivé výstupy.</p>
         <p><SourceLink id="DOI_10_1073_pnas_2525500123">Li a kol. 2026</SourceLink>: výšková teplotní stopa velkých událostí. <SourceLink id="DATA_Li_2026_VOLCANIC_TEMPERATURE">Veřejná data a kód studie</SourceLink> umožňují kontrolu jejich zpracování.</p>
         <p>

@@ -307,7 +307,7 @@ export function RainGaugeArticle() {
         <p>
           Srážkoměr poskytuje místní úhrn a při častém odečítání i časový průběh deště.
           Disdrometr k němu přidává rozdělení velikostí a rychlostí částic.
-          Srážkoměrná měření slouží také ke kontrole <Link href="/metody/aktivni-radarove-mereni">radarových
+          Srážkoměrná měření slouží také ke kontrole <Link href="/metody/aktivni-radarove-mereni/">radarových
           odhadů srážek</Link>.{" "}
           <SourceLink id="DOI_10_5194_hess_21_1973_2017">(Kochendorfer a kol., úvod)</SourceLink>{" "}
           Radar sleduje odraz vyslaného záření od částic ve vzduchu,
@@ -374,7 +374,7 @@ export function RainGaugeArticle() {
           záznamů ze stejné konstrukce přístroje.
         </p>
 
-        <h2>Nejistoty a omezení</h2>
+        <h2 id="nejistoty">Nejistoty a omezení</h2>
         <p>
           U srážkoměru je významný vliv větru, zvláště při sněžení. U disdrometru
           záleží na převodu zastínění na velikost částic a na jejich třídění.
@@ -458,7 +458,7 @@ export function RainGaugeArticle() {
           </p>
         </details>
 
-        <h2>Skutečný příklad: déšť na Blue Hill</h2>
+        <h2 id="priklad">Skutečný příklad: déšť na Blue Hill</h2>
         <p>
           Stanice MA Blue Hill 0 W v Massachusetts zaznamenala 7. června 2025 mezi
           14:00 a 15:00 místního standardního času (UTC−5) úhrn 9,2 mm. Projdeme dvanáct
@@ -575,7 +575,7 @@ export function RainGaugeArticle() {
 
         <p>Dlouhé srážkoměrné řady poskytují pozorovací test mechanismu <Link href="/mechanismy/termodynamika-a-dynamika-srazek/#test-stanice">zesilování nejvyšších denních srážek</Link>. Výklad odděluje jejich změnu od ročního úhrnu a vysvětluje, proč oba ukazatele nemusí růst stejně.</p>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Srážkoměr shromažďuje vodu známým sběrným otvorem a převádí její množství na

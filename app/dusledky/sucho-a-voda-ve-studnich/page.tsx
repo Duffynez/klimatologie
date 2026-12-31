@@ -3,6 +3,7 @@ import { DroughtWellsArticle } from "../../components/DroughtWellsArticle";
 import { PageLead } from "../../components/PageLead";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 export const metadata: Metadata = pageMetadata({
   title: "Sucho a voda ve studních",
@@ -20,6 +21,7 @@ export default function DroughtWellsPage() {
         title="Sucho a voda ve studních"
         meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
       <DroughtWellsArticle />
+      <NextSteps section="dusledky" slug="sucho-a-voda-ve-studnich" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-sucho-a-voda-ve-studnich">
         ← Zpět na přehled důsledků
       </a>

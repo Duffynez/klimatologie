@@ -153,7 +153,7 @@ export function IsotopeMassSpectrometryArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} role="region" aria-label="Schéma izotopové analýzy vody, na malé obrazovce posuvné">
+          <div className="article-figure__scroll">
             <Image src="/media/isotope-mass-spectrometry/irms-principle.svg" alt="Voda předává izotopovou informaci CO₂. Vzorek a pracovní plyn střídavě vstupují do iontového zdroje, magnet rozděluje ionty a detektory zaznamenávají proudy pro výpočet izotopového složení." width={1000} height={650} className="article-figure__media" unoptimized />
           </div>
           <figcaption>
@@ -221,10 +221,10 @@ export function IsotopeMassSpectrometryArticle() {
         </p>
         <p>
           Ve sněhu, který se později změní v led, zůstává izotopový záznam minulých srážek.
-          Rozbory postupných úseků <Link href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu">ledového
+          Rozbory postupných úseků <Link href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu/">ledového
           jádra</Link> vytvoří řadu hodnot podle hloubky. Určení stáří vrstev ji převede na časovou řadu.
           Vztah k tehdejší teplotě a pohybu vlhkosti je následná interpretace, kterou rozvíjí{" "}
-          <Link href="/metody/izotopova-paleotermometrie">izotopová paleotermometrie</Link>.
+          <Link href="/metody/izotopova-paleotermometrie/">izotopová paleotermometrie</Link>.
           Hmotnostní spektrometr k ní dodává změřené izotopové složení.{" "}
           <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard, oddíl 2.3.1)</SourceLink>
         </p>
@@ -242,7 +242,7 @@ export function IsotopeMassSpectrometryArticle() {
           Vedle dvojího vstupu se používá <strong>průtokové IRMS</strong>.
           Plyn vzniklý ze vzorku unáší helium do spektrometru. Předřazený přístroj může
           organický materiál spálit a jeho uhlík převést na CO₂, nebo může{" "}
-          <Link href="/metody/plynova-chromatografie">plynová chromatografie</Link> nejprve
+          <Link href="/metody/plynova-chromatografie/">plynová chromatografie</Link> nejprve
           oddělit složky směsi. Oddělené látky se před měřením převedou na jednoduchý
           plyn, například CO₂. Spektrometr pak určuje izotopové složení jednotlivých
           přivedených plynů. Tato uspořádání a jejich návaznost popisuje{" "}
@@ -265,7 +265,7 @@ export function IsotopeMassSpectrometryArticle() {
           <SourceLink id="2025_FIRMS_IRMS_Guide">příručka FIRMS</SourceLink>.
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňuje uchování a příprava vody, ustavení rovnováhy i stabilita přístroje
           a referencí. Ověřuje se opakovanými rozbory a kontrolními vodami.
@@ -311,7 +311,7 @@ export function IsotopeMassSpectrometryArticle() {
           </p>
         </details>
 
-        <h2>Příklad: stejná voda ve třech laboratořích</h2>
+        <h2 id="priklad">Příklad: stejná voda ve třech laboratořích</h2>
         <p>
           Použijeme mezinárodní referenční vodu GISP.
           <SourceLink id="DOI_10_1021_ac402366t">Tabulka 1 studie Bermanové a kolegů (2013)</SourceLink>{" "}
@@ -392,7 +392,7 @@ export function IsotopeMassSpectrometryArticle() {
           <p>Izotopové složení uhlíku využívá také článek <Link href="/mechanismy/puvod-rustu-atmosferickeho-co2/#fosilni-uhlik">Proč v atmosféře přibývá CO₂?</Link> Ukazuje, jak rozbory přispívají k určení původu atmosférického uhlíku. Naměřený vývoj jeho izotopového složení uvádí <Link href="/pozorovani/atmosfericka-koncentrace-co2/#uhlik-a-kyslik">pozorování atmosférického CO₂</Link>.</p>
         </aside>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Izotopová hmotnostní spektrometrie odhaluje malé rozdíly v zastoupení

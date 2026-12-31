@@ -5,7 +5,7 @@
   --secondary: var(--muted);
   --link: var(--sea);
   --rule: var(--line);
-  --menu: #fdfcf5;
+  --menu: var(--field);
   --selected: #1d5b54;
   --on-selected: #fffdf3;
   background: var(--surface);

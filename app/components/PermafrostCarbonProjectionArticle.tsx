@@ -6,8 +6,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/permafrost-a-uhlik";
-const observation = "/pozorovani/snehova-pokryvka-a-permafrost";
-const mechanism = "/mechanismy/prenos-tepla-do-pudy-a-tani-permafrostu";
+const observation = "/pozorovani/snehova-pokryvka-a-permafrost/";
+const mechanism = "/mechanismy/prenos-tepla-do-pudy-a-tani-permafrostu/";
 const schneider = "DOI_10_5194_bg_12_3469_2015";
 const macdougall = "DOI_10_5194_bg_13_2123_2016";
 const koven = "DOI_10_1098_rsta_2014_0423";
@@ -203,7 +203,7 @@ export function PermafrostCarbonProjectionArticle() {
         <p>
           Zmrzlá půda se už otepluje. Ve vrtech po celém světě stoupla její teplota mezi lety 2007 a 2016
           v průměru o 0,29 ± 0,12 °C. Měření popisuje oddíl
-          o <Link className="text-link" href={`${observation}/#teplota-permafrostu`}>teplotě permafrostu ve
+          o <Link className="text-link" href={`${observation}#teplota-permafrostu`}>teplotě permafrostu ve
           vrtech</Link>. Na více než polovině sledovaných míst v Arktidě se od roku 2000 průkazně prohlubuje také
           aktivní vrstva. <SourceLink id={biskaborn}>(Biskaborn a kol. 2019, abstrakt)</SourceLink> <SourceLink id={streletskiy}>(Streletskiy a kol. 2026)</SourceLink>
         </p>
@@ -217,7 +217,7 @@ export function PermafrostCarbonProjectionArticle() {
           Teplejší vzduch předává půdě během roku víc tepla. Léto rozmrazí silnější vrstvu a hranice permafrostu
           klesá. Na okrajích dnešního rozšíření může permafrost zmizet celý. Jak teplo postupuje do hloubky a proč
           tání ledu v půdě tento postup zpomaluje, vysvětluje
-          článek o <Link className="text-link" href={`${mechanism}/#jak-mechanismus-funguje`}>přenosu tepla do
+          článek o <Link className="text-link" href={`${mechanism}#jak-mechanismus-funguje`}>přenosu tepla do
           půdy a tání permafrostu</Link>.
         </p>
         <p>

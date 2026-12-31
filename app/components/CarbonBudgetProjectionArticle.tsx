@@ -163,26 +163,6 @@ export function CarbonBudgetProjectionArticle() {
           Pak ukáže, jak se zůstatek počítá, jak obstály starší odhady a v čem se studie rozcházejí.
         </p>
 
-        <details className="method-details">
-          <summary>Obsah článku</summary>
-          <nav aria-label="Části článku">
-            <ul>
-              <li><a href="#vychozi-stav">Kolik CO₂ už lidé vypustili a o kolik se Země oteplila</a></li>
-              <li><a href="#co-ridi">Proč oteplení roste s celkovým množstvím CO₂</a></li>
-              <li><a href="#vypocet">Jak se zbývající rozpočet počítá</a></li>
-              <li><a href="#vysledek">Pro 1,5 °C zbývají tři roky dnešních emisí, pro 2&nbsp;°C čtyřiadvacet</a></li>
-              <li><a href="#drahy">Jak rychle by emise musely klesnout na nulu</a></li>
-              <li><a href="#ostatni-plyny">Rozpočet počítá s poklesem metanu</a></li>
-              <li><a href="#prekroceni">Co se stane, když se rozpočet vyčerpá</a></li>
-              <li><a href="#cesko">Jaký díl připadá na Česko</a></li>
-              <li><a href="#srovnani-s-merenim">Jak výpočty obstály proti měření</a></li>
-              <li><a href="#rozdily-studii">V čem se studie rozcházejí</a></li>
-              <li><a href="#nejistoty">Na čem spolehlivost odhadu závisí</a></li>
-              <li><a href="#shrnuti">Shrnutí</a></li>
-            </ul>
-          </nav>
-        </details>
-
         <h2 id="vychozi-stav">Kolik CO₂ už lidé vypustili a o kolik se Země oteplila</h2>
         <p>
           Za roky 1850–2025 lidé vypustili asi 2 790 miliard tun CO₂. Téměř polovina z toho, 46 %, připadá na dobu

@@ -3,6 +3,7 @@ import { HighTideFloodingArticle } from "../../components/HighTideFloodingArticl
 import { PageLead } from "../../components/PageLead";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 export const metadata: Metadata = pageMetadata({
   title: "Příliv v pobřežních ulicích",
@@ -20,6 +21,7 @@ export default function HighTideFloodingPage() {
         title="Příliv v pobřežních ulicích"
         meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
       <HighTideFloodingArticle />
+      <NextSteps section="dusledky" slug="priliv-v-pobreznich-ulicich" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-priliv-v-pobreznich-ulicich">
         ← Zpět na přehled důsledků
       </a>

@@ -7,7 +7,7 @@ export function OpticalImagingArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak z odraženého světla poznáváme povrch</h2>
+        <h2 id="postup">Jak z odraženého světla poznáváme povrch</h2>
         <p className="article-prose__intro">
           Optické snímkování je měření záření přicházejícího z jednotlivých míst
           pozorovaného povrchu, ze kterého přístroj skládá obraz. Multispektrální
@@ -301,7 +301,7 @@ export function OpticalImagingArticle() {
           vlastnostem, vysvětluje pozorování{" "}
           <Link href="/pozorovani/ustup-ledovcu/#plocha">horských ledovců</Link>.
           Změnu hmotnosti přímo na ledovci popisuje samostatná metoda{" "}
-          <Link href="/metody/terenni-mereni-bilance-ledovcu">terénního měření bilance</Link>.
+          <Link href="/metody/terenni-mereni-bilance-ledovcu/">terénního měření bilance</Link>.
         </p>
 
         <h3>Jak se metoda rozvíjela a čím se přístroje liší</h3>
@@ -328,7 +328,7 @@ export function OpticalImagingArticle() {
           <SourceLink id="DOI_10_3390_rs8070575">(Paul a kol. 2016, tab. 2 a oddíly 3–5)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňuje oblačnost, stín, atmosférická korekce a směs různých
           povrchů uvnitř jednoho pixelu. Hranice na mapě závisí také na zvoleném
@@ -416,7 +416,7 @@ export function OpticalImagingArticle() {
           </p>
         </details>
 
-        <h2>Příklad: tři povrchy u Aletschského ledovce</h2>
+        <h2 id="priklad">Příklad: tři povrchy u Aletschského ledovce</h2>
         <p>
           Použijeme skutečný snímek Landsatu 8 z 20. srpna 2023, pořízený
           v 10:16 UTC nad švýcarskými Alpami. Z produktu Collection 2 Level 2
@@ -487,9 +487,9 @@ export function OpticalImagingArticle() {
           dosahuje 0,681. Z týchž čtyř měření jsme tak získali dva různé
           popisy povrchu, každý zaměřený na jiný rozdíl mezi pásmy.
         </p>
-        <figure className="article-figure">
-          <div style={{ overflowX: "auto" }}>
-            <Image src="/media/optical-imaging/band-comparison.png" width={1440} height={864} unoptimized style={{ minWidth: "34rem" }}
+        <figure className="article-figure article-figure--scroll-mobile">
+          <div className="article-figure__scroll">
+            <Image src="/media/optical-imaging/band-comparison.png" width={1440} height={864} unoptimized
               alt="Sloupcový graf odrazivostí tří pixelů. Ledovcový povrch silně odráží ve viditelných pásmech a velmi slabě v B6. Vegetace výrazněji odráží v B5 než v červeném B4." />
           </div>
           <figcaption>
@@ -554,7 +554,7 @@ export function OpticalImagingArticle() {
 
         <p>Porovnání spektrálních pásem se používá také při <Link href="/pozorovani/stopy-v-oblacich/#mereni">odvozování velikosti kapek ve stopách lodí a průmyslu</Link>. Toto použití přístroje MODIS vyžaduje výpočet průchodu světla oblakem. Na měření navazuje vysvětlení, <Link href="/mechanismy/prumyslove-aerosoly-a-oblaka/#castice-a-kapky">proč se kapky a odraz slunečního záření mění</Link>.</p>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Různé povrchy odrážejí světlo v jednotlivých pásmech odlišně.

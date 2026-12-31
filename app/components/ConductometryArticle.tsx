@@ -13,7 +13,7 @@ export function ConductometryArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak konduktometrie měří slanost vody</h2>
+        <h2 id="postup">Jak konduktometrie měří slanost vody</h2>
         <p className="article-prose__intro">
           Konduktometrie je měření elektrické vodivosti látky, tedy vlastnosti, která
           určuje, jak snadno jí prochází elektrický proud. V mořské vodě proud přenášejí
@@ -27,8 +27,8 @@ export function ConductometryArticle() {
           soupravách CTD. Zkratka pochází z anglického <em>Conductivity, Temperature,
           Depth</em>, tedy vodivost, teplota a hloubka. Souprava měří vodivost, teplotu
           a tlak, z něhož se hloubka počítá. Výklad navazuje na
-          <Link href="/metody/odporova-termometrie-a-termistory"> termometrii</Link> a
-          <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky"> měření tlaku</Link>.
+          <Link href="/metody/odporova-termometrie-a-termistory/"> termometrii</Link> a
+          <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky/"> měření tlaku</Link>.
         </p>
 
         <h3>Proč slaná voda vede proud</h3>
@@ -351,7 +351,7 @@ export function ConductometryArticle() {
           dlouhého nasazení bez pravidelného návratu do laboratoře.
         </p>
 
-        <h2>Nejistoty a ověření měření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření měření</h2>
         <p>
           Výsledek ovlivňuje stav čidla, jeho kalibrace a správné spojení vodivosti
           s teplotou a tlakem. Při dlouhém nasazení záleží také na stabilitě odezvy.
@@ -438,7 +438,7 @@ export function ConductometryArticle() {
           </p>
         </details>
 
-        <h2>Skutečný příklad z kalibrace čidla</h2>
+        <h2 id="priklad">Skutečný příklad z kalibrace čidla</h2>
         <p>
           <SourceLink id="2018_SeaBird_C3455_Calibration">Protokol čidla SBE 4C číslo 3455
           z 12. ledna 2018</SourceLink> obsahuje šest bodů měření vody v lázni
@@ -593,7 +593,7 @@ export function ConductometryArticle() {
           <p className="eyebrow">Navazující vysvětlení</p>
           <p>Profily teploty a slanosti pomáhají rozlišit místní promíchávání od přenosu energie proudy. Jak tato měření používáme, ukazuje mechanismus <Link href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#test-promichavani">nerovnoměrného oteplování Jižního oceánu</Link>.</p>
         </aside>
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Rozpuštěné ionty umožňují vodě vést elektrický proud. Změření vodivosti

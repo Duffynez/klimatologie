@@ -13,7 +13,7 @@ export function PressureHeightArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak z tlaku určujeme hloubku</h2>
+        <h2 id="postup">Jak z tlaku určujeme hloubku</h2>
         <p className="article-prose__intro">
           Měření tlaku zjišťuje, jakou silou kapalina nebo plyn působí na jednotku plochy.
           V klidné vodě tlak roste s hloubkou, protože směrem dolů přibývá voda, jejíž tíhu
@@ -244,11 +244,11 @@ export function PressureHeightArticle() {
           Takové profily tvoří podklad pro <Link href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu">měření
           obsahu tepla v oceánu</Link>. Potřebujeme při něm vědět, jaká teplota patří ke které
           vrstvě a kolik vody tato vrstva obsahuje. Teplotní údaje dodává
-          <Link href="/metody/odporova-termometrie-a-termistory"> termometrie</Link>.
+          <Link href="/metody/odporova-termometrie-a-termistory/"> termometrie</Link>.
           Hustota závisí také na salinitě, která vyjadřuje obsah solí.{" "}
           <SourceLink id="TEOS10_MANUAL_2010">(TEOS-10, oddíl 2.8)</SourceLink>{" "}
           Salinita se odvozuje
-          <Link href="/metody/konduktometrie"> z elektrické vodivosti</Link> spolu s teplotou
+          <Link href="/metody/konduktometrie/"> z elektrické vodivosti</Link> spolu s teplotou
           a tlakem.{" "}
           <SourceLink id="2015_TEOS10_SP_From_C">(TEOS-10, gsw_SP_from_C)</SourceLink>{" "}
           Lodní soupravy CTD i samostatně se pohybující plováky programu Argo
@@ -317,7 +317,7 @@ export function PressureHeightArticle() {
           polohu čidla vůči pevnému výškovému bodu.{" "}
           <SourceLink id="DOI_10_3133_twri08a3">(USGS, instalace a výšková reference)</SourceLink>{" "}
           Tuto návaznost rozvíjí
-          <Link href="/metody/pobrezni-mereni-hladiny-a-vyskova-reference"> pobřežní měření
+          <Link href="/metody/pobrezni-mereni-hladiny-a-vyskova-reference/"> pobřežní měření
           hladiny a výšková reference</Link>. Tak vzniká místní záznam využitelný při
           sledování <Link href="/pozorovani/gmsl/#pobrezni-mereni">změn výšky mořské hladiny</Link>.
           Globální průměr pak vyžaduje spojení měření z více míst a další prostorové zpracování.{" "}
@@ -327,7 +327,7 @@ export function PressureHeightArticle() {
           Hydrostatický vztah platí také v atmosféře. Směrem vzhůru tlak klesá, protože
           nad daným místem ubývá vzduchu. Jeho hustota se výrazně mění s tlakem, teplotou
           a vlhkostí, proto při určování výšky postupujeme po vrstvách.
-          <Link href="/metody/radiosondaz"> Radiosondáž</Link> vysvětluje i opačný výpočet,
+          <Link href="/metody/radiosondaz/"> Radiosondáž</Link> vysvětluje i opačný výpočet,
           kdy známe výšku z družicové navigace a dopočítáváme tlak.
           <SourceLink id="2023_GRUAN_RS41_TD8"> Dokumentace referenční sítě výškových měření
           GRUAN, oddíl 4.4.2</SourceLink>, uvádí potřebné vstupy: počáteční tlak na stanici,
@@ -337,7 +337,7 @@ export function PressureHeightArticle() {
           {" "}a <Link href="/pozorovani/narust-vlhkosti/#radiosondy">vlhkosti atmosféry</Link>.
         </p>
 
-        <h2>Nejistoty a ověření měření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření měření</h2>
         <p>
           Na vypočtenou hloubku působí nejistota tlaku i hustoty vody. Při sledování
           výšky hladiny záleží také na poloze čidla vůči pevnému bodu.
@@ -414,7 +414,7 @@ export function PressureHeightArticle() {
           </p>
         </details>
 
-        <h2>Skutečný příklad z kalibračního protokolu</h2>
+        <h2 id="priklad">Skutečný příklad z kalibračního protokolu</h2>
         <p>
           Na <SourceLink id="2018_SeaBird_P0906_Calibration">protokolu Sea-Bird Scientific
           z 15. ledna 2018</SourceLink> si ukážeme, jak vyhodnotit rozdíly mezi tlakoměrem
@@ -565,7 +565,7 @@ export function PressureHeightArticle() {
             Datum kalibrace i čísla přístroje a tlakového snímače přebíráme z dokumentu.
           </p>
         </details>
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Tlak ve vodě nebo vzduchu souvisí s tíhou sloupce nad místem měření. Jeho

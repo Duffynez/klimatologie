@@ -6,7 +6,7 @@ export function AtmosphericHumidityArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Co pozorujeme</h2>
+        <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
           Vlhkost atmosféry popisuje množství vodní páry ve vzduchu. U povrchu ji přístroje sledují v místě stanice,
           na lodi nebo bóji, radiosonda ji zaznamenává během letu vzhůru a družice či pozemní přijímače měří její
@@ -78,7 +78,7 @@ export function AtmosphericHumidityArticle() {
           </figcaption>
         </figure>
 
-        <h2>Historie měření</h2>
+        <h2 id="historie">Historie měření</h2>
         <p>
           Horace-Bénédict de Saussure v roce 1783 vydal <em>Essais sur l&apos;hygrométrie</em>, rozsáhlý popis
           vlasového vlhkoměru, jeho kalibrace i pozorování v různých podmínkách. Odmaštěný lidský vlas se při změně
@@ -135,7 +135,7 @@ export function AtmosphericHumidityArticle() {
           <SourceLink id="DOI_10_1029_92jd01517">Bevis et al., 1992</SourceLink>
         </p>
 
-        <h2>Jak se vlhkost měří</h2>
+        <h2 id="jak-se-meri">Jak se vlhkost měří</h2>
         <h3 id="prizemni-mereni">Stanice, lodě a bóje</h3>
         <p>
           Princip čidel, jejich kalibraci a skutečný výpočet ze staničních dat podrobně vysvětluje
@@ -254,7 +254,7 @@ export function AtmosphericHumidityArticle() {
           <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007)</SourceLink>
         </p>
 
-        <h2>Jak vzniká zveřejněný záznam</h2>
+        <h2 id="vznik-zaznamu">Jak vzniká zveřejněný záznam</h2>
         <h3>1. Z původního hlášení vzniknou vlhkostní veličiny</h3>
         <p>
           Pozemní a lodní hlášení obsahuje čas, polohu, teplotu, tlak a rosný bod nebo relativní vlhkost. HadISDH
@@ -328,7 +328,7 @@ export function AtmosphericHumidityArticle() {
           Jak se dílčí nejistoty vyjadřují na společné stupnici a přenášejí do výsledku, vysvětluje <Link href="/metody/vycisleni-a-prenos-nejistoty/#slozky-nejistoty">metoda vyčíslení a přenosu nejistoty</Link>.
         </p>
 
-        <h2>Zveřejňovaná data</h2>
+        <h2 id="data">Zveřejňovaná data</h2>
         <p>
           Následující soubory zveřejňují přímo měřenou vlhkost nebo výsledek odvozený z konkrétního přístrojového
           signálu. Každý má jiný prostorový rozsah, počátek i časové rozlišení.
@@ -439,7 +439,7 @@ export function AtmosphericHumidityArticle() {
           </section>
         </div>
 
-        <h2>Srovnání dat</h2>
+        <h2 id="srovnani">Srovnání dat</h2>
         <p>
           HadISDH sleduje vzduch přibližně ve dvou metrech nad pevninou a kolem deseti metrů nad oceánem. Družicové a
           GNSS soubory sčítají vodní páru v celé výšce atmosféry. Radiosonda mezi těmito pohledy ukazuje, ve kterých
@@ -476,7 +476,7 @@ export function AtmosphericHumidityArticle() {
           </SourceLink>
         </p>
 
-        <h2>Rozložení změn u povrchu</h2>
+        <h2 id="rozlozeni-zmen">Rozložení změn u povrchu</h2>
         <p>
           Mapa měrné vlhkosti odpovídá na otázku, kde se mezi lety 1973 a 2024 měnilo množství vodní páry v jednom
           kilogramu vzduchu. Zelené buňky mají kladný trend a hnědé záporný. Bílá místa nemají dostatek pozorování pro
@@ -723,7 +723,7 @@ export function AtmosphericHumidityArticle() {
 
         <p>Navazující mechanismus vysvětluje, <Link href="/mechanismy/vodni-para-jako-zpetna-vazba/">jak změny vodní páry ovlivňují oteplování</Link>. Porovnává historickou hypotézu vysušování s výsledky družicových měření a s ochlazením po Pinatubu.</p>
 
-        <h2>Prameny, data a licence</h2>
+        <h2 id="prameny">Prameny, data a licence</h2>
         <p>Nový oddíl horní troposféry vychází z <SourceLink id="DOI_10_1073_pnas_1409659111">Chunga a kol. (2014)</SourceLink> a <SourceLink id="DOI_10_1029_2008GL035333">Desslera a kol. (2008)</SourceLink>. Karty zpřístupňují plné texty. Navazující data a dokumentaci nabízí <SourceLink id="DATA_NOAA_HIRS_UTH_V4">NOAA</SourceLink>, přepis publikovaných souhrnů je v <SourceLink id="MEDIA_WATER_VAPOUR_2026">podkladech vodní páry</SourceLink>.</p>
         <p>
           Všechny odborné práce, metodické dokumenty a datové soubory použité v tomto článku lze otevřít bez

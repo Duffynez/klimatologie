@@ -3,6 +3,7 @@ import { PageLead } from "../../components/PageLead";
 import { SpringFrostHarvestArticle } from "../../components/SpringFrostHarvestArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 export const metadata: Metadata = pageMetadata({
   title: "Jarní mráz a úroda",
@@ -20,6 +21,7 @@ export default function SpringFrostHarvestPage() {
         title="Jarní mráz a úroda"
         meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
       <SpringFrostHarvestArticle />
+      <NextSteps section="dusledky" slug="jarni-mraz-v-sadech" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-jarni-mraz-v-sadech">
         ← Zpět na přehled důsledků
       </a>

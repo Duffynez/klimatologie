@@ -6,7 +6,7 @@ export function OceanAcidificationArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Co pozorujeme</h2>
+        <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
           Acidifikace oceánu je dlouhodobý posun chemického stavu mořské vody k vyšší koncentraci vodíkových iontů a
           nižšímu pH. Současně se mění zastoupení rozpuštěných forem anorganického uhlíku a nasycení vody minerály
@@ -50,11 +50,7 @@ export function OceanAcidificationArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div
-            className="article-figure__scroll"
-            tabIndex={0}
-            aria-label="Vodorovně posuvný graf globálního povrchového pH"
-          >
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/ocean-acidification/copernicus-global-surface-ph.png"
@@ -74,7 +70,7 @@ export function OceanAcidificationArticle() {
           </figcaption>
         </figure>
 
-        <h2>Historie měření</h2>
+        <h2 id="historie">Historie měření</h2>
         <p>
           Stupnice pH vznikla na začátku 20. století. Dánský chemik Søren P. L. Sørensen ji zavedl v roce 1909
           při práci s roztoky.{" "}
@@ -118,7 +114,7 @@ export function OceanAcidificationArticle() {
           nutnost dlouhodobě kontrolovat posun jejich kalibrace.
         </p>
 
-        <h2>Jak se chemie oceánu měří</h2>
+        <h2 id="jak-se-meri">Jak se chemie oceánu měří</h2>
         <h3 id="odber-a-podminky">Odběr vody a doprovodné údaje</h3>
         <p>
           Výzkumná loď spustí do oceánu rám s <Link href="/metody/odporova-termometrie-a-termistory/#termistory">čidly teploty</Link>, vodivosti a tlaku.
@@ -238,7 +234,7 @@ export function OceanAcidificationArticle() {
           <SourceLink id="DOI_10_5194_gmd_15_15_2022">Humphreys a kol., 2022</SourceLink>
         </p>
 
-        <h2>Jak vzniká zveřejněný výsledek</h2>
+        <h2 id="vznik-vysledku">Jak vzniká zveřejněný výsledek</h2>
         <h3 id="stupnice-a-teplota">Stupnice pH a teplota</h3>
         <p>
           U mořské vody existuje několik stupnic pH podle toho, které vodíkové ionty definice zahrnuje.
@@ -305,11 +301,7 @@ export function OceanAcidificationArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div
-            className="article-figure__scroll"
-            tabIndex={0}
-            aria-label="Vodorovně posuvný graf pH a nasycení aragonitem u Bermud"
-          >
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/ocean-acidification/bats-ph-aragonite-1983-2023.webp"
@@ -401,7 +393,7 @@ export function OceanAcidificationArticle() {
           <SourceLink id="DOI_10_5194_essd_18_1405_2026">Jiang a kol., 2026</SourceLink>
         </p>
 
-        <h2>Zveřejňovaná data</h2>
+        <h2 id="data">Zveřejňovaná data</h2>
         <h3>GLODAPv3: vzorky povrchové a hluboké vody</h3>
         <p>
           GLODAPv3, zveřejněný v roce 2026, spojuje 1 181 výzkumných plaveb z období 1972–2023. Každý řádek odpovídá
@@ -486,7 +478,7 @@ export function OceanAcidificationArticle() {
           souborů NetCDF od roku 1992 do roku 2020 a doprovodný balíček. Pro stažení portál vyžaduje přihlášení.
         </p>
 
-        <h2>Srovnání výsledků</h2>
+        <h2 id="srovnani">Srovnání výsledků</h2>
         <p>
           Místní pozorování a globální rekonstrukce odpovídají na jiné otázky. BATS popisuje jeden bod v severním
           subtropickém Atlantiku, ale stojí na pravidelných laboratorních vzorcích. Copernicus popisuje téměř celý
@@ -517,11 +509,7 @@ export function OceanAcidificationArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div
-            className="article-figure__scroll"
-            tabIndex={0}
-            aria-label="Vodorovně posuvná mapa změny povrchového pH"
-          >
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/ocean-acidification/copernicus-surface-ph-trend-map.png"
@@ -646,7 +634,7 @@ export function OceanAcidificationArticle() {
           <p>Další vývoj pH při různých emisích počítá projekce <Link href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</Link> Jak nižší pH působí na živočichy se schránkami, sleduje článek <Link href="/dusledky/okyselovani-more-a-schranky/">Okyselování moře a život se schránkami</Link>.</p>
         </aside>
 
-        <h2>Prameny, data a licence</h2>
+        <h2 id="prameny">Prameny, data a licence</h2>
         <p>
           Všechny odborné práce a metodické dokumenty použité v tomto článku mají veřejný plný text.
           Karty zdrojů nabízejí DOI a samostatný odkaz na článek nebo příručku. U dat odkazují na veřejný

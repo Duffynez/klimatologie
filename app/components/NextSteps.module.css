@@ -1,0 +1,86 @@
+/* Blok „Kam dál“ drží šířku sloupce textu článku. */
+.block {
+  width: min(100%, 770px);
+  margin-top: 56px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+/* Oddíl podkladů projekce končí vlastní linkou, druhá by byla navíc. */
+:global(.mechanism-detail-evidence) + .block {
+  margin-top: 0;
+  border-top: 0;
+}
+
+/* Odkaz zpět na přehled sekce stojí hned pod blokem, ve všech článcích se stejným odstupem. */
+.block + a {
+  display: inline-block;
+  margin-top: 36px;
+}
+
+.title {
+  margin: 0 0 26px;
+  font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+  scroll-margin-top: 106px;
+}
+
+.groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 40px;
+}
+
+.label {
+  margin: 0 0 6px;
+  color: var(--coral);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.links a {
+  display: block;
+  padding: 7px 0;
+  color: var(--sea);
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.links a:hover,
+.links a:focus-visible {
+  color: var(--sea-dark);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.links a:focus-visible {
+  outline: 2px solid var(--sea);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .block {
+    margin-top: 44px;
+    padding-top: 32px;
+  }
+
+  .groups {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .links a {
+    padding: 9px 0;
+  }
+}

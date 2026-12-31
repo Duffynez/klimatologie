@@ -7,7 +7,7 @@ export function AltimetryArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak altimetrie určuje výšku hladiny a ledu</h2>
+        <h2 id="postup">Jak altimetrie určuje výšku hladiny a ledu</h2>
         <p className="article-prose__intro">
           Altimetrie je měření výšky povrchu vůči zvolené výškové referenci.
           Družicový radarový nebo laserový výškoměr k tomu využívá dobu návratu
@@ -326,14 +326,14 @@ export function AltimetryArticle() {
           <SourceLink id="DOI_10_1007_s10712_023_09795_8">(Otosaka a kol. 2023)</SourceLink>{" "}
           a <SourceLink id="DOI_10_1016_j_rse_2019_111352">(Smith a kol. 2019)</SourceLink>{" "}
           Principy příbuzných měření vysvětlují články o{" "}
-          <Link href="/metody/aktivni-radarove-mereni">radaru pro srážky a vrstvy ledu</Link>{" "}
-          a <Link href="/metody/lidar-a-laserove-mereni-vzdalenosti">lidaru pro atmosféru a vegetaci</Link>.
+          <Link href="/metody/aktivni-radarove-mereni/">radaru pro srážky a vrstvy ledu</Link>{" "}
+          a <Link href="/metody/lidar-a-laserove-mereni-vzdalenosti/">lidaru pro atmosféru a vegetaci</Link>.
           Pro altimetrii je rozhodujícím výstupem výška povrchu ve společné
           souřadnicové soustavě.{" "}
           <SourceLink id="WEB_Jason3_Handbook_2018">(příručka Jasonu-3, oddíl 1.4.1.1)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výslednou výšku ovlivňuje určení dráhy, vyhodnocení návratu
           a opravy prostředí. Nad ledem přistupuje sklon a drsnost povrchu,
@@ -405,7 +405,7 @@ export function AltimetryArticle() {
           </p>
         </details>
 
-        <h2>Příklad: jeden záznam hladiny v Tichém oceánu</h2>
+        <h2 id="priklad">Příklad: jeden záznam hladiny v Tichém oceánu</h2>
         <p>
           Použijeme měření Jasonu-3 z 26. listopadu 2017 v 03:11:51,757
           koordinovaného světového času (UTC),
@@ -515,7 +515,7 @@ export function AltimetryArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Altimetrie spojuje dobu návratu radarového nebo laserového pulzu s přesně

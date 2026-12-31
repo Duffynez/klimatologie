@@ -10,7 +10,7 @@ export function ResistanceThermometryArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak odporový teploměr měří teplotu</h2>
+        <h2 id="postup">Jak odporový teploměr měří teplotu</h2>
         <p className="article-prose__intro">
           Odporová termometrie je měření teploty pomocí změn elektrického odporu. Využívá čidlo
           z materiálu, jehož odpor se mění s teplotou. Elektronika odpor změří a podle předem
@@ -336,7 +336,7 @@ export function ResistanceThermometryArticle() {
         </p>
         <p>
           Pro měření ve výšce vynáší balón{" "}
-          <Link href="/metody/radiosondaz">radiosondu</Link>.
+          <Link href="/metody/radiosondaz/">radiosondu</Link>.
           Ta během výstupu zaznamenává teplotu v různých výškách a vytváří teplotní profil
           atmosféry. Tato měření slouží také ke sledování{" "}
           <Link href="/pozorovani/stratosfericke-ochlazovani/#radiosondy">teploty stratosféry</Link>.
@@ -492,7 +492,7 @@ export function ResistanceThermometryArticle() {
           datuje jeho vývoj do roku 1997.
         </p>
 
-        <h2>Nejistoty a ověření měření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření měření</h2>
         <p>
           Výsledek ovlivňuje kalibrace, změny čidla a výměna tepla s okolím.
           Sonda může za teplotou vzduchu zaostávat nebo ji ohřívá slunce či měřicí proud.
@@ -600,12 +600,12 @@ export function ResistanceThermometryArticle() {
             <Link href="/pozorovani/gmst/#plosne-vazeni">propojením více stanic přes pole zeměpisné sítě</Link>.
             Změny přístrojů či okolí mohou vytvořit skok v dlouhodobém záznamu.
             Jeho rozpoznání a úpravě se věnuje{" "}
-            <Link href="/metody/kontrola-kvality-a-homogenizace">kontrola kvality a homogenizace</Link>.{" "}
+            <Link href="/metody/kontrola-kvality-a-homogenizace/">kontrola kvality a homogenizace</Link>.{" "}
             <SourceLink id="DOI_10_1029_2019jd032361">(Morice a kol., metody)</SourceLink>
           </p>
         </details>
 
-        <h2>Příklady převodu a výpočtu</h2>
+        <h2 id="priklad">Příklady převodu a výpočtu</h2>
         <p>
           Následující výpočty ukazují dvě různé části postupu.
           Nejprve převedeme elektrický odpor na teplotu. Potom ze zveřejněných pětiminutových
@@ -825,7 +825,7 @@ export function ResistanceThermometryArticle() {
           <p>Profily teploty a slanosti pomáhají rozlišit místní promíchávání od přenosu energie proudy. Jak tato měření používáme, ukazuje mechanismus <Link href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#test-promichavani">nerovnoměrného oteplování Jižního oceánu</Link>.</p>
         </aside>
         <p>Jak se měření teploty v různých hloubkách spojuje s větrem a vývojem celého oceánského výkyvu, ukazuje mechanismus <Link href="/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/#test-predstih">El Niño a La Niña</Link>.</p>
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Elektrický odpor čidla se mění s teplotou. Kalibrace určí vztah mezi odporem
@@ -842,7 +842,7 @@ export function ResistanceThermometryArticle() {
           </p>
         </div>
 
-        <h2>Zdroje a podklady k ověření</h2>
+        <h2 id="zdroje">Zdroje a podklady k ověření</h2>
         <p>
           Odkazy v textu vedou na bibliografické karty s veřejnými plnými texty nebo daty.
           Pro kontrolu převodu odporu jsou rozhodující příloha A doporučení OIML a tabulka 5.3.1

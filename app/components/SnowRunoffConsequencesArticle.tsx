@@ -55,78 +55,6 @@ function StudyFiles() {
   );
 }
 
-function Contents() {
-  return (
-    <details className="method-details">
-      <summary>Obsah článku</summary>
-      <nav aria-label="Části článku">
-        <ul>
-          <li>
-            <a href="#vydra-2025">Vydra v létě 2025</a>
-            <ul>
-              <li><a href="#zima-a-jaro">Zima a jaro bez zásoby</a></li>
-              <li><a href="#vodocet">Co měří vodoměrná stanice</a></li>
-              <li><a href="#vypocet">Výpočet letního průtoku</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#ceske-hory">Deset českých horských řek</a>
-            <ul>
-              <li><a href="#jaro">Duben a květen</a></li>
-              <li><a href="#leto">Červen až srpen</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#cesta">Jak sníh zásobuje letní řeku</a>
-            <ul>
-              <li><a href="#zasoba">Voda uložená ve sněhu</a></li>
-              <li><a href="#podzemni-voda">Podzemní voda</a></li>
-              <li><a href="#dest-misto-snehu">Déšť místo sněhu</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#podoby">Kde a komu voda chybí</a>
-            <ul>
-              <li><a href="#zapad-a-vychod">Západní a východní hory</a></li>
-              <li><a href="#nejnizsi-prutok">Nejnižší průtok léta</a></li>
-              <li><a href="#ryby">Ryby v horských řekách</a></li>
-              <li><a href="#lide">Odběry vody</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#evropa-a-svet">Evropa a svět</a>
-            <ul>
-              <li><a href="#alpy">Nadmořská výška v Alpách</a></li>
-              <li><a href="#pad">Povodí Pádu v roce 2022</a></li>
-              <li><a href="#kalifornie">Suchá léta v Kalifornii</a></li>
-              <li><a href="#srovnani">Srovnání studií</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#co-rozhoduje">Co o letním průtoku rozhoduje</a>
-            <ul>
-              <li><a href="#letni-dest">Letní déšť</a></li>
-              <li><a href="#nadrze">Zásoba v nádržích</a></li>
-            </ul>
-          </li>
-          <li><a href="#vyvoj">Vývoj v čase</a></li>
-          <li><a href="#rozpory">Přehledové studie a rozdíly výsledků</a></li>
-          <li>
-            <a href="#podil-cloveka">Podíl změny klimatu</a>
-            <ul>
-              <li><a href="#snih-a-clovek">Úbytek sněhu</a></li>
-              <li><a href="#prutok-a-clovek">Průtok řek</a></li>
-            </ul>
-          </li>
-          <li><a href="#vyhled">Výhled do konce století</a></li>
-          <li><a href="#nejistoty">Nejistoty</a></li>
-          <li><a href="#shrnuti">Shrnutí</a></li>
-        </ul>
-      </nav>
-    </details>
-  );
-}
-
 function VydraTable() {
   return (
     <figure className="method-data-output method-data-output--compact">
@@ -272,7 +200,6 @@ export function SnowRunoffConsequencesArticle() {
           průtoky mění, jaký podíl na tom má člověk a co přinese konec století.
         </p>
 
-        <Contents />
 
         <h2 id="vydra-2025">Vydra v létě 2025</h2>
         <h3 id="zima-a-jaro">Zima a jaro bez zásoby</h3>

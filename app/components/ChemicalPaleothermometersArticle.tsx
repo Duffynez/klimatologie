@@ -7,7 +7,7 @@ export function ChemicalPaleothermometersArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak chemické a biologické paleoteploměry fungují</h2>
+        <h2 id="postup">Jak chemické a biologické paleoteploměry fungují</h2>
         <p className="article-prose__intro">
           Chemické a biologické paleoteploměry jsou postupy, kterými určujeme minulé
           teploty podle složení látek vytvořených organismy. Teplota vody se může
@@ -77,11 +77,11 @@ export function ChemicalPaleothermometersArticle() {
           {" "}
           <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(Fujine a kol. 2003, odběr vzorků)</SourceLink>{" "}
           Samotné získání jádra podrobně popisuje článek o{" "}
-          <Link href="/metody/sedimentarni-jadra-a-stratigrafie">sedimentárních jádrech a stratigrafii</Link>.
+          <Link href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentárních jádrech a stratigrafii</Link>.
         </p>
         <p>
           Hloubku vzorku potřebujeme spojit také s jeho stářím. K tomu slouží
-          samostatné <Link href="/metody/radiometricke-a-expozicni-datovani">radiometrické datování</Link>: například radiouhlíkové stáří schránek
+          samostatné <Link href="/metody/radiometricke-a-expozicni-datovani/">radiometrické datování</Link>: například radiouhlíkové stáří schránek
           v mladších usazeninách nebo rozpoznání vrstev se známým stářím.
           Tato datovaná místa umožní sestavit vztah mezi hloubkou a časem
           a přiřadit stáří i mezilehlým vzorkům. Chemický rozbor určí teplotu,
@@ -131,7 +131,7 @@ export function ChemicalPaleothermometersArticle() {
         </p>
         <p>
           Princip rozdělení směsi a vzniku signálu rozvádí také článek o{" "}
-          <Link href="/metody/plynova-chromatografie">plynové chromatografii</Link>.
+          <Link href="/metody/plynova-chromatografie/">plynové chromatografii</Link>.
           Zde již máme dva údaje ze stejného vzorku: množství C₃₇:₂
           a množství C₃₇:₃. Dalším krokem je vyjádřit, jak velký díl jejich
           součtu připadá na první z nich.
@@ -264,11 +264,11 @@ export function ChemicalPaleothermometersArticle() {
           Hořčík ve schránce lze navíc spojit s rozborem jejích izotopů kyslíku.
           Vlastní teplotní odhad z Mg/Ca pomáhá při vyhodnocení izotopů určit
           i složení někdejší mořské vody. Tuto návaznost vysvětluje článek o{" "}
-          <Link href="/metody/izotopova-paleotermometrie">izotopové paleotermometrii</Link>.{" "}
+          <Link href="/metody/izotopova-paleotermometrie/">izotopové paleotermometrii</Link>.{" "}
           <SourceLink id="DOI_10_1029_2002PA000846">(Anand a kol. 2003, společné využití obou měření)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření výsledků</h2>
+        <h2 id="nejistoty">Nejistoty a ověření výsledků</h2>
         <p>
           Výsledek závisí hlavně na uchování materiálu, podmínkách růstu organismů
           a použité kalibraci. Řasy mohou nejvíce růst v určité sezoně, takže jejich
@@ -341,7 +341,7 @@ export function ChemicalPaleothermometersArticle() {
           </p>
         </details>
 
-        <h2>Příklad z mořského dna u Japonska</h2>
+        <h2 id="priklad">Příklad z mořského dna u Japonska</h2>
         <p>
           Fujine, Yamamoto a Tada zveřejnili rozbor 75 vzorků z vrtu 1151C
           u severovýchodního pobřeží Japonska. Z jejich tabulky vezmeme nejprve
@@ -433,7 +433,7 @@ export function ChemicalPaleothermometersArticle() {
           </ul>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Organismy vytvářejí materiál, jehož složení souvisí s teplotou vody.

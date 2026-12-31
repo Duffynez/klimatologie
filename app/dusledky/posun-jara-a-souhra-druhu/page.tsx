@@ -3,6 +3,7 @@ import { PageLead } from "../../components/PageLead";
 import { SpringTimingArticle } from "../../components/SpringTimingArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 export const metadata: Metadata = pageMetadata({
   title: "Posun jara a souhra druhů",
@@ -20,6 +21,7 @@ export default function SpringTimingPage() {
         title="Posun jara a souhra druhů"
         meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
       <SpringTimingArticle />
+      <NextSteps section="dusledky" slug="posun-jara-a-souhra-druhu" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-posun-jara-a-souhra-druhu">
         ← Zpět na přehled důsledků
       </a>

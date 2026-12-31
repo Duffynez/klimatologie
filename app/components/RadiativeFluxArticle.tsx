@@ -7,7 +7,7 @@ export function RadiativeFluxArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak měříme přenos energie zářením</h2>
+        <h2 id="postup">Jak měříme přenos energie zářením</h2>
         <p className="article-prose__intro">
           Měření radiačních toků určuje, kolik energie přenáší záření za jednotku času
           přes jednotku plochy. U zemského povrchu měříme zvlášť záření přicházející
@@ -185,7 +185,7 @@ export function RadiativeFluxArticle() {
           kopulky, protože i ona část záření pohltí, vydává vlastní záření a ovlivňuje
           výměnu s přijímačem. Zpracování tak spojuje tři měřené údaje: napětí,
           teplotu těla a teplotu kopulky. Teploty se získávají pomocí termistorů,
-          jejichž princip vysvětluje <Link href="/metody/odporova-termometrie-a-termistory">článek o odporové termometrii</Link>.{" "}
+          jejichž princip vysvětluje <Link href="/metody/odporova-termometrie-a-termistory/">článek o odporové termometrii</Link>.{" "}
           <SourceLink id="DOI_10_5194_amt_19_983_2026">(Michalsky a kol. 2026, rovnice 1–3)</SourceLink>
         </p>
         <p>
@@ -317,7 +317,7 @@ export function RadiativeFluxArticle() {
           <SourceLink id="DOI_10_1029_2020EA001224">(Hinkelman a Marchand 2020, oddíly 2–4)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňuje kalibrace, sklon a čistota čidel i jejich tepelná
           výměna s okolím. Místní měření také závisí na tom, jaký povrch přístroje
@@ -380,7 +380,7 @@ export function RadiativeFluxArticle() {
           </p>
         </details>
 
-        <h2>Příklad: jedna hodina na stanici Table Mountain</h2>
+        <h2 id="priklad">Příklad: jedna hodina na stanici Table Mountain</h2>
         <p>
           Spočítáme radiační bilanci povrchu u stanice Table Mountain v Coloradu
           21. června 2023 mezi 18:00 a 19:00 UTC. UTC je společný světový čas,
@@ -429,10 +429,9 @@ export function RadiativeFluxArticle() {
           Vlastní výpočet používá hodnoty před zaokrouhlením tabulky.{" "}
           <SourceLink id="DATA_NOAA_SURFRAD_tbl23172">(výpočet z minutových dat NOAA)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <div style={{ overflowX: "auto" }} tabIndex={0} role="region" aria-label="Průběh záření během hodiny, na úzké obrazovce posuvný">
+        <figure className="article-figure article-figure--scroll-mobile">
+          <div className="article-figure__scroll">
             <Image src="/media/radiative-fluxes/hour.png" width={1440} height={1120} unoptimized
-              style={{ minWidth: "34rem" }}
               alt="Minutové toky na stanici Table Mountain mezi 18 a 19 UTC. Nahoře čtyři složky záření, dole čistá radiační bilance s průměrem přibližně 658 wattů na metr čtvereční." />
           </div>
           <figcaption>
@@ -494,7 +493,7 @@ export function RadiativeFluxArticle() {
         <p><Link href="/mechanismy/odrazivost-snehu-a-ledu-jako-zpetna-vazba/">Jak úbytek sněhu a ledu mění příjem sluneční energie?</Link> Navazující mechanismus využívá měření odraženého záření k ověření zpětné vazby povrchové odrazivosti.</p>
 <p>Globální využití těchto měření ukazuje <Link href="/pozorovani/oblaka-a-radiacni-bilance/#mereni">pozorování radiačního účinku oblaků</Link>. Navazující mechanismus vysvětluje, <Link href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/">jak změny oblaků zesilují nebo tlumí oteplování</Link>.</p>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Měření radiačních toků ukazuje, jak rychle povrch získává a vydává energii

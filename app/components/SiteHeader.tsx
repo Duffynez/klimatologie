@@ -1,17 +1,44 @@
+"use client";
+
+import { usePathname } from "next/navigation";
+import { useSyncExternalStore } from "react";
+
+// Hlavička je klientská komponenta jen kvůli adrese stránky: serverová komponenta ji ve Vinextu
+// 0.0.50 nezjistí. Při statickém exportu se předvykreslí, takže označení aktuální sekce
+// (aria-current) je už v HTML každé stránky a funguje bez JavaScriptu.
 // Hlavička používá obyčejné odkazy, ne komponentu Link: na statickém hostingu by Link
 // jen stahoval data cílové stránky navíc. Viz docs/ARCHITECTURE.md, oddíl Přednačítání odkazů.
 const navigation = [
   { href: "/", label: "Úvod" },
-  { href: "/pozorovani", label: "Pozorování" },
-  { href: "/metody", label: "Metody" },
-  { href: "/mechanismy", label: "Mechanismy" },
-  { href: "/projekce", label: "Projekce" },
-  { href: "/dusledky", label: "Důsledky" },
-  { href: "/historie", label: "Historie" },
-  { href: "/zdroje", label: "Zdroje" },
+  { href: "/pozorovani/", label: "Pozorování" },
+  { href: "/metody/", label: "Metody" },
+  { href: "/mechanismy/", label: "Mechanismy" },
+  { href: "/projekce/", label: "Projekce" },
+  { href: "/dusledky/", label: "Důsledky" },
+  { href: "/historie/", label: "Historie" },
+  { href: "/zdroje/", label: "Zdroje" },
 ];
 
+// Položka menu patří k adrese, která je rozcestníkem sekce nebo leží pod ním.
+// Úvod odpovídá jen úvodní stránce. Stránky mimo sekce a stránka 404 neoznačí nic.
+function isCurrentSection(href: string, pathname: string) {
+  if (href === "/") return pathname === "/";
+  const section = href.replace(/\/$/, "");
+  return pathname === section || pathname.startsWith(section + "/");
+}
+
+// Stránku 404 zobrazí GitHub Pages na libovolné adrese, třeba /metody/preklep/. Její statické
+// HTML žádnou sekci neoznačuje a nesmí ji označit ani prohlížeč podle adresy. Stránku pozná
+// podle značky data-not-found, kterou nese app/not-found.tsx.
+const subscribeToNothing = () => () => {};
+const pageIsNotFound = () => document.querySelector("[data-not-found]") !== null;
+const serverPageIsNotFound = () => false;
+
 export function SiteHeader() {
+  const address = usePathname();
+  const notFound = useSyncExternalStore(subscribeToNothing, pageIsNotFound, serverPageIsNotFound);
+  const pathname = notFound ? "" : address;
+
   return (
     <header className="site-header">
       <div className="site-header__inner">
@@ -21,7 +48,7 @@ export function SiteHeader() {
         </a>
         <nav className="site-nav" aria-label="Hlavní navigace">
           {navigation.map((item) => (
-            <a key={item.href} href={item.href}>
+            <a key={item.href} href={item.href} aria-current={isCurrentSection(item.href, pathname) ? "page" : undefined}>
               {item.label}
             </a>
           ))}

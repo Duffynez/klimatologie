@@ -3,6 +3,7 @@ import { HeatEmergencyVisitsArticle } from "../../components/HeatEmergencyVisits
 import { PageLead } from "../../components/PageLead";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 export const metadata: Metadata = pageMetadata({
   title: "Vedra a návštěvy pohotovostí",
@@ -20,6 +21,7 @@ export default function HeatEmergencyVisitsPage() {
         title="Vedra a návštěvy pohotovostí"
         meta={<time dateTime="2026-12-30">30. prosince 2026</time>} />
       <HeatEmergencyVisitsArticle />
+      <NextSteps section="dusledky" slug="vedra-a-zdravi" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-vedra-a-zdravi">
         ← Zpět na přehled důsledků
       </a>

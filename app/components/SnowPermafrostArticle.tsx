@@ -6,7 +6,7 @@ export function SnowPermafrostArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Co pozorujeme</h2>
+        <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
           Sníh na souši pozorujeme jako plochu, dobu trvání, výšku a množství vody uložené ve sněhové pokrývce.
           U permafrostu sledujeme teplotu půdy nebo horniny v určené hloubce a největší hloubku, do níž během
@@ -112,7 +112,7 @@ export function SnowPermafrostArticle() {
           čtvercové sítě o straně přibližně 100 až 1 000 metrů nebo transekty, tedy trasy s opakovaným měřením ve stejných bodech.
         </p>
 
-        <h2>Historie pozorování</h2>
+        <h2 id="historie">Historie pozorování</h2>
         <h3>Sníh</h3>
         <p>
           Pravidelné místní záznamy výšky sněhu vznikaly u meteorologických stanic, ale pro vodní zásobu bylo třeba
@@ -175,7 +175,7 @@ export function SnowPermafrostArticle() {
           <SourceLink id="DOI_10_1038_s41467_018_08240_4">Biskaborn et al., 2019</SourceLink>
         </p>
 
-        <h2>Jak vzniká zveřejněný záznam</h2>
+        <h2 id="vznik-zaznamu">Jak vzniká zveřejněný záznam</h2>
         <h3 id="rozsah-snehu">Mapa rozsahu sněhu</h3>
         <p>
           Viditelné a blízké infračervené snímky rozeznávají sníh podle toho, jak odráží různé vlnové délky světla.
@@ -315,7 +315,7 @@ export function SnowPermafrostArticle() {
           Na takových datech lze rozdíl mezi prostorovou proměnlivostí a změnou v čase znovu zkontrolovat.
         </p>
 
-        <h2>Zveřejňovaná data</h2>
+        <h2 id="data">Zveřejňovaná data</h2>
         <div className="article-data-list">
           <section className="article-data-item">
             <h3>NOAA Climate Data Record of Northern Hemisphere Snow Cover Extent</h3>
@@ -426,7 +426,7 @@ export function SnowPermafrostArticle() {
           </section>
         </div>
 
-        <h2>Co lze mezi soubory porovnávat</h2>
+        <h2 id="srovnani">Co lze mezi soubory porovnávat</h2>
         <p>
           Plocha sněhu a jeho hmotnost odpovídají na rozdílné otázky. Velká plocha s tenkým sněhem může obsahovat méně
           vody než menší plocha s hlubokým a hustým sněhem. V zimě může být téměř celé sledované území zasněžené a
@@ -476,7 +476,7 @@ export function SnowPermafrostArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll" tabIndex={0} aria-label="Posouvatelný graf jarního rozsahu sněhu">
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/snow-permafrost/noaa-arctic-snow-extent-1967-2025.png"
@@ -524,7 +524,7 @@ export function SnowPermafrostArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll" tabIndex={0} aria-label="Posouvatelný graf dubnové hmotnosti sněhu">
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/snow-permafrost/noaa-arctic-snow-mass-1981-2025.png"
@@ -677,7 +677,7 @@ export function SnowPermafrostArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll" tabIndex={0} aria-label="Posouvatelná globální mapa teploty permafrostu">
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/snow-permafrost/biskaborn-global-permafrost-2007-2016.png"
@@ -751,7 +751,7 @@ export function SnowPermafrostArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll" tabIndex={0} aria-label="Posouvatelná mapa a graf aljašských vrtů">
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/snow-permafrost/noaa-alaska-permafrost-2024.jpg"
@@ -821,7 +821,7 @@ export function SnowPermafrostArticle() {
         <p>Výhled sněhové pokrývky počítá projekce <Link href="/projekce/snih-v-ceskych-horach/">O kolik se může zkrátit sněhová sezona v horách?</Link> Řekám, které sníh zásobuje, se věnuje projekce <Link href="/projekce/letni-prutok/">Jak se do konce století změní letní průtok řek napájených sněhem?</Link> Množství uhlíku z rozmrzající půdy odhaduje projekce <Link href="/projekce/permafrost-a-uhlik/">Kolik uhlíku se může uvolnit z rozmrzajícího permafrostu?</Link></p>
         <p>Co menší zásoba sněhu znamená pro řeky v létě, sleduje článek <Link href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</Link>. Jak rozmrzání půdy poškozuje domy, silnice a potrubí, ukazuje článek <Link href="/dusledky/permafrost-a-stavby/">Stavby na rozmrzající půdě</Link>.</p>
 
-        <h2>Prameny a data</h2>
+        <h2 id="prameny">Prameny a data</h2>
         <div className="article-source-groups">
           <section>
             <h3>Sněhová pokrývka</h3>

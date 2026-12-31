@@ -126,7 +126,7 @@ export function GasChromatographyArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" role="region" aria-label="Schéma chromatogramu, na malé obrazovce posuvné" tabIndex={0}>
+          <div className="article-figure__scroll">
             <Image className="article-figure__media" src="/media/gas-chromatography/chromatogram.svg"
               alt="Schéma jednoho píku metanu: maximum určuje retenční čas a modře vyplněná plocha nad základní úrovní vstupuje do kalibrace."
               width={1000} height={500} unoptimized />
@@ -269,7 +269,7 @@ export function GasChromatographyArticle() {
           Chromatografie slouží také k rozboru organických látek zachovaných
           v mořském sedimentu. Oddělení dvou alkenonů a převod jejich zastoupení
           na minulou teplotu vody popisuje článek o{" "}
-          <Link href="/metody/chemicke-a-biologicke-paleoteplomery">chemických a biologických paleoteploměrech</Link>.
+          <Link href="/metody/chemicke-a-biologicke-paleoteplomery/">chemických a biologických paleoteploměrech</Link>.
         </p>
 
         <h3>Vývoj a další provedení</h3>
@@ -290,12 +290,12 @@ export function GasChromatographyArticle() {
           částice podle poměru jejich hmotnosti k elektrickému náboji.
           <SourceLink id="WEB_NOAA_Aircraft_Analysis"> Laboratorní program NOAA</SourceLink>{" "}
           popisuje obě varianty vedle měření metanu. V novějších měřeních metanu se rozšířila také{" "}
-          <Link href="/metody/absorpcni-spektroskopie">absorpční spektroskopie</Link>,
+          <Link href="/metody/absorpcni-spektroskopie/">absorpční spektroskopie</Link>,
           která využívá pohlcování světla plynem. Její návaznost na chromatografy prověřili{" "}
           <SourceLink id="DOI_10_5194_amt_9_4737_2016">Zellweger a kolegové (2016)</SourceLink>.
         </p>
 
-        <h2>Nejistoty a ověření výsledků</h2>
+        <h2 id="nejistoty">Nejistoty a ověření výsledků</h2>
         <p>
           Výsledek ovlivňuje zachování vzorku, dávkování, oddělení píků a kalibrace.
           U atmosférických záznamů záleží také na četnosti odběrů.
@@ -354,7 +354,7 @@ export function GasChromatographyArticle() {
           </p>
         </details>
 
-        <h2>Příklad rozboru jedné lahve</h2>
+        <h2 id="priklad">Příklad rozboru jedné lahve</h2>
         <p>
           <SourceLink id="2015_NOAA_CH4_Analysis">Tabulka A1 v metodice NOAA</SourceLink>{" "}
           obsahuje dvacet analýz plynu z jedné lahve v jediném měřicím běhu 23. července 2015.
@@ -398,7 +398,7 @@ export function GasChromatographyArticle() {
           Graf ukazuje všech dvacet výsledků i jejich společný průměr.
         </p>
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" role="region" aria-label="Graf dvaceti analýz metanu, na malé obrazovce posuvný" tabIndex={0}>
+          <div className="article-figure__scroll">
             <Image className="article-figure__media" src={`${dataPath}/repeated-analyses.png`}
               alt="Dvacet výsledků opakovaného rozboru stejné lahve mezi 1850,69 a 1853,19 ppb. Vodorovná čára označuje průměr 1851,79 ppb."
               width={1800} height={900} unoptimized />
@@ -441,7 +441,7 @@ export function GasChromatographyArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Plynová chromatografie nejprve rozdělí směs na jednotlivé složky a potom

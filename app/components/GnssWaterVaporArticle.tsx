@@ -233,10 +233,10 @@ export function GnssWaterVaporArticle() {
         </p>
         <p>
           Širší souvislosti shrnuje článek o <Link href="/pozorovani/narust-vlhkosti/#pozemni-gnss">vlhkosti atmosféry</Link>.
-          GNSS poskytuje součet přes výšku, zatímco <Link href="/metody/radiosondaz">radiosondáž</Link>{" "}
+          GNSS poskytuje součet přes výšku, zatímco <Link href="/metody/radiosondaz/">radiosondáž</Link>{" "}
           sleduje teplotu a vlhkost při stoupání balónu a rozlišuje jednotlivé
           vrstvy. Tyto dva pohledy se doplňují. Další uspořádání,
-          <Link href="/metody/radiove-zakryty-gnss"> rádiové zákryty GNSS</Link>,
+          <Link href="/metody/radiove-zakryty-gnss/"> rádiové zákryty GNSS</Link>,
           využívá přijímač na družici a průchod signálu při okraji Země
           k získání výškových profilů.{" "}
           <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>
@@ -261,7 +261,7 @@ export function GnssWaterVaporArticle() {
           <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, úvod a závěr)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňuje určení zpoždění, tlak i odhad vážené teploty.
           Pro dlouhé řady je důležitá stabilita stanice a srovnatelné zpracování.
@@ -322,7 +322,7 @@ export function GnssWaterVaporArticle() {
           </p>
         </details>
 
-        <h2>Příklad: voda nad stanicí Pecný</h2>
+        <h2 id="priklad">Příklad: voda nad stanicí Pecný</h2>
         <p>
           Použijeme stanici GOPE na observatoři Pecný u Ondřejova, kterou evropská
           síť EPN uvádí pod názvem Ondřejov, a záznam pro
@@ -436,7 +436,7 @@ export function GnssWaterVaporArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Vodní pára ovlivňuje dobu průchodu navigačního signálu atmosférou. Přesné

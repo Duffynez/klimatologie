@@ -3,6 +3,7 @@ import { PageLead } from "../../components/PageLead";
 import { PermafrostBuildingsArticle } from "../../components/PermafrostBuildingsArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 export const metadata: Metadata = pageMetadata({
   title: "Stavby na rozmrzající půdě",
@@ -20,6 +21,7 @@ export default function PermafrostBuildingsPage() {
         title="Stavby na rozmrzající půdě"
         meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
       <PermafrostBuildingsArticle />
+      <NextSteps section="dusledky" slug="permafrost-a-stavby" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-permafrost-a-stavby">
         ← Zpět na přehled důsledků
       </a>

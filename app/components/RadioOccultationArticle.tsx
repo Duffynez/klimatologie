@@ -7,7 +7,7 @@ export function RadioOccultationArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak navigační signál měří atmosféru</h2>
+        <h2 id="postup">Jak navigační signál měří atmosféru</h2>
         <p className="article-prose__intro">
           Rádiový zákryt GNSS je metoda, která z průchodu navigačního signálu
           atmosférou určuje její vlastnosti v různých výškách. Navigační družici
@@ -241,7 +241,7 @@ export function RadioOccultationArticle() {
           <SourceLink id="DOI_10_3390_atmos13091409">(Weiss a kol. 2022, úvod)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Největší opatrnost vyžaduje vlhká dolní atmosféra a horní část
           profilu, kde zeslábne měřený ohyb. Výsledek ovlivňují také vodorovné
@@ -307,7 +307,7 @@ export function RadioOccultationArticle() {
           </p>
         </details>
 
-        <h2>Příklad: teplota nad Korálovým mořem</h2>
+        <h2 id="priklad">Příklad: teplota nad Korálovým mořem</h2>
         <p>
           Použijeme skutečný profil družice COSMIC-2 E1, která přijímala
           signál družice GPS označené G11. Je uložen v denním archivu
@@ -391,7 +391,7 @@ export function RadioOccultationArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Rádiový zákryt využívá ohyb a zpoždění navigačního signálu při průchodu

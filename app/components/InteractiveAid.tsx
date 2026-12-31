@@ -30,7 +30,7 @@ export function InteractiveAid({
   children: ReactNode;
 }) {
   return (
-    <figure className={`article-figure ${styles.aid}`} id={id} data-interactive-aid={kind} aria-labelledby={`${id}-nadpis`}>
+    <figure className={`article-figure light-island ${styles.aid}`} id={id} data-interactive-aid={kind} aria-labelledby={`${id}-nadpis`}>
       <div className={styles.header}>
         <p className={styles.eyebrow}>Vyzkoušejte si</p>
         <h4 className={styles.title} id={`${id}-nadpis`}>{title}</h4>

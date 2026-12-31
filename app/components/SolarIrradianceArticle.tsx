@@ -39,7 +39,7 @@ export function SolarIrradianceArticle() {
     <h2 id="pozorovani">Pozorování</h2>
     <p>Na vodorovné ose grafu jsou roky, na svislé příkon při vzdálenosti 1 AU. Osa nezačíná nulou, aby byly čitelné změny menší než jedna tisícina celkové hodnoty. Světlá denní křivka ukazuje krátké výkyvy, tmavá měsíční křivka pomalejší vývoj. Výrazné mezery kolem let 2013–2014 odpovídají chybějícím měřením, nikoli poklesu sluneční energie na nulu.</p>
     <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-      <div className="article-figure__scroll" tabIndex={0} role="region" aria-label="Datový graf slunečního příkonu, na mobilu posuvný do stran">
+      <div className="article-figure__scroll">
       <a href={`${media}/sorce-tim-2003-2020.png`}><Image className="article-figure__media" src={`${media}/sorce-tim-2003-2020.png`} width={2160} height={1152} alt="Denní a měsíční celkový sluneční příkon SORCE TIM při vzdálenosti 1 AU v letech 2003 až 2020. Klesá k minimu kolem roku 2008, roste k maximální části následujícího cyklu a opět klesá. Roční průměr 2008 je 1360,78 a 2015 je 1361,68 wattů na metr čtvereční." unoptimized /></a>
       </div>
       <figcaption>Vlastní graf z měření <SourceLink id="DATA_SORCE_TIM_V20">LASP SORCE TIM, verze 20</SourceLink>. Tmavá křivka vyžaduje alespoň 20 měřených dnů za měsíc. Mezery nejsou interpolované. Roční označené hodnoty mají úplné denní pokrytí. <a href={`${media}/sorce-tim-2003-2020.svg`}>Vektorový graf</a>{" · "}<a href={`${media}/podklady.txt`}>Původ dat a licence</a>.</figcaption>

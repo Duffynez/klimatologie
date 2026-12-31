@@ -156,7 +156,7 @@ export function SpectrophotometryArticle() {
           434 a 578 nanometrech. Tyto dva poměry zohledňují překryv spekter.
           Všechny tři parametry jsou bezrozměrné a vybírají se pro teplotu a salinitu vzorku.
           Salinita vyjadřuje jeho slanost, jejíž měření popisuje{" "}
-          <Link href="/metody/konduktometrie">konduktometrie</Link>.{" "}
+          <Link href="/metody/konduktometrie/">konduktometrie</Link>.{" "}
           <SourceLink id="DOI_10_1021_es200665d">(Liu a kol., 2011, rovnice 1–4)</SourceLink>
         </p>
         <p>
@@ -179,7 +179,7 @@ export function SpectrophotometryArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll" tabIndex={0} role="region" aria-label="Schéma měření pH, na malé obrazovce posuvné">
+          <div className="article-figure__scroll">
             <Image src="/media/spectrophotometry/ph-principle.svg" width={1100} height={590} unoptimized
               alt="Světlo prochází kyvetou s vodou a indikátorem do detektoru. Dvě absorbance po odečtení pozadí dávají poměr R. Kalibrační vztah s teplotou a salinitou jej převádí na pH směsi, následuje korekce přídavku barviva." />
           </div>
@@ -231,7 +231,7 @@ export function SpectrophotometryArticle() {
           Jejich rozsah rozšířili <SourceLink id="DOI_10_3389_fmars_2018_00177">Müller a Rehder (2018)</SourceLink>.
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňuje teplota, čistota barviva, odečet světla a zachování vzorku při
           odběru. Liu a kolegové porovnali čištěné indikátory od sedmi dodavatelů a proti
@@ -274,7 +274,7 @@ export function SpectrophotometryArticle() {
           </p>
         </details>
 
-        <h2>Příklad: výpočet ze skutečných absorbancí</h2>
+        <h2 id="priklad">Příklad: výpočet ze skutečných absorbancí</h2>
         <p>
           Ryan Woosley zveřejnil měření mořské vody odebrané 10. října 2019 v severním
           Atlantiku. V laboratoři vědci upravili salinitu a obsah CO₂, aby mohli zkoušet
@@ -362,7 +362,7 @@ export function SpectrophotometryArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Spektrofotometrie určuje vlastnosti roztoku podle toho, kolik světla pohltí.

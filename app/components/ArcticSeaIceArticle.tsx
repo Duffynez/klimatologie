@@ -6,7 +6,7 @@ export function ArcticSeaIceArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Co pozorujeme</h2>
+        <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
           Arktický mořský led je zmrzlá mořská voda, která pokrývá část Severního ledového oceánu a okolních moří.
           Pozorujeme, jak velkou část oceánu zabírá, jak souvisle ji pokrývá, jak je silný a kolik let jednotlivé kry
@@ -70,7 +70,7 @@ export function ArcticSeaIceArticle() {
           </figcaption>
         </figure>
 
-        <h2>Historie pozorování</h2>
+        <h2 id="historie">Historie pozorování</h2>
         <p>
           Před družicemi vznikaly mapy z hlášení lodí, pobřežních pozorovatelů a výprav. Dánský meteorologický ústav
           sestavoval pro letní měsíce mapy Arktidy od roku 1893 do roku 1956. Jejich značky odlišují místa, kde byl led
@@ -133,7 +133,7 @@ export function ArcticSeaIceArticle() {
           <SourceLink id="DOI_10_1029_2019jc016008">Kwok et al., 2020</SourceLink>
         </p>
 
-        <h2>Jak vzniká zveřejněný záznam</h2>
+        <h2 id="vznik-zaznamu">Jak vzniká zveřejněný záznam</h2>
         <h3 id="koncentrace">Výpočet koncentrace ledu z mikrovlnného záření</h3>
         <p>
           Pasivní mikrovlnný radiometr zaznamenává přirozené mikrovlnné záření povrchu. Jeho intenzitu vyjadřuje
@@ -202,11 +202,7 @@ export function ArcticSeaIceArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div
-            className="article-figure__scroll"
-            tabIndex={0}
-            aria-label="Vodorovně posuvný graf měsíčních odchylek rozsahu mořského ledu v roce 2025"
-          >
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/arctic-sea-ice/noaa-seasonal-cycle-2025.png"
@@ -310,7 +306,7 @@ export function ArcticSeaIceArticle() {
           <SourceLink id="DOI_10_5194_tc_20_3783_2026">Wernecke et al., 2026</SourceLink>
         </p>
 
-        <h2>Zveřejňovaná data</h2>
+        <h2 id="data">Zveřejňovaná data</h2>
         <div className="article-data-list">
           <section className="article-data-item">
             <h3>NOAA/NSIDC Sea Ice Index, verze 4</h3>
@@ -412,7 +408,7 @@ export function ArcticSeaIceArticle() {
           </section>
         </div>
 
-        <h2>Srovnání nezávislých výpočtů</h2>
+        <h2 id="srovnani">Srovnání nezávislých výpočtů</h2>
         <p>
           Sea Ice Index NSIDC a evropský OSI SAF mají samostatné zpracování, ale využívají z velké části stejné
           družicové mikrovlnné vstupy. Jejich shoda proto kontroluje hlavně postup výpočtu. Nepředstavuje dvě
@@ -456,11 +452,7 @@ export function ArcticSeaIceArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div
-            className="article-figure__scroll"
-            tabIndex={0}
-            aria-label="Vodorovně posuvný graf březnového rozsahu arktického mořského ledu 1979 až 2026"
-          >
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/arctic-sea-ice/copernicus-march-1979-2026.png"
@@ -504,11 +496,7 @@ export function ArcticSeaIceArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div
-            className="article-figure__scroll"
-            tabIndex={0}
-            aria-label="Vodorovně posuvný graf zářijového rozsahu arktického mořského ledu 1979 až 2025"
-          >
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/arctic-sea-ice/copernicus-september-1979-2025.png"
@@ -553,11 +541,7 @@ export function ArcticSeaIceArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div
-            className="article-figure__scroll"
-            tabIndex={0}
-            aria-label="Vodorovně posuvné mapy stáří arktického mořského ledu v letech 1985, 2005 a 2025"
-          >
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/arctic-sea-ice/noaa-sea-ice-age-1985-2005-2025.png"
@@ -713,7 +697,7 @@ export function ArcticSeaIceArticle() {
 
         <p>Další úbytek zářijového ledu rozebírá projekce <Link href="/projekce/arkticke-zari/">Kdy může být Arktida v září poprvé téměř bez mořského ledu?</Link> Co úbytek ledu znamená pro lední medvědy a další živočichy, sleduje článek <Link href="/dusledky/zvirata-bez-morskeho-ledu/">Lední medvědi a další zvířata bez mořského ledu</Link>.</p>
 
-        <h2>Prameny a data</h2>
+        <h2 id="prameny">Prameny a data</h2>
         <p>
           Všechny zde použité odborné práce a metodické dokumenty mají veřejně dostupný plný text. U studií vede
           DOI na stránku vydavatele, která někdy obsahuje přímo celý text. Jinak na něj vede samostatný odkaz v katalogu. Datové portály uvádějí verzi,

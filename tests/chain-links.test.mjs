@@ -27,9 +27,11 @@ const minimum = {
   "dusledky → projekce": 14,
 };
 
+// Blok „Kam dál“ se skládá z katalogů a z odkazů v textu obou konců vazby, proto se
+// mezi redakční odkazy článku nepočítá. Hlídá ho tests/next-steps.test.mjs.
 function mainOf(html) {
   const match = html.match(/<main[\s\S]*?<\/main>/);
-  return match ? match[0] : "";
+  return match ? match[0].replace(/<nav\b[^>]*\sdata-next-steps[\s=>][\s\S]*?<\/nav>/g, "") : "";
 }
 
 // Článek → množina článků, na které z jeho <main> vede odkaz.

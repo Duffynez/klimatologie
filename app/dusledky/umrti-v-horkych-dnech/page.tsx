@@ -3,6 +3,7 @@ import { HeatMortalityArticle } from "../../components/HeatMortalityArticle";
 import { PageLead } from "../../components/PageLead";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 export const metadata: Metadata = pageMetadata({
   title: "Úmrtí v horkých dnech",
@@ -20,6 +21,7 @@ export default function HeatMortalityPage() {
         title="Úmrtí v horkých dnech"
         meta={<time dateTime="2026-12-26">26. prosince 2026</time>} />
       <HeatMortalityArticle />
+      <NextSteps section="dusledky" slug="umrti-v-horkych-dnech" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-umrti-v-horkych-dnech">
         ← Zpět na přehled důsledků
       </a>

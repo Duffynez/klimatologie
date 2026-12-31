@@ -7,7 +7,7 @@ export function LidarArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak lidar rozpoznává vrstvy atmosféry a porostu</h2>
+        <h2 id="postup">Jak lidar rozpoznává vrstvy atmosféry a porostu</h2>
         <p className="article-prose__intro">
           Lidar je metoda, která vysílá laserové světlo a zaznamenává jeho návrat
           ze sledovaného prostředí. Z času návratu určuje vzdálenost a ze síly
@@ -39,7 +39,7 @@ export function LidarArticle() {
           v metrech za sekundu. Ve vzduchu je přibližně 300 milionů metrů za sekundu.
           Dělíme dvěma, protože světlo urazilo cestu k rozptylujícímu místu i zpět.
           Přesný výpočet započítává zpomalení světla v atmosféře. Stejný princip
-          času letu používá také <Link href="/metody/aktivni-radarove-mereni">radar</Link>,
+          času letu používá také <Link href="/metody/aktivni-radarove-mereni/">radar</Link>,
           který vysílá rádiové vlny.{" "}
           <SourceLink id="WEB_GEDI_Geolocation_ATBD_2019">(Luthcke a kol. 2019, oddíly 2 a 4)</SourceLink>
         </p>
@@ -301,7 +301,7 @@ export function LidarArticle() {
           <SourceLink id="DOI_10_5194_amt_10_2745_2017">(Davidová a kol. 2017)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Dosah lidaru omezuje zeslabení světla v prostředí. Pod hustým oblakem
           může signál zcela chybět a u hustého porostu se obtížněji rozpoznává
@@ -375,7 +375,7 @@ export function LidarArticle() {
           </p>
         </details>
 
-        <h2>Příklad: výška porostu z jednoho pulzu GEDI</h2>
+        <h2 id="priklad">Příklad: výška porostu z jednoho pulzu GEDI</h2>
         <p>
           Použijeme skutečné měření z 18. dubna 2019 v brazilské oblasti
           Cerrado, přibližně na 13,7343° jižní šířky a 44,1246° západní délky.
@@ -468,7 +468,7 @@ export function LidarArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Lidar přiřazuje vrácené světlo ke vzdálenosti, a tím rozlišuje vrstvy, které

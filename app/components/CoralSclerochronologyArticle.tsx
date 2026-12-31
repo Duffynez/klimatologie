@@ -7,7 +7,7 @@ export function CoralSclerochronologyArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak korálová kostra uchovává záznam moře</h2>
+        <h2 id="postup">Jak korálová kostra uchovává záznam moře</h2>
         <p className="article-prose__intro">
           Korálová sclerochronologie zkoumá růstové vrstvy korálových koster,
           přiřazuje jim dobu vzniku a z jejich vlastností zjišťuje podmínky,
@@ -253,7 +253,7 @@ export function CoralSclerochronologyArticle() {
           záznamy a porovnali vývoj teploty s centrální částí Pacifiku.
           Mohli tak sledovat, jak se mezi oblastmi měnil teplotní rozdíl
           během desetiletí a staletí. Korály doplňují{" "}
-          <Link href="/metody/dendrochronologie">letokruhy stromů</Link>{" "}
+          <Link href="/metody/dendrochronologie/">letokruhy stromů</Link>{" "}
           o záznam z tropického oceánu. Přístrojové sledování novějšího
           období popisuje článek o{" "}
           <Link href="/pozorovani/gmst/#mereni-oceanu">globální povrchové teplotě</Link>.
@@ -284,7 +284,7 @@ export function CoralSclerochronologyArticle() {
           <SourceLink id="DOI_10_5194_cp_18_1453_2022">(Zinke a kol. 2022, oddíl 2.4)</SourceLink> Ty mohou souviset se srážkami,
           výparem nebo přítokem jiné vodní masy.
           Princip měření izotopů vysvětluje{" "}
-          <Link href="/metody/hmotnostni-a-izotopova-spektrometrie">hmotnostní a izotopová spektrometrie</Link>.
+          <Link href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní a izotopová spektrometrie</Link>.
           Mladé i fosilní korály, tedy zachované kostry již odumřelých kolonií,
           se shromažďují do veřejných souborů, například CoralHydro2k.{" "}
           <SourceLink id="WEB_NCAR_Coral_Geochemistry_2023">(Lawmanová a NCAR 2023, spojené analýzy)</SourceLink>{" "}
@@ -307,11 +307,11 @@ export function CoralSclerochronologyArticle() {
         <p>
           Jak se izotopové složení vody promítá do minerálu rostoucího
           v jeskyni, vysvětluje navazující článek o{" "}
-          <Link href="/metody/krapniky-a-jeskynni-sedimenty">krápnících a jeskynních sedimentech</Link>.
+          <Link href="/metody/krapniky-a-jeskynni-sedimenty/">krápnících a jeskynních sedimentech</Link>.
           Ukazuje také další využití uranového datování.
         </p>
 
-        <h2>Nejistoty a kontrola výsledku</h2>
+        <h2 id="nejistoty">Nejistoty a kontrola výsledku</h2>
         <p>
           Rekonstrukci ovlivňuje datování, zachování kostry, růst korálu
           i vztah Sr/Ca k teplotě. U F14 vykazují teplota odvozená z korálu
@@ -375,7 +375,7 @@ export function CoralSclerochronologyArticle() {
           </p>
         </details>
 
-        <h2>Výpočet teploty pro rok 1900</h2>
+        <h2 id="priklad">Výpočet teploty pro rok 1900</h2>
         <p>
           Použijeme veřejný roční záznam F14 uložený u NOAA NCEI
           a měsíční ERSSTv5 pro uvedený uzel u Fidži.
@@ -456,7 +456,7 @@ export function CoralSclerochronologyArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Korálová kostra spojuje kalendář růstu s chemickým záznamem mořského

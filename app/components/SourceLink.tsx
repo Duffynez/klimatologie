@@ -14,7 +14,7 @@ export function SourceLink({ id, children }: { id: string; children: ReactNode }
   return (
     <a
       className={`article-reference article-reference--${source.category}`}
-      href={`/zdroje#${source.id}`}
+      href={`/zdroje/#${source.id}`}
       title={`${source.author} (${source.yearLabel ?? source.year}): ${source.title}`}
     >
       {children}

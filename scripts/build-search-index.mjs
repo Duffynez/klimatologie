@@ -70,7 +70,8 @@ function componentImports(routeFile) {
   return { source, imports };
 }
 
-function articleFiles() {
+// Adresa článku → soubor jeho komponenty. Používá ji také scripts/build-article-links.mjs.
+export function articleFiles() {
   const articles = new Map();
 
   for (const section of slugSections) {

@@ -8,8 +8,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/podil-co2-v-atmosfere";
-const observation = "/pozorovani/atmosfericka-koncentrace-co2";
-const mechanism = "/mechanismy/puvod-rustu-atmosferickeho-co2";
+const observation = "/pozorovani/atmosfericka-koncentrace-co2/";
+const mechanism = "/mechanismy/puvod-rustu-atmosferickeho-co2/";
 const own = "DATA_Projekce_Podil_CO2_2026";
 const deMora = "DOI_10_5194_esd_14_1295_2023";
 const arora = "DOI_10_5194_bg_17_4173_2020";
@@ -236,7 +236,7 @@ export function AirborneFractionProjectionArticle() {
           stanice po celém světě. Koncentrace se uvádí v jednotkách ppm. Jedna ppm znamená jednu molekulu CO₂
           na milion molekul suchého vzduchu a v celém ovzduší odpovídá 2,124 miliardy tun uhlíku. Druhým údajem
           jsou emise. Vznikají spalováním fosilních paliv, výrobou cementu a kácením lesů nebo jinou změnou
-          využití půdy. Měření koncentrace vysvětluje <Link className="text-link" href={`${observation}/#pozorovani`}>článek o CO₂ v ovzduší</Link>. <SourceLink id={budget26}>(Friedlingstein a kol. 2026, Global Carbon Budget 2026, převod jednotek, předběžná verze)</SourceLink>
+          využití půdy. Měření koncentrace vysvětluje <Link className="text-link" href={`${observation}#pozorovani`}>článek o CO₂ v ovzduší</Link>. <SourceLink id={budget26}>(Friedlingstein a kol. 2026, Global Carbon Budget 2026, převod jednotek, předběžná verze)</SourceLink>
         </p>
         <p>
           Celý článek počítá hmotnost uhlíku, nikoli hmotnost CO₂. Uhlík totiž při cestě z paliva do vzduchu,
@@ -273,7 +273,7 @@ export function AirborneFractionProjectionArticle() {
         <p>
           Oceán a souš nereagují na letošní emise. Reagují na to, o kolik je CO₂ ve vzduchu víc než před
           průmyslovou revolucí. Vyšší koncentrace vtlačuje CO₂ do povrchové vody a zrychluje fotosyntézu, při níž
-          rostliny z CO₂ tvoří své tělo. Obě cesty podrobně vykládá <Link className="text-link" href={`${mechanism}/#mechanismus`}>článek o původu růstu CO₂</Link>. Pohlcování
+          rostliny z CO₂ tvoří své tělo. Obě cesty podrobně vykládá <Link className="text-link" href={`${mechanism}#mechanismus`}>článek o původu růstu CO₂</Link>. Pohlcování
           je tedy odpovědí na nahromaděný přebytek z celé minulosti. Emise jsou naproti tomu věcí jednoho roku
           a mohou se změnit rychle. <SourceLink id={raupach}>(Raupach a kol. 2014, oddíl 2)</SourceLink>
         </p>

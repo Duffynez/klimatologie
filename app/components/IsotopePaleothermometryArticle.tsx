@@ -7,7 +7,7 @@ export function IsotopePaleothermometryArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak izotopová paleotermometrie funguje</h2>
+        <h2 id="postup">Jak izotopová paleotermometrie funguje</h2>
         <p className="article-prose__intro">
           Izotopová paleotermometrie je určování minulých teplot podle zastoupení
           různých izotopů v přírodních materiálech. Izotopy jsou atomy téhož prvku,
@@ -71,7 +71,7 @@ export function IsotopePaleothermometryArticle() {
           a z usušeného zbytku vybereme schránky jednoho určeného druhu a vhodné
           velikosti. Jejich podobu zkontrolujeme pod mikroskopem. Každý vzorek tak představuje vymezenou část záznamu.
           Odběr vrstev a sestavení jejich časové osy vysvětluje článek o{" "}
-          <Link href="/metody/sedimentarni-jadra-a-stratigrafie">sedimentárních jádrech</Link>.{" "}
+          <Link href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentárních jádrech</Link>.{" "}
           <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020, původ vzorků a časové osy)</SourceLink>{" "}
           <SourceLink id="DOI_10_5194_bg_16_643_2019">(Pracht a kol. 2019, oddíl 2.1, příprava schránek)</SourceLink>{" "}
           <SourceLink id="DOI_10_1016_j_gca_2013_12_034">(Marchitto a kol. 2014, výběr druhu a velikosti)</SourceLink>
@@ -95,7 +95,7 @@ export function IsotopePaleothermometryArticle() {
           přivedeme do hmotnostního spektrometru. Přístroj oddělí různě těžké
           ionty plynu a porovná velikost jejich signálů. Z toho se určí poměr
           těžkého a lehkého kyslíku. Celý přístrojový postup rozvíjí{" "}
-          <Link href="/metody/hmotnostni-a-izotopova-spektrometrie">hmotnostní a izotopová spektrometrie</Link>.{" "}
+          <Link href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní a izotopová spektrometrie</Link>.{" "}
           <SourceLink id="DOI_10_3133_ofr01257">(Révészová a kol. 2001, příprava uhličitanu a měření)</SourceLink>
         </p>
         <p>
@@ -253,7 +253,7 @@ export function IsotopePaleothermometryArticle() {
           přímo ve vrtu, protože led si část informace o dávném chladu uchovává.{" "}
           <SourceLink id="DOI_10_3402_tellusb_v47i5_16077">(Johnsen a kol. 1995)</SourceLink>{" "}
           Odběr a datování rozebírá článek o{" "}
-          <Link href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu">ledových jádrech</Link>.
+          <Link href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu/">ledových jádrech</Link>.
         </p>
         <p>
           U uhličitanů lze také měřit, jak často se těžký uhlík ¹³C a těžký
@@ -266,7 +266,7 @@ export function IsotopePaleothermometryArticle() {
           <SourceLink id="DOI_10_1016_j_gca_2007_03_015">(Ghosh a kol. 2007, ověření na uhličitanu z rybího vnitřního ucha)</SourceLink>
         </p>
 
-        <h2>Nejistoty a omezení</h2>
+        <h2 id="nejistoty">Nejistoty a omezení</h2>
         <p>
           Výsledek nejvíce ovlivňuje zachování schránky, odhad složení vody
           a volba vztahu pro příslušný organismus. U planktonních druhů
@@ -331,7 +331,7 @@ export function IsotopePaleothermometryArticle() {
           </p>
         </details>
 
-        <h2>Výpočet z laboratorně pěstovaných schránek</h2>
+        <h2 id="priklad">Výpočet z laboratorně pěstovaných schránek</h2>
         <p>
           Použijeme skutečná měření z pokusů Bemise a kolegů z let
           1994–1996. Dírkonošce odebrali u kalifornského ostrova Santa Catalina
@@ -415,7 +415,7 @@ export function IsotopePaleothermometryArticle() {
           </ul>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Teplota ovlivňuje rozdělení izotopů mezi vodu a vznikající

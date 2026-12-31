@@ -302,7 +302,7 @@ export function TideGaugeArticle() {
           <SourceLink id="DOI_10_1038_s41586_020_2591_3">(Frederikse a kol., metody)</SourceLink>
         </p>
         <p>
-          Pobřežní záznamy slouží také k porovnávání s <Link href="/metody/radarova-a-laserova-altimetrie">družicovou
+          Pobřežní záznamy slouží také k porovnávání s <Link href="/metody/radarova-a-laserova-altimetrie/">družicovou
           altimetrií</Link>, která měří výšku hladiny z oběžné dráhy.
           Při porovnání se sladí výškový systém, období a oblast, ke které se údaje vztahují.
           Výsledky dlouhodobých měření a jejich prostorové pokrytí rozebírá článek
@@ -331,7 +331,7 @@ export function TideGaugeArticle() {
           provedení se měří tlak plynu potřebný k jeho vytlačování trubicí do vody.
           Pro převod na výšku vodního sloupce potřebujeme hustotu vody.
           Podle konstrukce také odečítáme atmosférický tlak, aby zůstal tlak
-          způsobený vodou. Postup vysvětluje <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky">měření
+          způsobený vodou. Postup vysvětluje <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky/">měření
           tlaku a hydrostatické výšky</Link>.{" "}
           <SourceLink id="2006_IOC_Sea_Level_Manual_IV">(IOC, 2006, oddíl 3.3)</SourceLink>
         </p>
@@ -343,7 +343,7 @@ export function TideGaugeArticle() {
           <SourceLink id="2011_NOAA_Radar_Evaluation"> validační zpráva NOAA</SourceLink>.
         </p>
 
-        <h2>Nejistoty a omezení</h2>
+        <h2 id="nejistoty">Nejistoty a omezení</h2>
         <p>
           Výsledek ovlivňují odrazy na rozvlněné vodě, stabilita uložení čidla
           a návaznost výškové nuly. Pro dlouhodobé změny je podstatný také pohyb
@@ -430,7 +430,7 @@ export function TideGaugeArticle() {
           </p>
         </details>
 
-        <h2>Skutečný příklad: jeden den a dvě reference</h2>
+        <h2 id="priklad">Skutečný příklad: jeden den a dvě reference</h2>
         <p>
           Na měření ze San Franciska ukážeme převod výškové nuly a výpočet denního
           průměru. Použijeme <SourceLink id="2025_NOAA_San_Francisco_Day">240 ověřených
@@ -569,7 +569,7 @@ export function TideGaugeArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Pobřežní vodočet měří polohu hladiny vůči výškové referenci na souši.

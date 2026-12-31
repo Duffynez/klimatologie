@@ -7,7 +7,7 @@ export function SpeleothemArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak se v krápníku zachová minulost</h2>
+        <h2 id="postup">Jak se v krápníku zachová minulost</h2>
         <p className="article-prose__intro">
           Výzkum krápníků a jeskynních sedimentů využívá vrstvy uložené
           v jeskyni k poznání minulého prostředí. Určuje dobu jejich vzniku
@@ -178,7 +178,7 @@ export function SpeleothemArticle() {
           zastoupení těžšího a lehčího kyslíku.{" "}
           <SourceLink id="DOI_10_3133_ofr01257">(Révészová a kol. 2001, laboratorní postup)</SourceLink>{" "}
           Podrobněji tento princip popisuje článek o{" "}
-          <Link href="/metody/hmotnostni-a-izotopova-spektrometrie">izotopové hmotnostní spektrometrii</Link>.
+          <Link href="/metody/hmotnostni-a-izotopova-spektrometrie/">izotopové hmotnostní spektrometrii</Link>.
         </p>
         <p>
           Společně se vzorky se zpracovávají referenční materiály
@@ -295,7 +295,7 @@ export function SpeleothemArticle() {
           zatímco izotopový rozbor sleduje chemické složení vzniklého minerálu.{" "}
           <SourceLink id="DOI_10_1073_pnas_1422270112">(Denniston a kol. 2015)</SourceLink>{" "}
           Práci s posloupností usazených vrstev dále vysvětluje{" "}
-          <Link href="/metody/sedimentarni-jadra-a-stratigrafie">článek o sedimentárních jádrech a stratigrafii</Link>.
+          <Link href="/metody/sedimentarni-jadra-a-stratigrafie/">článek o sedimentárních jádrech a stratigrafii</Link>.
         </p>
         <p>
           Klimatické využití krápníků se rozvíjelo spojením izotopového
@@ -319,10 +319,10 @@ export function SpeleothemArticle() {
           <SourceLink id="DOI_10_5194_essd_16_1933_2024">(Kaushalová a kol. 2024, popis databáze)</SourceLink>{" "}
           <SourceLink id="DOI_10_5287_ora_2nanwp4rk">(původní data SISALv3)</SourceLink>{" "}
           Obdobnou vazbu mezi růstem minerálního archivu a složením vody
-          najdeme také u <Link href="/metody/koralova-sclerochronologie">korálových koster</Link>.
+          najdeme také u <Link href="/metody/koralova-sclerochronologie/">korálových koster</Link>.
         </p>
 
-        <h2>Nejistoty a kontrola výsledku</h2>
+        <h2 id="nejistoty">Nejistoty a kontrola výsledku</h2>
         <p>
           Výsledek ovlivňuje stáří vrstev, zachování kalcitu i místní cesta
           vody od srážek ke krápníku. Samotné δ¹⁸O proto neurčuje jednoznačně
@@ -396,7 +396,7 @@ export function SpeleothemArticle() {
           </p>
         </details>
 
-        <h2>Skutečný příklad: 21 měření vzorku Bu4</h2>
+        <h2 id="priklad">Skutečný příklad: 21 měření vzorku Bu4</h2>
         <p>
           Použijeme veřejný soubor NOAA NCEI pro Bu4.
           Začínáme již kalibrovanými hodnotami δ¹⁸O a zveřejněným
@@ -489,7 +489,7 @@ export function SpeleothemArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Rostoucí krápník ukládá do svých vrstev chemický záznam vody

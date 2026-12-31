@@ -3,6 +3,7 @@ import { HeatingCoolingArticle } from "../../components/HeatingCoolingArticle";
 import { PageLead } from "../../components/PageLead";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 export const metadata: Metadata = pageMetadata({
   title: "Vytápění a chlazení domů",
@@ -20,6 +21,7 @@ export default function HeatingCoolingPage() {
         title="Vytápění a chlazení domů"
         meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
       <HeatingCoolingArticle />
+      <NextSteps section="dusledky" slug="vytapeni-a-chlazeni-domu" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-vytapeni-a-chlazeni-domu">
         ← Zpět na přehled důsledků
       </a>

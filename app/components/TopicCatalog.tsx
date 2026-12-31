@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { groupAnchor } from "../lib/groupAnchor";
 
 type CatalogTopic = {
   slug: string;
@@ -24,14 +25,14 @@ export function TopicCatalog<T extends CatalogTopic>({ basePath, categories, top
         if (group.length === 0) return null;
 
         return (
-          <section className="method-catalog__group" key={category}>
+          <section className="method-catalog__group" aria-labelledby={groupAnchor(category)} key={category}>
             <div className="method-catalog__heading">
-              <h2>{category}</h2>
+              <h2 id={groupAnchor(category)}>{category}</h2>
               <span>{group.length}</span>
             </div>
             <div className="method-catalog__grid">
               {group.map((topic) => (
-                <Link className="method-tile" id={topic.slug} href={`${basePath}/${topic.slug}`} key={topic.slug} prefetch={false}>
+                <Link className="method-tile" id={topic.slug} href={`${basePath}/${topic.slug}/`} key={topic.slug} prefetch={false}>
                   <span>{String(topics.indexOf(topic) + 1).padStart(2, "0")}</span>
                   <div>
                     {renderLabel?.(topic)}

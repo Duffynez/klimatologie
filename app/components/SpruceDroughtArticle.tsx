@@ -42,84 +42,6 @@ function Figure({ id, file, height, alt, ownCalculation = false, children }: {
   );
 }
 
-function Contents() {
-  return (
-    <details className="method-details">
-      <summary>Obsah článku</summary>
-      <nav aria-label="Části článku">
-        <ul>
-          <li>
-            <a href="#cesko-2018-2021">Česko v letech 2018–2021</a>
-            <ul>
-              <li><a href="#pocasi">Suché a teplé roky</a></li>
-              <li><a href="#evidence">Co zaznamenává evidence těžby</a></li>
-              <li><a href="#vypocet">Výpočet z tabulky ČSÚ</a></li>
-              <li><a href="#krajina">Krajina bez velké vichřice</a></li>
-            </ul>
-          </li>
-          <li><a href="#starsi-kalamity">Starší kalamity v Česku</a></li>
-          <li>
-            <a href="#cesta">Jak sucho a teplo smrk zahubí</a>
-            <ul>
-              <li><a href="#obrana">Oslabená obrana stromu</a></li>
-              <li><a href="#pokoleni">Rychlejší množení kůrovců</a></li>
-              <li><a href="#bez-kurovce">Smrt bez kůrovce</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#rozdily">Které smrky odumíraly nejvíc</a>
-            <ul>
-              <li><a href="#stanoviste">Voda na stanovišti</a></li>
-              <li><a href="#stari">Věk, tloušťka a okolí stromu</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#nasledky">Následky pro les a jeho majitele</a>
-            <ul>
-              <li><a href="#holiny">Holiny a nový les</a></li>
-              <li><a href="#cena-a-uhlik">Cena dřeva a uhlík</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#evropa-a-svet">Evropa a svět</a>
-            <ul>
-              <li><a href="#evropa-sucho">Síla sucha a odumírání v Evropě</a></li>
-              <li><a href="#nemecko-svedsko">Německo a Švédsko</a></li>
-              <li><a href="#kalifornie">Borovice v Kalifornii</a></li>
-              <li><a href="#srovnani">Srovnání studií</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#ochrana">Co ztráty zmenšuje</a>
-            <ul>
-              <li><a href="#smiseny-les">Smíšený les</a></li>
-              <li><a href="#tezba-napadenych">Těžba napadených stromů</a></li>
-            </ul>
-          </li>
-          <li><a href="#vyvoj">Vývoj v čase</a></li>
-          <li><a href="#prehledove-studie">Přehledové studie</a></li>
-          <li>
-            <a href="#podil-oteplovani">Podíl oteplování</a>
-            <ul>
-              <li><a href="#puda-2018-2022">Půda v letech 2018–2022</a></li>
-              <li><a href="#konec-retezce">Chybějící krok ke smrkům</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#vyhled">Výhled do konce století</a>
-            <ul>
-              <li><a href="#vyhled-cesko">Česká krajina</a></li>
-              <li><a href="#vyhled-evropa">Evropa</a></li>
-            </ul>
-          </li>
-          <li><a href="#nejistoty">Nejistoty</a></li>
-          <li><a href="#shrnuti">Shrnutí</a></li>
-        </ul>
-      </nav>
-    </details>
-  );
-}
-
 function StudyTable() {
   return (
     <figure className="method-data-output">
@@ -228,7 +150,6 @@ export function SpruceDroughtArticle() {
           a výhledu do konce století.
         </p>
 
-        <Contents />
 
         <h2 id="cesko-2018-2021">Česko v letech 2018–2021</h2>
         <h3 id="pocasi">Suché a teplé roky</h3>

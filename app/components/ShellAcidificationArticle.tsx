@@ -65,87 +65,6 @@ function Figure({ id, file, height, alt, ownCalculation = false, children }: {
   );
 }
 
-function Contents() {
-  return (
-    <details className="method-details">
-      <summary>Obsah článku</summary>
-      <nav aria-label="Části článku">
-        <ul>
-          <li>
-            <a href="#lihen">Ústřičí líheň v Oregonu</a>
-            <ul>
-              <li><a href="#uhyn-larev">Úhyn larev</a></li>
-              <li><a href="#voda-v-nadrzi">Voda v nádrži</a></li>
-              <li><a href="#ctyri-skupiny">Čtyři skupiny larev</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#cesta">Jak oxid uhličitý oslabí schránku</a>
-            <ul>
-              <li><a href="#mene-uhlicitanu">Méně uhličitanů ve vodě</a></li>
-              <li><a href="#prvni-schranka">První schránka</a></li>
-              <li><a href="#zkouska">Zkouška 64 směsí vody</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#dopady">Koho okyselení zasáhne</a>
-            <ul>
-              <li><a href="#larvy">Larvy mlžů</a></li>
-              <li><a href="#dospeli">Dospělí živočichové</a></li>
-              <li><a href="#druhy">Rozdíly mezi druhy</a></li>
-              <li><a href="#plovouci-plzi">Plovoucí plži</a></li>
-              <li><a href="#lide">Lidé, kteří z moře žijí</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#evropa-a-svet">Evropa a svět</a>
-            <ul>
-              <li><a href="#balt">Balt a Severní moře</a></li>
-              <li><a href="#pacifik">Pobřeží Severní Ameriky</a></li>
-              <li><a href="#studena-more">Studená moře</a></li>
-              <li><a href="#srovnani">Srovnání případů</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#ochrana">Co ztráty zmenšuje</a>
-            <ul>
-              <li><a href="#uprava-vody">Úprava vody v líhni</a></li>
-              <li><a href="#slechteni">Šlechtění</a></li>
-              <li><a href="#morska-trava">Mořská tráva</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#vyvoj">Změny za poslední století</a>
-            <ul>
-              <li><a href="#sbirky">Schránky ze sbírek</a></li>
-              <li><a href="#vynosy">Výnosy evropských chovů</a></li>
-            </ul>
-          </li>
-          <li><a href="#prehledove-studie">Přehledové studie</a></li>
-          <li>
-            <a href="#podil-cloveka">Podíl lidských emisí</a>
-            <ul>
-              <li><a href="#podil-na-vode">Podíl na změně vody</a></li>
-              <li><a href="#podil-na-zivocisich">Podíl na schránkách a larvách</a></li>
-              <li><a href="#konec-retezce">Chybějící krok k úlovkům a výnosům</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#vyhled">Výhled do konce století</a>
-            <ul>
-              <li><a href="#vyhled-voda">Voda</a></li>
-              <li><a href="#vyhled-thau">Středomořský chov v budoucí vodě</a></li>
-              <li><a href="#vyhled-hospodarstvi">Hospodářské odhady</a></li>
-            </ul>
-          </li>
-          <li><a href="#nejistoty">Nejistoty</a></li>
-          <li><a href="#shrnuti">Shrnutí</a></li>
-        </ul>
-      </nav>
-    </details>
-  );
-}
-
 function CaseTable() {
   return (
     <figure className="method-data-output">
@@ -265,7 +184,6 @@ export function ShellAcidificationArticle() {
           pokračuje k volně žijícím druhům a k ochraně chovů a končí podílem člověka a výhledem.
         </p>
 
-        <Contents />
 
         <h2 id="lihen">Ústřičí líheň v Oregonu</h2>
         <h3 id="uhyn-larev">Úhyn larev</h3>

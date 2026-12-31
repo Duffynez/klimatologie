@@ -7,7 +7,7 @@ export function IceCoreArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak čteme záznam v ledovém jádru</h2>
+        <h2 id="postup">Jak čteme záznam v ledovém jádru</h2>
         <p className="article-prose__intro">
           Ledové jádro je válec ledu vyvrtaný z ledovce nebo ledového příkrovu.
           Uchovává postupně navrstvený sníh, příměsi, které s ním dopadly na povrch,
@@ -135,7 +135,7 @@ export function IceCoreArticle() {
           Jeho průchod vyvolá krátký elektrický signál. Velikost tohoto signálu
           se porovná se signály referenčních směsí o známém složení.
           Podrobněji vznik a převod signálu vysvětluje metoda{" "}
-          <Link href="/metody/plynova-chromatografie">plynové chromatografie</Link>.{" "}
+          <Link href="/metody/plynova-chromatografie/">plynové chromatografie</Link>.{" "}
           <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíl 2.3)</SourceLink>
         </p>
         <p>
@@ -232,7 +232,7 @@ export function IceCoreArticle() {
         <p>
           Záznam prostředí oceánu doplňují také usazeniny na jeho dně.
           Jejich odběr, spojování vrstev z více vrtů a přiřazení stáří vysvětluje
-          metoda <Link href="/metody/sedimentarni-jadra-a-stratigrafie">sedimentárních jader a stratigrafie</Link>.
+          metoda <Link href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentárních jader a stratigrafie</Link>.
         </p>
 
         <h3>Vývoj metody a další provedení</h3>
@@ -258,7 +258,7 @@ export function IceCoreArticle() {
           <SourceLink id="DOI_10_5194_amt_6_251_2013">(Bereiter a kol. 2013, úvod)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření výsledku</h2>
+        <h2 id="nejistoty">Nejistoty a ověření výsledku</h2>
         <p>
           Přesnost záznamu ovlivňuje uvolnění a analýza plynu, určení data
           i promíchání vzduchu před uzavřením. Krátké výkyvy se ve směsi různě
@@ -306,7 +306,7 @@ export function IceCoreArticle() {
           </p>
         </details>
 
-        <h2>Příklad: dvě měření z Law Dome</h2>
+        <h2 id="priklad">Příklad: dvě měření z Law Dome</h2>
         <p>
           Z veřejného souboru CSIRO vybereme dva vzorky jádra DE08.
           Pracujeme už s publikovanými koncentracemi po kalibraci a opravách
@@ -384,7 +384,7 @@ export function IceCoreArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Ledové jádro uchovává vrstvy sněhu, jejich příměsi i uzavřený vzduch.

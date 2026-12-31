@@ -13,7 +13,7 @@ export function Citation({ id }: { id: string }) {
   return (
     <a
       className={`citation citation--${source.category}`}
-      href={`/zdroje#${source.id}`}
+      href={`/zdroje/#${source.id}`}
       title={`${source.author} (${source.yearLabel ?? source.year})`}
     >
       [{source.citationLabel ?? `${source.author.split(" ").at(-1)} ${source.year}`}]

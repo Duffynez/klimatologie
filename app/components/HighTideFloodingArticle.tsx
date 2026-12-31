@@ -58,66 +58,6 @@ function Figure({ id, file, height, alt, children }: {
   );
 }
 
-function Contents() {
-  return (
-    <details className="method-details">
-      <summary>Obsah článku</summary>
-      <nav aria-label="Části článku">
-        <ul>
-          <li>
-            <a href="#benatky">Vysoký příliv v Benátkách</a>
-            <ul>
-              <li><a href="#osmdesat-centimetru">Hranice 80 centimetrů</a></li>
-              <li><a href="#pocet-dnu">Počet dnů</a></li>
-              <li><a href="#hladina-nebo-boure">Hladina, nebo bouře</a></li>
-              <li><a href="#stoleti">Sto padesát let měření</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#cesta">Cesta vody do ulice</a>
-            <ul>
-              <li><a href="#kanalizace">Příliv v kanalizaci</a></li>
-              <li><a href="#tyden">Týden v Carolina Beach</a></li>
-              <li><a href="#cidla">Voda na silnici a vodočet</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#dopady">Co zaplavená ulice způsobí</a>
-            <ul>
-              <li><a href="#doprava">Doprava</a></li>
-              <li><a href="#obchody">Obchody</a></li>
-              <li><a href="#zdravi">Znečištěná voda</a></li>
-              <li><a href="#domy">Domy a obyvatelé</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#svet">Evropa a svět</a>
-            <ul>
-              <li><a href="#citlivost">Kde rozhodují centimetry</a></li>
-              <li><a href="#tichomori">Ostrovy v Tichomoří</a></li>
-              <li><a href="#pokles-zeme">Města na klesající zemi</a></li>
-              <li><a href="#srovnani">Srovnání výsledků</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#ochrana">Ochrana ulic</a>
-            <ul>
-              <li><a href="#bariery">Benátské bariéry</a></li>
-              <li><a href="#klapky">Klapky, čerpadla a zvýšené domy</a></li>
-            </ul>
-          </li>
-          <li><a href="#vyvoj">Vývoj za sto let</a></li>
-          <li><a href="#prehled">Přehled studií a jejich rozdíly</a></li>
-          <li><a href="#podil-oteplovani">Podíl člověka</a></li>
-          <li><a href="#vyhled">Výhled do roku 2100</a></li>
-          <li><a href="#nejistoty">Nejistoty</a></li>
-          <li><a href="#shrnuti">Shrnutí</a></li>
-        </ul>
-      </nav>
-    </details>
-  );
-}
-
 function StudyTable() {
   return (
     <figure className="method-data-output">
@@ -247,7 +187,6 @@ export function HighTideFloodingArticle() {
           čidla a kamery, k obchodům a domům a nakonec k ochraně a výhledu do konce století.
         </p>
 
-        <Contents />
 
         <h2 id="benatky">Vysoký příliv v Benátkách</h2>
         <h3 id="osmdesat-centimetru">Hranice 80 centimetrů</h3>

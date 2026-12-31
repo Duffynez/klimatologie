@@ -17,11 +17,14 @@ Při změně:
 
 - zachovejte povinný obsah a rozlišení jednotlivých vrstev poznání, pořadí výkladu při redakci přizpůsobte srozumitelné návaznosti podle [STYLE.md](../STYLE.md) a struktury příslušného tematického standardu.
 - citace připojte přes `SourceLink` se stabilním ID.
+- vnitřní odkazy na stránky pište s koncovým lomítkem, i před kotvou: `/metody/dendrochronologie/`, `/pozorovani/gmst/#pinatubo`, `/zdroje/#ID`. Adresu bez lomítka hosting přesměrovává. Nálezy vypíše `node scripts/fix-trailing-slashes.mjs --check`, přepínač `--write` je opraví. Podrobnosti jsou v [ARCHITECTURE.md](ARCHITECTURE.md#vnitřní-adresy).
 - zkontrolujte, že každý použitý zdroj existuje v katalogu.
 - neponechávejte v databázi odstraněný zdroj, pokud jej nepoužívá jiný článek, historie nebo stránka.
 - při změně obrázku upravte soubor v `public/media`, alternativní text, popisek, zdroj a licenci.
 - při změně názvu nebo shrnutí ověřte také katalogový záznam v `app/data`.
-- po přidání článku nebo po změně nadpisu či kotvy oddílu spusťte `node scripts/build-search-index.mjs`. Skript obnoví nadpisy pro hledání v `app/data/searchHeadings.json`, soubor patří do stejného commitu. Platí pro články všech sekcí.
+- každému nadpisu `h2` dejte `id`: krátké, bez diakritiky, v článku jedinečné, například `<h2 id="nejistoty">`. Zveřejněné `id` neměňte. Vlastní obsah do článku nepište, sestaví ho společná komponenta z nadpisů, viz [ARCHITECTURE.md](ARCHITECTURE.md#obsah-článku). Pododdíly `h3` se v obsahu objeví jen v oddíle, kde mají `id` všechny.
+- po přidání článku nebo po změně nadpisu či kotvy oddílu spusťte `node scripts/build-search-index.mjs`. Skript obnoví nadpisy pro hledání a pro obsah článku v `app/data/searchHeadings.json`, soubor patří do stejného commitu. Platí pro články všech sekcí.
+- po přidání článku nebo po přidání, odebrání či přesunu odkazu na jiný článek spusťte `node scripts/build-article-links.mjs`. Skript obnoví vazby pro blok „Kam dál“ v `app/data/articleTextLinks.json`, soubor patří do stejného commitu. Platí pro články všech sekcí.
 - při každé úpravě článku aktualizujte datum v route podle [STYLE.md, oddílu 7](../STYLE.md#7-členění-příklady-obrazy-a-podrobnosti), včetně změn vysvětlení a jazyka.
 
 ## 3. Nové pozorování
@@ -30,11 +33,11 @@ Při změně:
 
 ### Krok 1: katalog
 
-Přidejte položku do `evidenceTopics` v `app/data/evidence.ts`.
+Přidejte položku do pole `evidenceRecords` v `app/data/evidence.ts`.
 
 - `slug` je část veřejné adresy a po zveřejnění se nemění.
 - `title` je název dlaždice.
-- `category` určuje odbornou oblast.
+- Skupinu v katalogu nezapisujte. Určuje ji krajina na úvodní stránce: pozorování zařaďte do jedné ze skupin v `app/data/landscape.ts`. Dokud tam není, zobrazí ho rozcestník v poslední skupině „Další pozorování“.
 - `summary` musí popsat, co stránka vysvětlí.
 - `status` je interní stav, i když se nyní na dlaždici nezobrazuje.
 
@@ -58,7 +61,7 @@ V `app/pozorovani/[slug]/page.tsx`:
 
 1. importujte komponentu.
 2. přidejte větev pro nový slug.
-3. nastavte kategorii, nadpis, datum podle STYLE.md v `PageLead`. Perex vedle nadpisu nepřidávejte, viz [STYLE.md, oddíl 7](../STYLE.md#7-členění-příklady-obrazy-a-podrobnosti).
+3. nastavte štítek `eyebrow={"Pozorování / " + topic.category}`, nadpis a datum podle STYLE.md v `PageLead`. Perex vedle nadpisu nepřidávejte, viz [STYLE.md, oddíl 7](../STYLE.md#7-členění-příklady-obrazy-a-podrobnosti).
 4. vložte článkovou komponentu.
 5. zachovejte návratový odkaz na katalog.
 
@@ -129,11 +132,21 @@ Do pole `area` uveďte území, pro které platí výsledek. Celosvětové souč
 
 Téma důsledků zařaďte do příslušné oblasti a skupiny v `app/data/consequences.ts`. Krátký název z pole `title` se zobrazí na dlaždici i v nadpisu podrobností. Do pole `description` patří vysvětlení. Dlaždice je stejná jako u mechanismů. Název skupiny tvoří její štítek a pod názvem tématu se zobrazí volitelná otázka z pole `question`, jinak text z pole `description`. Připojte odkazy na konkrétní pozorování a mechanismus, u doloženého příkladu také výsledek a zdroje z katalogu. Zveřejněná ID témat a skupin zachovejte kvůli přímým odkazům.
 
-Plný článek zpracujte podle [standardu pro důsledky](../CONSEQUENCES.md). Text uložte do článkové komponenty a připojte ji na stránce `app/dusledky/<id>/page.tsx` s titulkem a datem. Adresu `/dusledky/<id>/` zapište do pole `articleHref` u tématu a do `public/sitemap.xml`. Dlaždice pak otevře přímo článek. Z původního krátkého vysvětlení na `/dusledky/#<id>` lze přejít na stejný článek. Odkaz zpět z článku vede na dlaždici `/dusledky/#tema-<id>`.
+Plný článek zpracujte podle [standardu pro důsledky](../CONSEQUENCES.md). Text uložte do článkové komponenty a připojte ji na stránce `app/dusledky/<id>/page.tsx` s titulkem a datem. Vedle stránky založte `app/dusledky/<id>/layout.tsx` podle sousedního článku a zapište do něj adresu článku. Rozvržení přidá obsah článku. V ostatních sekcích ho přidává společné rozvržení sekce. Adresu `/dusledky/<id>/` zapište do pole `articleHref` u tématu a do `public/sitemap.xml`. Dlaždice pak otevře přímo článek. Z původního krátkého vysvětlení na `/dusledky/#<id>` lze přejít na stejný článek. Odkaz zpět z článku vede na dlaždici `/dusledky/#tema-<id>`.
 
 Grafy jsou povinné i u důsledku podle [CONSEQUENCES.md, oddílu 9](../CONSEQUENCES.md#9-grafy-a-mapy-jsou-povinné). Podklady každého vlastního grafu nebo mapy ukládejte do `public/media/dusledky/<id>/`: číselná data s původem každé hodnoty (CSV, JSON nebo GeoJSON), skript, který graf vykreslil, a výsledný soubor SVG nebo PNG. Graf vložte značkou `figure` s třídou `article-figure` a v popisku nabídněte stažení dat i skriptu. Shrnutí vysázejte v bloku `method-conclusion` pod nadpisem „Shrnutí“ a rozbor nejistot v bloku `details` s třídou `method-details`. Popis tématu, příklad a odkazy v `app/data/consequences.ts` upravte až podle hotového textu, jak žádá [CONSEQUENCES.md, oddíl 6.14](../CONSEQUENCES.md#614-dlaždice-a-propojení).
 
 Název a adresa článku pojmenují důsledek, nikoli jednu místní událost. Pravidlo stanovuje [CONSEQUENCES.md, oddíl 1](../CONSEQUENCES.md#1-téma-a-pořadí-výkladu). Když se dříve zveřejněný článek stane podčástí širšího článku, původní adresa zůstane ve statickém exportu jako stránka, která přesměruje na nový článek a zachová kotvu. Vzorem je `app/dusledky/povoden-v-krnove/page.tsx`. Kotvy převzatých oddílů v novém článku zachovejte. Původní ID tématu zapište do `legacyTopicIds` v `app/data/consequences.ts`, aby dál fungovaly odkazy `/dusledky/#id` a `/dusledky/#tema-id`. Přesměrovací adresu do sitemapy nezapisujte a doplňte ji do seznamu výjimek `pagesOutsideSitemap` v `tests/site-integrity.test.mjs`.
+
+### Blok „Kam dál“ u nového článku
+
+Blok „Kam dál“ na konci článku se skládá sám z katalogů a z odkazů v textu, popis je v [ARCHITECTURE.md](ARCHITECTURE.md#blok-kam-dál-na-konci-článku). U nového článku kterékoli z pěti sekcí proto stačí tři kroky:
+
+1. Před odkaz zpět na přehled sekce vložte komponentu `NextSteps` se sekcí a slugem. V routách `app/<sekce>/[slug]/page.tsx` je to řádek `<NextSteps section="metody" slug={slug} />`, ve stránce důsledku `<NextSteps section="dusledky" slug="<id>" />` s názvem složky článku.
+2. Vazby do bloku nezapisujte zvlášť. Článek propojte s navazujícími články běžným redakčním odkazem v textu tam, kde na ně výklad skutečně navazuje. U projekce a důsledku vyplňte v katalogu pole `observation` a `mechanism`, u mechanismu pole `observations`. Vazba z katalogu má v bloku přednost a zobrazí se u obou článků. Odkaz v textu stačí z jedné strany, zpětný odkaz vazbu posílí. Pořadí odkazů v textu určuje pořadí ve skupině, když je kandidátů víc než čtyři.
+3. Spusťte `node scripts/build-article-links.mjs` a změněný `app/data/articleTextLinks.json` přidejte do commitu. Po sestavení zkontroluje blok `tests/next-steps.test.mjs`. Článek bez jediné vazby test odmítne. Propojte ho s navazujícím článkem, nebo ho s důvodem zapište do seznamu `withoutBlock` v testu.
+
+Nový rozcestník nebo přesměrovací stránku, která není článkem, zapište s důvodem do seznamu `notArticles` v témže testu.
 
 ### Čtenářské cesty
 

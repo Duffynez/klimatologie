@@ -3,6 +3,7 @@ import { PageLead } from "../../components/PageLead";
 import { LowWaterArticle } from "../../components/LowWaterArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 export const metadata: Metadata = pageMetadata({
   title: "Nízká voda a říční plavba",
@@ -20,6 +21,7 @@ export default function LowWaterPage() {
         title="Nízká voda a říční plavba"
         meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
       <LowWaterArticle />
+      <NextSteps section="dusledky" slug="nizka-voda-a-ricni-plavba" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-nizka-voda-a-ricni-plavba">
         ← Zpět na přehled důsledků
       </a>

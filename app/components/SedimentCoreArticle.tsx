@@ -7,7 +7,7 @@ export function SedimentCoreArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak sestavujeme záznam z usazenin</h2>
+        <h2 id="postup">Jak sestavujeme záznam z usazenin</h2>
         <p className="article-prose__intro">
           Sedimentární jádro je sloupec usazenin odebraný ze dna jezera nebo oceánu
           tak, aby zachoval jejich uspořádání. Stratigrafie zkoumá sled vrstev
@@ -172,7 +172,7 @@ export function SedimentCoreArticle() {
           Ze vzorku sedimentu se vyberou schránky dírkovců, drobných jednobuněčných
           organismů. Pro datování popisovaného záznamu se používají druhy žijící
           na dně. Jejich izotopové složení změří{" "}
-          <Link href="/metody/hmotnostni-a-izotopova-spektrometrie">hmotnostní spektrometr</Link>.
+          <Link href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní spektrometr</Link>.
           Z opakovaných rozborů vznikne průběh podle hloubky,
           který lze porovnat s referenčním průběhem složeným z mnoha vrtů.{" "}
           <SourceLink id="DOI_10_5194_cp_19_607_2023">(Hodell a kol. 2023, oddíl 2.1)</SourceLink>
@@ -232,7 +232,7 @@ export function SedimentCoreArticle() {
           stanovený vztah. Datované jádro mu poskytuje materiál a časovou osu.
           Porovnání s dalšími archivy pak spojuje různé části klimatického
           systému. Například{" "}
-          <Link href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu">ledová jádra</Link>{" "}
+          <Link href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu/">ledová jádra</Link>{" "}
           uchovávají vzduch, z něhož vychází starší část{" "}
           <Link href="/pozorovani/atmosfericka-koncentrace-co2/#vzduch-v-ledu">pozorování atmosférického CO₂</Link>.
           Sedimentární vzorky k tomu přidávají záznam prostředí oceánu.{" "}
@@ -274,14 +274,14 @@ export function SedimentCoreArticle() {
           <SourceLink id="WEB_NCAR_Lake_Sediment_Guide">(Broadmanová a Laroccová, Climate Data Guide)</SourceLink>{" "}
           Zachovaný pyl v těchto vrstvách umožňuje sledovat někdejší vegetaci.
           Jeho rozbor vysvětluje článek o{" "}
-          <Link href="/metody/pylova-analyza-a-mikrofosilie">pylové analýze a mikrofosiliích</Link>.{" "}
+          <Link href="/metody/pylova-analyza-a-mikrofosilie/">pylové analýze a mikrofosiliích</Link>.{" "}
           Jiný způsob sestavení ročního záznamu vysvětluje článek o{" "}
-          <Link href="/metody/dendrochronologie">dendrochronologii</Link>,
+          <Link href="/metody/dendrochronologie/">dendrochronologii</Link>,
           která přiřazuje kalendářní roky letokruhům dřeva.{" "}
           <SourceLink id="WEB_NPS_Dendrochronology_2019">(Eakin a Hortonová 2019)</SourceLink>
         </p>
 
-        <h2>Nejistoty a kontrola návaznosti</h2>
+        <h2 id="nejistoty">Nejistoty a kontrola návaznosti</h2>
         <p>
           Podrobnost záznamu omezuje promíchání sedimentu organismy,
           porušení při odběru i nejistota datování. Chybějící úsek se ověřuje
@@ -327,7 +327,7 @@ export function SedimentCoreArticle() {
           </p>
         </details>
 
-        <h2>Příklad: kolik času představuje úsek sedimentu</h2>
+        <h2 id="priklad">Příklad: kolik času představuje úsek sedimentu</h2>
         <p>
           Použijeme dvě sousední datovací úrovně z tabulky 11 publikované
           k lokalitě U1385 v roce 2026. Leží v hlubší části záznamu,
@@ -406,7 +406,7 @@ export function SedimentCoreArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Sedimentární jádra zpřístupňují materiál, který se ukládal během minulých

@@ -7,7 +7,7 @@ export function BoreholeTemperatureArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak teplota v podzemí uchovává minulost</h2>
+        <h2 id="postup">Jak teplota v podzemí uchovává minulost</h2>
         <p className="article-prose__intro">
           Rekonstrukce teploty z vrtů je metoda, která z dnešních teplot v různých
           hloubkách odvozuje minulé změny teploty zemského povrchu. Využívá toho,
@@ -100,7 +100,7 @@ export function BoreholeTemperatureArticle() {
           na společnou teplotní stupnici.{" "}
           <SourceLink id="DOI_10_3133_tm2E3">(Clow 2008, kalibrace v oddílu 3.1.3)</SourceLink>{" "}
           Princip čidla rozvádí článek o{" "}
-          <Link href="/metody/odporova-termometrie-a-termistory">odporové termometrii a termistorech</Link>.
+          <Link href="/metody/odporova-termometrie-a-termistory/">odporové termometrii a termistorech</Link>.
         </p>
         <figure className="article-figure">
           <Image src="/media/borehole-temperature/koluktak-logging.jpeg" width={1378} height={1034}
@@ -288,13 +288,13 @@ export function BoreholeTemperatureArticle() {
           vrt rekonstruovat posledních 4 000 let povrchových teplot.
           Autoři porovnávali mnoho možných historií a sledovali, které
           dokážou vysvětlit měřený profil. Ve stejném vrtu lze získat
-          i <Link href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu">ledové jádro</Link>{" "}
+          i <Link href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu/">ledové jádro</Link>{" "}
           s izotopovým záznamem. Teplota ve vrtu a složení odebraného ledu
           poskytují dva odlišné podklady k poznání minulého klimatu.{" "}
           <SourceLink id="DOI_10_3189_172756499781821102">(časový dosah a porovnání s izotopy)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Časové podrobnosti se při vedení tepla vyhlazují. Výsledek závisí
           také na odhadu hlubinného pozadí, vlastnostech hornin a změnách
@@ -359,7 +359,7 @@ export function BoreholeTemperatureArticle() {
           </p>
         </details>
 
-        <h2>Příklad: teplotní profil českého vrtu</h2>
+        <h2 id="priklad">Příklad: teplotní profil českého vrtu</h2>
         <p>
           Použijeme veřejný záznam vrtu <strong>CZ-hv-105n</strong>
           na souřadnicích 48,95° severní šířky a 16,51° východní délky.
@@ -443,7 +443,7 @@ export function BoreholeTemperatureArticle() {
           </ul>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Změny teploty povrchu se vedením tepla ukládají do podzemí.

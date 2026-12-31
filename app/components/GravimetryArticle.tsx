@@ -7,7 +7,7 @@ export function GravimetryArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak změny gravitace ukazují přesuny hmoty</h2>
+        <h2 id="postup">Jak změny gravitace ukazují přesuny hmoty</h2>
         <p className="article-prose__intro">
           Družicová gravimetrie určuje gravitační pole Země z měření pohybu družic.
           Gravitační pole popisuje, jak silně a kterým směrem Země přitahuje tělesa
@@ -303,11 +303,11 @@ export function GravimetryArticle() {
         </p>
         <p>
           Jak hmotnostní příspěvek odlišit od tepelného rozpínání a porovnat jejich součet s výškou hladiny
-          ukazuje mechanismus <Link href="/mechanismy/bilance-globalni-hladiny-more">Proč stoupá globální hladina moře?</Link>
+          ukazuje mechanismus <Link href="/mechanismy/bilance-globalni-hladiny-more/">Proč stoupá globální hladina moře?</Link>
           Zahrnuje i dočasný pokles při přesunu vody z oceánu na pevninu v letech 2010–2011.
         </p>
 
-        <h2>Nejistoty a ověření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Gravimetrie rozlišuje změny v rozsáhlých oblastech, typicky stovkách
           kilometrů. Výsledek ovlivňuje šum měření, oddělení sousedních oblastí
@@ -386,7 +386,7 @@ export function GravimetryArticle() {
           </p>
         </details>
 
-        <h2>Skutečný příklad: změna hmotnosti Grónska</h2>
+        <h2 id="priklad">Skutečný příklad: změna hmotnosti Grónska</h2>
         <p>
           NASA zveřejňuje tabulku grónské a antarktické hmotnostní řady
           od dubna 2002 do září 2022. Sešit z 24. ledna 2023 zachycuje
@@ -455,7 +455,7 @@ export function GravimetryArticle() {
           </p>
         </details>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Změna rozložení hmoty mění gravitační pole Země a s ním i pohyb družic.

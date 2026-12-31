@@ -6,8 +6,8 @@ import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
 
 const media = "/media/projekce/globalni-otepleni";
-const observation = "/pozorovani/gmst";
-const mechanism = "/mechanismy/energeticka-bilance-zeme";
+const observation = "/pozorovani/gmst/";
+const mechanism = "/mechanismy/energeticka-bilance-zeme/";
 const spm = "DOI_10_1017_9781009157896_001";
 const chapter4 = "DOI_10_1017_9781009157896_006";
 const forster = "DOI_10_5194_essd_18_3889_2026";
@@ -198,7 +198,7 @@ export function GlobalWarmingProjectionArticle() {
         <p>
           Globální teplota u povrchu se určuje z měření teploty vzduchu nad pevninou a teploty vody při hladině
           oceánů. Jak z jednotlivých stanic, lodí a bójí vzniká jedno číslo pro celou planetu, vysvětluje
-          oddíl <Link className="text-link" href={`${observation}/#globalni-vypocet`}>o výpočtu globálního
+          oddíl <Link className="text-link" href={`${observation}#globalni-vypocet`}>o výpočtu globálního
           průměru</Link> v našem článku o pozorování. V průměru let 2016–2025 byla tato teplota o 1,26 °C vyšší
           než v letech 1850–1900. Téměř celou tuto změnu, 1,24 °C, způsobil podle téže práce člověk. <SourceLink id={forster}>(Forster a kol. 2026, oddíly 7 a 8, tab. 6)</SourceLink>
         </p>
@@ -232,7 +232,7 @@ export function GlobalWarmingProjectionArticle() {
           nejspíše o 0,45 °C, s pravděpodobným rozpětím 0,27 až 0,63 °C. Podobně to vychází přímo v modelech, které
           počítají i koloběh uhlíku. Průměr jedenácti z nich odpovídá po našem přepočtu z uhlíku na CO₂ zhruba
           0,48 °C. Proč vyšší koncentrace CO₂ povrch
-          otepluje, vysvětluje oddíl <Link className="text-link" href={`${mechanism}/#lidske-pusobeni-princip`}>o lidském
+          otepluje, vysvětluje oddíl <Link className="text-link" href={`${mechanism}#lidske-pusobeni-princip`}>o lidském
           působení na energetickou bilanci Země</Link>. <SourceLink id={spm}>(IPCC 2021, D.1.1)</SourceLink> <SourceLink id={arora}>(Arora a kol. 2020, oddíl 4.5 a tab. 4)</SourceLink>
         </p>
         <p>

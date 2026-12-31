@@ -7,7 +7,7 @@ export function InterferometryArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Jak radarové snímky zachycují pohyb povrchu</h2>
+        <h2 id="postup">Jak radarové snímky zachycují pohyb povrchu</h2>
         <p className="article-prose__intro">
           Radarová interferometrie je metoda, která porovnává fázi radarových vln
           zaznamenaných při opakovaném snímkování stejného území. Ze změny fáze
@@ -273,7 +273,7 @@ export function InterferometryArticle() {
           <SourceLink id="DOI_10_5194_tc_19_3517_2025">(Gardner a kol. 2025)</SourceLink>
         </p>
 
-        <h2>Nejistoty a ověření výsledků</h2>
+        <h2 id="nejistoty">Nejistoty a ověření výsledků</h2>
         <p>
           U interferometrie rozhoduje zachování podobného odrazu mezi snímky,
           správné rozbalení fáze a oddělení atmosférického zpoždění od pohybu.
@@ -346,7 +346,7 @@ export function InterferometryArticle() {
           </p>
         </details>
 
-        <h2>Pohyb Jakobshavnu během šesti dní</h2>
+        <h2 id="priklad">Pohyb Jakobshavnu během šesti dní</h2>
         <p>
           Použijeme veřejný ukázkový produkt ITS_LIVE verze 2.0 pro snímky
           Sentinel-1B ze 4. dubna 2017 a Sentinel-1A z 10. dubna 2017.
@@ -441,7 +441,7 @@ export function InterferometryArticle() {
           rozebírá článek <Link href="/mechanismy/hmotnostni-bilance-a-dynamika-ledovych-prikrovu/#test-larsen">Proč Grónsko a Antarktida ztrácejí led?</Link>
         </p>
 
-        <h2>Shrnutí</h2>
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
             Opakované radarové snímky zachycují změnu polohy povrchu i v oblačnosti a

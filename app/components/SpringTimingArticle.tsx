@@ -65,59 +65,6 @@ export function SpringTimingArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <details className="method-details">
-          <summary>Obsah článku</summary>
-          <nav aria-label="Části článku">
-            <ul>
-              <li>
-                <a href="#jaro-2018">Česko na jaře 2018</a>
-                <ul>
-                  <li><a href="#zaznam-a-kontrola">Záznam a ruční kontrola</a></li>
-                </ul>
-              </li>
-              <li><a href="#luzni-les">Lužní les na Dyji od roku 1961</a></li>
-              <li>
-                <a href="#cesta">Podle čeho druhy poznávají jaro</a>
-                <ul>
-                  <li><a href="#jaro-2007">Hoge Veluwe na jaře 2007</a></li>
-                </ul>
-              </li>
-              <li>
-                <a href="#zasazene-druhy">Kdo na to doplácí</a>
-                <ul>
-                  <li><a href="#sykory">Mláďata sýkor</a></li>
-                  <li><a href="#tazni-ptaci">Tažní ptáci</a></li>
-                  <li><a href="#housenky">Housenky a dub</a></li>
-                  <li><a href="#srncata">Srnčata a zajíci</a></li>
-                  <li><a href="#kvety-a-opylovaci">Květy a opylovači</a></li>
-                </ul>
-              </li>
-              <li>
-                <a href="#evropa-a-svet">Evropa a svět</a>
-                <ul>
-                  <li><a href="#wytham">Wytham u Oxfordu</a></li>
-                  <li><a href="#lesni-byliny">Lesní byliny na třech kontinentech</a></li>
-                  <li><a href="#jezero-washington">Jezero Washington</a></li>
-                  <li><a href="#srovnani-vysledku">Srovnání výsledků</a></li>
-                </ul>
-              </li>
-              <li>
-                <a href="#ochrana">Co škodu zmenší</a>
-                <ul>
-                  <li><a href="#zdrave-duby">Zdravé duby a pestřejší potrava</a></li>
-                  <li><a href="#clenita-krajina">Stráně s různým sluncem</a></li>
-                </ul>
-              </li>
-              <li><a href="#vyvoj">Vývoj od 80. let</a></li>
-              <li><a href="#prehledove-studie">Přehledové studie a rozdíly výsledků</a></li>
-              <li><a href="#podil-oteplovani">Podíl oteplování</a></li>
-              <li><a href="#vyhled">Výhled do konce století</a></li>
-              <li><a href="#nejistoty">Na čem spolehlivost odpovědi závisí</a></li>
-              <li><a href="#shrnuti">Shrnutí</a></li>
-            </ul>
-          </nav>
-        </details>
-
         <p>
           V českých lesích zbylo na jaře 2018 jarním bylinám jen devět dní na plném světle. Tolik uplynulo na 27
           sledovaných místech v průměru mezi rozkvětem sasanky hajní a olistěním buku. Průměr let 2014–2025

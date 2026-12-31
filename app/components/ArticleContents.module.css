@@ -1,0 +1,201 @@
+/* Obal stránky článku. Vnitřní .page-shell ze stránky se rozpustí (display: contents), aby šel
+   blok obsahu vložit mezi hlavičku článku a jeho text, i když ho do stránky přidává rozvržení. */
+.frame {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.frame > :global(.page-shell) {
+  display: contents;
+}
+
+.frame > :global(.page-shell) > * {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+.frame > :global(.page-shell) > :global(.page-lead) {
+  order: -2;
+}
+
+/* Odkaz zpět na přehled je řádkový prvek. V mřížce by se jinak roztáhl přes celou šířku. */
+.frame > :global(.page-shell) > a {
+  justify-self: start;
+}
+
+/* Sbalený obsah pod hlavičkou článku: telefon, úzké okno a prohlížeč bez JavaScriptu. */
+.contents {
+  order: -1;
+  /* Stejná šířka jako sloupec textu (.article-prose). */
+  width: min(100%, 770px);
+  margin: 32px 0 -16px;
+  background: var(--white);
+}
+
+.contents summary {
+  padding: 4px 0;
+}
+
+.contents ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.contents ul ul {
+  margin: 8px 0 4px;
+  list-style: circle;
+}
+
+.contents a {
+  display: inline-block;
+  padding: 3px 0;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.contents a:hover {
+  color: var(--sea);
+  text-decoration-color: currentColor;
+}
+
+.contents ul ul a {
+  color: var(--muted);
+}
+
+/* Cíl odkazu z obsahu nesmí skončit pod přilepenou hlavičkou webu. Platí i pro oddíl, který
+   stránka přidává za článek mimo .article-prose. */
+.frame :is(h2, h3)[id] {
+  scroll-margin-top: 106px;
+}
+
+/* Do 620 px hlavička webu přilepená není, nadpis proto vyjede až k hornímu okraji okna. */
+@media (max-width: 620px) {
+  .frame :is(h2, h3)[id] {
+    scroll-margin-top: 16px;
+  }
+}
+
+.rail {
+  display: none;
+}
+
+/* Široká obrazovka: vpravo vedle sloupce textu zůstává volné místo, obsah se do něj přilepí.
+   Podmínka scripting vynechá prohlížeč bez JavaScriptu, protože bez skriptu by sloupec
+   překrýval široké obrázky. Takový prohlížeč, stejně jako starší prohlížeč bez podpory této
+   podmínky, zobrazí sbalený obsah výše. */
+@media (min-width: 1180px) and (scripting: enabled) {
+  .frame {
+    grid-template-columns: minmax(0, 1fr) 280px;
+  }
+
+  .frame > :global(.page-shell) > :global(.page-lead) {
+    grid-row: 1;
+  }
+
+  .frame > :global(.page-shell) > :global(.article-layout) {
+    grid-row: 2;
+  }
+
+  .contents {
+    display: none;
+  }
+
+  .rail {
+    display: block;
+    grid-column: 2;
+    grid-row: 2;
+    z-index: 1;
+    /* Stejný odstup od hlavičky článku, jaký má text (.article-layout). */
+    padding-top: 56px;
+    pointer-events: none;
+    transition: opacity 0.15s ease, visibility 0.15s;
+  }
+
+  .rail[data-covered] {
+    visibility: hidden;
+    opacity: 0;
+  }
+
+  .railNav {
+    position: sticky;
+    top: 112px;
+    max-height: calc(100vh - 136px);
+    padding: 2px 0 2px 20px;
+    overflow-y: auto;
+    border-left: 1px solid var(--line);
+    pointer-events: auto;
+    font-size: 0.88rem;
+    line-height: 1.4;
+  }
+
+  .railTitle {
+    margin: 0 0 12px;
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .railNav ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .railNav li a {
+    display: block;
+    margin-left: -21px;
+    padding: 5px 0 5px 18px;
+    border-left: 3px solid transparent;
+    color: var(--muted);
+    text-decoration: none;
+  }
+
+  .railNav li a:hover {
+    color: var(--ink);
+  }
+
+  .railNav li a[aria-current] {
+    border-left-color: var(--coral);
+    color: var(--ink);
+    font-weight: 700;
+  }
+
+  .railNav a:focus-visible {
+    outline: 2px solid var(--sea);
+    outline-offset: -2px;
+  }
+
+  .railTop {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 5px 0;
+    color: var(--sea);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .railTop:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+}
+
+/* Velmi široká obrazovka: sloupec se vejde vedle celé šířky stránky a nic nepřekrývá. */
+@media (min-width: 1840px) and (scripting: enabled) {
+  .rail {
+    position: relative;
+    left: 304px;
+  }
+}
+
+@media print {
+  .rail,
+  .contents {
+    display: none;
+  }
+}

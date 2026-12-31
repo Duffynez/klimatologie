@@ -21,7 +21,7 @@ const sections = [
 
 export default function NotFound() {
   return (
-    <div className="page-shell">
+    <div className="page-shell" data-not-found>
       <DocumentTitle title="Stránka nenalezena | Klimatologie.eu" />
       <PageLead eyebrow="Chyba 404" title="Stránka nenalezena" />
       <p className={styles.text}>

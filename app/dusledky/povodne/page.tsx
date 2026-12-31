@@ -3,6 +3,7 @@ import { FloodConsequencesArticle } from "../../components/FloodConsequencesArti
 import { PageLead } from "../../components/PageLead";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
 import { pageMetadata } from "../../lib/pageMetadata";
+import { NextSteps } from "../../components/NextSteps";
 
 export const metadata: Metadata = pageMetadata({
   title: "Povodně a jejich následky",
@@ -20,6 +21,7 @@ export default function FloodConsequencesPage() {
         title="Povodně a jejich následky"
         meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
       <FloodConsequencesArticle />
+      <NextSteps section="dusledky" slug="povodne" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-povodne">
         ← Zpět na přehled důsledků
       </a>

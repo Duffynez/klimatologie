@@ -6,7 +6,7 @@ export function IceSheetsArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2>Co pozorujeme</h2>
+        <h2 id="co-pozorujeme">Co pozorujeme</h2>
         <p className="article-prose__intro">
           Změna hmotnosti ledového příkrovu vyjadřuje, o kolik se mezi dvěma určenými okamžiky změnila celková
           hmotnost ledu a sněhu v Grónsku nebo Antarktidě. Kladná hodnota znamená přírůstek, záporná úbytek. Výsledek
@@ -55,7 +55,7 @@ export function IceSheetsArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll" tabIndex={0} aria-label="Vodorovně posuvné mapy změny hmotnosti Grónska a Antarktidy">
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/ice-sheets/nasa-grace-polar-mass-2025.png"
@@ -77,7 +77,7 @@ export function IceSheetsArticle() {
           </figcaption>
         </figure>
 
-        <h2>Historie pozorování</h2>
+        <h2 id="historie">Historie pozorování</h2>
         <p>
           Měřické výpravy dokázaly sledovat jednotlivá místa na příkrovech už dříve, ale celé Grónsko ani Antarktidu
           nebylo možné pravidelně přeměřovat ze země. První družicový výškoměr určený pro oceán ukázal, že lze z oběžné
@@ -130,7 +130,7 @@ export function IceSheetsArticle() {
           k dispozici až od roku 2002. <SourceLink id="DOI_10_1038_s41597_026_08088_0">Otosaka et al., 2026, vstupní data</SourceLink>
         </p>
 
-        <h2>Jak vzniká zveřejněný záznam</h2>
+        <h2 id="vznik-zaznamu">Jak vzniká zveřejněný záznam</h2>
         <h3 id="vyska">Výška povrchu</h3>
         <p>
           Družicový výškoměr vysílá k povrchu radarový nebo laserový impuls a měří dobu jeho návratu. Z polohy družice
@@ -272,7 +272,7 @@ export function IceSheetsArticle() {
           i starší roky. <SourceLink id="DOI_10_1038_s41597_026_08088_0">Otosaka et al., 2026, metody</SourceLink>
         </p>
 
-        <h2>Zveřejňovaná data</h2>
+        <h2 id="data">Zveřejňovaná data</h2>
         <div className="article-data-list">
           <section className="article-data-item">
             <p className="eyebrow">Spojení tří postupů</p>
@@ -379,7 +379,7 @@ export function IceSheetsArticle() {
           </section>
         </div>
 
-        <h2>Srovnání měřicích postupů</h2>
+        <h2 id="srovnani">Srovnání měřicích postupů</h2>
         <p>
           Tři postupy nezačínají stejnou veličinou. Výškoměr zaznamenává polohu povrchu, gravitační dvojice přesun
           hmoty a metoda vstup–výstup množství přidaného a odvedeného ledu. Jejich pomocná data a hlavní chyby se proto
@@ -400,11 +400,7 @@ export function IceSheetsArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div
-            className="article-figure__scroll"
-            tabIndex={0}
-            aria-label="Vodorovně posuvný graf srovnávající tři způsoby měření ledových příkrovů"
-          >
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/ice-sheets/imbie-method-comparison-2023.png"
@@ -483,11 +479,7 @@ export function IceSheetsArticle() {
         </p>
 
         <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div
-            className="article-figure__scroll"
-            tabIndex={0}
-            aria-label="Vodorovně posuvný graf kumulované změny hmotnosti ledových příkrovů od roku 1992 do roku 2020"
-          >
+          <div className="article-figure__scroll">
             <Image
               className="article-figure__media"
               src="/media/ice-sheets/imbie-cumulative-mass-2023.png"
@@ -614,7 +606,7 @@ export function IceSheetsArticle() {
 
         <p>Příspěvek obou příkrovů k budoucí hladině moře počítá projekce <Link href="/projekce/ledove-prikrovy/">O kolik zvednou Grónsko a Antarktida hladinu moře do roku 2100?</Link></p>
 
-        <h2>Prameny a data</h2>
+        <h2 id="prameny">Prameny a data</h2>
         <div className="article-source-groups">
           <section>
             <h3>Primární studie</h3>
