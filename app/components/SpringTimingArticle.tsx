@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { ProjectionStudyFigure } from "./ProjectionStudyFigure";
+import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 
 const media = "/media/dusledky/posun-jara-a-souhra-druhu";
@@ -265,7 +266,9 @@ export function SpringTimingArticle() {
           do května. Sýkora ale musí začít hnízdit dávno předtím. Než snese vejce, vysedí je a mláďata dorostou
           do věku, kdy spořádají nejvíc housenek, uplyne od prvního vejce asi 33 dní. Datum snášky tak závisí
           hlavně na teplotách mezi polovinou března a dvacátým dubnem a o květnu pták ještě nic neví.{" "}
-          <SourceLink id={visser}>(Visser a kol. 2021)</SourceLink>
+          <SourceLink id={visser}>(Visser a kol. 2021)</SourceLink>{" "}
+          Jak teplo, zimní chlad a délka dne řídí kvetení a tah, vysvětluje{" "}
+          <Link href="/mechanismy/biologicke-mechanismy-fenologickych-zmen/#jak-mechanismus-funguje">článek o biologických mechanismech</Link>.
         </p>
         <p>
           S každým stupněm oteplení se proto oba děje v parku Hoge Veluwe vzdálí asi o tři dny. Vrchol housenek
@@ -579,7 +582,9 @@ export function SpringTimingArticle() {
           snášely stále dřív, ale vrchol housenek se během posledních dvaceti let posouvat přestal. Autoři to
           vysvětlují přirozeným kolísáním podnebí, kvůli kterému se období rozhodující pro housenky na čas
           neoteplovalo. <SourceLink id={visser}>(Visser a kol. 2021)</SourceLink>{" "}
-          <SourceLink id={own}>(vlastní výpočet)</SourceLink>
+          <SourceLink id={own}>(vlastní výpočet)</SourceLink>{" "}
+          Dlouhodobé posuny kvetení a tahu ptáků shrnuje{" "}
+          <Link href="/pozorovani/fenologicke-posuny/#pozorovani">článek o fenologických posunech</Link>.
         </p>
         <SpringFigure
           id="graf-vyvoj"

@@ -462,6 +462,11 @@ export function PermafrostCarbonProjectionArticle() {
           ukazuje <Link className="text-link" href="/projekce/globalni-otepleni/">projekce globálního oteplení</Link>. <SourceLink id={schneider}>(Schneider von Deimling a kol. 2015, tabulka 2)</SourceLink>
         </p>
 
+        <p>
+          Jak rozmrzání půdy poškozuje domy, silnice a potrubí, ukazuje mezi důsledky článek{" "}
+          <Link className="text-link" href="/dusledky/permafrost-a-stavby/">Stavby na rozmrzající půdě</Link>. Tento článek zůstává u uhlíku.
+        </p>
+
         <h2 id="srovnani-s-merenim">Modely v zimě počítají menší únik, než ukazují měření</h2>
         <p>
           Hlavní výsledek zatím nejde přímo porovnat s měřením. Přístroje nad krajinou zachytí všechen CO₂, který z půdy uniká, a nerozliší,

@@ -32,7 +32,7 @@ const hypotheses: readonly MechanismHypothesis[] = [
 
 function Graphic({ name, alt, children }: { name: string; alt: string; children: React.ReactNode }) {
   return <figure className={`article-figure ${styles.explanatoryFigure}`}>
-    <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Vysvětlující grafika, na úzké obrazovce posuvná do stran">
+    <div className={styles.figureScroll} tabIndex={0} role="group" aria-label="Vysvětlující grafika, na úzké obrazovce posuvná do stran">
       <a href={`${media}/${name}.png`} aria-label="Otevřít grafiku v plné velikosti"><Image className="article-figure__media" src={`${media}/${name}.png`} width={1024} height={1536} alt={alt} unoptimized /></a>
     </div>
     <figcaption>{children} Vlastní ilustrace vytvořená pomocí AI, CC BY 4.0. Hloubky, šipky i oranžové značky jsou schematické a neudávají měřenou velikost. <SourceLink id="MEDIA_OCEAN_HEAT_TRANSPORT_2026">Podklady a zadání grafik</SourceLink>.</figcaption>
@@ -152,6 +152,8 @@ export function OceanHeatTransportArticle() {
     <div className="method-conclusion"><p>
       U Antarktidy vítr odnáší povrchovou vodu na sever. Na její místo vystupuje hlubinná voda, kterou nedávné oteplování zatím málo zasáhlo. Jižní hladina se proto může ohřívat zvolna, i když oceán získává více tepla než dřív. Část získaného tepla putuje s vodou na sever a tam se při zanořování dostává pod hladinu. Právě v tomto severnějším pásu zachytila měření největší ohřev vodního sloupce. Jak velkou část přijatého tepla proudy odnesly, zatím víme především z modelových výpočtů.
     </p></div>
+
+    <p>Možné zeslabení atlantického proudění rozebírá projekce <Link href="/projekce/atlanticka-cirkulace/">Jak může zeslábnout proudění, které v Atlantiku přenáší teplo na sever?</Link> Kolik tepla může oceán pohltit při různých emisích, počítá projekce <Link href="/projekce/ohrev-svetoveho-oceanu/">Kolik dalšího tepla může oceán pohltit do roku 2100?</Link> Co mořské teplo působí korálům, sleduje článek <Link href="/dusledky/beleni-a-obnova-koralu/">Bělení a obnova korálových útesů</Link>.</p>
 
     <h2 id="prameny">Prameny, veřejná data a grafiky</h2>
     <ul>

@@ -478,6 +478,11 @@ export function SeaLevelProjectionArticle() {
           o 12 cm, při velmi vysokých ale vzestup moře zdvih pevniny předstihne. Stejný vliv zdvihu našla v měřeních i studie přístavů, která ho popisuje na příkladu Osla. <SourceLink id={garner}>(Garner a kol. 2021, soubor ar6-regional-confidence)</SourceLink> <SourceLink id={perrette}>(Perrette a Mengel 2025, oddíl Results)</SourceLink>
         </p>
 
+        <p>
+          Co vyšší hladina znamená pro pobřežní města při vysokém přílivu, sleduje mezi důsledky článek{" "}
+          <Link className="text-link" href="/dusledky/priliv-v-pobreznich-ulicich/">Příliv v pobřežních ulicích</Link>. Tento článek zůstává u výšky hladiny.
+        </p>
+
         <h2 id="srovnani-s-merenim">Dosavadní projekce se s měřením shodly, nejstarší ale podcenila úbytek ledu</h2>
         <p>
           Projekce hladiny se počítají už přes třicet let, takže první z nich lze porovnat se skutečností.

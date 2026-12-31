@@ -449,6 +449,12 @@ export function HeatwaveDurationProjectionArticle() {
           Ukazují ale, jak dlouhé vlny Česko už zažilo. Vznik českých měření popisuje oddíl <Link className="text-link" href={`${observation}/#vedra-v-cesku`}>o vedrech v Česku</Link>. <SourceLink id={chmi}>(ČHMÚ 2026)</SourceLink>
         </p>
 
+        <p>
+          Jak se vedra projevují v počtu zemřelých a v návštěvách pohotovostí, sledují mezi důsledky články{" "}
+          <Link className="text-link" href="/dusledky/umrti-v-horkych-dnech/">Úmrtí v horkých dnech</Link> a{" "}
+          <Link className="text-link" href="/dusledky/vedra-a-zdravi/">Vedra a návštěvy pohotovostí</Link>. Tento článek zůstává u délky vln veder.
+        </p>
+
         <h2 id="srovnani-s-merenim">Jak výpočty odpovídají měření</h2>
         <p>
           Výpočty lze zkoušet dvěma způsoby. Prvním je porovnat stav, který modely počítají pro minulost, se stavem

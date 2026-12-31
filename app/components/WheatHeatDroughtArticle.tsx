@@ -729,7 +729,11 @@ export function WheatHeatDroughtArticle() {
           obou sad proto nezaměňujeme. Horní část grafu ukazuje nebezpečí sucha na všech pšeničných polích
           světa, dolní část průměrný výnos v Evropské unii.{" "}
           <SourceLink id={trnka}>(Trnka a kol. 2019)</SourceLink>{" "}
-          <SourceLink id={webber}>(Webberová a kol. 2018)</SourceLink>
+          <SourceLink id={webber}>(Webberová a kol. 2018)</SourceLink>{" "}
+          Kde má půda vysychat častěji, rozebírá projekce{" "}
+          <Link href="/projekce/sucho-a-pudni-vlhkost/">Kde bude s oteplováním častěji vysychat půda?</Link>{" "}
+          Četnost mimořádně horkých dnů počítá projekce{" "}
+          <Link href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</Link>
         </p>
         <WheatFigure id="vyhled-sucho-vynos" file="vyhled" height={560}
           alt="Podíl světových polí pšenice zasažených během tří let velmi vážným nedostatkem vody: 1961 až 1990 11,8 ± 4,4 %, 2011 až 2040 při nízkých emisích 26,8 ± 10,6 % a při velmi vysokých 28,5 ± 11,7 %, na konci století při středních emisích 44,5 ± 12,3 % a při velmi vysokých 62,3 ± 13,7 %. Průměrný výnos ozimé pšenice v Evropské unii 2040 až 2069: +4 % s účinkem oxidu uhličitého na růst, −9 % bez něj.">

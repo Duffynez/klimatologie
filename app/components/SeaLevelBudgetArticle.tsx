@@ -293,6 +293,8 @@ export function SeaLevelBudgetArticle() {
       </p>
     </div>
 
+    <p>Další vzestup při různých emisích počítá projekce <Link href="/projekce/vzestup-hladiny/">O kolik může hladina moře stoupnout do roku 2150?</Link> Co vyšší hladina znamená pro pobřežní města při vysokém přílivu, sleduje článek <Link href="/dusledky/priliv-v-pobreznich-ulicich/">Příliv v pobřežních ulicích</Link>.</p>
+
     <h2 id="prameny">Prameny a veřejné podklady</h2>
     <div className="article-sources">
       <section><h3>Vlastnosti vody a vývoj otázky</h3><ul>

@@ -400,6 +400,7 @@ export function CarbonDioxideOriginArticle() {
 
         <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
           <p>Co přibývající CO₂ dělá se zářením, vysvětluje článek <Link href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/">Proč další CO₂ mění tepelné záření Země?</Link></p>
+          <p>Kolik z vypuštěného CO₂ zůstane ve vzduchu při různých emisích, rozebírá projekce <Link href="/projekce/podil-co2-v-atmosfere/">Jaká část vypuštěného CO₂ zůstane v atmosféře?</Link></p>
         </aside>
 
         <h2 id="prameny">Prameny a veřejná data</h2>

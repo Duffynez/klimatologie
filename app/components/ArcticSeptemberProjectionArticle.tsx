@@ -424,6 +424,11 @@ export function ArcticSeptemberProjectionArticle() {
           vyšším. <SourceLink id={heuze}>(Heuzé a Jahn 2024, oddíly Results a Discussion)</SourceLink>
         </p>
 
+        <p>
+          Co delší období bez ledu znamená pro lední medvědy a další živočichy, sleduje mezi důsledky článek{" "}
+          <Link className="text-link" href="/dusledky/zvirata-bez-morskeho-ledu/">Lední medvědi a další zvířata bez mořského ledu</Link>. Tento článek zůstává u samotného ledu.
+        </p>
+
         <h2 id="cesko">Pro Česko jsme projekci dopadů nenašli a vliv na zimní proudění vychází slabý</h2>
         <p>
           Mořský led je veličina Arktidy a pro české území z ní žádná místní hodnota neplyne. Projekci, která by

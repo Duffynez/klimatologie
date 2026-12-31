@@ -235,7 +235,9 @@ export function HeatingCoolingArticle() {
           −0,4&nbsp;°C. Průměr let 1991 až 2020 je 0,4&nbsp;°C. Druhý nejteplejší únor od roku 1961 připadl na
           rok 2020 a byl skoro o dva stupně chladnější než ten rekordní.{" "}
           <SourceLink id={stations}>(ČHMÚ, denní teploty)</SourceLink>{" "}
-          <SourceLink id={ownData}>(vlastní výpočet)</SourceLink>
+          <SourceLink id={ownData}>(vlastní výpočet)</SourceLink>{" "}
+          Jak stanice teplotu vzduchu měří, popisuje{" "}
+          <Link href="/pozorovani/gmst/#mereni-vzduchu">článek o globální teplotě</Link>.
         </p>
         <p>
           Následující graf ukazuje, kolik plynu se v obou únorech spotřebovalo. Třetí, čárkovaný sloupec

@@ -368,7 +368,9 @@ export function PermafrostBuildingsArticle() {
           každé léto rozmrzá. Stačí pár teplejších let nebo odstranění rostlin a tání na led dosáhne. V příkopu se
           pak drží voda a v zimě sníh a obojí půdu ohřívá dál. Podrobněji tento sled popisuje článek{" "}
           <Link className="text-link" href="/mechanismy/prenos-tepla-do-pudy-a-tani-permafrostu/#jak-mechanismus-funguje">jak teplo proniká do zmrzlé půdy</Link>.{" "}
-          <SourceLink id={jones}>(Jones a kol. 2025)</SourceLink>
+          <SourceLink id={jones}>(Jones a kol. 2025)</SourceLink>{" "}
+          Měření teploty půdy pod sněhovými závějemi popisuje{" "}
+          <Link className="text-link" href="/pozorovani/snehova-pokryvka-a-permafrost/#snih-a-teplota-pudy">článek o sněhu a permafrostu</Link>.
         </p>
         <p>
           Že samotný sníh dokáže půdu rozmrazit, potvrdilo měření na jiném místě. U města Barrow, dnešního

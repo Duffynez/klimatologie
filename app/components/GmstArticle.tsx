@@ -395,13 +395,15 @@ export function GmstArticle() {
         </p>
 
         <figure className="article-figure">
-          <video className="article-figure__media" controls muted playsInline preload="metadata">
+          <video className="article-figure__media" controls muted playsInline preload="metadata"
+            poster="/media/gmst/gistemp-five-year-anomaly-1880-1884-poster.jpg"
+            aria-label="Animace map teplotních rozdílů GISTEMP v4 od let 1880–1884 do let 2021–2025, bez zvuku">
             <source src="/media/gmst/gistemp-five-year-anomaly-1880-2025.mp4" type="video/mp4" />
             Váš prohlížeč neumí přehrát vložené video.
           </video>
           <figcaption>
             Pětileté průměry místních teplotních rozdílů GISTEMP v4 od let 1880–1884 do let 2021–2025,
-            referenční období 1951–1980. Animace: NASA Goddard Institute for Space Studies, nezměněný materiál
+            referenční období 1951–1980. Animace bez zvuku: NASA Goddard Institute for Space Studies, nezměněný materiál
             NASA.{" "}
             <SourceLink id="WEB_NASA_Data_GISS_Surface_Temperature_Animations_34f35b4b">
               Původní animace a popis
@@ -544,6 +546,8 @@ export function GmstArticle() {
           <p>Vznik oceánských výkyvů, které se promítají i do atmosféry, vysvětluje mechanismus <Link href="/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/">El Niño a La Niña</Link>.</p>
           <p>Proč přebytek energie vede k ohřívání Země a jak oteplení ovlivňuje její další vyzařování, vysvětluje článek <Link href="/mechanismy/energeticka-bilance-zeme/#nerovnovaha-a-teplota">Proč v klimatickém systému přibývá energie</Link>.</p>
           <p>Proč se rychlost oteplování u povrchu mění, rozebírá <Link href="/mechanismy/energeticka-bilance-zeme/#prirozena-hypoteza">příběh přirozeného kolísání</Link>, včetně pokusu s teplotou rovníkového Pacifiku.</p>
+          <p>Další oteplení při různých emisích počítá projekce <Link href="/projekce/globalni-otepleni/">O kolik se může Země oteplit do poloviny a konce století?</Link> Evropě se věnuje projekce <Link href="/projekce/otepleni-evropy/">O kolik se může do konce století oteplit Evropa?</Link></p>
+          <p>Jak venkovní teplota určuje spotřebu energie v domácnostech, sleduje článek <Link href="/dusledky/vytapeni-a-chlazeni-domu/">Vytápění a chlazení domů</Link>.</p>
         </aside>
 
         <h2>Prameny, data a licence</h2>

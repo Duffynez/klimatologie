@@ -818,6 +818,9 @@ export function SnowPermafrostArticle() {
           Samostatné vysvětlení propojuje měřenou pokrývku, odraz světla a následný ohřev.
         </p>
 
+        <p>Výhled sněhové pokrývky počítá projekce <Link href="/projekce/snih-v-ceskych-horach/">O kolik se může zkrátit sněhová sezona v horách?</Link> Řekám, které sníh zásobuje, se věnuje projekce <Link href="/projekce/letni-prutok/">Jak se do konce století změní letní průtok řek napájených sněhem?</Link> Množství uhlíku z rozmrzající půdy odhaduje projekce <Link href="/projekce/permafrost-a-uhlik/">Kolik uhlíku se může uvolnit z rozmrzajícího permafrostu?</Link></p>
+        <p>Co menší zásoba sněhu znamená pro řeky v létě, sleduje článek <Link href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</Link>. Jak rozmrzání půdy poškozuje domy, silnice a potrubí, ukazuje článek <Link href="/dusledky/permafrost-a-stavby/">Stavby na rozmrzající půdě</Link>.</p>
+
         <h2>Prameny a data</h2>
         <div className="article-source-groups">
           <section>

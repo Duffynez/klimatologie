@@ -502,6 +502,11 @@ export function EuropeWarmingProjectionArticle() {
           měřením. <SourceLink id={atlas}>(Atlas IPCC, vlastní výpočet)</SourceLink>
         </p>
 
+        <p>
+          Jak teplota určuje spotřebu energie na vytápění a chlazení, sleduje mezi důsledky článek{" "}
+          <Link className="text-link" href="/dusledky/vytapeni-a-chlazeni-domu/">Vytápění a chlazení domů</Link>. Tento článek zůstává u samotné teploty.
+        </p>
+
         <h2 id="srovnani-s-merenim">Globální modely tempo Evropy vystihují, regionální zaostávají</h2>
         <p>
           Spolehlivost modelů lze zkoušet na letech 1980–2024. Pro každý výpočet jsme určili průměrné tempo oteplování

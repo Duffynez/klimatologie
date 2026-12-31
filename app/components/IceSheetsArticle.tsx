@@ -612,6 +612,8 @@ export function IceSheetsArticle() {
           vysvětluje článek <Link href="/mechanismy/hmotnostni-bilance-a-dynamika-ledovych-prikrovu/">Proč Grónsko a Antarktida ztrácejí led?</Link>
         </p>
 
+        <p>Příspěvek obou příkrovů k budoucí hladině moře počítá projekce <Link href="/projekce/ledove-prikrovy/">O kolik zvednou Grónsko a Antarktida hladinu moře do roku 2100?</Link></p>
+
         <h2>Prameny a data</h2>
         <div className="article-source-groups">
           <section>

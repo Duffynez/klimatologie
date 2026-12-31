@@ -6,11 +6,13 @@ import { SourceLink } from "../components/SourceLink";
 import { consequenceAreas, legacyTopicIds, type ConsequenceTopic } from "../data/consequences";
 import { LocalFragmentNavigation } from "./LocalFragmentNavigation";
 import styles from "./page.module.css";
+import { pageMetadata } from "../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Důsledky změny klimatu",
   description: "Vedra a zdraví, voda v české krajině, úroda a živá příroda. Souvislosti s měřením klimatu a příklady z výzkumu.",
-};
+  path: "/dusledky/",
+});
 
 function TopicDetail({ topic }: { topic: ConsequenceTopic }) {
   const { study } = topic;

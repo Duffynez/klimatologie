@@ -1,0 +1,166 @@
+.intro {
+  max-width: 760px;
+  margin: 40px 0 22px;
+  color: var(--ink);
+  font-size: 1.08rem;
+}
+
+.overview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 34px;
+}
+
+.overview a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 15px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--sea);
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.overview a:hover,
+.overview a:focus-visible {
+  border-color: var(--sea);
+  color: var(--sea-dark);
+}
+
+.paths {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 20px;
+}
+
+.path {
+  padding: 28px 28px 30px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--white);
+  scroll-margin-top: 112px;
+}
+
+.path h2 {
+  margin: 0 0 10px;
+  font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+  line-height: 1.15;
+}
+
+.pathIntro {
+  margin: 0 0 24px;
+  color: var(--ink);
+  font-size: 0.98rem;
+}
+
+.steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+/* Číslo kroku v kroužku a svislá čára, která kroky spojuje do jedné cesty. */
+.step {
+  position: relative;
+  padding: 0 0 22px 48px;
+  counter-increment: step;
+}
+
+.step:last-child {
+  padding-bottom: 0;
+}
+
+.step::before {
+  content: counter(step);
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--sea);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--sea);
+  font-size: 0.85rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.step::after {
+  content: "";
+  position: absolute;
+  top: 30px;
+  bottom: 0;
+  left: 14.5px;
+  width: 1px;
+  background: var(--line);
+}
+
+.step:last-child::after {
+  display: none;
+}
+
+.section {
+  margin: 0 0 3px;
+  padding-top: 5px;
+  color: var(--sea);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.step h3 {
+  margin: 0 0 5px;
+  font-size: 1.18rem;
+  line-height: 1.25;
+}
+
+.step h3 a {
+  color: var(--sea);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.step h3 a:hover,
+.step h3 a:focus-visible {
+  color: var(--coral);
+}
+
+.about {
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.94rem;
+}
+
+@media (max-width: 960px) {
+  .paths {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .intro {
+    margin-top: 30px;
+    font-size: 1rem;
+  }
+
+  .path {
+    padding: 22px 18px 24px;
+  }
+
+  .step {
+    padding-left: 42px;
+  }
+}

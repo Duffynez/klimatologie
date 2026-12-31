@@ -643,6 +643,7 @@ export function OceanAcidificationArticle() {
         <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
           <p>Laboratorní a oceánské zkoušky příčin rozebírá článek <Link href="/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie/">Proč klesá pH povrchového oceánu?</Link></p>
           <p>Jak změna zásoby a výměna přes hladinu pomáhají rozlišit zdroje atmosférického uhlíku, vysvětluje článek <Link href="/mechanismy/puvod-rustu-atmosferickeho-co2/#ocean">Proč v atmosféře přibývá CO₂?</Link></p>
+          <p>Další vývoj pH při různých emisích počítá projekce <Link href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</Link> Jak nižší pH působí na živočichy se schránkami, sleduje článek <Link href="/dusledky/okyselovani-more-a-schranky/">Okyselování moře a život se schránkami</Link>.</p>
         </aside>
 
         <h2>Prameny, data a licence</h2>

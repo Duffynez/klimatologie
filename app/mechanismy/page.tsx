@@ -3,11 +3,13 @@ import Link from "next/link";
 import { PageLead } from "../components/PageLead";
 import { QuestionTile } from "../components/QuestionTile";
 import { climateMechanisms } from "../data/mechanisms";
+import { pageMetadata } from "../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Mechanismy klimatu",
   description: "Přehled fyzikálních, chemických a biologických mechanismů a důkazů, které mezi vysvětleními rozlišují.",
-};
+  path: "/mechanismy/",
+});
 
 const questionGroups = [
   {

@@ -82,6 +82,14 @@ Tento příkaz nejprve znovu vytvoří produkční build (`pnpm build`) a potom 
 - každý vnitřní odkaz a každá kotva ve všech stránkách vede na existující stránku, soubor a `id`, včetně odkazů `/zdroje#ID`;
 - `public/sitemap.xml` odpovídá sestaveným stránkám. Každá adresa ze sitemapy existuje a každá sestavená stránka v sitemapě je. Záměrné výjimky, například přesměrování `/dusledky/povoden-v-krnove/` a chybová stránka, vyjmenovává seznam `pagesOutsideSitemap` na začátku souboru.
 
+`tests/accessibility.test.mjs` kontroluje odkaz „Přeskočit na obsah“ a jeho cíl, pravidlo pro omezený pohyb, kontrast barev `--coral`, `--source-book` a `--source-politics`, název značky v hlavičce, filtry Historie bez odlišného `aria-label` a jedinečné názvy oblastí `region` v článcích Mechanismů.
+
+`tests/start-here.test.mjs` kontroluje stránku `/zacnete-tady/`: počet cest a kroků, že každý krok vede na hotový článek se stejným názvem, že cesty pokrývají všech pět odborných sekcí a že na stránku vede odkaz z úvodní stránky a z patičky.
+
+`tests/site-search.test.mjs` kontroluje hledání přes celý web: čisté funkce hledání (diakritika, tvary slov, pořadí výsledků), shodu `app/data/searchHeadings.json` s nadpisy v článcích, existenci všech adres a kotev z indexu v sestavení, stránku `/hledat/` a odkaz „Hledat“ v hlavičce. Když test hlásí zastaralý soubor nadpisů, spusťte `node scripts/build-search-index.mjs` a změněný JSON přidejte do commitu. Skript nepotřebuje sestavený web a běží pod sekundu.
+
+`tests/chain-links.test.mjs` kontroluje odkazy v řetězci sekcí. Počítá jen odkazy uvnitř `<main>` článku. Hlídá, že na každou projekci a každý důsledek vede odkaz z textu jiného článku a že počet pozorování a mechanismů s odkazem do Projekcí, projekcí s odkazem do Důsledků a důsledků s odkazem do Projekcí neklesne pod dosažený stav zapsaný v testu.
+
 Testy nejsou náhradou odborné kontroly. Mohou potvrdit přítomnost citace, ale ne to, že studie skutečně podporuje větu.
 
 ## 4. Doporučené pořadí před commitem
@@ -94,6 +102,8 @@ pnpm test
 ```
 
 `pnpm test` už build obsahuje. Samostatný `pnpm build` má smysl při diagnostice nebo když potřebujete pouze export.
+
+Po přidání článku nebo po změně nadpisů oddílů spusťte před těmito kontrolami `node scripts/build-search-index.mjs`, který obnoví `app/data/searchHeadings.json` pro stránku `/hledat/`.
 
 Stejné čtyři kontroly spouští i workflow na GitHubu u každého pull requestu a před každým nasazením (oddíl 7). Místní spuštění chybu odhalí dřív, než nasazení zastaví.
 

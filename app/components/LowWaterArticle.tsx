@@ -384,10 +384,14 @@ export function LowWaterArticle() {
           vracejí víc vody do ovzduší. V Německu se letní nejnižší průtoky v letech 1970 až 2019 průkazně
           zmenšily ve 31&nbsp;% z 363 zkoumaných povodí. V sušší východní části země připadala na rostoucí výpar
           asi třetina jejich dlouhodobého vývoje.{" "}
-          <SourceLink id="DOI_10_5194_hess_29_4473_2025">(Bruno a kol. 2025)</SourceLink>
+          <SourceLink id="DOI_10_5194_hess_29_4473_2025">(Bruno a kol. 2025)</SourceLink>{" "}
+          Proč může za rok spadnout méně vody, i když jednotlivé lijáky sílí, vysvětluje{" "}
+          <Link href="/mechanismy/termodynamika-a-dynamika-srazek/#oblasti-a-obdobi">článek o mechanismech srážek</Link>.
         </p>
         <p>
-          Druhou složkou je sníh. Zima s malou zásobou sněhu pošle do řek méně vody hlavně na jaře. Jak silně
+          Druhou složkou je sníh. Zima s malou zásobou sněhu pošle do řek méně vody hlavně na jaře. Jak se zásoba
+          vody ve sněhu v povodích odhaduje, popisuje{" "}
+          <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#zasoba-v-povodich">článek o sněhové pokrývce</Link>. Jak silně
           to české horské řeky pocítí ještě v létě, zkoumá článek{" "}
           <Link href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</Link>. Podzemní vodě se věnuje článek{" "}
           <Link href="/dusledky/sucho-a-voda-ve-studnich/">Sucho a voda ve studních</Link>.

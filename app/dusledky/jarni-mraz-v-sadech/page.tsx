@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { PageLead } from "../../components/PageLead";
 import { SpringFrostHarvestArticle } from "../../components/SpringFrostHarvestArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
+import { pageMetadata } from "../../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Jarní mráz a úroda",
   description: "Po mrazech v dubnu 2024 sklidily české sady 35 % obvyklého množství ovoce. Kdy mráz úrodu zničí, které plodiny jej snesou, co pomáhá, jak se mrazy po rozkvětu vyvíjejí od roku 1961 a jaký je podíl oteplování a výhled.",
-};
+  path: "/dusledky/jarni-mraz-v-sadech/",
+  type: "article",
+});
 
 export default function SpringFrostHarvestPage() {
   return (

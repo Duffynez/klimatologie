@@ -35,7 +35,7 @@ const hypotheses: readonly MechanismHypothesis[] = [
 type TestPanel = { title: string; prediction: string; test: string; result: string };
 function Graphic({ name, alt, tests, children }: { name: string; alt: string; tests: TestPanel[]; children: ReactNode }) {
   return <figure className={`article-figure ${styles.explanatoryFigure}`}>
-    <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Schéma sněhové pokrývky, na úzké obrazovce posuvné do stran">
+    <div className={styles.figureScroll} tabIndex={0} role="group" aria-label="Schéma sněhové pokrývky, na úzké obrazovce posuvné do stran">
       <a href={`${media}/${name}.svg`} aria-label="Otevřít schéma v plné velikosti">
         <Image className="article-figure__media" src={`${media}/${name}.svg`} width={1100} height={660} alt={alt} unoptimized />
       </a>
@@ -281,6 +281,8 @@ export function SnowCoverMechanismsArticle() {
         Záleží také na tom, kdy tání začne. V Arktidě tak může být už v červnu velká část krajiny bez sněhu i po zimě s nadprůměrnou zásobou.
       </p>
     </div>
+
+    <p>Výhled sněhové pokrývky počítá projekce <Link href="/projekce/snih-v-ceskych-horach/">O kolik se může zkrátit sněhová sezona v horách?</Link> Řekám, které sníh zásobuje, se věnuje projekce <Link href="/projekce/letni-prutok/">Jak se do konce století změní letní průtok řek napájených sněhem?</Link> Co menší zásoba sněhu znamená pro řeky v létě, sleduje článek <Link href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</Link>.</p>
 
     <h2 id="prameny">Prameny a data</h2>
     <div className="article-source-groups">

@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { PageLead } from "../../components/PageLead";
 import { SeaIceAnimalsArticle } from "../../components/SeaIceAnimalsArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
+import { pageMetadata } from "../../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Lední medvědi a další zvířata bez mořského ledu",
   description: "Jak úbytek mořského ledu zasahuje lední medvědy, tuleně, mrože a tučňáky. Vážení medvědů u Hudsonova zálivu, rozdíly mezi pěti arktickými oblastmi, ochrana mláďat, podíl člověka na ztrátě ledu a výhled.",
-};
+  path: "/dusledky/zvirata-bez-morskeho-ledu/",
+  type: "article",
+});
 
 export default function SeaIceAnimalsPage() {
   return (

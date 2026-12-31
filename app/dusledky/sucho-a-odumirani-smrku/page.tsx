@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { PageLead } from "../../components/PageLead";
 import { SpruceDroughtArticle } from "../../components/SpruceDroughtArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
+import { pageMetadata } from "../../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Sucho a odumírání smrků",
   description: "Odumírání smrků po suchých a teplých letech. Česká kůrovcová kalamita 2018–2021 v evidenci těžby, starší kalamity, pokusy se suchem, rozdíly mezi porosty, Evropa, smíšené lesy, podíl oteplování a výhled do konce století.",
-};
+  path: "/dusledky/sucho-a-odumirani-smrku/",
+  type: "article",
+});
 
 export default function SpruceDroughtPage() {
   return (

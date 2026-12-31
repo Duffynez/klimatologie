@@ -711,6 +711,8 @@ export function ArcticSeaIceArticle() {
           Navazující mechanismus zkoumá vztah odrazivosti, energetické bilance a dalšího tání.
         </p>
 
+        <p>Další úbytek zářijového ledu rozebírá projekce <Link href="/projekce/arkticke-zari/">Kdy může být Arktida v září poprvé téměř bez mořského ledu?</Link> Co úbytek ledu znamená pro lední medvědy a další živočichy, sleduje článek <Link href="/dusledky/zvirata-bez-morskeho-ledu/">Lední medvědi a další zvířata bez mořského ledu</Link>.</p>
+
         <h2>Prameny a data</h2>
         <p>
           Všechny zde použité odborné práce a metodické dokumenty mají veřejně dostupný plný text. U studií vede

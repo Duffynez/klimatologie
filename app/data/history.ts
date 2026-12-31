@@ -43,10 +43,10 @@ export type HistoryCategory = keyof typeof historyCategories;
 export type HistoryImportance = 1 | 2 | 3;
 
 export const historyImportances = {
-  1: { label: "Zásadní", description: "Rozhodující kroky v poznání, politice a veřejném vnímání klimatu", filterLabel: "1 · Zásadní milníky" },
-  2: { label: "Důležitý", description: "Důležité poznatky, postupy a další kroky ve společenské odezvě", filterLabel: "2 · Důležité milníky" },
-  3: { label: "Doplňující", description: "Vybraní předchůdci a podrobnější ověření", filterLabel: "3 · Doplňující milníky" },
-} as const satisfies Record<HistoryImportance, { label: string; description: string; filterLabel: string }>;
+  1: { label: "Zásadní", description: "Rozhodující kroky v poznání, politice a veřejném vnímání klimatu" },
+  2: { label: "Důležitý", description: "Důležité poznatky, postupy a další kroky ve společenské odezvě" },
+  3: { label: "Doplňující", description: "Vybraní předchůdci a podrobnější ověření" },
+} as const satisfies Record<HistoryImportance, { label: string; description: string }>;
 
 export type HistoryReference = { sourceId: string; locator?: string };
 export type HistoryParagraph = { text: string; references: HistoryReference[] };

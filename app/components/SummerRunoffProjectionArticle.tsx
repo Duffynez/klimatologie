@@ -414,6 +414,12 @@ export function SummerRunoffProjectionArticle() {
           <SourceLink id={marx}>(Marx a kol. 2018, oddíly 2.3 a 3.1, tabulka 2)</SourceLink>
         </p>
 
+        <p>
+          Co dosud naměřily stanice na českých horských řekách, popisuje mezi důsledky článek{" "}
+          <Link className="text-link" href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</Link>. Co nízký stav vody znamená pro lodní dopravu, sleduje článek{" "}
+          <Link className="text-link" href="/dusledky/nizka-voda-a-ricni-plavba/">Nízká voda a říční plavba</Link>.
+        </p>
+
         <h2 id="srovnani-s-merenim">Jak výpočty obstály proti měření</h2>
         <p>
           Ve Švýcarsku lze projekci postavit vedle dlouhého záznamu měření. Rolf Weingartner a Jan Schwanbeck

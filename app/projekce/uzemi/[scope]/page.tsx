@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { projectionScopes, type ProjectionScope } from "../../../data/projections";
 import { ProjectionDirectory } from "../../ProjectionDirectory";
+import { pageMetadata } from "../../../lib/pageMetadata";
 
 type ScopePageProps = { params: Promise<{ scope: string }> };
 
@@ -32,7 +33,7 @@ async function selectedScope({ params }: ScopePageProps) {
 
 export async function generateMetadata(props: ScopePageProps): Promise<Metadata> {
   const { slug } = await selectedScope(props);
-  return scopeMetadata[slug];
+  return pageMetadata({ ...scopeMetadata[slug], path: `/projekce/uzemi/${slug}/` });
 }
 
 export default async function ProjectionScopePage(props: ScopePageProps) {

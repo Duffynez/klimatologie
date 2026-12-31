@@ -490,6 +490,11 @@ export function HeaviestDayProjectionArticle() {
           <SourceLink id={zeder}>(Zeder a Fischer 2020, oddíly 2.1, 4.1 a 4.2)</SourceLink>
         </p>
 
+        <p>
+          Jak se z vydatného deště stává povodeň a škoda, sleduje mezi důsledky článek{" "}
+          <Link className="text-link" href="/dusledky/povodne/#cesta">Povodně a jejich následky</Link>. Tento článek zůstává u samotných srážek.
+        </p>
+
         <h2 id="srovnani-s-merenim">Jak výpočty obstály proti měření</h2>
         <p>
           Projekci lze zkoušet tak, že porovnáme rychlost změny v modelech s rychlostí, kterou zaznamenaly

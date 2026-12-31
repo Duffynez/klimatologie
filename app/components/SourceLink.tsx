@@ -1,7 +1,9 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { sourceById } from "../data/sources";
 
+// Citační odkaz je obyčejný odkaz, ne komponenta Link. Link by při zobrazení
+// i při kliknutí stahoval data celé knihovny zdrojů (zdroje.rsc, asi 400 kB
+// po kompresi). Viz docs/ARCHITECTURE.md, oddíl Přednačítání odkazů.
 export function SourceLink({ id, children }: { id: string; children: ReactNode }) {
   const source = sourceById(id);
 
@@ -10,12 +12,12 @@ export function SourceLink({ id, children }: { id: string; children: ReactNode }
   }
 
   return (
-    <Link
+    <a
       className={`article-reference article-reference--${source.category}`}
       href={`/zdroje#${source.id}`}
       title={`${source.author} (${source.yearLabel ?? source.year}): ${source.title}`}
     >
       {children}
-    </Link>
+    </a>
   );
 }

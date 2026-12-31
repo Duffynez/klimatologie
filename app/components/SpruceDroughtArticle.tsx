@@ -239,7 +239,9 @@ export function SpruceDroughtArticle() {
           414 mm, tedy asi 60&nbsp;% jednoho běžného roku. Každý z těchto pěti roků byl zároveň teplejší než
           průměr.{" "}
           <SourceLink id="WEB_CHMU_Sucho_2018">(ČHMÚ, sucho v roce 2018)</SourceLink>{" "}
-          <SourceLink id={ownData}>(roční hodnoty a součet)</SourceLink>
+          <SourceLink id={ownData}>(roční hodnoty a součet)</SourceLink>{" "}
+          Jak se z denních měření počítají roční úhrny, popisuje{" "}
+          <Link href="/pozorovani/srazky-a-privalove-srazky/#ukazatele">článek o srážkách</Link>.
         </p>
         <p>
           Sucho se projevilo i pod povrchem, odkud stromy vodu čerpají. V mělkých vrtech bylo v roce 2018

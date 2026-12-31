@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { PageLead } from "../../components/PageLead";
 import { SpringTimingArticle } from "../../components/SpringTimingArticle";
 import { LocalFragmentNavigation } from "../LocalFragmentNavigation";
+import { pageMetadata } from "../../lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Posun jara a souhra druhů",
   description: "Co se stane, když se jaro stromů, housenek, ptáků a květů posune různě. Česko v roce 2018, lužní les na Dyji od roku 1961, sýkory v Hoge Veluwe, srnčata a opylovači, co škodu zmenší, podíl oteplování a výhled do konce století.",
-};
+  path: "/dusledky/posun-jara-a-souhra-druhu/",
+  type: "article",
+});
 
 export default function SpringTimingPage() {
   return (

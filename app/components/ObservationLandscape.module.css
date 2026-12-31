@@ -77,9 +77,16 @@
 .metricTitle { display: block; font: 700 clamp(12px, 1.4cqi, 16px)/1.16 Georgia, serif; }
 .metricValue { display: block; margin: 2px 0; font: 500 clamp(16px, 2.2cqi, 26px)/1.12 Georgia, serif; letter-spacing: -.035em; }
 .metricPeriod { display: block; color: #567174; font-size: clamp(11px, 1.16cqi, 13px); line-height: 1.23; }
-.caption { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 7px; margin-top: 7px; color: var(--secondary); font-size: .79rem; }
-.scope { margin-left: auto; }
-.mobileMetric { display: none; }
+.caption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin-top: 9px; color: var(--secondary); font-size: .79rem; }
+.hint { order: 2; margin-left: auto; }
+.scope { order: 3; }
+.chosen { order: 1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; padding-left: 9px; border-left: 3px solid #b85c43; font-size: .9rem; }
+.chosenMetric { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
+.chosenMetric b { color: var(--text); }
+.chosenMetric strong { color: var(--text); font: 600 1.06rem/1.2 Georgia, serif; }
+.chosenMetric span { display: none; }
+.chosenLinks { display: flex; flex-wrap: wrap; gap: 4px 16px; font-weight: 700; }
+.announcement { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 .explorer { padding-top: clamp(20px, 2.5cqi, 32px); }
 .explorer, .detail { scroll-margin-top: 90px; }
@@ -122,12 +129,11 @@
   .pin { width: 17px; height: 17px; }
   .pin::before { width: 12px; height: 12px; }
   .pin[aria-pressed="true"]::before { width: 15px; height: 15px; }
-  .mobileMetric {
-    display: flex; flex: 1 0 100%; flex-wrap: wrap; align-items: baseline; gap: 2px 8px;
-    margin-top: 5px; padding-left: 8px; border-left: 2px solid var(--link);
-  }
-  .mobileMetric b { flex-basis: 100%; color: var(--text); }
-  .mobileMetric strong { color: var(--text); font: 600 1.06rem/1.2 Georgia, serif; }
+  .hint, .scope, .chosen { flex: 1 0 100%; margin-left: 0; }
+  .hint { order: 0; }
+  .chosen { gap: 2px 18px; }
+  .chosenMetric { flex-basis: 100%; }
+  .chosenMetric span { display: block; flex-basis: 100%; font-size: .79rem; }
 }
 @container (max-width: 600px) {
   .intro, .detail { grid-template-columns: 1fr; }
@@ -135,7 +141,6 @@
   .detail { gap: 13px; }
   .picker { max-width: none; justify-self: start; }
   .picker select { font-size: 1rem; }
-  .scope { flex-basis: 100%; margin-left: 0; }
   .groups { gap: 3px; }
   .groups button { padding: 4px 7px; }
   .topics { gap: 1px 12px; }
@@ -143,6 +148,7 @@
 }
 @media (pointer: coarse) {
   .groups button, .topics button, .picker select { min-height: 44px; }
+  .chosenLinks a { display: inline-flex; align-items: center; min-height: 44px; margin-block: -8px; }
   @container (max-width: 720px) {
     .stage { padding-block: 50px 52px; }
     .callout { min-height: 44px; }
