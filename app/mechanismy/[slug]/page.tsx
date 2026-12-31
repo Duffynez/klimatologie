@@ -89,7 +89,7 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
 
   if (slug === "vnitrni-promenlivost-atmosfery-a-oceanu") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="25. prosince 2026" />
+      <PageLead eyebrow={"Mechanismy / " + mechanism.category} title={mechanism.title} meta="31. prosince 2026" />
       <InternalVariabilityArticle />
       <Link className="text-link catalog-back-link" href="/mechanismy">&larr; Zpět na všechny mechanismy</Link>
     </div>;

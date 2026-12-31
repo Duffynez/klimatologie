@@ -8260,14 +8260,15 @@ test("ENSO connects six causal tests, open sources, observed data and reciprocal
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
   assert.match(html, /<h1>Jak vznikají výkyvy El Niño a La Niña\?<\/h1>/);
-  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
-  assert.equal((body.match(/<h4\b/g) ?? []).length, 6);
+  assert.match(html, /<p class="page-lead__meta">31\. prosince 2026<\/p>/);
+  // Šest nadpisů testů a nadpis interaktivní pomůcky.
+  assert.equal((body.match(/<h4\b/g) ?? []).length, 7);
   assert.equal((body.match(/<img\b/g) ?? []).length, 3);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
   const bibliography = body.slice(body.indexOf('<h2 id="prameny"'));
   const catalogue = await readFile(new URL("dist/client/zdroje/index.html", root), "utf8");
   const ids = new Set([...body.matchAll(/href="\/zdroje#([^"]+)"/g)].map(m => m[1]));
-  assert.equal(ids.size, 15);
+  assert.equal(ids.size, 17);
   for (const id of ids) {
     assert.ok(bibliography.includes('href="/zdroje#' + id + '"'), "Missing bibliography entry " + id);
     const card = catalogue.match(new RegExp('<article[^>]+id="' + id + '"[\\s\\S]*?</article>'))?.[0];
@@ -8276,7 +8277,7 @@ test("ENSO connects six causal tests, open sources, observed data and reciprocal
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) assert.match(card, /doi\.org/);
   }
-  for (const name of ["zpetna-vazba.png", "pamet-oceanu.png", "vetrne-impulzy.png", "prompts.json", "podklady.txt", "oni-1996-1999.csv", "oni-provenance.json", "oni-1996-1999.svg", "graf.py"]) {
+  for (const name of ["zpetna-vazba.png", "pamet-oceanu.png", "vetrne-impulzy.png", "prompts.json", "podklady.txt", "oni-1996-1999.csv", "oni-provenance.json", "oni-1996-1999.svg", "graf.py", "wwv-nino3-1980-2026.csv", "korelace-s-posunem.mjs", "priprava-dat-pomucky.py"]) {
     const original = await readFile(new URL("public/media/enso-mechanismus/" + name, root));
     assert.deepEqual(original, await readFile(new URL("dist/client/media/enso-mechanismus/" + name, root)));
     if (name.endsWith(".png")) {
