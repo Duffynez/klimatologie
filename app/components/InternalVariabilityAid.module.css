@@ -1,14 +1,15 @@
-/* Graf pomůcky má dvě sazby: širokou a úzkou pro telefon, aby popisky zůstaly čitelné. */
-.narrow {
+/* Graf pomůcky má dvě sazby: širokou a úzkou pro telefon, aby popisky zůstaly čitelné.
+   Selektor s názvem prvku má přednost před společnou třídou grafu bez ohledu na pořadí stylů. */
+svg.narrow {
   display: none;
 }
 
 @media (max-width: 640px) {
-  .wide {
+  svg.wide {
     display: none;
   }
 
-  .narrow {
+  svg.narrow {
     display: block;
   }
 }

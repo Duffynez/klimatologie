@@ -1,5 +1,5 @@
 /* Doplňky k InteractiveAid.module.css pro pomůcku „Přidejte CO₂ nad vzorek vody“. */
-.chartNarrow {
+svg.chartNarrow {
   display: none;
 }
 
@@ -35,11 +35,11 @@
 }
 
 @media (max-width: 640px) {
-  .chartWide {
+  svg.chartWide {
     display: none;
   }
 
-  .chartNarrow {
+  svg.chartNarrow {
     display: block;
   }
 
