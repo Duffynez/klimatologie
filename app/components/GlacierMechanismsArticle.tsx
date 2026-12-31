@@ -2,8 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Equation, InlineMath } from "./Equation";
+import { GlacierLagAid } from "./GlacierLagAid";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
+import { InteractiveAid } from "./InteractiveAid";
 import { SourceLink } from "./SourceLink";
 import styles from "./GlacierMechanismsArticle.module.css";
 
@@ -212,6 +214,37 @@ export function GlacierMechanismsArticle() {
         {" "}Pelto a Hedlund ho porovnali se záznamy z Kaskád. U dvou ze tří skupin dával příliš krátké doby. Posuny čel lze dohledat v tabulce 3, roky jejich obratu v tabulce 2.
         <SourceLink id="DOI_10_3189_172756501781832098"> (Pelto a Hedlund 2001)</SourceLink>
       </p>
+      <p>
+        Jóhannessonův odhad je podíl dvou čísel. Tloušťku ledovce vydělíme vrstvou ledu, která u čela za rok ubude.
+        U ledovce Easton uvádějí Pelto a Hedlund tloušťku 75 metrů a roční ztrátu 6,5 metru. Podíl dává necelých 12 let, kdežto z pozorování čel vyšlo pro ledovce jeho typu 20 až 30 let.
+        <SourceLink id="DOI_10_3189_172756501781832098"> (Pelto a Hedlund 2001, tabulka 4)</SourceLink>
+        {" "}Už autoři odhadu jej označili za dolní mez.
+        <SourceLink id="DOI_10_3189_s002214300000928x"> (Jóhannesson a kol. 1989, oddíl VI)</SourceLink>
+        {" "}Gerard Roe a Marcia Bakerová později na podrobném výpočtu proudění ledu ukázali, proč čelo potřebuje víc času.
+        Po změně podnebí se nejdřív změní tloušťka ledu ve vyšších částech ledovce, potom přítok ledu k čelu a teprve nakonec délka ledovce.
+        Jejich zjednodušený třístupňový model proto dává čelu pomalý začátek. Za dobu rovnou Jóhannessonovu odhadu urazí čelo jen asi čtvrtinu změny a dvě třetiny má za sebou až za dobu skoro dvakrát delší.
+        <SourceLink id="DOI_10_3189_2014jog14j016"> (Roe a Bakerová 2014, oddíly 2 a 3)</SourceLink>
+      </p>
+      <p>
+        V pomůcce pod tímto odstavcem můžete oba výpočty porovnat s pozorováním z Kaskád. Podnebí se v ní v roce 0 jednou změní a potom zůstává stejné.
+        Zkuste zvětšit tloušťku ledovce nebo zmenšit roční ztrátu u čela. Křivka se zploští a čelo dobíhá změnu podnebí ještě desítky let poté, co se podnebí ustálilo.
+        Dnešní poloha čela tak podle modelu odpovídá podmínkám uplynulých desetiletí.
+        U ledovců Easton a Columbia spadá třístupňový výpočet do rozpětí odhadnutého z pozorování. U ledovce South Cascade dává i on mnohem kratší dobu.
+        Pelto a Hedlund uvádějí, že se ledovce této skupiny ještě po sto letech přizpůsobovaly oteplení po malé době ledové, které novější oteplování dál zesilovalo. Jediná změna podnebí takový vývoj nevystihuje.
+      </p>
+      <InteractiveAid id="pomucka-zpozdene-celo" title="Za jak dlouho čelo dožene změnu podnebí?" kind="model"
+        instructions="Tlačítky načtěte jeden ze tří ledovců. Posuvníky pak změňte tloušťku ledovce a roční ztrátu ledu u čela. Sledujte, kde plná křivka protne čáru 63 % a zda tento bod padne do žlutého pruhu změřené doby."
+        caption={<>
+          Výpočet odezvy čela na jednu trvalou změnu podnebí. Dobu přizpůsobení počítáme podle <SourceLink id="DOI_10_3189_s002214300000928x">Jóhannessona a kol. (1989, rovnice 1b)</SourceLink> jako tloušťku ledovce dělenou roční ztrátou ledu u čela.
+          Plná křivka je řešení třístupňového modelu <SourceLink id="DOI_10_3189_2014jog14j016">Roe a Bakerové (2014, rovnice 14–16)</SourceLink> pro skokovou změnu. Přerušovaná křivka je prosté exponenciální přibližování se stejnou dobou.
+          Tloušťky a roční ztráty tří ledovců pocházejí z tabulky 4 <SourceLink id="DOI_10_3189_172756501781832098">Pelta a Hedlunda (2001)</SourceLink>. Tloušťku ledovce Columbia autoři neměřili a předpokládali 100 metrů.
+          Žlutá pole vyznačují jejich pozorování: první obrat čela u 21 ledovců a dobu přizpůsobení odhadnutou pro tři typy ledovců, kterou autoři vztahují přibližně ke dvěma třetinám změny. U typu 3 jde o dolní mez.
+          Model nepočítá velikost ústupu, svislá osa proto udává podíl konečné změny. Zanedbává tvar údolí, vliv klesajícího povrchu na tání a to, že se skutečné podnebí mění postupně a kolísá. Doby zaokrouhlujeme na celé roky a nad 100 let na desítky.
+          {" "}<a href={`${media}/zpozdene-celo.csv`}>Tabulka hodnot</a> a <a href={`${media}/zpozdene-celo.mjs`}>spustitelný výpočet s rovnicemi</a>, <a href={`${media}/podklady.txt`}>popis podkladů</a>.
+          Vlastní zpracování Klimatologie.eu připravené s pomocí AI, CC BY 4.0.
+        </>}>
+        <GlacierLagAid />
+      </InteractiveAid>
     </HypothesisStory>
 
     <h2 id="jak-mechanismus-funguje">Proč ledovec ztrácí hmotu a jeho čelo ustupuje</h2>
@@ -336,6 +369,7 @@ export function GlacierMechanismsArticle() {
       <li><SourceLink id="DOI_10_3189_s0022143000034067">Glen (1952)</SourceLink>: laboratorní měření pomalé deformace ledu.</li>
       <li><SourceLink id="DOI_10_3189_s002214300000928x">Jóhannesson a kol. (1989)</SourceLink>: teorie doby přizpůsobení ledovce.</li>
       <li><SourceLink id="DOI_10_3189_172756501781832098">Pelto a Hedlund (2001)</SourceLink>: mapy, fotografie a tabulky změn čel v severních Kaskádách.</li>
+      <li><SourceLink id="DOI_10_3189_2014jog14j016">Roe a Bakerová (2014)</SourceLink>: třístupňový model odezvy délky ledovce na změnu podnebí.</li>
       <li><SourceLink id="DOI_10_3189_s0022143000019237">Ambach a Eisner (1966)</SourceLink>: měření hustoty vrstev při přeměně sněhu v led na ledovci Kesselwandferner.</li>
       <li><SourceLink id="DOI_10_3189_172756403781816374">Motyka a kol. (2003)</SourceLink>: odhad tání pod hladinou u čela ledovce LeConte.</li>
       <li><SourceLink id="DOI_10_3189_172756506781828584">Nicholsonová a Benn (2006)</SourceLink>: výpočet a měření tání ledu pod vrstvou suti.</li>
@@ -344,6 +378,6 @@ export function GlacierMechanismsArticle() {
       <li><SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE (2025)</SourceLink> a <SourceLink id="DOI_10_5904_wgms_glambie_2024_07">veřejné podklady GlaMBIE</SourceLink>: globální úbytek z terénních a družicových pozorování.</li>
       <li><SourceLink id="DOI_10_5904_wgms_fog_2026_02_10">WGMS, Fluctuations of Glaciers (2026)</SourceLink>: veřejné roční a sezonní záznamy. Záznamy nejsou totožné se statisticky zpracovanými průměry tabulky Thiberta a kol.</li>
     </ul>
-    <p><a href={`${media}/sarennes-tabulka-1.csv`}>Číselné podklady tabulky</a>, <a href={`${media}/vypocty.mjs`}>početní příklady</a> a <a href={`${media}/grafika.mjs`}>zdrojový kód schémat</a> jsou dostupné přímo na webu.</p>
+    <p><a href={`${media}/sarennes-tabulka-1.csv`}>Číselné podklady tabulky</a>, <a href={`${media}/vypocty.mjs`}>početní příklady</a>, <a href={`${media}/zpozdene-celo.mjs`}>výpočet odezvy čela</a> a <a href={`${media}/grafika.mjs`}>zdrojový kód schémat</a> jsou dostupné přímo na webu.</p>
   </div></article>;
 }
