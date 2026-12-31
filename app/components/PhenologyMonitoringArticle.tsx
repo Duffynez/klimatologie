@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/phenology-monitoring/example.json";
@@ -172,7 +171,7 @@ export function PhenologyMonitoringArticle() {
           U stejného druhu a stejné fáze porovnáváme, zda nástup přichází dříve, nebo později.
           Záznamy z více míst pak ukážou, jak se načasování liší mezi oblastmi. Pro srovnání
           spojíme údaje se stejným významem fáze a zachováme informaci o zastoupených rostlinách,
-          místech a letech. Právě tuto cestu sleduje článek o <Link href="/pozorovani/fenologicke-posuny/#terenni-pozorovani">fenologických posunech</Link>.{" "}
+          místech a letech. Právě tuto cestu sleduje článek o <a href="/pozorovani/fenologicke-posuny/#terenni-pozorovani">fenologických posunech</a>.{" "}
           <SourceLink id="DOI_10_1111_gcb_15000">(Menzel a kol., metody)</SourceLink>
         </p>
         <p>
@@ -404,7 +403,7 @@ export function PhenologyMonitoringArticle() {
         </div>
         <p>
           Záznam určuje, kdy událost nastala. Příčiny jejího posunu vyžadují také pokusy s teplotou, světlem a dalšími podmínkami.
-          Jejich porovnání nabízí článek <Link href="/mechanismy/biologicke-mechanismy-fenologickych-zmen/">Proč se mění doba kvetení rostlin a tahu ptáků?</Link>
+          Jejich porovnání nabízí článek <a href="/mechanismy/biologicke-mechanismy-fenologickych-zmen/">Proč se mění doba kvetení rostlin a tahu ptáků?</a>
         </p>
       </div>
     </article>

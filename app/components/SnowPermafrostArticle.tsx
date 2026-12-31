@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 
 export function SnowPermafrostArticle() {
@@ -74,13 +73,13 @@ export function SnowPermafrostArticle() {
 
         <p>
           Odběr vzorku, výpočet množství vody a kontrolu výsledku podrobně vysvětluje metoda
-          <Link href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/#vyska-a-hustota"> měření výšky, hustoty a vodní hodnoty sněhu</Link>.
+          <a href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/#vyska-a-hustota"> měření výšky, hustoty a vodní hodnoty sněhu</a>.
           Obsahuje také výpočet ze čtyř skutečných odběrů v arktickém sněhovém profilu.
         </p>
 
         <p>
           Padající sníh lze zachytit také do
-          <Link href="/metody/srazkomery-a-disdrometry/#pouziti"> srážkoměru</Link>.
+          <a href="/metody/srazkomery-a-disdrometry/#pouziti"> srážkoměru</a>.
           Ten určí vodu přinesenou srážkami za daný interval.{" "}
           <SourceLink id="WEB_World_Meteorological_Organiz_Guide_to_Instruments_and_Methods_of_Observation_93c4c4a4">(WMO, 2024, svazek I, oddíl 6.1.1)</SourceLink>{" "}
           Vodní hodnota sněhové pokrývky naproti tomu udává vodu, která je ve sněhu na zemi uložená v okamžiku měření.{" "}
@@ -180,7 +179,7 @@ export function SnowPermafrostArticle() {
         <p>
           Viditelné a blízké infračervené snímky rozeznávají sníh podle toho, jak odráží různé vlnové délky světla.
           Princip měření a porovnání pásem podrobněji vysvětluje metoda{" "}
-          <Link href="/metody/opticke-a-multispektralni-snimkovani/#spektralni-indexy">optického a multispektrálního snímkování</Link>.
+          <a href="/metody/opticke-a-multispektralni-snimkovani/#spektralni-indexy">optického a multispektrálního snímkování</a>.
           Novější systém IMS dává analytikovi vedle několika družic také mikrovlnná data, hlášení stanic a předchozí
           mapu. Analytik vychází z mapy předchozího dne a označí buňky se sněhem a ledem. Ke kontrole má k dispozici
           pozemní údaje. Denní produkt
@@ -208,7 +207,7 @@ export function SnowPermafrostArticle() {
 
         <h3 id="vodni-hodnota">Vodní hodnota a hmotnost sněhu</h3>
         <p>
-          <Link href="/metody/pasivni-mikrovlnna-radiometrie/#snih">Pasivní mikrovlnný radiometr</Link>{" "}
+          <a href="/metody/pasivni-mikrovlnna-radiometrie/#snih">Pasivní mikrovlnný radiometr</a>{" "}
           měří přirozené záření povrchu na několika frekvencích. Sněhová zrna záření
           rozptylují a rozdíl mezi kanály souvisí s množstvím sněhu. GlobSnow v3 kombinuje kanály kolem 19 a 37 GHz
           se staniční výškou sněhu. Gigahertz vyjadřuje miliardu kmitů za sekundu. Model nejprve přizpůsobí velikost
@@ -244,7 +243,7 @@ export function SnowPermafrostArticle() {
           návštěvě. Po vrtání je třeba počkat, než se teplota okolní horniny vrátí k původnímu stavu. Zveřejněný údaj
           musí uvádět hloubku čidla, datum, kalibraci a odhad nejistoty. Čidlo obvykle měří elektrický odpor,
           který se převádí na teplotu pomocí kalibrace. Princip tohoto převodu
-          vysvětluje <Link href="/metody/odporova-termometrie-a-termistory/#termistory">měření termistory</Link>.
+          vysvětluje <a href="/metody/odporova-termometrie-a-termistory/#termistory">měření termistory</a>.
           Clow popisuje porovnání každého přístroje s referenčním
           platinovým teploměrem v řízené lázni i změnu převodního výpočtu po modernizaci laboratoře v 90. letech.
           U starších aljašských vrtů také upozorňuje, že zveřejněná teplota ještě obsahuje zbytkový vliv vrtání.{" "}
@@ -254,7 +253,7 @@ export function SnowPermafrostArticle() {
         <p id="rekonstrukce">
           Rozložení teplot po hloubce uchovává také stopu starších změn povrchu.
           Její měření a vyhodnocení vysvětluje metoda{" "}
-          <Link href="/metody/rekonstrukce-teploty-z-vrtu/#rekonstrukce">rekonstrukce teploty z vrtů</Link>.
+          <a href="/metody/rekonstrukce-teploty-z-vrtu/#rekonstrukce">rekonstrukce teploty z vrtů</a>.
           Taková rekonstrukce může doplnit historii před začátkem pravidelných měření.{" "}
           <SourceLink id="DOI_10_5194_essd_6_201_2014">(Clow 2014, klimatické využití vrtů)</SourceLink>
         </p>
@@ -266,7 +265,7 @@ export function SnowPermafrostArticle() {
           požadovali nejméně pět ročních průměrů, alespoň jeden z let 2007–2009 a jeden z let 2015–2016.
           Kratší záznamy někdy prodloužili vypočteným trendem o jeden až tři roky. Blízké vrty seskupili,
           zohlednili kvalitu záznamu a deset geografických oblastí vážili podle jejich plochy permafrostu.
-          Tento krok rozebírá metoda <Link href="/metody/prostorove-zpracovani-a-plosne-prumery/#permafrost">prostorového zpracování teplot permafrostu</Link>.{" "}
+          Tento krok rozebírá metoda <a href="/metody/prostorove-zpracovani-a-plosne-prumery/#permafrost">prostorového zpracování teplot permafrostu</a>.{" "}
           <SourceLink id="DOI_10_1038_s41467_018_08240_4">Biskaborn et al., 2019, metody</SourceLink>
         </p>
 
@@ -281,7 +280,7 @@ export function SnowPermafrostArticle() {
         <h3 id="aktivni-vrstva">Hloubka aktivní vrstvy</h3>
         <p>
           Postup terénního měření, porovnání přístrojů a opakovatelný výpočet z jednotlivých bodů
-          rozvádí metoda <Link href="/metody/mereni-hloubky-sezonniho-rozmrzani/#sonda">Měření hloubky sezónního rozmrzání</Link>.
+          rozvádí metoda <a href="/metody/mereni-hloubky-sezonniho-rozmrzani/#sonda">Měření hloubky sezónního rozmrzání</a>.
         </p>
         <p>
           Mechanická sonda se na konci období tání zatlačí svisle do půdy, dokud nenarazí na zmrzlé rozhraní. Odečtená
@@ -728,7 +727,7 @@ export function SnowPermafrostArticle() {
           V terénu přibývaly a zvětšovaly se tůně. <SourceLink id="DOI_10_1657_Hinkel_Hurd_2006">(Hinkel a Hurd 2006, obr. 6 a diskuse)</SourceLink>
         </p>
         <p>
-          <Link href="/mechanismy/prenos-tepla-do-pudy-a-tani-permafrostu/">Proč permafrost rozmrzá</Link> vysvětluje navazující článek:
+          <a href="/mechanismy/prenos-tepla-do-pudy-a-tani-permafrostu/">Proč permafrost rozmrzá</a> vysvětluje navazující článek:
           porovnává hluboké profily, opakované měření a sněhový pokus jako zkoušky různých cest přenosu tepla.
         </p>
 
@@ -810,16 +809,16 @@ export function SnowPermafrostArticle() {
         </div>
 
         <p>
-          <Link href="/mechanismy/vznik-a-zanik-snehove-pokryvky-na-sousi/">Proč se mění množství sněhu a délka sněhové sezóny?</Link>{" "}
+          <a href="/mechanismy/vznik-a-zanik-snehove-pokryvky-na-sousi/">Proč se mění množství sněhu a délka sněhové sezóny?</a>{" "}
           Navazující mechanismus porovnává změny srážek, skupenství a přísunu energie pomocí těchto měření.
         </p>
         <p>
-          <Link href="/mechanismy/odrazivost-snehu-a-ledu-jako-zpetna-vazba/">Jak úbytek sněhu a ledu mění příjem sluneční energie?</Link>{" "}
+          <a href="/mechanismy/odrazivost-snehu-a-ledu-jako-zpetna-vazba/">Jak úbytek sněhu a ledu mění příjem sluneční energie?</a>{" "}
           Samostatné vysvětlení propojuje měřenou pokrývku, odraz světla a následný ohřev.
         </p>
 
-        <p>Výhled sněhové pokrývky počítá projekce <Link href="/projekce/snih-v-ceskych-horach/">O kolik se může zkrátit sněhová sezona v horách?</Link> Řekám, které sníh zásobuje, se věnuje projekce <Link href="/projekce/letni-prutok/">Jak se do konce století změní letní průtok řek napájených sněhem?</Link> Množství uhlíku z rozmrzající půdy odhaduje projekce <Link href="/projekce/permafrost-a-uhlik/">Kolik uhlíku se může uvolnit z rozmrzajícího permafrostu?</Link></p>
-        <p>Co menší zásoba sněhu znamená pro řeky v létě, sleduje článek <Link href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</Link>. Jak rozmrzání půdy poškozuje domy, silnice a potrubí, ukazuje článek <Link href="/dusledky/permafrost-a-stavby/">Stavby na rozmrzající půdě</Link>.</p>
+        <p>Výhled sněhové pokrývky počítá projekce <a href="/projekce/snih-v-ceskych-horach/">O kolik se může zkrátit sněhová sezona v horách?</a> Řekám, které sníh zásobuje, se věnuje projekce <a href="/projekce/letni-prutok/">Jak se do konce století změní letní průtok řek napájených sněhem?</a> Množství uhlíku z rozmrzající půdy odhaduje projekce <a href="/projekce/permafrost-a-uhlik/">Kolik uhlíku se může uvolnit z rozmrzajícího permafrostu?</a></p>
+        <p>Co menší zásoba sněhu znamená pro řeky v létě, sleduje článek <a href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</a>. Jak rozmrzání půdy poškozuje domy, silnice a potrubí, ukazuje článek <a href="/dusledky/permafrost-a-stavby/">Stavby na rozmrzající půdě</a>.</p>
 
         <h2 id="prameny">Prameny a data</h2>
         <div className="article-source-groups">

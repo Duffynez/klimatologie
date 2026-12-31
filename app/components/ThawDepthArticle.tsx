@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/thaw-depth/example.json";
@@ -198,7 +197,7 @@ export function ThawDepthArticle() {
           <strong>přímková interpolace</strong>. WMO uvádí v okolí rozhraní rozestupy čidel
           přibližně 2–20 cm podle podmínek a požadované přesnosti. Bližší čidla zkracují úsek,
           pro který průběh teploty dopočítáváme. Samotný převod elektrického signálu čidla na teplotu
-          vysvětluje <Link href="/metody/odporova-termometrie-a-termistory/">odporová termometrie</Link>.{" "}
+          vysvětluje <a href="/metody/odporova-termometrie-a-termistory/">odporová termometrie</a>.{" "}
           <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíl 4.3.6)</SourceLink>
         </p>
 
@@ -222,9 +221,9 @@ export function ThawDepthArticle() {
           takto analyzovali záznamy CALM z let 2000–2024. Terénní měření poskytla hloubky
           a jejich místní proměnlivost. Autoři pak vybrali dostatečně dlouhé řady, vypočítali
           jejich trendy a porovnali je s klimatickými podmínkami. Spolu s teplotou půdy
-          a <Link href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/">měřením sněhu</Link>{" "}
+          a <a href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/">měřením sněhu</a>{" "}
           pomáhají tyto údaje zkoumat příčiny změn. Výsledky a širší souvislosti shrnuje pozorování{" "}
-          <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#aktivni-vrstva">Sněhová pokrývka a permafrost</Link>.
+          <a href="/pozorovani/snehova-pokryvka-a-permafrost/#aktivni-vrstva">Sněhová pokrývka a permafrost</a>.
         </p>
 
         <h2 id="nejistoty">Co ovlivňuje přesnost měření</h2>
@@ -414,7 +413,7 @@ export function ThawDepthArticle() {
 
         <p>
           Co přísun tepla, sníh a množství půdního ledu znamenají pro naměřený postup rozmrzání,
-          vysvětluje článek <Link href="/mechanismy/prenos-tepla-do-pudy-a-tani-permafrostu/">Proč rozmrzá permafrost?</Link>
+          vysvětluje článek <a href="/mechanismy/prenos-tepla-do-pudy-a-tani-permafrostu/">Proč rozmrzá permafrost?</a>
         </p>
 
         <h2 id="shrnuti">Shrnutí</h2>
@@ -434,6 +433,7 @@ export function ThawDepthArticle() {
           </p>
         </div>
 
+        <p>Co může další rozmrzání znamenat pro uhlík uložený v půdě, počítá projekce <a href="/projekce/permafrost-a-uhlik/">Kolik uhlíku se může uvolnit z rozmrzajícího permafrostu?</a></p>
       </div>
     </article>
   );

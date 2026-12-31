@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 
@@ -258,7 +257,7 @@ export function PermafrostBuildingsArticle() {
         <p>
           Podíly poškozených domů z Arktidy proto na Česko přenést nelze. Tání permafrostu se nás týká nepřímo,
           například přes{" "}
-          <Link className="text-link" href="/projekce/permafrost-a-uhlik/">uhlík, který se z rozmrzající půdy uvolňuje</Link>.
+          <a className="text-link" href="/projekce/permafrost-a-uhlik/">uhlík, který se z rozmrzající půdy uvolňuje</a>.
           Pro stavby musíme následky i ochranu sledovat tam, kde půda pod domy opravdu taje.
         </p>
 
@@ -291,10 +290,10 @@ export function PermafrostBuildingsArticle() {
           Vrcholy klínů přitom leží v Point Lay jen asi 63 centimetrů pod povrchem, těsně pod vrstvou, která běžně
           každé léto rozmrzá. Stačí pár teplejších let nebo odstranění rostlin a tání na led dosáhne. V příkopu se
           pak drží voda a v zimě sníh a obojí půdu ohřívá dál. Podrobněji tento sled popisuje článek{" "}
-          <Link className="text-link" href="/mechanismy/prenos-tepla-do-pudy-a-tani-permafrostu/#jak-mechanismus-funguje">jak teplo proniká do zmrzlé půdy</Link>.{" "}
+          <a className="text-link" href="/mechanismy/prenos-tepla-do-pudy-a-tani-permafrostu/#jak-mechanismus-funguje">jak teplo proniká do zmrzlé půdy</a>.{" "}
           <SourceLink id={jones}>(Jones a kol. 2025)</SourceLink>{" "}
           Měření teploty půdy pod sněhovými závějemi popisuje{" "}
-          <Link className="text-link" href="/pozorovani/snehova-pokryvka-a-permafrost/#snih-a-teplota-pudy">článek o sněhu a permafrostu</Link>.
+          <a className="text-link" href="/pozorovani/snehova-pokryvka-a-permafrost/#snih-a-teplota-pudy">článek o sněhu a permafrostu</a>.
         </p>
         <p>
           Že samotný sníh dokáže půdu rozmrazit, potvrdilo měření na jiném místě. U města Barrow, dnešního

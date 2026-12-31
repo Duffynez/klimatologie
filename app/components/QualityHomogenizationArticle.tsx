@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -60,7 +59,7 @@ export function QualityHomogenizationArticle() {
           z pevniny, jejichž délka i úplnost se mezi stanicemi liší. V tomto kroku
           tedy už pracujeme se sestavenými měsíčními hodnotami. Vznik samotného
           teplotního měření vysvětluje článek o{" "}
-          <Link href="/metody/odporova-termometrie-a-termistory/">odporové termometrii</Link>.{" "}
+          <a href="/metody/odporova-termometrie-a-termistory/">odporové termometrii</a>.{" "}
           <SourceLink id="DOI_10_1175_jcli_d_18_0094_1">(vznik GHCN-M v4)</SourceLink>
         </p>
 
@@ -232,7 +231,7 @@ export function QualityHomogenizationArticle() {
           nebo globální průměry. Údaje GHCN-M tvoří pozemní podklad některých
           globálních teplotních souborů. Navazující výběr oblastí a jejich
           plošné vážení vysvětluje pozorování{" "}
-          <Link href="/pozorovani/gmst/#plosne-vazeni">globální povrchové teploty</Link>.
+          <a href="/pozorovani/gmst/#plosne-vazeni">globální povrchové teploty</a>.
           Homogenizace zde řeší srovnatelnost měření v čase, na kterou další
           výpočty navazují.{" "}
           <SourceLink id="DOI_10_1175_jcli_d_18_0094_1">(klimatologické použití)</SourceLink>
@@ -255,13 +254,13 @@ export function QualityHomogenizationArticle() {
           Kontrolované hodinové údaje HadISD tvoří základ souboru HadISDH.
           Ten převádí teplotu a vlhkostní údaje na měsíční hodnoty a hledá
           místní zlomy párovým porovnáváním stanic. Návaznost jednotlivých
-          kroků ukazuje pozorování <Link href="/pozorovani/narust-vlhkosti/#kontrola-dat">vlhkosti atmosféry</Link>.{" "}
+          kroků ukazuje pozorování <a href="/pozorovani/narust-vlhkosti/#kontrola-dat">vlhkosti atmosféry</a>.{" "}
           <SourceLink id="DOI_10_5194_cp_10_1983_2014">(Willettová a kol. 2014, oddíly 2 a 3)</SourceLink>
         </p>
         <p>
           Denní měření se dále používají ke sledování
-          <Link href="/pozorovani/vlny-veder/#mereni-teploty"> vln veder</Link> a
-          <Link href="/pozorovani/srazky-a-privalove-srazky/#kontrola-dat"> srážkových extrémů</Link>.
+          <a href="/pozorovani/vlny-veder/#mereni-teploty"> vln veder</a> a
+          <a href="/pozorovani/srazky-a-privalove-srazky/#kontrola-dat"> srážkových extrémů</a>.
           U těchto pozorování vysvětlujeme, které kontroly proběhly před
           výpočtem ukazatele a jak navazující soubory zacházejí se změnami
           měřicích podmínek.{" "}
@@ -274,7 +273,7 @@ export function QualityHomogenizationArticle() {
           výpočet stavu atmosféry z pozorování a modelu. Postup RICH tyto termíny
           přebírá a velikost posunu odhaduje podle okolních radiosondových stanic.
           Konkrétní zpracování a navazující záznamy popisuje pozorování
-          <Link href="/pozorovani/stratosfericke-ochlazovani/#homogenizace"> teploty stratosféry</Link>.{" "}
+          <a href="/pozorovani/stratosfericke-ochlazovani/#homogenizace"> teploty stratosféry</a>.{" "}
           <SourceLink id="DOI_10_1175_jcli_d_11_00668_1">(Haimberger a kol. 2012)</SourceLink>
         </p>
         <p>
@@ -302,7 +301,7 @@ export function QualityHomogenizationArticle() {
 
         <h3 id="oceanske-profily">Kontrola oceánských profilů</h3>
         <p>
-          Při zpracování <Link href="/pozorovani/tepelny-obsah-oceanu/#kontrola-dat">teplot oceánu</Link>{" "}
+          Při zpracování <a href="/pozorovani/tepelny-obsah-oceanu/#kontrola-dat">teplot oceánu</a>{" "}
           se kontroluje také průběh hodnot s hloubkou. IAPv4 porovnává údaje
           s rozsahem obvyklým pro dané místo a s běžnými svislými změnami teploty.
           Kontroly přizpůsobuje typu přístroje. Samostatný krok opravuje známé
@@ -313,7 +312,7 @@ export function QualityHomogenizationArticle() {
         </p>
         <h3 id="chemie-oceanu">Sjednocení chemických rozborů z různých plaveb</h3>
         <p>
-          U <Link href="/pozorovani/acidifikace-oceanu/#kontrola-dat">oceánské chemie</Link>{" "}
+          U <a href="/pozorovani/acidifikace-oceanu/#kontrola-dat">oceánské chemie</a>{" "}
           poskytují společnou kontrolu místa, kde se trasy výprav kříží nebo
           přibližují. GLODAPv2 porovnával zejména hlubokou vodu, která se mění
           pomaleji než povrchová. Z rozdílů mezi plavbami odhadl soustavné posuny
@@ -325,7 +324,7 @@ export function QualityHomogenizationArticle() {
         </p>
         <h3 id="atmosfericky-co2">Výběr vzduchu pro záznam CO₂</h3>
         <p>
-          U <Link href="/pozorovani/atmosfericka-koncentrace-co2/#kontrola-dat">atmosférického CO₂</Link>{" "}
+          U <a href="/pozorovani/atmosfericka-koncentrace-co2/#kontrola-dat">atmosférického CO₂</a>{" "}
           záleží vedle správného chodu analyzátoru také na tom, jaký vzduch
           chceme sledovat. NOAA na Mauna Loa vybírá stabilní období, kdy je vzduch
           málo ovlivněn blízkými zdroji a pohlcováním CO₂. Zohledňuje denní

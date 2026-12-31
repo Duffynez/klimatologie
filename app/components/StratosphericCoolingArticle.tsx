@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 
 export function StratosphericCoolingArticle() {
@@ -173,12 +172,12 @@ export function StratosphericCoolingArticle() {
           <SourceLink id="WEB_NOAA_Radiosonde_Observation_27e1f005">NOAA/NWS: radiosondové pozorování</SourceLink>
         </p>
         <p>
-          Fungování samotného teplotního čidla vysvětluje <Link href="/metody/odporova-termometrie-a-termistory/#princip">odporová termometrie</Link>. Význam tlaku a jeho vztah k výšce rozebírá oddíl o <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky/#tlak-v-atmosfere">tlaku v atmosféře</Link>.
+          Fungování samotného teplotního čidla vysvětluje <a href="/metody/odporova-termometrie-a-termistory/#princip">odporová termometrie</a>. Význam tlaku a jeho vztah k výšce rozebírá oddíl o <a href="/metody/mereni-tlaku-a-hydrostaticke-vysky/#tlak-v-atmosfere">tlaku v atmosféře</a>.
         </p>
         <p>
           Tlak se podle provedení sondy měří samostatným čidlem nebo odvozuje z výšky, teploty a vlhkosti.
           Obě varianty rozlišuje <SourceLink id="2023_GRUAN_RS41_TD8">dokumentace GRUAN pro RS41</SourceLink>.
-          Cestu od odečtů čidel k hotovému profilu vysvětluje článek <Link href="/metody/radiosondaz/#princip">Radiosondáž</Link>.
+          Cestu od odečtů čidel k hotovému profilu vysvětluje článek <a href="/metody/radiosondaz/#princip">Radiosondáž</a>.
         </p>
 
         <p>
@@ -242,7 +241,7 @@ export function StratosphericCoolingArticle() {
           </SourceLink>
         </p>
         <p>
-          Proč různé kanály zachycují různé vrstvy, vysvětlují oddíly o <Link href="/metody/pasivni-mikrovlnna-radiometrie/#teplota-atmosfery">mikrovlnném měření teploty atmosféry</Link> a <Link href="/metody/pasivni-infracervena-radiometrie/#teplota-atmosfery">infračerveném sondování</Link>.
+          Proč různé kanály zachycují různé vrstvy, vysvětlují oddíly o <a href="/metody/pasivni-mikrovlnna-radiometrie/#teplota-atmosfery">mikrovlnném měření teploty atmosféry</a> a <a href="/metody/pasivni-infracervena-radiometrie/#teplota-atmosfery">infračerveném sondování</a>.
         </p>
 
         <figure className="article-figure article-figure--portrait">
@@ -292,7 +291,7 @@ export function StratosphericCoolingArticle() {
           zemský okraj. Atmosféra signál zpomalí a ohne. Z přesného času a fáze se nejprve vypočte úhel ohybu a
           index lomu, z nich tlak a nakonec svislý profil takzvané suché teploty. Ve stratosféře, kde je málo
           vodní páry, se tento výpočet používá přímo. Podrobný postup vysvětluje článek o{" "}
-          <Link href="/metody/radiove-zakryty-gnss/#teplotni-profil">rádiových zákrytech GNSS</Link>,
+          <a href="/metody/radiove-zakryty-gnss/#teplotni-profil">rádiových zákrytech GNSS</a>,
           včetně přepočtu skutečného družicového profilu.{" "}
           <SourceLink id="DOI_10_1029_97JD01569">(Kursinski a kol. 1997)</SourceLink>
         </p>
@@ -340,7 +339,7 @@ export function StratosphericCoolingArticle() {
           <SourceLink id="DOI_10_1175_jcli_d_11_00668_1">Haimberger et al., 2012</SourceLink>
         </p>
         <p>
-          Smysl porovnávání sousedních záznamů vysvětluje <Link href="/metody/kontrola-kvality-a-homogenizace/#porovnani-stanic">metoda homogenizace</Link>. Její podrobný příklad pracuje s měsíčními přízemními teplotami. Zde se obdobná otázka srovnatelnosti řeší pro jednotlivé výškové hladiny vlastními postupy uvedenými výše.
+          Smysl porovnávání sousedních záznamů vysvětluje <a href="/metody/kontrola-kvality-a-homogenizace/#porovnani-stanic">metoda homogenizace</a>. Její podrobný příklad pracuje s měsíčními přízemními teplotami. Zde se obdobná otázka srovnatelnosti řeší pro jednotlivé výškové hladiny vlastními postupy uvedenými výše.
         </p>
 
         <h3>3. Z vybraných stanic se vytvoří velkoplošný průměr</h3>
@@ -667,7 +666,7 @@ export function StratosphericCoolingArticle() {
         </p>
 
                 <h3 id="pinatubo">Teplý vrchol po červnu 1991</h3>
-        <p>Měsíční záznam UAH TLS v6.1 ukazuje po červnu 1991 rychlý vzestup teploty spodní stratosféry. V říjnu dosáhl globální průměr přibližně 1,44 °C nad průměrem let 1988–1990. Teplá odchylka potom slábla. Společný <Link href="/pozorovani/gmst/#pinatubo">graf povrchu a stratosféry</Link> ukazuje, že oba výškové záznamy měly odlišný směr i načasování výkyvu. Změna vztažného období pouze posouvá nulu, nemění průběh křivky. <SourceLink id="WEB_nsstc_uah_edu_Index_of_data_msu_9b9f4900">(UAH TLS v6.1, vlastní přepočet)</SourceLink></p>
+        <p>Měsíční záznam UAH TLS v6.1 ukazuje po červnu 1991 rychlý vzestup teploty spodní stratosféry. V říjnu dosáhl globální průměr přibližně 1,44 °C nad průměrem let 1988–1990. Teplá odchylka potom slábla. Společný <a href="/pozorovani/gmst/#pinatubo">graf povrchu a stratosféry</a> ukazuje, že oba výškové záznamy měly odlišný směr i načasování výkyvu. Změna vztažného období pouze posouvá nulu, nemění průběh křivky. <SourceLink id="WEB_nsstc_uah_edu_Index_of_data_msu_9b9f4900">(UAH TLS v6.1, vlastní přepočet)</SourceLink></p>
         <p>Li a kolegové v roce 2026 zkoumali šest širokých výškových vrstev v družicovém záznamu 1986–2024. Po oddělení dlouhodobého vývoje, slunečního cyklu a hlavních přirozených výkyvů byl po Pinatubu patrný souběh oteplení stratosféry a ochlazení troposféry. Obě odchylky bylo možné odlišit od běžného kolísání, jehož velikost odhadovali z měření i modelových simulací. <SourceLink id="DOI_10_1073_pnas_2525500123">(Li a kol. 2026, obrázky 1–3)</SourceLink></p>
 
         <h3 id="slunecni-cyklus">Sluneční cyklus uvnitř dlouhodobé změny</h3>
@@ -699,7 +698,7 @@ export function StratosphericCoolingArticle() {
           </table>
         </div>
         <p>Hodnoty jsou zaokrouhleným shrnutím výsledků studie, nikoli novým přepočtem jednotlivých sondáží. Největší ochlazení zasahovalo vrstvu přibližně 12–21 km, mezi stanicemi se jeho velikost lišila. Nad ní se na jaře objevovalo i oteplení. Družicový záznam MSU za roky 1979–1997 zachytil podobné jarní maximum ochlazování. Měří ovšem širší vrstvu, takže před porovnáním se sondami autoři přizpůsobili jejich výškové vážení. <SourceLink id="DOI_10_1175_Randel_Wu_1999_COTAAA">(Randel a Wu 1999, obrázky 5, 8 a 9)</SourceLink></p>
-        <p>Sondy umožňují porovnat teplotu také s ozonem. Přístroj pro ozon nasává vzduch do elektrochemického čidla, jehož proud se mění s množstvím tohoto plynu. Připojená radiosonda současně zaznamenává teplotu a další meteorologické veličiny. Vzniknou tak dva profily při témže výstupu. <SourceLink id="WEB_NOAA_OZONESONDES_PROFILES">NOAA zveřejňuje postup i soubory jednotlivých profilů</SourceLink>. Cestu teplotního údaje k výškovému profilu vysvětluje <Link href="/metody/radiosondaz/#hotovy-profil">radiosondáž</Link>.</p>
+        <p>Sondy umožňují porovnat teplotu také s ozonem. Přístroj pro ozon nasává vzduch do elektrochemického čidla, jehož proud se mění s množstvím tohoto plynu. Připojená radiosonda současně zaznamenává teplotu a další meteorologické veličiny. Vzniknou tak dva profily při témže výstupu. <SourceLink id="WEB_NOAA_OZONESONDES_PROFILES">NOAA zveřejňuje postup i soubory jednotlivých profilů</SourceLink>. Cestu teplotního údaje k výškovému profilu vysvětluje <a href="/metody/radiosondaz/#hotovy-profil">radiosondáž</a>.</p>
         <p>Solomon a kolegové později porovnali vývoj před rokem 2000 s obdobím 2000–2014. V ozonových profilech jižního pólu a stanice Syowa se v řadě měsíců dřívější úbytek obrátil v přírůstek. Odpovídající sezónní a výškový obrat teploty zachytila reanalýza MERRA pro oblast 75–90° j. š. Teplotní trendy před rokem 2000 počítali od roku 1979, starší ozonové sondáže měly nerovnoměrné pokrytí. Z novějšího období vynechali mimořádný rok 2002. Jde o porovnání časových trendů různých veličin, nikoli o tvrzení, že byl každý rok teplejší než předchozí. <SourceLink id="DOI_10_1002_2017JD026719">(Solomon a kol. 2017, oddíl 2 a obrázky 1 a 5)</SourceLink></p>
 
         <div className="article-observation-summary">
@@ -717,10 +716,10 @@ export function StratosphericCoolingArticle() {
 
         <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
           <p className="eyebrow">Navazující vysvětlení</p>
-          <p>Opačnou teplotní odezvu po Pinatubu vysvětluje <Link href="/mechanismy/sopecne-aerosoly/#test-teplota">test sopečných aerosolů</Link>.</p>
-          <p>Oteplující složku spojenou se sluneční aktivitou vysvětluje článek <Link href="/mechanismy/slunecni-promenlivost/#test-stratosfera">Jak sluneční cyklus ovlivňuje klima?</Link></p>
-          <p>Jak souběh oteplování troposféry a ochlazování stratosféry pomáhá rozlišit příčiny změn, vysvětluje <Link href="/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni">příběh testování lidského vlivu na klima</Link>.</p>
-          <p><Link href="/mechanismy/zmeny-ozonu-ve-stratosfere/#test-profily">Proč se nad Antarktidou ochladila jarní stratosféra?</Link> porovnává vliv CO₂ a ozonu a odděluje jejich účinek od proudění.</p>
+          <p>Opačnou teplotní odezvu po Pinatubu vysvětluje <a href="/mechanismy/sopecne-aerosoly/#test-teplota">test sopečných aerosolů</a>.</p>
+          <p>Oteplující složku spojenou se sluneční aktivitou vysvětluje článek <a href="/mechanismy/slunecni-promenlivost/#test-stratosfera">Jak sluneční cyklus ovlivňuje klima?</a></p>
+          <p>Jak souběh oteplování troposféry a ochlazování stratosféry pomáhá rozlišit příčiny změn, vysvětluje <a href="/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni">příběh testování lidského vlivu na klima</a>.</p>
+          <p><a href="/mechanismy/zmeny-ozonu-ve-stratosfere/#test-profily">Proč se nad Antarktidou ochladila jarní stratosféra?</a> porovnává vliv CO₂ a ozonu a odděluje jejich účinek od proudění.</p>
         </aside>
         <h2 id="prameny">Prameny, data a licence</h2>
         <p><SourceLink id="DOI_10_1175_Randel_Wu_1999_COTAAA">Randel a Wu 1999</SourceLink>: antarktické radiosondy, družice a měsíční rozdíly v tabulce. <SourceLink id="DOI_10_1002_2017JD026719">Solomon a kol. 2017</SourceLink>: navazující ozonové a teplotní trendy. <SourceLink id="WEB_NOAA_OZONESONDES_PROFILES">NOAA: ozonové sondy a veřejný archiv</SourceLink> zpřístupňuje jednotlivé výstupy.</p>

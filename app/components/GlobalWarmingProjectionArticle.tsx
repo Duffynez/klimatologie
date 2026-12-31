@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import data from "../../public/media/projekce/globalni-otepleni/data.json";
 import { SourceLink } from "./SourceLink";
@@ -198,8 +197,8 @@ export function GlobalWarmingProjectionArticle() {
         <p>
           Globální teplota u povrchu se určuje z měření teploty vzduchu nad pevninou a teploty vody při hladině
           oceánů. Jak z jednotlivých stanic, lodí a bójí vzniká jedno číslo pro celou planetu, vysvětluje
-          oddíl <Link className="text-link" href={`${observation}#globalni-vypocet`}>o výpočtu globálního
-          průměru</Link> v našem článku o pozorování. V průměru let 2016–2025 byla tato teplota o 1,26 °C vyšší
+          oddíl <a className="text-link" href={`${observation}#globalni-vypocet`}>o výpočtu globálního
+          průměru</a> v našem článku o pozorování. V průměru let 2016–2025 byla tato teplota o 1,26 °C vyšší
           než v letech 1850–1900. Téměř celou tuto změnu, 1,24 °C, způsobil podle téže práce člověk. <SourceLink id={forster}>(Forster a kol. 2026, oddíly 7 a 8, tab. 6)</SourceLink>
         </p>
         <p>
@@ -232,8 +231,8 @@ export function GlobalWarmingProjectionArticle() {
           nejspíše o 0,45 °C, s pravděpodobným rozpětím 0,27 až 0,63 °C. Podobně to vychází přímo v modelech, které
           počítají i koloběh uhlíku. Průměr jedenácti z nich odpovídá po našem přepočtu z uhlíku na CO₂ zhruba
           0,48 °C. Proč vyšší koncentrace CO₂ povrch
-          otepluje, vysvětluje oddíl <Link className="text-link" href={`${mechanism}#lidske-pusobeni-princip`}>o lidském
-          působení na energetickou bilanci Země</Link>. <SourceLink id={spm}>(IPCC 2021, D.1.1)</SourceLink> <SourceLink id={arora}>(Arora a kol. 2020, oddíl 4.5 a tab. 4)</SourceLink>
+          otepluje, vysvětluje oddíl <a className="text-link" href={`${mechanism}#lidske-pusobeni-princip`}>o lidském
+          působení na energetickou bilanci Země</a>. <SourceLink id={spm}>(IPCC 2021, D.1.1)</SourceLink> <SourceLink id={arora}>(Arora a kol. 2020, oddíl 4.5 a tab. 4)</SourceLink>
         </p>
         <p>
           Záleží na součtu emisí, protože teplota po jejich zastavení zůstává zhruba tam, kam vystoupila. Ukázal
@@ -242,8 +241,8 @@ export function GlobalWarmingProjectionArticle() {
           a prostřední model dával −0,05 °C. Oceán a pevnina totiž dál odebírají CO₂ z ovzduší, což povrch
           ochlazuje, a oceán zároveň pojímá stále méně tepla, což jej otepluje. Oba vlivy se přibližně vyrovnají.
           Dokud emise CO₂ neklesnou na nulu, jejich součet roste a teplota s ním. Příbuzné otázce se věnuje
-          projekce <Link className="text-link" href="/projekce/teplota-po-zastaveni-emisi-co2/">teploty po zastavení
-          emisí CO₂</Link>. <SourceLink id={macdougall}>(MacDougall a kol. 2020, abstrakt a tab. 5)</SourceLink> <SourceLink id={spm}>(IPCC 2021, D.1)</SourceLink>
+          projekce <a className="text-link" href="/projekce/teplota-po-zastaveni-emisi-co2/">teploty po zastavení
+          emisí CO₂</a>. <SourceLink id={macdougall}>(MacDougall a kol. 2020, abstrakt a tab. 5)</SourceLink> <SourceLink id={spm}>(IPCC 2021, D.1)</SourceLink>
         </p>
         <p>
           Jak silně Země na dané množství skleníkových plynů zareaguje, popisují dvě veličiny. Rovnovážná citlivost
@@ -486,13 +485,13 @@ export function GlobalWarmingProjectionArticle() {
         <p>
           Změny teploty přímo pro Česko porovnala v modelech CMIP5 a CMIP6 česká studie. Oteplení v ní vyšlo ve všech
           měsících, ve většině případů větší v létě a na podzim než v zimě a na jaře. <SourceLink id={holtanova}>(Holtanová a kol. 2022, oddíl výsledků a obr. 4)</SourceLink> Odhad
-          pro Česko oproti letům 1850–1900 uvádí naše <Link className="text-link" href="/projekce/otepleni-evropy/#cesko">projekce oteplení
-          Evropy</Link>. Zde ukazujeme, co dávají samotné modely CMIP6 pro oblast západní a střední Evropy, do které
+          pro Česko oproti letům 1850–1900 uvádí naše <a className="text-link" href="/projekce/otepleni-evropy/#cesko">projekce oteplení
+          Evropy</a>. Zde ukazujeme, co dávají samotné modely CMIP6 pro oblast západní a střední Evropy, do které
           Česko patří. Oblast patří mezi referenční oblasti pracovní skupiny I IPCC
           a Atlas IPCC pro ni zveřejňuje měsíční teploty jednotlivých modelů. Použili jsme jeden běh
           každého modelu a stejný postup jako u globální teploty. Evropským oblastem se podrobněji věnuje
-          projekce <Link className="text-link" href="/projekce/otepleni-evropy/">oteplení
-          Evropy</Link>. <SourceLink id={regions}>(Iturbide a kol. 2020, oddíl 3)</SourceLink> <SourceLink id={atlasPaper}>(Iturbide a kol. 2022)</SourceLink> <SourceLink id={atlas}>(Atlas IPCC, data CMIP6)</SourceLink>
+          projekce <a className="text-link" href="/projekce/otepleni-evropy/">oteplení
+          Evropy</a>. <SourceLink id={regions}>(Iturbide a kol. 2020, oddíl 3)</SourceLink> <SourceLink id={atlasPaper}>(Iturbide a kol. 2022)</SourceLink> <SourceLink id={atlas}>(Atlas IPCC, data CMIP6)</SourceLink>
         </p>
         <Figure id="graf-evropa" file="evropa" height={380}
           extra={download("atlas-modely.csv", "Stáhnout hodnoty jednotlivých modelů (CSV)")}

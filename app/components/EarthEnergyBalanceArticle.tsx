@@ -1,6 +1,5 @@
 import { HypothesisStory } from "./HypothesisStory";
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 import { EnergyHypothesisDiagram } from "./EnergyHypothesisDiagram";
@@ -13,7 +12,7 @@ export function EarthEnergyBalanceArticle() {
         <h2 id="co-vysvetlujeme">Kde přibývá energie</h2>
         <p className="article-prose__intro">
           Voda, vzduch i půda se dlouhodobě ohřívají a část získané energie se spotřebovává
-          na tání ledu. Podle <Link href="/pozorovani/tepelny-obsah-oceanu/#souvislost-s-bilanci">součtu za celý klimatický systém</Link>
+          na tání ledu. Podle <a href="/pozorovani/tepelny-obsah-oceanu/#souvislost-s-bilanci">součtu za celý klimatický systém</a>
           {' '}přibylo za roky 1971–2020 celkem 381 ± 61 zettajoulů. Zettajoule je 10²¹ joulů
           a uvedené rozmezí představuje přibližně 95% interval spolehlivosti.
           Asi 89 % přírůstku připadlo na oceán.{' '}
@@ -21,8 +20,8 @@ export function EarthEnergyBalanceArticle() {
         </p>
         <p>
           Výměna tepla mezi vodou a vzduchem dokáže změnit jak{' '}
-          <Link href="/pozorovani/tepelny-obsah-oceanu/#pozorovani">teplotu oceánu</Link>, tak{' '}
-          <Link href="/pozorovani/gmst/#pozorovani">teplotu u povrchu Země</Link>.
+          <a href="/pozorovani/tepelny-obsah-oceanu/#pozorovani">teplotu oceánu</a>, tak{' '}
+          <a href="/pozorovani/gmst/#pozorovani">teplotu u povrchu Země</a>.
           Při samotném přesunu se však přírůstek v jedné části vyrovná s úbytkem v jiné.
           Jak tedy vznikl přebytek energie v celé Zemi?
         </p>
@@ -86,7 +85,7 @@ export function EarthEnergyBalanceArticle() {
           </p>
           <p>
             Jak velká teplotní odezva připadá na{' '}
-            <Link href="/mechanismy/slunecni-promenlivost/#co-vysvetlujeme">sluneční cyklus</Link>?
+            <a href="/mechanismy/slunecni-promenlivost/#co-vysvetlujeme">sluneční cyklus</a>?
             Leanová a Rind porovnali
             měsíční teploty z let 1889–2006 s průběhy slunečního záření, sopečné činnosti,
             kolísání Pacifiku a lidských vlivů. Hledali velikost a zpoždění jednotlivých
@@ -126,7 +125,7 @@ export function EarthEnergyBalanceArticle() {
             přístrojů. Za roky 1979–2018 se troposféra v globálním průměru oteplila asi o 0,6–0,8 °C,
             zatímco stratosféra se ochladila přibližně o 1–3 °C. V horní stratosféře tedy
             měření ukázala opačný směr, než předpovídá samotný sluneční ohřev.{' '}
-            <Link href="/pozorovani/stratosfericke-ochlazovani/#pozorovani">Záznamy z jednotlivých vrstev</Link>{' '}
+            <a href="/pozorovani/stratosfericke-ochlazovani/#pozorovani">Záznamy z jednotlivých vrstev</a>{' '}
             podrobněji ukazují, kde se změna odehrála.{' '}
             <SourceLink id="DOI_10_1175_jcli_d_19_0998_1">(Steinerová a kol. 2020)</SourceLink>
           </p>
@@ -224,7 +223,7 @@ export function EarthEnergyBalanceArticle() {
           </p>
           <p>
             Přesouvání tepla přesto pomáhá vysvětlit{' '}
-            <Link href="/pozorovani/gmst/#zpomaleni-2002-2012">zpomalení povrchového oteplování v letech 2002–2012</Link>.
+            <a href="/pozorovani/gmst/#zpomaleni-2002-2012">zpomalení povrchového oteplování v letech 2002–2012</a>.
             Kosaka a Xie použili dva modelové pokusy se stejným vývojem vnějších vlivů.
             V jednom se oceán vyvíjel volně. Ve druhém autoři řídili teplotu hladiny
             ve středním a východním rovníkovém Pacifiku podle měření. Tato oblast
@@ -366,7 +365,7 @@ export function EarthEnergyBalanceArticle() {
             přibližně 0,20 W/m² za deset let, s publikovanými nejistotami ±0,06 v Oklahomě
             a ±0,07 na Aljašce ve stejných jednotkách. Shoda v konkrétních pásmech
             ukazuje, že přibývající CO₂ měnil záření už za sledovanou dekádu.
-            Podklady rozebírá <Link href="/pozorovani/atmosfericka-koncentrace-co2/#zmena-infracerveneho-zareni">pozorování CO₂ a infračerveného záření</Link>.{' '}
+            Podklady rozebírá <a href="/pozorovani/atmosfericka-koncentrace-co2/#zmena-infracerveneho-zareni">pozorování CO₂ a infračerveného záření</a>.{' '}
             <SourceLink id="DOI_10_1038_nature14240">(Feldman a kol. 2015, obr. 2 a 4)</SourceLink>
           </p>
 
@@ -389,7 +388,7 @@ export function EarthEnergyBalanceArticle() {
             obraz nevznikal ani v testech s většími změnami Slunce a sopečné činnosti,
             než jaké nastaly za dobu měření. Rozhodoval společný obraz změn v různých
             výškách a zeměpisných šířkách.{' '}
-            <Link href="/pozorovani/stratosfericke-ochlazovani/#vyskovy-obraz">Pozorování výškových změn teploty</Link>{' '}
+            <a href="/pozorovani/stratosfericke-ochlazovani/#vyskovy-obraz">Pozorování výškových změn teploty</a>{' '}
             ukazuje naměřené rozdíly mezi vrstvami.{' '}
             <SourceLink id="DOI_10_1073_pnas_1305332110">(Santer a kol. 2013, obr. 3–4 a závěr)</SourceLink>
           </p>
@@ -400,7 +399,7 @@ export function EarthEnergyBalanceArticle() {
             Barnett a kolegové v roce 2005 použili měření od roku 1960. V Atlantiku
             zasahoval ohřev do hloubky nejméně 700 metrů. V severním Pacifiku
             se soustředil hlavně do horních 100 metrů.{' '}
-            <Link href="/pozorovani/tepelny-obsah-oceanu/#hloubkovy-obraz">Rozdílná hloubka ohřevu</Link>{' '}
+            <a href="/pozorovani/tepelny-obsah-oceanu/#hloubkovy-obraz">Rozdílná hloubka ohřevu</a>{' '}
             pomáhá rozlišit příčiny přesněji než jediný globální průměr.{' '}
             <SourceLink id="DOI_10_1126_science_1112418">(Barnett a kol. 2005, obr. 1)</SourceLink>
           </p>
@@ -500,7 +499,7 @@ export function EarthEnergyBalanceArticle() {
           na okrajích jeho hlavního pásma. V samém středu pásma, odkud do vesmíru září
           stratosféra, působil přidaný plyn opačně.{' '}
           <SourceLink id="DOI_10_1029_2023GL103947">(Raghuraman a kol. 2023, oddíl 3 a obr. 2)</SourceLink>{' '}
-          Podrobněji to objasňuje <Link href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/">výklad přenosu tepelného záření při růstu CO₂</Link>.
+          Podrobněji to objasňuje <a href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/">výklad přenosu tepelného záření při růstu CO₂</a>.
         </p>
 
         <h3 id="nerovnovaha-a-teplota">Proč se nejvíc energie ukládá v oceánu</h3>
@@ -562,7 +561,7 @@ export function EarthEnergyBalanceArticle() {
         </p>
         <p>
           Složení atmosféry se mění i přímo lidskou činností. Vedle skleníkových
-          plynů přibývají nebo ubývají <Link href="/mechanismy/prumyslove-aerosoly-a-oblaka/">aerosoly</Link>,
+          plynů přibývají nebo ubývají <a href="/mechanismy/prumyslove-aerosoly-a-oblaka/">aerosoly</a>,
           drobné částice a kapičky rozptýlené ve vzduchu. Mění množství odraženého
           světla i vlastnosti oblaků a v souhrnu tlumí část oteplení vyvolaného
           skleníkovými plyny.{' '}
@@ -604,8 +603,8 @@ export function EarthEnergyBalanceArticle() {
         <p>
           Jestliže Země získává energii stále rychleji, mělo by se také
           zrychlovat její ukládání. Loeb a kolegové porovnali{' '}
-          <Link href="/pozorovani/tepelny-obsah-oceanu/#porovnani-se-zarenim">změnu příjmu ze záření se změnou ukládání tepla v oceánu</Link>.{' '}
-          <Link href="/metody/mereni-radiacnich-toku/#druzicova-bilance">Družicová měření CERES</Link>{' '}
+          <a href="/pozorovani/tepelny-obsah-oceanu/#porovnani-se-zarenim">změnu příjmu ze záření se změnou ukládání tepla v oceánu</a>.{' '}
+          <a href="/metody/mereni-radiacnich-toku/#druzicova-bilance">Družicová měření CERES</a>{' '}
           sledují odražené světlo a tepelné záření unikající do vesmíru.
           Oceánské sondy měří teplotu v různých hloubkách. Z jejího vývoje
           autoři vypočítali rychlost ukládání energie v horních 2 000 metrech.{' '}
@@ -729,11 +728,11 @@ export function EarthEnergyBalanceArticle() {
             ohřevu v atmosféře a oceánu. Družice a oceánské sondy zachytily
             slučitelné zrychlování příjmu a ukládání tepla. Přirozené kolísání
             dál ovlivňuje, kde a jak rychle se v jednotlivých obdobích mění{' '}
-            <Link href="/pozorovani/tepelny-obsah-oceanu/#souvislost-s-bilanci">zásoby energie v klimatickém systému</Link>.
+            <a href="/pozorovani/tepelny-obsah-oceanu/#souvislost-s-bilanci">zásoby energie v klimatickém systému</a>.
           </p>
         </div>
 
-        <p>Další oteplení při různých emisích počítá projekce <Link href="/projekce/globalni-otepleni/">O kolik se může Země oteplit do poloviny a konce století?</Link> Kolik tepla přitom pohltí oceán, rozebírá projekce <Link href="/projekce/ohrev-svetoveho-oceanu/">Kolik dalšího tepla může oceán pohltit do roku 2100?</Link></p>
+        <p>Další oteplení při různých emisích počítá projekce <a href="/projekce/globalni-otepleni/">O kolik se může Země oteplit do poloviny a konce století?</a> Kolik tepla přitom pohltí oceán, rozebírá projekce <a href="/projekce/ohrev-svetoveho-oceanu/">Kolik dalšího tepla může oceán pohltit do roku 2100?</a></p>
 
         <h2 id="prameny">Prameny, data a obrázky</h2>
         <p>

@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 
@@ -305,7 +304,7 @@ export function HighTideFloodingArticle() {
           se dá spočítat roky dopředu. Vítr vanoucí k pobřeží, nízký tlak vzduchu a déšť pak přidají další
           centimetry, které v tabulkách přílivu nejsou. Průměrná hladina je základ společný všem
           těmto dnům. Proč roste v různých místech různě rychle, vysvětluje{" "}
-          <Link className="text-link" href="/mechanismy/bilance-globalni-hladiny-more/#mistni-hladina">článek o bilanci hladiny moře</Link>.
+          <a className="text-link" href="/mechanismy/bilance-globalni-hladiny-more/#mistni-hladina">článek o bilanci hladiny moře</a>.
         </p>
         <p>
           Vítr a déšť často rozhodnou o tom, který obyčejný příliv ulici zaplaví. V městečku Carolina Beach
@@ -338,7 +337,7 @@ export function HighTideFloodingArticle() {
           Voda přišla při všech třinácti přílivech toho týdne. Nejhlubší byla ráno 20. září, kdy měla v nejnižším
           místě 56&nbsp;centimetrů a silnice zůstala zaplavená přes čtyři hodiny. Při dvou nejslabších nočních přílivech šlo jen o několik centimetrů. S odlivem se silnice pokaždé
           uvolnila. Tím se tato záplava liší od{" "}
-          <Link className="text-link" href="/dusledky/povodne/">povodně na řece</Link>, která trvá celé dny
+          <a className="text-link" href="/dusledky/povodne/">povodně na řece</a>, která trvá celé dny
           a přichází jednou za mnoho let.{" "}
           <SourceLink id={roads}>(Anarde a kol. 2026)</SourceLink>
         </p>
@@ -721,7 +720,7 @@ export function HighTideFloodingArticle() {
           jednoduše přenést, protože následek závisí i na hloubce vody, denní době a tom, zda ulici
           někdo upravil. K výpočtu by bylo potřeba spojit měření v ulici s hladinou bez lidského vlivu.
           Příčiny vzestupu podrobně rozebírá článek{" "}
-          <Link className="text-link" href="/pozorovani/gmsl/#pobrezni-mereni">Hladina oceánu</Link>.
+          <a className="text-link" href="/pozorovani/gmsl/#pobrezni-mereni">Hladina oceánu</a>.
         </p>
 
         <h2 id="vyhled">Výhled do roku 2100</h2>
@@ -734,7 +733,7 @@ export function HighTideFloodingArticle() {
           <SourceLink id={zanchettin}>(Zanchettin a kol. 2021)</SourceLink>{" "}
           <SourceLink id={veniceData}>(data výhledu)</SourceLink>{" "}
           Vzestup světové hladiny při různých emisích rozebírá projekce{" "}
-          <Link className="text-link" href="/projekce/vzestup-hladiny/">O kolik může hladina moře stoupnout do roku 2150?</Link>
+          <a className="text-link" href="/projekce/vzestup-hladiny/">O kolik může hladina moře stoupnout do roku 2150?</a>
         </p>
         <p>
           Graf má dvě části. Horní ukazuje dny, kdy by moře dosáhlo výšky zaplavující náměstí svatého Marka.

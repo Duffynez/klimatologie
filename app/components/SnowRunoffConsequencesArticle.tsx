@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 
@@ -346,9 +345,9 @@ export function SnowRunoffConsequencesArticle() {
         </p>
         <p>
           Kdy sníh roztaje a proč v teplejší zimě častěji prší, podrobně vysvětluje článek{" "}
-          <Link className="text-link" href="/mechanismy/vznik-a-zanik-snehove-pokryvky-na-sousi/#teplota-a-tani">o vzniku a zániku sněhové pokrývky</Link>.
+          <a className="text-link" href="/mechanismy/vznik-a-zanik-snehove-pokryvky-na-sousi/#teplota-a-tani">o vzniku a zániku sněhové pokrývky</a>.
           Jak se zásoba měří a kolik jí v povodích bývá, popisuje{" "}
-          <Link className="text-link" href="/pozorovani/snehova-pokryvka-a-permafrost/#zasoba-v-povodich">článek o sněhové pokrývce</Link>.
+          <a className="text-link" href="/pozorovani/snehova-pokryvka-a-permafrost/#zasoba-v-povodich">článek o sněhové pokrývce</a>.
           Zde stačí sledovat, kudy voda dojde do léta.
         </p>
         <Figure
@@ -367,7 +366,7 @@ export function SnowRunoffConsequencesArticle() {
           Voda z dubnového tání sama do srpna v korytě nevydrží. Do léta ji přenese podzemí. Když sníh taje
           pomalu, část vody se vsákne do půdy a do rozpukané horniny. Odtud do potoka prosakuje týdny až
           měsíce, takže řeka teče i ve dnech, kdy neprší. Tomuto klidnému přítoku hydrologové říkají základní odtok. Jak se na podzemní vodě pozná sucho, ukazuje článek{" "}
-          <Link className="text-link" href="/dusledky/sucho-a-voda-ve-studnich/">Sucho a voda ve studních</Link>.
+          <a className="text-link" href="/dusledky/sucho-a-voda-ve-studnich/">Sucho a voda ve studních</a>.
         </p>
         <p>
           Původ podzemní vody dokážou rozlišit samotné molekuly. Zimní srážky mají méně těžkého kyslíku než
@@ -761,8 +760,8 @@ export function SnowRunoffConsequencesArticle() {
           Pro české léto je výhled méně jasný. V mnoha horských povodích vyšel budoucí průtok od června do října beze změny nebo mírně vyšší, protože většina klimatických výpočtů přidává srážky. V sušších variantách
           nedostatek vody roste. Rozhoduje tedy totéž co dnes. Rozpětí scénářů, metodu i srovnání se
           Švýcarskem rozebírá článek{" "}
-          <Link className="text-link" href="/projekce/letni-prutok/">o letním průtoku řek na konci století</Link>, délku sněhové
-          sezony článek <Link className="text-link" href="/projekce/snih-v-ceskych-horach/">o sněhu v českých horách</Link>. Obě
+          <a className="text-link" href="/projekce/letni-prutok/">o letním průtoku řek na konci století</a>, délku sněhové
+          sezony článek <a className="text-link" href="/projekce/snih-v-ceskych-horach/">o sněhu v českých horách</a>. Obě
           studie počítají s povodími v dnešní podobě, bez nových nádrží a změn odběrů.{" "}
           <SourceLink id={jenicek2021}>(Jeníček a kol. 2021)</SourceLink>
         </p>

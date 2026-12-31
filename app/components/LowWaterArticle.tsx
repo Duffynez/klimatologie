@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 
@@ -307,15 +306,15 @@ export function LowWaterArticle() {
           asi třetina jejich dlouhodobého vývoje.{" "}
           <SourceLink id="DOI_10_5194_hess_29_4473_2025">(Bruno a kol. 2025)</SourceLink>{" "}
           Proč může za rok spadnout méně vody, i když jednotlivé lijáky sílí, vysvětluje{" "}
-          <Link href="/mechanismy/termodynamika-a-dynamika-srazek/#oblasti-a-obdobi">článek o mechanismech srážek</Link>.
+          <a href="/mechanismy/termodynamika-a-dynamika-srazek/#oblasti-a-obdobi">článek o mechanismech srážek</a>.
         </p>
         <p>
           Druhou složkou je sníh. Zima s malou zásobou sněhu pošle do řek méně vody hlavně na jaře. Jak se zásoba
           vody ve sněhu v povodích odhaduje, popisuje{" "}
-          <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#zasoba-v-povodich">článek o sněhové pokrývce</Link>. Jak silně
+          <a href="/pozorovani/snehova-pokryvka-a-permafrost/#zasoba-v-povodich">článek o sněhové pokrývce</a>. Jak silně
           to české horské řeky pocítí ještě v létě, zkoumá článek{" "}
-          <Link href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</Link>. Podzemní vodě se věnuje článek{" "}
-          <Link href="/dusledky/sucho-a-voda-ve-studnich/">Sucho a voda ve studních</Link>.
+          <a href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</a>. Podzemní vodě se věnuje článek{" "}
+          <a href="/dusledky/sucho-a-voda-ve-studnich/">Sucho a voda ve studních</a>.
           Na Rýně podobně působí alpské ledovce. V horkém létě tají a řeku přikrmují, jenže tato pomoc slábne
           s tím, jak ledovce mizí.{" "}
           <SourceLink id="DOI_10_1029_2022EF003408">(van Tiel a kol. 2023)</SourceLink>
@@ -743,7 +742,7 @@ export function LowWaterArticle() {
           omezená asi o 50 dnů déle. Výpočet nepočítá s tím, že by se lodě nebo řeka mezitím přizpůsobily.{" "}
           <SourceLink id="DOI_10_1029_2022EF003408">(van Tiel a kol. 2023)</SourceLink>{" "}
           Jak se mění letní průtok řek závislých na sněhu, rozebírá projekce{" "}
-          <Link href="/projekce/letni-prutok/">Jak se do konce století změní letní průtok řek napájených sněhem?</Link>
+          <a href="/projekce/letni-prutok/">Jak se do konce století změní letní průtok řek napájených sněhem?</a>
         </p>
 
         <h3 id="teplejsi-svet">Rok 2026 v teplejším světě</h3>

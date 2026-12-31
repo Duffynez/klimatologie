@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/resistance-thermometry/example.json";
@@ -316,8 +315,8 @@ export function ResistanceThermometryArticle() {
         <p>
           Opakovaná měření zachycují výkyvy teploty i její dlouhodobé změny.
           Přízemní stanice poskytují vstupy pro výpočet{" "}
-          <Link href="/pozorovani/gmst/#globalni-vypocet">globální teploty u povrchu</Link> a denní teplotní
-          charakteristiky pro sledování <Link href="/pozorovani/vlny-veder/#mereni-teploty">vln veder</Link>.
+          <a href="/pozorovani/gmst/#globalni-vypocet">globální teploty u povrchu</a> a denní teplotní
+          charakteristiky pro sledování <a href="/pozorovani/vlny-veder/#mereni-teploty">vln veder</a>.
           K oblastnímu výsledku se dostaneme spojením více stanic. Jejich odchylky od dlouhodobého
           průměru se nejprve zprůměrují v jednotlivých polích zeměpisné sítě a oblastní průměr
           se počítá až z těchto polí.{" "}
@@ -328,18 +327,18 @@ export function ResistanceThermometryArticle() {
         <p>
           Teplotu potřebujeme i při určování dalších veličin.
           Pomáhá například převést relativní vlhkost na množství vodní páry, jak vysvětluje
-          článek o <Link href="/pozorovani/narust-vlhkosti/#prizemni-mereni">vlhkosti atmosféry</Link>.
+          článek o <a href="/pozorovani/narust-vlhkosti/#prizemni-mereni">vlhkosti atmosféry</a>.
           Teplotu vzorku používáme také při stanovení a přepočtu pH v měřeních{" "}
-          <Link href="/pozorovani/acidifikace-oceanu/#stupnice-a-teplota">acidifikace oceánu</Link>.{" "}
+          <a href="/pozorovani/acidifikace-oceanu/#stupnice-a-teplota">acidifikace oceánu</a>.{" "}
           <SourceLink id="2021_NIST_Humidity_Calibration">(NIST, oddíl 3)</SourceLink>
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kapitola 2 a SOP 6)</SourceLink>
         </p>
         <p>
           Pro měření ve výšce vynáší balón{" "}
-          <Link href="/metody/radiosondaz/">radiosondu</Link>.
+          <a href="/metody/radiosondaz/">radiosondu</a>.
           Ta během výstupu zaznamenává teplotu v různých výškách a vytváří teplotní profil
           atmosféry. Tato měření slouží také ke sledování{" "}
-          <Link href="/pozorovani/stratosfericke-ochlazovani/#radiosondy">teploty stratosféry</Link>.
+          <a href="/pozorovani/stratosfericke-ochlazovani/#radiosondy">teploty stratosféry</a>.
           Platinové odporové čidlo používá například{" "}
           <SourceLink id="2017_Vaisala_RS41">radiosonda Vaisala RS41, popsaná v kapitole 2
           technické dokumentace</SourceLink>.
@@ -430,8 +429,8 @@ export function ResistanceThermometryArticle() {
         <p>
           V oceánu měří termistory například v sondách autonomních plováků Argo.
           Teplotní profily spolu s tlakem a slaností vstupují do výpočtu{" "}
-          <Link href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu">obsahu tepla v oceánu</Link> a do odhadu
-          části <Link href="/pozorovani/gmsl/#bilance-hladiny">změny hladiny moře</Link> způsobené oteplováním vody.
+          <a href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu">obsahu tepla v oceánu</a> a do odhadu
+          části <a href="/pozorovani/gmsl/#bilance-hladiny">změny hladiny moře</a> způsobené oteplováním vody.
           Teploměr v těchto výpočtech poskytuje teplotu. Energie nebo změna objemu vody se z ní
           a z dalších údajů teprve odvozují.{" "}
           Naměřené profily zpřístupňují <SourceLink id="WEB_International_Argo_Program_Data_from_GDACs_b2737bdf">datová centra Argo</SourceLink>.
@@ -443,7 +442,7 @@ export function ResistanceThermometryArticle() {
           <SourceLink id="DOI_10_5194_essd_6_201_2014">Clowův popis měření v aljašských vrtech</SourceLink>{" "}
           dokládá jejich kalibraci pro sledování permafrostu.
           Využití těchto teplotních profilů vysvětlujeme u{" "}
-          <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#teplota-vrtu">sněhové pokrývky a permafrostu</Link>.
+          <a href="/pozorovani/snehova-pokryvka-a-permafrost/#teplota-vrtu">sněhové pokrývky a permafrostu</a>.
         </p>
         <h3>Další zapojení pro měření odporu</h3>
         <p>
@@ -597,10 +596,10 @@ export function ResistanceThermometryArticle() {
           </p>
           <p>
             Oblastní teplotu získáváme{" "}
-            <Link href="/pozorovani/gmst/#plosne-vazeni">propojením více stanic přes pole zeměpisné sítě</Link>.
+            <a href="/pozorovani/gmst/#plosne-vazeni">propojením více stanic přes pole zeměpisné sítě</a>.
             Změny přístrojů či okolí mohou vytvořit skok v dlouhodobém záznamu.
             Jeho rozpoznání a úpravě se věnuje{" "}
-            <Link href="/metody/kontrola-kvality-a-homogenizace/">kontrola kvality a homogenizace</Link>.{" "}
+            <a href="/metody/kontrola-kvality-a-homogenizace/">kontrola kvality a homogenizace</a>.{" "}
             <SourceLink id="DOI_10_1029_2019jd032361">(Morice a kol., metody)</SourceLink>
           </p>
         </details>
@@ -822,9 +821,9 @@ export function ResistanceThermometryArticle() {
 
         <aside className="article-related-mechanism" aria-label="Navazující vysvětlení oceánského přenosu tepla">
           <p className="eyebrow">Navazující vysvětlení</p>
-          <p>Profily teploty a slanosti pomáhají rozlišit místní promíchávání od přenosu energie proudy. Jak tato měření používáme, ukazuje mechanismus <Link href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#test-promichavani">nerovnoměrného oteplování Jižního oceánu</Link>.</p>
+          <p>Profily teploty a slanosti pomáhají rozlišit místní promíchávání od přenosu energie proudy. Jak tato měření používáme, ukazuje mechanismus <a href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#test-promichavani">nerovnoměrného oteplování Jižního oceánu</a>.</p>
         </aside>
-        <p>Jak se měření teploty v různých hloubkách spojuje s větrem a vývojem celého oceánského výkyvu, ukazuje mechanismus <Link href="/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/#test-predstih">El Niño a La Niña</Link>.</p>
+        <p>Jak se měření teploty v různých hloubkách spojuje s větrem a vývojem celého oceánského výkyvu, ukazuje mechanismus <a href="/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/#test-predstih">El Niño a La Niña</a>.</p>
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
@@ -843,6 +842,7 @@ export function ResistanceThermometryArticle() {
         </div>
 
         <h2 id="zdroje">Zdroje a podklady k ověření</h2>
+        <p>Jak se může teplota u povrchu Země vyvíjet při různých emisích, počítá projekce <a href="/projekce/globalni-otepleni/">O kolik se může Země oteplit do poloviny a konce století?</a></p>
         <p>
           Odkazy v textu vedou na bibliografické karty s veřejnými plnými texty nebo daty.
           Pro kontrolu převodu odporu jsou rozhodující příloha A doporučení OIML a tabulka 5.3.1

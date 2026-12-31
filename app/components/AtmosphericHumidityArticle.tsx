@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 
 export function AtmosphericHumidityArticle() {
@@ -139,7 +138,7 @@ export function AtmosphericHumidityArticle() {
         <h3 id="prizemni-mereni">Stanice, lodě a bóje</h3>
         <p>
           Princip čidel, jejich kalibraci a skutečný výpočet ze staničních dat podrobně vysvětluje
-          článek <Link href="/metody/hygrometrie/#princip">Hygrometrie</Link>.
+          článek <a href="/metody/hygrometrie/#princip">Hygrometrie</a>.
         </p>
         <p>
           Meteorologická stanice obvykle zaznamenává teplotu vzduchu a jeden přímý vlhkostní údaj: relativní vlhkost,
@@ -152,7 +151,7 @@ export function AtmosphericHumidityArticle() {
           </SourceLink>
         </p>
         <p>
-          Teplotu potřebnou pro převody poskytuje například <Link href="/metody/odporova-termometrie-a-termistory/#princip">odporový teploměr</Link>. V tomto měření je teplota pomocným vstupem pro výpočet vlhkosti.
+          Teplotu potřebnou pro převody poskytuje například <a href="/metody/odporova-termometrie-a-termistory/#princip">odporový teploměr</a>. V tomto měření je teplota pomocným vstupem pro výpočet vlhkosti.
         </p>
 
         <p>
@@ -172,11 +171,11 @@ export function AtmosphericHumidityArticle() {
           <SourceLink id="DOI_10_1029_2008jd010989">Durre et al., 2009</SourceLink>
         </p>
         <p>
-          Pro srovnání profilů potřebujeme také <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky/#tlak-v-atmosfere">vztah tlaku a výšky</Link>. Vysvětluje, co znamená společná tlaková hladina, na které pozorování porovnáváme.
+          Pro srovnání profilů potřebujeme také <a href="/metody/mereni-tlaku-a-hydrostaticke-vysky/#tlak-v-atmosfere">vztah tlaku a výšky</a>. Vysvětluje, co znamená společná tlaková hladina, na které pozorování porovnáváme.
         </p>
         <p>
           Přípravu sondy, určení její výšky a zpracování jednotlivých odečtů popisuje článek{" "}
-          <Link href="/metody/radiosondaz/#princip">Radiosondáž</Link>. Obsahuje také skutečný výstup z Prahy-Libuše,
+          <a href="/metody/radiosondaz/#princip">Radiosondáž</a>. Obsahuje také skutečný výstup z Prahy-Libuše,
           na kterém lze sledovat cestu od zveřejněného souboru k výškovému profilu.
         </p>
 
@@ -216,7 +215,7 @@ export function AtmosphericHumidityArticle() {
           Výškové rozložení vodní páry lze sledovat také ze země Ramanovým lidarem.
           Ten rozlišuje světlo rozptýlené vodní párou a dusíkem. Princip a úlohu
           kalibrace této varianty vysvětluje článek o{" "}
-          <Link href="/metody/lidar-a-laserove-mereni-vzdalenosti/#ramanuv-lidar">lidarovém měření</Link>.{" "}
+          <a href="/metody/lidar-a-laserove-mereni-vzdalenosti/#ramanuv-lidar">lidarovém měření</a>.{" "}
           <SourceLink id="DOI_10_5194_amt_10_2745_2017">Davidová a kol., 2017</SourceLink>
         </p>
 
@@ -230,7 +229,7 @@ export function AtmosphericHumidityArticle() {
           <SourceLink id="DOI_10_1002_2018ea000363">Mears et al., 2018</SourceLink>
         </p>
         <p>
-          Proč lze vodní páru rozlišit od ostatních příspěvků k záření a co výsledný údaj znamená, vysvětluje oddíl <Link href="/metody/pasivni-mikrovlnna-radiometrie/#vodni-para">mikrovlnné měření vodní páry nad oceánem</Link>.
+          Proč lze vodní páru rozlišit od ostatních příspěvků k záření a co výsledný údaj znamená, vysvětluje oddíl <a href="/metody/pasivni-mikrovlnna-radiometrie/#vodni-para">mikrovlnné měření vodní páry nad oceánem</a>.
         </p>
 
         <p>
@@ -249,7 +248,7 @@ export function AtmosphericHumidityArticle() {
           se určí společné zpoždění pro svislý směr nad stanicí. Tlak umožňuje vypočítat a odečíst jeho
           hydrostatickou část, spojenou s hmotností celého sloupce vzduchu. Zbývající mokrá část se pomocí
           vážené teploty sloupce převede na množství vodní páry. Celý postup vysvětluje článek
-          <Link href="/metody/pozemni-mereni-vodni-pary-pomoci-gnss/#princip"> o pozemním měření vodní páry pomocí GNSS</Link>.{" "}
+          <a href="/metody/pozemni-mereni-vodni-pary-pomoci-gnss/#princip"> o pozemním měření vodní páry pomocí GNSS</a>.{" "}
           <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>{" "}
           <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007)</SourceLink>
         </p>
@@ -273,7 +272,7 @@ export function AtmosphericHumidityArticle() {
           <SourceLink id="DOI_10_5194_cp_8_1649_2012">Dunn et al., 2012</SourceLink>
         </p>
         <p>
-          Úlohu těchto testů a rozdíl proti následným úpravám dlouhodobého záznamu rozebírá <Link href="/metody/kontrola-kvality-a-homogenizace/#denni-a-hodinova-data">kontrola hodinových a denních dat</Link>.
+          Úlohu těchto testů a rozdíl proti následným úpravám dlouhodobého záznamu rozebírá <a href="/metody/kontrola-kvality-a-homogenizace/#denni-a-hodinova-data">kontrola hodinových a denních dat</a>.
         </p>
 
         <h3 id="homogenizace">3. Změny přístroje a stanice se hledají v sousedních záznamech</h3>
@@ -287,7 +286,7 @@ export function AtmosphericHumidityArticle() {
           <SourceLink id="DOI_10_5194_essd_12_2853_2020">oceán</SourceLink>
         </p>
         <p>
-          Jak rozdíl mezi dvěma stanicemi pomáhá najít místní skok, vysvětluje <Link href="/metody/kontrola-kvality-a-homogenizace/#porovnani-stanic">párové porovnávání záznamů</Link>.
+          Jak rozdíl mezi dvěma stanicemi pomáhá najít místní skok, vysvětluje <a href="/metody/kontrola-kvality-a-homogenizace/#porovnani-stanic">párové porovnávání záznamů</a>.
         </p>
 
         <h3 id="prostorove-zpracovani">4. Měsíční hodnoty se ukládají do zeměpisné mřížky</h3>
@@ -301,7 +300,7 @@ export function AtmosphericHumidityArticle() {
           verze uvádí <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_c9cc26f3">dokumentace HadISDH</SourceLink>.
         </p>
         <p>
-          Rozdíl mezi spojením stanic do buněk a vážením buněk podle plochy vysvětluje <Link href="/metody/prostorove-zpracovani-a-plosne-prumery/#plosne-vazeni">výpočet plošného průměru</Link>. V metodě je rozveden na teplotě, zde se průměruje příslušná vlhkostní veličina.
+          Rozdíl mezi spojením stanic do buněk a vážením buněk podle plochy vysvětluje <a href="/metody/prostorove-zpracovani-a-plosne-prumery/#plosne-vazeni">výpočet plošného průměru</a>. V metodě je rozveden na teplotě, zde se průměruje příslušná vlhkostní veličina.
         </p>
 
         <h3>5. Družicová měření se nejprve sjednotí mezi přístroji</h3>
@@ -325,7 +324,7 @@ export function AtmosphericHumidityArticle() {
           <SourceLink id="DOI_10_1002_2018ea000363">Mears et al., 2018</SourceLink>
         </p>
         <p>
-          Jak se dílčí nejistoty vyjadřují na společné stupnici a přenášejí do výsledku, vysvětluje <Link href="/metody/vycisleni-a-prenos-nejistoty/#slozky-nejistoty">metoda vyčíslení a přenosu nejistoty</Link>.
+          Jak se dílčí nejistoty vyjadřují na společné stupnici a přenášejí do výsledku, vysvětluje <a href="/metody/vycisleni-a-prenos-nejistoty/#slozky-nejistoty">metoda vyčíslení a přenosu nejistoty</a>.
         </p>
 
         <h2 id="data">Zveřejňovaná data</h2>
@@ -458,7 +457,7 @@ export function AtmosphericHumidityArticle() {
         </p>
 
         <p id="srovnani-s-reanalyzou">
-          Pozorovací soubor ponechává nepozorovaná místa prázdná. <Link href="/metody/asimilace-dat-a-reanalyzy/#era5">Reanalýza</Link> kombinuje rozmanitá měření s
+          Pozorovací soubor ponechává nepozorovaná místa prázdná. <a href="/metody/asimilace-dat-a-reanalyzy/#era5">Reanalýza</a> kombinuje rozmanitá měření s
           výpočtovým modelem a vytváří souvislou mapu. Allan a kol. ukázali, že změna zeměpisného pokrytí může ovlivnit
           globální průměr HadISDH. Proto vedle čistě pozorovaných buněk porovnávali i variantu doplněnou reanalýzou.{" "}
           <SourceLink id="DOI_10_1029_2022jd036728">Allan et al., 2022</SourceLink>{" "}
@@ -673,8 +672,8 @@ export function AtmosphericHumidityArticle() {
           6,7 mikrometru je citlivé na páru i teplotu horní troposféry. Mikrovlnné měření MSU a AMSU
           v pásmu kyslíku poskytuje samostatnou informaci o teplotě. Autoři použili záznamy propojené
           mezi družicemi a z mikrovlnného údaje odstranili příspěvek stratosféry. Ověření přístrojů
-          a převod záření na veličiny popisují metody <Link href="/metody/pasivni-infracervena-radiometrie/#teplota-atmosfery">infračervené</Link>{" "}
-          a <Link href="/metody/pasivni-mikrovlnna-radiometrie/#teplota-atmosfery">mikrovlnné radiometrie</Link>.{" "}
+          a převod záření na veličiny popisují metody <a href="/metody/pasivni-infracervena-radiometrie/#teplota-atmosfery">infračervené</a>{" "}
+          a <a href="/metody/pasivni-mikrovlnna-radiometrie/#teplota-atmosfery">mikrovlnné radiometrie</a>.{" "}
           <SourceLink id="DOI_10_1073_pnas_1409659111">(Chung a kol. 2014)</SourceLink>
         </p>
         <p>
@@ -682,7 +681,7 @@ export function AtmosphericHumidityArticle() {
           stejně silné záření, nikoli teplota vzduchu v jediném bodě. Rozdíl obou signálů rostl.
           Výpočty přenosu záření spojily tento vývoj s přibýváním páry ve výšce.
           Značka ± zde označuje dvě standardní chyby lineárního trendu. Podklady jsou
-          v <Link href="/media/vodni-para-jako-zpetna-vazba/chung2014.csv">CSV přepisu obrázku 1</Link>.{" "}
+          v <a href="/media/vodni-para-jako-zpetna-vazba/chung2014.csv">CSV přepisu obrázku 1</a>.{" "}
           <SourceLink id="DOI_10_1073_pnas_1409659111">(Chung a kol. 2014, obrázek 1)</SourceLink>
         </p>
         <div className="method-data-output method-data-output--compact">
@@ -721,7 +720,7 @@ export function AtmosphericHumidityArticle() {
           </p>
         </div>
 
-        <p>Navazující mechanismus vysvětluje, <Link href="/mechanismy/vodni-para-jako-zpetna-vazba/">jak změny vodní páry ovlivňují oteplování</Link>. Porovnává historickou hypotézu vysušování s výsledky družicových měření a s ochlazením po Pinatubu.</p>
+        <p>Navazující mechanismus vysvětluje, <a href="/mechanismy/vodni-para-jako-zpetna-vazba/">jak změny vodní páry ovlivňují oteplování</a>. Porovnává historickou hypotézu vysušování s výsledky družicových měření a s ochlazením po Pinatubu.</p>
 
         <h2 id="prameny">Prameny, data a licence</h2>
         <p>Nový oddíl horní troposféry vychází z <SourceLink id="DOI_10_1073_pnas_1409659111">Chunga a kol. (2014)</SourceLink> a <SourceLink id="DOI_10_1029_2008GL035333">Desslera a kol. (2008)</SourceLink>. Karty zpřístupňují plné texty. Navazující data a dokumentaci nabízí <SourceLink id="DATA_NOAA_HIRS_UTH_V4">NOAA</SourceLink>, přepis publikovaných souhrnů je v <SourceLink id="MEDIA_WATER_VAPOUR_2026">podkladech vodní páry</SourceLink>.</p>

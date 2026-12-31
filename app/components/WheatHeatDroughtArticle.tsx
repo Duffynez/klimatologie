@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { ProjectionStudyFigure } from "./ProjectionStudyFigure";
 import { SourceLink } from "./SourceLink";
@@ -158,13 +157,13 @@ export function WheatHeatDroughtArticle() {
           měl v poledne 36 °C, zavlažovaný necelých 27 °C, ačkoli stály pod stejným sluncem a ve stejném
           vzduchu. Rostlina s dostatkem vody ji odpařuje listy a přeměna vody v páru odebírá listům teplo.
           Když voda v půdě dojde, výpar zeslábne a list se ohřeje víc.{" "}
-          <Link href="/mechanismy/mechanismy-vln-veder/#energie-a-voda">Stejný děj zesiluje vedro nad vyschlou
-          krajinou</Link>. <SourceLink id={ruzyne}>(oddíl 2.4 a tabulka 4)</SourceLink>
+          <a href="/mechanismy/mechanismy-vln-veder/#energie-a-voda">Stejný děj zesiluje vedro nad vyschlou
+          krajinou</a>. <SourceLink id={ruzyne}>(oddíl 2.4 a tabulka 4)</SourceLink>
         </p>
         <p>
           Teplota porostu je proto jiná veličina než teplota vzduchu, kterou{" "}
-          <Link href="/pozorovani/vlny-veder/#mereni-teploty">čidlo stanice měří ve stínu radiačního
-          krytu</Link>. Tentýž horký den znamená pro žíznivou pšenici teplejší listy a klasy než pro pšenici s
+          <a href="/pozorovani/vlny-veder/#mereni-teploty">čidlo stanice měří ve stínu radiačního
+          krytu</a>. Tentýž horký den znamená pro žíznivou pšenici teplejší listy a klasy než pro pšenici s
           vodou. Kolik z chybějících tří tun způsobil přímo nedostatek vody a kolik přehřátí, z ruzyňského
           pokusu poznat nelze, protože se obojí měnilo společně.{" "}
           <SourceLink id={ruzyne}>(teplota porostu jako ukazatel nedostatku vody, oddíl 4.2)</SourceLink>
@@ -662,9 +661,9 @@ export function WheatHeatDroughtArticle() {
           <SourceLink id={trnka}>(Trnka a kol. 2019)</SourceLink>{" "}
           <SourceLink id={webber}>(Webberová a kol. 2018)</SourceLink>{" "}
           Kde má půda vysychat častěji, rozebírá projekce{" "}
-          <Link href="/projekce/sucho-a-pudni-vlhkost/">Kde bude s oteplováním častěji vysychat půda?</Link>{" "}
+          <a href="/projekce/sucho-a-pudni-vlhkost/">Kde bude s oteplováním častěji vysychat půda?</a>{" "}
           Četnost mimořádně horkých dnů počítá projekce{" "}
-          <Link href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</Link>
+          <a href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</a>
         </p>
         <WheatFigure id="vyhled-sucho-vynos" file="vyhled" height={560}
           alt="Podíl světových polí pšenice zasažených během tří let velmi vážným nedostatkem vody: 1961 až 1990 11,8 ± 4,4 %, 2011 až 2040 při nízkých emisích 26,8 ± 10,6 % a při velmi vysokých 28,5 ± 11,7 %, na konci století při středních emisích 44,5 ± 12,3 % a při velmi vysokých 62,3 ± 13,7 %. Průměrný výnos ozimé pšenice v Evropské unii 2040 až 2069: +4 % s účinkem oxidu uhličitého na růst, −9 % bez něj.">

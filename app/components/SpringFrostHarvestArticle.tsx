@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { ProjectionStudyFigure } from "./ProjectionStudyFigure";
 import { SourceLink } from "./SourceLink";
@@ -122,7 +121,7 @@ export function SpringFrostHarvestArticle() {
           sledují třešeň ptačí, se první květy otevřely v průměru 3. dubna, o šestnáct dní dřív než v
           ostatních letech období 2014–2025. V nocích na 6., 8. a 9. dubna přitom teplota v průměru 75
           stanic neklesla pod 11 °C. Obvyklé jsou v tu dobu asi 2 °C. Jak{" "}
-          <Link href="/pozorovani/fenologicke-posuny/#terenni-pozorovani">záznam o kvetení</Link> vzniká,
+          <a href="/pozorovani/fenologicke-posuny/#terenni-pozorovani">záznam o kvetení</a> vzniká,
           popisuje článek o fenologických posunech. <SourceLink id={chmuFen}>(fenologická data
           ČHMÚ)</SourceLink> <SourceLink id={own}>(vlastní výpočet)</SourceLink>
         </p>
@@ -249,8 +248,8 @@ export function SpringFrostHarvestArticle() {
           pupen do té doby vyvinul. V zimě snesou pupeny jabloně hluboké mrazy. S jarním teplem tuto
           odolnost ztrácejí a nejcitlivější jsou otevřené květy a mladé plůdky. Vývoj květu pohání
           nasčítané teplo, jak vysvětluje článek o{" "}
-          <Link href="/mechanismy/biologicke-mechanismy-fenologickych-zmen/#jak-mechanismus-funguje">biologických
-          mechanismech</Link>. <SourceLink id={schmitz}>(Schmitz a kol. 2026, tabulka 2)</SourceLink>
+          <a href="/mechanismy/biologicke-mechanismy-fenologickych-zmen/#jak-mechanismus-funguje">biologických
+          mechanismech</a>. <SourceLink id={schmitz}>(Schmitz a kol. 2026, tabulka 2)</SourceLink>
         </p>
         <p>
           Laboratorní měření určila pro každou fázi dvě teploty. Při první zahyne asi desetina pupenů, při

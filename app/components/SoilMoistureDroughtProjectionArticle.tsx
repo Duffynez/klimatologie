@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
@@ -201,7 +200,7 @@ export function SoilMoistureDroughtProjectionArticle() {
           povrchem. Měřicí stanice jsou řídké a jejich řady krátké. Studie o dlouhodobých změnách proto vlhkost
           půdy většinou počítají. Hydrologický model vezme naměřené srážky a teploty a den po dni z nich
           počítá, kolik vody do půdy přibylo a kolik z ní odešlo. Náš článek o měření vlhkosti půdy zatím chybí.
-          Jak se měří srážky, které do výpočtu vstupují, ukazuje oddíl <Link className="text-link" href={`${observation}#pozorovani`}>o pozorovaných srážkách</Link>.
+          Jak se měří srážky, které do výpočtu vstupují, ukazuje oddíl <a className="text-link" href={`${observation}#pozorovani`}>o pozorovaných srážkách</a>.
         </p>
         <p>
           Takto vypočítané řady sahají hluboko do minulosti. Oldřich Rakovec a jeho kolegové spočítali vodu
@@ -280,9 +279,9 @@ export function SoilMoistureDroughtProjectionArticle() {
         </p>
         <p>
           Odkud se bere menší úhrn srážek v některých oblastech, vysvětluje
-          oddíl <Link className="text-link" href={`${mechanism}#oblasti-a-obdobi`}>o oblastech a obdobích se srážkami</Link>.
+          oddíl <a className="text-link" href={`${mechanism}#oblasti-a-obdobi`}>o oblastech a obdobích se srážkami</a>.
           Samostatný článek o tom, jak teplota zvyšuje odběr vody z půdy, zatím nemáme. Opačný směr, tedy jak suchá
-          půda zesiluje vedro, popisuje oddíl <Link className="text-link" href={`${heatMechanism}#energie-a-voda`}>o energii a vodě na povrchu</Link>.
+          půda zesiluje vedro, popisuje oddíl <a className="text-link" href={`${heatMechanism}#energie-a-voda`}>o energii a vodě na povrchu</a>.
           Pro projekci sucha jsou podstatné oba směry, protože se navzájem posilují.
         </p>
 
@@ -529,9 +528,9 @@ export function SoilMoistureDroughtProjectionArticle() {
 
         <p>
           Co sucho znamená pro úrodu, lesy a studny, sledují mezi důsledky články{" "}
-          <Link className="text-link" href="/dusledky/horko-sucho-a-vynos-psenice/">Horko, sucho a výnos pšenice</Link>,{" "}
-          <Link className="text-link" href="/dusledky/sucho-a-odumirani-smrku/">Sucho a odumírání smrků</Link> a{" "}
-          <Link className="text-link" href="/dusledky/sucho-a-voda-ve-studnich/">Sucho a voda ve studních</Link>. Tento článek zůstává u vody v půdě.
+          <a className="text-link" href="/dusledky/horko-sucho-a-vynos-psenice/">Horko, sucho a výnos pšenice</a>,{" "}
+          <a className="text-link" href="/dusledky/sucho-a-odumirani-smrku/">Sucho a odumírání smrků</a> a{" "}
+          <a className="text-link" href="/dusledky/sucho-a-voda-ve-studnich/">Sucho a voda ve studních</a>. Tento článek zůstává u vody v půdě.
         </p>
 
         <h2 id="srovnani-s-merenim">Jak modely obstojí ve srovnání s měřením</h2>

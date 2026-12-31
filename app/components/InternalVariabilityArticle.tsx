@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -58,7 +57,7 @@ export function InternalVariabilityArticle() {
       o 2,4 °C teplejší, než je v těchto měsících obvyklé. O rok později byla tatáž oblast o 1,5 °C chladnější
       než obvykle. Obě čísla pocházejí z indexu ONI, který porovnává teplotu hladiny v oblasti zvané Niño3.4
       s dlouhodobým průměrem pro stejné tři měsíce. Průběh podle teplotní řady ERSSTv6 ukazuje{" "}
-      <Link href="/pozorovani/tepelny-obsah-oceanu/#enso-pacifik">graf měření v rovníkovém Pacifiku</Link>.{" "}
+      <a href="/pozorovani/tepelny-obsah-oceanu/#enso-pacifik">graf měření v rovníkovém Pacifiku</a>.{" "}
       <SourceLink id="WEB_NOAA_ONI_ERSSTV6">(NOAA, ONI)</SourceLink>
     </p>
     <p>
@@ -128,9 +127,9 @@ export function InternalVariabilityArticle() {
       <p>
         V prosinci 1997 byl povrch ve východněji položené oblasti Niño3 téměř o 4 °C teplejší než obvykle.
         Je to údaj za jeden měsíc a za jinou část Pacifiku než úvodní tříměsíční hodnota 2,4 °C. Záznamy z{" "}
-        <Link href="/metody/odporova-termometrie-a-termistory/">elektrických teploměrů</Link> na bójích spolu
+        <a href="/metody/odporova-termometrie-a-termistory/">elektrických teploměrů</a> na bójích spolu
         s měřením větru ukázaly, že oteplování doprovázelo očekávané zeslábnutí pasátů. Způsob měření pod hladinou
-        vysvětluje <Link href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu">článek o teplotních profilech oceánu</Link>.{" "}
+        vysvětluje <a href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu">článek o teplotních profilech oceánu</a>.{" "}
         <SourceLink id="DOI_10_1126_science_283_5404_950">(McPhaden 1999, obrázky 1 až 4)</SourceLink>
       </p>
       <p>
@@ -321,9 +320,9 @@ export function InternalVariabilityArticle() {
       Modelové pokusy ukazují, jak mohou víceleté výkyvy vznikat i při opakujícím se ročním chodu slunečního záření. Oceán přerozděluje teplo a předává
       je přes hladinu vzduchu nebo je z něj přijímá. Když se posune oblast, kde nad tropickým Pacifikem stoupá teplý
       vzduch, mění se proudění i daleko od rovníku. El Niño a La Niña se proto projeví také ve výkyvech{" "}
-      <Link href="/pozorovani/gmst/#zpomaleni-2002-2012">globální povrchové teploty</Link>. Jak se toto přerozdělování
+      <a href="/pozorovani/gmst/#zpomaleni-2002-2012">globální povrchové teploty</a>. Jak se toto přerozdělování
       tepla liší od dlouhodobého přírůstku energie celé Země, vysvětluje{" "}
-      <Link href="/mechanismy/energeticka-bilance-zeme/#prirozena-hypoteza">článek o energetické bilanci</Link>.{" "}
+      <a href="/mechanismy/energeticka-bilance-zeme/#prirozena-hypoteza">článek o energetické bilanci</a>.{" "}
       <SourceLink id="DOI_10_1175_ZEBIAK_CANE_1987">(Zebiak a Cane 1987)</SourceLink>{" "}<SourceLink id="DOI_10_1175_BJERKNES_1969">(Bjerknes 1969)</SourceLink>
     </p>
     <p>
@@ -374,7 +373,7 @@ export function InternalVariabilityArticle() {
         vystřídá chladná, tak spolurozhoduje hloubka teplé vrstvy i průběh větru nad ní.
       </p>
     </div>
-    <p>Jak se El Niño a pasáty mohou měnit s oteplováním, rozebírá projekce <Link href="/projekce/pacificke-pasaty/">Jak se může změnit El Niño a proudění nad rovníkovým Pacifikem?</Link></p>
+    <p>Jak se El Niño a pasáty mohou měnit s oteplováním, rozebírá projekce <a href="/projekce/pacificke-pasaty/">Jak se může změnit El Niño a proudění nad rovníkovým Pacifikem?</a></p>
 
     <h2 id="prameny">Prameny, data a licence</h2>
     <ul>

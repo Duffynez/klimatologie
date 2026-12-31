@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -232,11 +231,11 @@ export function GnssWaterVaporArticle() {
           <SourceLink id="DOI_10_5194_amt_10_3117_2017">(Alshawaf a kol. 2017, oddíl 4.1 a obrázek 8)</SourceLink>
         </p>
         <p>
-          Širší souvislosti shrnuje článek o <Link href="/pozorovani/narust-vlhkosti/#pozemni-gnss">vlhkosti atmosféry</Link>.
-          GNSS poskytuje součet přes výšku, zatímco <Link href="/metody/radiosondaz/">radiosondáž</Link>{" "}
+          Širší souvislosti shrnuje článek o <a href="/pozorovani/narust-vlhkosti/#pozemni-gnss">vlhkosti atmosféry</a>.
+          GNSS poskytuje součet přes výšku, zatímco <a href="/metody/radiosondaz/">radiosondáž</a>{" "}
           sleduje teplotu a vlhkost při stoupání balónu a rozlišuje jednotlivé
           vrstvy. Tyto dva pohledy se doplňují. Další uspořádání,
-          <Link href="/metody/radiove-zakryty-gnss/"> rádiové zákryty GNSS</Link>,
+          <a href="/metody/radiove-zakryty-gnss/"> rádiové zákryty GNSS</a>,
           využívá přijímač na družici a průchod signálu při okraji Země
           k získání výškových profilů.{" "}
           <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>

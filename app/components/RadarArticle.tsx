@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -189,7 +188,7 @@ export function RadarArticle() {
         </p>
         <p>
           Takové vztahy se stanovují z měření. Rozdělení velikostí kapek a jejich
-          pádu zachycují <Link href="/metody/srazkomery-a-disdrometry/">disdrometry</Link>,
+          pádu zachycují <a href="/metody/srazkomery-a-disdrometry/">disdrometry</a>,
           množství dopadlé vody měří srážkoměry. Z naměřených souborů lze určit
           závislost mezi odrazivostí a intenzitou deště. Často se zapisuje jako
           mocninný vztah Z–R, podle značek obou veličin. Jeho koeficienty
@@ -258,7 +257,7 @@ export function RadarArticle() {
           i výskyt silných hodinových srážek. Radar tím umožňuje studovat,
           jak rozsáhlé jsou přívalové deště a kde se jejich jádra vyskytují
           mezi měřicími stanicemi. Na toto použití navazuje článek o{" "}
-          <Link href="/pozorovani/srazky-a-privalove-srazky/#radar">srážkách a přívalových srážkách</Link>.{" "}
+          <a href="/pozorovani/srazky-a-privalove-srazky/#radar">srážkách a přívalových srážkách</a>.{" "}
           <SourceLink id="DOI_10_3390_atmos11020217">(Kreklow a kol. 2020)</SourceLink>
         </p>
 
@@ -312,7 +311,7 @@ export function RadarArticle() {
           průběh migrace. Výsledný ukazatel popisuje společný pohyb zachycených
           živočichů, druhové složení doplňují terénní pozorování.
           Jejich propojení vysvětluje článek o
-          <Link href="/pozorovani/fenologicke-posuny/#radarova-migrace"> fenologických posunech</Link>.{" "}
+          <a href="/pozorovani/fenologicke-posuny/#radarova-migrace"> fenologických posunech</a>.{" "}
           <SourceLink id="DOI_10_1111_2041_210x_13280">(Lin a kol. 2019)</SourceLink>
         </p>
 
@@ -329,7 +328,7 @@ export function RadarArticle() {
           Hloubka se opět počítá z doby letu tam a zpět. U leteckého měření nejprve odečteme čas potřebný k cestě vzduchem. Zbývající čas násobíme rychlostí vlny v ledu a dělíme dvěma. Tato rychlost je nižší než ve vzduchu. Stanovuje se z elektrických vlastností ledu a její vhodnost lze ověřovat porovnáním radarové tloušťky ledovce s hloubkou vrtu, který dosáhl podloží. Z jednotlivých ech vznikne svislý záznam a ze záznamů
           podél letu řez ledovcem. Odraz od skalního podloží umožní určit
           celou tloušťku ledu. Ta spolu s rychlostí vstupuje do výpočtu
-          <Link href="/pozorovani/nestabilita-prikrovu/#tok-ledu"> množství ledu odtékajícího z příkrovu</Link>.
+          <a href="/pozorovani/nestabilita-prikrovu/#tok-ledu"> množství ledu odtékajícího z příkrovu</a>.
           Na řezu lze také sledovat, jak se vrstvy prohýbají
           a jak pokračují mezi vzdálenými místy.{" "}
           <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015, oddíl 2)</SourceLink>
@@ -495,7 +494,7 @@ export function RadarArticle() {
           </ul>
         </details>
 
-<p>Radarové profily CloudSatu doplňují infračervené měření v <Link href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/#test-vysky-druzice">testu změn výšky vysokých oblaků</Link>. Sledují svislou polohu oblačných částic a umožňují porovnat dva různé měřicí principy.</p>
+<p>Radarové profily CloudSatu doplňují infračervené měření v <a href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/#test-vysky-druzice">testu změn výšky vysokých oblaků</a>. Sledují svislou polohu oblačných částic a umožňují porovnat dva různé měřicí principy.</p>
 
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">

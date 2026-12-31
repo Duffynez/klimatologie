@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -169,7 +168,7 @@ export function PotentiometryArticle() {
         <h3 id="oceanska-cidla">Použití v oceánu a vývoj čidel</h3>
         <p>
           Opakovaná měření pH ukazují, jak se mění kyselost vody v čase nebo s hloubkou.
-          Pro výzkum <Link href="/pozorovani/acidifikace-oceanu/#mereni-ph">acidifikace oceánu</Link> potřebujeme
+          Pro výzkum <a href="/pozorovani/acidifikace-oceanu/#mereni-ph">acidifikace oceánu</a> potřebujeme
           dlouhodobý vývoj zasadit do denních a sezonních změn. Přístroj ponechaný ve vodě
           může zachytit i kolísání mezi jednotlivými odběry. Čidlo na kotvené bóji v zálivu Monterey
           tak zaznamenalo denní cyklus pH.{" "}
@@ -202,7 +201,7 @@ export function PotentiometryArticle() {
           a teplotou. Jeho instalaci, nastavení a soubory měření popisuje{" "}
           <SourceLink id="2019_NOC_Discovery_103">zpráva z plavby RRS Discovery 103</SourceLink>.
           Další cestu k měření stejné vlastnosti vody představuje{" "}
-          <Link href="/metody/spektrofotometrie/">spektrofotometrie</Link>, která místo elektrického
+          <a href="/metody/spektrofotometrie/">spektrofotometrie</a>, která místo elektrického
           potenciálu využívá pohlcování světla indikátorovým barvivem.
         </p>
         <figure className="article-figure">
@@ -354,6 +353,7 @@ export function PotentiometryArticle() {
             <SourceLink id="2008_USGS_pH_Field_Manual">(USGS, 2008: měření pH)</SourceLink>
           </p>
         </div>
+        <p>Další vývoj pH mořské vody při různých emisích počítá projekce <a href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</a></p>
       </div>
     </article>
   );

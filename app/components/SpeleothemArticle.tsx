@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -178,7 +177,7 @@ export function SpeleothemArticle() {
           zastoupení těžšího a lehčího kyslíku.{" "}
           <SourceLink id="DOI_10_3133_ofr01257">(Révészová a kol. 2001, laboratorní postup)</SourceLink>{" "}
           Podrobněji tento princip popisuje článek o{" "}
-          <Link href="/metody/hmotnostni-a-izotopova-spektrometrie/">izotopové hmotnostní spektrometrii</Link>.
+          <a href="/metody/hmotnostni-a-izotopova-spektrometrie/">izotopové hmotnostní spektrometrii</a>.
         </p>
         <p>
           Společně se vzorky se zpracovávají referenční materiály
@@ -264,7 +263,7 @@ export function SpeleothemArticle() {
           zimní podmínky, vyšší jako chladnější a sušší.
           Výsledkem je především rekonstrukce směru a načasování změn
           zimního klimatu. Takový záznam doplňuje přímá pozorování{" "}
-          <Link href="/pozorovani/srazky-a-privalove-srazky/#srazkomery">srážek</Link>{" "}
+          <a href="/pozorovani/srazky-a-privalove-srazky/#srazkomery">srážek</a>{" "}
           o období před soustavným přístrojovým měřením.{" "}
           <SourceLink id="DOI_10_5194_cp_8_1751_2012">(Fohlmeister a kol. 2012, interpretace záznamu)</SourceLink>
         </p>
@@ -295,7 +294,7 @@ export function SpeleothemArticle() {
           zatímco izotopový rozbor sleduje chemické složení vzniklého minerálu.{" "}
           <SourceLink id="DOI_10_1073_pnas_1422270112">(Denniston a kol. 2015)</SourceLink>{" "}
           Práci s posloupností usazených vrstev dále vysvětluje{" "}
-          <Link href="/metody/sedimentarni-jadra-a-stratigrafie/">článek o sedimentárních jádrech a stratigrafii</Link>.
+          <a href="/metody/sedimentarni-jadra-a-stratigrafie/">článek o sedimentárních jádrech a stratigrafii</a>.
         </p>
         <p>
           Klimatické využití krápníků se rozvíjelo spojením izotopového
@@ -319,7 +318,7 @@ export function SpeleothemArticle() {
           <SourceLink id="DOI_10_5194_essd_16_1933_2024">(Kaushalová a kol. 2024, popis databáze)</SourceLink>{" "}
           <SourceLink id="DOI_10_5287_ora_2nanwp4rk">(původní data SISALv3)</SourceLink>{" "}
           Obdobnou vazbu mezi růstem minerálního archivu a složením vody
-          najdeme také u <Link href="/metody/koralova-sclerochronologie/">korálových koster</Link>.
+          najdeme také u <a href="/metody/koralova-sclerochronologie/">korálových koster</a>.
         </p>
 
         <h2 id="nejistoty">Nejistoty a kontrola výsledku</h2>

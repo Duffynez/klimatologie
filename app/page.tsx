@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { SourceLink } from "./components/SourceLink";
 import { ObservationLandscape } from "./components/ObservationLandscape";
 import { landscapeGroups } from "./data/landscape";
@@ -75,16 +74,16 @@ export default function Home() {
             <p>
               Sekce webu postupují od měření přes jejich vysvětlení k důsledkům. Historie a Zdroje ukazují,
               jak poznání vznikalo a kde si je můžete ověřit. Doporučené pořadí čtení nabízí
-              stránka <Link className="text-link" href="/zacnete-tady/">Začněte tady</Link>.
+              stránka <a className="text-link" href="/zacnete-tady/">Začněte tady</a>.
             </p>
           </div>
           {paths.map(({ href, section, question, text }) => (
-            <Link className="path-link" href={href} key={href} prefetch={false}>
+            <a className="path-link" href={href} key={href}>
               <p className="path-link__section">{section}</p>
               <h3>{question}</h3>
               <p>{text}</p>
               <span aria-hidden="true">&rarr;</span>
-            </Link>
+            </a>
           ))}
         </div>
       </section>
@@ -130,7 +129,7 @@ export default function Home() {
             <h2 id="knihovna-nadpis">Knihovna zdrojů</h2>
             <p>V katalogu je {sources.length.toLocaleString("cs-CZ")} záznamů o studiích, datech a dalších dokumentech.</p>
           </div>
-          <Link className="action action--primary" href="/zdroje/" prefetch={false}>Otevřít katalog</Link>
+          <a className="action action--primary" href="/zdroje/">Otevřít katalog</a>
         </div>
       </section>
     </>

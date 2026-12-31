@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -43,10 +42,10 @@ export function OceanHeatTransportArticle() {
   return <article className="article-layout"><div className="article-prose">
     <h2 id="co-vysvetlujeme">Proč se hladina u Antarktidy ohřívala tak pomalu?</h2>
     <p className="article-prose__intro">
-      V letech 1950–2012 se hladina jižně od 50° jižní šířky ohřívala v průměru o 0,02 °C za deset let. Dál od Antarktidy, v pásu mezi 40° a 50° jižní šířky, to bylo 0,11 °C za deset let. Teprve z <Link href="/pozorovani/tepelny-obsah-oceanu/#jizni-ocean">měření teploty v různých hloubkách</Link> se dá zjistit, kolik tepla přibylo i pod hladinou. <SourceLink id="DOI_10_1038_ngeo2731">(Armour a kol. 2016)</SourceLink>
+      V letech 1950–2012 se hladina jižně od 50° jižní šířky ohřívala v průměru o 0,02 °C za deset let. Dál od Antarktidy, v pásu mezi 40° a 50° jižní šířky, to bylo 0,11 °C za deset let. Teprve z <a href="/pozorovani/tepelny-obsah-oceanu/#jizni-ocean">měření teploty v různých hloubkách</a> se dá zjistit, kolik tepla přibylo i pod hladinou. <SourceLink id="DOI_10_1038_ngeo2731">(Armour a kol. 2016)</SourceLink>
     </p>
     <p>
-      Oceán přijímá část <Link href="/mechanismy/energeticka-bilance-zeme/">energie, která se na Zemi hromadí</Link>. Jestliže se u Antarktidy povrchová voda promíchá s velkým množstvím vody pod sebou, může pohltit hodně tepla a přitom se ohřát jen málo. Teplo však mohou odnést také proudy. Která z těchto dvou cest vysvětluje, kde se Jižní oceán oteplil nejvíc?
+      Oceán přijímá část <a href="/mechanismy/energeticka-bilance-zeme/">energie, která se na Zemi hromadí</a>. Jestliže se u Antarktidy povrchová voda promíchá s velkým množstvím vody pod sebou, může pohltit hodně tepla a přitom se ohřát jen málo. Teplo však mohou odnést také proudy. Která z těchto dvou cest vysvětluje, kde se Jižní oceán oteplil nejvíc?
     </p>
 
     <h2 id="hypotezy">Dvě hypotézy a jejich předpovědi</h2>
@@ -72,7 +71,7 @@ export function OceanHeatTransportArticle() {
       <Graphic name="mistni-promichavani" alt="Stejný přísun energie ohřeje hlubší promíchanou vrstvu méně než mělkou. Pozorované nejhlubší zimní vrstvy však leží severněji, v oblasti rychlejšího oteplování. Samotná místní tepelná kapacita proto nevysvětluje celý prostorový vzor.">Horní dvojice sloupců ukazuje podmíněné očekávání při stejném přísunu energie na stejnou plochu. Dolní řez shrnuje geografický vztah, ne jeden konkrétní změřený profil. <SourceLink id="DOI_10_1002_jgrc_20157">(Sallée a kol. 2013)</SourceLink>{" "}<SourceLink id="DOI_10_1038_ngeo2731">(Armour a kol. 2016)</SourceLink></Graphic>
       <h4 id="test-promichavani" className={styles.testHeading}>Kde sahá zimní promíchání nejhlouběji?</h4>
       <p>
-        Jean-Baptiste Sallée a jeho kolegové v roce 2013 porovnali měření z lodí a z oceánských plováků Argo s výsledky klimatických modelů. Z <Link href="/metody/odporova-termometrie-a-termistory/#termistory">teploty vody v různých hloubkách</Link> a ze <Link href="/metody/konduktometrie/#salinita">slanosti odvozené z vodivosti</Link> určili její hustotu. Spodní okraj promíchané vrstvy hledali tam, kde se hustota začala zřetelně lišit od hodnoty u hladiny. Stejným postupem pak určili hloubku promíchání i v klimatických modelech. <SourceLink id="DOI_10_1002_jgrc_20157">(Sallée a kol. 2013, oddíly 2.1 a 2.2)</SourceLink>{" "}<SourceLink id="BOOK_STEWART_PHYSICAL_OCEANOGRAPHY_2006">(Stewart 2006, oddíly 6.5–6.7, výpočet hustoty)</SourceLink>
+        Jean-Baptiste Sallée a jeho kolegové v roce 2013 porovnali měření z lodí a z oceánských plováků Argo s výsledky klimatických modelů. Z <a href="/metody/odporova-termometrie-a-termistory/#termistory">teploty vody v různých hloubkách</a> a ze <a href="/metody/konduktometrie/#salinita">slanosti odvozené z vodivosti</a> určili její hustotu. Spodní okraj promíchané vrstvy hledali tam, kde se hustota začala zřetelně lišit od hodnoty u hladiny. Stejným postupem pak určili hloubku promíchání i v klimatických modelech. <SourceLink id="DOI_10_1002_jgrc_20157">(Sallée a kol. 2013, oddíly 2.1 a 2.2)</SourceLink>{" "}<SourceLink id="BOOK_STEWART_PHYSICAL_OCEANOGRAPHY_2006">(Stewart 2006, oddíly 6.5–6.7, výpočet hustoty)</SourceLink>
       </p>
       <p>
         Nejhlouběji se voda v zimě promíchávala při severním okraji Antarktického cirkumpolárního proudu, který obtéká celý kontinent. Místy tam zimní promíchání dosahovalo o více než 400 metrů hlouběji než letní. <SourceLink id="DOI_10_1002_jgrc_20157">(Sallée a kol. 2013, oddíly 2 a 3)</SourceLink> Právě v tomto severnějším pásu se ovšem hladina oteplovala rychleji. Samotná hloubka promíchání tedy nevysvětluje, proč se nejpomaleji ohřívaly vody blíž k Antarktidě. <SourceLink id="DOI_10_1038_ngeo2731">(Armour a kol. 2016)</SourceLink>
@@ -153,7 +152,7 @@ export function OceanHeatTransportArticle() {
       U Antarktidy vítr odnáší povrchovou vodu na sever. Na její místo vystupuje hlubinná voda, kterou nedávné oteplování zatím málo zasáhlo. Jižní hladina se proto může ohřívat zvolna, i když oceán získává více tepla než dřív. Část získaného tepla putuje s vodou na sever a tam se při zanořování dostává pod hladinu. Právě v tomto severnějším pásu zachytila měření největší ohřev vodního sloupce. Jak velkou část přijatého tepla proudy odnesly, zatím víme především z modelových výpočtů.
     </p></div>
 
-    <p>Možné zeslabení atlantického proudění rozebírá projekce <Link href="/projekce/atlanticka-cirkulace/">Jak může zeslábnout proudění, které v Atlantiku přenáší teplo na sever?</Link> Kolik tepla může oceán pohltit při různých emisích, počítá projekce <Link href="/projekce/ohrev-svetoveho-oceanu/">Kolik dalšího tepla může oceán pohltit do roku 2100?</Link> Co mořské teplo působí korálům, sleduje článek <Link href="/dusledky/beleni-a-obnova-koralu/">Bělení a obnova korálových útesů</Link>.</p>
+    <p>Možné zeslabení atlantického proudění rozebírá projekce <a href="/projekce/atlanticka-cirkulace/">Jak může zeslábnout proudění, které v Atlantiku přenáší teplo na sever?</a> Kolik tepla může oceán pohltit při různých emisích, počítá projekce <a href="/projekce/ohrev-svetoveho-oceanu/">Kolik dalšího tepla může oceán pohltit do roku 2100?</a> Co mořské teplo působí korálům, sleduje článek <a href="/dusledky/beleni-a-obnova-koralu/">Bělení a obnova korálových útesů</a>.</p>
 
     <h2 id="prameny">Prameny, veřejná data a grafiky</h2>
     <ul>

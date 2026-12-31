@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import data from "../../public/media/projekce/ohrev-svetoveho-oceanu/data.json";
 import own from "../../public/media/projekce/ohrev-svetoveho-oceanu/souhrn.json";
@@ -194,7 +193,7 @@ export function OceanHeatProjectionArticle() {
           Obsah tepla v oceánu se zjišťuje z teploty vody. Plováky, lodě a bóje měří teplotu v různých hloubkách
           a z její změny, hmotnosti vody a množství tepla potřebného k jejímu ohřátí se spočítá, kolik energie
           přibylo. Celý postup popisuje oddíl
-          o <Link className="text-link" href={`${observation}#soucet-tepla`}>převodu teploty na teplo</Link>.
+          o <a className="text-link" href={`${observation}#soucet-tepla`}>převodu teploty na teplo</a>.
           Výsledkem je vždy změna proti zvolenému období, nikoli veškeré teplo, které voda obsahuje.
         </p>
         <p>
@@ -221,8 +220,8 @@ export function OceanHeatProjectionArticle() {
           sama vyzáří. Tento rozdíl se nazývá energetická nerovnováha. V letech 2006 až 2025 činil v průměru 1,04
           wattu na každý metr čtvereční zemského povrchu, s rozpětím 0,82 až 1,25 wattu. <SourceLink id={forster}>(Forster a kol. 2026, oddíl 6)</SourceLink> Proč
           většina přebytku končí v oceánu, vysvětluje oddíl
-          o <Link className="text-link" href="/mechanismy/energeticka-bilance-zeme/#nerovnovaha-a-teplota">ukládání energie ve
-          vodě</Link>.
+          o <a className="text-link" href="/mechanismy/energeticka-bilance-zeme/#nerovnovaha-a-teplota">ukládání energie ve
+          vodě</a>.
         </p>
         <p>
           Nerovnováha zmizí teprve tehdy, když se povrch oteplí natolik, že bude vyzařovat o chybějící energii víc.
@@ -235,8 +234,8 @@ export function OceanHeatProjectionArticle() {
           šířky se studená voda, která u Antarktidy vystoupila k hladině, ohřeje a znovu se zanoří. Toto pásmo tvoří asi pětinu
           plochy oceánu, ale ve výpočtech pro roky 1850 až 2005 pohltilo přibližně polovinu přebytečného tepla. <SourceLink id={bourgeois}>(Bourgeois a kol. 2022)</SourceLink> Celou
           cestu tepla popisuje článek
-          o <Link className="text-link" href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#zanorovani">zanořování vody
-          a přenosu tepla oceánem</Link>.
+          o <a className="text-link" href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#zanorovani">zanořování vody
+          a přenosu tepla oceánem</a>.
         </p>
         <p>
           Právě v tomto pásmu se modely rozcházejí. Teplejší nebo méně slaná voda je lehčí a drží se nahoře. Čím
@@ -251,8 +250,8 @@ export function OceanHeatProjectionArticle() {
           možný vývoj společnosti a z něj plynoucí emise. Nízké emise (SSP1-2.6) předpokládají rychlé snižování,
           střední (SSP2-4.5) pozvolný pokles po polovině století, vysoké (SSP3-7.0) a velmi vysoké
           (SSP5-8.5) další růst. <SourceLink id={oneill}>(O’Neill a kol. 2016)</SourceLink> Žádný ze scénářů není předpovědí. Podrobně je
-          představuje <Link className="text-link" href="/projekce/globalni-otepleni/#pet-scenaru">projekce globálního
-          oteplení</Link>.
+          představuje <a className="text-link" href="/projekce/globalni-otepleni/#pet-scenaru">projekce globálního
+          oteplení</a>.
         </p>
         <p>
           Nástrojem jsou klimatické modely. Předepsané mají množství skleníkových plynů a částic v ovzduší. Samy
@@ -335,8 +334,8 @@ export function OceanHeatProjectionArticle() {
           Teplejší voda zabírá větší objem, a ohřev proto zvedá hladinu moře. Uvedenému množství tepla odpovídá do
           konce století vzestup o 15,2 ± 1,7 cm při nízkých emisích a o 31,6 ± 2,5 cm při velmi vysokých, a to jen
           rozpínáním vody. <SourceLink id={vogt}>(Vogt a kol. 2025, tabulka A2)</SourceLink> Voda z tajícího ledu se
-          přičítá zvlášť a patří do <Link className="text-link" href="/projekce/vzestup-hladiny/">projekce hladiny
-          moře</Link>.
+          přičítá zvlášť a patří do <a className="text-link" href="/projekce/vzestup-hladiny/">projekce hladiny
+          moře</a>.
         </p>
         <ValuesTable />
 
@@ -387,8 +386,8 @@ export function OceanHeatProjectionArticle() {
         <p>
           Jižně od Islandu se při nízkých emisích objevuje modrá skvrna. Horní vrstva zde teplo mírně ztrácí. Hodnocení IPCC spojuje pomalejší
           ohřev této oblasti se slábnutím proudění, které do ní z jihu přináší teplou vodu. <SourceLink id={ipcc}>(IPCC 2021, oddíl 9.2.2.1)</SourceLink> O kolik
-          může toto proudění zeslábnout, rozebírá <Link className="text-link" href="/projekce/atlanticka-cirkulace/">projekce
-          atlantické cirkulace</Link>.
+          může toto proudění zeslábnout, rozebírá <a className="text-link" href="/projekce/atlanticka-cirkulace/">projekce
+          atlantické cirkulace</a>.
         </p>
 
         <h2 id="po-roce-2100">Oceán se ohřívá ještě staletí po snížení emisí</h2>
@@ -451,7 +450,7 @@ export function OceanHeatProjectionArticle() {
 
         <p>
           Co teplejší moře působí korálům, včetně středomořských, sleduje mezi důsledky článek{" "}
-          <Link className="text-link" href="/dusledky/beleni-a-obnova-koralu/">Bělení a obnova korálových útesů</Link>. Tento článek zůstává u tepla uloženého ve vodě.
+          <a className="text-link" href="/dusledky/beleni-a-obnova-koralu/">Bělení a obnova korálových útesů</a>. Tento článek zůstává u tepla uloženého ve vodě.
         </p>
 
         <h2 id="srovnani-s-merenim">Modely dosavadní ohřev celého oceánu vystihují, hloubku už méně</h2>

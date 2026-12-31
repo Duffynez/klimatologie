@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { ProjectionStudyFigure } from "./ProjectionStudyFigure";
 import { SourceLink } from "./SourceLink";
@@ -258,7 +257,7 @@ export function HeatEmergencyVisitsArticle() {
         <h3 id="tropicke-dny">Pacienti s potížemi z horka</h3>
         <p>
           V létech s větším počtem{" "}
-          <Link href="/pozorovani/vlny-veder/#vedra-v-cesku">tropických dnů</Link>, kdy teplota dosáhne
+          <a href="/pozorovani/vlny-veder/#vedra-v-cesku">tropických dnů</a>, kdy teplota dosáhne
           alespoň 30 °C, ošetří čeští lékaři víc lidí přímo kvůli horku. Všeobecná zdravotní pojišťovna
           jich nejvíc vykázala v roce 2024, celkem 1 665, a nejméně v roce 2020, kdy jich bylo 744. Na nemocničním lůžku skončilo v letech 2019–2025 ročně 34 až 66 z nich.{" "}
           <SourceLink id={vzp2024}>(VZP ČR, rok 2019)</SourceLink>{" "}
@@ -352,7 +351,7 @@ export function HeatEmergencyVisitsArticle() {
           Poslední krok závisí na lidech kolem. Kdo omdlí na ulici, tomu někdo zavolá pomoc. Kdo se
           přehřívá sám v podkrovním bytě, může zůstat bez pomoci a do žádného záznamu o návštěvě se
           nedostane. Zemře-li, objeví se až v článku{" "}
-          <Link href="/dusledky/umrti-v-horkych-dnech/">Úmrtí v horkých dnech</Link>. Počty návštěv a počty
+          <a href="/dusledky/umrti-v-horkych-dnech/">Úmrtí v horkých dnech</a>. Počty návštěv a počty
           úmrtí se proto liší v tom, koho ukazují jako nejohroženějšího.
         </p>
 
@@ -360,7 +359,7 @@ export function HeatEmergencyVisitsArticle() {
         <p>
           Velké vedro může na pohotovosti ztrojnásobit počet lidí s potížemi z horka, a přesto téměř nezměnit
           celkovou návštěvnost. Ukázaly to tři nemocnice v Seattlu během{" "}
-          <Link href="/pozorovani/vlny-veder/#severni-amerika-2021">vlny veder v červnu 2021</Link>, kdy
+          <a href="/pozorovani/vlny-veder/#severni-amerika-2021">vlny veder v červnu 2021</a>, kdy
           na tamním letišti naměřili 42,2 °C. Lékaři zveřejnili denní počty, takže si výsledek může každý
           přepočítat. Srovnali sobotu až pondělí na vrcholu vlny se stejnými dny v týdnu o tři týdny dříve.
           Hledali diagnózy přímých účinků horka, dehydratace a poruch rovnováhy tekutin a solí.{" "}
@@ -810,7 +809,7 @@ export function HeatEmergencyVisitsArticle() {
         <p>
           Nejúplnější výpočet existuje pro stejnou událost, kterou jsme sledovali v Seattlu. Nejprve je
           potřeba vědět, jak teplo by bylo bez lidského vlivu.{" "}
-          <Link href="/mechanismy/mechanismy-vln-veder/#predpoved-2021">Opakovaná předpověď počasí</Link>{" "}
+          <a href="/mechanismy/mechanismy-vln-veder/#predpoved-2021">Opakovaná předpověď počasí</a>{" "}
           s ochlazenými oceány a méně skleníkovými plyny ukázala, že oteplování způsobené člověkem zvýšilo
           vrchol veder v oblasti o 1,3 °C (prostřední dvě třetiny odhadů 0,7 až 1,6 °C).{" "}
           <SourceLink id={leach}>(Leach a kol. 2024)</SourceLink>{" "}
@@ -869,7 +868,7 @@ export function HeatEmergencyVisitsArticle() {
           předprůmyslové době.{" "}
           <SourceLink id={britain}>(Edge Health a Greencroft 2026, oddíl 3)</SourceLink>{" "}
           Jak často se mají mimořádně horké dny vracet při dalším oteplení, počítá projekce{" "}
-          <Link href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</Link>
+          <a href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</a>
         </p>
         <p>
           Do poloviny století by se tam takové návštěvy asi ztrojnásobily. V letech 1991–2020

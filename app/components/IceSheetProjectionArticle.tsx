@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import study from "../../public/media/projekce/ledove-prikrovy/prispevek-k-hladine.json";
 import data from "../../public/media/projekce/ledove-prikrovy/data.json";
@@ -213,8 +212,8 @@ export function IceSheetProjectionArticle() {
           několik kilometrů. Na Zemi jsou dnes dva, grónský a antarktický. Jejich úbytek se měří z družic třemi
           nezávislými postupy, změnou výšky povrchu, změnou gravitačního pole a porovnáním sněžení s odtokem
           ledu do moře. Jak se tyto postupy spojují v jeden výsledek, vysvětluje
-          článek o <Link className="text-link" href={`${observation}#spojeni-vysledku`}>měření
-          hmotnosti ledových příkrovů</Link>.
+          článek o <a className="text-link" href={`${observation}#spojeni-vysledku`}>měření
+          hmotnosti ledových příkrovů</a>.
         </p>
         <p>
           Společné vyhodnocení IMBIE (Ice Sheet Mass Balance Inter-comparison Exercise) spojilo výsledky všech
@@ -243,8 +242,8 @@ export function IceSheetProjectionArticle() {
           povrchu sníh přibývá a v létě taje. Rozdíl těchto dvou dějů se nazývá povrchová bilance. Led zároveň
           vlastní vahou teče k pobřeží, kde se z ledovců ústících do moře odlamují kry nebo kde led přechází
           v plovoucí desky, šelfové ledovce. Oba děje podrobně vysvětluje
-          článek o <Link className="text-link" href={`${mechanism}#bilance`}>hmotnostní bilanci ledových
-          příkrovů</Link>.
+          článek o <a className="text-link" href={`${mechanism}#bilance`}>hmotnostní bilanci ledových
+          příkrovů</a>.
         </p>
         <p>
           V Grónsku je v létě dost teplo na rozsáhlé tání povrchu. Z úbytku grónského ledu v letech 1992 až 2018
@@ -256,7 +255,7 @@ export function IceSheetProjectionArticle() {
           a silnější proudy zvyšují tání šelfových ledovců zespodu. Šelfy brzdí led, který na ně z pevniny tlačí.
           Když se ztenčí nebo rozpadnou, ledovce za nimi zrychlí a příkrov ztrácí hmotu rychleji. Jak tání šelfu
           zrychluje led na pevnině, vysvětluje
-          oddíl o <Link className="text-link" href={`${mechanism}#opora-selfu`}>opoře šelfových ledovců</Link>. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíly 2.3 a 2.4)</SourceLink>
+          oddíl o <a className="text-link" href={`${mechanism}#opora-selfu`}>opoře šelfových ledovců</a>. <SourceLink id={seroussi}>(Seroussi a kol. 2020, oddíly 2.3 a 2.4)</SourceLink>
         </p>
         <p>
           Oteplení ale Antarktidě led také přidává. V modelech nad kontinentem v teplejším klimatu přibývá
@@ -285,8 +284,8 @@ export function IceSheetProjectionArticle() {
           velmi vysoké emise (RCP8.5) jejich další růst do konce století. Počasí a oceán dodaly klimatické modely
           generace CMIP5. Pro Grónsko jich bylo šest, pro nízké emise ale jen jeden, model MIROC5. Novější
           scénáře SSP se stejným číslem nejsou totožné a jak se liší výsledek, ukazuje oddíl o Grónsku. Scénáře
-          SSP představuje <Link className="text-link" href="/projekce/globalni-otepleni/#vypocet">projekce
-          globálního oteplení</Link>. <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíl 4.3)</SourceLink> <SourceLink id={payne}>(Payne a kol. 2021, oddíly 2 a 4)</SourceLink>
+          SSP představuje <a className="text-link" href="/projekce/globalni-otepleni/#vypocet">projekce
+          globálního oteplení</a>. <SourceLink id={goelzer}>(Goelzer a kol. 2020, oddíl 4.3)</SourceLink> <SourceLink id={payne}>(Payne a kol. 2021, oddíly 2 a 4)</SourceLink>
         </p>
         <p>
           Děje na okraji příkrovu jsou příliš drobné na to, aby je modely počítaly přímo, a proto je nahrazují
@@ -470,8 +469,8 @@ export function IceSheetProjectionArticle() {
           odtéká přes ně více ledu a ústup pokračuje. Teorie ukazuje, že na dně, které se směrem do vnitrozemí
           prohlubuje, nemůže takové místo trvale stát, pokud led nebrzdí opora šelfového ledovce. Ledovec Thwaites leží v hluboké podmořské pánvi západní
           Antarktidy a tento děj ho může postihnout. Výklad podává
-          oddíl o <Link className="text-link" href={`${mechanism}#linie-ukotveni`}>ústupu po prohlubujícím se
-          dně</Link>. <SourceLink id={schoof}>(Schoof 2007, abstrakt a oddíly 4.2 a 5)</SourceLink> <SourceLink id={morlighem}>(Morlighem a kol. 2024, úvod)</SourceLink>
+          oddíl o <a className="text-link" href={`${mechanism}#linie-ukotveni`}>ústupu po prohlubujícím se
+          dně</a>. <SourceLink id={schoof}>(Schoof 2007, abstrakt a oddíly 4.2 a 5)</SourceLink> <SourceLink id={morlighem}>(Morlighem a kol. 2024, úvod)</SourceLink>
         </p>
         <p>
           Spornější je druhý navržený děj, nestabilita ledových útesů. Kdyby se šelfový ledovec rychle rozpadl,
@@ -517,13 +516,13 @@ export function IceSheetProjectionArticle() {
           výrazně ovlivňuje, kolik ledu ubude v západní části Grónska. Ze čtyř porovnaných grónských povodí
           k ní nejvíc přispívá povodí ledovce Petermann na severozápadě ostrova. I z jeho ledu by se ale v Londýně
           projevilo jen 41 % světového průměru, protože Grónsko je blízko. Jak se příspěvky příkrovů skládají
-          s ostatními zdroji vzestupu hladiny, ukazuje <Link className="text-link" href="/projekce/vzestup-hladiny/">projekce
-          hladiny moře</Link>. <SourceLink id={larour}>(Larour a kol. 2017, abstrakt a tab. 1)</SourceLink>
+          s ostatními zdroji vzestupu hladiny, ukazuje <a className="text-link" href="/projekce/vzestup-hladiny/">projekce
+          hladiny moře</a>. <SourceLink id={larour}>(Larour a kol. 2017, abstrakt a tab. 1)</SourceLink>
         </p>
 
         <p>
           Co vyšší hladina znamená pro pobřežní města při vysokém přílivu, sleduje mezi důsledky článek{" "}
-          <Link className="text-link" href="/dusledky/priliv-v-pobreznich-ulicich/">Příliv v pobřežních ulicích</Link>.
+          <a className="text-link" href="/dusledky/priliv-v-pobreznich-ulicich/">Příliv v pobřežních ulicích</a>.
         </p>
 
         <h2 id="srovnani-s-merenim">Výpočty dosavadní úbytek grónského ledu podceňují</h2>

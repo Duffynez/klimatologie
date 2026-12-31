@@ -14,7 +14,7 @@ export default function EvidenceIndex() {
   return (
     <div className="page-shell">
       <PageLead eyebrow="Co pozorujeme" title="Měřitelné stopy změny klimatu." />
-      {/* Skupiny a jejich pořadí určuje krajina na úvodní stránce (app/data/landscape.ts).
+      {/* Skupiny a jejich pořadí určuje pole category v katalogu (app/data/evidence.ts).
           Název skupiny je v nadpisu, dlaždice ho proto neopakuje. */}
       <div className="mechanism-catalog">
         {evidenceGroups.map(({ id, title, topics }) => (

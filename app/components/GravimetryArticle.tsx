@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -234,13 +233,13 @@ export function GravimetryArticle() {
         <p>
           Nad Grónskem a Antarktidou gravimetrie určuje celkovou změnu hmotnosti
           ledových příkrovů. Tím doplňuje{" "}
-          <Link href="/metody/radarova-a-laserova-altimetrie/">altimetrii</Link>,
+          <a href="/metody/radarova-a-laserova-altimetrie/">altimetrii</a>,
           která měří změnu výšky povrchu. Sasgen a spoluautoři tak v roce 2020
           vyhodnotili výrazný grónský úbytek během roku 2019. Gravitační měření
           spojili s výpočty sněžení a tání a s měřením odtoku ledu do moře.
           Tím mohli celkový úbytek vysvětlit příspěvky jednotlivých procesů.
           Širší porovnání metod a dlouhodobé výsledky rozebírá článek o{" "}
-          <Link href="/pozorovani/nestabilita-prikrovu/#gravitace">ledových příkrovech</Link>.{" "}
+          <a href="/pozorovani/nestabilita-prikrovu/#gravitace">ledových příkrovech</a>.{" "}
           <SourceLink id="DOI_10_1038_s43247_020_0010_1">(Sasgen a kol. 2020)</SourceLink>
         </p>
         <p>
@@ -286,7 +285,7 @@ export function GravimetryArticle() {
           z dalších podkladů a odděluje od změny ledovců.
           Výsledkem je regionální hmotnostní bilance, kterou lze porovnat
           s výškovými a terénními měřeními. Toto porovnání zachycuje
-          pozorování <Link href="/pozorovani/ustup-ledovcu/#srovnani">horských ledovců</Link>.{" "}
+          pozorování <a href="/pozorovani/ustup-ledovcu/#srovnani">horských ledovců</a>.{" "}
           <SourceLink id="DOI_10_1038_s41586_024_08545_z">(GlaMBIE Team 2025, oddíl Gravimetry)</SourceLink>
         </p>
 
@@ -296,14 +295,14 @@ export function GravimetryArticle() {
           odpovídající vrstvy vody. Tím dostaneme příspěvek v milimetrech,
           který lze sečíst s objemovou změnou odvozenou z teplotních profilů.
           Součet se porovnává s vývojem
-          <Link href="/pozorovani/gmsl/#bilance-hladiny"> globální hladiny moře</Link>.
+          <a href="/pozorovani/gmsl/#bilance-hladiny"> globální hladiny moře</a>.
           Frederikse a kolegové pro období 2003–2018 použili k určení
           hmotnostního příspěvku měření GRACE a GRACE-FO.{" "}
           <SourceLink id="DOI_10_1038_s41586_020_2591_3">(Frederikse a kol. 2020, bilance hladiny)</SourceLink>
         </p>
         <p>
           Jak hmotnostní příspěvek odlišit od tepelného rozpínání a porovnat jejich součet s výškou hladiny
-          ukazuje mechanismus <Link href="/mechanismy/bilance-globalni-hladiny-more/">Proč stoupá globální hladina moře?</Link>
+          ukazuje mechanismus <a href="/mechanismy/bilance-globalni-hladiny-more/">Proč stoupá globální hladina moře?</a>
           Zahrnuje i dočasný pokles při přesunu vody z oceánu na pevninu v letech 2010–2011.
         </p>
 
@@ -472,6 +471,7 @@ export function GravimetryArticle() {
             <SourceLink id="DOI_10_1038_s43247_020_0010_1">(Sasgen a kol., 2020)</SourceLink>
           </p>
         </div>
+        <p>Další ztrátu ledu obou příkrovů a její příspěvek k hladině moře počítá projekce <a href="/projekce/ledove-prikrovy/">O kolik zvednou Grónsko a Antarktida hladinu moře do roku 2100?</a></p>
       </div>
     </article>
   );

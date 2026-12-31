@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 
 export function PrecipitationArticle() {
@@ -90,7 +89,7 @@ export function PrecipitationArticle() {
         </p>
         <p>
           Převod signálu váhového přístroje na úhrn, měření jednotlivých kapek a skutečný výpočet
-          pětiminutové intenzity vysvětluje metoda <Link href="/metody/srazkomery-a-disdrometry/#princip">Srážkoměry a disdrometry</Link>.
+          pětiminutové intenzity vysvětluje metoda <a href="/metody/srazkomery-a-disdrometry/#princip">Srážkoměry a disdrometry</a>.
         </p>
 
         <figure className="article-figure article-figure--portrait">
@@ -138,7 +137,7 @@ export function PrecipitationArticle() {
           Získá mnoho měření v prostoru během několika minut, takže zachytí pohyb a vnitřní členění srážkové oblasti mezi
           stanicemi. Odrazivost se následně převádí na odhad intenzity a jednotlivé snímky se sčítají na časový úhrn.
           Jednotlivé kroky a skutečný výpočet vysvětluje článek o{" "}
-          <Link href="/metody/aktivni-radarove-mereni/#intenzita-deste">radarovém měření srážek</Link>.
+          <a href="/metody/aktivni-radarove-mereni/#intenzita-deste">radarovém měření srážek</a>.
         </p>
 
         <p>
@@ -159,7 +158,7 @@ export function PrecipitationArticle() {
           oblaků. Výpočet z těchto signálů odhaduje intenzitu na zemském povrchu.
         </p>
         <p>
-          Vznik těchto odhadů vysvětlují oddíly o <Link href="/metody/pasivni-mikrovlnna-radiometrie/#srazky">srážkách z mikrovlnných měření</Link> a o <Link href="/metody/pasivni-infracervena-radiometrie/#oblacnost-a-srazky">využití teploty oblaků</Link>.
+          Vznik těchto odhadů vysvětlují oddíly o <a href="/metody/pasivni-mikrovlnna-radiometrie/#srazky">srážkách z mikrovlnných měření</a> a o <a href="/metody/pasivni-infracervena-radiometrie/#oblacnost-a-srazky">využití teploty oblaků</a>.
         </p>
 
         <p>
@@ -191,7 +190,7 @@ export function PrecipitationArticle() {
           <SourceLink id="DOI_10_1038_s41597_023_02238_4">Pritchard et al., 2023</SourceLink>
         </p>
         <p>
-          Rozdíl mezi označením chybného denního údaje a homogenizací dlouhodobého záznamu vysvětluje <Link href="/metody/kontrola-kvality-a-homogenizace/#denni-a-hodinova-data">kontrola denních dat</Link>.
+          Rozdíl mezi označením chybného denního údaje a homogenizací dlouhodobého záznamu vysvětluje <a href="/metody/kontrola-kvality-a-homogenizace/#denni-a-hodinova-data">kontrola denních dat</a>.
         </p>
 
         <h3 id="ukazatele">3. Z časových údajů vzniknou přesně definované ukazatele</h3>
@@ -206,7 +205,7 @@ export function PrecipitationArticle() {
         <p>
           Jak se z denních hodnot sestavují roční ukazatele, jak se počítá jejich trend
           a co znamená jeho statistická průkaznost, vysvětluje metoda{" "}
-          <Link href="/metody/analyza-casovych-zmen-a-extremu/#extremy">analýza časových změn a extrémů</Link>.
+          <a href="/metody/analyza-casovych-zmen-a-extremu/#extremy">analýza časových změn a extrémů</a>.
         </p>
 
         <h3 id="prostorove-zpracovani">4. Stanice se převedou do mapy</h3>
@@ -220,7 +219,7 @@ export function PrecipitationArticle() {
           <SourceLink id="DOI_10_1029_2017jd028200">Cornes et al., 2018</SourceLink>
         </p>
         <p>
-          Princip odhadu hodnot mezi stanicemi rozebírá <Link href="/metody/prostorove-zpracovani-a-plosne-prumery/#interpolace">prostorová interpolace</Link>. U srážek se její konkrétní provedení přizpůsobuje tomu, zda mapujeme denní úhrny, měsíční odchylky, nebo již vypočtené extrémy.
+          Princip odhadu hodnot mezi stanicemi rozebírá <a href="/metody/prostorove-zpracovani-a-plosne-prumery/#interpolace">prostorová interpolace</a>. U srážek se její konkrétní provedení přizpůsobuje tomu, zda mapujeme denní úhrny, měsíční odchylky, nebo již vypočtené extrémy.
         </p>
 
         <h3>5. Pokrytí a nejistota zůstávají součástí výsledku</h3>
@@ -541,11 +540,11 @@ export function PrecipitationArticle() {
           </p>
         </div>
 
-        <p>Proč se denní maxima, sezonní úhrny a jednotlivé oblasti vyvíjejí rozdílně, vysvětluje mechanismus <Link href="/mechanismy/termodynamika-a-dynamika-srazek/">změn množství a intenzity srážek</Link>. Propojuje vlhkost, energetickou bilanci a proudění. <Link href="/mechanismy/termodynamika-a-dynamika-srazek/#test-britanie">Rozbor ledna 2014</Link> navazuje na zde uvedený britský záznam.</p>
+        <p>Proč se denní maxima, sezonní úhrny a jednotlivé oblasti vyvíjejí rozdílně, vysvětluje mechanismus <a href="/mechanismy/termodynamika-a-dynamika-srazek/">změn množství a intenzity srážek</a>. Propojuje vlhkost, energetickou bilanci a proudění. <a href="/mechanismy/termodynamika-a-dynamika-srazek/#test-britanie">Rozbor ledna 2014</a> navazuje na zde uvedený britský záznam.</p>
 
-        <p>V povodí Opavy nad Krnovem napršelo za povodeň v červenci 1997 celkem víc než za povodeň v září 2024. Větší průtok přitom v Krnově nastal v roce 2024. <Link href="/dusledky/povodne/#opava-a-opavice">Srovnání obou povodní v Krnově</Link></p>
+        <p>V povodí Opavy nad Krnovem napršelo za povodeň v červenci 1997 celkem víc než za povodeň v září 2024. Větší průtok přitom v Krnově nastal v roce 2024. <a href="/dusledky/povodne/#opava-a-opavice">Srovnání obou povodní v Krnově</a></p>
 
-        <p>Kde má srážek při dalším oteplení přibývat a kde ubývat, ukazuje projekce <Link href="/projekce/rozlozeni-srazek/">Kde ve světě bude s oteplováním přibývat srážek a kde ubývat?</Link> Nejvyšším denním úhrnům se věnuje projekce <Link href="/projekce/nejdestivejsi-den/">Kolik může ve střední Evropě napršet za nejdeštivější den roku?</Link></p>
+        <p>Kde má srážek při dalším oteplení přibývat a kde ubývat, ukazuje projekce <a href="/projekce/rozlozeni-srazek/">Kde ve světě bude s oteplováním přibývat srážek a kde ubývat?</a> Nejvyšším denním úhrnům se věnuje projekce <a href="/projekce/nejdestivejsi-den/">Kolik může ve střední Evropě napršet za nejdeštivější den roku?</a></p>
 
         <h2 id="prameny">Prameny, data a licence</h2>
         <p>Britský případ: <SourceLink id="DOI_10_1038_s41598_019_39306_y">Oueslatiová, Yiou a Jézéquelová (2019), rozbor ledna 2014</SourceLink>. Plný text a doplněk obsahují porovnání s E-OBS a oběma reanalýzami.</p>
@@ -588,7 +587,7 @@ export function PrecipitationArticle() {
             <h3>Metody a nejistoty</h3>
             <ul>
               <li id="izotopove-slozeni">
-                <Link href="/metody/hmotnostni-a-izotopova-spektrometrie/#vyuziti-izotopu">Hmotnostní a izotopová spektrometrie</Link>:
+                <a href="/metody/hmotnostni-a-izotopova-spektrometrie/#vyuziti-izotopu">Hmotnostní a izotopová spektrometrie</a>:
                 jak rozbor odebrané vody doplňuje měření srážkových úhrnů o informace z izotopového složení.
               </li>
               <li>

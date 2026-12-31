@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import data from "../../public/media/projekce/podil-co2-v-atmosfere/data.json";
 import calculation from "../../public/media/projekce/podil-co2-v-atmosfere/podil.json";
@@ -236,7 +235,7 @@ export function AirborneFractionProjectionArticle() {
           stanice po celém světě. Koncentrace se uvádí v jednotkách ppm. Jedna ppm znamená jednu molekulu CO₂
           na milion molekul suchého vzduchu a v celém ovzduší odpovídá 2,124 miliardy tun uhlíku. Druhým údajem
           jsou emise. Vznikají spalováním fosilních paliv, výrobou cementu a kácením lesů nebo jinou změnou
-          využití půdy. Měření koncentrace vysvětluje <Link className="text-link" href={`${observation}#pozorovani`}>článek o CO₂ v ovzduší</Link>. <SourceLink id={budget26}>(Friedlingstein a kol. 2026, Global Carbon Budget 2026, převod jednotek, předběžná verze)</SourceLink>
+          využití půdy. Měření koncentrace vysvětluje <a className="text-link" href={`${observation}#pozorovani`}>článek o CO₂ v ovzduší</a>. <SourceLink id={budget26}>(Friedlingstein a kol. 2026, Global Carbon Budget 2026, převod jednotek, předběžná verze)</SourceLink>
         </p>
         <p>
           Celý článek počítá hmotnost uhlíku, nikoli hmotnost CO₂. Uhlík totiž při cestě z paliva do vzduchu,
@@ -273,7 +272,7 @@ export function AirborneFractionProjectionArticle() {
         <p>
           Oceán a souš nereagují na letošní emise. Reagují na to, o kolik je CO₂ ve vzduchu víc než před
           průmyslovou revolucí. Vyšší koncentrace vtlačuje CO₂ do povrchové vody a zrychluje fotosyntézu, při níž
-          rostliny z CO₂ tvoří své tělo. Obě cesty podrobně vykládá <Link className="text-link" href={`${mechanism}#mechanismus`}>článek o původu růstu CO₂</Link>. Pohlcování
+          rostliny z CO₂ tvoří své tělo. Obě cesty podrobně vykládá <a className="text-link" href={`${mechanism}#mechanismus`}>článek o původu růstu CO₂</a>. Pohlcování
           je tedy odpovědí na nahromaděný přebytek z celé minulosti. Emise jsou naproti tomu věcí jednoho roku
           a mohou se změnit rychle. <SourceLink id={raupach}>(Raupach a kol. 2014, oddíl 2)</SourceLink>
         </p>
@@ -460,7 +459,7 @@ export function AirborneFractionProjectionArticle() {
           Většina těchto modelů přitom neobsahuje uhlík z trvale zmrzlé půdy, permafrostu. Novější výpočet, který
           jej zahrnul, ukazuje, že vysoké severní oblasti se mohou stát zdrojem uhlíku už při oteplení pod 2 °C.
           Zahrnutí permafrostu zvýšilo pravděpodobnost takového obratu při 2 °C o více než polovinu. Podrobně se
-          tomu věnuje <Link className="text-link" href="/projekce/permafrost-a-uhlik/">projekce uhlíku z permafrostu</Link>. <SourceLink id={varney}>(Varney a kol. 2026, abstrakt)</SourceLink>
+          tomu věnuje <a className="text-link" href="/projekce/permafrost-a-uhlik/">projekce uhlíku z permafrostu</a>. <SourceLink id={varney}>(Varney a kol. 2026, abstrakt)</SourceLink>
         </p>
 
         <h2 id="cesko">Pro Česko platí světový podíl, nejisté je chování lesů</h2>

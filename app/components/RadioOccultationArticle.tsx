@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -225,7 +224,7 @@ export function RadioOccultationArticle() {
           oteplování troposféry a ochlazování dolní stratosféry. Změny
           byly patrné také v samotném ohybu signálu, tedy už před převodem
           na teplotu. Na tyto výsledky navazuje článek o{" "}
-          <Link href="/pozorovani/stratosfericke-ochlazovani/#radiove-zakryty">teplotě stratosféry</Link>.{" "}
+          <a href="/pozorovani/stratosfericke-ochlazovani/#radiove-zakryty">teplotě stratosféry</a>.{" "}
           <SourceLink id="DOI_10_1038_s41612_022_00229_7">(Gleisner a kol. 2022, obrázek 2)</SourceLink>
         </p>
         <p>

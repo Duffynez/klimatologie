@@ -7,7 +7,7 @@ import { useSyncExternalStore } from "react";
 // 0.0.50 nezjistí. Při statickém exportu se předvykreslí, takže označení aktuální sekce
 // (aria-current) je už v HTML každé stránky a funguje bez JavaScriptu.
 // Hlavička používá obyčejné odkazy, ne komponentu Link: na statickém hostingu by Link
-// jen stahoval data cílové stránky navíc. Viz docs/ARCHITECTURE.md, oddíl Přednačítání odkazů.
+// jen stahoval data cílové stránky navíc. Viz docs/ARCHITECTURE.md, oddíl Odkazy bez přednačítání.
 const navigation = [
   { href: "/", label: "Úvod" },
   { href: "/pozorovani/", label: "Pozorování" },

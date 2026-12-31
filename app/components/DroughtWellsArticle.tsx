@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 
@@ -353,7 +352,7 @@ export function DroughtWellsArticle() {
           Podzemní voda se v Česku doplňuje hlavně v zimě a na jaře. Rostliny ji tehdy téměř neodebírají, výpar je malý a voda z deště i tajícího sněhu projde nasycenou půdou dolů. V létě se většina deště vypaří nebo ji
           spotřebují kořeny. Podzemní voda přitom odtéká pořád. Napájí prameny a řeky i v době, kdy
           neprší, a když ji nic nedoplní, hladina zvolna klesá. Proč vyschlá půda navíc zesiluje horko, vysvětluje{" "}
-          <Link className="text-link" href="/mechanismy/mechanismy-vln-veder/#energie-a-voda">článek o vlnách veder</Link>.{" "}
+          <a className="text-link" href="/mechanismy/mechanismy-vln-veder/#energie-a-voda">článek o vlnách veder</a>.{" "}
           <SourceLink id="DOI_10_5194_hess_24_3475_2020">(Jeníček a Ledvinka 2020)</SourceLink>
         </p>
         <p>
@@ -654,7 +653,7 @@ export function DroughtWellsArticle() {
           skutečné proudění vzduchu z let 2018 až 2022 v různě teplých světech. Tlakové výše a níže zůstaly na svých
           místech, změnila se jen teplota vzduchu a oceánů. Půdní model potom určil, kolik vody v zemi zbylo.
           Pro území Česka jsme výsledek vybrali ze zveřejněných map už v{" "}
-          <Link className="text-link" href="/dusledky/sucho-a-odumirani-smrku/#podil-oteplovani">článku o smrcích</Link>.{" "}
+          <a className="text-link" href="/dusledky/sucho-a-odumirani-smrku/#podil-oteplovani">článku o smrcích</a>.{" "}
           <SourceLink id="DOI_10_1029_2025EF007547">(Kettaren a kol. 2026)</SourceLink>
         </p>
         <p>
@@ -785,9 +784,9 @@ export function DroughtWellsArticle() {
           Které z těchto cest se Česko přiblíží, závisí na budoucích emisích, o domácích výpadcích však rozhodnou i obce.
           Vodovod do míst s mělkými studnami a pravidla pro čerpání za sucha lze zavést dřív, než se klima
           změní. Kolik vysychá samotná půda, rozebírá{" "}
-          <Link className="text-link" href="/projekce/sucho-a-pudni-vlhkost/#cesko">článek o budoucím půdním suchu</Link>.
+          <a className="text-link" href="/projekce/sucho-a-pudni-vlhkost/#cesko">článek o budoucím půdním suchu</a>.
           Jak se měří srážky, na nichž všechny tyto výpočty stojí, popisují{" "}
-          <Link className="text-link" href="/pozorovani/srazky-a-privalove-srazky/#srazkomery">Pozorování</Link>.
+          <a className="text-link" href="/pozorovani/srazky-a-privalove-srazky/#srazkomery">Pozorování</a>.
         </p>
 
         <h2 id="nejistoty">Nejistoty</h2>

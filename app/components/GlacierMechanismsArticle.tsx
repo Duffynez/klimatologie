@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { Equation, InlineMath } from "./Equation";
 import { GlacierLagAid } from "./GlacierLagAid";
@@ -58,7 +57,7 @@ export function GlacierMechanismsArticle() {
       Podle terénních a družicových měření ztrácely ledovce mimo hlavní ledové příkrovy Grónska a Antarktidy v letech 2000–2023 v průměru <strong>273 ± 16 gigatun ročně</strong>.
       Gigatuna je miliarda tun. Rozpětí od 257 do 289 miliard tun ročně vyjadřuje 95% interval spolehlivosti odhadu za celé toto období.
       <SourceLink id="DOI_10_1038_s41586_024_08545_z"> (GlaMBIE 2025)</SourceLink>{" "}
-      Při <Link href="/pozorovani/ustup-ledovcu/#pozorovani">pozorování horských ledovců</Link> sledujeme také polohu čela, tedy místa, kde ledovec v údolí končí.
+      Při <a href="/pozorovani/ustup-ledovcu/#pozorovani">pozorování horských ledovců</a> sledujeme také polohu čela, tedy místa, kde ledovec v údolí končí.
       Ledovec se může už několik let ztenčovat, než jeho čelo začne ustupovat.
     </p>
     <p>
@@ -83,7 +82,7 @@ export function GlacierMechanismsArticle() {
         Když se v zimě uloží méně sněhu, stačí stejné letní tání jako dříve, aby ledovec za celý rok ztratil víc hmoty.
         Pro porovnání zimy s létem potřebujeme společnou jednotku. Metr čerstvého sněhu je totiž mnohem lehčí než stejně silná vrstva ledu.
         Z tloušťky a hustoty vrstvy lze určit, jak vysoká vrstva vody by z ní vznikla po roztátí. Tomu říkáme{" "}
-        <Link href="/metody/terenni-mereni-bilance-ledovcu/#vodni-ekvivalent">vodní ekvivalent</Link>. Jeden metr vody odpovídá jedné tuně na metr čtvereční.
+        <a href="/metody/terenni-mereni-bilance-ledovcu/#vodni-ekvivalent">vodní ekvivalent</a>. Jeden metr vody odpovídá jedné tuně na metr čtvereční.
       </p>
       <p>
         Takto měřili přírůstky a ztráty už od roku 1946 na švédském ledovci Storglaciären.
@@ -103,7 +102,7 @@ export function GlacierMechanismsArticle() {
       <p>
         Na konci malé doby ledové, v letech 1760–1830, se v Alpách ledovce zvětšovaly. Z tehdejší doby však chybějí měření zimních přírůstků a letních ztrát.
         Christian Vincent a jeho spoluautoři zkoumali, zda k vysvětlení jejich tehdejší velikosti stačí slabší tání, nebo zda muselo také více sněžit.
-        U ledovců Saint-Sorlin a Argentière mohli někdejší <Link href="/pozorovani/ustup-ledovcu/#historicke-objemy">objem odhadnout ze starých map a morén</Link>.
+        U ledovců Saint-Sorlin a Argentière mohli někdejší <a href="/pozorovani/ustup-ledovcu/#historicke-objemy">objem odhadnout ze starých map a morén</a>.
         Morény jsou valy kamenů a dalšího materiálu, které označují někdejší okraj ledu. Umožnily tak posoudit vypočtené změny podle stop v krajině.
       </p>
       <p>
@@ -118,7 +117,7 @@ export function GlacierMechanismsArticle() {
       <p>
         Na francouzském ledovci Sarennes lze obě vysvětlení rozlišit přímo v terénu. Pokud za novější úbytek mohl hlavně nedostatek sněhu, mělo ho na konci zimy zůstávat méně než dříve.
         Od roku 1949 tu výzkumníci na čtyřech až pěti místech měřili tloušťku a hustotu zimní vrstvy sněhu. U tyčí pak sledovali, jak nízko povrch klesl do konce léta.
-        Emmanuel Thibert a jeho spoluautoři v <Link href="/pozorovani/ustup-ledovcu/#sezonni-bilance-sarennes">záznamu za roky 1949–2007</Link> oddělili rozdíly mezi měřicími místy od změn, které se na nich projevovaly společně.
+        Emmanuel Thibert a jeho spoluautoři v <a href="/pozorovani/ustup-ledovcu/#sezonni-bilance-sarennes">záznamu za roky 1949–2007</a> oddělili rozdíly mezi měřicími místy od změn, které se na nich projevovaly společně.
         Dobu, kdy se průměr změnil, určili pro každou sezonu zvlášť.
         <SourceLink id="DOI_10_5194_tc_7_47_2013"> (Thibert a kol. 2013, tabulka 1)</SourceLink>
       </p>
@@ -169,7 +168,7 @@ export function GlacierMechanismsArticle() {
       <h4 id="test-morteratsch" className={styles.testHeading}>Test 3 · Energie a úbytek na Morteratschi</h4>
       <p>
         U stanice na dolní části Morteratsche mohli vědci energii spotřebovanou na tání určit dvěma způsoby.
-        V prvním výpočtu použili měření záření, teploty, vlhkosti a větru. Ve druhém vyšli z <Link href="/pozorovani/ustup-ledovcu/#misto-morteratsch">poklesu povrchu změřeného výškovým čidlem a u tyčí</Link>.
+        V prvním výpočtu použili měření záření, teploty, vlhkosti a větru. Ve druhém vyšli z <a href="/pozorovani/ustup-ledovcu/#misto-morteratsch">poklesu povrchu změřeného výškovým čidlem a u tyčí</a>.
         Z tloušťky odtátého ledu a jeho hustoty určili ztracenou hmotnost a z ní teplo potřebné k roztátí. Když byl v létě led bez sněhu, měřený pokles povrchu do prvního výpočtu nevstupoval. Oba výsledky se proto daly porovnat nezávisle.
       </p>
       <p>
@@ -198,7 +197,7 @@ export function GlacierMechanismsArticle() {
       </p>
       <p>
         Rozdíly v chování čel lze sledovat na sousedních ledovcích, které zažily tytéž změny podnebí. Nejdřív se na mapách a fotografiích pozná první obrat čela, tedy chvíle, kdy po změně podmínek začne postupovat nebo ustupovat. Mauri Pelto a Cliff Hedlund porovnali{" "}
-        <Link href="/pozorovani/ustup-ledovcu/#cela-kaskady">záznamy o 38 ledovcích v severních Kaskádách</Link> v americkém státě Washington.
+        <a href="/pozorovani/ustup-ledovcu/#cela-kaskady">záznamy o 38 ledovcích v severních Kaskádách</a> v americkém státě Washington.
         Z map, fotografií a terénních měření určili, kdy která čela postupovala a kdy ustupovala. Tyto údaje porovnali se dvěma změnami v oblasti. V roce 1944 začalo chladnější a vlhčí období, od roku 1976 opět převládly teplejší a sušší podmínky.
       </p>
       <p>
@@ -273,7 +272,7 @@ export function GlacierMechanismsArticle() {
       Písmeno <InlineMath tex="b" /> označuje změnu hmotnosti na metr čtvereční, zde vyjádřenou v metrech vodního ekvivalentu. Index říká, ke které části roku hodnota patří.
       Zimní bilance udává, kolik hmoty za zimu skutečně přibylo po započtení nového sněhu i případných ztrát. Letní bilance bývá záporná.
       Kdyby v jednom roce do konce zimy přibyla vrstva odpovídající dvěma metrům vody a přes léto ubyla vrstva odpovídající třem, ztratil by ledovec za rok ekvivalent jednoho metru vody.
-      Při výpočtu <Link href="/metody/terenni-mereni-bilance-ledovcu/#plosna-bilance">bilance celého ledovce</Link> má místní údaj tím větší váhu, čím větší plochu zastupuje.
+      Při výpočtu <a href="/metody/terenni-mereni-bilance-ledovcu/#plosna-bilance">bilance celého ledovce</a> má místní údaj tím větší váhu, čím větší plochu zastupuje.
     </p>
     <p>
       Za teplejšího počasí může tání začít dříve nebo trvat déle. Na Sarennes se období tání po roce 1982 prodloužilo v průměru ze 115 na 139 dnů.
@@ -359,7 +358,7 @@ export function GlacierMechanismsArticle() {
       Čelo začne ustupovat, když místní tání překoná přísun ledu shora. Proto mohou dva ledovce po stejném teplém létě ztratit hmotu, ale jejich čela se pohnou v různých letech.
     </p></div>
 
-    <p>Kolik ledu mohou ledovce ztratit při různém oteplení, počítá projekce <Link href="/projekce/hmotnost-svetovych-ledovcu/">Kolik ledu mohou do roku 2100 ztratit světové ledovce?</Link></p>
+    <p>Kolik ledu mohou ledovce ztratit při různém oteplení, počítá projekce <a href="/projekce/hmotnost-svetovych-ledovcu/">Kolik ledu mohou do roku 2100 ztratit světové ledovce?</a></p>
 
     <h2 id="prameny">Prameny a veřejná data</h2>
     <ul>

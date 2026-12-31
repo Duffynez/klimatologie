@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -37,7 +36,7 @@ export function TimeExtremesArticle() {
           roční cyklus. Záznam připravený tímto způsobem obsahuje jednu hodnotu
           za rok. Kontrolu jednotlivých údajů a změn měřicích podmínek vysvětluje
           samostatná metoda{" "}
-          <Link href="/metody/kontrola-kvality-a-homogenizace/">kontrola kvality a homogenizace</Link>.{" "}
+          <a href="/metody/kontrola-kvality-a-homogenizace/">kontrola kvality a homogenizace</a>.{" "}
           <SourceLink id="DOI_10_1175_jtech_d_11_00103_1">(vstupy a jejich příprava)</SourceLink>
         </p>
 
@@ -66,14 +65,14 @@ export function TimeExtremesArticle() {
 
         <p>
           Sezónní průběh je potřeba oddělit také při sledování
-          <Link href="/pozorovani/atmosfericka-koncentrace-co2/#casovy-zaznam"> atmosférického CO₂</Link>.
+          <a href="/pozorovani/atmosfericka-koncentrace-co2/#casovy-zaznam"> atmosférického CO₂</a>.
           NOAA popisuje staniční záznam součtem pomalého vývoje a opakujících
           se ročních vln. Tak lze odhadnout sezónní složku a sledovat změnu
           po jejím odečtení.{" "}
           <SourceLink id="WEB_NOAA_Global_Means_Method">(NOAA: proložení časové křivky)</SourceLink>{" "}
           Sezónnost se promítá i do chemických záznamů oceánu. Její oddělení
           od dlouhodobé změny ukazuje pozorování
-          <Link href="/pozorovani/acidifikace-oceanu/#casovy-zaznam"> acidifikace u Bermud</Link>.{" "}
+          <a href="/pozorovani/acidifikace-oceanu/#casovy-zaznam"> acidifikace u Bermud</a>.{" "}
           <SourceLink id="DOI_10_3389_fmars_2023_1289931">(Bates a Johnson 2023)</SourceLink>
         </p>
 
@@ -116,7 +115,7 @@ export function TimeExtremesArticle() {
           za rok a sklon přímky v km² za rok. Sea Ice Index vyjadřuje
           tento sklon také v procentech referenčního průměru za desetiletí.
           Rozdíl mezi měsíčním průměrem a denním minimem vysvětluje
-          pozorování <Link href="/pozorovani/ubytek-arktickeho-ledu/#rozsah-a-cas">arktického mořského ledu</Link>.{" "}
+          pozorování <a href="/pozorovani/ubytek-arktickeho-ledu/#rozsah-a-cas">arktického mořského ledu</a>.{" "}
           <SourceLink id="WEB_National_Snow_and_Ice_Data_C_uzivatelske_prirucce_Sea_Ice_Index_v4_48d7d043">(Sea Ice Index v4, měsíční trendy)</SourceLink>
         </p>
 
@@ -195,7 +194,7 @@ export function TimeExtremesArticle() {
           Výsledkem je procento dnů, které příslušnou hranici překročily.
           Pro hodnocení trvání se navíc sledují po sobě jdoucí dny,
           jak podrobně vysvětluje pozorování{" "}
-          <Link href="/pozorovani/vlny-veder/#hranice-a-trvani">vln veder</Link>.{" "}
+          <a href="/pozorovani/vlny-veder/#hranice-a-trvani">vln veder</a>.{" "}
           <SourceLink id="WEB_Met_Office_uzivatelska_prirucka_HadEX3_6eb86927">(percentilové ukazatele)</SourceLink>{" "}
           <SourceLink id="DOI_10_1175_jcli3366_1">(Zhang a kol. 2005, hranice pro jednotlivé dny roku)</SourceLink>
         </p>
@@ -208,7 +207,7 @@ export function TimeExtremesArticle() {
           dny za desetiletí nebo milimetry za desetiletí.{" "}
           <SourceLink id="DOI_10_1029_2005jd006290">(Alexander a kol. 2006, klimatologické použití)</SourceLink>{" "}
           Výsledky pro srážky rozebírá článek o{" "}
-          <Link href="/pozorovani/srazky-a-privalove-srazky/#ukazatele">srážkách a přívalových srážkách</Link>.
+          <a href="/pozorovani/srazky-a-privalove-srazky/#ukazatele">srážkách a přívalových srážkách</a>.
         </p>
 
         <figure className="article-figure">
@@ -451,6 +450,7 @@ export function TimeExtremesArticle() {
             <SourceLink id="WEB_Met_Office_uzivatelska_prirucka_HadEX3_6eb86927">(rozsah a veličiny HadEX3)</SourceLink>
           </p>
         </div>
+        <p>Jak se může měnit četnost mimořádně horkých dnů, počítá projekce <a href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</a></p>
       </div>
     </article>
   );

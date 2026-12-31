@@ -58,7 +58,7 @@ test("the observation directory groups all 17 tiles under headings with counts",
     titles.push(heading[2]);
   }
 
-  assert.deepEqual(titles, ["Záření a oblaka", "Atmosféra", "Led a sníh", "Počasí a živá příroda", "Oceán"]);
+  assert.deepEqual(titles, ["Atmosféra", "Oceány", "Kryosféra", "Živá příroda", "Extrémy"]);
   assert.equal(slugs.length, 17);
   assert.equal(new Set(slugs).size, 17, "Every observation belongs to exactly one group");
   const articles = (await routesUnder("/pozorovani/")).filter((route) => route !== "/pozorovani/");

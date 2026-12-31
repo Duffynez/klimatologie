@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 
 export function OceanAcidificationArticle() {
@@ -117,9 +116,9 @@ export function OceanAcidificationArticle() {
         <h2 id="jak-se-meri">Jak se chemie oceánu měří</h2>
         <h3 id="odber-a-podminky">Odběr vody a doprovodné údaje</h3>
         <p>
-          Výzkumná loď spustí do oceánu rám s <Link href="/metody/odporova-termometrie-a-termistory/#termistory">čidly teploty</Link>, vodivosti a tlaku.
-          <Link href="/metody/konduktometrie/#salinita"> Vodivost se spolu s teplotou a tlakem převádí na praktickou salinitu</Link>, tedy údaj o slanosti vody, a
-          <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky/#hloubka"> z tlaku se odvozuje hloubka</Link>. Kolem rámu jsou Niskinovy lahve, které se na povel uzavřou ve vybraných hloubkách. Po vytažení
+          Výzkumná loď spustí do oceánu rám s <a href="/metody/odporova-termometrie-a-termistory/#termistory">čidly teploty</a>, vodivosti a tlaku.
+          <a href="/metody/konduktometrie/#salinita"> Vodivost se spolu s teplotou a tlakem převádí na praktickou salinitu</a>, tedy údaj o slanosti vody, a
+          <a href="/metody/mereni-tlaku-a-hydrostaticke-vysky/#hloubka"> z tlaku se odvozuje hloubka</a>. Kolem rámu jsou Niskinovy lahve, které se na povel uzavřou ve vybraných hloubkách. Po vytažení
           se voda rozdělí do samostatných lahví pro DIC, alkalinitu, pH, živiny a další rozbory. U každého vzorku se
           zachová čas, poloha, tlak, teplota, salinita, číslo lahve a způsob analýzy. Bez těchto údajů nelze hodnotu pH
           správně převést na podmínky v oceánu ani porovnat s jinou výpravou. Potřebná metadata vymezují{" "}
@@ -162,7 +161,7 @@ export function OceanAcidificationArticle() {
           <SourceLink id="DOI_10_5194_os_7_597_2011">Aßmannem a kol. (2011)</SourceLink> lze sledovat cestu
           od čerpané vody přes dávkování barviva a optický detektor až k výsledku. Autoři zároveň upozorňují,
           že nečistoty v barvivu mohou posunout pH přibližně o 0,01. Dobrá opakovatelnost sama takovou chybu neodhalí. Celý postup vysvětluje článek o{" "}
-          <Link href="/metody/spektrofotometrie/#princip">spektrofotometrii roztoků</Link>.
+          <a href="/metody/spektrofotometrie/#princip">spektrofotometrii roztoků</a>.
         </p>
 
         <p>
@@ -176,7 +175,7 @@ export function OceanAcidificationArticle() {
           <SourceLink id="DOI_10_4319_lom_2010_8_172">Martz a kol., 2010</SourceLink> a{" "}
           <SourceLink id="DOI_10_13155_97828">BGC-Argo: postup kontroly pH</SourceLink>.{" "}
           Princip elektrod a převod napětí na pH vysvětluje článek o{" "}
-          <Link href="/metody/potenciometrie/#princip">potenciometrii</Link>.
+          <a href="/metody/potenciometrie/#princip">potenciometrii</a>.
         </p>
 
         <h3 id="mereni-dic">DIC: uvolnění a spočítání oxidu uhličitého</h3>
@@ -190,7 +189,7 @@ export function OceanAcidificationArticle() {
           Svůj postup a laboratorní přesnost i správnost přibližně ±0,05 % uvádí{" "}
           <SourceLink id="WEB_NOAA_Laboratory_Analysis_1a101421">laboratoř NOAA PMEL</SourceLink>.{" "}
           Vznik měřicího signálu a převod náboje na množství uhlíku vysvětluje{" "}
-          <Link href="/metody/coulometrie/#princip">článek o coulometrii</Link>.
+          <a href="/metody/coulometrie/#princip">článek o coulometrii</a>.
         </p>
 
         <h3 id="mereni-alkalinity">Celková alkalinita: titrace známou kyselinou</h3>
@@ -204,13 +203,13 @@ export function OceanAcidificationArticle() {
           stanoveny cíle opakovatelnosti pod 1 a systematické odchylky pod 2 mikromoly na kilogram. Alkalinita
           vyjadřuje jinou vlastnost vzorku než pH, a obě veličiny se proto mohou měnit odlišně.
           Princip reakce, práci přístroje a přepočet titrační křivky vysvětluje{" "}
-          <Link href="/metody/titrace/#princip">článek o titraci</Link>.
+          <a href="/metody/titrace/#princip">článek o titraci</a>.
         </p>
 
         <h3 id="mereni-co2">Množství rozpuštěného CO₂</h3>
         <p>
           Na lodích se povrchová voda často vede nepřetržitě do vyrovnávací nádoby. Nad vodou proudí plyn, který se s ní
-          přiblíží rovnováze, a <Link href="/metody/absorpcni-spektroskopie/#co2-v-morske-vode">infračervený analyzátor změří podíl CO₂ v tomto plynu</Link>. Z tlaku, teploty a složení plynu se
+          přiblíží rovnováze, a <a href="/metody/absorpcni-spektroskopie/#co2-v-morske-vode">infračervený analyzátor změří podíl CO₂ v tomto plynu</a>. Z tlaku, teploty a složení plynu se
           určí pCO₂, tedy dílčí tlak CO₂ v plynu v rovnováze s vodou. Fugacita fCO₂ tento údaj ještě opravuje
           o malé odchylky chování skutečného plynu od ideálního. Přístroj se
           během plavby kontroluje několika lahvemi plynu se známým obsahem CO₂. Výsledkem jsou tisíce bodů podél dráhy
@@ -278,14 +277,14 @@ export function OceanAcidificationArticle() {
           vzájemně sjednocené jako hlavní proměnné DIC a alkalinitu.{" "}
           <SourceLink id="DOI_10_5194_essd_8_297_2016">Olsen a kol., 2016</SourceLink> a{" "}
           <SourceLink id="DOI_10_25921_m6tp_mj50">GLODAPv3: metadata verze 2026</SourceLink>{" "}
-          Sjednocení výsledků různých plaveb vysvětluje <Link href="/metody/kontrola-kvality-a-homogenizace/#chemie-oceanu">oddíl o kontrole oceánské chemie</Link>.
+          Sjednocení výsledků různých plaveb vysvětluje <a href="/metody/kontrola-kvality-a-homogenizace/#chemie-oceanu">oddíl o kontrole oceánské chemie</a>.
         </p>
 
         <h3 id="casovy-zaznam">Dlouhé pozorování na jednom místě</h3>
         <p>
           Stanice BATS a HOT se vracejí přibližně na stejné souřadnice a odebírají vodu v několika hloubkách. Každý měsíc
           se však neměří přesně ve stejný den a některé plavby chybějí. Pro odhad dlouhodobé změny se hodnoty nejprve
-          rozdělí podle měsíců, <Link href="/metody/analyza-casovych-zmen-a-extremu/#sezonni-prubeh">pro každý měsíc se určí jeho obvyklá hodnota a ta se odečte</Link>. Tím se porovnává leden s
+          rozdělí podle měsíců, <a href="/metody/analyza-casovych-zmen-a-extremu/#sezonni-prubeh">pro každý měsíc se určí jeho obvyklá hodnota a ta se odečte</a>. Tím se porovnává leden s
           lednem a červenec s červencem místo směšování sezón. Původní měsíční data zůstávají dostupná a publikovaný sklon
           uvádí počet bodů, zvolené období a statistickou nejistotu. Takto postupovali při vyhodnocení Bermud{" "}
           <SourceLink id="DOI_10_3389_fmars_2023_1289931">Bates a Johnson (2023)</SourceLink>.
@@ -334,7 +333,7 @@ export function OceanAcidificationArticle() {
           v tříměsíčním okně. Potom odhadne fCO₂ i v buňkách bez lodě. Jde o rekonstrukci založenou na pozorováních, nikoli
           o přímé změření každé buňky. Konkrétní řetězec vstupů a výpočtů zveřejňují{" "}
           <SourceLink id="DOI_10_5194_essd_16_121_2024">Chau a kol. (2024)</SourceLink>.{" "}
-          Jak se taková rekonstrukce liší od samotného plošného vážení, vysvětluje <Link href="/metody/prostorove-zpracovani-a-plosne-prumery/#chemie-oceanu">metoda prostorového zpracování</Link>.
+          Jak se taková rekonstrukce liší od samotného plošného vážení, vysvětluje <a href="/metody/prostorove-zpracovani-a-plosne-prumery/#chemie-oceanu">metoda prostorového zpracování</a>.
         </p>
 
         <p>
@@ -352,7 +351,7 @@ export function OceanAcidificationArticle() {
         <h2 id="nejistota">Nejistota a hranice měření</h2>
         <p>
           U jednoho laboratorního vzorku lze nejistotu odvodit z opakovaných rozborů, referenční vody, teploty a
-          kalibrace. U vypočteného pH nebo stavu nasycení přibývá <Link href="/metody/vycisleni-a-prenos-nejistoty/#chemicke-vypocty">nejistota druhého vstupu a chemických konstant</Link>. Orr a
+          kalibrace. U vypočteného pH nebo stavu nasycení přibývá <a href="/metody/vycisleni-a-prenos-nejistoty/#chemicke-vypocty">nejistota druhého vstupu a chemických konstant</a>. Orr a
           kol. ukázali, že nejistota rovnovážných konstant může u některých kombinací vstupů převážit nad samotnou
           laboratorní chybou. Proto se k výsledku ukládá použitá sada konstant i verze programu, ne pouze dvě vstupní
           hodnoty.{" "}
@@ -599,7 +598,7 @@ export function OceanAcidificationArticle() {
         <p>
           Rozbory mořské vody kromě pH určují celkový rozpuštěný anorganický uhlík.
           Zahrnuje rozpuštěný CO₂, hydrogenuhličitanové a uhličitanové ionty.
-          Jeho množství lze zjistit <Link href="/metody/coulometrie/#princip">coulometrií</Link>.
+          Jeho množství lze zjistit <a href="/metody/coulometrie/#princip">coulometrií</a>.
           Porovnání opakovaných odběrů potom ukazuje změnu mezi výpravami.
           Pro oceánskou zásobu je třeba spojit koncentrace s objemem jednotlivých vrstev
           a doplnit neproměřené oblasti. <SourceLink id="DOI_10_1126_science_aau5153">(Gruber a kol. 2019)</SourceLink>
@@ -629,9 +628,9 @@ export function OceanAcidificationArticle() {
         </div>
 
         <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
-          <p>Laboratorní a oceánské zkoušky příčin rozebírá článek <Link href="/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie/">Proč klesá pH povrchového oceánu?</Link></p>
-          <p>Jak změna zásoby a výměna přes hladinu pomáhají rozlišit zdroje atmosférického uhlíku, vysvětluje článek <Link href="/mechanismy/puvod-rustu-atmosferickeho-co2/#ocean">Proč v atmosféře přibývá CO₂?</Link></p>
-          <p>Další vývoj pH při různých emisích počítá projekce <Link href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</Link> Jak nižší pH působí na živočichy se schránkami, sleduje článek <Link href="/dusledky/okyselovani-more-a-schranky/">Okyselování moře a život se schránkami</Link>.</p>
+          <p>Laboratorní a oceánské zkoušky příčin rozebírá článek <a href="/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie/">Proč klesá pH povrchového oceánu?</a></p>
+          <p>Jak změna zásoby a výměna přes hladinu pomáhají rozlišit zdroje atmosférického uhlíku, vysvětluje článek <a href="/mechanismy/puvod-rustu-atmosferickeho-co2/#ocean">Proč v atmosféře přibývá CO₂?</a></p>
+          <p>Další vývoj pH při různých emisích počítá projekce <a href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</a> Jak nižší pH působí na živočichy se schránkami, sleduje článek <a href="/dusledky/okyselovani-more-a-schranky/">Okyselování moře a život se schránkami</a>.</p>
         </aside>
 
         <h2 id="prameny">Prameny, data a licence</h2>

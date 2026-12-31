@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -54,7 +53,7 @@ export function HeatWaveMechanismsArticle() {
   return <article className="article-layout"><div className="article-prose">
     <h2 id="co-vysvetlujeme">Jak se změnily vlny veder od poloviny 20. století</h2>
     <p className="article-prose__intro">
-      V letech 1950–2017 přibylo ve většině sledovaných oblastí pevniny dnů ve vlnách veder. Vědci prošli <Link href="/pozorovani/vlny-veder/#pozorovani">denní teplotní záznamy</Link>
+      V letech 1950–2017 přibylo ve většině sledovaných oblastí pevniny dnů ve vlnách veder. Vědci prošli <a href="/pozorovani/vlny-veder/#pozorovani">denní teplotní záznamy</a>
       a hledali alespoň tři dny za sebou, kdy denní maximum překročilo místní hranici pro danou část léta. V letech 1961–1990 se nad touto hranicí pohybovala přibližně desetina denních maxim.
       Téměř všude vzrostl i součet stupňů, o které teplota ve dnech veder tuto hranici překročila. Nejvíc k tomu přispěl větší počet horkých dnů. <SourceLink id="DOI_10_1038_s41467_020_16970_7">(Perkins-Kirkpatrick a Lewis 2020)</SourceLink>
     </p>
@@ -93,7 +92,7 @@ export function HeatWaveMechanismsArticle() {
 
       <h4 id="rusko-2010" className={styles.testHeading}>Test 1 · Ruské vedro 2010</h4>
       <p>
-        V <Link href="/pozorovani/vlny-veder/#rusko-2010">červenci 2010 nad západním Ruskem</Link> ukázaly tlakové mapy vytrvalé blokování. Doleho tým zkoumal, zda tak horký měsíc šlo čekat už podle stavu oceánu a složení atmosféry.
+        V <a href="/pozorovani/vlny-veder/#rusko-2010">červenci 2010 nad západním Ruskem</a> ukázaly tlakové mapy vytrvalé blokování. Doleho tým zkoumal, zda tak horký měsíc šlo čekat už podle stavu oceánu a složení atmosféry.
         Ve dvou modelech zadal pozorované teploty oceánu, rozsah mořského ledu a množství oxidu uhličitého (CO₂) pro rok 2010. Pak pokusy zopakoval s průměrnými podmínkami let 1971–2000.
         Pro každou variantu nechal každý model vytvořit padesát možných průběhů počasí.
       </p>
@@ -114,7 +113,7 @@ export function HeatWaveMechanismsArticle() {
       </p>
       <p>
         Tento výpočet využil rekonstrukci počasí ERA5, která spojuje měření s modelem atmosféry. Z teplot stanic zpracovaných do souboru E-OBS vyšel příspěvek proudění podobný, asi 0,9 °C na stupeň globálního oteplení. Druhá statistická metoda dala o něco menší hodnotu, asi 0,6 °C. <SourceLink id="DOI_10_1038_s41467_023_42143_3">(Vautard a kol. 2023, výsledky)</SourceLink>
-        <Link href="/pozorovani/vlny-veder/#evropska-vedra">Obě teplotní řady</Link> tak podporují závěr, že změny proudění vysvětlují jen část růstu letních maxim. Kolik ze zbývajícího růstu připadá na jednotlivé další vlivy, toto srovnání samo nerozliší.
+        <a href="/pozorovani/vlny-veder/#evropska-vedra">Obě teplotní řady</a> tak podporují závěr, že změny proudění vysvětlují jen část růstu letních maxim. Kolik ze zbývajícího růstu připadá na jednotlivé další vlivy, toto srovnání samo nerozliší.
       </p>
     </HypothesisStory>
 
@@ -125,7 +124,7 @@ export function HeatWaveMechanismsArticle() {
       </p>
       <p>
         Při nezměněné teplotě uniká po přidání CO₂ do vesmíru méně tepelného záření. Země tak nějakou dobu přijímá víc energie, než vydává. Povrch a dolní vrstvy atmosféry se oteplují a výdej energie postupně roste.
-        Podrobněji tento vztah vysvětluje článek o <Link href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/#mechanismus">účinku dalšího CO₂ na tepelné záření</Link>. <SourceLink id="1956_Plass">(Plass 1956, s. 141–142)</SourceLink> <SourceLink id="DOI_10_1063_1_3653855">(Pierrehumbert 2011, s. 241)</SourceLink> <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, kapitola 7)</SourceLink>
+        Podrobněji tento vztah vysvětluje článek o <a href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/#mechanismus">účinku dalšího CO₂ na tepelné záření</a>. <SourceLink id="1956_Plass">(Plass 1956, s. 141–142)</SourceLink> <SourceLink id="DOI_10_1063_1_3653855">(Pierrehumbert 2011, s. 241)</SourceLink> <SourceLink id="DOI_10_1017_9781009157896_009">(IPCC AR6, kapitola 7)</SourceLink>
       </p>
       <p>
         V teplejším klimatu může za letní tlakové výše stačit menší dodatečný ohřev, aby teplota překročila stejnou hranici jako dřív. Na pevnině záleží také na tom, kam se poděje energie, kterou povrch přijme.
@@ -174,7 +173,7 @@ export function HeatWaveMechanismsArticle() {
         Pokud oteplování přispělo k síle vedra, měl být jeho vrchol v upravené předpovědi nižší. <SourceLink id="DOI_10_1038_s41467_024_48280_7">(Leach a kol. 2024)</SourceLink>
       </p>
       <p>
-        Autoři pro každý den zprůměrovali nejvyšší teploty za celou sledovanou oblast. Porovnávali <Link href="/pozorovani/vlny-veder/#severni-amerika-2021">vrchol takto získané řady</Link>.
+        Autoři pro každý den zprůměrovali nejvyšší teploty za celou sledovanou oblast. Porovnávali <a href="/pozorovani/vlny-veder/#severni-amerika-2021">vrchol takto získané řady</a>.
         Z pokusů zahájených s různým předstihem odhadli, že lidské oteplování zvýšilo vrchol události o <strong>1,3 °C</strong>. Prostřední dvě třetiny rozdělení tohoto odhadu leží mezi 0,7 a 1,6 °C (17. až 83. percentil). <SourceLink id="DOI_10_1038_s41467_024_48280_7">(Leach a kol. 2024)</SourceLink>
       </p>
       <p>
@@ -192,7 +191,7 @@ export function HeatWaveMechanismsArticle() {
     <h3 id="teplotni-posun">Jak se ze tří horkých dnů stane šest</h3>
     <p>
       Na začátku i na konci horkého období bývají dny, kdy se teplota k hranici veder jen přiblíží. Právě ty mohou v teplejším klimatu rozhodnout o délce celé vlny.
-      Aby šlo srovnávat různá desetiletí, používají vědci pro dané místo a část roku <Link href="/pozorovani/vlny-veder/#hranice-a-trvani">hranici odvozenou ze stejného historického období</Link>.
+      Aby šlo srovnávat různá desetiletí, používají vědci pro dané místo a část roku <a href="/pozorovani/vlny-veder/#hranice-a-trvani">hranici odvozenou ze stejného historického období</a>.
     </p>
     <p>
       Vezměme devět vymyšlených denních maxim. Pro snazší počítání zvolme jako vlnu veder alespoň tři dny po sobě s maximem <strong>striktně nad 30 °C</strong>.
@@ -229,7 +228,7 @@ export function HeatWaveMechanismsArticle() {
     </p>
     <p>
       Druhý den slunce půdu znovu ohřálo. Od ní se ohříval i vzduch, stoupal a promíchával se se vzduchem nad sebou. Když promíchávání dosáhlo až k teplé vrstvě, část včerejšího tepla se dostala zpět k povrchu.
-      <Link href="/pozorovani/vlny-veder/#teplota-ve-vysce">Měření teploty v různých výškách</Link> ukazují, kde teplo přes noc přetrvalo. Za stálého počasí se celý děj může opakovat několik dní. <SourceLink id="DOI_10_1038_ngeo2141">(Miralles a kol. 2014)</SourceLink>
+      <a href="/pozorovani/vlny-veder/#teplota-ve-vysce">Měření teploty v různých výškách</a> ukazují, kde teplo přes noc přetrvalo. Za stálého počasí se celý děj může opakovat několik dní. <SourceLink id="DOI_10_1038_ngeo2141">(Miralles a kol. 2014)</SourceLink>
     </p>
 
     <h3 id="co-je-dolozeno">Co platí celosvětově a co závisí na místě</h3>
@@ -279,13 +278,13 @@ export function HeatWaveMechanismsArticle() {
 
     <p>
       Na rozbor teplot v červnu 2021 navazuje článek{" "}
-      <Link href="/dusledky/vedra-a-zdravi/">Vedra a návštěvy pohotovostí</Link>, který sleduje
+      <a href="/dusledky/vedra-a-zdravi/">Vedra a návštěvy pohotovostí</a>, který sleduje
       zdravotní potíže zaznamenané během téže události. Odhad, kolik úmrtí v Praze lze
       připsat oteplování způsobenému člověkem, rozebírá článek{" "}
-      <Link href="/dusledky/umrti-v-horkych-dnech/#podil-oteplovani">Úmrtí v horkých dnech</Link>.
+      <a href="/dusledky/umrti-v-horkych-dnech/#podil-oteplovani">Úmrtí v horkých dnech</a>.
     </p>
 
-    <p>Jak často se mají mimořádně horké dny vracet při dalším oteplení, počítá projekce <Link href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</Link> O kolik se mohou vlny veder prodloužit, rozebírá projekce <Link href="/projekce/delka-vln-veder/">Jak dlouho mohou trvat vlny veder v Evropě?</Link></p>
+    <p>Jak často se mají mimořádně horké dny vracet při dalším oteplení, počítá projekce <a href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</a> O kolik se mohou vlny veder prodloužit, rozebírá projekce <a href="/projekce/delka-vln-veder/">Jak dlouho mohou trvat vlny veder v Evropě?</a></p>
 
     <h2 id="prameny">Prameny, data a vlastní podklady</h2>
     <div className="article-source-groups">

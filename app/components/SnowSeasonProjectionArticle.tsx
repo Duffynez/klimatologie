@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
@@ -128,7 +127,7 @@ export function SnowSeasonProjectionArticle() {
           Délku sezony měříme počtem dní, kdy na zemi leží sníh. Na meteorologické stanici ho každé ráno odečte
           pozorovatel nebo přístroj jako výšku pokrývky. Den se počítá, když sníh dosáhne aspoň 1 cm. Tak vzniká
           údaj, který lze srovnávat od zimy k zimě po celá desetiletí. Jak se sleduje plocha, trvání a množství sněhu, popisuje{" "}
-          <Link className="text-link" href={`${observation}#vlastnosti-snehu`}>článek o sněhové pokrývce</Link>.{" "}
+          <a className="text-link" href={`${observation}#vlastnosti-snehu`}>článek o sněhové pokrývce</a>.{" "}
           <SourceLink id={matiu2021}>(Matiu a kol. 2021, oddíl 2)</SourceLink>
         </p>
         <p>
@@ -184,7 +183,7 @@ export function SnowSeasonProjectionArticle() {
           Sníh na zemi zůstává, dokud ho za zimu napadne víc, než roztaje. Oteplení mění obě strany tohoto účtu. Část srážek,
           které dřív padaly jako sníh, spadne jako déšť. Sníh, který už leží, zároveň dostává víc tepla a taje
           i během zimy. Podrobný výklad obou dějů nabízí{" "}
-          <Link className="text-link" href={`${mechanism}#teplota-a-tani`}>článek o vzniku a zániku sněhové pokrývky</Link>.
+          <a className="text-link" href={`${mechanism}#teplota-a-tani`}>článek o vzniku a zániku sněhové pokrývky</a>.
         </p>
         <p>
           Hranice mezi sněžením a deštěm leží jen kousek nad nulou. Z milionů hlášení pozemních stanic severní polokoule vychází, že při teplotě
@@ -364,7 +363,7 @@ export function SnowSeasonProjectionArticle() {
         <p>
           Do poloviny století se sezona zkrátí při nízkých i při velmi vysokých emisích. Rozdíl mezi scénáři potom roste, protože
           při nízkých emisích se oteplování téměř zastaví, zatímco při velmi vysokých pokračuje. Průběh teploty rozebírá{" "}
-          <Link className="text-link" href="/projekce/globalni-otepleni/">projekce globálního oteplení</Link>. Panel A ukazuje dny se
+          <a className="text-link" href="/projekce/globalni-otepleni/">projekce globálního oteplení</a>. Panel A ukazuje dny se
           sněhem ve vrchovinách za hranicí ve dvou obdobích. Panel B sleduje spojitě největší zásobu vody ve sněhu
           v českých pohořích, kterou počítá sněhový model Crocus.{" "}
           <SourceLink id={own}>(vlastní výpočet)</SourceLink>
@@ -413,7 +412,7 @@ export function SnowSeasonProjectionArticle() {
         <p>
           Menší zásoba a kratší sezona spolu souvisejí, protože méně sněhu na jaře roztaje dřív. Co úbytek zásoby
           znamená pro vodu v řekách, rozebírá{" "}
-          <Link className="text-link" href="/projekce/letni-prutok/">projekce letního průtoku</Link>. Novější generaci
+          <a className="text-link" href="/projekce/letni-prutok/">projekce letního průtoku</a>. Novější generaci
           klimatických modelů, označovanou CMIP6, zatím žádná otevřeně dostupná studie délky sněhové sezony v českých
           horách nevyužila. Alespoň jsme takovou práci při rešerši nenašli.{" "}
           <SourceLink id={jenicek}>(Jeníček a kol. 2021, oddíly 3.1 a 3.2)</SourceLink>
@@ -421,7 +420,7 @@ export function SnowSeasonProjectionArticle() {
 
         <p>
           Jak zimní sníh zásobuje řeky v létě, sleduje mezi důsledky článek{" "}
-          <Link className="text-link" href="/dusledky/snih-a-letni-prutoky/#cesta">Zimní sníh a letní průtoky řek</Link>. Tento článek zůstává u počtu dní se sněhem.
+          <a className="text-link" href="/dusledky/snih-a-letni-prutoky/#cesta">Zimní sníh a letní průtoky řek</a>. Tento článek zůstává u počtu dní se sněhem.
         </p>
 
         <h2 id="srovnani-s-merenim">Jak modely vystihují minulé zimy</h2>

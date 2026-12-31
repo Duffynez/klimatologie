@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
@@ -161,8 +160,8 @@ export function ZeroEmissionsTemperatureProjectionArticle() {
           Země je dnes výrazně teplejší než před rozmachem průmyslu. V průměru let 2016–2025 naměřily stanice, lodě
           a bóje oteplení o 1,26 °C oproti letům 1850–1900. Nejistota tohoto údaje činí zhruba desetinu stupně. Jde o globální teplotu, tedy
           průměr teploty vzduchu nad pevninou a povrchu moře z celé planety. Jak se z tisíců míst skládá jedno
-          číslo, popisuje <Link className="text-link" href="/pozorovani/gmst/#globalni-vypocet">oddíl o výpočtu
-          globální teploty</Link>. <SourceLink id={indicators}>(Forster a kol. 2026, oddíl 7 a tab. 6)</SourceLink>
+          číslo, popisuje <a className="text-link" href="/pozorovani/gmst/#globalni-vypocet">oddíl o výpočtu
+          globální teploty</a>. <SourceLink id={indicators}>(Forster a kol. 2026, oddíl 7 a tab. 6)</SourceLink>
         </p>
         <p>
           Oxidu uhličitého v ovzduší zatím každý rok přibývá. V roce 2025 lidstvo vypustilo CO₂ s obsahem
@@ -201,15 +200,15 @@ export function ZeroEmissionsTemperatureProjectionArticle() {
           odpovídal jeho vyšší koncentraci v ovzduší. Pohlcují jej proto dál, i když nový nepřibývá. S menším
           množstvím CO₂ slábne skleníkový jev a Země vyzařuje do vesmíru víc tepla. Oběma cestám, kterými uhlík
           mizí z ovzduší, se věnuje{" "}
-          <Link className="text-link" href="/mechanismy/puvod-rustu-atmosferickeho-co2/#mechanismus">článek o původu
-          růstu CO₂</Link>. <SourceLink id={zecmip}>(MacDougall a kol. 2020, oddíl 3.4)</SourceLink>
+          <a className="text-link" href="/mechanismy/puvod-rustu-atmosferickeho-co2/#mechanismus">článek o původu
+          růstu CO₂</a>. <SourceLink id={zecmip}>(MacDougall a kol. 2020, oddíl 3.4)</SourceLink>
         </p>
         <p>
           Druhý děj povrch otepluje. Hluboký oceán je chladnější, než odpovídá dnešnímu ovzduší, a proto teplo
           z povrchu odvádí. Funguje jako studená podlaha v právě zatopené místnosti. Jak se prohřívá, odvádí tepla
           čím dál méně a víc ho zůstává u povrchu. Tok tepla do oceánu vysvětluje článek{" "}
-          <Link className="text-link" href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/">o pohlcování a přesunu
-          tepla oceánem</Link>. <SourceLink id={zecmip}>(MacDougall a kol. 2020, oddíl 3.4)</SourceLink>
+          <a className="text-link" href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/">o pohlcování a přesunu
+          tepla oceánem</a>. <SourceLink id={zecmip}>(MacDougall a kol. 2020, oddíl 3.4)</SourceLink>
         </p>
         <p>
           Oba děje lze v modelech sledovat zvlášť. Následující graf ukazuje nahoře, kolik CO₂ po zastavení emisí
@@ -244,8 +243,8 @@ export function ZeroEmissionsTemperatureProjectionArticle() {
           ho ale za desítky let odeberou jen část. Rychlejší pokles by vyžadoval, aby lidé z ovzduší odstraňovali
           víc CO₂, než kolik ho vypouštějí. Tomu se říká čisté záporné emise a tento článek je nepočítá. Kolik CO₂
           lze ještě vypustit, než oteplení překročí zvolenou mez, řeší{" "}
-          <Link className="text-link" href="/projekce/zbyvajici-uhlikovy-rozpocet/">projekce zbývajícího uhlíkového
-          rozpočtu</Link>. <SourceLink id={zecmip}>(MacDougall a kol. 2020, oddíly 1 a 3)</SourceLink>{" "}
+          <a className="text-link" href="/projekce/zbyvajici-uhlikovy-rozpocet/">projekce zbývajícího uhlíkového
+          rozpočtu</a>. <SourceLink id={zecmip}>(MacDougall a kol. 2020, oddíly 1 a 3)</SourceLink>{" "}
           <SourceLink id={protocol}>(Jones a kol. 2019, oddíl 1)</SourceLink>
         </p>
 
@@ -412,7 +411,7 @@ export function ZeroEmissionsTemperatureProjectionArticle() {
           taje a uvolňuje uhlík, i když lidé už žádný nevypouštějí. Pokus s 250 nastaveními jednoho modelu odhadl, že
           tím k teplotě přibude 0,06 °C po padesáti letech a 0,27 °C po pěti stech letech. Většinu
           ochlazení, které za tu dobu vychází prostřednímu modelu, by to smazalo. Odhady množství uvolněného uhlíku popisuje{" "}
-          <Link className="text-link" href="/projekce/permafrost-a-uhlik/">projekce permafrostu</Link>.{" "}
+          <a className="text-link" href="/projekce/permafrost-a-uhlik/">projekce permafrostu</a>.{" "}
           <SourceLink id={permafrost}>(MacDougall 2021, abstrakt)</SourceLink>
         </p>
 
@@ -489,7 +488,7 @@ export function ZeroEmissionsTemperatureProjectionArticle() {
           ve zbytku světa a k podnebí 19. století by se země v dohledné době nevrátila. Jednotlivá desetiletí ale mohou být
           znatelně teplejší nebo chladnější jen vlivem proudění vzduchu a oceánu. O kolik se Evropa oteplí, než emise
           skončí, rozebírá{" "}
-          <Link className="text-link" href="/projekce/otepleni-evropy/">projekce oteplení Evropy</Link>.{" "}
+          <a className="text-link" href="/projekce/otepleni-evropy/">projekce oteplení Evropy</a>.{" "}
           <SourceLink id={regional}>(MacDougall a kol. 2022)</SourceLink>{" "}
           <SourceLink id={zecmip}>(MacDougall a kol. 2020)</SourceLink>
         </p>

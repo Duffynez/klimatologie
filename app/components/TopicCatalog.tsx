@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { groupAnchor } from "../lib/groupAnchor";
 
@@ -32,14 +31,13 @@ export function TopicCatalog<T extends CatalogTopic>({ basePath, categories, top
             </div>
             <div className="method-catalog__grid">
               {group.map((topic) => (
-                <Link className="method-tile" id={topic.slug} href={`${basePath}/${topic.slug}/`} key={topic.slug} prefetch={false}>
-                  <span>{String(topics.indexOf(topic) + 1).padStart(2, "0")}</span>
+                <a className="method-tile" id={topic.slug} href={`${basePath}/${topic.slug}/`} key={topic.slug}>
                   <div>
                     {renderLabel?.(topic)}
                     <h3>{topic.title}</h3>
                     <p>{topic.summary}</p>
                   </div>
-                </Link>
+                </a>
               ))}
             </div>
           </section>

@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/hygrometry/example.json";
@@ -207,10 +206,10 @@ export function HygrometryArticle() {
           a teplotou ve stejném okamžiku. Protože převod není lineární, převést průměrné vstupy
           by obecně dalo jiný výsledek než zprůměrovat jednotlivě převedená měření.
           Na jejich klimatické využití navazuje článek
-          <Link href="/pozorovani/narust-vlhkosti/#prizemni-mereni"> Vlhkost atmosféry</Link>.
+          <a href="/pozorovani/narust-vlhkosti/#prizemni-mereni"> Vlhkost atmosféry</a>.
         </p>
         <p>
-          <Link href="/metody/radiosondaz/">Radiosondy</Link> nesou vlhkoměry do výšky a doplňují
+          <a href="/metody/radiosondaz/">Radiosondy</a> nesou vlhkoměry do výšky a doplňují
           staniční měření o svislé rozložení vlhkosti. Referenční síť měření ve volné atmosféře
           GRUAN používá podrobně popsané zpracování, které u sondy RS92 zahrnuje opravy slunečního
           ohřevu a opožděné reakce čidla. Postup zveřejnili
@@ -220,9 +219,9 @@ export function HygrometryArticle() {
         <p>
           Další metody sledují celkovou vodní páru ve sloupci atmosféry, tedy její součet přes
           jednotlivé výšky. Patří k nim
-          <Link href="/metody/pozemni-mereni-vodni-pary-pomoci-gnss/"> pozemní měření signálů
-          globálních navigačních družicových systémů, GNSS</Link>,
-          {" "}a <Link href="/metody/pasivni-mikrovlnna-radiometrie/">mikrovlnná radiometrie</Link>.
+          <a href="/metody/pozemni-mereni-vodni-pary-pomoci-gnss/"> pozemní měření signálů
+          globálních navigačních družicových systémů, GNSS</a>,
+          {" "}a <a href="/metody/pasivni-mikrovlnna-radiometrie/">mikrovlnná radiometrie</a>.
           Jejich výsledky doplňují místní údaje vlhkoměrů. Při společném vyhodnocení proto
           rozlišujeme údaj z jedné výšky a obsah páry v celém sloupci.{" "}
           <SourceLink id="DOI_10_1002_2018ea000363">(Mears a kol., metody)</SourceLink>
@@ -338,7 +337,7 @@ export function HygrometryArticle() {
           <p>
             Teplota ovlivňuje RH i odezvu citlivé vrstvy. Porucha ventilace proto může změnit
             současně údaj vlhkoměru i sousedního teploměru. USCRN má v sestavě jediný vlhkoměr,
-            zatímco <Link href="/metody/odporova-termometrie-a-termistory/">teplotu</Link> měří třemi
+            zatímco <a href="/metody/odporova-termometrie-a-termistory/">teplotu</a> měří třemi
             čidly. Tuto odlišnost popisuje <SourceLink id="2026_USCRN_Measurements">dokumentace sítě</SourceLink>.
             Znečištění polymeru může snížit jeho citlivost. Vysoká vlhkost nebo orosení bývají
             u některých čidel spojeny s dlouhodobým posunem údaje.{" "}
@@ -394,7 +393,7 @@ export function HygrometryArticle() {
           <h3>Dlouhodobé záznamy</h3>
           <p>
             Výměny čidel, krytů nebo místa a času pozorování mohou narušit srovnatelnost měření.
-            <Link href="/metody/kontrola-kvality-a-homogenizace/"> Kontrola kvality a homogenizace</Link>
+            <a href="/metody/kontrola-kvality-a-homogenizace/"> Kontrola kvality a homogenizace</a>
             {" "}takové změny hledá a posuzuje. <SourceLink id="DOI_10_5194_cp_10_1983_2014">HadISDH</SourceLink>
             {" "}odděluje nejistoty měření, zpracování a neúplného pokrytí. Shoda produktů se společnými
             stanicemi kontroluje především rozdíly zpracování, protože chyby původních přístrojů mohou sdílet.
@@ -408,7 +407,7 @@ export function HygrometryArticle() {
           půlnocí a jednou hodinou místního standardního času pohybovaly zveřejněné pětiminutové
           průměry relativní vlhkosti od 80 do 87 %. Z těchto dvanácti údajů vypočítáme vlhkost
           za celou hodinu. Jde o stejné místo a období jako v článku
-          o <Link href="/metody/odporova-termometrie-a-termistory/">odporové termometrii</Link>.
+          o <a href="/metody/odporova-termometrie-a-termistory/">odporové termometrii</a>.
         </p>
         <p>
           Vstupy pocházejí z <SourceLink id="2025_USCRN_Blue_Hill_Subhourly">veřejného pětiminutového
@@ -528,7 +527,7 @@ export function HygrometryArticle() {
             <SourceLink id="2013_Vaisala_HMT330">(Vaisala, 2013: HMT330)</SourceLink>
           </p>
         </div>
-        <p>Rozdíl mezi množstvím páry a relativní vlhkostí využívá mechanismus <Link href="/mechanismy/vodni-para-jako-zpetna-vazba/#nasyceni">vlhkostní zpětné vazby</Link>. Ukazuje, proč může při oteplování páry přibývat a procentní údaj přitom klesat.</p>
+        <p>Rozdíl mezi množstvím páry a relativní vlhkostí využívá mechanismus <a href="/mechanismy/vodni-para-jako-zpetna-vazba/#nasyceni">vlhkostní zpětné vazby</a>. Ukazuje, proč může při oteplování páry přibývat a procentní údaj přitom klesat.</p>
 
         <h2 id="zdroje">Zdroje a podklady k ověření</h2>
         <p>

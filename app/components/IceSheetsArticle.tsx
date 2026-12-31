@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 
 export function IceSheetsArticle() {
@@ -140,7 +139,7 @@ export function IceSheetsArticle() {
           vlastnosti odrazu i rozdíly mezi družicemi. <SourceLink id="DOI_10_1007_s10712_023_09795_8">Otosaka et al., 2023</SourceLink> a{" "}
           <SourceLink id="DOI_10_5194_essd_18_1729_2026">Nilsson a Gardner, 2026</SourceLink>{" "}
           Vznik jednotlivých výškových údajů podrobně rozebírá
-          <Link href="/metody/radarova-a-laserova-altimetrie/#pevninsky-led"> radarová a laserová altimetrie</Link>.
+          <a href="/metody/radarova-a-laserova-altimetrie/#pevninsky-led"> radarová a laserová altimetrie</a>.
         </p>
 
         <p>
@@ -148,7 +147,7 @@ export function IceSheetsArticle() {
           firnu, která vznikla stlačením nebo rozpínáním vzduchových mezer. Zbývající objem ledu se násobí jeho
           hustotou. Právě model firnu rozhoduje, zda pozorované snížení povrchu znamená úbytek ledu, nebo zhutnění sněhu
           bez stejného úbytku hmotnosti. Místní údaje o horních vrstvách poskytuje
-          <Link href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/#pouziti"> měření výšky a hustoty sněhu</Link>.{" "}
+          <a href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/#pouziti"> měření výšky a hustoty sněhu</a>.{" "}
           <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, 2024, kapitoly 2 a 3)</SourceLink>{" "}
           Model doplňuje vývoj hlubšího firnu v prostoru a čase.{" "}
           <SourceLink id="DOI_10_1007_s10712_023_09795_8">(Otosaka et al., 2023, metodický přehled, oddíl 3.2)</SourceLink>{" "}
@@ -168,7 +167,7 @@ export function IceSheetsArticle() {
           GRACE a GRACE-FO tvoří vždy dvě družice letící po téměř stejné dráze přibližně 220 kilometrů za sebou. Když
           první přeletí nad oblastí s větší hmotností, nepatrně zrychlí a vzdálenost mezi družicemi se změní. Přístroje
           opakovaně měří tuto vzdálenost s mikrometrovou přesností. Z měsíce přeletů pak vznikne globální mapa změny
-          gravitačního pole a z ní mapa přesunu hmoty. Podrobný postup od měření vzdálenosti k hmotnostní bilanci vysvětluje článek o <Link href="/metody/druzicova-gravimetrie/#mapa-hmotnosti">družicové gravimetrii</Link>. <SourceLink id="WEB_NASA_How_GRACE_FO_Measures_Gravity_GRACE_FO_3fe022bf">NASA/JPL: jak GRACE-FO měří gravitaci</SourceLink> a{" "}
+          gravitačního pole a z ní mapa přesunu hmoty. Podrobný postup od měření vzdálenosti k hmotnostní bilanci vysvětluje článek o <a href="/metody/druzicova-gravimetrie/#mapa-hmotnosti">družicové gravimetrii</a>. <SourceLink id="WEB_NASA_How_GRACE_FO_Measures_Gravity_GRACE_FO_3fe022bf">NASA/JPL: jak GRACE-FO měří gravitaci</SourceLink> a{" "}
           <SourceLink id="DOI_10_1038_s41558_019_0456_2">Tapley et al., 2019, rámeček 1</SourceLink>
         </p>
 
@@ -215,8 +214,8 @@ export function IceSheetsArticle() {
         <p>
           Třetí postup sestavuje účet přírůstků a úbytků. Množství ledu překračujícího linii ukotvení se vypočítá z
           jeho rychlosti a tloušťky na profilech napříč proudem. Rychlost poskytují opakované radarové a optické snímky. Její měření vysvětluje článek o{" "}
-          <Link href="/metody/radarova-interferometrie-a-sledovani-pohybu-povrchu/#tok-ledu">radarové interferometrii a sledování pohybu povrchu</Link>.
-          Tloušťku poskytuje <Link href="/metody/aktivni-radarove-mereni/#tloustka-ledu">radar z letadel</Link>. Kde měření chybí, používají se mapy podloží odvozené kombinací měření
+          <a href="/metody/radarova-interferometrie-a-sledovani-pohybu-povrchu/#tok-ledu">radarové interferometrii a sledování pohybu povrchu</a>.
+          Tloušťku poskytuje <a href="/metody/aktivni-radarove-mereni/#tloustka-ledu">radar z letadel</a>. Kde měření chybí, používají se mapy podloží odvozené kombinací měření
           a výpočtu toku ledu. Součet všech profilů udává výstup ledu z pevninské
           části. Základ metody popsali <SourceLink id="DOI_10_1126_science_1073888">Rignot a Thomas, 2002</SourceLink>.
           Novější antarktický výpočet zveřejnili <SourceLink id="DOI_10_1073_pnas_1812883116">Rignot et al., 2019</SourceLink>.
@@ -235,7 +234,7 @@ export function IceSheetsArticle() {
           Místní přírůstky sněhu a úbytky ledu lze sledovat také přímo na příkrovu.
           Odběr a vážení sněhu poskytne hmotnost nové vrstvy, změna odečtu
           u tyče zachytí úbytek povrchu. Tento princip rozvádí
-          <Link href="/metody/terenni-mereni-bilance-ledovcu/#terenni-odecty"> terénní měření bilance ledovců</Link>.
+          <a href="/metody/terenni-mereni-bilance-ledovcu/#terenni-odecty"> terénní měření bilance ledovců</a>.
           Jde o údaje z jednotlivých míst. Celkový povrchový účet příkrovu
           ve výše popsaném vstupně-výstupním postupu sestavuje regionální model.{" "}
           <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, 2024, oddíl 1.4.6 a kapitola 3)</SourceLink>
@@ -255,7 +254,7 @@ export function IceSheetsArticle() {
 
         <p>
           Nejistota spojeného výsledku se počítá z nejistot dodaných odhadů.
-          Navazující kroky vysvětluje metoda <Link href="/metody/vycisleni-a-prenos-nejistoty/#prikrovy">přenosu nejistoty při spojování bilancí příkrovů</Link>. U
+          Navazující kroky vysvětluje metoda <a href="/metody/vycisleni-a-prenos-nejistoty/#prikrovy">přenosu nejistoty při spojování bilancí příkrovů</a>. U
           výškoměrů do ní vstupuje zejména pokrytí, převod výšky na hmotnost a model firnu. U gravitační metody zahrnuje
           korekci pohybu zemského pláště a únik signálu přes hranice. U vstupně-výstupního postupu pochází z měření toku
           ledu a modelovaného povrchového účtu. Výsledný interval tedy nevyjadřuje přesnost jednoho čidla, ale celý
@@ -601,10 +600,10 @@ export function IceSheetsArticle() {
 
         <p>
           Proč se tyto měřené změny objevují a jak lze odlišit povrchové tání od zrychleného odtoku pevného ledu,
-          vysvětluje článek <Link href="/mechanismy/hmotnostni-bilance-a-dynamika-ledovych-prikrovu/">Proč Grónsko a Antarktida ztrácejí led?</Link>
+          vysvětluje článek <a href="/mechanismy/hmotnostni-bilance-a-dynamika-ledovych-prikrovu/">Proč Grónsko a Antarktida ztrácejí led?</a>
         </p>
 
-        <p>Příspěvek obou příkrovů k budoucí hladině moře počítá projekce <Link href="/projekce/ledove-prikrovy/">O kolik zvednou Grónsko a Antarktida hladinu moře do roku 2100?</Link></p>
+        <p>Příspěvek obou příkrovů k budoucí hladině moře počítá projekce <a href="/projekce/ledove-prikrovy/">O kolik zvednou Grónsko a Antarktida hladinu moře do roku 2100?</a></p>
 
         <h2 id="prameny">Prameny a data</h2>
         <div className="article-source-groups">

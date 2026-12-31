@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { DocumentTitle } from "./components/DocumentTitle";
 import { PageLead } from "./components/PageLead";
 import styles from "./not-found.module.css";
@@ -30,11 +29,11 @@ export default function NotFound() {
       </p>
       <nav className={styles.sections} aria-label="Sekce webu">
         {sections.map(({ href, title, text }) => (
-          <Link className={styles.card} href={href} key={href} prefetch={false}>
+          <a className={styles.card} href={href} key={href}>
             <h2>{title}</h2>
             <p>{text}</p>
             <span aria-hidden="true">&rarr;</span>
-          </Link>
+          </a>
         ))}
       </nav>
     </div>

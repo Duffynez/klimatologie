@@ -1578,8 +1578,10 @@ test("publishes forty-five measurement and analysis methods with working routes"
   assert.match(methods, /title: "Dendrochronologie"/);
   assert.match(methods, /title: "Radiometrické a expoziční datování"/);
   assert.match(methods, /title: "Rekonstrukce teploty z vrtů"/);
-  const tileNumbers = [...catalogueHtml.matchAll(/<a\b[^>]*class="method-tile"[^>]*><span>(\d+)<\/span><div><h3>/g)];
-  assert.deepEqual(tileNumbers.map(([, number]) => number), methodRecords.map((_, i) => String(i + 1).padStart(2, "0")));
+  // Dlaždice nemají pořadové číslo, začínají rovnou obsahem.
+  const tiles = [...catalogueHtml.matchAll(/<a\b[^>]*class="method-tile"[^>]*><div><h3>/g)];
+  assert.equal(tiles.length, methodRecords.length);
+  assert.doesNotMatch(catalogueHtml, /class="method-tile"[^>]*><span>\d+<\/span>/);
   assert.match(detailPage, /generateStaticParams/);
   assert.match(detailPage, /methodBySlug/);
   assert.match(detailPage, /Zpět na všechny metody/);
@@ -2840,21 +2842,20 @@ test("links each projection topic and consequence to observations, a mechanism a
     "Složení atmosféry a koloběh uhlíku",
   ]);
   const topics = [];
-  const tilePattern = /<a\b([^>]*class="method-tile"[^>]*)><span>(\d+)<\/span><div><span class="projection-area">([\s\S]*?)<\/span><h3>([^<]+\?)<\/h3><p>[^<]+<\/p><\/div><\/a>/g;
+  const tilePattern = /<a\b([^>]*class="method-tile"[^>]*)><div><span class="projection-area">([\s\S]*?)<\/span><h3>([^<]+\?)<\/h3><p>[^<]+<\/p><\/div><\/a>/g;
   const areas = new Map();
   for (const [, name, count, group] of projectionGroups) {
     const tiles = [...group.matchAll(tilePattern)];
     assert.equal(tiles.length, Number(count), name);
     assert.ok(tiles.length > 0, name);
-    for (const [, attributes, number, areaMarkup, question] of tiles) {
+    for (const [, attributes, areaMarkup, question] of tiles) {
       const slug = attributes.match(/href="\/projekce\/([\w-]+)\/?"/)?.[1];
       assert.ok(slug, question);
       const area = areaMarkup.replace(/<[^>]+>/g, "");
       assert.equal(areaMarkup.includes('class="projection-area__map"'), area === "Česko", slug);
       if (area === "Česko") assert.match(areaMarkup, /<svg\b[^>]*aria-hidden="true"[^>]*><path\b/);
-      areas.set(slug, { area, number });
+      areas.set(slug, { area });
       assert.ok(attributes.includes(`id="${slug}"`), "Missing original topic anchor " + slug);
-      assert.equal(number, String(topics.length + 1).padStart(2, "0"));
       const html = await readFile(new URL(`dist/client/projekce/${slug}/index.html`, root), "utf8");
       assert.ok(html.includes(`<h1>${question}</h1>`), slug);
       assert.ok(html.includes(`href="/projekce/#${slug}"`), "Missing catalogue return for " + slug);
@@ -2901,9 +2902,8 @@ test("links each projection topic and consequence to observations, a mechanism a
     const visibleTiles = [...html.matchAll(tilePattern)];
     const visibleSlugs = visibleTiles.map(([, attrs]) => attrs.match(/id="([\w-]+)"/)[1]);
     assert.deepEqual(visibleSlugs, expected, path);
-    visibleTiles.forEach(([, , number, markup], i) => {
-      const { area, number: originalNumber } = areas.get(visibleSlugs[i]);
-      assert.equal(number, originalNumber);
+    visibleTiles.forEach(([, , markup], i) => {
+      const { area } = areas.get(visibleSlugs[i]);
       assert.equal(markup.includes("<svg"), area === "Česko");
     });
     const counts = [...html.matchAll(/class="method-catalog__heading"><h2\b[^>]*>[^<]+<\/h2><span>(\d+)<\/span>/g)].map(([, count]) => Number(count));

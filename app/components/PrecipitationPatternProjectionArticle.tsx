@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
@@ -203,7 +202,7 @@ export function PrecipitationPatternProjectionArticle() {
           980 milimetrů, protože jeden litr rozlitý na metr čtvereční vytvoří vrstvu vysokou jeden milimetr. Do
           úhrnu patří déšť i roztátý sníh. Hodnota pochází z databáze GPCP, která od roku 1979 spojuje
           srážkoměry na pevnině s družicovými odhady nad oceánem. Jak taková mapa vzniká, popisuje{" "}
-          <Link className="text-link" href={`${observation}#prostorove-zpracovani`}>oddíl o převodu stanic do mapy</Link>.{" "}
+          <a className="text-link" href={`${observation}#prostorove-zpracovani`}>oddíl o převodu stanic do mapy</a>.{" "}
           <SourceLink id={adler}>(Adler a kol. 2018, tabulka 1, denní průměr 2,69 mm přepočtený na rok)</SourceLink>
         </p>
         <p>
@@ -250,7 +249,7 @@ export function PrecipitationPatternProjectionArticle() {
           přesun i při stejném větru. Suché subtropické oceány tak ztrácejí víc vody a vlhké pásy u rovníku
           a ve vyšších šířkách jí víc dostávají.{" "}
           <SourceLink id={heldSoden}>(Held a Soden 2006, oddíl 5)</SourceLink> Podrobněji tento děj vykládá{" "}
-          <Link className="text-link" href={`${mechanism}#proudeni`}>článek o termodynamice a dynamice srážek</Link>.
+          <a className="text-link" href={`${mechanism}#proudeni`}>článek o termodynamice a dynamice srážek</a>.
         </p>
         <p>
           Zkratka „kde je vlhko, tam přibude, kde sucho, tam ubude“ platí nad oceánem, na pevnině ne. Pevnina se
@@ -421,9 +420,9 @@ export function PrecipitationPatternProjectionArticle() {
         <p>
           Změna srážek také není totéž co změna dostupné vody. Teplejší vzduch zvyšuje výpar, a půda proto může
           vysychat i tam, kde se roční úhrn nezmění. Tuto otázku řeší samostatná{" "}
-          <Link className="text-link" href="/projekce/sucho-a-pudni-vlhkost/">projekce sucha a půdní vlhkosti</Link>.
+          <a className="text-link" href="/projekce/sucho-a-pudni-vlhkost/">projekce sucha a půdní vlhkosti</a>.
           Ani jednotlivý prudký liják se neřídí ročním průměrem, jak ukazuje{" "}
-          <Link className="text-link" href="/projekce/nejdestivejsi-den/">projekce nejdeštivějšího dne v roce</Link>.
+          <a className="text-link" href="/projekce/nejdestivejsi-den/">projekce nejdeštivějšího dne v roce</a>.
         </p>
 
         <h3 id="urovne">Větší oteplení prohloubí stejný obrazec</h3>
@@ -717,7 +716,7 @@ export function PrecipitationPatternProjectionArticle() {
             <strong>Děje mimo modely.</strong> Modely CMIP6 nezahrnují přítok vody z tajících ledovců Grónska, který může zeslabit
             proudění Atlantiku. Modely, v nichž toto proudění slábne víc, posouvají tropický srážkový pás k jihu.
             Děj samotný popisuje{" "}
-            <Link className="text-link" href="/projekce/atlanticka-cirkulace/">projekce atlantické cirkulace</Link>.{" "}
+            <a className="text-link" href="/projekce/atlanticka-cirkulace/">projekce atlantické cirkulace</a>.{" "}
             <SourceLink id={bellomo}>(Bellomo a kol. 2021)</SourceLink>
           </p>
         </details>

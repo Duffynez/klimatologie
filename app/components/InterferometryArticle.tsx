@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -257,7 +256,7 @@ export function InterferometryArticle() {
           <SourceLink id="DOI_10_1073_pnas_1904242116">Mouginot a kol. (2019)</SourceLink>{" "}
           sestavili bilanci Grónska pro roky 1972–2018. Souvislost s dalšími
           měřeními vysvětluje článek o{" "}
-          <Link href="/pozorovani/nestabilita-prikrovu/#tok-ledu">ledových příkrovech</Link>.
+          <a href="/pozorovani/nestabilita-prikrovu/#tok-ledu">ledových příkrovech</a>.
         </p>
         <p>
           Družicová interferometrie se v glaciologii rozvíjela v 90. letech.
@@ -438,7 +437,7 @@ export function InterferometryArticle() {
 
         <p>
           Jak změna rychlosti ledu pomáhá vysvětlit ztrátu hmotnosti a co ukázalo porovnání ledovců po rozpadu šelfu Larsen B,
-          rozebírá článek <Link href="/mechanismy/hmotnostni-bilance-a-dynamika-ledovych-prikrovu/#test-larsen">Proč Grónsko a Antarktida ztrácejí led?</Link>
+          rozebírá článek <a href="/mechanismy/hmotnostni-bilance-a-dynamika-ledovych-prikrovu/#test-larsen">Proč Grónsko a Antarktida ztrácejí led?</a>
         </p>
 
         <h2 id="shrnuti">Shrnutí</h2>

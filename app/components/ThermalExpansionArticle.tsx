@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -29,13 +28,13 @@ export function ThermalExpansionArticle() {
     <p className="article-prose__intro">
       Při ohřevu se běžná mořská voda roztahuje. Nad stejnou plochou pak stejná hmotnost vody vyplní o něco vyšší vodní sloupec.
       Thomas Frederikse s kolegy odhadli, že v letech 1993–2018 zvyšovalo tepelné rozpínání globální průměrnou hladinu o 1,19 mm za rok. Jejich 90% interval nejistoty sahá od 0,99 do 1,44 mm za rok.
-      Jak vědci tento příspěvek odhadli, ukazuje <Link href="/pozorovani/gmsl/#bilance-hladiny">rozbor měření hladiny</Link>.
+      Jak vědci tento příspěvek odhadli, ukazuje <a href="/pozorovani/gmsl/#bilance-hladiny">rozbor měření hladiny</a>.
       <SourceLink id="DOI_10_1038_s41586_020_2591_3"> (Frederikse a kol. 2020, tab. 1)</SourceLink>
     </p>
     <p>
       Představme si dva vzorky mořské vody, každý o hmotnosti jednoho kilogramu. Jestliže jeden zabere víc místa, má menší <strong>hustotu</strong>. Ta říká, kolik kilogramů vody připadá na metr krychlový.
       Abychom zjistili, co s objemem udělá ohřev nebo změna slanosti, porovnáváme vzorky při stejném tlaku. Vyšší tlak by totiž vodu sám stlačil.
-      Jak hladina reaguje, když do oceánu přiteče další voda z pevniny, vysvětluje <Link href="/mechanismy/bilance-globalni-hladiny-more/">bilance hladiny moře</Link>.
+      Jak hladina reaguje, když do oceánu přiteče další voda z pevniny, vysvětluje <a href="/mechanismy/bilance-globalni-hladiny-more/">bilance hladiny moře</a>.
       <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíl 2)</SourceLink>
     </p>
 
@@ -120,7 +119,7 @@ export function ThermalExpansionArticle() {
       <p>
         Každý přístroj sledoval jinou veličinu. Radar změřil vzdálenost k hladině, gravitační měření zachytilo přesuny hmoty a plováky zaznamenaly vlastnosti vody.
         Srovnání se týkalo převážně pásu mezi 66° jižní a 66° severní šířky. Rozsah vynechaných pobřežních a zaledněných oblastí se u jednotlivých přístrojů lišil.
-        Podrobněji popisuje <Link href="/pozorovani/gmsl/#objem-2004-2007">výběr měření a jeho vliv na výsledek</Link> článek o pozorované hladině.
+        Podrobněji popisuje <a href="/pozorovani/gmsl/#objem-2004-2007">výběr měření a jeho vliv na výsledek</a> článek o pozorované hladině.
         <SourceLink id="DOI_10_1029_2008GL036010"> (Leuliette a Miller 2009)</SourceLink>
       </p>
 
@@ -198,7 +197,7 @@ export function ThermalExpansionArticle() {
     <p>
       Plovák Argo při výstupu k hladině měří teplotu, tlak a elektrickou vodivost.
       <SourceLink id="DOI_10_5194_essd_15_383_2023"> (Wong a kol. 2023, úvod a oddíl 2.2)</SourceLink>{" "}
-      Z tlaku určíme hloubku měření. Vodivost spolu s teplotou a tlakem umožní určit praktickou salinitu. Tento postup i převod na obsah solí popisuje článek o <Link href="/metody/konduktometrie/#salinita">měření slanosti z elektrické vodivosti</Link>.
+      Z tlaku určíme hloubku měření. Vodivost spolu s teplotou a tlakem umožní určit praktickou salinitu. Tento postup i převod na obsah solí popisuje článek o <a href="/metody/konduktometrie/#salinita">měření slanosti z elektrické vodivosti</a>.
       Při výpočtu hustoty vrstvy zachováme tlak v místě měření. I při stejné teplotě a slanosti je totiž voda pod vyšším tlakem stlačenější než u hladiny.
       <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 2.3, 2.8, 2.15 a 3.32)</SourceLink>
     </p>
@@ -248,7 +247,7 @@ export function ThermalExpansionArticle() {
       V oceánu se změny objemu jednotlivých vrstev sčítají, takže hladina může stoupnout i bez přítoku vody. Z údajů plováků o teplotě, slanosti a tlaku lze odhadnout, jak velký tento vzestup byl. Výpočet pak můžeme ověřit podle toho, jak se současně změnily výška hladiny a hmotnost oceánu.
     </p></div>
 
-    <p>Kolik má rozpínání vody přidat k budoucímu vzestupu hladiny, ukazuje projekce <Link href="/projekce/vzestup-hladiny/#slozky">O kolik může hladina moře stoupnout do roku 2150?</Link></p>
+    <p>Kolik má rozpínání vody přidat k budoucímu vzestupu hladiny, ukazuje projekce <a href="/projekce/vzestup-hladiny/#slozky">O kolik může hladina moře stoupnout do roku 2150?</a></p>
 
     <h2 id="prameny">Prameny a veřejné podklady</h2>
     <div className="article-sources">

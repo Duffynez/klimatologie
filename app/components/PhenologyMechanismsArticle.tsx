@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -52,13 +51,13 @@ export function PhenologyMechanismsArticle() {
     <p className="article-prose__intro">
       Podle evropských záznamů z let 1971–2000 nastávaly jarní a letní události v životě rostlin, například rašení a kvetení, v průměru <strong>o 2,5 dne za desetiletí dříve</strong>.
       U ptáků se podle souhrnu dlouhodobých studií tah před hnízděním i samotné hnízdění posouvaly přibližně o dva až tři dny za desetiletí stejným směrem.{" "}
-      <Link href="/pozorovani/fenologicke-posuny/#pozorovani">Dlouhodobá pozorování</Link> však ukazují i značné rozdíly mezi druhy. Proč se u jedněch termín posouvá více než u druhých?{" "}
+      <a href="/pozorovani/fenologicke-posuny/#pozorovani">Dlouhodobá pozorování</a> však ukazují i značné rozdíly mezi druhy. Proč se u jedněch termín posouvá více než u druhých?{" "}
       <SourceLink id="DOI_10_1111_j_1365_2486_2006_01193_x">(Menzel a kol. 2006)</SourceLink> <SourceLink id="DOI_10_1002_ecm_1552">(Romano a kol. 2023)</SourceLink>
     </p>
     <p>
       Pozorovatel zapisuje třeba den, kdy se na keři otevře první květ. Pupen se přitom vyvíjel už dlouho předtím.
       Podobně i jarnímu příletu ptáka předchází příprava na zimovišti, odlet a cesta se zastávkami. Každý z těchto kroků může výsledné datum posunout.
-      Aby šlo různé roky porovnat, určuje <Link href="/metody/standardizovane-fenologicke-pozorovani/#definice-faze">metoda fenologického pozorování</Link>, kterou událost a podle jakých znaků zaznamenat.
+      Aby šlo různé roky porovnat, určuje <a href="/metody/standardizovane-fenologicke-pozorovani/#definice-faze">metoda fenologického pozorování</a>, kterou událost a podle jakých znaků zaznamenat.
     </p>
 
     <h2 id="hypotezy">Dvě hypotézy a jejich předpovědi</h2>
@@ -123,8 +122,8 @@ export function PhenologyMechanismsArticle() {
         <SourceLink id="DOI_10_1111_j_1365_2486_2006_01193_x">(Menzel a kol. 2006)</SourceLink>
       </p>
       <p>
-        Podrobnosti o výběru rostlin a míst uvádí <Link href="/pozorovani/fenologicke-posuny/#rostliny-v-evrope">rozbor evropských záznamů</Link>.
-        U ptáků záleželo i na části roku. V <Link href="/pozorovani/fenologicke-posuny/#ptaci">souhrnu pozorování 684 druhů</Link> vycházel pro tah před hnízděním posun k časnějším termínům. Pro tah po hnízdění se společný směr spolehlivě určit nepodařilo.{" "}
+        Podrobnosti o výběru rostlin a míst uvádí <a href="/pozorovani/fenologicke-posuny/#rostliny-v-evrope">rozbor evropských záznamů</a>.
+        U ptáků záleželo i na části roku. V <a href="/pozorovani/fenologicke-posuny/#ptaci">souhrnu pozorování 684 druhů</a> vycházel pro tah před hnízděním posun k časnějším termínům. Pro tah po hnízdění se společný směr spolehlivě určit nepodařilo.{" "}
         <SourceLink id="DOI_10_1002_ecm_1552">(Romano a kol. 2023)</SourceLink>
       </p>
       <p>
@@ -206,7 +205,7 @@ export function PhenologyMechanismsArticle() {
       <h4 id="test-potrava" className={styles.testHeading}>Test 3 · Potrava před odletem</h4>
       <p>
         Na jamajském zimovišti sledovali Colin Studds a Peter Marra 74 dospělých pěvců druhu <i>Setophaga ruticilla</i>. Podle barevných kroužků každého poznali a mohli porovnat jeho odlety ve dvou až šesti sezónách.
-        Mezi roky 2003 a 2009 tak získali 194 odhadů data odletu. Jen v roce 2006 odlety nesledovali. Vycházeli z <Link href="/pozorovani/fenologicke-posuny/#odlety-z-jamajky">opakovaných kontrol ptačích teritorií</Link> přibližně po třech dnech.
+        Mezi roky 2003 a 2009 tak získali 194 odhadů data odletu. Jen v roce 2006 odlety nesledovali. Vycházeli z <a href="/pozorovani/fenologicke-posuny/#odlety-z-jamajky">opakovaných kontrol ptačích teritorií</a> přibližně po třech dnech.
         Úhrn březnových srážek znali z místní stanice. Množství dostupné potravy odhadli ze 132 vzorků členovců, které za dobu sledování nasbírali na ptačích teritoriích.{" "}
         <SourceLink id="DOI_10_1098_rspb_2011_0332">(Studds a Marra 2011)</SourceLink>
       </p>
@@ -315,7 +314,7 @@ export function PhenologyMechanismsArticle() {
       </p>
     </section>
 
-    <p>Co se stane, když se jaro rostlin a živočichů posune různě, sleduje článek <Link href="/dusledky/posun-jara-a-souhra-druhu/">Posun jara a souhra druhů</Link>. Kolik úrody vezme mráz, který zastihne otevřený květ, ukazuje článek <Link href="/dusledky/jarni-mraz-v-sadech/">Jarní mráz a úroda</Link>.</p>
+    <p>Co se stane, když se jaro rostlin a živočichů posune různě, sleduje článek <a href="/dusledky/posun-jara-a-souhra-druhu/">Posun jara a souhra druhů</a>. Kolik úrody vezme mráz, který zastihne otevřený květ, ukazuje článek <a href="/dusledky/jarni-mraz-v-sadech/">Jarní mráz a úroda</a>.</p>
 
     <h2 id="prameny">Prameny a veřejná data</h2>
     <h3>Vývoj vysvětlení a biologické řízení</h3>
@@ -339,7 +338,7 @@ export function PhenologyMechanismsArticle() {
     </ul>
     <h3>Dlouhodobá pozorování a podklady schémat</h3>
     <ul>
-      <li><SourceLink id="DOI_10_1111_j_1365_2486_2006_01193_x">Menzel a kol. (2006)</SourceLink> a <SourceLink id="DOI_10_1002_ecm_1552">Romano a kol. (2023)</SourceLink> — souhrny rostlinných a ptačích změn. Původ dat a jejich dostupnost rozvádí <Link href="/pozorovani/fenologicke-posuny/#pozorovani">pozorovací článek</Link>.</li>
+      <li><SourceLink id="DOI_10_1111_j_1365_2486_2006_01193_x">Menzel a kol. (2006)</SourceLink> a <SourceLink id="DOI_10_1002_ecm_1552">Romano a kol. (2023)</SourceLink> — souhrny rostlinných a ptačích změn. Původ dat a jejich dostupnost rozvádí <a href="/pozorovani/fenologicke-posuny/#pozorovani">pozorovací článek</a>.</li>
       <li><a href={`${media}/podklady.txt`}>Podklady, licence a vysvětlení obou schémat</a>. Názorný výpočet 140 stupňodnů v textu používá záměrně modelovou hodnotu, nikoli pozorovanou řadu.</li>
     </ul>
   </div></article>;

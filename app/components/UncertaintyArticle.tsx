@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -213,14 +212,14 @@ export function UncertaintyArticle() {
           část světa může projevit v globálním průměru.{" "}
           <SourceLink id="WEB_HadCRUT5_Supporting_Information">(odhad nejistoty pokrytí, oddíly S3 a S4)</SourceLink>{" "}
           Význam výsledného ukazatele vysvětluje pozorování{" "}
-          <Link href="/pozorovani/gmst/#nejistota">globální teploty u povrchu</Link>.
+          <a href="/pozorovani/gmst/#nejistota">globální teploty u povrchu</a>.
         </p>
         <p>
           Podobný rozbor potřebují i jiné veličiny. U HadISDH autoři oddělují
           nejistoty měření a zpracování od nejistoty omezeného zastoupení
           prostoru a času. Které z těchto složek se vztahují k přízemním
           a družicovým údajům, rozebírá pozorování
-          <Link href="/pozorovani/narust-vlhkosti/#nejistota"> vlhkosti atmosféry</Link>.{" "}
+          <a href="/pozorovani/narust-vlhkosti/#nejistota"> vlhkosti atmosféry</a>.{" "}
           <SourceLink id="DOI_10_5194_cp_10_1983_2014">(Willettová a kol. 2014, oddíly 4 a 5, obrázek 13)</SourceLink>
         </p>
         <figure className="article-figure">
@@ -250,7 +249,7 @@ export function UncertaintyArticle() {
 
         <h3 id="ocean">Nejistota oceánských záznamů</h3>
         <p>
-          U <Link href="/pozorovani/tepelny-obsah-oceanu/#nejistota">obsahu tepla v oceánu</Link>{" "}
+          U <a href="/pozorovani/tepelny-obsah-oceanu/#nejistota">obsahu tepla v oceánu</a>{" "}
           prochází nejistota od jednotlivých profilů přes prostorový odhad
           až k součtu energie. IAPv4 vyčísluje příspěvky měření, omezeného
           pokrytí a mapování. Jeho interval tedy vyjadřuje tyto zahrnuté složky.
@@ -259,7 +258,7 @@ export function UncertaintyArticle() {
           <SourceLink id="DOI_10_5194_essd_16_3517_2024">(Cheng a kol. 2024, odhad nejistoty)</SourceLink>
         </p>
         <p>
-          Rekonstrukce <Link href="/pozorovani/gmsl/#rekonstrukce">hladiny moře</Link>{" "}
+          Rekonstrukce <a href="/pozorovani/gmsl/#rekonstrukce">hladiny moře</a>{" "}
           od Frederikseho a kolegů vytvořila 5 000 realizací.
           V každé přenesla nejistoty měření i společných oprav do výsledné
           křivky. Rozptýlení křivek pak vyjadřuje nejistotu rekonstrukce.{" "}
@@ -267,7 +266,7 @@ export function UncertaintyArticle() {
         </p>
         <h3 id="chemicke-vypocty">Nejistota vypočteného pH</h3>
         <p>
-          Při sledování <Link href="/pozorovani/acidifikace-oceanu/#nejistota">acidifikace oceánu</Link>{" "}
+          Při sledování <a href="/pozorovani/acidifikace-oceanu/#nejistota">acidifikace oceánu</a>{" "}
           se pH často počítá ze dvou jiných chemických veličin.
           Program PyCO2SYS umí nepatrně změnit každý vstup a znovu provést
           výpočet. Z odezvy zjistí, jak citlivé je výsledné pH na danou veličinu.
@@ -280,7 +279,7 @@ export function UncertaintyArticle() {
         <h3 id="atmosfericky-co2">Nejistota prostorového záznamu CO₂</h3>
         <p>
           NOAA zkoumá vliv rozmístění stanic na
-          <Link href="/pozorovani/atmosfericka-koncentrace-co2/#nejistota"> globální CO₂</Link>{" "}
+          <a href="/pozorovani/atmosfericka-koncentrace-co2/#nejistota"> globální CO₂</a>{" "}
           opakovaným výběrem stanic z dostupné sítě. Při každém výběru se
           některá stanice může opakovat a jiná chybět. Pro každý takový soubor
           se znovu vypočte prostorový záznam. Rozdíly výsledků ukazují citlivost
@@ -301,7 +300,7 @@ export function UncertaintyArticle() {
           Z každé varianty znovu vypočítali rozsah i plochu ledu.
           Rozptýlení výsledků pak vyjadřuje přenesenou nejistotu.
           Co tento interval znamená vedle rozdílů mezi produkty, vysvětluje
-          pozorování <Link href="/pozorovani/ubytek-arktickeho-ledu/#nejistota">arktického mořského ledu</Link>.{" "}
+          pozorování <a href="/pozorovani/ubytek-arktickeho-ledu/#nejistota">arktického mořského ledu</a>.{" "}
           <SourceLink id="DOI_10_5194_tc_18_2473_2024">(Wernecke a kol. 2024, oddíl 2)</SourceLink>
         </p>
         <h3 id="ledovce">Nejistota hmotnostní bilance ledovců</h3>
@@ -312,7 +311,7 @@ export function UncertaintyArticle() {
           Blízké ledovce mohou sdílet chybu výšky nebo podobnou odchylku
           použité hustoty. Takový příspěvek se při součtu neruší stejně
           jako nezávislý šum. Význam zveřejněných intervalů rozebírá
-          pozorování <Link href="/pozorovani/ustup-ledovcu/#nejistota">horských ledovců</Link>.{" "}
+          pozorování <a href="/pozorovani/ustup-ledovcu/#nejistota">horských ledovců</a>.{" "}
           <SourceLink id="DOI_10_5194_essd_17_1977_2025">(Dussaillant a kol. 2025, oddíl 2.2.4)</SourceLink>
         </p>
         <p id="prikrovy">
@@ -322,7 +321,7 @@ export function UncertaintyArticle() {
           Nejistoty dodaných odhadů procházejí oběma kroky.
           Tím vzniká interval společného výsledku. Porovnání mezi metodami
           slouží jako další kontrola, jejíž význam popisuje pozorování
-          <Link href="/pozorovani/nestabilita-prikrovu/#spojeni-vysledku"> ledových příkrovů</Link>.{" "}
+          <a href="/pozorovani/nestabilita-prikrovu/#spojeni-vysledku"> ledových příkrovů</a>.{" "}
           <SourceLink id="DOI_10_5194_essd_15_1597_2023">(Otosaka a kol. 2023, oddíl 3)</SourceLink>
         </p>
 
@@ -380,7 +379,7 @@ export function UncertaintyArticle() {
             Nejistotu stanovení určitého ročního průměru oddělujeme od kolísání
             těchto průměrů mezi roky. Statistické posouzení trendu z časového
             kolísání vysvětluje metoda{" "}
-            <Link href="/metody/analyza-casovych-zmen-a-extremu/">analýza časových změn a extrémů</Link>.
+            <a href="/metody/analyza-casovych-zmen-a-extremu/">analýza časových změn a extrémů</a>.
             Zde počítáme nejistotu odvozeného teplotního údaje podle modelu
             pozorovacích nejistot HadCRUT5.{" "}
             <SourceLink id="DOI_10_1029_2019jd032361">(rozsah nejistoty HadCRUT5)</SourceLink>

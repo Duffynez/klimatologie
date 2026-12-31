@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/radiosounding/example.json";
@@ -104,7 +103,7 @@ export function RadiosoundingArticle() {
           odečte odpor a podle kalibračního vztahu mu přiřadí teplotu čidla. Protože čidlo
           přijímá a odevzdává teplo okolnímu vzduchu, jeho teplota sleduje teplotu procházené
           vrstvy. Samotný princip podrobněji vysvětluje
-          <Link href="/metody/odporova-termometrie-a-termistory/"> odporová termometrie</Link>,
+          <a href="/metody/odporova-termometrie-a-termistory/"> odporová termometrie</a>,
           provedení sondy <SourceLink id="2017_Vaisala_RS41">kapitola 2 dokumentace RS41</SourceLink>.
         </p>
         <p>
@@ -124,7 +123,7 @@ export function RadiosoundingArticle() {
           <strong> kapacitu</strong>, tedy množství náboje, které se v čidle uloží při daném napětí.
           Elektronika změnu kapacity odečte a kalibrační vztah ji převede na relativní vlhkost
           u povrchu čidla. Podrobnější vysvětlení nabízí
-          <Link href="/metody/hygrometrie/"> hygrometrie</Link>.{" "}
+          <a href="/metody/hygrometrie/"> hygrometrie</a>.{" "}
           <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíl 2.1.3.2)</SourceLink>
         </p>
         <p>
@@ -234,21 +233,21 @@ export function RadiosoundingArticle() {
           <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO č. 8, svazek I, oddíl 12.5.4.1)</SourceLink>{" "}
           Tlaková hladina proto umožňuje porovnávat měření při stejném tlaku i tehdy, když se nacházejí
           v různých nadmořských výškách. Převody vysvětluje
-          <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky/"> měření tlaku a hydrostatické výšky</Link>,
+          <a href="/metody/mereni-tlaku-a-hydrostaticke-vysky/"> měření tlaku a hydrostatické výšky</a>,
           výpočet tlaku z výšky sondy <SourceLink id="2023_GRUAN_RS41_TD8">dokumentace GRUAN v oddílu 4.4.2</SourceLink>.
         </p>
 
         <h3>Využití opakovaných sondáží</h3>
         <p>
           Profily odhalují také teplé vrstvy nad povrchem během veder. Příklady z Francie a Ruska uvádí{" "}
-          <Link href="/pozorovani/vlny-veder/#teplota-ve-vysce">pozorování vln veder</Link>.
+          <a href="/pozorovani/vlny-veder/#teplota-ve-vysce">pozorování vln veder</a>.
         </p>
         <p>
           Jednotlivý profil zachycuje stav atmosféry během letu. Pro klimatologii spojujeme
           opakované výstupy z mnoha stanic a porovnáváme stejné tlakové hladiny či výšky
           ve srovnatelných termínech. Tak lze sledovat dlouhodobé změny popsané v článcích
-          <Link href="/pozorovani/stratosfericke-ochlazovani/#radiosondy"> Teplota stratosféry</Link> a
-          <Link href="/pozorovani/narust-vlhkosti/#radiosondy"> Vlhkost atmosféry</Link>.{" "}
+          <a href="/pozorovani/stratosfericke-ochlazovani/#radiosondy"> Teplota stratosféry</a> a
+          <a href="/pozorovani/narust-vlhkosti/#radiosondy"> Vlhkost atmosféry</a>.{" "}
           <SourceLink id="DOI_10_1029_2005jd006169">(Free a kol., metody)</SourceLink>
         </p>
         <p>
@@ -257,7 +256,7 @@ export function RadiosoundingArticle() {
           a kontroluje jejich kvalitu. Pro dlouhodobá porovnání na tuto kontrolu navazuje
           homogenizace. Ta pomocí historie stanic a porovnání měření hledá a upravuje skoky
           způsobené změnami přístrojů nebo provozu. Postup rozvádí
-          <Link href="/metody/kontrola-kvality-a-homogenizace/"> kontrola kvality a homogenizace</Link>.
+          <a href="/metody/kontrola-kvality-a-homogenizace/"> kontrola kvality a homogenizace</a>.
         </p>
         <p>
           Konkrétní klimatické zpracování představili
@@ -523,7 +522,7 @@ export function RadiosoundingArticle() {
           </p>
         </div>
         <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
-          <p>Porovnání výškových teplotních profilů s ozonem pomáhá testovat, <Link href="/mechanismy/zmeny-ozonu-ve-stratosfere/#test-profily">proč se nad Antarktidou ochladila jarní stratosféra</Link>.</p>
+          <p>Porovnání výškových teplotních profilů s ozonem pomáhá testovat, <a href="/mechanismy/zmeny-ozonu-ve-stratosfere/#test-profily">proč se nad Antarktidou ochladila jarní stratosféra</a>.</p>
         </aside>
       </div>
     </article>

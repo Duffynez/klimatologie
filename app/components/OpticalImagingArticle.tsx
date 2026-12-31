@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -262,7 +261,7 @@ export function OpticalImagingArticle() {
           rozdílu nad minimem. Pro další fáze používá 50 a 90 %.
           Procento tedy vyjadřuje polohu na křivce indexu. Takto získané datum
           patří porostu v obrazové buňce. Jeho vztah k rašení jednotlivých
-          rostlin rozebírá pozorování <Link href="/pozorovani/fenologicke-posuny/#druzice">fenologických posunů</Link>.{" "}
+          rostlin rozebírá pozorování <a href="/pozorovani/fenologicke-posuny/#druzice">fenologických posunů</a>.{" "}
           <SourceLink id="WEB_U_S_Geological_Survey_Prirucka_MCD12Q2_v6_1_dbceb14f">(příručka MCD12Q2 v6.1, oddíl 2.3)</SourceLink>
         </p>
 
@@ -274,8 +273,8 @@ export function OpticalImagingArticle() {
           definované výsledky. Mapy sněhu poskytují jeho rozsah v daných dnech.
           Průběh vegetačního indexu v čase pomáhá určit začátek a konec sezónní
           aktivity porostu. Navazující výsledky rozebírají články o{" "}
-          <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#rozsah-snehu">sněhové pokrývce</Link>{" "}
-          a <Link href="/pozorovani/fenologicke-posuny/#druzice">sezónních jevech v přírodě</Link>.{" "}
+          <a href="/pozorovani/snehova-pokryvka-a-permafrost/#rozsah-snehu">sněhové pokrývce</a>{" "}
+          a <a href="/pozorovani/fenologicke-posuny/#druzice">sezónních jevech v přírodě</a>.{" "}
           <SourceLink id="DOI_10_1016_0034_4257_95_00137_P">(Hall a kol. 1995)</SourceLink>{" "}
           <SourceLink id="DOI_10_5194_essd_12_1805_2020">(Paul a kol. 2020, změny ledovců)</SourceLink>{" "}
           <SourceLink id="1974_Rouse_ERTS_Vegetation">(Rouse a kol. 1974)</SourceLink>
@@ -299,9 +298,9 @@ export function OpticalImagingArticle() {
           záznamů a součet sloupce <code>AREA_KM2</code> je 1 805,88 km².
           Jak se plocha vztahuje k dalším sledovaným
           vlastnostem, vysvětluje pozorování{" "}
-          <Link href="/pozorovani/ustup-ledovcu/#plocha">horských ledovců</Link>.
+          <a href="/pozorovani/ustup-ledovcu/#plocha">horských ledovců</a>.
           Změnu hmotnosti přímo na ledovci popisuje samostatná metoda{" "}
-          <Link href="/metody/terenni-mereni-bilance-ledovcu/">terénního měření bilance</Link>.
+          <a href="/metody/terenni-mereni-bilance-ledovcu/">terénního měření bilance</a>.
         </p>
 
         <h3>Jak se metoda rozvíjela a čím se přístroje liší</h3>
@@ -552,7 +551,7 @@ export function OpticalImagingArticle() {
           </p>
         </details>
 
-        <p>Porovnání spektrálních pásem se používá také při <Link href="/pozorovani/stopy-v-oblacich/#mereni">odvozování velikosti kapek ve stopách lodí a průmyslu</Link>. Toto použití přístroje MODIS vyžaduje výpočet průchodu světla oblakem. Na měření navazuje vysvětlení, <Link href="/mechanismy/prumyslove-aerosoly-a-oblaka/#castice-a-kapky">proč se kapky a odraz slunečního záření mění</Link>.</p>
+        <p>Porovnání spektrálních pásem se používá také při <a href="/pozorovani/stopy-v-oblacich/#mereni">odvozování velikosti kapek ve stopách lodí a průmyslu</a>. Toto použití přístroje MODIS vyžaduje výpočet průchodu světla oblakem. Na měření navazuje vysvětlení, <a href="/mechanismy/prumyslove-aerosoly-a-oblaka/#castice-a-kapky">proč se kapky a odraz slunečního záření mění</a>.</p>
 
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">

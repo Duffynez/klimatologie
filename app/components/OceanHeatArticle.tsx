@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import oceanTransportStyles from "./OceanHeatTransportArticle.module.css";
 import ensoStyles from "./InternalVariabilityArticle.module.css";
@@ -104,9 +103,9 @@ export function OceanHeatArticle() {
 
         <h2 id="mereni-profilu">Co se skutečně měří</h2>
         <p>
-          Základním pozorováním je teplotní profil: <Link href="/metody/odporova-termometrie-a-termistory/#termistory">teplota vody</Link> zaznamenaná na jednom místě v jednotlivých hloubkách.
-          Moderní přístroje současně měří <Link href="/metody/mereni-tlaku-a-hydrostaticke-vysky/#hloubka">tlak, z něhož se odvozuje hloubka</Link>, a často také
-          <Link href="/metody/konduktometrie/#salinita"> elektrickou vodivost, z níž se spolu s teplotou a tlakem počítá salinita</Link>.
+          Základním pozorováním je teplotní profil: <a href="/metody/odporova-termometrie-a-termistory/#termistory">teplota vody</a> zaznamenaná na jednom místě v jednotlivých hloubkách.
+          Moderní přístroje současně měří <a href="/metody/mereni-tlaku-a-hydrostaticke-vysky/#hloubka">tlak, z něhož se odvozuje hloubka</a>, a často také
+          <a href="/metody/konduktometrie/#salinita"> elektrickou vodivost, z níž se spolu s teplotou a tlakem počítá salinita</a>.
           Jeden profil popisuje jediný čas a místo. Globální
           součet vzniká až následným spojením mnoha profilů.
         </p>
@@ -185,7 +184,7 @@ export function OceanHeatArticle() {
           <SourceLink id="WEB_NOAA_XBT_Corrections_in_the_World_Ocean_Database_6adbe6ee">
             přehled oprav NOAA/NCEI
           </SourceLink>{" "}
-          Kontrolu profilů a opravy přístrojových odchylek rozlišuje <Link href="/metody/kontrola-kvality-a-homogenizace/#oceanske-profily">metoda kontroly a sjednocování dat</Link>.
+          Kontrolu profilů a opravy přístrojových odchylek rozlišuje <a href="/metody/kontrola-kvality-a-homogenizace/#oceanske-profily">metoda kontroly a sjednocování dat</a>.
         </p>
 
         <h3>3. Teplota se porovná se stejným místem a částí roku</h3>
@@ -217,7 +216,7 @@ export function OceanHeatArticle() {
           <SourceLink id="WEB_NOAA_World_Ocean_Database_3d4b1d70">
             NOAA/NCEI: popis výpočtu
           </SourceLink>{" "}
-          Rozdíl mezi plošným průměrem a součtem energie vysvětluje <Link href="/metody/prostorove-zpracovani-a-plosne-prumery/#ocean">prostorové zpracování oceánu</Link>.
+          Rozdíl mezi plošným průměrem a součtem energie vysvětluje <a href="/metody/prostorove-zpracovani-a-plosne-prumery/#ocean">prostorové zpracování oceánu</a>.
         </p>
 
         <h3 id="nejistota">6. K výsledku se připojí nejistota</h3>
@@ -228,7 +227,7 @@ export function OceanHeatArticle() {
           zatím nezahrnuje volbu referenčního pole, svislé spojování hodnot ani všechny opravy přístrojů a kontrolu
           kvality. Autoři tuto hranici své nejistoty uvádějí přímo v metodice.{" "}
           <SourceLink id="DOI_10_5194_essd_16_3517_2024">Cheng et al., 2024</SourceLink>{" "}
-          Jak se tyto příspěvky vztahují k výslednému intervalu, vysvětluje <Link href="/metody/vycisleni-a-prenos-nejistoty/#ocean">vyčíslení nejistoty oceánských záznamů</Link>.
+          Jak se tyto příspěvky vztahují k výslednému intervalu, vysvětluje <a href="/metody/vycisleni-a-prenos-nejistoty/#ocean">vyčíslení nejistoty oceánských záznamů</a>.
         </p>
 
         <p>
@@ -337,7 +336,7 @@ export function OceanHeatArticle() {
           zprůměruje s různou vahou. Všechny tři výsledky ukazují pokračující přírůstek mezi roky 2024 a 2025, jejich
           absolutní hodnoty však nelze položit přes sebe bez sjednocení referenčního stavu a metodiky.{" "}
           <SourceLink id="DOI_10_1007_s00376_026_5876_0">Pan et al., 2026</SourceLink>{" "}
-          Spojení oceánského modelu s měřenými profily vysvětluje <Link href="/metody/asimilace-dat-a-reanalyzy/#ocean">oddíl o oceánských reanalýzách</Link>.
+          Spojení oceánského modelu s měřenými profily vysvětluje <a href="/metody/asimilace-dat-a-reanalyzy/#ocean">oddíl o oceánských reanalýzách</a>.
         </p>
 
         <p>
@@ -345,7 +344,7 @@ export function OceanHeatArticle() {
           tedy rozdíl mezi přijatou sluneční energií a zářením odcházejícím
           do vesmíru. Jak vzniká její družicový záznam a jakou úlohu v něm
           mají oceánská měření, vysvětluje článek o{' '}
-          <Link href="/metody/mereni-radiacnich-toku/#druzicova-bilance">měření radiačních toků</Link>.
+          <a href="/metody/mereni-radiacnich-toku/#druzicova-bilance">měření radiačních toků</a>.
           U produktu CERES EBAF slouží odhad ukládání tepla k nastavení
           dlouhodobého průměru bilance, takže tento průměr není nezávislou
           kontrolou oceánských dat.{" "}
@@ -499,7 +498,7 @@ export function OceanHeatArticle() {
         </figure>
         <p>Za listopad 1997 až leden 1998 činí v této verzi ONI +2,4 °C. Za listopad 1998 až leden 1999 už −1,5 °C. Hodnoty vyjadřují odchylku od sezonního základu, nikoli rozdíl dvou absolutních teplot. NOAA dnes pro operativní sledování ENSO používá relativní index RONI. Zde zůstáváme u výslovně označené historické řady ONI. <SourceLink id="WEB_NOAA_ONI_ERSSTV6">(NOAA, datová tabulka a dokumentace)</SourceLink></p>
         <p>Meinen a McPhaden z teplotních profilů odvodili také objem vody nad 20 °C v pásu 5° S–5° N, 120° E–80° W. Během události 1997–1998 se tento objem zmenšil téměř o čtvrtinu. Jde o objem v části Pacifiku, ne o úbytek tepla z celého oceánu. Studie používá rozbor BMRC, který není totožný s dnešní řadou GODAS. <SourceLink id="DOI_10_1175_MEINEN_MCPHADEN_2000">(Meinen a McPhaden 2000, obrázek 4)</SourceLink></p>
-        <p>Dnešní veřejné odhady zásoby teplé vody spojují teplotní profily bójí, plováků Argo a dalších měření s oceánským modelem GODAS. Poskytovatel zpřístupňuje měsíční objemy, jejich odchylky i dokumentaci a odkazuje na historický archiv BMRC. Význam tohoto spojení měření s modelem vysvětluje metoda <Link href="/metody/asimilace-dat-a-reanalyzy/#ocean">asimilace dat a reanalýzy</Link>. <SourceLink id="WEB_NOAA_PACIFIC_WWV">(NOAA, WWV)</SourceLink></p>
+        <p>Dnešní veřejné odhady zásoby teplé vody spojují teplotní profily bójí, plováků Argo a dalších měření s oceánským modelem GODAS. Poskytovatel zpřístupňuje měsíční objemy, jejich odchylky i dokumentaci a odkazuje na historický archiv BMRC. Význam tohoto spojení měření s modelem vysvětluje metoda <a href="/metody/asimilace-dat-a-reanalyzy/#ocean">asimilace dat a reanalýzy</a>. <SourceLink id="WEB_NOAA_PACIFIC_WWV">(NOAA, WWV)</SourceLink></p>
 
         <h3 id="jizni-ocean">Pomalý ohřev hladiny a příjem tepla v Jižním oceánu</h3>
         <p>Armour a kolegové porovnali povrchové teploty z dat NOAA ERSST v3b za roky 1950–2012. Jižně od 50° jižní šířky vyšel trend 0,02 °C za deset let, mezi 40° a 50° jižní šířky 0,11 °C a pro celý světový oceán 0,08 °C. Jde o rychlost změny průměrné teploty hladiny, nikoli o teplotu vody ani o obsah tepla celého sloupce. Graf přebírá zaokrouhlené hodnoty z textu studie. <SourceLink id="DOI_10_1038_ngeo2731">(Armour a kol. 2016, úvod a metody)</SourceLink></p>
@@ -525,7 +524,7 @@ export function OceanHeatArticle() {
           Obrázek 1 původní práce ukazuje sílu tohoto projevu podle hloubky,
           zprůměrovanou za čtyři desetiletí.
           Jejich použití při rozlišování příčin popisuje{' '}
-          <Link href="/mechanismy/energeticka-bilance-zeme/#prirozena-hypoteza">test přirozeného kolísání a lidských vlivů</Link>.{' '}
+          <a href="/mechanismy/energeticka-bilance-zeme/#prirozena-hypoteza">test přirozeného kolísání a lidských vlivů</a>.{' '}
           <SourceLink id="DOI_10_1126_science_1112418">(Barnett a kol. 2005)</SourceLink>
         </p>
 
@@ -609,16 +608,16 @@ export function OceanHeatArticle() {
 
         <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
           <p className="eyebrow">Navazující vysvětlení</p>
-          <p>Proč se rovníkový Pacifik střídavě otepluje a ochlazuje a proč záleží na vodě pod hladinou, vysvětluje mechanismus <Link href="/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/">El Niño a La Niña</Link>.</p>
-          <p>Jak přibývání tepla v oceánu souvisí s rozdílem mezi přijatým a odevzdaným zářením Země, vysvětluje článek <Link href="/mechanismy/energeticka-bilance-zeme/#porovnani">Proč v klimatickém systému přibývá energie</Link>.</p>
-          <p>Kolik tepla může oceán pohltit při různých emisích, počítá projekce <Link href="/projekce/ohrev-svetoveho-oceanu/">Kolik dalšího tepla může oceán pohltit do roku 2100?</Link> Budoucnost rovníkového Pacifiku rozebírá projekce <Link href="/projekce/pacificke-pasaty/">Jak se může změnit El Niño a proudění nad rovníkovým Pacifikem?</Link></p>
-          <p>Na měření teploty moře navazují také projekce <Link href="/projekce/atlanticka-cirkulace/">Jak může zeslábnout proudění, které v Atlantiku přenáší teplo na sever?</Link> a <Link href="/projekce/nejsilnejsi-tropicke-cyklony/">Jaká část tropických cyklon dosáhne v teplejším světě nejvyšších kategorií?</Link></p>
-          <p>Co mořské teplo působí korálům, sleduje článek <Link href="/dusledky/beleni-a-obnova-koralu/">Bělení a obnova korálových útesů</Link>.</p>
+          <p>Proč se rovníkový Pacifik střídavě otepluje a ochlazuje a proč záleží na vodě pod hladinou, vysvětluje mechanismus <a href="/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/">El Niño a La Niña</a>.</p>
+          <p>Jak přibývání tepla v oceánu souvisí s rozdílem mezi přijatým a odevzdaným zářením Země, vysvětluje článek <a href="/mechanismy/energeticka-bilance-zeme/#porovnani">Proč v klimatickém systému přibývá energie</a>.</p>
+          <p>Kolik tepla může oceán pohltit při různých emisích, počítá projekce <a href="/projekce/ohrev-svetoveho-oceanu/">Kolik dalšího tepla může oceán pohltit do roku 2100?</a> Budoucnost rovníkového Pacifiku rozebírá projekce <a href="/projekce/pacificke-pasaty/">Jak se může změnit El Niño a proudění nad rovníkovým Pacifikem?</a></p>
+          <p>Na měření teploty moře navazují také projekce <a href="/projekce/atlanticka-cirkulace/">Jak může zeslábnout proudění, které v Atlantiku přenáší teplo na sever?</a> a <a href="/projekce/nejsilnejsi-tropicke-cyklony/">Jaká část tropických cyklon dosáhne v teplejším světě nejvyšších kategorií?</a></p>
+          <p>Co mořské teplo působí korálům, sleduje článek <a href="/dusledky/beleni-a-obnova-koralu/">Bělení a obnova korálových útesů</a>.</p>
         </aside>
 
         <aside className="article-related-mechanism" aria-label="Vysvětlení prostorového rozložení tepla">
           <p className="eyebrow">Navazující vysvětlení</p>
-          <p>Rozdíl mezi místem příjmu a ukládání tepla rozebírá mechanismus <Link href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/">Proč se teplo v Jižním oceánu ukládá jinde, než přichází?</Link> Porovnává místní promíchávání s přenosem energie prouděním.</p>
+          <p>Rozdíl mezi místem příjmu a ukládání tepla rozebírá mechanismus <a href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/">Proč se teplo v Jižním oceánu ukládá jinde, než přichází?</a> Porovnává místní promíchávání s přenosem energie prouděním.</p>
         </aside>
 
         <h2 id="prameny">Prameny, data a licence</h2>

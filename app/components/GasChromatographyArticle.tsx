@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 
@@ -252,7 +251,7 @@ export function GasChromatographyArticle() {
           V příloze A zveřejnili měsíční průměry metanu vypočtené z vyhlazeného průběhu
           naměřených hodnot. Tyto průměry zachycují změny během roku i mezi roky.
           Z odběrových sítí získáváme také údaje o jiných plynech,
-          například <Link href="/pozorovani/atmosfericka-koncentrace-co2/#odber-do-banek">pozorování atmosférického CO₂</Link>,
+          například <a href="/pozorovani/atmosfericka-koncentrace-co2/#odber-do-banek">pozorování atmosférického CO₂</a>,
           pro který se běžně využívají optické analyzátory.
         </p>
         <p>
@@ -269,7 +268,7 @@ export function GasChromatographyArticle() {
           Chromatografie slouží také k rozboru organických látek zachovaných
           v mořském sedimentu. Oddělení dvou alkenonů a převod jejich zastoupení
           na minulou teplotu vody popisuje článek o{" "}
-          <Link href="/metody/chemicke-a-biologicke-paleoteplomery/">chemických a biologických paleoteploměrech</Link>.
+          <a href="/metody/chemicke-a-biologicke-paleoteplomery/">chemických a biologických paleoteploměrech</a>.
         </p>
 
         <h3>Vývoj a další provedení</h3>
@@ -290,7 +289,7 @@ export function GasChromatographyArticle() {
           částice podle poměru jejich hmotnosti k elektrickému náboji.
           <SourceLink id="WEB_NOAA_Aircraft_Analysis"> Laboratorní program NOAA</SourceLink>{" "}
           popisuje obě varianty vedle měření metanu. V novějších měřeních metanu se rozšířila také{" "}
-          <Link href="/metody/absorpcni-spektroskopie/">absorpční spektroskopie</Link>,
+          <a href="/metody/absorpcni-spektroskopie/">absorpční spektroskopie</a>,
           která využívá pohlcování světla plynem. Její návaznost na chromatografy prověřili{" "}
           <SourceLink id="DOI_10_5194_amt_9_4737_2016">Zellweger a kolegové (2016)</SourceLink>.
         </p>

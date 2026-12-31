@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 
 const media = "/media/oblaka-a-radiacni-bilance";
@@ -15,7 +14,7 @@ export function CloudRadiationArticle() {
     <p>Pro energetickou bilanci je určující program CERES. Jeho souvislý produkt EBAF začíná v březnu 2000 měřeními z družice Terra. Od července 2002 využívá společně Terru a Aquu. V novější edici 4.2 přechází od dubna 2022 na NOAA-20. Návaznost je nastavena pomocí čtyřletého překryvu, aby změna družice nevytvořila umělý skok. <SourceLink id="DOC_CERES_EBAF42_2024">(CERES 2024, oddíly 1 a 4)</SourceLink></p>
 
     <h2 id="mereni">Jak vzniká radiační údaj</h2>
-    <p>Přístroj CERES měří záření přicházející z pozorované části Země do směru družice. Záznam obsahuje krátkovlnné sluneční záření a celkové záření, ze kterých se odvozuje dlouhovlnná tepelná část. Protože povrch a oblaky nevyzařují a neodrážejí stejně do všech směrů, převádí se tento signál na tok pomocí vztahů pro rozložení záření podle úhlu. Podrobnosti přístroje vysvětluje metoda <Link href="/metody/mereni-radiacnich-toku/#druzicova-bilance">měření radiačních toků</Link>. <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">(Loeb a kol. 2018, oddíl 2)</SourceLink></p>
+    <p>Přístroj CERES měří záření přicházející z pozorované části Země do směru družice. Záznam obsahuje krátkovlnné sluneční záření a celkové záření, ze kterých se odvozuje dlouhovlnná tepelná část. Protože povrch a oblaky nevyzařují a neodrážejí stejně do všech směrů, převádí se tento signál na tok pomocí vztahů pro rozložení záření podle úhlu. Podrobnosti přístroje vysvětluje metoda <a href="/metody/mereni-radiacnich-toku/#druzicova-bilance">měření radiačních toků</a>. <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">(Loeb a kol. 2018, oddíl 2)</SourceLink></p>
     <p>Snímky s jemnějším rozlišením určují, která část záběru je oblačná. Z vybraných bezoblačných míst vzniká samostatný odhad toku. Doplňování nepozorovaných částí dne využívá také družice sledující stále stejnou oblast Země. Výsledkem jsou měsíční mapy. Při globálním průměrování má každé políčko váhu podle své skutečné plochy. <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">(Loeb a kol. 2018, oddíl 2)</SourceLink></p>
     <p>U slunečního záření odečteme odraz při skutečné oblačnosti od odrazu za bezoblačných podmínek. Vyšší odraz oblaků pak dává záporné číslo. U tepelného záření odečteme skutečný výdej od bezoblačného výdeje. Omezení úniku energie dává kladné číslo. Součet obou rozdílů je čistý radiační účinek oblaků. Znaménka lze ověřit na globálních hodnotách pro skutečnou oblačnost, bezoblačné podmínky a jejich rozdíl. <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">(Loeb a kol. 2018, tabulka 5)</SourceLink></p>
     <p>Bezoblačný tok v edici 4.0 zastupuje části Země, které byly při měření bez oblaků. <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">(Loeb a kol. 2018, oddíl 2)</SourceLink> Neukazuje tedy, jak by vypadala Země, na které by se odstranily všechny oblaky a klima se přizpůsobilo.</p>
@@ -29,7 +28,7 @@ export function CloudRadiationArticle() {
     <p>V grafu vedou záporné hodnoty doleva a kladné doprava. Modrá označuje odraz světla, oranžová tepelné záření a tmavá výsledný součet. Všechny tři pruhy se vztahují ke stejnému období i celé ploše Země.</p>
     <figure className="article-figure article-figure--scroll-mobile">
       <div className="article-figure__scroll"><a href={media + "/radiacni-ucinek.png"} aria-label="Otevřít graf v plné velikosti"><Image className="article-figure__media" src={media + "/radiacni-ucinek.png"} width={1400} height={790} alt="Globální radiační účinek oblaků v CERES EBAF 4.0 za červenec 2005 až červen 2015: krátkovlnný −45,8, dlouhovlnný +28,0 a čistý −17,9 W/m²." unoptimized /></a></div>
-      <figcaption>Vlastní graf publikovaných souhrnných hodnot, nikoli ilustrace. <SourceLink id="DOC_CERES_EBAF4_2018">CERES 2018, tabulka 6-1</SourceLink>. Dílčí čísla jsou zaokrouhlená, proto jejich součet vychází o 0,1 W/m² jinak než publikovaný čistý účinek. Tabulka neuvádí společné intervaly nejistoty této trojice, do grafu je proto nedoplňujeme. <Link href={media + "/ceres-table6-1.csv"}>CSV</Link>{" · "}<Link href={media + "/plot.py"}>reprodukční skript</Link>. Graf CC BY 4.0.</figcaption>
+      <figcaption>Vlastní graf publikovaných souhrnných hodnot, nikoli ilustrace. <SourceLink id="DOC_CERES_EBAF4_2018">CERES 2018, tabulka 6-1</SourceLink>. Dílčí čísla jsou zaokrouhlená, proto jejich součet vychází o 0,1 W/m² jinak než publikovaný čistý účinek. Tabulka neuvádí společné intervaly nejistoty této trojice, do grafu je proto nedoplňujeme. <a href={media + "/ceres-table6-1.csv"}>CSV</a>{" · "}<a href={media + "/plot.py"}>reprodukční skript</a>. Graf CC BY 4.0.</figcaption>
     </figure>
 
     <h2 id="porovnani">Co mění zpracování a co se měnilo v čase</h2>
@@ -47,13 +46,13 @@ export function CloudRadiationArticle() {
 
     <h2 id="shrnuti">Shrnutí pozorování</h2>
     <div className="method-conclusion"><p>Globální souhrn CERES EBAF 4.0 za červenec 2005 až červen 2015 ukazuje, že odraz slunečního světla oblaky převažoval nad jejich omezením úniku tepelného záření. Čistý radiační účinek činil −17,9 W/m². Družicové záznamy současně zachycují změny oblačné výšky a regionálního radiačního účinku. Dnešní průměr, časový trend a odezva při teplejších obdobích jsou různé údaje a pro posouzení oblačných změn je potřebujeme rozlišovat.</p></div>
-    <p><strong>Navazující vysvětlení:</strong> <Link href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/">Jak oblaka zesilují nebo tlumí oteplování?</Link> Porovnává výšku a plochu vysokých oblaků i změny odrazu nízkých oblaků. Změny kapek po přísunu částic mají samostatné pozorování <Link href="/pozorovani/stopy-v-oblacich/">stop lodí a průmyslu v oblacích</Link>.</p>
+    <p><strong>Navazující vysvětlení:</strong> <a href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/">Jak oblaka zesilují nebo tlumí oteplování?</a> Porovnává výšku a plochu vysokých oblaků i změny odrazu nízkých oblaků. Změny kapek po přísunu částic mají samostatné pozorování <a href="/pozorovani/stopy-v-oblacich/">stop lodí a průmyslu v oblacích</a>.</p>
     <h2 id="prameny">Prameny, data a licence</h2>
     <ul>
       <li><SourceLink id="DOC_CERES_EBAF4_2018">Dokumentace CERES EBAF 4.0 z roku 2018</SourceLink> obsahuje tabulky použitých hodnot i popis zpracování. <SourceLink id="DOC_CERES_EBAF42_2024">Dokumentace edic 4.2 a 4.2.1</SourceLink> popisuje novější návaznost a opravy.</li>
       <li><SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">Loeb a kol. 2018: zpracování CERES EBAF</SourceLink>.</li>
       <li><SourceLink id="DATA_CERES_EBAF">Datový portál CERES</SourceLink>, <SourceLink id="DOI_10_1029_2011JD016459">studie výšky oblaků</SourceLink> a <SourceLink id="DOI_10_1038_s41558_021_01039_0">studie nízké oblačnosti</SourceLink> poskytují cestu k použitým datům a metodám.</li>
-      <li>Vlastní graf a <Link href={media + "/ceres-table6-1.csv"}>číselný přepis</Link> jsou zveřejněny pod CC BY 4.0. <Link href={media + "/podklady.txt"}>Původ a omezení přepisu</Link>.</li>
+      <li>Vlastní graf a <a href={media + "/ceres-table6-1.csv"}>číselný přepis</a> jsou zveřejněny pod CC BY 4.0. <a href={media + "/podklady.txt"}>Původ a omezení přepisu</a>.</li>
     </ul>
   </div></article>;
 }

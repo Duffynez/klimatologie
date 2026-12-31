@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/glacier-balance/example.json";
@@ -133,7 +132,7 @@ export function GlacierBalanceArticle() {
           plochy, stejně jako předtím u ledu. Příspěvky všech vrstev sečteme a vydělením hustotou vody
           získáme vodní ekvivalent zimního přírůstku. Na konci léta stejným postupem určíme, kolik
           letošního sněhu zůstalo. Podrobnosti odběru a převodu rozvádí článek o
-          <Link href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/"> měření sněhu</Link>.{" "}
+          <a href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/"> měření sněhu</a>.{" "}
           <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíl 3.7)</SourceLink>
         </p>
 
@@ -235,13 +234,13 @@ export function GlacierBalanceArticle() {
           Po převodu pomocí odhadu hustoty dostaneme změnu hmotnosti. Tomuto výsledku říkáme
           <strong> geodetická bilance</strong>. Mapování pokrývá i ledovce bez terénních návštěv,
           zatímco tyče a měření sněhu přidávají podrobnosti o místních a sezonních změnách.
-          Postup rozvádí <Link href="/metody/fotogrammetrie-a-porovnavani-vyskovych-modelu/">fotogrammetrie a porovnávání výškových modelů</Link>.
+          Postup rozvádí <a href="/metody/fotogrammetrie-a-porovnavani-vyskovych-modelu/">fotogrammetrie a porovnávání výškových modelů</a>.
           <SourceLink id="DOI_10_5194_tc_7_1227_2013"> Zemp et al., 2013</SourceLink>
         </p>
         <p>
-          Tyto záznamy jsou jedním z podkladů pozorování <Link href="/pozorovani/ustup-ledovcu/#terenni-bilance">horských ledovců</Link>.
+          Tyto záznamy jsou jedním z podkladů pozorování <a href="/pozorovani/ustup-ledovcu/#terenni-bilance">horských ledovců</a>.
           Stejný princip terénních odečtů se uplatňuje také při sledování povrchu
-          <Link href="/pozorovani/nestabilita-prikrovu/#povrchova-bilance"> ledových příkrovů</Link>.
+          <a href="/pozorovani/nestabilita-prikrovu/#povrchova-bilance"> ledových příkrovů</a>.
           Na profilu K-transect v západním Grónsku se bilance měřila pomocí tyčí na osmi místech, zveřejněný
           záznam pokrývá roky 1990–2011.{" "}
           <SourceLink id="DOI_10_5194_essd_4_31_2012">(van de Wal a kol., 2012)</SourceLink>
@@ -500,8 +499,9 @@ export function GlacierBalanceArticle() {
         </div>
         <p>
           Jak sezonní bilance pomáhá rozlišit vliv sněžení a tání a proč poloha čela reaguje se zpožděním, vysvětluje článek
-          <Link href="/mechanismy/hmotnostni-bilance-horskych-ledovcu/"> Proč horské ledovce ztrácejí hmotu a ustupují?</Link>
+          <a href="/mechanismy/hmotnostni-bilance-horskych-ledovcu/"> Proč horské ledovce ztrácejí hmotu a ustupují?</a>
         </p>
+        <p>Další ztrátu ledu při různém oteplení počítá projekce <a href="/projekce/hmotnost-svetovych-ledovcu/">Kolik ledu mohou do roku 2100 ztratit světové ledovce?</a></p>
       </div>
     </article>
   );

@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/rain-gauges/example.json";
@@ -307,8 +306,8 @@ export function RainGaugeArticle() {
         <p>
           Srážkoměr poskytuje místní úhrn a při častém odečítání i časový průběh deště.
           Disdrometr k němu přidává rozdělení velikostí a rychlostí částic.
-          Srážkoměrná měření slouží také ke kontrole <Link href="/metody/aktivni-radarove-mereni/">radarových
-          odhadů srážek</Link>.{" "}
+          Srážkoměrná měření slouží také ke kontrole <a href="/metody/aktivni-radarove-mereni/">radarových
+          odhadů srážek</a>.{" "}
           <SourceLink id="DOI_10_5194_hess_21_1973_2017">(Kochendorfer a kol., úvod)</SourceLink>{" "}
           Radar sleduje odraz vyslaného záření od částic ve vzduchu,
           zatímco pozemní přístroje zachycují srážky dopadající na měřicí místo.
@@ -336,15 +335,15 @@ export function RainGaugeArticle() {
           Výsledky GSDR-I jsou dostupné také v prostorové mřížce, tedy v soustavě
           buněk pokrývajících území. Hodnoty mezi stanicemi vznikají odhadem
           z okolních měření. Dlouhodobé změny srážek, včetně pokrytí území daty,
-          rozebírá článek <Link href="/pozorovani/srazky-a-privalove-srazky/#prostorove-zpracovani">Srážky
-          a přívalové srážky</Link>.{" "}
+          rozebírá článek <a href="/pozorovani/srazky-a-privalove-srazky/#prostorove-zpracovani">Srážky
+          a přívalové srážky</a>.{" "}
           <SourceLink id="DOI_10_1038_s41597_023_02238_4">(Pritchard a kol., metody)</SourceLink>
         </p>
         <p>
           Měření padajícího sněhu určuje, kolik vody do krajiny přibývá sněžením.
           Na zemi potom sníh taje, přesouvá se větrem a slehává.
-          Výsledná <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#vlastnosti-snehu">sněhová
-          pokrývka</Link> proto vyžaduje další měření, která sledují její vývoj po dopadu.{" "}
+          Výsledná <a href="/pozorovani/snehova-pokryvka-a-permafrost/#vlastnosti-snehu">sněhová
+          pokrývka</a> proto vyžaduje další měření, která sledují její vývoj po dopadu.{" "}
           <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, kapitola 2)</SourceLink>
         </p>
 
@@ -573,7 +572,7 @@ export function RainGaugeArticle() {
           </p>
         </details>
 
-        <p>Dlouhé srážkoměrné řady poskytují pozorovací test mechanismu <Link href="/mechanismy/termodynamika-a-dynamika-srazek/#test-stanice">zesilování nejvyšších denních srážek</Link>. Výklad odděluje jejich změnu od ročního úhrnu a vysvětluje, proč oba ukazatele nemusí růst stejně.</p>
+        <p>Dlouhé srážkoměrné řady poskytují pozorovací test mechanismu <a href="/mechanismy/termodynamika-a-dynamika-srazek/#test-stanice">zesilování nejvyšších denních srážek</a>. Výklad odděluje jejich změnu od ročního úhrnu a vysvětluje, proč oba ukazatele nemusí růst stejně.</p>
 
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
@@ -591,6 +590,7 @@ export function RainGaugeArticle() {
             <SourceLink id="2024_OTT_Parsivel2_Manual">(OTT, 2024: příručka Parsivel²)</SourceLink>
           </p>
         </div>
+        <p>Jak se mohou měnit srážkové úhrny a nejvyšší denní srážky, počítají projekce <a href="/projekce/rozlozeni-srazek/">Kde ve světě bude s oteplováním přibývat srážek a kde ubývat?</a> a <a href="/projekce/nejdestivejsi-den/">Kolik může ve střední Evropě napršet za nejdeštivější den roku?</a></p>
       </div>
     </article>
   );

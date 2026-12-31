@@ -25,7 +25,6 @@ app/layout.tsx
   -> SiteHeader
   -> konkrétní route z app/**/page.tsx
   -> SiteFooter
-  -> LinkPrefetchOff (vypínač přednačítání odkazů)
   -> Cloudflare Web Analytics beacon
 ```
 
@@ -84,19 +83,15 @@ Stejná komponenta označí atributem `data-zoomable` každý obrázek ve `<figu
 
 Pravidla hlídá `tests/wide-content.test.mjs`.
 
-### Přednačítání odkazů
+### Odkazy bez přednačítání
 
-Web žádná data na pozadí nepřednačítá. Komponenta `Link` z Vinextu 0.0.50 by jinak stáhla soubor `.rsc` každé statické stránky, na kterou vede odkaz viditelný v okně. Před vypnutím to na každé stránce znamenalo 2 MB dat navíc, po kompresi asi 490 kB. Z toho 400 kB tvořila knihovna zdrojů. Rozcestník Důsledků stáhl po odrolování 947 kB.
+Web nepoužívá komponentu `Link`. Všechny vnitřní odkazy jsou obyčejné značky `<a>` a web žádná data na pozadí nestahuje.
 
-Stažená data se přitom nikdy nepoužila. GitHub Pages posílá soubory `.rsc` s hlavičkou `content-type: application/octet-stream`. Vinext vyžaduje `text/x-component`, jinou odpověď zahodí a načte celou stránku znovu. Každé kliknutí na `Link` proto na živém webu končí běžným načtením stránky. Navigace bez načtení stránky funguje jen na vývojovém serveru.
+Důvod je v hostingu. GitHub Pages posílá soubory `.rsc` s hlavičkou `content-type: application/octet-stream`. Vinext 0.0.50 vyžaduje `text/x-component`, jinou odpověď zahodí a načte celou stránku znovu. `Link` by proto data cílové stránky stahoval zbytečně: při přednačítání to bylo na každé stránce 2 MB navíc (po kompresi asi 490 kB) a při kliknutí další soubor před běžným načtením stránky, u knihovny zdrojů 400 kB.
 
-Z toho plynou tři pravidla:
+Import `next/link` zakazuje pravidlo `no-restricted-imports` v `eslint.config.mjs` a hlídá ho `tests/prefetch.test.mjs`. Pravidlo ESLintu `@next/next/no-html-link-for-pages` je proto vypnuté.
 
-- Společný vypínač `app/components/LinkPrefetchOff.tsx` je vložený v `app/layout.tsx`. Po hydrataci odstraní seznam tras `window.__VINEXT_LINK_PREFETCH_ROUTES__`, bez kterého Vinext nepřednačítá žádný odkaz. Platí pro všechny komponenty `Link` na webu včetně nově přidaných. Opírá se o vnitřní chování Vinextu, které hlídá `tests/prefetch.test.mjs`. Po aktualizaci Vinextu přenos znovu změřte.
-- Odkazy na velké cíle mají pojistku nezávislou na vypínači. Hlavní menu, značka v hlavičce a citační odkazy (`SourceLink`, `Citation`, prameny na historické ose) jsou obyčejné značky `<a>`. `Link` by při kliknutí nejdřív stáhl `.rsc` cílové stránky, u knihovny zdrojů 400 kB, a teprve potom načetl stránku. U odkazu na úvod by navíc žádal neexistující `/.rsc`. Dlaždice rozcestníků, patička, rozcestník na úvodu a stránka 404 používají `Link` s `prefetch={false}`.
-- Nový `Link` s adresou `/`, `/zdroje/` nebo `/historie/` musí mít `prefetch={false}`, jinak test selže. Pravidlo ESLintu `@next/next/no-html-link-for-pages` je proto v `eslint.config.mjs` vypnuté.
-
-Přenos se měří v prohlížeči nad hotovým sestavením: počítají se požadavky na `.rsc` po načtení a odrolování stránky. Očekávaný počet je nula na každé stránce.
+Přenos se měří v prohlížeči nad hotovým sestavením: počítají se požadavky na `.rsc` po načtení, odrolování stránky a kliknutí na odkaz. Očekávaný počet je nula.
 
 ## 3. Přehled adres
 
@@ -105,7 +100,7 @@ Přenos se měří v prohlížeči nad hotovým sestavením: počítají se pož
 | `/` | `app/page.tsx` | Klikací krajina klimatických pozorování, pod ní rozcestník všech sedmi sekcí (pole `paths` v `app/page.tsx`), zásady projektu a knihovna zdrojů. |
 | `/zacnete-tady/` | `app/zacnete-tady/page.tsx` | Čtenářské cesty přes hotové články z `app/data/readingPaths.ts`. Názvy a adresy kroků se berou z katalogů. |
 | `/hledat/` | `app/hledat/page.tsx` | Hledání přes celý web. Index sestavuje `app/hledat/searchIndex.ts` z katalogů a z nadpisů oddílů v `app/data/searchHeadings.json`. |
-| `/pozorovani/` | `app/pozorovani/page.tsx` | `app/data/evidence.ts`. Dlaždice `QuestionTile` ve skupinách s nadpisem a počtem, skupiny určuje `app/data/landscape.ts`. |
+| `/pozorovani/` | `app/pozorovani/page.tsx` | `app/data/evidence.ts`. Dlaždice `QuestionTile` ve skupinách s nadpisem a počtem, skupiny určuje pole `category` katalogu. |
 | `/pozorovani/[slug]/` | `app/pozorovani/[slug]/page.tsx` | Katalog `evidence.ts` a ručně připojené komponenty `*Article.tsx`. |
 | `/metody/` | `app/metody/page.tsx` | `app/data/methods.ts`. |
 | `/metody/[slug]/` | `app/metody/[slug]/page.tsx` | Katalog metod; hotové články se připojují ručně. |
@@ -216,7 +211,7 @@ Hlavička `PageLead` na všech stránkách, tedy na rozcestnících, v článcí
 - krátké shrnutí;
 - stav položky.
 
-Skupinu pozorování katalog neobsahuje. Určuje ji krajina na úvodní stránce: `evidence.ts` přebírá pět skupin a pořadí pozorování z `app/data/landscape.ts` a vyváží je jako `evidenceGroups`. Pole `category` každé položky je název její skupiny. Stejné dělení tak používá krajina, rozcestník `/pozorovani/`, štítek nad nadpisem článku i hledání. Pozorování, které v krajině není, připadne poslední skupině „Další pozorování“. Název skupiny je nadpisem oddílu rozcestníku, dlaždice ho neopakuje.
+Skupinu pozorování určuje pole `category` v `evidence.ts` (Atmosféra, Oceány, Kryosféra, Živá příroda, Extrémy). Katalog z něj skládá `evidenceGroups` v pořadí prvního výskytu. Stejné dělení používá rozcestník `/pozorovani/`, štítek nad nadpisem článku i hledání. Krajina na úvodní stránce má vlastní dělení podle míst v kresbě (`app/data/landscape.ts`). Název skupiny je nadpisem oddílu rozcestníku, dlaždice ho neopakuje.
 
 Záznam vytvoří dlaždici a statickou adresu, ale plný článek vznikne teprve tehdy, když:
 
@@ -288,7 +283,7 @@ Rovnice zapisujeme v TeXu přes `Equation` a `InlineMath` ze souboru `app/compon
 
 | Soubor | Co je jeho zdrojem pravdy |
 | --- | --- |
-| `evidence.ts` | Seznam pozorování a jejich veřejné slugs. Skupiny přebírá z `landscape.ts`. |
+| `evidence.ts` | Seznam pozorování, jejich veřejné slugs a skupiny (`category`). |
 | `methods.ts` | Seznam metod, jejich kategorií a slugs. |
 | `mechanisms.ts` | Seznam mechanismů, kategorií a rozlišujících důkazů. |
 | `history.ts` | Výběr milníků a jejich stručné vysvětlení. Bibliografii neduplikuje, odkazuje na ID zdroje. |

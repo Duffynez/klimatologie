@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 
@@ -162,7 +161,7 @@ export function SpruceDroughtArticle() {
           <SourceLink id="WEB_CHMU_Sucho_2018">(ČHMÚ, sucho v roce 2018)</SourceLink>{" "}
           <SourceLink id={ownData}>(roční hodnoty a součet)</SourceLink>{" "}
           Jak se z denních měření počítají roční úhrny, popisuje{" "}
-          <Link href="/pozorovani/srazky-a-privalove-srazky/#ukazatele">článek o srážkách</Link>.
+          <a href="/pozorovani/srazky-a-privalove-srazky/#ukazatele">článek o srážkách</a>.
         </p>
         <p>
           Sucho se projevilo i pod povrchem, odkud stromy vodu čerpají. V mělkých vrtech bylo v roce 2018
@@ -389,7 +388,7 @@ export function SpruceDroughtArticle() {
           Teplo působí i na samotné sucho. Teplejší vzduch pojme víc vodní páry a bere ji z půdy a z jehlic
           rychleji. Smrk pak trpí nedostatkem vody i při srážkách, které by v chladnějším roce stačily.
           Podrobněji tento krok vysvětluje článek{" "}
-          <Link href="/mechanismy/mechanismy-vln-veder/#energie-a-voda">Mechanismy vln veder</Link>.
+          <a href="/mechanismy/mechanismy-vln-veder/#energie-a-voda">Mechanismy vln veder</a>.
         </p>
 
         <h3 id="bez-kurovce">Smrt bez kůrovce</h3>
@@ -776,7 +775,7 @@ export function SpruceDroughtArticle() {
           neplatí.{" "}
           <SourceLink id={das}>(Das a kol. 2025, popis simulací)</SourceLink>{" "}
           Jak se v Česku mění půdní sucho jako takové, rozebírá článek{" "}
-          <Link href="/projekce/sucho-a-pudni-vlhkost/#cesko">Sucho a půdní vlhkost</Link>.
+          <a href="/projekce/sucho-a-pudni-vlhkost/#cesko">Sucho a půdní vlhkost</a>.
         </p>
 
         <h3 id="vyhled-evropa">Evropa</h3>

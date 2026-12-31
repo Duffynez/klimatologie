@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { SourceLink } from "./SourceLink";
 
 export function AtmosphericCo2Article() {
@@ -166,7 +165,7 @@ export function AtmosphericCo2Article() {
         <h3 id="stanicni-mereni">Vzduch nasávaný na stanici</h3>
         <p>
           Stanice vede okolní vzduch potrubím do analyzátoru. Současný systém NOAA na Mauna Loa používá{" "}
-          <Link href="/metody/absorpcni-spektroskopie/#opticka-dutina">absorpční spektroskopii v optické dutině</Link>: laser prochází měřicí komorou a přístroj sleduje, jak rychle po vypnutí
+          <a href="/metody/absorpcni-spektroskopie/#opticka-dutina">absorpční spektroskopii v optické dutině</a>: laser prochází měřicí komorou a přístroj sleduje, jak rychle po vypnutí
           zdroje světlo zaniká na vlnové délce pohlcované CO₂. Od dubna 2019 tím nahradil starší infračervený
           analyzátor. Vzduch se před měřením vysuší a přístroj pravidelně dostává referenční plyn z tlakové lahve.{" "}
           <SourceLink id="WEB_NOAA_Carbon_Cycle_Greenhouse_Gases_NOAA_Global_Monito_66691a03">
@@ -180,7 +179,7 @@ export function AtmosphericCo2Article() {
           okolnosti odběru a uzavřené baňky putují do centrální laboratoře. Tatáž porce vzduchu se tam může
           analyzovat na CO₂ i na desítky dalších plynů a izotopů. Dvojice vzorků slouží také jako kontrola, zda se
           při odběru nebo přepravě nestala chyba.
-          Při rozboru metanu a dalších plynů se uplatňuje také <Link href="/metody/plynova-chromatografie/#princip">plynová chromatografie</Link>,
+          Při rozboru metanu a dalších plynů se uplatňuje také <a href="/metody/plynova-chromatografie/#princip">plynová chromatografie</a>,
           která složky vzduchu před měřením odděluje. Její místo mezi analyzátory ukazuje{" "}
           <SourceLink id="WEB_NOAA_Aircraft_Analysis">popis laboratorní sestavy NOAA</SourceLink>.
         </p>
@@ -229,14 +228,14 @@ export function AtmosphericCo2Article() {
 
         <p>
           Celý postup odběru, uvolnění plynu a datování vysvětluje metoda{" "}
-          <Link href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu/#rozbor-vzduchu">ledových jader a analýzy uzavřeného vzduchu</Link>.
+          <a href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu/#rozbor-vzduchu">ledových jader a analýzy uzavřeného vzduchu</a>.
           Obsahuje také dvě skutečná měření z Law Dome, na kterých lze rozlišit
           datum ledu od data analyzovaného vzduchu.
         </p>
 
         <h3 id="druzicova-mereni">Světlo prošlé atmosférou</h3>
         <p>
-          <Link href="/metody/absorpcni-spektroskopie/#druzicove-spektrum">OCO-2 měří sluneční světlo ve třech úzkých částech spektra</Link>: v jednom pásmu kyslíku a ve dvou pásmech
+          <a href="/metody/absorpcni-spektroskopie/#druzicove-spektrum">OCO-2 měří sluneční světlo ve třech úzkých částech spektra</a>: v jednom pásmu kyslíku a ve dvou pásmech
           CO₂. Z hloubky absorpčních čar, tlaku, vodní páry, oblačnosti, aerosolů a odrazivosti povrchu výpočet
           odvodí množství CO₂ ve sloupci vzduchu. Kyslíkové pásmo pomáhá určit celkové množství suchého vzduchu,
           vůči němuž se CO₂ vyjádří.{" "}
@@ -278,7 +277,7 @@ export function AtmosphericCo2Article() {
         <p>
           Záznam obsahuje i chvíle, kdy stanici ovlivní vzduch z bezprostředního okolí, porucha průtoku nebo práce
           na přístroji. NOAA původní hodnoty uchovává a přidává jim příznaky. Pro svůj záznam okolního vzduchu na
-          Mauna Loa <Link href="/metody/kontrola-kvality-a-homogenizace/#atmosfericky-co2">vybírá stabilní období a zohledňuje denní proudění po svahu i proměnlivost během hodiny</Link>. Výzkumník si může
+          Mauna Loa <a href="/metody/kontrola-kvality-a-homogenizace/#atmosfericky-co2">vybírá stabilní období a zohledňuje denní proudění po svahu i proměnlivost během hodiny</a>. Výzkumník si může
           pro jinou otázku zvolit jiný výběr. Příznak není skryté smazání naměřené hodnoty.
         </p>
 
@@ -286,8 +285,8 @@ export function AtmosphericCo2Article() {
         <p>
           Průběžný přístroj dodává mnoho výsledků za hodinu, baňky obvykle několik vzorků za měsíc. Program proto
           zveřejňuje vedle jednotlivých měření také hodinové, denní nebo měsíční průměry. U Mauna Loa je červená
-          křivka v převzatém grafu měsíční průměr a černá křivka tentýž záznam po <Link href="/metody/analyza-casovych-zmen-a-extremu/#sezonni-prubeh">odhadu a odečtení pravidelně se
-          opakujícího sezónního průběhu</Link>.
+          křivka v převzatém grafu měsíční průměr a černá křivka tentýž záznam po <a href="/metody/analyza-casovych-zmen-a-extremu/#sezonni-prubeh">odhadu a odečtení pravidelně se
+          opakujícího sezónního průběhu</a>.
         </p>
 
         <h3 id="prostorove-zpracovani">6. Globální hodnota se vypočte z více zeměpisných šířek</h3>
@@ -300,7 +299,7 @@ export function AtmosphericCo2Article() {
           <SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_ff9ec92f">
             NOAA: data globálního průměru
           </SourceLink>{" "}
-          Podrobnější princip rozebírá <Link href="/metody/prostorove-zpracovani-a-plosne-prumery/#atmosfericky-co2">prostorový výpočet CO₂</Link>. <SourceLink id="WEB_NOAA_Global_Means_Method">(NOAA: metodika výpočtu)</SourceLink>
+          Podrobnější princip rozebírá <a href="/metody/prostorove-zpracovani-a-plosne-prumery/#atmosfericky-co2">prostorový výpočet CO₂</a>. <SourceLink id="WEB_NOAA_Global_Means_Method">(NOAA: metodika výpočtu)</SourceLink>
         </p>
 
         <h3 id="nejistota">7. Nejistota a verze zůstávají součástí výsledku</h3>
@@ -309,7 +308,7 @@ export function AtmosphericCo2Article() {
           prostorový výpočet. NOAA u ročního globálního průměru zveřejňuje nejistotu a poslední rok označuje jako
           předběžný, dokud neskončí nové kalibrace a kontroly. Změna kalibrační stupnice může upravit starší
           hodnoty o desetiny ppm. Proto má citace obsahovat také verzi nebo datum stažení.{" "}
-          Vliv rozmístění stanic a opakování výpočtu s pozměněnými vstupy vysvětluje <Link href="/metody/vycisleni-a-prenos-nejistoty/#atmosfericky-co2">metoda přenosu nejistoty</Link>. <SourceLink id="WEB_NOAA_MBL_Reference_Method">(NOAA: nejistota referenčního záznamu)</SourceLink>
+          Vliv rozmístění stanic a opakování výpočtu s pozměněnými vstupy vysvětluje <a href="/metody/vycisleni-a-prenos-nejistoty/#atmosfericky-co2">metoda přenosu nejistoty</a>. <SourceLink id="WEB_NOAA_MBL_Reference_Method">(NOAA: nejistota referenčního záznamu)</SourceLink>
         </p>
 
         <h2 id="data">Zveřejňovaná data</h2>
@@ -615,7 +614,7 @@ export function AtmosphericCo2Article() {
           Vzorky vzduchu poskytují vedle množství CO₂ také jeho izotopové složení.
           Izotopy jsou atomy téhož prvku s různou hmotností. U uhlíku lze například porovnat
           zastoupení stabilního uhlíku 13 a uhlíku 12. Rozbor vysvětluje
-          {" "}<Link href="/metody/hmotnostni-a-izotopova-spektrometrie/#princip">hmotnostní a izotopová spektrometrie</Link>.
+          {" "}<a href="/metody/hmotnostni-a-izotopova-spektrometrie/#princip">hmotnostní a izotopová spektrometrie</a>.
           Výsledek se zapisuje jako δ¹³C: odchylka poměru ¹³C/¹²C od referenčního materiálu
           na stupnici VPDB, vyjádřená v promile. Zápornější hodnota znamená menší podíl uhlíku 13
           vůči uhlíku 12. <SourceLink id="DOI_10_1029_2019GB006170">(Graven a kol. 2020, oddíl 2)</SourceLink>
@@ -692,14 +691,14 @@ export function AtmosphericCo2Article() {
         </div>
 
         <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
-          <p>Původ přibývajícího uhlíku rozebírá článek <Link href="/mechanismy/puvod-rustu-atmosferickeho-co2/">Proč v atmosféře přibývá CO₂?</Link> Porovnává oceán, pevninu a fosilní paliva pomocí izotopů, kyslíku a uhlíkové bilance.</p>
+          <p>Původ přibývajícího uhlíku rozebírá článek <a href="/mechanismy/puvod-rustu-atmosferickeho-co2/">Proč v atmosféře přibývá CO₂?</a> Porovnává oceán, pevninu a fosilní paliva pomocí izotopů, kyslíku a uhlíkové bilance.</p>
           <p><strong>Navazující vysvětlení:</strong>{' '}
-            <Link href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/">Proč další CO₂ mění tepelné záření Země</Link>
+            <a href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/">Proč další CO₂ mění tepelné záření Země</a>
             {' '}rozebírá historické hypotézy a jejich testy.
             Význam pro celkové oteplování vysvětluje{' '}
-            <Link href="/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni">příběh lidského působení na energetickou bilanci</Link>.
+            <a href="/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni">příběh lidského působení na energetickou bilanci</a>.
           </p>
-          <p>Kolik z vypuštěného CO₂ zůstane ve vzduchu při různých emisích, rozebírá projekce <Link href="/projekce/podil-co2-v-atmosfere/">Jaká část vypuštěného CO₂ zůstane v atmosféře?</Link></p>
+          <p>Kolik z vypuštěného CO₂ zůstane ve vzduchu při různých emisích, rozebírá projekce <a href="/projekce/podil-co2-v-atmosfere/">Jaká část vypuštěného CO₂ zůstane v atmosféře?</a></p>
         </aside>
 
         <h2 id="prameny">Prameny, data a licence</h2>

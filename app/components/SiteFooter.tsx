@@ -1,4 +1,3 @@
-import Link from "next/link";
 
 export function SiteFooter() {
   return (
@@ -9,8 +8,8 @@ export function SiteFooter() {
           <p>Český rozcestník k datům, metodám a původním zdrojům o klimatu.</p>
         </div>
         <div className="site-footer__links">
-          <Link href="/zacnete-tady/" prefetch={false}>Začněte tady</Link>
-          <Link href="/zdroje/" prefetch={false}>Databáze zdrojů</Link>
+          <a href="/zacnete-tady/">Začněte tady</a>
+          <a href="/zdroje/">Databáze zdrojů</a>
         </div>
       </div>
     </footer>

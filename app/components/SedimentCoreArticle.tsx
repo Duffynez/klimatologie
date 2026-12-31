@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -172,7 +171,7 @@ export function SedimentCoreArticle() {
           Ze vzorku sedimentu se vyberou schránky dírkovců, drobných jednobuněčných
           organismů. Pro datování popisovaného záznamu se používají druhy žijící
           na dně. Jejich izotopové složení změří{" "}
-          <Link href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní spektrometr</Link>.
+          <a href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní spektrometr</a>.
           Z opakovaných rozborů vznikne průběh podle hloubky,
           který lze porovnat s referenčním průběhem složeným z mnoha vrtů.{" "}
           <SourceLink id="DOI_10_5194_cp_19_607_2023">(Hodell a kol. 2023, oddíl 2.1)</SourceLink>
@@ -232,9 +231,9 @@ export function SedimentCoreArticle() {
           stanovený vztah. Datované jádro mu poskytuje materiál a časovou osu.
           Porovnání s dalšími archivy pak spojuje různé části klimatického
           systému. Například{" "}
-          <Link href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu/">ledová jádra</Link>{" "}
+          <a href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu/">ledová jádra</a>{" "}
           uchovávají vzduch, z něhož vychází starší část{" "}
-          <Link href="/pozorovani/atmosfericka-koncentrace-co2/#vzduch-v-ledu">pozorování atmosférického CO₂</Link>.
+          <a href="/pozorovani/atmosfericka-koncentrace-co2/#vzduch-v-ledu">pozorování atmosférického CO₂</a>.
           Sedimentární vzorky k tomu přidávají záznam prostředí oceánu.{" "}
           <SourceLink id="WEB_NCAR_Lake_Sediment_Guide">(Climate Data Guide: převod nepřímých ukazatelů)</SourceLink>{" "}
           <SourceLink id="DOI_10_5194_cp_19_607_2023">(Hodell a kol. 2023)</SourceLink>
@@ -274,9 +273,9 @@ export function SedimentCoreArticle() {
           <SourceLink id="WEB_NCAR_Lake_Sediment_Guide">(Broadmanová a Laroccová, Climate Data Guide)</SourceLink>{" "}
           Zachovaný pyl v těchto vrstvách umožňuje sledovat někdejší vegetaci.
           Jeho rozbor vysvětluje článek o{" "}
-          <Link href="/metody/pylova-analyza-a-mikrofosilie/">pylové analýze a mikrofosiliích</Link>.{" "}
+          <a href="/metody/pylova-analyza-a-mikrofosilie/">pylové analýze a mikrofosiliích</a>.{" "}
           Jiný způsob sestavení ročního záznamu vysvětluje článek o{" "}
-          <Link href="/metody/dendrochronologie/">dendrochronologii</Link>,
+          <a href="/metody/dendrochronologie/">dendrochronologii</a>,
           která přiřazuje kalendářní roky letokruhům dřeva.{" "}
           <SourceLink id="WEB_NPS_Dendrochronology_2019">(Eakin a Hortonová 2019)</SourceLink>
         </p>

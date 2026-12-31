@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -34,7 +33,7 @@ export function SpatialAveragesArticle() {
           začíná v roce 1850, přičemž dostupné stanice se v čase mění.
           Část záznamů přebírá už s úpravami změn stanoviště či měření od národních
           služeb a výzkumných týmů. Přípravu takových vstupů rozebírá článek o{" "}
-          <Link href="/metody/kontrola-kvality-a-homogenizace/">kontrole kvality a homogenizaci</Link>.{" "}
+          <a href="/metody/kontrola-kvality-a-homogenizace/">kontrole kvality a homogenizaci</a>.{" "}
           <SourceLink id="DOI_10_1029_2019jd032352">(původ a příprava staničních údajů)</SourceLink>
         </p>
 
@@ -129,7 +128,7 @@ export function SpatialAveragesArticle() {
           změny teploty oblasti. U CRUTEM5 jde o teplotu vzduchu nad pevninou.
           Výpočet společného ukazatele pro pevninu a oceán potřebuje také měření
           vody u hladiny, jak vysvětluje článek o{" "}
-          <Link href="/pozorovani/gmst/#plosne-vazeni">globální teplotě u povrchu</Link>.{" "}
+          <a href="/pozorovani/gmst/#plosne-vazeni">globální teplotě u povrchu</a>.{" "}
           <SourceLink id="DOI_10_1029_2019jd032361">(Morice a kol. 2021, spojení pevniny a oceánu)</SourceLink>
         </p>
         <p>
@@ -185,7 +184,7 @@ export function SpatialAveragesArticle() {
         <h3 id="dalsi-veliciny">Mapy vlhkosti, srážek a teplotních extrémů</h3>
         <p>
           Spojování místních údajů do buněk a plošné vážení využívá také
-          pozorování <Link href="/pozorovani/narust-vlhkosti/#prostorove-zpracovani">vlhkosti atmosféry</Link>.
+          pozorování <a href="/pozorovani/narust-vlhkosti/#prostorove-zpracovani">vlhkosti atmosféry</a>.
           HadISDH vytváří měsíční buňky, mezery ponechává prázdné a při
           oblastním průměrování zohledňuje rozdílnou plochu buněk.{" "}
           <SourceLink id="DOI_10_5194_cp_10_1983_2014">(Willettová a kol. 2014, oddíl 4)</SourceLink>
@@ -196,20 +195,20 @@ export function SpatialAveragesArticle() {
           odhaduje v mřížce pomocí okolních stanic, jejich vzdálenosti
           a rozmístění. Do mapy tak vstupují již určené počty horkých dnů
           nebo srážková maxima. Konkrétní postup rozebírají pozorování
-          <Link href="/pozorovani/vlny-veder/#mapy-ukazatelu"> vln veder</Link> a
-          <Link href="/pozorovani/srazky-a-privalove-srazky/#prostorove-zpracovani"> srážek</Link>.{" "}
+          <a href="/pozorovani/vlny-veder/#mapy-ukazatelu"> vln veder</a> a
+          <a href="/pozorovani/srazky-a-privalove-srazky/#prostorove-zpracovani"> srážek</a>.{" "}
           <SourceLink id="DOI_10_1029_2019jd032263">(Dunn a kol. 2020, sestavení map HadEX3)</SourceLink>
         </p>
         <h3 id="ocean">Povrch oceánu a jeho objem</h3>
         <p>
-          Při výpočtu <Link href="/pozorovani/gmsl/#plosne-vazeni">průměrné hladiny moře</Link>{" "}
+          Při výpočtu <a href="/pozorovani/gmsl/#plosne-vazeni">průměrné hladiny moře</a>{" "}
           zastupuje každá buňka část oceánské plochy. Její váha odpovídá velikosti
           této plochy. Součet vážených odchylek se vydělí celkovou zastoupenou
           plochou a výsledkem je průměrná změna výšky hladiny.{" "}
           <SourceLink id="WEB_NASA_SSH_Indicators_User_Guide_2025">(příručka NASA-SSH, oddíl GMSL)</SourceLink>
         </p>
         <p>
-          U <Link href="/pozorovani/tepelny-obsah-oceanu/#soucet-tepla">obsahu tepla</Link>{" "}
+          U <a href="/pozorovani/tepelny-obsah-oceanu/#soucet-tepla">obsahu tepla</a>{" "}
           potřebujeme zahrnout také hloubku. Oceán proto rozdělíme do prostorových
           buněk a z profilů odhadneme teplotní odchylku v každé z nich.
           Objem buňky, hustota vody a její měrná tepelná kapacita převedou tuto
@@ -219,7 +218,7 @@ export function SpatialAveragesArticle() {
         </p>
         <h3 id="chemie-oceanu">Jak vznikne mapa chemických vlastností vody</h3>
         <p>
-          Globální sledování <Link href="/pozorovani/acidifikace-oceanu/#prostorove-zpracovani">acidifikace oceánu</Link>{" "}
+          Globální sledování <a href="/pozorovani/acidifikace-oceanu/#prostorove-zpracovani">acidifikace oceánu</a>{" "}
           vyžaduje i odhad mezi lodními trasami. CMEMS-LSCE odvozuje povrchové
           pCO₂ z měření SOCAT a dalších známých vlastností oceánu, například teploty
           a salinity. Z odhadnutého pCO₂ a samostatně odhadnuté alkalinity pak
@@ -230,7 +229,7 @@ export function SpatialAveragesArticle() {
         </p>
         <h3 id="atmosfericky-co2">Globální CO₂ ze zeměpisných šířek</h3>
         <p>
-          NOAA při výpočtu <Link href="/pozorovani/atmosfericka-koncentrace-co2/#prostorove-zpracovani">globálního CO₂</Link>{" "}
+          NOAA při výpočtu <a href="/pozorovani/atmosfericka-koncentrace-co2/#prostorove-zpracovani">globálního CO₂</a>{" "}
           vybírá stanice sledující dobře promíchaný vzduch při mořském povrchu.
           Jejich časové záznamy převede na společné okamžiky.
           Pro každý okamžik proloží hodnotami stanic křivku závislosti na zeměpisné
@@ -251,7 +250,7 @@ export function SpatialAveragesArticle() {
           ještě její koncentrací. Ta se do součinu zadává jako podíl od 0 do 1.
           Stejná mapa tak poskytne dvě různé veličiny.
           Zacházení s oblastí kolem pólu a časové průměrování vysvětluje
-          pozorování <Link href="/pozorovani/ubytek-arktickeho-ledu/#rozsah-a-cas">arktického mořského ledu</Link>.{" "}
+          pozorování <a href="/pozorovani/ubytek-arktickeho-ledu/#rozsah-a-cas">arktického mořského ledu</a>.{" "}
           <SourceLink id="WEB_National_Snow_and_Ice_Data_C_uzivatelske_prirucce_Sea_Ice_Index_v4_48d7d043">(Sea Ice Index v4, popis zpracování)</SourceLink>
         </p>
         <h3 id="hmotnost-ledovcu">Součet změn hmotnosti ledovců</h3>
@@ -265,7 +264,7 @@ export function SpatialAveragesArticle() {
           vážený plochou ledovců a vynásobí ho celkovou zaledněnou plochou oblasti.
           Součet oblastí dává změnu hmotnosti ledovců celého světa.
           Použití tohoto postupu sleduje pozorování
-          <Link href="/pozorovani/ustup-ledovcu/#globalni-soucet"> horských ledovců</Link>.{" "}
+          <a href="/pozorovani/ustup-ledovcu/#globalni-soucet"> horských ledovců</a>.{" "}
           <SourceLink id="DOI_10_5194_essd_17_1977_2025">(Dussaillant a kol. 2025, oddíl 2.2)</SourceLink>
         </p>
         <h3 id="permafrost">Průměr změn teploty permafrostu</h3>
@@ -276,7 +275,7 @@ export function SpatialAveragesArticle() {
           vrtů. Při sestavení společného výsledku pak regionálním průměrům
           přidělili váhy podle plochy permafrostu v příslušných oblastech.
           Postup měření i výběr hloubek popisuje
-          <Link href="/pozorovani/snehova-pokryvka-a-permafrost/#teplota-vrtu"> sledování teploty permafrostu</Link>.{" "}
+          <a href="/pozorovani/snehova-pokryvka-a-permafrost/#teplota-vrtu"> sledování teploty permafrostu</a>.{" "}
           <SourceLink id="DOI_10_1038_s41467_018_08240_4">(Biskaborn a kol. 2019, metody)</SourceLink>
         </p>
 
@@ -476,6 +475,7 @@ export function SpatialAveragesArticle() {
             <SourceLink id="DATA_CRUTEM_5_2_0_0_Grids">(rozsah CRUTEM5)</SourceLink>
           </p>
         </div>
+        <p>Jak se může globální průměrná teplota vyvíjet při různých emisích, počítá projekce <a href="/projekce/globalni-otepleni/">O kolik se může Země oteplit do poloviny a konce století?</a></p>
       </div>
     </article>
   );

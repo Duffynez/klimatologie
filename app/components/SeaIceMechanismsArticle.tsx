@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { Equation, InlineMath } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
@@ -55,7 +54,7 @@ export function SeaIceMechanismsArticle() {
       Na konci léta zabírá arktický mořský led menší území a je tenčí než dřív.
       Podle amerického Národního centra pro data o sněhu a ledu se jeho zářijový rozsah v letech 1979–2025 zmenšoval v průměru o 76 100 km² ročně.
       V šesti srovnávaných oblastech byl led na konci sezony tání v letech 2011–2018 přibližně o dva metry tenčí než v letech 1958–1976.
-      Jakou roli v těchto <Link href={`${observation}#pozorovani`}>pozorovaných změnách</Link> hraje odnášení ker a jakou jejich růst a tání?
+      Jakou roli v těchto <a href={`${observation}#pozorovani`}>pozorovaných změnách</a> hraje odnášení ker a jakou jejich růst a tání?
       <SourceLink id="DOI_10_7265_a98x_0f50"> (Fetterer a kol. 2025, data</SourceLink>,{" "}
       <SourceLink id="DOI_10_25923_mmxf_0r86">Meier a kol. 2025</SourceLink>,{" "}
       <SourceLink id="DOI_10_1088_1748_9326_aae3ec">Kwok 2018)</SourceLink>
@@ -65,7 +64,7 @@ export function SeaIceMechanismsArticle() {
       <strong> Rozsah ledu</strong> se na družicové mapě počítá ze všech polí pokrytých alespoň z 15 % ledem.
       Pole pokryté z poloviny se do rozsahu započítá celé, do <strong>plochy ledu</strong> jen z poloviny.
       <SourceLink id="DOI_10_1038_s41467_023_38511_8"> (Kim a kol. 2023, úvod)</SourceLink>{" "}
-      Pro odhad <Link href={`${observation}#objem`}>objemu ledu</Link> v kilometrech krychlových potřebujeme znát i jeho tloušťku.
+      Pro odhad <a href={`${observation}#objem`}>objemu ledu</a> v kilometrech krychlových potřebujeme znát i jeho tloušťku.
     </p>
 
     <h2 id="hypotezy">Dvě hypotézy a jejich předpovědi</h2>
@@ -103,7 +102,7 @@ export function SeaIceMechanismsArticle() {
         Lars Smedsrud s kolegy v roce 2017 zveřejnil odhad plochy, která průlivem prošla od roku 1935.
         Z dvojic radarových snímků pořizovaných od roku 2004 určili, kam a jak daleko se stejné kry posunuly za tři dny.
         Z posunu spočítali rozlohu pásu, který během té doby překročil 79° severní šířky. Do vývozu započetli jen
-        <Link href="/metody/pasivni-mikrovlnna-radiometrie/#koncentrace-ledu"> část tohoto pásu pokrytou ledem</Link>.
+        <a href="/metody/pasivni-mikrovlnna-radiometrie/#koncentrace-ledu"> část tohoto pásu pokrytou ledem</a>.
         Pro starší roky měli k dispozici rozdíl tlaku vzduchu mezi břehy průlivu. Podle let s oběma druhy údajů odvodili, jak spolu rozdíl tlaku a pohyb ledu souvisejí.
         Tím získali odhad vývozu i pro dobu bez snímků.
         <SourceLink id="DOI_10_5194_tc_11_65_2017"> (Smedsrud a kol. 2017, oddíl 2)</SourceLink>
@@ -123,7 +122,7 @@ export function SeaIceMechanismsArticle() {
         Odraz zvuku ukázal, jak hluboko kry sahaly pod hladinu. Plovoucí kra ponoří právě tak velkou část, aby vytlačila vodu o své vlastní hmotnosti.
         Díky tomu mohli vědci z ponořené části a odhadu hustoty vypočítat celkovou tloušťku.
         Pro každý úsek průlivu vynásobili prošlou plochu ledu jeho tloušťkou a dílčí objemy sečetli.
-        <Link href={`${observation}#vyvoz-ledu`}>Pozorování vývozu</Link> ukazuje, kde sonary měřily a jak se doplnily mezery mezi nimi.
+        <a href={`${observation}#vyvoz-ledu`}>Pozorování vývozu</a> ukazuje, kde sonary měřily a jak se doplnily mezery mezi nimi.
         <SourceLink id="DOI_10_1029_2019jc016039"> (Spreen a kol. 2020, oddíl 2)</SourceLink>
       </p>
       <p>
@@ -211,7 +210,7 @@ export function SeaIceMechanismsArticle() {
       <p>
         *Bóje 2 v Beaufortově moři přestala měřit před úplným roztáním kry. Údaj 1,77 m tedy zachycuje jen část sezonního úbytku.
         Všech sedm záznamů je k dispozici ve <SourceLink id="DOI_10_1594_pangaea_817713">veřejném přepisu tabulky studie</SourceLink>.
-        Pozorovací článek vysvětluje, <Link href={`${observation}#boje-a-tani`}>jak bóje měří tání</Link>.
+        Pozorovací článek vysvětluje, <a href={`${observation}#boje-a-tani`}>jak bóje měří tání</a>.
       </p>
       <p>
         Voda u některých ker přijala víc sluneční energie a zpravidla u nich také víc ledu odtálo zespodu. Korelace vyjadřuje,
@@ -376,7 +375,7 @@ export function SeaIceMechanismsArticle() {
         působení skleníkových plynů. Jejich příspěvek byl patrný ve všech měsících.
       </p>
     </div>
-    <p>Další úbytek zářijového ledu rozebírá projekce <Link href="/projekce/arkticke-zari/">Kdy může být Arktida v září poprvé téměř bez mořského ledu?</Link> Co úbytek ledu znamená pro lední medvědy a další živočichy, sleduje článek <Link href="/dusledky/zvirata-bez-morskeho-ledu/">Lední medvědi a další zvířata bez mořského ledu</Link>.</p>
+    <p>Další úbytek zářijového ledu rozebírá projekce <a href="/projekce/arkticke-zari/">Kdy může být Arktida v září poprvé téměř bez mořského ledu?</a> Co úbytek ledu znamená pro lední medvědy a další živočichy, sleduje článek <a href="/dusledky/zvirata-bez-morskeho-ledu/">Lední medvědi a další zvířata bez mořského ledu</a>.</p>
 
     <h2 id="prameny">Prameny, data a schémata</h2>
     <p>Citované studie mají veřejný plný text. Datové soubory rozlišují odvozené ukazatele od původních měření a modelových výsledků.</p>

@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -181,8 +180,8 @@ export function ReanalysisArticle() {
           časových okamžiků získáme jejich průměr součtem hodnot a dělením
           jejich počtem. Pro průměr území potřebujeme zohlednit plochy, které
           jednotlivé části sítě zastupují. Navazují na to metody{" "}
-          <Link href="/metody/prostorove-zpracovani-a-plosne-prumery/">plošného průměrování</Link>{" "}
-          a <Link href="/metody/analyza-casovych-zmen-a-extremu/">analýzy časových změn</Link>.
+          <a href="/metody/prostorove-zpracovani-a-plosne-prumery/">plošného průměrování</a>{" "}
+          a <a href="/metody/analyza-casovych-zmen-a-extremu/">analýzy časových změn</a>.
           Reanalýza tím spojuje jednotlivé historické záznamy s popisem
           atmosférické cirkulace, tedy uspořádání a proměn proudění vzduchu.{" "}
           <SourceLink id="DOI_10_1175_JCLI_D_20_0505_1">(vyhodnocení počasí a dlouhodobé proměnlivosti)</SourceLink>
@@ -225,7 +224,7 @@ export function ReanalysisArticle() {
           ERA5 poskytuje od ledna 1940 hodinový popis atmosféry. Běžně dostupná
           atmosférická data jsou na síti 0,25° × 0,25°. Její plošně průměrovaná
           teplota vzduchu je jedním z podkladů článku o{" "}
-          <Link href="/pozorovani/gmst/#srovnani-dat">globální povrchové teplotě</Link>.
+          <a href="/pozorovani/gmst/#srovnani-dat">globální povrchové teplotě</a>.
           Asimilace se používá také v modelech oceánu a pevniny, kde pomáhá
           určovat například teplotu a slanost vody nebo půdní vlhkost.
           Společný je princip průběžné opravy modelového stavu dostupnými
@@ -236,13 +235,13 @@ export function ReanalysisArticle() {
         </p>
         <p>
           Souvislé pokrytí ERA5 pomáhá také při
-          <Link href="/pozorovani/narust-vlhkosti/#srovnani-s-reanalyzou"> porovnání záznamů vlhkosti</Link>.
+          <a href="/pozorovani/narust-vlhkosti/#srovnani-s-reanalyzou"> porovnání záznamů vlhkosti</a>.
           Výpočet lze omezit na stejná místa, která pokrývají stanice,
           a porovnat jej s výsledkem za celou oblast.{" "}
           <SourceLink id="DOI_10_1029_2022jd036728">(Allan a kol. 2022, doplnění míst bez měření)</SourceLink>{" "}
           <SourceLink id="WEB_NOAA_State_of_the_Climate_in_2024_tabulka_2_8_4784f00d">(Willett a kol. 2025, ERA5 omezená na místa se stanicemi, tabulka 2.6)</SourceLink>{" "}
           Hodinové teploty se využívají i při zkoumání
-          <Link href="/pozorovani/vlny-veder/#era5"> vln veder</Link>.
+          <a href="/pozorovani/vlny-veder/#era5"> vln veder</a>.
           V obou případech je podkladem rekonstrukce spojující model
           s pozorováními.{" "}
           <SourceLink id="DOI_10_1002_qj_3803">(Hersbach a kol. 2020, údaje ERA5)</SourceLink>
@@ -263,7 +262,7 @@ export function ReanalysisArticle() {
           Výsledkem jsou navazující trojrozměrná pole, z nichž lze vypočítat
           také obsah tepla v určené vrstvě. GLORYS12 zde ukazuje konkrétní
           provedení oceánské reanalýzy. Porovnání různých rekonstrukcí
-          rozebírá pozorování <Link href="/pozorovani/tepelny-obsah-oceanu/#srovnani">obsahu tepla v oceánu</Link>.
+          rozebírá pozorování <a href="/pozorovani/tepelny-obsah-oceanu/#srovnani">obsahu tepla v oceánu</a>.
           Reanalýzy a rekonstrukce založené přímo na profilech mohou sdílet
           část vstupních měření, i když je prostorově propojují odlišným způsobem.{" "}
           <SourceLink id="DOI_10_3389_feart_2021_698876">(vstupy a vyhodnocení GLORYS12)</SourceLink>{" "}
@@ -286,7 +285,7 @@ export function ReanalysisArticle() {
           pozorování omezují možné stavy systému. Vzniká tak souvislá řada
           i pro období bez celoplošného měření tloušťky.
           Porovnání s družicovými výškoměry a místními měřeními rozebírá
-          pozorování <Link href="/pozorovani/ubytek-arktickeho-ledu/#objem">objemu arktického mořského ledu</Link>.{" "}
+          pozorování <a href="/pozorovani/ubytek-arktickeho-ledu/#objem">objemu arktického mořského ledu</a>.{" "}
           <SourceLink id="DOI_10_1029_2011jc007084">(Schweiger a kol. 2011, vyhodnocení PIOMAS)</SourceLink>
         </p>
 
@@ -351,7 +350,7 @@ export function ReanalysisArticle() {
             ovlivňuje souvislost chyb mezi nimi, kterou nelze zjistit
             ze samotné tabulky jednotlivých směrodatných odchylek.
             Tento vztah vysvětluje článek o{" "}
-            <Link href="/metody/vycisleni-a-prenos-nejistoty/">přenosu nejistoty</Link>.
+            <a href="/metody/vycisleni-a-prenos-nejistoty/">přenosu nejistoty</a>.
           </p>
         </details>
 
@@ -463,7 +462,7 @@ export function ReanalysisArticle() {
           </p>
         </details>
 
-        <p>Jak reanalýzy propojují srážky s pohybem vzduchu, ukazuje <Link href="/mechanismy/termodynamika-a-dynamika-srazek/#test-britanie">rozbor mimořádně deštivého ledna 2014 v jižní Británii</Link>. Porovnání s měřenými úhrny umožňuje ověřit, zda rekonstruovaný výstup a přenos vlhkosti odpovídají průběhu události.</p>
+        <p>Jak reanalýzy propojují srážky s pohybem vzduchu, ukazuje <a href="/mechanismy/termodynamika-a-dynamika-srazek/#test-britanie">rozbor mimořádně deštivého ledna 2014 v jižní Británii</a>. Porovnání s měřenými úhrny umožňuje ověřit, zda rekonstruovaný výstup a přenos vlhkosti odpovídají průběhu události.</p>
 
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">

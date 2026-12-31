@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 
@@ -310,7 +309,7 @@ export function SeaIceAnimalsArticle() {
           Měření ze zálivu spojují méně ledu s hubnutím a s nižším počtem zvířat. K vysvětlení je potřeba vědět, k
           čemu led zvířatům slouží. Medvěd na něm loví, tuleň a tučňák na něm vychovávají mláďata. Schéma ukazuje
           obě cesty vedle sebe.{" "}
-          <Link className="text-link" href="/mechanismy/vznik-tani-a-pohyb-morskeho-ledu/#jak-mechanismus-funguje">Jak led vzniká a taje, popisuje článek o mořském ledu</Link>.
+          <a className="text-link" href="/mechanismy/vznik-tani-a-pohyb-morskeho-ledu/#jak-mechanismus-funguje">Jak led vzniká a taje, popisuje článek o mořském ledu</a>.
         </p>
         <Figure
           id="graf-cesta"
@@ -638,7 +637,7 @@ export function SeaIceAnimalsArticle() {
           klimatickými modely ukázalo, že bez skleníkových plynů nelze vysvětlit úbytek arktického ledu v žádném
           měsíci roku. Na poklesu plochy ledu od roku 1979 mají rozhodující podíl.{" "}
           <SourceLink id={humanIce}>(Kim a kol. 2023)</SourceLink>{" "}
-          <Link className="text-link" href="/pozorovani/ubytek-arktickeho-ledu/#pozorovani">Měření celého arktického ledu popisuje článek o jeho úbytku</Link>.
+          <a className="text-link" href="/pozorovani/ubytek-arktickeho-ledu/#pozorovani">Měření celého arktického ledu popisuje článek o jeho úbytku</a>.
         </p>
 
         <h3 id="modely-bez-cloveka">Záliv bez lidského vlivu</h3>
@@ -680,7 +679,7 @@ export function SeaIceAnimalsArticle() {
           podle oteplení celé Země proti letům 1850–1900, nebo podle množství emisí. Žádný z výpočtů nepočítá s
           tím, že by se zvířata naučila lovit úplně jinak.{" "}
           Další úbytek arktického ledu rozebírá projekce{" "}
-          <Link className="text-link" href="/projekce/arkticke-zari/">Kdy může být Arktida v září poprvé téměř bez mořského ledu?</Link>
+          <a className="text-link" href="/projekce/arkticke-zari/">Kdy může být Arktida v září poprvé téměř bez mořského ledu?</a>
         </p>
 
         <h3 id="vyhled-hudsonuv-zaliv">Medvědi v Hudsonově zálivu</h3>

@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { Equation, InlineMath } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
@@ -55,7 +54,7 @@ export function IceSheetMechanismsArticle() {
     <p className="article-prose__intro">
       Grónský a antarktický ledový příkrov ztratily v letech 1979–2023 dohromady <strong>11 309 ± 565 gigatun ledu</strong>.
       Gigatuna je miliarda tun. Číslo za značkou ± udává nejistotu společného odhadu.
-      <Link href="/pozorovani/nestabilita-prikrovu/"> Měření obou příkrovů</Link> ukazují, že rychlost úbytku se měnila v čase a lišila se i mezi oblastmi.
+      <a href="/pozorovani/nestabilita-prikrovu/"> Měření obou příkrovů</a> ukazují, že rychlost úbytku se měnila v čase a lišila se i mezi oblastmi.
       Kolik hmoty z pevniny odnesla voda z tání a kolik jí odtud odešlo v podobě pevného ledu?
       <SourceLink id="DOI_10_1038_s41597_026_08088_0"> (Otosaka a kol. 2026)</SourceLink>
     </p>
@@ -106,14 +105,14 @@ export function IceSheetMechanismsArticle() {
         Za rok 2010 tak mělo z povodí odtéct <strong>6,6 ± 1,0 km³ vody</strong>. Z měření hloubky řeky Watson a rychlosti jejího proudu vyšlo
         <strong> 5,3 ± 1,1 km³</strong>. Říční měření pokrývalo jen část sezony a hranici povodí pod ledem bylo možné určit jen přibližně.
         Rozmezí obou odhadů se překrývala. Výpočet zachytil i to, jak se průtok během sezony měnil.
-        <Link href="/pozorovani/nestabilita-prikrovu/#povrchovy-odtok"> Měření na řece Watson</Link> tak podpořilo odhad ztráty vody v tomto povodí.
+        <a href="/pozorovani/nestabilita-prikrovu/#povrchovy-odtok"> Měření na řece Watson</a> tak podpořilo odhad ztráty vody v tomto povodí.
         <SourceLink id="DOI_10_5194_tc_6_199_2012"> (van As a kol. 2012, obr. 8 a závěr)</SourceLink>
       </p>
 
       <h4 id="test-gronska-bilance" className={styles.testHeading}>Test 2 · Celková hmotnost Grónska</h4>
       <p>
         Pro celé Grónsko van den Broekeho tým spočítal přírůstky a ztráty na povrchu pomocí modelu ovzduší a sněhové pokrývky. Výsledky srovnal s 265 terénními měřeními.
-        Kolik pevného ledu odcházelo do moře, určil jiným postupem. Pro 38 povodí pokrývajících asi 90 % příkrovu využil mimo jiné <Link href="/metody/radarova-interferometrie-a-sledovani-pohybu-povrchu/#tok-ledu">měření pohybu ledu</Link>.
+        Kolik pevného ledu odcházelo do moře, určil jiným postupem. Pro 38 povodí pokrývajících asi 90 % příkrovu využil mimo jiné <a href="/metody/radarova-interferometrie-a-sledovani-pohybu-povrchu/#tok-ledu">měření pohybu ledu</a>.
         Z tloušťky ledu podél čáry vedené napříč ledovcem lze určit plochu jeho svislého průřezu. Vynásobíme-li ji průměrnou rychlostí proudění kolmo k řezu, dostaneme objem ledu, který jím za jednotku času proteče.
         Z objemu a hustoty ledu pak vypočteme, jaká hmotnost za tuto dobu prošla směrem k moři.
         <SourceLink id="DOI_10_1126_science_1178176"> (van den Broeke a kol. 2009, metody)</SourceLink>
@@ -169,7 +168,7 @@ export function IceSheetMechanismsArticle() {
       <p>
         Na ledovcích Hektoria, Green, Jorum a Crane, které o šelf přišly, vzrostla rychlost v měřených úsecích <strong>na dvojnásobek až šestinásobek</strong>.
         U ledovců Flask a Leppard, před nimiž šelf zůstal, se rychlost změnila jen málo. Hektoria, Green a Crane zrychlovaly i přes zimu, tedy i mimo sezonu povrchového tání. Jorum v zimě přechodně zpomalil, zůstal ale rychlejší než před rozpadem šelfu.
-        <Link href="/pozorovani/nestabilita-prikrovu/#larsen-b"> Laserová měření výšky</Link> navíc zachytila na Hektorii místní pokles povrchu až o <strong>38 ± 6 metrů</strong> přibližně za půl roku v roce 2003.
+        <a href="/pozorovani/nestabilita-prikrovu/#larsen-b"> Laserová měření výšky</a> navíc zachytila na Hektorii místní pokles povrchu až o <strong>38 ± 6 metrů</strong> přibližně za půl roku v roce 2003.
         <SourceLink id="DOI_10_1029_2004gl020670"> (Scambos a kol. 2004, výsledky)</SourceLink>
       </p>
       <p>
@@ -186,10 +185,10 @@ export function IceSheetMechanismsArticle() {
         Výšku povrchu ovšem mění i sníh. Když méně sněží nebo když se starší sníh působením vlastní tíhy zhutní, může povrch klesnout také.
       </p>
       <p>
-        Tým Hamishe Pritcharda proto spojil přibližně 4,5 milionu <Link href="/pozorovani/nestabilita-prikrovu/#ztencovani-selfu">měření laserového výškoměru ICESat</Link> z let 2003–2008
+        Tým Hamishe Pritcharda proto spojil přibližně 4,5 milionu <a href="/pozorovani/nestabilita-prikrovu/#ztencovani-selfu">měření laserového výškoměru ICESat</a> z let 2003–2008
         s modelem sněhu a firnu. Firn je starší sníh, v němž mezi zrny stále zůstává vzduch. Model umožnil oddělit část výškové změny způsobenou sněžením a zhutňováním.
         Nad hladinu vyčnívá jen část plovoucího ledu. Z její výšky lze při známé hustotě ledu a mořské vody určit, jak silná vrstva pod ní musí být ponořená, aby voda led nadnášela.
-        Tímto převodem autoři <Link href="/metody/radarova-a-laserova-altimetrie/#pevninsky-led">odvodili změnu celé tloušťky šelfu</Link>.
+        Tímto převodem autoři <a href="/metody/radarova-a-laserova-altimetrie/#pevninsky-led">odvodili změnu celé tloušťky šelfu</a>.
         <SourceLink id="DOI_10_1038_nature10968"> (Pritchard a kol. 2012, metody)</SourceLink>
       </p>
       <p>
@@ -313,7 +312,7 @@ export function IceSheetMechanismsArticle() {
         U toku ledu ovlivňuje výsledek zejména odhad tloušťky.
         <SourceLink id="DOI_10_1038_s41597_026_08088_0"> (Otosaka a kol. 2026, úvod a metody)</SourceLink>
         {" "}Posune-li se linie ukotvení, musíme započítat také led, který přišel o kontakt se dnem.
-        Měření toku přes řez na původním místě tuto změnu samo nezachytí. Dopady těchto rozdílů rozvádí <Link href="/pozorovani/nestabilita-prikrovu/">porovnání měřicích postupů</Link>.
+        Měření toku přes řez na původním místě tuto změnu samo nezachytí. Dopady těchto rozdílů rozvádí <a href="/pozorovani/nestabilita-prikrovu/">porovnání měřicích postupů</a>.
       </p>
       <p>
         U ledovce, který přišel o oporu, lze porovnat rychlost před rozpadem šelfu a po něm. Je třeba ponechat ledovci čas na odezvu a zjistit, zda se zároveň změnil i odpor na dně nebo po stranách.
@@ -337,7 +336,7 @@ export function IceSheetMechanismsArticle() {
       </p>
     </div>
 
-    <p>Příspěvek obou příkrovů k budoucí hladině moře počítá projekce <Link href="/projekce/ledove-prikrovy/">O kolik zvednou Grónsko a Antarktida hladinu moře do roku 2100?</Link></p>
+    <p>Příspěvek obou příkrovů k budoucí hladině moře počítá projekce <a href="/projekce/ledove-prikrovy/">O kolik zvednou Grónsko a Antarktida hladinu moře do roku 2100?</a></p>
 
     <h2 id="prameny">Prameny a veřejná data</h2>
     <ul className="article-resource-list">

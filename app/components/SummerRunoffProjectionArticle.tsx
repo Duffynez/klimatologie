@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
@@ -152,7 +151,7 @@ export function SummerRunoffProjectionArticle() {
         </p>
         <p>
           Zásobu sněhu vyjadřuje jeho vodní hodnota, tedy výška vody v milimetrech, která by vznikla roztáním celé
-          pokrývky. Jak se měří, popisuje <Link className="text-link" href={`${observation}#vodni-hodnota`}>oddíl o vodní hodnotě sněhu</Link>.
+          pokrývky. Jak se měří, popisuje <a className="text-link" href={`${observation}#vodni-hodnota`}>oddíl o vodní hodnotě sněhu</a>.
           V českých povodích této studie se průměrná největší roční zásoba pohybuje od 35 do 664 mm podle polohy
           a výšky povodí. Celý článek vyjadřuje změny v procentech hodnoty výchozího období. Letním průtokem rozumíme
           průměrný průtok v červnu až srpnu. Nízké průtoky a nedostatek vody jsou jiné veličiny. Kde je studie
@@ -204,8 +203,8 @@ export function SummerRunoffProjectionArticle() {
           V níže položených švýcarských povodích stejný úbytek sněhu snížil červencové minimum jen o 2 až 5 %.
           V letech s podprůměrnou zásobou sněhu kleslo červencové minimum ve vyšších a středních polohách na 70 až
           90 % obvyklé hodnoty. Čím výš povodí leží, tím víc letní vody závisí na zimním sněhu. Proč se sníh
-          s oteplením mění, vysvětluje <Link className="text-link" href={`${mechanism}#teplota-a-tani`}>článek o vzniku
-          a zániku sněhové pokrývky</Link>. Cestu tající vody přes podzemí do řeky zatím samostatný článek v Mechanismech nemá.{" "}
+          s oteplením mění, vysvětluje <a className="text-link" href={`${mechanism}#teplota-a-tani`}>článek o vzniku
+          a zániku sněhové pokrývky</a>. Cestu tající vody přes podzemí do řeky zatím samostatný článek v Mechanismech nemá.{" "}
           <SourceLink id={jenicek2016}>(Jeníček a kol. 2016, abstrakt a oddíl 4)</SourceLink>
         </p>
 
@@ -280,7 +279,7 @@ export function SummerRunoffProjectionArticle() {
         <p>
           Sníh zmizí dřív. Při nízkých emisích roztaje v průměru o 17 dní dřív, při velmi vysokých o 38 dní.
           Sněhová pokrývka vydrží kratší dobu, o 22, respektive o 82 dní. Jak se zkracuje samotná sněhová sezona, rozebírá projekce{" "}
-          <Link className="text-link" href="/projekce/snih-v-ceskych-horach/">o sněhové sezoně v horách</Link>.{" "}
+          <a className="text-link" href="/projekce/snih-v-ceskych-horach/">o sněhové sezoně v horách</a>.{" "}
           <SourceLink id={jenicek2021}>(Jeníček a kol. 2021, oddíl 3.1)</SourceLink>
         </p>
         <p>
@@ -397,8 +396,8 @@ export function SummerRunoffProjectionArticle() {
 
         <p>
           Co dosud naměřily stanice na českých horských řekách, popisuje mezi důsledky článek{" "}
-          <Link className="text-link" href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</Link>. Co nízký stav vody znamená pro lodní dopravu, sleduje článek{" "}
-          <Link className="text-link" href="/dusledky/nizka-voda-a-ricni-plavba/">Nízká voda a říční plavba</Link>.
+          <a className="text-link" href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</a>. Co nízký stav vody znamená pro lodní dopravu, sleduje článek{" "}
+          <a className="text-link" href="/dusledky/nizka-voda-a-ricni-plavba/">Nízká voda a říční plavba</a>.
         </p>
 
         <h2 id="srovnani-s-merenim">Jak výpočty obstály proti měření</h2>
