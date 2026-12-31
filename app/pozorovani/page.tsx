@@ -3,7 +3,10 @@ import Link from "next/link";
 import { PageLead } from "../components/PageLead";
 import { evidenceTopics } from "../data/evidence";
 
-export const metadata: Metadata = { title: "Pozorování" };
+export const metadata: Metadata = {
+  title: "Pozorování",
+  description: "Co se na klimatu měří a co měření ukazují: teplota, srážky, oceán, led, sníh a živá příroda. S postupem měření a veřejnými daty.",
+};
 
 export default function EvidenceIndex() {
   return (

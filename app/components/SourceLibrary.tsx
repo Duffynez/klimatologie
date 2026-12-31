@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { sourceCategoryMeta } from "../data/sources";
 import type { Source, SourceCategory } from "../data/sources";
 import { SourceCard } from "./SourceCard";
+import { buildSourceSearchIndex, matchesSourceQuery } from "./sourceSearch";
 
 type CategoryFilter = "all" | SourceCategory;
 type PeriodFilter = "all" | "before-1900" | "1900-1949" | "1950-1999" | "from-2000";
@@ -25,23 +26,17 @@ export function SourceLibrary({ sources }: { sources: Source[] }) {
   const [sortOrder, setSortOrder] = useState<SortOrder>("oldest");
   const [query, setQuery] = useState("");
 
+  // Vyhledávací texty připravíme jednou, ne při každém stisku klávesy.
+  const indexedSources = useMemo(
+    () => sources.map((source, index) => ({ source, index, search: buildSourceSearchIndex(source) })),
+    [sources],
+  );
+
   const visibleSources = useMemo(() => {
     const selectedPeriod = periodOptions.find((option) => option.value === period) ?? periodOptions[0];
-    const normalizedQuery = normalizeSearchText(query);
 
-    return sources
-      .map((source, index) => ({ source, index }))
-      .filter(({ source }) => {
-        if (!normalizedQuery) return true;
-        return normalizeSearchText([
-          source.title,
-          source.author,
-          source.publication,
-          source.type,
-          source.citationLabel,
-          ...source.topics,
-        ].filter(Boolean).join(" ")).includes(normalizedQuery);
-      })
+    return indexedSources
+      .filter(({ search }) => matchesSourceQuery(search, query))
       .filter(({ source }) => category === "all" || source.category === category)
       .filter(({ source }) => selectedPeriod.includes(source.year))
       .sort((a, b) => {
@@ -51,7 +46,7 @@ export function SourceLibrary({ sources }: { sources: Source[] }) {
         return yearDifference || a.index - b.index;
       })
       .map(({ source }) => source);
-  }, [category, period, query, sortOrder, sources]);
+  }, [category, indexedSources, period, query, sortOrder]);
 
   return (
     <section className="source-library" aria-label="Databáze zdrojů">
@@ -62,7 +57,7 @@ export function SourceLibrary({ sources }: { sources: Source[] }) {
             type="search"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="Název, autor, instituce nebo téma"
+            placeholder="Název, autor, téma, DOI nebo adresa"
           />
         </label>
 
@@ -107,11 +102,4 @@ export function SourceLibrary({ sources }: { sources: Source[] }) {
       )}
     </section>
   );
-}
-
-function normalizeSearchText(value: string) {
-  return value
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLocaleLowerCase("cs");
 }

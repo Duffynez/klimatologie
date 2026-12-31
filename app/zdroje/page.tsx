@@ -3,7 +3,10 @@ import { PageLead } from "../components/PageLead";
 import { SourceLibrary } from "../components/SourceLibrary";
 import { sources } from "../data/sources";
 
-export const metadata: Metadata = { title: "Zdroje" };
+export const metadata: Metadata = {
+  title: "Zdroje",
+  description: "Katalog studií, měření a datových souborů, o které se opírají články webu, s odkazy na původní práce a veřejná data.",
+};
 
 export default function SourcesPage() {
   return (

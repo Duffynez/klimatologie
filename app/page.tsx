@@ -7,23 +7,45 @@ import { sources } from "./data/sources";
 const paths = [
   {
     href: "/pozorovani/",
-    title: "Pozorování",
-    text: "Co ukazují zveřejněná měření klimatu.",
+    section: "Pozorování",
+    question: "Co se změnilo?",
+    text: "Zveřejněná měření ukazují, jak se mění teplota, oceán, led, srážky a složení vzduchu.",
   },
   {
     href: "/metody/",
-    title: "Metody",
-    text: "Jak vznikají měření a jak se z nich počítají výsledky.",
+    section: "Metody",
+    question: "Jak to víme?",
+    text: "Popisujeme, jak měření vznikají a jak se z nich počítají zveřejněné výsledky.",
   },
   {
     href: "/mechanismy/",
-    title: "Mechanismy",
-    text: "Jak vědci ověřují příčiny pozorovaných změn.",
+    section: "Mechanismy",
+    question: "Proč se to děje?",
+    text: "Porovnáváme možná vysvětlení pozorovaných změn a důkazy, které mezi nimi rozlišují.",
+  },
+  {
+    href: "/projekce/",
+    section: "Projekce",
+    question: "Co bude dál?",
+    text: "Jak se mohou změnit teploty, srážky, sníh a oceán v Česku, v Evropě a ve světě.",
+  },
+  {
+    href: "/dusledky/",
+    section: "Důsledky",
+    question: "Co to znamená pro lidi a přírodu?",
+    text: "Vedra a zdraví, voda v krajině, úroda a živá příroda s příklady z výzkumu.",
+  },
+  {
+    href: "/historie/",
+    section: "Historie",
+    question: "Jak se na to přišlo?",
+    text: "Časová osa milníků vědeckého poznání, klimatické politiky a vnímání ve společnosti.",
   },
   {
     href: "/zdroje/",
-    title: "Zdroje",
-    text: "Původní studie, veřejná data a historické dokumenty.",
+    section: "Zdroje",
+    question: "Kde si to ověřím?",
+    text: "Katalog původních studií, veřejných dat a historických dokumentů s odkazy.",
   },
 ];
 
@@ -40,6 +62,26 @@ export default function Home() {
   return (
     <>
       <ObservationLandscape sourceLinks={sourceLinks} />
+
+      <section className="section-shell home-directory" aria-labelledby="rozcestnik-nadpis">
+        <div className="path-section">
+          <div className="home-directory__intro">
+            <h2 id="rozcestnik-nadpis">Rozcestník</h2>
+            <p>
+              Sekce webu postupují od měření přes jejich vysvětlení k důsledkům. Historie a Zdroje ukazují,
+              jak poznání vznikalo a kde si je můžete ověřit.
+            </p>
+          </div>
+          {paths.map(({ href, section, question, text }) => (
+            <Link className="path-link" href={href} key={href}>
+              <p className="path-link__section">{section}</p>
+              <h3>{question}</h3>
+              <p>{text}</p>
+              <span aria-hidden="true">&rarr;</span>
+            </Link>
+          ))}
+        </div>
+      </section>
 
       <section className="home-purpose" id="proc-klimatologie" aria-labelledby="proc-klimatologie-nadpis">
         <div className="section-shell home-purpose__inner">
@@ -73,21 +115,6 @@ export default function Home() {
               </p>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section className="section-shell home-directory" aria-labelledby="rozcestnik-nadpis">
-        <div className="section-heading">
-          <h2 id="rozcestnik-nadpis">Rozcestník</h2>
-        </div>
-        <div className="path-section">
-          {paths.map(({ href, title, text }) => (
-            <Link className="path-link" href={href} key={href}>
-              <h3>{title}</h3>
-              <p>{text}</p>
-              <span aria-hidden="true">&rarr;</span>
-            </Link>
-          ))}
         </div>
       </section>
 

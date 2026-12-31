@@ -51,10 +51,10 @@ Vinext sestaví aplikaci jako statický web. GitHub Actions po každém pushi do
 | `app/data/articleSources.ts` | Rozsáhlý katalog zdrojů odborných článků a mapa otevřeného přístupu. |
 | `app/data/sourceArchive.ts` | Generované propojení zdrojů s kopiemi na Google Drivu. Neupravuje se ručně. |
 | `public/media` | Obrázky, grafy a další média zveřejněná přímo s webem. |
-| `tests/rendered-html.test.mjs` | Obsahové a strukturální pojistky celého webu. |
+| `tests/*.test.mjs` | Testy nad sestaveným webem. `rendered-html.test.mjs` hlídá obsah a strukturu článků, `site-integrity.test.mjs` vnitřní odkazy, kotvy a sitemapu. |
 | `scripts` | Audity zdrojů, stahování a kontrola archivu. |
 | `audits` | Verzované výsledky posledních archivních auditů. Nejde automaticky o aktuální stav živého katalogu. |
-| `.github/workflows/deploy-pages.yml` | Produkční build a nasazení GitHub Pages. |
+| `.github/workflows/deploy-pages.yml` | Kontroly, produkční build a nasazení GitHub Pages. U pull requestu jen kontroly. |
 
 Podrobný popis toku dat a odpovědnosti jednotlivých souborů je v [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
@@ -77,11 +77,12 @@ Vývojový server je standardně dostupný na `http://localhost:3000/`.
 
 ```bash
 pnpm lint
+pnpm typecheck
 pnpm audit:sources
 pnpm test
 ```
 
-`pnpm test` nejprve vytvoří produkční statický export a potom spustí obsahové testy. Samostatný build lze spustit příkazem `pnpm build`.
+`pnpm test` nejprve vytvoří produkční statický export a potom spustí všechny testy v `tests/*.test.mjs`. Samostatný build lze spustit příkazem `pnpm build`. Stejné kontroly spouští workflow na GitHubu u pull requestu i před nasazením.
 
 U změny stránky je navíc potřeba vizuálně zkontrolovat širokou i mobilní obrazovku, načtení obrázků a případné vodorovné přetékání. U změny zdrojů je nutné otevřít také odpovídající karty na `/zdroje`.
 
@@ -94,15 +95,18 @@ U změny stránky je navíc potřeba vizuálně zkontrolovat širokou i mobilní
 5. Nová položka v katalogu sama nevytvoří plný článek. Články se připojují ručně ve směrovací stránce příslušné sekce.
 6. `app/data/sourceArchive.ts` neupravujte ručně. Vzniká ze dvou auditních manifestů.
 7. `public/sitemap.xml` je ručně spravovaný a při přidání zveřejněné adresy se musí aktualizovat.
-8. Push do `main` nasazuje web. Před pushem musí být změna otestovaná lokálně, protože produkční workflow spouští pouze build. Otestovanou změnu slučujte do `main` bez čekání na schválení.
+8. Push do `main` nasazuje web. Workflow před nasazením spustí lint, kontrolu typů, audit zdrojů a testy a při chybě nenasadí. Změnu přesto otestujte lokálně už před pushem, chyba se tak najde dřív. Otestovanou změnu slučujte do `main` bez čekání na schválení.
 
 ## Nasazení
 
 Produkční větev je `main`. Push do této větve spustí workflow **Deploy GitHub Pages**:
 
 1. nainstaluje přesně verze z `pnpm-lock.yaml`;
-2. spustí `pnpm build`;
-3. nahraje `dist/client` jako Pages artefakt;
-4. nasadí výsledek na GitHub Pages a doménu `klimatologie.eu`.
+2. spustí `pnpm lint`, `pnpm typecheck` a `pnpm audit:sources`;
+3. spustí `pnpm build` a nad hotovým sestavením testy;
+4. nahraje `dist/client` jako Pages artefakt;
+5. nasadí výsledek na GitHub Pages a doménu `klimatologie.eu`.
+
+Když některá kontrola selže, nasazení neproběhne. U pull requestu běží stejné kontroly bez nasazení.
 
 Podrobnosti včetně sitemap, analytiky a ověření živého webu jsou v [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md).
