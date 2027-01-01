@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Image from "@/app/components/ArticleImage";
 import { Citation } from "../components/Citation";
 import { PageLead } from "../components/PageLead";
 import { HistoryTimeline, type HistoryTimelineItem } from "../components/HistoryTimeline";

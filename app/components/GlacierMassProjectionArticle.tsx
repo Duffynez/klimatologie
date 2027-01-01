@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/app/components/ArticleImage";
 import type { ReactNode } from "react";
 import data from "../../public/media/projekce/hmotnost-svetovych-ledovcu/data.json";
 import { SourceLink } from "./SourceLink";

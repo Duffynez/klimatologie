@@ -96,6 +96,8 @@ Tento příkaz nejprve znovu vytvoří produkční build (`pnpm build`) a potom 
 
 `tests/trailing-slash.test.mjs` kontroluje koncová lomítka vnitřních odkazů. V sestaveném webu nesmí žádný odkaz vést na stránku adresou bez lomítka; záměrné výjimky vyjmenovává seznam `allowedWithoutSlash` na začátku souboru. Zdrojové soubory kontroluje spuštěním `node scripts/fix-trailing-slashes.mjs --check`. Když test selže, spusťte stejný skript s přepínačem `--write` a adresy, které vypíše k ruční kontrole, opravte v kódu.
 
+`tests/image-variants.test.mjs` kontroluje zmenšené kopie obrázků ([ARCHITECTURE.md, oddíl Zmenšené kopie obrázků](ARCHITECTURE.md#zmenšené-kopie-obrázků)): že `app/data/imageVariants.json` odpovídá obrázkům v `public/media` a `public/data`, že články zobrazují kopii a ne původní soubor, že rastrové obrázky jedné stránky nepřesáhnou 1,5 MB a že každé video má české titulky. Když test hlásí chybějící nebo zastaralou kopii, spusťte `node scripts/build-image-variants.mjs` a vzniklé soubory přidejte do commitu.
+
 Testy nejsou náhradou odborné kontroly. Mohou potvrdit přítomnost citace, ale ne to, že studie skutečně podporuje větu.
 
 ## 4. Doporučené pořadí před commitem
@@ -109,7 +111,7 @@ pnpm test
 
 `pnpm test` už build obsahuje. Samostatný `pnpm build` má smysl při diagnostice nebo když potřebujete pouze export.
 
-Po přidání článku nebo po změně nadpisů oddílů spusťte před těmito kontrolami `node scripts/build-search-index.mjs`, který obnoví `app/data/searchHeadings.json` pro stránku `/hledat/`. Po přidání článku nebo po změně odkazů mezi články spusťte také `node scripts/build-article-links.mjs`, který obnoví `app/data/articleTextLinks.json` pro blok „Kam dál“.
+Po přidání článku nebo po změně nadpisů oddílů spusťte před těmito kontrolami `node scripts/build-search-index.mjs`, který obnoví `app/data/searchHeadings.json` pro stránku `/hledat/`. Po přidání článku nebo po změně odkazů mezi články spusťte také `node scripts/build-article-links.mjs`, který obnoví `app/data/articleTextLinks.json` pro blok „Kam dál“. Po přidání nebo změně rastrového obrázku spusťte `node scripts/build-image-variants.mjs`, který vytvoří zmenšenou kopii ve WebP a obnoví `app/data/imageVariants.json`.
 
 Stejné čtyři kontroly spouští i workflow na GitHubu u každého pull requestu a před každým nasazením (oddíl 7). Místní spuštění chybu odhalí dřív, než nasazení zastaví.
 

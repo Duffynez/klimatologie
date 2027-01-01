@@ -374,7 +374,16 @@ Pomůcky v odborných článcích mají společný rámec `InteractiveAid.tsx` s
 
 Společný vzhled určuje `app/globals.css`, místní úpravy používají také CSS moduly u komponent, například diagramů hypotéz a obrázku slunečního ohřevu. Globální třída může ovlivnit více stránek, proto po její změně kontrolujeme všechny dotčené typy obrazovek. Článkový CSS modul omezuje změnu na příslušný článek.
 
-Veřejná média jsou v `public`. Cesta `/media/sea-level/graf.png` odpovídá souboru `public/media/sea-level/graf.png`. Média jsou verzována spolu s webem a musí mít v článku popis, zdroj a oprávnění k použití podle redakčního standardu.
+Veřejná média jsou v `public`. Cesta `/media/sea-level/graf.png` odpovídá souboru `public/media/sea-level/graf.png`.
+
+### Zmenšené kopie obrázků
+
+Rastrové obrázky (PNG, JPEG) v `public/media` a `public/data` zůstávají v původní podobě. Na ně se vztahují kontrolní součty, popisy původu a odkazy „Otevřít v plné velikosti“. Pro zobrazení v článku vytváří `scripts/build-image-variants.mjs` ke každému z nich kopii ve formátu WebP, nejvýš 1 600 px širokou, ve složce `public/media-web/` pod stejnou cestou. Seznam kopií s rozměry drží `app/data/imageVariants.json`. Kopie, která by neušetřila aspoň desetinu velikosti, nevzniká a článek zobrazí originál.
+
+Články vkládají obrázek komponentou `app/components/ArticleImage.tsx` s adresou původního souboru. Komponenta podle seznamu vykreslí kopii, doplní její rozměry a původní adresu zapíše do atributu `data-full`. Zvětšení po kliknutí (`WideContent.tsx`) otevírá původní soubor. Komponentu `next/image` nepoužíváme. Adresu kopie pro jiné použití, například náhled videa, vrací funkce `displayImageSrc`.
+
+Do složky `public/media-web/` se ručně nic neukládá. Po přidání nebo změně rastrového obrázku spusťte `node scripts/build-image-variants.mjs` a vzniklé soubory přidejte do commitu. Shodu hlídá `tests/image-variants.test.mjs`.
+ Média jsou verzována spolu s webem a musí mít v článku popis, zdroj a oprávnění k použití podle redakčního standardu.
 
 ### Paleta a tmavý režim
 

@@ -7740,7 +7740,7 @@ test("publishes the full energy-balance mechanism with evidence, sources and ret
   for (const anchor of ["slunecni-schema", "slunecni-prikon", "slunecni-vyskovy-test"]) {
     assert.ok(solarStory.includes(`id="${anchor}"`), "Keep the solar mechanism and both tests together");
   }
-  assert.match(solarStory, /src="\/media\/energeticka-bilance-zeme\/silnejsi-slunce\.png"/);
+  assert.match(solarStory, /src="\/media-web\/media\/energeticka-bilance-zeme\/silnejsi-slunce\.webp"[^>]*data-full="\/media\/energeticka-bilance-zeme\/silnejsi-slunce\.png"/);
   assert.match(solarStory, /href="\/media\/energeticka-bilance-zeme\/silnejsi-slunce\.png"/);
   assert.match(solarStory, /délky šipek nevyjadřují její velikost/);
   assert.match(solarStory, /nikoli naměřené hodnoty/);

@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image, { displayImageSrc } from "@/app/components/ArticleImage";
 import { SourceLink } from "./SourceLink";
 
 export function GmstArticle() {
@@ -395,9 +395,11 @@ export function GmstArticle() {
 
         <figure className="article-figure">
           <video className="article-figure__media" controls muted playsInline preload="metadata"
-            poster="/media/gmst/gistemp-five-year-anomaly-1880-1884-poster.jpg"
+            poster={displayImageSrc("/media/gmst/gistemp-five-year-anomaly-1880-1884-poster.jpg")}
             aria-label="Animace map teplotních rozdílů GISTEMP v4 od let 1880–1884 do let 2021–2025, bez zvuku">
             <source src="/media/gmst/gistemp-five-year-anomaly-1880-2025.mp4" type="video/mp4" />
+            <track kind="captions" srcLang="cs" label="Česky: období na snímku" default
+              src="/media/gmst/gistemp-five-year-anomaly-1880-2025.cs.vtt" />
             Váš prohlížeč neumí přehrát vložené video.
           </video>
           <figcaption>
