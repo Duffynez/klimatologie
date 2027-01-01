@@ -67,7 +67,7 @@ V `app/pozorovani/[slug]/page.tsx`:
 
 ### Krok 6: vyhledávání a testy
 
-- Přidejte veřejnou adresu do `public/sitemap.xml`. Shodu sitemapy se sestavenými stránkami hlídá `tests/site-integrity.test.mjs`.
+- Mapu webu `sitemap.xml` a strukturovaná data stránky vytváří sestavení samo ([DEVELOPMENT.md, oddíl 8](DEVELOPMENT.md#8-doména-sitemap-a-indexace)). Ruční krok není potřeba.
 - Přidejte nebo rozšiřte obsahový test v `tests/rendered-html.test.mjs`.
 - Spusťte povinné kontroly z `docs/DEVELOPMENT.md`.
 - Zkontrolujte stránku na počítači a mobilu.
@@ -79,12 +79,11 @@ V `app/pozorovani/[slug]/page.tsx`:
 3. Vytvořte komponentu `app/components/<Nazev>Article.tsx`.
 4. Importujte ji v `app/metody/[slug]/page.tsx` a přidejte větev pro slug.
 5. Doplňte `PageLead` s datem podle STYLE.md, bez perexu.
-6. Přidejte adresu do sitemap XML.
-7. Přidejte test, který rozlišuje plný článek od obecné katalogové stránky.
+6. Přidejte test, který rozlišuje plný článek od obecné katalogové stránky.
 
 Bez kroků 3 a 4 vznikne pouze klikací dlaždice a jednoduchá detailní stránka se shrnutím.
 
-Při úpravě samotného katalogu měníme názvy, vymezení a zařazení témat, doplníme jejich adresy do sitemap a ověříme statický export. Taková změna nezakládá plné články a neoznačuje je jako hotové. Při rozdělení položky zachováme původní adresu s odkazy na nástupnická témata, jako u `/metody/titrace-a-coulometrie/`.
+Při úpravě samotného katalogu měníme názvy, vymezení a zařazení témat, a ověříme statický export. Mapa webu se doplní sama. Taková změna nezakládá plné články a neoznačuje je jako hotové. Při rozdělení položky zachováme původní adresu s odkazy na nástupnická témata, jako u `/metody/titrace-a-coulometrie/`.
 
 Při psaní zachováme vymezení z katalogu. Absorpční spektroskopie se zaměřuje na plyny a spektrofotometrie na roztoky. Radarové měření srážek a vnitřní struktury sněhu a ledu, lidarové měření atmosféry a vegetace, altimetrie a sledování pohybu povrchu mají samostatná témata. Pozemní měření vodní páry pomocí GNSS odlišujeme od rádiových zákrytů. Společné principy propojíme odkazy a každé téma rozvine vlastní cestu od vstupu k výsledku podle `METHODS.md`.
 
@@ -99,7 +98,7 @@ Položka v `app/data/mechanisms.ts` dnes automaticky vytváří dlaždici a obec
 
 Vymezení vážeme na konkrétní vlastnosti našich pozorování. Rozlišující důkazy mají ukázat, jak se ověří příčinné kroky a podíl jednotlivých procesů. Samotná shoda měřicích metod tuto úlohu nenahrazuje. Podrobný standard stanovuje [MECHANISMS.md](../MECHANISMS.md).
 
-Každou novou adresu přidáme do sitemap a ověříme ve statickém exportu. Při přejmenování zachováme slug. Při rozdělení tématu ponecháme původní adresu jako rozcestník na nástupnická témata. Samotná úprava katalogu nezakládá plné články.
+Každou novou adresu ověříme ve statickém exportu. Do mapy webu se dostane sama. Při přejmenování zachováme slug. Při rozdělení tématu ponecháme původní adresu jako rozcestník na nástupnická témata. Samotná úprava katalogu nezakládá plné články.
 
 Plný mechanismový článek tvoří samostatná komponenta připojená větví podle slugu v `app/mechanismy/[slug]/page.tsx`. Prvním článkem je `EarthEnergyBalanceArticle.tsx`. Při přidání dalšího článku založte zdroje, ověřte média, připojte komponentu, nastavte datum v `PageLead` a doplňte test plného obsahu. Zachovejte automatické adresy ostatních katalogových položek. Článek propojte s konkrétními pozorováními a metodami. Zpětný odkaz v pozorovacím článku ponechte oddělený od popisu měřených výsledků, například jako navazující vysvětlení po shrnutí. Nevkládejte do samotného pozorování kauzální argument.
 
@@ -122,7 +121,7 @@ Autor, název a rok vydání publikace zůstávají pouze v katalogu zdrojů. Da
 
 ## 7. Projekce a důsledky
 
-Téma projekce přidejte do `app/data/projections.ts`. Kategorie, název otázky a krátký popis se zobrazí ve stejné dlaždici jako u metod. Na stránce tématu se zobrazí delší popis a odkazy na pozorování, mechanismus a zdroj projekce. Adresu `/projekce/[slug]/` doplňte do `public/sitemap.xml`. Slug již publikovaného tématu zachovejte také kvůli odkazům na kotvu dlaždice.
+Téma projekce přidejte do `app/data/projections.ts`. Kategorie, název otázky a krátký popis se zobrazí ve stejné dlaždici jako u metod. Na stránce tématu se zobrazí delší popis a odkazy na pozorování, mechanismus a zdroj projekce. Slug již publikovaného tématu zachovejte také kvůli odkazům na kotvu dlaždice.
 
 Plný článek zpracujte podle [standardu pro projekce](../PROJECTIONS.md). Text článku připojte na stávající stránce podle slugu. Slug hotového článku zapište do `projectionArticleSlugs` v `app/data/projections.ts`. Stránka tématu podle něj skryje stručný popis. V katalogu upravte popis v poli `description` (u projekce bez článku se zobrazuje pod hlavičkou) a datum poslední úpravy v poli `updated`. Popis, odkazy `observation` a `mechanism` i seznam zdrojů v `source`, `dataSource` a `furtherSources` upravte až podle hotového textu, jak žádá [PROJECTIONS.md, oddíl 5.11](../PROJECTIONS.md#511-podklady-a-propojení).
 
@@ -132,7 +131,7 @@ Do pole `area` uveďte území, pro které platí výsledek. Celosvětové souč
 
 Téma důsledků zařaďte do příslušné oblasti a skupiny v `app/data/consequences.ts`. Krátký název z pole `title` se zobrazí na dlaždici i v nadpisu podrobností. Do pole `description` patří vysvětlení. Dlaždice je stejná jako u mechanismů. Název skupiny tvoří její štítek a pod názvem tématu se zobrazí volitelná otázka z pole `question`, jinak text z pole `description`. Připojte odkazy na konkrétní pozorování a mechanismus, u doloženého příkladu také výsledek a zdroje z katalogu. Zveřejněná ID témat a skupin zachovejte kvůli přímým odkazům.
 
-Plný článek zpracujte podle [standardu pro důsledky](../CONSEQUENCES.md). Text uložte do článkové komponenty a připojte ji na stránce `app/dusledky/<id>/page.tsx` s titulkem a datem. Vedle stránky založte `app/dusledky/<id>/layout.tsx` podle sousedního článku a zapište do něj adresu článku. Rozvržení přidá obsah článku. V ostatních sekcích ho přidává společné rozvržení sekce. Adresu `/dusledky/<id>/` zapište do pole `articleHref` u tématu a do `public/sitemap.xml`. Dlaždice pak otevře přímo článek. Z původního krátkého vysvětlení na `/dusledky/#<id>` lze přejít na stejný článek. Odkaz zpět z článku vede na dlaždici `/dusledky/#tema-<id>`.
+Plný článek zpracujte podle [standardu pro důsledky](../CONSEQUENCES.md). Text uložte do článkové komponenty a připojte ji na stránce `app/dusledky/<id>/page.tsx` s titulkem a datem. Vedle stránky založte `app/dusledky/<id>/layout.tsx` podle sousedního článku a zapište do něj adresu článku. Rozvržení přidá obsah článku. V ostatních sekcích ho přidává společné rozvržení sekce. Adresu `/dusledky/<id>/` zapište do pole `articleHref` u tématu. Dlaždice pak otevře přímo článek. Z původního krátkého vysvětlení na `/dusledky/#<id>` lze přejít na stejný článek. Odkaz zpět z článku vede na dlaždici `/dusledky/#tema-<id>`.
 
 Grafy jsou povinné i u důsledku podle [CONSEQUENCES.md, oddílu 9](../CONSEQUENCES.md#9-grafy-a-mapy-jsou-povinné). Podklady každého vlastního grafu nebo mapy ukládejte do `public/media/dusledky/<id>/`: číselná data s původem každé hodnoty (CSV, JSON nebo GeoJSON), skript, který graf vykreslil, a výsledný soubor SVG nebo PNG. Graf vložte značkou `figure` s třídou `article-figure` a v popisku nabídněte stažení dat i skriptu. Shrnutí vysázejte v bloku `method-conclusion` pod nadpisem „Shrnutí“ a rozbor nejistot v bloku `details` s třídou `method-details`. Popis tématu, příklad a odkazy v `app/data/consequences.ts` upravte až podle hotového textu, jak žádá [CONSEQUENCES.md, oddíl 6.14](../CONSEQUENCES.md#614-dlaždice-a-propojení).
 
@@ -195,6 +194,6 @@ Při zveřejnění článku nebo jiné změny webu ověříme příslušné body
 5. obrázky a odkazy fungují.
 6. stránka nepřetéká na počítači ani mobilu.
 7. prošly povinné kontroly podle [docs/DEVELOPMENT.md](DEVELOPMENT.md).
-8. sitemap obsahuje každou novou veřejnou adresu.
+8. sestavená `dist/client/sitemap.xml` obsahuje každou novou veřejnou adresu.
 9. commit obsahuje pouze související změny.
 10. změna je sloučená do `main`, GitHub Pages dokončil nasazení a změna je ověřená na živém webu.

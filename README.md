@@ -94,7 +94,7 @@ U změny stránky je navíc potřeba vizuálně zkontrolovat širokou i mobilní
 4. Otevřenou vědeckou práci nekopírujte na Google Drive. Vlastní archiv je určen hlavně pro historické, politické a institucionální dokumenty, u kterých je archivace oprávněná a potřebná.
 5. Nová položka v katalogu sama nevytvoří plný článek. Články se připojují ručně ve směrovací stránce příslušné sekce.
 6. `app/data/sourceArchive.ts` neupravujte ručně. Vzniká ze dvou auditních manifestů.
-7. `public/sitemap.xml` je ručně spravovaný a při přidání zveřejněné adresy se musí aktualizovat.
+7. Mapa webu `sitemap.xml` a strukturovaná data vznikají při sestavení (`scripts/finish-build.mjs`). Ručně se neudržují.
 8. Push do `main` nasazuje web. Workflow před nasazením spustí lint, kontrolu typů, audit zdrojů a testy a při chybě nenasadí. Změnu přesto otestujte lokálně už před pushem, chyba se tak najde dřív. Otestovanou změnu slučujte do `main` bez čekání na schválení.
 
 ## Nasazení

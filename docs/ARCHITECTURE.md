@@ -428,12 +428,12 @@ Test `tests/dark-mode.test.mjs` hlídá úplnost tmavé sady, kontrast jejích d
 
 - `public/CNAME` připojuje GitHub Pages k `klimatologie.eu`.
 - `public/robots.txt` povoluje procházení a odkazuje na sitemapu.
-- `public/sitemap.xml` je ručně udržovaný seznam veřejných adres.
+- `sitemap.xml` a strukturovaná data JSON-LD vznikají při sestavení skriptem `scripts/finish-build.mjs`. V `public` soubor sitemapy není.
 - `public/googleb035ba2ec16f4455.html` ověřuje vlastnictví URL-prefix property v Google Search Console.
 - DNS ověření doménové property Google Search Console leží mimo repozitář.
 - Cloudflare Web Analytics se načítá jedním veřejným beacon skriptem v `app/layout.tsx`.
 
-Přidání nové veřejné detailní adresy vyžaduje aktualizaci sitemap XML. Samotné `generateStaticParams` sitemapu neupraví.
+Nová veřejná adresa se do sitemapy dostane sama, jakmile ji sestavení vytvoří s vlastní kanonickou adresou. Podrobnosti popisuje [DEVELOPMENT.md, oddíl 8](DEVELOPMENT.md#8-doména-sitemap-a-indexace).
 
 ### Metadata stránky a náhled při sdílení
 
@@ -487,7 +487,7 @@ Dokumentace má také popsat místa, kde architektura není ideální:
 - pozorovací route obsahuje dlouhou ruční posloupnost podmínek podle slugu;
 - plné články a jejich hlavičky nejsou propojené jedním registrem;
 - zdroje jsou z historických důvodů rozdělené mezi dva ruční soubory;
-- sitemap se udržuje ručně;
+- sitemap a strukturovaná data se odvozují ze sestaveného HTML, ne přímo z katalogů;
 - témata důsledků jsou v `app/data/consequences.ts`, plné články mají vlastní stránku a článkovou komponentu.
 - auditní manifesty se po každé změně katalogu neobnovují automaticky;
 - jeden globální CSS soubor má velký rozsah dopadu.
