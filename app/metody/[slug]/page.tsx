@@ -62,11 +62,16 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   if (slug === combinedAnalysisSlug) {
-    return pageMetadata({
-      title: "Titrace a coulometrie",
-      description: "Dvě analytické metody používané při rozboru mořské vody.",
-      path: `/metody/${combinedAnalysisSlug}/`,
-    });
+    // Stará adresa rozděleného článku. Neindexuje se a kanonická adresa míří na rozcestník sekce,
+    // proto není ani v mapě webu.
+    return {
+      ...pageMetadata({
+        title: "Titrace a coulometrie",
+        description: "Dvě analytické metody používané při rozboru mořské vody. Každá má vlastní článek.",
+        path: "/metody/",
+      }),
+      robots: { index: false, follow: true },
+    };
   }
   const method = methodBySlug(slug);
 
@@ -89,10 +94,8 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
     return (
       <div className="page-shell">
         <PageLead eyebrow="Metody / Laboratorní analýza" title="Titrace a coulometrie" />
-        <section className="method-catalog__group">
-          <div className="method-catalog__heading">
-            <h2>Metody analýzy mořské vody</h2>
-          </div>
+        <section className="method-catalog__group legacy-split">
+          <p>Téma je rozdělené do dvou samostatných článků.</p>
           <div className="method-catalog__grid">
             {relatedMethods.map((method) => (
               <a className="method-tile" href={`/metody/${method.slug}/`} key={method.slug}>

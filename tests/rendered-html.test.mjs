@@ -5,6 +5,16 @@ import test from "node:test";
 import { stripTypeScriptTypes } from "node:module";
 import { runInNewContext } from "node:vm";
 
+// Obsah článku bez položek, které v HTML článku nemají nadpis s kotvou: pododdíly s kotvou
+// přidělovanou až v prohlížeči (data-generated) a závěrečný blok Kam dál. Obojí hlídá
+// tests/obsah.test.mjs.
+function articleContents(html) {
+  return html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1]
+    .replace(/<li data-generated=""><a\b[^>]*>[\s\S]*?<\/a><\/li>/g, "")
+    .replace(/<li data-kind="next"[^>]*><a href="#kam-dal"[^>]*>[\s\S]*?<\/a><\/li>/, "")
+    .replace(/ data-contents-level="[23]"/g, "");
+}
+
 test("thermal expansion connects laboratory controls to ocean measurements and reproducible density examples", async () => {
   const route = "/mechanismy/tepelna-roztaznost-morske-vody";
   const html = await readFile(new URL("dist/client" + route + "/index.html", root), "utf8");
@@ -21,7 +31,7 @@ test("thermal expansion connects laboratory controls to ocean measurements and r
     const card = catalogue.match(new RegExp('<article[^>]+id="' + id + '"[\\s\\S]*?</article>'))?.[0];
     assert.ok(card, "Missing source " + id);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (plný text|veřejný zdroj|veřejná data)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const [, href] of body.matchAll(/href="(\/[^"]+)"/g)) {
@@ -85,7 +95,7 @@ test("sea level budget exposes comparable contributions, uncertainty data and re
     const card = catalogue.match(new RegExp('<article[^>]+id="' + id + '"[\\s\\S]*?</article>'))?.[0];
     assert.ok(card, "Missing source card " + id);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (plný text|veřejný zdroj|veřejná data)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const [, href] of body.matchAll(/href="(\/[^\"]+)"/g)) {
@@ -147,7 +157,7 @@ test("ocean acidification connects independent measurements, controls and reprod
     const card = catalogue.match(new RegExp('<article[^>]+id="' + id + '"[\\s\\S]*?</article>'))?.[0];
     assert.ok(card, "Missing source card " + id);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (plný text|veřejný zdroj|veřejná data)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const [, href] of body.matchAll(/href="(\/[^\"]+)"/g)) {
@@ -207,7 +217,7 @@ test("albedo mechanism links its experiments and distinguishes measured radiatio
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) {
       assert.match(card, /doi\.org\//);
-      assert.match(card, /Otevřít plný text|Stáhnout podíl sněhové pokrývky/);
+      assert.match(card, /Číst plný text|Stáhnout podíl sněhové pokrývky/);
     }
   }
   for (const [, href] of body.matchAll(/href="(\/[^\"]+)"/g)) {
@@ -274,7 +284,7 @@ test("sea ice mechanism separates area export, volume export and measured meltin
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) {
       assert.match(card, /doi\.org\//);
-      assert.match(card, /Otevřít plný text|Otevřít veřejná data/);
+      assert.match(card, /Číst plný text|Otevřít data/);
     }
   }
   for (const [, href] of body.matchAll(/href="(\/[^\"]+)"/g)) {
@@ -333,7 +343,7 @@ test("snow mechanism publishes traceable evidence and distinguishes stock, melti
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) {
       assert.match(card, /doi\.org\//);
-      assert.match(card, /Otevřít plný text|Otevřít veřejná data/);
+      assert.match(card, /Číst plný text|Otevřít data/);
     }
   }
   for (const [, href] of body.matchAll(/href="(\/[^\"]+)"/g)) {
@@ -397,7 +407,7 @@ test("publishes glacier mechanisms with seasonal evidence, energy tests and dela
     assert.ok(card, "Missing source card " + id);
     assert.match(card, /doi\.org\//);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít plný text|Otevřít veřejná data/);
+    assert.match(card, /Číst plný text|Otevřít data/);
   }
   for (const [, href] of body.matchAll(/href="(\/[^\"]+)"/g)) {
     const [pathname, anchor] = href.split("#");
@@ -454,7 +464,7 @@ test("water-vapour mechanism connects two hypotheses to observations, methods an
     const card = catalogue.match(new RegExp('<article[^>]+id="' + id + '"[\\s\\S]*?</article>'))?.[0];
     assert.ok(card, "Missing source card " + id);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (plný text|veřejn|autorskou kopii|data a dokumentaci|podklady)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek|autorskou kopii|podklady)|Stránka zdroje|Archivní kopie/);
   }
   for (const [, href] of body.matchAll(/href="(\/[^"]+)"/g)) {
     const [pathname, anchor] = href.split("#");
@@ -524,7 +534,7 @@ test("publishes ice-sheet mechanisms with distinct water and ice budgets and tra
     assert.ok(card, "Missing source card " + id);
     assert.match(card, /doi\.org\//);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít plný text|Otevřít veřejná data/);
+    assert.match(card, /Číst plný text|Otevřít data/);
   }
   for (const [, href] of body.matchAll(/href="(\/[^\"]+)"/g)) {
     const [pathname, anchor] = href.split("#");
@@ -583,7 +593,7 @@ test("ocean heat transport connects the regional observation, two tested hypothe
     const card = catalogue.match(new RegExp('<article[^>]+id="' + id + '"[\\s\\S]*?</article>'))?.[0];
     assert.ok(card, "Missing source card " + id);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (plný text|veřejn)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
   }
   for (const [, href] of body.matchAll(/href="(\/[^"]+)"/g)) {
     const [pathname, anchor] = href.split("#");
@@ -693,7 +703,7 @@ test("publishes the volcanic mechanism with evidence, full texts, graphics and r
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) {
       assert.ok(card.includes("doi.org/"), "Missing DOI " + id);
-      assert.ok(card.includes("Otevřít plný text"), "Missing full text " + id);
+      assert.ok(card.includes("Číst plný text"), "Missing full text " + id);
     }
   }
   for (const target of ["/pozorovani/gmst", "/pozorovani/stratosfericke-ochlazovani", "/metody/mereni-radiacnich-toku"]) {
@@ -868,10 +878,10 @@ test("publishes altimetry with real data, open sources and reciprocal ocean and 
       assert.match(card, /href="https:\/\/svs\.gsfc\.nasa\.gov\/vis\/[^"]+\.jpg"/);
       assert.match(card, /Otevřít původní snímek ATLAS \(JPG\)/);
     } else {
-      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+      assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     }
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const m of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(m[1]) ? m[1] : m[1].replace(/\/$/, "") + "/index.html";
@@ -946,10 +956,10 @@ test("publishes lidar with accessible sources, local illustrations and a recipro
       assert.match(card, /href="https:\/\/www\.nasa\.gov\/wp-content\/uploads\/[^"]+\.jpg\?w=2048"/);
       assert.match(card, /Otevřít fotografii dalekohledu \(JPG\)/);
     } else {
-      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+      assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     }
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const m of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(m[1]) ? m[1] : m[1].replace(/\/$/, "") + "/index.html";
@@ -1012,12 +1022,12 @@ test("publishes radar with a complete explanation, real echo and reciprocal prec
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing radar source " + id);
     if (id === "DOI_10_7289_V5W9574V") {
-      assert.match(card, /href="https:\/\/unidata-nexrad-level2\.s3\.amazonaws\.com\/2017\/08\/27\/KHGX\/KHGX20170827_120416_V06"[^>]*>Stáhnout původní měření KHGX \(Level II\)/);
+      assert.match(card, /href="https:\/\/unidata-nexrad-level2\.s3\.amazonaws\.com\/2017\/08\/27\/KHGX\/KHGX20170827_120416_V06"[^>]*title="Stáhnout původní měření KHGX \(Level II\)/);
     } else {
-      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+      assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     }
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const m of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(m[1]) ? m[1] : m[1].replace(/\/$/, "") + "/index.html";
@@ -1082,10 +1092,10 @@ test("publishes microwave radiometry with the full signal-to-ice explanation and
       assert.ok(card.includes(`href="${meta.source_url}"`));
       assert.match(card, /Stáhnout původní data oběhu F11 \(NetCDF\)/);
     } else {
-      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+      assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     }
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const m of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(m[1]) ? m[1] : m[1].replace(/\/$/, "") + "/index.html";
@@ -1149,13 +1159,13 @@ test("publishes thermal infrared radiometry with its source trail and temperatur
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing source " + id);
     if (id === "2023_Landsat_Aletsch_STAC") {
-      assert.match(card, /href="https:\/\/planetarycomputer\.microsoft\.com\/api\/stac\/v1\/collections\/landsat-c2-l2\/items\/LC08_L2SP_195028_20230820_02_T1"[^>]*>Otevřít metadata celé scény \(STAC\)/);
+      assert.match(card, /href="https:\/\/planetarycomputer\.microsoft\.com\/api\/stac\/v1\/collections\/landsat-c2-l2\/items\/LC08_L2SP_195028_20230820_02_T1"[^>]*title="Otevřít metadata celé scény \(STAC\)/);
     } else if (id === "2023_Landsat_Aletsch_Thermal_Window") {
-      assert.match(card, /href="\/data\/methods\/infrared-radiometry\/aletsch-thermal\.tif"[^>]*>Stáhnout tepelný výřez \(GeoTIFF\)/);
+      assert.match(card, /href="\/data\/methods\/infrared-radiometry\/aletsch-thermal\.tif"[^>]*title="Stáhnout tepelný výřez \(GeoTIFF\)/);
     } else {
-      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+      assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     }
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const m of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(m[1]) ? m[1] : m[1].replace(/\/$/, "") + "/index.html";
@@ -1218,8 +1228,8 @@ test("publishes radiative fluxes with a complete example and reciprocal ocean co
   for (const id of ids) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const m of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(m[1]) ? m[1] : m[1].replace(/\/$/, "") + "/index.html";
@@ -1289,8 +1299,8 @@ test("publishes photogrammetry with its actual example, accessible sources and a
   for (const id of ids) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const m of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(m[1]) ? m[1] : m[1].replace(/\/$/, "") + "/index.html";
@@ -1368,13 +1378,13 @@ test("publishes optical imaging with open evidence, a reproducible scene and rec
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id === "2023_Landsat_Aletsch_STAC") {
       assert.match(card, /Otevřít metadata celé scény \(STAC\)/);
-      assert.match(card, /href="\/data\/methods\/optical-imaging\/aletsch-20230820\.tif"[^>]*>Stáhnout optický výřez \(GeoTIFF\)/);
+      assert.match(card, /href="\/data\/methods\/optical-imaging\/aletsch-20230820\.tif"[^>]*title="Stáhnout optický výřez \(GeoTIFF\)/);
     } else if (id === "DOI_10_1594_PANGAEA_909133") {
-      assert.match(card, /href="https:\/\/store\.pangaea\.de\/Publications\/PaulF-etal_2019\/c3s_gi_rgi11_s2_2015_v2\.zip"[^>]*>Stáhnout obrysy z PANGAEA \(ZIP\)/);
+      assert.match(card, /href="https:\/\/store\.pangaea\.de\/Publications\/PaulF-etal_2019\/c3s_gi_rgi11_s2_2015_v2\.zip"[^>]*title="Stáhnout obrysy z PANGAEA \(ZIP\)/);
     } else {
-      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+      assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     }
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -1452,11 +1462,14 @@ test("keeps the source library, categories, and its download model in the site",
   assert.doesNotMatch(sources, /"media"|Média a kultura/);
   assert.match(sourceCard, /source-card--\$\{source\.category\}/);
   assert.match(sourceCard, /source-card__body/);
-  assert.match(sourceCard, /Google Drive/);
-  assert.match(sourceCard, /Otevřít DOI/);
-  assert.match(sourceCard, /Otevřít plný text/);
-  assert.match(sourceCard, /Otevřít související soubor/);
-  assert.match(sourceCard, /Stáhnout související soubor/);
+  // Popisky tlačítek karty sjednocuje sourcePresentation.ts.
+  const sourcePresentation = await readFile(new URL("app/components/sourcePresentation.ts", root), "utf8");
+  assert.match(sourceCard, /sourceActions\(source\)/);
+  assert.match(sourcePresentation, /Google Drive/);
+  assert.match(sourcePresentation, /Záznam u vydavatele \(DOI\)/);
+  assert.match(sourcePresentation, /Číst plný text/);
+  assert.match(sourcePresentation, /"Související soubor"/);
+  assert.match(sourcePresentation, /Stáhnout související soubor/);
   assert.match(sourceLibrary, /^"use client"/);
   assert.match(sourceLibrary, /Typ zdroje/);
   assert.match(sourceLibrary, /Všechna období/);
@@ -1599,7 +1612,11 @@ test("preserves the former titration and coulometry address as a two-method guid
   assert.match(page, /href="\/metody\/titrace\/"/);
   assert.match(page, /href="\/metody\/coulometrie\/"/);
   assert.doesNotMatch(catalogue, /href="\/metody\/titrace-a-coulometrie\/?"/);
-  assert.match(sitemap, /https:\/\/klimatologie\.eu\/metody\/titrace-a-coulometrie\//);
+  // Stará adresa je jen ukazatel na dva články: neindexuje se a není v mapě webu.
+  assert.match(page, /Téma je rozdělené do dvou samostatných článků\./);
+  assert.match(page, /<meta name="robots" content="noindex, follow"/);
+  assert.match(page, /<link rel="canonical" href="https:\/\/klimatologie\.eu\/metody\/"/);
+  assert.ok(!sitemap.includes("/metody/titrace-a-coulometrie/"));
 });
 
 test("groups all 23 mechanism topics by their link to observations and preserves the split snow-and-sea-ice address", async () => {
@@ -1613,17 +1630,29 @@ test("groups all 23 mechanism topics by their link to observations and preserves
   assert.equal(records.length, 23);
   assert.equal(new Set(records.map(([, slug]) => slug)).size, 23);
   assert.equal((catalogue.match(/class="mechanism-tile"/g) ?? []).length, 23);
-  const mainQuestions = catalogue.match(/<section[^>]+aria-labelledby="hlavni-otazky"[^>]*>[\s\S]*?<\/section>/)?.[0];
-  const otherQuestions = catalogue.match(/<section[^>]+aria-labelledby="dalsi-otazky"[^>]*>[\s\S]*?<\/section>/)?.[0];
-  assert.ok(mainQuestions && otherQuestions);
-  assert.ok(catalogue.indexOf(mainQuestions) < catalogue.indexOf(otherQuestions));
-  assert.match(mainQuestions, /<h2 id="hlavni-otazky">Hlavní otázky<\/h2>/);
-  assert.match(otherQuestions, /<h2 id="dalsi-otazky">Další otázky<\/h2>/);
-  // Hlavička rozcestníku nemá vysvětlující odstavec ani kotvové odkazy na skupiny.
-  assert.doesNotMatch(catalogue, /class="page-lead__copy"|href="#(?:hlavni|dalsi)-otazky"/);
+  // Skupiny podle tématu jako v ostatních sekcích. Hlavní otázky stojí ve skupině první a nesou štítek.
+  const groups = [...catalogue.matchAll(/<section class="mechanism-catalog__group" aria-labelledby="([^"]+)"><div class="mechanism-catalog__heading"><h2 id="[^"]+">([^<]+)<\/h2><span>(\d+) člán(?:ek|ky|ků)<\/span><\/div>([\s\S]*?)<\/section>/g)];
+  assert.deepEqual(groups.map(([, id, title, count]) => [id, title, Number(count)]), [
+    ["zareni-a-slozeni-atmosfery", "Záření a složení atmosféry", 7],
+    ["oblaka-srazky-a-proudeni", "Oblaka, srážky a proudění", 4],
+    ["ocean-a-hladina-more", "Oceán a hladina moře", 4],
+    ["snih-a-led", "Sníh a led", 6],
+    ["ziva-priroda", "Živá příroda", 1],
+    ["extremy", "Extrémy", 1],
+  ]);
+  assert.doesNotMatch(catalogue, /Hlavní otázky|Další otázky|Kryosféra/);
+  const groupNav = catalogue.match(/<nav class="mechanism-catalog__nav catalog-group-nav" aria-label="Skupiny článků">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(groupNav, "Missing links to groups");
+  assert.deepEqual([...groupNav.matchAll(/href="#([^"]+)"/g)].map(([, id]) => id), groups.map(([, id]) => id));
   const mechanismSlugs = (section) => [...section.matchAll(/href="\/mechanismy\/([^"/]+)\/?"/g)].map(([, slug]) => slug);
-  const mainSlugs = mechanismSlugs(mainQuestions);
-  const otherSlugs = mechanismSlugs(otherQuestions);
+  const mainSlugs = [];
+  for (const [, id, , count, body] of groups) {
+    const tiles = [...body.matchAll(/<article class="mechanism-tile">[\s\S]*?<\/article>/g)].map(([tile]) => tile);
+    assert.equal(tiles.length, Number(count), id);
+    const marked = tiles.map((tile) => tile.includes('<p class="mechanism-tile__category">Hlavní otázka</p>'));
+    assert.deepEqual(marked, marked.toSorted((a, b) => Number(b) - Number(a)), "Main questions come first in " + id);
+    tiles.forEach((tile, index) => { if (marked[index]) mainSlugs.push(mechanismSlugs(tile)[0]); });
+  }
   assert.deepEqual(mainSlugs, [
     "energeticka-bilance-zeme",
     "puvod-rustu-atmosferickeho-co2",
@@ -1634,13 +1663,13 @@ test("groups all 23 mechanism topics by their link to observations and preserves
     "hmotnostni-bilance-horskych-ledovcu",
     "hmotnostni-bilance-a-dynamika-ledovych-prikrovu",
   ]);
-  assert.deepEqual(otherSlugs, records.map(([, slug]) => slug).filter((slug) => !mainSlugs.includes(slug)));
+  assert.deepEqual(groups.flatMap(([, , , , body]) => mechanismSlugs(body)).toSorted(), records.map(([, slug]) => slug).toSorted());
   const cards = [...catalogue.matchAll(/<article class="mechanism-tile">[\s\S]*?<\/article>/g)].map(([card]) => card);
   const linkedCards = cards.filter((card) => card.includes('class="mechanism-tile__observations"'));
   assert.equal(cards.length, records.length);
   assert.equal(linkedCards.length, 23);
   const firstCard = cards[0];
-  assert.match(firstCard, /<\/a><div class="mechanism-tile__observations">/);
+  assert.match(firstCard, /<\/a><div class="mechanism-tile__observations"><p class="mechanism-tile__observation-label">Vysvětluje pozorování<\/p>/);
   assert.match(firstCard, /href="\/pozorovani\/tepelny-obsah-oceanu\/#souvislost-s-bilanci"[^>]*>Přírůstek energie v klimatickém systému<\/a>/);
   const pinatuboCard = linkedCards.find((card) => hasArticleLink(card, "/mechanismy/sopecne-aerosoly"));
   assert.ok(pinatuboCard);
@@ -1674,7 +1703,13 @@ test("groups all 23 mechanism topics by their link to observations and preserves
   assert.match(catalogue, /Proč se objem mořské vody mění s teplotou a slaností\?/);
   assert.match(catalogue, /Proč se za loděmi a továrnami mění jas oblaků\?/);
   assert.ok(!hasArticleLink(catalogue, "/mechanismy/energeticka-bilance-snehu-a-morskeho-ledu"));
-  assert.match(sitemap, /https:\/\/klimatologie\.eu\/mechanismy\/energeticka-bilance-snehu-a-morskeho-ledu\//);
+  // Stará adresa je jen ukazatel na dva články: bez data a pořadových čísel, neindexuje se a není v mapě webu.
+  assert.match(legacy, /Téma je rozdělené do dvou samostatných článků\./);
+  const legacyMain = legacy.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? "";
+  assert.doesNotMatch(legacyMain, /class="page-lead__meta"|<h2\b[^>]*>Samostatná témata|>0[12]<\/span>/);
+  assert.match(legacy, /<meta name="robots" content="noindex, follow"/);
+  assert.match(legacy, /<link rel="canonical" href="https:\/\/klimatologie\.eu\/mechanismy\/"/);
+  assert.ok(!sitemap.includes("/mechanismy/energeticka-bilance-snehu-a-morskeho-ledu/"));
 });
 
 test("publishes the global warming projection with the assessed IPCC periods, intervals and sources", async () => {
@@ -2831,8 +2866,8 @@ test("links each projection topic and consequence to observations, a mechanism a
     readFile(new URL("app/data/consequences.ts", root), "utf8"),
   ]);
 
-  assert.match(projections, /<h1>Jak se může změnit klima\?<\/h1>/);
-  const projectionGroups = [...projections.matchAll(/<section class="method-catalog__group"[^>]*><div class="method-catalog__heading"><h2\b[^>]*>([^<]+)<\/h2><span>(\d+)<\/span><\/div><div class="method-catalog__grid">([\s\S]*?)<\/section>/g)];
+  assert.match(projections, /<h1>Co bude dál\?<\/h1>/);
+  const projectionGroups = [...projections.matchAll(/<section class="method-catalog__group"[^>]*><div class="method-catalog__heading"><h2\b[^>]*>([^<]+)<\/h2><span>(\d+) člán(?:ek|ky|ků)<\/span><\/div><div class="method-catalog__grid">([\s\S]*?)<\/section>/g)];
   assert.deepEqual(projectionGroups.map(([, name]) => name), [
     "Teplota a vedra",
     "Srážky a voda na pevnině",
@@ -2842,7 +2877,8 @@ test("links each projection topic and consequence to observations, a mechanism a
     "Složení atmosféry a koloběh uhlíku",
   ]);
   const topics = [];
-  const tilePattern = /<a\b([^>]*class="method-tile"[^>]*)><div><span class="projection-area">([\s\S]*?)<\/span><h3>([^<]+\?)<\/h3><p>[^<]+<\/p><\/div><\/a>/g;
+  // Ve výběru jednoho území dlaždice název tohoto území neopakuje, štítek proto může chybět.
+  const tilePattern = /<a\b([^>]*class="method-tile"[^>]*)><div>(?:<span class="projection-area">([\s\S]*?)<\/span>)?<h3>([^<]+\?)<\/h3><p>[^<]+<\/p><\/div><\/a>/g;
   const areas = new Map();
   for (const [, name, count, group] of projectionGroups) {
     const tiles = [...group.matchAll(tilePattern)];
@@ -2851,6 +2887,7 @@ test("links each projection topic and consequence to observations, a mechanism a
     for (const [, attributes, areaMarkup, question] of tiles) {
       const slug = attributes.match(/href="\/projekce\/([\w-]+)\/?"/)?.[1];
       assert.ok(slug, question);
+      assert.ok(areaMarkup, "Every tile of the whole directory names its area: " + slug);
       const area = areaMarkup.replace(/<[^>]+>/g, "");
       assert.equal(areaMarkup.includes('class="projection-area__map"'), area === "Česko", slug);
       if (area === "Česko") assert.match(areaMarkup, /<svg\b[^>]*aria-hidden="true"[^>]*><path\b/);
@@ -2884,33 +2921,61 @@ test("links each projection topic and consequence to observations, a mechanism a
     "snih-v-ceskych-horach": "Česko",
     "arkticke-zari": "Arktida",
   };
-  for (const [slug, { area }] of areas) assert.equal(area, localAreas[slug] ?? "Celý svět", slug);
+  // Články s hlavním územím jinde, které mají pro Česko vlastní výsledek nebo mu věnují oddíl.
+  // Patří i do výběru Česko a dlaždice to říká.
+  const czechNotes = {
+    "otepleni-evropy": "s výsledkem pro Česko",
+    "delka-vln-veder": "s oddílem o Česku",
+    "rozlozeni-srazek": "s výsledkem pro Česko",
+    "nejdestivejsi-den": "s oddílem o Česku",
+    "sucho-a-pudni-vlhkost": "s výsledkem pro Česko",
+    "zbyvajici-uhlikovy-rozpocet": "s výsledkem pro Česko",
+  };
+  const fullLabel = (slug) => (localAreas[slug] ?? "Celý svět") + (czechNotes[slug] ? ", " + czechNotes[slug] : "");
+  for (const [slug, { area }] of areas) assert.equal(area, fullLabel(slug), slug);
+  for (const slug of Object.keys(czechNotes)) {
+    const article = await readFile(new URL(`dist/client/projekce/${slug}/index.html`, root), "utf8");
+    assert.match(article, /<h2 id="cesko">/, "A projection listed under Česko needs its own section about Česko: " + slug);
+  }
+  const inCzechia = (slug) => localAreas[slug] === "Česko" || slug in czechNotes;
   const views = [
     ["/projekce/", "Všechna území", [...areas.keys()]],
     ["/projekce/uzemi/svet/", "Celý svět", [...areas.keys()].filter(slug => !localAreas[slug])],
     ["/projekce/uzemi/regiony/", "Regiony světa", Object.keys(localAreas).filter(slug => localAreas[slug] !== "Česko")],
-    ["/projekce/uzemi/cesko/", "Česko", Object.keys(localAreas).filter(slug => localAreas[slug] === "Česko")],
+    ["/projekce/uzemi/cesko/", "Česko", [...areas.keys()].filter(inCzechia)],
   ];
+  const capitalized = (text) => text.charAt(0).toUpperCase() + text.slice(1);
   for (const [path, label, expected] of views) {
     const html = await readFile(new URL("dist/client" + path + "index.html", root), "utf8");
     assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
     const nav = html.match(/<nav\b[^>]*aria-label="Projekce podle území"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
     assert.ok(nav, path);
-    const links = [...nav.matchAll(/<a\b([^>]*)>([^<]+)<\/a>/g)];
-    assert.deepEqual(links.map(([, attrs, text]) => [attrs.match(/href="([^"]+)"/)[1], text]), views.map(([href, text]) => [href, text]));
+    // Přepínač území: popisek „Území:“ a u každé volby počet článků.
+    assert.match(nav, /^<span class="projection-scope-nav__label">Území:<\/span>/, path);
+    const links = [...nav.matchAll(/<a\b([^>]*)>([^<]+?)(?:<!-- -->)? (?:<!-- -->)?<span>(\d+)<\/span><\/a>/g)];
+    assert.deepEqual(links.map(([, attrs, text, count]) => [attrs.match(/href="([^"]+)"/)[1], text, Number(count)]), views.map(([href, text, slugs]) => [href, text, slugs.length]));
     assert.deepEqual(links.filter(([, attrs]) => attrs.includes('aria-current="page"')).map(([, , text]) => text), [label]);
+    // Štítek stránky nese vybrané území, nadpis zůstává otázkou sekce.
+    const lead = html.match(/<section class="page-lead"><div><p class="eyebrow">([\s\S]*?)<\/p><h1>([^<]+)<\/h1>/);
+    assert.ok(lead, path);
+    assert.equal(lead[1].replace(/<!-- -->|<[^>]+>/g, ""), path === "/projekce/" ? "Projekce" : "Projekce / " + label, path);
+    assert.equal(lead[2], "Co bude dál?");
     const visibleTiles = [...html.matchAll(tilePattern)];
     const visibleSlugs = visibleTiles.map(([, attrs]) => attrs.match(/id="([\w-]+)"/)[1]);
     assert.deepEqual(visibleSlugs, expected, path);
     visibleTiles.forEach(([, , markup], i) => {
-      const { area } = areas.get(visibleSlugs[i]);
-      assert.equal(markup.includes("<svg"), area === "Česko");
+      const slug = visibleSlugs[i];
+      const area = localAreas[slug] ?? "Celý svět";
+      // Název vybraného území se na dlaždici neopakuje, zůstane jen doplněk o dalším území.
+      const parts = [...(area === label ? [] : [area]), ...(czechNotes[slug] ? [czechNotes[slug]] : [])];
+      assert.equal((markup ?? "").replace(/<[^>]+>/g, ""), capitalized(parts.join(", ")), path + " " + slug);
+      assert.equal((markup ?? "").includes("<svg"), path === "/projekce/" && area === "Česko");
     });
-    const counts = [...html.matchAll(/class="method-catalog__heading"><h2\b[^>]*>[^<]+<\/h2><span>(\d+)<\/span>/g)].map(([, count]) => Number(count));
+    const counts = [...html.matchAll(/class="method-catalog__heading"><h2\b[^>]*>[^<]+<\/h2><span>(\d+) člán(?:ek|ky|ků)<\/span>/g)].map(([, count]) => Number(count));
     assert.ok(counts.every(n => n > 0));
     assert.equal(counts.reduce((sum, count) => sum + count, 0), expected.length);
   }
-  assert.match(consequences, /<h1>Důsledky změny klimatu<\/h1>/);
+  assert.match(consequences, /<h1>Co to znamená pro lidi a přírodu\?<\/h1>/);
   assert.doesNotMatch(projections + consequences, /chybějící zdroj/);
   assert.doesNotMatch(projections + consequences, /Obsah připravujeme/);
 
@@ -2946,17 +3011,18 @@ test("links each projection topic and consequence to observations, a mechanism a
     assert.ok(!consequences.includes(`<a class="text-link" href="#${areaId}"`), areaId);
     assert.ok(area.includes(`<h2 id="${areaId}"`), areaId);
     // Stejná dlaždice jako na rozcestníku mechanismů. Kotvu skupiny nese štítek její první dlaždice.
-    const tiles = [...area.matchAll(/<article class="mechanism-tile" id="tema-([^"]+)"><a (?:class="mechanism-tile__content" href="([^"]+)"|href="([^"]+)" class="mechanism-tile__content")>([\s\S]*?)<\/a><\/article>/g)];
+    // Dlaždice nese kotvu tema-id pro návrat z článku, její odkaz kotvu id pro starší adresy /dusledky/#id.
+    const tiles = [...area.matchAll(/<article class="mechanism-tile" id="tema-([^"]+)"><a class="mechanism-tile__content" id="([^"]+)" href="([^"]+)">([\s\S]*?)<\/a><\/article>/g)];
     assert.equal(tiles.length, (area.match(/<article\b/g) ?? []).length, "The whole tile must be one link");
-    assert.ok(area.includes(`<span>${tiles.length}</span>`), areaId);
+    assert.match(area, new RegExp(`<span>${tiles.length} člán(?:ek|ky|ků)</span>`), areaId);
     const expected = Object.entries(areasWithTopics[areaId]);
     const groupIds = [...area.matchAll(/<p class="mechanism-tile__category" id="([^"]+)">/g)].map(([, id]) => id);
     assert.deepEqual(groupIds, expected.map(([groupId]) => groupId));
-    const ids = tiles.map(([, id, fragmentHref, articleHref, body]) => {
-      const href = fragmentHref ?? articleHref;
+    const ids = tiles.map(([, id, linkId, href, body]) => {
       const topic = topicsById.get(id);
       assert.ok(topic, id);
-      assert.equal(href, topic.articleHref ?? `#${id}`);
+      assert.equal(linkId, id);
+      assert.equal(href, topic.articleHref);
       const [groupId] = expected.find(([, topicIds]) => topicIds.includes(id)) ?? [];
       const group = consequenceAreas.flatMap(area => area.groups).find(group => group.id === groupId);
       assert.ok(group, id);
@@ -2972,22 +3038,14 @@ test("links each projection topic and consequence to observations, a mechanism a
     tileTargets.push(...ids);
   }
 
-  const details = [...consequences.matchAll(/<article\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)]
-    .filter(([, id]) => !id.startsWith("tema-"));
   assert.equal(new Set(tileTargets).size, tileTargets.length);
-  assert.deepEqual(details.map(([, id]) => id), tileTargets);
-  const studyIds = [...fullArticles];
-  for (const [, id, detail] of details) {
-    assert.ok(detail.includes(`href="#tema-${id}"`), "Missing return link for " + id);
-    assert.match(detail, /<h2\b[^>]*>[^<?]+<\/h2><p>[^<]/, id);
-  }
+  // Rozcestník nemá skryté karty témat: každé téma je jen dlaždice vedoucí na článek.
+  assert.equal((consequences.match(/<article\b/g) ?? []).length, tileTargets.length);
+  assert.doesNotMatch(consequences, /Zpět na přehled témat|Přečíst celý článek/);
   const targets = new Map();
-  const needsSource = new Set([...topics.map(([id]) => id), ...studyIds]);
-  for (const [id, html] of [...topics, ...details.map(([, id, detail]) => [id, detail])]) {
+  for (const [id, html] of topics) {
     const hrefs = [...html.matchAll(/href="(\/[^"]+)"/g)].map((match) => match[1]);
-    const sections = ["/pozorovani/", "/mechanismy/"];
-    if (needsSource.has(id)) sections.push("/zdroje");
-    for (const section of sections) {
+    for (const section of ["/pozorovani/", "/mechanismy/", "/zdroje"]) {
       assert.ok(hrefs.some((href) => href.startsWith(section)), `Missing ${section} link in ${id}`);
     }
     for (const href of hrefs) {
@@ -3015,16 +3073,13 @@ test("publishes the heat and emergency visits article with checkable daily data 
   assert.match(html, /<h1>Vedra a návštěvy pohotovostí<\/h1>/);
   assert.match(html, /<time dateTime="2026-12-30">30\. prosince 2026<\/time>/i);
   assert.ok(html.includes('href="/dusledky/#tema-vedra-a-zdravi"'));
-  const legacyDetail = directory.match(/<article\b[^>]*\bid="vedra-a-zdravi"[^>]*>([\s\S]*?)<\/article>/)?.[1];
-  assert.ok(legacyDetail?.includes('href="' + path + '"'));
-  assert.ok(legacyDetail.includes('href="/zdroje/#DOC_ZZSMSK_Rekord_Cerven_2026"'));
-  assert.ok(legacyDetail.includes('href="/zdroje/#DATA_CHMU_Denni_Maxima"'));
+  assert.ok(directory.includes('href="' + path + '"'), "The directory must link to the article");
   assert.ok(html.includes("Fakultní nemocnice Ostrava") && html.includes("Fakultní nemocnice Brno"));
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
 
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   // Společný obsah článku stojí nad článkem a pevné mezery v nadpisech klade podle vlastního pravidla.
   const sections = [...contents.matchAll(/<a href="#([^"]+)">([^<]+)<\/a>/g)].map(([, id, title]) => [id, title.replace(/\s/g, " ")]);
@@ -3151,7 +3206,7 @@ test("publishes the Czech heat mortality article with results that follow from t
   assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)">/g)].map(match => match[1]),
     ["srpen-v-cesku", "dve-vlny", "telo-v-horku", "ohrozene-skupiny", "evropska-leta", "svet", "velikost", "ochrana", "vyvoj",
       "prehledove-studie", "podil-oteplovani", "vyhled", "nejistoty", "shrnuti"]);
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
@@ -3242,7 +3297,7 @@ test("publishes the spruce drought article with felling records that readers can
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
@@ -3280,7 +3335,7 @@ test("publishes the winter snow and summer streamflow article with flows that re
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body && !html.includes("citation--missing"));
   assert.doesNotMatch(body.replace(/&[a-z#0-9]+;/gi, ""), /;/, "Czech article text must not contain semicolons");
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
@@ -3329,7 +3384,7 @@ test("publishes the drought and wells article with levels that readers can recom
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body && !html.includes("citation--missing"));
   assert.doesNotMatch(body.replace(/&[a-z#0-9]+;/gi, ""), /;/, "Czech article text must not contain semicolons");
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
@@ -3371,7 +3426,7 @@ test("publishes the heating and cooling article with a gas estimate that readers
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
@@ -3408,7 +3463,7 @@ test("publishes the high tide flooding article with day counts that readers can 
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
@@ -3447,7 +3502,7 @@ test("publishes the spring timing article with results that follow from the publ
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
@@ -3493,7 +3548,7 @@ test("publishes the permafrost buildings article with shares that follow from th
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
@@ -3544,7 +3599,7 @@ test("publishes the sea ice animals article with results that follow from the pu
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
@@ -3597,7 +3652,7 @@ test("publishes the low water article with counts that follow from the published
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
@@ -3637,7 +3692,7 @@ test("publishes the shell acidification article with larval shares that follow f
   assert.ok(projection.includes('href="' + path + '"'));
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
@@ -3675,13 +3730,12 @@ test("publishes the harvest article from the existing frost tile with results th
   assert.match(html, /<h1>Jarní mráz a úroda<\/h1>/);
   assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
   assert.ok(html.includes('href="/dusledky/#tema-jarni-mraz-v-sadech"'));
-  const legacy = directory.match(/<article\b[^>]*\bid="jarni-mraz-v-sadech"[^>]*>([\s\S]*?)<\/article>/)?.[1];
-  assert.ok(legacy?.includes('href="' + path + '"'));
+  assert.ok(directory.includes('href="' + path + '"'), "The directory must link to the article");
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
 
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body && !html.includes("citation--missing"));
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
@@ -3796,7 +3850,7 @@ test("publishes the flood consequences article with Krnov as one of its sections
     "vyse-skod", "dvojice-povodni", "nize-boris", "zapadni-evropa-2021", "podil-na-ztratach"]) {
     assert.ok(body.includes('id="' + id + '"'), id);
   }
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   const headings = [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]), headings);
@@ -3893,14 +3947,13 @@ test("publishes the wheat heat and drought article with results that follow from
   assert.match(html, /<h1>Horko, sucho a výnos pšenice<\/h1>/);
   assert.match(html, /<time dateTime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/i);
   assert.ok(html.includes('href="/dusledky/#tema-horko-sucho-a-vynos-psenice"'));
-  const legacy = directory.match(/<article\b[^>]*\bid="horko-sucho-a-vynos-psenice"[^>]*>([\s\S]*?)<\/article>/)?.[1];
-  assert.ok(legacy?.includes('href="' + path + '"'));
+  assert.ok(directory.includes('href="' + path + '"'), "The directory must link to the article");
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
 
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body && !html.includes("citation--missing"));
   assert.doesNotMatch(body.replace(/&[a-z#0-9]+;/gi, ""), /;/, "Czech article text must not contain semicolons");
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.ok(contents);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]),
     [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]));
@@ -3998,7 +4051,7 @@ test("publishes the coral bleaching article with graphs that match their publish
 
   // Standard CONSEQUENCES.md: obsah, povinné části, rozsah a rozbor nejistot.
   const headings = [...body.matchAll(/<h[23] id="([^"]+)">/g)].map(match => match[1]);
-  const contents = html.match(/<nav aria-label="Části článku">([\s\S]*?)<\/nav>/)?.[1];
+  const contents = articleContents(html);
   assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]), headings);
   for (const id of ["doba-obnovy", "ochrana-koralu", "vyvoj-ve-svete", "prehledove-studie", "podil-oteplovani", "vyhled", "nejistoty"]) {
     assert.ok(headings.includes(id), id);
@@ -4479,7 +4532,7 @@ test("publishes a sourced ocean heat content article instead of the generic plac
     assert.ok(start >= 0, "Missing ocean source " + id);
     const card = renderedSources.slice(start, renderedSources.indexOf("</article>", start));
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (plný text|veřejn)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
   }
   assert.match(sourceCatalogueText, /repository\.library\.noaa\.gov\/view\/noaa\/73259\/noaa_73259_DS1\.pdf/);
   assert.match(sourceCatalogueText, /drum\.lib\.umd\.edu\/bitstreams\/e5f2ef03/);
@@ -4753,12 +4806,12 @@ test("renders open texts and data without Drive archives for every ocean acidifi
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive archive: ${id}`);
     const publicAccess = id === "DOI_10_12157_iocas_20230720_001"
       ? /Otevřít katalog dat pH \(stažení po přihlášení\)/
-      : /Otevřít (?:veřejný zdroj|plný text|veřejná data)/;
+      : /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/;
     assert.match(card, publicAccess, `Missing public access link: ${id}`);
     if (id.includes("9661bd2a")) assert.match(card, /ncei\.noaa\.gov\/access\/ocean-carbon-acidification-data-system\/oceans\/Handbook_2007\.html/, "The handbook DOI has no repository record, link the NCEI page");
     else if (id.startsWith("DOI_") || id.includes("e42bd642")) {
-      assert.match(card, /Otevřít DOI/, `Missing DOI: ${id}`);
-      assert.match(card, id === "DOI_10_12157_iocas_20230720_001" ? /Otevřít katalog dat pH/ : /Otevřít (?:plný text|veřejná data)/, `Missing separate full-text, data or labelled catalogue link: ${id}`);
+      assert.match(card, /doi\.org\//, `Missing DOI: ${id}`);
+      assert.match(card, id === "DOI_10_12157_iocas_20230720_001" ? /Otevřít katalog dat pH/ : /Číst plný text|Otevřít data/, `Missing separate full-text, data or labelled catalogue link: ${id}`);
     }
   }
   assert.ok(ids.has("DOI_10_26008_1912_bco_dmo_3782_10"), "BATS must cite the checked data version");
@@ -4812,10 +4865,10 @@ test("renders public texts and versioned data for every Arctic sea ice source", 
     const card = cards.get(id);
     assert.ok(card, `Missing rendered source card: ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/, `Public source has a Drive archive: ${id}`);
-    assert.match(card, /Otevřít (?:veřejný zdroj|plný text|veřejná data)/, `Missing public access: ${id}`);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/, `Missing public access: ${id}`);
     if (id.startsWith("DOI_")) {
-      assert.match(card, /Otevřít DOI/, `Missing DOI: ${id}`);
-      assert.match(card, /Otevřít (?:plný text|veřejná data)/, `Missing separate text or data: ${id}`);
+      assert.match(card, /doi\.org\//, `Missing DOI: ${id}`);
+      assert.match(card, /Číst plný text|Otevřít data/, `Missing separate text or data: ${id}`);
     }
   }
   assert.ok(ids.has("DOI_10_5067_mpyg15waa4wx"), "NASA Team must link to downloadable version 2");
@@ -4872,11 +4925,11 @@ test("renders public mountain-glacier sources with separate DOI and full-text li
     assert.doesNotMatch(card, /drive\.google\.com/, `Public source has a Drive archive: ${id}`);
     const publicAccess = id === "DOI_10_6096_13"
       ? /Stáhnout regionální tabulky \(TAR, 14,8 MB\)/
-      : /Otevřít (?:veřejný zdroj|plný text|veřejná data)/;
+      : /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/;
     assert.match(card, publicAccess, `Missing public access: ${id}`);
     if (id.startsWith("DOI_") || id === "WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79" || id === "WEB_glims_org_GLIMS_Glacier_Database_2d3c95bb") {
-      assert.match(card, /Otevřít DOI/, `Missing DOI: ${id}`);
-      assert.match(card, id === "DOI_10_6096_13" ? /Stáhnout regionální tabulky/ : /Otevřít (?:plný text|veřejná data)/, `Missing separate full text or data: ${id}`);
+      assert.match(card, /doi\.org\//, `Missing DOI: ${id}`);
+      assert.match(card, id === "DOI_10_6096_13" ? /Stáhnout regionální tabulky/ : /Číst plný text|Otevřít data/, `Missing separate full text or data: ${id}`);
     }
   }
   assert.match(cards.get("DOI_10_1038_s43017_026_00777_z"), /openaccess\.wgtn\.ac\.nz\/ndownloader\/files\/67784403/);
@@ -4942,11 +4995,11 @@ test("renders open ice-sheet papers and distinguishes revised estimates and data
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive archive: ${id}`);
     const publicAccess = id === "DOI_10_5281_zenodo_14217193"
       ? /Stáhnout výpočetní kód \(ZIP, 516 kB\)/
-      : /Otevřít (?:veřejný zdroj|plný text|veřejná data)/;
+      : /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/;
     assert.match(card, publicAccess, `Missing public access: ${id}`);
     if (id.startsWith("DOI_")) {
-      assert.match(card, /Otevřít DOI/, `Missing DOI: ${id}`);
-      assert.match(card, id === "DOI_10_5281_zenodo_14217193" ? /Stáhnout výpočetní kód/ : /Otevřít (?:plný text|veřejná data)/, `Missing separate text, data or code: ${id}`);
+      assert.match(card, /doi\.org\//, `Missing DOI: ${id}`);
+      assert.match(card, id === "DOI_10_5281_zenodo_14217193" ? /Stáhnout výpočetní kód/ : /Číst plný text|Otevřít data/, `Missing separate text, data or code: ${id}`);
     }
   }
   assert.match(cards.get("DOI_10_1038_274539a0"), /19810013163\.pdf#page=18/);
@@ -5020,10 +5073,10 @@ test("renders open snow and permafrost sources with qualified trends and data co
     const card = cards.get(id);
     assert.ok(card, `Missing rendered snow/permafrost source: ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive archive: ${id}`);
-    assert.match(card, /Otevřít (?:veřejný zdroj|plný text|veřejná data)/, `Missing public access: ${id}`);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/, `Missing public access: ${id}`);
     if (id.startsWith("DOI_")) {
-      assert.match(card, /Otevřít DOI/, `Missing DOI: ${id}`);
-      assert.match(card, /Otevřít (?:plný text|veřejná data)/, `Missing separate text or data: ${id}`);
+      assert.match(card, /doi\.org\//, `Missing DOI: ${id}`);
+      assert.match(card, /Číst plný text|Otevřít data/, `Missing separate text or data: ${id}`);
     }
   }
   assert.match(cards.get("DOI_10_1080_1088937x_2021_1988001"), /par\.nsf\.gov\/servlets\/purl\/10326621/);
@@ -5100,7 +5153,7 @@ test("renders public phenology sources and preserves the meaning of dates and sa
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive archive: ${id}`);
     assert.match(card, /href="https:\/\/(?!doi\.org\/|drive\.google\.com\/)[^"]+"/, `Missing public access: ${id}`);
     if (id.startsWith("DOI_")) {
-      assert.match(card, /Otevřít DOI/, `Missing DOI: ${id}`);
+      assert.match(card, /doi\.org\//, `Missing DOI: ${id}`);
     }
   }
   assert.match(cards.get("DOI_10_1007_s00484_021_02185_y"), /Susanne S\. Renner a Frank-M\. Chmielewski/);
@@ -5169,7 +5222,7 @@ test("gives every heat-wave source public access and preserves corrected measure
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive archive: ${id}`);
     assert.match(card, /href="https:\/\/(?!doi\.org\/|drive\.google\.com\/)[^"]+"/, `Missing public access: ${id}`);
     if (id.startsWith("DOI_")) {
-      assert.match(card, /Otevřít DOI/, `Missing DOI: ${id}`);
+      assert.match(card, /doi\.org\//, `Missing DOI: ${id}`);
     }
   }
   assert.ok(!cards.has("DOI_10_1002_joc_7505"));
@@ -5185,7 +5238,7 @@ test("gives every heat-wave source public access and preserves corrected measure
   assert.equal((articleHtml.match(/class="article-figure__scroll"/g) ?? []).length, 2);
 });
 
-test("keeps catalogue headers compact and gives history a dated header without a lead", async () => {
+test("keeps catalogue headers compact and gives history a dated header with one shared sentence", async () => {
   const [evidenceIndex, evidenceFallback, history, sources] = await Promise.all([
     readFile(new URL("app/pozorovani/page.tsx", root), "utf8"),
     readFile(new URL("app/pozorovani/[slug]/page.tsx", root), "utf8"),
@@ -5197,15 +5250,17 @@ test("keeps catalogue headers compact and gives history a dated header without a
   assert.doesNotMatch(evidenceFallback, /topic\.status|<PageLead[^>]*>[\s\S]*topic\.summary/);
   assert.doesNotMatch(history, /Tato osa začíná knihovnou/);
   assert.match(history, /meta="[1-9]\d?\. [^"]+ 20\d{2}"/);
-  for (const page of [evidenceIndex, evidenceFallback, history, sources]) {
-    assert.match(page, /<PageLead[^>]*\/>/);
-  }
-  // Rozcestníky mají v hlavičce jen štítek a nadpis, bez odstavce a kotvových odkazů.
-  const hubs = await Promise.all(["metody/page.tsx", "mechanismy/page.tsx", "projekce/ProjectionDirectory.tsx", "dusledky/page.tsx"]
+  assert.match(evidenceFallback, /<PageLead[^>]*\/>/);
+  // Historie a Zdroje mají pod nadpisem jednu větu ze společného seznamu sekcí.
+  assert.match(history, /<PageLead eyebrow=\{section\.name\} title=\{section\.question\} meta="[^"]+">\s*<p className="page-lead__description">\{section\.description\}<\/p>\s*<\/PageLead>/);
+  // Stránka Zdroje má pod nadpisem jednu větu ze seznamu sekcí a počet zdrojů (tests/zdroje.test.mjs).
+  assert.match(sources, /<PageLead eyebrow=\{name\} title=\{question\}>\s*<p className="page-lead__description">\{description\}/);
+  // Rozcestníky berou štítek, otázku a jednu větu ze společného seznamu sekcí.
+  const hubs = await Promise.all(["pozorovani/page.tsx", "metody/page.tsx", "mechanismy/page.tsx", "projekce/ProjectionDirectory.tsx", "dusledky/page.tsx"]
     .map(file => readFile(new URL("app/" + file, root), "utf8")));
   for (const page of hubs) {
-    assert.match(page, /<PageLead[^>]*\/>/);
-    assert.doesNotMatch(page, /<\/PageLead>/);
+    assert.match(page, /<DirectoryLead section="[a-z]+"[^>]*\/>/);
+    assert.doesNotMatch(page, /<PageLead/);
   }
 });
 
@@ -5366,7 +5421,7 @@ test("publishes hygrometry with a reproducible hour, source cards and observatio
     const card = catalogue.match(new RegExp(`<article[^>]*id="${id}"[\\s\\S]*?<\\/article>`))?.[0];
     assert.ok(card, `Missing source card: ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive button: ${id}`);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/, `Missing open access: ${id}`);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/, `Missing open access: ${id}`);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -5428,7 +5483,7 @@ test("publishes radiosounding with its original profile, open sources and connec
     const card = catalogue.match(new RegExp(`<article[^>]*id="${id}"[\\s\\S]*?<\\/article>`))?.[0];
     assert.ok(card, `Missing source card: ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive button: ${id}`);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/, `Missing open access: ${id}`);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/, `Missing open access: ${id}`);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -5493,7 +5548,7 @@ test("publishes pressure and hydrostatic height with traceable calibration data 
     assert.ok(card, `Missing pressure source card: ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive button: ${id}`);
     assert.doesNotMatch(card, /vyžaduje přihlášení/, `Source must stay public: ${id}`);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/, `Missing open access: ${id}`);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/, `Missing open access: ${id}`);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -5563,7 +5618,7 @@ test("publishes conductometry with a reproducible signal conversion and open sou
     assert.ok(card, `Missing conductometry source: ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive button: ${id}`);
     assert.doesNotMatch(card, /vyžaduje přihlášení/, `Source must stay public: ${id}`);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/, `Missing open access: ${id}`);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/, `Missing open access: ${id}`);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -5629,7 +5684,7 @@ test("publishes rain gauges and disdrometers with open sources, data and an obse
     const card = catalogue.match(new RegExp(`<article[^>]*id="${id}"[\\s\\S]*?<\\/article>`))?.[0];
     assert.ok(card, `Missing rain method source: ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive button: ${id}`);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/, `Missing open access: ${id}`);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/, `Missing open access: ${id}`);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -5700,7 +5755,7 @@ test("publishes coastal tide gauges with an actual datum conversion and open sou
     const card = catalogue.match(new RegExp(`<article[^>]*id="${id}"[\\s\\S]*?<\\/article>`))?.[0];
     assert.ok(card, `Missing tide gauge source: ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive button: ${id}`);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/, `Missing open access: ${id}`);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/, `Missing open access: ${id}`);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -5774,7 +5829,7 @@ test("publishes snow measurement with a reproducible layer profile and open sour
     const card = catalogue.match(new RegExp(`<article[^>]*id="${id}"[\\s\\S]*?<\\/article>`))?.[0];
     assert.ok(card, `Missing snow source: ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive button: ${id}`);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/, `Missing open access: ${id}`);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/, `Missing open access: ${id}`);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -5828,7 +5883,7 @@ test("publishes glacier field balance with traceable point and area calculations
     const card = catalogue.match(new RegExp(`<article[^>]*id="${id}"[\\s\\S]*?<\\/article>`))?.[0];
     assert.ok(card, `Missing glacier source: ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive button: ${id}`);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/, `Missing open access: ${id}`);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/, `Missing open access: ${id}`);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -5888,7 +5943,7 @@ test("publishes thaw depth with grid sampling, surface reference and open eviden
     const card = catalogue.match(new RegExp(`<article[^>]*id="${id}"[\\s\\S]*?<\\/article>`))?.[0];
     assert.ok(card, `Missing thaw depth source: ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/, `Open source has a Drive button: ${id}`);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/, `Missing open access: ${id}`);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/, `Missing open access: ${id}`);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -6018,8 +6073,8 @@ test("publishes the complete chromatography method with accessible sources and r
     const card = catalogue.match(new RegExp(`<article[^>]*id="${id}"[\\s\\S]*?<\\/article>`))?.[0];
     assert.ok(card, `Missing chromatography source ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)|Stáhnout použitý sešit Law Dome \(XLSX\)/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje|Stáhnout použitý sešit Law Dome \(XLSX\)/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -6088,8 +6143,8 @@ test("publishes absorption spectroscopy with a boxed conclusion and complete sou
     const card = catalogue.match(new RegExp(`<article[^>]*id="${id}"[\\s\\S]*?<\\/article>`))?.[0];
     assert.ok(card, `Missing spectroscopy source ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
-    if (id.startsWith("DOI_") || id === "1862_Tyndall") assert.match(card, /Otevřít DOI/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
+    if (id.startsWith("DOI_") || id === "1862_Tyndall") assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -6194,8 +6249,8 @@ test("publishes isotope mass spectrometry with an honest example and open source
     const card = catalogue.match(new RegExp(`<article[^>]*id="${id}"[\\s\\S]*?<\\/article>`))?.[0];
     assert.ok(card, `Missing isotope source ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -6259,13 +6314,13 @@ test("publishes solution spectrophotometry with the correct data level and conne
     const card = catalogue.match(new RegExp(`<article[^>]*id="${id}"[\\s\\S]*?<\\/article>`))?.[0];
     assert.ok(card, `Missing spectrophotometry source ${id}`);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     if (id === "DOI_10_26008_1912_bco_dmo_905235_1") {
       assert.match(card, /DOI 10\.26008\/1912\/bco-dmo\.905235\.1/);
       assert.match(card, /Otevřít veřejný zdroj a dokumentaci/);
       assert.match(card, /Stáhnout úplný datový soubor/);
     } else if (id.startsWith("DOI_")) {
-      assert.match(card, /Otevřít DOI/);
+      assert.match(card, /doi\.org\//);
     }
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
@@ -6338,8 +6393,8 @@ test("publishes potentiometry with connected sources and distinct actual and ill
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing potentiometry source " + id);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -6401,8 +6456,8 @@ test("publishes titration with open sources, full data and a clearly scoped calc
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing titration source " + id);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -6471,8 +6526,8 @@ test("publishes coulometry with a complete charge-to-carbon explanation and open
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing coulometry source " + id);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const href = match[1];
@@ -6543,7 +6598,7 @@ test("ice-core method publishes reproducible dated measurements and reciprocal C
       assert.ok(card.includes(`href="${metadata.source_url}"`));
       assert.ok(card.includes("Stáhnout použitý sešit Law Dome (XLSX)"));
     } else {
-      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+      assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     }
     assert.doesNotMatch(card, /drive\.google\.com/);
   }
@@ -6589,7 +6644,7 @@ test("sediment-core method publishes dated source data and links to the ice arch
       assert.ok(card.includes('href="https://doi.pangaea.de/10.1594/PANGAEA.917503?format=zip"'));
       assert.ok(card.includes("Stáhnout data CENOGRID (ZIP)"));
     } else {
-      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+      assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     }
     assert.doesNotMatch(card, /drive\.google\.com/);
   }
@@ -6627,10 +6682,10 @@ test("dendrochronology publishes the full method, open evidence and unchanged me
   for (const id of ids) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing dendrochronology source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     if (id === "1917_Douglass_Tree_Records") assert.match(card, /sim_american-forests_1917-12_23_288\/page\/732\//);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(match[1]) ? match[1] : match[1].replace(/\/$/, "") + "/index.html";
@@ -6671,10 +6726,10 @@ test("coral sclerochronology publishes a sourced method and a reproducible negat
   for (const id of ids) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing coral source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     if (id === "DOI_10_7289_V5T72FNM") assert.ok(card.includes('href="https://klimatologie.eu/data/methods/coral-sclerochronology/ersst-fiji-original.txt"'));
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(match[1]) ? match[1] : match[1].replace(/\/$/, "") + "/index.html";
@@ -6732,12 +6787,12 @@ test("speleothems connect measured isotope values to a dated, reproducible 21-sa
   for (const id of ids) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing speleothem source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     if (id === "DOI_10_3133_ofr01257") {
       assert.ok(card.includes('href="https://pubs.usgs.gov/of/2001/of01-257/pdf/ofr01-257.pdf"'));
     }
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(match[1]) ? match[1] : match[1].replace(/\/$/, "") + "/index.html";
@@ -6795,12 +6850,12 @@ test("pollen analysis publishes the complete method with linked open sources and
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing pollen source " + id);
     if (id === "DOI_10_1594_PANGAEA_915749") {
-      assert.match(card, /href="https:\/\/doi\.pangaea\.de\/10\.1594\/PANGAEA\.915749\?format=textfile"[^>]*>Stáhnout původní data PG1351 \(TSV\)/);
+      assert.match(card, /href="https:\/\/doi\.pangaea\.de\/10\.1594\/PANGAEA\.915749\?format=textfile"[^>]*title="Stáhnout původní data PG1351 \(TSV\)/);
     } else {
-      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+      assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     }
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(match[1]) ? match[1] : match[1].replace(/\/$/, "") + "/index.html";
@@ -6865,12 +6920,12 @@ test("isotope paleothermometry publishes its complete calibrated pathway with op
   for (const id of new Set([...source.matchAll(/<SourceLink id="([^"]+)"/g)].map(m => m[1]))) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing isotope source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     if (id === "DOI_10_25921_0n13_nf40") {
       assert.match(card, /href="https:\/\/www\.ncei\.noaa\.gov\/pub\/data\/paleo\/paleocean\/by_contributor\/bemis1998\/lab_forams\.txt"/);
     }
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(match[1]) ? match[1] : match[1].replace(/\/$/, "") + "/index.html";
@@ -6937,9 +6992,9 @@ test("chemical paleothermometers publish a complete explanation, linked sources 
   for (const id of new Set([...source.matchAll(/<SourceLink id="([^"]+)"/g)].map(m => m[1]))) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(match[1]) ? match[1] : match[1].replace(/\/$/, "") + "/index.html";
@@ -7005,10 +7060,10 @@ test("radiometric dating connects a complete article, calibration data and open 
   for (const id of new Set([...source.matchAll(/<SourceLink id="([^"]+)"/g)].map(m => m[1]))) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing dating source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     if (id === "DOI_10_1191_0959683606hl964rp") assert.match(card, /joerin06hol\.pdf#page=4"/);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(match[1]) ? match[1] : match[1].replace(/\/$/, "") + "/index.html";
@@ -7085,12 +7140,12 @@ test("borehole reconstruction publishes a complete article linked to permafrost 
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing borehole source " + id);
     if (id === "DOI_10_6084_m9_figshare_13516487_v4") {
-      assert.match(card, /href="https:\/\/ndownloader\.figshare\.com\/files\/31073704"[^>]*>Stáhnout profily vrtů Xibalbá \(ZIP\)/);
+      assert.match(card, /href="https:\/\/ndownloader\.figshare\.com\/files\/31073704"[^>]*title="Stáhnout profily vrtů Xibalbá \(ZIP\)/);
     } else {
-      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+      assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     }
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(match[1]) ? match[1] : match[1].replace(/\/$/, "") + "/index.html";
@@ -7167,10 +7222,10 @@ test("quality control and homogenization connects a complete method to global te
       assert.ok(card.includes('href="https://klimatologie.eu/data/methods/homogenization/EZM00011518.qcu-original.dat"'));
       assert.ok(card.includes('href="https://klimatologie.eu/data/methods/homogenization/EZM00011518.qcf-original.dat"'));
     } else {
-      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+      assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     }
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(match[1]) ? match[1] : match[1].replace(/\/$/, "") + "/index.html";
@@ -7263,12 +7318,12 @@ test("spatial processing publishes a complete method with reciprocal GMST links 
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing spatial processing source " + id);
     if (id === "DATA_CRUTEM_5_2_0_0_Grids") {
-      assert.match(card, /href="https:\/\/www\.metoffice\.gov\.uk\/hadobs\/crutem5\/data\/CRUTEM\.5\.2\.0\.0\/grids\/CRUTEM\.5\.2\.0\.0\.anomalies\.nc"[^>]*>Stáhnout původní mřížku CRUTEM5 \(NetCDF\)/);
+      assert.match(card, /href="https:\/\/www\.metoffice\.gov\.uk\/hadobs\/crutem5\/data\/CRUTEM\.5\.2\.0\.0\/grids\/CRUTEM\.5\.2\.0\.0\.anomalies\.nc"[^>]*title="Stáhnout původní mřížku CRUTEM5 \(NetCDF\)/);
     } else {
-      assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+      assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     }
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(match[1]) ? match[1] : match[1].replace(/\/$/, "") + "/index.html";
@@ -7346,9 +7401,9 @@ test("time changes and extremes publish the full method, reproducible example an
   for (const id of ids) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing time-extremes source " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(match[1]) ? match[1] : match[1].replace(/\/$/, "") + "/index.html";
@@ -7450,9 +7505,9 @@ test("uncertainty method explains propagation, links observations and publishes 
   for (const id of ids) {
     const card = catalogue.match(new RegExp('<article[^>]*id="' + id + '"[\\s\\S]*?<\\/article>'))?.[0];
     assert.ok(card, "Missing uncertainty reference " + id);
-    assert.match(card, /Otevřít (veřejný zdroj|plný text|veřejná data)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(match[1]) ? match[1] : match[1].replace(/\/$/, "") + "/index.html";
@@ -7549,7 +7604,7 @@ test("reanalysis explains assimilation and links open references and observation
     assert.ok(card, "Missing reanalysis reference " + id);
     assert.match(card, /href="https:\/\/(?!doi\.org\/|drive\.google\.com\/)[^"]+"/);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id.startsWith("DOI_")) assert.match(card, /Otevřít DOI/);
+    if (id.startsWith("DOI_")) assert.match(card, /doi\.org\//);
   }
   for (const match of body.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
     const file = /\.[a-z0-9]+$/i.test(match[1]) ? match[1] : match[1].replace(/\/$/, "") + "/index.html";
@@ -7684,7 +7739,7 @@ test("publishes the greenhouse mechanism with two linked stories and open eviden
     const card = sourcePage.match(new RegExp(`<article[^>]+id="${id}"[\\s\\S]*?</article>`))?.[0];
     assert.ok(card, "Missing source card " + id);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (plný text|veřejn)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
   }
   for (const relatedPath of ["/pozorovani/atmosfericka-koncentrace-co2", "/metody/absorpcni-spektroskopie", "/metody/mereni-radiacnich-toku", "/mechanismy/energeticka-bilance-zeme"]) {
     const related = await readFile(new URL(`dist/client${relatedPath}/index.html`, root), "utf8");
@@ -7776,7 +7831,7 @@ test("publishes the full energy-balance mechanism with evidence, sources and ret
   for (const id of ["DOI_10_1029_2008GL034864", "DOI_10_1038_nature12534", "DOI_10_1073_pnas_1305332110", "DOI_10_1029_2008JD010114"]) {
     const card = sourcePage.match(new RegExp(String.raw`<article[^>]+id="${id}"[\s\S]*?</article>`));
     assert.ok(card, "Publish a source card for " + id);
-    assert.match(card[0], /Otevřít plný text/);
+    assert.match(card[0], /Číst plný text/);
     assert.doesNotMatch(card[0], /drive\.google\.com/);
   }
   for (const id of ["1827_Fourier_Temperatures", "1896_Arrhenius", "DOI_10_1086_140874", "1967_Manabe_Wetherald", "DOI_10_1175_2007JCLI2110_1", "DOI_10_1029_2021GL093047", "DOI_10_5194_essd_15_1675_2023", "DOI_10_1038_s41467_021_24544_4", "HERSCHEL_1801_SOLAR_VARIATION", "DOI_10_1029_2010GL045777", "DOI_10_1175_BJERKNES_1969", "DOI_10_1126_science_1112418", "DOI_10_1038_nature14240", "DOI_10_1017_9781009157896_005", "1862_Tyndall"]) {
@@ -8027,7 +8082,7 @@ test("ozone cooling links observed seasons, model interventions and accessible e
     const card = catalogue.match(new RegExp('<article[^>]+id="' + id + '"[\\s\\S]*?</article>'))?.[0];
     assert.ok(card, "Missing source card " + id);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    if (id !== "MEDIA_OZONE_STRATOSPHERE_2026") assert.match(card, /Otevřít (plný text|veřejn)/);
+    if (id !== "MEDIA_OZONE_STRATOSPHERE_2026") assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
   }
   for (const target of ["/pozorovani/stratosfericke-ochlazovani", "/metody/radiosondaz", "/metody/absorpcni-spektroskopie"]) {
     const related = await readFile(new URL("dist/client" + target + "/index.html", root), "utf8");
@@ -8102,7 +8157,7 @@ test("publishes the CO2 origin mechanism with three illustrated stories and trac
     const card = sources.match(new RegExp('<article[^>]+id="' + id + '"[\\s\\S]*?</article>'))?.[0];
     assert.ok(card, "Missing card " + id);
     assert.doesNotMatch(card, /drive\.google\.com/);
-    assert.match(card, /Otevřít (plný text|veřejn)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
   }
   for (const target of ["/pozorovani/atmosfericka-koncentrace-co2", "/pozorovani/acidifikace-oceanu", "/metody/hmotnostni-a-izotopova-spektrometrie"]) {
     const related = await readFile(new URL("dist/client" + target + "/index.html", root), "utf8");
@@ -8144,7 +8199,7 @@ test("publishes cloud feedback with concurrent processes, testable predictions a
     assert.ok(bibliography.includes('href="/zdroje/#' + id + '"'), "Missing bibliography entry " + id);
     const card = catalogue.match(new RegExp('<article[^>]+id="' + id + '"[\\s\\S]*?</article>'))?.[0];
     assert.ok(card, "Missing source " + id);
-    assert.match(card, /Otevřít (plný text|veřejn[áý]|podklady)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek|podklady)|Stránka zdroje/);
     assert.doesNotMatch(card, /drive\.google\.com/);
   }
   for (const name of ["iris.png", "vyska.png", "nizka.png", "prompts.json", "podklady.txt"]) {
@@ -8214,7 +8269,7 @@ test("precipitation mechanisms connect distinct scales, six tests, open sources 
     assert.ok(bibliography.includes('href="/zdroje/#' + id + '"'), "Missing bibliography entry " + id);
     const card = catalogue.match(new RegExp('<article[^>]+id="' + id + '"[\\s\\S]*?</article>'))?.[0];
     assert.ok(card, "Missing source " + id);
-    assert.match(card, /Otevřít (plný text|veřejn[áý]|podklady)/);
+    assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek|podklady)|Stránka zdroje/);
     assert.doesNotMatch(card, /drive\.google\.com/);
   }
   for (const name of ["vodni-para.png", "energie.png", "proudeni.png", "prompts.json", "podklady.txt"]) {
@@ -8235,7 +8290,10 @@ test("precipitation mechanisms connect distinct scales, six tests, open sources 
     assert.ok(linked.includes('<p class="page-lead__meta">' + updated + '</p>'), "Unexpected date for " + route);
   }
   for (const [,href] of body.matchAll(/href="(\/[^"]+)"/g)) {
-    if (href.startsWith("/media/")) continue;
+    if (/^\/media(?:-web)?\//.test(href)) {
+      await access(new URL("dist/client" + href.split("#")[0], root));
+      continue;
+    }
     const [path, anchor] = href.split("#");
     const target = await readFile(new URL("dist/client" + path.replace(/\/$/, "") + "/index.html", root), "utf8");
     if (anchor) assert.ok(target.includes('id="' + anchor + '"'), "Broken anchor " + href);
@@ -8271,10 +8329,10 @@ test("ENSO connects six causal tests, open sources, observed data and reciprocal
     if (abstractOnly.has(id)) {
       assert.match(card, /Číst shrnutí u NOAA PMEL/);
       assert.match(card, /Volně čitelný plný text jsme neověřili/);
-      assert.doesNotMatch(card, /Otevřít plný text/);
+      assert.doesNotMatch(card, /Číst plný text|Otevřít plný text/);
       assert.match(bibliography, /článek přebírá jen údaje z veřejného shrnutí/);
     } else {
-      assert.match(card, /Otevřít (plný text|veřejn[áý])/);
+      assert.match(card, /Číst plný text|Otevřít (data|zdroj|obrázek)|Stránka zdroje/);
     }
     assert.doesNotMatch(card, /drive\.google\.com/);
     if (id.startsWith("DOI_")) assert.match(card, /doi\.org/);
@@ -8300,7 +8358,10 @@ test("ENSO connects six causal tests, open sources, observed data and reciprocal
   assert.match(csv, /1997-12,NDJ,2\.4/);
   assert.match(csv, /1998-12,NDJ,-1\.5/);
   for (const [,href] of body.matchAll(/href="(\/[^"]+)"/g)) {
-    if (href.startsWith("/media/")) continue;
+    if (/^\/media(?:-web)?\//.test(href)) {
+      await access(new URL("dist/client" + href.split("#")[0], root));
+      continue;
+    }
     const [path, anchor] = href.split("#");
     const target = await readFile(new URL("dist/client" + path.replace(/\/$/, "") + "/index.html", root), "utf8");
     if (anchor) assert.ok(target.includes('id="' + anchor + '"'), "Broken anchor " + href);
@@ -8310,7 +8371,9 @@ test("ENSO connects six causal tests, open sources, observed data and reciprocal
   assert.doesNotMatch(body.replace(/<[^>]+>/g, " ").replace(/&[^;]+;/g, " "), /;/);
 });
 
-test("hlavička žádné stránky nemá úvodní shrnutí vedle nadpisu", async () => {
+// Článek nemá pod nadpisem shrnutí (STYLE.md, oddíl 7). Rozcestník sekce, Historie a Zdroje článkem nejsou
+// a pod nadpisem mají jednu větu o sekci ze seznamu app/data/sections.ts.
+test("hlavička článku nemá úvodní shrnutí vedle nadpisu, větu o sekci mají jen přehledové stránky", async () => {
   const dist = new URL("dist/client/", root);
   const pages = (await readdir(dist, { recursive: true })).filter(file => file.endsWith("index.html"));
   assert.ok(pages.length > 100);
@@ -8318,6 +8381,9 @@ test("hlavička žádné stránky nemá úvodní shrnutí vedle nadpisu", async 
     const html = await readFile(new URL(page, dist), "utf8");
     assert.doesNotMatch(html, /class="page-lead__copy"/, page);
     const lead = html.match(/<section class="page-lead">([\s\S]*?)<\/section>/)?.[1];
-    if (lead) assert.doesNotMatch(lead.replace(/<p class="(?:eyebrow|page-lead__meta)">[\s\S]*?<\/p>/g, ""), /<p\b/, page);
+    if (!lead) continue;
+    const overview = /^[^/]+\/index\.html$|^projekce\/uzemi\/[^/]+\/index\.html$/.test(page.replaceAll("\\", "/"));
+    const allowed = overview ? /<p class="(?:eyebrow|page-lead__meta|page-lead__description)">[\s\S]*?<\/p>/g : /<p class="(?:eyebrow|page-lead__meta)">[\s\S]*?<\/p>/g;
+    assert.doesNotMatch(lead.replace(allowed, ""), /<p\b/, page);
   }
 });

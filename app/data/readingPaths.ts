@@ -1,22 +1,31 @@
+import articleLengths from "./articleLengths.json";
 import { consequenceAreas } from "./consequences";
 import { evidenceTopics } from "./evidence";
 import { climateMechanisms } from "./mechanisms";
 import { measurementMethods } from "./methods";
 import { projectionArticleSlugs, projections } from "./projections";
+import { siteSection } from "./sections";
 
 // Čtenářské cesty stránky /zacnete-tady/. Krok jen odkazuje na položku katalogu (sekce a slug),
 // název článku a adresu doplní `resolveReadingStep` z katalogu. Věta `about` popisuje obsah
 // článku: nesmí přinést nové věcné tvrzení ani číslo, které by potřebovalo citaci.
 // Cesta vede jen přes hotové články a drží pořadí metoda, pozorování, mechanismus, projekce, důsledek.
+// První cesta je krátká a metody vynechává: začíná výsledkem měření, aby nový čtenář nezačínal
+// nejtechničtějším textem. Ostatní cesty začínají metodou záměrně.
+//
+// Z cest se skládá stránka /zacnete-tady/ a řádek „Cesta …, krok N z M“ v bloku „Kam dál“
+// (app/components/NextSteps.tsx). Další krok se bere přímo odsud, nezávisí na odkazech v textu.
+// Délky článků ve slovech počítá scripts/build-article-lengths.mjs do articleLengths.json.
 
 export type ReadingSection = "metody" | "pozorovani" | "mechanismy" | "projekce" | "dusledky";
 
+/** Názvy sekcí u kroků, stejné jako v menu (app/data/sections.ts). */
 export const readingSectionLabels: Record<ReadingSection, string> = {
-  metody: "Metody",
-  pozorovani: "Pozorování",
-  mechanismy: "Mechanismy",
-  projekce: "Projekce",
-  dusledky: "Důsledky",
+  metody: siteSection("metody").name,
+  pozorovani: siteSection("pozorovani").name,
+  mechanismy: siteSection("mechanismy").name,
+  projekce: siteSection("projekce").name,
+  dusledky: siteSection("dusledky").name,
 };
 
 type ReadingStep = {
@@ -36,6 +45,33 @@ type ReadingPath = {
 };
 
 export const readingPaths: ReadingPath[] = [
+  {
+    id: "nejkratsi",
+    title: "Nejkratší cesta",
+    intro: "Čtyři články o teplotě bez popisu přístrojů. Cesta začíná výsledkem měření a pokračuje příčinou, výhledem a důsledkem.",
+    steps: [
+      {
+        section: "pozorovani",
+        slug: "gmst",
+        about: "Vysvětluje, jak se z měření na pevnině a na oceánu počítá globální změna teploty a co ukazují zveřejněná data.",
+      },
+      {
+        section: "mechanismy",
+        slug: "energeticka-bilance-zeme",
+        about: "Prochází hypotézy o tom, proč v klimatickém systému přibývá energie, a měření, podle kterých mezi nimi vědci rozhodli.",
+      },
+      {
+        section: "projekce",
+        slug: "globalni-otepleni",
+        about: "Ukazuje, jaké oteplení vychází do poloviny a do konce století při různých emisích a odkud se bere rozpětí výsledků.",
+      },
+      {
+        section: "dusledky",
+        slug: "umrti-v-horkych-dnech",
+        about: "Popisuje, jak se počítají úmrtí za českých veder, koho horko ohrožuje nejvíc a co počet úmrtí snižuje.",
+      },
+    ],
+  },
   {
     id: "teplota",
     title: "Teplota vzduchu a horké dny",
@@ -284,4 +320,66 @@ export function resolveReadingStep({ section, slug }: Pick<ReadingStep, "section
   const topic = catalogue.find((item) => item.slug === slug);
   if (!topic || (section === "projekce" && !projectionArticleSlugs.has(slug))) throw missing();
   return { title: topic.title, href: `/${section}/${slug}/` };
+}
+
+const wordsPerMinute = 200;
+
+/** Počet slov výkladu článku bez pramenů a sbalených částí. Článek bez údaje zastaví sestavení. */
+export function articleWords(href: string) {
+  const words = (articleLengths as Record<string, number>)[href];
+  if (!words) throw new Error(`Chybí délka článku ${href}. Spusťte: node scripts/build-article-lengths.mjs`);
+  return words;
+}
+
+/** Přibližná doba čtení: do hodiny po pěti minutách, potom po půlhodinách. */
+export function readingTime(words: number) {
+  const minutes = words / wordsPerMinute;
+  if (minutes < 52.5) return `asi ${Math.max(5, Math.round(minutes / 5) * 5)} minut`;
+  const halves = Math.round(minutes / 30);
+  if (halves === 2) return "asi 1 hodina";
+  const hours = String(halves / 2).replace(".", ",");
+  return `asi ${hours} ${halves % 2 === 1 || halves < 10 ? "hodiny" : "hodin"}`;
+}
+
+/** Cesta s kroky doplněnými z katalogu a s délkami. Používá ji stránka /zacnete-tady/. */
+export function resolvedReadingPaths() {
+  return readingPaths.map((path) => {
+    const steps = path.steps.map((step) => {
+      const { title, href } = resolveReadingStep(step);
+      return { ...step, title, href, words: articleWords(href) };
+    });
+    const words = steps.reduce((sum, step) => sum + step.words, 0);
+    return {
+      ...path,
+      steps,
+      words,
+      /** Kolik kroků na začátku cesty je ze sekce Metody. */
+      leadingMethods: Math.max(0, steps.findIndex((step) => step.section !== "metody")),
+    };
+  });
+}
+
+/** „z 5“, ale „ze 4“ a „ze 7“: předložka podle toho, jak se číslovka čte. */
+export function outOf(count: number) {
+  return `${[2, 3, 4, 6, 7, 12, 13, 14, 16, 17].includes(count) ? "ze" : "z"} ${count}`;
+}
+
+export type ReadingPathPosition = {
+  pathId: string;
+  pathTitle: string;
+  /** Pořadí kroku v cestě, od jedné. */
+  step: number;
+  total: number;
+  /** Další krok cesty. U posledního kroku chybí. */
+  next?: { title: string; href: string };
+};
+
+/** Všechny cesty, ve kterých je článek krokem, v pořadí cest na stránce /zacnete-tady/. */
+export function readingPathPositions(articleHref: string): ReadingPathPosition[] {
+  return readingPaths.flatMap((path) => {
+    const steps = path.steps.map(resolveReadingStep);
+    const index = steps.findIndex((step) => step.href === articleHref);
+    if (index < 0) return [];
+    return [{ pathId: path.id, pathTitle: path.title, step: index + 1, total: steps.length, next: steps[index + 1] }];
+  });
 }

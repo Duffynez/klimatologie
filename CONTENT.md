@@ -35,7 +35,7 @@ odkazu. Každá taková kopie musí mít ověřené právo ke sdílení.
 
 Pravidla citací a sazby platí pro všechny odborné články. Vlastní požadavky na obsah a stavbu mají [pozorování](OBSERVATIONS.md), [metody](METHODS.md), [mechanismy](MECHANISMS.md), [projekce](PROJECTIONS.md) a [důsledky](CONSEQUENCES.md).
 
-V souvislém článku citujte přes komponentu `SourceLink` a ID zdroje. Komponentu `Citation` používejte pro kompaktní hranaté citace, například na historické ose. Obě automaticky přebírají barvu kategorie zdroje. Barvu nepřidávejte ručně. Neopisujte adresy zdrojů přímo do odborných odstavců.
+V souvislém článku citujte přes komponentu `SourceLink` a ID zdroje. Komponenta `Citation` vykresluje kompaktní hranatou citaci. Historická osa vykresluje citace milníků sama ve stejné podobě jako články, tedy v kulatých závorkách. Obě automaticky přebírají barvu kategorie zdroje. Barvu nepřidávejte ručně. Neopisujte adresy zdrojů přímo do odborných odstavců.
 
 Rovnice sázejte přes `Equation`, krátké matematické výrazy v odstavci přes `InlineMath`. Obě komponenty přijímají TeX v atributu `tex`, v JSX použijte `String.raw`. Dělení zapisujte jako skutečný zlomek pomocí `\frac{čitatel}{jmenovatel}`, indexy pomocí `_` a mocniny pomocí `^`. Jednotky a popisné zkratky sázejte vzpřímeně, například `\mathrm{m}` nebo `\mathrm{RH}`. Českou desetinnou čárku zapisujte jako `{,}`. Delší rovnice rozdělte mezi úplnými členy pomocí pole v `tex`, aby zůstaly čitelné na mobilu. Samostatné rovnice mají jednotnou volnou sazbu uprostřed, bez rámečku a barevného pozadí.
 

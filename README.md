@@ -42,7 +42,7 @@ Vinext sestaví aplikaci jako statický web. GitHub Actions po každém pushi do
 | `app/projekce`, `app/dusledky`, `app/historie`, `app/zdroje` | Ostatní hlavní části webu. |
 | `app/components/*Article.tsx` | Ručně psané plné články. |
 | `app/components/SourceLink.tsx` | Přirozená citace uvnitř článku, která vede na příslušnou kartu zdroje. |
-| `app/components/Citation.tsx` | Krátká hranatá citace používaná například na historické ose. |
+| `app/components/Citation.tsx` | Krátká hranatá citace. Historická osa ji už nepoužívá, citace má v kulatých závorkách jako články. |
 | `app/data/evidence.ts` | Katalog čtrnácti pozorování. |
 | `app/data/methods.ts` | Katalog měřicích a analytických metod. |
 | `app/data/mechanisms.ts` | Katalog klimatických mechanismů. |

@@ -17,7 +17,7 @@ export default function SnowRunoffPage() {
     <div className="page-shell" id="clanek-snih-a-letni-prutoky">
       <LocalFragmentNavigation markerId="clanek-snih-a-letni-prutoky" />
       <PageLead
-        eyebrow="Důsledky / Voda a zemědělství"
+        eyebrow="Důsledky / Voda v české krajině"
         title="Zimní sníh a letní průtoky řek"
         meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
       <SnowRunoffConsequencesArticle />

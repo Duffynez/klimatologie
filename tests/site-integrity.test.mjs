@@ -16,6 +16,8 @@ const origin = "https://klimatologie.eu";
 // adresář s index.html jako "/cesta/", samostatný soubor jako "/soubor.html".
 const pagesOutsideSitemap = new Map([
   ["/dusledky/povoden-v-krnove/", "přesměrování na širší článek o povodních"],
+  ["/metody/titrace-a-coulometrie/", "stará adresa rozděleného článku, ukazatel na dva nástupnické články"],
+  ["/mechanismy/energeticka-bilance-snehu-a-morskeho-ledu/", "stará adresa rozděleného článku, ukazatel na dva nástupnické články"],
   ["/404.html", "chybová stránka GitHub Pages"],
   ["/404/", "pomocná adresa chybové stránky"],
   ["/_not-found/", "pomocná adresa chybové stránky"],
@@ -60,7 +62,9 @@ const pages = new Map();
 for (const file of existsSync(dist) ? listHtmlFiles(dist) : []) {
   const html = readFileSync(file, "utf8");
   const ids = new Set([...html.matchAll(/\sid="([^"]*)"/g)].map((match) => decodeAttribute(match[1])));
-  const links = new Set([...html.matchAll(/\s(?:href|src)="([^"]*)"/g)].map((match) => decodeAttribute(match[1])));
+  // Kotvy pododdílů s data-generated přiděluje až prohlížeč. Shodu s nadpisy hlídá tests/obsah.test.mjs.
+  const linked = html.replace(/<li data-generated=""><a\b[^>]*>/g, "<li>");
+  const links = new Set([...linked.matchAll(/\s(?:href|src)="([^"]*)"/g)].map((match) => decodeAttribute(match[1])));
   pages.set(routeOf(file), { ids, links });
 }
 

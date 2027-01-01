@@ -6,7 +6,7 @@ import { stripTypeScriptTypes } from "node:module";
 const root = new URL("../", import.meta.url);
 
 const searchModuleText = await readFile(new URL("app/components/sourceSearch.ts", root), "utf8");
-const { buildSourceSearchIndex, matchesSourceQuery } = await import(
+const { buildSourceSearchIndex, matchesSourceQuery, stemSearchWord } = await import(
   "data:text/javascript;base64," + Buffer.from(stripTypeScriptTypes(searchModuleText)).toString("base64")
 );
 
@@ -21,6 +21,7 @@ const lemke = {
   author: "Ærø Čapek a Jana Nováková",
   publication: "Nature 459, s. 829–832",
   type: "Původní studie",
+  year: 2009,
   citationLabel: "Čapek a Nováková 2009",
   externalUrl: "https://doi.org/10.1038/nature08019",
   openAccessUrl: "https://repozitar.example.org/handle/123/Plny-Text.pdf",
@@ -32,6 +33,7 @@ const manabe = {
   author: "Syukuro Manabe a Richard T. Wetherald",
   publication: "Journal of the Atmospheric Sciences 24(3), s. 241–259",
   type: "Studie",
+  year: 1967,
   externalUrl: "https://doi.org/10.1175/1520-0469(1967)024%3C0241:TEOTAW%3E2.0.CO;2",
   topics: ["historie", "modely"],
 };
@@ -79,6 +81,43 @@ test("source search keeps matching titles, authors and topics without diacritics
   assert.ok(!matches(lemke, "handleplny"));
 });
 
+test("source search splits the query into words and needs every word", () => {
+  // Autor a rok, dva autoři, slova v jiném pořadí než v záznamu.
+  assert.ok(matches(manabe, "manabe 1967"));
+  assert.ok(matches(manabe, "Manabe Wetherald"));
+  assert.ok(matches(manabe, "wetherald manabe"));
+  assert.ok(matches(manabe, "humidity manabe 1967"));
+  assert.ok(matches(lemke, "novakova capek"));
+  assert.ok(matches(lemke, "nature 2009"));
+  // Každé slovo musí být v záznamu.
+  assert.ok(!matches(manabe, "manabe 1988"));
+  assert.ok(!matches(manabe, "manabe permafrost"));
+  assert.ok(!matches(lemke, "capek 1967"));
+  // Slovo stačí začít.
+  assert.ok(matches(manabe, "wether equil"));
+});
+
+test("source search treats CO2 and CO₂ alike and shortens Czech endings", () => {
+  const carbon = { ...lemke, id: "CO2_Record", title: "Atmospheric CO₂ at Mauna Loa", topics: ["ledovce", "povodně", "oxid uhličitý"] };
+  for (const query of ["CO2", "CO₂", "co2", "co₂ mauna"]) assert.ok(matches(carbon, query), query);
+  assert.ok(matches({ ...carbon, title: "Atmospheric CO2 at Mauna Loa" }, "CO₂"));
+  for (const query of ["ledovec", "ledovce", "ledovců", "ledovcích"]) assert.ok(matches(carbon, query), query);
+  assert.ok(matches(carbon, "povodní"));
+  assert.ok(matches(carbon, "oxidu uhličitého"));
+  assert.ok(!matches(carbon, "ledoborec"));
+  // Stejné zkracování jako hledání přes celý web.
+  assert.equal(stemSearchWord("ledovec"), stemSearchWord("ledovcum"));
+  assert.equal(stemSearchWord("co2"), "co2");
+});
+
+test("source search stays in step with the site search stemmer", async () => {
+  const siteSearchText = await readFile(new URL("app/components/siteSearch.ts", root), "utf8");
+  const siteSearch = await import("data:text/javascript;base64," + Buffer.from(stripTypeScriptTypes(siteSearchText)).toString("base64"));
+  for (const word of ["ledovec", "ledovce", "ledovcu", "morem", "vysledek", "vysledky", "povodnemi", "teplotach", "co2", "1988"]) {
+    assert.equal(stemSearchWord(word), siteSearch.stemSearchWord(word), word);
+  }
+});
+
 test("source library searches identifiers without sending extra data to the browser", async () => {
   const [library, page] = await Promise.all([
     readFile(new URL("app/components/SourceLibrary.tsx", root), "utf8"),
@@ -87,7 +126,7 @@ test("source library searches identifiers without sending extra data to the brow
   assert.match(library, /from "\.\/sourceSearch"/);
   assert.match(library, /buildSourceSearchIndex\(source\)/);
   assert.match(library, /matchesSourceQuery\(search, query\)/);
-  assert.match(library, /placeholder="Název, autor, téma, DOI nebo adresa"/);
+  assert.match(library, /placeholder="Název, autor, rok, téma nebo DOI"/);
   // Index vzniká až v prohlížeči z polí, která karta zdroje už má. Stránka dál předává jen katalog.
   assert.match(page, /<SourceLibrary sources=\{sources\}/);
   assert.doesNotMatch(searchModuleText, /^import /m);

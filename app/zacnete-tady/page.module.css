@@ -1,35 +1,54 @@
 .intro {
   max-width: 760px;
-  margin: 40px 0 22px;
+  margin: 28px 0 16px;
   color: var(--ink);
   font-size: 1.08rem;
 }
 
+/* Přehled cest hned pod úvodem: název s kotvou, počet článků a doba čtení. */
 .overview {
+  max-width: 760px;
+  margin-bottom: 30px;
+}
+
+.overview ul {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.overview li {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 34px;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 16px;
+  border-bottom: 1px solid var(--line);
 }
 
 .overview a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding: 8px 15px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--white);
+  padding: 6px 0;
   color: var(--sea);
-  font-size: 0.9rem;
+  font-size: 1rem;
   font-weight: 800;
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
 }
 
 .overview a:hover,
 .overview a:focus-visible {
-  border-color: var(--sea);
   color: var(--sea-dark);
+}
+
+.overviewMeta {
+  color: var(--muted);
+  font-size: 0.88rem;
+  white-space: nowrap;
 }
 
 .paths {
@@ -54,9 +73,37 @@
 }
 
 .pathIntro {
-  margin: 0 0 24px;
+  margin: 0 0 8px;
   color: var(--ink);
   font-size: 0.98rem;
+}
+
+.pathMeta {
+  margin: 0 0 24px;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+/* Nejkratší cesta stojí první přes celou šířku, na počítači má kroky vedle sebe. */
+.path:first-child {
+  grid-column: 1 / -1;
+  border-left: 4px solid var(--sea);
+}
+
+@media (min-width: 961px) {
+  .path:first-child .steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0 24px;
+  }
+
+  .path:first-child .step {
+    padding-bottom: 0;
+  }
+
+  .path:first-child .step::after {
+    display: none;
+  }
 }
 
 .steps {
@@ -144,6 +191,12 @@
   font-size: 0.94rem;
 }
 
+.length {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
 @media (max-width: 960px) {
   .paths {
     grid-template-columns: 1fr;
@@ -152,8 +205,22 @@
 
 @media (max-width: 620px) {
   .intro {
-    margin-top: 30px;
+    margin-top: 20px;
     font-size: 1rem;
+  }
+
+  .overview a {
+    min-height: 40px;
+    padding-bottom: 0;
+  }
+
+  .overview li {
+    display: block;
+  }
+
+  .overviewMeta {
+    display: block;
+    padding-bottom: 8px;
   }
 
   .path {

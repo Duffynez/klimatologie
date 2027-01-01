@@ -5,7 +5,8 @@
 // původu (kontrolní součty, licence) a jako cíl odkazů „Otevřít v plné velikosti“.
 // Kopie se ukládají do public/media-web/ pod stejnou cestou s příponou .webp a jejich
 // seznam do app/data/imageVariants.json. Komponenta ArticleImage podle seznamu zobrazí
-// kopii místo originálu.
+// kopii místo originálu. Kopie širší než 1000 px dostane ještě menší kopii pro telefony
+// (800 px, přípona .w800.webp), kterou ArticleImage nabídne prohlížeči v atributu srcset.
 //
 //   node scripts/build-image-variants.mjs          vytvoří chybějící a zastaralé kopie
 //   node scripts/build-image-variants.mjs --check  jen ověří, že seznam odpovídá souborům
@@ -25,6 +26,9 @@ const manifestPath = join(root, "app", "data", "imageVariants.json");
 
 // Články zobrazují obrázek nejvýš 770 px široký. Dvojnásobek stačí i hustým displejům.
 export const maxWidth = 1600;
+// Menší kopie pro úzké obrazovky. Vzniká jen u kopií širších než smallFrom.
+export const smallWidth = 800;
+export const smallFrom = 1000;
 const rasterExtensions = new Set([".png", ".jpg", ".jpeg"]);
 // Kopie se použije, jen když ušetří aspoň desetinu velikosti.
 const minimumSaving = 0.9;
@@ -45,6 +49,22 @@ function publicUrl(path) {
 
 function variantUrl(url) {
   return "/" + variantDir + url.replace(/\.[^.\/]+$/, ".webp");
+}
+
+function smallUrl(url) {
+  return url.replace(/\.webp$/, `.w${smallWidth}.webp`);
+}
+
+function needsSmall(url, entry) {
+  return entry.src !== url && entry.width > smallFrom;
+}
+
+// Fotografie snesou silnější kompresi. Grafy a mapy v PNG mají ostré hrany a drobný
+// text, proto dostanou vyšší kvalitu a přesný převod barev.
+function webpOptions(file) {
+  return extname(file).toLowerCase() !== ".png"
+    ? { quality: 80, effort: 6 }
+    : { quality: 90, effort: 6, smartSubsample: true };
 }
 
 async function sourceFiles() {
@@ -94,6 +114,12 @@ async function check() {
     if (entry.src !== url && !(await exists(join(publicDir, entry.src)))) {
       problems.push(`chybí kopie ${entry.src}`);
     }
+    if (needsSmall(url, entry)) {
+      if (entry.small?.src !== smallUrl(entry.src)) problems.push(`chybí záznam menší kopie pro ${url}`);
+      else if (!(await exists(join(publicDir, entry.small.src)))) problems.push(`chybí menší kopie ${entry.small.src}`);
+    } else if (entry.small) {
+      problems.push(`záznam ${url} má menší kopii navíc`);
+    }
   }
   for (const url of Object.keys(manifest)) {
     if (!seen.has(url)) problems.push(`záznam ${url} nemá obrázek`);
@@ -112,6 +138,7 @@ async function build() {
   const previous = await readManifest();
   const manifest = {};
   let made = 0;
+  let madeSmall = 0;
   let before = 0;
   let after = 0;
 
@@ -124,27 +151,43 @@ async function build() {
     const old = previous[url];
     before += bytes.length;
 
+    // Menší kopie pro telefony. Vzniká z původního souboru, ne z větší kopie.
+    const ensureSmall = async (entry) => {
+      if (!needsSmall(url, entry)) {
+        delete entry.small;
+        return;
+      }
+      const smallTarget = smallUrl(entry.src);
+      const smallPath = join(publicDir, smallTarget);
+      if (entry.small?.src === smallTarget && (await exists(smallPath))) return;
+      const { data, info } = await sharp(bytes, { limitInputPixels: false })
+        .rotate()
+        .resize({ width: smallWidth })
+        .webp(webpOptions(file))
+        .toBuffer({ resolveWithObject: true });
+      await mkdir(dirname(smallPath), { recursive: true });
+      await writeFile(smallPath, data);
+      entry.small = { src: smallTarget, width: info.width, bytes: data.length };
+      madeSmall += 1;
+    };
+
     if (old && old.source === source && (old.src === url || (await exists(join(publicDir, old.src))))) {
       manifest[url] = old;
       after += old.bytes;
+      await ensureSmall(old);
       continue;
     }
 
     const image = sharp(bytes, { limitInputPixels: false }).rotate();
     const meta = await image.metadata();
     const resized = meta.width > maxWidth ? image.resize({ width: maxWidth }) : image;
-    const isPhoto = extname(file).toLowerCase() !== ".png";
-    // Fotografie snesou silnější kompresi. Grafy a mapy v PNG mají ostré hrany a drobný
-    // text, proto dostanou vyšší kvalitu a přesný převod barev.
-    const options = isPhoto
-      ? { quality: 80, effort: 6 }
-      : { quality: 90, effort: 6, smartSubsample: true };
-    const { data, info } = await resized.webp(options).toBuffer({ resolveWithObject: true });
+    const { data, info } = await resized.webp(webpOptions(file)).toBuffer({ resolveWithObject: true });
 
     if (data.length < bytes.length * minimumSaving) {
       await mkdir(dirname(targetPath), { recursive: true });
       await writeFile(targetPath, data);
       manifest[url] = { src: target, width: info.width, height: info.height, fullWidth: meta.width, bytes: data.length, source };
+      await ensureSmall(manifest[url]);
       after += data.length;
     } else {
       await rm(targetPath, { force: true });
@@ -156,7 +199,7 @@ async function build() {
   }
 
   // Kopie bez původního obrázku odstraníme.
-  const wanted = new Set(Object.values(manifest).map((entry) => entry.src));
+  const wanted = new Set(Object.values(manifest).flatMap((entry) => (entry.small ? [entry.src, entry.small.src] : [entry.src])));
   const variantRoot = join(publicDir, variantDir);
   if (await exists(variantRoot)) {
     const all = await readdir(variantRoot, { recursive: true, withFileTypes: true });
@@ -169,7 +212,7 @@ async function build() {
 
   await writeFile(manifestPath, JSON.stringify(manifest, null, 2) + "\n");
   const mb = (value) => (value / 1e6).toFixed(1).replace(".", ",") + " MB";
-  console.log(`Obrázků: ${Object.keys(manifest).length}, nově převedeno: ${made}.`);
+  console.log(`Obrázků: ${Object.keys(manifest).length}, nově převedeno: ${made}, nových menších kopií: ${madeSmall}.`);
   console.log(`Originály ${mb(before)}, zobrazované kopie ${mb(after)}.`);
 }
 

@@ -135,6 +135,14 @@
     padding: 6px;
   }
 
+  /* Světlé grafy v tmavé stránce šetrně ztlumíme: bílá karta zešedne, barvy čar a text zůstávají
+     rozlišitelné. Platí i pro obrázek v prohlížeči obrázků (ImageLightbox.tsx). */
+  .article-figure__media:not(video),
+  .article-prose img,
+  img[data-viewer-image] {
+    filter: brightness(0.88);
+  }
+
   ::selection {
     background: #2f6f69;
     color: #ffffff;
@@ -147,6 +155,12 @@
 
 html {
   scroll-behavior: smooth;
+}
+
+/* Knihovna zdrojů: při příchodu z citace (/zdroje/#ID) skočí prohlížeč rovnou na kartu.
+   Plynulé rolování by projíždělo celý katalog. */
+html:has(.source-library) {
+  scroll-behavior: auto;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -426,9 +440,9 @@ h3 {
   padding-block: clamp(10px, 1.5vw, 18px) clamp(30px, 4vw, 48px);
 }
 
+/* Nadpis s větou zabírá celý řádek, pod ním stojí dlaždice Začněte tady a sedm sekcí. */
 .home-directory__intro {
-  align-self: center;
-  padding-right: 8px;
+  grid-column: 1 / -1;
 }
 
 .home-directory__intro h2 {
@@ -437,9 +451,16 @@ h3 {
 }
 
 .home-directory__intro p {
+  max-width: 76ch;
   margin: 0;
   color: var(--muted);
   font-size: 0.95rem;
+}
+
+/* První dlaždice rozcestníku: doporučené pořadí čtení. */
+.path-link--start {
+  border-color: var(--sea);
+  background: var(--surface-selected);
 }
 
 .path-section {
@@ -581,35 +602,6 @@ h3 {
   text-align: right;
 }
 
-.source-band {
-  background: var(--band);
-  color: var(--on-band);
-}
-
-.source-band__inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px 40px;
-  padding-block: clamp(34px, 5vw, 58px);
-}
-
-.source-band h2 {
-  margin: 0 0 10px;
-  color: var(--on-band);
-  font-size: clamp(1.8rem, 3vw, 2.6rem);
-}
-
-.source-band p {
-  max-width: 580px;
-  margin: 0;
-  color: var(--on-band-muted);
-}
-
-.source-band .action {
-  flex: none;
-}
-
 .page-shell {
   padding-top: 68px;
   padding-bottom: 92px;
@@ -671,13 +663,6 @@ h3 {
 .projection-scope-nav {
   margin-top: 22px;
   font-size: 0.95rem;
-}
-
-.projection-scope-nav a[aria-current="page"] {
-  color: var(--ink);
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 4px;
 }
 
 .projection-area {
@@ -874,18 +859,20 @@ h3 {
   scroll-margin-top: 106px;
 }
 
-.article-prose a:is([href^="/metody/"], [href^="/pozorovani/"], [href^="/mechanismy/"], [href^="/projekce/"], [href^="/dusledky/"]) {
+/* Každý odkaz v textu článku je vidět: odkazy bez vlastní třídy (soubory s daty, skripty, kotvy,
+   Historie) i odkazy na články. Citace, tlačítka a dlaždice mají vlastní třídu a vlastní vzhled. */
+.article-prose a:is(:not([class]), [href^="/metody/"], [href^="/pozorovani/"], [href^="/mechanismy/"], [href^="/projekce/"], [href^="/dusledky/"]) {
   color: var(--sea);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
 }
 
-.article-prose a:is([href^="/metody/"], [href^="/pozorovani/"], [href^="/mechanismy/"], [href^="/projekce/"], [href^="/dusledky/"]):hover {
+.article-prose a:is(:not([class]), [href^="/metody/"], [href^="/pozorovani/"], [href^="/mechanismy/"], [href^="/projekce/"], [href^="/dusledky/"]):hover {
   color: var(--sea-dark);
 }
 
-.article-prose a:is([href^="/metody/"], [href^="/pozorovani/"], [href^="/mechanismy/"], [href^="/projekce/"], [href^="/dusledky/"]):focus-visible {
+.article-prose a:is(:not([class]), [href^="/metody/"], [href^="/pozorovani/"], [href^="/mechanismy/"], [href^="/projekce/"], [href^="/dusledky/"]):focus-visible {
   outline: 2px solid var(--sea);
   outline-offset: 3px;
 }
@@ -908,6 +895,13 @@ h3 {
   line-height: 1.3;
 }
 
+/* Mezititulek třetí úrovně v textu je tučný a o něco větší, aby byl při přelétnutí stránky vidět.
+   Nadpisy pomůcek a rámečků s vlastní třídou si nechávají svůj vzhled. */
+.article-prose h3:not([class]) {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
 .article-prose p {
   margin: 0 0 20px;
   /* Běžný text článku je tmavý. Tlumená barva patří jen druhotným prvkům (popisky, data, štítky). */
@@ -918,9 +912,12 @@ h3 {
   color: var(--ink);
 }
 
+/* Citace v textu: běžný řez, jedna barva pro všechny druhy zdroje a tenké podtržení.
+   Druh zdroje rozlišuje až karta v knihovně zdrojů. */
 .article-reference {
   color: var(--source-science);
-  font-weight: 800;
+  font-weight: inherit;
+  text-decoration: underline;
   text-decoration-color: currentColor;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
@@ -975,16 +972,10 @@ h3 {
   width: min(100%, 650px);
 }
 
-.article-reference--book {
-  color: var(--source-book);
-}
-
-.article-reference--politics {
-  color: var(--source-politics);
-}
-
+.article-reference--book,
+.article-reference--politics,
 .article-reference--organization {
-  color: var(--source-organization);
+  color: var(--source-science);
 }
 
 .article-figure--instrument {
@@ -1037,11 +1028,12 @@ video.article-figure__media {
   aspect-ratio: 16 / 9;
 }
 
+/* Popisek vysvětluje osy a barvy grafu, proto má barvu běžného textu a písmo aspoň 15 px. */
 .article-figure figcaption {
   margin-top: 10px;
-  color: var(--muted);
-  font-size: 0.83rem;
-  line-height: 1.45;
+  color: var(--ink);
+  font-size: 0.95rem;
+  line-height: 1.5;
 }
 
 .article-data-list {
@@ -1194,9 +1186,9 @@ video.article-figure__media {
 .method-flow figcaption,
 .method-data-output figcaption {
   margin-top: 14px;
-  color: var(--muted);
-  font-size: 0.83rem;
-  line-height: 1.48;
+  color: var(--ink);
+  font-size: 0.95rem;
+  line-height: 1.5;
 }
 
 .method-data-output {
@@ -1230,7 +1222,8 @@ video.article-figure__media {
   padding: 10px 18px;
   border-top: 1px solid var(--line);
   color: var(--ink);
-  text-align: right;
+  /* Text se zarovnává vlevo. Číselné sloupce označí TableAlign.tsx a zarovnají se vpravo. */
+  text-align: left;
 }
 
 .method-data-output thead th {
@@ -1246,6 +1239,11 @@ video.article-figure__media {
 .method-data-output th:first-child {
   color: var(--ink);
   text-align: left;
+}
+
+/* Musí stát za pravidlem pro první sloupec: číselný první sloupec má vpravo i záhlaví. */
+.method-data-output :is(th, td)[data-align="right"] {
+  text-align: right;
 }
 
 .method-data-output tbody tr:hover {
@@ -1266,35 +1264,37 @@ video.article-figure__media {
   }
 }
 
-.method-details {
+/* Rozbalovací blok v článku. Obě třídy mají stejný vzhled. */
+.method-details,
+.article-details {
   margin: 28px 0 36px;
   padding: 18px 20px;
   border: 1px solid var(--line);
   overflow-wrap: anywhere;
 }
 
-.method-details summary {
+:is(.method-details, .article-details) > summary {
   color: var(--sea);
   cursor: pointer;
   font-weight: 700;
   line-height: 1.5;
 }
 
-.method-details[open] summary {
+:is(.method-details, .article-details)[open] > summary {
   margin-bottom: 18px;
 }
 
-.method-details p:last-child {
+:is(.method-details, .article-details) p:last-child {
   margin-bottom: 0;
 }
 
-.method-details ul {
+:is(.method-details, .article-details) ul {
   margin: 18px 0;
   padding-left: 20px;
   list-style: disc;
 }
 
-.method-details li + li {
+:is(.method-details, .article-details) li + li {
   margin-top: 8px;
 }
 
@@ -1374,17 +1374,6 @@ video.article-figure__media {
   .method-data-output:not(.method-data-output--compact) tbody th[scope="row"]:first-child {
     max-width: 8.5rem;
   }
-
-  /* Obrázek označený jako široký se na telefonu zmenší na šířku okna.
-     Plnou velikost otevře ťuknutí (WideContent.tsx nebo vlastní odkaz obrázku). */
-  .article-figure--scroll-mobile:has(img[data-zoomable], a > img)::after {
-    content: "Ťuknutím obrázek otevřete v plné velikosti.";
-    display: block;
-    margin-top: 6px;
-    color: var(--muted);
-    font-size: 0.8rem;
-    line-height: 1.4;
-  }
 }
 
 /* Široký obsah: společná pravidla pro všechny posuvné obaly a zvětšitelné obrázky.
@@ -1449,7 +1438,7 @@ img[data-zoomable] {
   gap: 6px;
   min-width: 0;
   color: var(--muted);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   font-weight: 800;
   text-transform: uppercase;
 }
@@ -1498,7 +1487,7 @@ img[data-zoomable] {
 .source-card {
   --source-accent: var(--sea);
   display: grid;
-  grid-template-columns: 120px minmax(0, 1fr) minmax(250px, auto);
+  grid-template-columns: 150px minmax(0, 1fr) minmax(250px, auto);
   align-items: center;
   gap: 18px;
   padding: 15px 18px;
@@ -1544,8 +1533,8 @@ img[data-zoomable] {
   padding: 3px 7px;
   border: 1px solid currentColor;
   border-radius: 3px;
-  font-size: 0.68rem;
-  letter-spacing: 0.03em;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
   line-height: 1.2;
   text-transform: uppercase;
 }
@@ -1581,7 +1570,7 @@ img[data-zoomable] {
   border: 1px solid var(--source-accent);
   border-radius: 5px;
   color: var(--source-accent);
-  font-size: 0.78rem;
+  font-size: 0.84rem;
   font-weight: 800;
   text-align: center;
   text-decoration: none;
@@ -1589,7 +1578,7 @@ img[data-zoomable] {
   white-space: normal;
 }
 
-.source-card__actions a:last-child {
+.source-card__actions a.is-primary {
   background: var(--source-accent);
   color: var(--on-accent);
 }
@@ -1823,15 +1812,19 @@ img[data-zoomable] {
   font-weight: 700;
 }
 
+/* Patička opakuje celé menu ve třech sloupcích. */
 .site-footer__links {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
   align-content: start;
-  justify-content: flex-end;
-  gap: 16px;
+  justify-content: end;
+  gap: 0 32px;
 }
 
 .site-footer__links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
   color: var(--sea);
   font-size: 0.85rem;
   font-weight: 800;
@@ -1940,7 +1933,7 @@ img[data-zoomable] {
   }
 }
 
-/* Odkaz Hledat stojí mimo seznam navigace: na počítači na konci řádku za navigací,
+/* Odkazy Začněte tady a Hledat stojí mimo seznam navigace: na počítači na konci řádku za navigací,
    na užších obrazovkách vpravo vedle názvu webu. */
 .site-header__inner > .site-nav {
   margin-left: auto;
@@ -1962,6 +1955,63 @@ img[data-zoomable] {
   color: var(--coral);
 }
 
+.site-start-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 12px;
+  border: 1px solid var(--sea);
+  border-radius: 999px;
+  color: var(--sea);
+  font-size: 0.83rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-start-link:hover,
+.site-start-link:focus-visible {
+  border-color: var(--coral);
+  color: var(--coral);
+}
+
+.site-start-link[aria-current="page"] {
+  background: var(--sea);
+  color: var(--on-accent);
+}
+
+/* Mezi 901 a 1 000 px se vedle osmi sekcí vejde Začněte tady i Hledat jen s menšími mezerami a bez popisku lupy. */
+@media (min-width: 901px) and (max-width: 1000px) {
+  .site-header__inner {
+    gap: 14px;
+  }
+
+  .site-nav {
+    gap: 11px;
+  }
+
+  .site-start-link {
+    padding: 0 9px;
+  }
+
+  /* Z odkazu Hledat zůstane lupa, popisek dál čtou čtečky. */
+  .site-search-link span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .site-search-link {
+    position: relative;
+    min-width: 32px;
+    min-height: 32px;
+    justify-content: center;
+  }
+}
+
 @media (max-width: 900px) {
   .site-header__inner {
     align-items: center;
@@ -1976,10 +2026,14 @@ img[data-zoomable] {
     margin-left: 0;
   }
 
-  .site-search-link {
+  .site-start-link {
     min-height: 40px;
     margin-left: auto;
-    padding-left: 8px;
+  }
+
+  .site-search-link {
+    min-height: 40px;
+    padding-left: 4px;
   }
 }
 
@@ -2003,11 +2057,6 @@ img[data-zoomable] {
     width: min(calc(100% - 28px), var(--max-width));
   }
 
-  .source-band__inner {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
   .path-section,
   .topic-grid,
   .topic-grid--full,
@@ -2024,7 +2073,14 @@ img[data-zoomable] {
   }
 
   .site-footer__links {
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     justify-content: start;
+    gap: 0 12px;
+  }
+
+  .site-footer__links a {
+    min-height: 44px;
   }
 
   .page-shell {
@@ -2060,13 +2116,13 @@ img[data-zoomable] {
   }
 
   .source-filters {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
   }
 
   .source-filters__count {
-    justify-self: start;
-    margin: 2px 0 0;
+    justify-self: end;
+    margin: 0 0 9px;
   }
 
   .article-prose__intro {
@@ -2104,3 +2160,470 @@ img[data-zoomable] {
 @media (max-width: 740px) {
   .energy-comparison__hint { display: block; margin: 0 0 .6rem; color: var(--muted); font-size: .85rem; }
 }
+
+/* === rozcestniky === */
+/* Hlavička rozcestníku sekce: jedna věta o sekci a řádek s pořadím sekcí. */
+.page-lead__description {
+  max-width: 46rem;
+  margin: 18px 0 0;
+  color: var(--ink);
+  font-size: 1.12rem;
+  line-height: 1.55;
+}
+
+.page-lead:has(.section-order) {
+  padding-bottom: 24px;
+}
+
+.section-order {
+  margin-top: 16px;
+}
+
+.section-order ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.section-order li {
+  display: flex;
+  align-items: center;
+}
+
+.section-order li:not(:last-child)::after {
+  margin: 0 7px;
+  color: var(--muted);
+  font-weight: 400;
+  content: "→";
+  content: "→" / "";
+}
+
+.section-order a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  color: var(--sea);
+  text-decoration: none;
+}
+
+.section-order a:hover,
+.section-order a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.section-order a[aria-current] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+
+/* Odkazy na skupiny rozcestníku s počty článků. */
+.catalog-group-nav {
+  gap: 0 22px;
+  margin-top: 14px;
+  font-size: 0.95rem;
+}
+
+.catalog-group-nav a {
+  display: inline-block;
+  padding: 11px 0;
+  color: var(--sea);
+  font-weight: 700;
+  line-height: 22px;
+  text-decoration: none;
+}
+
+.catalog-group-nav__title {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.catalog-group-nav a:hover,
+.catalog-group-nav a:focus-visible {
+  color: var(--ink);
+}
+
+.catalog-group-nav a:hover .catalog-group-nav__title,
+.catalog-group-nav a:focus-visible .catalog-group-nav__title {
+  text-decoration-thickness: 2px;
+}
+
+.catalog-group-nav__count,
+.projection-scope-nav a span {
+  display: inline-block;
+  color: var(--muted);
+  font-size: 0.85em;
+  font-weight: 400;
+}
+
+.catalog-group-nav + .method-catalog,
+.catalog-group-nav + .mechanism-catalog {
+  margin-top: 30px;
+}
+
+/* Přepínač území v Projekcích. Každá volba je samostatná stránka. */
+.projection-scope-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.projection-scope-nav__label {
+  margin-right: 4px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.projection-scope-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--sea);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.projection-scope-nav a:hover,
+.projection-scope-nav a:focus-visible {
+  border-color: var(--sea);
+}
+
+.projection-scope-nav a[aria-current="page"] {
+  border-color: var(--sea);
+  background: var(--sea);
+  color: var(--on-accent);
+}
+
+.projection-scope-nav a[aria-current="page"] span {
+  color: inherit;
+}
+
+.method-catalog__heading span,
+.mechanism-catalog__heading span {
+  flex: none;
+  white-space: nowrap;
+}
+
+/* Odkazy na pozorování uvnitř dlaždice mechanismu mají vlastní dotykovou plochu. */
+.mechanism-tile__observations {
+  gap: 0;
+  padding-bottom: 8px;
+}
+
+.mechanism-tile__observations ul {
+  gap: 0;
+}
+
+.mechanism-tile__observations .text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  line-height: 1.3;
+}
+
+/* Stará adresa rozděleného článku: věta a dvě dlaždice nástupnických článků. */
+.legacy-split {
+  margin-top: 40px;
+}
+
+.legacy-split > p {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+}
+
+@media (max-width: 620px) {
+  .method-catalog__heading h2,
+  .mechanism-catalog__heading h2 {
+    font-size: 1.5rem;
+  }
+
+  /* V jednom sloupci není co zarovnávat, dlaždice je vysoká podle textu. */
+  .method-tile,
+  .mechanism-tile {
+    min-height: 0;
+  }
+
+  .page-lead__description {
+    font-size: 1.02rem;
+  }
+
+  .page-lead:has(.section-order) {
+    padding-bottom: 18px;
+  }
+
+  .projection-scope-nav a {
+    padding: 0 12px;
+  }
+}
+/* === konec: rozcestniky === */
+
+/* === styly === */
+/* Čitelnost textu článku: délka řádku, odkazy v popiscích, dotykové plochy, mezery na telefonu. */
+
+/* Odkaz s třídou text-link uvnitř věty nebo popisku vypadá jako ostatní odkazy v textu:
+   stejná velikost a řez jako okolní text, podtržení. */
+.article-prose :is(p, li, figcaption, td) > a.text-link {
+  font-size: inherit;
+  font-weight: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+/* Široká obrazovka: běžný text článku má 18 px a řádek textu nejvýš 720 px, tedy asi 85 znaků.
+   Obrázky, tabulky a pomůcky zůstávají ve své velikosti a šířce. */
+@media (min-width: 1001px) {
+  .article-prose {
+    font-size: 1.125rem;
+  }
+
+  :where(.article-prose) :where(p, li) {
+    max-width: 720px;
+  }
+
+  /* Nulová specificita (:where), aby vlastní velikost kteréhokoli prvku měla přednost. */
+  :where(.article-prose) :where(figure, table, [class*="tableScroll"], .light-island, .article-source-groups, .article-sources, .article-reference-groups) {
+    font-size: 1rem;
+  }
+
+  /* Rámečky se závěrem a shrnutím zůstávají o stupeň větší než běžný text. */
+  .method-conclusion p,
+  .article-observation-summary p:last-child {
+    font-size: 1.2rem;
+  }
+}
+
+/* Tablet: řádek textu má při 16 px strop 660 px, obrázky a tabulky zůstávají široké. */
+@media (min-width: 621px) and (max-width: 1000px) {
+  :where(.article-prose) :where(p, li) {
+    max-width: 660px;
+  }
+}
+
+/* Nízké okno (telefon naležato): přilepená hlavička by zabrala čtvrtinu výšky. */
+@media (max-height: 500px) {
+  .site-header {
+    position: static;
+  }
+}
+
+@media (max-width: 620px) {
+  /* Citace a odkazy ke stažení v textu mají dotykovou plochu vysokou aspoň 24 px.
+     Svislá výplň řádkového prvku řádkování nemění. */
+  .article-reference,
+  .article-prose :is(p, li, figcaption, td) > a.text-link,
+  .article-prose figcaption a:not([class]) {
+    padding-block: 0.24em;
+  }
+
+  /* Štítek nad nadpisem a odkaz zpět pod článkem: dotyková výška 44 px. */
+  .page-lead .eyebrow a {
+    /* Nad nadpisem, který by jinak spodní část plochy překryl. */
+    position: relative;
+    padding-block: 15px;
+  }
+
+  /* Odkaz zpět je v článcích přímým potomkem obalu stránky, s třídou catalog-back-link i bez ní. */
+  .catalog-back-link,
+  .page-shell > a.text-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-top: 26px;
+  }
+
+  /* Menší mezery nad textem článku, aby první obrazovka ukázala víc textu. */
+  .page-shell {
+    padding-top: 16px;
+  }
+
+  .page-lead {
+    padding-bottom: 16px;
+  }
+
+  .page-lead .eyebrow {
+    margin-bottom: 8px;
+  }
+
+  .page-lead__meta {
+    margin-top: 10px;
+  }
+
+  .article-layout {
+    margin-top: 30px;
+  }
+}
+/* === konec: styly === */
+
+/* === obrazky === */
+/* Schémata v obalech figureScroll a graphScroll (moduly článků Mechanismů a tři grafy v Pozorování) mají v modulech
+   pevnou nejmenší šířku 680 až 980 px. Tady ji rušíme: schéma se ukáže celé na šířku sloupce a nejvýš
+   na výšku okna. Čitelné přiblížení s posunem nabízí prohlížeč obrázků (značka lupy, ImageLightbox.tsx).
+   Obal označuje ArticleFigure atributem data-figure-scroll, moduly článků se nemění. */
+figure [data-figure-scroll] img {
+  /* Poměr stran zapisuje ArticleFigure do proměnné --image-ratio. Šířka tak platí už před načtením souboru. */
+  width: min(100%, 85vh * var(--image-ratio, 100));
+  min-width: 0;
+  margin-inline: auto;
+}
+/* === konec: obrazky === */
+
+/* === zdroje === */
+/* Knihovna zdrojů: příchod z citace, tlačítka karet, prázdný výsledek a postupné zobrazování karet. */
+
+.source-card__type {
+  margin-top: 3px !important;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+/* Tlačítko karty: stálý popisek, pod ním menším písmem upřesnění z katalogu (<small>).
+   Šipka vpravo říká, že se odkaz otevře v nové kartě. Čtečkám to řekne náhradní text šipky. */
+.source-card__actions a {
+  position: relative;
+  padding-right: 27px;
+  line-height: 1.25;
+}
+
+.source-card__actions a::after {
+  content: "↗";
+  content: "↗" / "otevře se v nové kartě";
+  position: absolute;
+  top: 50%;
+  right: 9px;
+  font-weight: 400;
+  transform: translateY(-50%);
+}
+
+.source-card__actions small {
+  display: block;
+  margin-top: 1px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.source-library__note {
+  margin: -8px 0 14px;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.source-library__empty p {
+  margin: 0 0 8px;
+}
+
+.source-library__empty p:first-child {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.source-library__empty-actions,
+.source-arrival__bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.source-library__empty-actions {
+  margin-top: 16px;
+}
+
+.source-library__empty-actions button,
+.source-list__more button,
+.source-arrival__bar button,
+.source-arrival__bar a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 9px 15px;
+  border: 1px solid var(--sea);
+  border-radius: 5px;
+  background: var(--white);
+  color: var(--sea);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.source-library__empty-actions button:hover,
+.source-library__empty-actions button:focus-visible,
+.source-list__more button:hover,
+.source-list__more button:focus-visible,
+.source-arrival__bar button:hover,
+.source-arrival__bar button:focus-visible,
+.source-arrival__bar a:hover,
+.source-arrival__bar a:focus-visible {
+  background: var(--sea);
+  color: var(--on-accent);
+}
+
+.source-list__more {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.source-list__more p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.source-arrival {
+  scroll-margin-top: 90px;
+}
+
+.source-arrival__bar {
+  margin-bottom: 20px;
+}
+
+.source-arrival__label {
+  margin: 0 0 8px;
+  color: var(--coral);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.source-arrival .source-card {
+  border-color: var(--coral);
+  box-shadow: 0 0 0 4px var(--target-glow);
+}
+
+@media (min-width: 621px) {
+  .source-card__actions a {
+    max-width: min(100%, 17rem);
+  }
+}
+
+@media (max-width: 620px) {
+  /* Na telefonu mají tlačítka karet výšku aspoň 44 px. */
+  .source-card__actions a {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+}
+/* === konec: zdroje === */

@@ -15,6 +15,14 @@ export const scopeByArea = {
   Česko: "cesko",
 } as const satisfies Record<string, ProjectionScope>;
 
+export type ProjectionArea = keyof typeof scopeByArea;
+
+// Doplněk štítku dlaždice: „s výsledkem pro Česko“ má článek s hodnotou spočítanou pro dané území,
+// „s oddílem o Česku“ článek, který území věnuje oddíl, ale vlastní hodnotu pro ně nemá.
+type FurtherArea = { area: ProjectionArea; note: string };
+const czechResult: FurtherArea = { area: "Česko", note: "s výsledkem pro Česko" };
+const czechSection: FurtherArea = { area: "Česko", note: "s oddílem o Česku" };
+
 type EvidenceLink = { href: string; label: string };
 type ProjectionSource = { id: string; label: string; citation?: string };
 
@@ -22,7 +30,9 @@ type Projection = {
   slug: string;
   title: string;
   category: string;
-  area: keyof typeof scopeByArea;
+  area: ProjectionArea;
+  /** Další území, kterým článek věnuje vlastní výsledek nebo oddíl. Článek se pak zobrazí i ve výběru tohoto území. */
+  furtherAreas?: FurtherArea[];
   summary: string;
   description: string;
   updated?: string;
@@ -39,7 +49,7 @@ export const projections: Projection[] = [
     area: "Celý svět",
     title: "O kolik se může Země oteplit do poloviny a konce století?",
     category: "Teplota a vedra",
-    summary: "Oteplení v letech 2041–2060 a 2081–2100 podle pěti emisních scénářů, jak se odhad počítá, jak modely obstály proti měření a v čem se studie liší.",
+    summary: "Odhady pro pět scénářů emisí a období 2041–2060 a 2081–2100. Článek je porovnává s měřením a s dalšími studiemi.",
     description: "V průměru let 2081–2100 vychází globální teplota oproti letům 1850–1900 vyšší o 1,8 °C při nízkých emisích, o 2,7 °C při středních a o 4,4 °C při velmi vysokých. U středních emisí sahá velmi pravděpodobné rozpětí od 2,1 do 3,5 °C. Jde o výsledky klimatických modelů zúžené měřením.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/gmst/#globalni-vypocet", label: "Jak se z měření počítá globální teplota" },
@@ -75,7 +85,7 @@ export const projections: Projection[] = [
     area: "Celý svět",
     title: "Co se stane s globální teplotou, když čisté emise CO₂ klesnou na nulu?",
     category: "Teplota a vedra",
-    summary: "Jak se teplota Země mění 50 let i několik staletí po konci emisí CO₂, co se stane po konci všech emisí a jak modely obstály proti měření.",
+    summary: "Co modely počítají pro 50 let i několik staletí po konci emisí CO₂ a co by změnil konec všech emisí.",
     description: "Teplota Země se nejspíš přestane zvyšovat a zůstane blízko hodnoty, na kterou do té doby vystoupila. Padesát let poté, co emise CO₂ v modelech naráz skončily, se globální teplota v průměru osmnácti modelů lišila od hodnoty při zastavení jen o −0,07 °C. Jednotlivé modely sahaly od ochlazení o 0,36 °C po oteplení o 0,29 °C. Platí to pro tisíc miliard tun uhlíku vypuštěného v podobě CO₂ a za podmínky, že se ostatní vlivy na klima nezmění.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/gmst/#globalni-vypocet", label: "Jak se z měření počítá globální teplota" },
@@ -107,9 +117,10 @@ export const projections: Projection[] = [
   {
     slug: "otepleni-evropy",
     area: "Evropa",
+    furtherAreas: [czechResult],
     title: "O kolik se může do konce století oteplit Evropa?",
     category: "Teplota a vedra",
-    summary: "Oteplení Evropy a Česka do konce století podle čtyř emisních scénářů, kde a kdy bude největší, jak se odhad počítá a proč se globální a regionální modely liší.",
+    summary: "Odhady pro Evropu a Česko podle čtyř scénářů emisí. Článek ukazuje, kde a kdy bude oteplení největší.",
     description: "Při středních emisích vychází evropská pevnina v letech 2081–2100 o 3,7 °C teplejší než v letech 1850–1900, s rozpětím 2,8 až 4,9 °C. Při nízkých emisích je to 2,6 °C a při velmi vysokých 5,9 °C. Vlastní výpočet spojuje naměřené oteplení, hodnocení globálního oteplení a 31 klimatických modelů.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/gmst/#mereni-vzduchu", label: "Jak stanice měří teplotu vzduchu" },
@@ -150,7 +161,7 @@ export const projections: Projection[] = [
     area: "Celý svět",
     title: "Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?",
     category: "Teplota a vedra",
-    summary: "Jak často nejteplejší den roku překročí místní teplotní hranici, která byla v letech 1850–1900 výjimečná, a o kolik bude takové vedro teplejší.",
+    summary: "Jak často nejteplejší den roku překročí hranici výjimečnou v letech 1850–1900 a o kolik bude takové vedro teplejší.",
     description: "Vedro, které se na daném místě v letech 1850–1900 vracelo průměrně jednou za deset let, by se při globálním oteplení o 2 °C vracelo v 5,6 roku z deseti. Prostředních 90 % modelových odhadů leží mezi 3,8 a 6,0 roku. Čísla jsou střední odhady klimatických modelů pro světovou pevninu.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/vlny-veder/#mereni-teploty", label: "Jak stanice měří nejvyšší denní teplotu" },
@@ -178,9 +189,10 @@ export const projections: Projection[] = [
   {
     slug: "delka-vln-veder",
     area: "Evropa",
+    furtherAreas: [czechSection],
     title: "Jak dlouho mohou trvat vlny veder v Evropě?",
     category: "Teplota a vedra",
-    summary: "O kolik se prodlouží nejdelší vlna veder léta ve Středomoří a ve střední a severní Evropě, kolik dní ve vlnách veder přibude, co ukazují měření a co z toho plyne pro Česko.",
+    summary: "Středomoří a střední a severní Evropa: o kolik dní se prodlouží nejdelší vlna veder léta a co z toho plyne pro Česko.",
     description: "Při globálním oteplení o 2 °C oproti letům 1861–1890 vychází nejdelší vlna veder léta ve střední a severní Evropě asi o 6 dní delší a ve Středomoří asi o 7 dní delší. S dalším oteplením se růst zrychluje, nejvíc ve Středomoří. Jde o medián 27 klimatických modelů odečtený z grafu ve studii.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/vlny-veder/#hranice-a-trvani", label: "Jak se z měření určuje hranice a délka vlny veder" },
@@ -202,9 +214,10 @@ export const projections: Projection[] = [
   {
     slug: "rozlozeni-srazek",
     area: "Celý svět",
+    furtherAreas: [czechResult],
     title: "Kde ve světě bude s oteplováním přibývat srážek a kde ubývat?",
     category: "Srážky a voda na pevnině",
-    summary: "Mapy ročních a sezonních srážek při oteplení o 1,5 až 4 °C, výsledek pro Česko, důvody růstu na severu a poklesu ve Středomoří a zkouška modelů proti měření.",
+    summary: "Mapy ročních a sezonních srážek při oteplení o 1,5 až 4 °C, výsledek pro Česko a zkouška modelů proti měření.",
     description: "Srážek přibude hlavně v Arktidě, na severu Evropy, Asie a Ameriky a kolem rovníku v Tichém oceánu. Ubude jich ve Středomoří, v Karibiku, v Chile a na jihozápadě Afriky. Když se Země oteplí o 2 °C oproti letům 1850–1900, naroste roční úhrn nad Arktickým oceánem v mediánu klimatických modelů CMIP6 o 25 % (prostředních 90 % výpočtů +16 až +41 %) a ve Středomoří klesne o 9,5 % (−16 až +1 %).",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/srazky-a-privalove-srazky/#pozorovani", label: "Jak se měnily naměřené úhrny srážek" },
@@ -243,9 +256,10 @@ export const projections: Projection[] = [
   {
     slug: "nejdestivejsi-den",
     area: "Střední Evropa",
+    furtherAreas: [czechSection],
     title: "Kolik může ve střední Evropě napršet za nejdeštivější den roku?",
     category: "Srážky a voda na pevnině",
-    summary: "O kolik vydatnější bude nejdeštivější den roku v západní a střední Evropě při oteplení o 1,5 až 4 °C, proč roste rychleji než roční úhrn a jak výpočty obstály proti srážkoměrům.",
+    summary: "Západní a střední Evropa při oteplení o 1,5 až 4 °C. Proč nejdeštivější den sílí rychleji než roční úhrn srážek.",
     description: "Když se Země oteplí o 2 °C oproti letům 1850–1900, přinese nejdeštivější den roku v západní a střední Evropě včetně Česka v mediánu 35 klimatických modelů CMIP6 o 9,5 % víc vody, prostředních 90 % výpočtů leží mezi +3,9 a +14,6 %. Při oteplení o 1,5 °C vychází +7,5 %, při 4 °C +18,4 %. Průměrné roční srážky přitom rostou jen o 3 až 4,5 %.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/srazky-a-privalove-srazky/#ukazatele", label: "Jak se z denních měření určuje nejdeštivější den roku" },
@@ -280,7 +294,7 @@ export const projections: Projection[] = [
     area: "Česko",
     title: "Jak se do konce století změní letní průtok řek napájených sněhem?",
     category: "Srážky a voda na pevnině",
-    summary: "Úbytek sněhu a změna letního průtoku v 59 českých horských povodích a ve 93 povodích Švýcarska podle tří scénářů, srovnání s měřením a v čem se studie liší.",
+    summary: "Úbytek sněhu a letní průtok v 59 českých horských povodích a v 93 švýcarských podle tří scénářů emisí.",
     description: "V horských povodích Česka se do let 2070–2099 zmenší největší zimní zásoba vody ve sněhu v průměru o 29 % při nízkých emisích a o 68 % při velmi vysokých emisích. Průtok od června do října se přitom v mnoha povodích nemění nebo mírně roste, protože o něm rozhoduje hlavně letní déšť. Ve švýcarských povodích, kde léto živí sníh a ledovce, klesne letní průtok o 6 % při nízkých a o 35 % při velmi vysokých emisích.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/snehova-pokryvka-a-permafrost/#vodni-hodnota", label: "Jak se měří vodní hodnota sněhu" },
@@ -300,9 +314,10 @@ export const projections: Projection[] = [
   {
     slug: "sucho-a-pudni-vlhkost",
     area: "Celý svět",
+    furtherAreas: [czechResult],
     title: "Kde bude s oteplováním častěji vysychat půda?",
     category: "Srážky a voda na pevnině",
-    summary: "Jak se v různých oblastech světa, v Evropě a v Česku mění vlhkost půdy a četnost sucha podle emisního scénáře.",
+    summary: "Vlhkost půdy a četnost sucha v různých oblastech světa, v Evropě a v Česku podle scénáře emisí.",
     description: "Teplejší vzduch odebírá půdě a rostlinám více vody, takže půda může vysychat i tam, kde srážek neubývá. Ve srovnání 13 klimatických modelů vysychá na konci století při vysokých emisích svrchní vrstva půdy v teplé části roku na 58 % souše. Srážek přitom průkazně ubývá jen na čtvrtině souše. Nejvíc roste riziko mimořádně suchého roku na západě Severní Ameriky, v Amazonii, na jihu Afriky a v Evropě. V Evropě se dříve výjimečně suchý rok stává častějším už při nízkých emisích.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/srazky-a-privalove-srazky/#pozorovani", label: "Jak se měnily naměřené úhrny srážek" },
@@ -326,7 +341,7 @@ export const projections: Projection[] = [
     area: "Celý svět",
     title: "Jaká část tropických cyklon dosáhne v teplejším světě nejvyšších kategorií?",
     category: "Proudění vzduchu a bouře",
-    summary: "O kolik vzroste podíl tropických cyklon 4. a 5. kategorie, proč bouří celkem spíš ubude, jak modely obstály proti měření a co z toho plyne pro Evropu.",
+    summary: "O kolik vzroste podíl cyklon 4. a 5. kategorie, proč bouří celkem spíš ubude a co z toho plyne pro Evropu.",
     description: "Při globálním oteplení o 2 °C proti letům 1986–2005, tedy asi o 2,7 °C proti letům 1850–1900, dosáhne 4. nebo 5. kategorie podle mediánu modelových studií asi o 13 % větší podíl tropických cyklon. Samostatné výpočty pro silnější oteplení dávají nárůst o 30 a 53 %. Celkový počet bouří ve většině výpočtů klesá, ubývá hlavně slabých bouří.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/tepelny-obsah-oceanu/#mereni-profilu", label: "Jak měříme teplotu vody u hladiny a pod ní" },
@@ -353,7 +368,7 @@ export const projections: Projection[] = [
     area: "Rovníkový Pacifik",
     title: "Jak se může změnit El Niño a proudění nad rovníkovým Pacifikem?",
     category: "Proudění vzduchu a bouře",
-    summary: "O kolik se podle modelů zmenší rozdíl teplot a tlaku, který pohání pasáty, jak zesílí deště při El Niño a proč měření zatím ukazují opak.",
+    summary: "Podle modelů zeslábne rozdíl tlaku, který pohání pasáty, a zesílí deště při El Niño. Měřené pasáty zatím sílí.",
     description: "Při středních emisích se rozdíl teplot mezi teplým západem a chladnějším východem rovníkového Pacifiku do let 2081–2100 zmenší v mediánu 43 modelů o 0,36 °C oproti letům 1850–1900, prostředních 90 % modelů počítá s úbytkem 0,03 až 0,70 °C. Rozdíl tlaku, který pohání pasáty, slábne ve všech modelech. Výkyvy deště při El Niño a La Niña zesílí v mediánu o 42 %, na změně výkyvů teploty se modely neshodnou. Měření od roku 1979 zatím ukazují zesílení rozdílu teplot i pasátů.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/tepelny-obsah-oceanu/#enso-pacifik", label: "Co naměřily bóje v Pacifiku při El Niño a La Niña" },
@@ -400,7 +415,7 @@ export const projections: Projection[] = [
     area: "Celý svět",
     title: "Kolik ledu mohou do roku 2100 ztratit světové ledovce?",
     category: "Sníh, led a zmrzlá půda",
-    summary: "Jak velká část ledu z roku 2015 zbude do konce století v ledovcích mimo grónský a antarktický ledový příkrov.",
+    summary: "Ledovce mimo Grónsko a Antarktidu: jaká část ledu z roku 2015 zbude do konce století při různém oteplení.",
     description: "Ledovce mimo grónský a antarktický ledový příkrov ztratí mezi lety 2015 a 2100 přibližně 26 ± 6 % své hmotnosti, pokud se Země do konce století oteplí o 1,5 °C oproti letům 1850–1900, a 41 ± 11 % při oteplení o 4 °C. Výpočet s modely GloGEM a OGGM dává při stejných scénářích emisí podobná čísla. Ledovce střední Evropy přijdou do roku 2100 o většinu ledu i při nízkých emisích. Měření už překonala nejnižší výpočty staršího souboru modelů, s jeho mediánem ale v mezích nejistoty souhlasí.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/ustup-ledovcu/#globalni-soucet", label: "Jak se měří celková změna hmotnosti světových ledovců" },
@@ -421,7 +436,7 @@ export const projections: Projection[] = [
     area: "Česko",
     title: "O kolik se může zkrátit sněhová sezona v horách?",
     category: "Sníh, led a zmrzlá půda",
-    summary: "O kolik dní se sněhem přijdou české hory při nízkých a při velmi vysokých emisích, kdy v roce sníh ubude a jak výpočty obstály proti měření.",
+    summary: "České hory při nízkých a při velmi vysokých emisích: o kolik dní se sněhem přijdou a kdy v roce sníh ubude.",
     description: "V horských povodích Česka ubude do let 2070–2099 při nízkých emisích v průměru 22 dní se sněhem za rok a při velmi vysokých emisích 82 dní, vždy oproti letům 1980–2005. Krajní výpočty dávají úbytek 11 a 92 dní z výchozích 131. Sníh mizí hlavně dřív na jaře, při velmi vysokých emisích se zima přerušuje i uprostřed.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/snehova-pokryvka-a-permafrost/#vlastnosti-snehu", label: "Jak se sleduje trvání sněhové pokrývky" },
@@ -450,7 +465,7 @@ export const projections: Projection[] = [
     area: "Arktida",
     title: "Kdy může být Arktida v září poprvé téměř bez mořského ledu?",
     category: "Sníh, led a zmrzlá půda",
-    summary: "Kdy zářijová plocha arktického mořského ledu poprvé klesne pod milion kilometrů čtverečních, jak rok závisí na emisích a jak výpočty obstály proti měření.",
+    summary: "Kdy zářijová plocha ledu poprvé klesne pod milion kilometrů čtverečních a jak ten rok závisí na emisích.",
     description: "Zářijová plocha arktického mořského ledu poprvé klesne pod 1 milion km² nejspíše před polovinou století, při nízkých i při velmi vysokých emisích. V modelech CMIP6 se tak stane před rokem 2050 ve zřetelné většině výpočtů každého scénáře a výpočty přepočtené podle družicového měření kladou první takové září do 30. až 50. let. Na emisích závisí hlavně délka období bez ledu.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/ubytek-arktickeho-ledu/#koncentrace", label: "Jak družice měří plochu arktického ledu" },
@@ -480,7 +495,7 @@ export const projections: Projection[] = [
     area: "Celý svět",
     title: "O kolik zvednou Grónsko a Antarktida hladinu moře do roku 2100?",
     category: "Sníh, led a zmrzlá půda",
-    summary: "Kolik k hladině moře přidá tání Grónska a Antarktidy do roku 2100 a proč je odhad pro Antarktidu nejistější.",
+    summary: "Odhady pro nízké a velmi vysoké emise a důvod, proč je odhad pro Antarktidu nejistější než pro Grónsko.",
     description: "Grónský ledový příkrov zvedne průměrnou světovou hladinu moře do roku 2100 o 9,0 ± 5,0 cm při velmi vysokých emisích a o 3,2 ± 1,7 cm při nízkých, podle srovnání modelů ISMIP6 od roku 2015. Antarktida může při velmi vysokých emisích hladinu zvednout až o 30 cm, v části výpočtů ji ale mírně sníží, protože přibude sněžení. Výpočty dosavadní úbytek grónského ledu podceňují a po roce 2100 se rozdíl mezi scénáři prudce zvětšuje.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/nestabilita-prikrovu/", label: "Jak se měří změna hmotnosti ledových příkrovů" },
@@ -508,7 +523,7 @@ export const projections: Projection[] = [
     area: "Celý svět",
     title: "Kolik uhlíku se může uvolnit z rozmrzajícího permafrostu?",
     category: "Sníh, led a zmrzlá půda",
-    summary: "Kolik uhlíku se při různých emisích uvolní z nově rozmrzlé půdy severu do roku 2100 a po něm a kolik ho zachytí rostliny.",
+    summary: "Nově rozmrzlá půda severu do roku 2100 a po něm při různých emisích. Část uhlíku zachytí rostliny.",
     description: "Z půdy, která do roku 2100 nově rozmrzne kvůli oteplení nad předprůmyslovou úroveň, se podle výpočtů uvolní asi 36 miliard tun uhlíku při nízkých emisích a 87 miliard tun při velmi vysokých. Prostřední dvě třetiny výpočtů leží mezi 20 a 58 miliardami tun v prvním případě a mezi 42 a 141 miliardami ve druhém. Odpovídá to třem a půl až osmi a půl roku dnešních fosilních emisí. Část uhlíku znovu zachytí rostliny.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/snehova-pokryvka-a-permafrost/#teplota-permafrostu", label: "Jak se otepluje zmrzlá půda ve vrtech" },
@@ -544,7 +559,7 @@ export const projections: Projection[] = [
     area: "Celý svět",
     title: "O kolik může hladina moře stoupnout do roku 2150?",
     category: "Oceán a hladina moře",
-    summary: "O kolik stoupne světová hladina moře do roku 2150 při různých emisích a proč o nejistotě rozhoduje Antarktida.",
+    summary: "Světová hladina moře při různých emisích. O nejistotě odhadu rozhoduje Antarktida.",
     description: "Průměrná světová hladina moře stoupne do roku 2150 proti letům 1995–2014 přibližně o 68 cm při nízkých emisích (pravděpodobné rozpětí 46 až 101 cm) a o 133 cm při velmi vysokých (98 až 189 cm). Hladina stoupá ve všech scénářích a v roce 2150 její vzestup nekončí. Rychlý rozpad antarktického ledu tato čísla neobsahují.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/gmsl/#bilance-hladiny", label: "Naměřený vzestup hladiny a jeho složky" },
@@ -586,7 +601,7 @@ export const projections: Projection[] = [
     area: "Celý svět",
     title: "Kolik dalšího tepla může oceán pohltit do roku 2100?",
     category: "Oceán a hladina moře",
-    summary: "Kolik tepla oceán pohltí v letech 2024–2100 při čtyřech scénářích emisí, kam se uloží a proč ohřev pokračuje i později.",
+    summary: "Odhady pro roky 2024–2100 a čtyři scénáře emisí. Kam se teplo uloží a proč ohřev pokračuje i později.",
     description: "Světový oceán pohltí v letech 2024–2100 dalších 1 244 ± 141 zettajoulů tepla při nízkých emisích skleníkových plynů a 2 595 ± 208 zettajoulů při velmi vysokých, s pravděpodobným rozpětím 66 %. Je to přibližně trojnásobek až více než šestinásobek tepla, které v něm přibylo mezi lety 1971 a 2018. Odhad vychází z 28 klimatických modelů a zužuje jej měření mořského ledu u Antarktidy.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/tepelny-obsah-oceanu/#soucet-tepla", label: "Jak se z teplotních měření počítá obsah tepla oceánu" },
@@ -724,9 +739,10 @@ export const projections: Projection[] = [
   {
     slug: "zbyvajici-uhlikovy-rozpocet",
     area: "Celý svět",
+    furtherAreas: [czechResult],
     title: "Kolik CO₂ lze ještě vypustit, aby oteplení nepřekročilo 1,5 °C nebo 2 °C?",
     category: "Složení atmosféry a koloběh uhlíku",
-    summary: "Zbývající uhlíkový rozpočet pro hranice 1,5 až 2 °C, jak se počítá, jak rychle by emise musely klesnout, jaký díl připadá na Česko a jak obstály starší odhady.",
+    summary: "Uhlíkový rozpočet pro hranice 1,5 až 2 °C, jak rychle by emise musely klesnout a jaký díl připadá na Česko.",
     description: "Aby oteplení oproti letům 1850–1900 zůstalo s poloviční pravděpodobností pod 1,5 °C, může lidstvo od začátku roku 2026 vypustit už jen asi 130 miliard tun CO₂, s rozpětím 30 až 340. Pro hranici 2 °C je to asi 1 050 miliard tun, s rozpětím 690 až 1 800. Při dnešních emisích to odpovídá zhruba třem a čtyřiadvaceti rokům. Odhad počítá s tím, že zároveň výrazně klesnou emise metanu a dalších látek.",
     updated: "2026-12-25",
     observation: { href: "/pozorovani/gmst/#globalni-vypocet", label: "Jak se měří globální oteplení, od kterého se rozpočet počítá" },
@@ -761,6 +777,11 @@ export const projections: Projection[] = [
     ],
   },
 ];
+
+// Všechny výběry podle území, do kterých článek patří: hlavní území a případná další.
+export function projectionScopesOf(topic: Pick<Projection, "area" | "furtherAreas">): ProjectionScope[] {
+  return [...new Set([topic.area, ...(topic.furtherAreas ?? []).map(({ area }) => area)].map((area) => scopeByArea[area]))];
+}
 
 export const projectionCategories = [...new Set(projections.map((topic) => topic.category))];
 

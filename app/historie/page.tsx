@@ -1,10 +1,10 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
 import type { Metadata } from "next";
-import { Citation } from "../components/Citation";
 import { PageLead } from "../components/PageLead";
 import { HistoryTimeline, type HistoryTimelineItem } from "../components/HistoryTimeline";
 import styles from "../components/HistoryTimeline.module.css";
 import { historyBranches, historyCategories, historyEvents, historyImportances, historyLegacyLinks, historyPeriods, type HistoryBranch, type HistoryCategory, type HistoryImportance, type HistoryParagraph } from "../data/history";
+import { siteSection } from "../data/sections";
 import { sourceById } from "../data/sources";
 import { pageMetadata } from "../lib/pageMetadata";
 
@@ -14,6 +14,21 @@ export const metadata: Metadata = pageMetadata({
   path: "/historie/",
 });
 
+const section = siteSection("historie");
+
+// Citace má stejnou podobu jako v článcích: autor a rok v kulatých závorkách, třída article-reference.
+// Upřesnění místa v prameni (strana, článek smlouvy) je součástí téže závorky.
+function Reference({ id, locator }: { id: string; locator?: string }) {
+  const source = sourceById(id);
+  if (!source) throw new Error("Missing history source " + id);
+  return (
+    <a className={`article-reference article-reference--${source.category}`} href={"/zdroje/#" + source.id}
+      title={`${source.author} (${source.yearLabel ?? source.year}): ${source.title}`}>
+      ({source.citationLabel ?? `${source.author.split(" ").at(-1)} ${source.year}`}{locator ? ", " + locator : ""})
+    </a>
+  );
+}
+
 function MilestoneParagraph({ paragraph, lead = false }: { paragraph: HistoryParagraph; lead?: boolean }) {
   return (
     <p className={`${styles.paragraph}${lead ? ` ${styles.leadParagraph}` : ""}`}>
@@ -21,8 +36,7 @@ function MilestoneParagraph({ paragraph, lead = false }: { paragraph: HistoryPar
       <span className={styles.references}>
         {paragraph.references.map(reference => (
           <span key={reference.sourceId + "-" + (reference.locator ?? "")}>
-            <Citation id={reference.sourceId} />
-            {reference.locator && <span className={styles.locator}> ({reference.locator})</span>}{" "}
+            <Reference id={reference.sourceId} locator={reference.locator} />{" "}
           </span>
         ))}
       </span>
@@ -74,7 +88,9 @@ export default function HistoryPage() {
         <article className={styles.milestone} data-history-branch={category.branch} data-history-category={event.category}
           aria-labelledby={"nazev-" + event.id}>
           <div className={styles.date}>
-            <time dateTime={String(event.year)}>{event.year}</time>
+            <a className={styles.yearLink} href={"#milnik-" + event.id} title="Odkaz přímo na tento milník">
+              <time dateTime={String(event.year)}>{event.year}</time>
+            </a>
             <span>{event.dateMeaning}</span>
           </div>
           <div className={styles.body}>
@@ -103,11 +119,11 @@ export default function HistoryPage() {
                 sizes="(max-width: 700px) 90vw, 680px">
                 {event.image.caption}{" "}{event.image.credit}{" "}
                 {event.image.license && <><a href={event.image.license.href}>{event.image.license.label}</a>.{" "}</>}
-                <Citation id={event.image.sourceId} />
+                <Reference id={event.image.sourceId} />
               </ArticleFigure>
             )}
             <details className={styles.sources}>
-              <summary>Prameny k milníku</summary>
+              <summary>Zdroje k milníku</summary>
               {event.sourceNotes && <div className={styles.sourceNote}>
                 {event.sourceNotes.map((paragraph, index) => <MilestoneParagraph key={index} paragraph={paragraph} />)}
               </div>}
@@ -121,8 +137,11 @@ export default function HistoryPage() {
               </ul>
             </details>
             {event.relatedLinks.length > 0 && (
-              <nav className={styles.related} aria-label={"Související vysvětlení: " + event.title}>
-                {event.relatedLinks.map(link => <a key={link.href} href={link.href}>{link.label} →</a>)}
+              <nav className={styles.related} aria-label={"Kam dál: " + event.title}>
+                <span className={styles.relatedLabel}>Kam dál</span>
+                {event.relatedLinks.map(link => (
+                  <a key={link.href} href={link.href}>{link.label} <span aria-hidden="true">→</span></a>
+                ))}
               </nav>
             )}
           </div>
@@ -144,7 +163,7 @@ export default function HistoryPage() {
         aria-labelledby={"byvaly-" + legacy.id}>
         <h2 id={"byvaly-" + legacy.id}>{legacy.title}</h2>
         <p>Tato událost už není součástí užšího výběru o změně klimatu. Její prameny zůstávají dostupné:{" "}
-          {legacy.sourceIds.map(id => <span key={id}><Citation id={id} />{" "}</span>)}
+          {legacy.sourceIds.map(id => <span key={id}><Reference id={id} />{" "}</span>)}
         </p>
         <a href="#historicka-osa">Prohlédnout současnou osu →</a>
       </aside>
@@ -153,8 +172,10 @@ export default function HistoryPage() {
 
   return (
     <div className={`page-shell ${styles.page}`}>
-      <PageLead eyebrow="Věda, politika, společnost" title="Historie poznání a vnímání změny klimatu"
-        meta="2. prosince 2026" />
+      {/* Stejná hlavička jako u rozcestníků sekcí: název sekce, její otázka a jedna věta z app/data/sections.ts. */}
+      <PageLead eyebrow={section.name} title={section.question} meta="2. prosince 2026">
+        <p className="page-lead__description">{section.description}</p>
+      </PageLead>
       {legacyNotices}
       <HistoryTimeline items={items} periods={historyPeriods}
         importances={Object.entries(historyImportances)

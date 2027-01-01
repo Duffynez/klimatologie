@@ -1,6 +1,6 @@
-import { PageLead } from "../components/PageLead";
+import { DirectoryLead } from "../components/PageLead";
 import { TopicCatalog } from "../components/TopicCatalog";
-import { projectionCategories, projectionScopes, projections, scopeByArea, type ProjectionScope } from "../data/projections";
+import { projectionCategories, projectionScopes, projections, projectionScopesOf, type ProjectionScope } from "../data/projections";
 
 function CzechOutline() {
   // Natural Earth, 1:50m Admin 0 Countries (public domain), simplified at icon size.
@@ -11,15 +11,29 @@ function CzechOutline() {
   );
 }
 
+// Štítek dlaždice: hlavní území článku a případný doplněk o dalším území („Evropa, s výsledkem pro Česko“).
+// Ve výběru jednoho území se název tohoto území neopakuje, protože ho nese štítek stránky.
+function areaLabel(topic: typeof projections[number], scopeLabel?: string) {
+  const notes = (topic.furtherAreas ?? []).map(({ note }) => note);
+  const parts = topic.area === scopeLabel ? notes : [topic.area, ...notes];
+  const text = parts.join(", ");
+  return text.charAt(0).toUpperCase() + text.slice(1);
+}
+
 export function ProjectionDirectory({ scope }: { scope?: ProjectionScope }) {
+  const scopeLabel = projectionScopes.find(({ slug }) => slug === scope)?.label;
+  const inScope = (slug: ProjectionScope) => projections.filter((topic) => projectionScopesOf(topic).includes(slug)).length;
+
   return (
     <div className="page-shell">
-      <PageLead eyebrow="Projekce" title="Jak se může změnit klima?" />
-      <nav className="mechanism-catalog__nav projection-scope-nav" aria-label="Projekce podle území">
-        <a className="text-link" href="/projekce/" aria-current={scope === undefined ? "page" : undefined}>Všechna území</a>
+      <DirectoryLead section="projekce" selection={scopeLabel} />
+      {/* Přepínač území. Každá volba je samostatná statická stránka, proto jde o odkazy. */}
+      <nav className="projection-scope-nav" aria-label="Projekce podle území">
+        <span className="projection-scope-nav__label">Území:</span>
+        <a href="/projekce/" aria-current={scope === undefined ? "page" : undefined}>Všechna území <span>{projections.length}</span></a>
         {projectionScopes.map(({ slug, label }) => (
-          <a className="text-link" href={`/projekce/uzemi/${slug}/`} aria-current={scope === slug ? "page" : undefined} key={slug}>
-            {label}
+          <a href={`/projekce/uzemi/${slug}/`} aria-current={scope === slug ? "page" : undefined} key={slug}>
+            {label} <span>{inScope(slug)}</span>
           </a>
         ))}
       </nav>
@@ -27,13 +41,16 @@ export function ProjectionDirectory({ scope }: { scope?: ProjectionScope }) {
         basePath="/projekce"
         categories={projectionCategories}
         topics={projections}
-        isVisible={(topic) => scope === undefined || scopeByArea[topic.area] === scope}
-        renderLabel={({ area }) => (
-          <span className="projection-area">
-            {area === "Česko" && <CzechOutline />}
-            {area}
-          </span>
-        )}
+        isVisible={(topic) => scope === undefined || projectionScopesOf(topic).includes(scope)}
+        renderLabel={(topic) => {
+          const label = areaLabel(topic, scopeLabel);
+          return label ? (
+            <span className="projection-area">
+              {topic.area === "Česko" && scope === undefined && <CzechOutline />}
+              {label}
+            </span>
+          ) : null;
+        }}
       />
     </div>
   );

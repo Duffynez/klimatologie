@@ -1,18 +1,18 @@
 import { consequenceAreas } from "../data/consequences";
 import { evidenceGroups } from "../data/evidence";
+import { mechanismCategories } from "../data/mechanisms";
 import { methodCategories } from "../data/methods";
 import { projectionCategories } from "../data/projections";
 import { groupAnchor } from "./groupAnchor";
 
 // Sekce, jejichž články mají štítek ve tvaru „Sekce / Skupina“, s adresou rozcestníku
-// a s kotvami skupin, které rozcestník opravdu obsahuje. Mechanismy mají v rozcestníku
-// jiné dělení (Hlavní a Další otázky), jejich oblast proto zůstává ve štítku textem.
+// a s kotvami skupin, které rozcestník opravdu obsahuje.
 const byTitle = (titles: readonly string[]) => new Map(titles.map((title) => [title, groupAnchor(title)]));
 
 const sections: Record<string, { href: string; groups: Map<string, string> }> = {
   "Pozorování": { href: "/pozorovani/", groups: new Map(evidenceGroups.map(({ title, id }) => [title, id])) },
   "Metody": { href: "/metody/", groups: byTitle(methodCategories) },
-  "Mechanismy": { href: "/mechanismy/", groups: new Map() },
+  "Mechanismy": { href: "/mechanismy/", groups: byTitle(mechanismCategories) },
   "Projekce": { href: "/projekce/", groups: byTitle(projectionCategories) },
   "Důsledky": {
     href: "/dusledky/",

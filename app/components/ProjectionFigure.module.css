@@ -27,6 +27,16 @@
   border-bottom: 1px solid var(--line);
 }
 
+/* Číselné sloupce označuje app/components/TableAlign.tsx, text zůstává vlevo. */
+.table :is(th, td)[data-align="right"] {
+  text-align: right;
+}
+
+/* Text vlevo hned za číselným sloupcem potřebuje odstup, jinak se na čísla lepí. */
+.table :is(th, td)[data-align="right"] + :is(th, td):not([data-align]) {
+  padding-left: 16px;
+}
+
 .table small {
   display: block;
   color: var(--muted);

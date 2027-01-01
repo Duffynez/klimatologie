@@ -13,7 +13,7 @@ export const metadata: Metadata = pageMetadata({
 
 export default function SearchPage() {
   return (
-    <div className="page-shell">
+    <div className={"page-shell " + styles.page}>
       <PageLead eyebrow="Celý web" title="Hledat v článcích a v historii" />
       <noscript>
         <p className={styles.noscript}>

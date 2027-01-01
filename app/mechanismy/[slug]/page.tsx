@@ -38,11 +38,16 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   if (slug === combinedCryosphereSlug) {
-    return pageMetadata({
-      title: "Sníh a mořský led",
-      description: "Samostatná témata o vzniku, tání a pohybu mořského ledu a o sněhové pokrývce na souši.",
-      path: `/mechanismy/${combinedCryosphereSlug}/`,
-    });
+    // Stará adresa rozděleného článku. Neindexuje se a kanonická adresa míří na rozcestník sekce,
+    // proto není ani v mapě webu.
+    return {
+      ...pageMetadata({
+        title: "Sníh a mořský led",
+        description: "Samostatná témata o vzniku, tání a pohybu mořského ledu a o sněhové pokrývce na souši.",
+        path: "/mechanismy/",
+      }),
+      robots: { index: false, follow: true },
+    };
   }
   const mechanism = mechanismBySlug(slug);
 
@@ -63,18 +68,17 @@ export default async function MechanismDetail({ params }: { params: Promise<{ sl
   if (slug === combinedCryosphereSlug) {
     return (
       <div className="page-shell">
-        <PageLead eyebrow="Mechanismy / Kryosféra" title="Sníh a mořský led" meta="31. října 2026" />
-        <section className="mechanism-catalog__group" aria-labelledby="successor-topics">
-          <div className="mechanism-catalog__heading"><h2 id="successor-topics">Samostatná témata</h2></div>
-          <div className="mechanism-catalog__grid">
-            {cryosphereSuccessors.map((successorSlug, index) => {
+        <PageLead eyebrow="Mechanismy / Sníh a led" title="Sníh a mořský led" />
+        <section className="method-catalog__group legacy-split">
+          <p>Téma je rozdělené do dvou samostatných článků.</p>
+          <div className="method-catalog__grid">
+            {cryosphereSuccessors.map((successorSlug) => {
               const successor = mechanismBySlug(successorSlug)!;
               return (
-                <a className="mechanism-tile" href={`/mechanismy/${successor.slug}/`} key={successor.slug}>
-                  <span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+                <a className="method-tile" href={`/mechanismy/${successor.slug}/`} key={successor.slug}>
                   <div>
                     <h3>{successor.title}</h3>
-                    <p>{successor.summary}</p>
+                    <p>{successor.cardSummary}</p>
                   </div>
                 </a>
               );

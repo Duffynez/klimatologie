@@ -26,6 +26,10 @@ test("main navigation lists all sections as plain links on the home page, a dire
     assert.ok(nav, "Missing main navigation on " + (route || "/"));
     assert.deepEqual([...nav.matchAll(/<a\b[^>]*>([^<]*)<\/a>/g)].map((match) => match[1]), labels);
     assert.doesNotMatch(nav, /<button|<details|hidden/, "Navigation must work without JavaScript");
+    // Začněte tady stojí mimo seznam sekcí vedle odkazu Hledat, aby telefon měl dál dva řádky po čtyřech.
+    const header = html.match(/<header class="site-header">([\s\S]*?)<\/header>/)?.[1] ?? "";
+    const outsideNav = header.replace(/<nav[\s\S]*?<\/nav>/, "");
+    assert.match(outsideNav, /<a class="site-start-link" href="\/zacnete-tady\/"[^>]*>Začněte tady<\/a>/, "Missing start link on " + (route || "/"));
   }
 });
 
@@ -38,6 +42,14 @@ test("narrow screens wrap the navigation instead of scrolling it sideways", asyn
   assert.ok(nav.some((rule) => /overflow-x:\s*visible/.test(rule)), "Navigation must not scroll sideways");
   assert.ok(nav.some((rule) => /grid-template-columns:\s*repeat\(4,\s*auto\)/.test(rule)), "Phones show two rows of four links");
   assert.ok(links.some((rule) => /min-height:\s*40px/.test(rule)), "Links need a 40px touch height");
+  assert.ok(declarations(css, ".site-start-link").some((rule) => /min-height:\s*40px/.test(rule)), "Start link needs a 40px touch height");
   assert.ok(header.some((rule) => /position:\s*sticky/.test(rule)), "Desktop header stays sticky");
   assert.ok(header.some((rule) => /position:\s*static/.test(rule)), "Two-row header must not stay sticky on phones");
+});
+
+test("the start link is marked as current on its own page only", async () => {
+  const start = await readFile(new URL("dist/client/zacnete-tady/index.html", root), "utf8");
+  assert.match(start, /<a class="site-start-link" href="\/zacnete-tady\/" aria-current="page">/);
+  const home = await readFile(new URL("dist/client/index.html", root), "utf8");
+  assert.match(home, /<a class="site-start-link" href="\/zacnete-tady\/">/);
 });

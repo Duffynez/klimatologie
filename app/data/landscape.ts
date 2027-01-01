@@ -15,8 +15,8 @@ export type LandscapeObservation = {
 
 export type LandscapeGroup = {
   id: string;
+  /** Jediný název skupiny: na kartě v kresbě, na tlačítku pod kresbou i v nabídce. */
   title: string;
-  shortTitle: string;
   initialSlug: string;
   observations: LandscapeObservation[];
 };
@@ -25,7 +25,6 @@ export const landscapeGroups: LandscapeGroup[] = [
   {
     id: "radiation",
     title: "Záření a oblaka",
-    shortTitle: "Záření",
     initialSlug: "oblaka-a-radiacni-bilance",
     observations: [
       {
@@ -98,8 +97,7 @@ export const landscapeGroups: LandscapeGroup[] = [
   },
   {
     id: "air",
-    title: "Atmosféra",
-    shortTitle: "Vzduch",
+    title: "Vzduch",
     initialSlug: "gmst",
     observations: [
       {
@@ -192,7 +190,6 @@ export const landscapeGroups: LandscapeGroup[] = [
   {
     id: "ice",
     title: "Led a sníh",
-    shortTitle: "Led a sníh",
     initialSlug: "ustup-ledovcu",
     observations: [
       {
@@ -285,8 +282,7 @@ export const landscapeGroups: LandscapeGroup[] = [
   },
   {
     id: "land",
-    title: "Počasí a živá příroda",
-    shortTitle: "Souš",
+    title: "Počasí a příroda",
     initialSlug: "fenologicke-posuny",
     observations: [
       {
@@ -357,7 +353,6 @@ export const landscapeGroups: LandscapeGroup[] = [
   {
     id: "ocean",
     title: "Oceán",
-    shortTitle: "Oceán",
     initialSlug: "gmsl",
     observations: [
       {

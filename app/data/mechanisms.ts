@@ -1,9 +1,16 @@
-export type MechanismCategory =
-  | "Záření a složení atmosféry"
-  | "Atmosféra a oceán"
-  | "Oceán a hladina moře"
-  | "Kryosféra"
-  | "Živá příroda a extrémy";
+// Skupiny rozcestníku /mechanismy/ v pořadí, v jakém se zobrazují. Název skupiny je i ve štítku
+// článku „Mechanismy / Skupina“. Stejné téma se v ostatních sekcích jmenuje stejně
+// (Sníh a led, Oceán a hladina moře, Živá příroda, Extrémy).
+export const mechanismCategories = [
+  "Záření a složení atmosféry",
+  "Oblaka, srážky a proudění",
+  "Oceán a hladina moře",
+  "Sníh a led",
+  "Živá příroda",
+  "Extrémy",
+] as const;
+
+export type MechanismCategory = typeof mechanismCategories[number];
 
 type MechanismObservation = {
   href: `/pozorovani/${string}`;
@@ -38,7 +45,7 @@ export const climateMechanisms: ClimateMechanism[] = [
     slug: "radiacni-pusobeni-sklenikovych-plynu",
     title: "Proč další CO₂ mění tepelné záření Země?",
     category: "Záření a složení atmosféry",
-    cardSummary: "Pohlcování a vyzařování infračerveného záření při rostoucím množství CO₂ v atmosféře.",
+    cardSummary: "S množstvím CO₂ se mění, z jakých vrstev vzduchu tepelné záření unikne do vesmíru a z jakých dojde k povrchu.",
     observations: [
       { href: "/pozorovani/atmosfericka-koncentrace-co2/#zmena-infracerveneho-zareni", label: "CO₂ a změna infračerveného záření" },
     ],
@@ -50,7 +57,7 @@ export const climateMechanisms: ClimateMechanism[] = [
     title: "Proč v atmosféře přibývá CO₂?",
     category: "Záření a složení atmosféry",
     isMainQuestion: true,
-    cardSummary: "Zdroje oxidu uhličitého a jeho pohlcování oceánem a pevninou.",
+    cardSummary: "Odkud se přidaný CO₂ bere a kolik ho zachytily rostliny a oceán? Napoví stáří uhlíku ve vzduchu a změny kyslíku.",
     observations: [
       { href: "/pozorovani/atmosfericka-koncentrace-co2/#pozorovani", label: "Růst koncentrace CO₂ v atmosféře" },
     ],
@@ -108,7 +115,7 @@ export const climateMechanisms: ClimateMechanism[] = [
   {
     slug: "pohlcovani-a-presun-tepla-oceanem",
     title: "Proč se teplo v Jižním oceánu ukládá jinde, než přichází?",
-    category: "Atmosféra a oceán",
+    category: "Oceán a hladina moře",
     isMainQuestion: true,
     cardSummary: "U Antarktidy se hladina ohřívala pomalu. Nejvíc tepla ve vodním sloupci přibylo dál na sever.",
     observations: [
@@ -120,7 +127,7 @@ export const climateMechanisms: ClimateMechanism[] = [
   {
     slug: "vodni-para-jako-zpetna-vazba",
     title: "Jak změny vodní páry ovlivňují oteplování?",
-    category: "Atmosféra a oceán",
+    category: "Oblaka, srážky a proudění",
     cardSummary: "Co ukázala měření páry vysoko nad tropy a proč její úbytek po erupci Pinatuba prohloubil ochlazení.",
     observations: [
       { href: "/pozorovani/narust-vlhkosti/#pozorovani", label: "Množství vodní páry a relativní vlhkost" },
@@ -131,7 +138,7 @@ export const climateMechanisms: ClimateMechanism[] = [
   {
     slug: "oblaka-a-jejich-klimaticke-zpetne-vazby",
     title: "Jak oblaka zesilují nebo tlumí oteplování?",
-    category: "Atmosféra a oceán",
+    category: "Oblaka, srážky a proudění",
     cardSummary: "Jak vrcholy tropických bouří a nízká oblačnost nad oceány ovlivňují množství energie, které si Země při oteplování ponechá.",
     observations: [{ href: "/pozorovani/oblaka-a-radiacni-bilance/#vysledky", label: "Oblaka a radiační bilance" }],
     summary: "I oblaka, která dnes oceán ochlazují, mohou při oteplování chladit méně. Družicová měření a modelové pokusy ukazují, co se děje, když se nízká oblačnost protrhá nebo když ledové vrcholy tropických bouří vystoupí výš.",
@@ -140,7 +147,7 @@ export const climateMechanisms: ClimateMechanism[] = [
   {
     slug: "termodynamika-a-dynamika-srazek",
     title: "Proč se mění množství a intenzita srážek?",
-    category: "Atmosféra a oceán",
+    category: "Oblaka, srážky a proudění",
     cardSummary: "Proč při lijáku může spadnout víc vody, i když v témže místě za celý rok srážek ubude.",
     observations: [
       { href: "/pozorovani/srazky-a-privalove-srazky/#pozorovani", label: "Úhrny a extrémy srážek" },
@@ -151,7 +158,7 @@ export const climateMechanisms: ClimateMechanism[] = [
   {
     slug: "vnitrni-promenlivost-atmosfery-a-oceanu",
     title: "Jak vznikají výkyvy El Niño a La Niña?",
-    category: "Atmosféra a oceán",
+    category: "Oblaka, srážky a proudění",
     cardSummary: "Proč slabší pasáty oteplují východ rovníkového Pacifiku a jak se už za teplé fáze může pod hladinou připravovat obrat.",
     observations: [
       { href: "/pozorovani/tepelny-obsah-oceanu/#enso-pacifik", label: "Teplotní výkyvy a zásoba teplé vody v Pacifiku" },
@@ -197,8 +204,8 @@ export const climateMechanisms: ClimateMechanism[] = [
   {
     slug: "odrazivost-snehu-a-ledu-jako-zpetna-vazba",
     title: "Jak úbytek sněhu a ledu mění příjem sluneční energie?",
-    category: "Kryosféra",
-    cardSummary: "Změny odrazivosti povrchu a pohlcování sluneční energie při ústupu sněhu a ledu.",
+    category: "Sníh a led",
+    cardSummary: "Po ústupu sněhu nebo ledu dopadá sluneční světlo na tmavší půdu či vodu. Kdy takto pohlcená energie stačí na další tání?",
     observations: [
       { href: "/pozorovani/snehova-pokryvka-a-permafrost/#odrazivost-snehu-a-ledu", label: "Změny pokrývky a přepočet sluneční bilance" },
       { href: "/pozorovani/ubytek-arktickeho-ledu/#odrazivost-arktidy", label: "Měřená odrazivost arktického oceánu" },
@@ -209,7 +216,7 @@ export const climateMechanisms: ClimateMechanism[] = [
   {
     slug: "vznik-tani-a-pohyb-morskeho-ledu",
     title: "Proč arktický mořský led ubývá a tenčí se?",
-    category: "Kryosféra",
+    category: "Sníh a led",
     isMainQuestion: true,
     cardSummary: "Jak růst, tání a vývoz ker mění arktickou zásobu ledu a jak jejich vlivy rozlišíme.",
     observations: [
@@ -221,7 +228,7 @@ export const climateMechanisms: ClimateMechanism[] = [
   {
     slug: "vznik-a-zanik-snehove-pokryvky-na-sousi",
     title: "Proč se mění množství sněhu a délka sněhové sezóny?",
-    category: "Kryosféra",
+    category: "Sníh a led",
     cardSummary: "Proč na jaře může ubýt vody ve sněhu i po vlhké zimě a kdy sníh zmizí z krajiny.",
     observations: [
       { href: "/pozorovani/snehova-pokryvka-a-permafrost/#jarni-rozsah-snehu", label: "Jarní rozsah a zásoba sněhu v Arktidě" },
@@ -232,7 +239,7 @@ export const climateMechanisms: ClimateMechanism[] = [
   {
     slug: "hmotnostni-bilance-horskych-ledovcu",
     title: "Proč horské ledovce ztrácejí hmotu a ustupují?",
-    category: "Kryosféra",
+    category: "Sníh a led",
     isMainQuestion: true,
     cardSummary: "Vliv sněžení, tání a proudění ledu na hmotnost ledovce a polohu jeho čela.",
     observations: [
@@ -244,7 +251,7 @@ export const climateMechanisms: ClimateMechanism[] = [
   {
     slug: "hmotnostni-bilance-a-dynamika-ledovych-prikrovu",
     title: "Proč Grónsko a Antarktida ztrácejí led?",
-    category: "Kryosféra",
+    category: "Sníh a led",
     isMainQuestion: true,
     cardSummary: "Kolik vody odtéká z tajícího povrchu a co určuje, jak rychle odchází do moře i pevný led.",
     observations: [
@@ -256,7 +263,7 @@ export const climateMechanisms: ClimateMechanism[] = [
   {
     slug: "prenos-tepla-do-pudy-a-tani-permafrostu",
     title: "Proč rozmrzá permafrost?",
-    category: "Kryosféra",
+    category: "Sníh a led",
     cardSummary: "Teploměry v aljašských vrtech ukazují, odkud se půda ohřívá. Pokus se sněhovým plotem vysvětluje, proč záleží i na zimě.",
     observations: [
       { href: "/pozorovani/snehova-pokryvka-a-permafrost/#teplota-permafrostu", label: "Teplota permafrostu ve vrtech" },
@@ -267,7 +274,7 @@ export const climateMechanisms: ClimateMechanism[] = [
   {
     slug: "biologicke-mechanismy-fenologickych-zmen",
     title: "Proč se mění doba kvetení rostlin a tahu ptáků?",
-    category: "Živá příroda a extrémy",
+    category: "Živá příroda",
     cardSummary: "Jak zimní chlad a jarní teplo ovlivňují kvetení a jak délka dne a potrava mění přípravu ptáků na tah.",
     observations: [
       { href: "/pozorovani/fenologicke-posuny/#pozorovani", label: "Posuny kvetení a tahu ptáků" },
@@ -278,7 +285,7 @@ export const climateMechanisms: ClimateMechanism[] = [
   {
     slug: "mechanismy-vln-veder",
     title: "Proč jsou vlny veder častější a silnější?",
-    category: "Živá příroda a extrémy",
+    category: "Extrémy",
     cardSummary: "Proč při podobném počasí přibývá dnů nad hranicí veder a jak vyschlá půda ovlivňuje nejvyšší teplotu.",
     observations: [
       { href: "/pozorovani/vlny-veder/#pozorovani", label: "Dlouhodobé změny vln veder" },

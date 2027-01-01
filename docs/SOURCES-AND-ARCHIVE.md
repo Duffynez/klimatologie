@@ -94,16 +94,19 @@ Při přidání zdroje nestačí přidat klíč do mapy. Je nutné odkaz skuteč
 
 ## 5. Jak vznikají tlačítka karty
 
-`SourceCard.tsx` používá následující logiku:
+`SourceCard.tsx` bere tlačítka z funkce `sourceActions` v `app/components/sourcePresentation.ts`. Tlačítko má jeden ze stálých popisků. Vlastní popisek z katalogu (`externalLinkLabel`, `openAccessLinkLabel`) se ukáže menším písmem pod ním a celý v atributu `title`.
 
 | Dostupné pole | Tlačítko |
 | --- | --- |
-| DOI v `externalUrl` | Otevřít DOI |
-| Jiný veřejný `externalUrl` | Otevřít veřejný nebo původní zdroj |
-| Rozdílný `openAccessUrl` | Otevřít plný text, veřejná data nebo fotografii či obrázek podle typu zdroje |
-| `driveFileId` | Otevřít kopii na Google Drive |
+| DOI v `externalUrl` | Záznam u vydavatele (DOI). Je-li DOI jediným odkazem otevřeně dostupného zdroje, dostane popisek podle typu zdroje s poznámkou „přes DOI“ |
+| Jiný `externalUrl` bez vlastního popisku | Podle typu zdroje: Číst plný text, Otevřít data, Otevřít obrázek nebo Otevřít zdroj. Má-li karta i `openAccessUrl` a adresa nevede přímo na soubor, je to Stránka zdroje |
+| Rozdílný `openAccessUrl` bez vlastního popisku | Podle typu zdroje: Číst plný text, Otevřít data, Otevřít obrázek nebo Otevřít zdroj |
+| Odkaz s vlastním popiskem | Podle prvního rozlišujícího slova popisku: záznam, popis, katalog či metadata dají Stránka zdroje, fotografie a snímky Otevřít obrázek, data, tabulky a skripty Otevřít data, texty Číst plný text, „archivní kopie“ Archivní kopie, ostatní Otevřít zdroj |
+| `driveFileId` | Archivní kopie (Google Drive) |
 | `driveFileId` | Stáhnout kopii |
-| `archiveRelation: related-material` | Text tlačítka výslovně říká, že jde o související soubor |
+| `archiveRelation: related-material` | Související soubor a Stáhnout související soubor |
+
+Plné je první tlačítko s obsahem, ostatní jsou obrysová. Popisek pouze na metadata nebo shrnutí proto nikdy nedá tlačítko „Číst plný text“ ani „Otevřít data“. Rozdělení popisků přes celý katalog hlídá `tests/zdroje.test.mjs`.
 
 Otevřeně dostupná vědecká práce nemá dostat Drive tlačítko. Při spojování katalogu `sources.ts` záměrně nepřidá archivní soubor ke zdroji označenému `open-access`.
 

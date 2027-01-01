@@ -32,37 +32,339 @@
   background: var(--white);
 }
 
-.contents summary {
+.contents > summary {
   padding: 4px 0;
 }
 
-.contents ul {
+/* Společný seznam oddílů: sbalený blok, sloupec vedle textu i panel tlačítka „Obsah“. */
+.list,
+.list ol {
   margin: 0;
-  padding-left: 20px;
+  padding: 0;
+  list-style: none;
 }
 
-.contents ul ul {
-  margin: 8px 0 4px;
-  list-style: circle;
+.list li {
+  position: relative;
+  margin: 0;
 }
 
-.contents a {
-  display: inline-block;
-  padding: 3px 0;
+.list a {
+  display: block;
+  padding: 6px 0;
   color: var(--ink);
+  text-decoration: none;
+}
+
+.list a:hover {
+  color: var(--sea);
+}
+
+/* Pododdíly: odsazené a menším písmem. */
+.list ol {
+  padding-left: 16px;
+  font-size: 0.92em;
+}
+
+.list ol a {
+  color: var(--muted);
+}
+
+/* Šipka, která pododdíly rozbalí, stojí vpravo na řádku oddílu. Odkaz oddílu jí nechává místo. */
+.list .withParts > a {
+  margin-right: 44px;
+}
+
+.list summary {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 36px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  cursor: pointer;
+}
+
+.list summary::-webkit-details-marker {
+  display: none;
+}
+
+.list summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  margin-top: -4px;
+  border-right: 2px solid var(--sea);
+  border-bottom: 2px solid var(--sea);
+  transform: rotate(45deg);
+}
+
+.list details[open] > summary::after {
+  margin-top: 4px;
+  transform: rotate(225deg);
+}
+
+.list summary:focus-visible,
+.list a:focus-visible {
+  outline: 2px solid var(--sea);
+  outline-offset: -2px;
+}
+
+/* Shrnutí je krátká verze článku. V obsahu je proto tučně a nad ním je linka. Pořadí zůstává
+   stejné jako v článku. */
+.list > li[data-kind="summary"] {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--line);
+}
+
+.list > li[data-kind="summary"] > a {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* Kotvu těmto pododdílům přiděluje skript. Bez něj by odkaz nikam nevedl. */
+@media (scripting: none) {
+  .list li[data-generated],
+  .list details[data-generated-only] {
+    display: none;
+  }
+
+  .list .withParts:has(> details[data-generated-only]) > a {
+    margin-right: 0;
+  }
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Obecná pravidla rozbalovacích bloků (.method-details) se vnitřních šipek netýkají. */
+.contents .list li + li {
+  margin-top: 0;
+}
+
+.contents[open] .list summary {
+  margin-bottom: 0;
+}
+
+.contents .list {
+  margin: 14px 0 0;
+}
+
+.contents .list a {
   text-decoration: underline;
   text-decoration-color: var(--line);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
 }
 
-.contents a:hover {
-  color: var(--sea);
+.contents .list a:hover {
   text-decoration-color: currentColor;
 }
 
-.contents ul ul a {
+.dock {
+  display: contents;
+}
+
+/* Plovoucí tlačítko „Obsah“ a jeho panel. Prohlížeči bez JavaScriptu zůstává sbalený obsah
+   pod hlavičkou článku, stejně jako u sloupce níže. */
+.sheetButton {
+  display: none;
+}
+
+.sheet {
+  width: 100%;
+  max-width: none;
+  max-height: 85vh;
+  max-height: 85dvh;
+  margin: auto 0 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 16px 16px 0 0;
+  background: var(--white);
+  color: var(--ink);
+  overscroll-behavior: contain;
+}
+
+.sheet::backdrop {
+  background: black;
+  opacity: 0.45;
+}
+
+.sheetPanel {
+  display: flex;
+  flex-direction: column;
+  max-height: 85vh;
+  max-height: 85dvh;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.sheetHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 6px 6px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.sheetTitle {
+  margin: 0;
   color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.sheetClose {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.7rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.sheetClose:focus-visible,
+.sheetButton:focus-visible {
+  outline: 2px solid var(--sea);
+  outline-offset: 2px;
+}
+
+.sheetNav {
+  min-height: 0;
+  padding: 6px 12px 14px max(20px, env(safe-area-inset-left));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  line-height: 1.4;
+}
+
+.sheetNav .list a,
+.sheetTop {
+  display: block;
+  padding: 11px 8px 11px 12px;
+  border-left: 3px solid transparent;
+}
+
+.sheetNav .list summary {
+  height: 44px;
+}
+
+.sheetNav .list a[data-within] {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.sheetNav .list a[aria-current] {
+  border-left-color: var(--coral);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.sheetTop {
+  color: var(--sea);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.sheetTop:focus-visible {
+  outline: 2px solid var(--sea);
+  outline-offset: -2px;
+}
+
+@media (scripting: enabled) {
+  .sheetButton {
+    position: fixed;
+    right: max(14px, env(safe-area-inset-right));
+    bottom: calc(14px + env(safe-area-inset-bottom));
+    z-index: 15;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 16px 0 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--white);
+    box-shadow: 0 4px 16px var(--shadow), 0 1px 3px var(--shadow);
+    color: var(--sea);
+    font: inherit;
+    font-size: 0.92rem;
+    font-weight: 700;
+    cursor: pointer;
+    visibility: hidden;
+    opacity: 0;
+  }
+
+  .sheetButton[data-visible] {
+    visibility: visible;
+    opacity: 1;
+  }
+}
+
+/* Tři linky jako značka seznamu. */
+.sheetButtonIcon {
+  width: 14px;
+  height: 10px;
+  border-top: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  background: linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat;
+}
+
+/* Tablet a užší okno počítače: panel je karta v pravém dolním rohu, ne pruh přes celou šířku. */
+@media (min-width: 700px) {
+  .sheet {
+    width: 420px;
+    margin: auto 16px 16px auto;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+
+  .sheet,
+  .sheetPanel {
+    max-height: min(85vh, 720px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sheetButton {
+    transition: opacity 0.18s ease, visibility 0.18s;
+  }
+
+  .sheet[open] {
+    animation: sheetIn 0.2s ease-out;
+  }
+
+  .list summary::after {
+    transition: transform 0.15s ease;
+  }
+}
+
+@keyframes sheetIn {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
 }
 
 /* Cíl odkazu z obsahu nesmí skončit pod přilepenou hlavičkou webu. Platí i pro oddíl, který
@@ -99,7 +401,8 @@
     grid-row: 2;
   }
 
-  .contents {
+  .contents,
+  .sheetButton {
     display: none;
   }
 
@@ -140,26 +443,50 @@
     text-transform: uppercase;
   }
 
-  .railNav ol {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .railNav li a {
-    display: block;
+  .railNav .list a {
     margin-left: -21px;
     padding: 5px 0 5px 18px;
     border-left: 3px solid transparent;
     color: var(--muted);
-    text-decoration: none;
   }
 
-  .railNav li a:hover {
+  /* Pododdíly: odsazené a menší. Linka zvýraznění zůstává na levém okraji sloupce. */
+  .railNav .list ol {
+    padding-left: 0;
+    font-size: 0.93em;
+  }
+
+  .railNav .list ol a {
+    padding: 4px 0 4px 30px;
+  }
+
+  .railNav .list .withParts > a {
+    margin-right: 28px;
+  }
+
+  .railNav .list summary {
+    width: 28px;
+    height: 28px;
+  }
+
+  .railNav .list summary::after {
+    width: 6px;
+    height: 6px;
+    border-color: var(--muted);
+  }
+
+  .railNav .list a:hover,
+  .railNav .list a[data-within],
+  .railNav .list > li[data-kind="summary"] > a {
     color: var(--ink);
   }
 
-  .railNav li a[aria-current] {
+  .railNav .list > li[data-kind="summary"] {
+    margin-left: -20px;
+    padding-left: 20px;
+  }
+
+  .railNav .list a[aria-current] {
     border-left-color: var(--coral);
     color: var(--ink);
     font-weight: 700;
@@ -195,6 +522,8 @@
 
 @media print {
   .rail,
+  .sheetButton,
+  .sheet,
   .contents {
     display: none;
   }
