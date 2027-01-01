@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/app/components/ArticleImage";
 import type { ReactNode } from "react";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";

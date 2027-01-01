@@ -101,6 +101,9 @@ function resetScroller(element: HTMLElement) {
 function fullWidth(image: HTMLImageElement) {
   // Vektorový obrázek se dá zvětšit vždy, u rastru rozhoduje skutečná šířka souboru.
   if (/\.svg(\?|$)/i.test(image.currentSrc || image.src)) return Infinity;
+  // Článek zobrazuje zmenšenou kopii, zvětšení otevírá původní soubor z `data-full`.
+  const original = Number(image.dataset.fullWidth);
+  if (original) return original;
   return image.naturalWidth || Number(image.getAttribute("width")) || 0;
 }
 
@@ -145,7 +148,7 @@ export function WideContent() {
       const target = event.target;
       if (!(target instanceof HTMLImageElement) || !target.hasAttribute(zoomAttribute)) return;
       if (event.defaultPrevented || event.button !== 0 || !canZoom(target)) return;
-      window.location.assign(target.currentSrc || target.src);
+      window.location.assign(target.dataset.full || target.currentSrc || target.src);
     };
 
     scan();

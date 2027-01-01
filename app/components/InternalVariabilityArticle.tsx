@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/app/components/ArticleImage";
 import { SourceLink } from "./SourceLink";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";

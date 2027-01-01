@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/app/components/ArticleImage";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 

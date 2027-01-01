@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/app/components/ArticleImage";
 import type { ReactNode } from "react";
 import study from "../../public/media/projekce/ledove-prikrovy/prispevek-k-hladine.json";
 import data from "../../public/media/projekce/ledove-prikrovy/data.json";

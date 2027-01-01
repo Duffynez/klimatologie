@@ -1,0 +1,1237 @@
+{
+  "/data/methods/absorption-spectroscopy/repeat-measurements.png": {
+    "src": "/media-web/data/methods/absorption-spectroscopy/repeat-measurements.webp",
+    "width": 1600,
+    "height": 800,
+    "fullWidth": 1800,
+    "bytes": 33494,
+    "source": "40fcd13735fcd5a8"
+  },
+  "/data/methods/gas-chromatography/repeated-analyses.png": {
+    "src": "/media-web/data/methods/gas-chromatography/repeated-analyses.webp",
+    "width": 1600,
+    "height": 800,
+    "fullWidth": 1800,
+    "bytes": 31692,
+    "source": "58e9b81220e0393c"
+  },
+  "/data/methods/phenology-monitoring/leaf-onset.png": {
+    "src": "/media-web/data/methods/phenology-monitoring/leaf-onset.webp",
+    "width": 1600,
+    "height": 704,
+    "fullWidth": 1800,
+    "bytes": 40706,
+    "source": "bc7e073103055ecd"
+  },
+  "/data/pinatubo/temperatures.png": {
+    "src": "/media-web/data/pinatubo/temperatures.webp",
+    "width": 1600,
+    "height": 1135,
+    "fullWidth": 1760,
+    "bytes": 102606,
+    "source": "6e50f1e24307eb2d"
+  },
+  "/media/absorption-spectroscopy/noaa-aircraft-crds.jpg": {
+    "src": "/media-web/media/absorption-spectroscopy/noaa-aircraft-crds.webp",
+    "width": 426,
+    "height": 277,
+    "fullWidth": 426,
+    "bytes": 21594,
+    "source": "947978be05f6b930"
+  },
+  "/media/altimetry/atlas-cleanroom.jpg": {
+    "src": "/media-web/media/altimetry/atlas-cleanroom.webp",
+    "width": 1024,
+    "height": 576,
+    "fullWidth": 1024,
+    "bytes": 76018,
+    "source": "2438475404156eb6"
+  },
+  "/media/arctic-sea-ice/copernicus-march-1979-2026.png": {
+    "src": "/media-web/media/arctic-sea-ice/copernicus-march-1979-2026.webp",
+    "width": 1600,
+    "height": 1252,
+    "fullWidth": 1600,
+    "bytes": 55346,
+    "source": "90a32dec9a79490f"
+  },
+  "/media/arctic-sea-ice/copernicus-september-1979-2025.png": {
+    "src": "/media-web/media/arctic-sea-ice/copernicus-september-1979-2025.webp",
+    "width": 1600,
+    "height": 1328,
+    "fullWidth": 1600,
+    "bytes": 59150,
+    "source": "9ff2b0d9c436e334"
+  },
+  "/media/arctic-sea-ice/nasa-minimum-2025.jpg": {
+    "src": "/media-web/media/arctic-sea-ice/nasa-minimum-2025.webp",
+    "width": 1024,
+    "height": 576,
+    "fullWidth": 1024,
+    "bytes": 51150,
+    "source": "61dea607d03b2c51"
+  },
+  "/media/arctic-sea-ice/noaa-sea-ice-age-1985-2005-2025.png": {
+    "src": "/media-web/media/arctic-sea-ice/noaa-sea-ice-age-1985-2005-2025.webp",
+    "width": 1600,
+    "height": 655,
+    "fullWidth": 1600,
+    "bytes": 139836,
+    "source": "a14ea2f516df85a7"
+  },
+  "/media/arctic-sea-ice/noaa-seasonal-cycle-2025.png": {
+    "src": "/media-web/media/arctic-sea-ice/noaa-seasonal-cycle-2025.webp",
+    "width": 1600,
+    "height": 1151,
+    "fullWidth": 1600,
+    "bytes": 68836,
+    "source": "0d00014985ac8263"
+  },
+  "/media/atmospheric-co2/mauna-loa-1958.jpg": {
+    "src": "/media-web/media/atmospheric-co2/mauna-loa-1958.webp",
+    "width": 1600,
+    "height": 1225,
+    "fullWidth": 2817,
+    "bytes": 307308,
+    "source": "f0235ba5fd6245e8"
+  },
+  "/media/atmospheric-co2/noaa-air-flasks.jpg": {
+    "src": "/media-web/media/atmospheric-co2/noaa-air-flasks.webp",
+    "width": 300,
+    "height": 399,
+    "fullWidth": 300,
+    "bytes": 12658,
+    "source": "d97b7c1202082d32"
+  },
+  "/media/atmospheric-co2/noaa-co2-800000-years.png": {
+    "src": "/media-web/media/atmospheric-co2/noaa-co2-800000-years.webp",
+    "width": 1400,
+    "height": 1200,
+    "fullWidth": 1400,
+    "bytes": 77006,
+    "source": "482520ba86639a38"
+  },
+  "/media/atmospheric-co2/noaa-global-co2-monthly.png": {
+    "src": "/media-web/media/atmospheric-co2/noaa-global-co2-monthly.webp",
+    "width": 800,
+    "height": 600,
+    "fullWidth": 800,
+    "bytes": 29536,
+    "source": "2279bf7e4668429c"
+  },
+  "/media/atmospheric-co2/noaa-mauna-loa-co2-monthly.png": {
+    "src": "/media-web/media/atmospheric-co2/noaa-mauna-loa-co2-monthly.webp",
+    "width": 800,
+    "height": 600,
+    "fullWidth": 800,
+    "bytes": 38536,
+    "source": "0a1b994565c1dd7d"
+  },
+  "/media/atmospheric-humidity/hadisdh-relative-humidity-trend-1973-2024.png": {
+    "src": "/media-web/media/atmospheric-humidity/hadisdh-relative-humidity-trend-1973-2024.webp",
+    "width": 1000,
+    "height": 500,
+    "fullWidth": 1000,
+    "bytes": 92034,
+    "source": "4c6714b31f248de2"
+  },
+  "/media/atmospheric-humidity/hadisdh-specific-humidity-trend-1973-2024.png": {
+    "src": "/media-web/media/atmospheric-humidity/hadisdh-specific-humidity-trend-1973-2024.webp",
+    "width": 1000,
+    "height": 500,
+    "fullWidth": 1000,
+    "bytes": 88420,
+    "source": "b0997298f72d70f2"
+  },
+  "/media/atmospheric-humidity/nasa-water-vapor-noaa20.jpg": {
+    "src": "/media-web/media/atmospheric-humidity/nasa-water-vapor-noaa20.webp",
+    "width": 1024,
+    "height": 576,
+    "fullWidth": 1024,
+    "bytes": 79890,
+    "source": "c253ed9013c3c82a"
+  },
+  "/media/atmospheric-humidity/noaa-rawinsonde-launch.jpg": {
+    "src": "/media-web/media/atmospheric-humidity/noaa-rawinsonde-launch.webp",
+    "width": 1184,
+    "height": 1796,
+    "fullWidth": 1184,
+    "bytes": 107346,
+    "source": "b8fb2aac4933f674"
+  },
+  "/media/borehole-temperature/koluktak-logging.jpeg": {
+    "src": "/media-web/media/borehole-temperature/koluktak-logging.webp",
+    "width": 1378,
+    "height": 1034,
+    "fullWidth": 1378,
+    "bytes": 240866,
+    "source": "df68acedf0d89dba"
+  },
+  "/media/conductometry/conductivity-temperature.png": {
+    "src": "/media-web/media/conductometry/conductivity-temperature.webp",
+    "width": 1600,
+    "height": 1040,
+    "fullWidth": 1600,
+    "bytes": 58910,
+    "source": "09525cbbad4de433"
+  },
+  "/media/coral-sclerochronology/coral-coring.jpg": {
+    "src": "/media-web/media/coral-sclerochronology/coral-coring.webp",
+    "width": 1000,
+    "height": 1333,
+    "fullWidth": 1000,
+    "bytes": 70204,
+    "source": "265a10720e8eadfa"
+  },
+  "/media/coulometry/coulometer-usgs.jpg": {
+    "src": "/media-web/media/coulometry/coulometer-usgs.webp",
+    "width": 1600,
+    "height": 2249,
+    "fullWidth": 2868,
+    "bytes": 161544,
+    "source": "a27a2e8b10627c6d"
+  },
+  "/media/dendrochronology/increment-borer.png": {
+    "src": "/media-web/media/dendrochronology/increment-borer.webp",
+    "width": 1336,
+    "height": 1763,
+    "fullWidth": 1336,
+    "bytes": 519250,
+    "source": "7ba0379e5b897d4b"
+  },
+  "/media/dusledky/povoden-v-krnove/rozliv.png": {
+    "src": "/media-web/media/dusledky/povoden-v-krnove/rozliv.webp",
+    "width": 1600,
+    "height": 1067,
+    "fullWidth": 1800,
+    "bytes": 278572,
+    "source": "c0be737e43e52b00"
+  },
+  "/media/energeticka-bilance-zeme/lidske-pusobeni.png": {
+    "src": "/media-web/media/energeticka-bilance-zeme/lidske-pusobeni.webp",
+    "width": 1586,
+    "height": 2037,
+    "fullWidth": 1586,
+    "bytes": 539236,
+    "source": "685e5ec4cfcbc6a4"
+  },
+  "/media/energeticka-bilance-zeme/porovnani-trendu.png": {
+    "src": "/media-web/media/energeticka-bilance-zeme/porovnani-trendu.webp",
+    "width": 1140,
+    "height": 750,
+    "fullWidth": 1140,
+    "bytes": 41176,
+    "source": "89dbd060815a05b9"
+  },
+  "/media/energeticka-bilance-zeme/prirozene-kolisani.png": {
+    "src": "/media-web/media/energeticka-bilance-zeme/prirozene-kolisani.webp",
+    "width": 1600,
+    "height": 1876,
+    "fullWidth": 1672,
+    "bytes": 531228,
+    "source": "ef44153dfc17a52e"
+  },
+  "/media/energeticka-bilance-zeme/silnejsi-slunce.png": {
+    "src": "/media-web/media/energeticka-bilance-zeme/silnejsi-slunce.webp",
+    "width": 1536,
+    "height": 1024,
+    "fullWidth": 1536,
+    "bytes": 255038,
+    "source": "38a7caa44a157c0b"
+  },
+  "/media/enso-mechanismus/oni-1996-1999.png": {
+    "src": "/media-web/media/enso-mechanismus/oni-1996-1999.webp",
+    "width": 1560,
+    "height": 702,
+    "fullWidth": 1560,
+    "bytes": 40494,
+    "source": "ee86d5f9622a4262"
+  },
+  "/media/enso-mechanismus/pamet-oceanu.png": {
+    "src": "/media-web/media/enso-mechanismus/pamet-oceanu.webp",
+    "width": 1536,
+    "height": 1024,
+    "fullWidth": 1536,
+    "bytes": 264324,
+    "source": "b1e8de33dc31f600"
+  },
+  "/media/enso-mechanismus/vetrne-impulzy.png": {
+    "src": "/media-web/media/enso-mechanismus/vetrne-impulzy.webp",
+    "width": 1536,
+    "height": 1024,
+    "fullWidth": 1536,
+    "bytes": 284406,
+    "source": "109b2bb33ad6753a"
+  },
+  "/media/enso-mechanismus/zpetna-vazba.png": {
+    "src": "/media-web/media/enso-mechanismus/zpetna-vazba.webp",
+    "width": 1536,
+    "height": 1024,
+    "fullWidth": 1536,
+    "bytes": 285732,
+    "source": "38bef15e018b2f3b"
+  },
+  "/media/gas-chromatography/noaa-analysis-system.jpg": {
+    "src": "/media-web/media/gas-chromatography/noaa-analysis-system.webp",
+    "width": 563,
+    "height": 413,
+    "fullWidth": 563,
+    "bytes": 39258,
+    "source": "406c9fd583747a97"
+  },
+  "/media/glacier-balance/gries-balance.png": {
+    "src": "/media-web/media/glacier-balance/gries-balance.webp",
+    "width": 1600,
+    "height": 1114,
+    "fullWidth": 1792,
+    "bytes": 65572,
+    "source": "a181fe729535b2a6"
+  },
+  "/media/gmst/c3s-global-temperature-datasets-1850-2025.png": {
+    "src": "/media-web/media/gmst/c3s-global-temperature-datasets-1850-2025.webp",
+    "width": 1600,
+    "height": 918,
+    "fullWidth": 9003,
+    "bytes": 109932,
+    "source": "fa7f6a1591842158"
+  },
+  "/media/gmst/gistemp-five-year-anomaly-1880-1884-poster.jpg": {
+    "src": "/media-web/media/gmst/gistemp-five-year-anomaly-1880-1884-poster.webp",
+    "width": 1040,
+    "height": 704,
+    "fullWidth": 1040,
+    "bytes": 75282,
+    "source": "32008ae86f2eece4"
+  },
+  "/media/gmst/gistemp-stations-robinson.png": {
+    "src": "/media-web/media/gmst/gistemp-stations-robinson.webp",
+    "width": 1600,
+    "height": 900,
+    "fullWidth": 3840,
+    "bytes": 154984,
+    "source": "5dada54b100a08e5"
+  },
+  "/media/gmst/noaa-drifting-buoy-deployment.jpg": {
+    "src": "/media-web/media/gmst/noaa-drifting-buoy-deployment.webp",
+    "width": 600,
+    "height": 800,
+    "fullWidth": 600,
+    "bytes": 71846,
+    "source": "86a99d313f26d2ef"
+  },
+  "/media/gnss-water/p711-station.jpg": {
+    "src": "/media-web/media/gnss-water/p711-station.webp",
+    "width": 1600,
+    "height": 1065,
+    "fullWidth": 1800,
+    "bytes": 399816,
+    "source": "83d513aaf5ce611e"
+  },
+  "/media/gravimetry/grace-fo-clean-room.jpg": {
+    "src": "/media-web/media/gravimetry/grace-fo-clean-room.webp",
+    "width": 1600,
+    "height": 1143,
+    "fullWidth": 6569,
+    "bytes": 113656,
+    "source": "569b340c14e2fc00"
+  },
+  "/media/heatwaves/hadex3-wsdi-timeseries.png": {
+    "src": "/media-web/media/heatwaves/hadex3-wsdi-timeseries.webp",
+    "width": 1600,
+    "height": 1100,
+    "fullWidth": 2400,
+    "bytes": 106828,
+    "source": "26ceb81871eebf0c"
+  },
+  "/media/heatwaves/hadex3-wsdi-trend.png": {
+    "src": "/media-web/media/heatwaves/hadex3-wsdi-trend.webp",
+    "width": 1600,
+    "height": 1100,
+    "fullWidth": 2400,
+    "bytes": 258232,
+    "source": "e63ce07a47eff810"
+  },
+  "/media/historie/hawkins-globalni-pruhy-2018.png": {
+    "src": "/media-web/media/historie/hawkins-globalni-pruhy-2018.webp",
+    "width": 1600,
+    "height": 900,
+    "fullWidth": 3200,
+    "bytes": 14580,
+    "source": "44fc6e2e33700eee"
+  },
+  "/media/ice-cores/core-and-drill.jpg": {
+    "src": "/media-web/media/ice-cores/core-and-drill.webp",
+    "width": 1400,
+    "height": 933,
+    "fullWidth": 1400,
+    "bytes": 152370,
+    "source": "e558adfbf0002417"
+  },
+  "/media/ice-sheets/imbie-cumulative-mass-2023.png": {
+    "src": "/media-web/media/ice-sheets/imbie-cumulative-mass-2023.webp",
+    "width": 1600,
+    "height": 778,
+    "fullWidth": 4532,
+    "bytes": 110610,
+    "source": "82b363e56e66ef2b"
+  },
+  "/media/ice-sheets/imbie-method-comparison-2023.png": {
+    "src": "/media-web/media/ice-sheets/imbie-method-comparison-2023.webp",
+    "width": 1600,
+    "height": 1012,
+    "fullWidth": 4695,
+    "bytes": 49450,
+    "source": "d1ab73b11408893b"
+  },
+  "/media/ice-sheets/nasa-grace-how-gravity-is-measured.jpg": {
+    "src": "/media-web/media/ice-sheets/nasa-grace-how-gravity-is-measured.webp",
+    "width": 798,
+    "height": 719,
+    "fullWidth": 798,
+    "bytes": 23548,
+    "source": "03bccfbdb6270de3"
+  },
+  "/media/ice-sheets/nasa-grace-polar-mass-2025.png": {
+    "src": "/media-web/media/ice-sheets/nasa-grace-polar-mass-2025.webp",
+    "width": 1600,
+    "height": 900,
+    "fullWidth": 1920,
+    "bytes": 99274,
+    "source": "d369e5b1ae9f30be"
+  },
+  "/media/infrared-radiometry/temperature-map.png": {
+    "src": "/media-web/media/infrared-radiometry/temperature-map.webp",
+    "width": 1440,
+    "height": 1296,
+    "fullWidth": 1440,
+    "bytes": 230158,
+    "source": "5099cd973acb6153"
+  },
+  "/media/infrared-radiometry/tirs-testing.jpg": {
+    "src": "/media-web/media/infrared-radiometry/tirs-testing.webp",
+    "width": 1600,
+    "height": 1226,
+    "fullWidth": 3327,
+    "bytes": 186214,
+    "source": "1f5f2bd9884eedfc"
+  },
+  "/media/interferometry/sentinel-1a-radar.jpg": {
+    "src": "/media-web/media/interferometry/sentinel-1a-radar.webp",
+    "width": 1600,
+    "height": 1065,
+    "fullWidth": 3500,
+    "bytes": 264758,
+    "source": "f14198f46da8db2c"
+  },
+  "/media/isotope-mass-spectrometry/usgs-irms-laboratory.jpg": {
+    "src": "/media-web/media/isotope-mass-spectrometry/usgs-irms-laboratory.webp",
+    "width": 1280,
+    "height": 960,
+    "fullWidth": 1280,
+    "bytes": 140490,
+    "source": "af0c0195e48ec92c"
+  },
+  "/media/isotope-temperature/foraminifera.jpg": {
+    "src": "/media-web/media/isotope-temperature/foraminifera.webp",
+    "width": 1409,
+    "height": 638,
+    "fullWidth": 1409,
+    "bytes": 72858,
+    "source": "cf06b6dc169703a3"
+  },
+  "/media/lidar/gedi-receiver.jpg": {
+    "src": "/media-web/media/lidar/gedi-receiver.webp",
+    "width": 1200,
+    "height": 801,
+    "fullWidth": 1200,
+    "bytes": 88380,
+    "source": "43175a5784229ed7"
+  },
+  "/media/methods/conductometry/nasa-roger-revelle-ctd.jpg": {
+    "src": "/media-web/media/methods/conductometry/nasa-roger-revelle-ctd.webp",
+    "width": 1280,
+    "height": 853,
+    "fullWidth": 1280,
+    "bytes": 135614,
+    "source": "97a93171788f6b2f"
+  },
+  "/media/methods/hygrometry/noaa-uscrn-sensor-shields.jpg": {
+    "src": "/media/methods/hygrometry/noaa-uscrn-sensor-shields.jpg",
+    "width": 480,
+    "height": 640,
+    "bytes": 19253,
+    "source": "6947330d36acf130"
+  },
+  "/media/methods/pressure-height/noaa-atomic-ctd-deployment.jpg": {
+    "src": "/media-web/media/methods/pressure-height/noaa-atomic-ctd-deployment.webp",
+    "width": 1600,
+    "height": 900,
+    "fullWidth": 3840,
+    "bytes": 135508,
+    "source": "cf864fc4a2f43f3e"
+  },
+  "/media/methods/radiosounding/noaa-atomic-radiosonde-launch.png": {
+    "src": "/media-web/media/methods/radiosounding/noaa-atomic-radiosonde-launch.webp",
+    "width": 1600,
+    "height": 880,
+    "fullWidth": 1666,
+    "bytes": 91846,
+    "source": "e01d4fea2cd5d888"
+  },
+  "/media/methods/resistance-thermometry/nist-sprt-calibration-laboratory.png": {
+    "src": "/media-web/media/methods/resistance-thermometry/nist-sprt-calibration-laboratory.webp",
+    "width": 1225,
+    "height": 579,
+    "fullWidth": 1225,
+    "bytes": 227130,
+    "source": "ec28fde360c9cd0b"
+  },
+  "/media/methods/resistance-thermometry/noaa-uscrn-mauna-loa.jpg": {
+    "src": "/media/methods/resistance-thermometry/noaa-uscrn-mauna-loa.jpg",
+    "width": 640,
+    "height": 480,
+    "bytes": 18570,
+    "source": "1208ef859650b45a"
+  },
+  "/media/methods/resistance-thermometry/uscrn-platinum-resistance-thermometer.png": {
+    "src": "/media-web/media/methods/resistance-thermometry/uscrn-platinum-resistance-thermometer.webp",
+    "width": 325,
+    "height": 244,
+    "fullWidth": 325,
+    "bytes": 7670,
+    "source": "3195d4e4b7275099"
+  },
+  "/media/microwave-radiometry/ssmi-prototype.png": {
+    "src": "/media-web/media/microwave-radiometry/ssmi-prototype.webp",
+    "width": 883,
+    "height": 1100,
+    "fullWidth": 883,
+    "bytes": 83848,
+    "source": "facb555f97241eaf"
+  },
+  "/media/mountain-glaciers/copernicus-annual-mass-1976-2025.png": {
+    "src": "/media-web/media/mountain-glaciers/copernicus-annual-mass-1976-2025.webp",
+    "width": 1440,
+    "height": 1098,
+    "fullWidth": 1440,
+    "bytes": 43242,
+    "source": "9d123cfb2ceb6fb8"
+  },
+  "/media/mountain-glaciers/copernicus-cumulative-mass-1976-2025.png": {
+    "src": "/media-web/media/mountain-glaciers/copernicus-cumulative-mass-1976-2025.webp",
+    "width": 1440,
+    "height": 1164,
+    "fullWidth": 1440,
+    "bytes": 46132,
+    "source": "1f7d4e115a8d0dd4"
+  },
+  "/media/mountain-glaciers/copernicus-observation-locations-2026.png": {
+    "src": "/media-web/media/mountain-glaciers/copernicus-observation-locations-2026.webp",
+    "width": 1600,
+    "height": 1263,
+    "fullWidth": 10369,
+    "bytes": 97676,
+    "source": "3ee77f41fb21dbf9"
+  },
+  "/media/mountain-glaciers/usgs-ablation-stake.jpg": {
+    "src": "/media-web/media/mountain-glaciers/usgs-ablation-stake.webp",
+    "width": 1600,
+    "height": 1200,
+    "fullWidth": 4032,
+    "bytes": 157264,
+    "source": "07cfaafd187d2a87"
+  },
+  "/media/mountain-glaciers/usgs-grinnell-1938-2019.jpg": {
+    "src": "/media-web/media/mountain-glaciers/usgs-grinnell-1938-2019.webp",
+    "width": 1600,
+    "height": 1200,
+    "fullWidth": 2000,
+    "bytes": 166666,
+    "source": "d9e860f2dd831906"
+  },
+  "/media/oblaka-a-jejich-klimaticke-zpetne-vazby/iris.png": {
+    "src": "/media-web/media/oblaka-a-jejich-klimaticke-zpetne-vazby/iris.webp",
+    "width": 1536,
+    "height": 1024,
+    "fullWidth": 1536,
+    "bytes": 305344,
+    "source": "687189782657cc7a"
+  },
+  "/media/oblaka-a-jejich-klimaticke-zpetne-vazby/nizka.png": {
+    "src": "/media-web/media/oblaka-a-jejich-klimaticke-zpetne-vazby/nizka.webp",
+    "width": 1536,
+    "height": 1024,
+    "fullWidth": 1536,
+    "bytes": 339210,
+    "source": "6540da697acfe603"
+  },
+  "/media/oblaka-a-jejich-klimaticke-zpetne-vazby/vyska.png": {
+    "src": "/media-web/media/oblaka-a-jejich-klimaticke-zpetne-vazby/vyska.webp",
+    "width": 1536,
+    "height": 1024,
+    "fullWidth": 1536,
+    "bytes": 296014,
+    "source": "07ceb49b41b91037"
+  },
+  "/media/oblaka-a-radiacni-bilance/radiacni-ucinek.png": {
+    "src": "/media-web/media/oblaka-a-radiacni-bilance/radiacni-ucinek.webp",
+    "width": 1400,
+    "height": 790,
+    "fullWidth": 1400,
+    "bytes": 41714,
+    "source": "b4226ab00f3d45dc"
+  },
+  "/media/occultation/gras-antennas.jpg": {
+    "src": "/media-web/media/occultation/gras-antennas.webp",
+    "width": 400,
+    "height": 296,
+    "fullWidth": 400,
+    "bytes": 18492,
+    "source": "3366830b86694aef"
+  },
+  "/media/ocean-acidification/copernicus-global-surface-ph.png": {
+    "src": "/media-web/media/ocean-acidification/copernicus-global-surface-ph.webp",
+    "width": 1600,
+    "height": 864,
+    "fullWidth": 3775,
+    "bytes": 145594,
+    "source": "0e76a20fcf446556"
+  },
+  "/media/ocean-acidification/copernicus-surface-ph-trend-map.png": {
+    "src": "/media-web/media/ocean-acidification/copernicus-surface-ph-trend-map.webp",
+    "width": 1600,
+    "height": 913,
+    "fullWidth": 2542,
+    "bytes": 247582,
+    "source": "d270f905b7e317c8"
+  },
+  "/media/ocean-acidification/noaa-wcoa-2026-ctd-rosette.jpeg": {
+    "src": "/media-web/media/ocean-acidification/noaa-wcoa-2026-ctd-rosette.webp",
+    "width": 768,
+    "height": 1024,
+    "fullWidth": 768,
+    "bytes": 42910,
+    "source": "c1048364d8368419"
+  },
+  "/media/ocean-heat/argo-float-deployment.jpg": {
+    "src": "/media-web/media/ocean-heat/argo-float-deployment.webp",
+    "width": 1184,
+    "height": 1071,
+    "fullWidth": 1184,
+    "bytes": 59048,
+    "source": "5031081308b6ffce"
+  },
+  "/media/ocean-heat/noaa-ohc-trend-1993-2024.png": {
+    "src": "/media-web/media/ocean-heat/noaa-ohc-trend-1993-2024.webp",
+    "width": 1400,
+    "height": 1200,
+    "fullWidth": 1400,
+    "bytes": 152610,
+    "source": "5629b77219410970"
+  },
+  "/media/ocean-heat/pan-2026-ohc-upper-2000m.png": {
+    "src": "/media-web/media/ocean-heat/pan-2026-ohc-upper-2000m.webp",
+    "width": 835,
+    "height": 430,
+    "fullWidth": 835,
+    "bytes": 36128,
+    "source": "c374e740d9e4f9da"
+  },
+  "/media/optical-imaging/aletsch-samples.png": {
+    "src": "/media-web/media/optical-imaging/aletsch-samples.webp",
+    "width": 1088,
+    "height": 1696,
+    "fullWidth": 1088,
+    "bytes": 333936,
+    "source": "5f64add63ad3fe7e"
+  },
+  "/media/optical-imaging/band-comparison.png": {
+    "src": "/media-web/media/optical-imaging/band-comparison.webp",
+    "width": 1440,
+    "height": 864,
+    "fullWidth": 1440,
+    "bytes": 34822,
+    "source": "99593f1f964de35b"
+  },
+  "/media/optical-imaging/oli-before-flight.jpg": {
+    "src": "/media-web/media/optical-imaging/oli-before-flight.webp",
+    "width": 1430,
+    "height": 639,
+    "fullWidth": 1430,
+    "bytes": 90214,
+    "source": "13d5d53b9e93efda"
+  },
+  "/media/organic-thermometers/emiliania.png": {
+    "src": "/media-web/media/organic-thermometers/emiliania.webp",
+    "width": 650,
+    "height": 650,
+    "fullWidth": 650,
+    "bytes": 91088,
+    "source": "b955921589d58a59"
+  },
+  "/media/phenology-monitoring/nps-field-observations.jpg": {
+    "src": "/media-web/media/phenology-monitoring/nps-field-observations.webp",
+    "width": 1280,
+    "height": 960,
+    "fullWidth": 1280,
+    "bytes": 272102,
+    "source": "8c3465214aa7d37f"
+  },
+  "/media/phenology/buntgen-uk-flowering-1753-2019.jpg": {
+    "src": "/media-web/media/phenology/buntgen-uk-flowering-1753-2019.webp",
+    "width": 782,
+    "height": 380,
+    "fullWidth": 782,
+    "bytes": 9636,
+    "source": "866c39b6fab498a4"
+  },
+  "/media/phenology/denny-event-status-intensity.png": {
+    "src": "/media-web/media/phenology/denny-event-status-intensity.webp",
+    "width": 1600,
+    "height": 703,
+    "fullWidth": 2286,
+    "bytes": 31094,
+    "source": "8a0d705327be4476"
+  },
+  "/media/phenology/phenocam-greenness-comparison.png": {
+    "src": "/media-web/media/phenology/phenocam-greenness-comparison.webp",
+    "width": 1600,
+    "height": 772,
+    "fullWidth": 1892,
+    "bytes": 84002,
+    "source": "3dc8ecaae45c3b0a"
+  },
+  "/media/photogrammetry/ebee-and-control-points.png": {
+    "src": "/media-web/media/photogrammetry/ebee-and-control-points.webp",
+    "width": 579,
+    "height": 429,
+    "fullWidth": 579,
+    "bytes": 74266,
+    "source": "34a9a3d9d40fe51f"
+  },
+  "/media/photogrammetry/scott-turnerbreen-change.png": {
+    "src": "/media-web/media/photogrammetry/scott-turnerbreen-change.webp",
+    "width": 1368,
+    "height": 1260,
+    "fullWidth": 1368,
+    "bytes": 155942,
+    "source": "14b4987072e9ed23"
+  },
+  "/media/pohlcovani-a-presun-tepla-oceanem/mistni-promichavani.png": {
+    "src": "/media-web/media/pohlcovani-a-presun-tepla-oceanem/mistni-promichavani.webp",
+    "width": 1024,
+    "height": 1536,
+    "fullWidth": 1024,
+    "bytes": 291574,
+    "source": "d0c1a5a5e59e2de6"
+  },
+  "/media/pohlcovani-a-presun-tepla-oceanem/povrchove-trendy.png": {
+    "src": "/media-web/media/pohlcovani-a-presun-tepla-oceanem/povrchove-trendy.webp",
+    "width": 1440,
+    "height": 780,
+    "fullWidth": 1440,
+    "bytes": 52208,
+    "source": "c992fc3d659864cc"
+  },
+  "/media/pohlcovani-a-presun-tepla-oceanem/prenos-proudenim.png": {
+    "src": "/media-web/media/pohlcovani-a-presun-tepla-oceanem/prenos-proudenim.webp",
+    "width": 1024,
+    "height": 1536,
+    "fullWidth": 1024,
+    "bytes": 260212,
+    "source": "8c23c3ae6f7f472d"
+  },
+  "/media/pollen/pollen-microscope.jpg": {
+    "src": "/media-web/media/pollen/pollen-microscope.webp",
+    "width": 1600,
+    "height": 1609,
+    "fullWidth": 2370,
+    "bytes": 104862,
+    "source": "9dfa504e8bc8ad2e"
+  },
+  "/media/potentiometry/seafet-pap-frame.jpg": {
+    "src": "/media-web/media/potentiometry/seafet-pap-frame.webp",
+    "width": 873,
+    "height": 582,
+    "fullWidth": 873,
+    "bytes": 62312,
+    "source": "777b47b6a88b203c"
+  },
+  "/media/precipitation/gsdr-i-station-coverage.png": {
+    "src": "/media-web/media/precipitation/gsdr-i-station-coverage.webp",
+    "width": 685,
+    "height": 602,
+    "fullWidth": 685,
+    "bytes": 63084,
+    "source": "48e4f25b91342cb9"
+  },
+  "/media/precipitation/hadex3-prcptot-timeseries.png": {
+    "src": "/media-web/media/precipitation/hadex3-prcptot-timeseries.webp",
+    "width": 1600,
+    "height": 1100,
+    "fullWidth": 2400,
+    "bytes": 115404,
+    "source": "b4621efba34bbd6d"
+  },
+  "/media/precipitation/hadex3-prcptot-trend.png": {
+    "src": "/media-web/media/precipitation/hadex3-prcptot-trend.webp",
+    "width": 1600,
+    "height": 1100,
+    "fullWidth": 2400,
+    "bytes": 210830,
+    "source": "6b605516aa041034"
+  },
+  "/media/precipitation/hadex3-rx1day-timeseries.png": {
+    "src": "/media-web/media/precipitation/hadex3-rx1day-timeseries.webp",
+    "width": 1600,
+    "height": 1100,
+    "fullWidth": 2400,
+    "bytes": 115968,
+    "source": "45be892ea914e3be"
+  },
+  "/media/precipitation/hadex3-rx1day-trend.png": {
+    "src": "/media-web/media/precipitation/hadex3-rx1day-trend.webp",
+    "width": 1600,
+    "height": 1100,
+    "fullWidth": 2400,
+    "bytes": 169428,
+    "source": "e7b12a4d9b61832f"
+  },
+  "/media/precipitation/noaa-eight-inch-rain-gauge.jpg": {
+    "src": "/media-web/media/precipitation/noaa-eight-inch-rain-gauge.webp",
+    "width": 612,
+    "height": 390,
+    "fullWidth": 612,
+    "bytes": 26064,
+    "source": "7b870181716a9489"
+  },
+  "/media/precipitation/noaa-tipping-bucket.jpg": {
+    "src": "/media-web/media/precipitation/noaa-tipping-bucket.webp",
+    "width": 636,
+    "height": 586,
+    "fullWidth": 636,
+    "bytes": 109750,
+    "source": "f4e8ce684280c775"
+  },
+  "/media/pressure-height/calibration-residuals.png": {
+    "src": "/media-web/media/pressure-height/calibration-residuals.webp",
+    "width": 1600,
+    "height": 1216,
+    "fullWidth": 1600,
+    "bytes": 82142,
+    "source": "bd987bbe03b77115"
+  },
+  "/media/prumyslove-aerosoly-a-oblaka/castice-a-kapky.png": {
+    "src": "/media-web/media/prumyslove-aerosoly-a-oblaka/castice-a-kapky.webp",
+    "width": 1024,
+    "height": 1536,
+    "fullWidth": 1024,
+    "bytes": 302796,
+    "source": "57362baabbc1419f"
+  },
+  "/media/prumyslove-aerosoly-a-oblaka/teplo-a-para.png": {
+    "src": "/media-web/media/prumyslove-aerosoly-a-oblaka/teplo-a-para.webp",
+    "width": 1024,
+    "height": 1536,
+    "fullWidth": 1024,
+    "bytes": 294662,
+    "source": "edae6809922ca341"
+  },
+  "/media/puvod-rustu-atmosferickeho-co2/fosilni-uhlik.png": {
+    "src": "/media-web/media/puvod-rustu-atmosferickeho-co2/fosilni-uhlik.webp",
+    "width": 1122,
+    "height": 1402,
+    "fullWidth": 1122,
+    "bytes": 382080,
+    "source": "8efd0101daecf377"
+  },
+  "/media/puvod-rustu-atmosferickeho-co2/ocean.png": {
+    "src": "/media-web/media/puvod-rustu-atmosferickeho-co2/ocean.webp",
+    "width": 1122,
+    "height": 1402,
+    "fullWidth": 1122,
+    "bytes": 400658,
+    "source": "87ad2b6789f7d744"
+  },
+  "/media/puvod-rustu-atmosferickeho-co2/pevnina.png": {
+    "src": "/media-web/media/puvod-rustu-atmosferickeho-co2/pevnina.webp",
+    "width": 1122,
+    "height": 1402,
+    "fullWidth": 1122,
+    "bytes": 494522,
+    "source": "d0d353ba880401d3"
+  },
+  "/media/radar/wsr88d-antenna.jpg": {
+    "src": "/media-web/media/radar/wsr88d-antenna.webp",
+    "width": 800,
+    "height": 600,
+    "fullWidth": 800,
+    "bytes": 23156,
+    "source": "50c5751d0cac9c94"
+  },
+  "/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.png": {
+    "src": "/media-web/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.webp",
+    "width": 1122,
+    "height": 1402,
+    "fullWidth": 1122,
+    "bytes": 274862,
+    "source": "b99494a09af3e865"
+  },
+  "/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.png": {
+    "src": "/media-web/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.webp",
+    "width": 1122,
+    "height": 1402,
+    "fullWidth": 1122,
+    "bytes": 325512,
+    "source": "6ae8c1f9a6bfa673"
+  },
+  "/media/radiative-fluxes/hour.png": {
+    "src": "/media-web/media/radiative-fluxes/hour.webp",
+    "width": 1440,
+    "height": 1120,
+    "fullWidth": 1440,
+    "bytes": 89948,
+    "source": "49d2f04692fc1040"
+  },
+  "/media/radiative-fluxes/table-mountain-tracker.jpg": {
+    "src": "/media/radiative-fluxes/table-mountain-tracker.jpg",
+    "width": 1024,
+    "height": 768,
+    "bytes": 85598,
+    "source": "4891f7a3629f9b18"
+  },
+  "/media/radiometric-dating/moraine-sampling.jpg": {
+    "src": "/media-web/media/radiometric-dating/moraine-sampling.webp",
+    "width": 1600,
+    "height": 1200,
+    "fullWidth": 4320,
+    "bytes": 365644,
+    "source": "32b0a41b74c1a9ec"
+  },
+  "/media/radiosounding/prague-temperature-profile.png": {
+    "src": "/media-web/media/radiosounding/prague-temperature-profile.webp",
+    "width": 1280,
+    "height": 1440,
+    "fullWidth": 1280,
+    "bytes": 52776,
+    "source": "571bf878755a1b85"
+  },
+  "/media/rain-gauges/blue-hill-rain.png": {
+    "src": "/media-web/media/rain-gauges/blue-hill-rain.webp",
+    "width": 1600,
+    "height": 1120,
+    "fullWidth": 1600,
+    "bytes": 52832,
+    "source": "aee3f8f7142041ea"
+  },
+  "/media/rain-gauges/nasa-impacts-parsivel.png": {
+    "src": "/media-web/media/rain-gauges/nasa-impacts-parsivel.webp",
+    "width": 400,
+    "height": 400,
+    "fullWidth": 400,
+    "bytes": 41778,
+    "source": "0c511adaab02dbad"
+  },
+  "/media/rain-gauges/noaa-uscrn-precipitation-gauges.png": {
+    "src": "/media-web/media/rain-gauges/noaa-uscrn-precipitation-gauges.webp",
+    "width": 1300,
+    "height": 975,
+    "fullWidth": 1300,
+    "bytes": 460118,
+    "source": "1b568bf64ba26aa6"
+  },
+  "/media/sea-level/copernicus-regional-sea-level-trends-1999-2025.png": {
+    "src": "/media-web/media/sea-level/copernicus-regional-sea-level-trends-1999-2025.webp",
+    "width": 1600,
+    "height": 1237,
+    "fullWidth": 3103,
+    "bytes": 161352,
+    "source": "bb68e94d6e79a2fa"
+  },
+  "/media/sea-level/hamlington-global-mean-sea-level-1993-2023.png": {
+    "src": "/media-web/media/sea-level/hamlington-global-mean-sea-level-1993-2023.webp",
+    "width": 1000,
+    "height": 596,
+    "fullWidth": 1000,
+    "bytes": 35752,
+    "source": "3b459324c8bb9ba8"
+  },
+  "/media/sea-level/nasa-global-mean-sea-level-1993-2025.png": {
+    "src": "/media-web/media/sea-level/nasa-global-mean-sea-level-1993-2025.webp",
+    "width": 1600,
+    "height": 900,
+    "fullWidth": 3840,
+    "bytes": 63870,
+    "source": "b81f506dd0158f62"
+  },
+  "/media/sea-level/noaa-san-francisco-tide-station.jpg": {
+    "src": "/media/sea-level/noaa-san-francisco-tide-station.jpg",
+    "width": 960,
+    "height": 376,
+    "bytes": 34879,
+    "source": "c9dec2d124cfaffc"
+  },
+  "/media/sediment-cores/whole-core-logger.jpg": {
+    "src": "/media-web/media/sediment-cores/whole-core-logger.webp",
+    "width": 750,
+    "height": 1000,
+    "fullWidth": 750,
+    "bytes": 120380,
+    "source": "08181d0d942c1566"
+  },
+  "/media/slunecni-promenlivost/kosmicke-zareni.png": {
+    "src": "/media-web/media/slunecni-promenlivost/kosmicke-zareni.webp",
+    "width": 1199,
+    "height": 1312,
+    "fullWidth": 1199,
+    "bytes": 394400,
+    "source": "f5ceb889eab48791"
+  },
+  "/media/slunecni-promenlivost/zmeny-zareni.png": {
+    "src": "/media-web/media/slunecni-promenlivost/zmeny-zareni.webp",
+    "width": 1122,
+    "height": 1402,
+    "fullWidth": 1122,
+    "bytes": 373360,
+    "source": "fe7ba83f2f162483"
+  },
+  "/media/slunecni-zareni/sorce-tim-2003-2020.png": {
+    "src": "/media-web/media/slunecni-zareni/sorce-tim-2003-2020.webp",
+    "width": 1600,
+    "height": 853,
+    "fullWidth": 2160,
+    "bytes": 84060,
+    "source": "12abde107b9622bc"
+  },
+  "/media/snow-measurements/snow-profile.png": {
+    "src": "/media-web/media/snow-measurements/snow-profile.webp",
+    "width": 1600,
+    "height": 1120,
+    "fullWidth": 1600,
+    "bytes": 65444,
+    "source": "6387559faf04df20"
+  },
+  "/media/snow-permafrost/biskaborn-global-permafrost-2007-2016.png": {
+    "src": "/media-web/media/snow-permafrost/biskaborn-global-permafrost-2007-2016.webp",
+    "width": 1600,
+    "height": 1104,
+    "fullWidth": 2002,
+    "bytes": 203668,
+    "source": "26d969ff04a478ae"
+  },
+  "/media/snow-permafrost/noaa-alaska-permafrost-2024.jpg": {
+    "src": "/media-web/media/snow-permafrost/noaa-alaska-permafrost-2024.webp",
+    "width": 1600,
+    "height": 2249,
+    "fullWidth": 1600,
+    "bytes": 186920,
+    "source": "1d65c68ab94d1698"
+  },
+  "/media/snow-permafrost/noaa-arctic-snow-extent-1967-2025.png": {
+    "src": "/media-web/media/snow-permafrost/noaa-arctic-snow-extent-1967-2025.webp",
+    "width": 1600,
+    "height": 759,
+    "fullWidth": 1600,
+    "bytes": 115090,
+    "source": "bf80b4a625b426ce"
+  },
+  "/media/snow-permafrost/noaa-arctic-snow-mass-1981-2025.png": {
+    "src": "/media-web/media/snow-permafrost/noaa-arctic-snow-mass-1981-2025.webp",
+    "width": 1500,
+    "height": 1500,
+    "fullWidth": 1500,
+    "bytes": 118688,
+    "source": "e08ff5d0cf112702"
+  },
+  "/media/snow-permafrost/usgs-snow-core-measurement.jpg": {
+    "src": "/media-web/media/snow-permafrost/usgs-snow-core-measurement.webp",
+    "width": 1000,
+    "height": 667,
+    "fullWidth": 1000,
+    "bytes": 37940,
+    "source": "5f174fef3c9d8bee"
+  },
+  "/media/sopecne-aerosoly/popel.png": {
+    "src": "/media-web/media/sopecne-aerosoly/popel.webp",
+    "width": 1036,
+    "height": 1518,
+    "fullWidth": 1036,
+    "bytes": 443136,
+    "source": "63eed2618263ef0e"
+  },
+  "/media/sopecne-aerosoly/sirne-kapky.png": {
+    "src": "/media-web/media/sopecne-aerosoly/sirne-kapky.webp",
+    "width": 1086,
+    "height": 1448,
+    "fullWidth": 1086,
+    "bytes": 357108,
+    "source": "4bc47b8d8ed0a335"
+  },
+  "/media/spectrophotometry/usgs-shipboard-ph.jpg": {
+    "src": "/media-web/media/spectrophotometry/usgs-shipboard-ph.webp",
+    "width": 1600,
+    "height": 2390,
+    "fullWidth": 2592,
+    "bytes": 177698,
+    "source": "3b287f5dcd26e0ea"
+  },
+  "/media/speleothems/bunker-samples.png": {
+    "src": "/media-web/media/speleothems/bunker-samples.webp",
+    "width": 1033,
+    "height": 453,
+    "fullWidth": 1033,
+    "bytes": 79148,
+    "source": "1277bc8ad0e30ffb"
+  },
+  "/media/stopy-v-oblacich/atlantic-2018-nasa.jpg": {
+    "src": "/media-web/media/stopy-v-oblacich/atlantic-2018-nasa.webp",
+    "width": 720,
+    "height": 480,
+    "fullWidth": 720,
+    "bytes": 133884,
+    "source": "18838f874d837b89"
+  },
+  "/media/stopy-v-oblacich/diamond-2023.png": {
+    "src": "/media-web/media/stopy-v-oblacich/diamond-2023.webp",
+    "width": 1600,
+    "height": 907,
+    "fullWidth": 2160,
+    "bytes": 79816,
+    "source": "26015aaaf9776af5"
+  },
+  "/media/stratosphere/ncar-stratospheric-temperature-1979-2024.png": {
+    "src": "/media-web/media/stratosphere/ncar-stratospheric-temperature-1979-2024.webp",
+    "width": 1600,
+    "height": 2065,
+    "fullWidth": 3268,
+    "bytes": 195524,
+    "source": "6cb7f07bb0c0b3a1"
+  },
+  "/media/stratosphere/ncar-stratospheric-weighting-functions.png": {
+    "src": "/media/stratosphere/ncar-stratospheric-weighting-functions.png",
+    "width": 1592,
+    "height": 1888,
+    "bytes": 93797,
+    "source": "4364b8d2e9676e95"
+  },
+  "/media/stratosphere/noaa-atmosphere-temperature-profile.png": {
+    "src": "/media-web/media/stratosphere/noaa-atmosphere-temperature-profile.webp",
+    "width": 670,
+    "height": 832,
+    "fullWidth": 670,
+    "bytes": 44504,
+    "source": "c42680b6019722f6"
+  },
+  "/media/stratosphere/noaa-radiosonde-balloon-1944.jpg": {
+    "src": "/media-web/media/stratosphere/noaa-radiosonde-balloon-1944.webp",
+    "width": 341,
+    "height": 309,
+    "fullWidth": 341,
+    "bytes": 16930,
+    "source": "014f9f1187fab85c"
+  },
+  "/media/termodynamika-a-dynamika-srazek/energie.png": {
+    "src": "/media-web/media/termodynamika-a-dynamika-srazek/energie.webp",
+    "width": 1536,
+    "height": 1024,
+    "fullWidth": 1536,
+    "bytes": 316486,
+    "source": "10e1db589ec10caf"
+  },
+  "/media/termodynamika-a-dynamika-srazek/proudeni.png": {
+    "src": "/media-web/media/termodynamika-a-dynamika-srazek/proudeni.webp",
+    "width": 1536,
+    "height": 1024,
+    "fullWidth": 1536,
+    "bytes": 279924,
+    "source": "0f3a31265eaba166"
+  },
+  "/media/termodynamika-a-dynamika-srazek/vodni-para.png": {
+    "src": "/media-web/media/termodynamika-a-dynamika-srazek/vodni-para.webp",
+    "width": 1536,
+    "height": 1024,
+    "fullWidth": 1536,
+    "bytes": 333766,
+    "source": "5db4931585cd6e76"
+  },
+  "/media/thaw-depth/barrow-grid.png": {
+    "src": "/media-web/media/thaw-depth/barrow-grid.webp",
+    "width": 1600,
+    "height": 1400,
+    "fullWidth": 1728,
+    "bytes": 102686,
+    "source": "7fc07b249873c5e4"
+  },
+  "/media/thaw-depth/usgs-frost-probes.jpg": {
+    "src": "/media-web/media/thaw-depth/usgs-frost-probes.webp",
+    "width": 1600,
+    "height": 1200,
+    "fullWidth": 3648,
+    "bytes": 371752,
+    "source": "97174ca5ef1e8f42"
+  },
+  "/media/tide-gauges/noaa-radar-levelling.jpeg": {
+    "src": "/media-web/media/tide-gauges/noaa-radar-levelling.webp",
+    "width": 1120,
+    "height": 754,
+    "fullWidth": 1120,
+    "bytes": 71174,
+    "source": "a8298ac61c2fd9db"
+  },
+  "/media/tide-gauges/san-francisco-datums.png": {
+    "src": "/media-web/media/tide-gauges/san-francisco-datums.webp",
+    "width": 1600,
+    "height": 1120,
+    "fullWidth": 1600,
+    "bytes": 66328,
+    "source": "6e7a80a5276d20a7"
+  },
+  "/media/titration/vindta-noc.jpg": {
+    "src": "/media-web/media/titration/vindta-noc.webp",
+    "width": 688,
+    "height": 542,
+    "fullWidth": 688,
+    "bytes": 50988,
+    "source": "afdfe40f7d80aa67"
+  },
+  "/media/vodni-para-jako-zpetna-vazba/pinatubo.png": {
+    "src": "/media-web/media/vodni-para-jako-zpetna-vazba/pinatubo.webp",
+    "width": 1400,
+    "height": 760,
+    "fullWidth": 1400,
+    "bytes": 49150,
+    "source": "2f3ba996aad857bb"
+  },
+  "/media/vodni-para-jako-zpetna-vazba/vysusovani.png": {
+    "src": "/media-web/media/vodni-para-jako-zpetna-vazba/vysusovani.webp",
+    "width": 1086,
+    "height": 1448,
+    "fullWidth": 1086,
+    "bytes": 347614,
+    "source": "14d5f6c2e980173f"
+  },
+  "/media/vodni-para-jako-zpetna-vazba/zesileni.png": {
+    "src": "/media-web/media/vodni-para-jako-zpetna-vazba/zesileni.webp",
+    "width": 1086,
+    "height": 1448,
+    "fullWidth": 1086,
+    "bytes": 392348,
+    "source": "97b0abae83eef161"
+  },
+  "/media/zmeny-ozonu-ve-stratosfere/co2-a-ochlazovani.png": {
+    "src": "/media-web/media/zmeny-ozonu-ve-stratosfere/co2-a-ochlazovani.webp",
+    "width": 1024,
+    "height": 1536,
+    "fullWidth": 1024,
+    "bytes": 293924,
+    "source": "82d51cf74580ab1f"
+  },
+  "/media/zmeny-ozonu-ve-stratosfere/ozon-a-ohrev.png": {
+    "src": "/media-web/media/zmeny-ozonu-ve-stratosfere/ozon-a-ohrev.webp",
+    "width": 1024,
+    "height": 1536,
+    "fullWidth": 1024,
+    "bytes": 338492,
+    "source": "0acf3b5acaf31375"
+  }
+}

@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/app/components/ArticleImage";
 import type { ReactNode } from "react";
 import estimate from "../../public/media/projekce/otepleni-evropy/odhad.json";
 import { SourceLink } from "./SourceLink";
