@@ -57,7 +57,7 @@ Kontroluje vazby mezi odbornými články, historickou osou a centrálním katal
 pnpm build
 ```
 
-Vinext analyzuje klientské a serverové části, předvykreslí známé adresy a uloží statický web do `dist/client`.
+Vinext analyzuje klientské a serverové části, předvykreslí známé adresy a uloží statický web do `dist/client`. Potom `scripts/finish-build.mjs` doplní mapu webu a strukturovaná data (oddíl 8).
 
 ### Obsahové testy
 
@@ -80,7 +80,7 @@ Tento příkaz nejprve znovu vytvoří produkční build (`pnpm build`) a potom 
 `tests/site-integrity.test.mjs` kontroluje celý sestavený web najednou:
 
 - každý vnitřní odkaz a každá kotva ve všech stránkách vede na existující stránku, soubor a `id`, včetně odkazů `/zdroje/#ID`;
-- `public/sitemap.xml` odpovídá sestaveným stránkám. Každá adresa ze sitemapy existuje a každá sestavená stránka v sitemapě je. Záměrné výjimky, například přesměrování `/dusledky/povoden-v-krnove/` a chybová stránka, vyjmenovává seznam `pagesOutsideSitemap` na začátku souboru.
+- sestavená `sitemap.xml` odpovídá sestaveným stránkám. Každá adresa ze sitemapy existuje a každá sestavená stránka v sitemapě je. Záměrné výjimky, například přesměrování `/dusledky/povoden-v-krnove/` a chybová stránka, vyjmenovává seznam `pagesOutsideSitemap` na začátku souboru.
 
 `tests/accessibility.test.mjs` kontroluje odkaz „Přeskočit na obsah“ a jeho cíl, pravidlo pro omezený pohyb, kontrast barev `--coral`, `--source-book` a `--source-politics`, název značky v hlavičce, filtry Historie bez odlišného `aria-label` a jedinečné názvy oblastí `region` v článcích Mechanismů.
 
@@ -214,12 +214,16 @@ Po pushi:
 
 `public/CNAME` obsahuje `klimatologie.eu`. DNS je spravované mimo Git a nesmí se měnit kvůli běžnému nasazení obsahu.
 
-`public/sitemap.xml` je statický soubor. Test `tests/site-integrity.test.mjs` hlídá, že odpovídá sestaveným stránkám, takže zapomenutá adresa zastaví testy i nasazení. Při nové veřejné adrese:
+Mapu webu a strukturovaná data vytváří `scripts/finish-build.mjs`. Příkaz `pnpm build` ho spouští hned po `vinext build`, nad hotovým `dist/client`. V `public` žádný soubor sitemapy není a při novém článku není potřeba žádný ruční krok.
 
-1. přidejte absolutní URL s koncovým lomítkem;
-2. spusťte build;
-3. po nasazení ověřte `https://klimatologie.eu/sitemap.xml`;
-4. není nutné sitemapu znovu odesílat Search Console po každé změně, pokud její URL zůstává stejná.
+- **`sitemap.xml`** obsahuje každou sestavenou stránku, jejíž kanonická adresa vede na ni samu a která nemá `noindex` ani přesměrování. Chybová stránka a přesměrování `/dusledky/povoden-v-krnove/` se tak vynechají samy.
+- **Strukturovaná data** jsou blok JSON-LD (schema.org) v hlavičce každé stránky ze sitemapy. Článek, tedy stránka s `og:type` `article`, dostane popis `Article` s názvem, popisem, adresou, sekcí, datem poslední úpravy z hlavičky článku a seznamem `citation`. Seznam tvoří zdroje, na jejichž karty text článku odkazuje, s názvem, autory, rokem a DOI podle karty na stránce `/zdroje/`. Ostatní stránky dostanou popis `WebPage` nebo `CollectionPage`, úvodní stránka popis `WebSite` s hledáním. Všechny stránky kromě úvodní mají drobečkovou cestu `BreadcrumbList`.
+
+Skript čte jen sestavené HTML. Titulek a popis bere z metadat stránky, proto je stačí udržovat v `pageMetadata`. Vývojový server strukturovaná data ani sitemapu nevytváří.
+
+`tests/site-integrity.test.mjs` hlídá, že sitemapa odpovídá sestaveným stránkám a že v `public` nezůstal ruční soubor. `tests/structured-data.test.mjs` hlídá, že každá stránka ze sitemapy má právě jeden blok, že článek uvádí název, adresu, sekci a datum a že seznam citací odpovídá odkazům na zdroje v textu.
+
+Po nasazení ověřte `https://klimatologie.eu/sitemap.xml`. Sitemapu není nutné znovu odesílat Search Console po každé změně, pokud její URL zůstává stejná.
 
 `public/robots.txt` odkazuje na tuto sitemapu. Soubor `public/googleb035ba2ec16f4455.html` je ověření Google Search Console a nemá se bez důvodu přejmenovávat ani odstraňovat.
 

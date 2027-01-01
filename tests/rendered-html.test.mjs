@@ -1492,7 +1492,7 @@ test("publishes the interactive landscape with every observation and its measure
     readFile(new URL("app/components/SiteHeader.tsx", root), "utf8"),
     readFile(new URL("app/components/SiteFooter.tsx", root), "utf8"),
     readFile(new URL("public/robots.txt", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
   ]);
 
   assert.match(home, /<h1>Klima, které můžete zkoumat sami\.<\/h1>/);
@@ -1557,7 +1557,7 @@ test("publishes forty-five measurement and analysis methods with working routes"
     readFile(new URL("app/data/methods.ts", root), "utf8"),
     readFile(new URL("app/globals.css", root), "utf8"),
     readFile(new URL("dist/client/metody/index.html", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
   ]);
 
   const methodRecords = [...methods.matchAll(/slug: "([^"]+)"/g)];
@@ -1593,7 +1593,7 @@ test("preserves the former titration and coulometry address as a two-method guid
   const [page, catalogue, sitemap] = await Promise.all([
     readFile(new URL("dist/client/metody/titrace-a-coulometrie/index.html", root), "utf8"),
     readFile(new URL("dist/client/metody/index.html", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
   ]);
   assert.match(page, /<h1>Titrace a coulometrie<\/h1>/);
   assert.match(page, /href="\/metody\/titrace\/"/);
@@ -2827,7 +2827,7 @@ test("links each projection topic and consequence to observations, a mechanism a
     readFile(new URL("dist/client/projekce/index.html", root), "utf8"),
     readFile(new URL("dist/client/dusledky/index.html", root), "utf8"),
     readFile(new URL("app/components/SiteHeader.tsx", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
     readFile(new URL("app/data/consequences.ts", root), "utf8"),
   ]);
 
@@ -3010,7 +3010,7 @@ test("publishes the heat and emergency visits article with checkable daily data 
     readFile(new URL("dist/client" + path + "index.html", root), "utf8"),
     readFile(new URL("dist/client/dusledky/index.html", root), "utf8"),
     readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
   ]);
   assert.match(html, /<h1>Vedra a návštěvy pohotovostí<\/h1>/);
   assert.match(html, /<time dateTime="2026-12-30">30\. prosince 2026<\/time>/i);
@@ -3236,7 +3236,7 @@ test("publishes the spruce drought article with felling records that readers can
     readFile(new URL("dist/client" + assets + "data.json", root), "utf8").then(JSON.parse),
     readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
     readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
   ]);
   assert.ok(html.includes("<h1>Sucho a odumírání smrků</h1>"));
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
@@ -3272,7 +3272,7 @@ test("publishes the winter snow and summer streamflow article with flows that re
     readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
     readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
     readFile(new URL("dist/client/dusledky/index.html", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
   ]);
   assert.ok(html.includes("<h1>Zimní sníh a letní průtoky řek</h1>"));
   assert.ok(directory.includes('href="' + path + '"'));
@@ -3321,7 +3321,7 @@ test("publishes the drought and wells article with levels that readers can recom
     readFile(new URL("dist/client" + assets + "vrty.csv", root), "utf8"),
     readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
     readFile(new URL("dist/client/dusledky/index.html", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
   ]);
   assert.ok(html.includes("<h1>Sucho a voda ve studních</h1>"));
   assert.ok(directory.includes('href="' + path + '"'));
@@ -3365,7 +3365,7 @@ test("publishes the heating and cooling article with a gas estimate that readers
     readFile(new URL("dist/client" + path + "index.html", root), "utf8"),
     readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
     readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
   ]);
   assert.ok(html.includes("<h1>Vytápění a chlazení domů</h1>"));
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
@@ -3402,7 +3402,7 @@ test("publishes the high tide flooding article with day counts that readers can 
     readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
     readFile(new URL("dist/client" + assets + "benatky-denni-maxima.csv", root), "utf8"),
     readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
   ]);
   assert.ok(html.includes("<h1>Příliv v pobřežních ulicích</h1>"));
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
@@ -3441,7 +3441,7 @@ test("publishes the spring timing article with results that follow from the publ
     readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
     readFile(new URL("dist/client" + assets + "ceska-fenologie.csv", root), "utf8"),
     readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
   ]);
   assert.ok(html.includes("<h1>Posun jara a souhra druhů</h1>"));
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
@@ -3487,7 +3487,7 @@ test("publishes the permafrost buildings article with shares that follow from th
     readFile(new URL("dist/client" + assets + "data.json", root), "utf8").then(JSON.parse),
     readFile(new URL("dist/client" + assets + "modely-vliv-cloveka.csv", root), "utf8"),
     readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
   ]);
   assert.ok(html.includes("<h1>Stavby na rozmrzající půdě</h1>"));
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
@@ -3538,7 +3538,7 @@ test("publishes the sea ice animals article with results that follow from the pu
     readFile(new URL("dist/client" + assets + "data.json", root), "utf8").then(JSON.parse),
     readFile(new URL("dist/client" + assets + "led-hudsonuv-zaliv.csv", root), "utf8"),
     readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
   ]);
   assert.ok(html.includes("<h1>Lední medvědi a další zvířata bez mořského ledu</h1>"));
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
@@ -3591,7 +3591,7 @@ test("publishes the low water article with counts that follow from the published
     readFile(new URL("dist/client" + assets + "data.json", root), "utf8").then(JSON.parse),
     readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
     readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
   ]);
   assert.ok(html.includes("<h1>Nízká voda a říční plavba</h1>"));
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu" + path + "</loc>"));
@@ -3629,7 +3629,7 @@ test("publishes the shell acidification article with larval shares that follow f
     readFile(new URL("dist/client" + assets + "data.json", root), "utf8").then(JSON.parse),
     readFile(new URL("dist/client" + assets + "vypocty.json", root), "utf8").then(JSON.parse),
     readFile(new URL("dist/client/zdroje/index.html", root), "utf8"),
-    readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
     readFile(new URL("dist/client/projekce/okyselovani-oceanu/index.html", root), "utf8"),
   ]);
   assert.ok(html.includes("<h1>Okyselování moře a život se schránkami</h1>"));

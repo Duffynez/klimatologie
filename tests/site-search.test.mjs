@@ -149,5 +149,5 @@ test("the search link keeps a 40px touch target and the page is in the sitemap",
   const css = readdirSync(directory).filter((name) => name.endsWith(".css")).map((name) => readFileSync(new URL(name, directory), "utf8")).join("\n");
   const rules = [...css.matchAll(/\.site-search-link\s*\{([^{}]*)\}/g)].map((match) => match[1]);
   assert.ok(rules.some((rule) => /min-height:\s*40px/.test(rule)), "Search link needs a 40px touch height on narrow screens");
-  assert.ok(readFileSync(new URL("public/sitemap.xml", root), "utf8").includes("<loc>https://klimatologie.eu/hledat/</loc>"));
+  assert.ok(readFileSync(new URL("dist/client/sitemap.xml", root), "utf8").includes("<loc>https://klimatologie.eu/hledat/</loc>"));
 });

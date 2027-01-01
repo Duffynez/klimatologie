@@ -111,8 +111,9 @@ test("every internal link and anchor points to an existing page, file and id", (
 });
 
 test("the sitemap matches the built pages", () => {
-  const source = readFileSync(join(root, "public", "sitemap.xml"), "utf8");
-  assert.equal(readFileSync(join(dist, "sitemap.xml"), "utf8"), source, "Sestavená sitemapa se liší od public/sitemap.xml");
+  // Sitemapu vytváří scripts/finish-build.mjs ze sestavených stránek. Ruční soubor v public být nesmí.
+  assert.ok(!existsSync(join(root, "public", "sitemap.xml")), "public/sitemap.xml se už neudržuje ručně, soubor odstraňte");
+  const source = readFileSync(join(dist, "sitemap.xml"), "utf8");
   const locations = [...source.matchAll(/<loc>([^<]*)<\/loc>/g)].map((match) => decodeAttribute(match[1].trim()));
   assert.ok(locations.length > 100, "Sitemapa je nečekaně krátká");
   assert.deepEqual(locations.filter((url, index) => locations.indexOf(url) !== index), [], "Sitemapa obsahuje duplicitní adresy");
@@ -131,6 +132,6 @@ test("the sitemap matches the built pages", () => {
   assert.deepEqual(
     [...pages.keys()].filter((path) => !listed.has(path) && !pagesOutsideSitemap.has(path)).sort(),
     [],
-    "Sestavené stránky chybějící v public/sitemap.xml (doplňte je, nebo je uveďte v pagesOutsideSitemap)",
+    "Sestavené stránky chybějící v sitemapě (stránka nemá vlastní kanonickou adresu; opravte ji, nebo ji uveďte v pagesOutsideSitemap)",
   );
 });
