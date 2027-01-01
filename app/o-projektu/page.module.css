@@ -1,0 +1,36 @@
+/* Prosba o podporu na konci stránky: QR kód vedle čísla účtu, na telefonu pod sebou. */
+.support {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 28px;
+  margin-top: 20px;
+}
+
+.support img {
+  width: 180px;
+  height: 180px;
+  margin: 0;
+}
+
+.account {
+  margin: 0;
+}
+
+.account dt {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.account dd {
+  margin: 0 0 12px;
+  overflow-wrap: anywhere;
+}
+
+.rules {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 20px;
+  padding-left: 22px;
+  list-style: disc;
+}
