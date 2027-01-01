@@ -1,6 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { emptySearchEvent } from "@/app/lib/measurement";
+import { reportEvent } from "./Measurement";
 import { sourceCategoryMeta } from "../data/sources";
 import type { Source, SourceCategory } from "../data/sources";
 import { SourceCard } from "./SourceCard";
@@ -47,6 +49,14 @@ export function SourceLibrary({ sources }: { sources: Source[] }) {
       })
       .map(({ source }) => source);
   }, [category, indexedSources, period, query, sortOrder]);
+
+  // Hledání bez výsledku se zaznamená jen bez dalších filtrů a až čtenář přestane psát.
+  const nothingFound = visibleSources.length === 0 && category === "all" && period === "all" && query.trim().length > 0;
+  useEffect(() => {
+    if (!nothingFound) return;
+    const timer = window.setTimeout(() => reportEvent(emptySearchEvent(query, "zdroje")), 2000);
+    return () => window.clearTimeout(timer);
+  }, [nothingFound, query]);
 
   return (
     <section className="source-library" aria-label="Databáze zdrojů">

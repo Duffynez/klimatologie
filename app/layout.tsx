@@ -4,6 +4,7 @@ import "./globals.css";
 import { SiteFooter } from "./components/SiteFooter";
 import { SiteHeader } from "./components/SiteHeader";
 import { WideContent } from "./components/WideContent";
+import { Measurement } from "./components/Measurement";
 import { defaultDescription, defaultTitle, shareImage, siteName, siteSlogan, siteUrl } from "./lib/pageMetadata";
 
 // Výchozí metadata. Stránky je nahrazují úplným objektem z `pageMetadata` (app/lib/pageMetadata.ts).
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <main id="obsah" tabIndex={-1}>{children}</main>
         <SiteFooter />
         <WideContent />
+        <Measurement />
         <script
           type="module"
           defer
