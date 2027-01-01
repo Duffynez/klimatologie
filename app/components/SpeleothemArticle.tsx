@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -88,19 +88,18 @@ export function SpeleothemArticle() {
           Jeho délku v letech určí až datování.{" "}
           <SourceLink id="DOI_10_5194_cp_8_1751_2012">(Fohlmeister a kol. 2012, oddíly 2.1 a 2.2.3)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/speleothems/bunker-samples.png"
-            alt="Mapa polohy Bunkerhöhle a fotografie podélných řezů jeskynními vzorky Bu1, Bu6, Bu2 a Bu4. Bu4 je vpravo dole, společné měřítko označuje pět centimetrů."
-            width={1033} height={453} unoptimized />
-          <figcaption>
-            Řezy skutečnými vzorky ukazují vrstvenou vnitřní stavbu.
-            Bu4 je vpravo dole. Mapa vlevo vyznačuje polohu jeskyně
-            a šipkou převládající západní proudění nad střední Evropou.
-            Převzato beze změny z obrázku 1 studie Fohlmeistera a kol. (2012),{" "}
-            <SourceLink id="WEB_CC_BY_3_0">CC BY 3.0</SourceLink>.{" "}
-            <SourceLink id="DOI_10_5194_cp_8_1751_2012">Původní fotografie a mapa</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/speleothems/bunker-samples.png"
+          alt="Mapa polohy Bunkerhöhle a fotografie podélných řezů jeskynními vzorky Bu1, Bu6, Bu2 a Bu4. Bu4 je vpravo dole, společné měřítko označuje pět centimetrů."
+          width={1033}
+          height={453}>
+          Řezy skutečnými vzorky ukazují vrstvenou vnitřní stavbu.
+          Bu4 je vpravo dole. Mapa vlevo vyznačuje polohu jeskyně
+          a šipkou převládající západní proudění nad střední Evropou.
+          Převzato beze změny z obrázku 1 studie Fohlmeistera a kol. (2012),{" "}
+          <SourceLink id="WEB_CC_BY_3_0">CC BY 3.0</SourceLink>.{" "}
+          <SourceLink id="DOI_10_5194_cp_8_1751_2012">Původní fotografie a mapa</SourceLink>.
+        </ArticleFigure>
 
         <h3>Jak vrstvám přiřadíme stáří</h3>
         <p>
@@ -150,19 +149,18 @@ export function SpeleothemArticle() {
           U Bu4 zveřejněný model pokrývá přibližně posledních 8 200 let.{" "}
           <SourceLink id="DOI_10_25921_s829_3m55">(NOAA NCEI: datovaný záznam Bu4)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/speleothems/record-path.svg"
-            alt="Postup od srážkové vody přes růst vrstev ke dvěma rozborům: uran a thorium určují stáří, stabilní izotopy kyslíku určují složení. Spojením vznikne časový záznam porovnávaný s procesy v jeskyni."
-            width={680} height={820} unoptimized />
-          <figcaption>
-            Vlastní schéma spojuje vznik vrstev s jejich rozborem.
-            Obě laboratorní větve se setkávají díky známému místu odběru.
-            Šipky znázorňují návaznost dějů a údajů.
-            Podle <SourceLink id="WEB_NPS_Oregon_Speleothems">NPS</SourceLink>,{" "}
-            <SourceLink id="DOI_10_3285_eg_57_1_2_3">Scholze a Hoffmanna (2008)</SourceLink>{" "}
-            a <SourceLink id="DOI_10_5194_cp_8_1751_2012">Fohlmeistera a kol. (2012)</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/speleothems/record-path.svg"
+          alt="Postup od srážkové vody přes růst vrstev ke dvěma rozborům: uran a thorium určují stáří, stabilní izotopy kyslíku určují složení. Spojením vznikne časový záznam porovnávaný s procesy v jeskyni."
+          width={680}
+          height={820}>
+          Vlastní schéma spojuje vznik vrstev s jejich rozborem.
+          Obě laboratorní větve se setkávají díky známému místu odběru.
+          Šipky znázorňují návaznost dějů a údajů.
+          Podle <SourceLink id="WEB_NPS_Oregon_Speleothems">NPS</SourceLink>,{" "}
+          <SourceLink id="DOI_10_3285_eg_57_1_2_3">Scholze a Hoffmanna (2008)</SourceLink>{" "}
+          a <SourceLink id="DOI_10_5194_cp_8_1751_2012">Fohlmeistera a kol. (2012)</SourceLink>.
+        </ArticleFigure>
 
         <h3>Co měříme v odfrézovaném prášku</h3>
         <p>
@@ -435,22 +433,21 @@ export function SpeleothemArticle() {
           Průměr ale zahrnuje i jeho okolí, proto představuje
           delší úsek růstu. V tomto místě pokrývá okno přibližně 292 let.
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/speleothems/bu4-record.svg"
-            alt="Izotopy kyslíku v mladší části Bu4. Šedá křivka ukazuje jednotlivá měření, modrá průměr 21 vzorků. Světlý pruh označuje vybraných 351 až 643 let před rokem 1950, oranžový bod vypočtený průměr minus 5,05 promile."
-            width={680} height={540} unoptimized />
-          <figcaption>
-            Mladší část Bu4. Vodorovná osa udává kalendářní roky před rokem
-            1950, starší čas je vlevo. Svislá osa ukazuje δ¹⁸O vůči VPDB.
-            Šedě jsou jednotlivá měření, modře vlastní průměr 21 sousedních
-            vzorků. Světlé pole vyznačuje právě vypočtené okno
-            a oranžový bod jeho výsledek. Časové údaje přebíráme z archivu,
-            pásmo nejistoty stáří zde není vykresleno. Vlastní graf z{" "}
-            <SourceLink id="DOI_10_25921_s829_3m55">dat NOAA NCEI</SourceLink>,{" "}
-            <a href="/data/methods/speleothems/example-window.csv">21 vstupních hodnot</a>{" "}
-            a <a href="/data/methods/speleothems/bu4-processed.csv">celá zpracovaná řada</a>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/speleothems/bu4-record.svg"
+          alt="Izotopy kyslíku v mladší části Bu4. Šedá křivka ukazuje jednotlivá měření, modrá průměr 21 vzorků. Světlý pruh označuje vybraných 351 až 643 let před rokem 1950, oranžový bod vypočtený průměr minus 5,05 promile."
+          width={680}
+          height={540}>
+          Mladší část Bu4. Vodorovná osa udává kalendářní roky před rokem
+          1950, starší čas je vlevo. Svislá osa ukazuje δ¹⁸O vůči VPDB.
+          Šedě jsou jednotlivá měření, modře vlastní průměr 21 sousedních
+          vzorků. Světlé pole vyznačuje právě vypočtené okno
+          a oranžový bod jeho výsledek. Časové údaje přebíráme z archivu,
+          pásmo nejistoty stáří zde není vykresleno. Vlastní graf z{" "}
+          <SourceLink id="DOI_10_25921_s829_3m55">dat NOAA NCEI</SourceLink>,{" "}
+          <a href="/data/methods/speleothems/example-window.csv">21 vstupních hodnot</a>{" "}
+          a <a href="/data/methods/speleothems/bu4-processed.csv">celá zpracovaná řada</a>.
+        </ArticleFigure>
         <p>
           Vyhlazená křivka v tomto úseku leží výše než v řadě okolních
           období. Původní studie interpretuje vyšší kyslíkové hodnoty

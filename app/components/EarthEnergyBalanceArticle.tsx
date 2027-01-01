@@ -1,5 +1,5 @@
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { HypothesisStory } from "./HypothesisStory";
-import Image from "@/app/components/ArticleImage";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 import { EnergyHypothesisDiagram } from "./EnergyHypothesisDiagram";
@@ -48,31 +48,26 @@ export function EarthEnergyBalanceArticle() {
             <SourceLink id="WEB_NASA_Earth_Energy_Budget">(NASA, energetická bilance Země)</SourceLink>{' '}
             <SourceLink id="DOI_10_1029_2008JD010114">(Rind a kol. 2008, oddíl 4.1.1)</SourceLink>
           </p>
-          <figure id="slunecni-schema" className={`article-figure ${styles.explanatoryFigure}`}>
-            <div className={styles.figureScroll} tabIndex={0} role="region"
-              aria-label="Schéma slunečního ohřevu, na úzké obrazovce posuvné do stran">
-              <a href="/media/energeticka-bilance-zeme/silnejsi-slunce.png"
-                aria-label="Otevřít schéma slunečního ohřevu v plné velikosti">
-                <Image className="article-figure__media"
-                  src="/media/energeticka-bilance-zeme/silnejsi-slunce.png"
-                  alt="Silnější Slunce dodává více energie už nad atmosférou. Ozon pohlcuje ultrafialové záření ve stratosféře, další záření ohřívá povrch a přes něj troposféru. Vpravo je očekávané oteplování povrchu, troposféry a horní stratosféry. Testujeme sluneční příkon a rozložení teplotních změn podle výšky."
-                  width={1536} height={1024} unoptimized />
-              </a>
-            </div>
-            <figcaption>
-              Fialová ukazuje ultrafialové záření, žlutá další sluneční záření
-              a červená přenos tepla. Modrá šipka představuje přenos energie
-              vypařováním a kondenzací vody. Pravý panel ukazuje směr očekávané
-              změny teploty, délky šipek nevyjadřují její velikost.
-              Jde o vysvětlující schéma, nikoli naměřené hodnoty. Vlastní
-              ilustrace Klimatologie.eu vytvořená pomocí AI, CC BY 4.0, podle{' '}
-              <SourceLink id="DOI_10_1029_2008JD010114">Rinda a kol. (2008)</SourceLink>
-              {' '}a <SourceLink id="DOI_10_1029_2010GL045777">Koppa a Leanové (2011)</SourceLink>.{' '}
-              Na menší obrazovce lze schéma posouvat do stran.{' '}
-              <a href="/media/energeticka-bilance-zeme/silnejsi-slunce.png">Otevřít v plné velikosti</a>.{' '}
-              <a href="/media/energeticka-bilance-zeme/silnejsi-slunce.txt">Podklady a licence</a>.
-            </figcaption>
-          </figure>
+          <ArticleFigure id="slunecni-schema" className={`article-figure ${styles.explanatoryFigure}`}
+            scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Schéma slunečního ohřevu, na úzké obrazovce posuvné do stran" }}
+            link="/media/energeticka-bilance-zeme/silnejsi-slunce.png"
+            linkLabel="Otevřít schéma slunečního ohřevu v plné velikosti"
+            src="/media/energeticka-bilance-zeme/silnejsi-slunce.png"
+            alt="Silnější Slunce dodává více energie už nad atmosférou. Ozon pohlcuje ultrafialové záření ve stratosféře, další záření ohřívá povrch a přes něj troposféru. Vpravo je očekávané oteplování povrchu, troposféry a horní stratosféry. Testujeme sluneční příkon a rozložení teplotních změn podle výšky."
+            width={1536}
+            height={1024}>
+            Fialová ukazuje ultrafialové záření, žlutá další sluneční záření
+            a červená přenos tepla. Modrá šipka představuje přenos energie
+            vypařováním a kondenzací vody. Pravý panel ukazuje směr očekávané
+            změny teploty, délky šipek nevyjadřují její velikost.
+            Jde o vysvětlující schéma, nikoli naměřené hodnoty. Vlastní
+            ilustrace Klimatologie.eu vytvořená pomocí AI, CC BY 4.0, podle{' '}
+            <SourceLink id="DOI_10_1029_2008JD010114">Rinda a kol. (2008)</SourceLink>
+            {' '}a <SourceLink id="DOI_10_1029_2010GL045777">Koppa a Leanové (2011)</SourceLink>.{' '}
+            Na menší obrazovce lze schéma posouvat do stran.{' '}
+            <a href="/media/energeticka-bilance-zeme/silnejsi-slunce.png">Otevřít v plné velikosti</a>.{' '}
+            <a href="/media/energeticka-bilance-zeme/silnejsi-slunce.txt">Podklady a licence</a>.
+          </ArticleFigure>
 
           <h4 id="slunecni-prikon" className={styles.testHeading}>Přichází ze Slunce více energie?</h4>
           <p>
@@ -178,35 +173,30 @@ export function EarthEnergyBalanceArticle() {
             Vedle přesunu tepla mezi vodou a vzduchem proto musíme ověřit i to,
             jak velký přebytek energie dokáže kolísání vytvořit.
           </p>
-          <figure id="prirozene-kolisani-schema" className={`article-figure ${styles.explanatoryFigure}`}>
-            <div className={styles.figureScroll} tabIndex={0} role="region"
-              aria-label="Schéma přirozeného kolísání a obou testů, na úzké obrazovce posuvné do stran">
-              <a href="/media/energeticka-bilance-zeme/prirozene-kolisani.png"
-                aria-label="Otevřít schéma přirozeného kolísání a obou testů v plné velikosti">
-                <Image className="article-figure__media"
-                  src="/media/energeticka-bilance-zeme/prirozene-kolisani.png"
-                  alt="Vlevo předání tepla z oceánu otepluje přijímající vzduch a ochlazuje odevzdávající vodu. Vpravo menší odraz světla a menší únik tepelného záření působí oteplujícím směrem, opačné změny ochlazujícím. Pod každým dějem následují předpověď, postup testu a výsledek. První test sčítá změny energie celé Země, druhý porovnává družicový trend energetického přebytku s modelovým rozsahem přirozeného kolísání."
-                  width={1672} height={1960} unoptimized />
-              </a>
-            </div>
-            <figcaption>
-              Horní část vysvětluje dva děje, spodní jejich testy. Červené
-              popisky označují oteplující účinek, modré ochlazující.
-              Šipky jsou schematické. Graf vpravo dole porovnává změnu
-              energetického přebytku ve W/m² za deset let. Jeho úsečky
-              vyjadřují přibližně 95% rozsah modelového kolísání a přibližně
-              95% rozsah chyby družicového měření.
-              Vlastní grafika Klimatologie.eu, horní ilustrace vytvořená
-              pomocí AI, CC BY 4.0. Podklady:{' '}
-              <SourceLink id="WEB_NASA_Earth_Energy_Budget">NASA</SourceLink>,{' '}
-              <SourceLink id="DOI_10_5194_essd_15_1675_2023">von Schuckmannová a kol. (2023)</SourceLink>
-              {' '}a <SourceLink id="DOI_10_1038_s41467_021_24544_4">Raghuraman a kol. (2021)</SourceLink>.{' '}
-              Na menší obrazovce lze obrázek posouvat do stran.{' '}
-              <a href="/media/energeticka-bilance-zeme/prirozene-kolisani.png">Otevřít v plné velikosti</a>.{' '}
-              <a href="/media/energeticka-bilance-zeme/prirozene-kolisani.csv" download>Číselné podklady</a>.{' '}
-              <a href="/media/energeticka-bilance-zeme/prirozene-kolisani.txt">Podklady a licence</a>.
-            </figcaption>
-          </figure>
+          <ArticleFigure id="prirozene-kolisani-schema" className={`article-figure ${styles.explanatoryFigure}`}
+            scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Schéma přirozeného kolísání a obou testů, na úzké obrazovce posuvné do stran" }}
+            link="/media/energeticka-bilance-zeme/prirozene-kolisani.png"
+            linkLabel="Otevřít schéma přirozeného kolísání a obou testů v plné velikosti"
+            src="/media/energeticka-bilance-zeme/prirozene-kolisani.png"
+            alt="Vlevo předání tepla z oceánu otepluje přijímající vzduch a ochlazuje odevzdávající vodu. Vpravo menší odraz světla a menší únik tepelného záření působí oteplujícím směrem, opačné změny ochlazujícím. Pod každým dějem následují předpověď, postup testu a výsledek. První test sčítá změny energie celé Země, druhý porovnává družicový trend energetického přebytku s modelovým rozsahem přirozeného kolísání."
+            width={1672}
+            height={1960}>
+            Horní část vysvětluje dva děje, spodní jejich testy. Červené
+            popisky označují oteplující účinek, modré ochlazující.
+            Šipky jsou schematické. Graf vpravo dole porovnává změnu
+            energetického přebytku ve W/m² za deset let. Jeho úsečky
+            vyjadřují přibližně 95% rozsah modelového kolísání a přibližně
+            95% rozsah chyby družicového měření.
+            Vlastní grafika Klimatologie.eu, horní ilustrace vytvořená
+            pomocí AI, CC BY 4.0. Podklady:{' '}
+            <SourceLink id="WEB_NASA_Earth_Energy_Budget">NASA</SourceLink>,{' '}
+            <SourceLink id="DOI_10_5194_essd_15_1675_2023">von Schuckmannová a kol. (2023)</SourceLink>
+            {' '}a <SourceLink id="DOI_10_1038_s41467_021_24544_4">Raghuraman a kol. (2021)</SourceLink>.{' '}
+            Na menší obrazovce lze obrázek posouvat do stran.{' '}
+            <a href="/media/energeticka-bilance-zeme/prirozene-kolisani.png">Otevřít v plné velikosti</a>.{' '}
+            <a href="/media/energeticka-bilance-zeme/prirozene-kolisani.csv" download>Číselné podklady</a>.{' '}
+            <a href="/media/energeticka-bilance-zeme/prirozene-kolisani.txt">Podklady a licence</a>.
+          </ArticleFigure>
 
           <h4 id="prirozene-kolisani-inventura" className={styles.testHeading}>Stačí vysvětlení přesunem tepla?</h4>
           <p>
@@ -310,37 +300,32 @@ export function EarthEnergyBalanceArticle() {
             <SourceLink id="DOI_10_1016_S0065_2687_08_60171_5">(Manabe 1983, s. 45–47)</SourceLink>{' '}
             <SourceLink id="DOI_10_1073_pnas_1305332110">(Santer a kol. 2013)</SourceLink>
           </p>
-          <figure id="lidske-pusobeni-schema" className={`article-figure ${styles.explanatoryFigure}`}>
-            <div className={styles.figureScroll} tabIndex={0} role="region"
-              aria-label="Schéma lidského působení a obou testů, na úzké obrazovce posuvné do stran">
-              <a href="/media/energeticka-bilance-zeme/lidske-pusobeni.png"
-                aria-label="Otevřít schéma lidského působení a obou testů v plné velikosti">
-                <Image className="article-figure__media"
-                  src="/media/energeticka-bilance-zeme/lidske-pusobeni.png"
-                  alt="CO₂ pohlcuje a vyzařuje tepelné záření. Povrch a troposféra se oteplují, stratosféra se ochlazuje. První test porovnává záření v pásmech CO₂ na dvou stanicích v letech 2000–2010. Druhý porovnává výškové a zeměpisné rozložení družicových teplotních změn v letech 1979–2012 s modely lidského působení a přirozených vlivů. Oba testy oddělují předpověď, postup a výsledek."
-                  width={1586} height={2037} unoptimized />
-              </a>
-            </div>
-            <figcaption>
-              Červenooranžové šipky ukazují tepelné záření, žlutá příchod
-              slunečního záření. Modré popisky označují ochlazování.
-              Přerušované linie u družice vyznačují pozorované vrstvy.
-              Počet ani šířka šipek nejsou měřítkem toku energie.
-              Dolní část odděluje <a href="#lidske-pusobeni-spektralni-test">test záření</a>
-              {' '}a <a href="#lidske-pusobeni-vyskovy-test">test teplot</a>.
-              Tabulka teplotních změn shrnuje jejich směr, nikoli velikost.
-              Vlastní grafika Klimatologie.eu, horní ilustrace vytvořená
-              pomocí AI, CC BY 4.0. Podklady:{' '}
-              <SourceLink id="DOI_10_1016_S0065_2687_08_60171_5">Manabe (1983)</SourceLink>,{' '}
-              <SourceLink id="DOI_10_1038_nature14240">Feldman a kol. (2015)</SourceLink>,{' '}
-              <SourceLink id="DOI_10_1073_pnas_1305332110">Santer a kol. (2013)</SourceLink>
-              {' '}a <SourceLink id="DOI_10_1017_9781009157896_009">IPCC AR6, kapitola 7</SourceLink>.{' '}
-              Na menší obrazovce lze obrázek posouvat do stran.{' '}
-              <a href="/media/energeticka-bilance-zeme/lidske-pusobeni.png">Otevřít v plné velikosti</a>.{' '}
-              <a href="/media/energeticka-bilance-zeme/lidske-pusobeni.csv" download>Číselné podklady</a>.{' '}
-              <a href="/media/energeticka-bilance-zeme/lidske-pusobeni.txt">Podklady a licence</a>.
-            </figcaption>
-          </figure>
+          <ArticleFigure id="lidske-pusobeni-schema" className={`article-figure ${styles.explanatoryFigure}`}
+            scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Schéma lidského působení a obou testů, na úzké obrazovce posuvné do stran" }}
+            link="/media/energeticka-bilance-zeme/lidske-pusobeni.png"
+            linkLabel="Otevřít schéma lidského působení a obou testů v plné velikosti"
+            src="/media/energeticka-bilance-zeme/lidske-pusobeni.png"
+            alt="CO₂ pohlcuje a vyzařuje tepelné záření. Povrch a troposféra se oteplují, stratosféra se ochlazuje. První test porovnává záření v pásmech CO₂ na dvou stanicích v letech 2000–2010. Druhý porovnává výškové a zeměpisné rozložení družicových teplotních změn v letech 1979–2012 s modely lidského působení a přirozených vlivů. Oba testy oddělují předpověď, postup a výsledek."
+            width={1586}
+            height={2037}>
+            Červenooranžové šipky ukazují tepelné záření, žlutá příchod
+            slunečního záření. Modré popisky označují ochlazování.
+            Přerušované linie u družice vyznačují pozorované vrstvy.
+            Počet ani šířka šipek nejsou měřítkem toku energie.
+            Dolní část odděluje <a href="#lidske-pusobeni-spektralni-test">test záření</a>
+            {' '}a <a href="#lidske-pusobeni-vyskovy-test">test teplot</a>.
+            Tabulka teplotních změn shrnuje jejich směr, nikoli velikost.
+            Vlastní grafika Klimatologie.eu, horní ilustrace vytvořená
+            pomocí AI, CC BY 4.0. Podklady:{' '}
+            <SourceLink id="DOI_10_1016_S0065_2687_08_60171_5">Manabe (1983)</SourceLink>,{' '}
+            <SourceLink id="DOI_10_1038_nature14240">Feldman a kol. (2015)</SourceLink>,{' '}
+            <SourceLink id="DOI_10_1073_pnas_1305332110">Santer a kol. (2013)</SourceLink>
+            {' '}a <SourceLink id="DOI_10_1017_9781009157896_009">IPCC AR6, kapitola 7</SourceLink>.{' '}
+            Na menší obrazovce lze obrázek posouvat do stran.{' '}
+            <a href="/media/energeticka-bilance-zeme/lidske-pusobeni.png">Otevřít v plné velikosti</a>.{' '}
+            <a href="/media/energeticka-bilance-zeme/lidske-pusobeni.csv" download>Číselné podklady</a>.{' '}
+            <a href="/media/energeticka-bilance-zeme/lidske-pusobeni.txt">Podklady a licence</a>.
+          </ArticleFigure>
 
           <h4 id="lidske-pusobeni-spektralni-test" className={styles.testHeading}>Zesílilo záření v pásmech CO₂?</h4>
           <p>
@@ -454,17 +439,16 @@ export function EarthEnergyBalanceArticle() {
           Při kladném rozdílu roste, při záporném klesá a při nulovém se nemění.{' '}
           <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">(Loeb a kol. 2018)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/energeticka-bilance-zeme/toky-energie.svg"
-            alt="Sluneční záření přichází k Zemi. Část se odráží zpět do vesmíru a část Země pohltí. Tepelné záření odnáší energii do vesmíru. Přebytek pohlcené energie zůstává v klimatickém systému."
-            width={760} height={620} />
-          <figcaption>
-            Žluté šipky označují sluneční záření, červená tepelné záření.
-            Rámeček zahrnuje povrch i atmosféru. Šířky šipek nevyjadřují
-            velikost toků. Vlastní kresba podle vymezení bilance v{' '}
-            <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">Loeb a kol. (2018)</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/energeticka-bilance-zeme/toky-energie.svg"
+          alt="Sluneční záření přichází k Zemi. Část se odráží zpět do vesmíru a část Země pohltí. Tepelné záření odnáší energii do vesmíru. Přebytek pohlcené energie zůstává v klimatickém systému."
+          width={760}
+          height={620}>
+          Žluté šipky označují sluneční záření, červená tepelné záření.
+          Rámeček zahrnuje povrch i atmosféru. Šířky šipek nevyjadřují
+          velikost toků. Vlastní kresba podle vymezení bilance v{' '}
+          <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">Loeb a kol. (2018)</SourceLink>.
+        </ArticleFigure>
         <p>
           Na metr čtvereční zemského povrchu připadá v průměru asi 340 wattů
           dopadajícího slunečního záření. Kolem 100 wattů Země odráží
@@ -618,18 +602,17 @@ export function EarthEnergyBalanceArticle() {
           spolehlivosti. Intervaly se překrývají a obě měření ukazují zrychlení.{' '}
           <SourceLink id="DOI_10_1029_2021GL093047">(Loeb a kol. 2021, oddíl 3.1 a obr. 1)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/energeticka-bilance-zeme/porovnani-trendu.svg"
-            alt="Růst toku za deset let od poloviny roku 2005 do poloviny roku 2019. Oceán 0 až 2 000 metrů: 0,43 plus minus 0,40 W/m². Družice CERES: 0,50 plus minus 0,47 W/m². Zobrazeny 90procentní intervaly."
-            width={760} height={500} />
-          <figcaption>
-            Vodorovná osa ukazuje růst toku za deset let, nikoli teplotu
-            nebo celkovou zásobu energie. Vlastní graf podle{' '}
-            <SourceLink id="DOI_10_1029_2021GL093047">Loeba a kol. (2021), oddíl 3.1</SourceLink>.
-            Odhady a intervaly převzaté beze změny.{' '}
-            <a href="/media/energeticka-bilance-zeme/porovnani-trendu.csv" download>Hodnoty grafu</a>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/energeticka-bilance-zeme/porovnani-trendu.svg"
+          alt="Růst toku za deset let od poloviny roku 2005 do poloviny roku 2019. Oceán 0 až 2 000 metrů: 0,43 plus minus 0,40 W/m². Družice CERES: 0,50 plus minus 0,47 W/m². Zobrazeny 90procentní intervaly."
+          width={760}
+          height={500}>
+          Vodorovná osa ukazuje růst toku za deset let, nikoli teplotu
+          nebo celkovou zásobu energie. Vlastní graf podle{' '}
+          <SourceLink id="DOI_10_1029_2021GL093047">Loeba a kol. (2021), oddíl 3.1</SourceLink>.
+          Odhady a intervaly převzaté beze změny.{' '}
+          <a href="/media/energeticka-bilance-zeme/porovnani-trendu.csv" download>Hodnoty grafu</a>.
+        </ArticleFigure>
         <p>
           Průměrný čistý příjem v družicovém produktu CERES EBAF je nastavený
           podle inventury energie. Porovnání proto zkoumá, jak se údaje mění

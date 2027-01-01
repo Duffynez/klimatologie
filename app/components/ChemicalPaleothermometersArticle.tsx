@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -29,21 +29,20 @@ export function ChemicalPaleothermometersArticle() {
           a kolik těchto vazeb molekula obsahuje.{" "}
           <SourceLink id="DOI_10_1038_s41598_018_20741_2">(Kitamura a kol. 2018)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/organic-thermometers/emiliania.png" width={650} height={650}
-            style={{ maxWidth: "560px", marginInline: "auto" }}
-            alt="Elektronový mikrosnímek jediné buňky mořské řasy, jejíž povrch pokrývají překrývající se vápenaté destičky."
-            className="article-figure__media" unoptimized />
-          <figcaption>
-            Mořská řasa ve studiích označovaná jako <i>Emiliania huxleyi</i>.
-            Na povrchu vidíme vápenaté destičky. Alkenonový teploměr využívá
-            organické látky uvnitř buňky. Elektronový mikrosnímek Alison R. Taylor,
-            University of North Carolina Wilmington Microscopy Facility,
-            obálka PLOS Biology z června 2011. Převzato beze změny,
-            licence <SourceLink id="WEB_CC_BY_2_5">CC BY 2.5</SourceLink>.{" "}
-            <SourceLink id="WEB_PLOS_Emiliania_Cover_2011">Původ snímku</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/organic-thermometers/emiliania.png"
+          width={650}
+          height={650}
+          imageStyle={{ maxWidth: "560px", marginInline: "auto" }}
+          alt="Elektronový mikrosnímek jediné buňky mořské řasy, jejíž povrch pokrývají překrývající se vápenaté destičky.">
+          Mořská řasa ve studiích označovaná jako <i>Emiliania huxleyi</i>.
+          Na povrchu vidíme vápenaté destičky. Alkenonový teploměr využívá
+          organické látky uvnitř buňky. Elektronový mikrosnímek Alison R. Taylor,
+          University of North Carolina Wilmington Microscopy Facility,
+          obálka PLOS Biology z června 2011. Převzato beze změny,
+          licence <SourceLink id="WEB_CC_BY_2_5">CC BY 2.5</SourceLink>.{" "}
+          <SourceLink id="WEB_PLOS_Emiliania_Cover_2011">Původ snímku</SourceLink>.
+        </ArticleFigure>
         <p>
           V chladnější vodě roste podíl molekul se třemi dvojnými vazbami,
           v teplejší podíl molekul se dvěma. Kitamura a kolegové tuto reakci
@@ -173,19 +172,18 @@ export function ChemicalPaleothermometersArticle() {
           rovnici obrátíme: od indexu odečteme 0,039 a výsledek vydělíme 0,034 °C⁻¹.
         </p>
         <Equation tex={String.raw`T=\frac{U_{37}^{K'}-0{,}039}{0{,}034\,\mathrm{^{\circ}C^{-1}}}`} />
-        <figure className="article-figure">
-          <Image src="/media/organic-thermometers/pathway.svg" width={700} height={940}
-            alt="Pět navazujících kroků: růst řasy, uchování molekul v sedimentu, laboratorní rozbor, výpočet podílu a převod kalibrací na teplotu. Datování přidává stáří vrstvy."
-            className="article-figure__media" unoptimized />
-          <figcaption>
-            Šipky sledují tutéž informaci od vzniku alkenonů po výsledek.
-            Laboratorní rozbor poskytne množství dvou látek. Z jejich podílu
-            získáme index a teplotní kalibrací teplotu. Stáří vrstvy přidá
-            samostatné datování. Vlastní schéma podle{" "}
-            <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">Fujina a kol. (2003)</SourceLink>{" "}
-            a <SourceLink id="DOI_10_5194_essd_12_1053_2020">Jonkerse a kol. (2020)</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/organic-thermometers/pathway.svg"
+          width={700}
+          height={940}
+          alt="Pět navazujících kroků: růst řasy, uchování molekul v sedimentu, laboratorní rozbor, výpočet podílu a převod kalibrací na teplotu. Datování přidává stáří vrstvy.">
+          Šipky sledují tutéž informaci od vzniku alkenonů po výsledek.
+          Laboratorní rozbor poskytne množství dvou látek. Z jejich podílu
+          získáme index a teplotní kalibrací teplotu. Stáří vrstvy přidá
+          samostatné datování. Vlastní schéma podle{" "}
+          <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">Fujina a kol. (2003)</SourceLink>{" "}
+          a <SourceLink id="DOI_10_5194_essd_12_1053_2020">Jonkerse a kol. (2020)</SourceLink>.
+        </ArticleFigure>
 
         <h3>Co výsledná teplota popisuje</h3>
         <p>
@@ -390,19 +388,18 @@ export function ChemicalPaleothermometersArticle() {
           teplota a hloubka.{" "}
           <SourceLink id="WEB_ODP_1151_Alkenones_Table2">(vlastní výpočet z tabulky T2)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/organic-thermometers/site1151.svg" width={760} height={640}
-            alt="Přepočtené teploty všech 75 vzorků leží mezi 11,1 a 21,9 stupně Celsia. Hloubka roste shora dolů od povrchu dna do 21 metrů."
-            className="article-figure__media" unoptimized />
-          <figcaption>
-            Vodorovná osa je rekonstruovaná teplota, svislá hloubka pod mořským
-            dnem rostoucí směrem dolů. Modrozelené body představují jednotlivé
-            vzorky, oranžový kroužek označuje vzorek z výpočtu.
-            Hloubku ponecháváme v metrech, původní tabulka nedává přesné stáří
-            každé vrstvy. Vlastní graf z publikovaných koncentrací v 75 vzorcích.{" "}
-            <SourceLink id="WEB_ODP_1151_Alkenones_Table2">Zdroj dat</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/organic-thermometers/site1151.svg"
+          width={760}
+          height={640}
+          alt="Přepočtené teploty všech 75 vzorků leží mezi 11,1 a 21,9 stupně Celsia. Hloubka roste shora dolů od povrchu dna do 21 metrů.">
+          Vodorovná osa je rekonstruovaná teplota, svislá hloubka pod mořským
+          dnem rostoucí směrem dolů. Modrozelené body představují jednotlivé
+          vzorky, oranžový kroužek označuje vzorek z výpočtu.
+          Hloubku ponecháváme v metrech, původní tabulka nedává přesné stáří
+          každé vrstvy. Vlastní graf z publikovaných koncentrací v 75 vzorcích.{" "}
+          <SourceLink id="WEB_ODP_1151_Alkenones_Table2">Zdroj dat</SourceLink>.
+        </ArticleFigure>
         <details className="article-details">
           <summary>Data a postup pro zopakování</summary>
           <p>

@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -57,19 +57,19 @@ export function RadarArticle() {
           a <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998, oddíly 2 a 3)</SourceLink>
         </p>
 
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/radar/pulse-and-result.svg"
-            alt="Radar vyšle pulz ke kapkám. Část záření se vrací jako echo. Čas návratu určí vzdálenost, síla echa po kalibraci a započtení vzdálenosti poskytne odrazivost. Z ní se pomocí zvoleného vztahu odhadne intenzita deště."
-            width={760} height={800} sizes="(max-width: 760px) 100vw, 760px" unoptimized />
-          <figcaption>
-            Modrá šipka ukazuje vyslaný pulz, oranžová jeho část rozptýlenou zpět.
-            Horní kresba zachycuje jeden směr měření. Spodní část rozlišuje určení
-            místa a odhad intenzity deště. Schéma není v měřítku, šířka šipek
-            nevyjadřuje sílu signálu. Vlastní schéma podle{" "}
-            <SourceLink id="WEB_NOAA_How_Radar_Works">NOAA</SourceLink>{" "}
-            a <SourceLink id="DOI_10_1175_1998_TWRA">Fultona a kol. (1998)</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/radar/pulse-and-result.svg"
+          alt="Radar vyšle pulz ke kapkám. Část záření se vrací jako echo. Čas návratu určí vzdálenost, síla echa po kalibraci a započtení vzdálenosti poskytne odrazivost. Z ní se pomocí zvoleného vztahu odhadne intenzita deště."
+          width={760}
+          height={800}
+          sizes="(max-width: 760px) 100vw, 760px">
+          Modrá šipka ukazuje vyslaný pulz, oranžová jeho část rozptýlenou zpět.
+          Horní kresba zachycuje jeden směr měření. Spodní část rozlišuje určení
+          místa a odhad intenzity deště. Schéma není v měřítku, šířka šipek
+          nevyjadřuje sílu signálu. Vlastní schéma podle{" "}
+          <SourceLink id="WEB_NOAA_How_Radar_Works">NOAA</SourceLink>{" "}
+          a <SourceLink id="DOI_10_1175_1998_TWRA">Fultona a kol. (1998)</SourceLink>.
+        </ArticleFigure>
 
         <h3>Co zachytí přístroj a jak se kalibruje</h3>
         <p>
@@ -91,21 +91,21 @@ export function RadarArticle() {
           <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014)</SourceLink>{" "}
           a <SourceLink id="2005_FMH11_Part_B">(FMH-11, část B, oddíl A.4.1)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/radar/wsr88d-antenna.jpg"
-            alt="Technik u velké nakloněné parabolické antény WSR-88D uvnitř ochranného kulového krytu. Vpravo je mechanismus, který anténou otáčí a mění její sklon."
-            width={800} height={600} sizes="(max-width: 800px) 100vw, 800px" unoptimized />
-          <figcaption>
-            Anténa WSR-88D uvnitř ochranného krytu na snímku NWS Louisville.
-            Zakřivená plocha patří anténě, která vysílá i přijímá.
-            Kryt ji chrání před počasím a propouští používané mikrovlny.
-            Postava technika ukazuje velikost zařízení.
-            Foto NOAA / National Weather Service Louisville, individuální autor
-            a datum neuvedeny.{" "}
-            <SourceLink id="WEB_NWS_Louisville_Radar_History">Původní snímek</SourceLink>,{" "}
-            <SourceLink id="WEB_NWS_Public_Domain">volné užití podle pravidel NWS</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/radar/wsr88d-antenna.jpg"
+          alt="Technik u velké nakloněné parabolické antény WSR-88D uvnitř ochranného kulového krytu. Vpravo je mechanismus, který anténou otáčí a mění její sklon."
+          width={800}
+          height={600}
+          sizes="(max-width: 800px) 100vw, 800px">
+          Anténa WSR-88D uvnitř ochranného krytu na snímku NWS Louisville.
+          Zakřivená plocha patří anténě, která vysílá i přijímá.
+          Kryt ji chrání před počasím a propouští používané mikrovlny.
+          Postava technika ukazuje velikost zařízení.
+          Foto NOAA / National Weather Service Louisville, individuální autor
+          a datum neuvedeny.{" "}
+          <SourceLink id="WEB_NWS_Louisville_Radar_History">Původní snímek</SourceLink>,{" "}
+          <SourceLink id="WEB_NWS_Public_Domain">volné užití podle pravidel NWS</SourceLink>.
+        </ArticleFigure>
         <p>
           Aby číselný údaj odpovídal skutečně přijatému výkonu, potřebujeme
           kalibraci. Do přijímací cesty lze přivést zkušební rádiový signál

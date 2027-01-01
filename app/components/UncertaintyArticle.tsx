@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -222,18 +222,18 @@ export function UncertaintyArticle() {
           <a href="/pozorovani/narust-vlhkosti/#nejistota"> vlhkosti atmosféry</a>.{" "}
           <SourceLink id="DOI_10_5194_cp_10_1983_2014">(Willettová a kol. 2014, oddíly 4 a 5, obrázek 13)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/uncertainty/workflow.svg" width={760} height={1100}
-            alt="Postup vyhodnocení nejistoty od definice výsledku přes vstupní nejistoty a jejich vazby k přenosu výpočtem a intervalu výsledku." />
-          <figcaption>
-            Šipky spojují čtyři kroky od vymezení veličiny k nejistotě výsledku.
-            Nejistota prochází stejným výpočtem jako hodnota veličiny.
-            Společné vlivy se zachovávají
-            ve vztazích mezi vstupy. Vlastní schéma podle{" "}
-            <SourceLink id="DOI_10_59161_JCGM100_2008E">GUM</SourceLink>{" "}
-            a <SourceLink id="DOI_10_59161_JCGM101_2008">jeho doplňku o Monte Carlo</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/uncertainty/workflow.svg"
+          width={760}
+          height={1100}
+          alt="Postup vyhodnocení nejistoty od definice výsledku přes vstupní nejistoty a jejich vazby k přenosu výpočtem a intervalu výsledku.">
+          Šipky spojují čtyři kroky od vymezení veličiny k nejistotě výsledku.
+          Nejistota prochází stejným výpočtem jako hodnota veličiny.
+          Společné vlivy se zachovávají
+          ve vztazích mezi vstupy. Vlastní schéma podle{" "}
+          <SourceLink id="DOI_10_59161_JCGM100_2008E">GUM</SourceLink>{" "}
+          a <SourceLink id="DOI_10_59161_JCGM101_2008">jeho doplňku o Monte Carlo</SourceLink>.
+        </ArticleFigure>
         <p>
           Dnešní společný způsob vyjadřování nejistoty vychází z mezinárodního
           doporučení z roku 1980. Příručka GUM vyšla v roce 1993 a sjednotila
@@ -427,19 +427,19 @@ export function UncertaintyArticle() {
           Před zaokrouhlením sahá interval od 1,145176 do 1,229722 °C.
           Vždy jde o globální anomálii roku 2024 vůči letům 1961–1990.
         </p>
-        <figure className="article-figure">
-          <Image src="/media/uncertainty/hadcrut2024.svg" width={800} height={1050}
-            alt="Rozdělení 200 realizací globální teplotní anomálie roku 2024 a porovnání standardní nejistoty realizací, pokrytí a jejich kombinace." />
-          <figcaption>
-            Nahoře sloupce počítají realizace v jednotlivých teplotních
-            intervalech, svislá čára označuje jejich průměr. Všechny realizace
-            popisují tentýž rok. Dole jsou délky úseček úměrné standardním
-            nejistotám v °C. Kombinovaná hodnota vzniká součtem čtverců
-            příspěvků a odmocněním. Vlastní výpočet z{" "}
-            <SourceLink id="DATA_HadCRUT_5_2_0_0_Annual_Ensemble">HadCRUT.5.2.0.0</SourceLink>,
-            © British Crown Copyright, Met Office 2026, Open Government Licence v3.0.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/uncertainty/hadcrut2024.svg"
+          width={800}
+          height={1050}
+          alt="Rozdělení 200 realizací globální teplotní anomálie roku 2024 a porovnání standardní nejistoty realizací, pokrytí a jejich kombinace.">
+          Nahoře sloupce počítají realizace v jednotlivých teplotních
+          intervalech, svislá čára označuje jejich průměr. Všechny realizace
+          popisují tentýž rok. Dole jsou délky úseček úměrné standardním
+          nejistotám v °C. Kombinovaná hodnota vzniká součtem čtverců
+          příspěvků a odmocněním. Vlastní výpočet z{" "}
+          <SourceLink id="DATA_HadCRUT_5_2_0_0_Annual_Ensemble">HadCRUT.5.2.0.0</SourceLink>,
+          © British Crown Copyright, Met Office 2026, Open Government Licence v3.0.
+        </ArticleFigure>
         <p>
           Pro kontrolu u Met Office stáhneme{" "}
           <SourceLink id="DATA_HadCRUT_5_2_0_0_Annual_Components">složky nejistoty (CSV)</SourceLink>{" "}

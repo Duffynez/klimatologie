@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -83,18 +83,17 @@ export function PollenAnalysisArticle() {
           se zdokumentovanými znaky známého pylu.{" "}
           <SourceLink id="DOI_10_5194_cp_8_1287_2012">(Andreev a kol. 2012, laboratorní postup)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/pollen/pollen-microscope.jpg"
-            width={2370} height={2383} unoptimized
-            alt="Pohled okulárem světelného mikroskopu na pylová zrna různých tvarů promíchaná s většími zbytky organické hmoty." />
-          <figcaption>
-            Skutečný pohled na pyl v preparátu. Vedle zaoblených zrn jsou
-            viditelné i větší nepravidelné zbytky organické hmoty.
-            Snímek pořídila Diana Carriker z USGS v roce 2018.
-            Public domain, převzato beze změny.{" "}
-            <SourceLink id="WEB_USGS_Pollen_Microscope">Původní snímek a podmínky použití</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/pollen/pollen-microscope.jpg"
+          width={2370}
+          height={2383}
+          alt="Pohled okulárem světelného mikroskopu na pylová zrna různých tvarů promíchaná s většími zbytky organické hmoty.">
+          Skutečný pohled na pyl v preparátu. Vedle zaoblených zrn jsou
+          viditelné i větší nepravidelné zbytky organické hmoty.
+          Snímek pořídila Diana Carriker z USGS v roce 2018.
+          Public domain, převzato beze změny.{" "}
+          <SourceLink id="WEB_USGS_Pollen_Microscope">Původní snímek a podmínky použití</SourceLink>.
+        </ArticleFigure>
         <p>
           Preparát procházíme postupně a nalezená zrna zapisujeme do
           určených skupin. Skupina může odpovídat botanickému druhu nebo širší
@@ -205,19 +204,18 @@ export function PollenAnalysisArticle() {
           ledovými a ještě staršími teplými obdobími.{" "}
           <SourceLink id="DOI_10_5194_cp_10_1017_2014">(Andreev a kol. 2014, dlouhý arktický záznam)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/pollen/analysis-path.svg"
-            width={700} height={950} unoptimized
-            alt="Schéma postupu: pyl se uloží v jezerních vrstvách, odebraný vzorek se vyčistí a zrna určí a spočítají. Procentní složení se spojí s datováním. Porovnání s dnešními pylovými vzorky a jejich klimatem umožní odhad minulých podmínek." />
-          <figcaption>
-            Vlastní schéma ukazuje, jak na sebe kroky navazují.
-            Datování přidává pylovému složení časovou osu.
-            Dnešní vzorky se známým klimatem poskytují vztah potřebný
-            k převodu na teplotu nebo srážky. Šipky označují předávání
-            informace, nikoli pohyb pylu ve všech částech schématu.{" "}
-            <SourceLink id="DOI_10_1016_j_earscirev_2020_103384">Metodický podklad</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/pollen/analysis-path.svg"
+          width={700}
+          height={950}
+          alt="Schéma postupu: pyl se uloží v jezerních vrstvách, odebraný vzorek se vyčistí a zrna určí a spočítají. Procentní složení se spojí s datováním. Porovnání s dnešními pylovými vzorky a jejich klimatem umožní odhad minulých podmínek.">
+          Vlastní schéma ukazuje, jak na sebe kroky navazují.
+          Datování přidává pylovému složení časovou osu.
+          Dnešní vzorky se známým klimatem poskytují vztah potřebný
+          k převodu na teplotu nebo srážky. Šipky označují předávání
+          informace, nikoli pohyb pylu ve všech částech schématu.{" "}
+          <SourceLink id="DOI_10_1016_j_earscirev_2020_103384">Metodický podklad</SourceLink>.
+        </ArticleFigure>
 
         <h3>Vývoj metody a další mikrofosilie</h3>
         <p>
@@ -375,22 +373,19 @@ export function PollenAnalysisArticle() {
           bříz zakrslého typu a olší. Diagram ukazuje tyto podíly
           ve všech 11 vzorcích. Starší leží dole, mladší nahoře.
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-          <Image className="article-figure__media" src="/media/pollen/elgygytgyn-pollen.svg"
-            width={780} height={680} unoptimized
-            alt="Tři pylové křivky za dobu před 144 460 až 117 460 lety. V dolní starší části převládají trávy a pelyňky. V mladší části roste zastoupení bříz zakrslého typu a olší." />
-          </div>
-          <figcaption>
-            Vlastní graf ze zveřejněných dat. Body jsou jednotlivé vzorky,
-            spojnice usnadňují sledování jejich pořadí. Vodorovné osy
-            ukazují procenta ze stejné pylové sumy, svislá osa modelové
-            stáří v tisících let před rokem 1950. Každý sloupec má stejné
-            měřítko 0–100 %. Tři zobrazené podíly dohromady netvoří celý
-            vzorek.{" "}
-            <SourceLink id="DOI_10_1594_PANGAEA_915749">Data PANGAEA, CC BY 4.0</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/pollen/elgygytgyn-pollen.svg"
+          width={780}
+          height={680}
+          alt="Tři pylové křivky za dobu před 144 460 až 117 460 lety. V dolní starší části převládají trávy a pelyňky. V mladší části roste zastoupení bříz zakrslého typu a olší.">
+          Vlastní graf ze zveřejněných dat. Body jsou jednotlivé vzorky,
+          spojnice usnadňují sledování jejich pořadí. Vodorovné osy
+          ukazují procenta ze stejné pylové sumy, svislá osa modelové
+          stáří v tisících let před rokem 1950. Každý sloupec má stejné
+          měřítko 0–100 %. Tři zobrazené podíly dohromady netvoří celý
+          vzorek.{" "}
+          <SourceLink id="DOI_10_1594_PANGAEA_915749">Data PANGAEA, CC BY 4.0</SourceLink>.
+        </ArticleFigure>
         <p>
           Proměna složení odpovídá rozšíření keřové vegetace na úkor
           otevřené krajiny s vysokým zastoupením trav a pelyňků.

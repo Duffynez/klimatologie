@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/snow-measurements/example.json";
@@ -294,18 +294,18 @@ export function SnowMeasurementArticle() {
           Obě varianty gravimetrického měření, tedy měření založeného na vážení,
           popisuje <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">WMO</SourceLink>.
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/snow-permafrost/usgs-snow-core-measurement.jpg"
-            alt="Výzkumník měří skládacím metrem délku sněhového válce na ledovci Sperry. Vpravo stojí trubicový odběrák."
-            width={1000} height={667} sizes="(max-width: 900px) 100vw, 900px" unoptimized />
-          <figcaption>
-            Měření odebraného sněhového válce na ledovci Sperry v Montaně.
-            Skládací metr určuje délku vzorku, vpravo je trubicový odběrák.
-            Takové odběry slouží k určení hmotnostní bilance ledovce.
-            Fotografie: <SourceLink id="WEB_U_S_Geological_Survey_Snow_core_measurement_04ddf039">USGS,
-            původní snímek a podmínky použití</SourceLink>. Volné dílo.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/snow-permafrost/usgs-snow-core-measurement.jpg"
+          alt="Výzkumník měří skládacím metrem délku sněhového válce na ledovci Sperry. Vpravo stojí trubicový odběrák."
+          width={1000}
+          height={667}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Měření odebraného sněhového válce na ledovci Sperry v Montaně.
+          Skládací metr určuje délku vzorku, vpravo je trubicový odběrák.
+          Takové odběry slouží k určení hmotnostní bilance ledovce.
+          Fotografie: <SourceLink id="WEB_U_S_Geological_Survey_Snow_core_measurement_04ddf039">USGS,
+          původní snímek a podmínky použití</SourceLink>. Volné dílo.
+        </ArticleFigure>
         <p>
           Trubicový odběr umožňuje rychle postupovat mezi více místy.
           Odkrytá stěna zase ukazuje rozhraní a rozložení hustoty s výškou.
@@ -498,22 +498,20 @@ export function SnowMeasurementArticle() {
           Tato hustota popisuje celý sloupec. Jednotlivé intervaly se od ní
           liší, jak ukazuje graf.
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image className="article-figure__media" src="/media/snow-measurements/snow-profile.png"
-              alt="Čtyři intervaly sněhu od povrchu k ledu mají hustoty 174, 218, 288 a 270 kg na metr krychlový. Jejich vodní hodnoty jsou 5,22, 6,54, 8,64 a 8,10 mm, dohromady 28,5 mm."
-              width={1600} height={1120} sizes="(max-width: 900px) 780px, 900px" unoptimized />
-          </div>
-          <figcaption>
-            Svislá osa obou panelů ukazuje výšku nad ledem. Vlevo je zveřejněná hustota,
-            vpravo vypočtená vodní hodnota příslušného třícentimetrového intervalu.
-            Barvy spojují stejné odběry v obou panelech. Všechny intervaly mají stejnou tloušťku,
-            proto nejvíce vody obsahuje interval 3–6 cm s nejvyšší hustotou.
-            Hranice sloupců vymezují odběry, nemusí odpovídat přirozeným vrstvám sněhu.
-            Vlastní graf z <SourceLink id="DOI_10_1594_PANGAEA_940214">dat Macfarlane et al. (2022)</SourceLink>,
-            data i graf CC BY 4.0, graf Klimatologie.eu.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/snow-measurements/snow-profile.png"
+          alt="Čtyři intervaly sněhu od povrchu k ledu mají hustoty 174, 218, 288 a 270 kg na metr krychlový. Jejich vodní hodnoty jsou 5,22, 6,54, 8,64 a 8,10 mm, dohromady 28,5 mm."
+          width={1600}
+          height={1120}
+          sizes="(max-width: 900px) 780px, 900px">
+          Svislá osa obou panelů ukazuje výšku nad ledem. Vlevo je zveřejněná hustota,
+          vpravo vypočtená vodní hodnota příslušného třícentimetrového intervalu.
+          Barvy spojují stejné odběry v obou panelech. Všechny intervaly mají stejnou tloušťku,
+          proto nejvíce vody obsahuje interval 3–6 cm s nejvyšší hustotou.
+          Hranice sloupců vymezují odběry, nemusí odpovídat přirozeným vrstvám sněhu.
+          Vlastní graf z <SourceLink id="DOI_10_1594_PANGAEA_940214">dat Macfarlane et al. (2022)</SourceLink>,
+          data i graf CC BY 4.0, graf Klimatologie.eu.
+        </ArticleFigure>
         <details className="method-details">
           <summary>Data a opakování výpočtu</summary>
           <p>

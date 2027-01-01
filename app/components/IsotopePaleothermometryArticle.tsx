@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -26,18 +26,17 @@ export function IsotopePaleothermometryArticle() {
           Její složení proto můžeme vztáhnout k vodě, ve které organismus rostl.{" "}
           <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020, záznamy mořských dírkonošců)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/isotope-temperature/foraminifera.jpg" width={1409} height={638}
-            alt="Různě tvarované světlé schránky planktonních dírkonošců na tmavém podkladu pod mikroskopem."
-            className="article-figure__media" unoptimized />
-          <figcaption>
-            Schránky planktonních dírkonošců pod mikroskopem. Podle USGS mají
-            velikost zrnka písku. Snímek ukazuje rozmanitost schránek, konkrétní
-            druhy ani měřítko zdroj neurčuje. USGS, Florence Bascom Geoscience
-            Center, zveřejněno 22. listopadu 2024, Public Domain.{" "}
-            <SourceLink id="WEB_USGS_Forams_2024">Původ fotografie</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/isotope-temperature/foraminifera.jpg"
+          width={1409}
+          height={638}
+          alt="Různě tvarované světlé schránky planktonních dírkonošců na tmavém podkladu pod mikroskopem.">
+          Schránky planktonních dírkonošců pod mikroskopem. Podle USGS mají
+          velikost zrnka písku. Snímek ukazuje rozmanitost schránek, konkrétní
+          druhy ani měřítko zdroj neurčuje. USGS, Florence Bascom Geoscience
+          Center, zveřejněno 22. listopadu 2024, Public Domain.{" "}
+          <SourceLink id="WEB_USGS_Forams_2024">Původ fotografie</SourceLink>.
+        </ArticleFigure>
         <p>
           Kyslík se v přírodě vyskytuje především jako lehký izotop ¹⁶O,
           vedle něj také jako těžší ¹⁸O.{" "}
@@ -178,20 +177,19 @@ export function IsotopePaleothermometryArticle() {
           výpočtu vedle samotné schránky.{" "}
           <SourceLink id="DOI_10_5194_cp_19_1265_2023">(Gaskell a Hullová 2023, odhady složení mořské vody)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/isotope-temperature/principle.svg" width={700} height={940}
-            alt="Postup od schránek ze známé vrstvy přes laboratorní měření k teplotě. Do výpočtu zvlášť vstupuje složení vody a teplotní kalibrace, datování připojí čas."
-            className="article-figure__media" unoptimized />
-          <figcaption>
-            Do teplotního výpočtu vstupuje změřené složení schránky,
-            složení vody a kalibrační vztah. Šipky ukazují, kde se tyto
-            informace spojují. Samostatně určené stáří umožní teplotu
-            zařadit do minulosti. Vlastní schéma podle laboratorního postupu USGS
-            a metodiky převodu izotopů na teplotu.{" "}
-            <SourceLink id="DOI_10_3133_ofr01257">USGS 2001</SourceLink>,{" "}
-            <SourceLink id="DOI_10_5194_cp_19_1265_2023">Gaskell a Hullová 2023</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/isotope-temperature/principle.svg"
+          width={700}
+          height={940}
+          alt="Postup od schránek ze známé vrstvy přes laboratorní měření k teplotě. Do výpočtu zvlášť vstupuje složení vody a teplotní kalibrace, datování připojí čas.">
+          Do teplotního výpočtu vstupuje změřené složení schránky,
+          složení vody a kalibrační vztah. Šipky ukazují, kde se tyto
+          informace spojují. Samostatně určené stáří umožní teplotu
+          zařadit do minulosti. Vlastní schéma podle laboratorního postupu USGS
+          a metodiky převodu izotopů na teplotu.{" "}
+          <SourceLink id="DOI_10_3133_ofr01257">USGS 2001</SourceLink>,{" "}
+          <SourceLink id="DOI_10_5194_cp_19_1265_2023">Gaskell a Hullová 2023</SourceLink>.
+        </ArticleFigure>
 
         <h3>Jaký záznam teplot získáme</h3>
         <p>
@@ -377,19 +375,18 @@ export function IsotopePaleothermometryArticle() {
           nepředstavuje nový nezávislý test.{" "}
           <a href="/data/methods/isotope-temperature/bemis1998-readme.txt">Původní popis pokusu NOAA</a>.
         </p>
-        <figure className="article-figure">
-          <Image src="/media/isotope-temperature/calibration-check.svg" width={760} height={640}
-            alt="Srovnání teploty lázně 15 až 25 stupňů Celsia s teplotou vypočtenou z 39 schránek. Jednotlivé výsledky leží v okolí čáry shody, čtverce označují skupinové průměry."
-            className="article-figure__media" unoptimized />
-          <figcaption>
-            Vodorovná osa ukazuje teplotu lázně, svislá teplotu vypočtenou
-            z izotopů. Každý kroužek je jedno měření, čtverec průměr pro danou
-            lázeň. Šikmá čára označuje přesnou shodu. Zobrazeno je všech
-            39 vybraných měření bez vyřazování. Body patří do souboru,
-            ze kterého vznikla kalibrace. Vlastní výpočet a graf z{" "}
-            <SourceLink id="DOI_10_25921_0n13_nf40">veřejných dat NOAA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/isotope-temperature/calibration-check.svg"
+          width={760}
+          height={640}
+          alt="Srovnání teploty lázně 15 až 25 stupňů Celsia s teplotou vypočtenou z 39 schránek. Jednotlivé výsledky leží v okolí čáry shody, čtverce označují skupinové průměry.">
+          Vodorovná osa ukazuje teplotu lázně, svislá teplotu vypočtenou
+          z izotopů. Každý kroužek je jedno měření, čtverec průměr pro danou
+          lázeň. Šikmá čára označuje přesnou shodu. Zobrazeno je všech
+          39 vybraných měření bez vyřazování. Body patří do souboru,
+          ze kterého vznikla kalibrace. Vlastní výpočet a graf z{" "}
+          <SourceLink id="DOI_10_25921_0n13_nf40">veřejných dat NOAA</SourceLink>.
+        </ArticleFigure>
         <details className="article-details">
           <summary>Data a postup pro zopakování</summary>
           <p>

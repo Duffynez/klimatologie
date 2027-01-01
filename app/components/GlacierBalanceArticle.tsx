@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/glacier-balance/example.json";
@@ -34,23 +34,17 @@ export function GlacierBalanceArticle() {
           se prodlouží. Tyč tak uchovává značku, vůči níž můžeme při další návštěvě určit úbytek vrstvy.
           <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125"> WMO, 2024, oddíl 3.8</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image
-            className="article-figure__media"
-            src="/media/mountain-glaciers/usgs-ablation-stake.jpg"
-            alt="Měřicí tyč vyčnívá z holého ledu na Wolverine Glacier na Aljašce, vedle ní stojí výzkumník s přenosnou parní vrtačkou."
-            width={4032}
-            height={3024}
-            sizes="(max-width: 900px) 100vw, 900px"
-            unoptimized
-          />
-          <figcaption>
-            Měřicí tyč vedle výzkumníka na Wolverine Glacier na Aljašce. Na začátku léta byla pod sněhem,
-            na podzim vyčnívá nad holý led. Přenosná parní vrtačka slouží k hloubení otvorů pro tyče.
-            Foto: Emily Baker, USGS. Licence: volné dílo.
-            <SourceLink id="WEB_U_S_Geological_Survey_Ablation_Stake_on_Wolverine_Glacier_276f80c5"> Původní snímek a popis USGS</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/mountain-glaciers/usgs-ablation-stake.jpg"
+          alt="Měřicí tyč vyčnívá z holého ledu na Wolverine Glacier na Aljašce, vedle ní stojí výzkumník s přenosnou parní vrtačkou."
+          width={4032}
+          height={3024}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Měřicí tyč vedle výzkumníka na Wolverine Glacier na Aljašce. Na začátku léta byla pod sněhem,
+          na podzim vyčnívá nad holý led. Přenosná parní vrtačka slouží k hloubení otvorů pro tyče.
+          Foto: Emily Baker, USGS. Licence: volné dílo.
+          <SourceLink id="WEB_U_S_Geological_Survey_Ablation_Stake_on_Wolverine_Glacier_276f80c5"> Původní snímek a popis USGS</SourceLink>
+        </ArticleFigure>
         <p>
           Při každé návštěvě změříme vzdálenost od stejné značky na tyči k povrchu ledu.
           Je-li led kolem tyče nerovný, položíme na něj lať kolmo na směr jeho toku a měříme k její spodní
@@ -416,19 +410,19 @@ export function GlacierBalanceArticle() {
           vpravo jejich plochy. Největší část ledovce leží mezi 2 900 a 3 100 m, kde byl úbytek menší
           než u nízko položené tyče 22. Právě velká plocha těchto pásem posouvá celkový průměr blíže nule.
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image className="article-figure__media" src="/media/glacier-balance/gries-balance.png" alt="V dolní části Griesgletscheru převažují silně záporné bodové bilance. Největší plochu mají pásma mezi 2 900 a 3 100 metry s menším úbytkem." width={1792} height={1248} sizes="(max-width: 900px) 100vw, 900px" unoptimized />
-          </div>
-          <figcaption>
-            Černě jsou měřicí body s publikovanými odhady nejistoty, modrozeleně průměry pásem
-            umístěné doprostřed jejich výškových intervalů. Oranžová čára značí vypočtený plošný průměr.
-            Nejvyšší pásmo je ledem obsazené jen po 3 320 m. Vlastní výpočet a graf z dat
-            <SourceLink id="DOI_10_18750_massbalance_point_2021_r2021"> GLAMOS, body</SourceLink> a
-            <SourceLink id="DOI_10_18750_massbalance_2021_r2021"> GLAMOS, pásma</SourceLink>.
-            Licence vstupních dat: CC BY 4.0.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/glacier-balance/gries-balance.png"
+          alt="V dolní části Griesgletscheru převažují silně záporné bodové bilance. Největší plochu mají pásma mezi 2 900 a 3 100 metry s menším úbytkem."
+          width={1792}
+          height={1248}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Černě jsou měřicí body s publikovanými odhady nejistoty, modrozeleně průměry pásem
+          umístěné doprostřed jejich výškových intervalů. Oranžová čára značí vypočtený plošný průměr.
+          Nejvyšší pásmo je ledem obsazené jen po 3 320 m. Vlastní výpočet a graf z dat
+          <SourceLink id="DOI_10_18750_massbalance_point_2021_r2021"> GLAMOS, body</SourceLink> a
+          <SourceLink id="DOI_10_18750_massbalance_2021_r2021"> GLAMOS, pásma</SourceLink>.
+          Licence vstupních dat: CC BY 4.0.
+        </ArticleFigure>
         <p>
           V souhrnné tabulce GLAMOS je hodnota −0,892 m a plocha 4,10187 km². Náš přepočet se liší
           o necelý 1 mm vody a součet ploch o 10 m². Vstupní tabulky obsahují zaokrouhlená čísla,

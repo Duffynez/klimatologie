@@ -1,3 +1,4 @@
+import ArticleFigure from "@/app/components/ArticleFigure";
 import Image from "@/app/components/ArticleImage";
 import { SourceLink } from "./SourceLink";
 
@@ -22,24 +23,18 @@ export function StratosphericCoolingArticle() {
           </SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--portrait">
-          <Image
-            className="article-figure__media"
-            src="/media/stratosphere/noaa-atmosphere-temperature-profile.png"
-            alt="Profil průměrné teploty atmosféry od zemského povrchu do výšky sto dvaceti kilometrů s vyznačenou stratosférou mezi tropopauzou a stratopauzou."
-            width={670}
-            height={832}
-            unoptimized
-          />
-          <figcaption>
-            Přibližný svislý profil teploty v dolních vrstvách atmosféry. Stratosféra začíná nad proměnlivou
-            tropopauzou a končí u stratopauzy kolem 50 km. Graf znázorňuje typický profil, nikoli měření jednoho
-            dne nebo místa. Nezměněný materiál NOAA, veřejná doména.{" "}
-            <SourceLink id="WEB_NOAA_Layers_of_the_Atmosphere_29f17d10">
-              Původní obrázek a popis
-            </SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--portrait"
+          src="/media/stratosphere/noaa-atmosphere-temperature-profile.png"
+          alt="Profil průměrné teploty atmosféry od zemského povrchu do výšky sto dvaceti kilometrů s vyznačenou stratosférou mezi tropopauzou a stratopauzou."
+          width={670}
+          height={832}>
+          Přibližný svislý profil teploty v dolních vrstvách atmosféry. Stratosféra začíná nad proměnlivou
+          tropopauzou a končí u stratopauzy kolem 50 km. Graf znázorňuje typický profil, nikoli měření jednoho
+          dne nebo místa. Nezměněný materiál NOAA, veřejná doména.{" "}
+          <SourceLink id="WEB_NOAA_Layers_of_the_Atmosphere_29f17d10">
+            Původní obrázek a popis
+          </SourceLink>
+        </ArticleFigure>
 
         <p>
           Svislá osa obrázku také vysvětluje, proč se teplota stratosféry nevyjadřuje jedním teploměrem ani
@@ -104,24 +99,18 @@ export function StratosphericCoolingArticle() {
           a <SourceLink id="WEB_NOAA_Radiosonde_Observation_27e1f005">NOAA/NWS: historie měření</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--portrait">
-          <Image
-            className="article-figure__media"
-            src="/media/stratosphere/noaa-radiosonde-balloon-1944.jpg"
-            alt="Příprava meteorologického balónu s radiosondou na základně Meeks Field na Islandu v roce 1944."
-            width={341}
-            height={309}
-            unoptimized
-          />
-          <figcaption>
-            Příprava meteorologického balónu s radiosondou na základně Meeks Field na Islandu v roce 1944. Místo
-            a rok uvádí název obrazového souboru NOAA. Fotografie: U.S. Army Air Forces / NOAA Photo Library,
-            nezměněný materiál veřejné domény.{" "}
-            <SourceLink id="WEB_NOAA_Radiosonde_Atmospheric_Temperature_Products_for_960a4f75">
-              NOAA: radiosondová teplotní data
-            </SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--portrait"
+          src="/media/stratosphere/noaa-radiosonde-balloon-1944.jpg"
+          alt="Příprava meteorologického balónu s radiosondou na základně Meeks Field na Islandu v roce 1944."
+          width={341}
+          height={309}>
+          Příprava meteorologického balónu s radiosondou na základně Meeks Field na Islandu v roce 1944. Místo
+          a rok uvádí název obrazového souboru NOAA. Fotografie: U.S. Army Air Forces / NOAA Photo Library,
+          nezměněný materiál veřejné domény.{" "}
+          <SourceLink id="WEB_NOAA_Radiosonde_Atmospheric_Temperature_Products_for_960a4f75">
+            NOAA: radiosondová teplotní data
+          </SourceLink>
+        </ArticleFigure>
 
         <p>
           Z jednotlivých provozních letů vznikl dlouhý klimatický záznam až po výběru stanic a opravě změn

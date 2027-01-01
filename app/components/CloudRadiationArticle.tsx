@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 
 const media = "/media/oblaka-a-radiacni-bilance";
@@ -26,10 +26,15 @@ export function CloudRadiationArticle() {
     <h2 id="vysledky">Co ukazuje globální součet</h2>
     <p>Oblaka ve zvoleném období zvýšila odraz slunečního záření o 45,8 W/m² vůči bezoblačnému odhadu. Jejich krátkovlnný účinek proto zapisujeme jako −45,8 W/m². Současně omezila výdej tepelného záření o 28,0 W/m², což do bilance přidává kladný příspěvek. Čistý účinek uvedený v dokumentaci je −17,9 W/m². Odraz tedy převažoval. <SourceLink id="DOC_CERES_EBAF4_2018">(CERES 2018, tabulka 6-1)</SourceLink></p>
     <p>V grafu vedou záporné hodnoty doleva a kladné doprava. Modrá označuje odraz světla, oranžová tepelné záření a tmavá výsledný součet. Všechny tři pruhy se vztahují ke stejnému období i celé ploše Země.</p>
-    <figure className="article-figure article-figure--scroll-mobile">
-      <div className="article-figure__scroll"><a href={media + "/radiacni-ucinek.png"} aria-label="Otevřít graf v plné velikosti"><Image className="article-figure__media" src={media + "/radiacni-ucinek.png"} width={1400} height={790} alt="Globální radiační účinek oblaků v CERES EBAF 4.0 za červenec 2005 až červen 2015: krátkovlnný −45,8, dlouhovlnný +28,0 a čistý −17,9 W/m²." unoptimized /></a></div>
-      <figcaption>Vlastní graf publikovaných souhrnných hodnot, nikoli ilustrace. <SourceLink id="DOC_CERES_EBAF4_2018">CERES 2018, tabulka 6-1</SourceLink>. Dílčí čísla jsou zaokrouhlená, proto jejich součet vychází o 0,1 W/m² jinak než publikovaný čistý účinek. Tabulka neuvádí společné intervaly nejistoty této trojice, do grafu je proto nedoplňujeme. <a href={media + "/ceres-table6-1.csv"}>CSV</a>{" · "}<a href={media + "/plot.py"}>reprodukční skript</a>. Graf CC BY 4.0.</figcaption>
-    </figure>
+    <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+      link={media + "/radiacni-ucinek.png"}
+      linkLabel="Otevřít graf v plné velikosti"
+      src={media + "/radiacni-ucinek.png"}
+      width={1400}
+      height={790}
+      alt="Globální radiační účinek oblaků v CERES EBAF 4.0 za červenec 2005 až červen 2015: krátkovlnný −45,8, dlouhovlnný +28,0 a čistý −17,9 W/m².">
+      Vlastní graf publikovaných souhrnných hodnot, nikoli ilustrace. <SourceLink id="DOC_CERES_EBAF4_2018">CERES 2018, tabulka 6-1</SourceLink>. Dílčí čísla jsou zaokrouhlená, proto jejich součet vychází o 0,1 W/m² jinak než publikovaný čistý účinek. Tabulka neuvádí společné intervaly nejistoty této trojice, do grafu je proto nedoplňujeme. <a href={media + "/ceres-table6-1.csv"}>CSV</a>{" · "}<a href={media + "/plot.py"}>reprodukční skript</a>. Graf CC BY 4.0.
+    </ArticleFigure>
 
     <h2 id="porovnani">Co mění zpracování a co se měnilo v čase</h2>
     <p>Starší edice 2.8 dávala za stejné období čistý účinek −21,3 W/m². Rozdíl proti −17,9 v edici 4.0 není změnou klimatu mezi dvěma desetiletími. Jde o nové zpracování společných měření. Lepší rozpoznání tenkých a nízkých oblaků změnilo výběr bezoblačných záběrů. Upravil se také popis denního průběhu. Souhlas obou verzí v převládajícím ochlazujícím účinku je užitečná kontrola, ne dvě nezávislá měření. <SourceLink id="DOC_CERES_EBAF4_2018">(CERES 2018, oddíl 6.1)</SourceLink></p>

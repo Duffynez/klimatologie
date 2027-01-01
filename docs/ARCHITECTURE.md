@@ -384,6 +384,28 @@ Rastrové obrázky (PNG, JPEG) v `public/media` a `public/data` zůstávají v p
 
 Články vkládají obrázek komponentou `app/components/ArticleImage.tsx` s adresou původního souboru. Komponenta podle seznamu vykreslí kopii, doplní její rozměry a původní adresu zapíše do atributu `data-full`. Zvětšení po kliknutí (`WideContent.tsx`) otevírá původní soubor. Komponentu `next/image` nepoužíváme. Adresu kopie pro jiné použití, například náhled videa, vrací funkce `displayImageSrc`.
 
+### Obrázek s popiskem
+
+Blok obrázku s popiskem vkládají články komponentou `app/components/ArticleFigure.tsx`. Vykreslí `<figure class="article-figure">`, obrázek přes `ArticleImage` a popisek `<figcaption>` ze svého obsahu. Ruční zápis `<figure>` s `<Image>` a `<figcaption>` pro tento případ nepoužíváme, aby se plošná změna dělala na jednom místě.
+
+```tsx
+<ArticleFigure src="/media/tema/graf.png" width={1600} height={900} alt="Co obrázek ukazuje.">
+  Popisek se zdrojem a licencí.
+</ArticleFigure>
+```
+
+| Vlastnost | Význam |
+| --- | --- |
+| `src`, `alt`, `width`, `height`, `sizes` | Obrázek. `src` je adresa původního souboru. |
+| `className` | Třídy prvku `<figure>`, výchozí `article-figure`. Varianty se zapisují celé, například `article-figure article-figure--portrait`. |
+| `id`, `style` a další atributy | Předají se prvku `<figure>`. |
+| `scroll` | Posuvný obal kolem obrázku. `scroll` bez hodnoty dá `<div class="article-figure__scroll">`, objekt předá obalu vlastní atributy (třídu modulu, `tabIndex`, `role`, `aria-label`). |
+| `link`, `linkLabel` | Odkaz kolem obrázku, obvykle na soubor v plné velikosti, a jeho přístupný název. |
+| `plain` | Obrázek bez třídy `article-figure__media`, tedy bez rámečku a bílého podkladu. |
+| `imageClassName`, `imageStyle` | Vlastní třída a styl obrázku. |
+
+Figury s tabulkou, vloženým SVG, videem, panelem testů nebo dalším obsahem mezi obrázkem a popiskem zůstávají zapsané ručně.
+
 Do složky `public/media-web/` se ručně nic neukládá. Po přidání nebo změně rastrového obrázku spusťte `node scripts/build-image-variants.mjs` a vzniklé soubory přidejte do commitu. Shodu hlídá `tests/image-variants.test.mjs`.
  Média jsou verzována spolu s webem a musí mít v článku popis, zdroj a oprávnění k použití podle redakčního standardu.
 

@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 
 export function OceanAcidificationArticle() {
@@ -48,26 +48,18 @@ export function OceanAcidificationArticle() {
           musí být zřejmé, kterou část výsledku určují měření a kterou výpočet.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/ocean-acidification/copernicus-global-surface-ph.png"
-              alt="Rekonstruovaný roční globální průměr povrchového pH oceánu od roku 1985 do roku 2024"
-              width={3775}
-              height={2039}
-              sizes="(max-width: 900px) 100vw, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Vodorovná osa ukazuje roky 1985–2024, svislá osa povrchové pH na celkové stupnici. Křížky jsou plošné průměry
-            rekonstruované mapy celého hodnoceného oceánu. Tyrkysový pás je 68% interval nejistoty ročních hodnot.
-            Číslo ±0,019 v rámečku zdroj definuje jako směrodatnou odchylku zbytků kolem přímky, nikoli jako standardní
-            nejistotu jejího sklonu. Zdroj a kredit: E.U. Copernicus Marine Service Information, produkt{" "}
-            <SourceLink id="DOI_10_48670_moi_00224">OMI_HEALTH_PH_GLOBAL_<wbr />carbon_ph_area_<wbr />averaged_mean</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/ocean-acidification/copernicus-global-surface-ph.png"
+          alt="Rekonstruovaný roční globální průměr povrchového pH oceánu od roku 1985 do roku 2024"
+          width={3775}
+          height={2039}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Vodorovná osa ukazuje roky 1985–2024, svislá osa povrchové pH na celkové stupnici. Křížky jsou plošné průměry
+          rekonstruované mapy celého hodnoceného oceánu. Tyrkysový pás je 68% interval nejistoty ročních hodnot.
+          Číslo ±0,019 v rámečku zdroj definuje jako směrodatnou odchylku zbytků kolem přímky, nikoli jako standardní
+          nejistotu jejího sklonu. Zdroj a kredit: E.U. Copernicus Marine Service Information, produkt{" "}
+          <SourceLink id="DOI_10_48670_moi_00224">OMI_HEALTH_PH_GLOBAL_<wbr />carbon_ph_area_<wbr />averaged_mean</SourceLink>.
+        </ArticleFigure>
 
         <h2 id="historie">Historie měření</h2>
         <p>
@@ -125,24 +117,18 @@ export function OceanAcidificationArticle() {
           <SourceLink id="DOI_10_5194_essd_7_117_2015">Jiang a kol. (2015)</SourceLink>.
         </p>
 
-        <figure className="article-figure article-figure--portrait">
-          <Image
-            className="article-figure__media"
-            src="/media/ocean-acidification/noaa-wcoa-2026-ctd-rosette.jpeg"
-            alt="Oceánografická růžice s čidly a lahvemi spouštěná z výzkumné lodi do oceánu"
-            width={768}
-            height={1024}
-            sizes="(max-width: 900px) 100vw, 700px"
-            unoptimized
-          />
-          <figcaption>
-            Odběrová růžice během výpravy West Coast Ocean Acidification 2026. Čidla na rámu průběžně měří tlak,
-            teplotu a vodivost. Lahve se zavřou v určených hloubkách a přinesou vodu pro laboratorní rozbor. Fotografie:
-            NOAA Ocean Acidification Program, červenec 2026. Zdroj:{" "}
-            <SourceLink id="WEB_NOAA_Day_1_Images_from_the_field_NOAA_Ocean_Acidifica_0193e647">WCOA 2026, snímky z terénu</SourceLink>.
-            Dílo NOAA je podle uvedeného kreditu federálním dílem USA a lze je použít s uvedením zdroje.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--portrait"
+          src="/media/ocean-acidification/noaa-wcoa-2026-ctd-rosette.jpeg"
+          alt="Oceánografická růžice s čidly a lahvemi spouštěná z výzkumné lodi do oceánu"
+          width={768}
+          height={1024}
+          sizes="(max-width: 900px) 100vw, 700px">
+          Odběrová růžice během výpravy West Coast Ocean Acidification 2026. Čidla na rámu průběžně měří tlak,
+          teplotu a vodivost. Lahve se zavřou v určených hloubkách a přinesou vodu pro laboratorní rozbor. Fotografie:
+          NOAA Ocean Acidification Program, červenec 2026. Zdroj:{" "}
+          <SourceLink id="WEB_NOAA_Day_1_Images_from_the_field_NOAA_Ocean_Acidifica_0193e647">WCOA 2026, snímky z terénu</SourceLink>.
+          Dílo NOAA je podle uvedeného kreditu federálním dílem USA a lze je použít s uvedením zdroje.
+        </ArticleFigure>
 
         <p>
           Při odběru pro DIC a alkalinitu se omezuje kontakt vody se vzduchem. Láhev se propláchne a naplní
@@ -299,29 +285,21 @@ export function OceanAcidificationArticle() {
           <SourceLink id="DOI_10_3389_fmars_2023_1289931">Bates a Johnson, 2023</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/ocean-acidification/bats-ph-aragonite-1983-2023.webp"
-              alt="Změny povrchového pH a nasycení aragonitem u Bermud od roku 1983 do roku 2023"
-              width={1299}
-              height={1005}
-              sizes="(max-width: 900px) 100vw, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Sezónně očištěné změny povrchové vody na spojených stanicích Hydrostation S a BATS u Bermud v letech
-            1983–2023. Panel A ukazuje odchylku pH vypočteného ze změřeného DIC a celkové alkalinity na stupnici mořské
-            vody. Sklon je −0,018 pH za desetiletí. Panel B ukazuje vypočtenou změnu nasycení aragonitem. Sklon je −0,09
-            za desetiletí. Vodorovné osy udávají roky, svislé osy odchylky od obvyklé hodnoty příslušného měsíce,
-            označené řeckým písmenem Δ (delta). Zelené body jsou jednotlivé hodnoty, černé přímky jejich dlouhodobý sklon.
-            Obrázek 7 z práce{" "}
-            <SourceLink id="DOI_10_3389_fmars_2023_1289931">Bates a Johnson, 2023</SourceLink>, licence{" "}
-            <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">Creative Commons Uveďte původ 4.0 (CC BY 4.0)</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/ocean-acidification/bats-ph-aragonite-1983-2023.webp"
+          alt="Změny povrchového pH a nasycení aragonitem u Bermud od roku 1983 do roku 2023"
+          width={1299}
+          height={1005}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Sezónně očištěné změny povrchové vody na spojených stanicích Hydrostation S a BATS u Bermud v letech
+          1983–2023. Panel A ukazuje odchylku pH vypočteného ze změřeného DIC a celkové alkalinity na stupnici mořské
+          vody. Sklon je −0,018 pH za desetiletí. Panel B ukazuje vypočtenou změnu nasycení aragonitem. Sklon je −0,09
+          za desetiletí. Vodorovné osy udávají roky, svislé osy odchylky od obvyklé hodnoty příslušného měsíce,
+          označené řeckým písmenem Δ (delta). Zelené body jsou jednotlivé hodnoty, černé přímky jejich dlouhodobý sklon.
+          Obrázek 7 z práce{" "}
+          <SourceLink id="DOI_10_3389_fmars_2023_1289931">Bates a Johnson, 2023</SourceLink>, licence{" "}
+          <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">Creative Commons Uveďte původ 4.0 (CC BY 4.0)</SourceLink>.
+        </ArticleFigure>
 
         <h3 id="prostorove-zpracovani">Z lodních bodů ke globální povrchové mapě</h3>
         <p>
@@ -507,28 +485,20 @@ export function OceanAcidificationArticle() {
           <SourceLink id="DOI_10_5194_essd_16_121_2024">Chau a kol. (2024)</SourceLink>.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/ocean-acidification/copernicus-surface-ph-trend-map.png"
-              alt="Mapa rekonstruovaných změn povrchového pH oceánu od roku 1985 do roku 2024"
-              width={2542}
-              height={1451}
-              sizes="(max-width: 900px) 100vw, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Mapa rekonstruované změny povrchového pH v letech 1985–2024. Osy udávají zeměpisnou délku a šířku,
-            barevná stupnice změnu za desetiletí. Všechny barevné
-            oblasti mají záporný sklon. Modré odstíny jsou blíže −0,008 a hnědé blíže −0,026 pH za desetiletí. Purpurové
-            křížkování označuje oblasti s nejvyšší odhadovanou nejistotou, které produkt z hodnocení vylučuje. Mapa má
-            rozlišení 0,25° × 0,25° a vznikla ze statisticky rekonstruovaných měsíčních polí, nikoli z přímého pH čidla v
-            každé buňce. Zdroj a kredit: E.U. Copernicus Marine Service Information, produkt{" "}
-            <SourceLink id="DOI_10_48670_moi_00277">OMI_HEALTH_PH_GLOBAL_<wbr />carbon_ph_trend</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/ocean-acidification/copernicus-surface-ph-trend-map.png"
+          alt="Mapa rekonstruovaných změn povrchového pH oceánu od roku 1985 do roku 2024"
+          width={2542}
+          height={1451}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Mapa rekonstruované změny povrchového pH v letech 1985–2024. Osy udávají zeměpisnou délku a šířku,
+          barevná stupnice změnu za desetiletí. Všechny barevné
+          oblasti mají záporný sklon. Modré odstíny jsou blíže −0,008 a hnědé blíže −0,026 pH za desetiletí. Purpurové
+          křížkování označuje oblasti s nejvyšší odhadovanou nejistotou, které produkt z hodnocení vylučuje. Mapa má
+          rozlišení 0,25° × 0,25° a vznikla ze statisticky rekonstruovaných měsíčních polí, nikoli z přímého pH čidla v
+          každé buňce. Zdroj a kredit: E.U. Copernicus Marine Service Information, produkt{" "}
+          <SourceLink id="DOI_10_48670_moi_00277">OMI_HEALTH_PH_GLOBAL_<wbr />carbon_ph_trend</SourceLink>.
+        </ArticleFigure>
 
         <h2 id="pozorovani">Pozorování</h2>
         <p>

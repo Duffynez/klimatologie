@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -46,18 +46,19 @@ export function PhotogrammetryArticle() {
           <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Base-to-Height Ratio“)</SourceLink>{" "}
           <SourceLink id="DOI_10_5194_tc_5_271_2011">(Nuth a Kääb 2011, oddíl 3.1)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/photogrammetry/two-views.svg" width={560} height={560} unoptimized style={{ maxWidth: "35rem", width: "100%", height: "auto", marginInline: "auto" }}
-            alt="Schéma dvou poloh fotoaparátu A a B nad povrchem. Z každé polohy vede jiný směr pohledu ke stejnému bodu P. Jejich průsečík určuje polohu bodu." />
-          <figcaption>
-            Dva pohledy na tentýž bod P. Modrá a oranžová přímka představují
-            směry určené z polohy bodu v jednotlivých snímcích. Jejich průsečík
-            určuje polohu P, svislá úsečka jeho výšku nad společnou výškovou
-            referencí. Schéma ukazuje řez prostorovým uspořádáním, není v měřítku.
-            Vlastní kresba podle geometrie popsané v{" "}
-            <SourceLink id="DOI_10_3133_tm11C11">příručce USGS</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/photogrammetry/two-views.svg"
+          width={560}
+          height={560}
+          imageStyle={{ maxWidth: "35rem", width: "100%", height: "auto", marginInline: "auto" }}
+          alt="Schéma dvou poloh fotoaparátu A a B nad povrchem. Z každé polohy vede jiný směr pohledu ke stejnému bodu P. Jejich průsečík určuje polohu bodu.">
+          Dva pohledy na tentýž bod P. Modrá a oranžová přímka představují
+          směry určené z polohy bodu v jednotlivých snímcích. Jejich průsečík
+          určuje polohu P, svislá úsečka jeho výšku nad společnou výškovou
+          referencí. Schéma ukazuje řez prostorovým uspořádáním, není v měřítku.
+          Vlastní kresba podle geometrie popsané v{" "}
+          <SourceLink id="DOI_10_3133_tm11C11">příručce USGS</SourceLink>.
+        </ArticleFigure>
         <p>
           Oba pohledy může pořídit jediná kamera, která se mezi snímky přesune.
           Potřebujeme přitom zachytit tentýž povrch dříve, než se znatelně změní.
@@ -78,16 +79,16 @@ export function PhotogrammetryArticle() {
           Snímky se překrývaly ze 75 % ve směru letu a z 80 % mezi pásy.{" "}
           <SourceLink id="DOI_10_3390_rs9020186">(Gindraux a kol. 2017, oddíl 2)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/photogrammetry/ebee-and-control-points.png" width={579} height={429} unoptimized
-            alt="Červený terč na ledovci, jeho zaměření družicovým přijímačem a měřicí dron eBee vedle počítače v horském terénu." />
-          <figcaption>
-            Vlevo nahoře terč, vpravo jeho zaměření. Dole dron s kamerou
-            uvnitř a řídicí počítač. Obrázek 2 z práce{" "}
-            <SourceLink id="DOI_10_3390_rs9020186">Gindraux a kol. (2017)</SourceLink>,
-            beze změny, © autoři, <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">CC BY 4.0</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/photogrammetry/ebee-and-control-points.png"
+          width={579}
+          height={429}
+          alt="Červený terč na ledovci, jeho zaměření družicovým přijímačem a měřicí dron eBee vedle počítače v horském terénu.">
+          Vlevo nahoře terč, vpravo jeho zaměření. Dole dron s kamerou
+          uvnitř a řídicí počítač. Obrázek 2 z práce{" "}
+          <SourceLink id="DOI_10_3390_rs9020186">Gindraux a kol. (2017)</SourceLink>,
+          beze změny, © autoři, <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">CC BY 4.0</SourceLink>.
+        </ArticleFigure>
         <p>
           Aby prostorový model měl správné rozměry a ležel na správném místě
           mapy, připojíme k fotografiím body se známými souřadnicemi.
@@ -358,19 +359,17 @@ export function PhotogrammetryArticle() {
           mapě označuje pokles povrchu, modrá jeho vzestup. Silný černý rámeček
           vymezuje plochu, pro kterou budeme počítat objem.
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-          <Image src="/media/photogrammetry/scott-turnerbreen-change.png" width={1368} height={1260} unoptimized
-            alt="Mapa výškových rozdílů na Scott Turnerbreen. Uvnitř vybraného čtverce převažuje pokles přibližně o 10 až 25 metrů. Tenká čára ukazuje hranici ledovce v roce 1990." />
-          </div>
-          <figcaption>
-            Výškový model označený 2009 minus prostorově zarovnaný model 1990.
-            Barevná stupnice udává rozdíl v metrech, osy mapové souřadnice
-            v kilometrech. Sever je nahoře. Tenká čára ukazuje obrys
-            ledovce v roce 1990. Vlastní zpracování dat © Norský polární
-            institut, CC BY 4.0, z <SourceLink id="2026_xDEM_Longyearbyen_Frozen">uvedené verze xDEM</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll plain
+          src="/media/photogrammetry/scott-turnerbreen-change.png"
+          width={1368}
+          height={1260}
+          alt="Mapa výškových rozdílů na Scott Turnerbreen. Uvnitř vybraného čtverce převažuje pokles přibližně o 10 až 25 metrů. Tenká čára ukazuje hranici ledovce v roce 1990.">
+          Výškový model označený 2009 minus prostorově zarovnaný model 1990.
+          Barevná stupnice udává rozdíl v metrech, osy mapové souřadnice
+          v kilometrech. Sever je nahoře. Tenká čára ukazuje obrys
+          ledovce v roce 1990. Vlastní zpracování dat © Norský polární
+          institut, CC BY 4.0, z <SourceLink id="2026_xDEM_Longyearbyen_Frozen">uvedené verze xDEM</SourceLink>.
+        </ArticleFigure>
         <p>
           V první buňce tabulky má zarovnaný starší model výšku 460,262 metru
           a novější model 440,302 metru. Rozdíl je přibližně −19,960 metru.

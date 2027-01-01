@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/thaw-depth/example.json";
@@ -42,17 +42,16 @@ export function ThawDepthArticle() {
           a na stupnici přečteme vzdálenost mezi hrotem a označeným místem. To je naměřená hloubka.{" "}
           <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">(WMO, oddíly 4.3.4.1 a 4.3.4.3)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/thaw-depth/usgs-frost-probes.jpg"
-            width={3648} height={2736} unoptimized
-            alt="Pracovníci USGS při sondování půdy v porostu na Aljašce. Výzkumník drží dlouhou kovovou sondu svisle mezi oběma rukama." />
-          <figcaption>
-            Ruční sondování při výzkumu permafrostu na Aljašce. Kovová tyč v rukou výzkumníka
-            slouží k nalezení zmrzlé vrstvy pod povrchem. Foto{" "}
-            <SourceLink id="2015_USGS_Frost_Probes_Photo">USGS, EROS Center</SourceLink>,
-            přibližně 2015. Volné dílo (Public Domain).
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/thaw-depth/usgs-frost-probes.jpg"
+          width={3648}
+          height={2736}
+          alt="Pracovníci USGS při sondování půdy v porostu na Aljašce. Výzkumník drží dlouhou kovovou sondu svisle mezi oběma rukama.">
+          Ruční sondování při výzkumu permafrostu na Aljašce. Kovová tyč v rukou výzkumníka
+          slouží k nalezení zmrzlé vrstvy pod povrchem. Foto{" "}
+          <SourceLink id="2015_USGS_Frost_Probes_Photo">USGS, EROS Center</SourceLink>,
+          přibližně 2015. Volné dílo (Public Domain).
+        </ArticleFigure>
         <p>
           Před měřením ověříme, jak údaj stupnice odpovídá skutečné délce. Její značky porovnáme
           s referenčním měřidlem, jehož kalibrace je doloženě navázaná na jednotku metr.
@@ -353,20 +352,18 @@ export function ThawDepthArticle() {
           nulu, dělili bychom tentýž součet všemi 121 body. Vyšlo by {number(example.result.incorrectZeroFilledMeanCm)} cm,
           protože by výpočet započítal i dvě nulové hloubky, které nikdo nezměřil.
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image className="article-figure__media" src="/media/thaw-depth/barrow-grid.png" width={1728} height={1512} unoptimized
-              alt="Síť 11 krát 11 bodů na ploše jednoho kilometru čtverečního. Barva ukazuje hloubku 19 až 68 cm, dva body v pravém dolním rohu nemají měření kvůli vodě." />
-          </div>
-          <figcaption>
-            Hloubka rozmrzání v bodech Barrow U1 dne 18. srpna 1996. Obě osy udávají polohu v síti
-            v metrech, barevná stupnice hloubku v centimetrech. Křížky označují dva chybějící údaje.
-            Každá barva patří pouze k označenému bodu. Prostor mezi body není dopočítaný.
-            Vlastní graf Klimatologie.eu podle
-            <SourceLink id="WEB_GTN_P_Barrow_ALT_dataset_14"> dat N. Shiklomanova, CALM a GTN-P</SourceLink>.
-            Data i graf jsou dostupné pod licencí CC BY 4.0.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/thaw-depth/barrow-grid.png"
+          width={1728}
+          height={1512}
+          alt="Síť 11 krát 11 bodů na ploše jednoho kilometru čtverečního. Barva ukazuje hloubku 19 až 68 cm, dva body v pravém dolním rohu nemají měření kvůli vodě.">
+          Hloubka rozmrzání v bodech Barrow U1 dne 18. srpna 1996. Obě osy udávají polohu v síti
+          v metrech, barevná stupnice hloubku v centimetrech. Křížky označují dva chybějící údaje.
+          Každá barva patří pouze k označenému bodu. Prostor mezi body není dopočítaný.
+          Vlastní graf Klimatologie.eu podle
+          <SourceLink id="WEB_GTN_P_Barrow_ALT_dataset_14"> dat N. Shiklomanova, CALM a GTN-P</SourceLink>.
+          Data i graf jsou dostupné pod licencí CC BY 4.0.
+        </ArticleFigure>
         <details className="method-details">
           <summary>Data, kontrola výpočtu a soubory ke stažení</summary>
           <p>

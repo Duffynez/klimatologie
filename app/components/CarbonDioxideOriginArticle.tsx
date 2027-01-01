@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -37,14 +37,16 @@ const hypotheses: readonly MechanismHypothesis[] = [
 
 function Graphic({ name, alt, children }: { name: string; alt: string; children: React.ReactNode }) {
   return (
-    <figure id={`${name}-schema`} className={`article-figure ${styles.explanatoryFigure}`}>
-      <div className={styles.figureScroll} tabIndex={0} role="region" aria-label={`${alt.split(".")[0]}, na úzké obrazovce posuvné do stran`}>
-        <a href={`${media}/${name}.png`} aria-label="Otevřít vysvětlující grafiku v plné velikosti">
-          <Image className="article-figure__media" src={`${media}/${name}.png`} alt={alt} width={1122} height={1402} unoptimized />
-        </a>
-      </div>
-      <figcaption>{children}{" "}Vlastní vysvětlující ilustrace vytvořená pomocí AI, CC BY 4.0. Krajina a přístroje jsou ilustrace. <a href={`${media}/podklady.csv`}>Číselné podklady</a>{" · "}<a href={`${media}/podklady.txt`}>Prameny a licence</a>.</figcaption>
-    </figure>
+    <ArticleFigure id={`${name}-schema`} className={`article-figure ${styles.explanatoryFigure}`}
+      scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": `${alt.split(".")[0]}, na úzké obrazovce posuvné do stran` }}
+      link={`${media}/${name}.png`}
+      linkLabel="Otevřít vysvětlující grafiku v plné velikosti"
+      src={`${media}/${name}.png`}
+      alt={alt}
+      width={1122}
+      height={1402}>
+      {children}{" "}Vlastní vysvětlující ilustrace vytvořená pomocí AI, CC BY 4.0. Krajina a přístroje jsou ilustrace. <a href={`${media}/podklady.csv`}>Číselné podklady</a>{" · "}<a href={`${media}/podklady.txt`}>Prameny a licence</a>.
+    </ArticleFigure>
   );
 }
 

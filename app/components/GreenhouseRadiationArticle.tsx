@@ -1,5 +1,5 @@
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { HypothesisStory } from "./HypothesisStory";
-import Image from "@/app/components/ArticleImage";
 import { GreenhouseRadiationAid } from "./GreenhouseRadiationAid";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { InteractiveAid } from "./InteractiveAid";
@@ -78,36 +78,31 @@ export function GreenhouseRadiationArticle() {
             Tomuto stavu říkáme nasycení pohlcování. Na obrázku je vidět v místě, kde se horní křivka blíží ke 100 %.{' '}
             <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, oddíl 10.2)</SourceLink>
           </p>
-          <figure id="nasyceni-schema" className={`article-figure ${styles.explanatoryFigure}`}>
-            <div className={styles.figureScroll} tabIndex={0} role="region"
-              aria-label="Nasycení pohlcování a oba testy, na úzké obrazovce posuvné do stran">
-              <a href="/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.png"
-                aria-label="Otevřít grafiku nasycení CO₂ a obou testů v plné velikosti">
-                <Image className="article-figure__media"
-                  src="/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.png"
-                  alt="Pohlcený podíl záření na jedné vlnové délce se s množstvím plynu blíží 100 %. Kochův pokus snížil tlak CO₂ v třiceticentimetrové trubici z 780 na 520 mmHg, pohlcený podíl se změnil nejvýše o 0,4 procentního bodu. V atmosféře však měření za roky 2000–2010 ukázala rostoucí příspěvek CO₂ k záření k povrchu: 0,20 ± 0,06 W/m² za deset let v Oklahomě a 0,20 ± 0,07 na severu Aljašky."
-                  width={1122} height={1402} unoptimized />
-              </a>
-            </div>
-            <figcaption>
-              Křivka znázorňuje princip pohlcování na jedné vlnové délce.
-              Červená představuje infračervené záření, které lidské oko
-              nevidí. Přístroje jsou schematické ilustrace. Dolní panely
-              spojují <a href="#nasyceni-laboratorni-test">pokus v trubici</a>
-              {' '}a <a href="#nasyceni-atmosfericky-test">měření atmosféry</a>.
-              Údaje v pravém panelu popisují růst příspěvku CO₂ k záření
-              směřujícímu k povrchu za jasné oblohy na dvou stanicích.
-              Vlastní grafika Klimatologie.eu vytvořená pomocí AI,
-              CC BY 4.0. Podklady:{' '}
-              <SourceLink id="2016_Harvey_Analytical_Chemistry">Harvey, oddíl 10.2</SourceLink>,{' '}
-              <SourceLink id="DOI_10_1002_andp_19003081208">Ångström (1900, s. 724)</SourceLink>
-              {' '}a <SourceLink id="DOI_10_1038_nature14240">Feldman a kol. (2015)</SourceLink>.{' '}
-              Na menší obrazovce lze obrázek posouvat do stran.{' '}
-              <a href="/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.png">Otevřít v plné velikosti</a>.{' '}
-              <a href="/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.csv" download>Číselné podklady</a>.{' '}
-              <a href="/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.txt">Podklady a licence</a>.
-            </figcaption>
-          </figure>
+          <ArticleFigure id="nasyceni-schema" className={`article-figure ${styles.explanatoryFigure}`}
+            scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Nasycení pohlcování a oba testy, na úzké obrazovce posuvné do stran" }}
+            link="/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.png"
+            linkLabel="Otevřít grafiku nasycení CO₂ a obou testů v plné velikosti"
+            src="/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.png"
+            alt="Pohlcený podíl záření na jedné vlnové délce se s množstvím plynu blíží 100 %. Kochův pokus snížil tlak CO₂ v třiceticentimetrové trubici z 780 na 520 mmHg, pohlcený podíl se změnil nejvýše o 0,4 procentního bodu. V atmosféře však měření za roky 2000–2010 ukázala rostoucí příspěvek CO₂ k záření k povrchu: 0,20 ± 0,06 W/m² za deset let v Oklahomě a 0,20 ± 0,07 na severu Aljašky."
+            width={1122}
+            height={1402}>
+            Křivka znázorňuje princip pohlcování na jedné vlnové délce.
+            Červená představuje infračervené záření, které lidské oko
+            nevidí. Přístroje jsou schematické ilustrace. Dolní panely
+            spojují <a href="#nasyceni-laboratorni-test">pokus v trubici</a>
+            {' '}a <a href="#nasyceni-atmosfericky-test">měření atmosféry</a>.
+            Údaje v pravém panelu popisují růst příspěvku CO₂ k záření
+            směřujícímu k povrchu za jasné oblohy na dvou stanicích.
+            Vlastní grafika Klimatologie.eu vytvořená pomocí AI,
+            CC BY 4.0. Podklady:{' '}
+            <SourceLink id="2016_Harvey_Analytical_Chemistry">Harvey, oddíl 10.2</SourceLink>,{' '}
+            <SourceLink id="DOI_10_1002_andp_19003081208">Ångström (1900, s. 724)</SourceLink>
+            {' '}a <SourceLink id="DOI_10_1038_nature14240">Feldman a kol. (2015)</SourceLink>.{' '}
+            Na menší obrazovce lze obrázek posouvat do stran.{' '}
+            <a href="/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.png">Otevřít v plné velikosti</a>.{' '}
+            <a href="/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.csv" download>Číselné podklady</a>.{' '}
+            <a href="/media/radiacni-pusobeni-sklenikovych-plynu/nasyceni-co2.txt">Podklady a licence</a>.
+          </ArticleFigure>
 
           <h4 id="nasyceni-laboratorni-test" className={styles.testHeading}>První test · Kolik záření projde při menším množství CO₂?</h4>
           <p>
@@ -198,38 +193,33 @@ export function GreenhouseRadiationArticle() {
             očekáváme slabší vyzařování do vesmíru.{' '}
             <SourceLink id="DOI_10_1063_1_3653855">(Pierrehumbert 2011, obr. 1–3)</SourceLink>
           </p>
-          <figure id="prenos-zareni-schema" className={`article-figure ${styles.explanatoryFigure}`}>
-            <div className={styles.figureScroll} tabIndex={0} role="region"
-              aria-label="Přenos záření při růstu CO₂ a oba testy, na úzké obrazovce posuvné do stran">
-              <a href="/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.png"
-                aria-label="Otevřít grafiku přenosu záření při růstu CO₂ v plné velikosti">
-                <Image className="article-figure__media"
-                  src="/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.png"
-                  alt="Při stejných teplotách vrstev další CO₂ zeslabuje záření zespodu. V částech pásma s vyzařováním z troposféry proto více přispívají vyšší, chladnější vrstvy a do vesmíru odchází méně energie. Slabší části pásma dál reagují na přidání plynu. Teplé spodní vrstvy mohou vysílat více záření k povrchu. Pozemní test za roky 2000–2010 a družicový test za roky 2003–2021 porovnávají předpověď s měřenou změnou spektra."
-                  width={1122} height={1402} unoptimized />
-              </a>
-            </div>
-            <figcaption>
-              Barvy pozadí ukazují stejný průběh teploty v obou
-              sloupcích, růžová zvýrazňuje vyzařující oblasti.
-              Červené vlnité šipky znázorňují směr tepelného záření.
-              Horní křivky ilustrují pohlcování při různých vlnových
-              délkách. Dolní panely shrnují{' '}
-              <a href="#prenos-pozemni-test">pozemní test</a>
-              {' '}a <a href="#prenos-druzicovy-test">družicový test</a>.
-              Šipky v družicové tabulce znamenají úbytek nebo přírůstek
-              záření odcházejícího do vesmíru. Kresby přístrojů jsou
-              ilustrace. Vlastní grafika Klimatologie.eu vytvořená
-              pomocí AI, CC BY 4.0, podle{' '}
-              <SourceLink id="DOI_10_1063_1_3653855">Pierrehumberta (2011)</SourceLink>,{' '}
-              <SourceLink id="DOI_10_1038_nature14240">Feldmana a kol. (2015)</SourceLink>
-              {' '}a <SourceLink id="DOI_10_1029_2023GL103947">Raghuramana a kol. (2023)</SourceLink>.{' '}
-              Na menší obrazovce lze obrázek posouvat do stran.{' '}
-              <a href="/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.png">Otevřít v plné velikosti</a>.{' '}
-              <a href="/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.csv" download>Číselné podklady</a>.{' '}
-              <a href="/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.txt">Podklady a licence</a>.
-            </figcaption>
-          </figure>
+          <ArticleFigure id="prenos-zareni-schema" className={`article-figure ${styles.explanatoryFigure}`}
+            scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Přenos záření při růstu CO₂ a oba testy, na úzké obrazovce posuvné do stran" }}
+            link="/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.png"
+            linkLabel="Otevřít grafiku přenosu záření při růstu CO₂ v plné velikosti"
+            src="/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.png"
+            alt="Při stejných teplotách vrstev další CO₂ zeslabuje záření zespodu. V částech pásma s vyzařováním z troposféry proto více přispívají vyšší, chladnější vrstvy a do vesmíru odchází méně energie. Slabší části pásma dál reagují na přidání plynu. Teplé spodní vrstvy mohou vysílat více záření k povrchu. Pozemní test za roky 2000–2010 a družicový test za roky 2003–2021 porovnávají předpověď s měřenou změnou spektra."
+            width={1122}
+            height={1402}>
+            Barvy pozadí ukazují stejný průběh teploty v obou
+            sloupcích, růžová zvýrazňuje vyzařující oblasti.
+            Červené vlnité šipky znázorňují směr tepelného záření.
+            Horní křivky ilustrují pohlcování při různých vlnových
+            délkách. Dolní panely shrnují{' '}
+            <a href="#prenos-pozemni-test">pozemní test</a>
+            {' '}a <a href="#prenos-druzicovy-test">družicový test</a>.
+            Šipky v družicové tabulce znamenají úbytek nebo přírůstek
+            záření odcházejícího do vesmíru. Kresby přístrojů jsou
+            ilustrace. Vlastní grafika Klimatologie.eu vytvořená
+            pomocí AI, CC BY 4.0, podle{' '}
+            <SourceLink id="DOI_10_1063_1_3653855">Pierrehumberta (2011)</SourceLink>,{' '}
+            <SourceLink id="DOI_10_1038_nature14240">Feldmana a kol. (2015)</SourceLink>
+            {' '}a <SourceLink id="DOI_10_1029_2023GL103947">Raghuramana a kol. (2023)</SourceLink>.{' '}
+            Na menší obrazovce lze obrázek posouvat do stran.{' '}
+            <a href="/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.png">Otevřít v plné velikosti</a>.{' '}
+            <a href="/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.csv" download>Číselné podklady</a>.{' '}
+            <a href="/media/radiacni-pusobeni-sklenikovych-plynu/prenos-zareni-co2.txt">Podklady a licence</a>.
+          </ArticleFigure>
 
           <h4 id="prenos-pozemni-test" className={styles.testHeading}>První test · Odpovídá výpočet s rostoucím CO₂ měření na obou stanicích?</h4>
           <p>

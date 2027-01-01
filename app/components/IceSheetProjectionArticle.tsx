@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import type { ReactNode } from "react";
 import study from "../../public/media/projekce/ledove-prikrovy/prispevek-k-hladine.json";
 import data from "../../public/media/projekce/ledove-prikrovy/data.json";
@@ -32,14 +32,16 @@ type FigureProps = { id: string; file: string; height: number; alt: string; chil
 
 function Figure({ id, file, height, alt, children }: FigureProps) {
   return (
-    <figure id={id} className="article-figure max-w-xl">
-      <Image className="article-figure__media h-auto" width={440} height={height} unoptimized src={`${media}/${file}.svg`} alt={alt} />
-      <figcaption>
-        {children}{" "}
-        <a className="text-link" href={`${media}/data.json`} download>Stáhnout data grafů s původem (JSON)</a>
-        {" · "}<a className="text-link" href={`${media}/graf.py`} download>Stáhnout skript grafů (Python)</a>
-      </figcaption>
-    </figure>
+    <ArticleFigure id={id} className="article-figure max-w-xl"
+      imageClassName="article-figure__media h-auto"
+      width={440}
+      height={height}
+      src={`${media}/${file}.svg`}
+      alt={alt}>
+      {children}{" "}
+      <a className="text-link" href={`${media}/data.json`} download>Stáhnout data grafů s původem (JSON)</a>
+      {" · "}<a className="text-link" href={`${media}/graf.py`} download>Stáhnout skript grafů (Python)</a>
+    </ArticleFigure>
   );
 }
 

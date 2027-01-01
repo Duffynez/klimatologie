@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 
 export function ArcticSeaIceArticle() {
@@ -44,30 +44,24 @@ export function ArcticSeaIceArticle() {
           <SourceLink id="WEB_National_Snow_and_Ice_Data_C_2025_Arctic_sea_ice_minimum_squeezes_into_the_te_15e854cc">NSIDC, minimum 2025</SourceLink>
         </p>
 
-        <figure className="article-figure">
-          <Image
-            className="article-figure__media"
-            src="/media/arctic-sea-ice/nasa-minimum-2025.jpg"
-            alt="Arktida 10. září 2025 s bílým mořským ledem a žlutou hranicí průměrného minima 1981 až 2010"
-            width={1024}
-            height={576}
-            sizes="(max-width: 900px) 100vw, 900px"
-            unoptimized
-          />
-          <figcaption>
-            Rozsah arktického mořského ledu při denním minimu 10. září 2025 podle produktu NASA a NSIDC činil 4,60
-            milionu km². Žlutá čára označuje průměrnou polohu denního minima v letech 1981–2010, nikoli pobřeží ani
-            hranici souvislého ledu. Led na mapě je odvozen z měření japonského mikrovlnného radiometru AMSR2.
-            Jde o snímek sezóny 2025. Novější výsledek pro rok 2026 je uveden níže. Vizualizace: Trent L. Schindler.
-            Vědecká konzultace: Walt Meier. Kredit: NASA Scientific Visualization Studio a JAXA. Zdroj:{" "}
-            <SourceLink id="WEB_NASA_NASA_Scientific_Visualization_Studio_Arctic_Sea_8c5c7d01">NASA SVS 5583</SourceLink>. Použití pro
-            informační účely dovolují{" "}
-            <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4">
-              pravidla NASA pro obrazový materiál
-            </SourceLink>
-            .
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/arctic-sea-ice/nasa-minimum-2025.jpg"
+          alt="Arktida 10. září 2025 s bílým mořským ledem a žlutou hranicí průměrného minima 1981 až 2010"
+          width={1024}
+          height={576}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Rozsah arktického mořského ledu při denním minimu 10. září 2025 podle produktu NASA a NSIDC činil 4,60
+          milionu km². Žlutá čára označuje průměrnou polohu denního minima v letech 1981–2010, nikoli pobřeží ani
+          hranici souvislého ledu. Led na mapě je odvozen z měření japonského mikrovlnného radiometru AMSR2.
+          Jde o snímek sezóny 2025. Novější výsledek pro rok 2026 je uveden níže. Vizualizace: Trent L. Schindler.
+          Vědecká konzultace: Walt Meier. Kredit: NASA Scientific Visualization Studio a JAXA. Zdroj:{" "}
+          <SourceLink id="WEB_NASA_NASA_Scientific_Visualization_Studio_Arctic_Sea_8c5c7d01">NASA SVS 5583</SourceLink>. Použití pro
+          informační účely dovolují{" "}
+          <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4">
+            pravidla NASA pro obrazový materiál
+          </SourceLink>
+          .
+        </ArticleFigure>
 
         <h2 id="historie">Historie pozorování</h2>
         <p>
@@ -200,27 +194,19 @@ export function ArcticSeaIceArticle() {
           .
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/arctic-sea-ice/noaa-seasonal-cycle-2025.png"
-              alt="Měsíční odchylky rozsahu arktického mořského ledu v roce 2025 a průměry dvou starších období"
-              width={1600}
-              height={1151}
-              sizes="(max-width: 900px) 100vw, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Měsíční odchylka rozsahu od průměru 1991–2020. Černá plná křivka ukazuje rok 2025, černá přerušovaná rok
-            2005, modrá průměr let 2005–2024 a červená průměr let 1979–2004. Šedé pole sahá od nejnižší po nejvyšší
-            měsíční odchylku v letech 1979–2024. Svislá osa je v milionech km². Graf ukazuje každý kalendářní měsíc,
-            nikoli jen březnové maximum a zářijové minimum. Zdroj: Meier et al., Arctic Report Card 2025, obr. 2. Data
-            Sea Ice Index v4. Kredit: NOAA Arctic Program a autoři. Původní zpráva:{" "}
-            <SourceLink id="DOI_10_25923_mmxf_0r86">DOI 10.25923/mmxf-0r86</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/arctic-sea-ice/noaa-seasonal-cycle-2025.png"
+          alt="Měsíční odchylky rozsahu arktického mořského ledu v roce 2025 a průměry dvou starších období"
+          width={1600}
+          height={1151}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Měsíční odchylka rozsahu od průměru 1991–2020. Černá plná křivka ukazuje rok 2025, černá přerušovaná rok
+          2005, modrá průměr let 2005–2024 a červená průměr let 1979–2004. Šedé pole sahá od nejnižší po nejvyšší
+          měsíční odchylku v letech 1979–2024. Svislá osa je v milionech km². Graf ukazuje každý kalendářní měsíc,
+          nikoli jen březnové maximum a zářijové minimum. Zdroj: Meier et al., Arctic Report Card 2025, obr. 2. Data
+          Sea Ice Index v4. Kredit: NOAA Arctic Program a autoři. Původní zpráva:{" "}
+          <SourceLink id="DOI_10_25923_mmxf_0r86">DOI 10.25923/mmxf-0r86</SourceLink>.
+        </ArticleFigure>
 
         <h3 id="stari">Jak se určuje stáří</h3>
         <p>
@@ -450,30 +436,22 @@ export function ArcticSeaIceArticle() {
           <SourceLink id="DOI_10_7265_a98x_0f50">Sea Ice Index v4</SourceLink>. Po zaokrouhlení vyšly stejně.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/arctic-sea-ice/copernicus-march-1979-2026.png"
-              alt="Odchylky březnového rozsahu arktického mořského ledu od průměru 1991 až 2020"
-              width={1600}
-              height={1252}
-              sizes="(max-width: 900px) 100vw, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Březnový měsíční rozsah podle OSI SAF Sea Ice Index v2.3 od roku 1979 do roku 2026. Sloupce udávají
-            procentní odchylku od březnového průměru 1991–2020, který činí 15,03 milionu km². Březen 2026 byl o 5,7 %
-            pod tímto průměrem a v tomto produktu je nejnižším březnem v záznamu. Graf neukazuje denní maximum, ale
-            průměr celého března. Kredit: C3S/ECMWF/EUMETSAT. Zdroj:{" "}
-            <SourceLink id="WEB_Copernicus_Sea_ice_cover_for_March_2026_Copernicus_f75f3111">
-              Copernicus, březen 2026
-            </SourceLink>
-            . Obsahuje informace Copernicus Climate Change Service 2026. Evropská komise ani ECMWF neodpovídají za
-            jejich další použití.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/arctic-sea-ice/copernicus-march-1979-2026.png"
+          alt="Odchylky březnového rozsahu arktického mořského ledu od průměru 1991 až 2020"
+          width={1600}
+          height={1252}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Březnový měsíční rozsah podle OSI SAF Sea Ice Index v2.3 od roku 1979 do roku 2026. Sloupce udávají
+          procentní odchylku od březnového průměru 1991–2020, který činí 15,03 milionu km². Březen 2026 byl o 5,7 %
+          pod tímto průměrem a v tomto produktu je nejnižším březnem v záznamu. Graf neukazuje denní maximum, ale
+          průměr celého března. Kredit: C3S/ECMWF/EUMETSAT. Zdroj:{" "}
+          <SourceLink id="WEB_Copernicus_Sea_ice_cover_for_March_2026_Copernicus_f75f3111">
+            Copernicus, březen 2026
+          </SourceLink>
+          . Obsahuje informace Copernicus Climate Change Service 2026. Evropská komise ani ECMWF neodpovídají za
+          jejich další použití.
+        </ArticleFigure>
 
         <p>
           Nejnovější oznámené letní minimum patří roku 2026. Podle předběžné zprávy NSIDC z 23. září dosáhl rozsah
@@ -494,31 +472,23 @@ export function ArcticSeaIceArticle() {
           </SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/arctic-sea-ice/copernicus-september-1979-2025.png"
-              alt="Odchylky zářijového rozsahu arktického mořského ledu od průměru 1991 až 2020"
-              width={1600}
-              height={1328}
-              sizes="(max-width: 900px) 100vw, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Zářijový měsíční rozsah podle OSI SAF Sea Ice Index v2.3 od roku 1979 do roku 2025. Sloupce udávají
-            procentní odchylku od zářijového průměru 1991–2020, který činí 5,91 milionu km². Září 2025 bylo o 12 % pod
-            průměrem a na 13. místě od nejnižší hodnoty tohoto produktu. Nejnižší zůstává září 2012 s odchylkou −32 %.
-            Jde o měsíční hodnoty OSI SAF. Od denního minima NSIDC za rok 2025 se liší produkt i časové průměrování. Kredit:
-            C3S/ECMWF/EUMETSAT. Zdroj:{" "}
-            <SourceLink id="WEB_Copernicus_Sea_ice_cover_for_September_2025_Copernicus_88c9834a">
-              Copernicus, září 2025
-            </SourceLink>
-            . Obsahuje informace Copernicus Climate Change Service 2025. Evropská komise ani ECMWF neodpovídají za
-            jejich další použití.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/arctic-sea-ice/copernicus-september-1979-2025.png"
+          alt="Odchylky zářijového rozsahu arktického mořského ledu od průměru 1991 až 2020"
+          width={1600}
+          height={1328}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Zářijový měsíční rozsah podle OSI SAF Sea Ice Index v2.3 od roku 1979 do roku 2025. Sloupce udávají
+          procentní odchylku od zářijového průměru 1991–2020, který činí 5,91 milionu km². Září 2025 bylo o 12 % pod
+          průměrem a na 13. místě od nejnižší hodnoty tohoto produktu. Nejnižší zůstává září 2012 s odchylkou −32 %.
+          Jde o měsíční hodnoty OSI SAF. Od denního minima NSIDC za rok 2025 se liší produkt i časové průměrování. Kredit:
+          C3S/ECMWF/EUMETSAT. Zdroj:{" "}
+          <SourceLink id="WEB_Copernicus_Sea_ice_cover_for_September_2025_Copernicus_88c9834a">
+            Copernicus, září 2025
+          </SourceLink>
+          . Obsahuje informace Copernicus Climate Change Service 2025. Evropská komise ani ECMWF neodpovídají za
+          jejich další použití.
+        </ArticleFigure>
 
         <p>
           Sea Ice Index NSIDC určil zimní maximum 14,29 milionu km² dne
@@ -539,25 +509,17 @@ export function ArcticSeaIceArticle() {
           </SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/arctic-sea-ice/noaa-sea-ice-age-1985-2005-2025.png"
-              alt="Tři mapy Arktidy rozlišující stáří mořského ledu při minimu v letech 1985, 2005 a 2025"
-              width={1600}
-              height={655}
-              sizes="(max-width: 900px) 100vw, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Stáří ledu v týdnu ročního minima: panel a) rok 1985, b) rok 2005 a c) rok 2025. Tmavě modrá značí led
-            mladší než jeden rok, světlejší odstíny postupně 1–2, 2–3 a 3–4 roky a nejsvětlejší žlutá led starší než
-            čtyři roky. Mapa zobrazuje nejstarší věkovou třídu v každé buňce. Zdroj: EASE-Grid Sea Ice Age v4 a Quicklook. Meier et al., Arctic Report Card 2025, obr. 4. Kredit: NOAA Arctic Program, NSIDC a autoři.{" "}
-            <SourceLink id="DOI_10_25923_mmxf_0r86">Původní zpráva</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/arctic-sea-ice/noaa-sea-ice-age-1985-2005-2025.png"
+          alt="Tři mapy Arktidy rozlišující stáří mořského ledu při minimu v letech 1985, 2005 a 2025"
+          width={1600}
+          height={655}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Stáří ledu v týdnu ročního minima: panel a) rok 1985, b) rok 2005 a c) rok 2025. Tmavě modrá značí led
+          mladší než jeden rok, světlejší odstíny postupně 1–2, 2–3 a 3–4 roky a nejsvětlejší žlutá led starší než
+          čtyři roky. Mapa zobrazuje nejstarší věkovou třídu v každé buňce. Zdroj: EASE-Grid Sea Ice Age v4 a Quicklook. Meier et al., Arctic Report Card 2025, obr. 4. Kredit: NOAA Arctic Program, NSIDC a autoři.{" "}
+          <SourceLink id="DOI_10_25923_mmxf_0r86">Původní zpráva</SourceLink>.
+        </ArticleFigure>
 
         <h3>Tloušťka a objem</h3>
         <p>

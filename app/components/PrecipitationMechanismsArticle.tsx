@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
 import { SourceLink } from "./SourceLink";
@@ -39,12 +39,16 @@ const hypotheses: readonly MechanismHypothesis[] = [
 ];
 
 function Graphic({ name, alt, children }: { name: string; alt: string; children: React.ReactNode }) {
-  return <figure className={"article-figure " + styles.explanatoryFigure}>
-    <div className={styles.figureScroll} tabIndex={0} role="group" aria-label="Vysvětlující grafika, na úzké obrazovce posuvná do stran">
-      <a href={media + "/" + name + ".png"} aria-label="Otevřít grafiku v plné velikosti"><Image className="article-figure__media" src={media + "/" + name + ".png"} width={1536} height={1024} alt={alt} unoptimized /></a>
-    </div>
-    <figcaption>{children} Vlastní ilustrace vytvořená pomocí AI, CC BY 4.0. Šipky, kapky a vyobrazené přístroje jsou schematické. Nejde o naměřený profil, datový graf ani mapu události. <SourceLink id="MEDIA_PRECIPITATION_MECHANISMS_2026">Podklady a zadání grafik</SourceLink>.</figcaption>
-  </figure>;
+  return <ArticleFigure className={"article-figure " + styles.explanatoryFigure}
+    scroll={{ className: styles.figureScroll, tabIndex: 0, role: "group", "aria-label": "Vysvětlující grafika, na úzké obrazovce posuvná do stran" }}
+    link={media + "/" + name + ".png"}
+    linkLabel="Otevřít grafiku v plné velikosti"
+    src={media + "/" + name + ".png"}
+    width={1536}
+    height={1024}
+    alt={alt}>
+    {children} Vlastní ilustrace vytvořená pomocí AI, CC BY 4.0. Šipky, kapky a vyobrazené přístroje jsou schematické. Nejde o naměřený profil, datový graf ani mapu události. <SourceLink id="MEDIA_PRECIPITATION_MECHANISMS_2026">Podklady a zadání grafik</SourceLink>.
+  </ArticleFigure>;
 }
 
 export function PrecipitationMechanismsArticle() {

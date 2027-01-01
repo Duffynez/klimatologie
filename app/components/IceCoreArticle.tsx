@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -45,19 +45,18 @@ export function IceCoreArticle() {
           změny dávné atmosféry.{" "}
           <SourceLink id="DOI_10_5194_cp_16_503_2020">(Fourteau a kol. 2020)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/ice-cores/princip.svg"
-            alt="Sníh se mění v porézní firn, kterým ještě prochází vzduch, a poté v led s uzavřenými bublinkami. Z téhož jádra se zvlášť určuje datum ledu a složení i datum vzduchu."
-            width={720} height={980} unoptimized />
-          <figcaption>
-            V horní části probíhá výměna vzduchu s atmosférou, níže zůstává vzduch
-            uzavřený v ledu. Modré kroužky představují póry a bublinky, šipky
-            ukazují pohyb vzduchu a následnou práci se vzorkem. Schéma nemá
-            hloubkové měřítko. Vlastní zpracování podle{" "}
-            <SourceLink id="DOI_10_5194_cp_16_503_2020">Fourteaua a kol.</SourceLink> a{" "}
-            <SourceLink id="DOI_10_5194_essd_11_473_2019">Rubina a kol.</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/ice-cores/princip.svg"
+          alt="Sníh se mění v porézní firn, kterým ještě prochází vzduch, a poté v led s uzavřenými bublinkami. Z téhož jádra se zvlášť určuje datum ledu a složení i datum vzduchu."
+          width={720}
+          height={980}>
+          V horní části probíhá výměna vzduchu s atmosférou, níže zůstává vzduch
+          uzavřený v ledu. Modré kroužky představují póry a bublinky, šipky
+          ukazují pohyb vzduchu a následnou práci se vzorkem. Schéma nemá
+          hloubkové měřítko. Vlastní zpracování podle{" "}
+          <SourceLink id="DOI_10_5194_cp_16_503_2020">Fourteaua a kol.</SourceLink> a{" "}
+          <SourceLink id="DOI_10_5194_essd_11_473_2019">Rubina a kol.</SourceLink>
+        </ArticleFigure>
 
         <h3>Kde vrtat a jak odebrat vzorek</h3>
         <p>
@@ -81,20 +80,19 @@ export function IceCoreArticle() {
           <SourceLink id="1988_Stauffer_Ice_Core_Processing">(Stauffer a kol. 1988)</SourceLink>{" "}
           <SourceLink id="WEB_WAIS_Core_Drill_Photo">(WAIS Divide: uložení jádra)</SourceLink>
         </p>
-        <figure className="article-figure article-figure--instrument">
-          <Image className="article-figure__media" src="/media/ice-cores/core-and-drill.jpg"
-            alt="Na stole v antarktickém táboře leží vlevo vnitřní tubus vrtáku se spirálou a vpravo metrový válec ledu v bílém žlábku. Za stolem je naviják a stožár."
-            width={1400} height={933} unoptimized />
-          <figcaption>
-            Vlevo je vnitřní tubus čtyřpalcového vrtáku, vpravo metrový úsek
-            jádra WDC06B. Naviják a stožár v pozadí slouží ke spouštění vrtáku.
-            Snímek ukazuje odběr v projektu WAIS Divide, nikoli vrt Law Dome.
-            Foto: Joseph Souney, sezóna 2006–2007. Zmenšeno pro web.
-            Použito pro vzdělávání podle{" "}
-            <SourceLink id="WEB_WAIS_Photo_Usage">podmínek galerie</SourceLink>.{" "}
-            <SourceLink id="WEB_WAIS_Core_Drill_Photo">Původní fotografie a popis</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--instrument"
+          src="/media/ice-cores/core-and-drill.jpg"
+          alt="Na stole v antarktickém táboře leží vlevo vnitřní tubus vrtáku se spirálou a vpravo metrový válec ledu v bílém žlábku. Za stolem je naviják a stožár."
+          width={1400}
+          height={933}>
+          Vlevo je vnitřní tubus čtyřpalcového vrtáku, vpravo metrový úsek
+          jádra WDC06B. Naviják a stožár v pozadí slouží ke spouštění vrtáku.
+          Snímek ukazuje odběr v projektu WAIS Divide, nikoli vrt Law Dome.
+          Foto: Joseph Souney, sezóna 2006–2007. Zmenšeno pro web.
+          Použito pro vzdělávání podle{" "}
+          <SourceLink id="WEB_WAIS_Photo_Usage">podmínek galerie</SourceLink>.{" "}
+          <SourceLink id="WEB_WAIS_Core_Drill_Photo">Původní fotografie a popis</SourceLink>.
+        </ArticleFigure>
         <p>
           Pro rozbor plynu se odřízne vnější povrch vybraného kusu jádra.
           Tím se odstraní část, která byla v kontaktu s okolím při vrtání

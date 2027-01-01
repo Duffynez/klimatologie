@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -66,17 +66,17 @@ export function GnssWaterVaporArticle() {
           například síť SuomiNet, vybudovaná pro výzkum atmosféry.{" "}
           <SourceLink id="DOI_Ware_2000_SuomiNet">(Ware a kol. 2000)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" unoptimized src="/media/gnss-water/p711-station.jpg" width={1800} height={1198}
-            alt="Stanice P711 v Yellowstonu: anténa pod šedým krytem na pevné konstrukci, vpravo solární panely." />
-          <figcaption>
-            Stálá stanice GPS P711 u Madison Campground v Yellowstonu.
-            Anténa je pod šedým zaobleným krytem, který ji chrání před počasím.
-            Vpravo jsou solární panely pro napájení stanice.
-            Foto Scott K. Johnson (UNAVCO), 11. května 2022. USGS uvádí Public Domain.{" "}
-            <SourceLink id="WEB_USGS_P711_2022">(původ fotografie)</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/gnss-water/p711-station.jpg"
+          width={1800}
+          height={1198}
+          alt="Stanice P711 v Yellowstonu: anténa pod šedým krytem na pevné konstrukci, vpravo solární panely.">
+          Stálá stanice GPS P711 u Madison Campground v Yellowstonu.
+          Anténa je pod šedým zaobleným krytem, který ji chrání před počasím.
+          Vpravo jsou solární panely pro napájení stanice.
+          Foto Scott K. Johnson (UNAVCO), 11. května 2022. USGS uvádí Public Domain.{" "}
+          <SourceLink id="WEB_USGS_P711_2022">(původ fotografie)</SourceLink>
+        </ArticleFigure>
         <p>
           Přijímač sleduje časové značky zakódované v signálu a také jeho fázi,
           tedy okamžitou polohu v pravidelně se opakujícím kmitu rádiové vlny.
@@ -196,18 +196,18 @@ export function GnssWaterVaporArticle() {
           zopakování převodu jsou v doplňku k příkladu.{" "}
           <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, rovnice 26 a tabulka 4)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" unoptimized src="/media/gnss-water/princip.svg" width={720} height={1120}
-            alt="Signály tří navigačních družic míří ke stanici. Z jejich společného zpracování vzniká zenitové zpoždění, po odečtení hydrostatické složky a teplotním převodu množství vody." />
-          <figcaption>
-            Šikmé dráhy nahoře představují signály různých družic.
-            Přerušovaná svislice vyznačuje společný směr, ke kterému se
-            zpoždění vztahuje. Šipky pod stanicí ukazují postup výpočtu,
-            doplňující popisky úlohu tlaku a teploty. Vlastní schéma podle
-            <SourceLink id="DOI_10_1029_2006JD007529"> Wangové a kol. (2007)</SourceLink>.
-            Geometrie není v měřítku.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/gnss-water/princip.svg"
+          width={720}
+          height={1120}
+          alt="Signály tří navigačních družic míří ke stanici. Z jejich společného zpracování vzniká zenitové zpoždění, po odečtení hydrostatické složky a teplotním převodu množství vody.">
+          Šikmé dráhy nahoře představují signály různých družic.
+          Přerušovaná svislice vyznačuje společný směr, ke kterému se
+          zpoždění vztahuje. Šipky pod stanicí ukazují postup výpočtu,
+          doplňující popisky úlohu tlaku a teploty. Vlastní schéma podle
+          <SourceLink id="DOI_10_1029_2006JD007529"> Wangové a kol. (2007)</SourceLink>.
+          Geometrie není v měřítku.
+        </ArticleFigure>
 
         <h3>Co měření přináší klimatologii</h3>
         <p>

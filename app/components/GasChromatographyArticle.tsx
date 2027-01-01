@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 
@@ -80,19 +80,18 @@ export function GasChromatographyArticle() {
           popisují tuto smyčku a řízení odběru jednotlivých dávek.
         </p>
 
-        <figure className="article-figure article-figure--instrument">
-          <Image className="article-figure__media" src="/media/gas-chromatography/noaa-analysis-system.jpg"
-            alt="Laboratoř NOAA s přenosnými boxy vzorků před stolem, rozvodem vzduchu vlevo a blokem chromatografů označeným CH4, N2O a SF6 vpravo."
-            width={563} height={413} unoptimized />
-          <figcaption>
-            Sestava NOAA v Boulderu pro analýzu vzduchu odebraného z letadel. Černé boxy před stolem
-            patří k odběrovým soupravám. Vlevo je rozvod vzorků a referenčních plynů, vpravo na stole
-            blok chromatografů pro CH₄, N₂O a SF₆. Další označené přístroje měří jiné plyny.
-            Kolony a detektory jsou uvnitř přístrojových skříní.
-            Foto: <SourceLink id="WEB_NOAA_Aircraft_Analysis">NOAA Global Monitoring Laboratory</SourceLink>,
-            dílo federální vlády USA. Datum pořízení není uvedeno.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--instrument"
+          src="/media/gas-chromatography/noaa-analysis-system.jpg"
+          alt="Laboratoř NOAA s přenosnými boxy vzorků před stolem, rozvodem vzduchu vlevo a blokem chromatografů označeným CH4, N2O a SF6 vpravo."
+          width={563}
+          height={413}>
+          Sestava NOAA v Boulderu pro analýzu vzduchu odebraného z letadel. Černé boxy před stolem
+          patří k odběrovým soupravám. Vlevo je rozvod vzorků a referenčních plynů, vpravo na stole
+          blok chromatografů pro CH₄, N₂O a SF₆. Další označené přístroje měří jiné plyny.
+          Kolony a detektory jsou uvnitř přístrojových skříní.
+          Foto: <SourceLink id="WEB_NOAA_Aircraft_Analysis">NOAA Global Monitoring Laboratory</SourceLink>,
+          dílo federální vlády USA. Datum pořízení není uvedeno.
+        </ArticleFigure>
 
         <h3>Jak vznikne elektrický signál</h3>
         <p>
@@ -124,20 +123,17 @@ export function GasChromatographyArticle() {
           jako přednostní údaj pro následný převod.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image className="article-figure__media" src="/media/gas-chromatography/chromatogram.svg"
-              alt="Schéma jednoho píku metanu: maximum určuje retenční čas a modře vyplněná plocha nad základní úrovní vstupuje do kalibrace."
-              width={1000} height={500} unoptimized />
-          </div>
-          <figcaption>
-            Schematický chromatogram, nikoli naměřená data. Vodorovná osa je čas od vpuštění vzorku,
-            svislá elektrická odezva. Modrá plocha patří píku metanu, šedá čára označuje základní
-            úroveň signálu. Přerušovaná svislice ukazuje čas maxima, tedy retenční čas.
-            Schéma zobrazuje jen vybraný pík.{" "}
-            <SourceLink id="2016_Harvey_Analytical_Chemistry">(schéma podle Harveyho, oddíl 12.2)</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/gas-chromatography/chromatogram.svg"
+          alt="Schéma jednoho píku metanu: maximum určuje retenční čas a modře vyplněná plocha nad základní úrovní vstupuje do kalibrace."
+          width={1000}
+          height={500}>
+          Schematický chromatogram, nikoli naměřená data. Vodorovná osa je čas od vpuštění vzorku,
+          svislá elektrická odezva. Modrá plocha patří píku metanu, šedá čára označuje základní
+          úroveň signálu. Přerušovaná svislice ukazuje čas maxima, tedy retenční čas.
+          Schéma zobrazuje jen vybraný pík.{" "}
+          <SourceLink id="2016_Harvey_Analytical_Chemistry">(schéma podle Harveyho, oddíl 12.2)</SourceLink>
+        </ArticleFigure>
 
         <figure className="method-flow">
           <div className="method-flow__track" aria-label="Postup chromatografické analýzy metanu">
@@ -396,20 +392,17 @@ export function GasChromatographyArticle() {
           Ta zde vyjadřuje rozptyl opakovaných rozborů, nikoli celkovou nejistotu přiřazené hodnoty.
           Graf ukazuje všech dvacet výsledků i jejich společný průměr.
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image className="article-figure__media" src={`${dataPath}/repeated-analyses.png`}
-              alt="Dvacet výsledků opakovaného rozboru stejné lahve mezi 1850,69 a 1853,19 ppb. Vodorovná čára označuje průměr 1851,79 ppb."
-              width={1800} height={900} unoptimized />
-          </div>
-          <figcaption>
-            Vodorovná osa ukazuje pořadí analýzy, svislá molární zlomek metanu v ppb.
-            Modré body jsou jednotlivé výsledky, oranžová přerušovaná čára jejich aritmetický
-            průměr. Jde o opakované rozbory jedné lahve během přibližně dvou hodin, nikoli o vývoj
-            metanu v atmosféře. Vlastní graf ze zveřejněné tabulky NOAA.{" "}
-            <SourceLink id="2015_NOAA_CH4_Analysis">(NOAA, příloha A, tabulka A1)</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src={`${dataPath}/repeated-analyses.png`}
+          alt="Dvacet výsledků opakovaného rozboru stejné lahve mezi 1850,69 a 1853,19 ppb. Vodorovná čára označuje průměr 1851,79 ppb."
+          width={1800}
+          height={900}>
+          Vodorovná osa ukazuje pořadí analýzy, svislá molární zlomek metanu v ppb.
+          Modré body jsou jednotlivé výsledky, oranžová přerušovaná čára jejich aritmetický
+          průměr. Jde o opakované rozbory jedné lahve během přibližně dvou hodin, nikoli o vývoj
+          metanu v atmosféře. Vlastní graf ze zveřejněné tabulky NOAA.{" "}
+          <SourceLink id="2015_NOAA_CH4_Analysis">(NOAA, příloha A, tabulka A1)</SourceLink>
+        </ArticleFigure>
         <details className="method-details">
           <summary>Data a postup pro zopakování příkladu</summary>
           <p>

@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
@@ -35,15 +35,17 @@ type FigureProps = { id: string; file: string; height: number; alt: string; csv?
 
 function Figure({ id, file, height, alt, csv, children }: FigureProps) {
   return (
-    <figure id={id} className="article-figure max-w-xl">
-      <Image className="article-figure__media h-auto" width={440} height={height} unoptimized src={`${media}/${file}.svg`} alt={alt} />
-      <figcaption>
-        {children} Graf sestavila Klimatologie.eu.{" "}
-        <a className="text-link" href={`${media}/data.json`} download>Stáhnout hodnoty s původem (JSON)</a>
-        {csv && <>{" · "}<a className="text-link" href={`${media}/${csv}.csv`} download>Stáhnout roční data (CSV)</a></>}
-        {" · "}<a className="text-link" href={`${media}/graf.py`} download>Stáhnout skript grafů (Python)</a>
-      </figcaption>
-    </figure>
+    <ArticleFigure id={id} className="article-figure max-w-xl"
+      imageClassName="article-figure__media h-auto"
+      width={440}
+      height={height}
+      src={`${media}/${file}.svg`}
+      alt={alt}>
+      {children} Graf sestavila Klimatologie.eu.{" "}
+      <a className="text-link" href={`${media}/data.json`} download>Stáhnout hodnoty s původem (JSON)</a>
+      {csv && <>{" · "}<a className="text-link" href={`${media}/${csv}.csv`} download>Stáhnout roční data (CSV)</a></>}
+      {" · "}<a className="text-link" href={`${media}/graf.py`} download>Stáhnout skript grafů (Python)</a>
+    </ArticleFigure>
   );
 }
 

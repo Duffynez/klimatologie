@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -39,18 +39,18 @@ export function RadiativeFluxArticle() {
           a tepelné záření, obě směrem dolů i vzhůru.{" "}
           <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA: měřené složky záření)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/radiative-fluxes/four-fluxes.svg" width={560} height={460} unoptimized
-            style={{ maxWidth: "35rem", width: "100%", height: "auto", marginInline: "auto" }}
-            alt="Čtyři šipky mezi oblohou a povrchem. Sluneční i tepelné záření měříme zvlášť směrem dolů a vzhůru. Příchozí složky přičítáme a odchozí odečítáme." />
-          <figcaption>
-            Oranžové šipky označují sluneční záření, modré tepelné záření.
-            Šipka dolů znamená příjem povrchu, šipka vzhůru jeho výdej.
-            Značky S a L použijeme také ve výpočtu. Šířky šipek nevyjadřují
-            velikost toků. Vlastní schéma podle{" "}
-            <SourceLink id="WEB_NOAA_SURFRAD_Overview">uspořádání měření SURFRAD</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/radiative-fluxes/four-fluxes.svg"
+          width={560}
+          height={460}
+          imageStyle={{ maxWidth: "35rem", width: "100%", height: "auto", marginInline: "auto" }}
+          alt="Čtyři šipky mezi oblohou a povrchem. Sluneční i tepelné záření měříme zvlášť směrem dolů a vzhůru. Příchozí složky přičítáme a odchozí odečítáme.">
+          Oranžové šipky označují sluneční záření, modré tepelné záření.
+          Šipka dolů znamená příjem povrchu, šipka vzhůru jeho výdej.
+          Značky S a L použijeme také ve výpočtu. Šířky šipek nevyjadřují
+          velikost toků. Vlastní schéma podle{" "}
+          <SourceLink id="WEB_NOAA_SURFRAD_Overview">uspořádání měření SURFRAD</SourceLink>.
+        </ArticleFigure>
 
         <h3>Jak sluneční záření vytvoří elektrický signál</h3>
         <p>
@@ -75,18 +75,18 @@ export function RadiativeFluxArticle() {
           <SourceLink id="WEB_NOAA_Radiation_Instruments">(NOAA: termoelektrická čidla radiometrů)</SourceLink>{" "}
           a <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, oddíl 8.1.6)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/radiative-fluxes/pyranometer.svg" width={560} height={540} unoptimized
-            style={{ maxWidth: "35rem", width: "100%", height: "auto", marginInline: "auto" }}
-            alt="Zjednodušený řez pyranometrem. Sluneční záření prochází kopulkou na černou plochu. Termočlánky mezi ní a tělem přístroje vytvářejí měřené napětí." />
-          <figcaption>
-            Černá plocha pohlcuje záření. Termočlánky využívají její rozdíl teplot
-            vůči tělu přístroje, vodiče odvádějí elektrický signál do záznamové
-            jednotky. Vlastní zjednodušený řez, bez skutečných rozměrů a vnitřního
-            zapojení, podle{" "}
-            <SourceLink id="WEB_NOAA_Radiation_Instruments">popisu NOAA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/radiative-fluxes/pyranometer.svg"
+          width={560}
+          height={540}
+          imageStyle={{ maxWidth: "35rem", width: "100%", height: "auto", marginInline: "auto" }}
+          alt="Zjednodušený řez pyranometrem. Sluneční záření prochází kopulkou na černou plochu. Termočlánky mezi ní a tělem přístroje vytvářejí měřené napětí.">
+          Černá plocha pohlcuje záření. Termočlánky využívají její rozdíl teplot
+          vůči tělu přístroje, vodiče odvádějí elektrický signál do záznamové
+          jednotky. Vlastní zjednodušený řez, bez skutečných rozměrů a vnitřního
+          zapojení, podle{" "}
+          <SourceLink id="WEB_NOAA_Radiation_Instruments">popisu NOAA</SourceLink>.
+        </ArticleFigure>
         <p>
           Aby napětí dostalo význam ve W/m², potřebujeme kalibraci. Při ní přístroj
           porovnáme se známým radiačním tokem a určíme jeho citlivost: kolik
@@ -137,20 +137,20 @@ export function RadiativeFluxArticle() {
           pyranometrem.{" "}
           <SourceLink id="WEB_NOAA_SURFRAD_Readme">(NOAA: „Net radiation processing“)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/radiative-fluxes/table-mountain-tracker.jpg" width={1024} height={768} unoptimized
-            alt="Přístroje na slunečním sledovači stanice Table Mountain. Nad kopulkami jsou tři stínicí kotoučky, po straně montáže je trubicový pyrheliometr mířící ke Slunci." />
-          <figcaption>
-            Sledovač Slunce na stanici Table Mountain v Coloradu. Kotoučky na
-            dlouhých ramenech stíní čidla pod nimi. Sestava obsahuje pyranometr,
-            pyrgeometr i samostatné čidlo ultrafialového záření. Trubicový
-            pyrheliometr je upevněn po straně. Bílé pláště kolem čidel slouží
-            k jejich ochraně a ventilaci. Nedatovaný snímek a identifikace
-            přístrojů: <SourceLink id="WEB_NOAA_SURFRAD_Table_Mountain">NOAA Global Monitoring Laboratory, Boulder, Colorado, USA</SourceLink>.
-            Převzato beze změny, veřejná doména podle{" "}
-            <SourceLink id="WEB_NOAA_GML_Terms">podmínek NOAA GML</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/radiative-fluxes/table-mountain-tracker.jpg"
+          width={1024}
+          height={768}
+          alt="Přístroje na slunečním sledovači stanice Table Mountain. Nad kopulkami jsou tři stínicí kotoučky, po straně montáže je trubicový pyrheliometr mířící ke Slunci.">
+          Sledovač Slunce na stanici Table Mountain v Coloradu. Kotoučky na
+          dlouhých ramenech stíní čidla pod nimi. Sestava obsahuje pyranometr,
+          pyrgeometr i samostatné čidlo ultrafialového záření. Trubicový
+          pyrheliometr je upevněn po straně. Bílé pláště kolem čidel slouží
+          k jejich ochraně a ventilaci. Nedatovaný snímek a identifikace
+          přístrojů: <SourceLink id="WEB_NOAA_SURFRAD_Table_Mountain">NOAA Global Monitoring Laboratory, Boulder, Colorado, USA</SourceLink>.
+          Převzato beze změny, veřejná doména podle{" "}
+          <SourceLink id="WEB_NOAA_GML_Terms">podmínek NOAA GML</SourceLink>.
+        </ArticleFigure>
         <p>
           Stejné rozdělení na přímé a difuzní záření pomáhá vytvořit kalibrační
           referenci. Přímou složku lze změřit dutinovým radiometrem. Záření v něm
@@ -428,19 +428,17 @@ export function RadiativeFluxArticle() {
           Vlastní výpočet používá hodnoty před zaokrouhlením tabulky.{" "}
           <SourceLink id="DATA_NOAA_SURFRAD_tbl23172">(výpočet z minutových dat NOAA)</SourceLink>
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image src="/media/radiative-fluxes/hour.png" width={1440} height={1120} unoptimized
-              alt="Minutové toky na stanici Table Mountain mezi 18 a 19 UTC. Nahoře čtyři složky záření, dole čistá radiační bilance s průměrem přibližně 658 wattů na metr čtvereční." />
-          </div>
-          <figcaption>
-            Vodorovná osa ukazuje čas UTC, svislé osy toky ve W/m².
-            Horní panel rozlišuje čtyři složky barevně podle legendy.
-            Dolní panel ukazuje jejich bilanci, čárkovaná čára hodinový průměr.
-            Body představují minutové průměry a jsou označené časem konce minuty.
-            Vlastní graf z <SourceLink id="DATA_NOAA_SURFRAD_tbl23172">dat NOAA GML</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll plain
+          src="/media/radiative-fluxes/hour.png"
+          width={1440}
+          height={1120}
+          alt="Minutové toky na stanici Table Mountain mezi 18 a 19 UTC. Nahoře čtyři složky záření, dole čistá radiační bilance s průměrem přibližně 658 wattů na metr čtvereční.">
+          Vodorovná osa ukazuje čas UTC, svislé osy toky ve W/m².
+          Horní panel rozlišuje čtyři složky barevně podle legendy.
+          Dolní panel ukazuje jejich bilanci, čárkovaná čára hodinový průměr.
+          Body představují minutové průměry a jsou označené časem konce minuty.
+          Vlastní graf z <SourceLink id="DATA_NOAA_SURFRAD_tbl23172">dat NOAA GML</SourceLink>.
+        </ArticleFigure>
         <details className="method-details">
           <summary>Data a postup pro zopakování výpočtu</summary>
           <p>

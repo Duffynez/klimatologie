@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -76,17 +76,18 @@ export function IsotopeMassSpectrometryArticle() {
           a plyn přivedeme do spektrometru.{" "}
           <SourceLink id="DOI_10_3133_tm10C2">(USGS, postup analýzy)</SourceLink>
         </p>
-        <figure className="article-figure article-figure--instrument">
-          <Image src="/media/isotope-mass-spectrometry/usgs-irms-laboratory.jpg" alt="Laboratoř USGS v Restonu s hmotnostním spektrometrem Delta V Plus, přístroji pro přípravu vzorků, plynovými lahvemi a počítači." width={1280} height={960} className="article-figure__media" unoptimized />
-          <figcaption>
-            Laboratoř stabilních izotopů USGS v Restonu ve Virginii. Sestava zahrnuje
-            spektrometr Delta V Plus, dva elementární analyzátory a zařízení GasBench
-            pro přípravu a přívod vzorků. Lahve u zadní stěny zásobují přístroje plyny.
-            Snímek ukazuje současnější vybavení laboratoře, jejíž metodika je podkladem výkladu.
-            Fotografie USGS, <SourceLink id="2023_USGS_IRMS_Photo">zveřejněna 30. ledna 2023,
-            Public Domain</SourceLink>. Datum pořízení a jméno fotografa nejsou uvedeny.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--instrument"
+          src="/media/isotope-mass-spectrometry/usgs-irms-laboratory.jpg"
+          alt="Laboratoř USGS v Restonu s hmotnostním spektrometrem Delta V Plus, přístroji pro přípravu vzorků, plynovými lahvemi a počítači."
+          width={1280}
+          height={960}>
+          Laboratoř stabilních izotopů USGS v Restonu ve Virginii. Sestava zahrnuje
+          spektrometr Delta V Plus, dva elementární analyzátory a zařízení GasBench
+          pro přípravu a přívod vzorků. Lahve u zadní stěny zásobují přístroje plyny.
+          Snímek ukazuje současnější vybavení laboratoře, jejíž metodika je podkladem výkladu.
+          Fotografie USGS, <SourceLink id="2023_USGS_IRMS_Photo">zveřejněna 30. ledna 2023,
+          Public Domain</SourceLink>. Datum pořízení a jméno fotografa nejsou uvedeny.
+        </ArticleFigure>
 
         <h3>Proč se v magnetickém poli oddělí různé hmotnosti</h3>
         <p>
@@ -151,19 +152,18 @@ export function IsotopeMassSpectrometryArticle() {
           <SourceLink id="DOI_10_3133_tm10C2">metodika USGS</SourceLink>.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image src="/media/isotope-mass-spectrometry/irms-principle.svg" alt="Voda předává izotopovou informaci CO₂. Vzorek a pracovní plyn střídavě vstupují do iontového zdroje, magnet rozděluje ionty a detektory zaznamenávají proudy pro výpočet izotopového složení." width={1000} height={650} className="article-figure__media" unoptimized />
-          </div>
-          <figcaption>
-            Vlastní schéma měření. Modré šipky vedou od vody k upravenému CO₂,
-            oranžová větev přivádí pracovní plyn. Ventil střídá oba plyny.
-            Barevné křivky uvnitř přístroje znázorňují rozdělení iontů do tří svazků,
-            detektory měří jejich elektrické proudy. Referenční vody procházejí celým
-            postupem stejně jako vzorek. Schéma není v měřítku, rozestupy drah jsou zvětšené.{" "}
-            <SourceLink id="DOI_10_3133_tm10C2">(USGS, postup analýzy)</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/isotope-mass-spectrometry/irms-principle.svg"
+          alt="Voda předává izotopovou informaci CO₂. Vzorek a pracovní plyn střídavě vstupují do iontového zdroje, magnet rozděluje ionty a detektory zaznamenávají proudy pro výpočet izotopového složení."
+          width={1000}
+          height={650}>
+          Vlastní schéma měření. Modré šipky vedou od vody k upravenému CO₂,
+          oranžová větev přivádí pracovní plyn. Ventil střídá oba plyny.
+          Barevné křivky uvnitř přístroje znázorňují rozdělení iontů do tří svazků,
+          detektory měří jejich elektrické proudy. Referenční vody procházejí celým
+          postupem stejně jako vzorek. Schéma není v měřítku, rozestupy drah jsou zvětšené.{" "}
+          <SourceLink id="DOI_10_3133_tm10C2">(USGS, postup analýzy)</SourceLink>
+        </ArticleFigure>
 
         <h3>Jak dostanou různé laboratoře společnou stupnici</h3>
         <p>

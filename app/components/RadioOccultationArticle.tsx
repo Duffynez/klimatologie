@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -50,20 +50,19 @@ export function RadioOccultationArticle() {
           souvisle zaznamenává signál, ze kterého vznikne jeden výškový profil.{" "}
           <SourceLink id="DOI_10_1038_s41612_022_00229_7">(Gleisner a kol. 2022, obrázek 1)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/occultation/principle.svg" width={900} height={760}
-            className="article-figure__media" unoptimized
-            alt="Navigační družice vysílá signál podél zemského okraje k přijímači. Dráha se ohýbá směrem k Zemi. Následující schéma spojuje měření fáze s výpočtem ohybu, refraktivity, hustoty, tlaku a teploty." />
-          <figcaption>
-            Modrá křivka ukazuje dráhu rádiového signálu a šipka směr jeho šíření.
-            Tečka označuje nejnižší bod dráhy nad povrchem. Pohyb družic mění
-            výšku tohoto bodu, a tím i vrstvy, kterými signál prochází.
-            Ohyb i tloušťka atmosféry jsou pro názornost zvětšené, vzdálenosti
-            nejsou v měřítku. Spodní část shrnuje výpočet pro suchý vzduch.
-            Vlastní schéma podle{" "}
-            <SourceLink id="DOI_10_1029_97JD01569">Kursinského a kol. (1997)</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/occultation/principle.svg"
+          width={900}
+          height={760}
+          alt="Navigační družice vysílá signál podél zemského okraje k přijímači. Dráha se ohýbá směrem k Zemi. Následující schéma spojuje měření fáze s výpočtem ohybu, refraktivity, hustoty, tlaku a teploty.">
+          Modrá křivka ukazuje dráhu rádiového signálu a šipka směr jeho šíření.
+          Tečka označuje nejnižší bod dráhy nad povrchem. Pohyb družic mění
+          výšku tohoto bodu, a tím i vrstvy, kterými signál prochází.
+          Ohyb i tloušťka atmosféry jsou pro názornost zvětšené, vzdálenosti
+          nejsou v měřítku. Spodní část shrnuje výpočet pro suchý vzduch.
+          Vlastní schéma podle{" "}
+          <SourceLink id="DOI_10_1029_97JD01569">Kursinského a kol. (1997)</SourceLink>.
+        </ArticleFigure>
         <p>
           K příjmu zákrytového signálu slouží anténa namířená k zemskému okraji.
           Další anténa sleduje navigační družice vysoko nad obzorem. Z těchto
@@ -74,19 +73,19 @@ export function RadioOccultationArticle() {
           zákrytové antény dvě, pro pohled ve směru letu a proti němu.{" "}
           <SourceLink id="WEB_ESA_GRAS_Design">(ESA: uspořádání přístroje GRAS)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/occultation/gras-antennas.jpg" width={400} height={296}
-            className="article-figure__media" unoptimized style={{ maxWidth: 400, marginInline: "auto" }}
-            alt="Dvě zlatavé anténní sestavy GRAS. Menší vlevo má dva kruhové prvky, větší vpravo osmnáct prvků v šesti řadách." />
-          <figcaption>
-            Antény GRAS pro družice Metop. Menší sestava
-            přijímá signály pro výpočet dráhy, osmnáctiprvková sestava
-            zákrytové signály pro měření atmosféry. Elektronika přijímače
-            na snímku není. Foto © ESA, použito pro vzdělávací výklad.{" "}
-            <SourceLink id="WEB_ESA_GRAS_Antennas_2002">Původní fotografie</SourceLink>,{" "}
-            <SourceLink id="WEB_ESA_Media_Terms_2024">podmínky použití ESA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/occultation/gras-antennas.jpg"
+          width={400}
+          height={296}
+          imageStyle={{ maxWidth: 400, marginInline: "auto" }}
+          alt="Dvě zlatavé anténní sestavy GRAS. Menší vlevo má dva kruhové prvky, větší vpravo osmnáct prvků v šesti řadách.">
+          Antény GRAS pro družice Metop. Menší sestava
+          přijímá signály pro výpočet dráhy, osmnáctiprvková sestava
+          zákrytové signály pro měření atmosféry. Elektronika přijímače
+          na snímku není. Foto © ESA, použito pro vzdělávací výklad.{" "}
+          <SourceLink id="WEB_ESA_GRAS_Antennas_2002">Původní fotografie</SourceLink>,{" "}
+          <SourceLink id="WEB_ESA_Media_Terms_2024">podmínky použití ESA</SourceLink>.
+        </ArticleFigure>
 
         <h3>Co přijímač zaznamená a jak se určí ohyb</h3>
         <p>

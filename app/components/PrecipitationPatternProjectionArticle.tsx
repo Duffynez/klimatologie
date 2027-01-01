@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
@@ -47,15 +47,17 @@ type FigureProps = { id: string; file: string; height: number; alt: string; data
 function Figure({ id, file, height, alt, data, children }: FigureProps) {
   const [table, label, script] = files[data];
   return (
-    <figure id={id} className="article-figure max-w-xl">
-      <Image className="article-figure__media h-auto" width={440} height={height} unoptimized src={`${media}/${file}.svg`} alt={alt} />
-      <figcaption>
-        {children} Graf sestavila Klimatologie.eu.{" "}
-        <a className="text-link" href={`${media}/${table}`} download>{label}</a>
-        {" · "}<a className="text-link" href={`${media}/${script}`} download>Stáhnout skript výpočtu (Python)</a>
-        {" · "}<a className="text-link" href={`${media}/graf.py`} download>Stáhnout skript grafů (Python)</a>
-      </figcaption>
-    </figure>
+    <ArticleFigure id={id} className="article-figure max-w-xl"
+      imageClassName="article-figure__media h-auto"
+      width={440}
+      height={height}
+      src={`${media}/${file}.svg`}
+      alt={alt}>
+      {children} Graf sestavila Klimatologie.eu.{" "}
+      <a className="text-link" href={`${media}/${table}`} download>{label}</a>
+      {" · "}<a className="text-link" href={`${media}/${script}`} download>Stáhnout skript výpočtu (Python)</a>
+      {" · "}<a className="text-link" href={`${media}/graf.py`} download>Stáhnout skript grafů (Python)</a>
+    </ArticleFigure>
   );
 }
 

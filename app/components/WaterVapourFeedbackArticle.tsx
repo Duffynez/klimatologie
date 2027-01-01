@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -30,12 +30,16 @@ const hypotheses: readonly MechanismHypothesis[] = [
 ];
 
 function Graphic({ name, alt, children }: { name: string; alt: string; children: React.ReactNode }) {
-  return <figure className={`article-figure ${styles.explanatoryFigure}`}>
-    <div className={styles.figureScroll} tabIndex={0} role="group" aria-label="Vysvětlující grafika, na úzké obrazovce posuvná do stran">
-      <a href={`${media}/${name}.png`} aria-label="Otevřít grafiku v plné velikosti"><Image className="article-figure__media" src={`${media}/${name}.png`} width={1536} height={2048} alt={alt} unoptimized /></a>
-    </div>
-    <figcaption>{children} Vlastní ilustrace vytvořená pomocí AI, CC BY 4.0. Výšky, počty teček a šířky šipek jsou schematické. <SourceLink id="MEDIA_WATER_VAPOUR_2026">Podklady a zadání grafik</SourceLink>.</figcaption>
-  </figure>;
+  return <ArticleFigure className={`article-figure ${styles.explanatoryFigure}`}
+    scroll={{ className: styles.figureScroll, tabIndex: 0, role: "group", "aria-label": "Vysvětlující grafika, na úzké obrazovce posuvná do stran" }}
+    link={`${media}/${name}.png`}
+    linkLabel="Otevřít grafiku v plné velikosti"
+    src={`${media}/${name}.png`}
+    width={1536}
+    height={2048}
+    alt={alt}>
+    {children} Vlastní ilustrace vytvořená pomocí AI, CC BY 4.0. Výšky, počty teček a šířky šipek jsou schematické. <SourceLink id="MEDIA_WATER_VAPOUR_2026">Podklady a zadání grafik</SourceLink>.
+  </ArticleFigure>;
 }
 
 export function WaterVapourFeedbackArticle() {
@@ -160,10 +164,15 @@ export function WaterVapourFeedbackArticle() {
         modelové ochlazení vůči výpočtu bez erupce. Když model zohlednil i slabší skleníkový účinek ubývající páry,
         vyšlo 0,31 °C. Když tento účinek vynechal, vyšlo 0,19 °C.
       </p>
-      <figure className="article-figure article-figure--scroll-mobile">
-        <div className="article-figure__scroll"><a href={`${media}/pinatubo.png`} aria-label="Otevřít graf ochlazení v plné velikosti"><Image className="article-figure__media" src={`${media}/pinatubo.png`} width={1400} height={760} alt="Průměrná velikost ochlazení dolní troposféry od června 1991 do prosince 1995: družicový odhad 0,30 °C, model s vlhkostní zpětnou vazbou 0,31 °C a model s potlačenou dlouhovlnnou odezvou páry 0,19 °C." unoptimized /></a></div>
-        <figcaption>Vlastní přepis tří souhrnných hodnot z textu <SourceLink id="DOI_10_1126_science_296_5568_727">Sodena a kol. (2002, s. 729)</SourceLink>. Pozorování používá odchylku vůči lednu až květnu 1991, model rozdíl sopečného a kontrolního pokusu. Zobrazený pozorovací odhad nemá odstraněný vliv El Niño. Pro tuto trojici článek neuvádí společné intervaly nejistoty, proto je do grafu nedoplňujeme. <a href={`${media}/pinatubo.csv`}>CSV</a>{" · "}<a href={`${media}/plot.py`}>reprodukční skript</a>. Graf CC BY 4.0.</figcaption>
-      </figure>
+      <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+        link={`${media}/pinatubo.png`}
+        linkLabel="Otevřít graf ochlazení v plné velikosti"
+        src={`${media}/pinatubo.png`}
+        width={1400}
+        height={760}
+        alt="Průměrná velikost ochlazení dolní troposféry od června 1991 do prosince 1995: družicový odhad 0,30 °C, model s vlhkostní zpětnou vazbou 0,31 °C a model s potlačenou dlouhovlnnou odezvou páry 0,19 °C.">
+        Vlastní přepis tří souhrnných hodnot z textu <SourceLink id="DOI_10_1126_science_296_5568_727">Sodena a kol. (2002, s. 729)</SourceLink>. Pozorování používá odchylku vůči lednu až květnu 1991, model rozdíl sopečného a kontrolního pokusu. Zobrazený pozorovací odhad nemá odstraněný vliv El Niño. Pro tuto trojici článek neuvádí společné intervaly nejistoty, proto je do grafu nedoplňujeme. <a href={`${media}/pinatubo.csv`}>CSV</a>{" · "}<a href={`${media}/plot.py`}>reprodukční skript</a>. Graf CC BY 4.0.
+      </ArticleFigure>
       <p>
         Podobnou teplotu mohou dát i výpočty, které změnu vlhkosti vystihnou špatně. Autoři proto ověřili také to,
         zda a kde po erupci páry ubylo.

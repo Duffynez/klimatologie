@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -167,18 +167,17 @@ export function RadiometricDatingArticle() {
           <SourceLink id="DOI_10_1017_RDC_2020_41">(Reimerová a kol. 2020, tvar křivky)</SourceLink>{" "}
           <SourceLink id="DOI_10_1017_S0033822200033865">(Bronk Ramsey 2009, výpočet kalibrace)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/radiometric-dating/radiocarbon-path.svg" width={760} height={880}
-            alt="Pět navazujících kroků: vznik a uzavření uhlíku ve dřevě, čištění a příprava grafitu, měření izotopů s referencemi, radiouhlíkové stáří, kalibrace na kalendářní období."
-            className="article-figure__media" unoptimized />
-          <figcaption>
-            Postup radiouhlíkového datování. Šipky spojují fyzický vzorek,
-            laboratorní výsledek a jeho časové zařazení. Kalibrace přidává
-            informaci z nezávisle datovaných archivů. Vlastní schéma podle{" "}
-            <SourceLink id="WEB_NOSAMS_14C_Procedures_2023">metodiky NOSAMS</SourceLink> a{" "}
-            <SourceLink id="DOI_10_1017_RDC_2020_41">IntCal20</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/radiometric-dating/radiocarbon-path.svg"
+          width={760}
+          height={880}
+          alt="Pět navazujících kroků: vznik a uzavření uhlíku ve dřevě, čištění a příprava grafitu, měření izotopů s referencemi, radiouhlíkové stáří, kalibrace na kalendářní období.">
+          Postup radiouhlíkového datování. Šipky spojují fyzický vzorek,
+          laboratorní výsledek a jeho časové zařazení. Kalibrace přidává
+          informaci z nezávisle datovaných archivů. Vlastní schéma podle{" "}
+          <SourceLink id="WEB_NOSAMS_14C_Procedures_2023">metodiky NOSAMS</SourceLink> a{" "}
+          <SourceLink id="DOI_10_1017_RDC_2020_41">IntCal20</SourceLink>.
+        </ArticleFigure>
         <p>
           V sedimentárním jádře přiřadíme vypočtené stáří k hloubce odebraného
           vzorku. Několik takových bodů vytvoří časovou oporu pro další vrstvy.
@@ -211,19 +210,18 @@ export function RadiometricDatingArticle() {
           při rychlejší tvorbě vznikne za kratší dobu než při pomalejší.{" "}
           <SourceLink id="DOI_10_1016_j_quageo_2007_12_001">(Balco a kol. 2008, vstupy výpočtu)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/radiometric-dating/moraine-sampling.jpg" width={4320} height={3240}
-            alt="Dva lidé na velkém balvanu ledovcové morény, stojící osoba měří úhel okolního horizontu přístrojem přiloženým k oku."
-            className="article-figure__media" unoptimized />
-          <figcaption>
-            Balvan ledovcové morény v jižní části pohoří Sawatch v Coloradu.
-            Stojící osoba měří sklonoměrem úhel okolního horizontu,
-            potřebný k určení stínění kosmického záření. Vlastní obsah ¹⁰Be
-            se měří později v laboratoři. Foto Andrew Cyr, USGS,
-            zveřejněno 16. července 2015. Public domain, převzato beze změny.{" "}
-            <SourceLink id="WEB_USGS_Moraine_Sampling_2015">Původ a podmínky použití snímku</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/radiometric-dating/moraine-sampling.jpg"
+          width={4320}
+          height={3240}
+          alt="Dva lidé na velkém balvanu ledovcové morény, stojící osoba měří úhel okolního horizontu přístrojem přiloženým k oku.">
+          Balvan ledovcové morény v jižní části pohoří Sawatch v Coloradu.
+          Stojící osoba měří sklonoměrem úhel okolního horizontu,
+          potřebný k určení stínění kosmického záření. Vlastní obsah ¹⁰Be
+          se měří později v laboratoři. Foto Andrew Cyr, USGS,
+          zveřejněno 16. července 2015. Public domain, převzato beze změny.{" "}
+          <SourceLink id="WEB_USGS_Moraine_Sampling_2015">Původ a podmínky použití snímku</SourceLink>.
+        </ArticleFigure>
         <p>
           Z rozdrcené horniny oddělíme a vyčistíme křemen. Přidáme známé množství
           stabilního beryllia ⁹Be, s nímž při měření
@@ -392,21 +390,20 @@ export function RadiometricDatingArticle() {
           nezvýhodňujeme žádné období další informací o vzorku.{" "}
           <SourceLink id="WEB_IntCal20_Curve">(veřejná data IntCal20)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/radiometric-dating/forno-calibration.svg" width={760} height={840}
-            alt="Nahoře kalibrační křivka IntCal20 pro 9 000 až 9 500 cal BP a naměřené stáří 8 252 let. Dole několik vrcholů kalibrované pravděpodobnosti, medián 9 221 cal BP a centrální interval 9 050 až 9 396 cal BP."
-            className="article-figure__media" unoptimized />
-          <figcaption>
-            Vodorovná osa obou panelů udává kalendářní roky před rokem 1950.
-            Nahoře je zeleně IntCal20, rezavě laboratorní stáří vzorku.
-            Pásy zobrazují jednu směrodatnou odchylku. Dole je pravděpodobnost
-            připadající na jednotlivé roky v našem výpočtu. Světlá plocha
-            vyznačuje centrální interval s 95,4 % pravděpodobnosti, svislá
-            přerušovaná čára medián. Vlastní výpočet z{" "}
-            <SourceLink id="DOI_10_1191_0959683606hl964rp">měření Joerina a kol.</SourceLink> a{" "}
-            <SourceLink id="WEB_IntCal20_Curve">křivky IntCal20</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/radiometric-dating/forno-calibration.svg"
+          width={760}
+          height={840}
+          alt="Nahoře kalibrační křivka IntCal20 pro 9 000 až 9 500 cal BP a naměřené stáří 8 252 let. Dole několik vrcholů kalibrované pravděpodobnosti, medián 9 221 cal BP a centrální interval 9 050 až 9 396 cal BP.">
+          Vodorovná osa obou panelů udává kalendářní roky před rokem 1950.
+          Nahoře je zeleně IntCal20, rezavě laboratorní stáří vzorku.
+          Pásy zobrazují jednu směrodatnou odchylku. Dole je pravděpodobnost
+          připadající na jednotlivé roky v našem výpočtu. Světlá plocha
+          vyznačuje centrální interval s 95,4 % pravděpodobnosti, svislá
+          přerušovaná čára medián. Vlastní výpočet z{" "}
+          <SourceLink id="DOI_10_1191_0959683606hl964rp">měření Joerina a kol.</SourceLink> a{" "}
+          <SourceLink id="WEB_IntCal20_Curve">křivky IntCal20</SourceLink>.
+        </ArticleFigure>
         <p>
           Výsledkem je medián přibližně <strong>9 220 cal BP</strong>:
           polovina vypočtené pravděpodobnosti leží na mladší straně,

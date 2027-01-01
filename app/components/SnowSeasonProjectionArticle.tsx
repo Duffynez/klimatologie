@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 import styles from "./ProjectionFigure.module.css";
@@ -27,21 +27,23 @@ type FigureProps = { id: string; file: string; height: number; alt: string; chil
 
 function Figure({ id, file, height, alt, children, ownCalculation }: FigureProps) {
   return (
-    <figure id={id} className="article-figure max-w-xl">
-      <Image className="article-figure__media h-auto" width={440} height={height} unoptimized src={`${media}/${file}.svg`} alt={alt} />
-      <figcaption>
-        {children}{" "}
-        {ownCalculation && (
-          <>
-            <a className="text-link" href={`${media}/vypocty.json`} download>Stáhnout výsledky vlastních výpočtů (JSON)</a>
-            {" · "}<a className="text-link" href={`${media}/vypocet.py`} download>Stáhnout skript výpočtů (Python)</a>
-            {" · "}
-          </>
-        )}
-        <a className="text-link" href={`${media}/data.json`} download>Stáhnout data převzatá ze studií (JSON)</a>
-        {" · "}<a className="text-link" href={`${media}/graf.py`} download>Stáhnout skript grafů (Python)</a>
-      </figcaption>
-    </figure>
+    <ArticleFigure id={id} className="article-figure max-w-xl"
+      imageClassName="article-figure__media h-auto"
+      width={440}
+      height={height}
+      src={`${media}/${file}.svg`}
+      alt={alt}>
+      {children}{" "}
+      {ownCalculation && (
+        <>
+          <a className="text-link" href={`${media}/vypocty.json`} download>Stáhnout výsledky vlastních výpočtů (JSON)</a>
+          {" · "}<a className="text-link" href={`${media}/vypocet.py`} download>Stáhnout skript výpočtů (Python)</a>
+          {" · "}
+        </>
+      )}
+      <a className="text-link" href={`${media}/data.json`} download>Stáhnout data převzatá ze studií (JSON)</a>
+      {" · "}<a className="text-link" href={`${media}/graf.py`} download>Stáhnout skript grafů (Python)</a>
+    </ArticleFigure>
   );
 }
 

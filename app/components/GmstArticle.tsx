@@ -1,4 +1,5 @@
-import Image, { displayImageSrc } from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
+import { displayImageSrc } from "@/app/components/ArticleImage";
 import { SourceLink } from "./SourceLink";
 
 export function GmstArticle() {
@@ -111,22 +112,16 @@ export function GmstArticle() {
           <SourceLink id="DOI_10_1175_jcli_d_18_0094_1">Menne et al., 2018</SourceLink>
         </p>
 
-        <figure className="article-figure">
-          <Image
-            className="article-figure__media"
-            src="/media/gmst/gistemp-stations-robinson.png"
-            alt="Mapa meteorologických stanic používaných v analýze GISTEMP v4."
-            width={3840}
-            height={2160}
-            unoptimized
-          />
-          <figcaption>
-            Rozmístění 20 924 meteorologických stanic zobrazených pro GISTEMP v4. Velikost značek pouze omezuje
-            jejich překrývání a nevyjadřuje význam stanice. Vizualizace: NASA Scientific Visualization Studio,
-            Mark SubbaRao a AJ Christensen. Produkce Kathryn Mersmann. Nezměněný materiál NASA.{" "}
-            <SourceLink id="WEB_NASA_NASA_Scientific_Visualization_Studio_Temperature_bec5836b">Původní mapa a úplný kredit</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/gmst/gistemp-stations-robinson.png"
+          alt="Mapa meteorologických stanic používaných v analýze GISTEMP v4."
+          width={3840}
+          height={2160}>
+          Rozmístění 20 924 meteorologických stanic zobrazených pro GISTEMP v4. Velikost značek pouze omezuje
+          jejich překrývání a nevyjadřuje význam stanice. Vizualizace: NASA Scientific Visualization Studio,
+          Mark SubbaRao a AJ Christensen. Produkce Kathryn Mersmann. Nezměněný materiál NASA.{" "}
+          <SourceLink id="WEB_NASA_NASA_Scientific_Visualization_Studio_Temperature_bec5836b">Původní mapa a úplný kredit</SourceLink>
+        </ArticleFigure>
 
         <p>
           Mapa ukazuje místa, z nichž NASA může čerpat, nikoli počet stanic použitých v každém měsíci. Délka
@@ -158,23 +153,17 @@ export function GmstArticle() {
           <SourceLink id="DOI_10_1002_joc_4775">Freeman et al., 2017</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--portrait">
-          <Image
-            className="article-figure__media"
-            src="/media/gmst/noaa-drifting-buoy-deployment.jpg"
-            alt="Driftující oceánská bóje vypouštěná z plachetnice Bark Europa u Jižní Afriky."
-            width={600}
-            height={800}
-            unoptimized
-          />
-          <figcaption>
-            Vypouštění driftující bóje z lodi Bark Europa u Jižní Afriky. Bóje měří teplotu vody těsně
-            pod hladinou a data odesílá družicí. Foto: NOAA/AOML, nezměněný materiál NOAA.{" "}
-            <SourceLink id="WEB_NOAA_raquo_NOAA_s_Array_of_Drifting_Ocean_Buoys_90005d3e">
-              Fotografie a údaje o původu
-            </SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--portrait"
+          src="/media/gmst/noaa-drifting-buoy-deployment.jpg"
+          alt="Driftující oceánská bóje vypouštěná z plachetnice Bark Europa u Jižní Afriky."
+          width={600}
+          height={800}>
+          Vypouštění driftující bóje z lodi Bark Europa u Jižní Afriky. Bóje měří teplotu vody těsně
+          pod hladinou a data odesílá družicí. Foto: NOAA/AOML, nezměněný materiál NOAA.{" "}
+          <SourceLink id="WEB_NOAA_raquo_NOAA_s_Array_of_Drifting_Ocean_Buoys_90005d3e">
+            Fotografie a údaje o původu
+          </SourceLink>
+        </ArticleFigure>
 
         <p>
           <a href="/metody/pasivni-infracervena-radiometrie/#teplota-oceanu">Pasivní infračervená radiometrie</a>{" "}
@@ -437,31 +426,23 @@ export function GmstArticle() {
           <a href="/metody/asimilace-dat-a-reanalyzy/#era5">asimilaci dat a reanalýzách</a>.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/gmst/c3s-global-temperature-datasets-1850-2025.png"
-              alt="Srovnání ročních globálních teplotních rozdílů několika datových produktů od roku 1850 do roku 2025 vůči období 1850 až 1900."
-              width={9003}
-              height={5165}
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Roční globální teplotní rozdíly vůči průměru 1850–1900. Sloupce: ERA5. Bílé body: JRA-3Q, GISTEMP v4,
-            NOAAGlobalTemp v6, Berkeley Earth a HadCRUT5. Obrázek byl aktualizován 28. ledna 2026. Zdroj a kredit:
-            C3S/ECMWF. Nezměněný materiál. V přehledu ERA5 vychází rok 2025 jako třetí nejteplejší. Souhrn WMO
-            níže používá devět produktů a připouští druhé i třetí místo podle konkrétního souboru.{" "}
-            <SourceLink id="WEB_Copernicus_Graphics_Gallery_Copernicus_4a265eb8">
-              Původní graf a data
-            </SourceLink>{" "}
-            ·{" "}
-            <SourceLink id="WEB_Copernicus_Licence_to_use_Copernicus_Products_rev_12_4244ad0f">
-              licence Copernicus
-            </SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/gmst/c3s-global-temperature-datasets-1850-2025.png"
+          alt="Srovnání ročních globálních teplotních rozdílů několika datových produktů od roku 1850 do roku 2025 vůči období 1850 až 1900."
+          width={9003}
+          height={5165}>
+          Roční globální teplotní rozdíly vůči průměru 1850–1900. Sloupce: ERA5. Bílé body: JRA-3Q, GISTEMP v4,
+          NOAAGlobalTemp v6, Berkeley Earth a HadCRUT5. Obrázek byl aktualizován 28. ledna 2026. Zdroj a kredit:
+          C3S/ECMWF. Nezměněný materiál. V přehledu ERA5 vychází rok 2025 jako třetí nejteplejší. Souhrn WMO
+          níže používá devět produktů a připouští druhé i třetí místo podle konkrétního souboru.{" "}
+          <SourceLink id="WEB_Copernicus_Graphics_Gallery_Copernicus_4a265eb8">
+            Původní graf a data
+          </SourceLink>{" "}
+          ·{" "}
+          <SourceLink id="WEB_Copernicus_Licence_to_use_Copernicus_Products_rev_12_4244ad0f">
+            licence Copernicus
+          </SourceLink>
+        </ArticleFigure>
 
         <h2 id="pozorovani">Pozorování</h2>
         <p className="article-prose__intro">
@@ -511,10 +492,13 @@ export function GmstArticle() {
 
         <h3 id="pinatubo">Teplotní výkyv v letech 1991–1993</h3>
         <p>V záznamu GISTEMP v4 činil roční globální průměr roku 1991 přibližně 0,41 °C nad základem 1951–1980. V roce 1992 to bylo 0,22 °C a v roce 1993 0,23 °C. Rozdíl roků 1992 a 1991 vypočtený z měsíčních hodnot je −0,18 °C po zaokrouhlení. Jde o celkovou pozorovanou změnu, v níž se skládá několik vlivů. <SourceLink id="WEB_NASA_Data_GISS_GISS_Surface_Temperature_Analysis_GIST_4f73fdd3">(NASA GISTEMP v4)</SourceLink></p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/data/pinatubo/temperatures.png" width={1760} height={1248} alt="Měsíční teplota povrchu a spodní stratosféry v letech 1988–1996. Po červnu 1991 se dolní stratosféra prudce otepluje, zatímco u povrchu přichází pokles později." unoptimized />
-          <figcaption>Každý záznam je vztažen ke svému průměru 1988–1990. Graf neodečítá El Niño, sluneční cyklus ani dlouhodobý vývoj. Osy teplot mají různá měřítka. TLS představuje teplotu široké výškové vrstvy, nikoli jediného bodu. Čárkovaná čára označuje 15. červen 1991, den hlavní erupce Pinatuba. <SourceLink id="WEB_NASA_Data_GISS_GISS_Surface_Temperature_Analysis_GIST_4f73fdd3">(GISTEMP v4)</SourceLink>{" "}<SourceLink id="WEB_nsstc_uah_edu_Index_of_data_msu_9b9f4900">(UAH TLS v6.1)</SourceLink>. Vlastní graf z veřejných dat, CC BY 4.0.</figcaption>
-        </figure>
+        <ArticleFigure
+          src="/data/pinatubo/temperatures.png"
+          width={1760}
+          height={1248}
+          alt="Měsíční teplota povrchu a spodní stratosféry v letech 1988–1996. Po červnu 1991 se dolní stratosféra prudce otepluje, zatímco u povrchu přichází pokles později.">
+          Každý záznam je vztažen ke svému průměru 1988–1990. Graf neodečítá El Niño, sluneční cyklus ani dlouhodobý vývoj. Osy teplot mají různá měřítka. TLS představuje teplotu široké výškové vrstvy, nikoli jediného bodu. Čárkovaná čára označuje 15. červen 1991, den hlavní erupce Pinatuba. <SourceLink id="WEB_NASA_Data_GISS_GISS_Surface_Temperature_Analysis_GIST_4f73fdd3">(GISTEMP v4)</SourceLink>{" "}<SourceLink id="WEB_nsstc_uah_edu_Index_of_data_msu_9b9f4900">(UAH TLS v6.1)</SourceLink>. Vlastní graf z veřejných dat, CC BY 4.0.
+        </ArticleFigure>
         <p>Pro kontrolu jsou dostupné <a href="/data/pinatubo/gistemp-input.csv">nezměněné vstupy GISTEMP</a>, <a href="/data/pinatubo/uah-tls-input.txt">vstupy UAH</a>, <a href="/data/pinatubo/temperatures.csv">vybrané měsíce a přepočet</a>, <a href="/data/pinatubo/provenance.json">původ dat</a> a <a href="/data/pinatubo/reproduce.py">skript pro zopakování grafu</a>. Výškový záznam rozebírá <a href="/pozorovani/stratosfericke-ochlazovani/#pinatubo">pozorování teploty stratosféry</a>.</p>
 
         <h3 id="zpomaleni-2002-2012">Dočasné zpomalení a rozdíly mezi sezónami</h3>

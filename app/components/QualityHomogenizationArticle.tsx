@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -91,17 +91,17 @@ export function QualityHomogenizationArticle() {
           <SourceLink id="WEB_NOAA_GHCNMv4_Format">(formát a příznaky NOAA)</SourceLink>
         </p>
 
-        <figure className="article-figure">
-          <Image src="/media/homogenization/workflow.svg" width={760} height={1210}
-            alt="Schéma navazující kontroly údajů, porovnání dvojic stanic, určení místních posunů a vytvoření homogenizované verze." />
-          <figcaption>
-            Kontrola kvality vybírá použitelné jednotlivé údaje. Homogenizace pak
-            z porovnání stanic určuje úpravy celých úseků. Šipky ukazují postup
-            zpracování, původní archiv se uchovává vedle výsledku.
-            Vlastní schéma podle{" "}
-            <SourceLink id="WEB_NOAA_GHCNMv4_ATBD_2018">metodiky NOAA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/homogenization/workflow.svg"
+          width={760}
+          height={1210}
+          alt="Schéma navazující kontroly údajů, porovnání dvojic stanic, určení místních posunů a vytvoření homogenizované verze.">
+          Kontrola kvality vybírá použitelné jednotlivé údaje. Homogenizace pak
+          z porovnání stanic určuje úpravy celých úseků. Šipky ukazují postup
+          zpracování, původní archiv se uchovává vedle výsledku.
+          Vlastní schéma podle{" "}
+          <SourceLink id="WEB_NOAA_GHCNMv4_ATBD_2018">metodiky NOAA</SourceLink>.
+        </ArticleFigure>
 
         <h3 id="porovnani-stanic">Proč odečítáme průběhy dvou stanic</h3>
         <p>
@@ -436,19 +436,19 @@ export function QualityHomogenizationArticle() {
           o 0,31 °C a leden 2015 zůstal na původní hodnotě.{" "}
           <SourceLink id="WEB_NOAA_GHCNMv4_20261029">(vlastní porovnání verzí NOAA)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/homogenization/ruzyne-comparison.svg" width={576} height={936}
-            alt="Lednové teploty v Ruzyni 1961–2020 před homogenizací a po ní. Dolní panel ukazuje měsíční úpravy od −0,34 do +0,01 stupně Celsia." />
-          <figcaption>
-            Nahoře jsou lednové průměry: rezavá čára označuje QCU, přerušovaná
-            zelená QCF. Osa ukazuje teplotu ve °C. Dole je rozdíl QCF minus QCU
-            pro všechny použitelné měsíce, opět ve °C. Vodorovná osa v obou
-            panelech udává rok. Schody v dolním panelu ukazují, že se úprava
-            týká celých období, jejichž měsíční kolísání zůstává zachováno.
-            Vlastní graf z{" "}
-            <SourceLink id="WEB_NOAA_GHCNMv4_20261029">dat NOAA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/homogenization/ruzyne-comparison.svg"
+          width={576}
+          height={936}
+          alt="Lednové teploty v Ruzyni 1961–2020 před homogenizací a po ní. Dolní panel ukazuje měsíční úpravy od −0,34 do +0,01 stupně Celsia.">
+          Nahoře jsou lednové průměry: rezavá čára označuje QCU, přerušovaná
+          zelená QCF. Osa ukazuje teplotu ve °C. Dole je rozdíl QCF minus QCU
+          pro všechny použitelné měsíce, opět ve °C. Vodorovná osa v obou
+          panelech udává rok. Schody v dolním panelu ukazují, že se úprava
+          týká celých období, jejichž měsíční kolísání zůstává zachováno.
+          Vlastní graf z{" "}
+          <SourceLink id="WEB_NOAA_GHCNMv4_20261029">dat NOAA</SourceLink>.
+        </ArticleFigure>
         <details className="article-details">
           <summary>Data a postup pro zopakování příkladu</summary>
           <p>
