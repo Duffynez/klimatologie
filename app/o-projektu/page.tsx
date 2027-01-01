@@ -6,7 +6,7 @@ import styles from "./page.module.css";
 
 export const metadata: Metadata = pageMetadata({
   title: "O projektu",
-  description: "Proč Matouš Brunát staví Klimatologie.eu, co podle Karla Poppera a Carla Sagana odlišuje vědu a jak se tím web řídí.",
+  description: "Proč vznikl web Klimatologie.eu, jak poznat vědu od jejího napodobení a proč od tvrzení v článcích vedou odkazy k původním studiím a datům.",
   path: "/o-projektu/",
 });
 
@@ -23,91 +23,69 @@ export default function AboutPage() {
       <div className="article-layout">
         <div className="article-prose">
           <p>
-            Jmenuji se Matouš Brunát a Klimatologie.eu stavím už sedm let. Chci pomáhat lidem, aby se v tématu
-            klimatu vyznali. Motivují mě k tomu i dezinformace v politice a na sociálních sítích.
+            Pod skoro každou zprávou o vedru nebo povodni se v diskusi dřív nebo později objeví graf. Podle jednoho se
+            otepluje, podle druhého se neděje nic. Oba mají osy, čísla a dole drobným písmem zdroj. Kdo klimatologii
+            nestudoval, vidí dva obrázky, které se tváří stejně vážně, a podobně na něj působí politik, který se v
+            televizi odvolává na „studie“. Tahle zaměnitelnost mě štve a Klimatologie.eu kvůli ní stavím už sedm let.
           </p>
           <p>
-            Miluju, co nám věda nabízí, a hlavně její důslednost. Takovou jinde nenajdeme. Mluví mi z duše kniha
-            Carla Sagana <cite>The Demon-Haunted World</cite> s podtitulem „věda jako svíčka ve tmě“. Sagan v ní píše, že věda
-            je víc než soubor poznatků. Je to způsob myšlení, který má v sobě zabudovanou opravu vlastních
-            chyb <SourceLink id="1995_Sagan_Demon_Haunted_World">(Sagan 1995, kap. 2)</SourceLink>.
-          </p>
-
-          <h2 id="co-odlisuje-vedu">Co odlišuje vědu</h2>
-          <p>
-            Graf a odborná slova může použít kdokoli. Podle čeho tedy poznáme vědecké tvrzení od tvrzení, které se za vědu
-            jen vydává? Filosofové této otázce říkají problém demarkace, tedy vymezení hranice vědy.
+            Filosofové pro tu potíž mají název, problém demarkace: podle čeho poznat vědu od něčeho, co si od ní
+            půjčilo jen kostým. Karl Popper si všiml, že potvrzení se dá sehnat skoro pro každou teorii, když ho
+            člověk hledá. Počítat se podle něj mají jen ta, která přišla po riskantní předpovědi. Z Einsteinovy teorie
+            plynulo, že Slunce ohýbá světlo hvězd, a pozorování při zatmění ji mohlo vyvrátit. Astrologové
+            předpovídali tak neurčitě, že se splést nemohli <SourceLink
+            id="1963_Popper_Conjectures_and_Refutations">(Popper 1963, s. 33–39)</SourceLink>. Dobrá teorie tedy něco
+            zakazuje: říká předem, co se stát nesmí.
           </p>
           <p>
-            Karl Popper si všiml, že potvrzení se dá najít skoro pro každou teorii, pokud ho hledáme. Větší cenu má
-            předpověď, která riskuje. Jako příklad uvedl Einsteinovu teorii gravitace. Plynulo z ní, že Slunce ohýbá světlo hvězd,
-            a měření při zatmění ji mohlo vyvrátit. Popper proto navrhl, že vědecká teorie musí být vyvratitelná: musí být
-            možné říct, jaké pozorování by ukázalo, že neplatí. Vyvratitelná teorie ještě nemusí být pravdivá.
-            Dává nám ale možnost chybu najít <SourceLink id="1963_Popper_Conjectures_and_Refutations">(Popper 1963, s. 33–39)</SourceLink>.
+            Klimatologie takové sázky uzavírá taky. Podle výpočtu z roku 1967 oteplí větší množství oxidu uhličitého
+            povrch a spodní vrstvu atmosféry, stratosféru nad ní ale ochladí <SourceLink
+            id="1967_Manabe_Wetherald">(Manabe a Wetherald 1967, s. 250–251)</SourceLink>. Silnější Slunce by horní
+            stratosféru naopak ohřívalo <SourceLink id="DOI_10_1029_2008JD010114">(Rind a kol. 2008)</SourceLink>. V
+            letech 1979 až 2018 se spodní atmosféra oteplila a stratosféra ochladila <SourceLink
+            id="DOI_10_1175_jcli_d_19_0998_1">(Steinerová a kol. 2020)</SourceLink>. Patří k tomu i méně elegantní
+            dovětek, že k ochlazení hlavně dolní stratosféry přispěl úbytek ozonu <SourceLink
+            id="DOI_10_1073_pnas_1305332110">(Santer a kol. 2013)</SourceLink>. Celý test rozebírá článek o <a
+            href="/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni-vyskovy-test">energetické bilanci Země</a>.
           </p>
           <p>
-            Horoskop takovou možnost obvykle nedává. Popper astrologům vytýkal, že předpovídají tak neurčitě, aby se
-            předpověď nemohla nesplnit. Podobně kritizoval teorie, které jejich zastánci po každém neúspěchu dodatečně
-            upraví tak, aby znovu vyhověly <SourceLink id="1963_Popper_Conjectures_and_Refutations">(Popper 1963, s. 33–39)</SourceLink>.
-          </p>
-
-          <h2 id="priklad-z-klimatu">Jak vypadá riskantní předpověď o klimatu</h2>
-          <p>
-            V roce 1967 Syukuro Manabe a Richard Wetherald spočítali, co s teplotou vzduchu udělá větší množství oxidu uhličitého.
-            Povrch a spodní vrstva atmosféry se ve výpočtu oteplily. Stratosféra, tedy vrstva nad nimi, se naopak
-            ochladila <SourceLink id="1967_Manabe_Wetherald">(Manabe a Wetherald 1967, s. 250–251)</SourceLink>.
-            Kdyby oteplování způsobovalo silnější Slunce, horní stratosféra by se měla také
-            ohřívat <SourceLink id="DOI_10_1029_2008JD010114">(Rind a kol. 2008)</SourceLink>.
+            Popper tím otázku neuzavřel. Na obecném pravidle se filosofové dodnes neshodli, i když u konkrétních
+            případů se shodnou mnohem snáz <SourceLink id="WEB_SEP_Hansson_Pseudo_Science">(Hansson
+            2025)</SourceLink>. Samotná vyvratitelnost nestačí, protože vyvratitelné je i tvrzení, které už měření
+            vyvrátila a někdo ho opakuje dál. Záleží tedy i na tom, co člověk s tvrzením udělá, když přestane sedět.
+            Carl Sagan o vědě napsal, že je to způsob myšlení, nejen soubor poznatků, a že má opravu chyb zabudovanou
+            v sobě <SourceLink id="1995_Sagan_Demon_Haunted_World">(Sagan 1995, kap. 2)</SourceLink>. Jeho rady, jak
+            posoudit cizí tvrzení, jsou střízlivé: chtít nezávislé potvrzení a mít po ruce víc než jedno vysvětlení.
+            Odvolání na autoritu u něj váží málo <SourceLink id="1995_Sagan_Demon_Haunted_World">(Sagan 1995, kap.
+            12)</SourceLink>.
           </p>
           <p>
-            Měření tedy mohla předpověď vyvrátit. Balony a družice ale mezi lety 1979 a 2018 zaznamenaly oteplení spodní atmosféry a
-            ochlazení stratosféry <SourceLink id="DOI_10_1175_jcli_d_19_0998_1">(Steinerová a kol. 2020)</SourceLink>.
-            K ochlazení přispěl i úbytek ozonu, hlavně v dolní
-            stratosféře <SourceLink id="DOI_10_1073_pnas_1305332110">(Santer a kol. 2013)</SourceLink>.
-            Jak vědci jednotlivé příčiny rozlišují, popisuje
-            článek o <a href="/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni-vyskovy-test">energetické bilanci Země</a>.
-          </p>
-
-          <h2 id="meze-vyvratitelnosti">Kde vyvratitelnost nestačí</h2>
-          <p>
-            Popperovo pravidlo hranici vědy samo nevyřeší. Vyvratitelné je i tvrzení, které už měření dávno
-            vyvrátila, a přesto ho někdo opakuje. Filosofové se dodnes neshodli na jednom obecném kritériu. U konkrétních
-            případů, co věda je a co není, se přitom shodují mnohem
-            častěji <SourceLink id="WEB_SEP_Hansson_Pseudo_Science">(Hansson 2025)</SourceLink>.
+            Podle toho web vypadá. Od důležitých tvrzení vede odkaz k původní studii nebo k datům v <a
+            href="/zdroje/">katalogu zdrojů</a>. <a href="/metody/">Metody</a> popisují, jak se co měří, protože číslo
+            bez postupu se zkontrolovat nedá. <a href="/mechanismy/">Mechanismy</a> stavějí vedle sebe vysvětlení,
+            která si konkurují, a pozorování, která mezi nimi rozhodují. U výsledků stojí, jak jsou nejisté, i když by
+            bez toho zněly přesvědčivěji.
           </p>
           <p>
-            Proto záleží i na tom, jak s tvrzením zacházíme. Sagan doporučuje hledat nezávislé potvrzení, zvažovat víc než
-            jedno vysvětlení, nelpět na vlastní domněnce a nespoléhat na
-            autoritu <SourceLink id="1995_Sagan_Demon_Haunted_World">(Sagan 1995, kap. 12)</SourceLink>.
+            Má to důsledek, který se týká i mě. Z vašeho pohledu je tenhle web jen další graf v diskusi, o něco delší
+            a s více poznámkami pod čarou. Kdybych chtěl, abyste mu věřili, protože působí učeně, chtěl bych po vás
+            totéž co ten politik v televizi. Který z těch dvou grafů platí, vám říct můžu, jenže vám to moc
+            nepomůže, dokud si to nemůžete ověřit beze mě. Každý odkaz na zdroj je proto místo, kde se dá web nachytat
+            při chybě, a za sedm let jich přibylo hodně. Kdyby se vám to povedlo, adresa je hned pod tímto textem.
           </p>
-
-          <h2 id="jak-vznikaji-clanky">Jak se tím řídí tento web</h2>
-          <p>Stejná pravidla platí i pro články tady. Nemusíte věřit mně ani tomuto webu, tvrzení si můžete ověřit.</p>
-          <ul className={styles.rules}>
-            <li>
-              <strong>Původní zdroje.</strong> Důležitá tvrzení dokládáme studií, měřením nebo daty, ze kterých pocházejí.
-              Souhrnná zpráva jako jediný doklad nestačí. Citace vede do <a href="/zdroje/">katalogu zdrojů</a>.
-            </li>
-            <li>
-              <strong>Postup měření.</strong> Sekce <a href="/metody/">Metody</a> ukazuje, jak výsledky vznikají a kde se v nich může objevit chyba.
-            </li>
-            <li>
-              <strong>Více vysvětlení.</strong> Sekce <a href="/mechanismy/">Mechanismy</a> porovnává možné příčiny a pozorování, která mezi nimi rozhodují.
-            </li>
-            <li>
-              <strong>Nejistota.</strong> U výsledků píšeme, jak přesné jsou a kde se odhady liší.
-            </li>
-          </ul>
-          <p>Pokud jste tu poprvé, vyberte si některou ze <a href="/zacnete-tady/">čtenářských cest</a>.</p>
+          <p className={styles.signature}>Matouš Brunát</p>
 
           <h2 id="autor">Kontakt</h2>
           <p>
-            Opravování chyb patří k vědě i k tomuto webu. Když nějakou najdete, napište mi
-            na <a href={`mailto:${email}`}>{email}</a>. Uveďte prosím adresu stránky a větu nebo číslo, kterých se chyba týká.
+            Pište na <a href={`mailto:${email}`}>{email}</a>. Nejvíc pomohou zprávy o chybách. Stačí adresa stránky a
+            věta nebo číslo, které nesedí.
           </p>
 
-          <h2 id="podpora">Podpora webu</h2>
-          <p>Pokud vám web pomohl a chcete ho podpořit, můžete poslat libovolnou částku na účet. Budu za to vděčný.</p>
+          <h2 id="podpora">Podpora</h2>
+          <p>
+            Pokud vám web k něčemu byl a chcete, aby přibývaly další články, můžete poslat libovolnou částku na účet.
+            Děkuju.
+          </p>
           <div className={styles.support}>
             <img src="/media/o-projektu/qr-platba.svg" width={180} height={180} alt={`QR platba na účet ${account}, částku doplníte v bankovní aplikaci.`} />
             <dl className={styles.account}>
