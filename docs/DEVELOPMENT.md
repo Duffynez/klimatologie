@@ -231,6 +231,26 @@ Po nasazení ověřte `https://klimatologie.eu/sitemap.xml`. Sitemapu není nutn
 
 Cloudflare Web Analytics je vložený v `app/layout.tsx` jako externí beacon skript. Měření není součástí React komponent jednotlivých stránek. Odstranění nebo duplikování skriptu v článku by vedlo k chybějícím nebo zdvojeným návštěvám.
 
+### Vlastní události
+
+Cloudflare Web Analytics počítá jen zobrazení stránek. Vlastní události ani dotazy v adrese nezaznamenává. Kliknutí na zdroje a data a hledání bez výsledku proto měří samostatná vrstva:
+
+- `app/lib/measurement.ts` určuje, co se měří, a drží adresu příjemce `eventEndpoint`;
+- `app/components/Measurement.tsx` je vložený v `app/layout.tsx`, zachytává kliknutí na celém webu a událost odesílá;
+- `SiteSearch.tsx` a `SourceLibrary.tsx` hlásí hledání bez výsledku, dvě sekundy po posledním stisku klávesy.
+
+| Událost | Kdy vzniká |
+| --- | --- |
+| `citace/<ID zdroje>` | kliknutí v článku na odkaz na kartu zdroje |
+| `zdroj-otevren/<ID zdroje>` | kliknutí na studii, data nebo archivní kopii v kartě zdroje |
+| `data/<cesta souboru>` | kliknutí na soubor s daty, skriptem nebo podklady v `/data/` a `/media/` |
+| `hledani-bez-vysledku/web/<dotaz>` | hledání na `/hledat/`, které nic nenašlo |
+| `hledani-bez-vysledku/zdroje/<dotaz>` | hledání v knihovně zdrojů bez dalších filtrů, které nic nenašlo |
+
+S událostí odchází jen její název a cesta stránky. Neodchází identifikátor čtenáře, cookie, velikost obrazovky ani odkazující stránka. Úspěšná hledání se neměří. Dotaz se zaznamená malými písmeny, nejvýš 60 znaků, a text podobný e-mailu nebo dlouhému číslu se zahodí. Čtenář se zapnutým Do Not Track nebo Global Privacy Control se neměří. Stejná událost se z jedné stránky odešle nejvýš jednou.
+
+Událost se posílá jako požadavek na obrázek na adresu `eventEndpoint` s parametry `p` (název), `e=true` a `t` (cesta stránky). Tomu odpovídá příjem služby GoatCounter, adresa má tvar `https://KOD.goatcounter.com/count`. **Dokud je `eventEndpoint` prázdný, web nic neodesílá.** Pravidla hlídá `tests/measurement.test.mjs`.
+
 Dashboard analytiky ani účet nejsou součástí repozitáře. Do Gitu se neukládají přihlašovací údaje.
 
 ## 10. Archivní příkazy

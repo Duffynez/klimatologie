@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { emptySearchEvent } from "@/app/lib/measurement";
+import { reportEvent } from "./Measurement";
 import { czechPlural, prepareSearchIndex, searchSections, searchSite, type SearchEntry, type SearchResult } from "./siteSearch";
 import styles from "./SiteSearch.module.css";
 
@@ -99,6 +101,14 @@ export function SiteSearch({ entries }: { entries: SearchEntry[] }) {
     .map((section, position) => ({ section, results: results.filter((result) => result.entry.s === position) }))
     .filter((group) => group.results.length > 0);
   const searching = query.trim().length > 0;
+
+  // Hledání bez výsledku se zaznamená, až čtenář na chvíli přestane psát.
+  const nothingFound = searching && results.length === 0;
+  useEffect(() => {
+    if (!nothingFound) return;
+    const timer = window.setTimeout(() => reportEvent(emptySearchEvent(query, "web")), 2000);
+    return () => window.clearTimeout(timer);
+  }, [nothingFound, query]);
 
   const status = !searching
     ? ""
