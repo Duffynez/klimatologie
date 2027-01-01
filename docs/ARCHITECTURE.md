@@ -135,7 +135,7 @@ Přenos se měří v prohlížeči nad hotovým sestavením: počítají se pož
 | --- | --- | --- |
 | `/` | `app/page.tsx` | Pod nadpisem jedna až dvě věty o tom, co web je, a tlačítko Začněte tady. Následuje klikací krajina klimatických pozorování, pod ní rozcestník s dlaždicí Začněte tady a všemi sedmi sekcemi (seznam `siteSections` v `app/data/sections.ts`) a zásady projektu. |
 | `/zacnete-tady/` | `app/zacnete-tady/page.tsx` | Čtenářské cesty přes hotové články z `app/data/readingPaths.ts`. Názvy a adresy kroků se berou z katalogů. |
-| `/o-projektu/` | `app/o-projektu/page.tsx` | Souvislá esej autora o tom, jak poznat vědu a proč web odkazuje na původní zdroje, podpis, kontakt a podpora s QR platbou. Text je přímo v komponentě, vede na ni odkaz v patičce. QR kód `public/media/o-projektu/qr-platba.svg` nese IBAN účtu, při změně účtu je nutné vytvořit nový. |
+| `/o-projektu/` | `app/o-projektu/page.tsx` | Souvislá esej v množném čísle za tým o tom, jak poznat vědu a proč web odkazuje na původní zdroje, podpis, kontakt a podpora s QR platbou. Text je přímo v komponentě, vede na ni odkaz v patičce. QR kód `public/media/o-projektu/qr-platba.svg` nese IBAN účtu, při změně účtu je nutné vytvořit nový. |
 | `/hledat/` | `app/hledat/page.tsx` | Hledání přes celý web. Index sestavuje `app/hledat/searchIndex.ts` z katalogů, ze slov čtenářů v `app/data/searchSynonyms.ts` a z nadpisů oddílů v `app/data/searchHeadings.json`. |
 | `/pozorovani/` | `app/pozorovani/page.tsx` | `app/data/evidence.ts`. Dlaždice `QuestionTile` ve skupinách s nadpisem a počtem, skupiny určuje pole `category` katalogu. |
 | `/pozorovani/[slug]/` | `app/pozorovani/[slug]/page.tsx` | Katalog `evidence.ts` a ručně připojené komponenty `*Article.tsx`. |
