@@ -6,7 +6,7 @@ const root = new URL("../", import.meta.url);
 const labels = ["Úvod", "Pozorování", "Metody", "Mechanismy", "Projekce", "Důsledky", "Historie", "Zdroje"];
 
 async function builtCss() {
-  const directory = new URL("dist/client/assets/", root);
+  const directory = new URL("dist/client/_next/static/css/", root);
   const files = (await readdir(directory)).filter((name) => name.endsWith(".css"));
   const sheets = await Promise.all(files.map((name) => readFile(new URL(name, directory), "utf8")));
   return sheets.join("\n");

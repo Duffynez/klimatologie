@@ -12,7 +12,7 @@ test("404.html is a full page in the site design that works at any URL depth", a
   assert.match(html, /<header class="site-header">/);
   assert.match(html, /<footer class="site-footer">/);
   assert.match(html, /<h1>Stránka nenalezena<\/h1>/);
-  assert.match(html, /<meta content="noindex" name="robots"\/>/);
+  assert.match(html, /<meta (?:content="noindex" name="robots"|name="robots" content="noindex")\/>/);
 
   const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
   assert.ok(main, "404.html must have main content");
@@ -29,7 +29,7 @@ test("404.html is a full page in the site design that works at any URL depth", a
   const urls = [...html.matchAll(/<(?:link|script|a|img)\b[^>]*?\s(?:href|src)="([^"]+)"/g)].map(match => match[1]);
   assert.ok(urls.length > 10);
   for (const url of urls) assert.match(url, /^(\/(?!\/)|https:\/\/|#)/, "Relative URL in 404.html: " + url);
-  const assets = urls.filter(url => url.startsWith("/assets/"));
+  const assets = urls.filter(url => url.startsWith("/_next/static/"));
   assert.ok(assets.some(url => url.endsWith(".css")), "404.html must link the stylesheet");
   assert.ok(assets.some(url => url.endsWith(".js")), "404.html must load scripts for hydration");
   for (const asset of new Set(assets)) await access(new URL("dist/client" + asset, root));

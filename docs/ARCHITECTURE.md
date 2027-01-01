@@ -91,7 +91,9 @@ Důvod je v hostingu. GitHub Pages posílá soubory `.rsc` s hlavičkou `content
 
 Import `next/link` zakazuje pravidlo `no-restricted-imports` v `eslint.config.mjs` a hlídá ho `tests/prefetch.test.mjs`. Pravidlo ESLintu `@next/next/no-html-link-for-pages` je proto vypnuté.
 
-Přenos se měří v prohlížeči nad hotovým sestavením: počítají se požadavky na `.rsc` po načtení, odrolování stránky a kliknutí na odkaz. Očekávaný počet je nula.
+Od Vinextu 1.4.9 se data stránek ukládají jako `index.txt` vedle `index.html`. Zda by s nimi `Link` na GitHub Pages fungoval, jsme neověřovali, pravidlo proto platí dál.
+
+Přenos se měří v prohlížeči nad hotovým sestavením: počítají se požadavky na `.rsc` a `index.txt` po načtení, odrolování stránky a kliknutí na odkaz. Očekávaný počet je nula.
 
 ## 3. Přehled adres
 

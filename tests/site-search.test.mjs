@@ -145,7 +145,7 @@ test("the search page carries the index, works as a plain page and is linked fro
 });
 
 test("the search link keeps a 40px touch target and the page is in the sitemap", () => {
-  const directory = new URL("assets/", client);
+  const directory = new URL("_next/static/css/", client);
   const css = readdirSync(directory).filter((name) => name.endsWith(".css")).map((name) => readFileSync(new URL(name, directory), "utf8")).join("\n");
   const rules = [...css.matchAll(/\.site-search-link\s*\{([^{}]*)\}/g)].map((match) => match[1]);
   assert.ok(rules.some((rule) => /min-height:\s*40px/.test(rule)), "Search link needs a 40px touch height on narrow screens");
