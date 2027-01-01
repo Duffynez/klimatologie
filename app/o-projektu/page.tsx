@@ -38,19 +38,21 @@ export default function AboutPage() {
             zakazuje: říká předem, co se stát nesmí.
           </p>
           <p>
-            Klimatologie takové sázky uzavírá taky. Podle výpočtu z roku 1967 oteplí větší množství oxidu uhličitého
+            Vysvětlení, že se otepluje kvůli oxidu uhličitému, zakazuje například to, aby se spolu s povrchem
+            dlouhodobě oteplovala i stratosféra. Podle výpočtu z roku 1967 oteplí větší množství oxidu uhličitého
             povrch a spodní vrstvu atmosféry, stratosféru nad ní ale ochladí <SourceLink
             id="1967_Manabe_Wetherald">(Manabe a Wetherald 1967, s. 250–251)</SourceLink>. Silnější Slunce by horní
             stratosféru naopak ohřívalo <SourceLink id="DOI_10_1029_2008JD010114">(Rind a kol. 2008)</SourceLink>. V
             letech 1979 až 2018 se spodní atmosféra oteplila a stratosféra ochladila <SourceLink
-            id="DOI_10_1175_jcli_d_19_0998_1">(Steinerová a kol. 2020)</SourceLink>. Patří k tomu i méně elegantní
-            dovětek, že k ochlazení hlavně dolní stratosféry přispěl úbytek ozonu <SourceLink
-            id="DOI_10_1073_pnas_1305332110">(Santer a kol. 2013)</SourceLink>. Celý test rozebírá článek o <a
+            id="DOI_10_1175_jcli_d_19_0998_1">(Steinerová a kol. 2020)</SourceLink>. Patří k tomu méně elegantní
+            dovětek, že k ochlazení hlavně dolní stratosféry přispěl i úbytek ozonu <SourceLink
+            id="DOI_10_1073_pnas_1305332110">(Santer a kol. 2013)</SourceLink>, a celý test rozebírá článek o <a
             href="/mechanismy/energeticka-bilance-zeme/#lidske-pusobeni-vyskovy-test">energetické bilanci Země</a>.
+            Předpověď z roku 1967 každopádně mohla dopadnout špatně a nedopadla.
           </p>
           <p>
-            Popper tím otázku neuzavřel. Na obecném pravidle se filosofové dodnes neshodli, i když u konkrétních
-            případů se shodnou mnohem snáz <SourceLink id="WEB_SEP_Hansson_Pseudo_Science">(Hansson
+            Hranici vědy tím ale vyřešenou nemáme. Na obecném pravidle se filosofové dodnes neshodli, i když u
+            konkrétních případů se shodnou mnohem snáz <SourceLink id="WEB_SEP_Hansson_Pseudo_Science">(Hansson
             2025)</SourceLink>. Samotná vyvratitelnost nestačí, protože vyvratitelné je i tvrzení, které už měření
             vyvrátila a někdo ho opakuje dál. Na větě samotné se to tedy poznat nedá. Záleží i na tom, co s ní lidé
             udělají, když přestane sedět.
@@ -61,24 +63,32 @@ export default function AboutPage() {
             modelů i oteplování způsobeného člověkem <SourceLink id="2006_CCSP_Lower_Atmosphere">(Karl a kol. 2006, s.
             III)</SourceLink>. Roku 1998 zjistili Frank Wentz a Matthias Schabel z jiného týmu, že družice postupně
             klesají a že pokles dráhy o pouhý kilometr vyrobí v záznamu ochlazování, které ve vzduchu není. Autoři
-            záznamu John Christy, Roy Spencer a William Braswell opravu do svých dat zapracovali. V článku z roku 2000
-            popsali i chybu, kterou našli sami a která působila opačným směrem, a opravili ji také <SourceLink
-            id="DOI_10_1175_Christy_2000_MTTDCA">(Christy a kol. 2000)</SourceLink>. Trend se tím změnil jen málo. Do
-            roku 2006 se ale v družicových i balonových datech našly a opravily další chyby a výrazný rozpor v
-            celosvětovém průměru zmizel <SourceLink id="2006_CCSP_Lower_Atmosphere">(Karl a kol. 2006, s.
-            III)</SourceLink>.
+            záznamu opravu přijali a v článku z roku 2000 přiznali i další chybu, kterou našli sami a která působila
+            opačným směrem <SourceLink id="DOI_10_1175_Christy_2000_MTTDCA">(Christy a kol. 2000)</SourceLink>. Trend
+            se tím změnil jen málo. Do roku 2006 se ale v družicových i balonových datech našly a opravily další chyby
+            a výrazný rozpor v celosvětovém průměru zmizel <SourceLink id="2006_CCSP_Lower_Atmosphere">(Karl a kol.
+            2006, s. III)</SourceLink>.
+          </p>
+          <p>
+            Tvrzení, že družice oteplování neukazují, tím neskončilo. Fyzik S. Fred Singer napsal na začátku roku
+            2012, šest let poté, že data z družic a balonů takové oteplování, jaké ukazují pozemní stanice, „vůbec
+            neukazují“ <SourceLink id="2012_Singer_Fake">(Singer 2012)</SourceLink>. To je ono vyvrácené tvrzení,
+            které někdo opakuje dál. Na českém webu Klimaskeptik.cz je stránka, podle které meteorologické balony
+            žádné oteplování nezaznamenaly, a hned za tím věta: „Satelity rovněž, ale pak byly opraveny, aby
+            oteplování ukazovaly“ <SourceLink id="WEB_Klimaskeptik_Nepravdy">(Klimaskeptik.cz, bez data)</SourceLink>.
+            Oprava, kterou jeden tým našel a druhý přijal, tu slouží jako přitěžující okolnost.
           </p>
           <p>
             Carl Sagan o vědě napsal, že je to způsob myšlení, nejen soubor poznatků, a že má opravu chyb zabudovanou
-            v sobě <SourceLink id="1995_Sagan_Demon_Haunted_World">(Sagan 1995, kap. 2)</SourceLink>. Tady je vidět,
-            jak ten mechanismus vypadá zblízka: chybu najde konkurence, autoři ji opraví a přiloží další, na kterou
-            přišli sami. K tomu sedí i jeho rady, jak posoudit cizí tvrzení: chtít nezávislé potvrzení, mít po ruce
-            víc než jedno vysvětlení a na autoritu moc nedat <SourceLink id="1995_Sagan_Demon_Haunted_World">(Sagan
-            1995, kap. 12)</SourceLink>. Ani tenhle spor autorita nerozhodla. Rozhodly věci jako výška družice nad
-            zemí.
+            v sobě <SourceLink id="1995_Sagan_Demon_Haunted_World">(Sagan 1995, kap. 2)</SourceLink>. Na družicích je
+            vidět, že ta oprava neproběhne sama od sebe. Někdo musí chybu hledat a někdo jiný ji přijmout. K tomu sedí
+            i Saganovy rady, jak posoudit cizí tvrzení: chtít nezávislé potvrzení, mít po ruce víc než jedno
+            vysvětlení a na autoritu moc nedat <SourceLink id="1995_Sagan_Demon_Haunted_World">(Sagan 1995, kap.
+            12)</SourceLink>. Ani tenhle spor autorita nerozhodla. Rozhodly věci jako výška družice nad zemí.
           </p>
           <p>
-            Podle toho web vypadá. Od důležitých tvrzení vede odkaz k původní studii nebo k datům v <a
+            Jenže o výšce družice se z grafu v diskusi nikdo nedozví. Web je proto postavený tak, aby se čtenář k
+            takovým věcem dostal. Od důležitých tvrzení vede odkaz k původní studii nebo k datům v <a
             href="/zdroje/">katalogu zdrojů</a>. <a href="/metody/">Metody</a> popisují, jak se co měří, protože číslo
             bez postupu se zkontrolovat nedá. <a href="/mechanismy/">Mechanismy</a> stavějí vedle sebe vysvětlení,
             která si konkurují, a pozorování, která mezi nimi rozhodují. U výsledků stojí, jak jsou nejisté, i když by
@@ -87,9 +97,10 @@ export default function AboutPage() {
           <p>
             Má to důsledek, který se týká i mě. Z vašeho pohledu je tenhle web jen další graf v diskusi, o něco delší
             a s více poznámkami pod čarou. Kdybych chtěl, abyste mu věřili, protože působí učeně, chtěl bych po vás
-            totéž co ten politik v televizi. Který z těch dvou grafů platí, vám říct můžu, jenže vám to moc
-            nepomůže, dokud si to nemůžete ověřit beze mě. Každý odkaz na zdroj je proto místo, kde se dá web nachytat
-            při chybě, a za sedm let jich přibylo hodně. Kdyby se vám to povedlo, adresa je hned pod tímto textem.
+            totéž co ten politik v televizi. Který z těch dvou grafů platí, vám říct můžu, jenže vám to moc nepomůže,
+            dokud si to nemůžete ověřit beze mě. Každý odkaz na zdroj je proto místo, kde se dá web nachytat při
+            chybě, a za sedm let jich přibylo hodně. Kdyby se vám to povedlo, adresa je hned pod tímto textem. Co se s
+            takovou zprávou dělá, ukázali autoři družicového záznamu.
           </p>
           <p className={styles.signature}>Matouš Brunát</p>
 
