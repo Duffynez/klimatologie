@@ -118,8 +118,8 @@ test("the contents work without JavaScript and the side column is limited to wid
   const { html } = pages.find((page) => page.address === "/pozorovani/gmst/");
   // Sbalený obsah je nativní prvek details s obyčejnými odkazy.
   assert.match(collapsedContents(html), /<ul><li><a href="#co-pozorujeme">Co pozorujeme<\/a>/);
-  const styles = readdirSync(new URL("assets/", client)).filter((name) => name.endsWith(".css"))
-    .map((name) => readFileSync(new URL("assets/" + name, client), "utf8")).join("\n");
+  const styles = readdirSync(new URL("_next/static/css/", client)).filter((name) => name.endsWith(".css"))
+    .map((name) => readFileSync(new URL("_next/static/css/" + name, client), "utf8")).join("\n");
   // Minifikace může podmínku šířky přepsat, proto hledáme jen podmínku scripting.
   assert.match(styles, /@media[^{]*\(scripting:\s*enabled\)/, "The side column must be gated by the scripting media feature");
 });

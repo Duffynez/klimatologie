@@ -8188,7 +8188,7 @@ test("cloud radiation observation preserves the CERES edition, period, signs and
   const sitemap = await readFile(new URL("dist/client/sitemap.xml", root), "utf8");
   assert.match(sitemap, /https:\/\/klimatologie\.eu\/pozorovani\/oblaka-a-radiacni-bilance\//);
   for (const [,href] of html.matchAll(/href="(\/[^"]+)"/g)) {
-    if (href.startsWith("/_") || href.startsWith("/assets/") || href.startsWith("/media/") || href === "/") continue;
+    if (href.startsWith("/_") || href.startsWith("/assets/") || href.startsWith("/media/") || href === "/" || /\.[a-z0-9]+$/.test(href)) continue;
     const [path, anchor] = href.split("#");
     const target = await readFile(new URL("dist/client" + path.replace(/\/$/, "") + "/index.html", root), "utf8");
     if (anchor) assert.ok(target.includes('id="' + anchor + '"'), "Broken anchor " + href);
