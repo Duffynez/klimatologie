@@ -8,6 +8,8 @@ Cíle projektu, společné zásady a rozcestník závazných podkladů podle úk
 
 Jazyk a srozumitelné vysvětlování mají společný standard [STYLE.md](STYLE.md). Odborný obsah a citace upravuje [CONTENT.md](CONTENT.md). Vlastní standard mají [pozorování](OBSERVATIONS.md), [metody](METHODS.md), [mechanismy](MECHANISMS.md), [projekce](PROJECTIONS.md) a [důsledky](CONSEQUENCES.md). Historickou osu upravuje [HISTORY.md](HISTORY.md). Technické postupy jsou v adresáři `docs` a rozcestník v CLAUDE.md určuje, kdy je použít.
 
+Kdo web rozšiřuje, člověk i AI, začíná v [docs/START.md](docs/START.md): mapa souborů, postup podle úkolu a časté chyby.
+
 ## Jak web funguje v jedné minutě
 
 Web nepoužívá redakční systém ani databázový server. Články jsou komponenty Reactu a katalogy témat a zdrojů jsou typované soubory v TypeScriptu.
@@ -42,7 +44,7 @@ Vinext sestaví aplikaci jako statický web. GitHub Actions po každém pushi do
 | `app/projekce`, `app/dusledky`, `app/historie`, `app/zdroje` | Ostatní hlavní části webu. |
 | `app/components/*Article.tsx` | Ručně psané plné články. |
 | `app/components/SourceLink.tsx` | Přirozená citace uvnitř článku, která vede na příslušnou kartu zdroje. |
-| `app/data/evidence.ts` | Katalog čtrnácti pozorování. |
+| `app/data/evidence.ts` | Katalog pozorování. |
 | `app/data/methods.ts` | Katalog měřicích a analytických metod. |
 | `app/data/mechanisms.ts` | Katalog klimatických mechanismů. |
 | `app/data/history.ts` | Vědecké a politické milníky historické osy. |
@@ -75,13 +77,11 @@ Vývojový server je standardně dostupný na `http://localhost:3000/`.
 ## Povinné kontroly před zveřejněním
 
 ```bash
-pnpm lint
-pnpm typecheck
-pnpm audit:sources
-pnpm test
+pnpm generate
+pnpm check
 ```
 
-`pnpm test` nejprve vytvoří produkční statický export a potom spustí všechny testy v `tests/*.test.mjs`. Samostatný build lze spustit příkazem `pnpm build`. Stejné kontroly spouští workflow na GitHubu u pull requestu i před nasazením.
+`pnpm generate` obnoví soubory odvozené z článků a médií. `pnpm check` spustí lint, kontrolu typů, audit zdrojů, sestavení a testy. Samostatné `pnpm test` nejprve vytvoří produkční statický export a potom spustí všechny testy v `tests/*.test.mjs`. Samostatný build lze spustit příkazem `pnpm build`. Stejné kontroly spouští workflow na GitHubu u pull requestu i před nasazením.
 
 U změny stránky je navíc potřeba vizuálně zkontrolovat širokou i mobilní obrazovku, načtení obrázků a případné vodorovné přetékání. U změny zdrojů je nutné otevřít také odpovídající karty na `/zdroje`.
 

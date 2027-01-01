@@ -2,6 +2,12 @@
 
 Tento dokument popisuje, které soubory je potřeba změnit při přidání nebo úpravě obsahu. Výběr odborných a redakčních pravidel podle úkolu určuje [CLAUDE.md](../CLAUDE.md). Společným standardem jazyka a vysvětlování je [STYLE.md](../STYLE.md).
 
+Během práce používejte tři příkazy:
+
+- `pnpm article <adresa>` vypíše soubory článku a co mu ještě chybí k připojení. Výraz místo adresy článek najde.
+- `pnpm source <slova nebo ID>` hledá v katalogu zdrojů. Katalog má přes 1,5 MB, nečtěte ho celý.
+- `pnpm generate` obnoví všechny soubory odvozené z článků a médií. Spusťte ho po každé změně článku, nadpisu, odkazu, obrázku nebo souboru s daty a změněné soubory přidejte do commitu. Skripty `build-*.mjs`, které zmiňují další oddíly, spouští všechny najednou.
+
 ## 1. Než začne práce
 
 1. Použijte příslušná pravidla podle rozcestníku v CLAUDE.md.
@@ -35,12 +41,13 @@ Při změně:
 
 ### Krok 1: katalog
 
-Přidejte položku do pole `evidenceRecords` v `app/data/evidence.ts`.
+Přidejte položku do pole `evidenceTopics` v `app/data/evidence.ts`.
 
 - `slug` je část veřejné adresy a po zveřejnění se nemění.
 - `title` je název dlaždice.
-- Skupinu v katalogu nezapisujte. Určuje ji krajina na úvodní stránce: pozorování zařaďte do jedné ze skupin v `app/data/landscape.ts`. Dokud tam není, zobrazí ho rozcestník v poslední skupině „Další pozorování“.
-- `summary` musí popsat, co stránka vysvětlí.
+- `category` je název skupiny v rozcestníku. Použijte některou ze stávajících.
+- Pozorování zařaďte také do krajiny na úvodní stránce: záznam v `app/data/landscape.ts` s výsledkem, dvěma popisky nákresu a zdroji, značka `ko-a-<drawing>` v `public/media/krajina-pozorovani/krajina.svg` a nákres `<symbol id="ko-f-<drawing>">` v `mereni.svg` ve stejné složce. Každé pozorování tam musí mít vlastní kresbu, jinak neprojde `tests/rendered-html.test.mjs`.
+- `summary` musí popsat, co stránka vysvětlí. Je i popisem stránky pro vyhledávače, nesmí se proto opakovat u jiného článku. Délku a podobu popisků všech sekcí hlídá `tests/popisky.test.mjs`.
 - `status` je interní stav, i když se nyní na dlaždici nezobrazuje.
 
 Tím vznikne dlaždice a statická adresa, nikoliv plný článek.
@@ -70,7 +77,8 @@ V `app/pozorovani/[slug]/page.tsx`:
 ### Krok 6: vyhledávání a testy
 
 - Mapu webu `sitemap.xml` a strukturovaná data stránky vytváří sestavení samo ([DEVELOPMENT.md, oddíl 8](DEVELOPMENT.md#8-doména-sitemap-a-indexace)). Ruční krok není potřeba.
-- Přidejte nebo rozšiřte obsahový test v `tests/rendered-html.test.mjs`.
+- Obsahový test nového článku založte ve vlastním souboru `tests/<slug>.test.mjs`. Do dlouhého `tests/rendered-html.test.mjs` nové články nepřidávejte.
+- Odkaz na metodu veďte na konkrétní oddíl a do článku o metodě doplňte odkaz zpět na oddíl pozorování. Výjimky s důvodem jsou v `scripts/context-links.mjs`.
 - Spusťte povinné kontroly z `docs/DEVELOPMENT.md`.
 - Zkontrolujte stránku na počítači a mobilu.
 
@@ -81,7 +89,8 @@ V `app/pozorovani/[slug]/page.tsx`:
 3. Vytvořte komponentu `app/components/<Nazev>Article.tsx`.
 4. Importujte ji v `app/metody/[slug]/page.tsx` a přidejte větev pro slug.
 5. Doplňte `PageLead` s datem podle STYLE.md, bez perexu.
-6. Přidejte test, který rozlišuje plný článek od obecné katalogové stránky.
+6. Do vlastního souboru `tests/<slug>.test.mjs` přidejte test, který rozlišuje plný článek od obecné katalogové stránky.
+7. Odkazy na pozorování veďte na konkrétní oddíl a v pozorování doplňte odkaz zpět.
 
 Bez kroků 3 a 4 vznikne pouze klikací dlaždice a jednoduchá detailní stránka se shrnutím.
 
@@ -102,7 +111,7 @@ Vymezení vážeme na konkrétní vlastnosti našich pozorování. Rozlišujíc�
 
 Každou novou adresu ověříme ve statickém exportu. Do mapy webu se dostane sama. Při přejmenování zachováme slug. Při rozdělení tématu ponecháme původní adresu jako rozcestník na nástupnická témata. Samotná úprava katalogu nezakládá plné články.
 
-Plný mechanismový článek tvoří samostatná komponenta připojená větví podle slugu v `app/mechanismy/[slug]/page.tsx`. Prvním článkem je `EarthEnergyBalanceArticle.tsx`. Při přidání dalšího článku založte zdroje, ověřte média, připojte komponentu, nastavte datum v `PageLead` a doplňte test plného obsahu. Zachovejte automatické adresy ostatních katalogových položek. Článek propojte s konkrétními pozorováními a metodami. Zpětný odkaz v pozorovacím článku ponechte oddělený od popisu měřených výsledků, například jako navazující vysvětlení po shrnutí. Nevkládejte do samotného pozorování kauzální argument.
+Plný mechanismový článek tvoří samostatná komponenta připojená větví podle slugu v `app/mechanismy/[slug]/page.tsx`. Při přidání článku založte zdroje, ověřte média, připojte komponentu, nastavte datum v `PageLead` a doplňte test plného obsahu. Zachovejte automatické adresy ostatních katalogových položek. Článek propojte s konkrétními pozorováními a metodami. Zpětný odkaz v pozorovacím článku ponechte oddělený od popisu měřených výsledků, například jako navazující vysvětlení po shrnutí. Nevkládejte do samotného pozorování kauzální argument.
 
 Pokud článek podle [MECHANISMS.md](../MECHANISMS.md#2-úvodní-diagram-hypotéz-a-jejich-předpovědí) používá standardní diagram předpovědí a testů, vložte komponentu `app/components/HypothesisDiagram.tsx`. Ta vykreslí stručný návod a jednotný diagram. Předejte jí jednu až tři položky typu `MechanismHypothesis`, jedinečné `captionId`, obsahový popisek a případné vysvětlení jednotek v `context`. Položka obsahuje kotvu v článku, název, rozlišující předpověď, popis testu v povinném poli `test`, výsledek testů, slovní hodnocení, jeho vysvětlení a stav `rejected`, `insufficient`, `unresolved` nebo `supported`. Kotvy a pořadí musí odpovídat oddílům článku. Pokud článek větve nenazývá hypotézami, předejte jejich označení ve vlastnosti `label`, například `label="Proces"`. Příklad připojení je v `EnergyHypothesisDiagram.tsx`.
 
