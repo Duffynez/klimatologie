@@ -1,7 +1,9 @@
+import type { ReactNode } from "react";
 import ArticleFigure from "@/app/components/ArticleFigure";
+import { FigureSource } from "./FileLinks";
 import { SourceLink } from "./SourceLink";
 
-export function MountainGlaciersArticle() {
+export function MountainGlaciersArticle({ beforeSources }: { beforeSources?: ReactNode }) {
   return (
     <article className="article-layout">
       <div className="article-prose">
@@ -19,16 +21,13 @@ export function MountainGlaciersArticle() {
           Světová služba sledování ledovců, označovaná anglickou zkratkou WGMS. Slovo „ledovec“ v těchto přehledech
           zahrnuje údolní ledovce, menší ledové čapky a ledová pole vzniklá na souši. V globálních součtech se hodnotí
           ledovce mimo hlavní grónský a antarktický ledový příkrov. Započítávají se však samostatné ledovce na jejich
-          okrajích. <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">Cogley et al., 2011</SourceLink>,{" "}
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">WMO, 2024</SourceLink> a{" "}
-          <SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE Team, 2025</SourceLink>
+          okrajích (<SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">Cogley a kol. 2011</SourceLink>, <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">WMO 2024</SourceLink>, <SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE Team 2025</SourceLink>).
         </p>
 
         <p>
           Délka, plocha a hmotnost se nemusejí měnit stejným tempem. Poloha čela reaguje také na rychlost proudění ledu
           a na sklon a tvar ledovce. Na změnu podnebí odpovídá se zpožděním, které se mezi ledovci liší. Čelo některého
-          ledovce se proto může dočasně posunout dopředu, i když sousední ledovce ustupují.{" "}
-          <SourceLink id="DOI_10_3189_2015jog15j017">Zemp et al., 2015, oddíly 4.1, 4.2 a 4.4</SourceLink>{" "}
+          ledovce se proto může dočasně posunout dopředu, i když sousední ledovce ustupují <SourceLink id="DOI_10_3189_2015jog15j017">(Zemp a kol. 2015, oddíly 4.1, 4.2 a 4.4)</SourceLink>.{" "}
           Samotný krátkodobý postup čela tedy neurčuje, zda ledovec jako celek získává hmotnost.
           Hmotnostní bilance naproti tomu porovnává množství ledu a sněhu na začátku a na konci přesně
           vymezeného období. Při čtení výsledku je tedy vždy nutné uvést veličinu, oblast a období měření. Použité pojmy
@@ -43,10 +42,13 @@ export function MountainGlaciersArticle() {
           sizes="(max-width: 900px) 100vw, 900px">
           Grinnellův ledovec v americké Montaně v letech 1938 a 2019, fotografovaný z vrcholu Mount Gould. Snímek
           ukazuje změnu jednoho konkrétního ledovce. Opakovaná fotografie zachytí polohu čela a viditelný rozsah ledu.
-          Sama o sobě však neurčí změnu hmotnosti ani vývoj ledovců v jiných oblastech. Fotografie: T. J. Hileman,
+          Sama o sobě však neurčí změnu hmotnosti ani vývoj ledovců v jiných oblastech.
+          <FigureSource>
+            Fotografie: T. J. Hileman,
           Glacier National Park Archives, a Lisa
           McKeon, americká geologická služba USGS. Zdroj: <SourceLink id="WEB_U_S_Geological_Survey_Grinnell_Glacier_Pair_248d244b">USGS</SourceLink>.
           Licence: volné dílo.
+          </FigureSource>
         </ArticleFigure>
 
         <h2 id="historie">Historie pozorování</h2>
@@ -55,8 +57,8 @@ export function MountainGlaciersArticle() {
           bodů, map, obrazů a později fotografií. Mezinárodně koordinované sledování začalo roku 1894 založením
           Mezinárodní komise pro ledovce v Curychu. François-Alphonse Forel zveřejnil první společný přehled v roce 1895.
           Původním cílem bylo každoročně shromažďovat posuny čel z různých zemí podle srovnatelného postupu. Historii
-          sítě dokládají <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WGMS_2020_6e490990">WGMS, 2020</SourceLink> a{" "}
-          <SourceLink id="DOI_10_3189_2015jog15j017">Zemp et al., 2015</SourceLink>.
+          sítě dokládají <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WGMS_2020_6e490990">WGMS (2020)</SourceLink> a{" "}
+          <SourceLink id="DOI_10_3189_2015jog15j017">Zemp a kol. (2015)</SourceLink>.
         </p>
 
         <p>
@@ -65,8 +67,8 @@ export function MountainGlaciersArticle() {
           prvních šestnáct let tohoto programu už v roce 1962. V terénu se od té doby
           opakovaně měří množství zimního sněhu a letní úbytek ledu. Dlouhé záznamy z jednotlivých ledovců zachycují
           změny rok po roce, jejich počet je však malý ve srovnání s množstvím ledovců na Zemi. Historický původ a
-          terminologii shrnují <SourceLink id="DOI_10_3189_s002214300002757x">Schytt, 1962</SourceLink> a{" "}
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">Cogley et al., 2011</SourceLink>.
+          terminologii shrnují <SourceLink id="DOI_10_3189_s002214300002757x">Schytt (1962)</SourceLink> a{" "}
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">Cogley a kol. (2011)</SourceLink>.
         </p>
 
         <p>
@@ -75,23 +77,20 @@ export function MountainGlaciersArticle() {
           úhlů. Z rozdílné polohy bodů na dvojici snímků lze vypočítat výšku povrchu, podobně jako prostorový obraz
           vzniká při pohledu dvěma očima. Hugonnet a kol. vypočítali stejným postupem změny výšky pro roky 2000–2019
           převážně z tohoto archivu, který doplnili výškovými modely ArcticDEM a REMA z polárních oblastí.
-          Jejich výsledek už nevycházel jen z několika dobře dostupných ledovců, ale z družicového pokrytí celého světa. <SourceLink id="DOI_10_1038_s41586_021_03436_z">Hugonnet et al., 2021</SourceLink>
+          Jejich výsledek už nevycházel jen z několika dobře dostupných ledovců, ale z družicového pokrytí celého světa <SourceLink id="DOI_10_1038_s41586_021_03436_z">(Hugonnet a kol. 2021)</SourceLink>.
         </p>
 
         <p>
           Dnešní globální přehled spojuje obě tradice. Každoroční terénní měření popisují průběh jednotlivých let.
           Družicové změny výšky určují dlouhodobý úbytek u přibližně 200 000 ledovců. Dussaillant a kol. tento postup
-          použili pro roční hodnoty 1976–2024 a WGMS jej v roce 2026 doplnila o glaciologický rok 2025.{" "}
-          <SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant et al., 2025</SourceLink> a{" "}
-          <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network, 2026</SourceLink>
+          použili pro roční hodnoty 1976–2024 a WGMS jej v roce 2026 doplnila o glaciologický rok 2025 (<SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant a kol. 2025</SourceLink>, <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network 2026</SourceLink>).
         </p>
 
         <p>
           Glaciologický rok sleduje celý cyklus od začátku zimního hromadění sněhu do konce následujícího léta. V tomto
           globálním produktu znamená rok 2025 na severní polokouli období od 1. října 2024 do 30. září 2025, na jižní
           polokouli od 1. dubna 2024 do 31. března 2025 a v tropech kalendářní rok 2025. Rok v grafu proto není ve všech
-          oblastech totožný s kalendářním rokem, ale vždy obsahuje jeden úplný sezónní cyklus.{" "}
-          <SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant et al., 2025, oddíl 2.2</SourceLink>
+          oblastech totožný s kalendářním rokem, ale vždy obsahuje jeden úplný sezonní cyklus <SourceLink id="DOI_10_5194_essd_17_1977_2025">(Dussaillant a kol. 2025, oddíl 2.2)</SourceLink>.
         </p>
 
         <h2 id="vznik-zaznamu">Jak vzniká zveřejněný záznam</h2>
@@ -103,7 +102,7 @@ export function MountainGlaciersArticle() {
           <a href="/metody/opticke-a-multispektralni-snimkovani/#ledovce">optického a multispektrálního snímkování</a>.
           U suti na povrchu, trvalých sněhových polí a navazujících ledovců však
           nemusí být hranice na snímku jednoznačná, proto k obrysu patří datum, zdroj obrazu a popis kvality mapování. Na
-          tato omezení upozorňují <SourceLink id="DOI_10_3189_2015jog15j017">Zemp et al., 2015</SourceLink> a dokumentace{" "}
+          tato omezení upozorňují <SourceLink id="DOI_10_3189_2015jog15j017">Zemp a kol. (2015)</SourceLink> a dokumentace{" "}
           <SourceLink id="DOI_10_5067_f6jmovy5navz">Randolph Glacier Inventory v7</SourceLink>.
         </p>
 
@@ -118,8 +117,8 @@ export function MountainGlaciersArticle() {
           zavrtaných do ledu odečte, o kolik klesl povrch. <a href="/metody/mereni-vysky-hustoty-a-vodni-hodnoty-snehu/#vyska-a-hustota">Hloubka a hustota sněhu</a> se v každém bodě převedou na hmotnost vody
           na metr čtvereční. U ledu se obdobně násobí změna výšky jeho hustotou. Jarní a podzimní návštěvy odpovídají
           běžnému režimu severní polokoule, termíny se však přizpůsobují místním sezonám. Standardní postup popisují{" "}
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">WMO, 2024, kapitola 3</SourceLink> a{" "}
-          <SourceLink id="DOI_10_1017_jog_2019_66">O’Neel et al., 2019</SourceLink>.
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">WMO (2024, kapitola 3)</SourceLink> a{" "}
+          <SourceLink id="DOI_10_1017_jog_2019_66">O’Neel a kol. (2019)</SourceLink>.
         </p>
 
         <p>
@@ -127,8 +126,7 @@ export function MountainGlaciersArticle() {
           průměrná změna hmotnosti na metr čtvereční, vyjádřená v metrech vodního ekvivalentu. Hodnota −1 m vodního
           ekvivalentu znamená, že ledovec za dané období ztratil v průměru 1 000 kg na každý metr čtvereční své plochy.
           Nejde nutně o přesně jeden metr ledu, protože čerstvý sníh, starší zrnitý sníh zvaný firn a led mají různou
-          hustotu. Vynásobením plošného průměru plochou ledovce získáme hmotnostní změnu zachycenou touto metodou.{" "}
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">Cogley et al., 2011</SourceLink>
+          hustotu. Vynásobením plošného průměru plochou ledovce získáme hmotnostní změnu zachycenou touto metodou <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">(Cogley a kol. 2011)</SourceLink>.
         </p>
 
         <p>
@@ -136,9 +134,7 @@ export function MountainGlaciersArticle() {
           do vody ani veškeré tání uvnitř ledovce a u jeho podloží. Výsledek navíc závisí na rozmístění bodů, datech
           návštěv a doplnění neměřených míst. O’Neel a kol. při revizi dlouhodobých měření americké geologické služby
           tyto kroky sjednotili a terénní bilance porovnali s víceletou geodetickou změnou. Taková kontrola umožňuje
-          odhalit soustavnou odchylku, kterou opakovaný odečet stejné tyče neodhalí.{" "}
-          <SourceLink id="DOI_10_1017_jog_2019_66">O’Neel et al., 2019</SourceLink> a{" "}
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">Cogley et al., 2011</SourceLink>
+          odhalit soustavnou odchylku, kterou opakovaný odečet stejné tyče neodhalí (<SourceLink id="DOI_10_1017_jog_2019_66">O’Neel a kol. 2019</SourceLink>, <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">Cogley a kol. 2011</SourceLink>).
         </p>
 
         <ArticleFigure
@@ -149,9 +145,11 @@ export function MountainGlaciersArticle() {
           sizes="(max-width: 900px) 100vw, 900px">
           Měřicí tyč na Wolverine Glacier na Aljašce na konci léta 2019. Na začátku období byla pod sněhovým
           povrchem. Porovnání počátečního a konečného odečtu ukazuje úbytek sněhu a ledu v tomto bodě.
-          Fotografie: Emily Baker, americká geologická služba USGS. Zdroj:{" "}
+          <FigureSource>
+            Fotografie: Emily Baker, americká geologická služba USGS. Zdroj:{" "}
           <SourceLink id="WEB_U_S_Geological_Survey_Ablation_Stake_on_Wolverine_Glacier_276f80c5">USGS</SourceLink>.
           Licence: volné dílo.
+          </FigureSource>
         </ArticleFigure>
 
         <h3 id="vyskove-mapy">Rozdíl dvou výškových map</h3>
@@ -167,8 +165,8 @@ export function MountainGlaciersArticle() {
           Změny výšky se násobí plochou mapových buněk a sečtou přes obrys ledovce, čímž vznikne změna objemu.
           Postup vyžaduje také odfiltrovat mraky a chybné body a
           odhadnout místa, kde výška chybí. Základní korekce popsali{" "}
-          <SourceLink id="DOI_10_5194_tc_5_271_2011">Nuth &amp; Kääb, 2011</SourceLink>. Globální zpracování použili{" "}
-          <SourceLink id="DOI_10_1038_s41586_021_03436_z">Hugonnet et al., 2021</SourceLink>.
+          <SourceLink id="DOI_10_5194_tc_5_271_2011">Nuth a Kääb (2011)</SourceLink>. Globální zpracování použili{" "}
+          <SourceLink id="DOI_10_1038_s41586_021_03436_z">Hugonnet a kol. (2021)</SourceLink>.
         </p>
 
         <p>
@@ -177,8 +175,7 @@ export function MountainGlaciersArticle() {
           sněhu, firnu a ledu i změny jejich hustoty. Pro víceletá období se běžně používá 850 ± 60 kg na m³.
           Nejde o univerzální hustotu ledovcového ledu. Pro krátké intervaly, zejména do tří let, může být převod
           podstatně méně spolehlivý. Dussaillant a kol. do svého globálního výpočtu nepřijímají
-          geodetická období kratší než pět let. <SourceLink id="DOI_10_5194_tc_7_877_2013">Huss, 2013</SourceLink> a{" "}
-          <SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant et al., 2025</SourceLink>
+          geodetická období kratší než pět let (<SourceLink id="DOI_10_5194_tc_7_877_2013">Huss 2013</SourceLink>, <SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant a kol. 2025</SourceLink>).
         </p>
 
         <h3 id="globalni-soucet">Výpočet globální změny hmotnosti ledovců</h3>
@@ -188,17 +185,17 @@ export function MountainGlaciersArticle() {
           dlouhodobé hmotnostní změně odvozené z výškových map. Výsledkem je odhad pro každý rok a každý
           zahrnutý ledovec: terénní data ukazují, ve kterých letech byl úbytek v oblasti větší nebo menší, zatímco
           výškové mapy určují celkovou změnu za delší období. Metodu, ověření vynecháním části stanic i výpočet nejistot
-          zveřejnili <SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant et al., 2025</SourceLink>.
+          zveřejnili <SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant a kol. (2025)</SourceLink>.
         </p>
 
         <p>
           Přibližně 207 000 ledovců s geodetickým měřením představuje 96 % světové zaledněné plochy v tomto produktu.
           Ledovcům bez přímého geodetického záznamu se přiřadí průměr příslušné oblasti. Jednotlivé výsledky se násobí
-          plochou, sečtou do 19 světových oblastí a nakonec do globální hodnoty v gigatunách.
+          plochou, sečtou do 19 světových oblastí a nakonec do globální hodnoty v gigatunách (Gt), tedy v miliardách tun.
           Princip doplnění neměřených míst a součtu popisuje
           <a href="/metody/prostorove-zpracovani-a-plosne-prumery/#hmotnost-ledovcu"> prostorové zpracování ledovcových bilancí</a>. Nejistota zahrnuje chybu
           výšky, převod objemu na hmotnost, řídkost terénních měření a změnu plochy. Roste tam, kde jsou pozorované
-          ledovce vzdálenější. <SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant et al., 2025, metodika a ověření</SourceLink>
+          ledovce vzdálenější <SourceLink id="DOI_10_5194_essd_17_1977_2025">(Dussaillant a kol. 2025, metodika a ověření)</SourceLink>.
         </p>
 
         <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
@@ -210,25 +207,17 @@ export function MountainGlaciersArticle() {
           Žluté body označují přibližně 500 ledovců s glaciologickým terénním měřením v souhrnu za více let,
           světle modré body přibližně 200 000 ledovců s geodetickým družicovým měřením. Nejde o 500 terénních
           záznamů v každém roce: vyhodnocení roku 2025 využilo přibližně 150. Mapa ukazuje rozdíl v prostorovém
-          pokrytí obou metod. Překrývající se body mohou splývat. Data: WGMS, inventář obrysů RGI 6.0 a globální
+          pokrytí obou metod. Překrývající se body mohou splývat.
+          <FigureSource>
+            Data: WGMS, inventář obrysů RGI 6.0 a globální
           síť sledování ledovců GTN-G. Graf: klimatická služba Copernicus (C3S), Evropské středisko pro střednědobé
           předpovědi počasí (ECMWF) a WGMS, 2026. Zdroje:{" "}
           <SourceLink id="WEB_Copernicus_Glaciers_Copernicus_5ae74590">Copernicus Climate Indicator: Glaciers, obr. 3b</SourceLink> a{" "}
-          <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network, 2026</SourceLink>.
+          <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network 2026</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3 id="nejistota">Co znamená uvedená nejistota</h3>
-        <p>
-          Interval nejistoty není připojen až k hotovému globálnímu číslu. Vzniká už u výškových map, hustotního
-          převodu a odhadu ročního průběhu v místech bez terénního měření. Při součtu se zohledňuje, že chyby blízkých
-          ledovců mohou být podobné. Význam této vazby vysvětluje
-          <a href="/metody/vycisleni-a-prenos-nejistoty/#ledovce"> přenos nejistoty hmotnostních bilancí</a>.
-          Dussaillant a kol. ověřovali prostorové doplňování tak, že část pozorování
-          opakovaně vynechali a porovnali odhad se skrytou hodnotou. Taková zkouška kontroluje doplňování mezi
-          měřenými ledovci, ale nemůže plně nahradit chybějící měření v odlehlých oblastech.{" "}
-          <SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant et al., 2025</SourceLink>
-        </p>
-
         <p>
           Značka ± neznamená ve všech publikacích stejně široký interval. Metodická práce Dussaillant a kol. i její
           datové soubory používají jednu směrodatnou odchylku (1σ), tedy míru rozptylu chyby kolem odhadu.
@@ -237,21 +226,29 @@ export function MountainGlaciersArticle() {
           v 68 případech ze sta. Zpráva WGMS za rok 2025 i níže citované výsledky Hugonneta a projektu GlaMBIE
           používají 95% intervaly. Při stejném odhadu rozptylu je 95% interval přibližně dvakrát širší než 68% interval.
           Jde o rozsahy vypočtené z modelu chyb a dostupných kontrol, nikoli o záruku, že zahrnují každou neznámou
-          systematickou chybu.{" "}
-          <SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant et al., 2025</SourceLink>,{" "}
-          <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network, 2026</SourceLink>,{" "}
-          <SourceLink id="DOI_10_1038_s41586_021_03436_z">Hugonnet et al., 2021</SourceLink> a{" "}
-          <SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE Team, 2025</SourceLink>
+          systematickou chybu (<SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant a kol. 2025</SourceLink>, <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network 2026</SourceLink>, <SourceLink id="DOI_10_1038_s41586_021_03436_z">Hugonnet a kol. 2021</SourceLink>, <SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE Team 2025</SourceLink>).
         </p>
+        <details className="method-details">
+          <summary>Podrobný rozbor nejistot</summary>
+          <p>
+            Interval nejistoty není připojen až k hotovému globálnímu číslu. Vzniká už u výškových map, hustotního
+            převodu a odhadu ročního průběhu v místech bez terénního měření. Při součtu se zohledňuje, že chyby blízkých
+            ledovců mohou být podobné. Význam této vazby vysvětluje
+            <a href="/metody/vycisleni-a-prenos-nejistoty/#ledovce"> přenos nejistoty hmotnostních bilancí</a>.
+            Dussaillant a kol. ověřovali prostorové doplňování tak, že část pozorování
+            opakovaně vynechali a porovnali odhad se skrytou hodnotou. Taková zkouška kontroluje doplňování mezi
+            měřenými ledovci, ale nemůže plně nahradit chybějící měření v odlehlých oblastech <SourceLink id="DOI_10_5194_essd_17_1977_2025">(Dussaillant a kol. 2025)</SourceLink>.
+          </p>
 
-        <p>
-          Projekt porovnání hmotnostních bilancí GlaMBIE shromáždil 233 odhadů od 35 výzkumných týmů. Využívá čtyři
-          typy pozorování: terénní měření, rozdíly výškových modelů, družicové výškoměry a družicové měření změn
-          gravitačního pole. Autoři
-          upozorňují, že některé vstupy sdílejí stejné snímky nebo podobné postupy, a jejich chyby tedy nejsou zcela
-          nezávislé. Náhodná nejistota může být proto spíše dolní hranicí skutečné nejistoty oblasti. Známé systematické
-          rozdíly mezi metodami zůstávají předmětem srovnání. <SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE Team, 2025</SourceLink>
-        </p>
+          <p>
+            Projekt porovnání hmotnostních bilancí GlaMBIE shromáždil 233 odhadů od 35 výzkumných týmů. Využívá čtyři
+            typy pozorování: terénní měření, rozdíly výškových modelů, družicové výškoměry a družicové měření změn
+            gravitačního pole. Autoři
+            upozorňují, že některé vstupy sdílejí stejné snímky nebo podobné postupy, a jejich chyby tedy nejsou zcela
+            nezávislé. Náhodná nejistota může být proto spíše dolní hranicí skutečné nejistoty oblasti. Známé systematické
+            rozdíly mezi metodami zůstávají předmětem srovnání <SourceLink id="DOI_10_1038_s41586_024_08545_z">(GlaMBIE Team 2025)</SourceLink>.
+          </p>
+        </details>
 
         <h2 id="data">Zveřejňovaná data</h2>
         <div className="article-data-list">
@@ -282,9 +279,9 @@ export function MountainGlaciersArticle() {
               Stažení souborů RGI z archivu NSIDC vyžaduje bezplatný účet NASA Earthdata.
             </p>
             <p className="article-data-item__links">
-              <SourceLink id="DOI_10_5067_f6jmovy5navz">RGI v7: data a příručka</SourceLink>{" "}
-              <SourceLink id="DOI_10_7265_4m1f_gd79">RGI v6: podklad citovaných výpočtů</SourceLink>{" "}
-              <SourceLink id="WEB_glims_org_GLIMS_Glacier_Database_2d3c95bb">GLIMS: databáze a stažení</SourceLink>
+              <SourceLink id="DOI_10_5067_f6jmovy5navz">RGI v7: data a příručka</SourceLink>{" · "}
+              <SourceLink id="DOI_10_7265_4m1f_gd79">RGI v6: podklad citovaných výpočtů</SourceLink>{" · "}
+              <SourceLink id="WEB_glims_org_GLIMS_Glacier_Database_2d3c95bb">GLIMS: databáze obrysů</SourceLink>
             </p>
           </section>
 
@@ -299,15 +296,15 @@ export function MountainGlaciersArticle() {
               s pokrytím 1975/76–2024/25.
             </p>
             <p className="article-data-item__links">
-              <SourceLink id="DOI_10_5904_wgms_amce_2026_02_10">WGMS AMCE 2026</SourceLink>{" "}
-              <SourceLink id="DOI_10_24381_cds_ba597449">Copernicus CDS</SourceLink>{" "}
+              <SourceLink id="DOI_10_5904_wgms_amce_2026_02_10">WGMS AMCE 2026</SourceLink>{" · "}
+              <SourceLink id="DOI_10_24381_cds_ba597449">Copernicus CDS</SourceLink>{" · "}
               <SourceLink id="DOI_10_5194_essd_17_1977_2025">Metodická studie</SourceLink>
             </p>
           </section>
 
           <section className="article-data-item">
             <p className="eyebrow">Globální odhady a jejich podklady</p>
-            <h3>GlaMBIE a Hugonnet et al.</h3>
+            <h3>GlaMBIE a Hugonnet a kol.</h3>
             <p>
               GlaMBIE zpřístupňuje vstupy i kombinované regionální hodnoty čtyř pozorovacích metod pro roky 2000–2023.
               Hugonnet a kol. zveřejnili změny výšky a hmotnosti pro jednotlivé ledovce, mapové dlaždice i globální
@@ -328,9 +325,9 @@ export function MountainGlaciersArticle() {
               přihlašovací server. Přímé stažení balíčku TAR fungovalo bez přihlášení. Licence dat je CC BY 4.0.
             </p>
             <p className="article-data-item__links">
-              <SourceLink id="DOI_10_5904_wgms_glambie_2024_07">Data GlaMBIE</SourceLink>{" "}
-              <SourceLink id="DOI_10_6096_13">Tabulky a portál Hugonnet et al.</SourceLink>{" "}
-              <SourceLink id="WEB_GitHub_GitHub_rhugonnet_ww_tvol_study_Process_global_sc_300ee76a">Kód Hugonnet et al.</SourceLink>
+              <SourceLink id="DOI_10_5904_wgms_glambie_2024_07">Data GlaMBIE</SourceLink>{" · "}
+              <SourceLink id="DOI_10_6096_13">Tabulky a portál Hugonnet a kol.</SourceLink>{" · "}
+              <SourceLink id="WEB_GitHub_GitHub_rhugonnet_ww_tvol_study_Process_global_sc_300ee76a">Kód Hugonnet a kol.</SourceLink>
             </p>
           </section>
         </div>
@@ -344,8 +341,11 @@ export function MountainGlaciersArticle() {
           Roční globální změna hmotnosti ledovců v letech 1976–2025 v gigatunách. Modré sloupce označují rok s
           přírůstkem, červené rok s úbytkem. Nula znamená stejnou celkovou hmotnost na začátku a konci daného
           glaciologického roku. Graf neukazuje interval nejistoty jednotlivých let, proto jsou přesná čísla v textu
-          uváděna s nejistotou z primární studie. Data: WGMS. Graf: C3S/ECMWF/WGMS, 2026. Zdroj:{" "}
+          uváděna s nejistotou z primární studie.
+          <FigureSource>
+            Data: WGMS. Graf: C3S/ECMWF/WGMS, 2026. Zdroj:{" "}
           <SourceLink id="WEB_Copernicus_Glaciers_Copernicus_5ae74590">Copernicus Climate Indicator: Glaciers, obr. 1</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h2 id="srovnani">Srovnání měřicích postupů</h2>
@@ -354,8 +354,7 @@ export function MountainGlaciersArticle() {
           řídká. Rozdíl výškových modelů pokrývá téměř celý svět a spolehlivě určuje dlouhodobou změnu, avšak mezi dvěma
           mapami sám nerozliší jednotlivé roky a potřebuje převod objemu na hmotnost. <a href="/metody/radarova-a-laserova-altimetrie/#horske-ledovce">Družicový výškoměr</a> sleduje změny
           podél drah družice. <a href="/metody/druzicova-gravimetrie/#horske-ledovce">Gravitační mise</a> odvozují změnu hmotnosti z proměn gravitačního pole, ale až pro oblasti o
-          rozměru stovek kilometrů. Každý postup tak poskytuje jinou kombinaci podrobnosti v čase a prostoru.{" "}
-          <SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE Team, 2025</SourceLink>
+          rozměru stovek kilometrů. Každý postup tak poskytuje jinou kombinaci podrobnosti v čase a prostoru <SourceLink id="DOI_10_1038_s41586_024_08545_z">(GlaMBIE Team 2025)</SourceLink>.
         </p>
 
         <p>
@@ -365,15 +364,13 @@ export function MountainGlaciersArticle() {
           mezi metodami. Rozdíly často spadaly do uváděných
           intervalů nejistoty, v některých oblastech však zůstaly systematické odchylky. Globální součet proto není
           prostým průměrem všech publikovaných čísel a shoda na celosvětové hodnotě sama nezaručuje shodu v každém
-          pohoří. <SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE Team, 2025</SourceLink>
+          pohoří <SourceLink id="DOI_10_1038_s41586_024_08545_z">(GlaMBIE Team 2025)</SourceLink>.
         </p>
 
         <p>
           Důležitý je i rozsah měřené veličiny: globální součty WGMS 2026 a GlaMBIE uvedené níže nezahrnují změny
           hmotnosti částí ledovců pod vodní hladinou. Družicové výškové mapy jejich objem přímo nesledují.
-          V tomto vymezení lze úbytek vyjádřit také jako ekvivalent změny hladiny moře.{" "}
-          <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network, 2026</SourceLink> a{" "}
-          <SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE Team, 2025</SourceLink>
+          V tomto vymezení lze úbytek vyjádřit také jako ekvivalent změny hladiny moře (<SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network 2026</SourceLink>, <SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE Team 2025</SourceLink>).
         </p>
 
         <h2 id="mistni-zaznamy">Místní záznamy, které rozlišují různé změny ledovce</h2>
@@ -392,15 +389,13 @@ export function MountainGlaciersArticle() {
           Sarennes ve francouzských Alpách má dlouhou řadu oddělených sezonních měření. Thibert a kol. zpracovali roky 1949–2007,
           kdy se na čtyřech až pěti místech odebíral zimní sníh a opakovaně měřil úbytek u tyčí.
           Zimní bilanci určili z vrstev a hustoty sněhu, letní jako rozdíl roční a zimní bilance.
-          Během období tání se na ledovec vraceli šestkrát až sedmkrát. Termíny sledovaly maximum a minimum zásoby, nikoli pevné kalendářní datum.
-          <SourceLink id="DOI_10_5194_tc_7_47_2013"> (Thibert a kol. 2013, oddíl 2)</SourceLink>
+          Během období tání se na ledovec vraceli šestkrát až sedmkrát. Termíny sledovaly maximum a minimum zásoby, nikoli pevné kalendářní datum <SourceLink id="DOI_10_5194_tc_7_47_2013">(Thibert a kol. 2013, oddíl 2)</SourceLink>.
         </p>
         <p>
           Ve zpracované řadě vzrostl průměrný zimní přírůstek z +1,48 m vodního ekvivalentu za rok v letech 1949–1976
           na +1,88 m v letech 1977–2007. Letní bilance se změnila z −2,26 m v letech 1949–1982 na −3,22 m v letech 1983–2007.
           Jde o průměry s různými hranicemi období. Statistický postup odděloval rozdíly mezi měřicími místy a společný časový průběh
-          a doplnil 27 chybějících hodnot. Tabulka 1 neudává u těchto průměrů vlastní intervaly nejistoty.
-          <SourceLink id="DOI_10_5194_tc_7_47_2013"> (Thibert a kol. 2013, tabulka 1)</SourceLink>
+          a doplnil 27 chybějících hodnot. Tabulka 1 neudává u těchto průměrů vlastní intervaly nejistoty <SourceLink id="DOI_10_5194_tc_7_47_2013">(Thibert a kol. 2013, tabulka 1)</SourceLink>.
         </p>
         <p>
           <SourceLink id="DOI_10_5904_wgms_fog_2026_02_10">Veřejný archiv WGMS FoG 2026</SourceLink> obsahuje záznam pod názvem
@@ -416,8 +411,7 @@ export function MountainGlaciersArticle() {
           Poměr odraženého a dopadajícího slunečního záření udává odrazivost, nazývanou také albedo.
           Typická letní odrazivost odkrytého ledu poklesla z přibližně 0,32 na 0,15, tedy z 32 % na 15 % vráceného záření.
           Úbytek povrchu zaznamenávalo samostatně upevněné zvukové výškové čidlo a měřicí tyče.
-          Pozorování zachycuje jedno místo na ledovci. Nelze je bez prostorového doplnění vydávat za jeho celkovou bilanci.
-          <SourceLink id="DOI_10_3189_002214309789470969"> (Oerlemans a kol. 2009, obr. 3 a 5)</SourceLink>
+          Pozorování zachycuje jedno místo na ledovci. Nelze je bez prostorového doplnění vydávat za jeho celkovou bilanci <SourceLink id="DOI_10_3189_002214309789470969">(Oerlemans a kol. 2009, obr. 3 a 5)</SourceLink>.
         </p>
         <p>
           Veřejný plný text zpřístupňuje grafy naměřeného průběhu a popis přístrojů i výpočtu. Neobsahuje však souvislou tabulku
@@ -431,69 +425,33 @@ export function MountainGlaciersArticle() {
           Spojili mapy, letecké a pozemní fotografie a měření v terénu. Některá čela po ústupu přešla v polovině 20. století do postupu,
           jiná přibližně stála a další ustupovala dál. Posuny čel uvádí tabulka 3 studie, roky změny směru tabulka 2.
           Dva ledovce, u nichž se měření v terénu a měření z fotografií lišila o více než 20 metrů, autoři vyřadili.
-          Pozorované rozdíly v poloze čel je nutné odlišit od modelových odhadů doby přizpůsobení celého ledovce.
-          <SourceLink id="DOI_10_3189_172756501781832098"> (Pelto a Hedlund 2001)</SourceLink>
+          Pozorované rozdíly v poloze čel je nutné odlišit od modelových odhadů doby přizpůsobení celého ledovce <SourceLink id="DOI_10_3189_172756501781832098">(Pelto a Hedlund 2001)</SourceLink>.
         </p>
 
-        <h2 id="pozorovani">Pozorování</h2>
+        <h2 id="pozorovani">Co měření ukazují</h2>
         <p>
           Dlouhodobá měření ukazují dvě souběžné změny: čela ledovců jsou ve většině sledovaných oblastí dále proti
           směru toku než v minulosti a celková hmotnost světových ledovců klesá. Jednotlivé ledovce i oblasti mají
           odlišný průběh a v některých desetiletích se část čel posouvala dopředu. Globální převaha ústupu je však v
-          souboru přibližně 42 000 změn čela od roku 1600 patrná v měřítku staletí.{" "}
-          <SourceLink id="DOI_10_3189_2015jog15j017">Zemp et al., 2015</SourceLink>
+          souboru přibližně 42 000 změn čela od roku 1600 patrná v měřítku staletí <SourceLink id="DOI_10_3189_2015jog15j017">(Zemp a kol. 2015)</SourceLink>.
         </p>
 
+        <h3 id="rocni-ubytek">Roční úbytek a součet od roku 1975</h3>
         <p>
           Nejnovější každoroční vyhodnocení WGMS uvádí pro glaciologický rok 2025 globální změnu −408 ± 132 Gt. Záporné
           znaménko znamená, že součet ztracené hmotnosti byl o tuto hodnotu větší než součet přírůstků. Od začátku
           výpočtu v roce 1975 činí kumulovaná změna −9 583 ± 1 211 Gt. Šest největších ročních úbytků celého záznamu
-          nastalo během sedmi let 2019–2025. <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network, 2026</SourceLink>
+          nastalo během sedmi let 2019–2025 <SourceLink id="DOI_10_1038_s43017_026_00777_z">(WGMS Network 2026)</SourceLink>.
         </p>
 
         <p>
           Velikost těchto čísel je srozumitelnější po převodu na objem vody. Jedna gigatuna je miliarda tun a přibližně jeden kilometr krychlový
           vody. Úbytek 408 Gt v roce 2025 tedy odpovídá asi 408 km³ vody rozložené mezi ledovce světa. Kumulovaných
           9 583 Gt odpovídá 26,4 ± 3,3 mm globální střední hladiny moře. Roční hodnota 2025 odpovídá 1,1 ± 0,4 mm. Tento
-          přepočet popisuje tentýž hmotnostní úbytek v jiné jednotce, nikoli samostatné měření hladiny.{" "}
-          <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network, 2026</SourceLink>{" "}
-          Zveřejněná data WGMS uvádějí pro rok 2025 hodnotu 1,126 mm.{" "}
-          <SourceLink id="DOI_10_5904_wgms_amce_2026_02_10">WGMS AMCE 2026</SourceLink>{" "}
+          přepočet popisuje tentýž hmotnostní úbytek v jiné jednotce, nikoli samostatné měření hladiny <SourceLink id="DOI_10_1038_s43017_026_00777_z">(WGMS Network 2026)</SourceLink>.{" "}
+          Zveřejněná data WGMS uvádějí pro rok 2025 hodnotu 1,126 mm <SourceLink id="DOI_10_5904_wgms_amce_2026_02_10">(WGMS AMCE 2026)</SourceLink>.{" "}
           Přehledová stránka Copernicus uvádí pro týž rok 1,7 mm. Tato vyšší hodnota úbytku 408 Gt v datech WGMS
-          neodpovídá.{" "}
-          <SourceLink id="WEB_Copernicus_Glaciers_Copernicus_5ae74590">Copernicus: Glaciers</SourceLink>
-        </p>
-
-        <p>
-          Globální zpracování družicových výškových map zjistilo pro roky 2000–2019 průměrný úbytek 267 ± 16
-          Gt za rok. Autoři současně vyčíslili, že tempo úbytku se během těchto dvou desetiletí zvyšovalo o 48 ± 16 Gt za
-          rok za desetiletí. Tento výsledek vznikl převážně z opakovaných stereoskopických snímků ASTER, doplněných
-          výškovými modely ArcticDEM a REMA. Autoři jej ověřovali vůči laserovým měřením z družice
-          ICESat, leteckému měření a přesnějším regionálním výškovým mapám.{" "}
-          <SourceLink id="DOI_10_1038_s41586_021_03436_z">Hugonnet et al., 2021</SourceLink>
-        </p>
-
-        <p>
-          GlaMBIE pro překrývající se, ale delší období 2000–2023 spojila čtyři měřicí postupy. Výsledkem je −6 542 ±
-          387 Gt za celé období, v průměru −273 ± 16 Gt za rok. Průměrný roční úbytek vzrostl z 231 ± 23 Gt v letech
-          2000–2011 na 314 ± 23 Gt v letech 2012–2023, tedy o 36 ± 10 %. Shoda s družicovým odhadem pro roky 2000–2019
-          se týká globální velikosti. GlaMBIE současně nachází větší rozdíly mezi metodami v některých jednotlivých
-          oblastech. <SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE Team, 2025</SourceLink>
-        </p>
-
-        <p>
-          Úbytek není mezi oblastmi rozdělen rovnoměrně. V letech 2000–2023 ztratilo hmotnost všech 19 oblastí GlaMBIE.
-          Největší podíl globálního úbytku v gigatunách připadal na Aljašku (22 %), kanadskou Arktidu (20 %), okrajové
-          ledovce Grónska (13 %) a jižní Andy (10 %). Vzhledem k počáteční hmotnosti byly největší relativní ztráty ve
-          střední Evropě (39 %), na Kavkaze (35 %) a na Novém Zélandu (29 %). Absolutní gigatuny a procento původní
-          hmotnosti proto odpovídají na dvě různé otázky. <SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE Team, 2025</SourceLink>
-        </p>
-
-        <p>
-          Také jediný rok může mít v jednotlivých oblastech odlišné pořadí podle zvolené jednotky. V roce 2025 byla
-          plošně průměrná ztráta největší v západní Kanadě a USA, na Islandu a ve střední Evropě. Největší příspěvek ke
-          globálnímu součtu v gigatunách však pocházel z vysokohorské Asie, Aljašky a ruské Arktidy, protože tyto
-          oblasti mají větší plochu ledovců. <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network, 2026</SourceLink>
+          neodpovídá <SourceLink id="WEB_Copernicus_Glaciers_Copernicus_5ae74590">(Copernicus: Glaciers)</SourceLink>.
         </p>
 
         <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
@@ -508,12 +466,48 @@ export function MountainGlaciersArticle() {
           Součet −9 583 Gt obsahují i{" "}
           <SourceLink id="DOI_10_5904_wgms_amce_2026_02_10">zveřejněná data WGMS</SourceLink>. Příčinu rozdílu 2 Gt
           podklady nevysvětlují, proto jej nepřisuzujeme automaticky zaokrouhlení.
-          V textu používáme údaj z práce. Data: WGMS. Graf: C3S/ECMWF/WGMS, 2026. Zdroj:{" "}
+          V textu používáme údaj z práce.
+          <FigureSource>
+            Data: WGMS. Graf: C3S/ECMWF/WGMS, 2026. Zdroj:{" "}
           <SourceLink id="WEB_Copernicus_Glaciers_Copernicus_5ae74590">Copernicus Climate Indicator: Glaciers, obr. 4</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
+        <h3 id="druzicove-odhady">Úbytek podle družic a spojených měření</h3>
+        <p>
+          Globální zpracování družicových výškových map zjistilo pro roky 2000–2019 průměrný úbytek 267 ± 16
+          Gt za rok. Autoři současně vyčíslili, že tempo úbytku se během těchto dvou desetiletí zvyšovalo o 48 ± 16 Gt za
+          rok za desetiletí. Tento výsledek vznikl převážně z opakovaných stereoskopických snímků ASTER, doplněných
+          výškovými modely ArcticDEM a REMA. Autoři jej ověřovali vůči laserovým měřením z družice
+          ICESat, leteckému měření a přesnějším regionálním výškovým mapám <SourceLink id="DOI_10_1038_s41586_021_03436_z">(Hugonnet a kol. 2021)</SourceLink>.
+        </p>
+
+        <p>
+          GlaMBIE pro překrývající se, ale delší období 2000–2023 spojila čtyři měřicí postupy. Výsledkem je −6 542 ±
+          387 Gt za celé období, v průměru −273 ± 16 Gt za rok. Průměrný roční úbytek vzrostl z 231 ± 23 Gt v letech
+          2000–2011 na 314 ± 23 Gt v letech 2012–2023, tedy o 36 ± 10 %. Shoda s družicovým odhadem pro roky 2000–2019
+          se týká globální velikosti. GlaMBIE současně nachází větší rozdíly mezi metodami v některých jednotlivých
+          oblastech <SourceLink id="DOI_10_1038_s41586_024_08545_z">(GlaMBIE Team 2025)</SourceLink>.
+        </p>
+
+        <h3 id="ubytek-podle-oblasti">Rozdíly mezi oblastmi</h3>
+        <p>
+          Úbytek není mezi oblastmi rozdělen rovnoměrně. V letech 2000–2023 ztratilo hmotnost všech 19 oblastí GlaMBIE.
+          Největší podíl globálního úbytku v gigatunách připadal na Aljašku (22 %), kanadskou Arktidu (20 %), okrajové
+          ledovce Grónska (13 %) a jižní Andy (10 %). Vzhledem k počáteční hmotnosti byly největší relativní ztráty ve
+          střední Evropě (39 %), na Kavkaze (35 %) a na Novém Zélandu (29 %). Absolutní gigatuny a procento původní
+          hmotnosti proto odpovídají na dvě různé otázky <SourceLink id="DOI_10_1038_s41586_024_08545_z">(GlaMBIE Team 2025)</SourceLink>.
+        </p>
+
+        <p>
+          Také jediný rok může mít v jednotlivých oblastech odlišné pořadí podle zvolené jednotky. V roce 2025 byla
+          plošně průměrná ztráta největší v západní Kanadě a USA, na Islandu a ve střední Evropě. Největší příspěvek ke
+          globálnímu součtu v gigatunách však pocházel z vysokohorské Asie, Aljašky a ruské Arktidy, protože tyto
+          oblasti mají větší plochu ledovců <SourceLink id="DOI_10_1038_s43017_026_00777_z">(WGMS Network 2026)</SourceLink>.
+        </p>
+
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="article-observation-summary">
-          <p className="eyebrow">Shrnutí pozorování</p>
           <p>
             U horských ledovců po celém světě dlouhodobě převažuje ústup čela a úbytek hmotnosti. Mezi roky 2000 a
             2023 ztratilo hmotnost všech 19 sledovaných ledovcových oblastí. Celkový úbytek činil přibližně 6 540
@@ -526,14 +520,9 @@ export function MountainGlaciersArticle() {
           </p>
         </div>
 
-        <p>
-          Jak přírůstky sněhu, tání a proudění společně vysvětlují měřený úbytek a rozdílnou odezvu čel, rozebírá článek
-          <a href="/mechanismy/hmotnostni-bilance-horskych-ledovcu/"> Proč horské ledovce ztrácejí hmotu a ustupují?</a>
-        </p>
+        {beforeSources}
 
-        <p>Kolik ledu mohou ledovce ztratit při různém oteplení, počítá projekce <a href="/projekce/hmotnost-svetovych-ledovcu/">Kolik ledu mohou do roku 2100 ztratit světové ledovce?</a></p>
-
-        <h2 id="prameny">Prameny a data</h2>
+        <h2 id="prameny">Zdroje a data</h2>
         <p>
           Karty zdrojů oddělují trvalý identifikátor DOI od veřejného plného textu nebo dat. U Hugonneta a kol.
           (2021) je dostupný recenzovaný autorský rukopis v institucionálním repozitáři. Práci WGMS (2026) ve vydané
@@ -545,28 +534,28 @@ export function MountainGlaciersArticle() {
           <section>
             <h3>Primární studie</h3>
             <ul>
-              <li><SourceLink id="DOI_10_1029_2005gl022552">Vincent a kol., 2005</SourceLink>: historické mapy, morény a rekonstrukce alpských ledovců.</li>
-              <li><SourceLink id="DOI_10_5194_tc_7_47_2013">Thibert a kol., 2013</SourceLink>: sezonní řada Sarennes a její zpracování.</li>
-              <li><SourceLink id="DOI_10_3189_002214309789470969">Oerlemans a kol., 2009</SourceLink>: místní měření počasí, odrazivosti a úbytku povrchu na Morteratschi.</li>
-              <li><SourceLink id="DOI_10_3189_172756501781832098">Pelto a Hedlund, 2001</SourceLink>: fotografické a terénní záznamy změn čel v severních Kaskádách.</li>
+              <li><SourceLink id="DOI_10_1029_2005gl022552">Vincent a kol. 2005</SourceLink>: historické mapy, morény a rekonstrukce alpských ledovců.</li>
+              <li><SourceLink id="DOI_10_5194_tc_7_47_2013">Thibert a kol. 2013</SourceLink>: sezonní řada Sarennes a její zpracování.</li>
+              <li><SourceLink id="DOI_10_3189_002214309789470969">Oerlemans a kol. 2009</SourceLink>: místní měření počasí, odrazivosti a úbytku povrchu na Morteratschi.</li>
+              <li><SourceLink id="DOI_10_3189_172756501781832098">Pelto a Hedlund 2001</SourceLink>: fotografické a terénní záznamy změn čel v severních Kaskádách.</li>
               <li>
-                <SourceLink id="DOI_10_3189_s002214300002757x">Schytt, 1962</SourceLink>:
+                <SourceLink id="DOI_10_3189_s002214300002757x">Schytt 1962</SourceLink>:
                 původní popis prvních šestnácti let hmotnostní bilance Storglaciären.
               </li>
               <li>
-                <SourceLink id="DOI_10_3189_2015jog15j017">Zemp et al., 2015</SourceLink>:
+                <SourceLink id="DOI_10_3189_2015jog15j017">Zemp a kol. 2015</SourceLink>:
                 společné vyhodnocení historických změn délky, objemu a hmotnosti do roku 2010.
               </li>
               <li>
-                <SourceLink id="DOI_10_1038_s41586_021_03436_z">Hugonnet et al., 2021</SourceLink>:
+                <SourceLink id="DOI_10_1038_s41586_021_03436_z">Hugonnet a kol. 2021</SourceLink>:
                 globální změny výšky a hmotnosti z družicových snímků v letech 2000–2019.
               </li>
               <li>
-                <SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE Team, 2025</SourceLink>:
+                <SourceLink id="DOI_10_1038_s41586_024_08545_z">GlaMBIE Team 2025</SourceLink>:
                 porovnání a spojení čtyř pozorovacích metod pro roky 2000–2023.
               </li>
               <li>
-                <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network, 2026</SourceLink>:
+                <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network 2026</SourceLink>:
                 aktuální globální a regionální bilance za rok 2025 a od roku 1975.
               </li>
             </ul>
@@ -576,31 +565,31 @@ export function MountainGlaciersArticle() {
             <h3>Metodické práce</h3>
             <ul>
               <li>
-                <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">Cogley et al., 2011</SourceLink>:
+                <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">Cogley a kol. 2011</SourceLink>:
                 mezinárodní definice ledovce, hmotnostní bilance, období a jednotek.
               </li>
               <li>
-                <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">WMO, 2024</SourceLink>:
+                <SourceLink id="WEB_World_Glacier_Monitoring_Ser_WMO_2024_a75c9125">WMO 2024</SourceLink>:
                 současný návod pro měření ledovců v terénu a dálkovým průzkumem.
               </li>
               <li>
-                <SourceLink id="DOI_10_1017_jog_2019_66">O’Neel et al., 2019</SourceLink>:
+                <SourceLink id="DOI_10_1017_jog_2019_66">O’Neel a kol. 2019</SourceLink>:
                 terénní měření, prostorové rozložení bodů a geodetická kontrola dlouhých záznamů.
               </li>
               <li>
-                <SourceLink id="DOI_10_5194_tc_5_271_2011">Nuth &amp; Kääb, 2011</SourceLink> a{" "}
-                <SourceLink id="DOI_10_5194_tc_7_877_2013">Huss, 2013</SourceLink>:
+                <SourceLink id="DOI_10_5194_tc_5_271_2011">Nuth a Kääb 2011</SourceLink> a{" "}
+                <SourceLink id="DOI_10_5194_tc_7_877_2013">Huss 2013</SourceLink>:
                 zarovnání výškových modelů a převod změny objemu na hmotnost.
               </li>
               <li>
-                <SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant et al., 2025</SourceLink>:
+                <SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant a kol. 2025</SourceLink>:
                 roční globální produkt, prostorové doplňování, ověření a výpočet nejistoty.
               </li>
             </ul>
           </section>
 
           <section>
-            <h3>Datové portály a stahování</h3>
+            <h3>Datové soubory a portály</h3>
             <ul>
               <li>
                 <SourceLink id="DOI_10_5904_wgms_fog_2026_02_10">FoG 2026</SourceLink>:
@@ -615,7 +604,7 @@ export function MountainGlaciersArticle() {
                 vstupní i kombinované odhady podle metod a oblastí.
               </li>
               <li>
-                <SourceLink id="DOI_10_6096_13">Hugonnet et al., datový katalog</SourceLink>:
+                <SourceLink id="DOI_10_6096_13">Hugonnet a kol., datový katalog</SourceLink>:
                 výškové a hmotnostní změny pro jednotlivé ledovce i mapové dlaždice.
               </li>
               <li>

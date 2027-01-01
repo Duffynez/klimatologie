@@ -16,10 +16,10 @@ DATA = json.loads((ROOT / "data.json").read_text(encoding="utf-8"))
 OWN = json.loads((ROOT / "vypocty.json").read_text(encoding="utf-8"))
 WHITE = HexColor("#ffffff")
 INK, MUTED, GRID, PALE = [HexColor(v) for v in ("#16383b", "#455c62", "#dce5e2", "#aebfc0")]
-OBS, MODEL = HexColor("#16383b"), HexColor("#8a5a2b")
+OBS, MODEL, CLIMATE = HexColor("#16383b"), HexColor("#8a5a2b"), HexColor("#3e5b7a")
 # Stejný scénář má ve všech grafech stejnou barvu a stejný název jako v textu.
-SCENARIO = {"RCP2.6": HexColor("#096e73"), "RCP4.5": HexColor("#3e5b7a"), "RCP8.5": HexColor("#8f2d1a")}
-BAND = {"RCP2.6": HexColor("#cfe5e4"), "RCP4.5": HexColor("#d5dfe9"), "RCP8.5": HexColor("#f0d8d1")}
+SCENARIO = {"RCP2.6": HexColor("#096e73"), "RCP4.5": HexColor("#a56a12"), "RCP8.5": HexColor("#8f2d1a")}
+BAND = {"RCP2.6": HexColor("#cfe5e4"), "RCP4.5": HexColor("#ecdcc0"), "RCP8.5": HexColor("#f0d8d1")}
 KEY = {"RCP2.6": "rcp26", "RCP8.5": "rcp85"}
 WIDTH = 440
 
@@ -253,7 +253,7 @@ def check():
     text(d, 14, 81, "8 klimatických modelů", 11, MUTED)
     for r in c["climateRuns"].values():
         if r["trend"]:
-            dot(d, x(r["trend"]["perDecade"]), 91, SCENARIO["RCP4.5"], 4.5)
+            dot(d, x(r["trend"]["perDecade"]), 91, CLIMATE, 4.5)
     text(d, 14, 32, "Vodorovná čára: 95% interval trendu jedné řady. Modré body: jednotlivé výpočty.", 11, MUTED)
     text(d, 14, 14, "Vlastní srovnání z dat Matiu a kol. (2021) a Evin a kol. (2025).", 11, MUTED)
     vals = [r["trend"]["perDecade"] for r in c["climateRuns"].values() if r["trend"]]
@@ -283,10 +283,10 @@ def month_loss():
                 if v > 0.5:
                     line(d, cx, y(max(0, past + ch["min"])), cx, y(max(0, past + ch["max"])), INK, 1.4)
         text(d, x0 + 21, 80, label, 11, MUTED, anchor="middle")
-    for xx, color, caption in ((14, PALE, "2001–2020"), (108, SCENARIO["RCP2.6"], "nízké emise"), (212, SCENARIO["RCP8.5"], "velmi vysoké emise")):
+    for xx, color, caption in ((14, PALE, "výpočet 2001–2020"), (142, SCENARIO["RCP2.6"], "nízké emise"), (232, SCENARIO["RCP8.5"], "velmi vysoké emise")):
         d.add(Rect(xx, 50, 11, 11, fillColor=color, strokeColor=None))
         text(d, xx + 16, 51, caption, 11)
-    text(d, 350, 51, "(2071–2100)", 11, MUTED)
+    text(d, 360, 51, "(2071–2100)", 11, MUTED)
     text(d, 14, 32, "Svislá čára: nejnižší a nejvyšší výpočet (4 pro nízké, 23 pro velmi vysoké emise).", 11, MUTED)
     text(d, 14, 14, "Vlastní výpočet z dat Matiu a Hanzer (2022).", 11, MUTED)
     c = m["rcp85"]["change"]

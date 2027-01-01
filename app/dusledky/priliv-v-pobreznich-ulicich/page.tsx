@@ -19,11 +19,11 @@ export default function HighTideFloodingPage() {
       <PageLead
         eyebrow="Důsledky / Záplavy"
         title="Příliv v pobřežních ulicích"
-        meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
+        meta={<time dateTime="2027-01-01">1. ledna 2027</time>} />
       <HighTideFloodingArticle />
       <NextSteps section="dusledky" slug="priliv-v-pobreznich-ulicich" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-priliv-v-pobreznich-ulicich">
-        ← Zpět na přehled důsledků
+        ← Zpět na všechny důsledky
       </a>
     </div>
   );

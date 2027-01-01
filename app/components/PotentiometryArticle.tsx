@@ -1,6 +1,7 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
+import { FigureSource, FileList } from "./FileLinks";
 
 const dataPath = "/data/methods/potentiometry";
 
@@ -13,16 +14,17 @@ export function PotentiometryArticle() {
           Potenciometrie je metoda, která určuje vlastnosti roztoku z elektrického napětí mezi
           dvěma elektrodami při téměř nulovém odběru proudu. Používá se například k měření pH,
           tedy kyselosti vody. Vysvětlíme si ji na skleněné elektrodě ponořené do vzorku mořské
-          vody a ukážeme, jak se napětí převádí na údaj využitelný při sledování oceánu.{" "}
-          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, oddíl 11.2)</SourceLink>
+          vody a ukážeme, jak se napětí převádí na údaj využitelný při sledování oceánu{" "}
+          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey 2016, oddíl 11.2)</SourceLink>.{" "}
+          Naměřené změny popisuje pozorování <a href="/pozorovani/acidifikace-oceanu/#mereni-ph">acidifikace oceánu</a>.
         </p>
         <h3>Na co reaguje skleněný povrch</h3>
         <p>
           Kyselost vody souvisí s vodíkovými ionty, kladně nabitými částicemi vodíku, které se
           ve vodě vážou na její molekuly. Jejich chemické působení závisí na tom, kolik jich
           roztok obsahuje, i na okolních iontech. Veličinu, která obojí zahrnuje, nazýváme{" "}
-          <strong>aktivita</strong>. Právě na aktivitu vodíkových iontů reaguje skleněná elektroda.{" "}
-          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, oddíl 11.2)</SourceLink>
+          <strong>aktivita</strong>. Právě na aktivitu vodíkových iontů reaguje skleněná elektroda{" "}
+          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey 2016, oddíl 11.2)</SourceLink>.
         </p>
         <p>
           Obecná definice pH vyjadřuje tuto aktivitu pomocí záporného desítkového logaritmu. Znamená to,
@@ -35,15 +37,15 @@ export function PotentiometryArticle() {
           s ionty původně přítomnými ve skle. Tato výměna mění elektrický náboj povrchu.
           Ustálí se podle aktivity vodíkových iontů v okolním roztoku, takže povrch získá
           elektrický potenciál závislý na pH. Potenciál zde popisuje elektrický stav povrchu,
-          který můžeme porovnat s jinou elektrodou.{" "}
-          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, oddíl 11.2)</SourceLink>
+          který můžeme porovnat s jinou elektrodou{" "}
+          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey 2016, oddíl 11.2)</SourceLink>.
         </p>
         <p>
           Uvnitř baňky je roztok se stálým složením a vnitřní elektrický kontakt.
           I vnitřní povrch skla reaguje s vodou, ale jeho prostředí zůstává stejné. Když vně
           baňky vyměníme jeden vzorek za druhý, změní se především potenciál její vnější strany.
           Rozdíl mezi oběma stranami tak nese informaci o kyselosti vzorku. Konstrukci baňky
-          a vznik této odezvy popisuje <SourceLink id="2008_USGS_pH_Field_Manual">metodika USGS, oddíl 6.4.1</SourceLink>.
+          a vznik této odezvy popisuje <SourceLink id="2008_USGS_pH_Field_Manual">metodika americké geologické služby USGS, oddíl 6.4.1</SourceLink>.
         </p>
         <h3>Proč potřebujeme dvě elektrody</h3>
         <p>
@@ -51,15 +53,15 @@ export function PotentiometryArticle() {
           přidáme <strong>referenční elektrodu</strong>, která poskytuje srovnávací potenciál.
           Běžné provedení obsahuje stříbrný vodič pokrytý chloridem stříbrným, ponořený do
           roztoku chloridu draselného. Stálé složení tohoto vnitřního roztoku udržuje také
-          potenciál referenční elektrody.{" "}
-          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, oddíl 11.2)</SourceLink>
+          potenciál referenční elektrody{" "}
+          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey 2016, oddíl 11.2)</SourceLink>.
         </p>
         <p>
           Referenční roztok má spojení se vzorkem přes malý porézní otvor, označovaný jako
           kapalný spoj nebo diafragma. Ionty jím procházejí a vytvářejí elektrické spojení
           mezi oběma roztoky. Skleněná a referenční elektroda mohou být samostatné, nebo mohou
-          být zabudované do jediné sondy. Takové sondě říkáme kombinovaná elektroda.{" "}
-          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, oddíl 11.2)</SourceLink>
+          být zabudované do jediné sondy. Takové sondě říkáme kombinovaná elektroda{" "}
+          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey 2016, oddíl 11.2)</SourceLink>.
         </p>
         <p>
           Obě elektrody připojíme k pH-metru. Jeho měřicí obvod má velmi vysoký vstupní odpor,
@@ -75,9 +77,11 @@ export function PotentiometryArticle() {
           alt="Skleněná a referenční elektroda ponořené do společného vzorku. Vodiče vedou k voltmetru. Ve spodní části schématu známý pufr a vzorek poskytují dvě napětí pro výpočet pH.">
           Dvě oddělené elektrody pro přehlednost. Oranžově je citlivá skleněná baňka,
           zeleně kapalný spoj reference. Černé čáry představují vodiče, spodní šipky postup
-          zpracování. Vnitřní roztok skleněné elektrody je oddělen od vzorku sklem.
-          Vlastní schéma podle <SourceLink id="2008_USGS_pH_Field_Manual">USGS</SourceLink> a{" "}
+          zpracování. Vnitřní roztok skleněné elektrody je oddělen od vzorku sklem.{" "}
+          <FigureSource>
+            Vlastní schéma podle <SourceLink id="2008_USGS_pH_Field_Manual">USGS</SourceLink> a{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">postupu 6a</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <h3>Jak kalibrace přiřadí napětí hodnotu pH</h3>
         <p>
@@ -92,24 +96,24 @@ export function PotentiometryArticle() {
           částí článku. Kladné číslo <InlineMath tex="s" /> udává změnu napětí připadající na
           jeden stupeň pH, v milivoltech na stupeň. Při 25 °C má ideální hodnotu přibližně
           59,16 mV na stupeň pH. Znaménko minus vyjadřuje, že při tomto zapojení s rostoucím
-          pH napětí klesá. Při jiné teplotě se mění i hodnota <InlineMath tex="s" />.{" "}
-          <SourceLink id="2008_USGS_pH_Field_Manual">(USGS, oddíly 6.4.1 a 6.4.3)</SourceLink>
+          pH napětí klesá. Při jiné teplotě se mění i hodnota <InlineMath tex="s" />{" "}
+          <SourceLink id="2008_USGS_pH_Field_Manual">(USGS 2008, oddíly 6.4.1 a 6.4.3)</SourceLink>.
         </p>
         <p>
           Kalibrací zjistíme, kam převodní přímka patří a jaký má sklon. Použijeme k tomu
           roztoky se známým pH. Obvykle jde o <strong>pufry</strong>: směsi, které přijímají nebo
           uvolňují vodíkové ionty, a tím brání velké změně pH při malém přídavku kyseliny nebo
           zásady. Například pufr TRIS obsahuje látku tris(hydroxymethyl)aminomethan a její
-          podobu s navázaným vodíkovým iontem. Jejich poměr určuje pH pufru při dané teplotě.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 6a, oddíly 2–3 a 7–8)</SourceLink>
+          podobu s navázaným vodíkovým iontem. Jejich poměr určuje pH pufru při dané teplotě{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 6a, oddíly 2–3 a 7–8)</SourceLink>.
         </p>
         <p>
           Pro mořskou vodu připravíme pufry v umělé mořské vodě s obdobným obsahem solí.
           Důvod souvisí s kapalným spojem reference. Různé ionty se v něm pohybují různou
           rychlostí, čímž na rozhraní roztoků vzniká další příspěvek k napětí. Podobné složení
           pufru a vzorku pomáhá tento příspěvek při jejich výměně zachovat. Převod pak
-          vztahujeme k prostředí, ve kterém budeme měřit.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 6a, oddíly 2–3 a 7–8)</SourceLink>
+          vztahujeme k prostředí, ve kterém budeme měřit{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 6a, oddíly 2–3 a 7–8)</SourceLink>.
         </p>
         <p>
           Dva pufry s různým známým pH poskytují dva body převodní přímky. Z rozdílu jejich
@@ -125,23 +129,23 @@ export function PotentiometryArticle() {
           iontů je v mořské vodě navázána v hydrogensíranovém iontu. Ten vzniká, když síranový
           iont přijme vodíkový iont. Celková stupnice vychází ze součtu koncentrací volných vodíkových iontů a hydrogensíranu,
           vyjádřeného na kilogram roztoku. I zde znamená desetinásobný součet pHₜ nižší o jeden
-          stupeň.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 6a, oddíly 2–3 a 7–8)</SourceLink>
+          stupeň{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 6a, oddíly 2–3 a 7–8)</SourceLink>.
         </p>
         <p>
           Pufrům lze přiřadit hodnoty právě na této stupnici.
           Když s nimi kalibrujeme, dostaneme na stejné stupnici i výsledek pro vzorek.
           Elektroda přitom stále reaguje na volné vodíkové ionty. Vazbu na celkovou stupnici
-          zajišťuje kalibrace v odpovídajícím prostředí.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 6a, oddíly 2–3 a 7–8)</SourceLink>
+          zajišťuje kalibrace v odpovídajícím prostředí{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 6a, oddíly 2–3 a 7–8)</SourceLink>.
         </p>
         <p>
           Vzorek nalijeme do měřicí nádobky, ponoříme elektrody a ustálíme stejnou teplotu,
           jakou měly pufry. Nádobku během měření uzavřeme kolem elektrod, aby si voda
           nevyměňovala oxid uhličitý s okolním vzduchem. Ten se totiž účastní reakcí určujících
           pH vody. Po ustálení odečteme napětí. Známe-li napětí jednoho referenčního pufru
-          a sklon převodu, získáme pH vzorku:{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 6a, oddíly 2–3 a 7–8)</SourceLink>
+          a sklon převodu, získáme pH vzorku{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 6a, oddíly 2–3 a 7–8)</SourceLink>:
         </p>
         <Equation tex={String.raw`\mathrm{pH}_{\mathrm{vzorek}} = \mathrm{pH}_{\mathrm{pufr}} + \frac{E_{\mathrm{pufr}}-E_{\mathrm{vzorek}}}{s}`} />
         <p>
@@ -149,16 +153,16 @@ export function PotentiometryArticle() {
           v milivoltech, sklon <InlineMath tex="s" /> v milivoltech na stupeň pH.
           Rozdíl napětí vydělený sklonem říká, o kolik se pH vzorku liší od pufru.
           Přičtením k jeho známé hodnotě získáme výsledek. Jde o stejnou přímku jako výše,
-          jen vyjádřenou pomocí změřeného referenčního bodu místo posunu <InlineMath tex="E_0" />.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 6a, oddíly 2–3 a 7–8)</SourceLink>
+          jen vyjádřenou pomocí změřeného referenčního bodu místo posunu <InlineMath tex="E_0" />{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 6a, oddíly 2–3 a 7–8)</SourceLink>.
         </p>
         <p>
           Výsledkem je pH konkrétního vzorku na zvolené stupnici a při teplotě měření.
           Laboratorní údaj při 25 °C umožňuje srovnávat vzorky za stejných podmínek.
           Pro pH vody při její původní teplotě v oceánu potřebujeme další chemický přepočet,
           nebo měření přímo v moři. Teplotní kompenzace pH-metru upravuje sklon odezvy
-          elektrody. Samotnou změnu chemických rovnováh ve vodě tím nepočítá.{" "}
-          <SourceLink id="2008_USGS_pH_Field_Manual">(USGS, oddíl 6.4.1 a poznámka o vlivu teploty)</SourceLink>{" "}
+          elektrody. Samotnou změnu chemických rovnováh ve vodě tím nepočítá{" "}
+          <SourceLink id="2008_USGS_pH_Field_Manual">(USGS 2008, oddíl 6.4.1 a poznámka o vlivu teploty)</SourceLink>.{" "}
           Rozlišení
           stupnic a laboratorní postup vysvětluje{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">příručka pro měření oceánského CO₂</SourceLink>.
@@ -169,12 +173,12 @@ export function PotentiometryArticle() {
           Pro výzkum <a href="/pozorovani/acidifikace-oceanu/#mereni-ph">acidifikace oceánu</a> potřebujeme
           dlouhodobý vývoj zasadit do denních a sezonních změn. Přístroj ponechaný ve vodě
           může zachytit i kolísání mezi jednotlivými odběry. Čidlo na kotvené bóji v zálivu Monterey
-          tak zaznamenalo denní cyklus pH.{" "}
-          <SourceLink id="DOI_10_4319_lom_2010_8_172">(Martz a kol., 2010, terénní zkoušky)</SourceLink>{" "}
+          tak zaznamenalo denní cyklus pH{" "}
+          <SourceLink id="DOI_10_4319_lom_2010_8_172">(Martz a kol. 2010, terénní zkoušky)</SourceLink>.{" "}
           Srovnávací studie z roku 2011 použila záznamy z patnácti míst, od otevřeného oceánu po korálové útesy.
           Proměnlivost pH se mezi nimi výrazně lišila. Taková měření pomáhají popsat prostředí,
-          kterému jsou vystaveny mořské organismy, a volit podmínky laboratorních experimentů s okyselováním.{" "}
-          <SourceLink id="DOI_10_1371_journal_pone_0028983">(Hofmann a kol., 2011)</SourceLink>
+          kterému jsou vystaveny mořské organismy, a volit podmínky laboratorních experimentů s okyselováním{" "}
+          <SourceLink id="DOI_10_1371_journal_pone_0028983">(Hofmann a kol. 2011)</SourceLink>.
         </p>
         <p>
           Skleněné rozhraní zkoumali již <SourceLink id="DOI_10_1515_zpch_1909_6720">Haber a Klemensiewicz (1909)</SourceLink>.
@@ -202,6 +206,7 @@ export function PotentiometryArticle() {
           <a href="/metody/spektrofotometrie/">spektrofotometrie</a>, která místo elektrického
           potenciálu využívá pohlcování světla indikátorovým barvivem.
         </p>
+        <p>Další vývoj pH mořské vody při různých emisích počítá projekce <a href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</a></p>
         <ArticleFigure plain
           src="/media/potentiometry/seafet-pap-frame.jpg"
           width={873}
@@ -210,11 +215,13 @@ export function PotentiometryArticle() {
           SeaFET číslo 257 na měřicím rámu pro observatoř Porcupine Abyssal Plain.
           Jeho šedé válcové pouzdro je v zadní části snímku. Kovová konstrukce nese více
           přístrojů, samotná citlivá plocha pH čidla zde není rozlišitelná.
-          Snímek zachycuje polovodičovou variantu, nikoli skleněnou elektrodu ze schématu.
-          © National Oceanography Centre, 2019. Susan Hartman a kol.,{" "}
+          Snímek zachycuje polovodičovou variantu, nikoli skleněnou elektrodu ze schématu.{" "}
+          <FigureSource>
+            © National Oceanography Centre, 2019. Susan Hartman a kol.,{" "}
           <SourceLink id="2019_NOC_Discovery_103">RRS Discovery Cruise 103, Cruise Report 61, s. 60</SourceLink>.
           NERC Open Research Archive (NORA). Převzato beze změn pro vzdělávací použití podle{" "}
           <SourceLink id="2022_NORA_Reuse_Policy">podmínek repozitáře</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
@@ -226,7 +233,7 @@ export function PotentiometryArticle() {
           porovnání s jiným měřením, například spektrofotometrickým.
         </p>
         <details className="article-details">
-          <summary>Co ovlivňuje výsledek a jak se to kontroluje</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <h3>Reference a složení vody</h3>
           <p>
             Nejistota známého pH pufru přechází do výsledku vzorku. Rozdílné složení pufru
@@ -241,8 +248,8 @@ export function PotentiometryArticle() {
           <p>
             Kontrolní roztok prověřil použití kalibrace na dalším vzorku. Sdílel však se
             dvěma kalibračními roztoky prostředí umělé mořské vody a postup přiřazení referenčních
-            hodnot. Studie zkoušela nové elektrody. Dlouhodobou stabilitu v oceánu tím neověřila.{" "}
-            <SourceLink id="DOI_10_1515_pac_2020_0202">(Stoica a kol., 2021, oddíly 2–3)</SourceLink>
+            hodnot. Studie zkoušela nové elektrody. Dlouhodobou stabilitu v oceánu tím neověřila{" "}
+            <SourceLink id="DOI_10_1515_pac_2020_0202">(Stoica a kol. 2021, oddíly 2–3)</SourceLink>.
           </p>
           <h3>Stabilita a teplota</h3>
           <p>
@@ -264,11 +271,11 @@ export function PotentiometryArticle() {
             dodavatelem. Fotografie dokládá jeho nasazení, nikoli správnost všech získaných údajů.
           </p>
         </details>
-        <h2 id="priklad">Příklad kalibrace a kontroly výsledku</h2>
+        <h2 id="priklad">Příklad: kalibrace a kontrola výsledku</h2>
         <h3>Třetí roztok ověří převod</h3>
         <p>
           Použijeme zveřejněný experiment <SourceLink id="DOI_10_1515_pac_2020_0202">Stoicy a kolegyň (2021)</SourceLink>.
-          Z karty zdroje se dostaneme přímo k tabulce 7 s výsledky čtyř elektrod.
+          Ze záznamu zdroje se dostaneme přímo k tabulce 7 s výsledky čtyř elektrod.
           Referenční hodnoty najdeme v tabulce 3. Dva roztoky měly při 25 °C přiřazené pHₜ 7,622 a 8,209. Autorky jimi kalibrovaly
           čtyři kombinované skleněné elektrody. Pak změřily třetí roztok s referenčním pHₜ
           8,101. Všechny tři roztoky měly praktickou salinitu 35, bezrozměrný údaj o slanosti
@@ -296,8 +303,8 @@ export function PotentiometryArticle() {
           Rozdíly jsou vypočtené z publikovaných zaokrouhlených čísel. Třetí desetinné místo
           tedy nepředstavuje vyšší rozlišení měření. Uvedené „±“ označuje rozšířenou nejistotu
           s koeficientem 2, tedy přibližně 95% pokrytí za obvyklých předpokladů. Referenční hodnota je 8,101 ± 0,005. Výsledky ukazují, že převod získaný ze dvou pufrů fungoval také pro třetí roztok,
-          který se na kalibraci nepodílel.{" "}
-          <SourceLink id="DOI_10_1515_pac_2020_0202">(Stoica a kol., 2021, tabulka 7)</SourceLink>
+          který se na kalibraci nepodílel{" "}
+          <SourceLink id="DOI_10_1515_pac_2020_0202">(Stoica a kol. 2021, tabulka 7)</SourceLink>.
         </p>
         <h3>Jak vypadá samotný převod napětí</h3>
         <p>
@@ -317,10 +324,12 @@ export function PotentiometryArticle() {
           Čtyři desetinná místa zde umožňují zkontrolovat aritmetiku převodu.
         </p>
         <details className="article-details">
-          <summary>Data a zopakování obou výpočtů</summary>
+          <summary>Data a postup pro zopakování</summary>
           <p>
-            Přepis čtyř kontrolních výsledků je v <a href={dataPath + "/control-results.csv"}>tabulce CSV</a>.
-            <a href={dataPath + "/example.json"}> Datový soubor JSON</a> obsahuje referenční hodnoty,
+            Soubory umožňují zopakovat porovnání čtyř elektrod s referenčními hodnotami i výpočet pHₜ ukázkového vzorku.
+          </p>
+          <p>
+            Přepis čtyř kontrolních výsledků je v tabulce CSV. Datový soubor JSON obsahuje referenční hodnoty,
             zdrojové tabulky, stupnici, teplotu, salinitu i oddělenou ukázku z postupu 6a.
             Přepisy jsme 6. listopadu 2026 porovnali s původními tabulkami a příručkou.
             V metodické ukázce druhý pufr, 2-aminopyridin, poskytuje pHₜ 6,7866 a napětí 4,9 mV.
@@ -328,11 +337,18 @@ export function PotentiometryArticle() {
             59,14 mV na stupeň pH, blízký teoretické hodnotě 59,16 použité ve výpočtu vzorku.
           </p>
           <p>
-            Stáhněte JSON a <a href={dataPath + "/reproduce.py"}>skript pro Python</a> do stejné složky
+            Stáhněte JSON a skript pro Python do stejné složky
             a spusťte <code>python reproduce.py</code>. Skript nepotřebuje další knihovny.
             Vypíše čtyři rozdíly, kontrolní sklon a pHₜ ukázkového vzorku. Vstupní čísla
             zachovávají počet desetinných míst zveřejněný v podkladech.
           </p>
+          <FileList
+            files={[
+              { href: `${dataPath}/control-results.csv`, label: "Přepis čtyř kontrolních výsledků" },
+              { href: `${dataPath}/example.json`, label: "Referenční hodnoty, zdrojové tabulky a metodická ukázka" },
+              { href: `${dataPath}/reproduce.py`, label: "Výpočetní skript" },
+            ]}
+          />
         </details>
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
@@ -346,12 +362,11 @@ export function PotentiometryArticle() {
             Potenciometrie umožňuje měřit pH vody. Jiná provedení elektrod určují aktivitu vybraných
             iontů, tedy jejich účinné zastoupení v roztoku. Terénní pH metry mohou
             pokrývat rozsah pH 0–14. Metoda slouží laboratorním rozborům i sledování
-            chemických změn v řekách, jezerech a oceánu.{" "}
-            <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey: potenciometrie)</SourceLink>,{" "}
-            <SourceLink id="2008_USGS_pH_Field_Manual">(USGS, 2008: měření pH)</SourceLink>
+            chemických změn v řekách, jezerech a oceánu{" "}
+            <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey 2016, potenciometrie</SourceLink>,{" "}
+            <SourceLink id="2008_USGS_pH_Field_Manual">USGS 2008, měření pH)</SourceLink>.
           </p>
         </div>
-        <p>Další vývoj pH mořské vody při různých emisích počítá projekce <a href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</a></p>
       </div>
     </article>
   );

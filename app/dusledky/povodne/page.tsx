@@ -19,11 +19,11 @@ export default function FloodConsequencesPage() {
       <PageLead
         eyebrow="Důsledky / Záplavy"
         title="Povodně a jejich následky"
-        meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
+        meta={<time dateTime="2027-01-01">1. ledna 2027</time>} />
       <FloodConsequencesArticle />
       <NextSteps section="dusledky" slug="povodne" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-povodne">
-        ← Zpět na přehled důsledků
+        ← Zpět na všechny důsledky
       </a>
     </div>
   );

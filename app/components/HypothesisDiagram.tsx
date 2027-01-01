@@ -17,9 +17,15 @@ type Props = {
   captionId: string;
   caption: ReactNode;
   context?: ReactNode;
+  /** Jak článek porovnávané části nazývá, v jednotném čísle: „Hypotéza“, „Proces“, „Příspěvek“. */
+  label?: string;
 };
 
-export function HypothesisDiagram({ hypotheses, captionId, caption, context }: Props) {
+/**
+ * Přehled hypotéz. Hodnocení stojí ve zdroji hned za názvem. Na telefonu tak zůstává vidět i bez
+ * rozbalení podrobností, na široké obrazovce ho mřížka posune na konec řádku za výsledek testů.
+ */
+export function HypothesisDiagram({ hypotheses, captionId, caption, context, label = "Hypotéza" }: Props) {
   if (hypotheses.length < 1 || hypotheses.length > 3) {
     throw new Error("HypothesisDiagram requires one to three hypotheses.");
   }
@@ -28,8 +34,9 @@ export function HypothesisDiagram({ hypotheses, captionId, caption, context }: P
     <>
       <p className={styles.guide}>
         Diagram porovnává očekávané výsledky zkoušek s tím, co vědci zjistili.
-        Hodnocení říká, co výsledky ukázaly o zkoumaném vysvětlení.
-        Kliknutím na název přejdete k příslušnému příběhu.
+        Předpověď tu říká, co by měla měření nebo výpočty ukázat, pokud vysvětlení platí.
+        Hodnocení shrnuje, jak vysvětlení ve zkouškách obstálo.
+        Název vede k příslušnému příběhu.
       </p>
       {context}
       <figure className={styles.diagram} aria-labelledby={captionId}>
@@ -38,27 +45,32 @@ export function HypothesisDiagram({ hypotheses, captionId, caption, context }: P
             <li className={styles.branch} key={hypothesis.id}>
               <a className={styles.title} href={`#${hypothesis.id}`}>
                 <span className={styles.number} aria-hidden="true">{index + 1}</span>
-                {hypothesis.name}
+                <span className={styles.name}>{hypothesis.name}</span>
                 <span className={styles.read}>Přečíst příběh ↓</span>
               </a>
-              <dl className={styles.steps}>
-                <div className={styles.step}>
-                  <dt>Rozlišující předpověď</dt>
-                  <dd>{hypothesis.prediction}</dd>
-                </div>
-                <div className={styles.step}>
-                  <dt>Jak hypotézu testujeme</dt>
-                  <dd>{hypothesis.test}</dd>
-                </div>
-                <div className={styles.step}>
-                  <dt>Výsledek testů</dt>
-                  <dd>{hypothesis.observation}</dd>
-                </div>
-                <div className={`${styles.step} ${styles[hypothesis.state]}`}>
+              <div className={styles.body}>
+                <dl className={`${styles.step} ${styles.verdict} ${styles[hypothesis.state]}`}>
                   <dt>Dnešní hodnocení</dt>
                   <dd><strong>{hypothesis.verdict}</strong><span>{hypothesis.explanation}</span></dd>
-                </div>
-              </dl>
+                </dl>
+                <details className={styles.more}>
+                  <summary>Předpověď, test a výsledek</summary>
+                  <dl className={styles.steps}>
+                    <div className={styles.step}>
+                      <dt>Rozlišující předpověď</dt>
+                      <dd>{hypothesis.prediction}</dd>
+                    </div>
+                    <div className={styles.step}>
+                      <dt>{label === "Hypotéza" ? "Jak hypotézu testujeme" : "Jak to testujeme"}</dt>
+                      <dd>{hypothesis.test}</dd>
+                    </div>
+                    <div className={styles.step}>
+                      <dt>Výsledek testů</dt>
+                      <dd>{hypothesis.observation}</dd>
+                    </div>
+                  </dl>
+                </details>
+              </div>
             </li>
           ))}
         </ol>

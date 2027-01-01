@@ -1,6 +1,7 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
+import { FigureSource, FileList } from "./FileLinks";
 
 export function PhotogrammetryArticle() {
   return (
@@ -14,8 +15,9 @@ export function PhotogrammetryArticle() {
           bodů sestavíme výškový model, tedy mapu, která každému místu přiřazuje
           výšku povrchu. Porovnání modelů z různých let pak ukáže, kde se povrch
           zvedl a kde klesl. Vysvětlíme si snímkování ledovce kamerou na dronu
-          a následný výpočet změny jeho objemu.{" "}
-          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Aerial Imagery and Photogrammetry Concepts“)</SourceLink>
+          a následný výpočet změny jeho objemu{" "}
+          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Aerial Imagery and Photogrammetry Concepts“)</SourceLink>.{" "}
+          Výsledky výškových map shrnuje pozorování <a href="/pozorovani/ustup-ledovcu/#vyskove-mapy">ústupu ledovců</a>.
         </p>
 
         <h3 id="princip">Proč potřebujeme různé pohledy</h3>
@@ -26,11 +28,11 @@ export function PhotogrammetryArticle() {
           jas v určité části snímku. Tento vznik obrazu podrobněji vysvětluje
           článek o <a href="/metody/opticke-a-multispektralni-snimkovani/">optickém snímkování</a>.
           Podobně pracuje i snímač družice Landsat 8, v němž světlo uvolní elektrony
-          a elektronika převede jejich signál na čísla.{" "}
-          <SourceLink id="DOI_10_3390_rs61110286">(Knight a Kvaran 2014, oddíl 2.1)</SourceLink>{" "}
+          a elektronika převede jejich signál na čísla{" "}
+          <SourceLink id="DOI_10_3390_rs61110286">(Knight a Kvaran 2014, oddíl 2.1)</SourceLink>.{" "}
           Při fotogrammetrii zjišťujeme především to, na kterém místě obrazu se
-          určitý bod povrchu objevil.{" "}
-          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Intrinsic Geometry“)</SourceLink>
+          určitý bod povrchu objevil{" "}
+          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Intrinsic Geometry“)</SourceLink>.
         </p>
         <p>
           Známe-li polohu a natočení fotoaparátu i jeho vnitřní geometrii,
@@ -42,9 +44,9 @@ export function PhotogrammetryArticle() {
           Jeho prostorovou polohu tak získáme z geometrie dvou pohledů.
           Tento postup se nazývá triangulace. V praxi se měří paralaxa, tedy
           zdánlivý posun bodu mezi oběma snímky. Známe-li polohy a natočení
-          kamer, převedeme ji na výšku.{" "}
-          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Base-to-Height Ratio“)</SourceLink>{" "}
-          <SourceLink id="DOI_10_5194_tc_5_271_2011">(Nuth a Kääb 2011, oddíl 3.1)</SourceLink>
+          kamer, převedeme ji na výšku{" "}
+          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Base-to-Height Ratio“</SourceLink>,{" "}
+          <SourceLink id="DOI_10_5194_tc_5_271_2011">Nuth a Kääb 2011, oddíl 3.1)</SourceLink>.
         </p>
         <ArticleFigure plain
           src="/media/photogrammetry/two-views.svg"
@@ -55,20 +57,22 @@ export function PhotogrammetryArticle() {
           Dva pohledy na tentýž bod P. Modrá a oranžová přímka představují
           směry určené z polohy bodu v jednotlivých snímcích. Jejich průsečík
           určuje polohu P, svislá úsečka jeho výšku nad společnou výškovou
-          referencí. Schéma ukazuje řez prostorovým uspořádáním, není v měřítku.
-          Vlastní kresba podle geometrie popsané v{" "}
+          referencí. Schéma ukazuje řez prostorovým uspořádáním, není v měřítku.{" "}
+          <FigureSource>
+            Vlastní kresba podle geometrie popsané v{" "}
           <SourceLink id="DOI_10_3133_tm11C11">příručce USGS</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <p>
           Oba pohledy může pořídit jediná kamera, která se mezi snímky přesune.
           Potřebujeme přitom zachytit tentýž povrch dříve, než se znatelně změní.
           Dron letí v navazujících pásech a fotografuje tak často, aby se
-          snímky výrazně překrývaly.{" "}
-          <SourceLink id="DOI_10_3390_rs9020186">(Gindraux a kol. 2017, oddíl 2)</SourceLink>{" "}
+          snímky výrazně překrývaly{" "}
+          <SourceLink id="DOI_10_3390_rs9020186">(Gindraux a kol. 2017, oddíl 2)</SourceLink>.{" "}
           Jedno místo vidíme na několika fotografiích
           a z více poloh. V počítači potom hledáme stejné podrobnosti povrchu
-          napříč snímky.{" "}
-          <SourceLink id="DOI_10_1029_2011JF002289">(James a Robson 2012, oddíl 2)</SourceLink>
+          napříč snímky{" "}
+          <SourceLink id="DOI_10_1029_2011JF002289">(James a Robson 2012, oddíl 2)</SourceLink>.
         </p>
 
         <h3>Kamera, let a body zaměřené na zemi</h3>
@@ -76,8 +80,8 @@ export function PhotogrammetryArticle() {
           Gindrauxová a její kolegové měřili tři švýcarské ledovce kamerou
           Canon S110 nesenou dronem eBee. Při průměrné výšce letu 115 metrů
           odpovídal pixel přibližně šesti centimetrům povrchu.
-          Snímky se překrývaly ze 75 % ve směru letu a z 80 % mezi pásy.{" "}
-          <SourceLink id="DOI_10_3390_rs9020186">(Gindraux a kol. 2017, oddíl 2)</SourceLink>
+          Snímky se překrývaly ze 75 % ve směru letu a z 80 % mezi pásy{" "}
+          <SourceLink id="DOI_10_3390_rs9020186">(Gindraux a kol. 2017, oddíl 2)</SourceLink>.
         </p>
         <ArticleFigure plain
           src="/media/photogrammetry/ebee-and-control-points.png"
@@ -85,9 +89,12 @@ export function PhotogrammetryArticle() {
           height={429}
           alt="Červený terč na ledovci, jeho zaměření družicovým přijímačem a měřicí dron eBee vedle počítače v horském terénu.">
           Vlevo nahoře terč, vpravo jeho zaměření. Dole dron s kamerou
-          uvnitř a řídicí počítač. Obrázek 2 z práce{" "}
+          uvnitř a řídicí počítač.{" "}
+          <FigureSource>
+            Obrázek 2 z práce{" "}
           <SourceLink id="DOI_10_3390_rs9020186">Gindraux a kol. (2017)</SourceLink>,
           beze změny, © autoři, <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">CC BY 4.0</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <p>
           Aby prostorový model měl správné rozměry a ležel na správném místě
@@ -97,9 +104,9 @@ export function PhotogrammetryArticle() {
           signálů navigačních družic a referenčního měření. Střed každého terče
           pak označíme také ve fotografiích. Počítač tím dostává vazbu mezi
           místem na snímku a skutečně zaměřeným místem v krajině.
-          Takovým bodům říkáme vlícovací body.{" "}
-          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Georeferencing“)</SourceLink>{" "}
-          <SourceLink id="DOI_10_3390_rs9020186">(Gindraux a kol. 2017, oddíly 2 a 3.1)</SourceLink>
+          Takovým bodům říkáme vlícovací body{" "}
+          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Georeferencing“</SourceLink>,{" "}
+          <SourceLink id="DOI_10_3390_rs9020186">Gindraux a kol. 2017, oddíly 2 a 3.1)</SourceLink>.
         </p>
 
         <h3>Jak počítač najde polohy kamery a povrchu</h3>
@@ -109,8 +116,8 @@ export function PhotogrammetryArticle() {
           rozpoznatelný útvar na skále. Jedna taková shoda říká, že několik
           fotografií zachytilo stejný bod. Z mnoha vzájemných shod počítač
           odhadne polohy fotoaparátu při jednotlivých expozicích i prostorové
-          polohy společných bodů.{" "}
-          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Initial Alignment and Optimization“)</SourceLink>
+          polohy společných bodů{" "}
+          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Initial Alignment and Optimization“)</SourceLink>.
         </p>
         <p>
           Pro převod mezi místem na snímku a směrem pohledu potřebujeme znát
@@ -121,8 +128,8 @@ export function PhotogrammetryArticle() {
           a popis zkreslení objektivu, které posouvá obrazové body oproti
           ideálnímu promítání. Tyto vlastnosti stanovuje geometrická kalibrace.
           Mohou být známé z předchozího měření kamery nebo se spolu s ostatními
-          parametry zpřesňují z překrývajících se snímků a vlícovacích bodů.{" "}
-          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Intrinsic Geometry“ a tab. 7)</SourceLink>
+          parametry zpřesňují z překrývajících se snímků a vlícovacích bodů{" "}
+          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, „Intrinsic Geometry“ a tab. 7)</SourceLink>.
         </p>
         <p>
           Výpočet nyní zkusí odhadnuté prostorové body promítnout zpátky do
@@ -132,8 +139,8 @@ export function PhotogrammetryArticle() {
           Zahrne přitom zaměřené souřadnice vlícovacích bodů a jejich přesnost.
           Společnému řešení této soustavy se říká svazkové vyrovnání.
           Jeho výsledkem je uspořádání, které současně odpovídá mnoha snímkům
-          i pozemnímu zaměření.{" "}
-          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, vyrovnání, optimalizace a připojení k souřadnicím)</SourceLink>
+          i pozemnímu zaměření{" "}
+          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, vyrovnání, optimalizace a připojení k souřadnicím)</SourceLink>.
         </p>
         <p>
           Jakmile je geometrie snímků určena, může počítač hledat shody mnohem
@@ -141,8 +148,8 @@ export function PhotogrammetryArticle() {
           v sousedních snímcích a ze směrů pohledu vypočítá prostorovou polohu.
           Vznikne mračno bodů, tedy velký soubor souřadnic popisující povrch.
           Z něj vytvoříme pravidelnou mapovou síť. Do každé buňky se vypočítá
-          výška povrchu podle okolních bodů. Tak vzniká digitální výškový model.{" "}
-          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, tvorba mračna bodů a výškového modelu)</SourceLink>
+          výška povrchu podle okolních bodů. Tak vzniká digitální výškový model{" "}
+          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, tvorba mračna bodů a výškového modelu)</SourceLink>.
         </p>
         <p>
           Model popisuje povrch viditelný na snímcích. Na zasněženém ledovci
@@ -151,8 +158,8 @@ export function PhotogrammetryArticle() {
           nadmořská výška na mapě. Rozměr buňky říká, jak hustě model ukládá
           výšky. Když síť zjemníme, přidáme místa s vypočtenou hodnotou,
           ale další pozorované podrobnosti získáme teprve z odpovídajících
-          snímků.{" "}
-          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, definice výškových modelů a jejich tvorba)</SourceLink>
+          snímků{" "}
+          <SourceLink id="DOI_10_3133_tm11C11">(USGS 2026, definice výškových modelů a jejich tvorba)</SourceLink>.
         </p>
 
         <h3>Co musí mít dvě výškové mapy společné</h3>
@@ -162,8 +169,8 @@ export function PhotogrammetryArticle() {
           mapovým souřadnicím. Potřebujeme také shodná místa porovnání.
           Pokud mají modely různě rozmístěné buňky, převedeme je do společné
           sítě a výšky v jejích bodech dopočítáme z okolních hodnot.
-          Teprve pak mají dvě čísla v jedné buňce význam výšek téhož místa.{" "}
-          <SourceLink id="DOI_10_5194_tc_5_271_2011">(Nuth a Kääb 2011, oddíl 4)</SourceLink>
+          Teprve pak mají dvě čísla v jedné buňce význam výšek téhož místa{" "}
+          <SourceLink id="DOI_10_5194_tc_5_271_2011">(Nuth a Kääb 2011, oddíl 4)</SourceLink>.
         </p>
         <p>
           Zbylý vzájemný posun zjistíme na okolním terénu, který považujeme
@@ -172,16 +179,16 @@ export function PhotogrammetryArticle() {
           při kterém si modely okolního terénu nejlépe odpovídají. Stejné
           posunutí pak použijeme i nad ledovcem. Tomuto prostorovému
           zarovnání se říká koregistrace. Ledovec sám k hledání posunu
-          nepoužíváme, protože právě jeho změnu chceme zachovat a změřit.{" "}
-          <SourceLink id="DOI_10_5194_tc_5_271_2011">(Nuth a Kääb 2011, oddíl 4.1)</SourceLink>
+          nepoužíváme, protože právě jeho změnu chceme zachovat a změřit{" "}
+          <SourceLink id="DOI_10_5194_tc_5_271_2011">(Nuth a Kääb 2011, oddíl 4.1)</SourceLink>.
         </p>
 
         <h3>Jak změna výšky určuje změnu objemu</h3>
         <p>
-          V každé buňce odečteme starší výšku od novější. Rozdíl označíme
-          <InlineMath tex="\Delta h_i" />, kde značka Δ znamená změnu a písmeno
-          <InlineMath tex="i" /> označuje konkrétní buňku. Výšky
-          <InlineMath tex="z_{\text{nové},i}" /> a <InlineMath tex="z_{\text{staré},i}" />
+          V každé buňce odečteme starší výšku od novější. Rozdíl označíme{" "}
+          <InlineMath tex="\Delta h_i" />, kde značka Δ znamená změnu a písmeno{" "}
+          <InlineMath tex="i" /> označuje konkrétní buňku. Výšky{" "}
+          <InlineMath tex="z_{\text{nové},i}" /> a <InlineMath tex="z_{\text{staré},i}" />{" "}
           i jejich rozdíl jsou v metrech. Kladný výsledek znamená vzestup
           povrchu, záporný jeho pokles.
         </p>
@@ -201,8 +208,8 @@ export function PhotogrammetryArticle() {
           v buňce vystihuje průměrnou změnu výšky nad její plochou.
           Při výpočtu pro celý ledovec zahrneme také území, ze kterého led
           mezitím ustoupil. Tam novější model zachycuje odkryté podloží.
-          Součet přes malý výřez naproti tomu popisuje pouze tento výřez.{" "}
-          <SourceLink id="DOI_10_5194_tc_16_3249_2022">(Mannerfelt a kol. 2022, oddíl 3.4)</SourceLink>
+          Součet přes malý výřez naproti tomu popisuje pouze tento výřez{" "}
+          <SourceLink id="DOI_10_5194_tc_16_3249_2022">(Mannerfelt a kol. 2022, oddíl 3.4)</SourceLink>.
         </p>
         <p>
           Pro určení změny hmotnosti potřebujeme ještě vědět, jaká hmotnost
@@ -211,20 +218,20 @@ export function PhotogrammetryArticle() {
           Při zhutňování firnu ubývá vzduch mezi zrny, takže stejná hmotnost
           může zabírat menší objem. Převod proto používá odhad, který
           zohledňuje složení a vývoj ledovce během sledovaného období.
-          Takto odvozené změně hmotnosti celého ledovce říkáme geodetická bilance.{" "}
-          <SourceLink id="DOI_10_5194_tc_7_877_2013">(Huss 2013, oddíly 1 a 5)</SourceLink>
+          Takto odvozené změně hmotnosti celého ledovce říkáme geodetická bilance{" "}
+          <SourceLink id="DOI_10_5194_tc_7_877_2013">(Huss 2013, oddíly 1 a 5)</SourceLink>.
         </p>
         <p>
           Sledování celého ledovce se tím doplňuje s <a href="/metody/terenni-mereni-bilance-ledovcu/">terénním měřením bilance</a>.
           Měřicí tyče a sněhové sondy zachycují přírůstky a úbytky na vybraných
           místech, výškové modely poskytují prostorový obraz změny.
           Led zároveň proudí, a tak se výška na jednom místě mění také tím,
-          kolik ledu přiteče a odteče.{" "}
-          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">(Cogley a kol. 2011, heslo „Continuity equation“)</SourceLink>{" "}
+          kolik ledu přiteče a odteče{" "}
+          <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">(Cogley a kol. 2011, heslo „Continuity equation“)</SourceLink>.{" "}
           Výškový rozdíl v malé části ledovce proto
           čteme jako změnu místního objemu. K celkové bilanci přejdeme
-          zahrnutím celého ledovce a převodem objemu na hmotnost.{" "}
-          <SourceLink id="DOI_10_5194_tc_7_877_2013">(Huss 2013, oddíl 1)</SourceLink>
+          zahrnutím celého ledovce a převodem objemu na hmotnost{" "}
+          <SourceLink id="DOI_10_5194_tc_7_877_2013">(Huss 2013, oddíl 1)</SourceLink>.
         </p>
 
         <h3>Co umožňují staré fotografie a různé způsoby snímkování</h3>
@@ -235,16 +242,16 @@ export function PhotogrammetryArticle() {
           s moderními daty. Po doplnění nepokrytých míst a převedení různých
           dat snímkování na společné období odhadli, že mezi roky 1931 a 2016
           ubylo 51,5 ± 8,0 % objemu švýcarských ledovců. Rok 1931 je společná
-          časová reference, nikoli datum všech starých snímků.{" "}
-          <SourceLink id="DOI_10_5194_tc_16_3249_2022">(Mannerfelt a kol. 2022, oddíly 3–4)</SourceLink>
+          časová reference, nikoli datum všech starých snímků{" "}
+          <SourceLink id="DOI_10_5194_tc_16_3249_2022">(Mannerfelt a kol. 2022, oddíly 3–4)</SourceLink>.
         </p>
         <p>
           Historie tohoto využití sahá do 19. století. Pozemní fotografické
           zaměření Vernagtferneru z let 1888–1889 umožnilo sestavit mapu
           ledovce. Při novém mapování v roce 1969 už sloužilo šest leteckých
           snímků ve dvou pásech. Popis jejich zpracování ukazuje přechod
-          od pozemních stanovišť k leteckému pokrytí.{" "}
-          <SourceLink id="1972_Finsterwalder_Vernagtferner">(Finsterwalder 1972, s. 5–6)</SourceLink>
+          od pozemních stanovišť k leteckému pokrytí{" "}
+          <SourceLink id="1972_Finsterwalder_Vernagtferner">(Finsterwalder 1972, s. 5–6)</SourceLink>.
         </p>
         <p>
           Další změnu přineslo automatické hledání shod v digitálních snímcích.
@@ -253,8 +260,8 @@ export function PhotogrammetryArticle() {
           fotoaparátů. Označení <em>structure from motion</em>, zkráceně SfM,
           znamená rekonstrukci prostorového uspořádání z různých pohledů
           pohybující se kamery. Na tomto přístupu stojí i popsané zpracování
-          snímků z dronu.{" "}
-          <SourceLink id="DOI_10_1029_2011JF002289">(James a Robson 2012, oddíly 2–3)</SourceLink>
+          snímků z dronu{" "}
+          <SourceLink id="DOI_10_1029_2011JF002289">(James a Robson 2012, oddíly 2–3)</SourceLink>.
         </p>
         <p>
           Pozemní kamera, letadlo, dron i družice mohou poskytnout pohledy
@@ -263,8 +270,8 @@ export function PhotogrammetryArticle() {
           tedy snímkování stejného území z různých směrů, rozšířila tento
           postup na ledovce celého světa. Hugonnet a kolegové využili
           opakovaná družicová měření k výpočtu jejich změn v letech 2000–2019.
-          Návazné výsledky vysvětluje článek o <a href="/pozorovani/ustup-ledovcu/#vyskove-mapy">ústupu ledovců</a>.{" "}
-          <SourceLink id="DOI_10_1038_s41586_021_03436_z">(Hugonnet a kol. 2021)</SourceLink>
+          Návazné výsledky vysvětluje článek o <a href="/pozorovani/ustup-ledovcu/#vyskove-mapy">ústupu ledovců</a>{" "}
+          <SourceLink id="DOI_10_1038_s41586_021_03436_z">(Hugonnet a kol. 2021)</SourceLink>.
         </p>
 
         <h2 id="nejistoty">Nejistoty a ověření</h2>
@@ -273,11 +280,11 @@ export function PhotogrammetryArticle() {
           a připojení k souřadnicím. Ověření využívá body vynechané
           z nastavení modelu. Studie tří švýcarských ledovců doložila
           zlepšování výsledku s přibývajícími vlícovacími body. Po jejich
-          dostatečně hustém rozmístění přestával další nárůst počtu pomáhat.{" "}
-          <SourceLink id="DOI_10_3390_rs9020186">(Gindraux a kol. 2017, oddíly 3.2 a 4.1)</SourceLink>
+          dostatečně hustém rozmístění přestával další nárůst počtu pomáhat{" "}
+          <SourceLink id="DOI_10_3390_rs9020186">(Gindraux a kol. 2017, oddíly 3.2 a 4.1)</SourceLink>.
         </p>
         <details className="method-details">
-          <summary>Co ověření ukazuje a kde vznikají odchylky</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <p>
             Na čerstvém hladkém sněhu může chybět kresba, podle které výpočet
             spojuje fotografie. Podobně mohou vadit zastíněná místa nebo
@@ -292,16 +299,16 @@ export function PhotogrammetryArticle() {
             výškových rozdílů kolem jejich průměru. Odhad vznikl proložením
             závislosti na hustotě vlícovacích bodů. Kontrolní body
             sdílely s vlícovacími body stejný způsob družicového zaměření.
-            Porovnání tedy není nezávislé na této referenci.{" "}
-            <SourceLink id="DOI_10_3390_rs9020186">(Gindraux a kol. 2017, obr. 4–5 a tab. 2)</SourceLink>
+            Porovnání tedy není nezávislé na této referenci{" "}
+            <SourceLink id="DOI_10_3390_rs9020186">(Gindraux a kol. 2017, obr. 4–5 a tab. 2)</SourceLink>.
           </p>
           <p>
             Prostorové zarovnání odstraní celkový posun, ale model může
             obsahovat i deformace, které se v ploše mění. Nuth a Kääb proto
             vedle posunů zkoumají závislost odchylek na nadmořské výšce
             a na způsobu snímkování. Samotná malá průměrná odchylka nestačí
-            k potvrzení správnosti každé části mapy.{" "}
-            <SourceLink id="DOI_10_5194_tc_5_271_2011">(2011, oddíly 4.2–4.3)</SourceLink>
+            k potvrzení správnosti každé části mapy{" "}
+            <SourceLink id="DOI_10_5194_tc_5_271_2011">(Nuth a Kääb 2011, oddíly 4.2–4.3)</SourceLink>.
           </p>
           <p>
             Chyby sousedních buněk spolu často souvisejí. Nejistotu
@@ -313,11 +320,11 @@ export function PhotogrammetryArticle() {
           <p>
             Sníh přítomný při jednom letu a chybějící při druhém se projeví
             ve výškovém rozdílu. Pro srovnání se proto volí podobná část
-            sezóny nebo se její vliv vyčísluje. Při převodu objemu na
+            sezony nebo se její vliv vyčísluje. Při převodu objemu na
             hmotnost přistupuje nejistota vývoje hustoty sněhu a firnu.
             Huss ukázal, že zejména u krátkých intervalů může mít tato
-            složka velkou váhu.{" "}
-            <SourceLink id="DOI_10_5194_tc_7_877_2013">(2013, oddíly 4–5)</SourceLink>
+            složka velkou váhu{" "}
+            <SourceLink id="DOI_10_5194_tc_7_877_2013">(Huss 2013, oddíly 4–5)</SourceLink>.
           </p>
           <p>
             U následující ukázky kontrolujeme rozdíly modelů na vynechaných
@@ -332,13 +339,11 @@ export function PhotogrammetryArticle() {
         <p>
           Použijeme dva výškové modely z leteckých stereosnímků Norského
           polárního institutu. Zachycují okolí Longyearbyenu na Špicberkách.
-          Přímo zde lze stáhnout{" "}
-          <a href="/data/methods/photogrammetry/DEM_1990.tif">model označený 1990</a>{" "}
-          a <a href="/data/methods/photogrammetry/DEM_2009_ref.tif">model označený 2009</a>,{" "}
+          V datech k příkladu jsou model označený 1990 a model označený 2009,
           oba z neměnné verze xDEM. Ukázka začíná u těchto
-          hotových modelů a opakuje jejich zarovnání a výpočet změny.{" "}
-          <SourceLink id="DOI_10_21334_NPOLAR_2014_DCE53A47">(původní datová sada Norského polárního institutu)</SourceLink>{" "}
-          <SourceLink id="2026_xDEM_Longyearbyen_Frozen">(použité soubory xDEM a dokumentace)</SourceLink>
+          hotových modelů a opakuje jejich zarovnání a výpočet změny{" "}
+          <SourceLink id="DOI_10_21334_NPOLAR_2014_DCE53A47">(Norský polární institut 2014, původní datová sada</SourceLink>,{" "}
+          <SourceLink id="2026_xDEM_Longyearbyen_Frozen">xDEM, použité soubory a dokumentace)</SourceLink>.
         </p>
         <p>
           Nejprve vynecháme ledovce a jejich bezprostřední okolí a na
@@ -348,9 +353,9 @@ export function PhotogrammetryArticle() {
           rozdílu po zarovnání změnila z −2,65 na −0,09 metru.
           Tím se výrazně zmenšil celkový výškový nesoulad obou map.
           Použité hranice ledovců pocházejí ze souboru Norského polárního
-          institutu pro rok 1990 a období 2001–2010.{" "}
-          <SourceLink id="DOI_10_21334_NPOLAR_2013_89F430F8">(veřejné soubory s obrysy ledovců)</SourceLink>{" "}
-          Výsledek našeho výpočtu obsahují <a href="/data/methods/photogrammetry/example.json">metadata příkladu</a>.
+          institutu pro rok 1990 a období 2001–2010{" "}
+          <SourceLink id="DOI_10_21334_NPOLAR_2013_89F430F8">(König a kol. 2013, veřejné soubory s obrysy ledovců)</SourceLink>.{" "}
+          Výsledek našeho výpočtu obsahují metadata příkladu.
         </p>
         <p>
           Z ledovce Scott Turnerbreen vybereme čtverec o straně 400 metrů.
@@ -367,8 +372,11 @@ export function PhotogrammetryArticle() {
           Výškový model označený 2009 minus prostorově zarovnaný model 1990.
           Barevná stupnice udává rozdíl v metrech, osy mapové souřadnice
           v kilometrech. Sever je nahoře. Tenká čára ukazuje obrys
-          ledovce v roce 1990. Vlastní zpracování dat © Norský polární
+          ledovce v roce 1990.{" "}
+          <FigureSource>
+            Vlastní zpracování dat © Norský polární
           institut, CC BY 4.0, z <SourceLink id="2026_xDEM_Longyearbyen_Frozen">uvedené verze xDEM</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <p>
           V první buňce tabulky má zarovnaný starší model výšku 460,262 metru
@@ -384,18 +392,21 @@ export function PhotogrammetryArticle() {
           čtverečních dostaneme průměrnou změnu výšky −17,32 metru.
           Oba údaje tedy popisují tutéž změnu: jeden jako objem mezi dvěma
           povrchy, druhý jako průměrné snížení nad vybranou plochou.
-          Výpočet používá plné hodnoty z <a href="/data/methods/photogrammetry/patch.csv">tabulky všech buněk</a>,
+          Výpočet používá plné hodnoty z tabulky všech buněk,
           zde je zaokrouhlujeme.
         </p>
         <p>
           Výsledek se vztahuje k vyznačenému čtverci. Pro údaj o změně
           objemu celého ledovce bychom museli zahrnout celou jeho plochu.
           Roky přebíráme z označení souborů, přesné dny snímkování tento
-          výřez dat neuvádí, a proto z něj nepočítáme roční rychlost změny.{" "}
-          <SourceLink id="2026_xDEM_Longyearbyen_Frozen">(dokumentace vstupů)</SourceLink>
+          výřez dat neuvádí, a proto z něj nepočítáme roční rychlost změny{" "}
+          <SourceLink id="2026_xDEM_Longyearbyen_Frozen">(xDEM, dokumentace vstupů)</SourceLink>.
         </p>
         <details className="method-details">
-          <summary>Data, prostorové zarovnání a zopakování výpočtu</summary>
+          <summary>Data a postup pro zopakování</summary>
+          <p>
+            Soubory umožňují zopakovat součet změn ve vybraném čtverci, prostorové zarovnání obou modelů i mapu.
+          </p>
           <p>
             Data jsme stáhli 26. října 2026 z neměnné verze repozitáře
             xdem-data <code>ca0e87271925d28928526bbce200162f002d6a93</code>.
@@ -403,10 +414,10 @@ export function PhotogrammetryArticle() {
             ETRS89 / UTM 33N, EPSG:25833. Výšky jsou podle dokumentace
             vztaženy ke střední hladině moře. Přesnější označení výškového
             systému soubory GeoTIFF neobsahují. Původní popis a licenci
-            zachovává <a href="/data/methods/photogrammetry/source-README.md">README datového souboru</a>.
+            zachovává README datového souboru.
           </p>
           <p>
-            <a href="/data/methods/photogrammetry/excluded-glaciers.tif">Maska vyloučených ledovců</a>{" "}
+            Maska vyloučených ledovců{" "}
             zahrnuje oba soubory obrysů rozšířené o 100 metrů.
             Z okolního terénu vybíráme buňky nad 50 metry, se sklonem
             5–45° a počátečním rozdílem výšek menším než 50 metrů.
@@ -430,7 +441,7 @@ export function PhotogrammetryArticle() {
             medián rozdílů −0,095 metru. Robustní míra rozptylu NMAD
             vychází 2,554 metru. Počítá se jako 1,4826násobek mediánu
             absolutních odchylek od mediánu. Úplné parametry, výsledky
-            a kontrolní součty souborů obsahuje <a href="/data/methods/photogrammetry/example.json">example.json</a>.
+            a kontrolní součty souborů obsahuje example.json.
           </p>
           <p>
             Vybraný čtverec tvoří řádky 208 až 227 a sloupce 917 až 936,
@@ -439,20 +450,35 @@ export function PhotogrammetryArticle() {
             a 8 669 870 metrů. Je celý uvnitř obrysu z roku 1990
             i novějšího obrysu, který pro tento ledovec pochází z roku 2003.
             Rok snímku udává pole <code>YEAR_</code>. V původním souboru
-            z let 2001–2010 má Scott Turnerbreen identifikátor <code>14211</code>.{" "}
-            <SourceLink id="DOI_10_21334_NPOLAR_2013_89F430F8">(tabulka obrysů Norského polárního institutu)</SourceLink>
+            z let 2001–2010 má Scott Turnerbreen identifikátor <code>14211</code>{" "}
+            <SourceLink id="DOI_10_21334_NPOLAR_2013_89F430F8">(König a kol. 2013, tabulka obrysů)</SourceLink>.
           </p>
           <p>
             Pro jednoduché zopakování součtu stáhněte CSV, example.json
-            a <a href="/data/methods/photogrammetry/reproduce.py">reproduce.py</a>{" "}
+            a reproduce.py{" "}
             do jedné složky a spusťte <code>python reproduce.py</code>.
             Stačí standardní knihovna Pythonu. Úplné zarovnání zopakuje{" "}
-            <a href="/data/methods/photogrammetry/process.py">process.py</a>{" "}
+            process.py{" "}
             s knihovnami NumPy, SciPy a Rasterio. Potřebuje oba modely,
-            masku a example.json. Mapu znovu nakreslí <a href="/data/methods/photogrammetry/plot.py">plot.py</a>,
-            navíc s knihovnou Matplotlib a <a href="/data/methods/photogrammetry/scott-outline-1990.geojson">obrysem ledovce</a>.
-            Masku z původních obrysů obnoví <a href="/data/methods/photogrammetry/build-mask.py">build-mask.py</a>.
+            masku a example.json. Mapu znovu nakreslí plot.py,
+            navíc s knihovnou Matplotlib a obrysem ledovce.
+            Masku z původních obrysů obnoví build-mask.py.
           </p>
+          <FileList
+            files={[
+              { href: "/data/methods/photogrammetry/patch.csv", label: "Hodnoty vybraného čtverce" },
+              { href: "/data/methods/photogrammetry/example.json", label: "Parametry, výsledky a kontrolní součty" },
+              { href: "/data/methods/photogrammetry/reproduce.py", label: "Výpočet součtu" },
+              { href: "/data/methods/photogrammetry/DEM_1990.tif", label: "Výškový model 1990" },
+              { href: "/data/methods/photogrammetry/DEM_2009_ref.tif", label: "Výškový model označený 2009" },
+              { href: "/data/methods/photogrammetry/excluded-glaciers.tif", label: "Maska vyloučených ledovců" },
+              { href: "/data/methods/photogrammetry/scott-outline-1990.geojson", label: "Obrys ledovce" },
+              { href: "/data/methods/photogrammetry/process.py", label: "Úplné zarovnání modelů" },
+              { href: "/data/methods/photogrammetry/build-mask.py", label: "Obnovení masky z původních obrysů" },
+              { href: "/data/methods/photogrammetry/plot.py", label: "Skript mapy" },
+              { href: "/data/methods/photogrammetry/source-README.md", label: "Původní popis a licence dat" },
+            ]}
+          />
         </details>
 
         <h2 id="shrnuti">Shrnutí</h2>
@@ -468,9 +494,9 @@ export function PhotogrammetryArticle() {
             pokrývky. Opakované snímkování ukazuje jejich pohyb a změny objemu, staré
             fotografie prodlužují sledování do minulosti. Družicové stereosnímky ASTER
             poskytují výškové modely v síti po 30 m, letecké snímky a drony umožňují
-            podrobnější místní měření.{" "}
-            <SourceLink id="DOI_10_5194_tc_5_271_2011">(Nuth a Kääb, 2011)</SourceLink>,{" "}
-            <SourceLink id="DOI_10_3390_rs9020186">(Gindraux a kol., 2017)</SourceLink>
+            podrobnější místní měření{" "}
+            <SourceLink id="DOI_10_5194_tc_5_271_2011">(Nuth a Kääb 2011</SourceLink>,{" "}
+            <SourceLink id="DOI_10_3390_rs9020186">Gindraux a kol. 2017)</SourceLink>.
           </p>
         </div>
       </div>

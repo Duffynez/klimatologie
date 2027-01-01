@@ -3,7 +3,7 @@ import { outOf, readingPathPositions, type ReadingPathPosition } from "../data/r
 import { siteSection } from "../data/sections";
 import styles from "./NextSteps.module.css";
 
-// Blok „Kam dál“ na konci článku. Má dvě části:
+// Blok „Kam dál“ na konci článku, v Pozorování mezi shrnutím a zdroji. Má dvě části:
 //
 // 1. Čtenářské cesty. Je-li článek krokem některé cesty ze stránky /zacnete-tady/, stojí v bloku
 //    jako první řádek „Cesta …, krok 4 ze 7. Další krok: …“. Další krok se bere přímo

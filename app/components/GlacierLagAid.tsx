@@ -5,6 +5,7 @@ import {
   CASCADE_GLACIERS, E_FOLD_SHARE, OBSERVED, adjustmentTime, compareWithObserved, formatCs, oneStageShare, roundYears, threeStageShare, yearsToShare,
   type GlacierType,
 } from "../lib/aids/ledovce";
+import { AidChoices, AidLayout, AidSlider } from "./AidLayout";
 import aid from "./InteractiveAid.module.css";
 import styles from "./GlacierAid.module.css";
 
@@ -50,15 +51,15 @@ export function GlacierLagAid() {
   // Popisek vedle pruhu jen tehdy, když se vejde i při větším písmu na úzké obrazovce.
   const labelBeside = !observed.lowerBound && xAt(observed.to) + 8 + observedLabel.length * 11.5 < RIGHT;
   const first = OBSERVED.firstTurn;
-  const sentence = `Tloušťka ${thickness} m dělená roční ztrátou ${lossText} m dává dobu přizpůsobení asi ${tauText} let. `
-    + `Za tu dobu čelo podle třístupňového modelu urazí jen asi čtvrtinu konečné změny délky. `
-    + `Na 63 % se dostane asi za ${twoThirdsText} let a na 95 % asi za ${almostAllText} let. `
-    + `U ledovců typu ${type} odhadli Pelto a Hedlund z pozorování čel ${observedText}. ${verdictText}`;
+  const sentence = `Podle modelu urazí čelo 63 % konečné změny délky asi za ${twoThirdsText} let, z pozorování ledovců typu ${type} vychází ${observedText}.`;
+  const detail = `${verdictText} Pozorovanou dobu odhadli z poloh čel Pelto a Hedlund. `
+    + `Tloušťka ${thickness} m dělená roční ztrátou ${lossText} m dává dobu přizpůsobení asi ${tauText} let. `
+    + `Za tu dobu čelo podle třístupňového modelu urazí jen asi čtvrtinu konečné změny délky. Na 95 % se dostane asi za ${almostAllText} let.`;
   const description = `Nahoře schematicky roční bilance ledovce, která v roce 0 skokem klesne. Pod ní podíl konečné změny délky, který čelo urazilo, v letech −8 až 120. `
     + `Plná křivka třístupňového modelu se zpočátku téměř nezvedá, přerušovaná křivka nejjednoduššího odhadu roste hned. `
-    + `Žlutě je vyznačeno, co se změřilo v severních Kaskádách: první obrat čela za ${first.from}–${first.to} let a doba přizpůsobení ledovců typu ${type}, ${observedText}. ${sentence}`;
+    + `Žlutě je vyznačeno, co se změřilo v severních Kaskádách: první obrat čela za ${first.from}–${first.to} let a doba přizpůsobení ledovců typu ${type}, ${observedText}. ${sentence} ${detail}`;
 
-  return <>
+  const chart = (
     <svg className={`${aid.chart} ${styles.lagChart}`} viewBox={`0 0 ${W} ${H}`} role="img" aria-label={description}>
       <text className={styles.axisTitle} x={8} y={22}>Roční bilance ledovce (schematicky)</text>
       <polyline className={styles.climate} points={`${xAt(FIRST_YEAR)},${STRIP_HIGH} ${xAt(0)},${STRIP_HIGH} ${xAt(0)},${STRIP_LOW} ${xAt(LAST_YEAR)},${STRIP_LOW}`} />
@@ -103,34 +104,28 @@ export function GlacierLagAid() {
         <text className={`${styles.label} ${styles.labelStrong}`} x={xAt(twoThirds) + 7} y={BOTTOM - 10} textAnchor={twoThirds > 100 ? "end" : "start"} dx={twoThirds > 100 ? -14 : 0}>{twoThirdsText} let</text>
       </g> : null}
     </svg>
+  );
 
-    <ul className={aid.legend}>
+  return <AidLayout
+    legend={<>
       <li><span className={`${aid.swatch} ${styles.colorThree}`} aria-hidden="true" />plná čára: třístupňový model</li>
       <li><span className={`${aid.swatch} ${styles.dashed} ${styles.colorOne}`} aria-hidden="true" />přerušovaná čára: nejjednodušší odhad, čelo reaguje hned</li>
       <li><span className={styles.box} aria-hidden="true" />žlutá pole: změřeno v severních Kaskádách</li>
-    </ul>
-
-    <output className={aid.readout} aria-live="polite">{sentence}</output>
-
-    <div className={aid.controls}>
-      <fieldset className={styles.group}>
-        <legend>Načíst ledovec ze severních Kaskád a měření jeho skupiny</legend>
-        <div className={aid.buttonRow}>
-          {CASCADE_GLACIERS.map(glacier => <button key={glacier.id} type="button" className={aid.button}
-            aria-pressed={type === glacier.type && thickness === glacier.thickness && loss === glacier.loss}
-            onClick={() => { setThickness(glacier.thickness); setLoss(glacier.loss); setType(glacier.type); }}>
-            {glacier.name} (typ {glacier.type})
-          </button>)}
-        </div>
-      </fieldset>
-      <div className={aid.control}>
-        <label htmlFor={`${id}-tloustka`}>Tloušťka ledovce: <span className={aid.controlValue}>{thickness} m</span></label>
-        <input id={`${id}-tloustka`} type="range" min={50} max={400} step={5} value={thickness} onChange={event => setThickness(Number(event.target.value))} />
-      </div>
-      <div className={aid.control}>
-        <label htmlFor={`${id}-ztrata`}>Roční ztráta ledu u čela: <span className={aid.controlValue}>{lossText} m za rok</span></label>
-        <input id={`${id}-ztrata`} type="range" min={1} max={10} step={0.5} value={loss} onChange={event => setLoss(Number(event.target.value))} />
-      </div>
-    </div>
-  </>;
+    </>}
+    chart={chart}
+    sliderIds={[`${id}-tloustka`, `${id}-ztrata`]}
+    sliders={<>
+      <AidSlider id={`${id}-tloustka`} label="Tloušťka ledovce" shown={`${thickness} m`} valueText={`${thickness} m`} min={50} max={400} step={5} value={thickness} onChange={setThickness} />
+      <AidSlider id={`${id}-ztrata`} label="Roční ztráta ledu u čela" shown={`${lossText} m za rok`} valueText={`${lossText} m za rok`} min={1} max={10} step={0.5} value={loss} onChange={setLoss} />
+    </>}
+    result={sentence}
+    choices={<AidChoices legend="Načíst ledovec ze severních Kaskád a měření jeho skupiny"
+      options={CASCADE_GLACIERS.map(glacier => ({
+        key: glacier.id,
+        label: <>{glacier.name} (typ {glacier.type})</>,
+        pressed: type === glacier.type && thickness === glacier.thickness && loss === glacier.loss,
+        onSelect: () => { setThickness(glacier.thickness); setLoss(glacier.loss); setType(glacier.type); },
+      }))} />}
+    more={<p className={aid.note}>{detail}</p>}
+  />;
 }

@@ -31,9 +31,11 @@ const generatedLinks = (part) => [...part.matchAll(/<li data-generated=""><a\b[^
 const headingPlan = (html) => JSON.parse(decode(html.match(/\bdata-heading-ids="([^"]*)"/)?.[1] ?? "{}"));
 
 // Nadpisy těla článku v pořadí stránky: [úroveň, id nebo "", text].
+// Blok Kam dál, který v Pozorování stojí uvnitř článku, zastupuje jen jeho nadpis h2.
 function articleHeadings(html) {
   const start = html.indexOf('<article class="article-layout"');
-  const body = html.slice(start, html.indexOf("</article>", start));
+  const body = html.slice(start, html.indexOf("</article>", start))
+    .replace(/<nav\b[^>]*\sdata-next-steps[\s=>][\s\S]*?<\/nav>/g, '<h2 id="kam-dal">Kam dál</h2>');
   return [...body.matchAll(/<h([23])\b([^>]*)>([\s\S]*?)<\/h\1>/g)].map((match) => [Number(match[1]), match[2].match(/\bid="([^"]*)"/)?.[1] ?? "", plain(match[3])]);
 }
 
@@ -97,15 +99,19 @@ test("derived anchors are unique and do not repeat an id of the page", () => {
   assert.ok(total > 0, "No article has an h3 without id. Remove the derived anchors if that is intended.");
 });
 
-test("the contents end with Kam dál and mark the summary", () => {
+test("the contents place Kam dál as on the page and mark the summary", () => {
   const wrong = [];
   for (const { address, html } of pages) {
     for (const part of [collapsedContents(html), sideContents(html)]) {
-      const last = links(part).at(-1);
-      if (/\sid="kam-dal"/.test(html) && (last?.anchor !== "kam-dal" || last.level !== 2)) wrong.push(address + " (Kam dál is not the last entry)");
-      if (!/\sid="kam-dal"/.test(html) && last?.anchor === "kam-dal") wrong.push(address + " (entry Kam dál without the block)");
+      const sectionLinks = links(part).filter((link) => link.level === 2);
+      const entry = links(part).find((link) => link.anchor === "kam-dal");
+      // Pozorování mají blok těsně před oddílem Zdroje a data, ostatní sekce na konci.
+      const expected = address.startsWith("/pozorovani/") ? sectionLinks.at(-2) : links(part).at(-1);
+      if (/\sid="kam-dal"/.test(html) && (expected?.anchor !== "kam-dal" || expected.level !== 2)) wrong.push(address + " (Kam dál is at a wrong place)");
+      if (address.startsWith("/pozorovani/") && sectionLinks.at(-1)?.anchor !== "prameny") wrong.push(address + " (Zdroje a data is not the last entry)");
+      if (!/\sid="kam-dal"/.test(html) && entry) wrong.push(address + " (entry Kam dál without the block)");
       if (/<h2\b[^>]*\bid="shrnuti"/.test(html) && !/<li data-kind="summary"[^>]*><a href="#shrnuti"/.test(part)) wrong.push(address + " (summary entry is not marked)");
-      if (!/<li data-kind="next"[^>]*><a href="#kam-dal"/.test(part) && last?.anchor === "kam-dal") wrong.push(address + " (Kam dál entry is not marked)");
+      if (!/<li data-kind="next"[^>]*><a href="#kam-dal"/.test(part) && entry) wrong.push(address + " (Kam dál entry is not marked)");
     }
   }
   assert.deepEqual(wrong, []);

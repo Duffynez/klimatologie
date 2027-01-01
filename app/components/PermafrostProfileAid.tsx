@@ -5,6 +5,7 @@ import {
   FADE_ANOMALY, FADE_DEPTH, MEASURED_ANOMALY, MEASURED_DEPTH, STUDY_SURFACE_WARMING, STUDY_YEARS,
   formatCs, fromBelowAnomaly, reachDepth, warmingAnomaly, type WarmingCourse,
 } from "../lib/aids/permafrost";
+import { AidChoices, AidLayout, AidSlider } from "./AidLayout";
 import aid from "./InteractiveAid.module.css";
 import styles from "./PermafrostAid.module.css";
 
@@ -15,8 +16,8 @@ const yAt = (depth: number) => TOP + (BOTTOM - TOP) * depth / MAX_DEPTH;
 
 const courses: { id: WarmingCourse; label: string; phrase: (warming: string) => string }[] = [
   { id: "step", label: "Náhlý skok teploty", phrase: warming => `od náhlého oteplení povrchu o ${warming} °C` },
-  { id: "flux", label: "Trvale větší přísun tepla", phrase: warming => `od náhlého zvýšení přísunu tepla, které povrch dosud oteplilo o ${warming} °C,` },
-  { id: "linear", label: "Rovnoměrný růst teploty", phrase: warming => `od začátku rovnoměrného oteplování povrchu, které dosud dosáhlo ${warming} °C,` },
+  { id: "flux", label: "Trvale větší přísun tepla", phrase: warming => `od náhlého zvýšení přísunu tepla, které povrch dosud oteplilo o ${warming} °C` },
+  { id: "linear", label: "Rovnoměrný růst teploty", phrase: warming => `od začátku rovnoměrného oteplování povrchu, které dosud dosáhlo ${warming} °C` },
 ];
 
 function yearsPhrase(years: number) {
@@ -44,27 +45,28 @@ export function PermafrostProfileAid() {
   const studyYears = STUDY_YEARS[course];
 
   let sentence: string;
+  let detail: string | null = null;
   if (fromBelow) {
-    sentence = `Kdyby teplo přicházelo zdola a v hloubce ${MEASURED_DEPTH} m dalo stejnou odchylku asi ${formatCs(MEASURED_ANOMALY)} °C, jakou ukázaly vrty, bylo by s hloubkou stále tepleji. Ve ${FADE_DEPTH} m by odchylka byla zhruba ${formatCs(fromBelowAnomaly(FADE_DEPTH))} °C. Vrty tam ale ukázaly odchylku sotva patrnou.`;
+    sentence = `Teplo zdola by ve ${FADE_DEPTH} m dalo odchylku zhruba ${formatCs(fromBelowAnomaly(FADE_DEPTH))} °C, vrty tam ale ukázaly odchylku sotva patrnou.`;
+    detail = `Kdyby teplo přicházelo zdola a v hloubce ${MEASURED_DEPTH} m dalo stejnou odchylku asi ${formatCs(MEASURED_ANOMALY)} °C, jakou ukázaly vrty, bylo by s hloubkou stále tepleji.`;
   } else if (years === 0) {
-    sentence = "Na samém začátku je teplejší jen povrch. Do hloubky se oteplení ještě nedostalo.";
+    sentence = "Na samém začátku je teplejší jen povrch a do hloubky se oteplení ještě nedostalo.";
   } else {
-    const first = at50 < 0.05
-      ? `${yearsPhrase(years)} ${selected.phrase(warmingText)} je odchylka v hloubce ${MEASURED_DEPTH} m menší než 0,1 °C.`
-      : `${yearsPhrase(years)} ${selected.phrase(warmingText)} vychází v hloubce ${MEASURED_DEPTH} m odchylka asi ${formatCs(at50, 1)} °C.`;
+    const first = `${yearsPhrase(years)} je v hloubce ${MEASURED_DEPTH} m odchylka ${at50 < 0.05 ? "menší než 0,1" : `asi ${formatCs(at50, 1)}`} °C`;
     const second = reach > MAX_DEPTH
-      ? `Pod ${formatCs(FADE_ANOMALY, 1)} °C neklesne ani ve ${MAX_DEPTH} m, kde graf končí.`
+      ? `pod ${formatCs(FADE_ANOMALY, 1)} °C neklesne ani ve ${MAX_DEPTH} m, kde graf končí.`
       : reachRounded === 0
-        ? `Pod ${formatCs(FADE_ANOMALY, 1)} °C klesá už těsně pod povrchem.`
-        : `Pod ${formatCs(FADE_ANOMALY, 1)} °C klesá zhruba v hloubce ${reachRounded} m.`;
-    sentence = `${first} ${second}`;
+        ? `pod ${formatCs(FADE_ANOMALY, 1)} °C klesá už těsně pod povrchem.`
+        : `pod ${formatCs(FADE_ANOMALY, 1)} °C klesá zhruba v hloubce ${reachRounded} m.`;
+    sentence = `${first} a ${second}`;
+    detail = `Doba se počítá ${selected.phrase(warmingText)}.`;
   }
 
   const description = fromBelow
     ? `Svislý řez podložím do hloubky ${MAX_DEPTH} m. Přerušovaná čára pro teplo zdola ukazuje odchylku teploty, která s hloubkou roste. Plná křivka pro teplo shora s hloubkou slábne. ${sentence}`
-    : `Svislý řez podložím do hloubky ${MAX_DEPTH} m. Křivka ukazuje, o kolik je v které hloubce tepleji než před oteplením povrchu. U povrchu je odchylka ${warmingText} °C a s hloubkou slábne. ${sentence}`;
+    : `Svislý řez podložím do hloubky ${MAX_DEPTH} m. Křivka ukazuje, o kolik je v které hloubce tepleji než před oteplením povrchu. U povrchu je odchylka ${warmingText} °C a s hloubkou slábne. ${sentence}${detail ? ` ${detail}` : ""}`;
 
-  return <>
+  const chart = (
     <svg className={`${aid.chart} ${styles.profileChart}`} viewBox={`0 0 ${W} ${H}`} role="img" aria-label={description}>
       <text className={styles.axisTitle} x={LEFT} y={20}>O kolik je tepleji než původně</text>
       {[0, 1, 2, 3].map(value => <g key={value}>
@@ -94,40 +96,32 @@ export function PermafrostProfileAid() {
       <circle className={styles.measured} cx={xAt(FADE_ANOMALY)} cy={yAt(FADE_DEPTH)} r={7} />
       <text className={styles.label} x={xAt(FADE_ANOMALY) + 14} y={yAt(FADE_DEPTH) + 5}>vrty: kolem {FADE_DEPTH} m sotva patrná</text>
     </svg>
+  );
 
-    <ul className={aid.legend}>
+  return <AidLayout
+    legend={<>
       <li><span className={`${aid.swatch} ${styles.colorAbove}`} aria-hidden="true" />plná čára: výpočet pro teplo shora</li>
       {fromBelow ? <li><span className={`${aid.swatch} ${styles.dashed} ${styles.colorBelow}`} aria-hidden="true" />přerušovaná čára: teplo zdola, jen tvar</li> : null}
       <li><span className={styles.ring} aria-hidden="true" />kroužky: co ukázaly vrty</li>
-    </ul>
-
-    <output className={aid.readout} aria-live="polite">{sentence}</output>
-
-    <div className={aid.controls}>
-      <div className={aid.control}>
-        <label htmlFor={`${id}-roky`}>Roky od začátku oteplování: <span className={aid.controlValue}>{years}</span></label>
-        <input id={`${id}-roky`} type="range" min={0} max={150} step={1} value={years} onChange={event => setYears(Number(event.target.value))} />
-      </div>
-      <div className={aid.control}>
-        <label htmlFor={`${id}-otepleni`}>Oteplení povrchu: <span className={aid.controlValue}>{warmingText} °C</span></label>
-        <input id={`${id}-otepleni`} type="range" min={0.5} max={3} step={0.1} value={warming} onChange={event => setWarming(Number(event.target.value))} />
-      </div>
-    </div>
-    <fieldset className={styles.group}>
-      <legend>Jak oteplování povrchu probíhalo</legend>
-      <div className={aid.buttonRow}>
-        {courses.map(item => <button key={item.id} type="button" className={aid.button} aria-pressed={course === item.id} onClick={() => setCourse(item.id)}>{item.label}</button>)}
-      </div>
-    </fieldset>
-    <div className={aid.buttonRow}>
-      <button type="button" className={aid.button} onClick={() => { setYears(studyYears); setWarming(STUDY_SURFACE_WARMING); }}>Nastavit dobu podle studie: {studyYears} let</button>
-    </div>
-    <fieldset className={styles.group}>
-      <legend>Odkud teplo přišlo</legend>
-      <div className={aid.buttonRow}>
-        <button type="button" className={aid.button} aria-pressed={!fromBelow} onClick={() => setFromBelow(false)}>Shora, od povrchu</button>
-        <button type="button" className={aid.button} aria-pressed={fromBelow} onClick={() => setFromBelow(true)}>Zdola, z hloubky</button>
-      </div>
-    </fieldset>
-  </>;
+    </>}
+    chart={chart}
+    sliderIds={[`${id}-roky`, `${id}-otepleni`]}
+    sliders={<>
+      <AidSlider id={`${id}-roky`} label="Roky od začátku oteplování" shown={years} min={0} max={150} step={1} value={years} onChange={setYears} />
+      <AidSlider id={`${id}-otepleni`} label="Oteplení povrchu" shown={`${warmingText} °C`} valueText={`${warmingText} °C`} min={0.5} max={3} step={0.1} value={warming} onChange={setWarming} />
+    </>}
+    result={sentence}
+    choices={<>
+      <AidChoices legend="Odkud teplo přišlo" options={[
+        { key: "shora", label: "Shora, od povrchu", pressed: !fromBelow, onSelect: () => setFromBelow(false) },
+        { key: "zdola", label: "Zdola, z hloubky", pressed: fromBelow, onSelect: () => setFromBelow(true) },
+      ]} />
+      <AidChoices legend="Jak oteplování povrchu probíhalo"
+        options={courses.map(item => ({ key: item.id, label: item.label, pressed: course === item.id, onSelect: () => setCourse(item.id) }))} />
+      <AidChoices legend="Hodnoty ze studie" options={[
+        { key: "studie", label: `Nastavit dobu podle studie: ${studyYears} let`, onSelect: () => { setYears(studyYears); setWarming(STUDY_SURFACE_WARMING); } },
+      ]} />
+    </>}
+    more={detail ? <p className={aid.note}>{detail}</p> : null}
+  />;
 }

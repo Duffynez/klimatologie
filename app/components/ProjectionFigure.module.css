@@ -73,21 +73,67 @@
 
 /* Na telefonu určuje šířku sloupce délka jeho textu, nejvýš 10rem, aby se text nelámal po jednom slově. */
 @media (max-width: 700px) {
-  .studyTable,
-  .tableScroll > .table:not(.pathwayTable) {
+  .tableScroll > .table:not(.pathwayTable, .studyCards) {
     width: max-content;
     min-width: 100%;
     max-width: 52rem;
   }
 
-  .studyTable :is(th, td),
-  .tableScroll > .table:not(.pathwayTable) :is(th, td) {
+  .tableScroll > .table:not(.pathwayTable, .studyCards) :is(th, td) {
     max-width: 10rem;
     padding-inline: 8px;
   }
 
-  .studyTable tbody th[scope="row"]:first-child,
-  .tableScroll > .table:not(.pathwayTable) tbody th[scope="row"]:first-child {
+  .tableScroll > .table:not(.pathwayTable, .studyCards) tbody th[scope="row"]:first-child {
     max-width: 8.5rem;
+  }
+}
+
+/* Srovnávací tabulka studií (StudyCardsTable.tsx) je na telefonu sada karet: název studie
+   a pod ním řádky „název sloupce, hodnota“. Název sloupce nese data-label každé buňky. */
+@media (max-width: 700px) {
+  .studyCards {
+    min-width: 0;
+  }
+
+  .studyCards,
+  .studyCards :is(caption, tbody, tr, th[scope="row"]) {
+    display: block;
+  }
+
+  .studyCards thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .studyCards tbody tr {
+    margin-bottom: 14px;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  }
+
+  .studyCards tbody :is(th, td) {
+    padding: 0;
+    border-bottom: 0;
+    text-align: left;
+  }
+
+  .studyCards tbody td {
+    display: grid;
+    grid-template-columns: 6.8rem minmax(0, 1fr);
+    gap: 10px;
+    margin-top: 7px;
+    padding-top: 7px;
+    border-top: 1px solid var(--line);
+  }
+
+  .studyCards tbody td::before {
+    content: attr(data-label);
+    color: var(--muted);
   }
 }

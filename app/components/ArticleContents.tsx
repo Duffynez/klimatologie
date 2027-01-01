@@ -24,6 +24,8 @@ export type { ContentsLink };
 const openPartsLimit = 16;
 const summaryId = "shrnuti";
 const nextStepsId = "kam-dal";
+// Články Pozorování mají blok „Kam dál“ v textu před tímto oddílem, ostatní sekce až za článkem.
+const observationSourcesId = "prameny";
 
 // Skript ukládá nadpisy s obyčejnými mezerami. Jednopísmenné předložky a spojky proto znovu
 // svážeme s následujícím slovem a číslo s jednotkou, aby je úzký sloupec nerozdělil.
@@ -50,14 +52,18 @@ export function articleSections(path: string, extra: ContentsLink[] = []): Conte
     }
   }
   for (const link of extra) sections.push({ ...link, parts: [] });
-  // Blok „Kam dál“ vkládá za článek stránka. Má ho každý článek, který má navazující články.
+  // Blok „Kam dál“ vkládá stránka. Má ho každý článek, který má navazující články. V Pozorování
+  // stojí před oddílem Zdroje a data, jinde je na konci. Obsah drží stejné pořadí.
   const [, section, slug] = path.split("/");
-  if (nextSteps(section as ArticleSection, slug).length) sections.push({ id: nextStepsId, title: "Kam dál", parts: [], kind: "next" });
+  if (nextSteps(section as ArticleSection, slug).length) {
+    const sources = section === "pozorovani" ? sections.findIndex((item) => item.id === observationSourcesId) : -1;
+    sections.splice(sources < 0 ? sections.length : sources, 0, { id: nextStepsId, title: "Kam dál", parts: [], kind: "next" });
+  }
   return sections;
 }
 
 // Obal stránky článku. `path` je adresa článku s lomítky na obou koncích, `extra` jsou oddíly,
-// které za článek přidává sama stránka (Podklady k projekci). Stránka bez nadpisů v indexu,
+// které za článek přidává sama stránka (Zdroje a data v Projekcích). Stránka bez nadpisů v indexu,
 // například zachovaný rozcestník na původní adrese, se vykreslí beze změny.
 export function ArticleFrame({ path, extra, children }: { path: string; extra?: ContentsLink[]; children: ReactNode }) {
   if ((storedHeadings[path] ?? []).filter(([level, id]) => level === 2 && id).length + (extra?.length ?? 0) < 2) return children;

@@ -1,7 +1,9 @@
+import type { ReactNode } from "react";
 import ArticleFigure from "@/app/components/ArticleFigure";
+import { FigureSource } from "./FileLinks";
 import { SourceLink } from "./SourceLink";
 
-export function HeatWavesArticle() {
+export function HeatWavesArticle({ beforeSources }: { beforeSources?: ReactNode }) {
   return (
     <article className="article-layout">
       <div className="article-prose">
@@ -16,7 +18,7 @@ export function HeatWavesArticle() {
         <p>
           Definice se liší podle toho, jakou vlastnost horka potřebujeme zachytit. Některé požadují překročení
           hranice každý den, jiné posuzují průměr za několik dnů. Metodické srovnání{" "}
-          <SourceLink id="DOI_10_1175_jcli_d_12_00383_1">Perkins a Alexander, 2013</SourceLink>{" "}
+          <SourceLink id="DOI_10_1175_jcli_d_12_00383_1">Perkins a Alexander (2013)</SourceLink>{" "}
           proto hodnotí zvlášť události z denních maxim, minim a kombinovaného ukazatele. Slova „vlna veder“ sama
           o sobě ještě neurčují výpočet. Zde sledujeme teplotu vzduchu nad souší. Zdravotní zátěž by vyžadovala
           další údaje, například vlhkost, a samostatné vyhodnocení.
@@ -39,7 +41,7 @@ export function HeatWavesArticle() {
           případů. Hranice tak může být jiná v Helsinkách, Praze a Aténách a současně se během roku mění. Tento způsob
           umožňuje srovnávat neobvykle teplá období vzhledem k místním podmínkám, nikoli stejnou absolutní teplotu ve
           všech oblastech. Podrobné vymezení používají například{" "}
-          <SourceLink id="DOI_10_1175_jcli_d_12_00383_1">Perkins a Alexander, 2013</SourceLink>.
+          <SourceLink id="DOI_10_1175_jcli_d_12_00383_1">Perkins a Alexander (2013)</SourceLink>.
         </p>
 
         <h3>Den, noc a trvání</h3>
@@ -47,7 +49,7 @@ export function HeatWavesArticle() {
           Hranici lze vztáhnout k dennímu maximu, minimu nebo průměru. Denní maximum zachycuje nejteplejší část dne,
           minimum obvykle souvisí s nočním ochlazením. Je to však nejnižší hodnota celého pozorovacího dne,
           nikoli automaticky měření za přesně vymezenou noc. Také denní průměr se může počítat z různě častých
-          odečtů nebo jen z maxima a minima. <SourceLink id="DOI_10_1175_jcli_d_12_00383_1">Perkins a Alexander, 2013</SourceLink>
+          odečtů nebo jen z maxima a minima. <SourceLink id="DOI_10_1175_jcli_d_12_00383_1">Perkins a Alexander (2013)</SourceLink>
           {" "}tyto teplotní veličiny při porovnání definic důsledně rozlišují.
         </p>
 
@@ -58,7 +60,7 @@ export function HeatWavesArticle() {
           předcházejících třiceti dnů. Překročení dlouhodobé hranice určuje výskyt horka. Rozdíl proti nedávnému
           počasí upravuje jeho intenzitu. Tato definice nevyžaduje, aby hranici samostatně překročil každý ze tří
           dnů. Výpočet i volbu pozorovacího dne vysvětlují{" "}
-          <SourceLink id="DOI_10_3390_ijerph120100227">Nairn a Fawcett, 2015</SourceLink>.
+          <SourceLink id="DOI_10_3390_ijerph120100227">Nairn a Fawcett (2015)</SourceLink>.
         </p>
 
         <p>
@@ -66,8 +68,7 @@ export function HeatWavesArticle() {
           definice se šesti dny, pokud ostatní pravidla zůstanou stejná. Globální archiv vln veder a teplých období
           GHWR, anglicky <em>Global Heatwave and Warm-Spell Record</em>, proto zveřejnil souběžné výpočty pro 2, 3, 4, 5, 6, 7 a 10 po
           sobě jdoucích dnů a pro několik pevných i místních hranic. Nejde o sedm verzí téhož čísla, ale o záměrné
-          měření citlivosti výsledku na volbu pravidla.{" "}
-          <SourceLink id="DOI_10_1038_sdata_2018_206">Raei et al., 2018</SourceLink>
+          měření citlivosti výsledku na volbu pravidla <SourceLink id="DOI_10_1038_sdata_2018_206">(Raei a kol. 2018)</SourceLink>.
         </p>
 
         <h3>Standardní ukazatel WSDI</h3>
@@ -78,7 +79,7 @@ export function HeatWavesArticle() {
           neudává počet událostí ani délku nejdelší z nich: dvě šestidenní události dávají 12 dnů stejně jako jedna
           dvanáctidenní. Počítají se i neobvykle teplá období mimo léto, která nemusí být horká v absolutních
           stupních Celsia. Percentilovou definici používá globální analýza{" "}
-          <SourceLink id="DOI_10_1029_2005jd006290">Alexander et al., 2006</SourceLink> a současné provedení
+          <SourceLink id="DOI_10_1029_2005jd006290">Alexander a kol. (2006)</SourceLink> a současné provedení
           dokumentuje <SourceLink id="WEB_Met_Office_uzivatelska_prirucka_HadEX3_6eb86927">uživatelská příručka HadEX3</SourceLink>.
         </p>
 
@@ -88,9 +89,9 @@ export function HeatWavesArticle() {
           splněna. Celkový počet dnů sečte všechny dny uvnitř událostí. Délka může označovat nejdelší událost nebo
           průměrnou délku. Intenzita může být absolutní teplotou či překročením hranice. Význam musí být uveden
           u konkrétního výsledku. Jednotný rámec pro takové srovnání navrhli{" "}
-          <SourceLink id="DOI_10_1175_jcli_d_12_00383_1">Perkins a Alexander, 2013</SourceLink> a
+          <SourceLink id="DOI_10_1175_jcli_d_12_00383_1">Perkins a Alexander (2013)</SourceLink> a
           součet denních překročení přidala globální analýza{" "}
-          <SourceLink id="DOI_10_1038_s41467_020_16970_7">Perkins-Kirkpatrick a Lewis, 2020</SourceLink>.
+          <SourceLink id="DOI_10_1038_s41467_020_16970_7">Perkins-Kirkpatrick a Lewis (2020)</SourceLink>.
         </p>
 
         <p>
@@ -106,8 +107,8 @@ export function HeatWavesArticle() {
           Dlouhé záznamy denních maxim a minim vznikly později než měsíční průměry. Střední Anglie má souvislý
           soubor denní průměrné teploty od roku 1772, zatímco přímo použitelné denní maximum a minimum začíná rokem
           1878. Způsob sestavení a pozdější opravy tohoto historického souboru popsali{" "}
-          <SourceLink id="DOI_10_1002_joc_3370120402">Parker et al., 1992</SourceLink> a{" "}
-          <SourceLink id="DOI_10_1002_joc_1190">Parker a Horton, 2005</SourceLink>. Je to regionální
+          <SourceLink id="DOI_10_1002_joc_3370120402">Parker a kol. (1992)</SourceLink> a{" "}
+          <SourceLink id="DOI_10_1002_joc_1190">Parker a Horton (2005)</SourceLink>. Je to regionální
           měření, nikoli globální obraz, ale ukazuje, jak dlouhá musí být denní pozorování, chceme-li ve starších
           obdobích vyhledávat několikadenní teplotní události.
         </p>
@@ -119,7 +120,7 @@ export function HeatWavesArticle() {
           Jejich ukazatel HWDI sledoval nejdelší alespoň šestidenní úsek s maximem o více než 5 °C nad obvyklou
           hodnotou daného data v letech 1961–1990. V tropech tato hranice často nedala žádnou událost, protože
           tam teplota mezi dny kolísá méně. Náhradu pevného rozdílu percentilem, tedy přechod k WSDI, vysvětlují{" "}
-          <SourceLink id="DOI_10_1029_2005jd006290">Alexander et al., 2006</SourceLink>.
+          <SourceLink id="DOI_10_1029_2005jd006290">Alexander a kol. (2006)</SourceLink>.
           Změnil se tím nejen zdroj dat, ale i význam ukazatele: WSDI sčítá všechny vyhovující dny v roce.
         </p>
 
@@ -155,7 +156,7 @@ export function HeatWavesArticle() {
           okolností měření. Přesun stanice může změnit denní maxima, přestože je nové čidlo správně kalibrované.
           Při spojování starých a nových měření se sledují překryvy a rozdíly vůči okolním stanicím. Konkrétní
           opravy a jejich nejistoty pro střední Anglii rozebírají{" "}
-          <SourceLink id="DOI_10_1002_joc_1190">Parker a Horton, 2005</SourceLink>.
+          <SourceLink id="DOI_10_1002_joc_1190">Parker a Horton (2005)</SourceLink>.
         </p>
 
         <p>
@@ -165,8 +166,7 @@ export function HeatWavesArticle() {
           rozdílů vůči okolním stanicím. Podezřelé údaje dostanou příznak kvality a původní hodnota zůstává dohledatelná.
           <a href="/metody/kontrola-kvality-a-homogenizace/#denni-a-hodinova-data">Automatická kontrola jednotlivých chyb</a> se liší od homogenizace, tedy opravy dlouhodobých změn
           způsobených například přesunem stanice. GHCN-Daily takovou jednotnou globální opravu neprovádí.
-          Pro analýzu trendu je nutné ověřit, jak s těmito změnami naložil navazující výzkum.{" "}
-          <SourceLink id="DOI_10_1175_jtech_d_11_00103_1">Menne et al., 2012</SourceLink>
+          Pro analýzu trendu je nutné ověřit, jak s těmito změnami naložil navazující výzkum <SourceLink id="DOI_10_1175_jtech_d_11_00103_1">(Menne a kol. 2012)</SourceLink>.
         </p>
 
         <h3 id="hranice-a-trvani">Místní hranice a souvislé události</h3>
@@ -174,13 +174,12 @@ export function HeatWavesArticle() {
           U percentilové definice se nejprve pro každou stanici a kalendářní den vytvoří místní hranice. Okolní dny
           se spojují do pohyblivého okna, aby výpočet nestál jen na třiceti hodnotách stejného data. Pro 15. červenec
           tak pětidenní okno zahrne 13.–17. červenec každého referenčního roku: při úplných třiceti letech až
-          150 měření. Z jejich rozdělení se určí hranice. Velikost okna patří k definici ukazatele.{" "}
-          <SourceLink id="DOI_10_1175_jcli3366_1">Zhang et al., 2005</SourceLink>{" "}
+          150 měření. Z jejich rozdělení se určí hranice. Velikost okna patří k definici ukazatele <SourceLink id="DOI_10_1175_jcli3366_1">(Zhang a kol. 2005)</SourceLink>.{" "}
           Potom algoritmus
           prochází den po dni a označí úseky, v nichž je hranice překročena požadovaný počet dnů bez přerušení. Z těchto
           úseků se spočítají události, dny, délka a zvolená míra intenzity. Ukazatel WSDI s percentilovou hranicí
           použili pro celosvětový staniční soubor například{" "}
-          <SourceLink id="DOI_10_1029_2005jd006290">Alexander et al., 2006</SourceLink>.
+          <SourceLink id="DOI_10_1029_2005jd006290">Alexander a kol. (2006)</SourceLink>.
         </p>
 
         <p>
@@ -191,7 +190,7 @@ export function HeatWavesArticle() {
           Hodnocený rok tak není současně použit k nastavení své vlastní hranice. Oprava omezuje umělý skok
           na okrajích referenčního období. Neopravuje chyby teploměru ani přesuny stanic. Postup a jeho zkoušku
           na simulovaných i skutečných teplotách zveřejnili{" "}
-          <SourceLink id="DOI_10_1175_jcli3366_1">Zhang et al., 2005</SourceLink>.
+          <SourceLink id="DOI_10_1175_jcli3366_1">Zhang a kol. (2005)</SourceLink>.
         </p>
 
         <h3 id="mapy-ukazatelu">Výpočet map teplotních ukazatelů</h3>
@@ -201,9 +200,7 @@ export function HeatWavesArticle() {
           Hodnota v centru buňky je váženým průměrem dostupných stanic. Váha zohledňuje vzdálenost i jejich
           rozmístění kolem tohoto bodu. Není to přímé měření celé plochy buňky. Pro výpočet musí být v
           dosahu, v němž spolu stanice ještě dostatečně souvisejí, alespoň tři použitelné stanice. Z přibližně 37 000
-          dodaných stanic prošlo požadavky na kvalitu a délku pro jednotlivé teplotní ukazatele nejvýše asi 7 000.{" "}
-          <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink>,{" "}
-          <SourceLink id="WEB_Met_Office_uzivatelska_prirucka_HadEX3_6eb86927">HadEX3 Product User Guide</SourceLink>
+          dodaných stanic prošlo požadavky na kvalitu a délku pro jednotlivé teplotní ukazatele nejvýše asi 7 000 (<SourceLink id="DOI_10_1029_2019jd032263">Dunn a kol. 2020</SourceLink>, <SourceLink id="WEB_Met_Office_uzivatelska_prirucka_HadEX3_6eb86927">HadEX3 Product User Guide</SourceLink>).
         </p>
         <p>
           Jak se liší odhad hodnoty v buňce od průměrování celého území, vysvětluje <a href="/metody/prostorove-zpracovani-a-plosne-prumery/#interpolace">prostorové zpracování</a>. Zde vstupují do mapy hotové roční ukazatele z jednotlivých stanic.
@@ -222,7 +219,7 @@ export function HeatWavesArticle() {
           požaduje nejméně 66 % ročních hodnot a poslední platný rok alespoň 2009. Trend se počítá jako medián sklonů
           mezi všemi dvojicemi ročních hodnot. Tečky v mapě označují buňky, kde 95% interval odhadu nezahrnuje nulu.
           Tato pravidla i mapy pokrytí zveřejnili{" "}
-          <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink>.
+          <SourceLink id="DOI_10_1029_2019jd032263">Dunn a kol. (2020)</SourceLink>.
         </p>
 
         <p>
@@ -239,7 +236,7 @@ export function HeatWavesArticle() {
           se rozdělit na dvě. U globální mapy navíc záleží na tom, kde stanice existují a které buňky splní požadavek na
           úplnost. Zveřejněná práce proto musí uvést nejen sklon změny, ale i období, definici a pravidlo pokrytí.
           Citlivost na délku období podrobně vyhodnotili{" "}
-          <SourceLink id="DOI_10_1038_s41467_020_16970_7">Perkins-Kirkpatrick a Lewis, 2020</SourceLink>.
+          <SourceLink id="DOI_10_1038_s41467_020_16970_7">Perkins-Kirkpatrick a Lewis (2020)</SourceLink>.
         </p>
 
         <h2 id="data">Zveřejňovaná data</h2>
@@ -259,7 +256,7 @@ export function HeatWavesArticle() {
               světová souš, velmi nerovnoměrně v místě i čase. <strong>Verze:</strong> GHCN-Daily v3, průběžné denní
               aktualizace a pravidelné přestavění archivu. <strong>Stažení:</strong>{" "}
               <SourceLink id="WEB_NOAA_Index_of_pub_data_ghcn_daily_96798b50">veřejné soubory NOAA</SourceLink>.{" "}
-              <strong>Metoda:</strong> <SourceLink id="DOI_10_1175_jtech_d_11_00103_1">Menne et al., 2012</SourceLink>,{" "}
+              <strong>Metoda:</strong> <SourceLink id="DOI_10_1175_jtech_d_11_00103_1">Menne a kol. 2012</SourceLink>,{" "}
               <SourceLink id="DOI_10_7289_v5d21vhz">datový záznam a dokumentace formátu</SourceLink>.
               Počty stanic a nejstarší datum uvádí <SourceLink id="WEB_NOAA_Global_Historical_Climatology_Network_daily_GHCN_14491e06">správce archivu NOAA</SourceLink>,
               americký Národní úřad pro oceán a atmosféru. Nejde o počet stanic použitých v každé analýze vln veder.
@@ -276,7 +273,7 @@ export function HeatWavesArticle() {
               1. ledna 1950 až 30. června 2026. <strong>Pokrytí:</strong> evropská souš v mřížce 0,1° nebo 0,25°.
               <strong> Verze:</strong> 34.0e, vydaná v říjnu 2026. <strong>Stažení:</strong>{" "}
               <SourceLink id="WEB_Copernicus_E_OBS_data_access_94a6a7b1">portál E-OBS</SourceLink>.{" "}
-              <strong>Metoda:</strong> <SourceLink id="DOI_10_1029_2017jd028200">Cornes et al., 2018</SourceLink>,{" "}
+              <strong>Metoda:</strong> <SourceLink id="DOI_10_1029_2017jd028200">Cornes a kol. 2018</SourceLink>,{" "}
               <SourceLink id="DOI_10_24381_cds_151d3ec6">datový záznam a přímá cesta k E-OBS</SourceLink>.
               Soubory lze z přímého portálu stáhnout bez přihlášení. DOI vede na záznam v katalogu CDS. Rozdíly mezi variantami
               vyjadřují nejistotu doplnění prostoru mezi stanicemi, nikoli veškeré chyby měření a změn staniční sítě.
@@ -295,8 +292,8 @@ export function HeatWavesArticle() {
               <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_dd07bd35">Met Office HadEX3</SourceLink>.
               Data obou vydání uvádí{" "}
               <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_b4e2ac85">domovská stránka HadEX3</SourceLink>.{" "}
-              <strong>Metoda:</strong> <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink> a{" "}
-              <SourceLink id="DOI_10_1029_2023ea003279">Dunn et al., 2024</SourceLink>.
+              <strong>Metoda:</strong> <SourceLink id="DOI_10_1029_2019jd032263">Dunn a kol. 2020</SourceLink> a{" "}
+              <SourceLink id="DOI_10_1029_2023ea003279">Dunn a kol. 2024</SourceLink>.
             </p>
           </section>
 
@@ -310,7 +307,7 @@ export function HeatWavesArticle() {
               střednědobé předpovědi počasí (ECMWF). Reanalýza je zpětná rekonstrukce počasí kombinující měření
               a fyzikální model, nikoli síť teploměrů v každé buňce. <strong>Dokumentace:</strong>{" "}
               <SourceLink id="WEB_Copernicus_ERA5_hourly_data_on_single_levels_from_1940_to_p_7e4f50d4">popis produktu u ECMWF</SourceLink>.{" "}
-              <strong>Metoda:</strong> <SourceLink id="DOI_10_1002_qj_3803">Hersbach et al., 2020</SourceLink>,{" "}
+              <strong>Metoda:</strong> <SourceLink id="DOI_10_1002_qj_3803">Hersbach a kol. 2020</SourceLink>,{" "}
               <SourceLink id="DOI_10_24381_cds_adbb2d47">výběr dat v Climate Data Store</SourceLink>. Ve formuláři se
               volí veličina, rok, měsíc, den, hodina, oblast a formát souboru. Odeslání požadavku vyžaduje bezplatný
               účet a přijetí licence produktu.
@@ -326,7 +323,7 @@ export function HeatWavesArticle() {
               Centra pro klimatické předpovědi (CPC). <strong>Verze:</strong>{" "}
               statický výzkumný archiv publikovaný v roce 2018. <strong>Stažení:</strong>{" "}
               <SourceLink id="DOI_10_6084_m9_figshare_c_4004668">Figshare</SourceLink>.{" "}
-              <strong>Metoda:</strong> <SourceLink id="DOI_10_1038_sdata_2018_206">Raei et al., 2018</SourceLink>.
+              <strong>Metoda:</strong> <SourceLink id="DOI_10_1038_sdata_2018_206">Raei a kol. 2018</SourceLink>.
               Archiv zahrnuje popis formátu i zdrojový kód, takže lze zkontrolovat konkrétní pravidlo. Každá
               definice ovšem není novým nezávislým měřením.
             </p>
@@ -340,7 +337,7 @@ export function HeatWavesArticle() {
           <code>TMA</code> je denní maximum ve °C. Sloupec <code>DT</code> obsahuje datum s termínem
           záznamu 20:00Z a <code>VALUE</code> hodnotu. Písmeno Z označuje světový čas UTC. Tento údaj
           neříká, že maximum nastalo ve 20 hodin. Soubory <code>meta1.csv</code> a <code>meta2.csv</code>
-          {" "}v <SourceLink id="WEB_Cesky_hydrometeorologicky_us_Index_of_meteorology_climate_historical_csv_13ecfbd3">metadatech ČHMÚ</SourceLink>
+          {" "}v <SourceLink id="WEB_Cesky_hydrometeorologicky_us_Index_of_meteorology_climate_historical_csv_13ecfbd3">metadatech Českého hydrometeorologického ústavu (ČHMÚ)</SourceLink>
           {" "}spojují identifikátor s místem, jednotkou, výškou čidla dva metry a pozorovacím termínem.
         </p>
         <p>
@@ -366,8 +363,10 @@ export function HeatWavesArticle() {
           globální výpočet vybírá buňky s alespoň 90% úplností a váží je podle plochy. Všechny čtyři výpočty v době
           společného pokrytí zachycují vzestup od konce 20. století, jednotlivé roky i velikost odchylky se liší.
           Starší části s řídkým pokrytím nereprezentují stejnou plochu jako novější roky.
-          Zdroj: <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_b4e2ac85">Met Office HadEX3</SourceLink>,
+          <FigureSource>
+            Zdroj: <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_b4e2ac85">Met Office HadEX3</SourceLink>,
           původní graf beze změny, © Crown copyright, Met Office, Open Government Licence.
+          </FigureSource>
         </ArticleFigure>
 
         <h2 id="srovnani">Jaké výsledky lze srovnávat</h2>
@@ -384,9 +383,7 @@ export function HeatWavesArticle() {
           nadměrného tepla se v mnoha částech světadílu shodují ve směru dlouhodobých změn, avšak liší se v počtu
           nalezených dnů a v zeměpisném rozložení. Na jiné části světa autoři tento výsledek bez ověření
           nepřenášejí. GHWR
-          ukazuje totéž systematicky: změna délky nebo hranice mění události, které do souboru vstoupí.{" "}
-          <SourceLink id="DOI_10_1175_jcli_d_12_00383_1">Perkins a Alexander, 2013</SourceLink>,{" "}
-          <SourceLink id="DOI_10_1038_sdata_2018_206">Raei et al., 2018</SourceLink>
+          ukazuje totéž systematicky: změna délky nebo hranice mění události, které do souboru vstoupí (<SourceLink id="DOI_10_1175_jcli_d_12_00383_1">Perkins a Alexander 2013</SourceLink>, <SourceLink id="DOI_10_1038_sdata_2018_206">Raei a kol. 2018</SourceLink>).
         </p>
 
         <p>
@@ -394,10 +391,10 @@ export function HeatWavesArticle() {
           nikoli čtyřmi plně nezávislými důkazy. Také prostorové pořadí výpočtu mění výsledek: nejprve vyhledat
           události na každé stanici a pak průměrovat ukazatele dává obecně něco jiného než nejprve zprůměrovat
           denní teploty a v nich hledat souvislé horké dny. Tento rozdíl mezi HadEX3 a produkty vytvořenými
-          z denních map rozebírají <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink>.
+          z denních map rozebírají <SourceLink id="DOI_10_1029_2019jd032263">Dunn a kol. (2020)</SourceLink>.
         </p>
 
-        <h2 id="pozorovani">Pozorování</h2>
+        <h2 id="pozorovani">Co měření ukazují</h2>
         <h3>Dlouhá teplá období nad světovou souší</h3>
         <p>
           Staniční výpočty ukazují, že od konce 20. století přibývá nad většinou dostatečně pokryté světové souše dnů,
@@ -408,7 +405,7 @@ export function HeatWavesArticle() {
           zveřejňuje{" "}
           <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_dd07bd35">Met Office mezi grafy HadEX3</SourceLink>,
           vznik souboru popisují{" "}
-          <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink>.
+          <SourceLink id="DOI_10_1029_2019jd032263">Dunn a kol. (2020)</SourceLink>.
         </p>
 
         <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
@@ -421,9 +418,12 @@ export function HeatWavesArticle() {
           a žluté odstíny znamenají více dnů za desetiletí, modré méně. Jednotlivé barevné třídy mají různé
           rozsahy, jejich hranice jsou uvedeny pod mapou. Tečky označují buňky, kde 95% interval odhadu sklonu nezahrnuje nulu. Šedá pevnina nemá
           dostatečné staniční pokrytí: pro mapu je potřeba alespoň 66 % ročních hodnot a poslední platný rok nejdříve
-          2009. Prázdná oblast proto neznamená nulovou změnu. Zdroj:{" "}
+          2009. Prázdná oblast proto neznamená nulovou změnu.
+          <FigureSource>
+            Zdroj:{" "}
           <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_b4e2ac85">Met Office HadEX3</SourceLink>, původní
           graf beze změny, © Crown copyright, Met Office, Open Government Licence.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Počet dnů, délka a součet překročení se nemění stejně</h3>
@@ -436,16 +436,14 @@ export function HeatWavesArticle() {
           nebo sestupných změn. Zvolená 5% hladina znamená, že stejně výrazný nebo výraznější výsledek by
           podle předpokladů testu při nulovém trendu nastal nejvýše v pěti případech ze sta.
           Použili pouze body s nejméně 70 % denních údajů za celé období
-          a nejméně devíti lety měření po roce 2000.{" "}
-          <SourceLink id="DOI_10_1038_s41467_020_16970_7">Perkins-Kirkpatrick a Lewis, 2020</SourceLink>
+          a nejméně devíti lety měření po roce 2000 <SourceLink id="DOI_10_1038_s41467_020_16970_7">(Perkins-Kirkpatrick a Lewis 2020)</SourceLink>.
         </p>
 
         <p>
           V období 1950–2017 se počet dnů ve vlnách zvyšoval ve většině sledovaných oblastí
           alespoň o jeden den za desetiletí. V mnoha nízkých zeměpisných šířkách činil sklon tři až pět dnů za
           desetiletí. V žádné z hodnocených oblastí nezjistili statisticky průkazný pokles tohoto počtu. Nejdelší
-          událost se podle oblasti prodlužovala přibližně o 0,2 až více než jeden den za desetiletí.{" "}
-          <SourceLink id="DOI_10_1038_s41467_020_16970_7">Perkins-Kirkpatrick a Lewis, 2020</SourceLink>
+          událost se podle oblasti prodlužovala přibližně o 0,2 až více než jeden den za desetiletí <SourceLink id="DOI_10_1038_s41467_020_16970_7">(Perkins-Kirkpatrick a Lewis 2020)</SourceLink>.
         </p>
 
         <p>
@@ -454,24 +452,21 @@ export function HeatWavesArticle() {
           hranice během jednoho započteného dne se ve většině oblastí průkazně neměnilo. Neprůkazný výsledek však
           nepotvrzuje přesně nulovou změnu. Výsledek je důležitý pro čtení
           slov „silnější vlna“: součet překročení může růst hlavně tím, že přibývají nebo se prodlužují horké
-          dny, i když se jejich průměrné překročení hranice mění méně.{" "}
-          <SourceLink id="DOI_10_1038_s41467_020_16970_7">Perkins-Kirkpatrick a Lewis, 2020</SourceLink>
+          dny, i když se jejich průměrné překročení hranice mění méně <SourceLink id="DOI_10_1038_s41467_020_16970_7">(Perkins-Kirkpatrick a Lewis 2020)</SourceLink>.
         </p>
 
         <p>
           Autoři výsledky zkontrolovali také pomocí denních map HadGHCND s rozlišením 3,75° délky a 2,5° šířky.
           Porovnali společné období 1950–2014 a společně pokryté oblasti. Tím zkoušeli citlivost na výběr a
           zpracování stanic. Oba soubory však mohou čerpat z týchž původních teploměrů, takže nejde o zcela
-          nezávislé měření.{" "}
-          <SourceLink id="DOI_10_1038_s41467_020_16970_7">Perkins-Kirkpatrick a Lewis, 2020</SourceLink>
+          nezávislé měření <SourceLink id="DOI_10_1038_s41467_020_16970_7">(Perkins-Kirkpatrick a Lewis 2020)</SourceLink>.
         </p>
 
         <p>
           Stejná práce ukázala citlivost sklonu na zvolené počáteční datum. Ve Středomoří byl sklon počtu dnů do roku
           2017 něco přes dva dny za desetiletí při začátku v roce 1950, ale 6,4 dne za desetiletí při začátku na
           počátku osmdesátých let. Kratší interval zachytil jinou část kolísání a měl méně roků. Sklon proto vždy
-          uvádíme s oběma krajními roky. Samotná hodnota „dnů za desetiletí“ není úplným výsledkem.{" "}
-          <SourceLink id="DOI_10_1038_s41467_020_16970_7">Perkins-Kirkpatrick a Lewis, 2020</SourceLink>
+          uvádíme s oběma krajními roky. Samotná hodnota „dnů za desetiletí“ není úplným výsledkem <SourceLink id="DOI_10_1038_s41467_020_16970_7">(Perkins-Kirkpatrick a Lewis 2020)</SourceLink>.
         </p>
 
         <h3 id="evropska-vedra">Evropa</h3>
@@ -483,8 +478,7 @@ export function HeatWavesArticle() {
           evropskou oblast 35–70° severní šířky a 10° západní až 50° východní délky zjistili průměrný sklon 0,61 dne
           ve vlnách za desetiletí. Ve zbytku severních středních zeměpisných šířek činil 0,21 dne za desetiletí.
           Sklony autoři získali proložením přímky metodou nejmenších čtverců. Čísla patří k této
-          prostorové a šestidenní definici. Třídenní varianta je ve studii uvedena zvlášť.{" "}
-          <SourceLink id="DOI_10_1038_s41467_022_31432_y">Rousi et al., 2022</SourceLink>
+          prostorové a šestidenní definici. Třídenní varianta je ve studii uvedena zvlášť <SourceLink id="DOI_10_1038_s41467_022_31432_y">(Rousi a kol. 2022)</SourceLink>.
         </p>
 
         <p>
@@ -494,8 +488,7 @@ export function HeatWavesArticle() {
           Nejteplejší dny různých míst tedy nemusely připadat na stejné datum. Takto získaný ukazatel se v obou
           souborech měnil o 3,4 °C na každý stupeň změny globální průměrné teploty. 95% interval byl 2,4–4,3 °C.
           Jde o statistický vztah ve sledovaném období, nikoli o změnu za desetiletí nebo předpověď pro další roky.
-          Výsledek také neudává počet ani trvání vln veder.{" "}
-          <SourceLink id="DOI_10_1038_s41467_023_42143_3">Vautard et al., 2023</SourceLink>
+          Výsledek také neudává počet ani trvání vln veder <SourceLink id="DOI_10_1038_s41467_023_42143_3">(Vautard a kol. 2023)</SourceLink>.
         </p>
 
         <h3 id="rusko-2010">Západní Rusko v červenci 2010</h3>
@@ -503,16 +496,14 @@ export function HeatWavesArticle() {
           Dole a spoluautoři zprůměrovali měsíční teploty v oblasti 50–60° severní šířky a 35–55° východní délky.
           Červenec 2010 byl v jejich záznamu nejteplejší od začátku v roce 1880. Základ tvořily analýzy NOAA,
           výsledek porovnali s dalšími třemi teplotními soubory. Jde o měsíční plošný průměr, nikoli nejvyšší údaj
-          jedné stanice. Jednotlivé soubory mohou sdílet měření a nejstarší část má řidší pokrytí.{" "}
-          <SourceLink id="DOI_10_1029_2010GL046582">Dole a kol. 2011, oddíl 2 a obrázek 1</SourceLink>
+          jedné stanice. Jednotlivé soubory mohou sdílet měření a nejstarší část má řidší pokrytí <SourceLink id="DOI_10_1029_2010GL046582">(Dole a kol. 2011, oddíl 2 a obrázek 1)</SourceLink>.
         </p>
 
         <h3 id="severni-amerika-2021">Severozápad Severní Ameriky v červnu 2021</h3>
         <p>
           Leach a spoluautoři zprůměrovali denní maxima ERA5 přes oblast 45–52° severní šířky a 119–123° západní délky.
           Vrchol události připadá v časování souboru na 29. června 2021 v 00 UTC. Překročil předchozí roční maxima
-          záznamu od roku 1950. ERA5 zde poskytuje prostorově zpracovanou teplotu, nikoli samostatný staniční rekord.{" "}
-          <SourceLink id="DOI_10_1038_s41467_024_48280_7">Leach a kol. 2024, obrázek 1 a metody</SourceLink>
+          záznamu od roku 1950. ERA5 zde poskytuje prostorově zpracovanou teplotu, nikoli samostatný staniční rekord <SourceLink id="DOI_10_1038_s41467_024_48280_7">(Leach a kol. 2024, obrázek 1 a metody)</SourceLink>.
         </p>
 
         <h3 id="teplota-ve-vysce">Teplota nad povrchem během mimořádných veder</h3>
@@ -520,8 +511,7 @@ export function HeatWavesArticle() {
           Radiosondáže z Trappes u Paříže v roce 2003 a Voroněže v roce 2010 zachytily teplé noční vrstvy nad
           chladnějším přízemním vzduchem. Denní promíchaná vrstva dosahovala téměř 4 km, před vedry méně než 2 km.
           Studie porovnává potenciální teplotu, tedy teplotu přepočtenou na stejný tlak, aby se oddělil účinek
-          rozpínání a stlačování vzduchu. Nejde o běžný údaj povrchového teploměru.{" "}
-          <SourceLink id="DOI_10_1038_ngeo2141">Miralles a kol. 2014, obrázek 3</SourceLink>
+          rozpínání a stlačování vzduchu. Nejde o běžný údaj povrchového teploměru <SourceLink id="DOI_10_1038_ngeo2141">(Miralles a kol. 2014, obrázek 3)</SourceLink>.
         </p>
         <p>
           Vstupem jsou měření teploty, tlaku a vlhkosti sondou nesenou balonem. Vznik profilu a jeho chyby popisuje{" "}
@@ -536,16 +526,14 @@ export function HeatWavesArticle() {
           republiku činil 5 tropických dnů za rok v období 1961–1990, přibližně 11 v letech 1991–2020 a více než 13 v
           letech 2011–2025. Rok 2024 měl v průměru 18,5 tropického dne a rok 2015 téměř 26. V srpnu 2015 byl tropický
           den alespoň na jedné stanici šestnáct dnů v řadě. Nejdelší souvislý úsek na jedné stanici měl čtrnáct dnů.
-          Celostátní průměr, výskyt někde na území a jediná stanice jsou tři různé souhrny a ČHMÚ je proto uvádí odděleně.{" "}
-          <SourceLink id="WEB_Cesky_hydrometeorologicky_us_Vlny_veder_v_historii_a_dnes_27ba4cfb">ČHMÚ, 2026</SourceLink>
+          Celostátní průměr, výskyt někde na území a jediná stanice jsou tři různé souhrny a ČHMÚ je proto uvádí odděleně <SourceLink id="WEB_Cesky_hydrometeorologicky_us_Vlny_veder_v_historii_a_dnes_27ba4cfb">(ČHMÚ 2026)</SourceLink>.
         </p>
 
         <p>
           Tato zpráva neuvádí úplný seznam použitých stanic ani postup prostorového průměrování. Uvedené
           celostátní průměry z ní proto nelze samostatně přepočítat. Výše popsaný postup s denními maximy
           ve Strážnici umožňuje ověřit konkrétní čtrnáctidenní úsek 3.–16. srpna 2015, nikoli tím sám potvrdit
-          všechny celostátní hodnoty nebo dlouhodobý trend.{" "}
-          <SourceLink id="WEB_CHMU_Straznice_denni_maxima_TMA">ČHMÚ: denní maxima ve Strážnici</SourceLink>
+          všechny celostátní hodnoty nebo dlouhodobý trend <SourceLink id="WEB_CHMU_Straznice_denni_maxima_TMA">(ČHMÚ: denní maxima ve Strážnici)</SourceLink>.
         </p>
 
         <h3>Co v mapách zůstává neznámé</h3>
@@ -555,13 +543,11 @@ export function HeatWavesArticle() {
           HadEX3 v takových místech hodnotu nezveřejní, pokud nesplní minimální počet stanic a úplnost. ERA5 poskytne
           souvislou mapu i tam, ale je to reanalýza propojující pozorování s výpočtem atmosféry. Shodný směr ve více
           souborech je proto užitečná kontrola. Ani souvislá mapa však nenahrazuje údaj o vstupních měřeních a použité
-          definici.{" "}
-          <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink>,{" "}
-          <SourceLink id="DOI_10_1002_qj_3803">Hersbach et al., 2020</SourceLink>
+          definici (<SourceLink id="DOI_10_1029_2019jd032263">Dunn a kol. 2020</SourceLink>, <SourceLink id="DOI_10_1002_qj_3803">Hersbach a kol. 2020</SourceLink>).
         </p>
 
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="article-observation-summary">
-          <p className="eyebrow">Shrnutí pozorování</p>
           <p>
             Od poloviny 20. století přibylo ve většině sledovaných oblastí souše dnů ve vlnách veder, nejdelší
             události se prodloužily a vzrostl součet teplotních překročení během horkých dnů. V letech 1950–2017 se počet dnů ve většině
@@ -574,62 +560,50 @@ export function HeatWavesArticle() {
           </p>
         </div>
 
-        <p>
-          Navazující vysvětlení <a href="/mechanismy/mechanismy-vln-veder/#hypotezy">Proč jsou vlny veder častější a silnější?</a>{" "}
-          porovnává příspěvek proudění, oteplování a půdní vody. Zde uvedená měření jsou podkladem jeho testů.
-        </p>
-        <p>
-          Co během veder v červnu 2021 zaznamenaly nemocnice, ukazuje článek{" "}
-          <a href="/dusledky/vedra-a-zdravi/">Vedra a návštěvy pohotovostí</a>. Jak se poznala srpnová
-          vedra roku 2015 v české evidenci zemřelých, ukazuje článek{" "}
-          <a href="/dusledky/umrti-v-horkych-dnech/">Úmrtí v horkých dnech</a>.
-        </p>
+        {beforeSources}
 
-        <p>Jak horko při kvetení a růstu zrna ubírá úrodu, popisuje článek <a href="/dusledky/horko-sucho-a-vynos-psenice/#cesta-k-zrnu">Horko, sucho a výnos pšenice</a>.</p>
-        <p>Jak často se mají mimořádně horké dny vracet při dalším oteplení, počítá projekce <a href="/projekce/cetnost-mimoradne-horkych-dnu/">Jak často se vrátí vedro, které dříve přicházelo jednou za deset let?</a> O kolik se mohou vlny veder prodloužit, rozebírá projekce <a href="/projekce/delka-vln-veder/">Jak dlouho mohou trvat vlny veder v Evropě?</a></p>
-
-        <h2 id="prameny">Prameny a data</h2>
+        <h2 id="prameny">Zdroje a data</h2>
         <div className="article-source-groups">
           <section>
             <h3>Definice a metodické práce</h3>
             <ul>
-              <li><SourceLink id="DOI_10_3354_cr019193">Frich et al., 2002: první globální soubor deseti ukazatelů extrémů</SourceLink></li>
-              <li><SourceLink id="DOI_10_1175_jcli3366_1">Zhang et al., 2005: výpočet percentilů uvnitř referenčního období</SourceLink></li>
-              <li><SourceLink id="DOI_10_1175_jcli_d_12_00383_1">Perkins a Alexander, 2013: jednotné měření vlastností vln veder</SourceLink></li>
-              <li><SourceLink id="DOI_10_3390_ijerph120100227">Nairn a Fawcett, 2015: ukazatel nadměrného tepla</SourceLink></li>
-              <li><SourceLink id="DOI_10_1038_sdata_2018_206">Raei et al., 2018: více definic v archivu GHWR</SourceLink></li>
-              <li><SourceLink id="DOI_10_1175_jtech_d_11_00103_1">Menne et al., 2012: sestavení a kontrola GHCN-Daily</SourceLink></li>
+              <li><SourceLink id="DOI_10_3354_cr019193">Frich a kol. 2002: první globální soubor deseti ukazatelů extrémů</SourceLink></li>
+              <li><SourceLink id="DOI_10_1175_jcli3366_1">Zhang a kol. 2005: výpočet percentilů uvnitř referenčního období</SourceLink></li>
+              <li><SourceLink id="DOI_10_1175_jcli_d_12_00383_1">Perkins a Alexander 2013: jednotné měření vlastností vln veder</SourceLink></li>
+              <li><SourceLink id="DOI_10_3390_ijerph120100227">Nairn a Fawcett 2015: ukazatel nadměrného tepla</SourceLink></li>
+              <li><SourceLink id="DOI_10_1038_sdata_2018_206">Raei a kol. 2018: více definic v archivu GHWR</SourceLink></li>
+              <li><SourceLink id="DOI_10_1175_jtech_d_11_00103_1">Menne a kol. 2012: sestavení a kontrola GHCN-Daily</SourceLink></li>
             </ul>
           </section>
 
           <section>
             <h3>Historické a globální staniční práce</h3>
             <ul>
-              <li><SourceLink id="DOI_10_1002_joc_3370120402">Parker et al., 1992: denní teplota ve střední Anglii od roku 1772</SourceLink></li>
-              <li><SourceLink id="DOI_10_1002_joc_1190">Parker a Horton, 2005: nejistoty maxim a minim od roku 1878</SourceLink></li>
-              <li><SourceLink id="DOI_10_1029_2005jd006290">Alexander et al., 2006: globální změny denních extrémů</SourceLink></li>
-              <li><SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020: vznik HadEX3</SourceLink></li>
-              <li><SourceLink id="DOI_10_1029_2023ea003279">Dunn et al., 2024: rozšíření HadEX3 o další ukazatele</SourceLink></li>
+              <li><SourceLink id="DOI_10_1002_joc_3370120402">Parker a kol. 1992: denní teplota ve střední Anglii od roku 1772</SourceLink></li>
+              <li><SourceLink id="DOI_10_1002_joc_1190">Parker a Horton 2005: nejistoty maxim a minim od roku 1878</SourceLink></li>
+              <li><SourceLink id="DOI_10_1029_2005jd006290">Alexander a kol. 2006: globální změny denních extrémů</SourceLink></li>
+              <li><SourceLink id="DOI_10_1029_2019jd032263">Dunn a kol. 2020: vznik HadEX3</SourceLink></li>
+              <li><SourceLink id="DOI_10_1029_2023ea003279">Dunn a kol. 2024: rozšíření HadEX3 o další ukazatele</SourceLink></li>
             </ul>
           </section>
 
           <section>
             <h3>Současná pozorování</h3>
             <ul>
-              <li><SourceLink id="DOI_10_1038_s41467_020_16970_7">Perkins-Kirkpatrick a Lewis, 2020: globální počet, délka a součet překročení 1950–2017</SourceLink></li>
-              <li><SourceLink id="DOI_10_1038_s41467_022_31432_y">Rousi et al., 2022: evropské vlny veder 1979–2020</SourceLink></li>
-              <li><SourceLink id="DOI_10_1038_s41467_023_42143_3">Vautard et al., 2023: nejteplejší letní dny v západní Evropě</SourceLink></li>
+              <li><SourceLink id="DOI_10_1038_s41467_020_16970_7">Perkins-Kirkpatrick a Lewis 2020: globální počet, délka a součet překročení 1950–2017</SourceLink></li>
+              <li><SourceLink id="DOI_10_1038_s41467_022_31432_y">Rousi a kol. 2022: evropské vlny veder 1979–2020</SourceLink></li>
+              <li><SourceLink id="DOI_10_1038_s41467_023_42143_3">Vautard a kol. 2023: nejteplejší letní dny v západní Evropě</SourceLink></li>
               <li><SourceLink id="DOI_10_1029_2010GL046582">Dole a kol. 2011: červencové teploty v západním Rusku</SourceLink></li>
               <li><SourceLink id="DOI_10_1038_ngeo2141">Miralles a kol. 2014: výškové profily během veder</SourceLink></li>
               <li><SourceLink id="DOI_10_1038_s41467_024_48280_7">Leach a kol. 2024: severoamerické vedro v reanalýze a předpovědi</SourceLink></li>
-              <li><SourceLink id="WEB_Cesky_hydrometeorologicky_us_Vlny_veder_v_historii_a_dnes_27ba4cfb">ČHMÚ, 2026: tropické dny a souvislé události v České republice</SourceLink></li>
+              <li><SourceLink id="WEB_Cesky_hydrometeorologicky_us_Vlny_veder_v_historii_a_dnes_27ba4cfb">ČHMÚ 2026: tropické dny a souvislé události v České republice</SourceLink></li>
             </ul>
           </section>
 
           <section>
             <h3>Datové portály</h3>
             <ul>
-              <li><SourceLink id="WEB_NOAA_Global_Historical_Climatology_Network_daily_GHCN_14491e06">GHCN-Daily: popis</SourceLink> a <SourceLink id="WEB_NOAA_Index_of_pub_data_ghcn_daily_96798b50">soubory ke stažení</SourceLink></li>
+              <li><SourceLink id="WEB_NOAA_Global_Historical_Climatology_Network_daily_GHCN_14491e06">GHCN-Daily: popis</SourceLink> a <SourceLink id="WEB_NOAA_Index_of_pub_data_ghcn_daily_96798b50">adresář souborů</SourceLink></li>
               <li><SourceLink id="WEB_Copernicus_E_OBS_data_access_94a6a7b1">E-OBS v34.0e: evropské denní mapy</SourceLink></li>
               <li><SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_dd07bd35">HadEX3 v3.0.4: mřížkované ukazatele a pomocná data</SourceLink></li>
               <li><SourceLink id="WEB_Copernicus_ERA5_hourly_data_on_single_levels_from_1940_to_p_7e4f50d4">ERA5: hodinová reanalýza</SourceLink></li>

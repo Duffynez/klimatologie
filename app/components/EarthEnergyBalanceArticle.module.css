@@ -1,15 +1,7 @@
 .explanatoryFigure {
   width: min(calc(100vw - 40px), var(--max-width));
-}
-
-.figureScroll {
-  overflow-x: auto;
-  overscroll-behavior-inline: contain;
-}
-
-.figureScroll img {
-  min-width: 980px;
-  height: auto;
+  /* Schémata mají drobnější písmo, proto se na výšku okna zmenšují méně než ostatní. */
+  --schema-min-width: 880px;
 }
 
 .testHeading,

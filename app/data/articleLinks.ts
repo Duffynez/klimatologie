@@ -46,6 +46,30 @@ const editorialLinks: { pair: [string, string]; reason: string }[] = [
     pair: ["/dusledky/zvirata-bez-morskeho-ledu/", "/dusledky/permafrost-a-stavby/"],
     reason: "Oba popisují důsledky oteplení Arktidy.",
   },
+  {
+    pair: ["/metody/koralova-sclerochronologie/", "/dusledky/beleni-a-obnova-koralu/"],
+    reason: "Článek o bělení používá teploty moře určené z chemického složení koster korálů.",
+  },
+  {
+    pair: ["/metody/koralova-sclerochronologie/", "/projekce/pacificke-pasaty/"],
+    reason: "Rekonstrukce tichomořského proudění v článku o pasátech využívá korály.",
+  },
+  {
+    pair: ["/metody/dendrochronologie/", "/projekce/pacificke-pasaty/"],
+    reason: "Rekonstrukce tichomořského proudění v článku o pasátech využívá dřevo stromů.",
+  },
+  {
+    pair: ["/metody/krapniky-a-jeskynni-sedimenty/", "/projekce/pacificke-pasaty/"],
+    reason: "Rekonstrukce tichomořského proudění v článku o pasátech využívá krápníky.",
+  },
+  {
+    pair: ["/metody/sedimentarni-jadra-a-stratigrafie/", "/projekce/pacificke-pasaty/"],
+    reason: "Rekonstrukce tichomořského proudění v článku o pasátech využívá jezerní sedimenty.",
+  },
+  {
+    pair: ["/pozorovani/oblaka-a-radiacni-bilance/", "/pozorovani/stopy-v-oblacich/"],
+    reason: "Oba sledují oblaka z družic, první jejich vliv na tok záření a druhý jejich proměny za loděmi a průmyslem.",
+  },
 ];
 
 /**

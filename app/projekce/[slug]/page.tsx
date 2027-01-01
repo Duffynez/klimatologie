@@ -94,7 +94,7 @@ export default async function ProjectionPage({ params }: ProjectionPageProps) {
       {slug === "zbyvajici-uhlikovy-rozpocet" && <CarbonBudgetProjectionArticle />}
       {slug === "rozlozeni-srazek" && <PrecipitationPatternProjectionArticle />}
       <section className="mechanism-detail-evidence" aria-labelledby="podklady">
-        <h2 id="podklady">Podklady k projekci</h2>
+        <h2 id="podklady">Zdroje a data</h2>
         <ul className="grid gap-2">
           <li><a className="text-link" href={topic.observation.href}>{topic.observation.label}</a></li>
           <li><a className="text-link" href={topic.mechanism.href}>{topic.mechanism.label}</a></li>

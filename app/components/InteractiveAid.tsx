@@ -11,8 +11,10 @@ const kindLabels: Record<InteractiveAidKind, string> = {
 
 /**
  * Společný rámec interaktivní pomůcky. Serverová komponenta: nadpis, štítek druhu,
- * návod a popisek jsou ve statickém HTML. Do `children` patří klientský ostrov,
- * který výchozí stav vykreslí už na serveru.
+ * návod, popisek a rozbalovací postup jsou ve statickém HTML. Do `children` patří
+ * klientský ostrov, který výchozí stav vykreslí už na serveru (rozvržení AidLayout.tsx).
+ * `caption` říká, co graf ukazuje a jak ho číst. Výpočet, parametry, předpoklady, zdroje,
+ * soubory a licence patří do `method`.
  */
 export function InteractiveAid({
   id,
@@ -20,6 +22,7 @@ export function InteractiveAid({
   kind,
   instructions,
   caption,
+  method,
   children,
 }: {
   id: string;
@@ -27,6 +30,7 @@ export function InteractiveAid({
   kind: InteractiveAidKind;
   instructions: ReactNode;
   caption: ReactNode;
+  method: ReactNode;
   children: ReactNode;
 }) {
   return (
@@ -38,7 +42,13 @@ export function InteractiveAid({
       </div>
       <p className={styles.instructions}>{instructions}</p>
       <div className={styles.body}>{children}</div>
-      <figcaption>{caption}</figcaption>
+      <figcaption>
+        {caption}
+        <details className={styles.method} data-aid-method="">
+          <summary>Jak pomůcka počítá</summary>
+          <div className={styles.methodBody}>{method}</div>
+        </details>
+      </figcaption>
     </figure>
   );
 }

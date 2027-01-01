@@ -1,13 +1,13 @@
 /* Doplňky ke společnému rámci pomůcek pro článek o permafrostu. */
 .profileChart {
   --chart-font: 14px;
-  max-width: 560px;
+  max-width: 430px;
   margin-inline: auto;
 }
 
 .waveChart {
   --chart-font: 13px;
-  max-width: 680px;
+  max-width: 640px;
   margin-inline: auto;
 }
 
@@ -133,21 +133,6 @@
   border-radius: 50%;
   background: var(--white);
   box-sizing: border-box;
-}
-
-.group {
-  display: grid;
-  gap: 6px;
-  min-width: 0;
-  margin: 0;
-  padding: 0;
-  border: 0;
-}
-
-.group legend {
-  padding: 0;
-  font-weight: 700;
-  font-size: 0.95rem;
 }
 
 /* Na úzké obrazovce se graf zmenší, písmo v něm proto zvětšíme. */

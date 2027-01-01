@@ -19,11 +19,11 @@ export default function PermafrostBuildingsPage() {
       <PageLead
         eyebrow="Důsledky / Budovy a doprava"
         title="Stavby na rozmrzající půdě"
-        meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
+        meta={<time dateTime="2027-01-01">1. ledna 2027</time>} />
       <PermafrostBuildingsArticle />
       <NextSteps section="dusledky" slug="permafrost-a-stavby" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-permafrost-a-stavby">
-        ← Zpět na přehled důsledků
+        ← Zpět na všechny důsledky
       </a>
     </div>
   );

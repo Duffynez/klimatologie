@@ -13,30 +13,30 @@
 			<rect x="0" y="0" width="440" height="330" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
 			<text x="14" y="306" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,612) scale(1,-1)">Vícelá sucha v Evropě se prodlužují</text>
 			<text x="14" y="288" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,576) scale(1,-1)">Průměrné trvání sucha v kořenové zóně, měsíce</text>
-			<path d="M 150,70 L 150,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 150,70 L 150,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="146.942" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">0</text>
-			<path d="M 193.5,70 L 193.5,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 193.5,70 L 193.5,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="187.384" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">30</text>
-			<path d="M 237,70 L 237,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 237,70 L 237,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="230.884" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">60</text>
-			<path d="M 280.5,70 L 280.5,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 280.5,70 L 280.5,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="274.384" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">90</text>
-			<path d="M 324,70 L 324,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 324,70 L 324,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="314.826" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">120</text>
-			<path d="M 367.5,70 L 367.5,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 367.5,70 L 367.5,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="358.326" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">150</text>
-			<path d="M 411,70 L 411,268 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 411,70 L 411,268" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="401.826" y="54" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,108) scale(1,-1)">180</text>
 			<text x="259.932" y="38" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,76) scale(1,-1)">měsíce</text>
 			<polygon points="167.69 244, 173.69 238, 167.69 232, 161.69 238" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
 			<text x="14" y="234" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,468) scale(1,-1)">Sucho 2018–2020</text>
 			<text x="177.69" y="234" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,468) scale(1,-1)">12,2 (z měření)</text>
-			<path d="M 186.25,186 L 237,186 Z" style="stroke: rgb(24%,35%,47%); stroke-linecap: butt; stroke-width: 3; stroke-dasharray: 5, 3;"/>
-			<circle cx="208.0" cy="186" r="5.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 186.25,186 L 237,186" style="stroke: rgb(64%,41%,7%); stroke-linecap: butt; stroke-width: 3; stroke-dasharray: 5, 3;"/>
+			<circle cx="208.0" cy="186" r="5.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
 			<text x="14" y="188" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,376) scale(1,-1)">Střední emise</text>
 			<text x="14" y="174" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,348) scale(1,-1)">(RCP4.5)</text>
 			<text x="245.0" y="182" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,364) scale(1,-1)">asi 40 (25–60)</text>
-			<path d="M 186.25,124 L 411,124 Z" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 3; stroke-dasharray: 5, 3;"/>
+			<path d="M 186.25,124 L 411,124" style="stroke: rgb(56%,17%,10%); stroke-linecap: butt; stroke-width: 3; stroke-dasharray: 5, 3;"/>
 			<text x="14" y="126" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,252) scale(1,-1)">Velmi vysoké emise</text>
 			<text x="14" y="112" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,224) scale(1,-1)">(RCP8.5)</text>
 			<text x="174.204" y="134" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,268) scale(1,-1)">25–180, průměr téměř dvojnásobný</text>

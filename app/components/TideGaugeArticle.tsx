@@ -2,9 +2,10 @@ import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/tide-gauges/example.json";
+import { FigureSource, FileList } from "./FileLinks";
 
 const dataPath = "/data/methods/tide-gauges";
-const number = (value: number) => value.toLocaleString("cs-CZ", { minimumFractionDigits: 3, maximumFractionDigits: 3 });
+const number = (value: number) => value.toLocaleString("cs-CZ", { minimumFractionDigits: 3, maximumFractionDigits: 3 }).replace("-", "−");
 
 export function TideGaugeArticle() {
   return (
@@ -15,13 +16,14 @@ export function TideGaugeArticle() {
           Pobřežní vodočet je přístroj, který opakovaně měří výšku mořské hladiny vůči
           zvolené místní nule. Tato nula se nazývá výšková reference. Její polohu
           uchováváme pomocí značek na pevnině, jejichž výškové vztahy jsou změřené.
-          Záznam vodočtu tak ukazuje, jak voda stoupá a klesá vzhledem ke konkrétnímu pobřeží.{" "}
-          <SourceLink id="2026_NOAA_Tidal_Datums">(NOAA: výškové reference)</SourceLink>
+          Záznam vodočtu tak ukazuje, jak voda stoupá a klesá vzhledem ke konkrétnímu pobřeží{" "}
+          <SourceLink id="2026_NOAA_Tidal_Datums">(NOAA, výškové reference)</SourceLink>.{" "}
+          Co z těchto záznamů víme o celosvětové hladině, ukazuje pozorování <a href="/pozorovani/gmsl/#pobrezni-mereni">výšky mořské hladiny</a>.
         </p>
         <p>
           Podrobně si vysvětlíme radarový vodočet WaterLog H-3611i. Jeho použití
           v pobřežní síti popisuje <SourceLink id="2013_NOAA_Radar_Installation">příručka
-          amerického Národního úřadu pro oceán a atmosféru, zkráceně NOAA</SourceLink>.
+          amerického úřadu pro oceán a atmosféru NOAA</SourceLink>.
           Radar je upevněný nad vodou a měří vzdálenost k jejímu povrchu.
           K určení výšky hladiny potřebujeme tuto vzdálenost spojit se známou výškou přístroje.
         </p>
@@ -31,8 +33,8 @@ export function TideGaugeArticle() {
           Radar vysílá krátké impulzy mikrovlnného záření, tedy elektromagnetických
           vln, které se vzduchem šíří rychlostí blízkou rychlosti světla.
           Anténa míří svisle dolů. Část záření se od vody odrazí a vrátí se k přístroji.
-          Přijímač zachytí odraz a elektronika změří dobu mezi vysláním a návratem impulzu.{" "}
-          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA, instalační příručka, oddíl 1.1)</SourceLink>
+          Přijímač zachytí odraz a elektronika změří dobu mezi vysláním a návratem impulzu{" "}
+          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA 2013, instalační příručka, oddíl 1.1)</SourceLink>.
         </p>
         <p>
           Rychlost šíření vynásobená dobou letu udává délku uražené cesty.
@@ -54,8 +56,8 @@ export function TideGaugeArticle() {
           který se směrem od antény rozšiřuje. Přístroj se proto vysouvá na pevném
           rameni nad volnou vodu, aby ve svazku nebyly pilíře, žebříky ani jiné
           překážky. Technik při instalaci prohlédne záznam síly odrazů podle
-          vzdálenosti a ověří, že přístroj sleduje odraz od hladiny.{" "}
-          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA, instalace a kontrola odrazů)</SourceLink>
+          vzdálenosti a ověří, že přístroj sleduje odraz od hladiny{" "}
+          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA 2013, instalace a kontrola odrazů)</SourceLink>.
         </p>
         <p>
           Popsaný model pracuje na frekvenci 26 GHz, tedy 26 miliard kmitů za sekundu.
@@ -70,8 +72,8 @@ export function TideGaugeArticle() {
           vzdálenostmi. Před radar se umístí pevný terč a jeho poloha se změří
           referenčním měřidlem. Radar sleduje terč v několika polohách.
           Pro každou tak získáme dvojici hodnot: vzdálenost podle radaru
-          a vzdálenost podle reference.{" "}
-          <SourceLink id="2011_NOAA_Radar_Evaluation">(NOAA, laboratorní zkoušky)</SourceLink>
+          a vzdálenost podle reference{" "}
+          <SourceLink id="2011_NOAA_Radar_Evaluation">(Heitsenrether a Davis 2011, laboratorní zkoušky)</SourceLink>.
         </p>
         <p>
           <SourceLink id="2011_NOAA_Radar_Evaluation">Heitsenrether a Davis ve zprávě NOAA z roku 2011</SourceLink>{" "}
@@ -84,8 +86,8 @@ export function TideGaugeArticle() {
           Opakuje-li se určitá závislost rozdílu na vzdálenosti, lze z ní určit
           vztah pro opravu odečtů. Kalibrace tak poskytuje doložené spojení mezi
           údajem přístroje a měřenou vzdáleností. Záznamová jednotka stanice již
-          od radaru přebírá vypočítanou vzdálenost v metrech.{" "}
-          <SourceLink id="2011_NOAA_Radar_Evaluation">(NOAA, laboratorní zkoušky)</SourceLink>
+          od radaru přebírá vypočítanou vzdálenost v metrech{" "}
+          <SourceLink id="2011_NOAA_Radar_Evaluation">(Heitsenrether a Davis 2011, laboratorní zkoušky)</SourceLink>.
         </p>
 
         <h3>Výška přístroje a výška vody</h3>
@@ -93,18 +95,18 @@ export function TideGaugeArticle() {
           Vzdálenost k vodě nyní známe. Abychom ji převedli na výšku hladiny,
           potřebujeme ještě výšku měřicího počátku radaru nad zvolenou nulou.
           Tuto výšku označíme H. Určuje se geodetickým měřením, které propojuje
-          přístroj se značkami na pobřeží.{" "}
-          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA, připojení výškové reference)</SourceLink>
+          přístroj se značkami na pobřeží{" "}
+          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA 2013, připojení výškové reference)</SourceLink>.
         </p>
         <p>
           Značky bývají například kovové body zasazené do skalního podloží nebo
-          stabilních staveb. Měření výškových rozdílů mezi nimi se nazývá
-          <strong> nivelace</strong>. Nivelační přístroj vodorovně zaměřuje svislé měřicí latě
+          stabilních staveb. Měření výškových rozdílů mezi nimi se nazývá{" "}
+          <strong>nivelace</strong>. Nivelační přístroj vodorovně zaměřuje svislé měřicí latě
           postavené na jednotlivých bodech. Rozdíl odečtů určí, o kolik leží jeden
-          bod výše než druhý.{" "}
-          <SourceLink id="2006_IOC_Sea_Level_Manual_IV">(IOC, 2006, oddíly 4.1 a 4.2)</SourceLink>{" "}
-          Stejným postupem lze připojit i bod na držáku vodočtu.{" "}
-          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA, nivelační připojení, oddíl 3.2)</SourceLink>
+          bod výše než druhý{" "}
+          <SourceLink id="2006_IOC_Sea_Level_Manual_IV">(IOC 2006, oddíly 4.1 a 4.2)</SourceLink>.{" "}
+          Stejným postupem lze připojit i bod na držáku vodočtu{" "}
+          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA 2013, nivelační připojení, oddíl 3.2)</SourceLink>.
         </p>
         <p>
           U popsaného radaru stojí lať na označeném místě montážního límce,
@@ -122,9 +124,12 @@ export function TideGaugeArticle() {
           Měření výškové reference radarového vodočtu WaterLog H-3611i.
           Vlevo je pohled na sestavu stanice, vpravo detail čidla a měřicí latě
           u montážního límce. Límec poskytuje určený bod pro geodetické připojení
-          přístroje. Fotografie: <SourceLink id="2013_NOAA_Radar_Installation">NOAA CO-OPS,
+          přístroje.{" "}
+          <FigureSource>
+            Fotografie: <SourceLink id="2013_NOAA_Radar_Installation">NOAA CO-OPS,
           instalační příručka, dolní část obrázku 3-9 na straně 29</SourceLink>.
           Převzato podle <SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínek použití NOAA</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <p>
           Od výšky přístroje H odečteme svislou vzdálenost r k vodě.
@@ -134,16 +139,16 @@ export function TideGaugeArticle() {
         <p>
           Všechny tři veličiny jsou v metrech. H popisuje polohu měřicího počátku
           radaru, r vzdálenost od něj k vodě a h polohu vody. Když voda stoupá,
-          vzdálenost r se zkracuje. Odečítáme tedy menší číslo a výsledná výška h roste.{" "}
-          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA, vstupy výpočtu, tabulka 3-2)</SourceLink>{" "}
-          a <SourceLink id="2011_NOAA_Radar_Evaluation">(NOAA, převod vzdálenosti na výšku, oddíl 2.2.1)</SourceLink>
+          vzdálenost r se zkracuje. Odečítáme tedy menší číslo a výsledná výška h roste{" "}
+          <SourceLink id="2013_NOAA_Radar_Installation">(NOAA 2013, vstupy výpočtu, tabulka 3-2</SourceLink>,{" "}
+          <SourceLink id="2011_NOAA_Radar_Evaluation">Heitsenrether a Davis 2011, převod vzdálenosti na výšku, oddíl 2.2.1)</SourceLink>.
         </p>
         <p>
           Při výměně přístroje změříme výšku nového čidla vůči stejným pobřežním
           značkám. Jeho odečty tak můžeme převést ke stejné nule jako starší záznam.
           Kde je to možné, oba přístroje po určitou dobu pracují současně.
-          Souběh poskytne přímé porovnání jejich údajů během stejných změn hladiny.
-          <SourceLink id="2026_NOAA_Tidal_Datums"> NOAA doporučuje</SourceLink> připojení
+          Souběh poskytne přímé porovnání jejich údajů během stejných změn hladiny.{" "}
+          <SourceLink id="2026_NOAA_Tidal_Datums">NOAA doporučuje</SourceLink> připojení
           k více značkám, přednostně ke třem. Opakovaná nivelace pak sleduje
           výškové vztahy mezi značkami i přístrojem.
         </p>
@@ -154,15 +159,15 @@ export function TideGaugeArticle() {
           zvolíme za nulu, však můžeme odvodit z dlouhodobého měření vody.
           Jedna stanice proto může zveřejňovat stejné měření vůči několika
           různým nulám. Často se používá střední hladina nebo reference založená
-          na odlivových stavech.{" "}
-          <SourceLink id="2026_NOAA_Tidal_Datums">(NOAA: definice referencí)</SourceLink>
+          na odlivových stavech{" "}
+          <SourceLink id="2026_NOAA_Tidal_Datums">(NOAA, definice referencí)</SourceLink>.
         </p>
         <p>
           <strong>MSL</strong> je zkratka anglického <em>mean sea level</em>, tedy
           střední hladiny moře. NOAA tuto referenci určuje zprůměrováním hodinových
           výšek za stanovené dlouhé období. Průměrná úroveň z tohoto období potom
-          slouží jako pevná nula pro vyjadřování dalších výšek.{" "}
-          <SourceLink id="2026_NOAA_Tidal_Datums">(NOAA: Mean Sea Level)</SourceLink>
+          slouží jako pevná nula pro vyjadřování dalších výšek{" "}
+          <SourceLink id="2026_NOAA_Tidal_Datums">(NOAA, Mean Sea Level)</SourceLink>.
         </p>
         <p>
           <strong>MLLW</strong>, anglicky <em>mean lower low water</em>, označuje
@@ -188,8 +193,8 @@ export function TideGaugeArticle() {
           Pro dlouhodobé klimatické záznamy potřebujeme udržet stejnou nulu
           po mnoho desetiletí. Tuto návaznost sleduje Stálá služba pro střední
           hladinu moře, zkráceně PSMSL z anglického <em>Permanent Service for Mean
-          Sea Level</em>. Shromažďuje pobřežní záznamy i údaje o jejich výškových referencích.{" "}
-          <SourceLink id="WEB_Permanent_Service_for_Mean_S_Revised_Local_Reference_RLR_Definition_25cc4b55">(PSMSL: návaznost dlouhých záznamů)</SourceLink>
+          Sea Level</em>. Shromažďuje pobřežní záznamy i údaje o jejich výškových referencích{" "}
+          <SourceLink id="WEB_Permanent_Service_for_Mean_S_Revised_Local_Reference_RLR_Definition_25cc4b55">(PSMSL, návaznost dlouhých záznamů)</SourceLink>.
         </p>
         <p>
           PSMSL převádí hodnoty jednotlivé stanice k <strong>revidované místní
@@ -204,8 +209,8 @@ export function TideGaugeArticle() {
         <p>
           Vodní povrch se neustále pohybuje. Krátké vlny způsobují rychlé kolísání
           jednotlivých odečtů, zatímco příliv a odliv mění hladinu v průběhu hodin.
-          Pro zveřejňované údaje proto stanice sdružuje krátké odečty do průměrů.
-          <SourceLink id="2025_NOAA_Water_Level_Specifications"> Specifikace NOAA z prosince 2025</SourceLink>{" "}
+          Pro zveřejňované údaje proto stanice sdružuje krátké odečty do průměrů.{" "}
+          <SourceLink id="2025_NOAA_Water_Level_Specifications">Specifikace NOAA z prosince 2025</SourceLink>{" "}
           uvádí pro pobřežní mikrovlnná čidla 360 vzorků měřených po jedné sekundě.
           Každých šest minut tak vznikne jedna souhrnná výška hladiny. Její
           časová značka odpovídá středu intervalu, ze kterého se vzorky průměrují.
@@ -215,8 +220,8 @@ export function TideGaugeArticle() {
           neobvykle vzdálené od ostatních. Postup používá hranici tří směrodatných
           odchylek od průměru. Směrodatná odchylka vyjadřuje, jak jsou hodnoty
           kolem průměru rozptýlené. Hranice kontroly tak vychází z kolísání
-          konkrétního souboru krátkých odečtů.{" "}
-          <SourceLink id="2025_NOAA_Water_Level_Specifications">(NOAA, mikrovlnná čidla)</SourceLink>
+          konkrétního souboru krátkých odečtů{" "}
+          <SourceLink id="2025_NOAA_Water_Level_Specifications">(NOAA 2025, mikrovlnná čidla)</SourceLink>.
         </p>
         <p>
           NOAA rozlišuje předběžné a ověřené údaje. U ověřených záznamů připojuje
@@ -244,9 +249,12 @@ export function TideGaugeArticle() {
           </div>
           <figcaption>
             Šipky sledují vznik zveřejňovaného údaje. Geodetické měření ve třetím
-            kroku dodává samostatný vstup H. Vlastní schéma podle
-            <SourceLink id="2013_NOAA_Radar_Installation"> instalační příručky NOAA</SourceLink>,
+            kroku dodává samostatný vstup H.{" "}
+            <FigureSource>
+              Vlastní schéma podle{" "}
+            <SourceLink id="2013_NOAA_Radar_Installation">instalační příručky NOAA</SourceLink>,
             Klimatologie.eu, CC BY 4.0.
+            </FigureSource>
           </figcaption>
         </figure>
 
@@ -256,16 +264,16 @@ export function TideGaugeArticle() {
           popisuje polohu vody vůči souši, na které je měření ukotveno.
           Klesající pobřeží se od vodního povrchu vzdaluje směrem dolů, a voda
           proto vůči němu stoupá. Do dlouhodobého záznamu se tak promítá jak pohyb
-          moře, tak pohyb pevniny. Jejich vztah rozebírají v přehledové práci
-          <SourceLink id="DOI_10_1002_2015rg000502"> Wöppelmann a Marcos</SourceLink>.
+          moře, tak pohyb pevniny. Jejich vztah rozebírají v přehledové práci{" "}
+          <SourceLink id="DOI_10_1002_2015rg000502">Wöppelmann a Marcos</SourceLink>.
         </p>
         <p>
           Pohyb pevniny měří stálé geodetické přijímače globálních družicových
           navigačních systémů, označovaných GNSS z anglického <em>Global Navigation
           Satellite Systems</em>. Ze signálů družic určují polohu antény vůči Zemi
           jako celku. Dlouhodobá změna její výšky ukazuje, zda podloží pod přijímačem
-          stoupá, nebo klesá.{" "}
-          <SourceLink id="DOI_10_1002_2015rg000502">(Wöppelmann a Marcos, měření GNSS)</SourceLink>
+          stoupá, nebo klesá{" "}
+          <SourceLink id="DOI_10_1002_2015rg000502">(Wöppelmann a Marcos 2016, měření GNSS)</SourceLink>.
         </p>
         <p>
           Přijímač se k vodočtu připojuje měřením výškových rozdílů a toto spojení
@@ -280,8 +288,8 @@ export function TideGaugeArticle() {
           znamená pohyb vzhůru, záporná pokles. Přičtení záporné hodnoty pro
           klesající pevninu zmenší relativní růst o část způsobenou poklesem pobřeží.
           Výsledkem je rychlost změny mořského povrchu vůči Zemi jako celku.
-          Vztah používá pohyb souše v místě vodočtu a rychlosti za stejné období.{" "}
-          <SourceLink id="DOI_10_1002_2015rg000502">(Wöppelmann a Marcos, vztah hladiny a pohybu souše)</SourceLink>
+          Vztah používá pohyb souše v místě vodočtu a rychlosti za stejné období{" "}
+          <SourceLink id="DOI_10_1002_2015rg000502">(Wöppelmann a Marcos 2016, vztah hladiny a pohybu souše)</SourceLink>.
         </p>
 
         <h3>Použití v klimatologii</h3>
@@ -297,17 +305,18 @@ export function TideGaugeArticle() {
           prostorové rozdíly změn hladiny. Blízké záznamy postupně slučovali,
           přičemž jejich výškové nuly sladili podle společného období měření.
           Tím získali vývoj pro jednotlivé oceánské oblasti. Globální výsledek
-          potom vytvořili průměrováním těchto oblastí s vahami podle jejich plochy.{" "}
-          <SourceLink id="DOI_10_1038_s41586_020_2591_3">(Frederikse a kol., metody)</SourceLink>
+          potom vytvořili průměrováním těchto oblastí s vahami podle jejich plochy{" "}
+          <SourceLink id="DOI_10_1038_s41586_020_2591_3">(Frederikse a kol. 2020, metody)</SourceLink>.
         </p>
         <p>
           Pobřežní záznamy slouží také k porovnávání s <a href="/metody/radarova-a-laserova-altimetrie/">družicovou
           altimetrií</a>, která měří výšku hladiny z oběžné dráhy.
           Při porovnání se sladí výškový systém, období a oblast, ke které se údaje vztahují.
           Výsledky dlouhodobých měření a jejich prostorové pokrytí rozebírá článek
-          o <a href="/pozorovani/gmsl/#pobrezni-mereni">globální střední hladině moře</a>.{" "}
-          <SourceLink id="DOI_10_1002_2015rg000502">(Wöppelmann a Marcos, porovnání s altimetrií)</SourceLink>
+          o <a href="/pozorovani/gmsl/#pobrezni-mereni">globální střední hladině moře</a>{" "}
+          <SourceLink id="DOI_10_1002_2015rg000502">(Wöppelmann a Marcos 2016, porovnání s altimetrií)</SourceLink>.
         </p>
+        <p>Další vzestup hladiny při různých emisích počítá projekce <a href="/projekce/vzestup-hladiny/">O kolik může hladina moře stoupnout do roku 2150?</a></p>
 
         <h3>Další vodočty a vývoj záznamu</h3>
         <p>
@@ -322,8 +331,8 @@ export function TideGaugeArticle() {
           že první vyrobený přístroj teprve umístí u vjezdu do londýnských doků.
           Automatický zápis měl uchovat i průběh mezi ručními odečty a během noci.
           Dnešní plovákové přístroje mohou pohyb
-          převádět na digitální údaj snímačem natočení hřídele, jak popisuje
-          <SourceLink id="2025_NOAA_Water_Level_Specifications"> specifikace NOAA</SourceLink>.
+          převádět na digitální údaj snímačem natočení hřídele, jak popisuje{" "}
+          <SourceLink id="2025_NOAA_Water_Level_Specifications">specifikace NOAA</SourceLink>.
         </p>
         <p>
           Tlakový vodočet využívá tlak sloupce vody nad čidlem. U probublávacího
@@ -331,18 +340,18 @@ export function TideGaugeArticle() {
           Pro převod na výšku vodního sloupce potřebujeme hustotu vody.
           Podle konstrukce také odečítáme atmosférický tlak, aby zůstal tlak
           způsobený vodou. Postup vysvětluje <a href="/metody/mereni-tlaku-a-hydrostaticke-vysky/">měření
-          tlaku a hydrostatické výšky</a>.{" "}
-          <SourceLink id="2006_IOC_Sea_Level_Manual_IV">(IOC, 2006, oddíl 3.3)</SourceLink>
+          tlaku a hydrostatické výšky</a>{" "}
+          <SourceLink id="2006_IOC_Sea_Level_Manual_IV">(IOC 2006, oddíl 3.3)</SourceLink>.
         </p>
         <p>
           Akustický vodočet měří dobu návratu zvuku v trubici. Převod na vzdálenost
           vychází z rychlosti zvuku ve vzduchu, která se mění s teplotou.
           Měření teploty proto umožňuje převod průběžně upravovat.
-          Akustické a plovákové přístroje s radarem porovnává
-          <SourceLink id="2011_NOAA_Radar_Evaluation"> validační zpráva NOAA</SourceLink>.
+          Akustické a plovákové přístroje s radarem porovnává{" "}
+          <SourceLink id="2011_NOAA_Radar_Evaluation">validační zpráva NOAA</SourceLink>.
         </p>
 
-        <h2 id="nejistoty">Nejistoty a omezení</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňují odrazy na rozvlněné vodě, stabilita uložení čidla
           a návaznost výškové nuly. Pro dlouhodobé změny je podstatný také pohyb
@@ -353,16 +362,16 @@ export function TideGaugeArticle() {
           nevyruší. Výsledek popisuje shodu konkrétních přístrojů za podmínek této zkoušky.
         </p>
         <details className="method-details">
-          <summary>Podrobněji o nejistotách a ověření</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <h3>Kalibrace a technické parametry</h3>
           <p>
             Kalibrace určuje převod včetně nejistot. Seřízení mění odezvu přístroje,
-            proto po něm vztah znovu ověřujeme. Tyto pojmy rozlišuje
-            <SourceLink id="2012_VIM_Calibration"> slovník VIM</SourceLink>.
+            proto po něm vztah znovu ověřujeme. Tyto pojmy rozlišuje{" "}
+            <SourceLink id="2012_VIM_Calibration">slovník VIM</SourceLink>.
             Laboratorní zkouška NOAA požadovala rozdíly vůči terči v mezích ±1 cm
             s přihlédnutím k nejistotě reference. Dlouhé sledování pevného terče
-            prověřuje šum, pohyblivý terč odezvu na změnu a vodní nádrž rozpoznání hladiny.{" "}
-            <SourceLink id="2011_NOAA_Radar_Evaluation">(NOAA, laboratorní zkoušky)</SourceLink>
+            prověřuje šum, pohyblivý terč odezvu na změnu a vodní nádrž rozpoznání hladiny{" "}
+            <SourceLink id="2011_NOAA_Radar_Evaluation">(Heitsenrether a Davis 2011, laboratorní zkoušky)</SourceLink>.
           </p>
           <p>
             <SourceLink id="2025_NOAA_Water_Level_Specifications">Specifikace NOAA</SourceLink>{" "}
@@ -387,8 +396,8 @@ export function TideGaugeArticle() {
             dat, na kterých se hodnotila shoda. Přístroje sdílely vodu i místní
             výškové prostředí. Za bouří se rozdíly blížily 5 cm, bez souběžného
             měření vln však nešlo vlivy rozdělit mezi přístroje. Studie odhalila
-            také účinek předpokládané hustoty vody a chyb hodin.{" "}
-            <SourceLink id="2003_Woodworth_Smith_Radar_Bubbler">(Woodworth a Smith, výsledky a diskuse)</SourceLink>
+            také účinek předpokládané hustoty vody a chyb hodin{" "}
+            <SourceLink id="2003_Woodworth_Smith_Radar_Bubbler">(Woodworth a Smith 2003, výsledky a diskuse)</SourceLink>.
           </p>
           <h3>Stabilita a průměrování</h3>
           <p>
@@ -396,8 +405,8 @@ export function TideGaugeArticle() {
             radaru. U plováku záleží na volném pohybu a průchodnosti spojení s mořem.
             Nivelace mezi více značkami odhalí pohyb jedné z nich, společné
             zvedání pobřeží však ponechá jejich rozdíly stejné. Chyba výškové nuly
-            posouvá všechny hodnoty, a proto ji průměrování neodstraní.{" "}
-            <SourceLink id="2013_NOAA_Radar_Installation">(NOAA, instalace a výšková kontrola)</SourceLink>
+            posouvá všechny hodnoty, a proto ji průměrování neodstraní{" "}
+            <SourceLink id="2013_NOAA_Radar_Installation">(NOAA 2013, instalace a výšková kontrola)</SourceLink>.
           </p>
           <p>
             Pole <code>s</code> v prvním záznamu našeho příkladu obsahuje 0,052 m.
@@ -414,8 +423,8 @@ export function TideGaugeArticle() {
             měření. Tyto meze rozebírají <SourceLink id="DOI_10_1002_2015rg000502">Wöppelmann
             a Marcos</SourceLink>. U „metrických“ dat PSMSL může chybět doložení
             návaznosti nuly, proto se jejich použitelnost pro trend posuzuje zvlášť.
-            Jednodenní průměr z příkladu zachycuje i přílivový průběh, nikoli dlouhodobou MSL.{" "}
-            <SourceLink id="WEB_Permanent_Service_for_Mean_S_Revised_Local_Reference_RLR_Definition_25cc4b55">(PSMSL: RLR a metrická data)</SourceLink>
+            Jednodenní průměr z příkladu zachycuje i přílivový průběh, nikoli dlouhodobou MSL{" "}
+            <SourceLink id="WEB_Permanent_Service_for_Mean_S_Revised_Local_Reference_RLR_Definition_25cc4b55">(PSMSL, RLR a metrická data)</SourceLink>.
           </p>
           <p>
             Pobřežní stanice pokrývají oceán nerovnoměrně, proto globální rekonstrukce
@@ -424,12 +433,12 @@ export function TideGaugeArticle() {
             Pokud se pohyb souše odvodí z rozdílu
             družice a vodočtu, následná shoda opraveného vodočtu s toutéž družicí
             není nezávislým ověřením. Také obě výškové reference našeho příkladu
-            vycházejí ze stejných měření, jejich shoda kontroluje převod nuly.{" "}
-            <SourceLink id="DOI_10_1038_s41586_020_2591_3">(Frederikse a kol., metody)</SourceLink>
+            vycházejí ze stejných měření, jejich shoda kontroluje převod nuly{" "}
+            <SourceLink id="DOI_10_1038_s41586_020_2591_3">(Frederikse a kol. 2020, metody)</SourceLink>.
           </p>
         </details>
 
-        <h2 id="priklad">Skutečný příklad: jeden den a dvě reference</h2>
+        <h2 id="priklad">Příklad: jeden den a dvě reference</h2>
         <p>
           Na měření ze San Franciska ukážeme převod výškové nuly a výpočet denního
           průměru. Použijeme <SourceLink id="2025_NOAA_San_Francisco_Day">240 ověřených
@@ -439,8 +448,8 @@ export function TideGaugeArticle() {
           Tím je výběr určen předem, bez hledání mimořádného přílivu nebo bouře.
         </p>
         <p>
-          Výpočet začíná od zveřejněných šestiminutových údajů o hladině v metrech.
-          <SourceLink id="2026_NOAA_San_Francisco_Sensors"> Seznam čidel stanice</SourceLink>{" "}
+          Výpočet začíná od zveřejněných šestiminutových údajů o hladině v metrech.{" "}
+          <SourceLink id="2026_NOAA_San_Francisco_Sensors">Seznam čidel stanice</SourceLink>{" "}
           uvádí mikrovlnné měření. Historická odpověď však neobsahuje původní
           radarové odrazy ani výrobní číslo tehdejšího čidla. Předchozí převod
           signálu na vzdálenost proto dokládá metodická dokumentace.
@@ -448,8 +457,8 @@ export function TideGaugeArticle() {
 
         <h3>Převod od jedné nuly ke druhé</h3>
         <p>
-          Nejprve potřebujeme rozdíl mezi oběma referenčními úrovněmi.
-          <SourceLink id="2026_NOAA_San_Francisco_Datums"> Metadata stanice</SourceLink>{" "}
+          Nejprve potřebujeme rozdíl mezi oběma referenčními úrovněmi.{" "}
+          <SourceLink id="2026_NOAA_San_Francisco_Datums">Metadata stanice</SourceLink>{" "}
           uvádějí pro období 1983–2001 výšku MLLW 1,822 m a MSL 2,773 m nad
           společnou staniční nulou. Odečtením těchto výšek získáme vzdálenost mezi
           referencemi: <InlineMath tex={String.raw`2{,}773 - 1{,}822`} /> = <strong>0,951 m</strong>.
@@ -462,7 +471,7 @@ export function TideGaugeArticle() {
         <Equation tex={String.raw`h_{\mathrm{MSL}} = h_{\mathrm{MLLW}} - 0{,}951\,\mathrm{m}`} />
         <p>
           h je výška hladiny v metrech a index označuje použitou nulu.
-          První záznam v 00:00 udává 0,035 m vůči MLLW. Dosazením vyjde
+          První záznam v 00:00 udává 0,035 m vůči MLLW. Dosazením vyjde{" "}
           <InlineMath tex={String.raw`0{,}035 - 0{,}951 = -0{,}916\,\mathrm{m}`} />.
           Voda tedy leží 0,035 m nad MLLW a současně 0,916 m pod MSL.
         </p>
@@ -490,8 +499,10 @@ export function TideGaugeArticle() {
           Vodorovná osa ukazuje čas UTC, svislá výšku vody v metrech nad zvolenou nulou.
           Modrá plná čára používá MLLW, hnědá přerušovaná MSL. Obě mají stejné vzestupy a poklesy,
           protože spojují šestiminutové hodnoty téhož měření. Jejich stálý svislý odstup 0,951 m
-          je rozdíl referencí. Druhá čára tak ukazuje změnu nuly, nikoli měření druhým přístrojem.
-          Vlastní graf z <SourceLink id="2025_NOAA_San_Francisco_Day">dat NOAA</SourceLink>, Klimatologie.eu, CC BY 4.0.
+          je rozdíl referencí. Druhá čára tak ukazuje změnu nuly, nikoli měření druhým přístrojem.{" "}
+          <FigureSource>
+            Vlastní graf z <SourceLink id="2025_NOAA_San_Francisco_Day">dat NOAA</SourceLink>, Klimatologie.eu, CC BY 4.0.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Denní průměr a rozsah kolísání</h3>
@@ -511,11 +522,14 @@ export function TideGaugeArticle() {
           Rozsah zde popisuje kolísání šestiminutových výšek během dne.
         </p>
         <details className="method-details">
-          <summary>Data, výškové body a opakování výpočtu</summary>
+          <summary>Data a postup pro zopakování</summary>
+          <p>
+            Soubory umožňují zopakovat převod měření ze San Franciska mezi výškovými referencemi MLLW a MSL.
+          </p>
           <p>
             Vstupy jsme stáhli 4. října 2026 pro stanici San Francisco 9414290.
-            Požadavek vybírá produkt <code>water_level</code>, metry, časovou volbu
-            <code> gmt</code> a den od 00:00 do 23:54 UTC. Všechny hodnoty mají
+            Požadavek vybírá produkt <code>water_level</code>, metry, časovou volbu{" "}
+            <code>gmt</code> a den od 00:00 do 23:54 UTC. Všechny hodnoty mají
             stav <code>q=v</code>, tedy ověřeno, a nulové příznaky <code>f=0,0,0,0</code>.
             Žádná hodnota nechybí a žádnou nedoplňujeme.
           </p>
@@ -534,15 +548,21 @@ export function TideGaugeArticle() {
             Při chybějící hodnotě skončí chybou. Platné záporné výšky zachová.
           </p>
           <p>
-            Stáhněte do jedné složky <a href={`${dataPath}/water-level-mllw.json`} download>měření vůči MLLW</a>,{" "}
-            <a href={`${dataPath}/water-level-msl.json`} download>měření vůči MSL</a>,{" "}
-            <a href={`${dataPath}/datums.json`} download>výškové reference</a>,{" "}
-            <a href={`${dataPath}/example.json`} download>metadata a výsledky</a> a{" "}
-            <a href={`${dataPath}/reproduce.mjs`} download>výpočetní skript</a>.
+            Prvních pět souborů stáhněte do jedné složky.
             Příkaz <code>node reproduce.mjs</code> v Node.js 22 nebo novějším
-            provede kontrolu souborů a výpočet. Pro graf je k dispozici
-            <a href={`${dataPath}/plot.py`} download> skript pro Python s Matplotlib</a>.
+            provede kontrolu souborů a výpočet. Graf vytvoří skript
+            pro Python s knihovnou Matplotlib.
           </p>
+          <FileList
+            files={[
+              { href: `${dataPath}/water-level-mllw.json`, label: "Měření vůči MLLW" },
+              { href: `${dataPath}/water-level-msl.json`, label: "Měření vůči MSL" },
+              { href: `${dataPath}/datums.json`, label: "Výškové reference" },
+              { href: `${dataPath}/example.json`, label: "Metadata a výsledky" },
+              { href: `${dataPath}/reproduce.mjs`, label: "Výpočetní skript" },
+              { href: `${dataPath}/plot.py`, label: "Skript grafu pro Python s knihovnou Matplotlib" },
+            ]}
+          />
           <p>
             Převod počítá v celých milimetrech, aby jej neovlivnilo zaokrouhlování
             desetinných čísel v počítači. Průměr ponechává ve výstupu více číslic,
@@ -581,11 +601,11 @@ export function TideGaugeArticle() {
             dlouhodobý vývoj hladiny vůči souši. Radarová čidla typu používaného sítí
             NOAA měří vzdálenost k hladině až 40 m. Časté odečty zachytí rychlé výkyvy a
             dlouhé řady ukazují dlouhodobý vzestup nebo pokles hladiny u konkrétního
-            pobřeží.{" "}
-            <SourceLink id="2013_NOAA_Radar_Installation">(NOAA, 2013: instalace radarového vodočtu)</SourceLink>
+            pobřeží{" "}
+            <SourceLink id="2013_NOAA_Radar_Installation">(NOAA 2013, instalace radarového vodočtu)</SourceLink>.
           </p>
         </div>
-        <p>Další vzestup hladiny při různých emisích počítá projekce <a href="/projekce/vzestup-hladiny/">O kolik může hladina moře stoupnout do roku 2150?</a></p>
+        
       </div>
     </article>
   );

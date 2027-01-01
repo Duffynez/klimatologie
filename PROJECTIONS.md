@@ -107,7 +107,7 @@ Při rozporu neřadíme studie za sebe. Pojmenujeme, čeho se rozpor týká, č�
 
 ### 5.9 Nejistoty
 
-Před shrnutím stojí krátký souvislý odstavec o tom, na čem spolehlivost projekce závisí. Pojmenuje hlavní vlivy podle oddílu 2 a jejich význam pro závěr. Řekne také, které děje modely neobsahují a kterým směrem by jejich zahrnutí mohlo výsledek posunout, pokud to původní práce uvádějí. Za odstavcem následuje rozbalovací rozbor s limitem 600 slov podle [STYLE.md, oddílu 6](STYLE.md#6-přesnost-předpoklady-a-zdroje). Intervaly u konkrétních výsledků zůstávají ve výkladu u svých čísel.
+Před shrnutím stojí krátký souvislý odstavec o tom, na čem spolehlivost projekce závisí. Pojmenuje hlavní vlivy podle oddílu 2 a jejich význam pro závěr. Řekne také, které děje modely neobsahují a kterým směrem by jejich zahrnutí mohlo výsledek posunout, pokud to původní práce uvádějí. Oddíl má vždy nadpis „Na čem spolehlivost odpovědi závisí“. Za odstavcem následuje rozbalovací „Podrobný rozbor nejistot“ s limitem 600 slov podle [STYLE.md, oddílu 6](STYLE.md#6-přesnost-předpoklady-a-zdroje). Intervaly u konkrétních výsledků zůstávají ve výkladu u svých čísel.
 
 ### 5.10 Shrnutí
 
@@ -115,7 +115,7 @@ Shrnutí má nadpis „Shrnutí“ a stojí v rámečku s jednotnou sazbou. Obst
 
 ### 5.11 Podklady a propojení
 
-Za shrnutím následují podklady vykreslené z katalogu. Obsahují právě ty zdroje, které článek cituje, včetně dat všech grafů. Katalogový popis, odkaz na pozorování a odkaz na mechanismus upravíme až podle hotového textu. Popis říká totéž co první odstavec článku a neslibuje nic, co v článku není.
+Za shrnutím následuje oddíl „Zdroje a data“ vykreslený z katalogu. Obsahují právě ty zdroje, které článek cituje, včetně dat všech grafů. Katalogový popis, odkaz na pozorování a odkaz na mechanismus upravíme až podle hotového textu. Popis říká totéž co první odstavec článku a neslibuje nic, co v článku není.
 
 ## 6. Zdroje
 
@@ -149,7 +149,11 @@ Před psaním zvolíme a v oddíle 5.2 zavedeme:
 
 Názvy scénářů SSP odpovídají dělení v šesté hodnoticí zprávě IPCC. Starší scénáře RCP řadíme ke stejnému názvu podle shodné hodnoty radiačního působení na konci století. Scénář RCP a scénář SSP se stejným číslem nejsou totožné, protože se liší průběhem emisí jednotlivých plynů a aerosolů. Když článek spojuje výsledky obou generací, řekne to a uvede, jak velký rozdíl mezi nimi původní práce zjistily. U scénáře mimo tabulku uvedeme jeho označení a hlavní předpoklad slovy.
 
-Čísla, která sjednotit nelze, patří do jedné srovnávací tabulky v hlavním textu. Tabulka má sloupce pro studii, veličinu a její definici, výchozí období, scénář, cílové období, výsledek s rozpětím a význam rozpětí. Do jednoho grafu ani do jedné věty nedáváme vedle sebe hodnoty, které vznikly podle různých definic, jako by šlo o tutéž veličinu. Prahovou hodnotu z jedné studie nevynášíme proti průběhu, který jiná studie měřila nebo počítala jinak.
+Kód scénáře nepatří do prvního odstavce článku, tam stačí český název. Při prvním výskytu kód vysvětlíme slovy, například „střední emise, scénář SSP2-4.5“. Článek, který výklad kódů sám neobsahuje, odkáže na [tabulku scénářů v projekci globálního oteplení](https://klimatologie.eu/projekce/globalni-otepleni/#pet-scenaru).
+
+**Rozpětí zapisujeme slovy a všude stejně.** Rozpětí od 5. do 95. percentilu je „prostředních 90 % výpočtů“, rozpětí od 17. do 83. percentilu „prostřední dvě třetiny výpočtů“. Při prvním výskytu použijeme celé znění a percentily nebo název z původní práce („velmi pravděpodobné rozpětí“) uvedeme v závorce, potom píšeme krátce „rozpětí“. Když rozpětí nevzniklo z počtu výpočtů, ale z odhadu pravděpodobnosti, napíšeme to, například „s pravděpodobností 90 % leží mezi“. Jiná rozpětí, třeba dvě směrodatné odchylky nebo nejnižší a nejvyšší model, pojmenujeme stejně konkrétně. Znak ± patří hlavně do tabulek a u každého použití je v téže větě, popisku nebo tabulce řečeno, co znamená.
+
+Čísla, která sjednotit nelze, patří do jedné srovnávací tabulky v hlavním textu. Tabulka má sloupce pro studii, výsledek s rozpětím, veličinu a její definici, výchozí období, scénář, cílové období a význam rozpětí. Výsledek stojí hned za názvem studie. Tabulku vkládáme komponentou `StudyCardsTable`, která ji na telefonu ukáže jako karty bez posouvání do stran. Do jednoho grafu ani do jedné věty nedáváme vedle sebe hodnoty, které vznikly podle různých definic, jako by šlo o tutéž veličinu. Prahovou hodnotu z jedné studie nevynášíme proti průběhu, který jiná studie měřila nebo počítala jinak.
 
 ## 8. Grafy a grafiky jsou povinné
 
@@ -169,10 +173,10 @@ Každý graf projekce splňuje tyto podmínky:
 
 - **Ukazuje rozpětí.** Vedle střední hodnoty je vždy vidět rozptyl výsledků. Popisek říká, co rozpětí vyjadřuje podle oddílu 2 a z kolika modelů nebo výpočtů vzniklo.
 - **Odlišuje měření od výpočtu.** Naměřená část průběhu a vypočtená část mají jiný styl čáry nebo značky a rozdíl je vysvětlen slovy. Barva sama nestačí.
-- **Drží značení.** Stejný scénář má ve všech grafech článku stejnou barvu a stejný český název jako v textu. Osy mají veličinu, jednotku a výchozí období.
+- **Drží značení.** Stejný scénář má na celém webu stejnou barvu a stejný český název jako v textu: velmi nízké emise modrou `#2f6fa8`, nízké zelenomodrou `#096e73`, střední okrovou `#a56a12`, vysoké oranžovou `#c2571a` a velmi vysoké cihlovou `#8f2d1a`. Tyto barvy nedáváme jiné veličině, která by se se scénářem dala splést. Měření kreslíme tmavě a plnou čarou, výpočet barvou scénáře. Osy mají veličinu, jednotku a výchozí období.
 - **Dá se přečíst bez textu.** Popisek vysvětlí osy, barvy, značky a to, co má čtenář porovnávat, podle [STYLE.md, oddílu 7](STYLE.md#7-členění-příklady-obrazy-a-podrobnosti). Alternativní text sdělí hlavní hodnoty slovy.
 - **Je zapojen do výkladu.** Odstavec před grafem připraví, co v něm hledat, a odstavec za ním z něj vyvodí další krok. Graf nenahrazuje vysvětlení a text neopakuje všechna jeho čísla.
-- **Dá se zkontrolovat.** U vlastního grafu nabídneme ke stažení data s původem každé hodnoty a skript, který graf vykreslil. Popisek uvádí původní práce, jejich licenci a to, že graf sestavila Klimatologie.eu. Hodnotu odečtenou z obrázku studie takto označíme a uvedeme přesnost odečtu.
+- **Dá se zkontrolovat.** U vlastního grafu nabídneme ke stažení data s původem každé hodnoty a skript, který graf vykreslil. Pod grafem je to jeden tichý řádek „data · skript“ (`FigureFiles`), úplný seznam souborů s formátem a velikostí má článek jednou v rozbalovací části „Data a postup pro zopakování“ (`FileList`). Zdroj uvádí původní práce, jejich licenci a to, že graf sestavila Klimatologie.eu, na vlastním řádku popisku (`FigureSource`). Hodnotu odečtenou z obrázku studie takto označíme a uvedeme přesnost odečtu.
 
 Schémata a ilustrace způsobu výpočtu se řídí stejnými pravidly jako vysvětlující grafika v [MECHANISMS.md](MECHANISMS.md#vysvětlující-grafika-a-orientace-v-příběhu), včetně ověření popisků a čísel proti zdrojům a uvedení případného použití AI. Technické uložení a připojení grafů popisuje [docs/CONTENT-WORKFLOW.md, oddíly 7 a 9](docs/CONTENT-WORKFLOW.md#7-projekce-a-důsledky).
 

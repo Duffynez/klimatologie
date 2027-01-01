@@ -19,11 +19,11 @@ export default function SpruceDroughtPage() {
       <PageLead
         eyebrow="Důsledky / Na souši"
         title="Sucho a odumírání smrků"
-        meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
+        meta={<time dateTime="2027-01-01">1. ledna 2027</time>} />
       <SpruceDroughtArticle />
       <NextSteps section="dusledky" slug="sucho-a-odumirani-smrku" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-sucho-a-odumirani-smrku">
-        ← Zpět na přehled důsledků
+        ← Zpět na všechny důsledky
       </a>
     </div>
   );

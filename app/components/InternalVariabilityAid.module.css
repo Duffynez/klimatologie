@@ -14,13 +14,7 @@ svg.narrow {
   }
 }
 
-.periodLabel {
-  margin: 0 0 6px;
-  font-weight: 700;
-  font-size: 0.95rem;
-}
-
-.chartTitle {
+p.chartTitle.chartTitle {
   margin: 0 0 6px;
   font-weight: 700;
   font-size: 0.95rem;

@@ -19,11 +19,11 @@ export default function ShellAcidificationPage() {
       <PageLead
         eyebrow="Důsledky / Moře a mořský led"
         title="Okyselování moře a život se schránkami"
-        meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
+        meta={<time dateTime="2027-01-01">1. ledna 2027</time>} />
       <ShellAcidificationArticle />
       <NextSteps section="dusledky" slug="okyselovani-more-a-schranky" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-okyselovani-more-a-schranky">
-        ← Zpět na přehled důsledků
+        ← Zpět na všechny důsledky
       </a>
     </div>
   );

@@ -15,10 +15,10 @@ ROOT = Path(__file__).resolve().parent
 DATA = json.loads((ROOT / "data.json").read_text(encoding="utf-8"))
 WHITE = HexColor("#ffffff")
 INK, MUTED, GRID = [HexColor(v) for v in ("#16383b", "#455c62", "#dce5e2")]
-TEAL, RUST, SLATE, OCHRE, SAND = [HexColor(v) for v in ("#096e73", "#a13d25", "#3e5b7a", "#8a6a12", "#f2efe6")]
+TEAL, RUST, SLATE, OCHRE, ORANGE, SAND = [HexColor(v) for v in ("#096e73", "#8f2d1a", "#3e5b7a", "#a56a12", "#c2571a", "#f2efe6")]
 # Stejný scénář má ve všech grafech stejnou barvu.
-SCENARIO = {"RCP2.6": SLATE, "SSP1-2.6": SLATE, "RCP4.5": TEAL, "SSP2-4.5": TEAL,
-            "SSP3-7.0": OCHRE, "RCP8.5": RUST, "SSP5-8.5": RUST}
+SCENARIO = {"RCP2.6": TEAL, "SSP1-2.6": TEAL, "RCP4.5": OCHRE, "SSP2-4.5": OCHRE,
+            "SSP3-7.0": ORANGE, "RCP8.5": RUST, "SSP5-8.5": RUST}
 WIDTH = 440
 
 
@@ -112,7 +112,7 @@ def stock():
         text(d, 14, y - (4 if not rest else -2), first, 13, INK, True)
         if rest:
             text(d, 14, y - 14, "hlouběji" + rest, 12, MUTED)
-        d.add(Rect(x(0), y - 11, x(row["value"]) - x(0), 22, fillColor=TEAL, strokeColor=None))
+        d.add(Rect(x(0), y - 11, x(row["value"]) - x(0), 22, fillColor=SLATE, strokeColor=None))
         low, high = row["value"] - row["error"], row["value"] + row["error"]
         line(d, x(low), y, x(high), y, INK, 2)
         for tip in (low, high):
@@ -121,7 +121,7 @@ def stock():
         if row["value"] > 1000:
             text(d, x(low) - 8, y - 4, f"{label} ± {row['error']}", 12, WHITE, True, "end")
         else:
-            text(d, x(high) + 7, y - 4, f"{label} ± {row['error']}", 12, TEAL, True)
+            text(d, x(high) + 7, y - 4, f"{label} ± {row['error']}", 12, SLATE, True)
         y -= 48
     save(d, "zasoba.svg", "Zásoba uhlíku v oblasti severního permafrostu",
          "V půdě do hloubky tří metrů je 1 035 ± 150 miliard tun uhlíku, v hlubších usazeninách yedoma 181 ± 54 "
@@ -143,7 +143,7 @@ def calculation():
     top = 398
     for index, (title, note) in enumerate(boxes):
         y = top - index * 68
-        color = SLATE if index < 2 else TEAL if index < 5 else RUST
+        color = SLATE if index < 2 else INK if index < 5 else RUST
         d.add(Rect(14, y - 42, 412, 48, rx=6, ry=6, fillColor=SAND, strokeColor=color, strokeWidth=1.6))
         text(d, 26, y - 14, title, 14, color, True)
         text(d, 26, y - 32, note, 12.5, INK)
@@ -329,14 +329,14 @@ def measured():
     x = lambda v: 160 + 98 * v
     xaxis(d, x, [0, 1, 2], 256, 338, "miliardy tun uhlíku za zimu")
     m, p = w["measured"], w["models"]
-    text(d, 14, 314, "Odhad z měření", 13, TEAL, True)
-    span(d, x, 318, m["value"] - m["error"], m["value"] + m["error"], TEAL)
-    dot(d, x(m["value"]), 318, TEAL, 5.5)
-    text(d, x(m["value"]), 326, cz(m["value"], 1), 12, TEAL, True, "middle")
-    text(d, 14, 278, "Pět modelů", 13, OCHRE, True)
-    span(d, x, 282, p["low"], p["high"], OCHRE, [5, 3])
-    diamond(d, x(p["value"]), 282, OCHRE, 6)
-    text(d, x(p["value"]), 290, cz(p["value"], 1), 12, OCHRE, True, "middle")
+    text(d, 14, 314, "Odhad z měření", 13, INK, True)
+    span(d, x, 318, m["value"] - m["error"], m["value"] + m["error"], INK)
+    dot(d, x(m["value"]), 318, INK, 5.5)
+    text(d, x(m["value"]), 326, cz(m["value"], 1), 12, INK, True, "middle")
+    text(d, 14, 278, "Pět modelů", 13, SLATE, True)
+    span(d, x, 282, p["low"], p["high"], SLATE, [5, 3])
+    diamond(d, x(p["value"]), 282, SLATE, 6)
+    text(d, x(p["value"]), 290, cz(p["value"], 1), 12, SLATE, True, "middle")
     text(d, 14, 196, "Celoroční bilance CO₂, 2000–2020", 13, INK, True)
     x2 = lambda v: 160 + 142 * (v + 1.4)
     xaxis(d, x2, [-1, -0.5, 0], 52, 186, "miliardy tun uhlíku za rok, záporně pohlcování", lambda v: cz(v, 1))
@@ -344,7 +344,7 @@ def measured():
     y = 162
     for row in DATA["annual"]["rows"]:
         is_measured = row["kind"] == "measured"
-        color = TEAL if is_measured else OCHRE
+        color = INK if is_measured else SLATE
         text(d, 14, y - 4, row["label"], 13, color, True)
         span(d, x2, y, row["low"], row["high"], color, None if is_measured else [5, 3])
         (dot(d, x2(row["value"]), y, color, 5.5) if is_measured else diamond(d, x2(row["value"]), y, color, 6))
@@ -370,7 +370,7 @@ def studies():
             diamond(d, x(value["median"]), cy, color, 6)
             text(d, x(value["median"]), cy + 9, cz(value["median"]), 12, color, True, "middle")
         y -= 90
-    text(d, 14, 14, "Modře nízké emise (RCP2.6), červeně velmi vysoké (RCP8.5).", 12, MUTED)
+    text(d, 14, 14, "Zeleně nízké emise (RCP2.6), červeně velmi vysoké (RCP8.5).", 12, MUTED)
     save(d, "srovnani-studii.svg", "Uhlík uvolněný do roku 2100 podle dvou nezávislých výpočtů",
          "Schneider von Deimling a kol. 2015: 36 miliard tun při nízkých emisích (20 až 58) a 87 při velmi vysokých (42 až 141). "
          "MacDougall a Knutti 2016: 46 (19 až 75) a 75 (31 až 120). Prostředních 68 % výpočtů.")

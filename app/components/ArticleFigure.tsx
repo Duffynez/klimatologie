@@ -22,6 +22,11 @@ type ArticleFigureProps = Omit<HTMLAttributes<HTMLElement>, "children"> & {
    * objekt předá obalu vlastní atributy.
    */
   scroll?: boolean | (HTMLAttributes<HTMLDivElement> & DataAttributes);
+  /**
+   * Vysvětlující schéma s drobným textem (Mechanismy). Ukáže se celé na šířku obalu a na výšku okna se
+   * zmenší, jen dokud zůstane text čitelný (pravidlo `img[data-schema]` v app/globals.css).
+   */
+  schema?: boolean;
   /** Odkaz kolem obrázku, obvykle na soubor v plné velikosti. Prohlížeč obrázků ho zachytí. */
   link?: string | AnchorHTMLAttributes<HTMLAnchorElement>;
   /** Přístupný název odkazu kolem obrázku. */
@@ -48,6 +53,7 @@ export default function ArticleFigure({
   plain = false,
   imageStyle,
   scroll,
+  schema = false,
   link,
   linkLabel,
   after,
@@ -55,10 +61,10 @@ export default function ArticleFigure({
   children,
   ...figure
 }: ArticleFigureProps) {
-  // Obrázek v obalu `scroll` (schémata Mechanismů) se omezuje i výškou okna. Šířku z výšky umí CSS
+  // Schéma a obrázek v obalu `scroll` s vlastní třídou (grafy v Pozorování) se omezují i výškou okna. Šířku z výšky umí CSS
   // spočítat jen z poměru stran, proto ho obrázek dostává v proměnné (pravidlo v app/globals.css).
   const ratio = Number(width) / Number(height);
-  const ratioStyle = scroll && scroll !== true && ratio > 0 && Number.isFinite(ratio)
+  const ratioStyle = (schema || (scroll && scroll !== true)) && ratio > 0 && Number.isFinite(ratio)
     ? ({ "--image-ratio": Number(ratio.toFixed(4)), ...imageStyle } as CSSProperties)
     : imageStyle;
 
@@ -72,6 +78,7 @@ export default function ArticleFigure({
       sizes={sizes}
       priority={priority}
       style={ratioStyle}
+      data-schema={schema ? "" : undefined}
     />
   );
 

@@ -30,8 +30,14 @@ svg.chartNarrow {
   font-size: 0.86em;
 }
 
-.presetRow {
-  align-items: center;
+.swatchMore {
+  color: var(--sea);
+  border-top-width: 12px;
+}
+
+.swatchLess {
+  color: var(--coral);
+  border-top-width: 12px;
 }
 
 @media (max-width: 640px) {

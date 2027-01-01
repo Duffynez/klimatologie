@@ -70,16 +70,21 @@ test("the sentence about tapping is replaced by the zoom mark", async () => {
   assert.match(css, /img\[data-zoomable\]\{[^}]*cursor:zoom-in/);
 });
 
-test("schemas in scroll wrappers are shown whole instead of scrolling sideways", async () => {
+test("schemas are shown whole and stay legible on a wide window", async () => {
   const css = await builtCss();
   assert.match(
     css,
-    /figure \[data-figure-scroll\] img\{[^}]*width:min\(100%,\s*85vh\s*\*\s*var\(--image-ratio,\s*100\)\);[^}]*min-width:0/,
-    "The shared rule must cancel the fixed minimum width from article modules and limit the height to the window",
+    /figure img\[data-schema\],\s*figure \[data-figure-scroll\] img\{[^}]*width:min\(100%,\s*max\(85vh\s*\*\s*var\(--image-ratio,\s*100\),\s*var\(--schema-min-width,\s*770px\)\)\);[^}]*min-width:0/,
+    "The shared rule must fit schemas to the column and shrink them to the window height only while their text stays legible",
   );
 
+  let schemas = 0;
   let wrappers = 0;
   for (const { route, html } of await articlePages()) {
+    for (const [image] of html.matchAll(/<img\b[^>]*data-schema=""[^>]*>/g)) {
+      schemas += 1;
+      assert.match(image, /style="[^"]*--image-ratio:\s*[\d.]+/, `Schema without --image-ratio on ${route}`);
+    }
     for (const [, figure] of html.matchAll(/<div\b[^>]*data-figure-scroll=""[^>]*>([\s\S]*?)<\/div>/g)) {
       wrappers += 1;
       const image = /<img\b[^>]*>/.exec(figure)?.[0] ?? "";
@@ -89,7 +94,8 @@ test("schemas in scroll wrappers are shown whole instead of scrolling sideways",
       assert.doesNotMatch(wrapper, /data-figure-scroll/, `Plain wrapper must not get the height limit on ${route}`);
     }
   }
-  assert.ok(wrappers >= 50, `Expected the scroll wrappers of Mechanisms in the build, found ${wrappers}`);
+  assert.ok(schemas >= 40, `Expected the schemas of Mechanisms in the build, found ${schemas}`);
+  assert.ok(wrappers >= 1, "Expected the wide graphs of Observations in the build");
 });
 
 test("light figures are dimmed gently in the dark set", async () => {

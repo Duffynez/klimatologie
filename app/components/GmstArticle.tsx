@@ -1,8 +1,10 @@
+import type { ReactNode } from "react";
 import ArticleFigure from "@/app/components/ArticleFigure";
 import { displayImageSrc } from "@/app/components/ArticleImage";
+import { FigureFiles, FigureSource, FileList } from "./FileLinks";
 import { SourceLink } from "./SourceLink";
 
-export function GmstArticle() {
+export function GmstArticle({ beforeSources }: { beforeSources?: ReactNode }) {
   return (
     <article className="article-layout">
       <div className="article-prose">
@@ -17,30 +19,25 @@ export function GmstArticle() {
         <p>
           Jednotlivý teploměr poskytne místní hodnotu. Globální číslo vznikne až spojením pozorování z mnoha
           pevninských a oceánských oblastí. Hansen a Lebedeff v roce 1987 ukázali, jak lze pozemní stanice skládat
-          do oblastí a z nich vypočítat změnu teploty ve velkém měřítku. Brohan a kol. v roce 2006 podrobně popsali
-          výpočet HadCRUT3, v němž se pozemní teplota vzduchu spojuje s teplotou vody u hladiny oceánu. Tyto dvě
+          do oblastí a z nich vypočítat změnu teploty ve velkém měřítku. Brohan a kol. v roce 2006 podrobně popsali výpočet souboru teplot HadCRUT3, v němž se pozemní teplota vzduchu spojuje s teplotou vody u hladiny oceánu. Tyto dvě
           otevřeně dostupné práce zachycují cestu od pozemního výpočtu k dnešnímu společnému ukazateli pro pevninu
-          a oceán.{" "}
-          <SourceLink id="DOI_10_1029_jd092id11p13345">Hansen &amp; Lebedeff, 1987</SourceLink> a{" "}
-          <SourceLink id="DOI_10_1029_2005jd006548">Brohan et al., 2006</SourceLink>
+          a oceán{" "}
+          (<SourceLink id="DOI_10_1029_jd092id11p13345">Hansen a Lebedeff 1987</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1029_2005jd006548">Brohan a kol. 2006</SourceLink>).
         </p>
 
         <p>
           Tuto definici používají i současné práce vzniklé nezávisle v několika výzkumných skupinách. Lenssen a
-          kol. ji popsali pro výpočet NASA, Rohde a Hausfather pro Berkeley Earth, Morice a kol. pro HadCRUT5 a
-          Yin a kol. pro NOAAGlobalTemp. Metody se liší v podrobnostech, ale všechny tyto produkty spojují
-          pozemní teplotu vzduchu s oceánskou teplotou vody u hladiny.{" "}
-          <SourceLink id="DOI_10_1029_2018JD029522">Lenssen et al., 2019</SourceLink>,{" "}
-          <SourceLink id="DOI_10_5194_essd_12_3469_2020">
-            Rohde &amp; Hausfather, 2020
-          </SourceLink>
-          , <SourceLink id="DOI_10_1029_2019jd032361">Morice et al., 2021</SourceLink> a{" "}
-          <SourceLink id="DOI_10_1175_bams_d_24_0012_1">Yin et al., 2024</SourceLink>
+          kol. ji popsali pro výpočet amerického úřadu pro letectví a vesmír NASA, Rohde a Hausfather pro organizaci Berkeley Earth, Morice a kol. pro soubor teplot HadCRUT5 a Yin a kol. pro soubor NOAAGlobalTemp amerického úřadu pro oceán a atmosféru NOAA. Metody se liší v podrobnostech, ale všechny tyto produkty spojují
+          pozemní teplotu vzduchu s oceánskou teplotou vody u hladiny{" "}
+          (<SourceLink id="DOI_10_1029_2018JD029522">Lenssen a kol. 2019</SourceLink>,{" "}
+          <SourceLink id="DOI_10_5194_essd_12_3469_2020">Rohde a Hausfather 2020</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1029_2019jd032361">Morice a kol. 2021</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1175_bams_d_24_0012_1">Yin a kol. 2024</SourceLink>).
         </p>
 
         <p>
-          Každá hodnota potřebuje název produktu, jeho verzi a referenční období. GISTEMP v4 například zveřejňuje
-          rozdíly vůči průměru let 1951–1980, HadCRUT5 vůči letům 1961–1990 a NOAAGlobalTemp v6.1.0 vůči letům
+          Každá hodnota potřebuje název produktu, jeho verzi a referenční období. Soubor teplot GISTEMP v4, který vydává NASA, například zveřejňuje rozdíly vůči průměru let 1951–1980, HadCRUT5 vůči letům 1961–1990 a NOAAGlobalTemp v6.1.0 vůči letům
           1991–2020. Pro vzájemné srovnání lze všechny hodnoty převést ke společnému základu. Změní se tím poloha
           nuly, zatímco rozdíl mezi dvěma roky zůstane stejný.
         </p>
@@ -65,8 +62,8 @@ export function GmstArticle() {
           Guy Stewart Callendar v roce 1938 porovnal roční teplotní rozdíly 147 stanic za období 1880–1935.
           Stanice rozdělil podle zeměpisné šířky a z jejich skupin počítal průměry. Výsledkem byl raný globální
           odhad založený na pevninských stanicích, jejichž rozmístění bylo tehdy podstatně řidší a méně rovnoměrné
-          než dnes. Pro tento historický krok uchováváme archivní kopii původní práce.{" "}
-          <SourceLink id="1938_Callendar">Callendar, 1938</SourceLink>
+          než dnes. Pro tento historický krok uchováváme archivní kopii původní práce{" "}
+          (<SourceLink id="1938_Callendar">Callendar 1938</SourceLink>).
         </p>
 
         <p>
@@ -74,10 +71,8 @@ export function GmstArticle() {
           okolních stanicích. Na tomto základě skládali pozemní měření do oblastí a odhadovali chybu způsobenou
           nepravidelným rozmístěním stanic. Práce zároveň zveřejnila regionální i globální výsledky a vysvětlila,
           proč lze dlouhodobou změnu odhadnout i ze sítě, která nepokrývá celý povrch rovnoměrně. Patří tak k
-          přímým metodickým předchůdcům dnešního výpočtu NASA.{" "}
-          <SourceLink id="DOI_10_1029_jd092id11p13345">
-            Hansen &amp; Lebedeff, 1987
-          </SourceLink>
+          přímým metodickým předchůdcům dnešního výpočtu NASA{" "}
+          (<SourceLink id="DOI_10_1029_jd092id11p13345">Hansen a Lebedeff 1987</SourceLink>).
         </p>
 
         <p>
@@ -91,13 +86,11 @@ export function GmstArticle() {
         <h3 id="mereni-vzduchu">Nad pevninou</h3>
         <p>
           Meteorologická stanice měří teplotu okolního vzduchu v ochranném krytu, který omezuje přímé sluneční
-          záření a vliv srážek. Světová meteorologická organizace uvádí pro běžné povrchové pozorování výšku
+          záření a vliv srážek. Světová meteorologická organizace (WMO) uvádí pro běžné povrchové pozorování výšku
           přístroje 1,25 až 2 metry nad zemí. Současné automatické stanice často používají elektrický odporový
           teploměr. Starší záznamy vznikaly odečtem kapalinových teploměrů. Poloha stanice, výška přístroje, typ
-          krytu a změny vybavení se zapisují jako doprovodné údaje.{" "}
-          <SourceLink id="WEB_World_Meteorological_Organiz_Guide_to_Instruments_and_Methods_of_Observation_93c4c4a4">
-            WMO 2024, svazek I, kapitola 2
-          </SourceLink>
+          krytu a změny vybavení se zapisují jako doprovodné údaje{" "}
+          (<SourceLink id="WEB_World_Meteorological_Organiz_Guide_to_Instruments_and_Methods_of_Observation_93c4c4a4">WMO 2024, svazek I, kapitola 2</SourceLink>).
         </p>
         <p>
           Jak změna odporu čidla poskytne teplotu a jak z opakovaných odečtů vznikne staniční údaj, vysvětluje <a href="/metody/odporova-termometrie-a-termistory/#princip">odporová termometrie</a>.
@@ -108,8 +101,8 @@ export function GmstArticle() {
           za rok. Národní meteorologické služby je vytvářejí z denních odečtů, případně předávají dochované
           historické měsíční záznamy. Mezinárodní archiv GHCN-M v4 tyto údaje a další sbírky spojuje, vyhledává
           duplicity a přidává značky kontroly kvality. Jeho metodický popis uvádí původ dat i postup sestavení
-          databáze.{" "}
-          <SourceLink id="DOI_10_1175_jcli_d_18_0094_1">Menne et al., 2018</SourceLink>
+          databáze{" "}
+          (<SourceLink id="DOI_10_1175_jcli_d_18_0094_1">Menne a kol. 2018</SourceLink>).
         </p>
 
         <ArticleFigure
@@ -118,9 +111,12 @@ export function GmstArticle() {
           width={3840}
           height={2160}>
           Rozmístění 20 924 meteorologických stanic zobrazených pro GISTEMP v4. Velikost značek pouze omezuje
-          jejich překrývání a nevyjadřuje význam stanice. Vizualizace: NASA Scientific Visualization Studio,
+          jejich překrývání a nevyjadřuje význam stanice.
+          <FigureSource>
+            Vizualizace: NASA Scientific Visualization Studio,
           Mark SubbaRao a AJ Christensen. Produkce Kathryn Mersmann. Nezměněný materiál NASA.{" "}
           <SourceLink id="WEB_NASA_NASA_Scientific_Visualization_Studio_Temperature_bec5836b">Původní mapa a úplný kredit</SourceLink>
+          </FigureSource>
         </ArticleFigure>
 
         <p>
@@ -136,21 +132,21 @@ export function GmstArticle() {
           proudící k sání lodního motoru. Vědro může během vytažení ztrácet teplo odpařováním. Měření v útrobách
           lodi může naopak ovlivnit teplé okolí. Záznamy proto potřebují informaci o použitém způsobu. Datový
           produkt HadSST4 vytváří více možných oprav podle typu vědra, měření v sání motoru a období, v němž se
-          jednotlivé metody používaly.{" "}
-          <SourceLink id="DOI_10_1029_2018jd029867">Kennedy et al., 2019</SourceLink>
+          jednotlivé metody používaly{" "}
+          (<SourceLink id="DOI_10_1029_2018jd029867">Kennedy a kol. 2019</SourceLink>).
         </p>
 
         <p>
           Od konce 20. století poskytují stále větší podíl přímých oceánských pozorování zakotvené a volně
-          unášené bóje.{" "}
-          <SourceLink id="DOI_10_1175_JCLI_D_16_0836_1">Huang et al., 2017</SourceLink>{" "}
-          Teploměr driftující bóje měří přibližně 20 centimetrů pod hladinou.{" "}
-          <SourceLink id="DOI_10_1029_2019jd032361">Morice et al., 2021</SourceLink>{" "}
-          Naměřenou hodnotu bóje odesílá družicí.{" "}
-          <SourceLink id="WEB_NOAA_raquo_NOAA_s_Array_of_Drifting_Ocean_Buoys_90005d3e">NOAA/AOML, 2014</SourceLink>{" "}
+          unášené bóje{" "}
+          (<SourceLink id="DOI_10_1175_JCLI_D_16_0836_1">Huang a kol. 2017</SourceLink>).{" "}
+          Teploměr driftující bóje měří přibližně 20 centimetrů pod hladinou{" "}
+          (<SourceLink id="DOI_10_1029_2019jd032361">Morice a kol. 2021</SourceLink>).{" "}
+          Naměřenou hodnotu bóje odesílá družicí{" "}
+          (<SourceLink id="WEB_NOAA_raquo_NOAA_s_Array_of_Drifting_Ocean_Buoys_90005d3e">NOAA/AOML 2014</SourceLink>).{" "}
           Lodní a bójová měření se shromažďují v archivu ICOADS, který zachovává typ
-          platformy, polohu, čas a dostupné údaje o způsobu měření.{" "}
-          <SourceLink id="DOI_10_1002_joc_4775">Freeman et al., 2017</SourceLink>
+          platformy, polohu, čas a dostupné údaje o způsobu měření{" "}
+          (<SourceLink id="DOI_10_1002_joc_4775">Freeman a kol. 2017</SourceLink>).
         </p>
 
         <ArticleFigure className="article-figure article-figure--portrait"
@@ -159,27 +155,30 @@ export function GmstArticle() {
           width={600}
           height={800}>
           Vypouštění driftující bóje z lodi Bark Europa u Jižní Afriky. Bóje měří teplotu vody těsně
-          pod hladinou a data odesílá družicí. Foto: NOAA/AOML, nezměněný materiál NOAA.{" "}
+          pod hladinou a data odesílá družicí.
+          <FigureSource>
+            Foto: NOAA/AOML, nezměněný materiál NOAA.{" "}
           <SourceLink id="WEB_NOAA_raquo_NOAA_s_Array_of_Drifting_Ocean_Buoys_90005d3e">
             Fotografie a údaje o původu
           </SourceLink>
+          </FigureSource>
         </ArticleFigure>
 
         <p>
           <a href="/metody/pasivni-infracervena-radiometrie/#teplota-oceanu">Pasivní infračervená radiometrie</a>{" "}
           umožňuje družicím mapovat teplotu velmi tenké vrstvy na samotném povrchu oceánu. Její princip,
-          převod záření na teplotu a návaznost na družicové klimatické záznamy vysvětluje samostatný článek.{" "}
-          <SourceLink id="DOI_10_1038_s41597_019_0236_x">Merchant a kol., 2019</SourceLink>
+          převod záření na teplotu a návaznost na družicové klimatické záznamy vysvětluje samostatný článek{" "}
+          (<SourceLink id="DOI_10_1038_s41597_019_0236_x">Merchant a kol. 2019</SourceLink>).
         </p>
         <p>
           Hlavní historické
           produkty popsané v tomto článku stojí nad oceánem na přímých měřeních z lodí a bójí. GISTEMP v4
           například používá oceánský produkt ERSST v5, HadCRUT5 používá HadSST4 a NOAAGlobalTemp v6.1.0 používá
           ERSST v6. Každý z nich začíná jednotlivými pozorováními z mezinárodních námořních archivů a následně
-          řeší mezery a změny měřicích metod vlastním postupem.{" "}
-          <SourceLink id="DOI_10_1029_2018JD029522">Lenssen et al., 2019</SourceLink>,{" "}
-          <SourceLink id="DOI_10_1029_2019jd032361">Morice et al., 2021</SourceLink> a{" "}
-          <SourceLink id="WEB_NOAA_NOAAGlobalTemp_0f2189d0">NOAA: popis verze 6.1.0</SourceLink>
+          řeší mezery a změny měřicích metod vlastním postupem{" "}
+          (<SourceLink id="DOI_10_1029_2018JD029522">Lenssen a kol. 2019</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1029_2019jd032361">Morice a kol. 2021</SourceLink>,{" "}
+          <SourceLink id="WEB_NOAA_NOAAGlobalTemp_0f2189d0">NOAA: popis verze 6.1.0</SourceLink>).
         </p>
 
         <h2 id="globalni-vypocet">Jak vzniká globální výpočet</h2>
@@ -198,10 +197,8 @@ export function GmstArticle() {
           vytvořit skok. Doprovodné údaje někdy změnu přímo popisují. Statistické postupy ji zároveň hledají
           porovnáním stanice s okolními místy: společná změna počasí se obvykle projeví u sousedů, místní skok
           pouze u jedné stanice. Menne a Williams v roce 2009 popsali párový postup používaný při zpracování
-          pozemních dat NOAA.{" "}
-          <SourceLink id="DOI_10_1175_2008jcli2263_1">
-            Menne &amp; Williams, 2009
-          </SourceLink>{" "}
+          pozemních dat NOAA{" "}
+          (<SourceLink id="DOI_10_1175_2008jcli2263_1">Menne a Williams 2009</SourceLink>).{" "}
           Porovnávání dvojic stanic, určení místního posunu a zachování původních údajů
           podrobně vysvětluje metoda{" "}
           <a href="/metody/kontrola-kvality-a-homogenizace/#porovnani-stanic">kontrola kvality a homogenizace</a>.
@@ -211,8 +208,8 @@ export function GmstArticle() {
           Oceánská část řeší podobný problém jinými prostředky. Autoři porovnávají souběžná měření lodí, bójí a
           teplotních profilů a odhadují odchylky jednotlivých způsobů odběru. HadSST4 proto není jedna opravená
           minulost, ale soubor 200 možných zpracování, která zastupují přípustné hodnoty nejistých oprav. Tato
-          informace pokračuje až do nejistoty výsledného HadCRUT5.{" "}
-          <SourceLink id="DOI_10_1029_2018jd029867">Kennedy et al., 2019</SourceLink>
+          informace pokračuje až do nejistoty výsledného HadCRUT5{" "}
+          (<SourceLink id="DOI_10_1029_2018jd029867">Kennedy a kol. 2019</SourceLink>).
         </p>
 
         <h3>3. Spočítá se místní měsíční rozdíl</h3>
@@ -221,10 +218,8 @@ export function GmstArticle() {
           referenčním období. Od každého měsíčního měření se odečte odpovídající dlouhodobý průměr. Výsledek říká,
           o kolik byl daný měsíc na daném místě teplejší nebo chladnější než jeho vlastní základ. Teplotní změny
           stanic vzdálených méně než asi 1 000 kilometrů jsou si ve středních a vysokých zeměpisných šířkách velmi
-          podobné. V tropech je shoda slabší. Tato podobnost umožňuje spojovat nepravidelně rozmístěná pozorování.{" "}
-          <SourceLink id="DOI_10_1029_jd092id11p13345">
-            Hansen &amp; Lebedeff, 1987
-          </SourceLink>
+          podobné. V tropech je shoda slabší. Tato podobnost umožňuje spojovat nepravidelně rozmístěná pozorování{" "}
+          (<SourceLink id="DOI_10_1029_jd092id11p13345">Hansen a Lebedeff 1987</SourceLink>).
         </p>
 
         <h3>4. Místní hodnoty se rozmístí do mapy</h3>
@@ -241,12 +236,12 @@ export function GmstArticle() {
           chybějící hodnotu z prostorové souvislosti okolních dat a přidá nejistotu tohoto odhadu. GISTEMP
           rozšiřuje pozemní změny do vzdálenosti až 1 200 kilometrů, pokud má v dosahu vhodnou stanici. Berkeley
           Earth používá vlastní statistický prostorový výpočet. NOAAGlobalTemp v6 využívá neuronovou síť pro
-          pozemní oblasti a Arktidu. Verze 6.1.0 přidala stejně založenou oceánskou rekonstrukci ERSST v6.{" "}
-          <SourceLink id="DOI_10_1029_2019jd032361">Morice et al., 2021</SourceLink>,{" "}
-          <SourceLink id="DOI_10_1029_2018JD029522">Lenssen et al., 2019</SourceLink>,{" "}
-          <SourceLink id="DOI_10_5194_essd_12_3469_2020">Rohde &amp; Hausfather, 2020</SourceLink>,{" "}
-          <SourceLink id="DOI_10_1175_bams_d_24_0012_1">Yin et al., 2024</SourceLink> a{" "}
-          <SourceLink id="WEB_NOAA_NOAAGlobalTemp_0f2189d0">NOAA: popis verze 6.1.0</SourceLink>
+          pozemní oblasti a Arktidu. Verze 6.1.0 přidala stejně založenou oceánskou rekonstrukci ERSST v6{" "}
+          (<SourceLink id="DOI_10_1029_2019jd032361">Morice a kol. 2021</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1029_2018JD029522">Lenssen a kol. 2019</SourceLink>,{" "}
+          <SourceLink id="DOI_10_5194_essd_12_3469_2020">Rohde a Hausfather 2020</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1175_bams_d_24_0012_1">Yin a kol. 2024</SourceLink>,{" "}
+          <SourceLink id="WEB_NOAA_NOAAGlobalTemp_0f2189d0">NOAA: popis verze 6.1.0</SourceLink>).
         </p>
 
         <h3 id="plosne-vazeni">6. Buňky se váží podle plochy</h3>
@@ -265,16 +260,16 @@ export function GmstArticle() {
           oprav, chybějící oblasti i volbu prostorového postupu. Je největší v 19. století, kdy bylo měření málo,
           zejména nad oceány a v polárních oblastech. S rozšířením stanic a bójí se zmenšuje, ale zcela nemizí.
           Brohan a kol. tyto složky oddělili pro HadCRUT3. Novější HadCRUT5 je převádí do 200 možných realizací
-          pozemní, oceánské a globální mapy.{" "}
-          <SourceLink id="DOI_10_1029_2005jd006548">Brohan et al., 2006</SourceLink> a{" "}
-          <SourceLink id="DOI_10_1029_2019jd032361">Morice et al., 2021</SourceLink>
+          pozemní, oceánské a globální mapy{" "}
+          (<SourceLink id="DOI_10_1029_2005jd006548">Brohan a kol. 2006</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1029_2019jd032361">Morice a kol. 2021</SourceLink>).
         </p>
 
         <p>
           NASA zveřejňuje pro GISTEMP v4 obdobný soubor 200 možných měsíčních map pro roky 1880–2020. Každá
           varianta představuje jedno přípustné zpracování vzhledem k popsaným nejistotám. Rozptyl variant lze
-          přenést do dalšího výpočtu místo toho, aby uživatel pracoval pouze s jednou střední křivkou.{" "}
-          <SourceLink id="DOI_10_1029_2023jd040179">Lenssen et al., 2024</SourceLink>
+          přenést do dalšího výpočtu místo toho, aby uživatel pracoval pouze s jednou střední křivkou{" "}
+          (<SourceLink id="DOI_10_1029_2023jd040179">Lenssen a kol. 2024</SourceLink>).
         </p>
         <p>
           Jak se jednotlivé příspěvky skládají a jak z rozptýlení realizací
@@ -288,7 +283,7 @@ export function GmstArticle() {
         <p>
           Níže jsou čtyři pravidelně používané globální produkty. Každý uvádí měsíční nebo roční rozdíly ve
           stupních Celsia, ale používá vlastní referenční období a vlastní způsob práce s prázdnými oblastmi.
-          Uvedené verze a odkazy odpovídají stavu k datu tohoto článku.
+          Uvedené verze odpovídají stavu k datu tohoto článku. Odkaz u souboru vede na jeho záznam v knihovně zdrojů, odkud se otevřou samotná data.
         </p>
 
         <div className="article-data-list">
@@ -302,9 +297,7 @@ export function GmstArticle() {
             </p>
             <p>
               <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_2d3e1c4c">
-                popis verze, CSV a NetCDF ke stažení
-              </SourceLink>{" "}
-              · <SourceLink id="DOI_10_1029_2019jd032361">metodická studie</SourceLink>
+                záznam souboru s odkazem na data CSV a NetCDF </SourceLink>{" "} · <SourceLink id="DOI_10_1029_2019jd032361">metodická studie</SourceLink>
             </p>
           </section>
 
@@ -318,11 +311,11 @@ export function GmstArticle() {
             </p>
             <p>
               <SourceLink id="WEB_NASA_Data_GISS_GISS_Surface_Temperature_Analysis_GIST_4f73fdd3">
-                Tabulky, popis verze, CSV a NetCDF ke stažení
+                záznam souboru s odkazem na tabulky, CSV a NetCDF
               </SourceLink>{" "}
               ·{" "}
               <SourceLink id="WEB_NASA_Data_GISS_GISTEMP_Uncertainty_Analysis_Observati_77ee7299">
-                data a kód nejistoty
+                záznam dat a kódu nejistoty
               </SourceLink>{" "}
               · <SourceLink id="DOI_10_1029_2018JD029522">metodická studie verze 4</SourceLink> ·{" "}
               <SourceLink id="DOI_10_1029_2010rg000345">popis starší verze</SourceLink>
@@ -338,13 +331,9 @@ export function GmstArticle() {
               bez přímého měření.
             </p>
             <p>
-              <SourceLink id="WEB_NOAA_Index_of_data_noaa_global_surface_temperature_v6_382f4cae">
-                Měsíční a roční hodnoty
-              </SourceLink>{" "}
+              <SourceLink id="WEB_NOAA_Index_of_data_noaa_global_surface_temperature_v6_382f4cae"> záznam měsíčních a ročních hodnot </SourceLink>{" "}
               ·{" "}
-              <SourceLink id="WEB_NOAA_Index_of_data_noaa_global_surface_temperature_v6_aef36414">
-                mapy NetCDF
-              </SourceLink>{" "}
+              <SourceLink id="WEB_NOAA_Index_of_data_noaa_global_surface_temperature_v6_aef36414"> záznam map NetCDF </SourceLink>{" "}
               ·{" "}
               <SourceLink id="DOI_10_25921_vvaa_wq11">záznam datové verze</SourceLink> ·{" "}
               <SourceLink id="DOI_10_1175_bams_d_24_0012_1">
@@ -364,9 +353,9 @@ export function GmstArticle() {
               podkladu HadSST3.
             </p>
             <p>
-              <SourceLink id="WEB_berkeleyearth_org_Data_Overview_Berkeley_Earth_b889a1aa">Datový portál a soubory ke stažení</SourceLink>{" "}
+              <SourceLink id="WEB_berkeleyearth_org_Data_Overview_Berkeley_Earth_b889a1aa">záznam datového portálu</SourceLink>{" "}
               ·{" "}
-              <SourceLink id="DATA_Berkeley_Earth_HR_Global_TAVG_Monthly">měsíční hodnoty a popis vstupů</SourceLink>{" "}
+              <SourceLink id="DATA_Berkeley_Earth_HR_Global_TAVG_Monthly">záznam měsíčních hodnot a popisu vstupů</SourceLink>{" "}
               ·{" "}
               <SourceLink id="DOI_10_5194_essd_12_3469_2020">
                 metodická studie z roku 2020
@@ -393,11 +382,14 @@ export function GmstArticle() {
           </video>
           <figcaption>
             Pětileté průměry místních teplotních rozdílů GISTEMP v4 od let 1880–1884 do let 2021–2025,
-            referenční období 1951–1980. Animace bez zvuku: NASA Goddard Institute for Space Studies, nezměněný materiál
+            referenční období 1951–1980.
+          <FigureSource>
+            Animace bez zvuku: NASA Goddard Institute for Space Studies, nezměněný materiál
             NASA.{" "}
             <SourceLink id="WEB_NASA_Data_GISS_Surface_Temperature_Animations_34f35b4b">
               Původní animace a popis
             </SourceLink>
+          </FigureSource>
           </figcaption>
         </figure>
 
@@ -417,8 +409,8 @@ export function GmstArticle() {
         </p>
 
         <p>
-          Graf Copernicus převádí šest produktů na společný základ 1850–1900. Barevné sloupce zobrazují
-          atmosférickou rekonstrukci ERA5 od roku 1940. Bílé body přidávají JRA-3Q, GISTEMP v4,
+          Graf evropské služby Copernicus převádí šest produktů na společný základ 1850–1900. Barevné sloupce zobrazují
+          atmosférickou rekonstrukci ERA5 od roku 1940. Bílé body přidávají japonskou rekonstrukci JRA-3Q, GISTEMP v4,
           NOAAGlobalTemp v6, Berkeley Earth a HadCRUT5 v letech, pro něž jsou dostupné. Graf tak odpovídá na
           jedinou otázku: jak podobně vycházejí roční globální hodnoty po sjednocení referenčního období. Jak
           měření a fyzikální model vytvářejí souvislou rekonstrukci atmosféry,
@@ -432,9 +424,9 @@ export function GmstArticle() {
           width={9003}
           height={5165}>
           Roční globální teplotní rozdíly vůči průměru 1850–1900. Sloupce: ERA5. Bílé body: JRA-3Q, GISTEMP v4,
-          NOAAGlobalTemp v6, Berkeley Earth a HadCRUT5. Obrázek byl aktualizován 28. ledna 2026. Zdroj a kredit:
-          C3S/ECMWF. Nezměněný materiál. V přehledu ERA5 vychází rok 2025 jako třetí nejteplejší. Souhrn WMO
-          níže používá devět produktů a připouští druhé i třetí místo podle konkrétního souboru.{" "}
+          NOAAGlobalTemp v6, Berkeley Earth a HadCRUT5. V přehledu ERA5 vychází rok 2025 jako třetí nejteplejší. Souhrn WMO níže používá devět produktů a připouští druhé i třetí místo podle konkrétního souboru.
+          <FigureSource>
+            Zdroj a kredit: evropská služba Copernicus (C3S) a evropské středisko ECMWF. Obrázek byl aktualizován 28. ledna 2026. Nezměněný materiál.{" "}
           <SourceLink id="WEB_Copernicus_Graphics_Gallery_Copernicus_4a265eb8">
             Původní graf a data
           </SourceLink>{" "}
@@ -442,9 +434,10 @@ export function GmstArticle() {
           <SourceLink id="WEB_Copernicus_Licence_to_use_Copernicus_Products_rev_12_4244ad0f">
             licence Copernicus
           </SourceLink>
+          </FigureSource>
         </ArticleFigure>
 
-        <h2 id="pozorovani">Pozorování</h2>
+        <h2 id="pozorovani">Co měření ukazují</h2>
         <p className="article-prose__intro">
           Zveřejněné globální výpočty ukazují dlouhodobý posun k vyšším hodnotám. Roční výsledky přitom kolísají a
           jednotlivé produkty se v přesném čísle i pořadí blízkých let mírně liší. Společný časový průběh je
@@ -452,12 +445,10 @@ export function GmstArticle() {
         </p>
 
         <p>
-          Šestá hodnotící zpráva IPCC porovnala více globálních produktů a pro desetiletí 2011–2020 vyhodnotila
+          Šestá hodnotící zpráva Mezivládního panelu pro změnu klimatu (IPCC) porovnala více globálních produktů a pro desetiletí 2011–2020 vyhodnotila
           průměrnou změnu o 1,09 °C vůči období 1850–1900. Uvedené rozmezí 0,95 až 1,20 °C zahrnuje nejistotu
-          pozorování i rozdíly mezi použitými produkty. Jde o průměr deseti let, nikoli o hodnotu jediného roku.{" "}
-          <SourceLink id="WEB_Intergovernmental_Panel_on_C_Chapter_2_Changing_State_of_the_Climate_System_9c4e122d">
-            IPCC AR6, kapitola 2
-          </SourceLink>
+          pozorování i rozdíly mezi použitými produkty. Jde o průměr deseti let, nikoli o hodnotu jediného roku{" "}
+          (<SourceLink id="WEB_Intergovernmental_Panel_on_C_Chapter_2_Changing_State_of_the_Climate_System_9c4e122d">IPCC AR6, kapitola 2</SourceLink>).
         </p>
 
         <p>
@@ -465,10 +456,8 @@ export function GmstArticle() {
           2025. Její souhrn devíti globálních produktů určil rok 2025 na 1,43 ± 0,13 °C nad průměrem 1850–1900.
           Uvedený interval má devadesátiprocentní úroveň nejistoty. Ve dvou produktech byl rok 2025 druhý
           nejteplejší a v sedmi třetí. Rozdíl mezi blízkými roky je tedy menší než nejistota, s níž lze jejich
-          přesné pořadí určit.{" "}
-          <SourceLink id="WEB_World_Meteorological_Organiz_State_of_the_Global_Climate_2025_53cbb3f3">
-            WMO: State of the Global Climate 2025
-          </SourceLink>
+          přesné pořadí určit{" "}
+          (<SourceLink id="WEB_World_Meteorological_Organiz_State_of_the_Global_Climate_2025_53cbb3f3">WMO: zpráva o stavu klimatu 2025</SourceLink>).
         </p>
 
         <p>
@@ -484,24 +473,37 @@ export function GmstArticle() {
           křivky drží těsněji u sebe. WMO uvádí, že rozdíly mezi devíti produkty mění odhad dlouhodobého posunu
           přibližně o 0,1 až 0,2 °C. Tento rozptyl zahrnuje do nejistoty hodnot vztažených k období 1850–1900.
           Přesná hodnota proto vždy patří ke konkrétnímu produktu a verzi, zatímco dlouhodobý posun je společným
-          výsledkem všech zde srovnaných zpracování.{" "}
-          <SourceLink id="WEB_World_Meteorological_Organiz_State_of_the_Global_Climate_2025_53cbb3f3">
-            WMO: State of the Global Climate 2025
-          </SourceLink>
+          výsledkem všech zde srovnaných zpracování{" "}
+          (<SourceLink id="WEB_World_Meteorological_Organiz_State_of_the_Global_Climate_2025_53cbb3f3">WMO: zpráva o stavu klimatu 2025</SourceLink>).
         </p>
 
         <h3 id="pinatubo">Teplotní výkyv v letech 1991–1993</h3>
-        <p>V záznamu GISTEMP v4 činil roční globální průměr roku 1991 přibližně 0,41 °C nad základem 1951–1980. V roce 1992 to bylo 0,22 °C a v roce 1993 0,23 °C. Rozdíl roků 1992 a 1991 vypočtený z měsíčních hodnot je −0,18 °C po zaokrouhlení. Jde o celkovou pozorovanou změnu, v níž se skládá několik vlivů. <SourceLink id="WEB_NASA_Data_GISS_GISS_Surface_Temperature_Analysis_GIST_4f73fdd3">(NASA GISTEMP v4)</SourceLink></p>
+        <p>V záznamu GISTEMP v4 činil roční globální průměr roku 1991 přibližně 0,41 °C nad základem 1951–1980. V roce 1992 to bylo 0,22 °C a v roce 1993 0,23 °C. Rozdíl roků 1992 a 1991 vypočtený z měsíčních hodnot je −0,18 °C po zaokrouhlení. Jde o celkovou pozorovanou změnu, v níž se skládá několik vlivů (<SourceLink id="WEB_NASA_Data_GISS_GISS_Surface_Temperature_Analysis_GIST_4f73fdd3">NASA GISTEMP v4</SourceLink>).</p>
         <ArticleFigure
           src="/data/pinatubo/temperatures.png"
           width={1760}
           height={1248}
           alt="Měsíční teplota povrchu a spodní stratosféry v letech 1988–1996. Po červnu 1991 se dolní stratosféra prudce otepluje, zatímco u povrchu přichází pokles později.">
-          Každý záznam je vztažen ke svému průměru 1988–1990. Graf neodečítá El Niño, sluneční cyklus ani dlouhodobý vývoj. Osy teplot mají různá měřítka. TLS představuje teplotu široké výškové vrstvy, nikoli jediného bodu. Čárkovaná čára označuje 15. červen 1991, den hlavní erupce Pinatuba. <SourceLink id="WEB_NASA_Data_GISS_GISS_Surface_Temperature_Analysis_GIST_4f73fdd3">(GISTEMP v4)</SourceLink>{" "}<SourceLink id="WEB_nsstc_uah_edu_Index_of_data_msu_9b9f4900">(UAH TLS v6.1)</SourceLink>. Vlastní graf z veřejných dat, CC BY 4.0.
+          Měsíční teplota povrchu a spodní stratosféry v letech 1988–1996. Každý záznam je vztažen ke svému průměru 1988–1990. Graf neodečítá El Niño, sluneční cyklus ani dlouhodobý vývoj. Osy teplot mají různá měřítka. TLS představuje teplotu široké výškové vrstvy, nikoli jediného bodu. Čárkovaná čára označuje 15. červen 1991, den hlavní erupce Pinatuba.
+          <FigureSource>
+            Vlastní graf z veřejných dat <SourceLink id="WEB_NASA_Data_GISS_GISS_Surface_Temperature_Analysis_GIST_4f73fdd3">GISTEMP v4</SourceLink> a <SourceLink id="WEB_nsstc_uah_edu_Index_of_data_msu_9b9f4900">UAH TLS v6.1</SourceLink>, CC BY 4.0.
+          </FigureSource>
+          <FigureFiles files={[{ href: "/data/pinatubo/temperatures.csv", label: "data" }, { href: "/data/pinatubo/reproduce.py", label: "skript" }]} />
         </ArticleFigure>
-        <p>Pro kontrolu jsou dostupné <a href="/data/pinatubo/gistemp-input.csv">nezměněné vstupy GISTEMP</a>, <a href="/data/pinatubo/uah-tls-input.txt">vstupy UAH</a>, <a href="/data/pinatubo/temperatures.csv">vybrané měsíce a přepočet</a>, <a href="/data/pinatubo/provenance.json">původ dat</a> a <a href="/data/pinatubo/reproduce.py">skript pro zopakování grafu</a>. Výškový záznam rozebírá <a href="/pozorovani/stratosfericke-ochlazovani/#pinatubo">pozorování teploty stratosféry</a>.</p>
+        <p>Příčinu výkyvu a její testování vysvětluje článek <a href="/mechanismy/sopecne-aerosoly/">Proč mohou velké sopečné erupce ochladit Zemi?</a> Výškový záznam rozebírá <a href="/pozorovani/stratosfericke-ochlazovani/#pinatubo">pozorování teploty stratosféry</a>.</p>
+        <details className="method-details">
+          <summary>Data a postup pro zopakování</summary>
+          <p>Soubory umožňují zopakovat výběr měsíců, přepočet na společný základ i graf.</p>
+          <FileList files={[
+            { href: "/data/pinatubo/gistemp-input.csv", label: "Nezměněné vstupy GISTEMP" },
+            { href: "/data/pinatubo/uah-tls-input.txt", label: "Nezměněné vstupy družicového záznamu UAH" },
+            { href: "/data/pinatubo/temperatures.csv", label: "Vybrané měsíce a přepočet" },
+            { href: "/data/pinatubo/provenance.json", label: "Verze, původ a přepočet obou datových řad" },
+            { href: "/data/pinatubo/reproduce.py", label: "Skript pro zopakování grafu" },
+          ]} />
+        </details>
 
-        <h3 id="zpomaleni-2002-2012">Dočasné zpomalení a rozdíly mezi sezónami</h3>
+        <h3 id="zpomaleni-2002-2012">Dočasné zpomalení a rozdíly mezi sezonami</h3>
         <p>
           Příkladem nerovnoměrného průběhu je období 2002–2012, rozebrané
           Kosakou a Xiem v roce 2013. V použitém souboru HadCRUT4,
@@ -510,12 +512,19 @@ export function GmstArticle() {
           listopad až duben, jejichž průměr klesal. V létě severní polokoule
           globální průměr dál rostl. Stejné jedenáctiletí tak mělo podle
           vybrané části roku rozdílný průběh. Jde o historické porovnání
-          v daném datovém zpracování, nikoli o popis celého dnešního záznamu.{' '}
-          <SourceLink id="DOI_10_1038_nature12534">(Kosaka a Xie 2013, obr. 1c)</SourceLink>
+          v daném datovém zpracování, nikoli o popis celého dnešního záznamu{' '}
+          (<SourceLink id="DOI_10_1038_nature12534">Kosaka a Xie 2013, obr. 1c</SourceLink>).
+        </p>
+        <p>
+          Proč se rychlost oteplování u povrchu mění, rozebírá{" "}
+          <a href="/mechanismy/energeticka-bilance-zeme/#prirozena-hypoteza">příběh přirozeného kolísání</a>, včetně
+          pokusu s teplotou rovníkového Pacifiku. Vznik oceánských výkyvů, které se promítají i do atmosféry,
+          vysvětluje mechanismus{" "}
+          <a href="/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/">El Niño a La Niña</a>.
         </p>
 
+        <h2 id="shrnuti">Shrnutí</h2>
         <div className="article-observation-summary">
-          <p className="eyebrow">Shrnutí pozorování</p>
           <p>
             Globální teplota u povrchu dlouhodobě roste a meziroční kolísání se odehrává kolem tohoto vzestupného
             průběhu. Desetiletí 2011–2020 bylo v průměru o 1,09 °C teplejší než období 1850–1900. Rok 2024 dosáhl
@@ -525,23 +534,15 @@ export function GmstArticle() {
           </p>
         </div>
 
-        <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
-          <p>Teplotní výkyv po roce 1991 a testování jeho příčiny vysvětluje článek <a href="/mechanismy/sopecne-aerosoly/">Proč mohou velké sopečné erupce ochladit Zemi?</a></p>
-          <p className="eyebrow">Navazující vysvětlení</p>
-          <p>Vznik oceánských výkyvů, které se promítají i do atmosféry, vysvětluje mechanismus <a href="/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/">El Niño a La Niña</a>.</p>
-          <p>Proč přebytek energie vede k ohřívání Země a jak oteplení ovlivňuje její další vyzařování, vysvětluje článek <a href="/mechanismy/energeticka-bilance-zeme/#nerovnovaha-a-teplota">Proč v klimatickém systému přibývá energie</a>.</p>
-          <p>Proč se rychlost oteplování u povrchu mění, rozebírá <a href="/mechanismy/energeticka-bilance-zeme/#prirozena-hypoteza">příběh přirozeného kolísání</a>, včetně pokusu s teplotou rovníkového Pacifiku.</p>
-          <p>Další oteplení při různých emisích počítá projekce <a href="/projekce/globalni-otepleni/">O kolik se může Země oteplit do poloviny a konce století?</a> Evropě se věnuje projekce <a href="/projekce/otepleni-evropy/">O kolik se může do konce století oteplit Evropa?</a></p>
-          <p>Jak venkovní teplota určuje spotřebu energie v domácnostech, sleduje článek <a href="/dusledky/vytapeni-a-chlazeni-domu/">Vytápění a chlazení domů</a>.</p>
-        </aside>
+        {beforeSources}
 
-        <h2 id="prameny">Prameny, data a licence</h2>
-        <p><SourceLink id="WEB_nsstc_uah_edu_Index_of_data_msu_9b9f4900">UAH TLS v6.1</SourceLink>: globální měsíční teploty spodní stratosféry pro společný graf kolem Pinatuba. <a href="/data/pinatubo/provenance.json">Verze, původ a přepočet obou datových řad</a>.</p>
+        <h2 id="prameny">Zdroje a data</h2>
+        <p><SourceLink id="WEB_nsstc_uah_edu_Index_of_data_msu_9b9f4900">UAH TLS v6.1</SourceLink>: globální měsíční teploty spodní stratosféry pro společný graf kolem Pinatuba. Soubory a skript jsou v oddíle <a href="#pinatubo">Teplotní výkyv v letech 1991–1993</a>.</p>
         <div className="article-source-groups">
           <section>
             <h3>Historické a primární práce</h3>
             <ul>
-              <li><SourceLink id="DOI_10_1038_nature12534">Kosaka a Xie 2013</SourceLink>: sezónní porovnání teplot v letech 2002–2012 a modelový test vlivu rovníkového Pacifiku.</li>
+              <li><SourceLink id="DOI_10_1038_nature12534">Kosaka a Xie 2013</SourceLink>: sezonní porovnání teplot v letech 2002–2012 a modelový test vlivu rovníkového Pacifiku.</li>
               <li>
                 Callendar, G. S. (1938):{" "}
                 <SourceLink id="1938_Callendar">
@@ -550,7 +551,7 @@ export function GmstArticle() {
                 . Pro tento článek je použita část s výpočtem teplot ze 147 stanic.
               </li>
               <li>
-                Hansen, J. &amp; Lebedeff, S. (1987):{" "}
+                Hansen, J. a Lebedeff, S. (1987):{" "}
                 <SourceLink id="DOI_10_1029_jd092id11p13345">
                   Global trends of measured surface air temperature
                 </SourceLink>
@@ -563,77 +564,77 @@ export function GmstArticle() {
             <h3>Metodické práce</h3>
             <ul>
               <li>
-                Brohan, P. et al. (2006):{" "}
+                Brohan, P. a kol. (2006):{" "}
                 <SourceLink id="DOI_10_1029_2005jd006548">
                   Uncertainty estimates in regional and global observed temperature changes
                 </SourceLink>
                 .
               </li>
               <li>
-                Menne, M. J. &amp; Williams, C. N. (2009):{" "}
+                Menne, M. J. a Williams, C. N. (2009):{" "}
                 <SourceLink id="DOI_10_1175_2008jcli2263_1">
                   Homogenization of Temperature Series via Pairwise Comparisons
                 </SourceLink>
                 .
               </li>
               <li>
-                Hansen, J. et al. (2010):{" "}
+                Hansen, J. a kol. (2010):{" "}
                 <SourceLink id="DOI_10_1029_2010rg000345">
                   Global Surface Temperature Change
                 </SourceLink>
                 {" "}(popis starší verze výpočtu NASA).
               </li>
               <li>
-                Freeman, E. et al. (2017):{" "}
+                Freeman, E. a kol. (2017):{" "}
                 <SourceLink id="DOI_10_1002_joc_4775">
                   ICOADS Release 3.0: a major update to the historical marine climate record
                 </SourceLink>
                 .
               </li>
               <li>
-                Menne, M. J. et al. (2018):{" "}
+                Menne, M. J. a kol. (2018):{" "}
                 <SourceLink id="DOI_10_1175_jcli_d_18_0094_1">
                   The Global Historical Climatology Network Monthly Temperature Dataset, Version 4
                 </SourceLink>
                 .
               </li>
               <li>
-                Kennedy, J. J. et al. (2019):{" "}
+                Kennedy, J. J. a kol. (2019):{" "}
                 <SourceLink id="DOI_10_1029_2018jd029867">
                   An Ensemble Data Set of Sea-Surface Temperature Change From 1850
                 </SourceLink>
                 .
               </li>
               <li>
-                Lenssen, N. J. L. et al. (2019):{" "}
+                Lenssen, N. J. L. a kol. (2019):{" "}
                 <SourceLink id="DOI_10_1029_2018JD029522">
                   Improvements in the GISTEMP Uncertainty Model
                 </SourceLink>
                 .
               </li>
               <li>
-                Rohde, R. A. &amp; Hausfather, Z. (2020):{" "}
+                Rohde, R. A. a Hausfather, Z. (2020):{" "}
                 <SourceLink id="DOI_10_5194_essd_12_3469_2020">
                   The Berkeley Earth Land/Ocean Temperature Record
                 </SourceLink>
                 .
               </li>
               <li>
-                Morice, C. P. et al. (2021):{" "}
+                Morice, C. P. a kol. (2021):{" "}
                 <SourceLink id="DOI_10_1029_2019jd032361">
                   An Updated Assessment of Near-Surface Temperature Change From 1850: The HadCRUT5 Data Set
                 </SourceLink>
                 .
               </li>
               <li>
-                Yin, X. et al. (2024):{" "}
+                Yin, X. a kol. (2024):{" "}
                 <SourceLink id="DOI_10_1175_bams_d_24_0012_1">
                   NOAAGlobalTemp Version 6: An AI-Based Global Surface Temperature Dataset
                 </SourceLink>
                 .
               </li>
               <li>
-                Lenssen, N. et al. (2024):{" "}
+                Lenssen, N. a kol. (2024):{" "}
                 <SourceLink id="DOI_10_1029_2023jd040179">
                   A NASA GISTEMPv4 Observational Uncertainty Ensemble
                 </SourceLink>
@@ -643,7 +644,7 @@ export function GmstArticle() {
           </section>
 
           <section>
-            <h3>Data ke stažení</h3>
+            <h3 id="prameny-data-ke-stazeni">Datové soubory</h3>
             <ul>
               <li>
                 <SourceLink id="WEB_NOAA_Global_Historical_Climatology_Network_monthly_GH_3f6fc0cd">
@@ -679,7 +680,7 @@ export function GmstArticle() {
                 <SourceLink id="WEB_World_Meteorological_Organiz_State_of_the_Global_Climate_2025_53cbb3f3">
                   WMO State of the Global Climate 2025
                 </SourceLink>
-                : souhrn devíti produktů a výsledné hodnoty použité v kapitole Pozorování.
+                : souhrn devíti produktů a výsledné hodnoty použité v oddíle Co měření ukazují.
               </li>
             </ul>
           </section>

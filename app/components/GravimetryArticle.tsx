@@ -1,4 +1,5 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
+import { FigureSource, FileList } from "./FileLinks";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -13,9 +14,15 @@ export function GravimetryArticle() {
           v jednotlivých místech. Jeho změny umožňují sledovat, kde na Zemi hmota
           přibývá a kde ubývá. Dvojice družic tak může měřit změny zásob vody
           a hmotnosti ledových příkrovů. K tomu přesně sleduje vzájemnou
-          vzdálenost obou těles.{" "}
+          vzdálenost obou těles{" "}
           <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley a kol. 2019)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1029_2020GL088306">(Landerer a kol. 2020)</SourceLink>
+          <SourceLink id="DOI_10_1029_2020GL088306">(Landerer a kol. 2020)</SourceLink>.
+        </p>
+        <p>
+          Gravimetrie je jednou z metod, o které se opírá pozorování{" "}
+          <a href="/pozorovani/nestabilita-prikrovu/#gravitace">změny hmotnosti ledových příkrovů</a>.
+          Další ztrátu ledu obou příkrovů a její příspěvek k hladině moře počítá projekce{" "}
+          <a href="/projekce/ledove-prikrovy/">O kolik zvednou Grónsko a Antarktida hladinu moře do roku 2100?</a>
         </p>
 
         <h3>Proč se mění vzdálenost družic</h3>
@@ -24,9 +31,9 @@ export function GravimetryArticle() {
           oceán, led i voda v půdě a pod zemí. Když v určité oblasti přibude voda,
           změní se také její gravitační působení na prolétající družici. Pohyb
           družice tak nese informaci o hmotě pod její dráhou. Sledováním stejné
-          oblasti v různých měsících můžeme zjistit, jak se toto působení mění.{" "}
+          oblasti v různých měsících můžeme zjistit, jak se toto působení mění{" "}
           <SourceLink id="DOI_10_1002_2014JB011547">(Watkins a kol. 2015, oddíl 2)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley a kol. 2019)</SourceLink>
+          <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley a kol. 2019)</SourceLink>.
         </p>
         <p>
           Na tomto principu pracovala mise GRACE, anglicky Gravity Recovery
@@ -37,17 +44,17 @@ export function GravimetryArticle() {
           působí jinak. Jejich vzdálenost se mění. Jak dvojice pokračuje v letu,
           mění se směr přitažlivosti vůči přední družici a k oblasti se přibližuje
           druhá. Výsledkem je průběh nepatrného vzdalování a přibližování,
-          který přístroje nepřetržitě zaznamenávají.{" "}
-          <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley a kol. 2019, rámeček 1)</SourceLink>
+          který přístroje nepřetržitě zaznamenávají{" "}
+          <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley a kol. 2019, rámeček 1)</SourceLink>.
         </p>
         <p>
           Obě družice sledují tutéž oblast s krátkým časovým odstupem. Právě
           rozdíl jejich pohybu je citlivý na nerovnoměrné rozložení hmoty.
           K určení změn rozložení hmoty potřebujeme opakované přelety. Země se pod dráhou
           otáčí, takže dvojice postupně měří nad různými oblastmi. Z přibližně
-          měsíce měření lze sestavit globální obraz gravitačního pole.{" "}
+          měsíce měření lze sestavit globální obraz gravitačního pole{" "}
           <SourceLink id="DOI_10_1029_2020GL088306">(Landerer a kol. 2020, oddíl 2)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley a kol. 2019)</SourceLink>
+          <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley a kol. 2019)</SourceLink>.
         </p>
 
         <h3>Co přístroje skutečně měří</h3>
@@ -59,12 +66,12 @@ export function GravimetryArticle() {
           posune v kmitu. Frekvence říká, kolik kmitů proběhne za sekundu. Z průběžně
           sledovaného posunu a známé frekvence se určí
           změna vzdálenosti. Měření v obou směrech se spojí a vztáhne ke společnému
-          času.{" "}
+          času{" "}
           <SourceLink id="WEB_GRACEFO_L1_Handbook_2019">(příručka GRACE-FO, oddíl 3.3)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1029_2020GL088306">(Landerer a kol. 2020, oddíly 2 a 3)</SourceLink>{" "}
+          <SourceLink id="DOI_10_1029_2020GL088306">(Landerer a kol. 2020, oddíly 2 a 3)</SourceLink>.{" "}
           Níže popsaný výpočet gravitačního pole vychází z rychlosti, s jakou
-          se vzájemná vzdálenost mění, a z měření GPS.{" "}
-          <SourceLink id="DOI_10_1002_2014JB011547">(Watkins a kol. 2015, oddíl 3.3)</SourceLink>
+          se vzájemná vzdálenost mění, a z měření GPS{" "}
+          <SourceLink id="DOI_10_1002_2014JB011547">(Watkins a kol. 2015, oddíl 3.3)</SourceLink>.
         </p>
         <ArticleFigure
           src="/media/gravimetry/grace-fo-clean-room.jpg"
@@ -74,10 +81,13 @@ export function GravimetryArticle() {
           Dvojice GRACE-FO při přípravě na základně Vandenberg v Kalifornii.
           Bílé hranaté sestavy jsou těla družic, velké oblouky kolem nich
           patří k pozemním otočným přípravkům. Měřicí přístroje jsou součástí
-          družic. Snímek NASA zveřejnila 12. března 2018.
-          Foto NASA/JPL-Caltech/USAF.{" "}
-          <SourceLink id="WEB_NASA_GRACEFO_PIA22341_2018">Původní snímek</SourceLink>,{" "}
-          <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4">podmínky použití NASA</SourceLink>.
+          družic.
+          <FigureSource>
+            Snímek zveřejnil americký úřad pro letectví a vesmír NASA 12. března 2018.
+            Foto NASA/JPL-Caltech/USAF.{" "}
+            <SourceLink id="WEB_NASA_GRACEFO_PIA22341_2018">Původní snímek</SourceLink>,{" "}
+            <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4">podmínky použití NASA</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <p>
           Abychom průběh vzdálenosti přiřadili místům na Zemi, potřebujeme znát
@@ -86,9 +96,9 @@ export function GravimetryArticle() {
           referenci pro sladění záznamů. Natočení družic určují hvězdné kamery,
           které snímají oblohu. Díky tomu lze
           převést vzdálenost mezi anténami na vzdálenost mezi těžišti, jejichž
-          pohyb popisuje výpočet dráhy.{" "}
+          pohyb popisuje výpočet dráhy{" "}
           <SourceLink id="WEB_GRACEFO_L1_Handbook_2019">(příručka GRACE-FO, oddíly 2 a 3)</SourceLink>{" "}
-          <SourceLink id="WEB_GFZ_GRACE_Instruments">(GFZ: hvězdné kamery GRACE)</SourceLink>
+          <SourceLink id="WEB_GFZ_GRACE_Instruments">(německé geovědní středisko GFZ:  hvězdné kamery GRACE)</SourceLink>.
         </p>
         <p>
           Pohyb ovlivňuje také odpor řídké atmosféry a tlak slunečního záření.
@@ -97,9 +107,9 @@ export function GravimetryArticle() {
           prostředí zatlačí na družici, její pouzdro se vůči tělesu snaží posunout.
           Přístroj těleso udržuje ve stanovené poloze a z potřebného působení
           určuje negravitační zrychlení. Tento údaj umožňuje při zpracování
-          oddělit odpor atmosféry a tlak záření od gravitačního účinku.{" "}
+          oddělit odpor atmosféry a tlak záření od gravitačního účinku{" "}
           <SourceLink id="WEB_GFZ_GRACE_Instruments">(GFZ: akcelerometr GRACE)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1007_s00190_005_0480_z">(Tapley a kol. 2005)</SourceLink>
+          <SourceLink id="DOI_10_1007_s00190_005_0480_z">(Tapley a kol. 2005)</SourceLink>.
         </p>
         <p>
           Při přípravě záznamů se opravují odchylky palubních hodin vůči času GPS
@@ -109,9 +119,9 @@ export function GravimetryArticle() {
           U akcelerometrů se při řešení drah odhadují posun nuly a měřítko odezvy.
           Posun nuly odstraňuje stálou složku odezvy. Měřítko určuje, jak velkému
           zrychlení odpovídá změna údaje. Takto kalibrované zrychlení vstupuje
-          do výpočtu pohybu.{" "}
+          do výpočtu pohybu{" "}
           <SourceLink id="WEB_GRACEFO_L1_Handbook_2019">(příručka GRACE-FO, oddíl 3)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1007_s00190_005_0480_z">(Tapley a kol. 2005, oddíl 2)</SourceLink>
+          <SourceLink id="DOI_10_1007_s00190_005_0480_z">(Tapley a kol. 2005, oddíl 2)</SourceLink>.
         </p>
 
         <h3 id="mapa-hmotnosti">Jak z pohybu vznikne mapa hmotnosti</h3>
@@ -122,8 +132,8 @@ export function GravimetryArticle() {
           hmoty, pro které vypočtené změny vzdálenosti co nejlépe odpovídají
           naměřeným záznamům. Současně využívá polohy z GPS a negravitační
           zrychlení z akcelerometrů. Jedna měsíční mapa tak shrnuje mnoho přeletů
-          nad různými místy.{" "}
-          <SourceLink id="DOI_10_1007_s00190_005_0480_z">(Tapley a kol. 2005)</SourceLink>
+          nad různými místy{" "}
+          <SourceLink id="DOI_10_1007_s00190_005_0480_z">(Tapley a kol. 2005)</SourceLink>.
         </p>
         <p>
           Část rozložení hmoty se mění rychleji než jednou za měsíc. Patří sem
@@ -132,25 +142,25 @@ export function GravimetryArticle() {
           započítá jejich gravitační působení v čase jednotlivých měření.
           Zbylý signál pak slouží k určení pomalejších změn. Tím se omezí situace,
           kdy by se krátký děj zachycený při několika přeletech promítl do výsledku
-          jako změna celého měsíce.{" "}
+          jako změna celého měsíce{" "}
           <SourceLink id="DOI_10_1007_s00190_005_0480_z">(Tapley a kol. 2005, oddíl 2)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley a kol. 2019)</SourceLink>
+          <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley a kol. 2019)</SourceLink>.
         </p>
         <p>
           Jedním způsobem výpočtu je rozdělení povrchu na větší oblasti
-          a hledání změny hmotnosti každé z nich. Tyto prvky se nazývají
+          a hledání změny hmotnosti každé z nich. Tyto prvky se nazývají{" "}
           <em>mascony</em>, podle anglického mass concentration, tedy soustředění
           hmoty. Řešení Jet Propulsion Laboratory, zkráceně JPL, používá
           4 551 stejně velkých oblastí. Výpočet využívá také předpoklad,
           že změny v sousedních oblastech a blízkých měsících spolu do určité
           míry souvisejí. Tím potlačuje kolísání způsobené šumem. Vazbu
           sousedních oblastí odvozuje z geofyzikálních modelů. V zaledněných
-          oblastech, kde k tomu chybějí spolehlivé modely, ji nepředpokládá.{" "}
-          <SourceLink id="DOI_10_1002_2014JB011547">(Watkins a kol. 2015, oddíl 4)</SourceLink>{" "}
+          oblastech, kde k tomu chybějí spolehlivé modely, ji nepředpokládá{" "}
+          <SourceLink id="DOI_10_1002_2014JB011547">(Watkins a kol. 2015, oddíl 4)</SourceLink>.{" "}
           Vazbu mezi měsíci nastavuje podle proměnlivosti v předběžném řešení
-          ze samotných dat GRACE. Pro oceán ji původní řešení nezavádí.{" "}
+          ze samotných dat GRACE. Pro oceán ji původní řešení nezavádí{" "}
           <SourceLink id="DOI_10_1002_2014JB011547">(Watkins a kol. 2015, oddíl 4.2)</SourceLink>{" "}
-          <SourceLink id="WEB_JPL_Mascon_RL061Mv3_Notes_2022">(JPL, změny mezi verzemi)</SourceLink>
+          <SourceLink id="WEB_JPL_Mascon_RL061Mv3_Notes_2022">(JPL, změny mezi verzemi)</SourceLink>.
         </p>
         <p>
           Pro sledování vody a ledu se odečítá také modelovaný příspěvek pomalé
@@ -160,9 +170,9 @@ export function GravimetryArticle() {
           izostatické přizpůsobování, anglicky Glacial Isostatic Adjustment,
           zkráceně GIA. Nad ledovými příkrovy tak oddělíme dlouhodobý
           příspěvek podloží od hledané změny ledu. V datovém produktu
-          použitém níže je tento krok již proveden modelem ICE6G-D.{" "}
+          použitém níže je tento krok již proveden modelem ICE6G-D{" "}
           <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley a kol. 2019)</SourceLink>{" "}
-          <SourceLink id="WEB_JPL_Mascon_RL061Mv3_Notes_2022">(JPL, dokumentace verze 3)</SourceLink>
+          <SourceLink id="WEB_JPL_Mascon_RL061Mv3_Notes_2022">(JPL, dokumentace verze 3)</SourceLink>.
         </p>
         <p>
           Část masconů zasahuje současně na souš i do moře. Jejich hmotnost
@@ -171,8 +181,8 @@ export function GravimetryArticle() {
           hmotnost masconu. Tento krok pomáhá přiřadit změnu správné straně
           pobřeží. Ve zkratkách datových produktů se označuje CRI,
           anglicky Coastline Resolution Improvement, tedy zpřesnění rozlišení
-          pobřeží.{" "}
-          <SourceLink id="DOI_10_1002_2016WR019344">(Wiese a kol. 2016)</SourceLink>
+          pobřeží{" "}
+          <SourceLink id="DOI_10_1002_2016WR019344">(Wiese a kol. 2016)</SourceLink>.
         </p>
         <ArticleFigure
           src="/media/gravimetry/measurement-to-mass.svg"
@@ -181,9 +191,12 @@ export function GravimetryArticle() {
           alt="Postup od změn vzdálenosti dvojice družic přes určení drah a oddělení dalších sil k měsíčnímu rozložení hmoty a součtu změny hmotnosti ve vybrané oblasti.">
           Cesta od přístrojových záznamů k výsledku. Šipky ukazují návaznost
           kroků. Mapa vzniká společným vyhodnocením mnoha přeletů, poté se
-          její hodnoty sečtou pro vybrané území. Schéma Klimatologie.eu podle{" "}
-          <SourceLink id="WEB_GRACEFO_L1_Handbook_2019">příručky GRACE-FO</SourceLink>{" "}
-          a <SourceLink id="DOI_10_1002_2016WR019344">Wieseho a kol. (2016)</SourceLink>.
+          její hodnoty sečtou pro vybrané území.
+          <FigureSource>
+            Schéma Klimatologie.eu podle{" "}
+            <SourceLink id="WEB_GRACEFO_L1_Handbook_2019">příručky GRACE-FO</SourceLink>{" "}
+            a <SourceLink id="DOI_10_1002_2016WR019344">Wieseho a kol. (2016)</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Co znamenají hodnoty na mapě</h3>
@@ -193,8 +206,8 @@ export function GravimetryArticle() {
           po dané ploše. Její hmotnost má být stejná jako zjištěná změna hmotnosti.
           Výška této vrstvy dovoluje porovnávat oblasti různých velikostí.
           Stejné vyjádření se používá i tam, kde skutečnou změnu tvoří led
-          nebo voda uložená pod zemí.{" "}
-          <SourceLink id="DOI_10_1002_2014JB011547">(Watkins a kol. 2015)</SourceLink>
+          nebo voda uložená pod zemí{" "}
+          <SourceLink id="DOI_10_1002_2014JB011547">(Watkins a kol. 2015)</SourceLink>.
         </p>
         <Equation tex={String.raw`m_i(t)=\rho_{\mathrm w}\,A_i\,h_i(t)`} />
         <p>
@@ -203,19 +216,19 @@ export function GravimetryArticle() {
           v metrech, plocha <InlineMath tex="A_i" /> v metrech čtverečních
           a referenční hustota vody <InlineMath tex={String.raw`\rho_{\mathrm w}`} /> je
           1 000 kilogramů na metr krychlový. Součin plochy a výšky dává objem,
-          vynásobením hustotou získáme změnu hmotnosti <InlineMath tex="m_i(t)" />
+          vynásobením hustotou získáme změnu hmotnosti <InlineMath tex="m_i(t)" />{" "}
           v kilogramech. Pro větší území se příspěvky jeho ploch sečtou.
           Výsledek se obvykle udává v gigatunách, zkráceně Gt. Jedna gigatuna
-          je miliarda tun, tedy bilion kilogramů.{" "}
-          <SourceLink id="DOI_10_1038_s41586_024_08545_z">(GlaMBIE Team 2025, oddíl Gravimetry)</SourceLink>
+          je miliarda tun, tedy bilion kilogramů{" "}
+          <SourceLink id="DOI_10_1038_s41586_024_08545_z">(GlaMBIE Team 2025, oddíl Gravimetry)</SourceLink>.
         </p>
         <p>
           Tyto hodnoty představují odchylku od zvoleného referenčního období.
           Nulová hodnota proto znamená stejnou hmotnost jako ve výchozím stavu.
           Záporná hodnota znamená, že hmoty ubylo. Pro porovnání dvou měsíců
           odečteme dřívější hodnotu od pozdější. Společná reference se tím
-          vyruší.{" "}
-          <SourceLink id="WEB_NASA_Ice_Mass_Datasheet_2023">(NASA: význam časové řady)</SourceLink>
+          vyruší{" "}
+          <SourceLink id="WEB_NASA_Ice_Mass_Datasheet_2023">(NASA 2023, význam časového záznamu)</SourceLink>.
         </p>
         <Equation tex={String.raw`\Delta M=M(t_2)-M(t_1)`} />
         <p>
@@ -245,12 +258,12 @@ export function GravimetryArticle() {
           jezerech a podzemí. K oddělení těchto složek se přidávají další měření
           a hydrologické modely. Nad oceánem gravimetrie zachycuje změnu hmotnosti
           vody. Spolu s měřením hladiny a teploty oceánu tak pomáhá rozlišit
-          přírůstek vody od zvětšení jejího objemu při oteplování.{" "}
-          <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley a kol. 2019)</SourceLink>{" "}
+          přírůstek vody od zvětšení jejího objemu při oteplování{" "}
+          <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley a kol. 2019)</SourceLink>.{" "}
           Castle a kolegové takto v povodí řeky Colorado odečetli od celkové
           změny zásob příspěvek sněhu a půdní vlhkosti. Zbyla změna povrchové
-          a podzemní vody.{" "}
-          <SourceLink id="DOI_10_1002_2014GL061055">(Castle a kol. 2014, metodika)</SourceLink>
+          a podzemní vody{" "}
+          <SourceLink id="DOI_10_1002_2014GL061055">(Castle a kol. 2014, metodika)</SourceLink>.
         </p>
         <p>
           Gravitační pole se určovalo z drah družic už před GRACE. Mise zahájená
@@ -258,9 +271,9 @@ export function GravimetryArticle() {
           Studie modelu GGM02 z roku 2005 dokládá, jak tím vzrostla podrobnost
           globálního gravitačního pole. V roce 2018 na GRACE navázala mise
           GRACE-FO. Vedle mikrovlnného přístroje nese také laserový interferometr,
-          který sleduje změnu vzdálenosti pomocí fáze laserového záření.{" "}
+          který sleduje změnu vzdálenosti pomocí fáze laserového záření{" "}
           <SourceLink id="DOI_10_1007_s00190_005_0480_z">(Tapley a kol. 2005)</SourceLink>{" "}
-          <SourceLink id="WEB_GRACEFO_L1_Handbook_2019">(příručka GRACE-FO)</SourceLink>
+          <SourceLink id="WEB_GRACEFO_L1_Handbook_2019">(příručka GRACE-FO)</SourceLink>.
         </p>
         <p>
           Zpracovatelská centra poskytují vedle masconových map také gravitační
@@ -269,10 +282,10 @@ export function GravimetryArticle() {
           změny na zeměkouli. Jejich složením vznikne globální pole, z něhož se
           následně počítá změna hmotnosti zvoleného území. Mascony naproti tomu
           vyjadřují výsledek rovnou pomocí oblastí. Obě varianty vycházejí
-          ze stejného družicového měření.{" "}
-          <SourceLink id="DOI_10_1029_2020GL088306">(Landerer a kol. 2020, oddíl 2)</SourceLink>{" "}
-          Sférické harmonické použili Sasgen a spoluautoři.{" "}
-          <SourceLink id="DOI_10_1038_s43247_020_0010_1">(Sasgen a kol. 2020, metodika)</SourceLink>
+          ze stejného družicového měření{" "}
+          <SourceLink id="DOI_10_1029_2020GL088306">(Landerer a kol. 2020, oddíl 2)</SourceLink>.{" "}
+          Sférické harmonické použili Sasgen a spoluautoři{" "}
+          <SourceLink id="DOI_10_1038_s43247_020_0010_1">(Sasgen a kol. 2020, metodika)</SourceLink>.
         </p>
 
         <h3 id="horske-ledovce">Hmotnost ledovců v celém pohoří</h3>
@@ -292,15 +305,15 @@ export function GravimetryArticle() {
           Změnu hmotnosti vody nad oceánskou plochou lze vyjádřit jako výšku
           odpovídající vrstvy vody. Tím dostaneme příspěvek v milimetrech,
           který lze sečíst s objemovou změnou odvozenou z teplotních profilů.
-          Součet se porovnává s vývojem
-          <a href="/pozorovani/gmsl/#bilance-hladiny"> globální hladiny moře</a>.
+          Součet se porovnává s vývojem{" "}
+          <a href="/pozorovani/gmsl/#bilance-hladiny">globální hladiny moře</a>.
           Frederikse a kolegové pro období 2003–2018 použili k určení
-          hmotnostního příspěvku měření GRACE a GRACE-FO.{" "}
-          <SourceLink id="DOI_10_1038_s41586_020_2591_3">(Frederikse a kol. 2020, bilance hladiny)</SourceLink>
+          hmotnostního příspěvku měření GRACE a GRACE-FO{" "}
+          <SourceLink id="DOI_10_1038_s41586_020_2591_3">(Frederikse a kol. 2020, bilance hladiny)</SourceLink>.
         </p>
         <p>
           Jak hmotnostní příspěvek odlišit od tepelného rozpínání a porovnat jejich součet s výškou hladiny
-          ukazuje mechanismus <a href="/mechanismy/bilance-globalni-hladiny-more/">Proč stoupá globální hladina moře?</a>
+          ukazuje mechanismus <a href="/mechanismy/bilance-globalni-hladiny-more/">Proč stoupá globální hladina moře?</a>{" "}
           Zahrnuje i dočasný pokles při přesunu vody z oceánu na pevninu v letech 2010–2011.
         </p>
 
@@ -313,25 +326,25 @@ export function GravimetryArticle() {
           filtr průměrnou chybu přenosu signálu mezi souší a oceánem přibližně
           ze dvou na jeden centimetr ekvivalentní výšky vody. Jde o výsledek
           konkrétního testu mimo zaledněné oblasti, nikoli o celkovou nejistotu
-          každé mapy.{" "}
-          <SourceLink id="DOI_10_1002_2016WR019344">(Wiese a kol. 2016)</SourceLink>
+          každé mapy{" "}
+          <SourceLink id="DOI_10_1002_2016WR019344">(Wiese a kol. 2016)</SourceLink>.
         </p>
         <details className="article-details">
-          <summary>Podrobnosti nejistot a nezávislé kontroly</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <p>
             <strong>Velikost rozlišovaných oblastí.</strong> Každý mascon JPL má
             přibližně stejnou plochu jako políčko o rozměrech tři krát tři
-            úhlové stupně u rovníku.{" "}
-            <SourceLink id="DOI_10_1002_2014JB011547">(Watkins a kol. 2015, oddíl 4)</SourceLink>{" "}
+            úhlové stupně u rovníku{" "}
+            <SourceLink id="DOI_10_1002_2014JB011547">(Watkins a kol. 2015, oddíl 4)</SourceLink>.{" "}
             Jemnější půlstupňová mřížka
             zveřejněné mapy obsahuje hodnoty těchto větších prvků. Samostatné
-            políčko proto nepředstavuje nezávislé měření malého ledovce.{" "}
-            <SourceLink id="DOI_10_5067_TEMSC_3JC63">(JPL: popis mřížky)</SourceLink>{" "}
+            políčko proto nepředstavuje nezávislé měření malého ledovce{" "}
+            <SourceLink id="DOI_10_5067_TEMSC_3JC63">(JPL: popis mřížky)</SourceLink>.{" "}
             Část signálu může být připsána sousední oblasti. Wiese a kolegové
             testovali pobřežní filtr na syntetických datech z modelů vody, oceánu
             a ledu, u nichž znali vstupní hmotnost. Takto ověřili chování
-            algoritmu, nikoli všechny chyby skutečného měření.{" "}
-            <SourceLink id="DOI_10_1002_2016WR019344">(Wiese a kol. 2016, oddíl 3)</SourceLink>
+            algoritmu, nikoli všechny chyby skutečného měření{" "}
+            <SourceLink id="DOI_10_1002_2016WR019344">(Wiese a kol. 2016, oddíl 3)</SourceLink>.
           </p>
           <p>
             <strong>Přístroje a návaznost řady.</strong> Kontrola sleduje
@@ -343,10 +356,10 @@ export function GravimetryArticle() {
             v letech 2017–2018. Současná měření obou misí pro přímé porovnání
             neexistují. Také laserové měření GRACE-FO používá mikrovlnné měření
             k určení měřítka a časového posunu, takže jejich shoda není zcela
-            nezávislou kontrolou.{" "}
+            nezávislou kontrolou{" "}
             <SourceLink id="WEB_GRACEFO_L1_Handbook_2019">(příručka GRACE-FO)</SourceLink>{" "}
             <SourceLink id="WEB_JPL_Mascon_RL061Mv3_Notes_2022">(JPL, změny verze 3)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1029_2020GL088306">(Landerer a kol. 2020, oddíl 3)</SourceLink>
+            <SourceLink id="DOI_10_1029_2020GL088306">(Landerer a kol. 2020, oddíl 3)</SourceLink>.
           </p>
           <p>
             <strong>Jiná měření.</strong> Tapley a kolegové ověřili model
@@ -359,31 +372,31 @@ export function GravimetryArticle() {
             Sasgen a kolegové porovnali grónskou řadu s bilancí sněžení, tání
             a odtoku. Její dlouhodobý trend před porovnáním sladili s GRACE.
             Shoda kratších změn proto poskytuje kontrolu časového průběhu,
-            ne nezávislé ověření tohoto trendu.{" "}
+            ne nezávislé ověření tohoto trendu{" "}
             <SourceLink id="DOI_10_1007_s00190_005_0480_z">(Tapley a kol. 2005, oddíl 5.1)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1038_s43247_020_0010_1">(Sasgen a kol. 2020)</SourceLink>
+            <SourceLink id="DOI_10_1038_s43247_020_0010_1">(Sasgen a kol. 2020)</SourceLink>.
           </p>
           <p>
             <strong>Nejistota změny hmotnosti.</strong> Odhad závisí i na
             použitém modelu GIA. Deset různých odhadů této opravy se pro Grónsko
-            lišilo v rozmezí od −28 do +27 Gt za rok.{" "}
-            <SourceLink id="DOI_10_1038_s43247_020_0010_1">(Sasgen a kol. 2020, metodika)</SourceLink>{" "}
+            lišilo v rozmezí od −28 do +27 Gt za rok{" "}
+            <SourceLink id="DOI_10_1038_s43247_020_0010_1">(Sasgen a kol. 2020, metodika)</SourceLink>.{" "}
             Výsledky vzniklé ze stejných zdrojů nebo podobnými postupy mívají
-            také související chyby.{" "}
-            <SourceLink id="DOI_10_1038_s41586_024_08545_z">(GlaMBIE Team 2025)</SourceLink>{" "}
+            také související chyby{" "}
+            <SourceLink id="DOI_10_1038_s41586_024_08545_z">(GlaMBIE Team 2025)</SourceLink>.{" "}
             Řešení JPL navíc odhad měsíce na pevnině opírá o měsíc předchozí,
-            takže spolu mohou souviset i chyby jednotlivých měsíců.{" "}
-            <SourceLink id="DOI_10_1002_2014JB011547">(Watkins a kol. 2015, oddíl 4.2)</SourceLink>{" "}
+            takže spolu mohou souviset i chyby jednotlivých měsíců{" "}
+            <SourceLink id="DOI_10_1002_2014JB011547">(Watkins a kol. 2015, oddíl 4.2)</SourceLink>.{" "}
             Tabulka NASA uvádí pro každý
             měsíc nejistotu na úrovni jedné směrodatné odchylky, zahrnující
             měření a přenos signálu mezi oblastmi. Neposkytuje jejich vzájemné
             kovariance, tedy údaje o společném kolísání chyb. Z těchto dvou
-            čísel proto v příkladu nepočítáme interval nejistoty rozdílu.{" "}
-            <SourceLink id="WEB_NASA_Ice_Mass_Data_2023">(záhlaví původních dat NASA)</SourceLink>
+            čísel proto v příkladu nepočítáme interval nejistoty rozdílu{" "}
+            <SourceLink id="WEB_NASA_Ice_Mass_Data_2023">(NASA 2023, záhlaví původních dat)</SourceLink>.
           </p>
         </details>
 
-        <h2 id="priklad">Skutečný příklad: změna hmotnosti Grónska</h2>
+        <h2 id="priklad">Příklad: změna hmotnosti Grónska</h2>
         <p>
           NASA zveřejňuje tabulku grónské a antarktické hmotnostní řady
           od dubna 2002 do září 2022. Sešit z 24. ledna 2023 zachycuje
@@ -391,9 +404,9 @@ export function GravimetryArticle() {
           Použijeme dvě grónské hodnoty: duben 2019 a duben 2020.
           Vstupujeme do postupu až po výpočtu gravitačního pole, odečtení
           modelovaného pohybu podloží a sečtení hmotnosti území.
-          Zopakujeme poslední krok, tedy porovnání dvou měsíčních výsledků.{" "}
-          <SourceLink id="WEB_NASA_Ice_Mass_Data_2023">(NASA: datový soubor)</SourceLink>{" "}
-          <SourceLink id="WEB_NASA_Ice_Mass_Datasheet_2023">(popis původu a úprav dat)</SourceLink>
+          Zopakujeme poslední krok, tedy porovnání dvou měsíčních výsledků{" "}
+          <SourceLink id="WEB_NASA_Ice_Mass_Data_2023">(NASA 2023, datový soubor)</SourceLink>{" "}
+          <SourceLink id="WEB_NASA_Ice_Mass_Datasheet_2023">(NASA 2023, popis původu a úprav dat)</SourceLink>.
         </p>
         <div className="method-data-output method-data-output--compact method-data-output__table-wrap" role="region" aria-label="Dvě měsíční hodnoty hmotnosti Grónska" tabIndex={0}>
           <table>
@@ -409,15 +422,15 @@ export function GravimetryArticle() {
           Obě odchylky se vztahují k dubnu 2002. Záporná čísla říkají,
           o kolik byla hmotnost nižší než v tomto výchozím měsíci.
           Od pozdější hodnoty odečteme dřívější:{" "}
-          <SourceLink id="WEB_NASA_Ice_Mass_Data_2023">(list Greenland Original Data, řádky 207 a 219)</SourceLink>
+          <SourceLink id="WEB_NASA_Ice_Mass_Data_2023">(NASA 2023, list Greenland Original Data, řádky 207 a 219)</SourceLink>
         </p>
         <Equation tex={[
           String.raw`\Delta M=(-4\,755{,}02)-(-4\,238{,}98)`,
           String.raw`\Delta M=-516{,}04\ \mathrm{Gt}`,
         ]} />
         <p>
-          Mezi uvedenými měsíčními obdobími tedy podle této řady ubylo přibližně
-          <strong> 516 miliard tun</strong>. Desetinná místa ponecháváme
+          Mezi uvedenými měsíčními obdobími tedy podle této řady ubylo přibližně{" "}
+          <strong>516 miliard tun</strong>. Desetinná místa ponecháváme
           kvůli zopakování výpočtu, nejistotu měření ukazuje tabulka.
           Výsledek popisuje rozdíl dubnových hodnot, nikoli bilanci kalendářního
           roku 2019. Změna reference celé řady by obě vstupní hodnoty posunula
@@ -425,14 +438,20 @@ export function GravimetryArticle() {
         </p>
         <details className="article-details">
           <summary>Data a postup pro zopakování</summary>
+          <p>Z těchto souborů zopakujete výpočet změny hmotnosti Grónska mezi dubnem 2019 a dubnem 2020.</p>
+          <FileList files={[
+            { href: "/data/methods/gravimetry/greenland-april.csv", label: "Dva vybrané řádky" },
+            { href: "/data/methods/gravimetry/reproduce.py", label: "Výpočet rozdílu hmotnosti" },
+            { href: "/data/methods/gravimetry/provenance.json", label: "Původ a kontrolní součty souborů" },
+          ]} />
           <p>
             <SourceLink id="WEB_NASA_Ice_Mass_Data_2023">Sešit NASA</SourceLink>{" "}
             obsahuje původní textové řady i list s rozdělenými sloupci.
             Z listu <code>Greenland Original Data</code> vybíráme buňky
             A207 a A219 s časovými značkami 2019.29 a 2020.29.
             Zaokrouhlený desetinný rok označuje měsíční období, nepřevádíme
-            jej na přesný den. Stejná čísla jsou na řádcích 173 a 185 listu
-            <code> Greenland &amp; Ant Derived Data</code>. Katalog NASA
+            jej na přesný den. Stejná čísla jsou na řádcích 173 a 185 listu{" "}
+            <code>Greenland &amp; Ant Derived Data</code>. Katalog NASA
             popisuje <SourceLink id="DOI_10_5067_TEMSC_GT613">grónskou řadu JPL</SourceLink>{" "}
             a její <SourceLink id="DOI_10_5067_TEMSC_3JC63">podkladovou globální mřížku</SourceLink>.
             Oba záznamy označují vydání RL06.1Mv03. NASA je mezitím vyřadila
@@ -441,10 +460,7 @@ export function GravimetryArticle() {
             jsou dostupné bez účtu v uvedeném sešitu.
           </p>
           <p>
-            Zveřejňujeme <a href="/data/methods/gravimetry/greenland-april.csv">dva vybrané řádky CSV</a>,{" "}
-            <a href="/data/methods/gravimetry/provenance.json">původ a kontrolní součty souborů</a>{" "}
-            a <a href="/data/methods/gravimetry/reproduce.py">skript pro zopakování</a>.
-            Uložte je do jedné složky a spusťte <code>python reproduce.py</code>.
+            Uložte všechny tři soubory do jedné složky a spusťte <code>python reproduce.py</code>.
             Skript ověří výřez a vypočítá rozdíl bez dalších balíčků.
             Volba <code>--workbook cesta-k-sesitu.xlsx</code> navíc porovná
             čísla s původním sešitem NASA. Historickou verzi zde zachováváme,
@@ -463,13 +479,12 @@ export function GravimetryArticle() {
             Družicová gravimetrie umožňuje určovat změny hmotnosti ledových příkrovů,
             celkových zásob vody na pevnině a vody v oceánu. Dvojice GRACE a GRACE-FO
             poskytují zpravidla měsíční výsledky pro oblasti o rozměru přibližně 300 km
-            a více. Lze tak sledovat sezónní přesuny vody, sucha i dlouhodobý úbytek
-            ledu.{" "}
-            <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley a kol., 2019)</SourceLink>,{" "}
-            <SourceLink id="DOI_10_1038_s43247_020_0010_1">(Sasgen a kol., 2020)</SourceLink>
+            a více. Lze tak sledovat sezonní přesuny vody, sucha i dlouhodobý úbytek
+            ledu{" "}
+            <SourceLink id="DOI_10_1038_s41558_019_0456_2">(Tapley a kol. 2019)</SourceLink>,{" "}
+            <SourceLink id="DOI_10_1038_s43247_020_0010_1">(Sasgen a kol. 2020)</SourceLink>.
           </p>
         </div>
-        <p>Další ztrátu ledu obou příkrovů a její příspěvek k hladině moře počítá projekce <a href="/projekce/ledove-prikrovy/">O kolik zvednou Grónsko a Antarktida hladinu moře do roku 2100?</a></p>
       </div>
     </article>
   );

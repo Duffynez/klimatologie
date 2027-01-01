@@ -1,4 +1,5 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
+import { FigureSource, FileList } from "./FileLinks";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -6,15 +7,15 @@ export function IsotopePaleothermometryArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2 id="postup">Jak izotopová paleotermometrie funguje</h2>
+        <h2 id="postup">Jak izotopy prozradí minulou teplotu</h2>
         <p className="article-prose__intro">
           Izotopová paleotermometrie je určování minulých teplot podle zastoupení
           různých izotopů v přírodních materiálech. Izotopy jsou atomy téhož prvku,
           které se liší hmotností. Při vzniku minerálu nebo srážek se mohou rozdělovat
           v závislosti na teplotě. Uchovaný materiál tak nese informaci o podmínkách
           svého vzniku. Podrobně projdeme měření kyslíku ve vápenatých schránkách
-          mořských dírkonošců a jeho převod na teplotu vody.{" "}
-          <SourceLink id="DOI_10_1039_JR9470000562">(Urey 1947, princip izotopového teploměru)</SourceLink>
+          mořských dírkonošců a jeho převod na teplotu vody{" "}
+          <SourceLink id="DOI_10_1039_JR9470000562">(Urey 1947, princip izotopového teploměru)</SourceLink>.
         </p>
 
         <h3>Proč se teplota projeví ve složení schránky</h3>
@@ -23,32 +24,35 @@ export function IsotopePaleothermometryArticle() {
           z uhličitanu vápenatého, obvykle v podobě minerálu kalcitu.
           Některé žijí ve vodním sloupci, jiné na mořském dně nebo těsně pod jeho
           povrchem. Vznikající schránka přijímá kyslík z okolního prostředí.
-          Její složení proto můžeme vztáhnout k vodě, ve které organismus rostl.{" "}
-          <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020, záznamy mořských dírkonošců)</SourceLink>
+          Její složení proto můžeme vztáhnout k vodě, ve které organismus rostl{" "}
+          <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020, záznamy mořských dírkonošců)</SourceLink>.
         </p>
         <ArticleFigure
           src="/media/isotope-temperature/foraminifera.jpg"
           width={1409}
           height={638}
           alt="Různě tvarované světlé schránky planktonních dírkonošců na tmavém podkladu pod mikroskopem.">
-          Schránky planktonních dírkonošců pod mikroskopem. Podle USGS mají
+          Schránky planktonních dírkonošců pod mikroskopem. Podle americké geologické služby USGS mají
           velikost zrnka písku. Snímek ukazuje rozmanitost schránek, konkrétní
-          druhy ani měřítko zdroj neurčuje. USGS, Florence Bascom Geoscience
-          Center, zveřejněno 22. listopadu 2024, Public Domain.{" "}
-          <SourceLink id="WEB_USGS_Forams_2024">Původ fotografie</SourceLink>.
+          druhy ani měřítko zdroj neurčuje.
+          <FigureSource>
+            USGS, Florence Bascom Geoscience
+            Center, zveřejněno 22. listopadu 2024, Public Domain.{" "}
+            <SourceLink id="WEB_USGS_Forams_2024">Původ fotografie</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <p>
           Kyslík se v přírodě vyskytuje především jako lehký izotop ¹⁶O,
-          vedle něj také jako těžší ¹⁸O.{" "}
-          <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard 1964, oddíl 1.1)</SourceLink>{" "}
+          vedle něj také jako těžší ¹⁸O{" "}
+          <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard 1964, oddíl 1.1)</SourceLink>.{" "}
           Oba mají v jádře osm protonů,
           ale ¹⁸O obsahuje o dva neutrony více. Chemicky se chovají velmi
           podobně. Rozdílná hmotnost však mění kmitání atomů v chemických vazbách,
           a tím i to, jak výhodné je pro daný izotop být součástí vody nebo
           minerálu. Oba izotopy jsou stabilní. Měříme jejich vzájemné
-          zastoupení ve vzorku.{" "}
+          zastoupení ve vzorku{" "}
           <SourceLink id="WEB_USGS_Stable_Isotopes_1999">(USGS: vlastnosti stabilních izotopů)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1039_JR9470000562">(Urey 1947, vliv hmotnosti na izotopovou výměnu)</SourceLink>
+          <SourceLink id="DOI_10_1039_JR9470000562">(Urey 1947, vliv hmotnosti na izotopovou výměnu)</SourceLink>.
         </p>
         <p>
           Rozdělení izotopů mezi dvě látky nazýváme <strong>izotopová frakcionace</strong>.
@@ -56,8 +60,8 @@ export function IsotopePaleothermometryArticle() {
           Při nižší teplotě je toto obohacení větší, při vyšší menší.
           Pokud známe složení vody, můžeme z naměřeného rozdílu určit teplotu
           vzniku kalcitu. Závislost byla ověřena jak při laboratorním srážení
-          kalcitu, tak na schránkách organismů rostoucích při známých teplotách.{" "}
-          <SourceLink id="DOI_10_1016_j_gca_2013_12_034">(Marchitto a kol. 2014, porovnání kalcitu a dírkonošců)</SourceLink>
+          kalcitu, tak na schránkách organismů rostoucích při známých teplotách{" "}
+          <SourceLink id="DOI_10_1016_j_gca_2013_12_034">(Marchitto a kol. 2014, porovnání kalcitu a dírkonošců)</SourceLink>.
         </p>
 
         <h3>Jak získáme vhodný vzorek</h3>
@@ -80,9 +84,9 @@ export function IsotopePaleothermometryArticle() {
           hloubkou a časem, tedy model stáří. Ten přiřadí stáří i vzorkům mezi
           opěrnými body. Izotopový rozbor pak poskytne údaj o prostředí pro
           tuto část časového záznamu. V databázi PalMod jsou proto vedle
-          chemických měření uloženy i podklady časových os.{" "}
+          chemických měření uloženy i podklady časových os{" "}
           <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020, popis databáze PalMod za posledních 130 000 let)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1594_PANGAEA_908831">(PalMod, data verze 1.0)</SourceLink>
+          <SourceLink id="DOI_10_1594_PANGAEA_908831">(Jonkers a kol. 2019, data PalMod verze 1.0)</SourceLink>.
         </p>
 
         <h3>Co měří laboratoř</h3>
@@ -102,9 +106,9 @@ export function IsotopePaleothermometryArticle() {
           s mezinárodní stupnicí a zahrneme také izotopový posun vznikající
           při přípravě plynu. Výsledkem je složení původního uhličitanu.
           Tato laboratorní kalibrace je prvním převodem. Vztah mezi složením
-          schránky a teplotou vody stanovíme až v dalším kroku.{" "}
-          <SourceLink id="DOI_10_3133_ofr01257">(USGS, referenční materiály a postup analýzy)</SourceLink>{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, návaznost měření na referenční stupnice)</SourceLink>
+          schránky a teplotou vody stanovíme až v dalším kroku{" "}
+          <SourceLink id="DOI_10_3133_ofr01257">(Révészová a kol. 2001, referenční materiály a postup analýzy)</SourceLink>{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, návaznost měření na referenční stupnice)</SourceLink>.
         </p>
         <p>
           Laboratoře obvykle uvádějí složení pomocí značky δ¹⁸O,
@@ -118,16 +122,16 @@ export function IsotopePaleothermometryArticle() {
           v referenci. Oba poměry jsou bezrozměrné. Promile, značka ‰, znamená
           tisícinu. Zde vztahujeme rozdíl k referenčnímu poměru. Kladná
           delta říká, že vzorek má vůči referenci vyšší poměr těžkého
-          kyslíku k lehkému, záporná nižší.{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, oddíl 3.3)</SourceLink>
+          kyslíku k lehkému, záporná nižší{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, oddíl 3.3)</SourceLink>.
         </p>
         <p>
           Pro uhličitany se používá zejména stupnice VPDB, jejíž název
           Vienna Pee Dee Belemnite odkazuje na historický uhličitanový standard.
           Voda se běžně vztahuje ke stupnici VSMOW, Vienna Standard Mean Ocean
           Water, založené na referenční vodě. Při spojování údajů o schránce
-          a vodě proto musí být určeno, ze které stupnice každý údaj pochází.{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, referenční materiály VPDB a VSMOW)</SourceLink>
+          a vodě proto musí být určeno, ze které stupnice každý údaj pochází{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, referenční materiály VPDB a VSMOW)</SourceLink>.
         </p>
 
         <h3>Jak složení převedeme na teplotu</h3>
@@ -137,8 +141,8 @@ export function IsotopePaleothermometryArticle() {
           a kolegové pěstovali dírkonošce <em>Orbulina universa</em> při
           15–25 °C. Pro každý vzorek znali teplotu lázně i izotopový rozdíl
           mezi schránkou a vodou. Body proložili přímkou, která tento rozdíl
-          převádí na stupně Celsia.{" "}
-          <SourceLink id="DOI_10_1029_98PA00070">(Bemis a kol. 1998, laboratorní kalibrace)</SourceLink>
+          převádí na stupně Celsia{" "}
+          <SourceLink id="DOI_10_1029_98PA00070">(Bemis a kol. 1998, laboratorní kalibrace)</SourceLink>.
         </p>
         <p>
           Pro skupinu pěstovanou při slabém osvětlení použijeme jejich vztah
@@ -153,29 +157,29 @@ export function IsotopePaleothermometryArticle() {
         <Equation tex={String.raw`T=16{,}5\,^{\circ}\mathrm{C}-4{,}80\,\frac{^{\circ}\mathrm{C}}{\text{promile}}\,D`} />
         <p>
           <InlineMath tex={String.raw`\delta_{\mathrm{c}}`} /> označuje δ¹⁸O
-          kalcitu v promile VPDB a <InlineMath tex={String.raw`\delta_{\mathrm{w}}`} />
+          kalcitu v promile VPDB a <InlineMath tex={String.raw`\delta_{\mathrm{w}}`} />{" "}
           δ¹⁸O vody v promile VSMOW. Číslo 0,27 ‰ patří k laboratorní konvenci
           původní rovnice. <InlineMath tex="D" /> je upravený rozdíl v promile
           a <InlineMath tex="T" /> výsledná teplota ve stupních Celsia.
           Hodnoty 16,5 a 4,80 byly určeny z pokusu. Záporné znaménko vyjadřuje,
           že větší obohacení schránky o těžký kyslík odpovídá nižší teplotě.
-          Tuto rovnici používáme pro uvedený druh a podmínky pokusu.{" "}
-          <SourceLink id="DOI_10_1029_98PA00070">(Bemis a kol. 1998, rovnice 1 a sjednocení konvence)</SourceLink>
+          Tuto rovnici používáme pro uvedený druh a podmínky pokusu{" "}
+          <SourceLink id="DOI_10_1029_98PA00070">(Bemis a kol. 1998, rovnice 1 a sjednocení konvence)</SourceLink>.
         </p>
         <p>
           U dávné schránky doplníme ještě odhad izotopového složení tehdejší
           vody. Při růstu pevninských ledovců se v ledu ukládá voda chudší
           na ¹⁸O a zbývající oceán se o něj obohacuje. Pro vrchol poslední doby
-          ledové se počítá se zvýšením δ¹⁸O oceánu přibližně o 1 ‰.{" "}
+          ledové se počítá se zvýšením δ¹⁸O oceánu přibližně o 1 ‰{" "}
           <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard 1964, složení srážek a ledu)</SourceLink>{" "}
-          <SourceLink id="DOI_10_5194_cp_10_1939_2014">(Caley a kol. 2014, vliv ledovců a řek na složení oceánu)</SourceLink>{" "}
+          <SourceLink id="DOI_10_5194_cp_10_1939_2014">(Caley a kol. 2014, vliv ledovců a řek na složení oceánu)</SourceLink>.{" "}
           Záznam objemu ledu
           nebo výšky moře proto pomáhá určit změnu průměrného složení oceánu.
           V jednotlivých oblastech je dále mění výpar, srážky a přítok sladké
           vody. Místní hodnotu lze odhadovat z dalších měření a z modelů
           oběhu vody. Tyto podklady poskytují druhý vstup do teplotního
-          výpočtu vedle samotné schránky.{" "}
-          <SourceLink id="DOI_10_5194_cp_19_1265_2023">(Gaskell a Hullová 2023, odhady složení mořské vody)</SourceLink>
+          výpočtu vedle samotné schránky{" "}
+          <SourceLink id="DOI_10_5194_cp_19_1265_2023">(Gaskell a Hullová 2023, odhady složení mořské vody)</SourceLink>.
         </p>
         <ArticleFigure
           src="/media/isotope-temperature/principle.svg"
@@ -185,10 +189,13 @@ export function IsotopePaleothermometryArticle() {
           Do teplotního výpočtu vstupuje změřené složení schránky,
           složení vody a kalibrační vztah. Šipky ukazují, kde se tyto
           informace spojují. Samostatně určené stáří umožní teplotu
-          zařadit do minulosti. Vlastní schéma podle laboratorního postupu USGS
-          a metodiky převodu izotopů na teplotu.{" "}
-          <SourceLink id="DOI_10_3133_ofr01257">USGS 2001</SourceLink>,{" "}
-          <SourceLink id="DOI_10_5194_cp_19_1265_2023">Gaskell a Hullová 2023</SourceLink>.
+          zařadit do minulosti.
+          <FigureSource>
+            Vlastní schéma podle laboratorního postupu USGS
+            a metodiky převodu izotopů na teplotu.{" "}
+            <SourceLink id="DOI_10_3133_ofr01257">USGS 2001</SourceLink>,{" "}
+            <SourceLink id="DOI_10_5194_cp_19_1265_2023">Gaskell a Hullová 2023</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Jaký záznam teplot získáme</h3>
@@ -198,8 +205,8 @@ export function IsotopePaleothermometryArticle() {
           ve které rostly. Dírkonošci žijící u dna poskytují informace
           o hlubších vodách. Opakováním analýzy v navazujících vrstvách
           získáme průběh teplot v čase. Propojení různých vrtů pak umožní
-          porovnávat vývoj jednotlivých částí oceánu.{" "}
-          <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020, mořské záznamy a jejich metadata)</SourceLink>
+          porovnávat vývoj jednotlivých částí oceánu{" "}
+          <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020, mořské záznamy a jejich metadata)</SourceLink>.
         </p>
         <p>
           Rozsah použití ukazuje studie Gaskella a kolegů z roku 2022.
@@ -210,8 +217,8 @@ export function IsotopePaleothermometryArticle() {
           jejich někdejší polohy, stáří a s modelovými odhady složení mořské
           vody rekonstruovali rozdíly teplot mezi oblastmi za posledních
           95 milionů let. Metoda tak dovoluje zkoumat i teplá období
-          dávno před vznikem lidských přístrojových měření.{" "}
-          <SourceLink id="DOI_10_1073_pnas_2111332119">(Gaskell a kol. 2022, výběr dat a klimatologická aplikace)</SourceLink>
+          dávno před vznikem lidských přístrojových měření{" "}
+          <SourceLink id="DOI_10_1073_pnas_2111332119">(Gaskell a kol. 2022, výběr dat a klimatologická aplikace)</SourceLink>.
         </p>
 
         <h3>Vývoj metody a další izotopové teploměry</h3>
@@ -221,10 +228,10 @@ export function IsotopePaleothermometryArticle() {
           McKinney a kolegové v roce 1950 popsali hmotnostní spektrometr,
           který umožnil přesně porovnávat malé rozdíly izotopových poměrů.
           Pozdější kultivační pokusy, včetně práce Bemise a kolegů,
-          oddělily vliv teploty od podmínek růstu konkrétních organismů.{" "}
+          oddělily vliv teploty od podmínek růstu konkrétních organismů{" "}
           <SourceLink id="DOI_10_1039_JR9470000562">(Urey 1947)</SourceLink>{" "}
           <SourceLink id="DOI_10_1063_1_1745698">(McKinney a kol. 1950)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1029_98PA00070">(Bemis a kol. 1998)</SourceLink>
+          <SourceLink id="DOI_10_1029_98PA00070">(Bemis a kol. 1998)</SourceLink>.
         </p>
         <p>
           Pro jiné druhy se používají jiné kalibrace. Marchitto a kolegové
@@ -234,8 +241,8 @@ export function IsotopePaleothermometryArticle() {
           vztah podložený teplotami od −0,6 do 25,6 °C. V tomto širším
           rozsahu jej popsali mírně zakřivenou křivkou. Rozdíl oproti
           jednoduché přímce se projevuje zejména při porovnání velmi
-          studených a teplých vod.{" "}
-          <SourceLink id="DOI_10_1016_j_gca_2013_12_034">(Marchitto a kol. 2014, rovnice 9)</SourceLink>
+          studených a teplých vod{" "}
+          <SourceLink id="DOI_10_1016_j_gca_2013_12_034">(Marchitto a kol. 2014, rovnice 9)</SourceLink>.
         </p>
         <p>
           Jiný princip využívají izotopy kyslíku a vodíku v ledovcovém ledu.
@@ -243,12 +250,12 @@ export function IsotopePaleothermometryArticle() {
           přednostně do srážek. Zbývající pára se o ně ochuzuje a její další
           srážky mívají nižší izotopové poměry. Sníh uložený v ledu tento
           průběh zachovává. Vztah k místní teplotě stanovujeme z pozorování
-          srážek a doplňujeme znalostí jejich původu a sezónnosti.{" "}
-          <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard 1964, izotopy srážek a vztah k teplotě)</SourceLink>{" "}
+          srážek a doplňujeme znalostí jejich původu a sezonnosti{" "}
+          <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard 1964, izotopy srážek a vztah k teplotě)</SourceLink>.{" "}
           Johnsen a kolegové takto převedli záznam z grónského vrtu GRIP na teploty
           za posledních 113 000 let. Převod nastavili podle teploty změřené
-          přímo ve vrtu, protože led si část informace o dávném chladu uchovává.{" "}
-          <SourceLink id="DOI_10_3402_tellusb_v47i5_16077">(Johnsen a kol. 1995)</SourceLink>{" "}
+          přímo ve vrtu, protože led si část informace o dávném chladu uchovává{" "}
+          <SourceLink id="DOI_10_3402_tellusb_v47i5_16077">(Johnsen a kol. 1995)</SourceLink>.{" "}
           Odběr a datování rozebírá článek o{" "}
           <a href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu/">ledových jádrech</a>.
         </p>
@@ -259,11 +266,11 @@ export function IsotopePaleothermometryArticle() {
           anglicky <em>clumped isotopes</em>, porovnává jeho četnost s náhodným
           rozdělením izotopů. Kalibrace na vzorcích vzniklých při známé
           teplotě pak určí teplotu z uhličitanu samotného, bez předchozí
-          znalosti složení vody.{" "}
-          <SourceLink id="DOI_10_1016_j_gca_2007_03_015">(Ghosh a kol. 2007, ověření na uhličitanu z rybího vnitřního ucha)</SourceLink>
+          znalosti složení vody{" "}
+          <SourceLink id="DOI_10_1016_j_gca_2007_03_015">(Ghosh a kol. 2007, ověření na uhličitanu z rybího vnitřního ucha)</SourceLink>.
         </p>
 
-        <h2 id="nejistoty">Nejistoty a omezení</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek nejvíce ovlivňuje zachování schránky, odhad složení vody
           a volba vztahu pro příslušný organismus. U planktonních druhů
@@ -274,19 +281,19 @@ export function IsotopePaleothermometryArticle() {
           laboratorního vztahu do přírody. Schránky planktonních druhů z povrchu
           mořského dna však rovnice vystihuje méně přesně. U druhu{" "}
           <em>Globigerinoides ruber</em> byla většina hodnot téměř o 1 ‰ nižší, než
-          rovnice předpovídá, což odpovídá rozdílu téměř 5 °C.{" "}
+          rovnice předpovídá, což odpovídá rozdílu téměř 5 °C{" "}
           <SourceLink id="DOI_10_1029_98PA00070">(Bemis a kol. 1998, oddíly 3.4 a 3.6.1)</SourceLink>{" "}
-          <SourceLink id="DOI_10_5194_cp_19_1265_2023">(Gaskell a Hullová 2023, meze převodu)</SourceLink>
+          <SourceLink id="DOI_10_5194_cp_19_1265_2023">(Gaskell a Hullová 2023, meze převodu)</SourceLink>.
         </p>
         <details className="article-details">
-          <summary>Co určuje spolehlivost výsledku</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <p>
             <strong>Zachování záznamu.</strong> Původní uhličitan se může rozpouštět
             a znovu vysrážet. Nově vzniklý minerál přijímá izotopové složení
             pozdějšího prostředí. Proto se kontroluje vzhled a struktura schránek
             a pro teplotní rekonstrukci se vybírají dobře zachované vzorky.
-            Takový výběr byl zásadní i pro tropickou část studie za 95 milionů let.{" "}
-            <SourceLink id="DOI_10_1073_pnas_2111332119">(Gaskell a kol. 2022, výběr podle zachování)</SourceLink>
+            Takový výběr byl zásadní i pro tropickou část studie za 95 milionů let{" "}
+            <SourceLink id="DOI_10_1073_pnas_2111332119">(Gaskell a kol. 2022, výběr podle zachování)</SourceLink>.
           </p>
           <p>
             <strong>Voda a prostředí růstu.</strong> Chyba odhadu δ¹⁸O vody
@@ -295,9 +302,9 @@ export function IsotopePaleothermometryArticle() {
             Osvětlení, chemické složení vody i velikost schránek mohou ovlivnit
             převod. Období a hloubka růstu určují, kterou teplotu vody
             organismus zaznamenal. Stáří vzorku má vlastní nejistotu danou
-            datováním a modelem stáří.{" "}
+            datováním a modelem stáří{" "}
             <SourceLink id="DOI_10_1029_98PA00070">(Bemis a kol. 1998)</SourceLink>{" "}
-            <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020)</SourceLink>
+            <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020)</SourceLink>.
           </p>
           <p>
             <strong>Co bylo ověřeno.</strong> Laboratorní vztah pro slabě
@@ -308,13 +315,13 @@ export function IsotopePaleothermometryArticle() {
             pocházejí z jiného souboru než kultivační kalibrace. Porovnání
             však sdílí izotopové reference a obsahuje úpravu pro rozdílnou
             koncentraci uhličitanových iontů. Není nezávislou kontrolou všech
-            laboratorních a interpretačních předpokladů.{" "}
-            <SourceLink id="DOI_10_1029_98PA00070">(Bemis a kol. 1998, rovnice 1 a 8)</SourceLink>
+            laboratorních a interpretačních předpokladů{" "}
+            <SourceLink id="DOI_10_1029_98PA00070">(Bemis a kol. 1998, rovnice 1 a 8)</SourceLink>.
           </p>
           <p>
             <strong>Čtení čísel.</strong> Stálost laboratorní odezvy sledujeme
-            opakovaným měřením referenčních materiálů v průběhu série.{" "}
-            <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, kontrola kvality měření)</SourceLink>{" "}
+            opakovaným měřením referenčních materiálů v průběhu série{" "}
+            <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, kontrola kvality měření)</SourceLink>.{" "}
             Publikovaná směrodatná chyba
             laboratorního vztahu je přibližně 0,7 °C. Popisuje rozptyl
             použitých kalibračních vzorků kolem přímky. Nelze ji bez dalšího
@@ -322,21 +329,21 @@ export function IsotopePaleothermometryArticle() {
             Úprava o 0,27 ‰ patří ke konvenci této rovnice, není obecným
             převodem všech hodnot mezi stupnicemi VPDB a VSMOW.
             U dat, která již obsahují upravený rozdíl schránky a vody,
-            se znovu nepřičítá.{" "}
+            se znovu nepřičítá{" "}
             <SourceLink id="DOI_10_1029_98PA00070">(Bemis a kol. 1998, oddíly 2.3 a 3.1)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1016_j_gca_2013_12_034">(Marchitto a kol. 2014, oddíl 2.4)</SourceLink>
+            <SourceLink id="DOI_10_1016_j_gca_2013_12_034">(Marchitto a kol. 2014, oddíl 2.4)</SourceLink>.
           </p>
         </details>
 
-        <h2 id="priklad">Výpočet z laboratorně pěstovaných schránek</h2>
+        <h2 id="priklad">Příklad: výpočet z laboratorně pěstovaných schránek</h2>
         <p>
           Použijeme skutečná měření z pokusů Bemise a kolegů z let
           1994–1996. Dírkonošce odebrali u kalifornského ostrova Santa Catalina
-          a dále pěstovali v laboratoři. Veřejný soubor NOAA obsahuje
+          a dále pěstovali v laboratoři. Veřejný soubor amerického úřadu pro oceán a atmosféru NOAA obsahuje
           teploty a již vypočtené izotopové rozdíly schránek a vody.
           Začínáme tedy u laboratorních výsledků, nikoli u elektrických
-          signálů spektrometru.{" "}
-          <SourceLink id="DOI_10_25921_0n13_nf40">(Bemis a kol., data NOAA 98-003)</SourceLink>
+          signálů spektrometru{" "}
+          <SourceLink id="DOI_10_25921_0n13_nf40">(Bemis a kol. 1998, data NOAA)</SourceLink>.
         </p>
         <p>
           Vybereme všech 39 měření <em>O. universa</em> ze skupiny se slabým
@@ -366,14 +373,14 @@ export function IsotopePaleothermometryArticle() {
           Přímo proto dosadíme uvedené <InlineMath tex="D" />.
           Průměr pěti rozdílů je −0,542 ‰. Z něj vychází:
         </p>
-        <Equation tex={String.raw`T=16{,}5-4{,}80\cdot(-0{,}542)=19{,}1016\,^{\circ}\mathrm{C}`} />
+        <Equation tex={[String.raw`T=16{,}5-4{,}80\cdot(-0{,}542)`, String.raw`=19{,}1016\,^{\circ}\mathrm{C}`]} />
         <p>
           Zaokrouhlený výsledek je <strong>19,1 °C</strong>, proti nastavené
           teplotě lázně 19,0 °C. Autoři udržovali teplotu s kolísáním přibližně
           ±0,2 °C. Ukázka reprodukuje převod původních měření na teplotu.
           Vzorky byly součástí kalibrace, takže jejich shoda s přímkou
           nepředstavuje nový nezávislý test.{" "}
-          <a href="/data/methods/isotope-temperature/bemis1998-readme.txt">Původní popis pokusu NOAA</a>.
+          Původní popis pokusu z archivu NOAA je mezi soubory v bloku dat.
         </p>
         <ArticleFigure
           src="/media/isotope-temperature/calibration-check.svg"
@@ -384,11 +391,15 @@ export function IsotopePaleothermometryArticle() {
           z izotopů. Každý kroužek je jedno měření, čtverec průměr pro danou
           lázeň. Šikmá čára označuje přesnou shodu. Zobrazeno je všech
           39 vybraných měření bez vyřazování. Body patří do souboru,
-          ze kterého vznikla kalibrace. Vlastní výpočet a graf z{" "}
-          <SourceLink id="DOI_10_25921_0n13_nf40">veřejných dat NOAA</SourceLink>.
+          ze kterého vznikla kalibrace.
+          <FigureSource>
+            Vlastní výpočet a graf z{" "}
+            <SourceLink id="DOI_10_25921_0n13_nf40">veřejných dat NOAA</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <details className="article-details">
           <summary>Data a postup pro zopakování</summary>
+          <p>Z těchto souborů zopakujete výpočet teplot z 39 měření schránek i graf.</p>
           <p>
             Zachováváme původní tabulku a popis souboru NOAA 98-003,
             stažené 28. října 2026. Archiv uvádí původní příjem v únoru 1998,
@@ -400,15 +411,15 @@ export function IsotopePaleothermometryArticle() {
             Úpravu 0,27 ‰ již neopakuje. Průměry počítá až po tomto výběru,
             žádná měření nevyřazuje ani nevyhlazuje.
           </p>
-          <ul>
-            <li><a href="/data/methods/isotope-temperature/bemis1998-original.txt">Původní tabulka měření NOAA</a></li>
-            <li><a href="/data/methods/isotope-temperature/bemis1998-readme.txt">Původní popis pokusu a sloupců</a></li>
-            <li><a href="/data/methods/isotope-temperature/selected-results.csv">Vybraných 39 měření a výsledné teploty</a></li>
-            <li><a href="/data/methods/isotope-temperature/group-means.csv">Průměry pro sedm teplot lázně</a></li>
-            <li><a href="/data/methods/isotope-temperature/reproduce.py">Skript pro výpočet a graf</a></li>
-            <li><a href="/data/methods/isotope-temperature/README.txt">Návod a význam výsledků</a></li>
-            <li><a href="/data/methods/isotope-temperature/provenance.json">Původ a kontrolní otisky vstupů</a></li>
-          </ul>
+          <FileList files={[
+            { href: "/data/methods/isotope-temperature/bemis1998-original.txt", label: "Původní tabulka měření NOAA" },
+            { href: "/data/methods/isotope-temperature/bemis1998-readme.txt", label: "Původní popis pokusu a sloupců" },
+            { href: "/data/methods/isotope-temperature/selected-results.csv", label: "Vybraných 39 měření a výsledné teploty" },
+            { href: "/data/methods/isotope-temperature/group-means.csv", label: "Průměry pro sedm teplot lázně" },
+            { href: "/data/methods/isotope-temperature/reproduce.py", label: "Skript pro výpočet a graf" },
+            { href: "/data/methods/isotope-temperature/README.txt", label: "Návod a význam výsledků" },
+            { href: "/data/methods/isotope-temperature/provenance.json", label: "Původ a kontrolní otisky vstupů" },
+          ]} />
         </details>
 
         <h2 id="shrnuti">Shrnutí</h2>
@@ -425,11 +436,11 @@ export function IsotopePaleothermometryArticle() {
             teplot v polárních oblastech. Mořské schránky se využívají
             i ke zkoumání klimatu před 95 000 000 lety. Metoda sdružených
             izotopů navíc určuje teplotu vzniku uhličitanu bez předchozí
-            znalosti izotopového složení vody.{" "}
+            znalosti izotopového složení vody{" "}
             <SourceLink id="DOI_10_1073_pnas_2111332119">(Gaskell a kol. 2022)</SourceLink>{" "}
             <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard 1964)</SourceLink>{" "}
             <SourceLink id="DOI_10_3402_tellusb_v47i5_16077">(Johnsen a kol. 1995)</SourceLink>{" "}
-            <SourceLink id="DOI_10_1016_j_gca_2007_03_015">(Ghosh a kol. 2007)</SourceLink>
+            <SourceLink id="DOI_10_1016_j_gca_2007_03_015">(Ghosh a kol. 2007)</SourceLink>.
           </p>
         </div>
       </div>

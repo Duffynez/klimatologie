@@ -2,6 +2,7 @@ import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/hygrometry/example.json";
+import { FigureSource, FileList } from "./FileLinks";
 
 const dataPath = "/data/methods/hygrometry";
 
@@ -14,8 +15,9 @@ export function HygrometryArticle() {
           Hygrometrie je měření vlhkosti plynů, tedy obsahu vodní páry v nich. V meteorologii se
           používá k měření vlhkosti vzduchu u země i ve vyšších vrstvách atmosféry. Vlhkoměr může
           vyjadřovat výsledek jako relativní vlhkost v procentech, rosný bod ve stupních Celsia nebo
-          jinou vlhkostní veličinu. Každá popisuje přítomnost vodní páry jiným způsobem.{" "}
-          <SourceLink id="2013_NPL_Humidity">(NPL, oddíly 1.1 a 2.2)</SourceLink>
+          jinou vlhkostní veličinu. Každá popisuje přítomnost vodní páry jiným způsobem{" "}
+          <SourceLink id="2013_NPL_Humidity">(NPL 2013, oddíly 1.1 a 2.2)</SourceLink>.{" "}
+          Co měření u země ukazují, shrnuje pozorování <a href="/pozorovani/narust-vlhkosti/#prizemni-mereni">vlhkosti atmosféry</a>.
         </p>
         <p>
           Podrobně zde vysvětlíme kapacitní vlhkoměr, který převádí změnu elektrické vlastnosti
@@ -29,8 +31,8 @@ export function HygrometryArticle() {
           Vzduch je směs plynů a vodní pára tvoří jednu z jejích složek. Každý plyn přispívá k celkovému
           tlaku svým dílem. Příspěvek vodní páry se nazývá její <strong>dílčí tlak</strong>
           {" "}a značíme jej <em>e</em>. Při stejné teplotě je větší dílčí tlak spojen s větším
-          množstvím páry v daném objemu vzduchu.{" "}
-          <SourceLink id="2021_NIST_Humidity_Calibration">(NIST, oddíl 3)</SourceLink>
+          množstvím páry v daném objemu vzduchu{" "}
+          <SourceLink id="2021_NIST_Humidity_Calibration">(Meyer a kol. 2021, oddíl 3)</SourceLink>.
         </p>
         <p>
           Pro určení relativní vlhkosti tento tlak porovnáváme s tlakem páry při nasycení.
@@ -51,8 +53,8 @@ export function HygrometryArticle() {
           Oba tlaky, <em>e</em> i <InlineMath tex={String.raw`e_s`} />, dosazujeme ve stejných
           jednotkách, například v hektopascalech, značka hPa. Jejich podíl říká, jak velkou část
           hodnoty při nasycení skutečný tlak páry dosahuje. Násobení stem jej převede na procenta.
-          Při nasycení se oba tlaky rovnají a RH je 100 %.{" "}
-          <SourceLink id="2021_NIST_Humidity_Calibration">(NIST, oddíl 3)</SourceLink>
+          Při nasycení se oba tlaky rovnají a RH je 100 %{" "}
+          <SourceLink id="2021_NIST_Humidity_Calibration">(Meyer a kol. 2021, oddíl 3)</SourceLink>.
         </p>
         <p>
           Relativní vlhkost se proto může měnit i bez přidání nebo odebrání vody. Když vzduch
@@ -68,8 +70,8 @@ export function HygrometryArticle() {
           Kapacitní vlhkoměr využívá tenkou vrstvu polymeru, materiálu tvořeného dlouhými
           molekulárními řetězci. Tato vrstva přijímá vodu z okolního vzduchu a při vysychání ji zase
           uvolňuje. Po ustálení odpovídá obsah vody ve vrstvě vlhkosti jejího okolí. Abychom tuto změnu
-          mohli měřit elektricky, je vrstva umístěna mezi dvěma vodivými elektrodami.{" "}
-          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO, svazek I, oddíl 4.2.2)</SourceLink>
+          mohli měřit elektricky, je vrstva umístěna mezi dvěma vodivými elektrodami{" "}
+          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO 2024, příručka č. 8, svazek I, oddíl 4.2.2)</SourceLink>.
         </p>
         <p>
           Elektrody oddělené izolační vrstvou tvoří <strong>kondenzátor</strong>, součástku schopnou
@@ -77,15 +79,15 @@ export function HygrometryArticle() {
           elektrická kapacita. Její jednotkou je farad, značka F. Kapacita závisí také na materiálu
           mezi elektrodami. Když polymer přijme vodu, změní se jeho chování v elektrickém poli,
           a tím i kapacita čidla. Elektronika měří právě tuto změnu.
-          Princip shrnuje <SourceLink id="2013_NPL_Humidity">NPL v oddílu 3.1</SourceLink>.{" "}
-          <SourceLink id="2016_OpenStax_University_Physics_2">(University Physics 2, oddíl 8.1)</SourceLink>
+          Princip shrnuje <SourceLink id="2013_NPL_Humidity">NPL v oddílu 3.1</SourceLink>{" "}
+          <SourceLink id="2016_OpenStax_University_Physics_2">(Ling a kol. 2016, University Physics 2, oddíl 8.1)</SourceLink>.
         </p>
         <p>
           K získání vlhkosti zbývá určit, jaká RH jednotlivým odečtům kapacity odpovídá.
           Tento vztah zjišťujeme měřením ve známých podmínkách, tedy kalibrací. Protože odezvu
           polymeru ovlivňuje také teplota, patří ke čidlu i její měření. Převod pak může zohlednit
-          současně kapacitu a teplotu.{" "}
-          <SourceLink id="DOI_10_1175_jtech_d_12_00232_1">(Ingleby a kol., oddíl 2d)</SourceLink>
+          současně kapacitu a teplotu{" "}
+          <SourceLink id="DOI_10_1175_jtech_d_12_00232_1">(Ingleby a kol. 2013, oddíl 2d)</SourceLink>.
         </p>
 
         <h3>Kalibrace a převod na vlhkost</h3>
@@ -96,8 +98,8 @@ export function HygrometryArticle() {
           přístroje a referenční vlhkostí včetně nejistoty tohoto vztahu. Pokud podle výsledku
           změníme nastavení přístroje, provádíme <strong>seřízení</strong>. Rozdíl mezi kalibrací
           a seřízením vymezuje <SourceLink id="2012_VIM_Calibration">mezinárodní metrologický
-          slovník VIM, heslo 2.39</SourceLink>.{" "}
-          <SourceLink id="2021_NIST_Humidity_Calibration">(NIST, kalibrační postup)</SourceLink>
+          slovník VIM, heslo 2.39</SourceLink>{" "}
+          <SourceLink id="2021_NIST_Humidity_Calibration">(Meyer a kol. 2021, kalibrační postup)</SourceLink>.
         </p>
         <p>
           Známou vlhkost může připravit laboratorní generátor. NIST používá zařízení,
@@ -105,8 +107,8 @@ export function HygrometryArticle() {
           při měřené teplotě a tlaku. Tyto dvě veličiny určují referenční stav páry.
           Nižší vlhkosti zařízení vytváří změnou tlaku nebo smícháním známých průtoků vlhkého
           a suchého plynu. Teploměr v testovací komoře pak umožní vyjádřit výslednou relativní
-          vlhkost při teplotě kalibrovaného čidla. Postup dokládá
-          <SourceLink id="2021_NIST_Humidity_Calibration"> metodika Meyera, Hermana a Millera
+          vlhkost při teplotě kalibrovaného čidla. Postup dokládá{" "}
+          <SourceLink id="2021_NIST_Humidity_Calibration">metodika Meyera, Hermana a Millera
           z roku 2021</SourceLink>.
         </p>
         <p>
@@ -114,8 +116,8 @@ export function HygrometryArticle() {
           Při dalším měření elektronika přečte kapacitu a teplotu a podle tohoto vztahu určí RH.
           Zohlednění teplotní závislosti samotného čidla se nazývá <strong>teplotní kompenzace</strong>.
           Jejím účelem je, aby přístroj rozlišil změnu kapacity způsobenou vlhkostí od změny způsobené
-          teplotou materiálu. Chování kapacitních čidel popisují
-          <SourceLink id="DOI_10_1175_jtech_d_12_00232_1"> Ingleby a spoluautoři v oddílu 2d</SourceLink>.
+          teplotou materiálu. Chování kapacitních čidel popisují{" "}
+          <SourceLink id="DOI_10_1175_jtech_d_12_00232_1">Ingleby a spoluautoři v oddílu 2d</SourceLink>.
         </p>
 
         <h3>Měření na meteorologické stanici</h3>
@@ -123,17 +125,17 @@ export function HygrometryArticle() {
           Pro soustavné venkovní měření se čidlo stává součástí sondy s ochranným filtrem.
           Převodník zpracovává jeho elektrický signál a záznamník ukládá vypočtenou vlhkost s časem
           měření. Tento způsob používá i americká síť klimatických referenčních stanic,
-          anglicky <em>U.S. Climate Reference Network</em>, zkráceně USCRN.
-          <SourceLink id="2026_USCRN_Instruments"> Její seznam přístrojů</SourceLink> uvádí
+          anglicky <em>U.S. Climate Reference Network</em>, zkráceně USCRN.{" "}
+          <SourceLink id="2026_USCRN_Instruments">Její seznam přístrojů</SourceLink> uvádí
           vlhkoměr Vaisala HMT337.
         </p>
         <p>
           Vlhkostní sonda USCRN je umístěna vedle teploměru v krytu, jehož plášť omezuje sluneční
           ohřev. Ventilátor krytem protahuje okolní vzduch. Čidla tak měří vzduch, který soustavně
-          přichází zvenčí. Vlhkoměr je v prvním ze tří teplotních krytů. Uspořádání popisuje
-          <SourceLink id="2026_USCRN_Measurements"> dokumentace měření USCRN</SourceLink>.
-          Teplotní sondy jsou podle
-          <SourceLink id="2026_USCRN_Instruments"> seznamu přístrojů</SourceLink> zpravidla
+          přichází zvenčí. Vlhkoměr je v prvním ze tří teplotních krytů. Uspořádání popisuje{" "}
+          <SourceLink id="2026_USCRN_Measurements">dokumentace měření USCRN</SourceLink>.
+          Teplotní sondy jsou podle{" "}
+          <SourceLink id="2026_USCRN_Instruments">seznamu přístrojů</SourceLink> zpravidla
           1,5 metru nad zemí.
         </p>
         <ArticleFigure className="article-figure article-figure--portrait"
@@ -144,9 +146,12 @@ export function HygrometryArticle() {
           sizes="(max-width: 700px) 100vw, 460px">
           Měřidla stanice USCRN na Mauna Loa. Vlhkoměr této sítě pracuje společně s teploměrem
           uvnitř jednoho z větraných krytů. Na fotografii vidíme jejich bílé pláště,
-          vlastní čidla jsou schovaná uvnitř. Foto:{" "}
+          vlastní čidla jsou schovaná uvnitř.{" "}
+          <FigureSource>
+            Foto:{" "}
           <SourceLink id="WEB_NOAA_MLO_USCRN_Photos">NOAA Mauna Loa Observatory</SourceLink>,
           {" "}<SourceLink id="WEB_NOAA_Using_Content_FAQ">volně použitelné dílo NOAA</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <figure className="method-flow">
           <div className="method-flow__track" aria-label="Postup kapacitního měření vlhkosti">
@@ -159,18 +164,20 @@ export function HygrometryArticle() {
             <div><span>4</span><strong>Časový záznam</strong><small>Stanice uloží průměrnou RH za daný interval.</small></div>
           </div>
           <figcaption>
-            Vlastní schéma kapacitního měření. Šipky postupně propojují přijetí vody, elektrický odečet
-            a předání vypočtené vlhkosti záznamníku. Teplota vstupuje do převodu ve třetím kroku.
-            Schéma shrnuje princip podle <SourceLink id="2013_NPL_Humidity">NPL, oddílu 3.1</SourceLink>,
-            a ukládání údajů podle <SourceLink id="2026_USCRN_Measurements">dokumentace USCRN</SourceLink>.
-          </figcaption>
+          Schéma kapacitního měření. Šipky postupně propojují přijetí vody, elektrický odečet a předání
+          vypočtené vlhkosti záznamníku. Teplota vstupuje do převodu ve třetím kroku.{" "}
+          <FigureSource>
+            Vlastní schéma. Princip podle <SourceLink id="2013_NPL_Humidity">NPL, oddílu 3.1</SourceLink>,
+            ukládání údajů podle <SourceLink id="2026_USCRN_Measurements">dokumentace USCRN</SourceLink>.
+          </FigureSource>
+        </figcaption>
         </figure>
         <p>
           USCRN zveřejňuje pětiminutové průměry RH. Každá taková hodnota popisuje vlhkost vzduchu
           u sondy za jeden časový úsek. Z pětiminutových hodnot vzniká také hodinový údaj.
           U úplné hodiny se stejně dlouhými intervaly sečteme všech dvanáct hodnot a vydělíme
-          součet dvanácti. Způsob ukládání a průměrování stanovují
-          <SourceLink id="2026_USCRN_Measurements"> popis měření</SourceLink>
+          součet dvanácti. Způsob ukládání a průměrování stanovují{" "}
+          <SourceLink id="2026_USCRN_Measurements">popis měření</SourceLink>
           {" "}a <SourceLink id="2026_USCRN_Hourly_Readme">dokumentace hodinových dat USCRN z 6. července 2017</SourceLink>.
         </p>
 
@@ -180,57 +187,60 @@ export function HygrometryArticle() {
           Se znalostí teploty ji můžeme přepočítat na tlak vodní páry: z úvodního vztahu
           plyne, že RH vydělíme stem a vynásobíme tlakem při nasycení. Pro získaný tlak páry
           pak hledáme teplotu, při níž by právě nastalo nasycení. Tato teplota je{" "}
-          <strong>rosný bod</strong>.{" "}
-          <SourceLink id="2013_NPL_Humidity">(NPL, oddíly 2.2 a 10.2)</SourceLink>{" "}
+          <strong>rosný bod</strong>{" "}
+          <SourceLink id="2013_NPL_Humidity">(NPL 2013, oddíly 2.2 a 10.2)</SourceLink>.{" "}
           Vyjadřuje, na kolik by se vzduch musel ochladit při
-          nezměněném tlaku a obsahu páry, aby dosáhl nasycení vůči kapalné vodě.{" "}
-          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO, svazek I, příloha 4.A)</SourceLink>
+          nezměněném tlaku a obsahu páry, aby dosáhl nasycení vůči kapalné vodě{" "}
+          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO 2024, příručka č. 8, svazek I, příloha 4.A)</SourceLink>.
         </p>
         <p>
           Pro sledování množství páry se používá také <strong>měrná vlhkost</strong>.
           Udává hmotnost vodní páry připadající na kilogram vlhkého vzduchu, obvykle v gramech
           na kilogram. K jejímu určení z RH potřebujeme vedle teploty i celkový tlak.
-          Měrnou vlhkost a její vztah k tlaku páry vymezuje
-          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04"> příručka WMO, svazek I, příloha 4.A</SourceLink>.
-          Vztah relativní vlhkosti, tlaku a poměru hmotnosti vody a suchého vzduchu popisuje také
-          <SourceLink id="2021_NIST_Humidity_Calibration"> metodika NIST, oddíl 3</SourceLink>.
+          Měrnou vlhkost a její vztah k tlaku páry vymezuje{" "}
+          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">příručka Světové meteorologické organizace (WMO), svazek I, příloha 4.A</SourceLink>.
+          Vztah relativní vlhkosti, tlaku a poměru hmotnosti vody a suchého vzduchu popisuje také{" "}
+          <SourceLink id="2021_NIST_Humidity_Calibration">metodika NIST, oddíl 3</SourceLink>.
           Tyto převody umožňují sledovat změny obsahu vody i tehdy, když se současně mění teplota a s ní relativní vlhkost.
+          Rozdíl mezi množstvím páry a relativní vlhkostí využívá mechanismus{" "}
+          <a href="/mechanismy/vodni-para-jako-zpetna-vazba/#nasyceni">vlhkostní zpětné vazby</a>.
+          Ukazuje, proč může při oteplování páry přibývat a procentní údaj přitom klesat.
         </p>
         <p>
-          Dlouhodobé záznamy z mnoha stanic pak umožňují porovnávat vlhkost mezi oblastmi a obdobími.
-          <SourceLink id="DOI_10_5194_cp_10_1983_2014"> Willettová a spoluautoři v metodice souboru
+          Dlouhodobé záznamy z mnoha stanic pak umožňují porovnávat vlhkost mezi oblastmi a obdobími.{" "}
+          <SourceLink id="DOI_10_5194_cp_10_1983_2014">Willettová a spoluautoři v metodice souboru
           HadISDH z roku 2014</SourceLink> popsali zpracování jednotlivých hlášení teploty a rosného
           bodu na několik vlhkostních veličin. Nejprve provedli převody pro jednotlivá hlášení
           a potom počítali měsíční a prostorové průměry. Toto pořadí zachovává vazbu mezi vlhkostí
           a teplotou ve stejném okamžiku. Protože převod není lineární, převést průměrné vstupy
           by obecně dalo jiný výsledek než zprůměrovat jednotlivě převedená měření.
-          Na jejich klimatické využití navazuje článek
-          <a href="/pozorovani/narust-vlhkosti/#prizemni-mereni"> Vlhkost atmosféry</a>.
+          Na jejich klimatické využití navazuje článek{" "}
+          <a href="/pozorovani/narust-vlhkosti/#prizemni-mereni">Vlhkost atmosféry</a>.
         </p>
         <p>
           <a href="/metody/radiosondaz/">Radiosondy</a> nesou vlhkoměry do výšky a doplňují
           staniční měření o svislé rozložení vlhkosti. Referenční síť měření ve volné atmosféře
           GRUAN používá podrobně popsané zpracování, které u sondy RS92 zahrnuje opravy slunečního
-          ohřevu a opožděné reakce čidla. Postup zveřejnili
-          <SourceLink id="DOI_10_5194_amt_7_4463_2014"> Dirksen a spoluautoři</SourceLink>.
+          ohřevu a opožděné reakce čidla. Postup zveřejnili{" "}
+          <SourceLink id="DOI_10_5194_amt_7_4463_2014">Dirksen a spoluautoři</SourceLink>.
           Měření z různých výšek tak společně zachycují stav atmosféry nad stanicí.
         </p>
         <p>
           Další metody sledují celkovou vodní páru ve sloupci atmosféry, tedy její součet přes
-          jednotlivé výšky. Patří k nim
-          <a href="/metody/pozemni-mereni-vodni-pary-pomoci-gnss/"> pozemní měření signálů
+          jednotlivé výšky. Patří k nim{" "}
+          <a href="/metody/pozemni-mereni-vodni-pary-pomoci-gnss/">pozemní měření signálů
           globálních navigačních družicových systémů, GNSS</a>,
           {" "}a <a href="/metody/pasivni-mikrovlnna-radiometrie/">mikrovlnná radiometrie</a>.
           Jejich výsledky doplňují místní údaje vlhkoměrů. Při společném vyhodnocení proto
-          rozlišujeme údaj z jedné výšky a obsah páry v celém sloupci.{" "}
-          <SourceLink id="DOI_10_1002_2018ea000363">(Mears a kol., metody)</SourceLink>
-          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol.: GPS meteorologie)</SourceLink>
+          rozlišujeme údaj z jedné výšky a obsah páry v celém sloupci{" "}
+          <SourceLink id="DOI_10_1002_2018ea000363">(Mears a kol. 2018, metody</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1029_92jd01517">Bevis a kol. 1992, GPS meteorologie)</SourceLink>.
         </p>
 
         <h3>Vývoj elektrického měření</h3>
         <p>
-          Mechanické vlhkoměry využívaly změnu délky vlasu nebo jiného materiálu při vlhnutí.
-          <SourceLink id="1938_Dunmore_Hygrometer"> Francis Dunmore v práci z roku 1938</SourceLink>
+          Mechanické vlhkoměry využívaly změnu délky vlasu nebo jiného materiálu při vlhnutí.{" "}
+          <SourceLink id="1938_Dunmore_Hygrometer">Francis Dunmore v práci z roku 1938</SourceLink>
           {" "}popsal elektrický vlhkoměr s vrstvou obsahující sůl na skleněné trubici.
           Voda přijatá vrstvou měnila její elektrický odpor. Dva vodiče ji spojovaly s obvodem,
           který převáděl změnu odporu na frekvenci rádiově přenášeného signálu. Vlhkost tak bylo
@@ -241,8 +251,8 @@ export function HygrometryArticle() {
           vlhkoměr reagoval slabě a přibližně o dvě minuty později. Balon za tu dobu vystoupal
           asi o 670 metrů. Rychlejší odezva umožnila podrobněji rozlišit vlhkost v jednotlivých
           výškách. Dunmoreovo čidlo měřilo odpor, zatímco zde popsané polymerní čidlo měří kapacitu.
-          Obě provedení poskytují elektrický signál vhodný pro automatický a vzdálený záznam.{" "}
-          <SourceLink id="1938_Dunmore_Hygrometer">(Dunmore, letové porovnání)</SourceLink>
+          Obě provedení poskytují elektrický signál vhodný pro automatický a vzdálený záznam{" "}
+          <SourceLink id="1938_Dunmore_Hygrometer">(Dunmore 1938, letové porovnání)</SourceLink>.
         </p>
 
         <h3>Další způsoby měření vlhkosti</h3>
@@ -252,15 +262,15 @@ export function HygrometryArticle() {
           kterých proudí vzduch. Jeden měří teplotu vzduchu, druhý je obalený navlhčeným knotem.
           Voda se z knotu odpařuje a odebírá teplo, takže mokrý teploměr se ochladí.
           Při stejné teplotě a proudění je v sušším vzduchu odpařování intenzivnější a rozdíl
-          teplot větší. Za ustálených podmínek tento rozdíl umožňuje určit vlhkost.{" "}
-          <SourceLink id="2013_NPL_Humidity">(NPL, oddíl 3.1)</SourceLink>
+          teplot větší. Za ustálených podmínek tento rozdíl umožňuje určit vlhkost{" "}
+          <SourceLink id="2013_NPL_Humidity">(NPL 2013, oddíl 3.1)</SourceLink>.
         </p>
         <p>
           Při odpařování je u mokrého povrchu pára nasycená, zatímco v okolním vzduchu je její tlak nižší.
           Výpočet vychází z tlaku nasycené páry při teplotě mokrého povrchu a odečítá tento rozdíl.
           Jeho velikost určuje z ochlazení teploměru, celkového tlaku vzduchu a vztahu pro dané
-          provedení psychrometru. Výsledkem je tlak páry v okolním vzduchu:{" "}
-          <SourceLink id="DOI_10_1175_jtech_d_12_00232_1">(Ingleby a kol., rovnice 3)</SourceLink>
+          provedení psychrometru. Výsledkem je tlak páry v okolním vzduchu{" "}
+          <SourceLink id="DOI_10_1175_jtech_d_12_00232_1">(Ingleby a kol. 2013, rovnice 3)</SourceLink>:
         </p>
         <Equation tex={[
           String.raw`e \approx e_s(T_w)`,
@@ -283,8 +293,8 @@ export function HygrometryArticle() {
         </p>
         <p>
           Z vypočteného tlaku páry získáme RH úvodním vztahem: vydělíme jej tlakem při nasycení
-          za teploty suchého teploměru a vynásobíme stem.
-          <SourceLink id="DOI_10_1175_jtech_d_12_00232_1"> Ingleby a spoluautoři, rovnice 3
+          za teploty suchého teploměru a vynásobíme stem.{" "}
+          <SourceLink id="DOI_10_1175_jtech_d_12_00232_1">Ingleby a spoluautoři, rovnice 3
           a tabulka 3</SourceLink>, dokládají použití vztahu a hodnoty součinitele pro různá
           provedení. Za mrazu volíme vztah podle toho, zda je knot mokrý, nebo pokrytý ledem.
         </p>
@@ -300,19 +310,19 @@ export function HygrometryArticle() {
         <p>
           Rosnému bodu odpovídá určitý tlak nasycené páry. Tím získáme tlak páry v měřeném vzduchu
           a společně s teplotou vzduchu z něj vypočteme RH. Pod nulou se může na zrcátku vytvořit
-          kapalná voda i led.{" "}
-          <SourceLink id="2013_NPL_Humidity">(NPL, kapitola 12, heslo Dew point)</SourceLink>{" "}
+          kapalná voda i led{" "}
+          <SourceLink id="2013_NPL_Humidity">(NPL 2013, kapitola 12, heslo Dew point)</SourceLink>.{" "}
           Nad ledem nastává rovnováha při jiném tlaku páry než nad vodou
-          stejné teploty. Teplotu rovnováhy s ledem označujeme jako <strong>bod ojínění</strong>
-          a při převodu používáme vztah pro nasycení nad ledem.{" "}
-          <SourceLink id="2021_NIST_Humidity_Calibration">(NIST, oddíl 3)</SourceLink>
+          stejné teploty. Teplotu rovnováhy s ledem označujeme jako <strong>bod ojínění</strong>{" "}
+          a při převodu používáme vztah pro nasycení nad ledem{" "}
+          <SourceLink id="2021_NIST_Humidity_Calibration">(Meyer a kol. 2021, oddíl 3)</SourceLink>.
         </p>
 
         <h4>Vyhřívaná kapacitní sonda</h4>
         <p>
           Některé kapacitní sondy se mírně zahřívají, aby na čidle nekondenzovala voda.
-          Takové provedení HMT337 popisuje
-          <SourceLink id="2013_Vaisala_HMT330"> příručka Vaisala HMT330, verze K, strany 25 a 46</SourceLink>.
+          Takové provedení HMT337 popisuje{" "}
+          <SourceLink id="2013_Vaisala_HMT330">příručka Vaisala HMT330, verze K, strany 25 a 46</SourceLink>.
           Ohřev snižuje relativní vlhkost u čidla podle stejného vztahu, který jsme vysvětlili
           v úvodu. Přístroj proto nejprve určí tlak páry z RH a teploty zahřátého čidla.
           Potom jej porovná s tlakem při nasycení za teploty okolního vzduchu, měřené samostatným
@@ -320,18 +330,18 @@ export function HygrometryArticle() {
           u čidla bez přidání či odebrání vodní páry.
         </p>
 
-        <h2 id="nejistoty">Nejistoty a ověření měření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňují teplota u čidla, jeho čistota, rychlost odezvy a stálost kalibrace.
           Pomalá odezva tlumí krátké výkyvy, posun kalibrace ovlivní i dlouhodobý průměr.
           Terénní porovnání v Camborne ukázalo u zkoušeného psychrometru průměrně asi o jeden
           procentní bod nižší RH než u reference s chlazeným zrcátkem. U kapacitních čidel se
-          projevily rozdíly mezi kusy i postupný posun k vyšším hodnotám.
-          <SourceLink id="DOI_10_1175_jtech_d_12_00232_1"> Výsledky Inglebyho a spoluautorů</SourceLink>
+          projevily rozdíly mezi kusy i postupný posun k vyšším hodnotám.{" "}
+          <SourceLink id="DOI_10_1175_jtech_d_12_00232_1">Výsledky Inglebyho a spoluautorů</SourceLink>
           {" "}se vztahují k testovaným přístrojům a podmínkám.
         </p>
         <details className="method-details">
-          <summary>Podrobnosti nejistot a ověření</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <h3>Podmínky u čidla</h3>
           <p>
             Teplota ovlivňuje RH i odezvu citlivé vrstvy. Porucha ventilace proto může změnit
@@ -339,20 +349,20 @@ export function HygrometryArticle() {
             zatímco <a href="/metody/odporova-termometrie-a-termistory/">teplotu</a> měří třemi
             čidly. Tuto odlišnost popisuje <SourceLink id="2026_USCRN_Measurements">dokumentace sítě</SourceLink>.
             Znečištění polymeru může snížit jeho citlivost. Vysoká vlhkost nebo orosení bývají
-            u některých čidel spojeny s dlouhodobým posunem údaje.{" "}
-            <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO, svazek I, oddíly 4.2.4 a 4.2.5)</SourceLink>{" "}
+            u některých čidel spojeny s dlouhodobým posunem údaje{" "}
+            <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO 2024, příručka č. 8, svazek I, oddíly 4.2.4 a 4.2.5)</SourceLink>.{" "}
             U psychrometru znečištěný knot přivádí méně vody, teploměr se méně ochlazuje a RH vychází
-            příliš vysoká. U zrcátka mohou nesprávný údaj způsobit usazeniny prachu a mořské soli.{" "}
-            <SourceLink id="DOI_10_1175_jtech_d_12_00232_1">(Ingleby a kol., oddíly 2b, 2c a 4)</SourceLink>
+            příliš vysoká. U zrcátka mohou nesprávný údaj způsobit usazeniny prachu a mořské soli{" "}
+            <SourceLink id="DOI_10_1175_jtech_d_12_00232_1">(Ingleby a kol. 2013, oddíly 2b, 2c a 4)</SourceLink>.
           </p>
           <h3>Kalibrace a stálost odezvy</h3>
           <p>
-            Kalibrační reference přispívá svou nejistotou k výsledku. Podle
-            <SourceLink id="2021_NIST_Humidity_Calibration"> metodiky NIST, oddílu 10</SourceLink>, se proto
+            Kalibrační reference přispívá svou nejistotou k výsledku. Podle{" "}
+            <SourceLink id="2021_NIST_Humidity_Calibration">metodiky NIST, oddílu 10</SourceLink>, se proto
             čidlo v komoře umisťuje blízko referenčního teploměru, přívody se při vysoké vlhkosti ohřívají
             a odečítá se až po ustálení. Údaj může záviset i na tom, zda bylo čidlo předtím ve vlhčím,
-            nebo sušším vzduchu. Tato závislost se nazývá hystereze.{" "}
-            <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO, svazek I, oddíl 4.2.5)</SourceLink>{" "}
+            nebo sušším vzduchu. Tato závislost se nazývá hystereze{" "}
+            <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO 2024, příručka č. 8, svazek I, oddíl 4.2.5)</SourceLink>.{" "}
             Odhalit ji může průchod od suchých podmínek k vlhkým a zpět.
             Další měření po nastavení převodu ověřují jeho použitelnost mimo body použité k nastavení.
           </p>
@@ -381,25 +391,25 @@ export function HygrometryArticle() {
             V chladu se odezva zpomaluje. Rychlé výkyvy tlumí čidlo i následné průměrování.
           </p>
           <p>
-            Rozlišení veřejných údajů USCRN je jeden procentní bod. Plyne z toho, že
-            <SourceLink id="2025_USCRN_Blue_Hill_Subhourly"> soubor pětiminutových dat</SourceLink> uvádí
+            Rozlišení veřejných údajů USCRN je jeden procentní bod. Plyne z toho, že{" "}
+            <SourceLink id="2025_USCRN_Blue_Hill_Subhourly">soubor pětiminutových dat</SourceLink> uvádí
             vlhkost jen v celých procentech. Popisuje jemnost zápisu, nikoli celkovou nejistotu měření. Datový soubor neobsahuje úplné vyčíslení vlivů
             konkrétní sondy, takže z něj interval nejistoty jednotlivé hodiny neurčíme.
             Průměrování může omezit rychlé kolísání, trvalý posun kalibrace však zachová.
-            Rozptyl naměřených hodnot navíc obsahuje skutečné změny vlhkosti.{" "}
-            <SourceLink id="2017_USCRN_Subhourly_Readme">(USCRN: formát pětiminutových dat)</SourceLink>
+            Rozptyl naměřených hodnot navíc obsahuje skutečné změny vlhkosti{" "}
+            <SourceLink id="2017_USCRN_Subhourly_Readme">(NOAA 2017, USCRN, formát pětiminutových dat)</SourceLink>.
           </p>
           <h3>Dlouhodobé záznamy</h3>
           <p>
-            Výměny čidel, krytů nebo místa a času pozorování mohou narušit srovnatelnost měření.
-            <a href="/metody/kontrola-kvality-a-homogenizace/"> Kontrola kvality a homogenizace</a>
+            Výměny čidel, krytů nebo místa a času pozorování mohou narušit srovnatelnost měření.{" "}
+            <a href="/metody/kontrola-kvality-a-homogenizace/">Kontrola kvality a homogenizace</a>
             {" "}takové změny hledá a posuzuje. <SourceLink id="DOI_10_5194_cp_10_1983_2014">HadISDH</SourceLink>
             {" "}odděluje nejistoty měření, zpracování a neúplného pokrytí. Shoda produktů se společnými
             stanicemi kontroluje především rozdíly zpracování, protože chyby původních přístrojů mohou sdílet.
           </p>
         </details>
 
-        <h2 id="priklad">Příklad měření a výpočtu</h2>
+        <h2 id="priklad">Příklad: hodinový průměr na Blue Hill</h2>
         <h3>Hodinová vlhkost na Blue Hill</h3>
         <p>
           Na stanici <strong>MA Blue Hill 0 W</strong> se dne <strong>1. ledna 2025</strong> mezi
@@ -411,7 +421,7 @@ export function HygrometryArticle() {
         <p>
           Vstupy pocházejí z <SourceLink id="2025_USCRN_Blue_Hill_Subhourly">veřejného pětiminutového
           souboru USCRN za rok 2025</SourceLink>. Zveřejňuje jej americké Národní centrum pro
-          informace o životním prostředí, NCEI, při Národním úřadu pro oceán a atmosféru, NOAA.
+          informace o životním prostředí, NCEI, při úřadu pro oceán a atmosféru NOAA.
           Pracujeme s podobou dat převzatou 4. října 2026. Veřejné údaje už prošly kalibrací
           a průměrováním. Jednotlivé elektrické odečty a kalibrační koeficienty soubor neobsahuje,
           náš výpočet proto začíná u zveřejněných pětiminutových hodnot.
@@ -420,8 +430,8 @@ export function HygrometryArticle() {
           Čas na řádku označuje konec intervalu. Údaj 00:05 tedy popisuje období 00:00–00:05.
           Vedle RH je příznak kvality, který označuje výsledek automatické kontroly dat.
           Všech dvanáct vybraných hodnot má příznak 0, tedy údaj bez označené chyby,
-          a žádná nechybí. Význam sloupců stanovuje
-          <SourceLink id="2017_USCRN_Subhourly_Readme"> popis formátu subhourly01</SourceLink>.
+          a žádná nechybí. Význam sloupců stanovuje{" "}
+          <SourceLink id="2017_USCRN_Subhourly_Readme">popis formátu subhourly01</SourceLink>.
         </p>
         <figure className="method-data-output method-data-output--compact">
           <div className="method-data-output__table-wrap" role="region" aria-label="Vlhkost na Blue Hill po pěti minutách" tabIndex={0}>
@@ -438,10 +448,12 @@ export function HygrometryArticle() {
             </table>
           </div>
           <figcaption>
-            Dvanáct původních pětiminutových průměrů ze stanice Blue Hill, 1. ledna 2025.
-            Časy jsou místní standardní, UTC − 5 hodin. Tabulka zobrazuje vybrané sloupce
-            <SourceLink id="2025_USCRN_Blue_Hill_Subhourly"> veřejných dat NOAA/NCEI</SourceLink>.
-          </figcaption>
+          Dvanáct původních pětiminutových průměrů ze stanice Blue Hill, 1. ledna 2025.
+          Časy jsou místní standardní, UTC − 5 hodin. Tabulka zobrazuje vybrané sloupce.{" "}
+          <FigureSource>
+            Zdroj: <SourceLink id="2025_USCRN_Blue_Hill_Subhourly">veřejná data NOAA/NCEI</SourceLink>.
+          </FigureSource>
+        </figcaption>
         </figure>
         <p>
           Každá hodnota zastupuje stejně dlouhých pět minut, takže všechny dostanou v průměru
@@ -452,26 +464,31 @@ export function HygrometryArticle() {
           String.raw`= 84{,}666\ldots\,\%`,
         ]} />
         <p>
-          Po zaokrouhlení na celá procenta vychází <strong>85 %</strong>.
-          <SourceLink id="2025_USCRN_Blue_Hill_Hourly"> Hodinový soubor NOAA</SourceLink> uvádí
+          Po zaokrouhlení na celá procenta vychází <strong>85 %</strong>.{" "}
+          <SourceLink id="2025_USCRN_Blue_Hill_Hourly">Hodinový soubor NOAA</SourceLink> uvádí
           pro interval končící v 01:00 právě 85 %, rovněž s příznakem kvality 0.
           Z dvanácti kratších intervalů jsme tak získali stejný hodinový údaj, jaký zveřejňuje síť.
           Shoda ověřuje výběr a zprůměrování dat, oba soubory přitom pocházejí ze stejného vlhkoměru.
           Desetinná místa výpočtu vznikla dělením údajů zaokrouhlených na celá procenta.
         </p>
         <details className="method-details">
-          <summary>Data a skript pro zopakování příkladu</summary>
+          <summary>Data a postup pro zopakování</summary>
+          <p>
+            Soubory umožňují zopakovat výpočet hodinového průměru relativní vlhkosti a porovnat jej s hodnotou NOAA.
+          </p>
           <p>
             Stáhněte následující čtyři soubory do jedné složky. Skript vyžaduje Node.js 22 nebo novější
             a spustí se příkazem <code>node reproduce.mjs</code>. Nepotřebuje další knihovny ani síťové
             připojení. Vypíše počet hodnot, součet, průměr, zaokrouhlený výsledek a porovnání s NOAA.
           </p>
-          <ul>
-            <li><a href={`${dataPath}/blue-hill-five-minute.txt`} download>Původních 12 řádků pětiminutových dat</a></li>
-            <li><a href={`${dataPath}/blue-hill-hourly.txt`} download>Původní řádek hodinových dat</a></li>
-            <li><a href={`${dataPath}/example.json`} download>Výběr dat, verze a kontrolní součty</a></li>
-            <li><a href={`${dataPath}/reproduce.mjs`} download>Výpočet a kontrola vstupů</a></li>
-          </ul>
+          <FileList
+            files={[
+              { href: `${dataPath}/blue-hill-five-minute.txt`, label: "Původních 12 řádků pětiminutových dat" },
+              { href: `${dataPath}/blue-hill-hourly.txt`, label: "Původní řádek hodinových dat" },
+              { href: `${dataPath}/example.json`, label: "Výběr dat, verze a kontrolní součty" },
+              { href: `${dataPath}/reproduce.mjs`, label: "Výpočet a kontrola vstupů" },
+            ]}
+          />
           <p>
             Stanice má identifikační číslo 94785. Vybraná hodina odpovídá 05:00–06:00 světového času UTC.
             V pětiminutovém souboru je RH_AVG ve sloupci 16 a příznak kvality ve sloupci 17,
@@ -493,8 +510,8 @@ export function HygrometryArticle() {
             Hlídá úplnost hodiny, časy v UTC i místním čase, verzi, rozsah RH a příznaky kvality.
             Chybějící nebo označený údaj nepřepočítává na nulu a odmítne i duplicitní interval.
             Jde o kontrolu této úplné hodiny, nikoli o náhradu všech pravidel NOAA pro neúplná data.
-            Veřejné údaje přebíráme s uvedením původu podle
-            <SourceLink id="WEB_NOAA_Using_Content_FAQ"> podmínek NOAA</SourceLink>.
+            Veřejné údaje přebíráme s uvedením původu podle{" "}
+            <SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínek NOAA</SourceLink>.
           </p>
         </details>
 
@@ -520,20 +537,20 @@ export function HygrometryArticle() {
             Hygrometrie umožňuje měřit relativní vlhkost a rosný bod a od nich odvozovat
             obsah vodní páry. Běžná kapacitní čidla, například řada HMT330, pokrývají
             relativní vlhkost 0–100 %. Měření na stanicích a radiosondách zachycují
-            rozdíly mezi oblastmi i výškami a denní, sezónní i dlouhodobé změny
-            vlhkosti.{" "}
-            <SourceLink id="2013_NPL_Humidity">(NPL, 2013: měření vlhkosti)</SourceLink>,{" "}
-            <SourceLink id="2013_Vaisala_HMT330">(Vaisala, 2013: HMT330)</SourceLink>
+            rozdíly mezi oblastmi i výškami a denní, sezonní i dlouhodobé změny
+            vlhkosti{" "}
+            <SourceLink id="2013_NPL_Humidity">(NPL 2013, měření vlhkosti</SourceLink>,{" "}
+            <SourceLink id="2013_Vaisala_HMT330">Vaisala 2013, HMT330)</SourceLink>.
           </p>
         </div>
-        <p>Rozdíl mezi množstvím páry a relativní vlhkostí využívá mechanismus <a href="/mechanismy/vodni-para-jako-zpetna-vazba/#nasyceni">vlhkostní zpětné vazby</a>. Ukazuje, proč může při oteplování páry přibývat a procentní údaj přitom klesat.</p>
+        
 
-        <h2 id="zdroje">Zdroje a podklady k ověření</h2>
+        <h2 id="zdroje">Zdroje a data</h2>
         <p>
           Principy a převody dokládá <SourceLink id="2013_NPL_Humidity">příručka NPL</SourceLink>,
           kalibrační postup <SourceLink id="2021_NIST_Humidity_Calibration">metodika NIST</SourceLink>{" "}
           a konstrukci i parametry sondy <SourceLink id="2013_Vaisala_HMT330">příručka Vaisala HMT330, verze K</SourceLink>.
-          Na kartách jsou přímé odkazy na úplná PDF. Čísla stran u příručky Vaisala označují tištěné
+          V záznamech zdrojů jsou přímé odkazy na úplná PDF. Čísla stran u příručky Vaisala označují tištěné
           stránky, například strana 169 je stranou 171 v PDF.
         </p>
         <p>

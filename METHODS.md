@@ -80,16 +80,20 @@ Požadavek legálně veřejného plného textu podle [CONTENT.md](CONTENT.md) pl
 
 Hlavní a nejrozsáhlejší oddíl poskytne úplné vysvětlení metody, které čtenář pochopí bez pozdějšího příkladu a technických doplňků. Výklad postupuje takto:
 
-1. **Definice.** První odstavec řekne, co metoda je a co umožňuje měřit nebo zjistit. Může mít několik vět. Definici nepředchází otázka, příběh ani výčet toho, čím metoda není.
+1. **Definice.** První odstavec řekne, co metoda je a co umožňuje měřit nebo zjistit. Může mít několik vět. Definici nepředchází otázka, příběh ani výčet toho, čím metoda není. Jedna věta poblíž začátku odkáže na hlavní pozorování, které metodu využívá.
 2. **Princip.** Vysvětlíme, proč sledovaný vztah poskytuje hledanou informaci. Potřebné pojmy a podmínky objasníme před použitím v dalším kroku.
 3. **Průběh měření nebo analýzy.** Souvisle provedeme čtenáře od vstupu k výsledku. Části přístroje, práci se vzorkem, kalibraci, korekce a operace s daty představujeme v místě jejich úlohy. Vysvětlíme, co krok dělá, proč je potřebný a co poskytuje dál. Dokončíme jednu cestu k výsledku před přechodem k jiné.
 4. **Význam výsledku a použití v klimatologii.** Objasníme celý výstup a navážeme jeho použitím.
 
 Rozhodující vztahy, výpočty a význam veličin vysvětlíme už v tomto oddílu. Podrobné dosazování konkrétních dat patří až do příkladu. Kalibrace, potřebné korekce a podmínky fungování jsou součástí postupu. Opakované výhrady a výčty toho, co výsledek neprokazuje, do něj nevkládáme. Schéma umístíme k vysvětlovanému ději.
 
+Úsek delší než zhruba 400 slov rozdělíme mezititulkem `h3` s vlastním `id`, pokud se v něm myšlenka skutečně mění. Mezititulek věcně pojmenuje obsah úseku.
+
 Historii a varianty zařadíme stručně na konci tohoto oddílu, po dokončení hlavního vysvětlení. Pokud článek zahrnuje více samostatných postupů, každý vysvětlíme souvisle až k výsledku a teprve potom popíšeme jejich společné použití.
 
-### 2. Nejistoty a omezení
+### 2. Nejistoty a ověření
+
+Oddíl má nadpis `<h2 id="nejistoty">Nejistoty a ověření</h2>`. Rozbalovací rozbor se jmenuje „Podrobný rozbor nejistot“.
 
 Jeden krátký souvislý odstavec shrne hlavní vlivy, jejich praktický význam a doložené ověření nebo porovnání včetně jeho výsledku. Podstatná omezení zůstanou viditelná zde. Naváže rozbalovací rozbor podle [STYLE.md, oddílu 6](STYLE.md#6-přesnost-předpoklady-a-zdroje), který stanovuje také jeho maximální délku. Vybereme rozhodující podrobnosti pro posouzení metody, úplnou technickou dokumentaci zpřístupníme citacemi.
 
@@ -97,9 +101,13 @@ Podmínky nutné k pochopení fungování zůstávají u příslušného kroku p
 
 ### 3. Skutečný příklad s výpočtem nebo vyhodnocením
 
+Oddíl má nadpis `<h2 id="priklad">` ve tvaru „Příklad: …“, který pojmenuje konkrétní případ.
+
 Představíme vstupy, provedeme výpočet nebo vyhodnocení a vysvětlíme výsledek. Použijeme už objasněné pojmy a vztahy. Vyžaduje-li příklad nový rozhodující princip, doplníme jej do hlavního výkladu.
 
 V souvislém příkladu ponecháme údaje potřebné k pochopení kroků, technické podrobnosti pro opakování mohou být v doplňku. Také případný doplňkový ilustrační výpočet patří do tohoto oddílu.
+
+Data a skripty jsou v rozbalovacím bloku „Data a postup pro zopakování“. Má-li článek víc takových bloků, doplníme „: <čeho>“. Blok začne jednou větou, která řekne, co lze ze souborů zopakovat. Úplný seznam souborů s formátem a velikostí obsahuje jednou za článek komponenta `FileList`. Blok s jiným obsahem, například s doplňkovým výpočtem, dostane věcný název.
 
 ### 4. Shrnutí
 
@@ -113,7 +121,11 @@ Oba odstavce shrnutí vždy vložíme společně do samostatného obdélníkové
 
 ### Doprovodné části
 
-Citace patří k tvrzením, přehled zdrojů a dat může následovat za shrnutím.
+Citace patří k tvrzením, přehled zdrojů a dat může následovat za shrnutím v oddíle „Zdroje a data“. Jiný text za shrnutí nepatří.
+
+Odkazy na navazující články mají jedno z dvou míst. Odkaz s vlastním vysvětlením patří k větě prvního oddílu, které se týká. Odkaz na projekci tvoří krátkou větu na konci výkladu o použití v klimatologii. Pouhé doporučení dalšího čtení patří do bloku Kam dál, kam je doplní tabulka `editorialLinks` v `app/data/articleLinks.ts`.
+
+Zdroj a licenci obrázku oddělí v popisku komponenta `FigureSource`. Popisek začne tím, co obrázek ukazuje a jak jej číst.
 
 Rozbalitelné doplňky slouží samostatné kontrole a opakování postupu. Mohou obsahovat potřebné odvození, identifikátory a koeficienty, technické specifikace, verze a předchozí úpravy dat nebo postup stažení. Rozbor nejistot má rozsah podle oddílu B.2 a neopakuje se v podkladech k příkladu. Přesun zachová zdroje a dohledatelnost. Základní princip a rozhodující kroky zůstávají v prvním oddílu.
 

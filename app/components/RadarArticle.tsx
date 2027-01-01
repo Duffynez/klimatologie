@@ -1,4 +1,5 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
+import { FigureSource, FileList } from "./FileLinks";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -13,10 +14,14 @@ export function RadarArticle() {
           přijatého signálu odvozujeme vlastnosti částic nebo rozhraní, která jej
           vrátila. Meteorologický radar tak mapuje déšť, zatímco radar zaměřený
           do ledovce může rozpoznat vrstvy pod jeho povrchem. Nejprve si vysvětlíme
-          měření deště pozemním meteorologickým radarem.{" "}
-          <SourceLink id="WEB_NOAA_How_Radar_Works">(NOAA: princip radaru)</SourceLink>,{" "}
+          měření deště pozemním meteorologickým radarem{" "}
+          <SourceLink id="WEB_NOAA_How_Radar_Works">(americký úřad pro oceán a atmosféru NOAA: princip radaru)</SourceLink>,{" "}
           <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, úvod)</SourceLink>{" "}
-          a <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015)</SourceLink>
+          a <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015)</SourceLink>.
+        </p>
+        <p>
+          Na radarová měření deště navazuje pozorování{" "}
+          <a href="/pozorovani/srazky-a-privalove-srazky/#radar">srážek a přívalových srážek</a>.
         </p>
 
         <h3>Vyslaný pulz a jeho návrat</h3>
@@ -27,10 +32,10 @@ export function RadarArticle() {
           a potom přístroj poslouchá. Když vlna zasáhne dešťové kapky, uvede
           elektrické náboje v jejich vodě do kmitání. Kapky tím samy vyšlou záření
           do různých směrů. Část se vrátí k radaru jako echo. Tomuto přesměrování
-          záření říkáme rozptyl.{" "}
+          záření říkáme rozptyl{" "}
           <SourceLink id="WEB_NOAA_How_Radar_Works">(NOAA: vysílání a příjem)</SourceLink>,{" "}
           <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, oddíl 2c)</SourceLink>{" "}
-          a <SourceLink id="2005_FMH11_Part_B">(FMH-11, část B, oddíl A.1.1)</SourceLink>
+          a <SourceLink id="2005_FMH11_Part_B">(americká příručka FMH-11, část B, oddíl A.1.1)</SourceLink>.
         </p>
         <p>
           Echo z blízkých kapek dorazí dříve než echo ze vzdálených. Radar měří
@@ -44,17 +49,17 @@ export function RadarArticle() {
           v sekundách a rychlost vlny <InlineMath tex="c" /> v metrech za sekundu.
           Ve vzduchu je tato rychlost přibližně 300 milionů metrů za sekundu.
           Dělíme dvěma, protože vlna urazila cestu ke kapkám i zpět. Směr antény
-          spolu se vzdáleností určí, ze které části atmosféry echo přišlo.{" "}
-          <SourceLink id="WEB_NOAA_How_Radar_Works">(NOAA: určení vzdálenosti)</SourceLink>
+          spolu se vzdáleností určí, ze které části atmosféry echo přišlo{" "}
+          <SourceLink id="WEB_NOAA_How_Radar_Works">(NOAA: určení vzdálenosti)</SourceLink>.
         </p>
         <p>
           Jedno měření zahrnuje mnoho kapek v malém objemu vzduchu.
           Jeho šířku určuje šířka radarového svazku, jeho délku podél paprsku
           délka pulzu a způsob zpracování. Anténa postupně obkrouží obzor
           a měření zopakuje při různých sklonech. Vznikne tak soubor údajů
-          o srážkách v různých směrech, vzdálenostech i výškách.{" "}
+          o srážkách v různých směrech, vzdálenostech i výškách{" "}
           <SourceLink id="WEB_NOAA_How_Radar_Works">(NOAA: prostorové snímání)</SourceLink>{" "}
-          a <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998, oddíly 2 a 3)</SourceLink>
+          a <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998, oddíly 2 a 3)</SourceLink>.
         </p>
 
         <ArticleFigure
@@ -66,9 +71,12 @@ export function RadarArticle() {
           Modrá šipka ukazuje vyslaný pulz, oranžová jeho část rozptýlenou zpět.
           Horní kresba zachycuje jeden směr měření. Spodní část rozlišuje určení
           místa a odhad intenzity deště. Schéma není v měřítku, šířka šipek
-          nevyjadřuje sílu signálu. Vlastní schéma podle{" "}
-          <SourceLink id="WEB_NOAA_How_Radar_Works">NOAA</SourceLink>{" "}
-          a <SourceLink id="DOI_10_1175_1998_TWRA">Fultona a kol. (1998)</SourceLink>.
+          nevyjadřuje sílu signálu.
+          <FigureSource>
+            Vlastní schéma podle{" "}
+            <SourceLink id="WEB_NOAA_How_Radar_Works">NOAA</SourceLink>{" "}
+            a <SourceLink id="DOI_10_1175_1998_TWRA">Fultona a kol. (1998)</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Co zachytí přístroj a jak se kalibruje</h3>
@@ -77,8 +85,8 @@ export function RadarArticle() {
           Název znamená Weather Surveillance Radar – 1988 Doppler, tedy typ
           meteorologického radaru s možností měřit také pohyb částic.
           Přístroje tvoří síť NEXRAD, z anglického Next Generation Weather Radar.
-          Její veřejný archiv později použijeme pro vlastní výpočet.{" "}
-          <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998)</SourceLink>
+          Její veřejný archiv později použijeme pro vlastní výpočet{" "}
+          <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998)</SourceLink>.
         </p>
         <p>
           Velká mísovitě prohnutá anténa soustředí vysílané záření do úzkého svazku.
@@ -86,10 +94,10 @@ export function RadarArticle() {
           Ten slabý elektrický signál zesílí a převede na číselný záznam.
           Z více pulzů se určí průměrný přijatý výkon, tedy kolik energie
           přijímač zachytí za jednotku času. Právě tento výkon je vstupem
-          pro výpočet odrazivosti.{" "}
+          pro výpočet odrazivosti{" "}
           <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998, oddíl 2)</SourceLink>,{" "}
           <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014)</SourceLink>{" "}
-          a <SourceLink id="2005_FMH11_Part_B">(FMH-11, část B, oddíl A.4.1)</SourceLink>
+          a <SourceLink id="2005_FMH11_Part_B">(FMH-11, část B, oddíl A.4.1)</SourceLink>.
         </p>
         <ArticleFigure
           src="/media/radar/wsr88d-antenna.jpg"
@@ -97,23 +105,25 @@ export function RadarArticle() {
           width={800}
           height={600}
           sizes="(max-width: 800px) 100vw, 800px">
-          Anténa WSR-88D uvnitř ochranného krytu na snímku NWS Louisville.
+          Anténa WSR-88D uvnitř ochranného krytu na snímku americké meteorologické služby NWS z Louisville.
           Zakřivená plocha patří anténě, která vysílá i přijímá.
           Kryt ji chrání před počasím a propouští používané mikrovlny.
           Postava technika ukazuje velikost zařízení.
-          Foto NOAA / National Weather Service Louisville, individuální autor
-          a datum neuvedeny.{" "}
-          <SourceLink id="WEB_NWS_Louisville_Radar_History">Původní snímek</SourceLink>,{" "}
-          <SourceLink id="WEB_NWS_Public_Domain">volné užití podle pravidel NWS</SourceLink>.
+          <FigureSource>
+            Foto NOAA / National Weather Service Louisville, individuální autor
+            a datum neuvedeny.{" "}
+            <SourceLink id="WEB_NWS_Louisville_Radar_History">Původní snímek</SourceLink>,{" "}
+            <SourceLink id="WEB_NWS_Public_Domain">volné užití podle pravidel NWS</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <p>
           Aby číselný údaj odpovídal skutečně přijatému výkonu, potřebujeme
           kalibraci. Do přijímací cesty lze přivést zkušební rádiový signál
           o známém výkonu a porovnat jej s odezvou přístroje. Tím zjistíme,
           jak přijímač zesiluje signál. Do výpočtu dále vstupuje měřený výkon
-          vysílače a ztráty v cestě signálu mezi jednotlivými částmi radaru.{" "}
+          vysílače a ztráty v cestě signálu mezi jednotlivými částmi radaru{" "}
           <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, oddíl 2a)</SourceLink>{" "}
-          a <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014, oddíl I)</SourceLink>
+          a <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014, oddíl I)</SourceLink>.
         </p>
         <p>
           Samostatně je třeba určit účinek antény i jejího krytu.
@@ -122,8 +132,8 @@ export function RadarArticle() {
           porovnává s aktuálním slunečním rádiovým tokem měřeným observatořemi,
           tedy s množstvím záření dopadajícím na jednotku plochy v daném pásmu.
           Porovnání určí, jak účinně anténa toto záření přijímá.
-          Poloha nejsilnějšího signálu zároveň umožní zkontrolovat směr antény.{" "}
-          <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014, oddíl II)</SourceLink>
+          Poloha nejsilnějšího signálu zároveň umožní zkontrolovat směr antény{" "}
+          <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014, oddíl II)</SourceLink>.
         </p>
 
         <h3>Proč potřebujeme odrazivost</h3>
@@ -150,19 +160,19 @@ export function RadarArticle() {
           přibližně šestou mocninou svého průměru. Šestá mocnina znamená součin šesti stejných čísel. Příspěvky kapek se sečtou a vztáhnou na jednotku
           objemu vzduchu. Při průměrech v milimetrech a objemu v metrech krychlových
           dostaneme jednotku <InlineMath tex={String.raw`\mathrm{mm^6\,m^{-3}}`} />.
-          Velké kapky tak mají na echo mnohem větší vliv než malé.{" "}
-          <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, úvod a oddíl 2c)</SourceLink>
+          Velké kapky tak mají na echo mnohem větší vliv než malé{" "}
+          <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, úvod a oddíl 2c)</SourceLink>.
         </p>
         <p>
           Slovo „ekvivalentní“ znamená, že přijaté echo vyjadřujeme takovou
           odrazivostí drobných vodních kapek, která by mu odpovídala.
-          Tuto stupnici přístroj používá i tehdy, když sleduje jiné částice.{" "}
-          <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, oddíl 2c)</SourceLink>
+          Tuto stupnici přístroj používá i tehdy, když sleduje jiné částice{" "}
+          <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, oddíl 2c)</SourceLink>.
         </p>
         <p>
           Hodnoty odrazivosti mohou být velmi rozdílné, proto se na mapách
           obvykle zapisují logaritmicky v dBZ. Každých deset dBZ navíc znamená
-          desetinásobek odrazivosti v původní stupnici. Pro návrat z údaje
+          desetinásobek odrazivosti v původní stupnici. Pro návrat z údaje{" "}
           <InlineMath tex="z" /> v dBZ k odrazivosti použijeme:
         </p>
         <Equation tex={String.raw`Z=10^{\frac{z}{10}}\,\mathrm{mm^6\,m^{-3}}`} />
@@ -170,8 +180,8 @@ export function RadarArticle() {
           Symbol <InlineMath tex="z" /> zde označuje číselný údaj na stupnici dBZ.
           Výraz <InlineMath tex={String.raw`10^{\frac{z}{10}}`} /> říká, na jakou mocninu
           máme umocnit deset. Tento převod pouze mění způsob zápisu stejného
-          radarového výsledku. Množství dešťové vody zjistíme až dalším krokem.{" "}
-          <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, odrazivost a srážkový odhad)</SourceLink>
+          radarového výsledku. Množství dešťové vody zjistíme až dalším krokem{" "}
+          <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, odrazivost a srážkový odhad)</SourceLink>.
         </p>
 
         <h3 id="intenzita-deste">Jak vzniká odhad intenzity deště</h3>
@@ -183,8 +193,8 @@ export function RadarArticle() {
           K jejímu určení potřebujeme znát množství vody v kapkách i rychlost
           jejich pádu. Objem kapky přitom roste s třetí mocninou jejího průměru,
           zatímco radarové echo s mocninou šestou. Proto je třeba propojit
-          odrazivost s deštěm pomocí vztahu, který zahrnuje rozdělení velikostí kapek.{" "}
-          <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, úvod a oddíl 4)</SourceLink>
+          odrazivost s deštěm pomocí vztahu, který zahrnuje rozdělení velikostí kapek{" "}
+          <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, úvod a oddíl 4)</SourceLink>.
         </p>
         <p>
           Takové vztahy se stanovují z měření. Rozdělení velikostí kapek a jejich
@@ -192,8 +202,8 @@ export function RadarArticle() {
           množství dopadlé vody měří srážkoměry. Z naměřených souborů lze určit
           závislost mezi odrazivostí a intenzitou deště. Často se zapisuje jako
           mocninný vztah Z–R, podle značek obou veličin. Jeho koeficienty
-          vystihují určitý druh deště a podmínky, pro které byl stanoven.{" "}
-          <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, oddíl 4)</SourceLink>
+          vystihují určitý druh deště a podmínky, pro které byl stanoven{" "}
+          <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, oddíl 4)</SourceLink>.
         </p>
         <p>
           Známe-li odrazivost v dBZ a koeficienty zvoleného vztahu,
@@ -201,16 +211,16 @@ export function RadarArticle() {
         </p>
         <Equation tex={String.raw`R=\left(\frac{10^{\frac{z}{10}}}{a}\right)^{\frac{1}{b}}\,\mathrm{mm\,h^{-1}}`} />
         <p>
-          <InlineMath tex="R" /> je odhad intenzity deště, <InlineMath tex="z" />
-          je číselný údaj odrazivosti v dBZ. Čísla <InlineMath tex="a" />
+          <InlineMath tex="R" /> je odhad intenzity deště, <InlineMath tex="z" />{" "}
+          je číselný údaj odrazivosti v dBZ. Čísla <InlineMath tex="a" />{" "}
           a <InlineMath tex="b" /> jsou koeficienty stanovené z měření pro zápis
-          odrazivosti v <InlineMath tex={String.raw`\mathrm{mm^6\,m^{-3}}`} />
+          odrazivosti v <InlineMath tex={String.raw`\mathrm{mm^6\,m^{-3}}`} />{" "}
           a intenzity v mm/h. Nejprve odstraníme logaritmický zápis odrazivosti,
           potom dělíme koeficientem <InlineMath tex="a" /> a nakonec použijeme
           mocninu <InlineMath tex={String.raw`\frac{1}{b}`} />. Fulton a kolegové v popisu
           výpočtu pro WSR-88D uvádějí běžnou volbu 300 a 1,4 i alternativu
-          250 a 1,2 pro tropický déšť. Jde o volbu převodu podle srážkové situace.{" "}
-          <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998, oddíl 3d)</SourceLink>
+          250 a 1,2 pro tropický déšť. Jde o volbu převodu podle srážkové situace{" "}
+          <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998, oddíl 3d)</SourceLink>.
         </p>
 
         <h3>Mapa deště a množství vody za určitou dobu</h3>
@@ -220,8 +230,8 @@ export function RadarArticle() {
           sklonů antény pomáhají vybrat použitelný údaj co nejblíže povrchu.
           Pro každé místo tak získáme odhad intenzity v daném okamžiku.
           Sestavením těchto údajů vedle sebe vzniká mapa, která ukazuje
-          rozložení a vnitřní členění deště.{" "}
-          <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998, oddíly 2 a 3c)</SourceLink>
+          rozložení a vnitřní členění deště{" "}
+          <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998, oddíly 2 a 3c)</SourceLink>.
         </p>
         <p>
           Srážkový úhrn získáme, když připočteme vodu napadanou v jednotlivých
@@ -230,14 +240,14 @@ export function RadarArticle() {
         </p>
         <Equation tex={String.raw`H=\sum_i R_i\,\Delta t_i`} />
         <p>
-          <InlineMath tex="H" /> je úhrn v milimetrech, <InlineMath tex="R_i" />
-          průměrná nebo z měření odhadnutá reprezentativní intenzita v intervalu
-          <InlineMath tex="i" /> a <InlineMath tex={String.raw`\Delta t_i`} />
+          <InlineMath tex="H" /> je úhrn v milimetrech, <InlineMath tex="R_i" />{" "}
+          průměrná nebo z měření odhadnutá reprezentativní intenzita v intervalu{" "}
+          <InlineMath tex="i" /> a <InlineMath tex={String.raw`\Delta t_i`} />{" "}
           délka tohoto intervalu v hodinách. Značka součtu znamená, že projdeme
           všechny intervaly sledované doby. Mezi radarovými snímky se průběh
           intenzity odhaduje z okolních měření. Tak vzniká hodinový,
-          denní nebo celkový úhrn při průchodu deště.{" "}
-          <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998, oddíl 3e)</SourceLink>
+          denní nebo celkový úhrn při průchodu deště{" "}
+          <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998, oddíl 3e)</SourceLink>.
         </p>
         <p>
           Radarové úhrny lze dále porovnat se srážkoměry za stejnou dobu.
@@ -245,15 +255,15 @@ export function RadarArticle() {
           lze ze společných měření určit opravný faktor a radarové odhady
           podle něj upravit. Radar přináší podrobný obraz prostoru,
           srážkoměry vazbu na vodu zachycenou u země.
-          Způsob spojení obou měření je součástí definice výsledného datového souboru.{" "}
-          <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998, oddíl 3f)</SourceLink>
+          Způsob spojení obou měření je součástí definice výsledného datového souboru{" "}
+          <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998, oddíl 3f)</SourceLink>.
         </p>
         <p>
           Pro klimatologii se mnoho let radarových měření zpracovává společným
           postupem. Příkladem je RADKLIM, radarová klimatologie německé meteorologické služby Deutscher Wetterdienst, zkráceně DWD.
           Spojuje radarová měření se srážkoměry a poskytuje mapy s buňkami
           o ploše jednoho kilometru čtverečního. Kreklow a kolegové na tomto
-          souboru zkoumali prostorové rozložení ročních a sezónních úhrnů
+          souboru zkoumali prostorové rozložení ročních a sezonních úhrnů
           i výskyt silných hodinových srážek. Radar tím umožňuje studovat,
           jak rozsáhlé jsou přívalové deště a kde se jejich jádra vyskytují
           mezi měřicími stanicemi. Na toto použití navazuje článek o{" "}
@@ -269,16 +279,16 @@ export function RadarArticle() {
           v letech 1991–1997 a spojila pravidelné snímání s automatickým výpočtem
           srážek, jehož vývoj začal v osmdesátých letech.
           Historii přístrojů dokumentuje National Weather Service,
-          původní podobu srážkového výpočtu podrobně popsali Fulton a kolegové.{" "}
+          původní podobu srážkového výpočtu podrobně popsali Fulton a kolegové{" "}
           <SourceLink id="WEB_NWS_Radar_History">(NWS: vývoj radaru)</SourceLink>{" "}
-          a <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998)</SourceLink>
+          a <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998)</SourceLink>.
         </p>
         <p>
           Dopplerovský radar sleduje také změnu polohy kmitů přijaté vlny mezi
           po sobě jdoucími pulzy, označovanou jako změna fáze.
           Když se kapky přibližují nebo vzdalují, mění se délka cesty signálu
-          a s ní i tato fáze. Z její změny radar vypočítá rychlost částic směrem k anténě nebo od ní. Tento pohyb vytváří proudění vzduchu i pád částic. Mapa těchto rychlostí pomáhá rozpoznat proudění a rotaci uvnitř bouří.{" "}
-          <SourceLink id="WEB_NOAA_How_Radar_Works">(NOAA: Dopplerovo měření)</SourceLink>
+          a s ní i tato fáze. Z její změny radar vypočítá rychlost částic směrem k anténě nebo od ní. Tento pohyb vytváří proudění vzduchu i pád částic. Mapa těchto rychlostí pomáhá rozpoznat proudění a rotaci uvnitř bouří{" "}
+          <SourceLink id="WEB_NOAA_How_Radar_Works">(NOAA: Dopplerovo měření)</SourceLink>.
         </p>
         <p>
           Dvojí polarizace přidává informaci o tvaru a druhu částic.
@@ -288,11 +298,13 @@ export function RadarArticle() {
           reagují různě. Porovnání proto pomáhá určit, jaké částice echo vytvářejí,
           a zvolit odpovídající postup pro odhad srážek. Ryzhkov a kolegové
           vyzkoušeli odhad z dvojí polarizace na prototypu WSR-88D a porovnali
-          jej se srážkoměry v Oklahomě.{" "}
-          <SourceLink id="2003_Ryzhkov_Polarimetric_WSR88D">(Ryzhkov a kol. 2003, oddíly 1, 3 a 4)</SourceLink>{" "}
-          Kalibraci antény při této úpravě sítě popsali Ice a kolegové.{" "}
-          <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014, oddíly I a III)</SourceLink>
+          jej se srážkoměry v Oklahomě{" "}
+          <SourceLink id="2003_Ryzhkov_Polarimetric_WSR88D">(Ryzhkov a kol. 2003, oddíly 1, 3 a 4)</SourceLink>.{" "}
+          Kalibraci antény při této úpravě sítě popsali Ice a kolegové{" "}
+          <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014, oddíly I a III)</SourceLink>.
         </p>
+
+        <p>Radarové profily družice CloudSat doplňují infračervené měření v <a href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/#test-vysky-druzice">testu změn výšky vysokých oblaků</a>. Sledují svislou polohu oblačných částic a umožňují porovnat dva různé měřicí principy.</p>
 
         <h3 id="migrace-ptaku">Sledování migrace ptáků</h3>
         <p>
@@ -301,17 +313,17 @@ export function RadarArticle() {
           nejprve oddělíme biologický signál od deště. Postup MistNet rozpoznává
           prostorové vzory v několika radarových veličinách. Naučil se je
           z údajů radaru s dvojí polarizací, které pomáhají rozlišit typ objektů.
-          Autoři jeho výsledky ověřili také proti ručně označeným snímkům.{" "}
-          <SourceLink id="DOI_10_1111_2041_210x_13280">(Lin a kol. 2019, metody a ověření)</SourceLink>
+          Autoři jeho výsledky ověřili také proti ručně označeným snímkům{" "}
+          <SourceLink id="DOI_10_1111_2041_210x_13280">(Lin a kol. 2019, metody a ověření)</SourceLink>.
         </p>
         <p>
           Síla zbývajícího echa závisí na množství živočichů i na tom,
           jak silně jejich těla vracejí záření. Dopplerovský údaj přidává
-          rychlost ve směru paprsku. Opakovaná měření během sezóny tak zachytí
+          rychlost ve směru paprsku. Opakovaná měření během sezony tak zachytí
           průběh migrace. Výsledný ukazatel popisuje společný pohyb zachycených
           živočichů, druhové složení doplňují terénní pozorování.
-          Jejich propojení vysvětluje článek o
-          <a href="/pozorovani/fenologicke-posuny/#radarova-migrace"> fenologických posunech</a>.{" "}
+          Jejich propojení vysvětluje článek o{" "}
+          <a href="/pozorovani/fenologicke-posuny/#radarova-migrace">fenologických posunech</a>.{" "}
           <SourceLink id="DOI_10_1111_2041_210x_13280">(Lin a kol. 2019)</SourceLink>
         </p>
 
@@ -321,17 +333,17 @@ export function RadarArticle() {
           na rozhraních, kde se mění elektrické vlastnosti prostředí.
           Takové rozdíly souvisejí například s hustotou sněhu nebo s obsahem
           příměsí, které mění elektrickou vodivost ledu. Opakované měření
-          podél trasy zachytí průběh těchto rozhraní pod povrchem.{" "}
-          <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015, oddíly 2 a 3)</SourceLink>
+          podél trasy zachytí průběh těchto rozhraní pod povrchem{" "}
+          <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015, oddíly 2 a 3)</SourceLink>.
         </p>
         <p>
           Hloubka se opět počítá z doby letu tam a zpět. U leteckého měření nejprve odečteme čas potřebný k cestě vzduchem. Zbývající čas násobíme rychlostí vlny v ledu a dělíme dvěma. Tato rychlost je nižší než ve vzduchu. Stanovuje se z elektrických vlastností ledu a její vhodnost lze ověřovat porovnáním radarové tloušťky ledovce s hloubkou vrtu, který dosáhl podloží. Z jednotlivých ech vznikne svislý záznam a ze záznamů
           podél letu řez ledovcem. Odraz od skalního podloží umožní určit
-          celou tloušťku ledu. Ta spolu s rychlostí vstupuje do výpočtu
-          <a href="/pozorovani/nestabilita-prikrovu/#tok-ledu"> množství ledu odtékajícího z příkrovu</a>.
+          celou tloušťku ledu. Ta spolu s rychlostí vstupuje do výpočtu{" "}
+          <a href="/pozorovani/nestabilita-prikrovu/#tok-ledu">množství ledu odtékajícího z příkrovu</a>.
           Na řezu lze také sledovat, jak se vrstvy prohýbají
-          a jak pokračují mezi vzdálenými místy.{" "}
-          <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015, oddíl 2)</SourceLink>
+          a jak pokračují mezi vzdálenými místy{" "}
+          <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015, oddíl 2)</SourceLink>.
         </p>
         <p>
           Stáří vrstvy se určuje pomocí návaznosti na ledovcové vrty.
@@ -340,8 +352,8 @@ export function RadarArticle() {
           i trasy, které vedly nejvýše tři kilometry od vrtu. Sledováním stejné
           vrstvy mezi radarovými trasami pak rozšířili údaje o jejím stáří do okolí.
           Vytvořili prostorový obraz stáří ledu, který pomáhá rekonstruovat
-          historii a deformaci ledového příkrovu.{" "}
-          <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015, oddíl 3.3.1)</SourceLink>
+          historii a deformaci ledového příkrovu{" "}
+          <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015, oddíl 3.3.1)</SourceLink>.
         </p>
 
         <h2 id="nejistoty">Nejistoty a ověření</h2>
@@ -353,20 +365,20 @@ export function RadarArticle() {
           ve srážkoměrném referenčním souboru. Část srážkoměrů ale sloužila
           i k úpravě radarových dat, takže porovnání nebylo zcela nezávislé.
           U ledovců závisí určení hloubky na rychlosti vlny v materiálu
-          a určení stáří na správném propojení vrstev s vrty.{" "}
+          a určení stáří na správném propojení vrstev s vrty{" "}
           <SourceLink id="DOI_10_3390_atmos11020217">(Kreklow a kol. 2020, oddíly 3.2 a 4)</SourceLink>{" "}
-          a <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015)</SourceLink>
+          a <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015)</SourceLink>.
         </p>
         <details className="method-details">
-          <summary>Co ovlivňuje výsledek a jak se kontroluje</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <p>
             <strong>Vlastnosti částic.</strong> Stejnou odrazivost mohou vytvořit
             různé směsi malých a velkých kapek s odlišným množstvím vody.
             Zvolený vztah Z–R tento rozdíl popisuje jen přibližně. Tající sníh
             nebo kroupy mohou vytvořit silné echo, které při použití vztahu
-            pro déšť nadhodnotí intenzitu. Dvojí polarizace pomáhá částice rozlišit.{" "}
+            pro déšť nadhodnotí intenzitu. Dvojí polarizace pomáhá částice rozlišit{" "}
             <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996)</SourceLink>{" "}
-            a <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014)</SourceLink>
+            a <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014)</SourceLink>.
           </p>
           <p>
             <strong>Místo a velikost měření.</strong> S rostoucí vzdáleností
@@ -376,8 +388,8 @@ export function RadarArticle() {
             Část energie se cestou pohltí nebo rozptýlí mimo směr příjmu.
             Měření v objemu nad zemí se navíc prostorově liší od malé sběrné
             plochy srážkoměru. Krok uložených buněk není totéž co nejistota
-            ani skutečná schopnost rozlišit dvě sousední srážkové oblasti.{" "}
-            <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, oddíl 2)</SourceLink>
+            ani skutečná schopnost rozlišit dvě sousední srážkové oblasti{" "}
+            <SourceLink id="WEB_Hunter_Radar_Rainfall_1996">(Hunter 1996, oddíl 2)</SourceLink>.
           </p>
           <p>
             <strong>Kalibrace a stabilita.</strong> Zkušební signály sledují
@@ -386,9 +398,9 @@ export function RadarArticle() {
             deště. Pro dlouhodobé hodnocení je proto důležitá historie údržby
             a společné zpracování archivu. RADKLIM takto znovu zpracoval německá
             radarová data od roku 2001 a omezil některé skoky přítomné
-            v průběžně vytvářeném souboru RADOLAN.{" "}
+            v průběžně vytvářeném souboru RADOLAN{" "}
             <SourceLink id="WEB_Ice_Radar_Solar_Calibration_2014">(Ice a kol. 2014)</SourceLink>{" "}
-            a <SourceLink id="DOI_10_3390_atmos11020217">(Kreklow a kol. 2020, oddíly 2.2 a 4)</SourceLink>
+            a <SourceLink id="DOI_10_3390_atmos11020217">(Kreklow a kol. 2020, oddíly 2.2 a 4)</SourceLink>.
           </p>
           <p>
             <strong>Rozsah ověření.</strong> Uvedených 7,9 % je souhrnný rozdíl
@@ -397,8 +409,8 @@ export function RadarArticle() {
             a odpovídajících radarových buněk. Část pozemních měření byla
             společná pro úpravu i kontrolu výsledků. Silnější nezávislou zkoušku
             by poskytla měření vyhrazená pouze pro ověření. Autoři tuto mezeru
-            výslovně uvádějí.{" "}
-            <SourceLink id="DOI_10_3390_atmos11020217">(Kreklow a kol. 2020, oddíly 2.3 a 4)</SourceLink>
+            výslovně uvádějí{" "}
+            <SourceLink id="DOI_10_3390_atmos11020217">(Kreklow a kol. 2020, oddíly 2.3 a 4)</SourceLink>.
           </p>
           <p>
             <strong>Vrstvy ledu.</strong> Hloubku ovlivňuje předpokládaná rychlost
@@ -407,8 +419,8 @@ export function RadarArticle() {
             uspořádání ledových krystalů a nemusí sledovat stejně starý led.
             Vrt použitý k přiřazení stáří je datovací vstup, nikoli nezávislé
             potvrzení tohoto přiřazení. Kontrolu poskytují mimo jiné průsečíky
-            radarových tras a shoda vrstev mezi nimi.{" "}
-            <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015, oddíly 2 a 3)</SourceLink>
+            radarových tras a shoda vrstev mezi nimi{" "}
+            <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015, oddíly 2 a 3)</SourceLink>.
           </p>
         </details>
 
@@ -419,8 +431,8 @@ export function RadarArticle() {
           od radaru byla ve 12:04:19,890 UTC zaznamenána odrazivost 41 dBZ.
           UTC je světový koordinovaný čas. Začínáme u archivovaných dat
           úrovně Level II, která již obsahují přístrojem zpracovanou odrazivost.
-          Vlastní výpočet tedy navazuje až na tuto část měření.{" "}
-          <SourceLink id="DOI_10_7289_V5W9574V">(použitý soubor KHGX, NOAA NEXRAD Level II)</SourceLink>
+          Vlastní výpočet tedy navazuje až na tuto část měření{" "}
+          <SourceLink id="DOI_10_7289_V5W9574V">(použitý soubor KHGX, NOAA NEXRAD Level II)</SourceLink>.
         </p>
         <div className="method-data-output">
           <div className="method-data-output__table-wrap">
@@ -465,7 +477,8 @@ export function RadarArticle() {
           nikoli oficiální srážkový produkt NOAA ani srážkoměrné měření u země.
         </p>
         <details className="method-details">
-          <summary>Data, výběr buňky a zopakování výpočtu</summary>
+          <summary>Data a postup pro zopakování</summary>
+          <p>Z těchto souborů zopakujete převod jedné naměřené odrazivosti na intenzitu deště.</p>
           <p>
             Původní soubor se jmenuje <code>KHGX20170827_120416_V06</code>.
             Z veřejného archivu jsme jej stáhli 27. října 2026.
@@ -483,18 +496,17 @@ export function RadarArticle() {
             2,125 + 112 × 0,250 = 30,125 km. Binární záznam čte
             knihovna MetPy ve verzi 1.7.1. Dekóduje uložené hodnoty
             i čas a směr každého paprsku. Samotný následný výpočet
-            intenzity používá pouze standardní knihovnu Pythonu.{" "}
-            <SourceLink id="WEB_MetPy_Level2File">(Unidata: Level2File)</SourceLink>
+            intenzity používá pouze standardní knihovnu Pythonu{" "}
+            <SourceLink id="WEB_MetPy_Level2File">(Unidata: Level2File)</SourceLink>.
           </p>
-          <ul>
-            <li><a href="/data/radar/reflectivity.csv">Vybraný údaj v CSV</a> a <a href="/data/radar/result.json">výsledek výpočtu</a>.</li>
-            <li><a href="/data/radar/reproduce.py">Skript výpočtu</a>. Uložte jej vedle CSV a spusťte <code>python reproduce.py</code>.</li>
-            <li><a href="/data/radar/extract.py">Skript extrakce</a>. S knihovnou <code>metpy==1.7.1</code> stáhne původní soubor, ověří jeho otisk a znovu vytvoří CSV.</li>
-            <li><a href="/data/radar/provenance.json">Původ dat, adresa originálu a kontrolní otisky</a>.</li>
-          </ul>
+          <FileList files={[
+            { href: "/data/radar/reflectivity.csv", label: "Vybraný údaj v CSV" },
+            { href: "/data/radar/result.json", label: "Výsledek výpočtu" },
+            { href: "/data/radar/reproduce.py", label: "Skript výpočtu", note: <>Uložte jej vedle CSV a spusťte <code>python reproduce.py</code>.</> },
+            { href: "/data/radar/extract.py", label: "Skript extrakce", note: <>S knihovnou <code>metpy==1.7.1</code> stáhne původní soubor, ověří jeho otisk a znovu vytvoří CSV.</> },
+            { href: "/data/radar/provenance.json", label: "Původ dat, adresa originálu a kontrolní otisky" },
+          ]} />
         </details>
-
-<p>Radarové profily CloudSatu doplňují infračervené měření v <a href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/#test-vysky-druzice">testu změn výšky vysokých oblaků</a>. Sledují svislou polohu oblačných částic a umožňují porovnat dva různé měřicí principy.</p>
 
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
@@ -508,9 +520,9 @@ export function RadarArticle() {
             Radar umožňuje mapovat polohu, intenzitu a druh srážek, sledovat jejich
             pohyb a zkoumat tloušťku i vnitřní vrstvy ledu. Srážkové produkty radaru
             WSR-88D pokrývají okolí stanice do vzdálenosti 230 km. Jiná provedení radaru
-            pronikají ledovci a zaznamenávají jejich podloží i pohřbené vrstvy.{" "}
-            <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol., 1998)</SourceLink>,{" "}
-            <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol., 2015)</SourceLink>
+            pronikají ledovci a zaznamenávají jejich podloží i pohřbené vrstvy{" "}
+            <SourceLink id="DOI_10_1175_1998_TWRA">(Fulton a kol. 1998)</SourceLink>,{" "}
+            <SourceLink id="DOI_10_1002_2014JF003215">(MacGregor a kol. 2015)</SourceLink>.
           </p>
         </div>
       </div>

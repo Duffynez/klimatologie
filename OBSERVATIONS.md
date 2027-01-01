@@ -14,7 +14,7 @@ Výklad příčin pozorované změny má vlastní účel vymezený v [MECHANISMS
 
 ## Stavba výkladu
 
-Následující části určují povinné obsahové úlohy a výchozí pořadí výkladu. Konkrétní nadpisy, pododdíly a rozsah přizpůsobíme tématu. Měření a zpracování lze vysvětlit společně nebo odděleně. Porovnání dat a výklad výsledků mohou být členěny podle jednotlivých veličin nebo oblastí, pokud zůstane zachována jejich srozumitelná návaznost.
+Následující části určují povinné obsahové úlohy a výchozí pořadí výkladu. Pododdíly, rozsah a většinu nadpisů přizpůsobíme tématu. Tři závěrečné oddíly mají ve všech článcích stejný název a kotvu, aby je čtenář v obsahu poznal: „Co měření ukazují“ (`pozorovani`), „Shrnutí“ (`shrnuti`) a „Zdroje a data“ (`prameny`). Měření a zpracování lze vysvětlit společně nebo odděleně. Porovnání dat a výklad výsledků mohou být členěny podle jednotlivých veličin nebo oblastí, pokud zůstane zachována jejich srozumitelná návaznost.
 
 ### 1. Co pozorujeme
 
@@ -58,7 +58,9 @@ Ukážeme shodu i podstatné rozdíly mezi výsledky a jejich doložené příč
 
 Při porovnání různých veličin vysvětlíme, jak se doplňují a v čem odpovídají na odlišné otázky. Konkrétní rozdíl vztáhneme k příslušným souborům, podmínkám a období.
 
-### 6. Co ukazují pozorování
+### 6. Co měření ukazují
+
+Oddíl má nadpis `<h2 id="pozorovani">Co měření ukazují</h2>`. Článek, který výsledky dělí do několika oddílů podle témat, může místo něj použít věcné nadpisy těchto oddílů. Články o oblacích mají u tohoto oddílu starší kotvu `vysledky`, kterou kvůli odkazům zachováváme. Delší výklad dělíme mezititulky s vlastní kotvou.
 
 Souvisle vyložíme doložené změny. Uvedeme jejich směr, velikost, sledované období a prostorové rozložení. Podle tématu rozlišíme dlouhodobý vývoj, meziroční kolísání, sezónní průběh a jednotlivé události. Změnu za celé období odlišíme od rychlosti změny.
 
@@ -66,17 +68,23 @@ Výsledky můžeme členit podle veličin, oblastí, hloubek, výšek, druhů or
 
 Pozorované změny doložíme vhodnými grafy, mapami nebo tabulkami. Zapojíme je k příslušnému výsledku a vysvětlíme, co z nich lze vyčíst. Pravidla čtení a popisu obrazových podkladů stanovuje STYLE.md.
 
-### 7. Shrnutí pozorování
+### 7. Shrnutí
+
+Rámeček se shrnutím uvádí nadpis `<h2 id="shrnuti">Shrnutí</h2>`. Uvnitř rámečku už další nadpis ani štítek není.
 
 Jeden rozvinutý souvislý odstavec přesně řekne, co pozorujeme. Uvede hlavní doložené změny, jejich rozsah a potřebné časové či prostorové vymezení. Zachová důležité rozdíly mezi oblastmi a sledovanými veličinami.
 
 Shrnutí navazuje na již vysvětlené výsledky. Historie měření, metodický postup a rozbor nejistot zůstávají v příslušných oddílech. Závěr obsahuje konkrétní poznatek a zůstává u toho, co použité podklady dokládají.
 
-### 8. Prameny, data a licence
+### 8. Kam dál
 
-Za shrnutím zpřístupníme přehled podkladů, dat a původu obrazových materiálů. Podle potřeby jej rozdělíme na původní a historické práce, metodické studie, práce vyhodnocující pozorování, datové soubory a obrazové zdroje.
+Za shrnutím a před zdroji stojí blok „Kam dál“ s navazujícími články. Skládá se sám podle [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md#blok-kam-dál-na-konci-článku). Samostatný rámeček se stejnými odkazy do článku nepatří. Chybí-li v bloku důležitá vazba, doplníme ji postupem v [docs/CONTENT-WORKFLOW.md](docs/CONTENT-WORKFLOW.md#blok-kam-dál-u-nového-článku).
 
-Citace zůstávají také u tvrzení, která podpírají. Dostupnost plných textů a pravidla citování stanovuje CONTENT.md. Technický postup pro katalog zdrojů, přístup k datům a archiv popisuje [docs/SOURCES-AND-ARCHIVE.md](docs/SOURCES-AND-ARCHIVE.md).
+### 9. Zdroje a data
+
+Poslední oddíl má nadpis `<h2 id="prameny">Zdroje a data</h2>`. Zpřístupníme v něm přehled podkladů, dat a původu obrazových materiálů. Podle potřeby jej rozdělíme na původní a historické práce, metodické studie, práce vyhodnocující pozorování, datové soubory a obrazové zdroje.
+
+Citace zůstávají také u tvrzení, která podpírají. Mají tvar „(Lenssen a kol. 2019)“, u dvou autorů „(Hansen a Lebedeff 1987)“, u více prací v jedné závorce „(Lenssen a kol. 2019, Morice a kol. 2021)“. Závorka je součástí věty a tečka stojí až za ní. Je-li autor součástí věty, píšeme „Lenssen a kol. (2019)“. U dat a institucí uvedeme krátký český název a rok. Dostupnost plných textů a pravidla citování stanovuje CONTENT.md. Technický postup pro katalog zdrojů, přístup k datům a archiv popisuje [docs/SOURCES-AND-ARCHIVE.md](docs/SOURCES-AND-ARCHIVE.md).
 
 ## Nejistoty, příklady a doprovod článku
 

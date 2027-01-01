@@ -3,6 +3,7 @@
 import { useId, useState } from "react";
 import { co2OriginYears } from "../data/aids/co2Origin";
 import { billions, cumulativeSeries, decimalsFor, formatCs, niceTicks, periodSummary } from "../lib/aids/co2Origin";
+import { AidChoices, AidLayout, AidSlider } from "./AidLayout";
 import aid from "./InteractiveAid.module.css";
 import styles from "./CarbonDioxideOriginAid.module.css";
 
@@ -32,12 +33,13 @@ export function CarbonDioxideOriginAid() {
   const decimals = decimalsFor(summary.years);
   const percent = Math.round(100 * summary.airborneShare);
   const period = from === to ? `V roce ${from}` : `V letech ${from}–${to}`;
-  const perYear = (value: number) => summary.years > 1 ? ` (v průměru ${formatCs(value / summary.years, 1)} za rok)` : "";
   const imbalanceShown = Number(Math.abs(summary.imbalance).toFixed(decimals));
 
-  const first = `${period} lidé vypustili ${billions(summary.emissions, decimals)} tun uhlíku${perYear(summary.emissions)}. `
-    + `V atmosféře přibylo ${billions(summary.growth, decimals)} tun${perYear(summary.growth)}, tedy asi ${percent} %. `
-    + `Zbytek, ${billions(summary.remainder, decimals)} tun, musely v součtu pohltit oceán a pevnina.`;
+  const first = `${period} lidé vypustili ${billions(summary.emissions, decimals)} tun uhlíku a v atmosféře přibylo ${billions(summary.growth, decimals)} tun, tedy asi ${percent} %.`;
+  const average = summary.years > 1
+    ? `V průměru lidé vypustili ${formatCs(summary.emissions / summary.years, 1)} miliardy tun za rok a v atmosféře přibylo ${formatCs(summary.growth / summary.years, 1)} miliardy tun za rok. `
+    : "";
+  const rest = `${average}Zbytek, ${billions(summary.remainder, decimals)} tun${summary.years > 1 ? " za celé období" : ""}, musely v součtu pohltit oceán a pevnina.`;
   const second = `Odhady pohlcování z oceánských a pevninských měření a výpočtů dávají za stejné období ${billions(summary.sinks, decimals)} tun `
     + `(oceán ${formatCs(summary.ocean, decimals)}, pevnina ${formatCs(summary.land, decimals)}). `
     + (imbalanceShown === 0 ? "Po zaokrouhlení se se zbytkem shodují."
@@ -57,7 +59,7 @@ export function CarbonDioxideOriginAid() {
     const point = (row: { year: number; growth: number }) => `${(xAt(row.year) + band / 2).toFixed(1)},${yAt(row.growth, ANNUAL_MAX).toFixed(1)}`;
     const inside = co2OriginYears.filter(row => row.year >= from && row.year <= to);
     description = `Sloupcový graf ročních emisí uhlíku z fosilních paliv, průmyslu a změn využití půdy v letech ${FIRST}–${LAST} a čára změřeného ročního přírůstku v atmosféře. `
-      + `Čára leží v každém roce pod vrcholem sloupce. Zvýrazněno je období ${from}–${to}. ${first}`;
+      + `Čára leží v každém roce pod vrcholem sloupce. Zvýrazněno je období ${from}–${to}. ${first} ${rest}`;
     chart = <>
       <rect className={styles.window} x={xAt(from)} y={TOP} width={xAt(to + 1) - xAt(from)} height={BOTTOM - TOP} />
       {ANNUAL_TICKS.map(value => <g key={value}>
@@ -95,7 +97,7 @@ export function CarbonDioxideOriginAid() {
     const growthLabelY = yAt(end.growth, max) + 5;
     const emittedLabelY = Math.min(yAt(end.emissions, max) + 5, growthLabelY - 26);
     description = `Čárový graf uhlíku nastřádaného od začátku roku ${from} do konce roku ${to}. Přerušovaná čára ukazuje, kolik by ho ve vzduchu přibylo, kdyby v něm zůstaly všechny emise. `
-      + `Plná čára ukazuje změřený přírůstek v atmosféře a leží pod ní. ${first}`;
+      + `Plná čára ukazuje změřený přírůstek v atmosféře a leží pod ní. ${first} ${rest}`;
     chart = <>
       {ticks.map(value => <g key={value}>
         <line className={value === 0 ? styles.axis : styles.grid} x1={LEFT} x2={right} y1={yAt(value, max)} y2={yAt(value, max)} />
@@ -114,50 +116,37 @@ export function CarbonDioxideOriginAid() {
 
   const setRange = (nextFrom: number, nextTo: number) => { setFrom(nextFrom); setTo(nextTo); };
 
-  return <>
-    <svg className={`${aid.chart} ${styles.budgetChart}`} viewBox={`0 0 ${W} ${H}`} role="img" aria-label={description}>{chart}</svg>
-
-    {view === "annual" ? <ul className={aid.legend}>
+  return <AidLayout
+    legend={view === "annual" ? <>
       <li><span className={`${aid.swatch} ${styles.box} ${styles.colorFossil}`} aria-hidden="true" />spodní část sloupce: fosilní paliva a průmysl</li>
       <li><span className={`${aid.swatch} ${styles.box} ${styles.colorLandUse}`} aria-hidden="true" />horní část sloupce: změny využití půdy</li>
       <li><span className={`${aid.swatch} ${styles.colorGrowth}`} aria-hidden="true" />čára s body: změřený přírůstek v atmosféře</li>
-    </ul> : <ul className={aid.legend}>
+    </> : <>
       <li><span className={`${aid.swatch} ${styles.dashed} ${styles.colorFossil}`} aria-hidden="true" />přerušovaná čára: kdyby všechny emise zůstaly ve vzduchu</li>
       <li><span className={`${aid.swatch} ${styles.colorGrowth}`} aria-hidden="true" />plná čára: změřený přírůstek v atmosféře</li>
       <li><span className={`${aid.swatch} ${styles.box} ${styles.colorAbsorbed}`} aria-hidden="true" />plocha mezi čarami: pohltily oceán a pevnina</li>
-    </ul>}
-
-    <output className={aid.readout} aria-live="polite">
-      <span className={styles.sentence}>{first}</span>
-      <span className={styles.sentence}>{second}</span>
-      {third ? <span className={styles.sentence}>{third}</span> : null}
-    </output>
-
-    <div className={aid.controls}>
-      <div className={aid.control}>
-        <label htmlFor={`${id}-od`}>Od roku: <span className={aid.controlValue}>{from}</span></label>
-        <input id={`${id}-od`} type="range" min={FIRST} max={LAST} step={1} value={from}
-          onChange={event => { const value = Number(event.target.value); setRange(value, Math.max(value, to)); }} />
-      </div>
-      <div className={aid.control}>
-        <label htmlFor={`${id}-do`}>Do roku: <span className={aid.controlValue}>{to}</span></label>
-        <input id={`${id}-do`} type="range" min={FIRST} max={LAST} step={1} value={to}
-          onChange={event => { const value = Number(event.target.value); setRange(Math.min(value, from), value); }} />
-      </div>
-      <fieldset className={styles.group}>
-        <legend>Období</legend>
-        <div className={aid.buttonRow}>
-          <button type="button" className={aid.button} aria-pressed={from === FIRST && to === LAST} onClick={() => setRange(FIRST, LAST)}>Celý záznam {FIRST}–{LAST}</button>
-          <button type="button" className={aid.button} aria-pressed={from === TABLE_FROM && to === LAST} onClick={() => setRange(TABLE_FROM, LAST)}>Desetiletí z tabulky {TABLE_FROM}–{LAST}</button>
-        </div>
-      </fieldset>
-      <fieldset className={styles.group}>
-        <legend>Zobrazení</legend>
-        <div className={aid.buttonRow}>
-          <button type="button" className={aid.button} aria-pressed={view === "annual"} onClick={() => setView("annual")}>Rok po roce</button>
-          <button type="button" className={aid.button} aria-pressed={view === "cumulative"} onClick={() => setView("cumulative")}>Nastřádáno za období</button>
-        </div>
-      </fieldset>
-    </div>
-  </>;
+    </>}
+    chart={<svg className={`${aid.chart} ${styles.budgetChart}`} viewBox={`0 0 ${W} ${H}`} role="img" aria-label={description}>{chart}</svg>}
+    sliderIds={[`${id}-od`, `${id}-do`]}
+    sliders={<>
+      <AidSlider id={`${id}-od`} label="Od roku" shown={from} min={FIRST} max={LAST} step={1} value={from} onChange={value => setRange(value, Math.max(value, to))} />
+      <AidSlider id={`${id}-do`} label="Do roku" shown={to} min={FIRST} max={LAST} step={1} value={to} onChange={value => setRange(Math.min(value, from), value)} />
+    </>}
+    result={first}
+    choices={<>
+      <AidChoices legend="Období" options={[
+        { key: "zaznam", label: `Celý záznam ${FIRST}–${LAST}`, pressed: from === FIRST && to === LAST, onSelect: () => setRange(FIRST, LAST) },
+        { key: "tabulka", label: `Desetiletí z tabulky ${TABLE_FROM}–${LAST}`, pressed: from === TABLE_FROM && to === LAST, onSelect: () => setRange(TABLE_FROM, LAST) },
+      ]} />
+      <AidChoices legend="Zobrazení" options={[
+        { key: "rocne", label: "Rok po roce", pressed: view === "annual", onSelect: () => setView("annual") },
+        { key: "soucet", label: "Nastřádáno za období", pressed: view === "cumulative", onSelect: () => setView("cumulative") },
+      ]} />
+    </>}
+    more={<>
+      <p className={aid.note}>{rest}</p>
+      <p className={aid.note}>{second}</p>
+      {third ? <p className={aid.note}>{third}</p> : null}
+    </>}
+  />;
 }

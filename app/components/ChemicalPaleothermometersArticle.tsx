@@ -1,4 +1,5 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
+import { FigureSource, FileList } from "./FileLinks";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -6,16 +7,16 @@ export function ChemicalPaleothermometersArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2 id="postup">Jak chemické a biologické paleoteploměry fungují</h2>
+        <h2 id="postup">Jak látky z organismů prozradí minulou teplotu</h2>
         <p className="article-prose__intro">
           Chemické a biologické paleoteploměry jsou postupy, kterými určujeme minulé
           teploty podle složení látek vytvořených organismy. Teplota vody se může
           projevit v zastoupení organických molekul nebo v množství hořčíku
           zabudovaného do vápenaté schránky. Pokud se tento materiál zachová
           v usazenině, můžeme jej odebrat a analyzovat. Podrobně projdeme
-          alkenonový teploměr, který využívá látky vytvářené některými mořskými řasami.{" "}
+          alkenonový teploměr, který využívá látky vytvářené některými mořskými řasami{" "}
           <SourceLink id="DOI_10_1029_2000GC000058">(Prahl a kol. 2000)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1029_2002PA000846">(Anand a kol. 2003)</SourceLink>
+          <SourceLink id="DOI_10_1029_2002PA000846">(Anand a kol. 2003)</SourceLink>.
         </p>
 
         <h3>Co řasa ukládá do svých molekul</h3>
@@ -26,8 +27,8 @@ export function ChemicalPaleothermometersArticle() {
           se stejným počtem 37 atomů uhlíku. Jedna má v uhlíkovém řetězci dvě
           dvojné vazby, druhá tři. Dvojná vazba označuje způsob spojení sousedních
           atomů uhlíku. Zkratky C₃₇:₂ a C₃₇:₃ tak říkají, kolik uhlíků
-          a kolik těchto vazeb molekula obsahuje.{" "}
-          <SourceLink id="DOI_10_1038_s41598_018_20741_2">(Kitamura a kol. 2018)</SourceLink>
+          a kolik těchto vazeb molekula obsahuje{" "}
+          <SourceLink id="DOI_10_1038_s41598_018_20741_2">(Kitamura a kol. 2018)</SourceLink>.
         </p>
         <ArticleFigure
           src="/media/organic-thermometers/emiliania.png"
@@ -37,11 +38,14 @@ export function ChemicalPaleothermometersArticle() {
           alt="Elektronový mikrosnímek jediné buňky mořské řasy, jejíž povrch pokrývají překrývající se vápenaté destičky.">
           Mořská řasa ve studiích označovaná jako <i>Emiliania huxleyi</i>.
           Na povrchu vidíme vápenaté destičky. Alkenonový teploměr využívá
-          organické látky uvnitř buňky. Elektronový mikrosnímek Alison R. Taylor,
-          University of North Carolina Wilmington Microscopy Facility,
-          obálka PLOS Biology z června 2011. Převzato beze změny,
-          licence <SourceLink id="WEB_CC_BY_2_5">CC BY 2.5</SourceLink>.{" "}
-          <SourceLink id="WEB_PLOS_Emiliania_Cover_2011">Původ snímku</SourceLink>.
+          organické látky uvnitř buňky.
+          <FigureSource>
+            Elektronový mikrosnímek Alison R. Taylor,
+            University of North Carolina Wilmington Microscopy Facility,
+            obálka PLOS Biology z června 2011. Převzato beze změny,
+            licence <SourceLink id="WEB_CC_BY_2_5">CC BY 2.5</SourceLink>.{" "}
+            <SourceLink id="WEB_PLOS_Emiliania_Cover_2011">Původ snímku</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <p>
           V chladnější vodě roste podíl molekul se třemi dvojnými vazbami,
@@ -49,8 +53,8 @@ export function ChemicalPaleothermometersArticle() {
           sledovali přímo v kultuře řas: po ochlazení z 25 na 15 °C se již
           vytvořené molekuly C₃₇:₂ přeměňovaly na C₃₇:₃. Řasa tedy na změnu
           teploty reaguje změnou složení svých zásobních látek. Právě poměr
-          těchto dvou látek později využijeme k určení teploty.{" "}
-          <SourceLink id="DOI_10_1038_s41598_018_20741_2">(experiment Kitamury a kol. 2018)</SourceLink>
+          těchto dvou látek později využijeme k určení teploty{" "}
+          <SourceLink id="DOI_10_1038_s41598_018_20741_2">(experiment Kitamury a kol. 2018)</SourceLink>.
         </p>
 
         <h3>Jak se záznam dostane do mořského dna</h3>
@@ -59,21 +63,21 @@ export function ChemicalPaleothermometersArticle() {
           organické hmoty dostává do klesajících částic a ukládá se na dně.
           Alkenony mohou přetrvat i po rozkladu samotné buňky. Postupné ukládání
           sedimentu, tedy usazeniny, pak překrývá starší materiál novějšími vrstvami.
-          V různých hloubkách dna tak nacházíme molekuly vzniklé v různých dobách.{" "}
-          <SourceLink id="DOI_10_1029_2000GC000058">(Prahl a kol. 2000, uchování alkenonového záznamu)</SourceLink>
+          V různých hloubkách dna tak nacházíme molekuly vzniklé v různých dobách{" "}
+          <SourceLink id="DOI_10_1029_2000GC000058">(Prahl a kol. 2000, uchování alkenonového záznamu)</SourceLink>.
         </p>
         <p>
           Pro odběr vybíráme místo, kde se vrstvy ukládají souvisle a bez velkých
-          poruch.{" "}
-          <SourceLink id="DOI_10_5194_sd_16_13_2013">(Hodell a kol. 2013, volba lokality a návaznost záznamu)</SourceLink>{" "}
+          poruch{" "}
+          <SourceLink id="DOI_10_5194_sd_16_13_2013">(Hodell a kol. 2013, volba lokality a návaznost záznamu)</SourceLink>.{" "}
           Usazenina musí také obsahovat dost alkenonů, protože při jejich malém
-          množství přesnost rozboru klesá.{" "}
-          <SourceLink id="DOI_10_1029_2000GC000141">(Rosell-Melé a kol. 2001, oddíl 3.2)</SourceLink>{" "}
+          množství přesnost rozboru klesá{" "}
+          <SourceLink id="DOI_10_1029_2000GC000141">(Rosell-Melé a kol. 2001, oddíl 3.2)</SourceLink>.{" "}
           Z výzkumné lodi vyzvedneme sloupec
           usazeniny, sedimentární jádro. Z jeho jednotlivých hloubek odebereme
-          malé vzorky a každý rozbor vztáhneme k příslušné vrstvě.
+          malé vzorky a každý rozbor vztáhneme k příslušné vrstvě
           {" "}
-          <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(Fujine a kol. 2003, odběr vzorků)</SourceLink>{" "}
+          <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(Fujine a kol. 2003, odběr vzorků)</SourceLink>.{" "}
           Samotné získání jádra podrobně popisuje článek o{" "}
           <a href="/metody/sedimentarni-jadra-a-stratigrafie/">sedimentárních jádrech a stratigrafii</a>.
         </p>
@@ -83,8 +87,8 @@ export function ChemicalPaleothermometersArticle() {
           v mladších usazeninách nebo rozpoznání vrstev se známým stářím.
           Tato datovaná místa umožní sestavit vztah mezi hloubkou a časem
           a přiřadit stáří i mezilehlým vzorkům. Chemický rozbor určí teplotu,
-          datování určí, do které doby výsledek patří.{" "}
-          <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020, chronologie mořských záznamů)</SourceLink>
+          datování určí, do které doby výsledek patří{" "}
+          <SourceLink id="DOI_10_5194_essd_12_1053_2020">(Jonkers a kol. 2020, chronologie mořských záznamů)</SourceLink>.
         </p>
 
         <h3>Jak v laboratoři změříme obě látky</h3>
@@ -95,8 +99,8 @@ export function ChemicalPaleothermometersArticle() {
           Vzniklý kapalný výluh obsahuje i mnoho dalších sloučenin.
           Proto jej rozdělíme na skupiny látek průchodem přes sloupec silikagelu,
           jemného porézního materiálu. K dalšímu měření odebrali tu část,
-          ve které se nacházely alkenony.{" "}
-          <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(Fujine a kol. 2003, laboratorní postup)</SourceLink>
+          ve které se nacházely alkenony{" "}
+          <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(Fujine a kol. 2003, laboratorní postup)</SourceLink>.
         </p>
         <p>
           Jednotlivé alkenony od sebe oddělí plynový chromatograf. Malé množství
@@ -104,8 +108,8 @@ export function ChemicalPaleothermometersArticle() {
           Její vnitřní povrch zadržuje různé molekuly různě dlouho, takže z kolony
           vycházejí postupně. Detektor jejich příchod zaznamenává. Záznam
           tvoří píky, krátká zvýšení signálu nad základní úroveň.
-          Poloha píku pomáhá látku rozpoznat a jeho plocha slouží k určení množství.{" "}
-          <SourceLink id="WEB_Harvey_Gas_Chromatography_12_4">(Harvey, oddíl 12.4)</SourceLink>
+          Poloha píku pomáhá látku rozpoznat a jeho plocha slouží k určení množství{" "}
+          <SourceLink id="WEB_Harvey_Gas_Chromatography_12_4">(Harvey, oddíl 12.4)</SourceLink>.
         </p>
         <p>
           Použít lze například plamenový ionizační detektor. Látky vystupující
@@ -113,8 +117,8 @@ export function ChemicalPaleothermometersArticle() {
           vznikají elektricky nabité částice, jejichž pohyb mezi elektrodami
           vytváří měřitelný proud. Změna tohoto proudu v čase pak tvoří pík
           v záznamu. Tak vzniká elektrický signál, který můžeme porovnat
-          se signálem známého množství látky.{" "}
-          <SourceLink id="WEB_Harvey_Gas_Chromatography_12_4">(Harvey, plamenový ionizační detektor)</SourceLink>
+          se signálem známého množství látky{" "}
+          <SourceLink id="WEB_Harvey_Gas_Chromatography_12_4">(Harvey, plamenový ionizační detektor)</SourceLink>.
         </p>
         <p>
           Plochu píku musíme převést na množství pomocí reference. Do rozboru
@@ -123,9 +127,9 @@ export function ChemicalPaleothermometersArticle() {
           s odezvou standardu, při známém poměru citlivostí detektoru,
           získáme množství alkenonu. Ve zde použité studii byl standardem
           uhlovodík s 36 atomy uhlíku, přidaný před měřením připraveného výluhu.
-          Tato analytická kalibrace nám poskytne množství obou látek.{" "}
+          Tato analytická kalibrace nám poskytne množství obou látek{" "}
           <SourceLink id="WEB_Harvey_Gas_Chromatography_12_4">(Harvey, kalibrace s vnitřním standardem)</SourceLink>{" "}
-          <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(Fujine a kol. 2003, použitá reference)</SourceLink>
+          <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(Fujine a kol. 2003, použitá reference)</SourceLink>.
         </p>
         <p>
           Princip rozdělení směsi a vzniku signálu rozvádí také článek o{" "}
@@ -180,9 +184,12 @@ export function ChemicalPaleothermometersArticle() {
           Šipky sledují tutéž informaci od vzniku alkenonů po výsledek.
           Laboratorní rozbor poskytne množství dvou látek. Z jejich podílu
           získáme index a teplotní kalibrací teplotu. Stáří vrstvy přidá
-          samostatné datování. Vlastní schéma podle{" "}
-          <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">Fujina a kol. (2003)</SourceLink>{" "}
-          a <SourceLink id="DOI_10_5194_essd_12_1053_2020">Jonkerse a kol. (2020)</SourceLink>.
+          samostatné datování.
+          <FigureSource>
+            Vlastní schéma podle{" "}
+            <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">Fujina a kol. (2003)</SourceLink>{" "}
+            a <SourceLink id="DOI_10_5194_essd_12_1053_2020">Jonkerse a kol. (2020)</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Co výsledná teplota popisuje</h3>
@@ -192,8 +199,8 @@ export function ChemicalPaleothermometersArticle() {
           V jedné vrstvě se přitom obvykle spojí materiál z mnoha období růstu.
           Kalibrace na současných mořských usazeninách porovnává tento souhrnný
           záznam s měřenou průměrnou teplotou vody nad odběrovým místem.
-          Klasická globální kalibrace zahrnovala teploty 0 až 29 °C.{" "}
-          <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018, přehled kalibrací)</SourceLink>
+          Klasická globální kalibrace zahrnovala teploty 0 až 29 °C{" "}
+          <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018, přehled kalibrací)</SourceLink>.
         </p>
         <p>
           Opakováním rozboru v postupných vrstvách získáme průběh minulých teplot.
@@ -202,8 +209,8 @@ export function ChemicalPaleothermometersArticle() {
           mezi oblastmi oceánu. Konkrétním programem, který takové vzorky
           zpřístupnil, byl Ocean Drilling Program, mezinárodní program
           oceánských vrtů. U japonského pobřeží se alkenony použily k rekonstrukci
-          teplot v oblasti ovlivňované teplým proudem Kurošio a studeným Ojašio.{" "}
-          <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(Fujine a kol. 2003)</SourceLink>
+          teplot v oblasti ovlivňované teplým proudem Kurošio a studeným Ojašio{" "}
+          <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(Fujine a kol. 2003)</SourceLink>.
         </p>
 
         <h3>Vývoj metody a další paleoteploměry</h3>
@@ -216,9 +223,9 @@ export function ChemicalPaleothermometersArticle() {
           z roku 2018 vychází ze souboru 1 344 povrchových vzorků. Po vyřazení
           problematických oblastí a zprůměrování blízkých míst z něj pro výpočet
           zůstalo 1 137 hodnot. Umožnila popsat
-          také zakřivení teplotního vztahu a sezónní rozdíly mezi oblastmi.{" "}
+          také zakřivení teplotního vztahu a sezonní rozdíly mezi oblastmi{" "}
           <SourceLink id="DOI_10_2973_odp_proc_sr_112_150_1990">(Farrimond a kol. 1990)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018)</SourceLink>
+          <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018)</SourceLink>.
         </p>
         <p>
           Jiný paleoteploměr využívá <strong>poměr hořčíku a vápníku, Mg/Ca</strong>,
@@ -228,8 +235,8 @@ export function ChemicalPaleothermometersArticle() {
           Vybrané schránky stejného druhu vyčistíme, rozpustíme a stanovíme
           množství obou prvků. Jejich poměr převedeme příslušnou kalibrací
           na teplotu vzniku schránky. Podle zvoleného druhu tak sledujeme
-          různá hloubková prostředí oceánu.{" "}
-          <SourceLink id="DOI_10_1029_2002PA000846">(Anand a kol. 2003)</SourceLink>
+          různá hloubková prostředí oceánu{" "}
+          <SourceLink id="DOI_10_1029_2002PA000846">(Anand a kol. 2003)</SourceLink>.
         </p>
         <p>
           U organických látek se používá také <strong>TEX₈₆</strong>, zkratka
@@ -241,9 +248,9 @@ export function ChemicalPaleothermometersArticle() {
           s teplotou prostředí. Tierney a Tingley tento vztah ověřili na 1 095
           vzorcích z povrchu mořského dna: teplota vysvětlovala přes 70 %
           rozdílů v indexu. Zastoupení lipidů zachovaných v sedimentu tak
-          uchovává další chemickou informaci o někdejší vodě.{" "}
+          uchovává další chemickou informaci o někdejší vodě{" "}
           <SourceLink id="DOI_10_1038_sdata_2015_29">(Tierney a Tingley 2015, databáze a kalibrace TEX₈₆)</SourceLink>{" "}
-          <SourceLink id="DOI_10_5194_bg_22_6465_2025">(Bijl a kol. 2025, princip TEX₈₆)</SourceLink>
+          <SourceLink id="DOI_10_5194_bg_22_6465_2025">(Bijl a kol. 2025, princip TEX₈₆)</SourceLink>.
         </p>
         <p>
           Také tyto lipidy nejprve získáme ze sedimentu rozpouštědlem.
@@ -253,8 +260,8 @@ export function ChemicalPaleothermometersArticle() {
           a náboje. Z odezvy jednotlivých složek stanovíme jejich zastoupení,
           vypočteme TEX₈₆ a jeho vlastní kalibrací teplotu svrchních vod oceánu.
           Tento postup využívá jiné organismy i jinou skupinu látek
-          než alkenonový teploměr.{" "}
-          <SourceLink id="DOI_10_5194_bg_22_6465_2025">(Bijl a kol. 2025, současná metodika)</SourceLink>
+          než alkenonový teploměr{" "}
+          <SourceLink id="DOI_10_5194_bg_22_6465_2025">(Bijl a kol. 2025, současná metodika)</SourceLink>.
         </p>
         <p>
           Z téhož sedimentu tak můžeme získat několik teplotních záznamů.
@@ -265,19 +272,19 @@ export function ChemicalPaleothermometersArticle() {
           <SourceLink id="DOI_10_1029_2002PA000846">(Anand a kol. 2003, společné využití obou měření)</SourceLink>
         </p>
 
-        <h2 id="nejistoty">Nejistoty a ověření výsledků</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek závisí hlavně na uchování materiálu, podmínkách růstu organismů
           a použité kalibraci. Řasy mohou nejvíce růst v určité sezoně, takže jejich
           záznam nemusí přesně odpovídat celoročnímu průměru. Müller a kolegové
           v roce 1998 porovnali 370 vzorků z povrchu mořského dna s teplotami
           oceánu. Jejich kalibrační přímka byla shodná v mezích chyb s původní
-          kultivační kalibrací.{" "}
+          kultivační kalibrací{" "}
           <SourceLink id="DOI_10_1029_2000GC000058">(Prahl a kol. 2000, souhrn obou kalibrací)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018)</SourceLink>
+          <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018)</SourceLink>.
         </p>
         <details className="article-details">
-          <summary>Podrobněji k nejistotám a ověřování</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <h3>Uchování, měření a časové rozlišení</h3>
           <p>
             Promíchání sedimentu spojí materiál různého stáří, přenos proudy
@@ -285,25 +292,25 @@ export function ChemicalPaleothermometersArticle() {
             mohou pozměnit jeho složení. Poměr obou alkenonů se však podle
             dosavadních prací rozkladem významně nemění. Kontrolujeme stav vrstev
             i zachování organických látek. Časové rozlišení záznamu závisí na rychlosti
-            usazování a promíchání.{" "}
+            usazování a promíchání{" "}
             <SourceLink id="DOI_10_1029_2000GC000058">(Prahl a kol. 2000)</SourceLink>{" "}
-            <SourceLink id="DOI_10_5194_bg_22_6465_2025">(Bijl a kol. 2025)</SourceLink>{" "}
+            <SourceLink id="DOI_10_5194_bg_22_6465_2025">(Bijl a kol. 2025)</SourceLink>.{" "}
             Silnější vzorek navíc spojí delší období a nejistota datování se
             promítá do umístění změny v čase.
           </p>
           <p>
-            V laboratoři záleží na úplném oddělení píků.{" "}
-            <SourceLink id="WEB_Harvey_Gas_Chromatography_12_4">(Harvey)</SourceLink>{" "}
+            V laboratoři záleží na úplném oddělení píků{" "}
+            <SourceLink id="WEB_Harvey_Gas_Chromatography_12_4">(Harvey)</SourceLink>.{" "}
             Opakovaný rozbor téhož vzorku ukazuje opakovatelnost postupu,
             porovnání laboratoří odhalí jejich soustavné odchylky. V mezinárodním srovnání
             vyšlo, že teploty určené z téže usazeniny dvěma laboratořemi se
-            s 95% pravděpodobností liší nejvýše zhruba o 2,1 °C.{" "}
-            <SourceLink id="DOI_10_1029_2000GC000141">(Rosell-Melé a kol. 2001)</SourceLink>{" "}
+            s 95% pravděpodobností liší nejvýše zhruba o 2,1 °C{" "}
+            <SourceLink id="DOI_10_1029_2000GC000141">(Rosell-Melé a kol. 2001)</SourceLink>.{" "}
             Standard přidaný až do hotového výluhu nemůže zachytit látky ztracené
             už při extrakci. Při velmi malém množství C₃₇:₃ se jeho pík
             přibližuje šumu a index se blíží jedničce. Další oteplení se pak
-            projevuje stále menší změnou indexu.{" "}
-            <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018)</SourceLink>
+            projevuje stále menší změnou indexu{" "}
+            <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018)</SourceLink>.
           </p>
           <h3>Co ověřuje porovnání s oceánem</h3>
           <p>
@@ -313,8 +320,8 @@ export function ChemicalPaleothermometersArticle() {
             vztahu do přírodních podmínek. Oba postupy však sdílejí alkenonový
             index a chromatografickou analýzu. Soubor 370 sedimentů navíc sloužil
             k sestavení vlastní oceánské kalibrace, nebyl odděleným testem této
-            nové přímky.{" "}
-            <SourceLink id="DOI_10_1029_2000GC000058">(Prahl a kol. 2000)</SourceLink>
+            nové přímky{" "}
+            <SourceLink id="DOI_10_1029_2000GC000058">(Prahl a kol. 2000)</SourceLink>.
           </p>
           <p>
             U klasické globální kalibrace byla standardní chyba přibližně
@@ -322,8 +329,8 @@ export function ChemicalPaleothermometersArticle() {
             o rozlišení přístroje nebo univerzální chybu každého vzorku.
             Novější BAYSPLINE výslovně zachycuje pokles citlivosti nad přibližně
             24 °C. Shoda přepočtu s již publikovanými teplotami, kterou ukazujeme
-            níže, kontroluje pouze výpočet.{" "}
-            <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018, tabulka 1)</SourceLink>
+            níže, kontroluje pouze výpočet{" "}
+            <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018, tabulka 1)</SourceLink>.
           </p>
           <h3>Další varianty</h3>
           <p>
@@ -332,21 +339,21 @@ export function ChemicalPaleothermometersArticle() {
             a hloubku, ve které je archea tvořila. Shoda různých paleoteploměrů
             má největší vypovídací hodnotu, když skutečně popisují srovnatelné
             prostředí a období. Mohou sdílet stáří sedimentu i některé referenční
-            teploty, jejich výsledky proto nejsou ve všem nezávislé.{" "}
+            teploty, jejich výsledky proto nejsou ve všem nezávislé{" "}
             <SourceLink id="DOI_10_1029_2002PA000846">(Anand a kol. 2003)</SourceLink>{" "}
-            <SourceLink id="DOI_10_5194_bg_22_6465_2025">(Bijl a kol. 2025)</SourceLink>
+            <SourceLink id="DOI_10_5194_bg_22_6465_2025">(Bijl a kol. 2025)</SourceLink>.
           </p>
         </details>
 
-        <h2 id="priklad">Příklad z mořského dna u Japonska</h2>
+        <h2 id="priklad">Příklad: vzorek z mořského dna u Japonska</h2>
         <p>
           Fujine, Yamamoto a Tada zveřejnili rozbor 75 vzorků z vrtu 1151C
           u severovýchodního pobřeží Japonska. Z jejich tabulky vezmeme nejprve
           vzorek označený 186-1151C-1H-1, 5–7, z opravené hloubky 0,06 m
           pod mořským dnem. Veřejná data začínají hotovými koncentracemi
-          jednotlivých látek. Předchozí laboratorní kroky popisuje jejich studie.{" "}
-          <SourceLink id="WEB_ODP_1151_Alkenones_Table2">(původní tabulka T2)</SourceLink>{" "}
-          <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(metodika rozboru a rovnice převodu)</SourceLink>
+          jednotlivých látek. Předchozí laboratorní kroky popisuje jejich studie{" "}
+          <SourceLink id="WEB_ODP_1151_Alkenones_Table2">(Fujine a kol. 2003, původní tabulka T2)</SourceLink>{" "}
+          <SourceLink id="DOI_10_2973_odp_proc_sr_186_111_2003">(Fujine a kol. 2003, metodika rozboru a rovnice převodu)</SourceLink>.
         </p>
         <p>
           Pro C₃₇:₂ tabulka uvádí 30,39 a pro C₃₇:₃ hodnotu 24,64.
@@ -385,8 +392,8 @@ export function ChemicalPaleothermometersArticle() {
           Všech 75 vzorků poskytuje po stejném přepočtu přibližně
           11,1 až 21,9 °C. Graf je řadí podle publikované opravené hloubky.
           Každý bod představuje jeden vzorek a jeho polohu čteme jako dvojici
-          teplota a hloubka.{" "}
-          <SourceLink id="WEB_ODP_1151_Alkenones_Table2">(vlastní výpočet z tabulky T2)</SourceLink>
+          teplota a hloubka{" "}
+          <SourceLink id="WEB_ODP_1151_Alkenones_Table2">(vlastní výpočet z tabulky T2, Fujine a kol. 2003)</SourceLink>.
         </p>
         <ArticleFigure
           src="/media/organic-thermometers/site1151.svg"
@@ -397,18 +404,23 @@ export function ChemicalPaleothermometersArticle() {
           dnem rostoucí směrem dolů. Modrozelené body představují jednotlivé
           vzorky, oranžový kroužek označuje vzorek z výpočtu.
           Hloubku ponecháváme v metrech, původní tabulka nedává přesné stáří
-          každé vrstvy. Vlastní graf z publikovaných koncentrací v 75 vzorcích.{" "}
-          <SourceLink id="WEB_ODP_1151_Alkenones_Table2">Zdroj dat</SourceLink>.
+          každé vrstvy.
+          <FigureSource>
+            Vlastní graf z publikovaných koncentrací v 75 vzorcích.{" "}
+            <SourceLink id="WEB_ODP_1151_Alkenones_Table2">Zdroj dat</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <details className="article-details">
           <summary>Data a postup pro zopakování</summary>
+          <p>Z těchto souborů zopakujete přepočet všech 75 vzorků na teplotu i graf.</p>
           <p>
             Původní tabulku T2 jsme stáhli 29. října 2026 a uchovali její přesné
             bajty jako textový soubor. Skript čte všech 75 řádků, sloupce
             37:2MK a 37:3MK. Index počítá z koncentrací bez mezilehlého
             zaokrouhlení. Graf používá sloupec Corrected depth, jehož opravu
             podle délky vyzvednutého jádra provedli autoři. Přiřazení stáří,
-            vyhlazování ani vyřazování vzorků neprovádíme.
+            vyhlazování ani vyřazování vzorků neprovádíme. Původní podobu má{" "}
+            <SourceLink id="WEB_ODP_1151_Alkenones_Table2">tabulka T2 v archivu programu oceánských vrtů ODP</SourceLink>.
           </p>
           <p>
             Výsledky se od publikovaných teplot liší nejvýše o 0,05 °C.
@@ -417,16 +429,13 @@ export function ChemicalPaleothermometersArticle() {
             Návod uvádí také význam sloupců a neobvyklý původní hloubkový údaj
             v posledním řádku. Původní data zachováváme beze změny.
           </p>
-          <ul>
-            <li>
-              <SourceLink id="WEB_ODP_1151_Alkenones_Table2">Tabulka T2 v archivu ODP</SourceLink>{" "}
-              a <a href="/data/methods/organic-thermometers/fujine2003-table-original.txt">vstup pro skript (HTML uložené jako TXT)</a>
-            </li>
-            <li><a href="/data/methods/organic-thermometers/results.tsv">Všech 75 vzorků a přepočtené teploty</a></li>
-            <li><a href="/data/methods/organic-thermometers/reproduce.py">Skript pro výpočet a graf</a></li>
-            <li><a href="/data/methods/organic-thermometers/README.txt">Návod a popis dat</a></li>
-            <li><a href="/data/methods/organic-thermometers/provenance.json">Původ a kontrolní otisk vstupu</a></li>
-          </ul>
+          <FileList files={[
+            { href: "/data/methods/organic-thermometers/fujine2003-table-original.txt", label: "Vstup pro skript (HTML uložené jako TXT)" },
+            { href: "/data/methods/organic-thermometers/results.tsv", label: "Všech 75 vzorků a přepočtené teploty" },
+            { href: "/data/methods/organic-thermometers/reproduce.py", label: "Skript pro výpočet a graf" },
+            { href: "/data/methods/organic-thermometers/README.txt", label: "Návod a popis dat" },
+            { href: "/data/methods/organic-thermometers/provenance.json", label: "Původ a kontrolní otisk vstupu" },
+          ]} />
         </details>
 
         <h2 id="shrnuti">Shrnutí</h2>
@@ -444,10 +453,10 @@ export function ChemicalPaleothermometersArticle() {
             Slouží ke zkoumání minulých klimatických změn, oceánských proudů
             a rozdílů mezi oblastmi oceánu. Klasická globální alkenonová kalibrace
             pokrývá 0 až 29 °C. Konkrétní hloubkové prostředí určuje použitá
-            metoda a organismus, ze kterého záznam pochází.{" "}
+            metoda a organismus, ze kterého záznam pochází{" "}
             <SourceLink id="DOI_10_1002_2017PA003201">(Tierney a Tingley 2018)</SourceLink>{" "}
             <SourceLink id="DOI_10_1029_2002PA000846">(Anand a kol. 2003)</SourceLink>{" "}
-            <SourceLink id="DOI_10_5194_bg_22_6465_2025">(Bijl a kol. 2025)</SourceLink>
+            <SourceLink id="DOI_10_5194_bg_22_6465_2025">(Bijl a kol. 2025)</SourceLink>.
           </p>
         </div>
       </div>

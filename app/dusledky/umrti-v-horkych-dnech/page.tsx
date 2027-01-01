@@ -19,11 +19,11 @@ export default function HeatMortalityPage() {
       <PageLead
         eyebrow="Důsledky / Lidské zdraví"
         title="Úmrtí v horkých dnech"
-        meta={<time dateTime="2026-12-26">26. prosince 2026</time>} />
+        meta={<time dateTime="2027-01-01">1. ledna 2027</time>} />
       <HeatMortalityArticle />
       <NextSteps section="dusledky" slug="umrti-v-horkych-dnech" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-umrti-v-horkych-dnech">
-        ← Zpět na přehled důsledků
+        ← Zpět na všechny důsledky
       </a>
     </div>
   );
