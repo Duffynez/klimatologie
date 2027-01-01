@@ -51,13 +51,13 @@ test("the home page names the source catalogue only as Zdroje and has no separat
 });
 
 test("the footer repeats the whole menu with touch-sized links", async () => {
-  for (const route of ["", "pozorovani/", "zacnete-tady/"]) {
+  for (const route of ["", "pozorovani/", "zacnete-tady/", "o-projektu/"]) {
     const html = await readFile(new URL(route + "index.html", client), "utf8");
     const footer = html.match(/<footer class="site-footer">([\s\S]*?)<\/footer>/)?.[1];
     assert.ok(footer, "Missing footer on /" + route);
     assert.ok(footer.includes("Český rozcestník k datům, metodám a původním zdrojům o klimatu."));
     const links = [...footer.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/g)].map((match) => [match[1], match[2]]);
-    assert.deepEqual(links, [["/zacnete-tady/", "Začněte tady"], ...sections, ["/hledat/", "Hledat"]]);
+    assert.deepEqual(links, [["/zacnete-tady/", "Začněte tady"], ...sections, ["/hledat/", "Hledat"], ["/o-projektu/", "O projektu"]]);
   }
   const css = await builtCss();
   const rules = [...css.matchAll(/\.site-footer__links a\s*\{([^{}]*)\}/g)].map((match) => match[1]);

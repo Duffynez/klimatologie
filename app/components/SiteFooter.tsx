@@ -2,7 +2,7 @@ import { ThemeSwitch } from "./ThemeSwitch";
 import { siteSections } from "../data/sections";
 
 // Patička opakuje celé menu, aby čtenář na konci stránky nemusel rolovat nahoru:
-// Začněte tady, všech sedm sekcí ze společného seznamu a Hledat.
+// Začněte tady, všech sedm sekcí ze společného seznamu a Hledat. Navíc má odkaz O projektu.
 // Pod větou o webu stojí přepínač vzhledu.
 export function SiteFooter() {
   return (
@@ -17,6 +17,7 @@ export function SiteFooter() {
           <a href="/zacnete-tady/">Začněte tady</a>
           {siteSections.map(({ href, name }) => <a href={href} key={href}>{name}</a>)}
           <a href="/hledat/">Hledat</a>
+          <a href="/o-projektu/">O projektu</a>
         </nav>
       </div>
     </footer>

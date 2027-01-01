@@ -4,8 +4,8 @@
 //
 //   1. sitemap.xml ze všech sestavených stránek určených k indexaci,
 //   2. strukturovaná data JSON-LD v hlavičce každé takové stránky. Článek dostane
-//      popis typu Article s datem poslední úpravy a seznamem citovaných zdrojů, ostatní stránky popis WebPage
-//      a úvodní stránka popis WebSite.
+//      popis typu Article s datem poslední úpravy a seznamem citovaných zdrojů, ostatní stránky
+//      popis WebPage, CollectionPage nebo AboutPage a úvodní stránka popis WebSite.
 //
 // Vše se odvozuje ze sestaveného HTML: z kanonické adresy, titulku, popisu, odkazů
 // na karty zdrojů a z karet na stránce /zdroje/. Nový článek proto nevyžaduje žádný
@@ -184,7 +184,7 @@ function structuredData(page, sources) {
       ...(cited.length ? { citation: cited.map((id) => sources.get(id)) } : {}),
     });
   } else {
-    graph.push({ "@type": page.path === "/zdroje/" || page.path.split("/").filter(Boolean).length === 1 ? "CollectionPage" : "WebPage", "@id": `${url}#webpage`, ...common });
+    graph.push({ "@type": page.path === "/o-projektu/" ? "AboutPage" : page.path === "/zdroje/" || page.path.split("/").filter(Boolean).length === 1 ? "CollectionPage" : "WebPage", "@id": `${url}#webpage`, ...common });
   }
   const trail = breadcrumbs(page.path, page.title);
   if (trail) graph.push(trail);
