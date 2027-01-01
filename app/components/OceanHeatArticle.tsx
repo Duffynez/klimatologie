@@ -1,5 +1,4 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
-import Image from "@/app/components/ArticleImage";
 import { SourceLink } from "./SourceLink";
 import oceanTransportStyles from "./OceanHeatTransportArticle.module.css";
 import ensoStyles from "./InternalVariabilityArticle.module.css";
@@ -373,18 +372,14 @@ export function OceanHeatArticle() {
           </SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/ocean-heat/pan-2026-ohc-upper-2000m.png"
-              alt="Roční a měsíční změna obsahu tepla v horních dvou tisících metrech oceánu podle IAP/CAS od roku 1958 do roku 2025."
-              width={835}
-              height={430}
-              unoptimized
-            />
-          </div>
-          <div className="article-figure__key" aria-label="Vysvětlení grafu">
+        <ArticleFigure
+          className="article-figure article-figure--scroll-mobile"
+          scroll
+          src="/media/ocean-heat/pan-2026-ohc-upper-2000m.png"
+          alt="Roční a měsíční změna obsahu tepla v horních dvou tisících metrech oceánu podle IAP/CAS od roku 1958 do roku 2025."
+          width={835}
+          height={430}
+          after={<div className="article-figure__key" aria-label="Vysvětlení grafu">
             <p>
               <strong>OHC anomaly:</strong> změna obsahu tepla vůči průměru 1981–2010.
             </p>
@@ -397,16 +392,14 @@ export function OceanHeatArticle() {
             <p>
               <strong>Zelené úsečky:</strong> autory uvedený 95% interval nejistoty.
             </p>
-          </div>
-          <figcaption>
+          </div>}>
             Globální změna obsahu tepla v horních 2 000 metrech oceánu, 1958–2025. Výřez z obr. 1a. Popisky v
             původním grafu zůstaly anglicky. Zdroj: Pan et al., 2026. Ořez je úpravou podle licence{" "}
             <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">CC BY 4.0</SourceLink>.{" "}
             <SourceLink id="DOI_10_1007_s00376_026_5876_0">
               Původní článek a celý obrázek
             </SourceLink>
-          </figcaption>
-        </figure>
+          </ArticleFigure>
 
         <p>
           Pro číselné porovnání let 1958 a 2025 použijeme veřejnou měsíční tabulku IAPv4.2 z ledna 2026. Za každý

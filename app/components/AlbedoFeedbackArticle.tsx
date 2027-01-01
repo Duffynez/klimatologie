@@ -1,5 +1,4 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
-import Image from "@/app/components/ArticleImage";
 import { Equation, InlineMath } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -80,18 +79,21 @@ export function AlbedoFeedbackArticle() {
         Ve schématu proto na obě plochy dopadá stejné množství světla, označené žlutými šipkami. Po ústupu pokrývky se menší část světla odrazí vzhůru (zelená šipka)
         a větší část se pohltí (oranžová šipka). Jestliže tato energie ohřeje okolí nebo roztaví další led, tmavá plocha se může dále zvětšit.
       </p>
-      <figure className={`article-figure ${styles.explanatoryFigure}`}>
-        <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Schéma zpětné vazby, na úzké obrazovce posuvné do stran">
-          <a href={`${media}/mechanismus.svg`} aria-label="Otevřít schéma v plné velikosti"><Image className="article-figure__media" src={`${media}/mechanismus.svg`} width={1100} height={660} alt="Sníh a led vracejí část slunečního záření vzhůru. Po jejich ústupu tmavší voda nebo půda přijímá více energie, která může podpořit další tání. Oblaka mění to, kolik této změny zachytí družice." unoptimized /></a>
-        </div>
-        <div className={styles.testPanels}>{tests.map(test => <section className={styles.testPanel} key={test.title}>
+      <ArticleFigure
+        className={`article-figure ${styles.explanatoryFigure}`}
+        scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Schéma zpětné vazby, na úzké obrazovce posuvné do stran" }}
+        link={`${media}/mechanismus.svg`}
+        linkLabel="Otevřít schéma v plné velikosti"
+        src={`${media}/mechanismus.svg`}
+        width={1100}
+        height={660}
+        alt="Sníh a led vracejí část slunečního záření vzhůru. Po jejich ústupu tmavší voda nebo půda přijímá více energie, která může podpořit další tání. Oblaka mění to, kolik této změny zachytí družice."
+        after={<div className={styles.testPanels}>{tests.map(test => <section className={styles.testPanel} key={test.title}>
           <h4>{test.title}</h4><dl><dt>Předpověď</dt><dd>{test.prediction}</dd><dt>Zkouška</dt><dd>{test.test}</dd><dt>Výsledek</dt><dd>{test.result}</dd></dl>
-        </section>)}</div>
-        <figcaption>Pro zesilující vazbu potřebujeme obě cesty: oteplení musí měnit pokrývku a změna pokrývky musí ovlivnit příjem energie.
+        </section>)}</div>}>Pro zesilující vazbu potřebujeme obě cesty: oteplení musí měnit pokrývku a změna pokrývky musí ovlivnit příjem energie.
           Vlastní kvalitativní schéma Klimatologie.eu připravené s pomocí AI, CC BY 4.0. Velikosti šipek nejsou měřená množství.
           <a href={`${media}/podklady.txt`}> Prameny a podklady</a>.
-        </figcaption>
-      </figure>
+        </ArticleFigure>
 
       <h4 className={styles.testHeading} id="test-laborator">Zkouška 1. Proč záleží na velikosti sněhových zrn?</h4>
       <p>

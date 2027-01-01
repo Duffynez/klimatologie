@@ -26,6 +26,8 @@ type ArticleFigureProps = Omit<HTMLAttributes<HTMLElement>, "children"> & {
   link?: string | AnchorHTMLAttributes<HTMLAnchorElement>;
   /** Přístupný název odkazu kolem obrázku. */
   linkLabel?: string;
+  /** Obsah mezi obrázkem a popiskem, například klíč k barvám nebo panely testů. */
+  after?: ReactNode;
   /** Popisek pod obrázkem. */
   children: ReactNode;
 };
@@ -48,6 +50,7 @@ export default function ArticleFigure({
   scroll,
   link,
   linkLabel,
+  after,
   className = "article-figure",
   children,
   ...figure
@@ -78,6 +81,7 @@ export default function ArticleFigure({
   return (
     <figure className={className} {...figure}>
       {media}
+      {after}
       <figcaption>{children}</figcaption>
     </figure>
   );

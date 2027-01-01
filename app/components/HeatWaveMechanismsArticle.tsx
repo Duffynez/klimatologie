@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import type { ReactNode } from "react";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -32,20 +32,21 @@ const hypotheses: readonly MechanismHypothesis[] = [
 type TestPanel = { title: string; prediction: string; test: string; result: string };
 
 function Graphic({ name, alt, tests, children }: { name: string; alt: string; tests: TestPanel[]; children: ReactNode }) {
-  return <figure className={`article-figure ${styles.explanatoryFigure}`}>
-    <div className={styles.figureScroll} tabIndex={0} role="group" aria-label="Schéma, na úzké obrazovce posuvné do stran">
-      <a href={`${media}/${name}.svg`} aria-label="Otevřít schéma v plné velikosti">
-        <Image className="article-figure__media" src={`${media}/${name}.svg`} width={1100} height={660} alt={alt} unoptimized />
-      </a>
-    </div>
-    <div className={styles.testPanels}>
+  return <ArticleFigure
+    className={`article-figure ${styles.explanatoryFigure}`}
+    scroll={{ className: styles.figureScroll, tabIndex: 0, role: "group", "aria-label": "Schéma, na úzké obrazovce posuvné do stran" }}
+    link={`${media}/${name}.svg`}
+    linkLabel="Otevřít schéma v plné velikosti"
+    src={`${media}/${name}.svg`}
+    width={1100}
+    height={660}
+    alt={alt}
+    after={<div className={styles.testPanels}>
       {tests.map((test) => <section className={styles.testPanel} key={test.title}>
         <h4>{test.title}</h4>
         <dl><dt>Předpověď</dt><dd>{test.prediction}</dd><dt>Zkouška</dt><dd>{test.test}</dd><dt>Výsledek</dt><dd>{test.result}</dd></dl>
       </section>)}
-    </div>
-    <figcaption>{children} Vlastní kvalitativní schéma Klimatologie.eu připravené s pomocí AI, CC BY 4.0. Šipky označují děje, jejich šířka neměří tok energie. <a href={`${media}/podklady.txt`}>Prameny, podmínky a původ grafiky</a>.</figcaption>
-  </figure>;
+    </div>}>{children} Vlastní kvalitativní schéma Klimatologie.eu připravené s pomocí AI, CC BY 4.0. Šipky označují děje, jejich šířka neměří tok energie. <a href={`${media}/podklady.txt`}>Prameny, podmínky a původ grafiky</a>.</ArticleFigure>;
 }
 
 export function HeatWaveMechanismsArticle() {

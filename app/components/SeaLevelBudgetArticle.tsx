@@ -1,5 +1,4 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
-import Image from "@/app/components/ArticleImage";
 import { Equation } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -76,17 +75,20 @@ export function SeaLevelBudgetArticle() {
         Pokud se ale objem ohřáté vrstvy zvětší, při stejné ploše oceánu musí jeho průměrná hladina stoupnout.<SourceLink id="DOI_10_1007_s10712_019_09525_z"> (Gregory a kol. 2019)</SourceLink> O kolik, to záleží i na výchozí teplotě vody, její slanosti a hloubce, s níž roste tlak.
         Dvě stejně silné vrstvy se proto mohou při ohřátí o jeden stupeň roztáhnout různě.<SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíl 2.18)</SourceLink>
       </p>
-      <figure className={`article-figure ${styles.explanatoryFigure}`}>
-        <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Schéma rozpínání vody, na úzké obrazovce posuvné do stran">
-          <a href={`${media}/rozpinani.svg`} aria-label="Otevřít schéma rozpínání v plné velikosti"><Image className="article-figure__media" src={`${media}/rozpinani.svg`} width={1100} height={650} alt="Dva stejně široké sloupce mořské vody se stejnou hmotností. Teplejší má menší hustotu a vyšší hladinu. Teplotní profily určují změnu objemu, výškoměr sleduje hladinu a gravimetrie odlišuje přísun hmoty." unoptimized /></a>
-        </div>
-        <TestPanels start={0} />
-        <figcaption>Vlastní kvalitativní schéma Klimatologie.eu připravené s pomocí AI, CC BY 4.0.
+      <ArticleFigure
+        className={`article-figure ${styles.explanatoryFigure}`}
+        scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Schéma rozpínání vody, na úzké obrazovce posuvné do stran" }}
+        link={`${media}/rozpinani.svg`}
+        linkLabel="Otevřít schéma rozpínání v plné velikosti"
+        src={`${media}/rozpinani.svg`}
+        width={1100}
+        height={650}
+        alt="Dva stejně široké sloupce mořské vody se stejnou hmotností. Teplejší má menší hustotu a vyšší hladinu. Teplotní profily určují změnu objemu, výškoměr sleduje hladinu a gravimetrie odlišuje přísun hmoty."
+        after={<TestPanels start={0} />}>Vlastní kvalitativní schéma Klimatologie.eu připravené s pomocí AI, CC BY 4.0.
           Princip podle <SourceLink id="DOI_10_1007_s10712_019_09525_z">Gregoryho a kol. 2019</SourceLink> a
           <SourceLink id="TEOS10_MANUAL_2010"> manuálu TEOS-10</SourceLink>. Sloupce nejsou samostatné uzavřené oblasti skutečného oceánu.
           <a href={`${media}/podklady.txt`}> Podklady a licence</a>.
-        </figcaption>
-      </figure>
+        </ArticleFigure>
 
       <h4 className={styles.testHeading} id="test-hustota">1. Jak přesně známe hustotu mořské vody?</h4>
       <p>
@@ -151,17 +153,20 @@ export function SeaLevelBudgetArticle() {
         Zvažoval, zda je problém v odhadu samotné hladiny, v podcenění ohřevu nebo v tom, kolik úbytku ledu tehdy připouštěly údaje o rotaci Země.<SourceLink id="DOI_10_1073_pnas_092704599"> (Munk 2002)</SourceLink> V témže roce odstartovala dvojice družic GRACE.
         Družice během letu zaznamenávaly drobné změny své vzájemné vzdálenosti způsobené tím, jak silně je přitahovala hmota pod nimi.<SourceLink id="DOI_10_1038_s41558_019_0456_2"> (Tapley a kol. 2019)</SourceLink> Z opakovaných přeletů lze pomocí <a href="/metody/druzicova-gravimetrie/#hmotnost-oceanu">družicové gravimetrie</a> odhadnout přesun vody i bez měření výšky hladiny.<SourceLink id="DOI_10_1029_2012gl053055"> (Boening a kol. 2012, oddíl 2)</SourceLink>
       </p>
-      <figure className={`article-figure ${styles.explanatoryFigure}`}>
-        <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Schéma přesunu vody, na úzké obrazovce posuvné do stran">
-          <a href={`${media}/presun-vody.svg`} aria-label="Otevřít schéma přesunu vody v plné velikosti"><Image className="article-figure__media" src={`${media}/presun-vody.svg`} width={1100} height={650} alt="Ledovec na pevnině a řeka dodávají vodu do oceánu. Opačný směr vede vypařováním a srážkami k zásobám vody na souši. GRACE sleduje změnu hmotnosti, radarový výškoměr výšku hladiny." unoptimized /></a>
-        </div>
-        <TestPanels start={2} />
-        <figcaption>Vlastní kvalitativní schéma Klimatologie.eu připravené s pomocí AI, CC BY 4.0.
+      <ArticleFigure
+        className={`article-figure ${styles.explanatoryFigure}`}
+        scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Schéma přesunu vody, na úzké obrazovce posuvné do stran" }}
+        link={`${media}/presun-vody.svg`}
+        linkLabel="Otevřít schéma přesunu vody v plné velikosti"
+        src={`${media}/presun-vody.svg`}
+        width={1100}
+        height={650}
+        alt="Ledovec na pevnině a řeka dodávají vodu do oceánu. Opačný směr vede vypařováním a srážkami k zásobám vody na souši. GRACE sleduje změnu hmotnosti, radarový výškoměr výšku hladiny."
+        after={<TestPanels start={2} />}>Vlastní kvalitativní schéma Klimatologie.eu připravené s pomocí AI, CC BY 4.0.
           Přesuny podle <SourceLink id="DOI_10_1029_2012gl053055">Boening a kol. 2012</SourceLink> a
           <SourceLink id="DOI_10_1007_s10712_019_09525_z"> Gregoryho a kol. 2019</SourceLink>.
           <a href={`${media}/podklady.txt`}> Podklady a licence</a>.
-        </figcaption>
-      </figure>
+        </ArticleFigure>
 
       <h4 className={styles.testHeading} id="test-pokles">3. Kam se poděla voda při poklesu hladiny v letech 2010–2011?</h4>
       <p>

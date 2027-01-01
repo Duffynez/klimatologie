@@ -1,5 +1,4 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
-import Image from "@/app/components/ArticleImage";
 import { SourceLink } from "./SourceLink";
 
 export function AtmosphericHumidityArticle() {
@@ -471,19 +470,15 @@ export function AtmosphericHumidityArticle() {
           výpočet. Neznamenají nulovou změnu.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/atmospheric-humidity/hadisdh-specific-humidity-trend-1973-2024.png"
-              alt="Mapa trendu měrné vlhkosti HadISDH v letech 1973 až 2024 a souhrn trendů podle zeměpisné šířky"
-              width={1000}
-              height={500}
-              sizes="(max-width: 700px) 720px, 770px"
-              unoptimized
-            />
-          </div>
-          <div className="article-figure__key" aria-label="Vysvětlení mapy měrné vlhkosti">
+        <ArticleFigure
+          className="article-figure article-figure--scroll-mobile"
+          scroll
+          src="/media/atmospheric-humidity/hadisdh-specific-humidity-trend-1973-2024.png"
+          alt="Mapa trendu měrné vlhkosti HadISDH v letech 1973 až 2024 a souhrn trendů podle zeměpisné šířky"
+          width={1000}
+          height={500}
+          sizes="(max-width: 700px) 720px, 770px"
+          after={<div className="article-figure__key" aria-label="Vysvětlení mapy měrné vlhkosti">
             <p>
               <strong>a) Mapa.</strong> Každý barevný čtverec je trend v jedné buňce 5° × 5° v g/kg za desetiletí.
               Ohraničené buňky mají devadesátiprocentní interval spolehlivosti celý na jedné straně nuly.
@@ -492,8 +487,7 @@ export function AtmosphericHumidityArticle() {
               <strong>b) Zeměpisné šířky.</strong> Tečky jsou jednotlivé buňky, černá čára jejich průměr v dané šířce.
               Šedé plochy ukazují dostupnou zeměpisnou plochu a její skutečně pozorovanou část.
             </p>
-          </div>
-          <figcaption>
+          </div>}>
             Lineární trend měrné vlhkosti u povrchu v souboru HadISDH.blend.1.5.1.2024f, 1973–2024. Výpočet používá
             pozorované buňky nad pevninou a z lodí. Intervaly zohledňují časovou závislost ročních hodnot. Zdroj:{" "}
             <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_17fcf283">
@@ -504,8 +498,7 @@ export function AtmosphericHumidityArticle() {
               Open Government Licence v3.0
             </SourceLink>
             .
-          </figcaption>
-        </figure>
+          </ArticleFigure>
 
         <p>
           Relativní vlhkost odpovídá na jinou otázku: jak se změnila míra nasycení vzduchu při teplotě, kterou měl v
@@ -513,19 +506,15 @@ export function AtmosphericHumidityArticle() {
           vodní páry. Právě proto jsou obě mapy zveřejněny vedle sebe a používají rozdílné jednotky.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/atmospheric-humidity/hadisdh-relative-humidity-trend-1973-2024.png"
-              alt="Mapa trendu relativní vlhkosti HadISDH v letech 1973 až 2024 a souhrn trendů podle zeměpisné šířky"
-              width={1000}
-              height={500}
-              sizes="(max-width: 700px) 720px, 770px"
-              unoptimized
-            />
-          </div>
-          <div className="article-figure__key" aria-label="Vysvětlení mapy relativní vlhkosti">
+        <ArticleFigure
+          className="article-figure article-figure--scroll-mobile"
+          scroll
+          src="/media/atmospheric-humidity/hadisdh-relative-humidity-trend-1973-2024.png"
+          alt="Mapa trendu relativní vlhkosti HadISDH v letech 1973 až 2024 a souhrn trendů podle zeměpisné šířky"
+          width={1000}
+          height={500}
+          sizes="(max-width: 700px) 720px, 770px"
+          after={<div className="article-figure__key" aria-label="Vysvětlení mapy relativní vlhkosti">
             <p>
               <strong>a) Mapa.</strong> Barva udává změnu relativní vlhkosti v procentních bodech za desetiletí.
               Hnědá znamená pokles, zelená vzestup a bílá chybějící výpočet.
@@ -534,8 +523,7 @@ export function AtmosphericHumidityArticle() {
               <strong>b) Zeměpisné šířky.</strong> Černá čára shrnuje pozorované buňky v každém šířkovém pásu. Rozsah
               osy je jiný než u předchozí mapy, protože jednotkou jsou procentní body.
             </p>
-          </div>
-          <figcaption>
+          </div>}>
             Lineární trend relativní vlhkosti u povrchu v souboru HadISDH.blend.1.5.1.2024f, 1973–2024. Zdroj:{" "}
             <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_17fcf283">
               Met Office Hadley Centre
@@ -545,8 +533,7 @@ export function AtmosphericHumidityArticle() {
               Open Government Licence v3.0
             </SourceLink>
             .
-          </figcaption>
-        </figure>
+          </ArticleFigure>
 
         <h2 id="pozorovani">Pozorování</h2>
         <p className="article-prose__intro">

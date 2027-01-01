@@ -1,5 +1,4 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
-import Image from "@/app/components/ArticleImage";
 import { Equation } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -58,20 +57,23 @@ export function ThermalExpansionArticle() {
         Kdybychom do jediného vzorku přisypali sůl, vzrostla by i jeho hmotnost. To už by byl jiný pokus.
         <SourceLink id="TEOS10_MANUAL_2010"> (IOC, SCOR a IAPSO 2010, oddíly 2.18–2.19)</SourceLink>
       </p>
-      <figure className={`article-figure ${styles.explanatoryFigure}`}>
-        <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Schéma teploty a slanosti, na úzké obrazovce posuvné do stran">
-          <a href={`${media}/teplota-slanost.svg`} aria-label="Otevřít schéma v plné velikosti"><Image className="article-figure__media" src={`${media}/teplota-slanost.svg`} width={1100} height={680} alt="Při stejné hmotnosti a tlaku zabírá ohřátá mořská voda větší objem. Při stejné teplotě zabírá slanější vzorek menší objem než méně slaný. V oceánu měříme teplotu, slanost a tlak po vrstvách a výsledek kontrolujeme výškou a hmotností oceánu." unoptimized /></a>
-        </div>
-        <div className={styles.testPanels}>{tests.map(test => <section className={styles.testPanel} key={test.title}>
+      <ArticleFigure
+        className={`article-figure ${styles.explanatoryFigure}`}
+        scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Schéma teploty a slanosti, na úzké obrazovce posuvné do stran" }}
+        link={`${media}/teplota-slanost.svg`}
+        linkLabel="Otevřít schéma v plné velikosti"
+        src={`${media}/teplota-slanost.svg`}
+        width={1100}
+        height={680}
+        alt="Při stejné hmotnosti a tlaku zabírá ohřátá mořská voda větší objem. Při stejné teplotě zabírá slanější vzorek menší objem než méně slaný. V oceánu měříme teplotu, slanost a tlak po vrstvách a výsledek kontrolujeme výškou a hmotností oceánu."
+        after={<div className={styles.testPanels}>{tests.map(test => <section className={styles.testPanel} key={test.title}>
           <h4>{test.title}</h4><dl><dt>Předpověď</dt><dd>{test.prediction}</dd><dt>Zkouška</dt><dd>{test.test}</dd><dt>Výsledek</dt><dd>{test.result}</dd></dl>
-        </section>)}</div>
-        <figcaption>Vlastní kvalitativní schéma Klimatologie.eu připravené s pomocí AI, CC BY 4.0.
+        </section>)}</div>}>Vlastní kvalitativní schéma Klimatologie.eu připravené s pomocí AI, CC BY 4.0.
           Rozdíly objemů jsou zvětšeny pro názornost. Tečky označují soli, ne skutečný počet částic.
           Fyzikální vztahy podle <SourceLink id="TEOS10_MANUAL_2010">TEOS-10</SourceLink>, oceánská kontrola podle
           <SourceLink id="DOI_10_1029_2008GL036010"> Leulietta a Millera 2009</SourceLink>.
           <a href={`${media}/podklady.txt`}> Podklady a licence</a>.
-        </figcaption>
-      </figure>
+        </ArticleFigure>
 
       <h4 className={styles.testHeading} id="test-laborator">Zkouška 1. Jak dobře rovnice předpoví hustotu dalších vzorků?</h4>
       <p>
