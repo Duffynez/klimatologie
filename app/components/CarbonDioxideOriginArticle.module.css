@@ -2,8 +2,7 @@
   width: min(calc(100vw - 40px), var(--max-width));
   max-width: 1122px;
 }
-.figureScroll, .tableScroll { overflow-x: auto; overscroll-behavior-inline: contain; }
-.figureScroll img { min-width: 980px; height: auto; }
+.tableScroll { overflow-x: auto; overscroll-behavior-inline: contain; }
 .testHeading {
   margin: 40px 0 18px;
   padding: 13px 18px;

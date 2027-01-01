@@ -19,11 +19,11 @@ export default function SpringFrostHarvestPage() {
       <PageLead
         eyebrow="Důsledky / Úroda"
         title="Jarní mráz a úroda"
-        meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
+        meta={<time dateTime="2027-01-01">1. ledna 2027</time>} />
       <SpringFrostHarvestArticle />
       <NextSteps section="dusledky" slug="jarni-mraz-v-sadech" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-jarni-mraz-v-sadech">
-        ← Zpět na přehled důsledků
+        ← Zpět na všechny důsledky
       </a>
     </div>
   );

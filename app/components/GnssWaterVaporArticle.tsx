@@ -1,4 +1,5 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
+import { FigureSource, FileList } from "./FileLinks";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -13,8 +14,8 @@ export function GnssWaterVaporArticle() {
           GNSS je zkratka pro globální družicové navigační systémy
           (Global Navigation Satellite Systems), mezi které patří například GPS.
           Přijímač stojí na pevném místě a průběžně sleduje několik družic.
-          Změny atmosféry se projeví v průchodu jejich signálů.{" "}
-          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>
+          Změny atmosféry se projeví v průchodu jejich signálů{" "}
+          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>.
         </p>
         <p>
           Výsledkem je takzvaná srážitelná voda. Představme si, že bychom všechnu
@@ -22,9 +23,13 @@ export function GnssWaterVaporArticle() {
           základně. Výška vzniklé vrstvy vody v milimetrech vyjadřuje její množství.
           Jeden milimetr odpovídá jednomu kilogramu vody nad čtverečním metrem.
           Tato veličina popisuje zásobu vodní páry v atmosféře. Vlhkoměr u země
-          naproti tomu zjišťuje vlhkost vzduchu v místě svého čidla.{" "}
+          naproti tomu zjišťuje vlhkost vzduchu v místě svého čidla{" "}
           <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992, s. 15 788 a obr. 1)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, úvod)</SourceLink>
+          <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, úvod)</SourceLink>.
+        </p>
+        <p>
+          Pozemní měření GNSS doplňuje pozorování{" "}
+          <a href="/pozorovani/narust-vlhkosti/#pozemni-gnss">vlhkosti atmosféry</a>.
         </p>
 
         <h3>Proč vzduch mění průchod signálu</h3>
@@ -35,8 +40,8 @@ export function GnssWaterVaporArticle() {
           na tlaku, teplotě a množství vodní páry.
           V neutrální atmosféře, tedy ve vzduchu podstatně neovlivněném volnými
           elektrony, se signál šíří o něco pomaleji než ve vakuu. K přijímači
-          proto dorazí později, než by odpovídalo samotné vzdálenosti družice.{" "}
-          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992, s. 15 790)</SourceLink>
+          proto dorazí později, než by odpovídalo samotné vzdálenosti družice{" "}
+          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992, s. 15 790)</SourceLink>.
         </p>
         <p>
           Vodní pára se na této odezvě podílí zvlášť výrazně. Molekula vody má
@@ -44,16 +49,16 @@ export function GnssWaterVaporArticle() {
           může natáčet. Tato vlastnost zesiluje její účinek na rádiovou vlnu.
           Více vodní páry proto při stejné teplotě znamená větší příspěvek
           ke zpoždění. Právě tento vztah umožňuje využít navigační signály
-          k měření vody v atmosféře.{" "}
-          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>
+          k měření vody v atmosféře{" "}
+          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>.
         </p>
         <p>
           Zpoždění se obvykle zapisuje jako délka. Čas, o který signál přijde
           později, se vynásobí rychlostí světla ve vakuu. Dostaneme tak údaj,
           o kolik delší by se cesta signálu jevila při výpočtu bez atmosféry.
           Zpoždění uvedené v milimetrech tedy vyjadřuje účinek vzduchu na signál.
-          Milimetry srážitelné vody získáme až následným převodem.{" "}
-          <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, rovnice 1)</SourceLink>
+          Milimetry srážitelné vody získáme až následným převodem{" "}
+          <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, rovnice 1)</SourceLink>.
         </p>
 
         <h3>Co zaznamenává pozemní stanice</h3>
@@ -63,8 +68,8 @@ export function GnssWaterVaporArticle() {
           rádiových frekvencích. Anténa je upevněna na stabilní
           konstrukci a přijímá signály z různých částí oblohy. Měření doplňují
           meteorologické údaje, především tlak. Takové uspořádání používá
-          například síť SuomiNet, vybudovaná pro výzkum atmosféry.{" "}
-          <SourceLink id="DOI_Ware_2000_SuomiNet">(Ware a kol. 2000)</SourceLink>
+          například síť SuomiNet, vybudovaná pro výzkum atmosféry{" "}
+          <SourceLink id="DOI_Ware_2000_SuomiNet">(Ware a kol. 2000)</SourceLink>.
         </p>
         <ArticleFigure
           src="/media/gnss-water/p711-station.jpg"
@@ -74,18 +79,20 @@ export function GnssWaterVaporArticle() {
           Stálá stanice GPS P711 u Madison Campground v Yellowstonu.
           Anténa je pod šedým zaobleným krytem, který ji chrání před počasím.
           Vpravo jsou solární panely pro napájení stanice.
-          Foto Scott K. Johnson (UNAVCO), 11. května 2022. USGS uvádí Public Domain.{" "}
-          <SourceLink id="WEB_USGS_P711_2022">(původ fotografie)</SourceLink>
+          <FigureSource>
+            Foto Scott K. Johnson (UNAVCO), 11. května 2022. Americká geologická služba USGS uvádí Public Domain{" "}
+            <SourceLink id="WEB_USGS_P711_2022">(USGS, původ fotografie)</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <p>
           Přijímač sleduje časové značky zakódované v signálu a také jeho fázi,
           tedy okamžitou polohu v pravidelně se opakujícím kmitu rádiové vlny.
-          Změny fáze umožňují velmi jemně sledovat změny délky cesty signálu.{" "}
-          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>{" "}
+          Změny fáze umožňují velmi jemně sledovat změny délky cesty signálu{" "}
+          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>.{" "}
           Samotná fáze ovšem nerozlišuje celé opakované kmity. Jejich počáteční
           neznámý počet se proto určuje společně se zpožděním v atmosféře
-          a s odchylkou hodin přijímače.{" "}
-          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíl 3.1.1)</SourceLink>
+          a s odchylkou hodin přijímače{" "}
+          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíl 3.1.1)</SourceLink>.
         </p>
         <p>
           K oddělení atmosférického příspěvku potřebujeme vědět, kde družice byla
@@ -93,8 +100,8 @@ export function GnssWaterVaporArticle() {
           družicových hodin, například od Mezinárodní služby GNSS (IGS).
           Současně určuje odchylku hodin přijímače. Dvě měřené frekvence pomáhají
           odstranit hlavní účinek ionosféry, horní oblasti atmosféry s volnými
-          elektrony. Její vliv závisí na frekvenci jinak než vliv neutrálního vzduchu.{" "}
-          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíly 1 a 3.1)</SourceLink>
+          elektrony. Její vliv závisí na frekvenci jinak než vliv neutrálního vzduchu{" "}
+          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíly 1 a 3.1)</SourceLink>.
         </p>
         <p>
           Do výpočtu vstupuje také kalibrace antény. Signál přicházející z různých
@@ -102,8 +109,8 @@ export function GnssWaterVaporArticle() {
           Kalibrační tabulka popisuje tuto odezvu podle směru příchodu a umožňuje
           ji při zpracování opravit. Používá se tabulka pro příslušný typ antény
           a případného krytu. Z rozdílů mezi směry tak odstraníme známou
-          odezvu antény ještě před určením atmosférického zpoždění.{" "}
-          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíl 3.1.4)</SourceLink>
+          odezvu antény ještě před určením atmosférického zpoždění{" "}
+          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíl 3.1.4)</SourceLink>.
         </p>
 
         <h3>Proč se měření převádí na svislý směr</h3>
@@ -112,8 +119,8 @@ export function GnssWaterVaporArticle() {
           Signál od nízké družice prochází vzduchem šikmo a urazí v něm delší
           cestu než signál přicházející shora. I při stejném množství páry
           proto jednotlivé signály získají různě velká zpoždění.
-          Pro společný výsledek je potřebujeme vztáhnout ke stejné geometrii.{" "}
-          <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, oddíl 2.1)</SourceLink>
+          Pro společný výsledek je potřebujeme vztáhnout ke stejné geometrii{" "}
+          <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, oddíl 2.1)</SourceLink>.
         </p>
         <p>
           Výpočet proto používá převodní vztahy, označované jako mapovací funkce.
@@ -123,9 +130,9 @@ export function GnssWaterVaporArticle() {
           předpovědního modelu počasí. Z mnoha pozorovaných směrů
           se pak společně odhaduje zpoždění pro pomyslný signál přicházející
           kolmo shora. Nazývá se zenitové, protože zenit je bod na obloze
-          přímo nad pozorovatelem.{" "}
+          přímo nad pozorovatelem{" "}
           <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992, s. 15 790–15 791)</SourceLink>{" "}
-          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíl 3.1.5)</SourceLink>
+          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíl 3.1.5)</SourceLink>.
         </p>
         <p>
           Zpracování hledá takové zenitové zpoždění, které po převodu
@@ -133,8 +140,8 @@ export function GnssWaterVaporArticle() {
           přitom rozdíl mezi účinkem hodin a atmosféry. Odchylka hodin
           přijímače působí společně na všechny přijímané signály, zatímco
           atmosférické zpoždění se mění podle délky cesty vzduchem. Pozorování
-          družic v různých směrech umožňuje tyto příspěvky oddělovat.{" "}
-          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíly 1 a 3.1)</SourceLink>
+          družic v různých směrech umožňuje tyto příspěvky oddělovat{" "}
+          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíly 1 a 3.1)</SourceLink>.
         </p>
 
         <h3>Jak oddělíme příspěvek vodní páry</h3>
@@ -143,14 +150,14 @@ export function GnssWaterVaporArticle() {
           Hydrostatická složka je svázána s celkovou hmotností vzduchu nad stanicí.
           Tíha tohoto vzduchu vytváří přízemní tlak. Z tlaku proto lze vypočítat
           hydrostatický příspěvek ke zpoždění, s drobnou opravou podle zeměpisné
-          šířky a výšky stanice, které ovlivňují tíži.{" "}
-          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992, s. 15 790)</SourceLink>{" "}
+          šířky a výšky stanice, které ovlivňují tíži{" "}
+          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992, s. 15 790)</SourceLink>.{" "}
           Počítá se s tlakem ve výšce antény. Je-li tlakoměr v jiné výšce,
-          tlak se nejprve přepočítá.{" "}
-          <SourceLink id="DOI_10_5194_amt_10_3117_2017">(Alshawaf a kol. 2017, oddíl 2)</SourceLink>{" "}
+          tlak se nejprve přepočítá{" "}
+          <SourceLink id="DOI_10_5194_amt_10_3117_2017">(Alshawaf a kol. 2017, oddíl 2)</SourceLink>.{" "}
           Odezvu tlakoměru určuje kalibrace vůči referenčnímu přístroji, která
-          propojuje údaj čidla se známými hodnotami tlaku.{" "}
-          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíl 3.2)</SourceLink>
+          propojuje údaj čidla se známými hodnotami tlaku{" "}
+          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíl 3.2)</SourceLink>.
         </p>
         <p>
           Po odečtení hydrostatické složky zůstane mokré zpoždění, které nese
@@ -165,8 +172,8 @@ export function GnssWaterVaporArticle() {
           Hydrostatické složce se někdy říká suchá. Přesnější název je zde
           užitečný, protože se počítá z tlaku celého vzduchu, včetně podílu
           vodní páry. Mokrá složka vyjadřuje její zbývající, silně
-          teplotně závislý příspěvek.{" "}
-          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>
+          teplotně závislý příspěvek{" "}
+          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>.
         </p>
         <p>
           Stejné množství páry má při různých teplotách poněkud jiný účinek
@@ -178,8 +185,8 @@ export function GnssWaterVaporArticle() {
           Na této teplotní stupnici odpovídá 0 °C hodnotě 273,15 K.
           Tyto profily může poskytnout meteorologický model. Jinou možností
           je odhad z teploty u povrchu pomocí vztahu odvozeného ze společných
-          měření přízemní teploty a teplotních i vlhkostních profilů.{" "}
-          <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, oddíl 3.1)</SourceLink>
+          měření přízemní teploty a teplotních i vlhkostních profilů{" "}
+          <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, oddíl 3.1)</SourceLink>.
         </p>
         <p>
           Vážená teplota určuje převodní koeficient{" "}
@@ -193,8 +200,8 @@ export function GnssWaterVaporArticle() {
           Závorka v zápisu připomíná, že koeficient závisí na teplotě.
           Samotný koeficient je bezrozměrný, protože oba délkové údaje
           používáme ve stejných jednotkách. Přesný vztah a konstanty pro
-          zopakování převodu jsou v doplňku k příkladu.{" "}
-          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, rovnice 26 a tabulka 4)</SourceLink>
+          zopakování převodu jsou v doplňku k příkladu{" "}
+          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, rovnice 26 a tabulka 4)</SourceLink>.
         </p>
         <ArticleFigure
           src="/media/gnss-water/princip.svg"
@@ -204,9 +211,11 @@ export function GnssWaterVaporArticle() {
           Šikmé dráhy nahoře představují signály různých družic.
           Přerušovaná svislice vyznačuje společný směr, ke kterému se
           zpoždění vztahuje. Šipky pod stanicí ukazují postup výpočtu,
-          doplňující popisky úlohu tlaku a teploty. Vlastní schéma podle
-          <SourceLink id="DOI_10_1029_2006JD007529"> Wangové a kol. (2007)</SourceLink>.
-          Geometrie není v měřítku.
+          doplňující popisky úlohu tlaku a teploty. Geometrie není v měřítku.
+          <FigureSource>
+            Vlastní schéma podle{" "}
+            <SourceLink id="DOI_10_1029_2006JD007529">Wangové a kol. (2007)</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Co měření přináší klimatologii</h3>
@@ -216,9 +225,9 @@ export function GnssWaterVaporArticle() {
           Veřejný soubor amerického Národního centra pro výzkum atmosféry
           (NCAR) spojuje výsledky několika sítí a poskytuje je
           po dvou hodinách. Kromě výsledné vody uchovává zpoždění, tlak
-          a váženou teplotu, takže lze sledovat návaznost jednotlivých kroků.{" "}
+          a váženou teplotu, takže lze sledovat návaznost jednotlivých kroků{" "}
           <SourceLink id="DOI_10_5065_047C_HV45">(NCAR: datová sada a soubor GOPE)</SourceLink>{" "}
-          <SourceLink id="WEB_NCAR_GPS_PW_Readme">(popis datového formátu)</SourceLink>
+          <SourceLink id="WEB_NCAR_GPS_PW_Readme">(Wang a Zhang 2011, popis datového formátu)</SourceLink>.
         </p>
         <p>
           Pro klimatologii jsou důležité mnohaleté řady. Alshawafová
@@ -227,18 +236,18 @@ export function GnssWaterVaporArticle() {
           Oddělili pravidelné střídání ročních období a potom odhadovali
           dlouhodobou změnu. Jednotlivé stanice ukazovaly různé směry i rychlosti
           změn. Práce tak ukazuje, jak se soustavná geodetická měření využívají
-          ke sledování vlhkosti atmosféry v konkrétních oblastech.{" "}
-          <SourceLink id="DOI_10_5194_amt_10_3117_2017">(Alshawaf a kol. 2017, oddíl 4.1 a obrázek 8)</SourceLink>
+          ke sledování vlhkosti atmosféry v konkrétních oblastech{" "}
+          <SourceLink id="DOI_10_5194_amt_10_3117_2017">(Alshawaf a kol. 2017, oddíl 4.1 a obrázek 8)</SourceLink>.
         </p>
         <p>
           Širší souvislosti shrnuje článek o <a href="/pozorovani/narust-vlhkosti/#pozemni-gnss">vlhkosti atmosféry</a>.
           GNSS poskytuje součet přes výšku, zatímco <a href="/metody/radiosondaz/">radiosondáž</a>{" "}
           sleduje teplotu a vlhkost při stoupání balónu a rozlišuje jednotlivé
-          vrstvy. Tyto dva pohledy se doplňují. Další uspořádání,
-          <a href="/metody/radiove-zakryty-gnss/"> rádiové zákryty GNSS</a>,
+          vrstvy. Tyto dva pohledy se doplňují. Další uspořádání,{" "}
+          <a href="/metody/radiove-zakryty-gnss/">rádiové zákryty GNSS</a>,
           využívá přijímač na družici a průchod signálu při okraji Země
-          k získání výškových profilů.{" "}
-          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>
+          k získání výškových profilů{" "}
+          <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>.
         </p>
         <p>
           Bevis a spoluautoři v roce 1992 popsali, jak z geodetického zpoždění
@@ -246,18 +255,18 @@ export function GnssWaterVaporArticle() {
           zveřejnili měření mezi dvěma stanicemi v Coloradu, kde rozdíly
           množství páry určovali pomocí GPS a porovnávali je s radiometry.
           Rozvoj stálých sítí rozšířil tento postup na soustavné meteorologické
-          měření, včetně projektu SuomiNet popsaného v roce 2000.{" "}
+          měření, včetně projektu SuomiNet popsaného v roce 2000{" "}
           <SourceLink id="DOI_10_1029_92jd01517">(Bevis a kol. 1992)</SourceLink>{" "}
           <SourceLink id="DOI_10_1029_93GL02935">(Rocken a kol. 1993)</SourceLink>{" "}
-          <SourceLink id="DOI_Ware_2000_SuomiNet">(Ware a kol. 2000)</SourceLink>
+          <SourceLink id="DOI_Ware_2000_SuomiNet">(Ware a kol. 2000)</SourceLink>.
         </p>
         <p>
           Zpracování může využívat společné řešení více stanic nebo určovat
           parametry jedné stanice pomocí přesných družicových drah a hodin.
           Druhý postup se označuje jako přesné bodové určování polohy.
           V obou případech zůstává převod zenitového zpoždění na vodu
-          založen na stejném principu.{" "}
-          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, úvod a závěr)</SourceLink>
+          založen na stejném principu{" "}
+          <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, úvod a závěr)</SourceLink>.
         </p>
 
         <h2 id="nejistoty">Nejistoty a ověření</h2>
@@ -267,19 +276,19 @@ export function GnssWaterVaporArticle() {
           Wangová a spoluautoři porovnali výsledky s radiosondami na 98 místech
           v letech 2003–2004. Odmocnina z průměru čtverců rozdílů vyšla
           2,83 milimetru vody. Tato míra zvýrazňuje větší odchylky a zahrnuje
-          chyby obou metod i rozdíl v tom, jaký vzduch zachytily.{" "}
-          <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, oddíl 4.1)</SourceLink>
+          chyby obou metod i rozdíl v tom, jaký vzduch zachytily{" "}
+          <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, oddíl 4.1)</SourceLink>.
         </p>
         <details className="article-details">
-          <summary>Co ovlivňuje přesnost a jak se ověřuje</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <p>
             <strong>Stanice a její okolí.</strong> Část signálu se může před
             přijetím odrazit od povrchu nebo konstrukce. Přijímač pak zachytí
             více cest současně. Tento vliv závisí na okolí antény, například
             na vegetaci nebo vlhkosti půdy. Výsledek mohou posunout také
             výměny antény či jejího krytu. Pro sledování stability se uchovává
-            historie vybavení a porovnávají se souběžná měření.{" "}
-            <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíly 3.1.3–3.1.4)</SourceLink>
+            historie vybavení a porovnávají se souběžná měření{" "}
+            <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíly 3.1.3–3.1.4)</SourceLink>.
           </p>
           <p>
             <strong>Tlak, teplota a dlouhé řady.</strong> Chyba tlaku přejde
@@ -289,9 +298,9 @@ export function GnssWaterVaporArticle() {
             trendu se hledají skoky způsobené přístroji nebo změnou zpracování.
             Alshawafová a spoluautoři k tomu použili také porovnání s reanalýzou,
             tedy modelově zpracovaným záznamem minulého počasí. Délka řady
-            a její počátek ovlivňují, jakou část přirozeného kolísání zachytí.{" "}
+            a její počátek ovlivňují, jakou část přirozeného kolísání zachytí{" "}
             <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, oddíly 3.2–3.3)</SourceLink>{" "}
-            <SourceLink id="DOI_10_5194_amt_10_3117_2017">(Alshawaf a kol. 2017, oddíly 1 a 4)</SourceLink>
+            <SourceLink id="DOI_10_5194_amt_10_3117_2017">(Alshawaf a kol. 2017, oddíly 1 a 4)</SourceLink>.
           </p>
           <p>
             <strong>Co znamená porovnání s radiosondami.</strong> Uvedená
@@ -302,22 +311,22 @@ export function GnssWaterVaporArticle() {
             Ani měření blízko sebe tedy nevzorkují přesně totožný vzduch.
             Průměrně vycházela radiosondová voda o 1,08 milimetru nižší,
             především kvůli známým suchým odchylkám některých sond.
-            Na souhrnném rozdílu 2,83 milimetru se podílejí obě měření.{" "}
-            <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, oddíl 4.1)</SourceLink>
+            Na souhrnném rozdílu 2,83 milimetru se podílejí obě měření{" "}
+            <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, oddíl 4.1)</SourceLink>.
           </p>
           <p>
             <strong>Nezávislost kontroly.</strong> GNSS a radiosonda mají
             odlišné měřené signály. Převod GNSS však v tomto datovém souboru
             využívá váženou teplotu z reanalýzy, která sama zpracovává
-            meteorologická pozorování včetně radiosond.{" "}
-            <SourceLink id="DOI_Kalnay_1996_NCEP_NCAR_Reanalysis">(Kalnay a kol. 1996)</SourceLink>{" "}
+            meteorologická pozorování včetně radiosond{" "}
+            <SourceLink id="DOI_Kalnay_1996_NCEP_NCAR_Reanalysis">(Kalnay a kol. 1996)</SourceLink>.{" "}
             Úplná nezávislost
             všech vstupů proto není zaručena. Studie přidává porovnání
             s mikrovlnnými radiometry na třech místech. Jejich signálem
             je tepelné záření atmosféry. Náš příklad níže kontroluje
             pouze poslední číselný převod, nikoli správnost měření
-            nezávislým přístrojem.{" "}
-            <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, oddíly 2.2 a 4.2)</SourceLink>
+            nezávislým přístrojem{" "}
+            <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, oddíly 2.2 a 4.2)</SourceLink>.
           </p>
         </details>
 
@@ -329,7 +338,7 @@ export function GnssWaterVaporArticle() {
           letního času. Vezmeme jej z veřejného dvouhodinového souboru NCAR.
           Začínáme již zpracovaným zenitovým zpožděním a zopakujeme jeho
           převod na množství vody. Původní řadu stanice za rok 2012 lze stáhnout
-          přímo z <SourceLink id="DOI_10_5065_047C_HV45">karty dat NCAR</SourceLink>.{" "}
+          přímo ze <SourceLink id="DOI_10_5065_047C_HV45">záznamu zdroje NCAR</SourceLink>.{" "}
           <SourceLink id="WEB_EPN_GOPE">(EPN: stanice GOPE)</SourceLink>
         </p>
         <p>
@@ -339,9 +348,9 @@ export function GnssWaterVaporArticle() {
           Vážená teplota pochází z reanalýzy amerických center pro předpověď
           počasí a výzkum atmosféry, označované NCEP/NCAR. Jde o modelově
           zpracovaný záznam minulého počasí. Nejde tedy o dva
-          údaje přímo odečtené z přístrojů u antény.{" "}
+          údaje přímo odečtené z přístrojů u antény{" "}
           <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007, oddíl 3.1)</SourceLink>{" "}
-          <SourceLink id="WEB_NCAR_GPS_PW_Readme">(dokumentace dat)</SourceLink>
+          <SourceLink id="WEB_NCAR_GPS_PW_Readme">(Wang a Zhang 2011, dokumentace dat)</SourceLink>.
         </p>
         <div className="method-data-output method-data-output--compact method-data-output__table-wrap" role="region" aria-label="Vstupy výpočtu pro stanici GOPE" tabIndex={0}>
           <table>
@@ -381,22 +390,30 @@ export function GnssWaterVaporArticle() {
         </p>
         <details className="article-details">
           <summary>Data a postup pro zopakování</summary>
+          <p>Z těchto souborů zopakujete přepočet zpoždění signálu na množství vody nad stanicí Pecný.</p>
+          <FileList files={[
+            { href: "/data/methods/gnss-water/gope-extract.csv", label: "Výřez použitého záznamu" },
+            { href: "/data/methods/gnss-water/GOPE.2012", label: "Původní staniční soubor" },
+            { href: "/data/methods/gnss-water/reproduce.py", label: "Výpočet množství vody" },
+            { href: "/data/methods/gnss-water/provenance.json", label: "Původ dat a kontrolní součty" },
+            { href: "/data/methods/gnss-water/README.txt", label: "Návod" },
+          ]} />
           <p>
             Použita je sada <code>d721001</code>, DOI 10.5065/047C-HV45,
-            veřejná verze dostupná 28. října 2026. Z archivu
-            <code> igs+suo.2012.tar.gz</code> vybíráme soubor
-            <code> 2012/GOPE.2012</code> a v něm den roku 183, hodinu 9.
+            veřejná verze dostupná 28. října 2026. Z archivu{" "}
+            <code>igs+suo.2012.tar.gz</code> vybíráme soubor{" "}
+            <code>2012/GOPE.2012</code> a v něm den roku 183, hodinu 9.
             Rok 2012 byl přestupný. Souřadnice stanice v seznamu poskytovatele
-            jsou 49,913703° severní šířky a 14,785620° východní délky.{" "}
-            <SourceLink id="DOI_10_5065_047C_HV45">(NCAR: původ a stažení souboru GOPE.2012)</SourceLink>
+            jsou 49,913703° severní šířky a 14,785620° východní délky{" "}
+            <SourceLink id="DOI_10_5065_047C_HV45">(NCAR: původ a stažení souboru GOPE.2012)</SourceLink>.
           </p>
           <p>
-            Sloupce <code>Ps</code>, <code>ZTD</code>, <code>ZDD</code>,
-            <code> ZWD</code>, <code>Tm</code> a <code>PW</code> označují tlak,
+            Sloupce <code>Ps</code>, <code>ZTD</code>, <code>ZDD</code>,{" "}
+            <code>ZWD</code>, <code>Tm</code> a <code>PW</code> označují tlak,
             celkové, hydrostatické a mokré zenitové zpoždění, váženou teplotu
             a srážitelnou vodu. Původní mokré zpoždění je 142,09 mm,
-            zatímco odečtením zaokrouhlených sloupců získáme 142,11 mm.{" "}
-            <SourceLink id="WEB_NCAR_GPS_PW_Readme">(popis formátu)</SourceLink>
+            zatímco odečtením zaokrouhlených sloupců získáme 142,11 mm{" "}
+            <SourceLink id="WEB_NCAR_GPS_PW_Readme">(Wang a Zhang 2011, popis formátu)</SourceLink>.
           </p>
           <p>
             Koeficient počítáme ze vztahu:
@@ -405,16 +422,16 @@ export function GnssWaterVaporArticle() {
           <p>
             Za hustotu kapalné vody <InlineMath tex={String.raw`\rho_{\mathrm w}`} />{" "}
             dosazujeme zaokrouhlených 1 000 kg/m³. Měrná plynová konstanta páry{" "}
-            <InlineMath tex={String.raw`R_{\mathrm v}`} /> je 461,5 J/(kg·K).{" "}
-            <SourceLink id="DOI_10_5194_amt_10_3117_2017">(Alshawaf a kol. 2017, oddíl 2)</SourceLink>{" "}
+            <InlineMath tex={String.raw`R_{\mathrm v}`} /> je 461,5 J/(kg·K){" "}
+            <SourceLink id="DOI_10_5194_amt_10_3117_2017">(Alshawaf a kol. 2017, oddíl 2)</SourceLink>.{" "}
             Konstanty odezvy vlhkého vzduchu jsou{" "}
             <InlineMath tex={String.raw`k'_2=0{,}221\ \mathrm{K/Pa}`} /> a{" "}
             <InlineMath tex={String.raw`k_3=3\,739\ \mathrm{K^2/Pa}`} />.
             Používáme zde pascaly, a proto jsou číselné hodnoty těchto dvou
             konstant stokrát menší než při zápisu s hektopascaly.
             Teplotu dosazujeme v kelvinech. Vztah platí pro převod mokré
-            složky zpoždění navigačních mikrovlnných signálů.{" "}
-            <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, rovnice 26 a tabulka 4)</SourceLink>
+            složky zpoždění navigačních mikrovlnných signálů{" "}
+            <SourceLink id="DOI_10_5194_amt_9_79_2016">(Ning a kol. 2016, rovnice 26 a tabulka 4)</SourceLink>.
           </p>
           <p>
             S těmito konstantami vyjde koeficient 0,1616103 a voda přibližně
@@ -424,12 +441,7 @@ export function GnssWaterVaporArticle() {
             desetinných míst. Oba výsledky po zaokrouhlení dávají 23,0 mm.
           </p>
           <p>
-            Ke stažení je <a href="/data/methods/gnss-water/gope-extract.csv">výřez CSV</a>,
-            <a href="/data/methods/gnss-water/GOPE.2012"> původní staniční soubor</a>,
-            <a href="/data/methods/gnss-water/provenance.json"> původ dat a kontrolní součty</a>,
-            <a href="/data/methods/gnss-water/reproduce.py"> výpočetní skript</a> a
-            <a href="/data/methods/gnss-water/README.txt"> návod</a>.
-            Uložte je do stejné složky a spusťte <code>python reproduce.py</code>.
+            Uložte soubory do stejné složky a spusťte <code>python reproduce.py</code>.
             Skript používá pouze standardní knihovnu Pythonu. Data poskytlo
             NCAR Earth Observing Laboratory / UCAR pod licencí CC BY 4.0.
           </p>
@@ -445,11 +457,11 @@ export function GnssWaterVaporArticle() {
           </p>
           <p>
             Pozemní GNSS umožňuje měřit celkovou zásobu vodní páry ve sloupci vzduchu
-            nad místem měření. Zachycuje její denní a sezónní chod a z mnohaletých
+            nad místem měření. Zachycuje její denní a sezonní chod a z mnohaletých
             záznamů lze odhadovat i dlouhodobé změny. Podle způsobu zpracování lze
-            získávat hodnoty v časovém kroku 5 minut až 2 hodiny, a to i za oblačnosti.{" "}
-            <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol., 2007)</SourceLink>{" "}
-            <SourceLink id="DOI_10_5194_amt_10_3117_2017">(Alshawaf a kol., 2017)</SourceLink>
+            získávat hodnoty v časovém kroku 5 minut až 2 hodiny, a to i za oblačnosti{" "}
+            <SourceLink id="DOI_10_1029_2006JD007529">(Wang a kol. 2007)</SourceLink>{" "}
+            <SourceLink id="DOI_10_5194_amt_10_3117_2017">(Alshawaf a kol. 2017)</SourceLink>.
           </p>
         </div>
       </div>

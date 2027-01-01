@@ -1,0 +1,72 @@
+/* Srovnávací tabulka, ConsequenceTable.tsx. Na počítači platí vzhled .method-data-output. */
+.comparison :is(th, td) {
+  vertical-align: top;
+}
+
+/* Na telefonu je každý řádek karta pod sebou, tabulka se neposouvá do stran.
+   :not(#_) jen zvyšuje váhu, aby karty nezúžila obecná pravidla .method-data-output v globals.css. */
+@media (max-width: 700px) {
+  .comparison:not(#_) :is(table, caption, tbody, tr, th, td) {
+    display: block;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+  }
+
+  .comparison:not(#_) table {
+    background: none;
+  }
+
+  .comparison:not(#_) caption {
+    padding-inline: 0;
+  }
+
+  /* Záhlaví zůstává čtečkám, oko má názvy sloupců u jednotlivých údajů. */
+  .comparison:not(#_) thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .comparison:not(#_) tbody tr {
+    margin-bottom: 14px;
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    background: var(--white);
+  }
+
+  .comparison:not(#_) tbody tr :is(th, td) {
+    padding: 6px 0;
+    border-top: 0;
+  }
+
+  .comparison:not(#_) tbody tr th {
+    padding-top: 0;
+    font-weight: 700;
+  }
+
+  .comparison:not(#_) tbody td::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--muted);
+    font-size: 0.82rem;
+    line-height: 1.35;
+    text-align: left;
+  }
+
+  /* Název sloupce čte čtečka už ze záhlaví, podruhé ho vynechá. */
+  @supports (content: "x" / "y") {
+    .comparison:not(#_) tbody td::before {
+      content: attr(data-label) / "";
+    }
+  }
+
+  /* Číslo stojí vpravo na stejném řádku jako jeho název. */
+  .comparison:not(#_) tbody td[data-align="right"]::before {
+    float: left;
+    line-height: inherit;
+  }
+}

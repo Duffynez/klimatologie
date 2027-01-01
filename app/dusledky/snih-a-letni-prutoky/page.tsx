@@ -19,11 +19,11 @@ export default function SnowRunoffPage() {
       <PageLead
         eyebrow="Důsledky / Voda v české krajině"
         title="Zimní sníh a letní průtoky řek"
-        meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
+        meta={<time dateTime="2027-01-01">1. ledna 2027</time>} />
       <SnowRunoffConsequencesArticle />
       <NextSteps section="dusledky" slug="snih-a-letni-prutoky" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-snih-a-letni-prutoky">
-        ← Zpět na přehled důsledků
+        ← Zpět na všechny důsledky
       </a>
     </div>
   );

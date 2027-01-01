@@ -19,11 +19,11 @@ export default function HeatingCoolingPage() {
       <PageLead
         eyebrow="Důsledky / Budovy a doprava"
         title="Vytápění a chlazení domů"
-        meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
+        meta={<time dateTime="2027-01-01">1. ledna 2027</time>} />
       <HeatingCoolingArticle />
       <NextSteps section="dusledky" slug="vytapeni-a-chlazeni-domu" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-vytapeni-a-chlazeni-domu">
-        ← Zpět na přehled důsledků
+        ← Zpět na všechny důsledky
       </a>
     </div>
   );

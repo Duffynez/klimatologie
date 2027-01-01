@@ -2,6 +2,7 @@ import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/resistance-thermometry/example.json";
+import { FigureSource, FileList } from "./FileLinks";
 
 const dataPath = "/data/methods/resistance-thermometry";
 
@@ -15,13 +16,14 @@ export function ResistanceThermometryArticle() {
           z materiálu, jehož odpor se mění s teplotou. Elektronika odpor změří a podle předem
           určeného vztahu mu přiřadí teplotu. Tak pracují platinové odporové teploměry i termistory.
           S vhodnou sondou měříme teplotu vzduchu, vody nebo půdy a při opakovaném měření sledujeme
-          její průběh.{" "}
-          <SourceLink id="2021_BIPM_IPRT">(BIPM, kapitola 2)</SourceLink>
+          její průběh{" "}
+          <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, kapitola 2)</SourceLink>.{" "}
+          Ze staničních měření vychází pozorování <a href="/pozorovani/gmst/#globalni-vypocet">globální teploty</a>.
         </p>
         <p>
           Podrobně si vysvětlíme platinový teploměr používaný při měření vzduchu.
           Jeho uplatnění ukazuje americká síť klimatických referenčních stanic{" "}
-          <em> U.S. Climate Reference Network</em>, zkráceně USCRN.
+          <em>U.S. Climate Reference Network</em>, zkráceně USCRN.
         </p>
 
         <ArticleFigure className="article-figure article-figure--instrument"
@@ -32,8 +34,11 @@ export function ResistanceThermometryArticle() {
           sizes="(max-width: 700px) 100vw, 620px">
           Stanice USCRN u observatoře Mauna Loa. Teplotní sondy jsou uvnitř tří bílých krytů
           na ramenech stožáru. Kryty je chrání před sluncem a ventilátory k nim přivádějí
-          okolní vzduch. Foto: <SourceLink id="WEB_NOAA_MLO_USCRN_Photos">NOAA Mauna Loa Observatory</SourceLink>,
+          okolní vzduch.{" "}
+          <FigureSource>
+            Foto: <SourceLink id="WEB_NOAA_MLO_USCRN_Photos">NOAA Mauna Loa Observatory</SourceLink>,
           {" "}<SourceLink id="WEB_NOAA_Using_Content_FAQ">volně použitelné dílo NOAA</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3 id="princip">Proč odpor platiny prozrazuje její teplotu</h3>
@@ -42,8 +47,8 @@ export function ResistanceThermometryArticle() {
           Elektrický proud v tomto kovu přenášejí elektrony, částice nesoucí elektrický náboj.
           Napětí přivedené na konce čidla usměrňuje jejich pohyb, a kovem tak prochází proud.
           Jak velký proud při daném napětí prochází, závisí na elektrickém odporu materiálu.
-          Větší odpor znamená při stejném napětí menší proud.{" "}
-          <SourceLink id="2016_OpenStax_University_Physics_2">(University Physics 2, oddíly 9.1 a 9.3)</SourceLink>
+          Větší odpor znamená při stejném napětí menší proud{" "}
+          <SourceLink id="2016_OpenStax_University_Physics_2">(Ling a kol. 2016, University Physics 2, oddíly 9.1 a 9.3)</SourceLink>.
         </p>
         <p>
           Atomy platiny kmitají a tento tepelný pohyb narušuje usměrněný pohyb elektronů.
@@ -61,8 +66,8 @@ export function ResistanceThermometryArticle() {
           teplotní sondu. Vzduch a sonda si vyměňují teplo, takže se teplota čidla přibližuje
           teplotě vzduchu. Spolu s teplotou se mění i odpor platiny uvnitř.
           Výměna tepla tak propojuje veličinu, kterou chceme zjistit, s odporem, který změříme
-          elektricky.{" "}
-          <SourceLink id="2016_OpenStax_University_Physics_2">(University Physics 2, oddíl 1.1)</SourceLink>
+          elektricky{" "}
+          <SourceLink id="2016_OpenStax_University_Physics_2">(Ling a kol. 2016, University Physics 2, oddíl 1.1)</SourceLink>.
         </p>
         <p>
           Při měření venku umisťujeme sondu do krytu, který ji chrání před přímým slunečním
@@ -78,9 +83,12 @@ export function ResistanceThermometryArticle() {
           width={325}
           height={244}>
           Sonda USCRN. Platinový prvek je uvnitř pouzdra, kabel jej spojuje s elektronikou.
-          Radiační kryt s ventilátorem na fotografii není. Zdroj:{" "}
+          Radiační kryt s ventilátorem na fotografii není.{" "}
+          <FigureSource>
+            Zdroj:{" "}
           <SourceLink id="2026_USCRN_Measurements">NOAA/NCEI</SourceLink>,{" "}
           <SourceLink id="WEB_NOAA_Podminky_pouziti_NOAA_17f3c88c">podmínky použití NOAA</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Jak elektronika změří odpor</h3>
@@ -95,15 +103,15 @@ export function ResistanceThermometryArticle() {
           Ve vztahu je <em>R</em> odpor v ohmech (Ω), <em>U</em> napětí ve voltech (V)
           a <em>I</em> proud v ampérech (A).
           Elektronický převodník převede měřené napětí na číselný údaj.
-          Jeho vydělením známým proudem přístroj získá hodnotu odporu pro další výpočet.{" "}
-          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíl 4.4)</SourceLink>
+          Jeho vydělením známým proudem přístroj získá hodnotu odporu pro další výpočet{" "}
+          <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, oddíl 4.4)</SourceLink>.
         </p>
         <p>
           Abychom určili odpor samotného čidla, potřebujeme snímat napětí přímo mezi jeho konci.
           Měřicí proud totiž prochází také přívodními kabely a i ty mají odpor.
           Při jednoduchém dvouvodičovém zapojení tak do změřeného odporu vstupují čidlo i přívody.
-          Čtyřvodičové zapojení oddělí vedení proudu od snímání napětí.{" "}
-          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíl 4.4)</SourceLink>
+          Čtyřvodičové zapojení oddělí vedení proudu od snímání napětí{" "}
+          <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, oddíl 4.4)</SourceLink>.
         </p>
         <p>
           Jedním párem vodičů přivedeme proud k čidlu a zpět. Druhý pár připojíme přímo na jeho
@@ -119,23 +127,23 @@ export function ResistanceThermometryArticle() {
           Kalibrace určí vztah mezi změřeným odporem a známou teplotou.
           U platinového čidla využíváme opakovatelnosti, tedy schopnosti poskytovat při stejné
           teplotě stejný odpor. Vztah proto můžeme nejprve zjistit v laboratoři a potom podle něj
-          převádět odpor na teplotu při běžném měření.{" "}
-          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíl 5.1)</SourceLink>
+          převádět odpor na teplotu při běžném měření{" "}
+          <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, oddíl 5.1)</SourceLink>.
         </p>
         <p>
           Do míchané kapalinové lázně vložíme zkoušenou sondu a referenční teploměr.
           Referenční teploměr poskytuje známou teplotu lázně, zkoušená sonda svůj odpor.
           Oba přístroje dostatečně ponoříme a lázeň necháme ustálit.
           Míchání pomáhá udržovat rovnoměrnou teplotu kapaliny, takže oba přístroje porovnáváme
-          při stejné teplotě.{" "}
-          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíly 4.2, 5.1 a 5.3.2)</SourceLink>
+          při stejné teplotě{" "}
+          <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, oddíly 4.2, 5.1 a 5.3.2)</SourceLink>.
         </p>
         <p>
           Společně odečteme teplotu reference a odpor sondy.
           Potom teplotu lázně změníme, znovu vyčkáme na ustálení a oba odečty zopakujeme.
           Tak postupně získáme dvojice teploty a odporu napříč rozsahem, ve kterém budeme
-          teploměr používat.{" "}
-          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíl 5.1)</SourceLink>{" "}
+          teploměr používat{" "}
+          <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, oddíl 5.1)</SourceLink>.{" "}
           Porovnání s referenčním teploměrem v míchaných lázních využívá například{" "}
           <SourceLink id="2025_NIST_Thermometer_Calibrations">americký Národní institut
           pro standardy a technologie (NIST)</SourceLink>.
@@ -154,8 +162,8 @@ export function ResistanceThermometryArticle() {
           Tato návaznost může vést až k etalonovému platinovému teploměru.
           Etalon je přístroj určený k uchovávání a předávání referenčních hodnot.
           Jeho kalibrace využívá přesně předepsané teplotní stavy, například trojný bod vody.
-          Při něm za stanovených podmínek společně existují led, kapalná voda a vodní pára.{" "}
-          <SourceLink id="2021_BIPM_SPRT">(BIPM: etalonové platinové teploměry)</SourceLink>
+          Při něm za stanovených podmínek společně existují led, kapalná voda a vodní pára{" "}
+          <SourceLink id="2021_BIPM_SPRT">(BIPM 2021, etalonové platinové teploměry)</SourceLink>.
         </p>
         <p>
           Předepsané teplotní stavy a kalibrační postupy vymezuje{" "}
@@ -171,9 +179,11 @@ export function ResistanceThermometryArticle() {
           width={1225}
           height={579}>
           Laboratoř NIST pro etalonové platinové teploměry. Aparatury vytvářejí pevné teplotní
-          body, měřicí můstky přesně porovnávají odpory.
-          Foto: NIST, zveřejněno 2025,{" "}
+          body, měřicí můstky přesně porovnávají odpory.{" "}
+          <FigureSource>
+            Foto: NIST, zveřejněno 2025,{" "}
           <SourceLink id="WEB_nist_gov_SPRT_Calibration_Laboratory_NIST_eaa9779d">původní obrazový zdroj</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Jak přístroj vypočítá teplotu</h3>
@@ -181,8 +191,8 @@ export function ResistanceThermometryArticle() {
           Kalibrace poskytla několik dvojic odporu a teploty.
           Při měření se ale čidlo dostává i na teploty mezi těmito body.
           Proto soubor bodů popíšeme souvislou křivkou. Její rovnice nám umožní přiřadit teplotu
-          také odporům mezi kalibračními hodnotami.{" "}
-          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíl 5.2)</SourceLink>
+          také odporům mezi kalibračními hodnotami{" "}
+          <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, oddíl 5.2)</SourceLink>.
         </p>
         <p>
           Pro platinová čidla se používá například Callendarova–Van Dusenova rovnice.
@@ -195,10 +205,10 @@ export function ResistanceThermometryArticle() {
           Zápis <InlineMath tex={String.raw`R(t)`} /> znamená odpor při této teplotě
           a <InlineMath tex={String.raw`R_0`} /> odpor při 0 °C. Oba odpory vyjadřujeme v ohmech.
           Právě podle odporu při 0 °C se pojmenovávají běžná platinová čidla.
-          Typ Pt100 má při této teplotě jmenovitě 100 Ω.{" "}
-          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíl 2.4)</SourceLink>{" "}
-          Tato hodnota patří mezi doporučené jmenovité odpory.{" "}
-          <SourceLink id="2003_OIML_R84">(OIML R 84, oddíl 4.1)</SourceLink>{" "}
+          Typ Pt100 má při této teplotě jmenovitě 100 Ω{" "}
+          <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, oddíl 2.4)</SourceLink>.{" "}
+          Tato hodnota patří mezi doporučené jmenovité odpory{" "}
+          <SourceLink id="2003_OIML_R84">(OIML 2003, R 84, oddíl 4.1)</SourceLink>.{" "}
           Skutečný vztah jednotlivého kusu zjišťujeme kalibrací.
         </p>
         <p>
@@ -225,14 +235,15 @@ export function ResistanceThermometryArticle() {
           Tím získá výsledek ve stupních Celsia.
         </p>
 
+        <h3 id="prevod-na-teplotu">Jak se převodní vztah sestaví z kalibrace</h3>
         <p>
           Převodní vztah můžeme sestavit také tak, aby přímo počítal teplotu z odporu.
           Jednou z možností je polynom, tedy součet konstanty a členů obsahujících odpor
           a jeho mocniny. Mocniny vyjadřují opakované násobení odporu sebou samým.
           Každý člen má vlastní koeficient a společně určují průběh křivky.
           Koeficienty určíme z naměřených kalibračních dvojic.
-          Takový vztah nazýváme empirický, protože je přizpůsobený měřením.{" "}
-          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíl 5.2.1)</SourceLink>
+          Takový vztah nazýváme empirický, protože je přizpůsobený měřením{" "}
+          <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, oddíl 5.2.1)</SourceLink>.
         </p>
         <p>
           K nalezení koeficientů slouží například metoda nejmenších čtverců.
@@ -257,8 +268,8 @@ export function ResistanceThermometryArticle() {
           <figcaption>
             Celý postup pro jednu sondu. První šipka spojuje teplotu sondy s jejím elektrickým
             chováním, další dvě označují výpočty. Schéma shrnuje princip, nezobrazuje elektrické
-            zapojení konkrétní stanice. Dalším krokem USCRN je porovnání výsledků tří sond.{" "}
-            <SourceLink id="2021_BIPM_IPRT">(BIPM, kapitoly 2, 3 a 5)</SourceLink>
+            zapojení konkrétní stanice. Dalším krokem USCRN je porovnání výsledků tří sond{" "}
+            <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, kapitoly 2, 3 a 5)</SourceLink>.
           </figcaption>
         </figure>
 
@@ -269,8 +280,8 @@ export function ResistanceThermometryArticle() {
           i jejich přenos.
           Na stanici USCRN pracují současně tři teploměry, každý ve vlastním krytu.
           Při zpracování jejich výsledky porovnáme a pro daný časový interval z nich vybereme
-          jednu výslednou teplotu.{" "}
-          <SourceLink id="2013_Diamond_USCRN">(Diamond a kol., příloha)</SourceLink>
+          jednu výslednou teplotu{" "}
+          <SourceLink id="2013_Diamond_USCRN">(Diamond a kol. 2013, příloha)</SourceLink>.
         </p>
         <p>
           Výběr výsledné pětiminutové teploty popisují{" "}
@@ -282,7 +293,7 @@ export function ResistanceThermometryArticle() {
         </p>
         <p>
           Ve veřejném pětiminutovém souboru je tato výsledná teplota ve sloupci{" "}
-          <code> AIR_TEMPERATURE</code>.
+          <code>AIR_TEMPERATURE</code>.
           Uvádí se po desetinách stupně Celsia. Každý údaj zastupuje pětiminutový interval
           a jeho časová značka označuje konec tohoto intervalu.
           Takto význam sloupce vymezuje{" "}
@@ -316,19 +327,26 @@ export function ResistanceThermometryArticle() {
           charakteristiky pro sledování <a href="/pozorovani/vlny-veder/#mereni-teploty">vln veder</a>.
           K oblastnímu výsledku se dostaneme spojením více stanic. Jejich odchylky od dlouhodobého
           průměru se nejprve zprůměrují v jednotlivých polích zeměpisné sítě a oblastní průměr
-          se počítá až z těchto polí.{" "}
-          <SourceLink id="DOI_10_1029_2019jd032361">(Morice a kol., metody)</SourceLink>
-          <SourceLink id="DOI_10_1175_jtech_d_11_00103_1">(Menne a kol.: denní teplotní data)</SourceLink>
+          se počítá až z těchto polí{" "}
+          <SourceLink id="DOI_10_1029_2019jd032361">(Morice a kol. 2021, metody</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1175_jtech_d_11_00103_1">Menne a kol. 2012, denní teplotní data)</SourceLink>.
         </p>
 
+        <p>
+          Jak se měření teploty v různých hloubkách spojuje s větrem a vývojem celého oceánského výkyvu, ukazuje mechanismus{" "}
+          <a href="/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/#test-predstih">El Niño a La Niña</a>.
+          Profily teploty a slanosti pomáhají také rozlišit místní promíchávání od přenosu energie proudy.
+          Jak tato měření používáme, ukazuje mechanismus{" "}
+          <a href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#test-promichavani">nerovnoměrného oteplování Jižního oceánu</a>.
+        </p>
         <p>
           Teplotu potřebujeme i při určování dalších veličin.
           Pomáhá například převést relativní vlhkost na množství vodní páry, jak vysvětluje
           článek o <a href="/pozorovani/narust-vlhkosti/#prizemni-mereni">vlhkosti atmosféry</a>.
           Teplotu vzorku používáme také při stanovení a přepočtu pH v měřeních{" "}
-          <a href="/pozorovani/acidifikace-oceanu/#stupnice-a-teplota">acidifikace oceánu</a>.{" "}
-          <SourceLink id="2021_NIST_Humidity_Calibration">(NIST, oddíl 3)</SourceLink>
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kapitola 2 a SOP 6)</SourceLink>
+          <a href="/pozorovani/acidifikace-oceanu/#stupnice-a-teplota">acidifikace oceánu</a>{" "}
+          <SourceLink id="2021_NIST_Humidity_Calibration">(Meyer a kol. 2021, oddíl 3</SourceLink>,{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">Dickson a kol. 2007, kapitola 2 a SOP 6)</SourceLink>.
         </p>
         <p>
           Pro měření ve výšce vynáší balón{" "}
@@ -340,6 +358,7 @@ export function ResistanceThermometryArticle() {
           <SourceLink id="2017_Vaisala_RS41">radiosonda Vaisala RS41, popsaná v kapitole 2
           technické dokumentace</SourceLink>.
         </p>
+        <p>Jak se může teplota u povrchu Země vyvíjet při různých emisích, počítá projekce <a href="/projekce/globalni-otepleni/">O kolik se může Země oteplit do poloviny a konce století?</a></p>
 
         <h3 id="termistory">Termistory a další provedení</h3>
         <p>
@@ -347,8 +366,8 @@ export function ResistanceThermometryArticle() {
           jeho odpor a z kalibračního vztahu vypočítá teplotu.
           Čidlo je ale z jiného materiálu. Pro přesná měření se často používá polovodičová keramika.
           Při oteplení v ní přibývá pohyblivých nosičů elektrického náboje, tedy částic, které
-          mohou přenášet proud. Proud díky tomu prochází snáze a odpor klesá.{" "}
-          <SourceLink id="2014_BIPM_Thermistors">(BIPM, princip termistoru)</SourceLink>
+          mohou přenášet proud. Proud díky tomu prochází snáze a odpor klesá{" "}
+          <SourceLink id="2014_BIPM_Thermistors">(BIPM 2014, princip termistoru)</SourceLink>.
         </p>
         <p>
           Směr změny odporu rozlišuje různé typy termistorů.
@@ -361,9 +380,10 @@ export function ResistanceThermometryArticle() {
         <p>
           U termistoru závisí velikost změny odporu výrazně na tom, v jaké části teplotního rozsahu
           měříme. Stejné oteplení proto může vyvolat různě velkou změnu odporu.
-          Kalibrační křivka je silně zakřivená a pro její popis se používá jiný vztah než u platiny.{" "}
-          <SourceLink id="2014_BIPM_Thermistors">(BIPM, kalibrační vztahy)</SourceLink>
+          Kalibrační křivka je silně zakřivená a pro její popis se používá jiný vztah než u platiny{" "}
+          <SourceLink id="2014_BIPM_Thermistors">(BIPM 2014, kalibrační vztahy)</SourceLink>.
         </p>
+        <h3 id="steinhartova-rovnice">Převod odporu termistoru na teplotu</h3>
         <p>
           Jedním z používaných převodů je Steinhartova–Hartova rovnice.
           Ze změřeného odporu počítá teplotu vyjádřenou v kelvinech, kterou označíme <em>T</em>.
@@ -387,8 +407,8 @@ export function ResistanceThermometryArticle() {
           V tomto zápisu mají jednotku K⁻¹.
           Rovnice sčítá konstantu <em>a</em>, člen s logaritmem a člen s jeho třetí mocninou.
           Nastavením koeficientů přizpůsobíme jejich společný průběh naměřeným kalibračním bodům.
-          Jde tedy opět o empirický převod.{" "}
-          <SourceLink id="2014_BIPM_Thermistors">(BIPM, Steinhartova–Hartova rovnice)</SourceLink>
+          Jde tedy opět o empirický převod{" "}
+          <SourceLink id="2014_BIPM_Thermistors">(BIPM 2014, Steinhartova–Hartova rovnice)</SourceLink>.
         </p>
         <p>
           Po dosazení odporu získáme na pravé straně převrácenou hodnotu teploty, tedy{" "}
@@ -401,8 +421,8 @@ export function ResistanceThermometryArticle() {
           <section>
             <h4>Platinové čidlo</h4>
             <p>Odpor s teplotou roste. Vhodné provedení nabízí stabilní vztah mezi odporem a teplotou a dobře popsanou kalibraci.</p>
-            <p>Vedle Pt100 s jmenovitými 100 Ω při 0 °C se používá Pt1000 s jmenovitými 1 000 Ω při 0 °C.{" "}
-              <SourceLink id="2021_BIPM_IPRT">(BIPM, kapitola 2)</SourceLink>
+            <p>Vedle Pt100 s jmenovitými 100 Ω při 0 °C se používá Pt1000 s jmenovitými 1 000 Ω při 0 °C{" "}
+              <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, kapitola 2)</SourceLink>.
             </p>
           </section>
           <section>
@@ -413,15 +433,16 @@ export function ResistanceThermometryArticle() {
             </p>
             <p>
               Kalibrace popisuje průběh závislosti v používaném rozsahu.
-              Jmenovitý údaj, například 10 kΩ při 25 °C, určuje odpor při jediné teplotě.{" "}
-              <SourceLink id="2014_BIPM_Thermistors">(BIPM, konstrukce a charakteristiky čidel)</SourceLink>
+              Jmenovitý údaj, například 10 kΩ při 25 °C, určuje odpor při jediné teplotě{" "}
+              <SourceLink id="2014_BIPM_Thermistors">(BIPM 2014, konstrukce a charakteristiky čidel)</SourceLink>.
             </p>
           </section>
         </div>
+        <h3 id="mereni-vody-a-pudy">Měření ve vodě a v půdě</h3>
         <p>
           Pro měření ve vodě a půdě se konstrukce sondy přizpůsobuje danému prostředí.
-          Princip zůstává stejný: výměna tepla propojí teplotu okolí s teplotou čidla.{" "}
-          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíly 2.5 a 4.3)</SourceLink>
+          Princip zůstává stejný: výměna tepla propojí teplotu okolí s teplotou čidla{" "}
+          <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, oddíly 2.5 a 4.3)</SourceLink>.
         </p>
         <p>
           V oceánu měří termistory například v sondách autonomních plováků Argo.
@@ -431,8 +452,8 @@ export function ResistanceThermometryArticle() {
           Teploměr v těchto výpočtech poskytuje teplotu. Energie nebo změna objemu vody se z ní
           a z dalších údajů teprve odvozují.{" "}
           Naměřené profily zpřístupňují <SourceLink id="WEB_International_Argo_Program_Data_from_GDACs_b2737bdf">datová centra Argo</SourceLink>.
-          Jak soubory číst a vybírat kvalitní údaje, vysvětluje <SourceLink id="2026_Argo_Data">dokumentace profilů Argo</SourceLink>.{" "}
-          <SourceLink id="2026_SeaBird_SBE41">(Sea-Bird: SBE 41)</SourceLink>
+          Jak soubory číst a vybírat kvalitní údaje, vysvětluje <SourceLink id="2026_Argo_Data">dokumentace profilů Argo</SourceLink>{" "}
+          <SourceLink id="2026_SeaBird_SBE41">(Sea-Bird 2026, SBE 41)</SourceLink>.
         </p>
         <p>
           Termistory mohou dlouhodobě měřit i teplotu v různých hloubkách půdy a hornin.{" "}
@@ -447,8 +468,8 @@ export function ResistanceThermometryArticle() {
           To je součástka, jejíž odpor slouží jako srovnávací hodnota.
           Čidlem i rezistorem necháme procházet stejný proud a změříme napětí na obou.
           Podle Ohmova zákona se při stejném proudu poměr napětí rovná poměru odporů.
-          Ze známého referenčního odporu a tohoto poměru získáme odpor čidla.{" "}
-          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíl 4.4.3)</SourceLink>
+          Ze známého referenčního odporu a tohoto poměru získáme odpor čidla{" "}
+          <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, oddíl 4.4.3)</SourceLink>.
         </p>
         <p>
           Jinou variantou je připojení čidla třemi vodiči.
@@ -488,7 +509,7 @@ export function ResistanceThermometryArticle() {
           datuje jeho vývoj do roku 1997.
         </p>
 
-        <h2 id="nejistoty">Nejistoty a ověření měření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňuje kalibrace, změny čidla a výměna tepla s okolím.
           Sonda může za teplotou vzduchu zaostávat nebo ji ohřívá slunce či měřicí proud.
@@ -498,7 +519,7 @@ export function ResistanceThermometryArticle() {
           Nejistotu jednotlivého údaje je třeba posoudit podle konkrétního měření.
         </p>
         <details className="method-details">
-          <summary>Podrobnosti nejistot a ověření</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <h3>Výměna tepla s okolím</h3>
           <p>
             Sonda se nové teplotě přizpůsobuje postupně. Při rychlé změně proto za okolím
@@ -509,12 +530,12 @@ export function ResistanceThermometryArticle() {
           </p>
           <p>
             Čidlo zahřívá i měřicí proud. Tento samohřev závisí na elektrickém výkonu{" "}
-            <InlineMath tex={String.raw`P = I^2 R`} />, kde <em>P</em> je výkon ve wattech,
-            <em> I</em> proud v ampérech a <em>R</em> odpor v ohmech.
+            <InlineMath tex={String.raw`P = I^2 R`} />, kde <em>P</em> je výkon ve wattech,{" "}
+            <em>I</em> proud v ampérech a <em>R</em> odpor v ohmech.
             Druhá mocnina znamená proud vynásobený sebou samým.
             Oteplení závisí také na odvodu tepla do okolí. Samohřev zkoušíme změnou proudu
-            při ustálené teplotě.{" "}
-            <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíl 4.1)</SourceLink>
+            při ustálené teplotě{" "}
+            <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, oddíl 4.1)</SourceLink>.
           </p>
           <p>
             Venku působí také záření, proudění vzduchu a smáčení sondy.
@@ -536,16 +557,16 @@ export function ResistanceThermometryArticle() {
             K nejistotě kalibrace přispívá referenční teploměr, podmínky lázně, měření odporu
             a opakovatelnost čidla. Pro nezávislé ověření převodní křivky potřebujeme další
             měření v používaném rozsahu, také mezi kalibračními body.
-            Shoda s body použitými k sestavení křivky sama celkovou nejistotu neurčuje.{" "}
-            <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíl 5.3)</SourceLink>
+            Shoda s body použitými k sestavení křivky sama celkovou nejistotu neurčuje{" "}
+            <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, oddíl 5.3)</SourceLink>.
           </p>
 
           <p>
             Použitelný rozsah určuje konstrukce sondy a její kalibrace.
             U termistoru může být pro větší rozsah nebo menší nejistotu potřeba převodní rovnice
             s více členy. Koeficienty vždy odpovídají konkrétnímu zápisu rovnice a jednotkám.
-            Záměna ohmů za kiloohmy proto vyžaduje také jejich přepočet.{" "}
-            <SourceLink id="2014_BIPM_Thermistors">(BIPM, kalibrační vztahy)</SourceLink>
+            Záměna ohmů za kiloohmy proto vyžaduje také jejich přepočet{" "}
+            <SourceLink id="2014_BIPM_Thermistors">(BIPM 2014, kalibrační vztahy)</SourceLink>.
           </p>
 
           <h3>Porovnání přístrojů v terénu</h3>
@@ -564,8 +585,8 @@ export function ResistanceThermometryArticle() {
             Přístroje však sdílely místo a počasí a jejich odezva na oslunění se lišila.
             Výsledky proto patří tomuto pokusu. Společný vliv prostředí může porovnání přehlédnout.
             Obdobně tři sondy USCRN pomáhají zachytit jednotlivou závadu a překlenout výpadek,
-            ale sdílejí typ přístroje i zpracování.{" "}
-            <SourceLink id="2004_Hubbard_USCRN">(Hubbard a kol., výsledky porovnání)</SourceLink>
+            ale sdílejí typ přístroje i zpracování{" "}
+            <SourceLink id="2004_Hubbard_USCRN">(Hubbard a kol. 2004, výsledky porovnání)</SourceLink>.
           </p>
 
           <h3>Rozlišení a přesnost</h3>
@@ -596,12 +617,12 @@ export function ResistanceThermometryArticle() {
             <a href="/pozorovani/gmst/#plosne-vazeni">propojením více stanic přes pole zeměpisné sítě</a>.
             Změny přístrojů či okolí mohou vytvořit skok v dlouhodobém záznamu.
             Jeho rozpoznání a úpravě se věnuje{" "}
-            <a href="/metody/kontrola-kvality-a-homogenizace/">kontrola kvality a homogenizace</a>.{" "}
-            <SourceLink id="DOI_10_1029_2019jd032361">(Morice a kol., metody)</SourceLink>
+            <a href="/metody/kontrola-kvality-a-homogenizace/">kontrola kvality a homogenizace</a>{" "}
+            <SourceLink id="DOI_10_1029_2019jd032361">(Morice a kol. 2021, metody)</SourceLink>.
           </p>
         </details>
 
-        <h2 id="priklad">Příklady převodu a výpočtu</h2>
+        <h2 id="priklad">Příklad: teplota na Blue Hill a převod odporu</h2>
         <p>
           Následující výpočty ukazují dvě různé části postupu.
           Nejprve převedeme elektrický odpor na teplotu. Potom ze zveřejněných pětiminutových
@@ -667,8 +688,8 @@ export function ResistanceThermometryArticle() {
           Tabulka příručky uvádí vypočtenou teplotu 29,8631 °C.
           Drobný rozdíl vzniká tím, že používáme zaokrouhlené koeficienty vytištěné v příručce.
           Výsledek s těmito koeficienty lze zopakovat skriptem připojeným na konci příkladů.
-          Převod patří tomuto laboratornímu čidlu.{" "}
-          <SourceLink id="2021_BIPM_IPRT">(BIPM, oddíl 5.3.1)</SourceLink>
+          Převod patří tomuto laboratornímu čidlu{" "}
+          <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, oddíl 5.3.1)</SourceLink>.
         </p>
 
         <h3>Blue Hill: průměrná teplota jedné hodiny</h3>
@@ -687,7 +708,7 @@ export function ResistanceThermometryArticle() {
         </p>
         <p>
           Vstupem je sloupec <code>AIR_TEMPERATURE</code> v{" "}
-          <SourceLink id="2025_USCRN_Blue_Hill_Subhourly">pětiminutovém souboru NOAA pro Blue Hill</SourceLink>,
+          <SourceLink id="2025_USCRN_Blue_Hill_Subhourly">pětiminutovém souboru amerického úřadu pro oceán a atmosféru NOAA pro Blue Hill</SourceLink>,
           staženém 4. října 2026.
           Protože časová značka označuje konec intervalu, první potřebný řádek má čas 00:05.
           Jeho 5,1 °C zastupuje pět minut od 00:00 do 00:05.
@@ -706,8 +727,10 @@ export function ResistanceThermometryArticle() {
           <figcaption>
             Tabulka pokrývá hodinu 00:00 až 01:00 místního standardního času.
             Každá hodnota už vznikla z měření více sond a žádný z intervalů nechybí.
-            Čas 00:00 by označoval posledních pět minut předchozího dne.
-            Zdroj: <SourceLink id="2025_USCRN_Blue_Hill_Subhourly">NOAA/NCEI Subhourly01</SourceLink>.
+            Čas 00:00 by označoval posledních pět minut předchozího dne.{" "}
+            <FigureSource>
+              Zdroj: <SourceLink id="2025_USCRN_Blue_Hill_Subhourly">NOAA/NCEI Subhourly01</SourceLink>.
+            </FigureSource>
           </figcaption>
         </figure>
         <p>
@@ -740,7 +763,10 @@ export function ResistanceThermometryArticle() {
           kalibraci sond.
         </p>
         <details className="method-details">
-          <summary>Podklady k příkladům, data a výpočet ke stažení</summary>
+          <summary>Data a postup pro zopakování</summary>
+          <p>
+            Soubory umožňují zopakovat výpočet hodinového průměru teploty na stanici Blue Hill i laboratorní převod odporu na teplotu.
+          </p>
           <h3>Kalibrační hodnoty a koeficienty</h3>
           <p>
             Pro ilustrační Pt100 jsou uvedené koeficienty parametry jmenovité křivky.
@@ -760,7 +786,7 @@ export function ResistanceThermometryArticle() {
             Samohřev můžeme vyčíslit pro ilustrační čidlo Pt100 z první ukázky.
             Pt100 při 0 °C a proudu 1 mA uvolňuje podle vztahu{" "}
             <InlineMath tex={String.raw`P = I^2 R`} /> výkon 0,0001 W, tedy 100 mikrowattů.{" "}
-            <em> P</em> zde označuje výkon, <em>I</em> proud a <em>R</em> odpor.
+            <em>P</em> zde označuje výkon, <em>I</em> proud a <em>R</em> odpor.
             K převodu tohoto výkonu na oteplení čidla bychom potřebovali znát odvod tepla
             v daném prostředí.
           </p>
@@ -801,12 +827,14 @@ export function ResistanceThermometryArticle() {
             Skript nepotřebuje další knihovny ani síť. Zkontroluje původní řádky a vypočítá
             hodinový průměr i laboratorní převod odporu.
           </p>
-          <ul>
-            <li><a href={dataPath + "/blue-hill-five-minute.txt"} download>Dvanáct původních pětiminutových řádků</a></li>
-            <li><a href={dataPath + "/blue-hill-hourly.txt"} download>Původní hodinový řádek pro porovnání</a></li>
-            <li><a href={dataPath + "/example.json"} download>Zdroje, výběr, koeficienty a kontrolní součty</a></li>
-            <li><a href={dataPath + "/reproduce.mjs"} download>Skript reproduce.mjs</a></li>
-          </ul>
+          <FileList
+            files={[
+              { href: `${dataPath}/blue-hill-five-minute.txt`, label: "Dvanáct původních pětiminutových řádků" },
+              { href: `${dataPath}/blue-hill-hourly.txt`, label: "Původní hodinový řádek pro porovnání" },
+              { href: `${dataPath}/example.json`, label: "Zdroje, výběr, koeficienty a kontrolní součty" },
+              { href: `${dataPath}/reproduce.mjs`, label: "Skript reproduce.mjs" },
+            ]}
+          />
           <p>
             Po stažení celých ročních souborů od NOAA lze skriptu předat jejich cesty,
             nejprve pětiminutový a potom hodinový soubor. Vybere stejné intervaly.
@@ -816,11 +844,8 @@ export function ResistanceThermometryArticle() {
           </p>
         </details>
 
-        <aside className="article-related-mechanism" aria-label="Navazující vysvětlení oceánského přenosu tepla">
-          <p className="eyebrow">Navazující vysvětlení</p>
-          <p>Profily teploty a slanosti pomáhají rozlišit místní promíchávání od přenosu energie proudy. Jak tato měření používáme, ukazuje mechanismus <a href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#test-promichavani">nerovnoměrného oteplování Jižního oceánu</a>.</p>
-        </aside>
-        <p>Jak se měření teploty v různých hloubkách spojuje s větrem a vývojem celého oceánského výkyvu, ukazuje mechanismus <a href="/mechanismy/vnitrni-promenlivost-atmosfery-a-oceanu/#test-predstih">El Niño a La Niña</a>.</p>
+
+        
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
@@ -833,15 +858,15 @@ export function ResistanceThermometryArticle() {
             Odporová termometrie umožňuje měřit teplotu vzduchu, vody, půdy, sněhu i
             ledu a průběžně sledovat její změny. Různá provedení průmyslových
             platinových čidel pokrývají teploty od −200 do +850 °C. V klimatologii tak
-            slouží pozemním stanicím, oceánským sondám i měření promrzající půdy.{" "}
-            <SourceLink id="2021_BIPM_IPRT">(BIPM, 2021: platinové odporové teploměry)</SourceLink>
+            slouží pozemním stanicím, oceánským sondám i měření promrzající půdy{" "}
+            <SourceLink id="2021_BIPM_IPRT">(BIPM 2021, platinové odporové teploměry)</SourceLink>.
           </p>
         </div>
 
-        <h2 id="zdroje">Zdroje a podklady k ověření</h2>
-        <p>Jak se může teplota u povrchu Země vyvíjet při různých emisích, počítá projekce <a href="/projekce/globalni-otepleni/">O kolik se může Země oteplit do poloviny a konce století?</a></p>
+        <h2 id="zdroje">Zdroje a data</h2>
+        
         <p>
-          Odkazy v textu vedou na bibliografické karty s veřejnými plnými texty nebo daty.
+          Odkazy v textu vedou na záznamy zdrojů s veřejnými plnými texty nebo daty.
           Pro kontrolu převodu odporu jsou rozhodující příloha A doporučení OIML a tabulka 5.3.1
           s rovnicí 5.2.1 v příručce BIPM.
           Výběr teploty USCRN popisuje příloha práce Diamonda a spoluautorů,

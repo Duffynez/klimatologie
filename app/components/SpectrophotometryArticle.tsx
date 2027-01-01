@@ -1,6 +1,7 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
+import { FigureSource, FileList } from "./FileLinks";
 
 const dataPath = "/data/methods/spectrophotometry";
 
@@ -13,20 +14,20 @@ export function SpectrophotometryArticle() {
           Spektrofotometrie roztoků je metoda, která měří, jak silně roztok pohlcuje světlo při
           zvolených vlnových délkách. Umožňuje určit koncentraci rozpuštěné látky nebo jinou
           vlastnost, která ovlivňuje pohlcování. V klimatologii se používá například ke zjišťování
-          pH mořské vody. Právě na tomto použití si vysvětlíme celý postup.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(měřicí příručka, SOP 6b)</SourceLink>
+          pH mořské vody. Právě na tomto použití si vysvětlíme celý postup{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 6b)</SourceLink>.
         </p>
         <p>
           pH popisuje kyselost roztoku. Když přibývají vodíkové ionty, jeho hodnota klesá.
           Vodíkový iont je kladně nabitá podoba vodíku, která ve vodě přechází mezi molekulami.
           Na celkové stupnici pHₜ znamená pokles o jednotku desetinásobek množství vodíkových
           iontů započítaných na kilogram roztoku. Co do tohoto součtu patří, vysvětlíme při
-          kalibraci.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kap. 2 a SOP 6b, oddíl 1)</SourceLink>{" "}
+          kalibraci{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, kap. 2 a SOP 6b, oddíl 1)</SourceLink>.{" "}
           Mořská voda přitom může mít stále pH vyšší než sedm
           a zároveň se postupně okyselovat. Průměrné pH povrchu oceánu kleslo za 250 let
-          z 8,2 na 8,1.{" "}
-          <SourceLink id="DOI_10_1073_pnas_0906044106">(Dore a kol. 2009)</SourceLink>{" "}
+          z 8,2 na 8,1{" "}
+          <SourceLink id="DOI_10_1073_pnas_0906044106">(Dore a kol. 2009)</SourceLink>.{" "}
           Pro sledování této změny potřebujeme zachytit i malé
           rozdíly mezi jednotlivými odběry. Souvislosti vysvětluje článek o{" "}
           <a href="/pozorovani/acidifikace-oceanu/#mereni-ph">acidifikaci oceánu</a>.
@@ -38,8 +39,8 @@ export function SpectrophotometryArticle() {
           anglicky meta-cresol purple, zkráceně mCP. V rozsahu pH obvyklém pro mořskou vodu se uplatňují dvě jeho chemické
           podoby. Jedna má navázaný vodíkový iont, druhá jej odevzdala okolní vodě. Tyto podoby
           do sebe průběžně přecházejí. Jejich poměr se ustálí podle toho, kolik vodíkových iontů
-          je ve vodě k dispozici. Při nižším pH roste zastoupení podoby s navázaným iontem.{" "}
-          <SourceLink id="DOI_10_3389_fmars_2018_00177">(Müller a Rehder, 2018, teoretické vztahy)</SourceLink>
+          je ve vodě k dispozici. Při nižším pH roste zastoupení podoby s navázaným iontem{" "}
+          <SourceLink id="DOI_10_3389_fmars_2018_00177">(Müller a Rehder 2018, teoretické vztahy)</SourceLink>.
         </p>
         <p>
           Navázání iontu mění také způsob, jakým molekula pohlcuje světlo. Podoba s navázaným
@@ -66,7 +67,7 @@ export function SpectrophotometryArticle() {
           měření zopakujeme. První měření slouží jako pozadí, takže z výsledku můžeme vyčlenit
           pohlcování přidaného barviva. Takto pracovaly také přístroje na tichomořském řezu
           P16N v roce 2006, jejichž obsluhu popisuje{" "}
-          <SourceLink id="2006_NOAA_P16N_pH_Method">veřejná dokumentace NOAA</SourceLink>.
+          <SourceLink id="2006_NOAA_P16N_pH_Method">veřejná dokumentace amerického úřadu pro oceán a atmosféru NOAA</SourceLink>.
         </p>
         <ArticleFigure style={{ maxWidth: "28rem", marginInline: "auto" }} plain
           src="/media/spectrophotometry/usgs-shipboard-ph.jpg"
@@ -74,17 +75,19 @@ export function SpectrophotometryArticle() {
           height={3872}
           alt="Pracovník obsluhuje spektrofotometr a počítač v palubní laboratoři ledoborce. Bílý přístroj s prostorem pro vzorek je vlevo dole.">
           Palubní analýza pH při výzkumu acidifikace Kanadské pánve v Severním ledovém oceánu.
-          Spektrofotometr je vlevo dole, počítač zaznamenává měření.
-          Zdroj: <SourceLink id="2011_USGS_Shipboard_pH_Photo">USGS, zveřejněno 17. srpna 2011</SourceLink>.
+          Spektrofotometr je vlevo dole, počítač zaznamenává měření.{" "}
+          <FigureSource>
+            Zdroj: <SourceLink id="2011_USGS_Shipboard_pH_Photo">USGS, zveřejněno 17. srpna 2011</SourceLink>.
           Public Domain, bez úprav.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Co znamenají čísla ze spektrofotometru</h3>
         <p>
           Zeslabení světla vyjadřujeme veličinou zvanou <strong>absorbance</strong>.
           Přístroj porovná intenzitu světla po průchodu vzorkem s referenční intenzitou.
-          Použije jejich poměr a jeho záporný dekadický logaritmus:{" "}
-          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, oddíl 10.2)</SourceLink>
+          Použije jejich poměr a jeho záporný dekadický logaritmus{" "}
+          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey 2016, oddíl 10.2)</SourceLink>:
         </p>
         <Equation tex={String.raw`A_\lambda=-\log_{10}\!\left(\frac{I_\lambda}{I_{0,\lambda}}\right)`} />
         <p>
@@ -110,9 +113,9 @@ export function SpectrophotometryArticle() {
           přidali více barviva. Proto použijeme <strong>poměr absorbancí</strong> při 578 a 434
           nanometrech. Při stejném pH zvýší více barviva obě absorbance stejným násobkem,
           který se při dělení vykrátí. Změna zastoupení jeho chemických podob naopak mění
-          obě absorbance různě. Poměr tak zachovává informaci potřebnou k určení pH.{" "}
-          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, oddíl 10.2: sčítání absorbancí)</SourceLink>{" "}
-          <SourceLink id="DOI_10_3389_fmars_2018_00177">(Müller a Rehder 2018: poměr absorbancí a pH)</SourceLink>
+          obě absorbance různě. Poměr tak zachovává informaci potřebnou k určení pH{" "}
+          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey 2016, oddíl 10.2, sčítání absorbancí</SourceLink>,{" "}
+          <SourceLink id="DOI_10_3389_fmars_2018_00177">Müller a Rehder 2018, poměr absorbancí a pH)</SourceLink>.
         </p>
         <Equation tex={String.raw`R=\frac{A_{578}}{A_{434}}`} />
         <p>
@@ -138,8 +141,8 @@ export function SpectrophotometryArticle() {
         <p>
           Používáme celkovou stupnici pH, označenou pHₜ. Ta započítává volné vodíkové ionty
           i jejich podíl vázaný v hydrogensíranu, jedné z rozpuštěných sirných sloučenin.
-          Pro čištěný mCP můžeme převod na tuto stupnici zapsat pomocí tří kalibračních parametrů:{" "}
-          <SourceLink id="DOI_10_1021_es200665d">(Liu a kol., rovnice 18)</SourceLink>
+          Pro čištěný mCP můžeme převod na tuto stupnici zapsat pomocí tří kalibračních parametrů{" "}
+          <SourceLink id="DOI_10_1021_es200665d">(Liu a kol. 2011, rovnice 18)</SourceLink>:
         </p>
         <Equation tex={String.raw`\mathrm{pH}_{\mathrm T}=P+\log_{10}\!\left(\frac{R-e_{\mathrm a}}{1-R\,e_{\mathrm b}}\right)`} />
         <p>
@@ -155,8 +158,8 @@ export function SpectrophotometryArticle() {
           434 a 578 nanometrech. Tyto dva poměry zohledňují překryv spekter.
           Všechny tři parametry jsou bezrozměrné a vybírají se pro teplotu a salinitu vzorku.
           Salinita vyjadřuje jeho slanost, jejíž měření popisuje{" "}
-          <a href="/metody/konduktometrie/">konduktometrie</a>.{" "}
-          <SourceLink id="DOI_10_1021_es200665d">(Liu a kol., 2011, rovnice 1–4)</SourceLink>
+          <a href="/metody/konduktometrie/">konduktometrie</a>{" "}
+          <SourceLink id="DOI_10_1021_es200665d">(Liu a kol. 2011, rovnice 1–4)</SourceLink>.
         </p>
         <p>
           V příkladu použijeme kalibraci čištěného barviva od{" "}
@@ -182,10 +185,13 @@ export function SpectrophotometryArticle() {
           width={1100}
           height={590}
           alt="Světlo prochází kyvetou s vodou a indikátorem do detektoru. Dvě absorbance po odečtení pozadí dávají poměr R. Kalibrační vztah s teplotou a salinitou jej převádí na pH směsi, následuje korekce přídavku barviva.">
-          Vlastní schéma měřicího postupu. Horní šipka sleduje světlo, spodní šipky zpracování
-          jeho signálu. Fialová a žlutá označují dvě měřené vlnové délky. Schéma znázorňuje
-          funkce součástí, nikoli konstrukci určitého modelu přístroje.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(schéma podle SOP 6b)</SourceLink>
+          Horní šipka sleduje světlo, spodní šipky zpracování jeho signálu. Fialová a žlutá označují
+          dvě měřené vlnové délky. Schéma znázorňuje funkce součástí, nikoli konstrukci určitého
+          modelu přístroje.{" "}
+          <FigureSource>
+            Vlastní schéma podle:{" "}
+            <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">Dickson a kol. 2007, SOP 6b</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Co výsledek říká o oceánu</h3>
@@ -207,7 +213,10 @@ export function SpectrophotometryArticle() {
           změn spojených s teplotou, promícháváním a činností organismů. Podrobnosti
           a veřejné podklady uvádí <SourceLink id="DOI_10_1073_pnas_0906044106">původní studie</SourceLink> a{" "}
           <a href="/pozorovani/acidifikace-oceanu/#mereni-ph">navazující pozorování</a>.
+          Jak samostatné optické měření ověřuje chemické vysvětlení změny oceánu, ukazuje článek{" "}
+          <a href="/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie/#test-havaj">Proč klesá pH povrchového oceánu?</a>
         </p>
+        <p>Další vývoj pH mořské vody při různých emisích počítá projekce <a href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</a></p>
 
         <h3>Jak se metoda rozvíjela</h3>
         <p>
@@ -234,25 +243,26 @@ export function SpectrophotometryArticle() {
           odběru. Liu a kolegové porovnali čištěné indikátory od sedmi dodavatelů a proti
           zvolenému referenčnímu barvivu zjistili rozdíly do ±0,0004 pH v rozsahu 7,4–8,2.
           Toto porovnání dokládá shodu čištěných barviv, nikoli celkovou nejistotu každého
-          oceánského měření. Tu je potřeba posoudit pro konkrétní sestavu a podmínky.
-          <SourceLink id="DOI_10_1021_es200665d"> Liu a kol., 2011</SourceLink>
+          oceánského měření. Tu je potřeba posoudit pro konkrétní sestavu a podmínky{" "}
+          <SourceLink id="DOI_10_1021_es200665d">(Liu a kol. 2011)</SourceLink>.
         </p>
         <details className="article-details">
-          <summary>Podrobnosti k nejistotám a nezávislé kontrole</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <p>
             Nečistoty mohou pohlcovat světlo ve stejných oblastech jako indikátor.
             Ve studii Liua a kolegů dosáhly rozdíly při použití nečištěných barviv až 0,018 pH
             při pH 8,2. Po vyčištění se výrazně zmenšily. Všechny výsledky ale využívaly
             společný způsob kalibrace a referenční barvivo. Shoda dodavatelů proto
-            neověřuje nezávisle správnost referenční stupnice.{" "}
-            <SourceLink id="DOI_10_1021_es200665d">(Liu a kol., 2011, výsledky čištění)</SourceLink>
+            neověřuje nezávisle správnost referenční stupnice{" "}
+            <SourceLink id="DOI_10_1021_es200665d">(Liu a kol. 2011, výsledky čištění)</SourceLink>.
           </p>
           <p>
             Stejní autoři uvádějí průměrnou absolutní odchylku kalibračního vztahu od
             referenčních pufrů 0,0004 a největší odchylku 0,0011 pH. Jde o shodu s podklady
             kalibrace. Tu odlišujeme od zkoušky na nových vzorcích. Ověření vlnových délek
             a odezvy detektoru prováděli pomocí referenčního roztoku oxidu holmitého a
-            optických filtrů NIST. <SourceLink id="DOI_10_1021_es200665d">Liu a kol., 2011</SourceLink>
+            optických filtrů NIST{" "}
+            <SourceLink id="DOI_10_1021_es200665d">(Liu a kol. 2011)</SourceLink>.
           </p>
           <p>
             Aßmannův automatický přístroj měl proti jinému spektrofotometrickému systému
@@ -260,7 +270,8 @@ export function SpectrophotometryArticle() {
             Oba optické systémy sdílely kalibraci indikátoru a používaly nečištěné barvivo.
             Porovnání přístrojů tedy ověřovalo jejich vzájemnou shodu, zatímco pufr
             odhalil společný posun. Tato čísla patří této sestavě, nikoli všem dnešním
-            spektrofotometrům. <SourceLink id="DOI_10_5194_os_7_597_2011">Aßmann a kol., 2011</SourceLink>
+            spektrofotometrům{" "}
+            <SourceLink id="DOI_10_5194_os_7_597_2011">(Aßmann a kol. 2011)</SourceLink>.
           </p>
           <p>
             V provozu se opakují měření pufrů a duplicitních vzorků, aby se zachytil posun
@@ -314,11 +325,14 @@ export function SpectrophotometryArticle() {
           Výsledek 7,6391 souhlasí s publikovaným údajem. Je to pH laboratorně upraveného
           vzorku s indikátorem při uvedené výpočetní teplotě. K pH vody před přidáním
           indikátoru by následovala popsaná korekce přídavku. Tento dílčí výpočet tedy
-          ověřuje převod absorbancí, nehodnotí změnu pH oceánu v místě odběru.
-          <SourceLink id="DOI_10_26008_1912_bco_dmo_905235_1"> Data a význam sloupců</SourceLink>
+          ověřuje převod absorbancí, nehodnotí změnu pH oceánu v místě odběru.{" "}
+          <SourceLink id="DOI_10_26008_1912_bco_dmo_905235_1">Data a význam sloupců</SourceLink>
         </p>
         <details className="article-details">
-          <summary>Úplné koeficienty a podklady pro zopakování</summary>
+          <summary>Data a postup pro zopakování</summary>
+          <p>
+            Soubory umožňují zopakovat výpočet pH ze čtyř opakovaných měření vody z jedné láhve.
+          </p>
           <p>
             Pro čistý mCP určují <SourceLink id="DOI_10_1021_es200665d">rovnice 18 a 19 Liua a kol. (2011)</SourceLink>{" "}
             následující parametry. <InlineMath tex={String.raw`T`} /> je číselná hodnota teploty
@@ -341,15 +355,21 @@ export function SpectrophotometryArticle() {
              &\quad+1{,}0436\times10^{-4}(S-35)
           \end{aligned}`} />
           <p>
-            V <a href={`${dataPath}/woosley-batch2-bottle15.csv`}>tabulce CSV</a> jsou čtyři
+            V tabulce CSV jsou čtyři
             opakování A–D vybrané láhve, všechna s příznakem kvality 2, tedy dobrá data.
-            Karta BCO-DMO nabízí také stažení úplného zdrojového souboru s 3 600 řádky.
-            <a href={`${dataPath}/reproduce.py`}> Skript v Pythonu</a> bez dalších knihoven
+            Záznam v archivu BCO-DMO nabízí také stažení úplného zdrojového souboru s 3 600 řádky.{" "}
+            Skript v Pythonu bez dalších knihoven
             přepočítá poměry a pH a ověří shodu se zdrojem na jeho uvedená desetinná místa.
             CSV a skript uložte do stejné složky a spusťte <code>python reproduce.py</code>.
-            Původ, přesný výběr, licence CC BY 4.0 a kontrolní součty jsou
-            v <a href={`${dataPath}/example.json`}>metadatech příkladu</a>.
+            Původ, přesný výběr, licence CC BY 4.0 a kontrolní součty jsou v metadatech příkladu.
           </p>
+          <FileList
+            files={[
+              { href: `${dataPath}/woosley-batch2-bottle15.csv`, label: "Čtyři opakovaná měření vybrané láhve" },
+              { href: `${dataPath}/example.json`, label: "Původ, výběr, licence a kontrolní součty" },
+              { href: `${dataPath}/reproduce.py`, label: "Skript pro přepočet poměrů a pH" },
+            ]}
+          />
           <p>
             Používáme sloupec <code>Calculated_Temperature</code>, který dokumentace určuje
             pro výpočet pH. Samostatný sloupec <code>Measured_Temperature</code> obsahuje
@@ -372,14 +392,10 @@ export function SpectrophotometryArticle() {
             například živin, a pomocí indikátorů také pH. V oceánografii slouží ke
             sledování chemického složení vody a acidifikace. Indikátor m-kresolový
             purpur je použitelný přibližně v rozsahu pH 7,4–9,0, který zahrnuje i
-            běžné mořské prostředí.{" "}
-            <SourceLink id="DOI_10_5194_os_7_597_2011">(Aßmann a kol., 2011)</SourceLink>
+            běžné mořské prostředí{" "}
+            <SourceLink id="DOI_10_5194_os_7_597_2011">(Aßmann a kol. 2011)</SourceLink>.
           </p>
         </div>
-        <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
-          <p>Jak samostatné optické měření ověřuje chemické vysvětlení změny oceánu, ukazuje článek <a href="/mechanismy/pohlcovani-co2-oceanem-a-uhlicitanova-chemie/#test-havaj">Proč klesá pH povrchového oceánu?</a></p>
-        </aside>
-        <p>Další vývoj pH mořské vody při různých emisích počítá projekce <a href="/projekce/okyselovani-oceanu/">Jak se bude měnit pH povrchového oceánu při různých emisích CO₂?</a></p>
       </div>
     </article>
   );

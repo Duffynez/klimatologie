@@ -19,11 +19,11 @@ export default function HeatEmergencyVisitsPage() {
       <PageLead
         eyebrow="Důsledky / Lidské zdraví"
         title="Vedra a návštěvy pohotovostí"
-        meta={<time dateTime="2026-12-30">30. prosince 2026</time>} />
+        meta={<time dateTime="2027-01-01">1. ledna 2027</time>} />
       <HeatEmergencyVisitsArticle />
       <NextSteps section="dusledky" slug="vedra-a-zdravi" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-vedra-a-zdravi">
-        ← Zpět na přehled důsledků
+        ← Zpět na všechny důsledky
       </a>
     </div>
   );

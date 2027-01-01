@@ -20,25 +20,25 @@
 			<text x="346.988" y="37" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)">1 000</text>
 			<text x="227.652" y="21" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,42) scale(1,-1)">miliardy tun uhlíku</text>
 			<text x="14" y="184" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,368) scale(1,-1)">Půda do hloubky 3 m</text>
-			<rect x="190.0" y="177" width="178.01999999999998" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<rect x="190.0" y="177" width="178.01999999999998" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
 			<path d="M 342.22,188 L 393.82,188" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
 			<path d="M 342.22,182 L 342.22,194" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
 			<path d="M 393.82,182 L 393.82,194" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
 			<text x="270.5" y="184" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,368) scale(1,-1)">1 035 ± 150</text>
 			<text x="14" y="142" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,284) scale(1,-1)">Yedoma</text>
 			<text x="14" y="126" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,252) scale(1,-1)">hlouběji než 3 m</text>
-			<rect x="190.0" y="129" width="31.132000000000005" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<rect x="190.0" y="129" width="31.132000000000005" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
 			<path d="M 211.844,140 L 230.42,140" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
 			<path d="M 211.844,134 L 211.844,146" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
 			<path d="M 230.42,134 L 230.42,146" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
-			<text x="237.42" y="136" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,272) scale(1,-1)">181 ± 54</text>
+			<text x="237.42" y="136" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,272) scale(1,-1)">181 ± 54</text>
 			<text x="14" y="94" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,188) scale(1,-1)">Říční delty</text>
 			<text x="14" y="78" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)">hlouběji než 3 m</text>
-			<rect x="190.0" y="81" width="15.651999999999987" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<rect x="190.0" y="81" width="15.651999999999987" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
 			<path d="M 196.708,92 L 214.596,92" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
 			<path d="M 196.708,86 L 196.708,98" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
 			<path d="M 214.596,86 L 214.596,98" style="stroke: rgb(8%,21%,23%); stroke-linecap: butt; stroke-width: 2;"/>
-			<text x="221.596" y="88" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,176) scale(1,-1)">91 ± 52</text>
+			<text x="221.596" y="88" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,176) scale(1,-1)">91 ± 52</text>
 		</g>
 	</g>
 </svg>

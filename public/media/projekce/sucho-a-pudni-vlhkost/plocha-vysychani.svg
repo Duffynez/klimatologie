@@ -13,15 +13,15 @@
 			<rect x="0" y="0" width="440" height="470" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
 			<text x="14" y="446" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,892) scale(1,-1)">Kde modely shodně počítají úbytek vody</text>
 			<text x="14" y="428" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,856) scale(1,-1)">Podíl souše, duben až září, 2071–2100 oproti 1851–1880</text>
-			<path d="M 190,34 L 190,408 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 190,34 L 190,408" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="179.662" y="18" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)">0 %</text>
-			<path d="M 248,34 L 248,408 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 248,34 L 248,408" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="234.326" y="18" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)">20 %</text>
-			<path d="M 306,34 L 306,408 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 306,34 L 306,408" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="292.326" y="18" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)">40 %</text>
-			<path d="M 364,34 L 364,408 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 364,34 L 364,408" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="350.326" y="18" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)">60 %</text>
-			<path d="M 422,34 L 422,408 Z" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 422,34 L 422,408" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="408.326" y="18" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,36) scale(1,-1)">80 %</text>
 			<text x="14" y="392" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,784) scale(1,-1)">A. Vysoké emise (SSP3-7.0), podle veličiny</text>
 			<text x="14" y="358" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,716) scale(1,-1)">Srážky</text>
@@ -44,7 +44,7 @@
 			<rect x="190.0" y="158.0" width="138.33000000000004" height="16.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
 			<text x="334.33000000000004" y="162" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,324) scale(1,-1)">47,7</text>
 			<text x="14" y="132" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,264) scale(1,-1)">Vysoké emise</text>
-			<rect x="190.0" y="128.0" width="168.49" height="16.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(75%,47%,12%); fill-rule: evenodd;"/>
+			<rect x="190.0" y="128.0" width="168.49" height="16.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
 			<text x="364.49" y="132" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,264) scale(1,-1)">58,1</text>
 			<text x="14" y="102" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,204) scale(1,-1)">Velmi vysoké emise</text>
 			<rect x="190.0" y="98.0" width="180.09000000000003" height="16.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>

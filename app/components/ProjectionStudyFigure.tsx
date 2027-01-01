@@ -1,17 +1,26 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
 import type { ReactNode } from "react";
+import { FigureFiles, FigureSource } from "./FileLinks";
 
 type Props = {
   id: string;
   src: string;
   height: number;
   alt: string;
-  dataHref: string;
-  dataLabel: string;
+  /** Zdroj a licence grafu na vlastním tichém řádku za návodem ke čtení. */
+  source?: ReactNode;
+  /** Soubory ke grafu s krátkými popisky, obvykle „data“ a „skript“. */
+  files?: { href: string; label: string }[];
+  /** Starší zápis jediného souboru. Bez `dataLabel` se ukáže jako „data“ na řádku souborů. */
+  dataHref?: string;
+  /** S vlastním popiskem navazuje odkaz na větu v `children`. Nové články používají `files`. */
+  dataLabel?: string;
   children: ReactNode;
 };
 
-export function ProjectionStudyFigure({ id, src, height, alt, dataHref, dataLabel, children }: Props) {
+/** Graf projekce v jednotné šířce. Popisek: návod ke čtení, zdroj a licence, řádek souborů. */
+export function ProjectionStudyFigure({ id, src, height, alt, source, files, dataHref, dataLabel, children }: Props) {
+  const fileRow = files ?? (dataHref && !dataLabel ? [{ href: dataHref, label: "data" }] : []);
   return (
     <ArticleFigure id={id} className="article-figure max-w-xl"
       imageClassName="article-figure__media h-auto"
@@ -19,7 +28,10 @@ export function ProjectionStudyFigure({ id, src, height, alt, dataHref, dataLabe
       width={440}
       height={height}
       alt={alt}>
-      {children} <a className="text-link" href={dataHref} download>{dataLabel}</a>
+      {children}
+      {dataHref && dataLabel && <> <a href={dataHref} download>{dataLabel}</a></>}
+      {source && <FigureSource>{source}</FigureSource>}
+      {fileRow.length > 0 && <FigureFiles files={fileRow} />}
     </ArticleFigure>
   );
 }

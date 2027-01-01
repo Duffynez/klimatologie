@@ -19,8 +19,8 @@ BROWN, BLUE, PALE = [HexColor(v) for v in ("#8a5a2b", "#2f6f9f", "#9cc4c4")]
 # Stejný scénář má ve všech grafech stejnou barvu a stejný název jako v textu.
 SCENARIO = {
     "nízké": HexColor("#096e73"),
-    "střední": HexColor("#3e5b7a"),
-    "vysoké": HexColor("#c07a1f"),
+    "střední": HexColor("#a56a12"),
+    "vysoké": HexColor("#c2571a"),
     "velmi vysoké": HexColor("#8f2d1a"),
 }
 WIDTH = 440
@@ -64,6 +64,10 @@ def save(d, name, title, desc):
             "font-family: Helvetica-Bold;", "font-family: Arial, sans-serif; font-weight: bold;").replace(
             "font-family: Helvetica;", "font-family: Arial, sans-serif;")
         node.setAttribute("style", style)
+    # Uzavření úsečky by čáru vedlo i zpět a zaplnilo mezery v čárkování.
+    for node in svg.doc.getElementsByTagName("path"):
+        if node.getAttribute("d").count("L") == 1:
+            node.setAttribute("d", node.getAttribute("d").removesuffix(" Z"))
     svg.save(str(ROOT / name))
 
 
@@ -229,7 +233,7 @@ def evaluation():
         text(d, x(tick), 40, cz(tick, 1), 11, MUTED, anchor="middle")
     text(d, x(0.5), 24, "korelace (1 = stejný vzor)", 12, MUTED, anchor="middle")
     labels = [["Teplota, záření, tlak,", "výpar referenční plochy"], ["Srážky"], ["Vlhkost půdy", "0–10 cm a vítr"]]
-    colors = [SCENARIO["nízké"], SCENARIO["střední"], BROWN]
+    colors = [MUTED, BROWN, BLUE]
     for index, row in enumerate(rows):
         y = 212 - 62 * index
         for k, part in enumerate(labels[index]):
@@ -285,8 +289,8 @@ def europe_levels():
     for i, label in enumerate(levels):
         text(d, x(i), 40, label, 11, MUTED, anchor="middle")
     text(d, 190, 22, "globální oteplení vůči 1881–1910", 12, MUTED, anchor="middle")
-    names = {"Mediterranean": ("Středomoří", HexColor("#8f2d1a")), "Continental": ("Kontinentální", HexColor("#3e5b7a")),
-             "Atlantic": ("Atlantská", HexColor("#096e73"))}
+    names = {"Mediterranean": ("Středomoří", BROWN), "Continental": ("Kontinentální", INK),
+             "Atlantic": ("Atlantská", BLUE)}
     for key, values in sam["rows"].items():
         name, color = names[key]
         for i in range(len(values) - 1):

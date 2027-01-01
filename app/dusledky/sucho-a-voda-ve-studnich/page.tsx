@@ -19,11 +19,11 @@ export default function DroughtWellsPage() {
       <PageLead
         eyebrow="Důsledky / Voda v české krajině"
         title="Sucho a voda ve studních"
-        meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
+        meta={<time dateTime="2027-01-01">1. ledna 2027</time>} />
       <DroughtWellsArticle />
       <NextSteps section="dusledky" slug="sucho-a-voda-ve-studnich" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-sucho-a-voda-ve-studnich">
-        ← Zpět na přehled důsledků
+        ← Zpět na všechny důsledky
       </a>
     </div>
   );

@@ -52,27 +52,24 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
 
   if (slug === "oblaka-a-radiacni-bilance") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Pozorování / " + topic.category} title={topic.title} meta="24. prosince 2026" />
-      <CloudRadiationArticle />
-      <NextSteps section="pozorovani" slug={slug} />
+      <PageLead eyebrow={"Pozorování / " + topic.category} title={topic.title} meta="1. ledna 2027" />
+      <CloudRadiationArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
       <a className="text-link catalog-back-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
     </div>;
   }
 
   if (slug === "stopy-v-oblacich") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Pozorování / " + topic.category} title="Stopy lodí a průmyslu v oblacích" meta="24. prosince 2026" />
-      <CloudTracksArticle />
-      <NextSteps section="pozorovani" slug={slug} />
+      <PageLead eyebrow={"Pozorování / " + topic.category} title="Stopy lodí a průmyslu v oblacích" meta="1. ledna 2027" />
+      <CloudTracksArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
       <a className="text-link catalog-back-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
     </div>;
   }
 
   if (slug === "slunecni-zareni") {
     return <div className="page-shell">
-      <PageLead eyebrow={"Pozorování / " + topic.category} title="Proměny slunečního záření" meta="6. listopadu 2026" />
-      <SolarIrradianceArticle />
-      <NextSteps section="pozorovani" slug={slug} />
+      <PageLead eyebrow={"Pozorování / " + topic.category} title="Proměny slunečního záření" meta="1. ledna 2027" />
+      <SolarIrradianceArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
       <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
     </div>;
   }
@@ -83,9 +80,8 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
           title="Globální teplota u povrchu"
-          meta="24. prosince 2026" />
-        <GmstArticle />
-        <NextSteps section="pozorovani" slug={slug} />
+          meta="1. ledna 2027" />
+        <GmstArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
       </div>
     );
@@ -97,9 +93,8 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
           title="Teplota stratosféry"
-          meta="24. prosince 2026" />
-        <StratosphericCoolingArticle />
-        <NextSteps section="pozorovani" slug={slug} />
+          meta="1. ledna 2027" />
+        <StratosphericCoolingArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
       </div>
     );
@@ -111,9 +106,8 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
           title="Oxid uhličitý v atmosféře"
-          meta="24. prosince 2026" />
-        <AtmosphericCo2Article />
-        <NextSteps section="pozorovani" slug={slug} />
+          meta="1. ledna 2027" />
+        <AtmosphericCo2Article beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
       </div>
     );
@@ -125,9 +119,8 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
           title="Vlhkost atmosféry"
-          meta="24. prosince 2026" />
-        <AtmosphericHumidityArticle />
-        <NextSteps section="pozorovani" slug={slug} />
+          meta="1. ledna 2027" />
+        <AtmosphericHumidityArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
       </div>
     );
@@ -139,9 +132,8 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
           title="Srážky a přívalové srážky"
-          meta="24. prosince 2026" />
-        <PrecipitationArticle />
-        <NextSteps section="pozorovani" slug={slug} />
+          meta="1. ledna 2027" />
+        <PrecipitationArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
       </div>
     );
@@ -153,9 +145,8 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
           title="Obsah tepla v oceánu"
-          meta="24. prosince 2026" />
-        <OceanHeatArticle />
-        <NextSteps section="pozorovani" slug={slug} />
+          meta="1. ledna 2027" />
+        <OceanHeatArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
       </div>
     );
@@ -167,9 +158,8 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
           title="Globální střední hladina moře"
-          meta="24. prosince 2026" />
-        <GlobalMeanSeaLevelArticle />
-        <NextSteps section="pozorovani" slug={slug} />
+          meta="1. ledna 2027" />
+        <GlobalMeanSeaLevelArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
       </div>
     );
@@ -181,9 +171,8 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
           title="Acidifikace oceánu"
-          meta="24. prosince 2026" />
-        <OceanAcidificationArticle />
-        <NextSteps section="pozorovani" slug={slug} />
+          meta="1. ledna 2027" />
+        <OceanAcidificationArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
       </div>
     );
@@ -195,9 +184,8 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
           title="Arktický mořský led"
-          meta="24. prosince 2026" />
-        <ArcticSeaIceArticle />
-        <NextSteps section="pozorovani" slug={slug} />
+          meta="1. ledna 2027" />
+        <ArcticSeaIceArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
       </div>
     );
@@ -209,9 +197,8 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
           title="Horské ledovce"
-          meta="24. prosince 2026" />
-        <MountainGlaciersArticle />
-        <NextSteps section="pozorovani" slug={slug} />
+          meta="1. ledna 2027" />
+        <MountainGlaciersArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
       </div>
     );
@@ -223,9 +210,8 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
           title="Změna hmotnosti ledových příkrovů"
-          meta="24. prosince 2026" />
-        <IceSheetsArticle />
-        <NextSteps section="pozorovani" slug={slug} />
+          meta="1. ledna 2027" />
+        <IceSheetsArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
       </div>
     );
@@ -237,9 +223,8 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
           title="Sněhová pokrývka a permafrost"
-          meta="24. prosince 2026" />
-        <SnowPermafrostArticle />
-        <NextSteps section="pozorovani" slug={slug} />
+          meta="1. ledna 2027" />
+        <SnowPermafrostArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
       </div>
     );
@@ -251,9 +236,8 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
           title="Sezónní jevy v živé přírodě"
-          meta="24. prosince 2026" />
-        <PhenologyArticle />
-        <NextSteps section="pozorovani" slug={slug} />
+          meta="1. ledna 2027" />
+        <PhenologyArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
       </div>
     );
@@ -265,9 +249,8 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
           title="Vlny veder"
-          meta="24. prosince 2026" />
-        <HeatWavesArticle />
-        <NextSteps section="pozorovani" slug={slug} />
+          meta="1. ledna 2027" />
+        <HeatWavesArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>
       </div>
     );

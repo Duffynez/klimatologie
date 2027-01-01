@@ -8,6 +8,7 @@ import {
   warmWaterVolumeAnomaly,
 } from "../data/aids/warmWaterLead";
 import { bestLag, correlationByLag, monthIndex, plateauAround, type LagCorrelation } from "../lib/aids/warmWaterLead";
+import { AidChoices, AidLayout, AidSlider } from "./AidLayout";
 import aid from "./InteractiveAid.module.css";
 import styles from "./InternalVariabilityAid.module.css";
 
@@ -184,65 +185,38 @@ export function InternalVariabilityAid() {
   const seriesLabel = `Graf pro období ${period.label}. Plná čára ukazuje odchylku teploty hladiny v oblasti Niño3 ve stupních Celsia, vybarvená plocha odchylku zásoby teplé vody v rovníkovém Pacifiku v jednotkách 10 na čtrnáctou krychlového metru, zakreslenou ${shiftText}. Korelace obou průběhů je ${czech(current.r, 2)}.`;
   const curveLabel = `Graf korelace zásoby teplé vody s teplotou hladiny pro posuny 0 až ${maxLag} měsíců v období ${period.label}. Zvolený posun ${lag} ${monthsWord(lag)} dává korelaci ${czech(current.r, 2)}. Nejvyšší korelace ${czech(best.r, 2)} vychází ${shiftPhrase(best.lag)}.`;
 
-  return (
-    <>
-      <div role="group" aria-labelledby={`${sliderId}-obdobi`}>
-        <p className={styles.periodLabel} id={`${sliderId}-obdobi`}>Období</p>
-        <div className={aid.buttonRow}>
-          {periods.map((item) => (
-            <button key={item.id} type="button" className={aid.button} aria-pressed={item.id === period.id} onClick={() => setPeriodId(item.id)}>
-              {item.label}
-            </button>
-          ))}
-        </div>
-      </div>
-
-      <div>
-        <SeriesChart layout={wideSeries} period={period} lag={lag} label={seriesLabel} clipId={`${clipBase}-siroky`} />
-        <SeriesChart layout={narrowSeries} period={period} lag={lag} label={seriesLabel} clipId={`${clipBase}-uzky`} />
-      </div>
-      <ul className={aid.legend}>
-        <li><span className={`${aid.swatch} ${styles.lineSwatch}`} aria-hidden="true" />plná čára: teplota hladiny v oblasti Niño3, levá osa</li>
-        <li><span className={styles.areaSwatch} aria-hidden="true" />vybarvená plocha: zásoba teplé vody zakreslená {shiftText}, pravá osa</li>
-      </ul>
-
-      <div className={aid.controls}>
-        <div className={aid.control}>
-          <label htmlFor={sliderId}>
-            Posun zásoby teplé vody: <span className={aid.controlValue}>{shiftText}</span>
-          </label>
-          <input
-            id={sliderId}
-            type="range"
-            min={0}
-            max={maxLag}
-            step={1}
-            value={lag}
-            aria-valuetext={`${lag} ${monthsWord(lag)}`}
-            onChange={(event) => setLag(Number(event.target.value))}
-          />
-        </div>
-      </div>
-
-      <output className={aid.readout} aria-live="polite" htmlFor={sliderId}>
-        {period.phrase} vychází {shiftPhrase(lag)} korelace <strong>{czech(current.r, 2)}</strong>.{" "}
-        {best.lag === lag
-          ? "Mezi posuny 0 až 12 měsíců je to nejvyšší hodnota."
-          : <>Nejvyšší korelace, <strong>{czech(best.r, 2)}</strong>, vychází {shiftPhrase(best.lag)}.</>}{" "}
-        {plateau.from !== plateau.to && <>Vrchol je plochý, při posunu {plateauText} se korelace liší nejvýše o 0,02.{" "}</>}
-        {best.lag > 0
-          ? <>Zásoba teplé vody se v tomto období měnila přibližně {plateauText} dřív než teplota hladiny.</>
-          : <>V tomto období se zásoba teplé vody a teplota hladiny měnily nejčastěji současně.</>}
-      </output>
-
+  return <AidLayout
+    legend={<>
+      <li><span className={`${aid.swatch} ${styles.lineSwatch}`} aria-hidden="true" />plná čára: teplota hladiny v oblasti Niño3, levá osa</li>
+      <li><span className={styles.areaSwatch} aria-hidden="true" />vybarvená plocha: zásoba teplé vody zakreslená se zvoleným posunem, pravá osa</li>
+    </>}
+    chart={<>
+      <SeriesChart layout={wideSeries} period={period} lag={lag} label={seriesLabel} clipId={`${clipBase}-siroky`} />
+      <SeriesChart layout={narrowSeries} period={period} lag={lag} label={seriesLabel} clipId={`${clipBase}-uzky`} />
+    </>}
+    sliderIds={[sliderId]}
+    sliders={<AidSlider id={sliderId} label="Posun zásoby teplé vody" shown={lag === 0 ? "bez posunu" : `o ${lag} ${monthsWord(lag)}`} valueText={`${lag} ${monthsWord(lag)}`} min={0} max={maxLag} step={1} value={lag} onChange={setLag} />}
+    result={<>
+      {period.phrase} vychází {shiftPhrase(lag)} korelace <strong>{czech(current.r, 2)}</strong>,{" "}
+      {best.lag === lag
+        ? "nejvyšší mezi posuny 0 až 12 měsíců."
+        : <>nejvyšší hodnota je <strong>{czech(best.r, 2)}</strong> {shiftPhrase(best.lag)}.</>}
+    </>}
+    choices={<AidChoices legend="Období"
+      options={periods.map((item) => ({ key: item.id, label: item.label, pressed: item.id === period.id, onSelect: () => setPeriodId(item.id) }))} />}
+    more={<>
       <div>
         <p className={styles.chartTitle}>Korelace podle posunu</p>
         <CurveChart layout={wideCurve} curve={curve} lag={lag} best={best} label={curveLabel} />
         <CurveChart layout={narrowCurve} curve={curve} lag={lag} best={best} label={curveLabel} />
       </div>
       <p className={aid.note}>
-        Výpočet při tomto posunu porovnává {current.pairs} dvojic měsíců. Vyplněný bod označuje zvolený posun, kroužek posun s nejvyšší korelací.
+        {plateau.from !== plateau.to && <>Vrchol je plochý, při posunu {plateauText} se korelace liší nejvýše o 0,02.{" "}</>}
+        {best.lag > 0
+          ? <>Zásoba teplé vody se v tomto období měnila přibližně {plateauText} dřív než teplota hladiny.</>
+          : <>V tomto období se zásoba teplé vody a teplota hladiny měnily nejčastěji současně.</>}{" "}
+        Výpočet při zvoleném posunu porovnává {current.pairs} dvojic měsíců. Vyplněný bod označuje zvolený posun, kroužek posun s nejvyšší korelací.
       </p>
-    </>
-  );
+    </>}
+  />;
 }

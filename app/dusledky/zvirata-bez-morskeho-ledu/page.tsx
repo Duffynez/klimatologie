@@ -19,11 +19,11 @@ export default function SeaIceAnimalsPage() {
       <PageLead
         eyebrow="Důsledky / Moře a mořský led"
         title="Lední medvědi a další zvířata bez mořského ledu"
-        meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
+        meta={<time dateTime="2027-01-01">1. ledna 2027</time>} />
       <SeaIceAnimalsArticle />
       <NextSteps section="dusledky" slug="zvirata-bez-morskeho-ledu" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-zvirata-bez-morskeho-ledu">
-        ← Zpět na přehled důsledků
+        ← Zpět na všechny důsledky
       </a>
     </div>
   );

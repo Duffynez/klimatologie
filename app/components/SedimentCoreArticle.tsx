@@ -1,4 +1,5 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
+import { FigureSource, FileList } from "./FileLinks";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -12,8 +13,12 @@ export function SedimentCoreArticle() {
           tak, aby zachoval jejich uspořádání. Stratigrafie zkoumá sled vrstev
           a jejich vzájemné vztahy. Spojením odběru, rozboru a datování získáváme
           záznam minulého prostředí. Postup zde projdeme na mořských usazeninách
-          z lokality U1385 západně od Pyrenejského poloostrova.{" "}
-          <SourceLink id="DOI_10_5194_sd_16_13_2013">(Hodell a kol. 2013)</SourceLink>
+          z lokality U1385 západně od Pyrenejského poloostrova{" "}
+          <SourceLink id="DOI_10_5194_sd_16_13_2013">(Hodell a kol. 2013)</SourceLink>.
+        </p>
+        <p>
+          Záznam oceánu z usazenin doplňuje vzduch uchovaný v ledu, ze kterého vychází starší část pozorování{" "}
+          <a href="/pozorovani/atmosfericka-koncentrace-co2/#vzduch-v-ledu">oxidu uhličitého v atmosféře</a>.
         </p>
 
         <h3>Co se ukládá na dně</h3>
@@ -22,8 +27,8 @@ export function SedimentCoreArticle() {
           U Pyrenejského poloostrova se tak mísí materiál přinesený z pevniny
           s vápenatými schránkami mořských organismů. Změní-li se přísun některé
           složky, mění se také složení usazeniny. Nový materiál postupně překrývá
-          starší. V neporušeném sledu proto hlouběji uložené vrstvy vznikly dříve.{" "}
-          <SourceLink id="DOI_10_5194_sd_16_13_2013">(Hodell a kol. 2013)</SourceLink>
+          starší. V neporušeném sledu proto hlouběji uložené vrstvy vznikly dříve{" "}
+          <SourceLink id="DOI_10_5194_sd_16_13_2013">(Hodell a kol. 2013)</SourceLink>.
         </p>
         <p>
           Klima ovlivňuje, kolik materiálu přichází z okolí a jaké organismy
@@ -31,8 +36,8 @@ export function SedimentCoreArticle() {
           Vlastnost usazeniny, která nese informaci o minulých podmínkách,
           označujeme jako nepřímý ukazatel neboli <em>proxy</em>.
           Nejprve ale potřebujeme zjistit, kde v odebraném sloupci jednotlivé
-          vzorky leží a kdy se uložily. Teprve pak lze jejich změny číst v čase.{" "}
-          <SourceLink id="WEB_NCAR_Lake_Sediment_Guide">(Broadmanová a Laroccová, Climate Data Guide)</SourceLink>
+          vzorky leží a kdy se uložily. Teprve pak lze jejich změny číst v čase{" "}
+          <SourceLink id="WEB_NCAR_Lake_Sediment_Guide">(Broadmanová a Laroccová, Climate Data Guide)</SourceLink>.
         </p>
 
         <h3>Výběr místa a odběr jádra</h3>
@@ -42,8 +47,8 @@ export function SedimentCoreArticle() {
           tloušťky a umožní jemnější odběr vzorků. Lokalita U1385 byla vybrána
           i kvůli dřívějším jádrům z okolí, která zachycovala rychlé změny
           severoatlantického klimatu. Vrty zde zpřístupnily delší sled vrstev
-          než krátké odběry ze samotného povrchu dna.{" "}
-          <SourceLink id="DOI_10_5194_sd_16_13_2013">(Hodell a kol. 2013)</SourceLink>
+          než krátké odběry ze samotného povrchu dna{" "}
+          <SourceLink id="DOI_10_5194_sd_16_13_2013">(Hodell a kol. 2013)</SourceLink>.
         </p>
         <p>
           Měkký sediment lze odebrat pístovým odběračem. Do dna proniká trubice
@@ -53,9 +58,9 @@ export function SedimentCoreArticle() {
           Při pohybu trubice dolů klesá tlak mezi pístem a vrškem přijímaného
           vzorku. Vnější tlak pak pomáhá vtlačovat sediment do trubice
           a překonávat tření o její stěnu. Tím se omezuje stlačování vrstev
-          při odběru.{" "}
+          při odběru{" "}
           <SourceLink id="1947_Kullenberg_Piston">(Kullenberg 1947, popis principu)</SourceLink>{" "}
-          <SourceLink id="WEB_IODP_APC_2012">(IODP: plastová vložka APC)</SourceLink>
+          <SourceLink id="WEB_IODP_APC_2012">(mezinárodní program oceánských vrtů IODP:  plastová vložka APC)</SourceLink>.
         </p>
         <p>
           Na lodi <em>JOIDES Resolution</em> se používal hydraulický systém APC,
@@ -63,8 +68,8 @@ export function SedimentCoreArticle() {
           z konce vrtného nástroje do sedimentu. Jedním záběrem může odebrat
           přibližně 9,5 metru materiálu. Vnitřní trubice se vytáhne lanem
           vrtným potrubím na loď, zatímco potrubí zůstává na místě.
-          Po vyjmutí vzorku se nástroj posune hlouběji a odběr pokračuje.{" "}
-          <SourceLink id="WEB_IODP_APC_2012">(IODP: Advanced Piston Corer)</SourceLink>
+          Po vyjmutí vzorku se nástroj posune hlouběji a odběr pokračuje{" "}
+          <SourceLink id="WEB_IODP_APC_2012">(IODP: Advanced Piston Corer)</SourceLink>.
         </p>
         <p>
           V pevnějších hlubších vrstvách se používá rotační odběr. Řezná korunka
@@ -72,9 +77,9 @@ export function SedimentCoreArticle() {
           Expedice 397 tak v lokalitě U1385 navázala na pístové odběry a dosáhla
           hloubky kolem 400 metrů pod dnem. Patřila do programu IODP,
           anglicky International Ocean Discovery Program, zaměřeného
-          na výzkum oceánů pomocí vrtání.{" "}
+          na výzkum oceánů pomocí vrtání{" "}
           <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">(Abrantesová a kol. 2024, oddíl 1.3)</SourceLink>{" "}
-          <SourceLink id="DOI_10_14379_iodp_proc_397_204_2026">(Hodell a kol. 2026)</SourceLink>
+          <SourceLink id="DOI_10_14379_iodp_proc_397_204_2026">(Hodell a kol. 2026)</SourceLink>.
         </p>
 
         <h3>Jak jádro připravíme a proměříme</h3>
@@ -83,8 +88,8 @@ export function SedimentCoreArticle() {
           U každého zůstává zaznamenaná poloha ve vrtu. Nejdřív se měří celý
           válec, potom se podélně rozřízne na pracovní a archivní polovinu.
           Pracovní část poskytne vzorky pro jednotlivé rozbory.
-          Archivní polovina umožňuje opakované prohlížení a další měření.{" "}
-          <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">(Abrantesová a kol. 2024, oddíl 1.5)</SourceLink>
+          Archivní polovina umožňuje opakované prohlížení a další měření{" "}
+          <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">(Abrantesová a kol. 2024, oddíl 1.5)</SourceLink>.
         </p>
         <ArticleFigure className="article-figure article-figure--instrument"
           src="/media/sediment-cores/whole-core-logger.jpg"
@@ -94,9 +99,11 @@ export function SedimentCoreArticle() {
           Hisashi Ikeda u přístroje pro měření celých jader na lodi
           JOIDES Resolution během expedice 397 v roce 2022.
           Jádro se posouvá v měřicí dráze mezi snímači vlastností sedimentu.
-          Foto: Xiaolei Pang / IODP, IODP JRSO, beze změny.{" "}
-          <SourceLink id="WEB_IODP_397_Logger_Photo">Původní snímek</SourceLink>.{" "}
-          <SourceLink id="WEB_IODP_Photo_License">Licence CC BY 4.0</SourceLink>.
+          <FigureSource>
+            Foto: Xiaolei Pang / IODP, IODP JRSO, beze změny.{" "}
+            <SourceLink id="WEB_IODP_397_Logger_Photo">Původní snímek</SourceLink>.{" "}
+            <SourceLink id="WEB_IODP_Photo_License">Licence CC BY 4.0</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <p>
           Fotografie rozříznutého jádra zachytí barvy a rozhraní vrstev.
@@ -106,8 +113,8 @@ export function SedimentCoreArticle() {
           Aby přístroj poskytoval porovnatelné hodnoty, měří se také reference
           se známými vlastnostmi. U měření hustoty slouží například obal
           naplněný destilovanou vodou a hliníkovými válci. Jejich známá hustota
-          umožňuje stanovit vztah mezi odezvou přístroje a hustotou vzorku.{" "}
-          <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">(Abrantesová a kol. 2024, oddíly 2 a 6)</SourceLink>
+          umožňuje stanovit vztah mezi odezvou přístroje a hustotou vzorku{" "}
+          <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">(Abrantesová a kol. 2024, oddíly 2 a 6)</SourceLink>.
         </p>
         <p>
           Pro U1385 se po expedici podrobně měřilo také složení pomocí
@@ -116,8 +123,8 @@ export function SedimentCoreArticle() {
           jeho intenzitu podél jádra. Poměr signálů vápníku a titanu,
           zapisovaný Ca/Ti, zde zvýrazňuje střídání usazenin různého složení.
           Právě jeho střídající se maxima a minima pomohou rozpoznat stejné
-          vrstvy v sousedním vrtu.{" "}
-          <SourceLink id="DOI_10_14379_iodp_proc_397_204_2026">(Hodell a kol. 2026, oddíl 2.1)</SourceLink>
+          vrstvy v sousedním vrtu{" "}
+          <SourceLink id="DOI_10_14379_iodp_proc_397_204_2026">(Hodell a kol. 2026, oddíl 2.1)</SourceLink>.
         </p>
 
         <h3>Jak navážeme úseky z více vrtů</h3>
@@ -126,9 +133,9 @@ export function SedimentCoreArticle() {
           začínají v různých hloubkách. Úsek u konce jednoho jádra tak můžeme
           porovnat s vnitřkem jádra ze sousedního vrtu.
           V naměřených průbězích hledáme shodnou posloupnost změn.
-          Přiřazování odpovídajících vrstev se nazývá stratigrafická korelace.{" "}
+          Přiřazování odpovídajících vrstev se nazývá stratigrafická korelace{" "}
           <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">(Abrantesová a kol. 2024, oddíl 8)</SourceLink>{" "}
-          <SourceLink id="DOI_10_5194_sd_16_13_2013">(Hodell a kol. 2013)</SourceLink>
+          <SourceLink id="DOI_10_5194_sd_16_13_2013">(Hodell a kol. 2013)</SourceLink>.
         </p>
         <p>
           Rozpoznané úseky posuneme na společnou hloubkovou osu.
@@ -138,8 +145,8 @@ export function SedimentCoreArticle() {
           tohoto složeného záznamu. Může se lišit od původní hloubky pod dnem,
           protože odebraná jádra se mohou různě roztáhnout nebo stlačit.
           V datech nese tato stupnice zkratku CCSF, z anglického
-          Core Composite Depth below Sea Floor, tedy složená hloubka pod dnem.{" "}
-          <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">(Abrantesová a kol. 2024, oddíl 8)</SourceLink>
+          Core Composite Depth below Sea Floor, tedy složená hloubka pod dnem{" "}
+          <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">(Abrantesová a kol. 2024, oddíl 8)</SourceLink>.
         </p>
         <ArticleFigure
           src="/media/sediment-cores/princip.svg"
@@ -149,9 +156,11 @@ export function SedimentCoreArticle() {
           Barevné pásy znázorňují stejné vrstvy ve dvou blízkých vrtech.
           Přerušení bílými mezerami představuje chybějící odběr.
           Zelené obrysy označují vybrané úseky. Sestavení společného
-          sloupce ještě neurčuje jeho stáří. Vlastní schéma podle{" "}
-          <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">metodiky expedice 397</SourceLink>,
-          bez hloubkového měřítka.
+          sloupce ještě neurčuje jeho stáří. Schéma nemá hloubkové měřítko.
+          <FigureSource>
+            Vlastní schéma podle{" "}
+            <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">metodiky expedice 397</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Jak hloubce přiřadíme stáří</h3>
@@ -162,8 +171,8 @@ export function SedimentCoreArticle() {
           liší hmotností. Poměr těžšího a lehčího kyslíku ve schránkách odráží
           teplotu vody i její izotopové složení. To se mění také při růstu
           a ústupu pevninského ledu. Ve více mořských záznamech proto nacházíme
-          společný průběh spojený se střídáním dob ledových a meziledových.{" "}
-          <SourceLink id="DOI_10_1029_2004PA001071">(Lisiecki a Raymo 2005)</SourceLink>
+          společný průběh spojený se střídáním dob ledových a meziledových{" "}
+          <SourceLink id="DOI_10_1029_2004PA001071">(Lisiecki a Raymo 2005)</SourceLink>.
         </p>
         <p>
           Ze vzorku sedimentu se vyberou schránky dírkovců, drobných jednobuněčných
@@ -171,17 +180,17 @@ export function SedimentCoreArticle() {
           na dně. Jejich izotopové složení změří{" "}
           <a href="/metody/hmotnostni-a-izotopova-spektrometrie/">hmotnostní spektrometr</a>.
           Z opakovaných rozborů vznikne průběh podle hloubky,
-          který lze porovnat s referenčním průběhem složeným z mnoha vrtů.{" "}
-          <SourceLink id="DOI_10_5194_cp_19_607_2023">(Hodell a kol. 2023, oddíl 2.1)</SourceLink>
+          který lze porovnat s referenčním průběhem složeným z mnoha vrtů{" "}
+          <SourceLink id="DOI_10_5194_cp_19_607_2023">(Hodell a kol. 2023, oddíl 2.1)</SourceLink>.
         </p>
         <p>
           Při datování jader expedice 397 autoři u mladších vrstev převzali
           stáří z jader expedice 339 podle shody průběhu Ca/Ti mezi oběma odběry.
           Pro stáří přibližně mezi 1,45 a 2 miliony let porovnali izotopový průběh
           schránek s referencí Prob-stack, která kombinuje 180 mořských záznamů.
-          Přiřazení stejných změn k referenci umožňuje převzít její časovou stupnici.{" "}
+          Přiřazení stejných změn k referenci umožňuje převzít její časovou stupnici{" "}
           <SourceLink id="DOI_10_14379_iodp_proc_397_204_2026">(Hodell a kol. 2026, oddíl 3.4)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1093_climsys_dzx002">(Ahn a kol. 2017)</SourceLink>
+          <SourceLink id="DOI_10_1093_climsys_dzx002">(Ahn a kol. 2017)</SourceLink>.
         </p>
         <p>
           Časová osa použité reference vychází ze stupnice LR04. Její autoři
@@ -190,8 +199,8 @@ export function SedimentCoreArticle() {
           jak by na ně reagoval objem ledu. Porovnáním tohoto průběhu
           s izotopovým záznamem přiřadili záznamu čas.
           Při ladění také omezovali příliš prudké změny průměrného
-          tempa ukládání sedimentů.{" "}
-          <SourceLink id="DOI_10_1029_2004PA001071">(Lisiecki a Raymo 2005)</SourceLink>
+          tempa ukládání sedimentů{" "}
+          <SourceLink id="DOI_10_1029_2004PA001071">(Lisiecki a Raymo 2005)</SourceLink>.
         </p>
         <p>
           Mezi opěrnými body sestavíme vztah hloubky a stáří, nazývaný
@@ -202,14 +211,14 @@ export function SedimentCoreArticle() {
         </p>
         <Equation tex={String.raw`s = \frac{z_2-z_1}{t_2-t_1}`} />
         <p>
-          <InlineMath tex="s" /> označuje průměrnou rychlost ukládání.
+          <InlineMath tex="s" /> označuje průměrnou rychlost ukládání.{" "}
           <InlineMath tex="z_1" /> a <InlineMath tex="z_2" /> jsou hloubky horního
-          a dolního bodu na stejné stupnici.
+          a dolního bodu na stejné stupnici.{" "}
           <InlineMath tex="t_1" /> a <InlineMath tex="t_2" /> jsou jejich stáří,
           která rostou směrem do minulosti. Při hloubce v centimetrech
           a stáří v tisících let vyjde rychlost v centimetrech za tisíc let.
-          Vztah používáme pro úsek se zachovaným ukládáním mezi oběma body.{" "}
-          <SourceLink id="DOI_10_14379_iodp_proc_397_204supp_2026">(Hodell a kol. 2026, tabulka 11)</SourceLink>
+          Vztah používáme pro úsek se zachovaným ukládáním mezi oběma body{" "}
+          <SourceLink id="DOI_10_14379_iodp_proc_397_204supp_2026">(Hodell a kol. 2026, tabulka 11)</SourceLink>.
         </p>
 
         <h3>Co datovaný záznam vypovídá o klimatu</h3>
@@ -221,8 +230,8 @@ export function SedimentCoreArticle() {
           jak se rychlé klimatické výkyvy vyskytovaly během různých
           ledových cyklů posledního přibližně půldruhého milionu let.
           Uspořádání vzorků umožňuje posoudit také pořadí změn uvnitř
-          téhož sedimentárního sledu.{" "}
-          <SourceLink id="DOI_10_5194_cp_19_607_2023">(Hodell a kol. 2023)</SourceLink>
+          téhož sedimentárního sledu{" "}
+          <SourceLink id="DOI_10_5194_cp_19_607_2023">(Hodell a kol. 2023)</SourceLink>.
         </p>
         <p>
           Převod konkrétního ukazatele na teplotu vyžaduje samostatně
@@ -232,18 +241,18 @@ export function SedimentCoreArticle() {
           <a href="/metody/ledova-jadra-a-analyza-uzavreneho-vzduchu/">ledová jádra</a>{" "}
           uchovávají vzduch, z něhož vychází starší část{" "}
           <a href="/pozorovani/atmosfericka-koncentrace-co2/#vzduch-v-ledu">pozorování atmosférického CO₂</a>.
-          Sedimentární vzorky k tomu přidávají záznam prostředí oceánu.{" "}
+          Sedimentární vzorky k tomu přidávají záznam prostředí oceánu{" "}
           <SourceLink id="WEB_NCAR_Lake_Sediment_Guide">(Climate Data Guide: převod nepřímých ukazatelů)</SourceLink>{" "}
-          <SourceLink id="DOI_10_5194_cp_19_607_2023">(Hodell a kol. 2023)</SourceLink>
+          <SourceLink id="DOI_10_5194_cp_19_607_2023">(Hodell a kol. 2023)</SourceLink>.
         </p>
 
         <p>
           Propojení vrtů z různých částí oceánu prodlužuje záznam do ještě vzdálenější
           minulosti. Soubor CENOGRID spojuje izotopové rozbory schránek dírkovců do
           časové řady za posledních 66 000 000 let. Umožňuje sledovat přechody mezi
-          teplými obdobími a světem s rozsáhlými ledovými příkrovy.{" "}
+          teplými obdobími a světem s rozsáhlými ledovými příkrovy{" "}
           <SourceLink id="DOI_10_1126_science_aba6853">(Westerhold a kol. 2020)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1594_PANGAEA_917503">(data CENOGRID)</SourceLink>
+          <SourceLink id="DOI_10_1594_PANGAEA_917503">(Westerhold 2020, data CENOGRID)</SourceLink>.
         </p>
 
         <h3>Vývoj odběru a jezerní varianty</h3>
@@ -253,52 +262,52 @@ export function SedimentCoreArticle() {
           Pozdější hydraulický odběr vrtným potrubím dovolil opakovat
           záběry bez vytažení celé vrtné sestavy. U1385 se v roce 2011
           odebírala právě tímto způsobem. Následné expedice doplnily další
-          materiál a hlubší vrstvy.{" "}
+          materiál a hlubší vrstvy{" "}
           <SourceLink id="1947_Kullenberg_Piston">(Kullenberg 1947)</SourceLink>{" "}
           <SourceLink id="WEB_IODP_APC_2012">(IODP: APC)</SourceLink>{" "}
-          <SourceLink id="DOI_10_14379_iodp_proc_397_204_2026">(Hodell a kol. 2026)</SourceLink>
+          <SourceLink id="DOI_10_14379_iodp_proc_397_204_2026">(Hodell a kol. 2026)</SourceLink>.
         </p>
         <p>
           V jezerech se obdobně odebírají sloupce usazenin, často s vyšším
-          tempem ukládání. Některá jezera zachovávají i pravidelný sezónní
+          tempem ukládání. Některá jezera zachovávají i pravidelný sezonní
           sled tenkých vrstviček. Jeho roční soubor se nazývá varva
           a umožňuje počítat jednotlivé roky. Počítání se obvykle doplňuje
           dalším datováním, například podle rozpadu radioaktivních prvků nebo
-          podle popela ze známé sopečné erupce.{" "}
-          <SourceLink id="DOI_10_5194_essd_12_2311_2020">(Ramisch a kol. 2020, oddíl 2.2.3)</SourceLink>{" "}
+          podle popela ze známé sopečné erupce{" "}
+          <SourceLink id="DOI_10_5194_essd_12_2311_2020">(Ramisch a kol. 2020, oddíl 2.2.3)</SourceLink>.{" "}
           V jezerech bez ročních vrstviček se stáří opírá hlavně o rozpad
-          radioaktivních prvků v datovatelném materiálu.{" "}
-          <SourceLink id="WEB_NCAR_Lake_Sediment_Guide">(Broadmanová a Laroccová, Climate Data Guide)</SourceLink>{" "}
+          radioaktivních prvků v datovatelném materiálu{" "}
+          <SourceLink id="WEB_NCAR_Lake_Sediment_Guide">(Broadmanová a Laroccová, Climate Data Guide)</SourceLink>.{" "}
           Zachovaný pyl v těchto vrstvách umožňuje sledovat někdejší vegetaci.
           Jeho rozbor vysvětluje článek o{" "}
           <a href="/metody/pylova-analyza-a-mikrofosilie/">pylové analýze a mikrofosiliích</a>.{" "}
           Jiný způsob sestavení ročního záznamu vysvětluje článek o{" "}
           <a href="/metody/dendrochronologie/">dendrochronologii</a>,
-          která přiřazuje kalendářní roky letokruhům dřeva.{" "}
-          <SourceLink id="WEB_NPS_Dendrochronology_2019">(Eakin a Hortonová 2019)</SourceLink>
+          která přiřazuje kalendářní roky letokruhům dřeva{" "}
+          <SourceLink id="WEB_NPS_Dendrochronology_2019">(Eakin a Hortonová 2019)</SourceLink>.
         </p>
 
-        <h2 id="nejistoty">Nejistoty a kontrola návaznosti</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Podrobnost záznamu omezuje promíchání sedimentu organismy,
           porušení při odběru i nejistota datování. Chybějící úsek se ověřuje
           porovnáním dalších vrtů. Práce z roku 2026 tak doplnila ve starší
           sestavě U1385 přibližně 30 tisíc let chybějícího záznamu.
           To ukazuje význam opakovaného odběru i následné revize již
-          sestavené stratigrafie.{" "}
-          <SourceLink id="DOI_10_14379_iodp_proc_397_204_2026">(Hodell a kol. 2026, oddíly 1 a 3.1)</SourceLink>
+          sestavené stratigrafie{" "}
+          <SourceLink id="DOI_10_14379_iodp_proc_397_204_2026">(Hodell a kol. 2026, oddíly 1 a 3.1)</SourceLink>.
         </p>
         <details className="article-details">
-          <summary>Podrobnosti k úplnosti, stáří a nezávislé kontrole</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <p>
             Promíchávání usazenin organismy, označované jako bioturbace,
             rozptyluje materiál mezi sousední úrovně. Jemný krok měření
             proto nezaručuje zachování stejně krátkých klimatických změn.
             Přidává se deformace jádra a ztráta materiálu při odběru.
             Při sestavování profilu se vybírají zachované překrývající se úseky
-            a kontrolují se jejich fotografie i naměřené vlastnosti.{" "}
+            a kontrolují se jejich fotografie i naměřené vlastnosti{" "}
             <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">(Abrantesová a kol. 2024)</SourceLink>{" "}
-            <SourceLink id="DOI_10_14379_iodp_proc_397_204_2026">(Hodell a kol. 2026)</SourceLink>
+            <SourceLink id="DOI_10_14379_iodp_proc_397_204_2026">(Hodell a kol. 2026)</SourceLink>.
           </p>
           <p>
             Vztah hloubky a stáří závisí na počtu opěrných bodů i jejich
@@ -309,8 +318,8 @@ export function SedimentCoreArticle() {
             kalendářní stáří. Shoda s touto referencí,
             použitou k datování, proto sama nepotvrzuje správnost stáří
             nezávislým měřením. Podobně společně datované vrty neslouží
-            jako nezávislé hodiny.{" "}
-            <SourceLink id="DOI_10_1093_climsys_dzx002">(Ahn a kol. 2017)</SourceLink>
+            jako nezávislé hodiny{" "}
+            <SourceLink id="DOI_10_1093_climsys_dzx002">(Ahn a kol. 2017)</SourceLink>.
           </p>
           <p>
             Hodell a kolegové v roce 2023 porovnali více časových stupnic
@@ -319,8 +328,8 @@ export function SedimentCoreArticle() {
             za poslední milion let a ±6 tisíc let v intervalu jednoho
             až půldruhého milionu let. Oba postupy však využívají
             astronomické vztahy. Tyto hodnoty nejsou samostatně vyčíslenou
-            nejistotou každého místního vzorku.{" "}
-            <SourceLink id="DOI_10_5194_cp_19_607_2023">(Hodell a kol. 2023, oddíl 2.3)</SourceLink>
+            nejistotou každého místního vzorku{" "}
+            <SourceLink id="DOI_10_5194_cp_19_607_2023">(Hodell a kol. 2023, oddíl 2.3)</SourceLink>.
           </p>
         </details>
 
@@ -330,13 +339,13 @@ export function SedimentCoreArticle() {
           k lokalitě U1385 v roce 2026. Leží v hlubší části záznamu,
           pod horním úsekem odebraným pístem. Vstupem jsou už přiřazené
           hloubky a stáří na stupnici LR04. Budeme z nich počítat
-          průměrné tempo ukládání, nikoli znovu určovat stáří.{" "}
-          <SourceLink id="DOI_10_14379_iodp_proc_397_204supp_2026">(Hodell a kol. 2026, tabulka 11)</SourceLink>{" "}
+          průměrné tempo ukládání, nikoli znovu určovat stáří{" "}
+          <SourceLink id="DOI_10_14379_iodp_proc_397_204supp_2026">(Hodell a kol. 2026, tabulka 11)</SourceLink>.{" "}
           Mezi oběma úrovněmi, v hloubce 179,88 metru, končí jedno jádro
           a začíná druhé. Autoři je navázali bez překryvu, takže zde nelze
           vyloučit chybějící vrstvu. Pokud chybí, bylo skutečné tempo
-          ukládání vyšší.{" "}
-          <SourceLink id="DOI_10_14379_iodp_proc_397_204supp_2026">(tabulka 2)</SourceLink>
+          ukládání vyšší{" "}
+          <SourceLink id="DOI_10_14379_iodp_proc_397_204supp_2026">(Hodell a kol. 2026, tabulka 2)</SourceLink>.
         </p>
         <div className="method-data-output method-data-output--compact">
           <div className="method-data-output__table-wrap">
@@ -372,11 +381,14 @@ export function SedimentCoreArticle() {
           Body jsou publikované datovací úrovně. Spojnice znázorňuje
           průměrné tempo mezi nimi. Původní tabulka uvádí pro tento interval
           stejný výsledek, přibližně 8,33 cm za tisíc let.
-          Vlastní graf z{" "}
-          <SourceLink id="DOI_10_14379_iodp_proc_397_204supp_2026">dat Hodella a kolegů</SourceLink>.
+          <FigureSource>
+            Vlastní graf z{" "}
+            <SourceLink id="DOI_10_14379_iodp_proc_397_204supp_2026">dat Hodella a kolegů</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <details className="article-details">
           <summary>Data a postup pro zopakování</summary>
+          <p>Z těchto souborů zopakujete výpočet průměrné rychlosti ukládání sedimentu.</p>
           <p>
             Zdrojový soubor 397-U1385TABLES.XLSX pochází z doplňku zveřejněného
             29. ledna 2026. Výběr používá list Table 11, řádky 3 a 4,
@@ -386,12 +398,12 @@ export function SedimentCoreArticle() {
             přesnost datování na stovky let.{" "}
             <SourceLink id="DOI_10_14379_iodp_proc_397_204supp_2026">Původní sešit a doplněk</SourceLink>.
           </p>
-          <ul>
-            <li><a href="/data/methods/sediment-cores/age-depth-points.csv">Oba datovací body v CSV</a></li>
-            <li><a href="/data/methods/sediment-cores/reproduce.py">Skript pro zopakování výpočtu</a></li>
-            <li><a href="/data/methods/sediment-cores/provenance.json">Původ, výběr a kontrolní součty dat</a></li>
-            <li><a href="/data/methods/sediment-cores/README.txt">Návod, licence a úplná citace</a></li>
-          </ul>
+          <FileList files={[
+            { href: "/data/methods/sediment-cores/age-depth-points.csv", label: "Oba datovací body v CSV" },
+            { href: "/data/methods/sediment-cores/reproduce.py", label: "Skript pro zopakování výpočtu" },
+            { href: "/data/methods/sediment-cores/provenance.json", label: "Původ, výběr a kontrolní součty dat" },
+            { href: "/data/methods/sediment-cores/README.txt", label: "Návod, licence a úplná citace" },
+          ]} />
           <p>
             Uložte soubory do společné složky a spusťte <code>python reproduce.py</code>.
             Skript zkontroluje výběr a zopakuje výpočet.
@@ -415,9 +427,9 @@ export function SedimentCoreArticle() {
             materiálu z pevniny i změny oceánu a zalednění. Propojením více mořských
             vrtů lze sledovat vývoj klimatu za posledních 66 000 000 let. Takový dosah
             má soubor CENOGRID, sestavený z izotopových rozborů schránek mořských
-            organismů.{" "}
-            <SourceLink id="WEB_NCAR_Lake_Sediment_Guide">(NCAR: jezerní sedimenty)</SourceLink>,{" "}
-            <SourceLink id="DOI_10_1594_PANGAEA_917503">(Westerhold, 2020: CENOGRID)</SourceLink>
+            organismů{" "}
+            <SourceLink id="WEB_NCAR_Lake_Sediment_Guide">(americké Národní centrum pro výzkum atmosféry NCAR: jezerní sedimenty)</SourceLink>,{" "}
+            <SourceLink id="DOI_10_1594_PANGAEA_917503">(Westerhold 2020, data CENOGRID)</SourceLink>.
           </p>
         </div>
       </div>

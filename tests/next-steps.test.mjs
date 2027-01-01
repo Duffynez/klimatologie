@@ -1,4 +1,4 @@
-// Blok „Kam dál“ na konci článku nad hotovým sestavením v dist/client.
+// Blok „Kam dál“ na konci článku (v Pozorování před oddílem Zdroje a data) nad hotovým sestavením v dist/client.
 // Blok skládá app/data/articleLinks.ts z katalogů a z redakčních odkazů v textu,
 // které scripts/build-article-links.mjs ukládá do app/data/articleTextLinks.json.
 // Řádek čtenářské cesty na začátku bloku a redakční doplňkové vazby hlídá tests/cesty.test.mjs.
@@ -51,6 +51,7 @@ for (const section of sections) {
     if (!entry.isDirectory() || !existsSync(file)) continue;
     const html = readFileSync(file, "utf8");
     const blocks = [...html.matchAll(/<nav\b[^>]*\sdata-next-steps[\s=>][\s\S]*?<\/nav>/g)].map((match) => ({
+      start: match.index,
       end: match.index + match[0].length,
       heading: text(match[0].match(/<h2\b[^>]*>([\s\S]*?)<\/h2>/)?.[1] ?? ""),
       groups: match[0].split(/(?=<div\b[^>]*\sdata-next-steps-group=)/).slice(1).map((group) => ({
@@ -133,11 +134,22 @@ test("odkazy bloku vedou na existující články, bez kotvy a s koncovým lomí
 test("blok stojí před odkazem zpět na přehled sekce", () => {
   const wrong = realArticles.filter((route) => {
     const block = blockOf(route);
-    if (!block) return false;
+    if (!block || route.startsWith("/pozorovani/")) return false;
     const next = articles.get(route).html.slice(block.end).match(/<a\b[^>]*>([\s\S]*?)<\/a>/);
     return !next || !text(next[1]).includes("Zpět na");
   });
   assert.deepEqual(wrong, [], `Za blokem nenásleduje odkaz zpět: ${wrong.join(", ")}`);
+});
+
+test("v Pozorování stojí blok za shrnutím a těsně před oddílem Zdroje a data", () => {
+  for (const route of realArticles.filter((item) => item.startsWith("/pozorovani/"))) {
+    const { html } = articles.get(route);
+    const block = blockOf(route);
+    assert.match(html.slice(block.end), /^(?:<!--[\s\S]*?-->|\s)*<h2 id="prameny">Zdroje a data<\/h2>/, `${route}: za blokem nenásledují zdroje`);
+    const summary = html.indexOf('<h2 id="shrnuti">');
+    assert.ok(summary > 0 && summary < block.start, `${route}: blok má stát až za shrnutím`);
+    assert.match(html.slice(html.indexOf("</article>", block.end)), /<a\b[^>]*>[^<]*Zpět na/, `${route}: za článkem chybí odkaz zpět`);
+  }
 });
 
 test("vazba z katalogu se zobrazí u obou konců", () => {

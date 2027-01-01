@@ -19,11 +19,11 @@ export default function WheatHeatDroughtPage() {
       <PageLead
         eyebrow="Důsledky / Úroda"
         title="Horko, sucho a výnos pšenice"
-        meta={<time dateTime="2026-12-26">26. prosince 2026</time>} />
+        meta={<time dateTime="2027-01-01">1. ledna 2027</time>} />
       <WheatHeatDroughtArticle />
       <NextSteps section="dusledky" slug="horko-sucho-a-vynos-psenice" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-horko-sucho-a-vynos-psenice">
-        ← Zpět na přehled důsledků
+        ← Zpět na všechny důsledky
       </a>
     </div>
   );

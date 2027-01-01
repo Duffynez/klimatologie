@@ -72,6 +72,10 @@ Přehlednost má stejnou váhu jako úplnost:
 
 Následující části určují povinné obsahové úlohy a jejich obvyklé pořadí. Mezititulky pojmenují konkrétní obsah oddílu. Rozsáhlou část lze rozdělit do více oddílů a příbuzné části spojit, pokud v nich čtenář každou úlohu najde. **Žádnou část nelze vynechat mlčky.** Chybí-li pro ni otevřený původní zdroj, řekneme to na jejím místě jednou větou a uvedeme, jaké měření nebo výpočet chybí. Obecným tvrzením bez dokladu ji nenahrazujeme.
 
+Pět oddílů a dvě rozbalovací části se ve všech článcích jmenují stejně, aby je čtenář poznal: „Přehledové studie“, „Podíl oteplování“, „Výhled“ (podle potřeby s obdobím, například „Výhled do konce století“), „Na čem spolehlivost odpovědi závisí“, „Shrnutí“, rozbalovací „Podrobný rozbor nejistot“ a „Data a postup pro zopakování“. Ostatní oddíly pojmenuje konkrétní obsah. Pokud důsledek nezpůsobuje oteplování, pojmenujeme oddíl o podílu podle skutečné příčiny, například „Podíl lidských emisí“ u okyselování moře. Při přejmenování oddílu jeho kotvu ponecháme.
+
+Na jiný článek odkazujeme celou větou, která řekne, co v něm čtenář najde. Uvedeme jeho skutečný název, nebo ho popíšeme malým písmenem („článek o vlnách veder“).
+
 ### 6.1 Úvod s případem a odpovědí
 
 Úvod tvoří dva až tři odstavce před prvním mezititulkem. **První odstavec uvede doložený případ, místo, období a konkrétní výsledek spolu s hodnotou, se kterou jej lze porovnat.** Samotný počet bez srovnání čtenáři velikost následku nesdělí. **Druhý odstavec obsahuje odpověď v šíři celého článku:** jak velký důsledek je i mimo úvodní případ, co o jeho velikosti nejvíc rozhoduje a co je doloženo o podílu změny klimatu. Třetí odstavec, pokud jej potřebujeme, řekne, kudy výklad povede. Úvod dokládáme zdroji jako ostatní text. Nezačíná definicí, popisem metody ani větou, která ohlašuje, co článek vysvětlí.
@@ -104,11 +108,11 @@ Vyložíme vlastnosti jevu, počet lidí a hodnotu majetku v dosahu a jejich zra
 
 Ukážeme, zda následků přibývá, ubývá, nebo zda se změna neprokázala. Uvedeme, jak velkou část vývoje vysvětluje počet lidí a hodnota majetku v ohroženém území, zlepšená ochrana a změna evidence. Součet škod z různých let bez takového rozboru trend důsledku nedokládá.
 
-### 6.9 Přehledové studie a rozdíly výsledků
+### 6.9 Přehledové studie
 
 Vyhledáme systematické přehledy a metaanalýzy a zpracujeme je podle oddílu 8. Při rozporu neřadíme studie za sebe. Pojmenujeme, čeho se týká, čím jej autoři vysvětlují a které měření by jej rozhodlo. Odstavec o rozporu končí tím, co z něj plyne pro odpověď článku.
 
-### 6.10 Vliv změny klimatu
+### 6.10 Podíl oteplování
 
 Každý článek má samostatný oddíl o tom, jaký podíl na následku má změna klimatu. Projdeme kroky z oddílu 3 a u každého řekneme, co je vyčíslené. U podílu připsaného lidskému vlivu vysvětlíme, jak by podle studie vypadalo počasí v klimatu bez tohoto vlivu a jak z něj autoři odvodili očekávaný následek. Pokud je podíl znám jen pro počasí, oddíl výslovně uvede, u kterého kroku doložená cesta končí a co chybí k vyčíslení následku. Zařadíme také výsledky, podle nichž oteplování následek zmenšilo nebo se jeho vliv neprokázal.
 
@@ -116,9 +120,9 @@ Každý článek má samostatný oddíl o tom, jaký podíl na následku má zm�
 
 Projekci zařadíme, pokud existuje otevřená práce pro Česko nebo Evropu. Uvedeme její scénář nebo úroveň oteplení, období, výchozí stav a rozpětí. Vysvětlíme také předpoklady o tom, kdo nebo co bude jevu vystaveno, zda výpočet počítá s přizpůsobením a jak by se výsledek změnil bez tohoto předpokladu. Scénář pojmenujeme podle [PROJECTIONS.md, oddílu 7](PROJECTIONS.md#7-jednotná-čísla). Pokud vhodná práce neexistuje, řekneme to podle úvodu tohoto oddílu.
 
-### 6.12 Nejistoty
+### 6.12 Na čem spolehlivost odpovědi závisí
 
-Před shrnutím stojí krátký souvislý odstavec o tom, na čem spolehlivost odpovědi závisí. Pojmenuje hlavní slabé místo evidence, srovnání a odhadu podílu změny klimatu. Za odstavcem následuje rozbalovací rozbor s limitem 600 slov podle [STYLE.md, oddílu 6](STYLE.md#6-přesnost-předpoklady-a-zdroje). Rozhodující omezení a zveřejněné rozmezí odhadu zůstávají u výsledku.
+Před shrnutím stojí krátký souvislý odstavec o tom, na čem spolehlivost odpovědi závisí. Pojmenuje hlavní slabé místo evidence, srovnání a odhadu podílu změny klimatu. Za odstavcem následuje rozbalovací „Podrobný rozbor nejistot“ s limitem 600 slov podle [STYLE.md, oddílu 6](STYLE.md#6-přesnost-předpoklady-a-zdroje). Rozhodující omezení a zveřejněné rozmezí odhadu zůstávají u výsledku.
 
 ### 6.13 Shrnutí
 
@@ -126,7 +130,11 @@ Shrnutí má nadpis „Shrnutí“, stojí v rámečku a má obstát i při samo
 
 Pak vysvětlíme, co se opakuje v dalších nezávislých pracích a za jakých podmínek vyšel jiný výsledek, co následek zmenšuje a jak se vyvíjí. Uzavřeme tím, jak daleko lze odpověď vztáhnout na Česko, na jiné podmínky nebo na vliv změny klimatu. Jestliže důležitá část odpovědi zůstává otevřená, přesně pojmenujeme chybějící měření nebo srovnání. Shrnutí pokrývá všechny hlavní oddíly. Podstatná tvrzení v něm mají oporu už ve výkladu a čtenář se z něj i ze shrnutí dostane k jejich zdrojům. [Shrnutí článku o vedrech a pohotovostech](https://klimatologie.eu/dusledky/vedra-a-zdravi/#shrnuti)
 
-### 6.14 Dlaždice a propojení
+### 6.14 Data a postup pro zopakování
+
+Za shrnutím stojí jednou v článku rozbalovací část „Data a postup pro zopakování“ (`ConsequenceFiles`). Jedna věta řekne, co jde soubory zopakovat, a seznam uvede každý soubor článku s popisem, formátem a velikostí. Pod grafy se úplný seznam neopakuje.
+
+### 6.15 Dlaždice a propojení
 
 Popis na dlaždici, uvedený příklad a odkazy na pozorování a mechanismus upravíme až podle hotového textu. Popis říká totéž co úvod článku a neslibuje nic, co v článku není.
 
@@ -152,7 +160,7 @@ Prověříme, co vedle počasí mohlo ovlivnit sledovaný výsledek. Může se z
 
 - **Jeden základ pro srovnání.** Následky v různě velkých zemích nebo skupinách uvádíme na stejný počet obyvatel, domů nebo hektarů. Absolutní počet ponecháme tam, kde popisuje konkrétní událost.
 - **Peníze s cenovou úrovní.** U každé škody uvedeme měnu a rok, v jehož cenách je vyjádřená. Škody z různých let srovnáme až po přepočtu na společné ceny s uvedením použitého cenového indexu a jeho zdroje. Pokud přepočet neumíme doložit, pořadí událostí podle škod neuvádíme a tabulka to řekne.
-- **Jedna definice jevu.** Vlnu veder, povodeň nebo škodlivý mráz pro hlavní výklad vymezíme jednou. Výsledky podle jiných definic dáme do srovnávací tabulky se sloupci pro místo a období, definici jevu, sledovaný následek, srovnání, výsledek s rozpětím a zdroj. Do jedné věty ani do jednoho grafu je neklademe, jako by šlo o tutéž veličinu.
+- **Jedna definice jevu.** Vlnu veder, povodeň nebo škodlivý mráz pro hlavní výklad vymezíme jednou. Výsledky podle jiných definic dáme do srovnávací tabulky se sloupci pro místo a období, definici jevu, sledovaný následek, srovnání, výsledek s rozpětím a zdroj. Tabulku skládá komponenta `ConsequenceTable`, která z ní na telefonu udělá karty pod sebou. Do jedné věty ani do jednoho grafu je neklademe, jako by šlo o tutéž veličinu.
 
 ## 8. Zdroje, ověření a meze výsledku
 
@@ -191,7 +199,7 @@ Každý graf splňuje tyto podmínky:
 - **Nezkresluje velikost.** Sloupce začínají na nule. Pokud čárový graf na nule nezačíná, popisek to uvede. Srovnání míst používá společný základ podle oddílu 7.4.
 - **Dá se přečíst bez textu.** Popisek vysvětlí osy, jednotky, barvy, období a to, co má čtenář porovnávat. Alternativní text sdělí hlavní hodnoty slovy.
 - **Je zapojen do výkladu.** Odstavec před grafem připraví, co v něm hledat, a odstavec za ním z něj vyvodí další krok.
-- **Dá se zkontrolovat.** U vlastního grafu nabídneme ke stažení data s původem každé hodnoty a skript, který graf vykreslil. Popisek uvádí zdroj, licenci a to, že graf sestavila Klimatologie.eu. Hodnotu odečtenou z obrázku studie takto označíme.
+- **Dá se zkontrolovat.** U vlastního grafu nabídneme ke stažení data s původem každé hodnoty a skript, který graf vykreslil. Popisek začíná tím, co graf ukazuje a jak ho číst. Zdroj, licence a údaj, že graf sestavila Klimatologie.eu, stojí na vlastním řádku, odkazy na soubory v jednom krátkém řádku „data · skript“ (`ConsequenceFigure`). Hodnotu odečtenou z obrázku studie takto označíme.
 
 Vzorem kontrolovatelného grafu je srpen 2015 v [článku o úmrtích v horkých dnech](https://klimatologie.eu/dusledky/umrti-v-horkych-dnech/), vzorem mapy rozliv v [článku o povodních](https://klimatologie.eu/dusledky/povodne/#mapa-rozlivu). Uložení a připojení grafů popisuje [docs/CONTENT-WORKFLOW.md, oddíly 7 a 9](docs/CONTENT-WORKFLOW.md#7-projekce-a-důsledky).
 
@@ -250,7 +258,7 @@ Seznam je povinnou součástí obsahové kontroly. Položku, kterou článek nes
 
 - [ ] Titulek, dlaždice a adresa pojmenovávají důsledek v celé šíři.
 - [ ] První odstavec uvádí případ se srovnávací hodnotou, druhý odpověď pro celý důsledek. Oba stojí před prvním mezititulkem.
-- [ ] Článek má všechny části podle oddílů 6.1 až 6.14, nebo na místě chybějící části říká, který podklad chybí.
+- [ ] Článek má všechny části podle oddílů 6.1 až 6.15, nebo na místě chybějící části říká, který podklad chybí.
 - [ ] Nadpis, mezititulky a shrnutí přečtené samostatně dávají odpověď a cestu k ní.
 - [ ] Mezititulky jsou krátké věcné názvy a pojmenovávají skutečný obsah oddílu.
 - [ ] Článek má nejméně 4 500 slov a z toho nejméně 3 600 v hlavním textu.
@@ -286,7 +294,7 @@ Seznam je povinnou součástí obsahové kontroly. Položku, kterou článek nes
 - [ ] Článek má všechny obrazy podle oddílu 9, nebo na místě chybějícího říká, která data chybějí.
 - [ ] Každý graf odlišuje záznam od odhadu a u odhadu ukazuje rozpětí.
 - [ ] Sloupce začínají na nule a srovnání míst nebo skupin má společný základ.
-- [ ] Vlastní grafy mají ke stažení data s původem a skript.
+- [ ] Vlastní grafy mají ke stažení data s původem a skript a úplný seznam souborů stojí jednou za shrnutím.
 
 ### Před zveřejněním
 

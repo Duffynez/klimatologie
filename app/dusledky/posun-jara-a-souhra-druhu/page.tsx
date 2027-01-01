@@ -19,11 +19,11 @@ export default function SpringTimingPage() {
       <PageLead
         eyebrow="Důsledky / Na souši"
         title="Posun jara a souhra druhů"
-        meta={<time dateTime="2026-12-25">25. prosince 2026</time>} />
+        meta={<time dateTime="2027-01-01">1. ledna 2027</time>} />
       <SpringTimingArticle />
       <NextSteps section="dusledky" slug="posun-jara-a-souhra-druhu" />
       <a className="text-link catalog-back-link" href="/dusledky/#tema-posun-jara-a-souhra-druhu">
-        ← Zpět na přehled důsledků
+        ← Zpět na všechny důsledky
       </a>
     </div>
   );

@@ -5,12 +5,15 @@ import styles from "./HypothesisStory.module.css";
 
 type Props = {
   id: string;
-  number: number;
+  /** Pořadí shodné s diagramem. Má-li článek jediný příběh, číslo se vynechá. */
+  number?: number;
+  /** Jak článek tuto část nazývá: „Hypotéza“, „Proces“, „Příspěvek“. Stejný štítek dostává i diagram. */
+  label?: string;
   title: string;
   children: ReactNode;
 };
 
-export function HypothesisStory({ id, number, title, children }: Props) {
+export function HypothesisStory({ id, number, label = "Hypotéza", title, children }: Props) {
   const detailsRef = useRef<HTMLDetailsElement>(null);
   const summaryRef = useRef<HTMLElement>(null);
 
@@ -74,7 +77,7 @@ export function HypothesisStory({ id, number, title, children }: Props) {
     <details ref={detailsRef} className={styles.story} data-hypothesis-story={id} open>
       <summary ref={summaryRef} className={styles.summary}>
         <h3 id={id} className={styles.heading}>
-          <span className={styles.label}>Hypotéza {number}</span>{" "}
+          <span className={styles.label}>{number ? `${label} ${number}` : label}</span>{" "}
           {title}
         </h3>
         <span className={styles.toggle} aria-hidden="true">
@@ -85,7 +88,7 @@ export function HypothesisStory({ id, number, title, children }: Props) {
       <div className={styles.body}>
         {children}
         <button type="button" className={styles.collapse} onClick={collapse}>
-          Sbalit hypotézu a vrátit se k nadpisu <span aria-hidden="true">↑</span>
+          {`${label === "Hypotéza" ? "Sbalit hypotézu" : "Sbalit oddíl"} a vrátit se k nadpisu `}<span aria-hidden="true">↑</span>
         </button>
       </div>
     </details>

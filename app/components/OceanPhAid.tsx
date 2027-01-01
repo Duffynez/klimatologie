@@ -2,6 +2,7 @@
 
 import { useId, useMemo, useState } from "react";
 import { AID_LIMITS, ALOHA_SAMPLE, ALOHA_TEST, alohaEndPCO2, compareSamples, pHSlopePerDecade } from "../lib/aids/phOceanu";
+import { AidChoices, AidLayout, AidSlider } from "./AidLayout";
 import aid from "./InteractiveAid.module.css";
 import styles from "./OceanPhAid.module.css";
 
@@ -36,7 +37,7 @@ function Chart({ rows, compact, label }: { rows: readonly Row[]; compact: boolea
   const barHeight = compact ? 18 : 22;
   const barOffset = compact ? 28 : 12;
   const bottom = top + rows.length * rowHeight;
-  const height = bottom + (compact ? 42 : 50);
+  const height = bottom + 30;
   const x = (percent: number) => left + (Math.max(AXIS.min, Math.min(AXIS.max, percent)) - AXIS.min) / (AXIS.max - AXIS.min) * (right - left);
   const zero = x(0);
   // Na úzké obrazovce leží název nad sloupcem, proto svislé čáry kreslíme jen ve výšce sloupců.
@@ -84,9 +85,6 @@ function Chart({ rows, compact, label }: { rows: readonly Row[]; compact: boolea
       {segments.map(([y1, y2]) => (
         <line key={y1} x1={zero} x2={zero} y1={y1} y2={y2} stroke="var(--ink)" strokeWidth="1.5" />
       ))}
-      <text x={compact ? left : right} y={height - 6} fontSize={compact ? 11.5 : 12.5} textAnchor={compact ? "start" : "end"} fill="var(--muted)">
-        Sloupec vpravo od nuly: látky přibylo. Vlevo: ubylo.
-      </text>
     </svg>
   );
 }
@@ -122,66 +120,50 @@ export function OceanPhAid() {
     { name: "pH", unit: "celková stupnice", a: number(start.pH, 2), b: number(end.pH, 2), change: signed(result.pHChange, 3) },
   ];
 
-  return (
-    <>
-      <div className={aid.controls}>
-        <div className={aid.control}>
-          <label htmlFor={`${id}-co2`}>
-            CO₂ ve vzduchu nad druhým vzorkem: <span className={aid.controlValue}>{pCO2}&nbsp;µatm</span>
-          </label>
-          <input id={`${id}-co2`} type="range" min={AID_LIMITS.pCO2.min} max={AID_LIMITS.pCO2.max} step={AID_LIMITS.pCO2.step}
-            value={pCO2} onChange={event => setPCO2(Number(event.target.value))}
-            aria-valuetext={`${pCO2} mikroatmosfér`} />
-        </div>
-        <div className={aid.control}>
-          <label htmlFor={`${id}-teplota`}>
-            Teplota obou vzorků: <span className={aid.controlValue}>{temperature}&nbsp;°C</span>
-          </label>
-          <input id={`${id}-teplota`} type="range" min={AID_LIMITS.temperature.min} max={AID_LIMITS.temperature.max} step={AID_LIMITS.temperature.step}
-            value={temperature} onChange={event => setTemperature(Number(event.target.value))}
-            aria-valuetext={`${temperature} stupňů Celsia`} />
-        </div>
-      </div>
-      <div className={`${aid.buttonRow} ${styles.presetRow}`}>
-        <button type="button" className={aid.button} aria-pressed={presetActive}
-          onClick={() => { setPCO2(PRESET_END); setTemperature(ALOHA_SAMPLE.temperature); }}>
-          Havaj 1988–2007
-        </button>
-        <button type="button" className={aid.button} aria-pressed={pCO2 === AID_LIMITS.pCO2.max}
-          onClick={() => setPCO2(AID_LIMITS.pCO2.max)}>
-          Nejvíce CO₂ ({AID_LIMITS.pCO2.max}&nbsp;µatm)
-        </button>
-        <span className={aid.note}>Výchozí vzorek má nad sebou stále {START}&nbsp;µatm CO₂.</span>
-      </div>
-
+  return <AidLayout
+    legend={<>
+      <li><span className={`${aid.swatch} ${styles.swatchMore}`} aria-hidden="true" />sloupec vpravo od nuly: látky přibylo</li>
+      <li><span className={`${aid.swatch} ${styles.swatchLess}`} aria-hidden="true" />sloupec vlevo od nuly: látky ubylo</li>
+    </>}
+    chart={<>
       <Chart rows={rows} compact={false} label={chartLabel} />
       <Chart rows={rows} compact label={chartLabel} />
-
-      <output className={aid.readout} aria-live="polite" htmlFor={`${id}-co2 ${id}-teplota`}>
-        {difference === 0 ? (
-          <>Nad oběma vzorky je stejný vzduch s {START}&nbsp;µatm CO₂. Voda má v obou pH <strong>{number(start.pH, 2)}</strong> a stejné složení.</>
-        ) : (
-          <>
-            Když CO₂ ve vzduchu {more ? "vzroste" : "klesne"} z {START} na {pCO2}&nbsp;µatm, pH vody {more ? "klesne" : "vzroste"} z {number(start.pH, 2)} na {number(end.pH, 2)},
-            tedy o <strong>{number(Math.abs(result.pHChange), 3)}</strong>. Vodíkových iontů je o <strong>{percentText(result.hydrogenPercent)}</strong> {more ? "více" : "méně"}.
-            Uhlíku ve vodě celkem {more ? "přibude" : "ubude"} o {percentText(result.totalCarbonPercent)}, uhličitanových iontů ale {more ? "ubude" : "přibude"} o <strong>{percentText(result.carbonatePercent)}</strong>.
-            {presetActive && (
-              <>
-                {" "}O tolik přibylo CO₂ ve vzduchu u Havaje za 19 let měření. Výpočet tak předpovídá pokles pH přibližně o <strong>{number(Math.abs(ALOHA_SLOPE), 3)}</strong> za desetiletí.
-                Dore a kol. vypočítali {number(-ALOHA_TEST.published.expected.slope, 3)}&nbsp;±&nbsp;{number(ALOHA_TEST.published.expected.standardError, 4)},
-                z rozborů vody jim vyšlo {number(-ALOHA_TEST.published.fromCarbonAndAlkalinity.slope, 3)}&nbsp;±&nbsp;{number(ALOHA_TEST.published.fromCarbonAndAlkalinity.standardError, 3)}{" "}
-                a z optického měření {number(-ALOHA_TEST.published.measuredOptically.slope, 3)}&nbsp;±&nbsp;{number(ALOHA_TEST.published.measuredOptically.standardError, 3)}.
-              </>
-            )}
-          </>
-        )}
-      </output>
+    </>}
+    sliderIds={[`${id}-co2`, `${id}-teplota`]}
+    sliders={<>
+      <AidSlider id={`${id}-co2`} label="CO₂ ve vzduchu nad druhým vzorkem" shown={<>{pCO2}&nbsp;µatm</>} valueText={`${pCO2} mikroatmosfér`}
+        min={AID_LIMITS.pCO2.min} max={AID_LIMITS.pCO2.max} step={AID_LIMITS.pCO2.step} value={pCO2} onChange={setPCO2} />
+      <AidSlider id={`${id}-teplota`} label="Teplota obou vzorků" shown={<>{temperature}&nbsp;°C</>} valueText={`${temperature} stupňů Celsia`}
+        min={AID_LIMITS.temperature.min} max={AID_LIMITS.temperature.max} step={AID_LIMITS.temperature.step} value={temperature} onChange={setTemperature} />
+    </>}
+    result={difference === 0
+      ? <>Nad oběma vzorky je stejný vzduch s {START}&nbsp;µatm CO₂, voda má proto v obou pH <strong>{number(start.pH, 2)}</strong> a stejné složení.</>
+      : <>Když CO₂ ve vzduchu {more ? "vzroste" : "klesne"} z {START} na {pCO2}&nbsp;µatm, pH vody {more ? "klesne" : "vzroste"} z {number(start.pH, 2)} na {number(end.pH, 2)}, tedy o <strong>{number(Math.abs(result.pHChange), 3)}</strong>.</>}
+    choices={<AidChoices legend="Připravená nastavení" options={[
+      { key: "havaj", label: "Havaj 1988–2007", pressed: presetActive, onSelect: () => { setPCO2(PRESET_END); setTemperature(ALOHA_SAMPLE.temperature); } },
+      { key: "nejvice", label: <>Nejvíce CO₂ ({AID_LIMITS.pCO2.max}&nbsp;µatm)</>, pressed: pCO2 === AID_LIMITS.pCO2.max, onSelect: () => setPCO2(AID_LIMITS.pCO2.max) },
+    ]} />}
+    more={<>
+      {difference !== 0 && (
+        <p className={aid.note}>
+          Vodíkových iontů je o {percentText(result.hydrogenPercent)} {more ? "více" : "méně"}.
+          Uhlíku ve vodě celkem {more ? "přibude" : "ubude"} o {percentText(result.totalCarbonPercent)}, uhličitanových iontů ale {more ? "ubude" : "přibude"} o {percentText(result.carbonatePercent)}.
+        </p>
+      )}
+      {presetActive && (
+        <p className={aid.note}>
+          O tolik přibylo CO₂ ve vzduchu u Havaje za 19 let měření. Výpočet tak předpovídá pokles pH přibližně o {number(Math.abs(ALOHA_SLOPE), 3)} za desetiletí.
+          Dore a kol. vypočítali {number(-ALOHA_TEST.published.expected.slope, 3)}&nbsp;±&nbsp;{number(ALOHA_TEST.published.expected.standardError, 4)},
+          z rozborů vody jim vyšlo {number(-ALOHA_TEST.published.fromCarbonAndAlkalinity.slope, 3)}&nbsp;±&nbsp;{number(ALOHA_TEST.published.fromCarbonAndAlkalinity.standardError, 3)}{" "}
+          a z optického měření {number(-ALOHA_TEST.published.measuredOptically.slope, 3)}&nbsp;±&nbsp;{number(ALOHA_TEST.published.measuredOptically.standardError, 3)}.
+        </p>
+      )}
       {pCO2 > AID_LIMITS.pCO2.wellTestedMax && (
         <p className={aid.note}>
           Nad {AID_LIMITS.pCO2.wellTestedMax}&nbsp;µatm jsou použité konstanty ověřené hůře. V laboratorní zkoušce se tam výpočet lišil od měření v průměru o 3,35&nbsp;%.
         </p>
       )}
-
+      <p className={aid.note}>Výchozí vzorek má nad sebou stále {START}&nbsp;µatm CO₂.</p>
       <div className={styles.tableWrap}>
         <table className={aid.valueTable} aria-label="Složení výchozího a druhého vzorku vody">
           <thead>
@@ -204,6 +186,6 @@ export function OceanPhAid() {
           </tbody>
         </table>
       </div>
-    </>
-  );
+    </>}
+  />;
 }

@@ -2,11 +2,12 @@ import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/conductometry/example.json";
+import { FigureSource, FileList } from "./FileLinks";
 
 const dataPath = "/data/methods/conductometry";
 const number = (value: number, digits = 4) => value.toLocaleString("cs-CZ", {
   minimumFractionDigits: digits, maximumFractionDigits: digits,
-});
+}).replace("-", "−");
 
 export function ConductometryArticle() {
   return (
@@ -18,16 +19,17 @@ export function ConductometryArticle() {
           určuje, jak snadno jí prochází elektrický proud. V mořské vodě proud přenášejí
           částice rozpuštěných solí. Vodivost proto využíváme k určení salinity,
           číselného údaje o slanosti vody. K výpočtu potřebujeme vedle vodivosti znát
-          také teplotu a tlak vody.{" "}
-          <SourceLink id="2015_TEOS10_SP_From_C">(TEOS-10: výpočet salinity)</SourceLink>
+          také teplotu a tlak vody{" "}
+          <SourceLink id="2015_TEOS10_SP_From_C">(McDougall a Barker 2015, TEOS-10, výpočet salinity)</SourceLink>.{" "}
+          Salinita doplňuje teplotu a tlak při určování <a href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu">obsahu tepla v oceánu</a>.
         </p>
         <p>
           Celý postup vysvětlíme na čidle Sea-Bird SBE 4C používaném v lodních
           soupravách CTD. Zkratka pochází z anglického <em>Conductivity, Temperature,
           Depth</em>, tedy vodivost, teplota a hloubka. Souprava měří vodivost, teplotu
-          a tlak, z něhož se hloubka počítá. Výklad navazuje na
-          <a href="/metody/odporova-termometrie-a-termistory/"> termometrii</a> a
-          <a href="/metody/mereni-tlaku-a-hydrostaticke-vysky/"> měření tlaku</a>.
+          a tlak, z něhož se hloubka počítá. Výklad navazuje na{" "}
+          <a href="/metody/odporova-termometrie-a-termistory/">termometrii</a> a{" "}
+          <a href="/metody/mereni-tlaku-a-hydrostaticke-vysky/">měření tlaku</a>.
         </p>
 
         <h3>Proč slaná voda vede proud</h3>
@@ -36,10 +38,10 @@ export function ConductometryArticle() {
           částic s elektrickým nábojem. Do vody ponoříme elektrody, vodivé části
           připojené k přístroji. Napětí mezi nimi vytváří elektrické pole.
           To usměrňuje pohyb iontů, kladných jedním směrem a záporných
-          opačným. Pohyb těchto nábojů tvoří elektrický proud.{" "}
-          <SourceLink id="2016_OpenStax_University_Physics_2">(University Physics 2, oddíly 9.1 a 9.2)</SourceLink>{" "}
-          Měřením elektrické odezvy tak získáme informaci o rozpuštěných látkách.{" "}
-          <SourceLink id="2019_OpenStax_Chemistry_2e">(Chemistry 2e, oddíl 11.2)</SourceLink>
+          opačným. Pohyb těchto nábojů tvoří elektrický proud{" "}
+          <SourceLink id="2016_OpenStax_University_Physics_2">(Ling a kol. 2016, University Physics 2, oddíly 9.1 a 9.2)</SourceLink>.{" "}
+          Měřením elektrické odezvy tak získáme informaci o rozpuštěných látkách{" "}
+          <SourceLink id="2019_OpenStax_Chemistry_2e">(Flowers a kol. 2019, Chemistry 2e, oddíl 11.2)</SourceLink>.
         </p>
         <p>
           Na velikost proudu působí také vzdálenost elektrod a šířka vodní cesty mezi nimi.
@@ -49,12 +51,12 @@ export function ConductometryArticle() {
         </p>
         <p>
           Výslednou vodivost vody vyjadřujeme v <strong>siemensech na metr</strong>,
-          značka S/m. Siemens odpovídá převrácené hodnotě ohmu, jednotky elektrického odporu.{" "}
-          <SourceLink id="2019_BIPM_SI_Brochure">(Příručka SI, tabulka 4)</SourceLink>{" "}
+          značka S/m. Siemens odpovídá převrácené hodnotě ohmu, jednotky elektrického odporu{" "}
+          <SourceLink id="2019_BIPM_SI_Brochure">(BIPM 2019, příručka SI, tabulka 4)</SourceLink>.{" "}
           V učebnicích se proto setkáme také se zápisem 1/(Ω·m), který znamená totéž.
           Vodivost je vlastnost samotné látky a na rozměrech měřicí části nezávisí.
-          Díky tomu můžeme porovnávat vodu měřenou různými přístroji.{" "}
-          <SourceLink id="2016_OpenStax_University_Physics_2">(University Physics 2, oddíl 9.3)</SourceLink>
+          Díky tomu můžeme porovnávat vodu měřenou různými přístroji{" "}
+          <SourceLink id="2016_OpenStax_University_Physics_2">(Ling a kol. 2016, University Physics 2, oddíl 9.3)</SourceLink>.
         </p>
 
         <h3>Jak čidlo zaznamená elektrickou odezvu</h3>
@@ -63,19 +65,19 @@ export function ConductometryArticle() {
           Dvě krajní elektrody jsou propojené a proud prochází vodou mezi nimi
           a prostřední elektrodou. Tato část je zapojená do elektrického obvodu,
           který vytváří pravidelné střídavé kmity. Odpor vody ovlivňuje rychlost
-          jeho kmitání. Konstrukci popisuje
-          <SourceLink id="2025_SeaBird_SBE4_Datasheet"> technický list SBE 4 z května 2025</SourceLink>.
+          jeho kmitání. Konstrukci popisuje{" "}
+          <SourceLink id="2025_SeaBird_SBE4_Datasheet">technický list SBE 4 z května 2025</SourceLink>.
         </p>
         <p>
           Elektronika zjišťuje <strong>frekvenci</strong>, počet kmitů za sekundu.
           Jeden kmit za sekundu odpovídá hertzu, tisíc kmitů kilohertzu se značkou kHz.
           Frekvence je zaznamenaný signál čidla. Jakou vodivost konkrétní hodnota
-          představuje, určíme porovnáním se známými vzorky při kalibraci.{" "}
-          <SourceLink id="2025_SeaBird_SBE4_Datasheet">(Sea-Bird: výstup a kalibrace SBE 4)</SourceLink>
+          představuje, určíme porovnáním se známými vzorky při kalibraci{" "}
+          <SourceLink id="2025_SeaBird_SBE4_Datasheet">(Sea-Bird 2025, výstup a kalibrace SBE 4)</SourceLink>.
         </p>
         <p>
-          Při měření v oceánu žene čerpadlo soupravy
-          <SourceLink id="2010_SeaBird_9plus_Manual"> SBE 9plus</SourceLink> vodu nejprve
+          Při měření v oceánu žene čerpadlo soupravy{" "}
+          <SourceLink id="2010_SeaBird_9plus_Manual">SBE 9plus</SourceLink> vodu nejprve
           kolem teploměru a potom vodivostní trubicí. Voda mezi oběma místy urazí
           určitou vzdálenost, která jí zabere čas. Záznamy proto časově posuneme,
           aby se teplotní odečet spojil s vodivostí téže vody. K této dvojici
@@ -86,8 +88,8 @@ export function ConductometryArticle() {
           Po přechodu soupravy do jiné vrstvy si stěna ještě chvíli uchovává
           teplotu předchozí vody. Další krok zpracování proto opravuje
           i tuto tepelnou odezvu. Časové sladění řeší cestu vody mezi čidly,
-          tepelná oprava řeší její výměnu tepla s měřicí trubicí.{" "}
-          <SourceLink id="2010_McTaggart_CTD_Processing">(McTaggart a kol. 2010, zpracování dat ze soupravy SBE 9plus)</SourceLink>
+          tepelná oprava řeší její výměnu tepla s měřicí trubicí{" "}
+          <SourceLink id="2010_McTaggart_CTD_Processing">(McTaggart a kol. 2010, zpracování dat ze soupravy SBE 9plus)</SourceLink>.
         </p>
 
         <ArticleFigure
@@ -98,10 +100,12 @@ export function ConductometryArticle() {
           sizes="(max-width: 700px) 100vw, 770px">
           Souprava CTD na lodi Roger Revelle, srpen 2018. Měřicí přístroje jsou upevněné
           pod šedými odběrovými lahvemi. Společný záznam vodivosti, teploty a tlaku umožňuje
-          vypočítat salinitu vody v jednotlivých hloubkách.
-          Foto: NASA / Katy Mersmann. Zdroj:{" "}
+          vypočítat salinitu vody v jednotlivých hloubkách.{" "}
+          <FigureSource>
+            Foto: NASA / Katy Mersmann. Zdroj:{" "}
           <SourceLink id="2018_NASA_Roger_Revelle_CTD_Photo">A conductivity, temperature and depth device</SourceLink>,
           {" "}<SourceLink id="WEB_CC_BY_2_0">CC BY 2.0</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Kalibrace a výpočet vodivosti</h3>
@@ -123,27 +127,27 @@ export function ConductometryArticle() {
           odpovídaly referenčním hodnotám. Tím převod přizpůsobíme elektrickému
           obvodu a rozměrům daného kusu.
           Reference je s čidlem propojena přes salinometr, standardní mořskou vodu
-          a měření teploty. Tento doložený sled porovnání tvoří návaznost měření.{" "}
-          <SourceLink id="2025_SeaBird_SBE4_Datasheet">(Sea-Bird: kalibrace SBE 4)</SourceLink>
+          a měření teploty. Tento doložený sled porovnání tvoří návaznost měření{" "}
+          <SourceLink id="2025_SeaBird_SBE4_Datasheet">(Sea-Bird 2025, kalibrace SBE 4)</SourceLink>.
         </p>
         <p>
           Kalibrací tedy zjišťujeme, co odečty znamenají. Zásah, kterým měníme
-          odezvu přístroje, se nazývá seřízení. Rozlišení obou postupů vymezuje
-          <SourceLink id="2012_VIM_Calibration"> mezinárodní metrologický slovník VIM</SourceLink>.
+          odezvu přístroje, se nazývá seřízení. Rozlišení obou postupů vymezuje{" "}
+          <SourceLink id="2012_VIM_Calibration">mezinárodní metrologický slovník VIM</SourceLink>.
           Pro vlastní měření použijeme kalibrační koeficienty v převodní rovnici.
-          U SBE 4 má podle
-          <SourceLink id="2025_SeaBird_SBE4_Datasheet"> technického listu</SourceLink>
-          {" "}a <SourceLink id="DOI_10_7289_v5dr2sgz">zprávy NOAA z plavby EN551, tištěná strana 13 (strana 23 v PDF)</SourceLink>
+          U SBE 4 má podle{" "}
+          <SourceLink id="2025_SeaBird_SBE4_Datasheet">technického listu</SourceLink>
+          {" "}a <SourceLink id="DOI_10_7289_v5dr2sgz">zprávy amerického úřadu pro oceán a atmosféru NOAA z plavby EN551, tištěná strana 13 (strana 23 v PDF)</SourceLink>
           {" "}tento tvar:
         </p>
         <Equation tex={String.raw`C = \frac{g + h f^2 + i f^3 + j f^4}{10(1 + a t + b p)}`} />
         <p>
-          <em>C</em> je vodivost v S/m, <em>f</em> frekvence v kHz,
-          <em> t</em> teplota vody ve stupních Celsia a <em>p</em> tlak v decibarech,
+          <em>C</em> je vodivost v S/m, <em>f</em> frekvence v kHz,{" "}
+          <em>t</em> teplota vody ve stupních Celsia a <em>p</em> tlak v decibarech,
           značených dbar. Jeden decibar odpovídá 10 000 pascalům.
           Tlak zde zapisujeme vůči referenční atmosféře: od absolutního tlaku
-          odečteme 10,1325 dbar. Nulový údaj tak označuje referenční atmosférický tlak.{" "}
-          <SourceLink id="2015_TEOS10_SP_From_C">(TEOS-10: vstupní jednotky)</SourceLink>
+          odečteme 10,1325 dbar. Nulový údaj tak označuje referenční atmosférický tlak{" "}
+          <SourceLink id="2015_TEOS10_SP_From_C">(McDougall a Barker 2015, TEOS-10, vstupní jednotky)</SourceLink>.
         </p>
         <p>
           Čitatel obsahuje koeficienty <em>g</em>, <em>h</em>, <em>i</em> a <em>j</em>
@@ -161,9 +165,9 @@ export function ConductometryArticle() {
           a je uveden na decibar. Vynásobením teplotou a tlakem dostaneme
           příspěvky <em>a t</em> a <em>b p</em> bez jednotky.
           Číslo 10 převádí výsledek na S/m. Koeficienty čitatele jsou stanovené
-          pro frekvenci v kHz, a v těchto jednotkách ji proto dosazujeme.{" "}
-          <SourceLink id="2025_SeaBird_SBE4_Datasheet">(Sea-Bird: význam obou koeficientů, s. 2)</SourceLink>{" "}
-          <SourceLink id="DOI_10_7289_v5dr2sgz">(Zpráva EN551, tištěná s. 13, v PDF s. 23)</SourceLink>
+          pro frekvenci v kHz, a v těchto jednotkách ji proto dosazujeme{" "}
+          <SourceLink id="2025_SeaBird_SBE4_Datasheet">(Sea-Bird 2025, význam obou koeficientů, s. 2</SourceLink>,{" "}
+          <SourceLink id="DOI_10_7289_v5dr2sgz">Hooper a Baringer 2015, zpráva EN551, tištěná s. 13, v PDF s. 23)</SourceLink>.
         </p>
         <p>
           Po této opravě máme vodivost vody při teplotě a tlaku, za kterých jsme
@@ -179,20 +183,20 @@ export function ConductometryArticle() {
           Scale 1978</em>. Jejím základem je poměr vodivosti vzorku a vodivosti
           referenčního roztoku chloridu draselného za stejných podmínek.
           Chlorid draselný je sůl použitá k definici této reference.
-          Vodivost vzorku dělíme vodivostí reference, takže při jejich shodě vyjde jedna.{" "}
-          <SourceLink id="DOI_10_1109_joe_1980_1145448">(Lewis: definice PSS-78)</SourceLink>
+          Vodivost vzorku dělíme vodivostí reference, takže při jejich shodě vyjde jedna{" "}
+          <SourceLink id="DOI_10_1109_joe_1980_1145448">(Lewis 1980, definice PSS-78)</SourceLink>.
         </p>
         <p>
           Poměru jedna při referenční teplotě 15 °C a standardním atmosférickém
           tlaku přiřazuje stupnice salinitu 35. Teplota v této definici používá
-          mezinárodní teplotní stupnici IPTS-68 z roku 1968.
-          <SourceLink id="DOI_10_1109_joe_1980_1145448"> Lewisova původní práce z roku 1980</SourceLink>
+          mezinárodní teplotní stupnici IPTS-68 z roku 1968.{" "}
+          <SourceLink id="DOI_10_1109_joe_1980_1145448">Lewisova původní práce z roku 1980</SourceLink>
           {" "}vysvětluje definici i pokusy s ředěnou a zahušťovanou standardní mořskou
           vodou, z nichž vznikl převod pro ostatní hodnoty.
         </p>
         <p>
-          V oceánu měříme za různých teplot a tlaků. Postup pro tyto podmínky popisuje
-          <SourceLink id="2015_TEOS10_SP_From_C"> dokumentace výpočtu
+          V oceánu měříme za různých teplot a tlaků. Postup pro tyto podmínky popisuje{" "}
+          <SourceLink id="2015_TEOS10_SP_From_C">dokumentace výpočtu
           gsw_SP_from_C, příloha E</SourceLink>.
           Nejprve sjednotíme teplotní stupnici. Dnešní teplotní údaje používají
           ITS-90, mezinárodní teplotní stupnici z roku 1990.
@@ -203,8 +207,8 @@ export function ConductometryArticle() {
           Potom vodivost vzorku vydělíme hodnotou 4,2914 S/m. Ta odpovídá
           referenční vodivosti vody se salinitou 35 při teplotě 15 °C na IPTS-68
           a referenčním atmosférickém tlaku. Vznikne vodivostní poměr,
-          který ještě obsahuje vliv teploty a tlaku měřeného vzorku.{" "}
-          <SourceLink id="2015_TEOS10_SP_From_C">(TEOS-10: hodnota reference, s. 1 dokumentace)</SourceLink>
+          který ještě obsahuje vliv teploty a tlaku měřeného vzorku{" "}
+          <SourceLink id="2015_TEOS10_SP_From_C">(McDougall a Barker 2015, TEOS-10, hodnota reference, s. 1 dokumentace)</SourceLink>.
         </p>
         <p>
           Z vodivostního poměru, teploty a tlaku výpočet určí dva opravné faktory.
@@ -219,16 +223,16 @@ export function ConductometryArticle() {
           Z jeho mocnin sestaví polynom, tedy součet členů násobených pevnými
           koeficienty. Po přičtení malé teplotní opravy dostaneme praktickou
           salinitu. Tento empirický vztah zachycuje laboratorně zjištěnou
-          souvislost mezi vodivostí a salinitou.{" "}
-          <SourceLink id="2015_TEOS10_SP_From_C">(TEOS-10, příloha E)</SourceLink>
+          souvislost mezi vodivostí a salinitou{" "}
+          <SourceLink id="2015_TEOS10_SP_From_C">(McDougall a Barker 2015, TEOS-10, příloha E)</SourceLink>.
         </p>
         <p>
           Výsledná <InlineMath tex={String.raw`S_P`} /> nemá jednotku,
           protože vychází z poměru vodivostí a z přiřazené stupnice.
           Hodnota 35 tedy vyjadřuje polohu vzorku na této stupnici slanosti.
           Pro hmotnost rozpuštěných látek používáme jinou veličinu,
-          absolutní salinitu.{" "}
-          <SourceLink id="2015_TEOS10_SA_From_SP">(TEOS-10: praktická a absolutní salinita)</SourceLink>
+          absolutní salinitu{" "}
+          <SourceLink id="2015_TEOS10_SA_From_SP">(McDougall a kol. 2015, TEOS-10, praktická a absolutní salinita)</SourceLink>.
         </p>
         <figure className="method-flow">
           <div className="method-flow__track" aria-label="Postup měření a výpočtu salinity">
@@ -241,11 +245,13 @@ export function ConductometryArticle() {
             <div><span>4</span><strong>Praktická salinita</strong><small>PSS-78 zohlední teplotu a tlak vody a přiřadí jí údaj o slanosti.</small></div>
           </div>
           <figcaption>
+          Šipky spojují vznik elektrického signálu, jeho převod na vodivost a následný výpočet salinity.
+          Každý ze dvou převodů řeší jiný vztah.{" "}
+          <FigureSource>
             Vlastní schéma podle <SourceLink id="2025_SeaBird_SBE4_Datasheet">dokumentace SBE 4</SourceLink>{" "}
             a <SourceLink id="2015_TEOS10_SP_From_C">výpočtu PSS-78</SourceLink>.
-            Šipky spojují vznik elektrického signálu, jeho převod na vodivost
-            a následný výpočet salinity. Každý ze dvou převodů řeší jiný vztah.
-          </figcaption>
+          </FigureSource>
+        </figcaption>
         </figure>
 
         <h3>Výsledek a jeho použití v klimatologii</h3>
@@ -253,8 +259,8 @@ export function ConductometryArticle() {
           Při spouštění soupravy z lodi vzniká profil salinity, záznam jejího
           rozložení s hloubkou. Každá hodnota patří k vodě v určité vrstvě.
           Profily pořizují také samostatně se pohybující plováky programu Argo.
-          Teplotu a salinitu měří od hladiny do tlaku 2 000 dbar každých deset dní.{" "}
-          <SourceLink id="DOI_10_1175_2011jtecho831_1">(Barker a kol. 2011, oddíl 2)</SourceLink>{" "}
+          Teplotu a salinitu měří od hladiny do tlaku 2 000 dbar každých deset dní{" "}
+          <SourceLink id="DOI_10_1175_2011jtecho831_1">(Barker a kol. 2011, oddíl 2)</SourceLink>.{" "}
           Opakování měření umožňuje sledovat, jak se slanost jednotlivých vrstev
           a oblastí mění v čase.
         </p>
@@ -262,31 +268,35 @@ export function ConductometryArticle() {
           Pro výpočty hustoty a obsahu tepla převádíme praktickou salinitu
           na <strong>absolutní salinitu</strong>,
           značenou <InlineMath tex={String.raw`S_A`} /> v gramech rozpuštěných látek
-          na kilogram mořské vody. Používá ji soustava TEOS-10, anglicky
-          <em> Thermodynamic Equation of Seawater 2010</em>, která sjednocuje
-          výpočty fyzikálních vlastností mořské vody.
-          <SourceLink id="2015_TEOS10_SA_From_SP"> Převod na absolutní salinitu</SourceLink>
+          na kilogram mořské vody. Používá ji soustava TEOS-10, anglicky{" "}
+          <em>Thermodynamic Equation of Seawater 2010</em>, která sjednocuje
+          výpočty fyzikálních vlastností mořské vody.{" "}
+          <SourceLink id="2015_TEOS10_SA_From_SP">Převod na absolutní salinitu</SourceLink>
           {" "}využívá vedle praktické salinity také polohu a tlak.
           Z těchto údajů odhaduje odchylky složení od standardní mořské vody.
         </p>
         <p>
-          Salinita pak doplňuje teplotu a tlak při určování
-          <a href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu"> obsahu tepla v oceánu</a>.{" "}
-          <SourceLink id="TEOS10_MANUAL_2010">(Manuál TEOS-10, oddíly 2.6 a 2.8)</SourceLink>{" "}
+          Salinita pak doplňuje teplotu a tlak při určování{" "}
+          <a href="/pozorovani/tepelny-obsah-oceanu/#mereni-profilu">obsahu tepla v oceánu</a>{" "}
+          <SourceLink id="TEOS10_MANUAL_2010">(IOC a kol. 2010, manuál TEOS-10, oddíly 2.6 a 2.8)</SourceLink>.{" "}
           Při sledování <a href="/pozorovani/gmsl/#bilance-hladiny">výšky mořské hladiny</a>
           {" "}pomáhá určit změny objemu související s hustotou vody. V celosvětovém součtu
-          u nich převažuje vliv teploty, v jednotlivých oblastech může být důležitá i slanost.{" "}
-          <SourceLink id="DOI_10_1175_2011jtecho831_1">(Barker a kol. 2011, úvod)</SourceLink>
+          u nich převažuje vliv teploty, v jednotlivých oblastech může být důležitá i slanost{" "}
+          <SourceLink id="DOI_10_1175_2011jtecho831_1">(Barker a kol. 2011, úvod)</SourceLink>.
           U <a href="/pozorovani/acidifikace-oceanu/#vypocet-chemie">acidifikace oceánu</a>
           {" "}patří k podmínkám chemických přepočtů. Měření pH a množství uhlíku
-          dodávají další metody, které se s údaji o salinitě propojují.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kapitola 2)</SourceLink>
+          dodávají další metody, které se s údaji o salinitě propojují{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, kapitola 2)</SourceLink>.
         </p>
         <p>
-          Jak se ze změny slanosti stane změna hustoty a objemu vysvětluje
-          <a href="/mechanismy/tepelna-roztaznost-morske-vody/#slanost"> mechanismus teplotní roztažnosti a slanostního smrštění</a>.
+          Jak se ze změny slanosti stane změna hustoty a objemu vysvětluje{" "}
+          <a href="/mechanismy/tepelna-roztaznost-morske-vody/#slanost">mechanismus teplotní roztažnosti a slanostního smrštění</a>.
           Rozlišuje kontrolované porovnání stejně těžkých vzorků od přítoku další vody do oceánu.
+          Profily teploty a slanosti pomáhají také rozlišit místní promíchávání od přenosu energie proudy.
+          Jak tato měření používáme, ukazuje mechanismus{" "}
+          <a href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#test-promichavani">nerovnoměrného oteplování Jižního oceánu</a>.
         </p>
+        <h3 id="verejna-data-a-mapy">Veřejné profily a mapy slanosti</h3>
         <p>
           <SourceLink id="WEB_International_Argo_Program_Data_from_GDACs_b2737bdf">Globální
           datová centra Argo</SourceLink> zpřístupňují profily spolu s technickými
@@ -295,12 +305,12 @@ export function ConductometryArticle() {
           profily s dalšími měřeními a podle potřeby opravuje dlouhodobý posun
           odezvy čidla. Upravený výsledek je v <code>PSAL_ADJUSTED</code>.
           Doprovázejí jej příznaky kvality, značky popisující výsledek kontroly
-          a použitelnost hodnoty.{" "}
-          <SourceLink id="DOI_10_5194_essd_15_383_2023">(Wong a kol., zpracování Argo)</SourceLink>
+          a použitelnost hodnoty{" "}
+          <SourceLink id="DOI_10_5194_essd_15_383_2023">(Wong a kol. 2023, zpracování Argo)</SourceLink>.
         </p>
         <p>
-          Jak se profily využívají pro klimatické mapy, ukázali
-          <SourceLink id="DOI_10_1175_jcli_d_20_0366_1"> Cheng a spoluautoři v roce 2020</SourceLink>.
+          Jak se profily využívají pro klimatické mapy, ukázali{" "}
+          <SourceLink id="DOI_10_1175_jcli_d_20_0366_1">Cheng a spoluautoři v roce 2020</SourceLink>.
           Pro období 1960–2017 rekonstruovali rozložení salinity v horních
           2 000 metrech oceánu. Ze Světové oceánografické databáze stažené
           v červenci 2018 použili lodní odběry, soupravy CTD a plováky Argo.
@@ -314,8 +324,8 @@ export function ConductometryArticle() {
           s vynechanými hodnotami. Měření vodivosti tak dodává údaje pro jednotlivé
           profily, další zpracování z nich vytváří obraz širší oblasti.
           Vysvětlení změn pomocí výparu, srážek a pohybu vody navazuje dalším
-          rozborem těchto map a dalších podkladů.{" "}
-          <SourceLink id="DOI_10_1175_jcli_d_20_0366_1">(Cheng a kol., metody)</SourceLink>
+          rozborem těchto map a dalších podkladů{" "}
+          <SourceLink id="DOI_10_1175_jcli_d_20_0366_1">(Cheng a kol. 2020, metody)</SourceLink>.
         </p>
 
         <h3>Vývoj a další provedení metody</h3>
@@ -332,8 +342,8 @@ export function ConductometryArticle() {
         <p>
           Laboratorní salinometry se používají také k rozboru vody odebrané
           vedle ponořené soupravy CTD. Měří ji při řízené teplotě a porovnávají
-          se standardní mořskou vodou. Takové měření dokládá
-          <SourceLink id="DOI_10_7289_v5dr2sgz"> zpráva z plavby EN551 v únoru 2015</SourceLink>,
+          se standardní mořskou vodou. Takové měření dokládá{" "}
+          <SourceLink id="DOI_10_7289_v5dr2sgz">zpráva z plavby EN551 v únoru 2015</SourceLink>,
           která uvádí i standard IAPSO šarže P-157 a průběžné kontroly salinometru.
           Při porovnání se soupravou tím získáme samostatné laboratorní měření
           vody z téhož místa.
@@ -343,23 +353,23 @@ export function ConductometryArticle() {
           navinutým vodičem, vytváří proměnné magnetické pole.
           To vyvolává proud ve vodě a druhá cívka snímá jeho účinek.
           Kalibrace přiřadí této odezvě vodivost a zahrne rozměry měřicího prostoru.
-          Takové čidlo RBR spolu s elektrodovými čidly Sea-Bird zkoumali
-          <SourceLink id="DOI_10_1175_jtech_d_24_0051_1"> Thierryová a spoluautoři v roce 2025</SourceLink>.
+          Takové čidlo RBR spolu s elektrodovými čidly Sea-Bird zkoumali{" "}
+          <SourceLink id="DOI_10_1175_jtech_d_24_0051_1">Thierryová a spoluautoři v roce 2025</SourceLink>.
           Autonomní plováky umožňují oběma konstrukcím pořizovat profily během
           dlouhého nasazení bez pravidelného návratu do laboratoře.
         </p>
 
-        <h2 id="nejistoty">Nejistoty a ověření měření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňuje stav čidla, jeho kalibrace a správné spojení vodivosti
-          s teplotou a tlakem. Při dlouhém nasazení záleží také na stabilitě odezvy.
-          <SourceLink id="DOI_10_1175_jtech_d_24_0051_1"> Porovnání různých souprav
+          s teplotou a tlakem. Při dlouhém nasazení záleží také na stabilitě odezvy.{" "}
+          <SourceLink id="DOI_10_1175_jtech_d_24_0051_1">Porovnání různých souprav
           na čtyřech plovácích</SourceLink> dosáhlo po opravách rozdílů salinity
           menších než 0,004 při tlacích nad 500 dbar. Tato shoda se týká
           zkoušených modelů a zahrnuje společnou lodní referenci použitou k opravám.
         </p>
         <details className="method-details">
-          <summary>Podrobnosti o přesnosti a kontrole výsledku</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <p>
             <SourceLink id="2025_SeaBird_SBE4_Datasheet">Technický list SBE 4 z roku 2025</SourceLink>
             {" "}uvádí rozsah 0 až 7 S/m a výstup přibližně 2,5 až 7,5 kHz.
@@ -372,21 +382,21 @@ export function ConductometryArticle() {
           <p>
             S čerpadlem dosáhne čidlo po skokové změně vodivosti 63 % konečné
             odezvy přibližně za 0,060 sekundy. Tento parametr popisuje rychlost
-            reakce, počet odečtů za sekundu četnost záznamu.{" "}
-            <SourceLink id="2025_SeaBird_SBE4_Datasheet">(Sea-Bird: dynamická odezva SBE 4)</SourceLink>{" "}
+            reakce, počet odečtů za sekundu četnost záznamu{" "}
+            <SourceLink id="2025_SeaBird_SBE4_Datasheet">(Sea-Bird 2025, dynamická odezva SBE 4)</SourceLink>.{" "}
             V prudce se měnících vrstvách záleží také na časovém sladění čidel
-            a opravě tepla předávaného stěnou trubice.{" "}
-            <SourceLink id="2010_McTaggart_CTD_Processing">(McTaggart a kol. 2010)</SourceLink>
+            a opravě tepla předávaného stěnou trubice{" "}
+            <SourceLink id="2010_McTaggart_CTD_Processing">(McTaggart a kol. 2010)</SourceLink>.
           </p>
           <p>
             Usazeniny a organismy mění cestu proudu a odezvu čidla.
             Pomalý posun odezvy se nazývá drift. Kontrola před nasazením a po
             návratu umožňuje zjistit jeho velikost. Vyčištění může odezvu znovu
-            změnit, proto uchováváme pořadí údržby a kalibrací.
-            <SourceLink id="2010_SeaBird_9plus_Manual"> Manuál SBE 9plus</SourceLink>
+            změnit, proto uchováváme pořadí údržby a kalibrací.{" "}
+            <SourceLink id="2010_SeaBird_9plus_Manual">Manuál SBE 9plus</SourceLink>
             {" "}popisuje kontrolu stability. Pro silně znečištěnou nebo biologicky
-            aktivní vodu výrobcem udávaná stabilita neplatí.{" "}
-            <SourceLink id="2025_SeaBird_SBE4_Datasheet">(Sea-Bird: SBE 4, pozn. 2)</SourceLink>
+            aktivní vodu výrobcem udávaná stabilita neplatí{" "}
+            <SourceLink id="2025_SeaBird_SBE4_Datasheet">(Sea-Bird 2025, SBE 4, pozn. 2)</SourceLink>.
           </p>
           <p>
             K nejistotě salinity přispívají vodivost, teplota, tlak i kalibrační
@@ -402,8 +412,8 @@ export function ConductometryArticle() {
             čidlo a podmínky, ale sdílí stupnici a standardní mořskou vodu.
             Shoda nevyloučí chybu společné reference. Vzorek se navíc může změnit
             při odběru či skladování. Použijeme-li jej k nastavení opravy CTD,
-            následná shoda s ním není nezávislým ověřením této opravy.{" "}
-            <SourceLink id="DOI_10_7289_v5dr2sgz">(Zpráva EN551: odběry a salinometrie)</SourceLink>
+            následná shoda s ním není nezávislým ověřením této opravy{" "}
+            <SourceLink id="DOI_10_7289_v5dr2sgz">(Hooper a Baringer 2015, zpráva EN551, odběry a salinometrie)</SourceLink>.
           </p>
           <p>
             <SourceLink id="DOI_10_1175_jtech_d_24_0051_1">Thierryová a spoluautoři</SourceLink>
@@ -427,16 +437,16 @@ export function ConductometryArticle() {
           </p>
           <p>
             Vodivost nerozpozná všechny změny poměrů rozpuštěných látek,
-            proto převod na absolutní salinitu přidává odhad jejich složení.{" "}
-            <SourceLink id="2015_TEOS10_SA_From_SP">(TEOS-10, metodická příloha)</SourceLink>{" "}
+            proto převod na absolutní salinitu přidává odhad jejich složení{" "}
+            <SourceLink id="2015_TEOS10_SA_From_SP">(McDougall a kol. 2015, TEOS-10, metodická příloha)</SourceLink>.{" "}
             Klimatické mapy navíc závisejí na pokrytí, výběru dat a doplnění
-            mezer podle zvoleného postupu.{" "}
-            <SourceLink id="DOI_10_1175_jcli_d_20_0366_1">(Cheng a kol. 2020)</SourceLink>{" "}
+            mezer podle zvoleného postupu{" "}
+            <SourceLink id="DOI_10_1175_jcli_d_20_0366_1">(Cheng a kol. 2020)</SourceLink>.{" "}
             Jeden místní profil sám neurčuje změnu světového koloběhu vody.
           </p>
         </details>
 
-        <h2 id="priklad">Skutečný příklad z kalibrace čidla</h2>
+        <h2 id="priklad">Příklad: kalibrace čidla vodivosti</h2>
         <p>
           <SourceLink id="2018_SeaBird_C3455_Calibration">Protokol čidla SBE 4C číslo 3455
           z 12. ledna 2018</SourceLink> obsahuje šest bodů měření vody v lázni
@@ -449,8 +459,8 @@ export function ConductometryArticle() {
           Čidlo bylo součástí soupravy CTD na lodi Okeanos Explorer amerického Národního
           úřadu pro oceán a atmosféru, NOAA. Konfigurační soubor jejího ponoru
           z 29. dubna 2018 v Mexickém zálivu uvádí stejné číslo čidla, datum kalibrace
-          i koeficienty.{" "}
-          <SourceLink id="2018_NOAA_EX1803_CTD_Ancillary">(NOAA: data CTD z plavby EX1803)</SourceLink>{" "}
+          i koeficienty{" "}
+          <SourceLink id="2018_NOAA_EX1803_CTD_Ancillary">(NOAA 2018, data CTD z plavby EX1803)</SourceLink>.{" "}
           Protokol je volně dostupný jako PDF mezi daty této plavby na serveru
           Mississippi State University. Stejný soubor obsahuje balík <code>ctd.tar.gz</code>
           {" "}v archivu amerických Národních center pro informace o životním prostředí, NCEI.
@@ -471,8 +481,8 @@ export function ConductometryArticle() {
           Podrobně projdeme bod při 15,0001 °C na stupnici ITS-90.
           Čidlo zaznamenalo frekvenci 5,81093 kHz. Tyto hodnoty a tlak
           dosadíme do kalibrační rovnice vysvětlené výše.
-          S koeficienty z protokolu dostaneme vodivost přibližně
-          <strong> 4,248526 S/m</strong>. Úplné koeficienty jsou v rozbalovacím
+          S koeficienty z protokolu dostaneme vodivost přibližně{" "}
+          <strong>4,248526 S/m</strong>. Úplné koeficienty jsou v rozbalovacím
           doplňku a souborech ke stažení.
         </p>
         <p>
@@ -496,8 +506,8 @@ export function ConductometryArticle() {
         </p>
         <p>
           Z jeho odmocniny a mocnin sestavíme polynom PSS-78 a přičteme
-          teplotní opravu salinity. Postup i pevné koeficienty udává
-          <SourceLink id="2015_TEOS10_SP_From_C"> příloha E dokumentace TEOS-10</SourceLink>.
+          teplotní opravu salinity. Postup i pevné koeficienty udává{" "}
+          <SourceLink id="2015_TEOS10_SP_From_C">příloha E dokumentace TEOS-10</SourceLink>.
           Výsledek je <strong><InlineMath tex={String.raw`S_P \approx 34{,}6058`} /></strong>.
           Referenční salinita lázně byla 34,6056, takže rozdíl činí asi +0,0002.
           Tím jsme prošli celý výpočet od frekvence čidla k údaji o slanosti.
@@ -523,10 +533,13 @@ export function ConductometryArticle() {
             </table>
           </div>
           <figcaption>
-            Vlastní přepočet šesti vodních bodů <SourceLink id="2018_SeaBird_C3455_Calibration">kalibrace SBE 4C 3455</SourceLink>.
-            Teplota, frekvence a referenční salinita pocházejí z našeho přepisu protokolu. Dva prostřední
-            výsledkové sloupce vznikly naším výpočtem z jeho zaokrouhlených vstupů.
-          </figcaption>
+          Teplota, frekvence a referenční salinita pocházejí z našeho přepisu protokolu.
+          Dva prostřední výsledkové sloupce vznikly naším výpočtem z jeho zaokrouhlených vstupů.{" "}
+          <FigureSource>
+            Vlastní přepočet šesti vodních bodů{" "}
+            <SourceLink id="2018_SeaBird_C3455_Calibration">kalibrace SBE 4C 3455</SourceLink>.
+          </FigureSource>
+        </figcaption>
         </figure>
         <p>
           Na těchto bodech je vidět, proč potřebujeme současně měřit teplotu.
@@ -547,7 +560,10 @@ export function ConductometryArticle() {
           jejich vypočtenou praktickou salinitu, která nemá jednotku.
         </ArticleFigure>
         <details className="method-details">
-          <summary>Koeficienty, data a zopakování výpočtu</summary>
+          <summary>Data a postup pro zopakování</summary>
+          <p>
+            Soubory umožňují zopakovat výpočet od frekvence čidla přes vodivost k praktické salinitě.
+          </p>
           <p>
             Z protokolu přebíráme <InlineMath tex={String.raw`g = -10{,}0854904`} />, <InlineMath tex={String.raw`h = 1{,}55882337`} />,{" "}
             <InlineMath tex={String.raw`i = -0{,}00153964843`} /> a <InlineMath tex={String.raw`j = 0{,}000208981321`} />.
@@ -555,8 +571,8 @@ export function ConductometryArticle() {
             Tytéž dvě hodnoty uvádí i veřejný{" "}
             <SourceLink id="2025_SeaBird_SBE4_Datasheet">technický list SBE 4</SourceLink>.
             Hodnoty g až j jsou číselné koeficienty pro uvedené jednotky f a C.
-            Nelze je použít beze změny s frekvencí zadanou v Hz.{" "}
-            <SourceLink id="2018_SeaBird_C3455_Calibration">(Sea-Bird: původní protokol)</SourceLink>
+            Nelze je použít beze změny s frekvencí zadanou v Hz{" "}
+            <SourceLink id="2018_SeaBird_C3455_Calibration">(Sea-Bird 2018, původní protokol)</SourceLink>.
           </p>
           <p>
             Vzorec vytištěný v protokolu obsahuje faktor 10 ve jmenovateli
@@ -570,15 +586,17 @@ export function ConductometryArticle() {
             včetně mezikroků. Používá původní rozsah PSS-78, tedy salinitu mezi 2 a 42,
             teplotu na stupnici IPTS-68 od −2 do 35 °C a tlak od 0 do 10 000 dbar.
             Mimo něj výpočet odmítne. Úplná knihovna GSW, anglicky Gibbs SeaWater,
-            je soubor programů pro výpočty vlastností mořské vody. Má navíc rozšíření pro nízké salinity.{" "}
-            <SourceLink id="2015_TEOS10_SP_From_C">(TEOS-10, příloha E)</SourceLink>
+            je soubor programů pro výpočty vlastností mořské vody. Má navíc rozšíření pro nízké salinity{" "}
+            <SourceLink id="2015_TEOS10_SP_From_C">(McDougall a Barker 2015, TEOS-10, příloha E)</SourceLink>.
           </p>
-          <ul>
-            <li><a href={`${dataPath}/calibration.csv`} download>Přepis všech sedmi řádků a číselných sloupců protokolu</a></li>
-            <li><a href={`${dataPath}/example.json`} download>Původ dat, jednotky, koeficienty a výsledky</a></li>
-            <li><a href={`${dataPath}/reproduce.mjs`} download>Výpočet od frekvence k praktické salinitě</a></li>
-            <li><a href={`${dataPath}/plot.py`} download>Skript grafu pro Python s knihovnou Matplotlib</a></li>
-          </ul>
+          <FileList
+            files={[
+              { href: `${dataPath}/calibration.csv`, label: "Přepis všech sedmi řádků a číselných sloupců protokolu" },
+              { href: `${dataPath}/example.json`, label: "Původ dat, jednotky, koeficienty a výsledky" },
+              { href: `${dataPath}/reproduce.mjs`, label: "Výpočet od frekvence k praktické salinitě" },
+              { href: `${dataPath}/plot.py`, label: "Skript grafu pro Python s knihovnou Matplotlib" },
+            ]}
+          />
           <p>
             Metadata uvádějí přístup 30. prosince 2026 a kontrolní součty SHA-256 přepisu, původního
             PDF i balíku z archivu NCEI pro rozpoznání změn souboru. Vstupní data, výběr i předpoklad <InlineMath tex={String.raw`p = 0`} /> jsou zachované.
@@ -587,10 +605,6 @@ export function ConductometryArticle() {
             Před použitím původní funkce by se vodivost v S/m násobila deseti.
           </p>
         </details>
-        <aside className="article-related-mechanism" aria-label="Navazující vysvětlení oceánského přenosu tepla">
-          <p className="eyebrow">Navazující vysvětlení</p>
-          <p>Profily teploty a slanosti pomáhají rozlišit místní promíchávání od přenosu energie proudy. Jak tato měření používáme, ukazuje mechanismus <a href="/mechanismy/pohlcovani-a-presun-tepla-oceanem/#test-promichavani">nerovnoměrného oteplování Jižního oceánu</a>.</p>
-        </aside>
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
@@ -602,11 +616,11 @@ export function ConductometryArticle() {
           <p>
             Konduktometrie umožňuje měřit elektrickou vodivost roztoků a u mořské vody z
             ní určovat slanost. Základní oceánografický převod PSS-78 pokrývá praktickou
-            salinitu mezi 2 a 42, rozšířený převod také hodnoty pod 2.{" "}
-            <SourceLink id="2015_TEOS10_SP_From_C">(TEOS-10: převod vodivosti na salinitu)</SourceLink>{" "}
+            salinitu mezi 2 a 42, rozšířený převod také hodnoty pod 2{" "}
+            <SourceLink id="2015_TEOS10_SP_From_C">(McDougall a Barker 2015, TEOS-10, převod vodivosti na salinitu)</SourceLink>.{" "}
             Změny salinity zaznamenávají koloběh vody mezi oceánem, ovzduším a pevninou
-            a patří k hybatelům oceánského proudění.{" "}
-            <SourceLink id="DOI_10_1175_jcli_d_20_0366_1">(Cheng a kol. 2020, abstrakt a závěr)</SourceLink>
+            a patří k hybatelům oceánského proudění{" "}
+            <SourceLink id="DOI_10_1175_jcli_d_20_0366_1">(Cheng a kol. 2020, abstrakt a závěr)</SourceLink>.
           </p>
         </div>
       </div>

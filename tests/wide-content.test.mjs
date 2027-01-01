@@ -84,7 +84,9 @@ test("data tables on phones size columns by their text instead of a fixed minimu
     /\.method-data-output:not\(\.method-data-output--compact\) table\{[^}]*width:max-content;[^}]*min-width:100%/,
   );
   assert.match(css, /\.method-data-output:not\(\.method-data-output--compact\) (?::is\(th,td\)|th)[^{}]*\{[^}]*max-width:10rem/);
-  assert.match(css, /\._?studyTable[\w-]*[^{}]*\{[^}]*width:max-content;[^}]*min-width:100%/);
+  assert.match(css, /\._?tableScroll[\w-]*>\._?table[\w-]*:not\([^{}]*\{[^}]*width:max-content;[^}]*min-width:100%/);
+  // Srovnávací tabulka studií se na telefonu neposouvá, každá studie je karta s názvy sloupců z data-label.
+  assert.match(css, /\._?studyCards[\w-]* tbody td:{1,2}before\{[^}]*content:attr\(data-label\)/);
 });
 
 test("the shared component marks scroll containers and zoomable images on every page", async () => {

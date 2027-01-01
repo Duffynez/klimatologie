@@ -1,6 +1,7 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
+import { FigureSource, FileList } from "./FileLinks";
 
 const dataPath = "/data/methods/titration";
 
@@ -14,16 +15,17 @@ export function TitrationArticle() {
           podle jejich reakce s postupně přidávaným činidlem známé koncentrace. V oceánografii
           se tak měří například celková alkalinita, která popisuje schopnost mořské vody
           neutralizovat kyselinu. Vysvětlíme si její stanovení kyselinou chlorovodíkovou
-          v otevřené nádobě, s průběžným měřením pomocí skleněné elektrody.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(měřicí příručka, SOP 3b)</SourceLink>
+          v otevřené nádobě, s průběžným měřením pomocí skleněné elektrody{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 3b)</SourceLink>.{" "}
+          Alkalinita vstupuje do výpočtů, které popisuje pozorování <a href="/pozorovani/acidifikace-oceanu/#vypocet-chemie">acidifikace oceánu</a>.
         </p>
         <h3>Co přidaná kyselina ve vodě mění</h3>
         <p>
           Kyselina chlorovodíková dodává do vody vodíkové ionty, kladně nabité částice
           vodíku. Budeme je zapisovat značkou H⁺. Část látek rozpuštěných v mořské vodě
           tyto ionty přijímá a přechází přitom do jiné chemické formy. Právě na této
-          reakci je měření založeno.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kap. 2)</SourceLink>
+          reakci je měření založeno{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, kap. 2)</SourceLink>.
         </p>
         <p>
           K alkalinitě běžné mořské vody nejvíc přispívají hydrogenuhličitanové a uhličitanové ionty.
@@ -41,8 +43,8 @@ export function TitrationArticle() {
           Rovnice ukazují celkovou bilanci při okyselování. Na převedení jednoho
           uhličitanového iontu na CO₂ jsou potřeba dva vodíkové ionty,
           na převedení jednoho hydrogenuhličitanového iontu jeden.
-          Z množství spotřebované kyseliny proto získáváme informaci o složení vzorku.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kap. 2)</SourceLink>
+          Z množství spotřebované kyseliny proto získáváme informaci o složení vzorku{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, kap. 2)</SourceLink>.
         </p>
         <p>
           Kyselinu přijímají také další složky vody, například boritanové ionty obsahující bor.
@@ -59,8 +61,8 @@ export function TitrationArticle() {
           kyselost, tedy chemické působení vodíkových iontů. Alkalinita popisuje bilanci,
           která se projeví až při přidávání kyseliny. Dva vzorky se stejným pH tak mohou
           spotřebovat různé množství kyseliny. Pro popis uhličitanového systému oceánu
-          potřebujeme právě více takových, vzájemně se doplňujících údajů.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kap. 2)</SourceLink>
+          potřebujeme právě více takových, vzájemně se doplňujících údajů{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, kap. 2)</SourceLink>.
         </p>
         <h3>Co dělá byreta a co elektroda</h3>
         <p>
@@ -68,8 +70,8 @@ export function TitrationArticle() {
           zjistit vážením, při práci na lodi se používá také přesně odměřený objem
           a převod na hmotnost podle hustoty vody. Nádobou je zde otevřená kádinka
           obklopená vodním pláštěm. V plášti cirkuluje voda ze stálé teplotní lázně,
-          takže vzorek během rozboru zůstává přibližně na stejné teplotě.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 3b, oddíly 3–5)</SourceLink>
+          takže vzorek během rozboru zůstává přibližně na stejné teplotě{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 3b, oddíly 3–5)</SourceLink>.
         </p>
         <p>
           Kyselinu dávkuje <strong>byreta</strong>. V automatickém provedení ji píst
@@ -77,8 +79,8 @@ export function TitrationArticle() {
           roztoku říkáme titrant. Míchadlo každou dávku rozptýlí v celé nádobě.
           Z objemu a hustoty titrantu vypočteme jeho hmotnost a ze známé koncentrace
           množství přidané kyseliny. Titrant obsahuje také chlorid sodný,
-          aby se solné prostředí vzorku při jeho přidávání měnilo co nejméně.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 3b, oddíly 3–5)</SourceLink>
+          aby se solné prostředí vzorku při jeho přidávání měnilo co nejméně{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 3b, oddíly 3–5)</SourceLink>.
         </p>
         <p>
           Aby dávka znamenala známé množství kyseliny, kalibrujeme dávkování i koncentraci
@@ -86,8 +88,8 @@ export function TitrationArticle() {
           vypočteme skutečný objem. Porovnání s údajem byrety poskytne převod
           pro její další použití. Koncentraci kyseliny stanovíme samostatným
           rozborem. V referenčním postupu se k tomu používá coulometrie,
-          při níž se množství reagující látky určuje z prošlého elektrického náboje.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 12 a SOP 3b, oddíly 4–5)</SourceLink>
+          při níž se množství reagující látky určuje z prošlého elektrického náboje{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 12 a SOP 3b, oddíly 4–5)</SourceLink>.
         </p>
         <p>
           Skleněná elektroda spolu s referenční elektrodou sleduje, jak se vzorek
@@ -95,8 +97,8 @@ export function TitrationArticle() {
           zvýšení koncentrace vodíkových iontů vyvolá přibližně stejný přírůstek
           napětí, ať začínáme u nižší, nebo u vyšší koncentrace. Při stálé teplotě a téměř stálém solném
           prostředí lze tuto odezvu použít při výpočtu titrace. Podrobněji ji vysvětluje{" "}
-          <a href="/metody/potenciometrie/">článek o potenciometrii</a>.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 3b, oddíl 7.2)</SourceLink>
+          <a href="/metody/potenciometrie/">článek o potenciometrii</a>{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 3b, oddíl 7.2)</SourceLink>.
         </p>
         <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll plain
           src="/media/titration/open-cell.svg"
@@ -105,9 +107,11 @@ export function TitrationArticle() {
           alt="Byreta dávkuje kyselinu do míchané mořské vody. Elektroda měří napětí, teploměr teplotu a proud vzduchu odvádí oxid uhličitý. Počítač spojuje tyto údaje s přidaným objemem.">
           Otevřená titrační soustava. Oranžová cesta vede kyselinu z byrety do vzorku,
           modře je vyznačena voda a její teplotní plášť. Elektroda a teploměr poskytují
-          údaje pro výpočet, přiváděný vzduch pomáhá odstraňovat CO₂.
-          Vlastní schéma podle{" "}
+          údaje pro výpočet, přiváděný vzduch pomáhá odstraňovat CO₂.{" "}
+          <FigureSource>
+            Vlastní schéma podle{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">postupu 3b, obrázku 1</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <h3>Jak probíhá jedna titrace</h3>
         <p>
@@ -116,8 +120,8 @@ export function TitrationArticle() {
           Vzorek potom několik minut intenzivně mícháme a probubláváme vzduchem,
           aby vzniklý CO₂ unikl. Otevřená nádoba je záměrnou součástí metody:
           po odstranění většiny uhlíku se závěrečný výpočet obejde bez znalosti
-          jeho původního celkového množství.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 3b, oddíly 3 a 6.3)</SourceLink>
+          jeho původního celkového množství{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 3b, oddíly 3 a 6.3)</SourceLink>.
         </p>
         <p>
           Potom pokračujeme malými dávkami kyseliny přibližně k pH 3.
@@ -140,13 +144,15 @@ export function TitrationArticle() {
           Vlevo stojí dávkovač kyseliny, dole uprostřed je titrační nádoba
           s elektrodou. Další skleněné části slouží i k samostatné analýze anorganického
           uhlíku. Jde o automatizované provedení, jehož pracovní postup se v detailech
-          liší od zde vysvětlené otevřené titrace.
-          Snímek beze změn z{" "}
+          liší od zde vysvětlené otevřené titrace.{" "}
+          <FigureSource>
+            Snímek beze změn z{" "}
           <SourceLink id="2011_Hartman_VINDTA">Hartman, Dumousseaud a Roberts (2011), NOC Internal Document 01, obrázek 1.1, s. 9</SourceLink>.
           NERC Open Research Archive (NORA), vzdělávací užití podle{" "}
           <SourceLink id="2022_NORA_Reuse_Policy">podmínek repozitáře</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
-        <h3>Od titrační křivky ke spotřebě kyseliny</h3>
+        <h3 id="princip-od-titracni-krivky-ke-spotrebe-kyseliny">Jak z titrační křivky spočítáme spotřebu kyseliny</h3>
         <p>
           Výpočet stojí na jednoduché bilanci: od množství přidané kyseliny odečteme
           přebytek, který v okyseleném roztoku zbývá. Rozdíl je množství spotřebované
@@ -159,8 +165,8 @@ export function TitrationArticle() {
           Značka <InlineMath tex={String.raw`m_0`} /> znamená původní hmotnost mořské vody
           v kilogramech. Výsledek má jednotku mol/kg, v oceánografii obvykle používáme
           milionkrát menší mikromol, tedy µmol/kg. Přebytek se určuje vůči stejné
-          chemické referenci jako alkalinita.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 3b, oddíly 7.2–7.3)</SourceLink>
+          chemické referenci jako alkalinita{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 3b, oddíly 7.2–7.3)</SourceLink>.
         </p>
         <p>
           Přidané množství známe z dávkování. Přebytek odvozujeme z odezvy elektrody,
@@ -179,8 +185,8 @@ export function TitrationArticle() {
           <InlineMath tex={String.raw`s`} /> je změna napětí v milivoltech odpovídající
           desetinásobné koncentraci H⁺ při dané teplotě. Pomocná veličina{" "}
           <InlineMath tex={String.raw`G`} /> má při tomto zápisu jednotku kilogram.
-          Sama není hmotností žádné látky, slouží k přehlednému přepočtu křivky.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 3b, oddíly 7.2–7.3)</SourceLink>
+          Sama není hmotností žádné látky, slouží k přehlednému přepočtu křivky{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 3b, oddíly 7.2–7.3)</SourceLink>.
         </p>
         <p>
           V kyselé části titrace roste tato veličina přibližně po přímce s hmotností
@@ -188,17 +194,18 @@ export function TitrationArticle() {
           ukáže odhad dávky, která by právě vyrovnala původní alkalinitu bez
           přebytku kyseliny. Tomuto stavu říkáme bod ekvivalence.
           Známe-li hmotnost takové dávky a koncentraci titrantu, můžeme spočítat
-          spotřebu kyseliny a první odhad alkalinity.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 3b, oddíly 7.2–7.3)</SourceLink>
+          spotřebu kyseliny a první odhad alkalinity{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 3b, oddíly 7.2–7.3)</SourceLink>.
         </p>
+        <h3 id="konecny-vypocet">Konečný výpočet a kontrola referencí</h3>
         <p>
           Pro konečný výsledek se použije podrobnější popis roztoku. Při nízkém pH
           vážou část přidaných vodíkových iontů také sírany a fluoridy. Výpočet určí,
           jak se vodík rozdělí mezi volné ionty a tyto vázané formy. Z celkové
           slanosti vody, označované jako salinita, odhadne množství síranů a fluoridů.
           Změřená teplota pak pomáhá určit chemické rovnováhy, tedy ustálené
-          zastoupení jednotlivých forem látek za daných podmínek.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 3b, oddíly 7.2–7.3)</SourceLink>
+          zastoupení jednotlivých forem látek za daných podmínek{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 3b, oddíly 7.2–7.3)</SourceLink>.
         </p>
         <p>
           Program pak hledá alkalinitu a výchozí posun odezvy elektrody, při nichž
@@ -224,8 +231,8 @@ export function TitrationArticle() {
           uhlíkem, tedy součtem uhlíku v CO₂, hydrogenuhličitanech a uhličitanech,
           poskytuje podklad pro výpočet jejich vzájemného zastoupení i pH.
           Chemické rovnováhy při něm počítáme pro teplotu, salinitu a tlak vody,
-          kterou chceme popsat.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol., kap. 2, oddíl 4.4)</SourceLink>
+          kterou chceme popsat{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, kap. 2, oddíl 4.4)</SourceLink>.
         </p>
         <p>
           Takto využívá alkalinitu program Hawaii Ocean Time-series na stanici
@@ -272,15 +279,15 @@ export function TitrationArticle() {
           Tato hodnota charakterizuje jejich ověřenou soustavu a pracovní postup.
         </p>
         <details className="article-details">
-          <summary>Podrobnosti o přesnosti a nezávislé kontrole</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <p>
             Chybná koncentrace kyseliny nebo nesprávný objem byrety posune všechny
             výsledky podobným směrem. Kolísání elektrody se může projevit větším
             rozptylem opakovaných titrací i změnou průměru. Průběžně měřené referenční
             vzorky a dvojice opakovaných rozborů se proto zapisují do kontrolních
             grafů, které umožní odhalit změnu v čase. Předepsaný postup zahrnuje
-            rovněž kontrolu vah, teploměrů a voltmetru.{" "}
-            <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 3b, oddíl 8)</SourceLink>
+            rovněž kontrolu vah, teploměrů a voltmetru{" "}
+            <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 3b, oddíl 8)</SourceLink>.
           </p>
           <p>
             Dickson a kolegové ověřili výsledek na roztocích připravených ze
@@ -288,8 +295,8 @@ export function TitrationArticle() {
             sodného byla vypočtená alkalinita 2172,0 µmol/kg a otevřená titrace
             poskytla 2172,21 µmol/kg, se směrodatnou odchylkou 0,51 µmol/kg
             ze čtyř rozborů. Roztoky sloužily k ověření celého postupu,
-            koncentrace titrační kyseliny byla stanovena samostatně coulometricky.{" "}
-            <SourceLink id="DOI_10_1016_S0304_4203_02_00133_0">(Dickson a kol., 2003, oddíl 3.3 a tabulka 3)</SourceLink>
+            koncentrace titrační kyseliny byla stanovena samostatně coulometricky{" "}
+            <SourceLink id="DOI_10_1016_S0304_4203_02_00133_0">(Dickson a kol. 2003, oddíl 3.3 a tabulka 3)</SourceLink>.
           </p>
           <p>
             U přirozené mořské vody porovnali otevřenou titraci s coulometrickou
@@ -298,8 +305,8 @@ export function TitrationArticle() {
             oba postupy však sdílely laboratoř, potenciometrické určení konce
             reakce a návaznost na měření kyseliny. Také srovnání s uzavřenými
             titracemi v Miami mělo společný prvek: obě laboratoře používaly
-            coulometrickou kalibraci kyseliny.{" "}
-            <SourceLink id="DOI_10_1016_S0304_4203_02_00133_0">(Dickson a kol., 2003, tabulka 3 a oddíly 3.3–4)</SourceLink>
+            coulometrickou kalibraci kyseliny{" "}
+            <SourceLink id="DOI_10_1016_S0304_4203_02_00133_0">(Dickson a kol. 2003, tabulka 3 a oddíly 3.3–4)</SourceLink>.
           </p>
           <p>
             Dlouhodobé sledování referenční šarže 35 dalo směrodatnou odchylku
@@ -307,8 +314,8 @@ export function TitrationArticle() {
             statistiky nezahrnuli období problémů s elektrodami.
             Směrodatná odchylka popisuje rozptyl, uvedená odchylka do 2 µmol/kg
             vychází z kontroly správnosti. Ani jedna není obecným parametrem
-            libovolného titrátoru.{" "}
-            <SourceLink id="DOI_10_1016_S0304_4203_02_00133_0">(Dickson a kol., 2003, oddíl 4)</SourceLink>
+            libovolného titrátoru{" "}
+            <SourceLink id="DOI_10_1016_S0304_4203_02_00133_0">(Dickson a kol. 2003, oddíl 4)</SourceLink>.
           </p>
           <p>
             Výpočet otevřené titrace předpokládá odstranění většiny CO₂ a používá
@@ -320,8 +327,8 @@ export function TitrationArticle() {
             Neobvyklé složení vody nebo významný příspěvek
             organických kyselin může vyžadovat jiný chemický popis.
             V 15 říčních soustavách Nové Anglie a Nového Brunšviku tvořila
-            neuhličitanová část 21 až 100 % celkové alkalinity.{" "}
-            <SourceLink id="DOI_10_5194_bg_8_3069_2011">(Hunt a kol. 2011)</SourceLink>
+            neuhličitanová část 21 až 100 % celkové alkalinity{" "}
+            <SourceLink id="DOI_10_5194_bg_8_3069_2011">(Hunt a kol. 2011)</SourceLink>.
           </p>
         </details>
 
@@ -331,7 +338,7 @@ export function TitrationArticle() {
           22 dvojic přidaného objemu kyseliny a napětí elektrody.
           Použijeme{" "}
           <SourceLink id="2016_NOAA_SOP3b_Open_Cell">SOP 3b, verzi 3.02 z 5. ledna 2016, oddíl 7.4, s. 9–10</SourceLink>.
-          Karta vede přímo na stranu 10 s tabulkou. Na předchozí straně jsou údaje o vzorku.
+          Záznam zdroje vede přímo na stranu 10 s tabulkou. Na předchozí straně jsou údaje o vzorku.
           Příručka u tohoto vzorku neuvádí místo ani datum odběru.
           Zopakujeme počáteční Granův odhad a porovnáme jej s konečným výsledkem
           uvedeným v příručce.
@@ -371,15 +378,16 @@ export function TitrationArticle() {
           Vodorovná osa udává hmotnost přidaného titrantu, svislá pomocnou
           veličinu G. Modré body jsou přepočtené odečty, oranžová přímka
           jejich proložení. Přerušovaný úsek vede k odhadnutému bodu ekvivalence.
-          Vlastní výpočet z dat příručky, stále jde o počáteční Granův odhad.{" "}
-          <SourceLink id="2016_NOAA_SOP3b_Open_Cell">(SOP 3b, oddíl 7.4)</SourceLink>
+          Vlastní výpočet z dat příručky, stále jde o počáteční Granův odhad{" "}
+          <SourceLink id="2016_NOAA_SOP3b_Open_Cell">(Dickson a kol. 2016, SOP 3b, oddíl 7.4)</SourceLink>.
         </ArticleFigure>
         <p>
           V této odhadnuté dávce je po přepočtu gramů na kilogramy
           přibližně 0,00031760 mol kyseliny. Vydělíme je hmotností původní vody:
         </p>
         <Equation tex={[
-          String.raw`A_{\mathrm{T,Gran}}=\frac{0{,}003161427\,\mathrm{kg}\times0{,}10046\,\mathrm{mol\,kg^{-1}}}{0{,}14032\,\mathrm{kg}}`,
+          String.raw`A_{\mathrm{T,Gran}}`,
+          String.raw`=\frac{0{,}003161427\times0{,}10046}{0{,}14032}\,\mathrm{mol\,kg^{-1}}`,
           String.raw`\approx2263{,}38\,\mathrm{\mu mol\,kg^{-1}}`,
         ]} />
         <p>
@@ -387,18 +395,23 @@ export function TitrationArticle() {
           <strong>2260,06 µmol/kg</strong>. Rozdíl proti našemu prvnímu odhadu
           je přibližně 3,32 µmol/kg. Ukazuje význam zpřesnění chemického popisu,
           není odhadem nejistoty měření. Konečnou hodnotu zde přebíráme ze zdroje,
-          přiložený skript opakuje výpočet Granova odhadu.{" "}
-          <SourceLink id="2016_NOAA_SOP3b_Open_Cell">(SOP 3b, oddíl 7.4)</SourceLink>
+          přiložený skript opakuje výpočet Granova odhadu{" "}
+          <SourceLink id="2016_NOAA_SOP3b_Open_Cell">(Dickson a kol. 2016, SOP 3b, oddíl 7.4)</SourceLink>.
         </p>
         <details className="article-details">
-          <summary>Data, nastavení a opakování výpočtu</summary>
+          <summary>Data a postup pro zopakování</summary>
           <p>
-            K dispozici jsou{" "}
-            <a href={`${dataPath}/sop3b-titration.csv`}>všechny zveřejněné odečty v CSV</a>,{" "}
-            <a href={`${dataPath}/example.json`}>původ a nastavení výpočtu v JSON</a>{" "}
-            a{" "}
-            <a href={`${dataPath}/reproduce.py`}>skript pro Python 3</a>.
-            Uložte je do stejné složky a spusťte <code>python reproduce.py</code>.
+            Soubory umožňují zopakovat počáteční Granův odhad alkalinity ze zveřejněných odečtů titrace.
+          </p>
+          <FileList
+            files={[
+              { href: `${dataPath}/sop3b-titration.csv`, label: "Všechny zveřejněné odečty" },
+              { href: `${dataPath}/example.json`, label: "Původ a nastavení výpočtu" },
+              { href: `${dataPath}/reproduce.py`, label: "Výpočetní skript" },
+            ]}
+          />
+          <p>
+            Uložte soubory do stejné složky a spusťte <code>python reproduce.py</code>.
             Skript vystačí se standardní knihovnou a kontroluje otisk vstupních dat.
           </p>
           <p>
@@ -418,8 +431,8 @@ export function TitrationArticle() {
             <InlineMath tex={String.raw`\ln(10)`} />, faktor 1000 převádí volty
             na milivolty. Číselné konstanty přebíráme z kapitoly 5 příručky.
             Její konečný výsledek 2260,06 µmol/kg předchází případné opravě
-            na zředění konzervačním roztokem.{" "}
-            <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(měřicí příručka, kap. 5 a SOP 3b)</SourceLink>
+            na zředění konzervačním roztokem{" "}
+            <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, kap. 5 a SOP 3b)</SourceLink>.
           </p>
         </details>
         <h2 id="shrnuti">Shrnutí</h2>

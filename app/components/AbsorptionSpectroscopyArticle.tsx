@@ -1,6 +1,7 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
+import { FigureSource, FileList } from "./FileLinks";
 
 const dataPath = "/data/methods/absorption-spectroscopy";
 
@@ -11,18 +12,19 @@ export function AbsorptionSpectroscopyArticle() {
         <h2 id="postup">Jak absorpční spektroskopie měří složení vzduchu</h2>
         <p className="article-prose__intro">
           Absorpční spektroskopie plynů je metoda, která určuje složení plynné směsi podle toho,
-          jak pohlcuje světlo různých vlnových délek.{" "}
-          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, oddíl 10.1)</SourceLink>{" "}
+          jak pohlcuje světlo různých vlnových délek{" "}
+          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey 2016, oddíl 10.1)</SourceLink>.{" "}
           V klimatologii umožňuje soustavně měřit
           oxid uhličitý, metan, vodní páru a další plyny. V popsaném provedení vzduch prochází měřicí
-          komorou, ve které jej osvětluje známý zdroj záření.{" "}
-          <SourceLink id="DOI_10_5194_amt_3_375_2010">(Chen a kol. 2010, oddíl 2)</SourceLink>
+          komorou, ve které jej osvětluje známý zdroj záření{" "}
+          <SourceLink id="DOI_10_5194_amt_3_375_2010">(Chen a kol. 2010, oddíl 2)</SourceLink>.{" "}
+          Výsledky staničních měření popisuje pozorování <a href="/pozorovani/atmosfericka-koncentrace-co2/#stanicni-mereni">atmosférického CO₂</a>.
         </p>
         <p>
           Podrobně projdeme laserové měření CO₂ metodou <strong>CRDS</strong>, z anglického
           názvu <em>cavity ring-down spectroscopy</em>. Sleduje se při něm, jak rychle slábne
           světlo uzavřené mezi zrcadly. Vysvětlení kalibrace naváže na laboratorní postup
-          americké Národní správy pro oceán a atmosféru, NOAA.
+          amerického úřadu pro oceán a atmosféru NOAA.
           Její <SourceLink id="2021_NOAA_CO2_Analysis">veřejná metodika</SourceLink> obsahuje
           také skutečná měření, na kterých později zopakujeme převod signálu na výsledek.
         </p>
@@ -33,8 +35,8 @@ export function AbsorptionSpectroscopyArticle() {
           se nazývá <strong>vlnová délka</strong>. Ve viditelné oblasti ji vnímáme jako barvu.
           Při měření CO₂ využíváme také infračervené záření, které má delší vlny a oko je nevidí.
           Molekuly plynu přijímají energii záření při určitých změnách svého kmitání a otáčení.
-          Proto pohlcují některé vlnové délky výrazně silněji než jiné.{" "}
-          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, oddíl 10.1)</SourceLink>
+          Proto pohlcují některé vlnové délky výrazně silněji než jiné{" "}
+          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey 2016, oddíl 10.1)</SourceLink>.
         </p>
         <p>
           Změříme-li pohlcování při mnoha vlnových délkách, dostaneme <strong>absorpční spektrum</strong>.
@@ -43,19 +45,19 @@ export function AbsorptionSpectroscopyArticle() {
           Tuto možnost rozlišení plynů vysvětluje <SourceLink id="WEB_NIST_Greenhouse_Gas_Measurement">americký
           metrologický ústav NIST</SourceLink>. U stejného plynu, teploty a tlaku závisí síla
           absorpce na počtu molekul v dráze světla. Delší průchod vzorkem nebo více molekul
-          v jednotce objemu znamená větší zeslabení svazku.{" "}
-          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey, oddíl 10.2)</SourceLink>
+          v jednotce objemu znamená větší zeslabení svazku{" "}
+          <SourceLink id="2016_Harvey_Analytical_Chemistry">(Harvey 2016, oddíl 10.2)</SourceLink>.
         </p>
 
         <h3>Jak přivedeme vzduch do přístroje</h3>
         <p>
           Čerpadlo nasává vzduch přívodní trubicí do měřicí komory. Na stanici může trubice
           vést k odběrovému místu na stožáru, v laboratoři k baňce se vzorkem nebo k tlakové
-          lahvi. Ventily vybírají, který plyn právě proudí do přístroje.{" "}
-          <SourceLink id="2021_NOAA_CO2_Analysis">(NOAA, oddíl 5, tlakové lahve a přepínací ventil)</SourceLink>{" "}
+          lahvi. Ventily vybírají, který plyn právě proudí do přístroje{" "}
+          <SourceLink id="2021_NOAA_CO2_Analysis">(NOAA 2021, oddíl 5, tlakové lahve a přepínací ventil)</SourceLink>.{" "}
           Po přepnutí necháme
-          nový vzorek propláchnout vedení i komoru, aby zaznamenaná odezva už patřila tomuto plynu.{" "}
-          <SourceLink id="WEB_NOAA_Carbon_Cycle_Greenhouse_Gases_NOAA_Global_Monito_66691a03">(Tans a Thoning 2020, oddíl „Measurement Method“, stanice Mauna Loa)</SourceLink>
+          nový vzorek propláchnout vedení i komoru, aby zaznamenaná odezva už patřila tomuto plynu{" "}
+          <SourceLink id="WEB_NOAA_Carbon_Cycle_Greenhouse_Gases_NOAA_Global_Monito_66691a03">(Tans a Thoning 2020, oddíl „Measurement Method“, stanice Mauna Loa)</SourceLink>.
         </p>
         <p>
           Teplota a tlak uvnitř komory se udržují stálé. Při stlačení by totiž stejný vzduch
@@ -80,10 +82,13 @@ export function AbsorptionSpectroscopyArticle() {
           Analyzátor CO₂ a metanu metodou CRDS v leteckém přístrojovém stojanu NOAA.
           Na snímku jsou přístrojové skříně, přívody a nosný rám. Samotná optická komora
           se zrcadly je uvnitř. Jde o terénní využití stejného principu, laboratorní příklad
-          níže pochází z jiné sestavy. <SourceLink id="WEB_NOAA_CSL_CO2_CH4_Instrument">Foto
+          níže pochází z jiné sestavy.{" "}
+          <FigureSource>
+            <SourceLink id="WEB_NOAA_CSL_CO2_CH4_Instrument">Foto
           poskytla NOAA Chemical Sciences Laboratory, Boulder, Colorado, USA</SourceLink>.
           Datum snímku a konkrétní model nejsou uvedeny. Snímek je volně použitelný
           podle <SourceLink id="WEB_NOAA_CSL_Terms">podmínek NOAA CSL</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3 id="opticka-dutina">Proč měříme dobu slábnutí světla</h3>
@@ -98,8 +103,8 @@ export function AbsorptionSpectroscopyArticle() {
           který tento unikající podíl převádí na elektrický signál. Když přístroj rychle
           přeruší přívod laserového světla, začne množství světla uvnitř klesat.
           Ubývá ho průchodem zrcadly i pohlcováním plynem. Detektor zaznamenává pokles
-          a elektronika k odečtům přiřazuje čas.{" "}
-          <SourceLink id="DOI_10_5194_amt_3_375_2010">(Chen a kol., oddíl 2)</SourceLink>
+          a elektronika k odečtům přiřazuje čas{" "}
+          <SourceLink id="DOI_10_5194_amt_3_375_2010">(Chen a kol. 2010, oddíl 2)</SourceLink>.
         </p>
         <p>
           Průběh poklesu je přibližně exponenciální: za stejné časové úseky zbývá stejný
@@ -120,15 +125,15 @@ export function AbsorptionSpectroscopyArticle() {
           Dole je vodorovně čas od vypnutí přívodu světla a svisle signál detektoru.
           Oranžová křivka klesá rychleji, protože k ostatním ztrátám přibývá absorpce CO₂.
           Schéma má dvě zrcadla{" "}
-          <SourceLink id="WEB_NOAA_CSL_CRDS_Principle">(NOAA: princip CRDS)</SourceLink>,
-          používané analyzátory mohou mít i tři.{" "}
-          <SourceLink id="DOI_10_5194_amt_3_375_2010">(Chen a kol., oddíl 2)</SourceLink>
+          <SourceLink id="WEB_NOAA_CSL_CRDS_Principle">(NOAA, princip CRDS)</SourceLink>,
+          používané analyzátory mohou mít i tři{" "}
+          <SourceLink id="DOI_10_5194_amt_3_375_2010">(Chen a kol. 2010, oddíl 2)</SourceLink>.
         </ArticleFigure>
         <p>
           Pro určení absorpce potřebujeme od celkového ubývání oddělit ztráty, které způsobuje
           samotná dutina a ostatní pozadí. Změříme je na vlnové délce, kterou CO₂ nepohlcuje,
-          a porovnáme s měřením na vlnové délce, kterou pohlcuje.{" "}
-          <SourceLink id="WEB_NOAA_Carbon_Cycle_Greenhouse_Gases_NOAA_Global_Monito_66691a03">(Tans a Thoning 2020, popis analyzátoru)</SourceLink>{" "}
+          a porovnáme s měřením na vlnové délce, kterou pohlcuje{" "}
+          <SourceLink id="WEB_NOAA_Carbon_Cycle_Greenhouse_Gases_NOAA_Global_Monito_66691a03">(Tans a Thoning 2020, popis analyzátoru)</SourceLink>.{" "}
           Z měření mimo absorpční čáru odhadneme průběh pozadí také pod ní. Získáme tak dobu slábnutí,
           jaká by při dané vlnové délce odpovídala pozadí bez sledované absorpce.
         </p>
@@ -150,6 +155,7 @@ export function AbsorptionSpectroscopyArticle() {
           dokumentace NOAA CSL</SourceLink> uvádějí i obecnější podobu pro vzorek zabírající
           pouze část optické dráhy.
         </p>
+        <h3 id="absorpcni-cara">Změření celé absorpční čáry</h3>
         <p>
           Laser postupně mění vlnovou délku v úzkém rozsahu a měření se opakuje.
           Z jednotlivých dob slábnutí vznikne profil absorpční čáry, tedy záznam její síly
@@ -163,23 +169,23 @@ export function AbsorptionSpectroscopyArticle() {
         <h3>Jak signálu přiřadíme složení vzduchu</h3>
         <p>
           Výsledek chceme vyjádřit jako podíl molekul CO₂ mezi všemi molekulami suchého vzduchu.
-          Této veličině říkáme <strong>molární zlomek</strong>.{" "}
-          <SourceLink id="2021_NOAA_CO2_Analysis">(NOAA, oddíl 4)</SourceLink>{" "}
+          Této veličině říkáme <strong>molární zlomek</strong>{" "}
+          <SourceLink id="2021_NOAA_CO2_Analysis">(NOAA 2021, oddíl 4)</SourceLink>.{" "}
           Jednotka <strong>ppm</strong>{" "}
           znamená počet na milion. Stejnou hodnotu v odborných datech vyjadřuje jednotka
-          µmol/mol, mikromol na mol.{" "}
-          <SourceLink id="DOI_10_5194_amt_3_375_2010">(Chen a kol. 2010, oddíl 3)</SourceLink>{" "}
+          µmol/mol, mikromol na mol{" "}
+          <SourceLink id="DOI_10_5194_amt_3_375_2010">(Chen a kol. 2010, oddíl 3)</SourceLink>.{" "}
           Tato podoba výsledku umožňuje porovnávat složení vzduchu
-          i tehdy, když měl při odběru různou teplotu nebo tlak.{" "}
-          <SourceLink id="WEB_NOAA_Carbon_Cycle_Greenhouse_Gases_NOAA_Global_Monito_66691a03">(Tans a Thoning 2020, oddíl „Mole fraction in dry air“)</SourceLink>
+          i tehdy, když měl při odběru různou teplotu nebo tlak{" "}
+          <SourceLink id="WEB_NOAA_Carbon_Cycle_Greenhouse_Gases_NOAA_Global_Monito_66691a03">(Tans a Thoning 2020, oddíl „Mole fraction in dry air“)</SourceLink>.
         </p>
         <p>
           Pro přesný převod potřebujeme ještě vědět, které molekuly vybraná čára zachycuje.
           Atomy téhož prvku mohou mít různý počet neutronů v jádře. Takovým podobám atomu
           říkáme <strong>izotopy</strong>. Například uhlík ¹²C a ¹³C se liší hmotností,
           stejně jako kyslík ¹⁶O a ¹⁸O. Jejich kombinace vytvářejí různé izotopové podoby
-          molekuly, zvané <strong>izotopology</strong>. Každá má trochu odlišné absorpční spektrum.{" "}
-          <SourceLink id="DOI_10_5194_amt_10_2669_2017">(Tans a kol., oddíly 1–2)</SourceLink>
+          molekuly, zvané <strong>izotopology</strong>. Každá má trochu odlišné absorpční spektrum{" "}
+          <SourceLink id="DOI_10_5194_amt_10_2669_2017">(Tans a kol. 2017, oddíly 1–2)</SourceLink>.
         </p>
         <p>
           Vybraná čára CO₂ proto může sledovat pouze nejběžnější podobu ¹⁶O¹²C¹⁶O.
@@ -189,6 +195,7 @@ export function AbsorptionSpectroscopyArticle() {
           a kolegové (2017)</SourceLink> vysvětlují, jak tuto návaznost zajistit pomocí
           referenčních směsí se známým celkovým i izotopovým složením.
         </p>
+        <h3 id="referencni-smes">Porovnání vzorku s referenční směsí</h3>
         <p>
           Referenční směs je vzduch v tlakové lahvi, kterému bylo určeno složení.
           NOAA odvozuje základní hodnoty CO₂ manometricky: oxid uhličitý ze známého vzorku
@@ -211,8 +218,8 @@ export function AbsorptionSpectroscopyArticle() {
           <InlineMath tex={String.raw`R_2`} /> následující reference. Všechny tři údaje musí
           být ve stejných přístrojových jednotkách, které se při dělení vykrátí.
           Poměr <InlineMath tex={String.raw`r`} /> je proto bez jednotky.
-          Referenci i vzorek měříme stejným postupem za řízené teploty a tlaku.{" "}
-          <SourceLink id="2021_NOAA_CO2_Analysis">(NOAA, oddíl 6.1)</SourceLink>
+          Referenci i vzorek měříme stejným postupem za řízené teploty a tlaku{" "}
+          <SourceLink id="2021_NOAA_CO2_Analysis">(NOAA 2021, oddíl 6.1)</SourceLink>.
         </p>
         <p>
           Stejné porovnání nejprve provedeme pro soubor směsí s různým známým obsahem CO₂.
@@ -243,8 +250,8 @@ export function AbsorptionSpectroscopyArticle() {
         </p>
         <p>
           Opakovaná měření téhož vzorku následně zprůměrujeme.
-          Součet výsledků vydělíme jejich počtem:{" "}
-          <SourceLink id="2021_NOAA_CO2_Analysis">(NOAA, oddíl 5.2 a příloha 10.2, tabulka A1)</SourceLink>
+          Součet výsledků vydělíme jejich počtem{" "}
+          <SourceLink id="2021_NOAA_CO2_Analysis">(NOAA 2021, oddíl 5.2 a příloha 10.2, tabulka A1)</SourceLink>:
         </p>
         <Equation tex={String.raw`\bar{x}=\frac{x_1+x_2+\cdots+x_N}{N}`} />
         <p>
@@ -259,11 +266,18 @@ export function AbsorptionSpectroscopyArticle() {
         <p>
           Na pozorovací stanici vytváří opakované měření nasávaného vzduchu časový záznam.
           Ke každému údaji patří doba a místo odběru. Z těchto záznamů lze sledovat denní
-          a sezónní proměnlivost i dlouhodobý růst CO₂. <SourceLink id="WEB_NOAA_Carbon_Cycle_Greenhouse_Gases_NOAA_Global_Monito_66691a03">NOAA
+          a sezonní proměnlivost i dlouhodobý růst CO₂. <SourceLink id="WEB_NOAA_Carbon_Cycle_Greenhouse_Gases_NOAA_Global_Monito_66691a03">NOAA
           popisuje měření na Mauna Loa</SourceLink> včetně přechodu na CRDS v dubnu 2019,
           výběru vzduchu málo ovlivněného místními zdroji a veřejných hodinových až měsíčních dat.
           Na samotné <a href="/pozorovani/atmosfericka-koncentrace-co2/#stanicni-mereni">pozorování změn
           atmosférického CO₂</a> navazuje samostatný článek.
+        </p>
+        <p>
+          Článek <a href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/#jadra-a-okraje">Proč další CO₂ mění tepelné záření Země</a>{" "}
+          ukazuje, jak naměřené absorpční vlastnosti souvisejí s přenosem energie v atmosféře
+          a proč silné pohlcování části spektra účinek nezastaví. Laboratorní měření pohlcování
+          ozonu využívá také vysvětlení{" "}
+          <a href="/mechanismy/zmeny-ozonu-ve-stratosfere/#pohlcovani-a-teplo">jarního ochlazení stratosféry nad Antarktidou</a>.
         </p>
         <p>
           Při měření z letadla vzniká záznam podél letové dráhy a v různých výškách.
@@ -273,6 +287,7 @@ export function AbsorptionSpectroscopyArticle() {
           ve složení atmosféry. Pro určení zdrojů a pohlcování plynů se potom spojují
           s údaji o proudění vzduchu a s výpočtem jeho transportu.
         </p>
+        <p>Jak se může podíl CO₂ ve vzduchu vyvíjet při různých emisích, počítá projekce <a href="/projekce/podil-co2-v-atmosfere/">Jaká část vypuštěného CO₂ zůstane v atmosféře?</a></p>
 
         <h3>Vývoj a další provedení</h3>
         <p>
@@ -298,16 +313,16 @@ export function AbsorptionSpectroscopyArticle() {
 
         <h3 id="co2-v-morske-vode">CO₂ v rovnováze s mořskou vodou</h3>
         <p>
-          Infračervený analyzátor se používá také při
-          <a href="/pozorovani/acidifikace-oceanu/#mereni-co2"> měření CO₂ v povrchovém oceánu</a>.
+          Infračervený analyzátor se používá také při{" "}
+          <a href="/pozorovani/acidifikace-oceanu/#mereni-co2">měření CO₂ v povrchovém oceánu</a>.
           Loď čerpá vodu do vyrovnávací nádoby, kde si voda a obíhající vzduch
           vyměňují CO₂, až se přiblíží rovnováze. Analyzátor typu NDIR změří
           podíl CO₂ v tomto vzduchu podle zeslabení infračerveného záření.
           Z podílu plynu a tlaku se po zohlednění vodní páry vypočte pCO₂.
           Teplota vody slouží k převodu z podmínek v nádobě na podmínky
           v oceánu. Výsledek popisuje dílčí tlak CO₂ v plynu v rovnováze s vodou.
-          Celkové množství rozpuštěného anorganického uhlíku určuje samostatný rozbor.{" "}
-          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 5)</SourceLink>
+          Celkové množství rozpuštěného anorganického uhlíku určuje samostatný rozbor{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(Dickson a kol. 2007, SOP 5)</SourceLink>.
         </p>
         <h3 id="druzicove-spektrum">CO₂ podél dráhy slunečního světla</h3>
         <p>
@@ -316,22 +331,22 @@ export function AbsorptionSpectroscopyArticle() {
           Spektrometr změří jeho rozložení ve dvou absorpčních pásmech CO₂
           a jednom pásmu kyslíku. Výpočet porovnává naměřené spektrum
           s průchodem záření modelovanou atmosférou a hledá odpovídající
-          množství CO₂.{" "}
-          <SourceLink id="DOI_10_5194_amt_10_549_2017">(Eldering a kol. 2017, oddíly 2 a 4)</SourceLink>{" "}
+          množství CO₂{" "}
+          <SourceLink id="DOI_10_5194_amt_10_549_2017">(Eldering a kol. 2017, oddíly 2 a 4)</SourceLink>.{" "}
           Kyslíkové pásmo pomáhá určit množství suchého vzduchu,
-          k němuž se CO₂ vztáhne.{" "}
-          <SourceLink id="DOI_10_5194_amt_10_2209_2017">(Wunch a kol. 2017, oddíl 1)</SourceLink>
+          k němuž se CO₂ vztáhne{" "}
+          <SourceLink id="DOI_10_5194_amt_10_2209_2017">(Wunch a kol. 2017, oddíl 1)</SourceLink>.
         </p>
         <p>
           Výsledná veličina XCO₂ vyjadřuje podíl CO₂ průměrovaný přes sloupec
-          suchého vzduchu. Její vztah ke staničním měřením vysvětluje
-          <a href="/pozorovani/atmosfericka-koncentrace-co2/#druzicova-mereni"> pozorování atmosférického CO₂</a>.
+          suchého vzduchu. Její vztah ke staničním měřením vysvětluje{" "}
+          <a href="/pozorovani/atmosfericka-koncentrace-co2/#druzicova-mereni">pozorování atmosférického CO₂</a>.
           Staniční přístroj zachycuje vzduch nasátý v místě odběru,
-          zatímco družicový údaj popisuje průměrný molární zlomek CO₂ v pozorovaném sloupci vzduchu.{" "}
-          <SourceLink id="DOI_10_5194_amt_10_549_2017">(význam družicového XCO₂)</SourceLink>
+          zatímco družicový údaj popisuje průměrný molární zlomek CO₂ v pozorovaném sloupci vzduchu{" "}
+          <SourceLink id="DOI_10_5194_amt_10_549_2017">(Eldering a kol. 2017, význam družicového XCO₂)</SourceLink>.
         </p>
 
-        <h2 id="nejistoty">Nejistoty a ověření výsledků</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňuje stav vzorku, vodní pára, teplota a tlak komory i přiřazení
           referenčních hodnot. U vybrané čáry CO₂ záleží také na izotopovém složení.
@@ -341,7 +356,7 @@ export function AbsorptionSpectroscopyArticle() {
           návaznost dvou provedení, tak význam společných referencí.
         </p>
         <details className="article-details">
-          <summary>Podrobnosti o nejistotách a ověření</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <p>
             U porovnání BARCA jde o průměr rozdílů za lety s dostupnými souběžnými údaji,
             po vyřazení zkušebního letu. Rozptyl průměrných rozdílů mezi lety autoři vyjádřili
@@ -350,8 +365,8 @@ export function AbsorptionSpectroscopyArticle() {
             Při následném sjednocení byly hodnoty lahví pro NDIR upraveny pomocí CRDS
             a korekcí složení směsí. Zlepšená shoda tedy ověřuje návaznost měření,
             nikoli dva zcela nezávislé způsoby určení absolutní hodnoty.
-            Celkovou nejistotu porovnání autoři odhadli na 0,14 ppm.{" "}
-            <SourceLink id="DOI_10_5194_amt_3_375_2010">(Chen a kol., oddíly 5–6)</SourceLink>
+            Celkovou nejistotu porovnání autoři odhadli na 0,14 ppm{" "}
+            <SourceLink id="DOI_10_5194_amt_3_375_2010">(Chen a kol. 2010, oddíly 5–6)</SourceLink>.
           </p>
           <p>
             Vlhkost mění podíl CO₂ ve směsi i tvar jeho absorpční čáry.{" "}
@@ -372,7 +387,7 @@ export function AbsorptionSpectroscopyArticle() {
           </p>
         </details>
 
-        <h2 id="priklad">Příklad výpočtu z osmi měření</h2>
+        <h2 id="priklad">Příklad: výpočet z osmi měření</h2>
         <p>
           <SourceLink id="2021_NOAA_CO2_Analysis">Tabulka A1 metodiky NOAA</SourceLink> zachycuje
           osm opakovaných rozborů jednoho vzorku z 24. ledna 2017.
@@ -424,17 +439,22 @@ export function AbsorptionSpectroscopyArticle() {
           Vodorovně je pořadí opakovaných měření, svisle molární zlomek ¹⁶O¹²C¹⁶O v ppm.
           Modré body vznikly dosazením zveřejněných poměrů do kalibrační přímky,
           oranžová čára označuje jejich průměr. Graf ukazuje rozbory jednoho vzorku
-          během necelé hodiny. Nejde o změny CO₂ v atmosféře. Vlastní výpočet z tabulky NOAA.
+          během necelé hodiny. Nejde o změny CO₂ v atmosféře.{" "}
+          <FigureSource>
+            Vlastní výpočet z tabulky NOAA.
+          </FigureSource>
         </ArticleFigure>
         <details className="article-details">
-          <summary>Data a postup pro zopakování výpočtu</summary>
+          <summary>Data a postup pro zopakování</summary>
           <p>
-            Podkladem je verze 2.1 metodiky účinná od 15. dubna 2021. Z karty zdroje lze
-            otevřít přímo stranu 9 s tabulkou A1. Přepis obsahuje všech 16 zveřejněných řádků. U prvních sedmi vzorků lze poměr
+            Soubory umožňují zopakovat výpočet molárního zlomku CO₂ z osmi měření jednoho vzorku.
+          </p>
+          <p>
+            Podkladem je verze 2.1 metodiky účinná od 15. dubna 2021. Ze záznamu zdroje lze otevřít přímo stranu 9 s tabulkou A1. Přepis obsahuje všech 16 zveřejněných řádků. U prvních sedmi vzorků lze poměr
             ověřit z obou sousedních referencí. Reference následující po osmém vzorku v tabulce
             chybí, proto jeho poměr přebíráme a chybějící odezvu nedoplňujeme.
-            Pro převod všech osmi měření používáme zveřejněné poměry a koeficienty.{" "}
-            <SourceLink id="2021_NOAA_CO2_Analysis">(NOAA, příloha 10.2, tabulka A1)</SourceLink>
+            Pro převod všech osmi měření používáme zveřejněné poměry a koeficienty{" "}
+            <SourceLink id="2021_NOAA_CO2_Analysis">(NOAA 2021, příloha 10.2, tabulka A1)</SourceLink>.
           </p>
           <p>
             Příklad má datum měření 2017. Tabulka výslovně neuvádí verzi stupnice použité
@@ -442,12 +462,14 @@ export function AbsorptionSpectroscopyArticle() {
             Přepis jsme 6. listopadu 2026 porovnali s původní tabulkou NOAA. Data jsou veřejně použitelná
             s uvedením původu podle <SourceLink id="WEB_NOAA_GML_Terms">podmínek NOAA GML</SourceLink>.
           </p>
-          <ul>
-            <li><a href={`${dataPath}/noaa-table-a1.csv`}>Úplný přepis tabulky A1 v CSV</a></li>
-            <li><a href={`${dataPath}/example.json`}>Původ, význam sloupců, koeficienty a kontrolní výsledky</a></li>
-            <li><a href={`${dataPath}/reproduce.py`}>Skript pro zopakování výpočtu</a></li>
-            <li><a href={`${dataPath}/plot.py`}>Skript pro vytvoření grafu</a></li>
-          </ul>
+          <FileList
+            files={[
+              { href: `${dataPath}/noaa-table-a1.csv`, label: "Úplný přepis tabulky A1" },
+              { href: `${dataPath}/example.json`, label: "Původ, význam sloupců, koeficienty a kontrolní výsledky" },
+              { href: `${dataPath}/reproduce.py`, label: "Skript pro zopakování výpočtu" },
+              { href: `${dataPath}/plot.py`, label: "Skript pro vytvoření grafu" },
+            ]}
+          />
           <p>
             Uložte první tři soubory do jedné složky a spusťte <code>python reproduce.py</code>.
             Výpočet používá pouze standardní knihovnu Pythonu 3.
@@ -468,21 +490,11 @@ export function AbsorptionSpectroscopyArticle() {
             Absorpční spektroskopie umožňuje soustavně měřit CO₂, metan, vodní páru a
             další plyny ve vzduchu. Slouží ke sledování pozadí atmosféry, místních
             zdrojů i výměny plynů s povrchem. Laboratorní laserový postup NOAA pro CO₂
-            pracuje s kalibrovaným rozsahem přibližně 250–800 ppm.{" "}
-            <SourceLink id="WEB_NIST_Greenhouse_Gas_Measurement">(NIST: měření skleníkových plynů)</SourceLink>,{" "}
-            <SourceLink id="2021_NOAA_CO2_Analysis">(NOAA, 2021: analýza CO₂)</SourceLink>
+            pracuje s kalibrovaným rozsahem přibližně 250–800 ppm{" "}
+            <SourceLink id="WEB_NIST_Greenhouse_Gas_Measurement">(NIST, měření skleníkových plynů</SourceLink>,{" "}
+            <SourceLink id="2021_NOAA_CO2_Analysis">NOAA 2021, analýza CO₂)</SourceLink>.
           </p>
         </div>
-        <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
-          <p>
-            <strong>Navazující vysvětlení:</strong>{" "}
-            <a href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/#jadra-a-okraje">Proč další CO₂ mění tepelné záření Země</a>
-            {" "}ukazuje, jak naměřené absorpční vlastnosti souvisejí s přenosem
-            energie v atmosféře a proč silné pohlcování části spektra účinek nezastaví.
-          </p>
-          <p>Laboratorní měření pohlcování ozonu využívá také vysvětlení <a href="/mechanismy/zmeny-ozonu-ve-stratosfere/#pohlcovani-a-teplo">jarního ochlazení stratosféry nad Antarktidou</a>.</p>
-        </aside>
-        <p>Jak se může podíl CO₂ ve vzduchu vyvíjet při různých emisích, počítá projekce <a href="/projekce/podil-co2-v-atmosfere/">Jaká část vypuštěného CO₂ zůstane v atmosféře?</a></p>
       </div>
     </article>
   );

@@ -2,6 +2,7 @@
 
 import { useId, useState } from "react";
 import { DAY_SECONDS, YEAR_SECONDS, amplitudeRatio, formatCs, lagSeconds, waveAnomaly } from "../lib/aids/permafrost";
+import { AidChoices, AidLayout, AidSlider } from "./AidLayout";
 import aid from "./InteractiveAid.module.css";
 import styles from "./PermafrostAid.module.css";
 
@@ -55,17 +56,19 @@ export function PermafrostWaveAid() {
   const showLag = !negligible && lagRounded > 0;
 
   let sentence: string;
+  let detail: string | null = null;
   if (depth === 0) {
     sentence = `Na povrchu je výkyv celý, ${AMPLITUDE} °C nad průměr, a nic se nezpožďuje.`;
   } else if (negligible) {
-    sentence = `V hloubce ${depthText} zbývá z ${period.name} výkyvu méně než 1 %. Kolísání s touto periodou tam už prakticky není znát.`;
+    sentence = `V hloubce ${depthText} zbývá z ${period.name} výkyvu méně než 1 %, kolísání s touto periodou tam už prakticky není znát.`;
   } else {
-    sentence = `V hloubce ${depthText} zbývá z ${period.name} výkyvu asi ${percent} %. Když povrch vystoupí o ${AMPLITUDE} °C nad průměr, v této hloubce teplota vystoupí jen o ${formatCs(AMPLITUDE * ratio, 1)} °C`
-      + (lagRounded > 0 ? ` a maxima dosáhne asi o ${lagLabel} později.` : ".");
+    sentence = `V hloubce ${depthText} zbývá z ${period.name} výkyvu asi ${percent} %`
+      + (lagRounded > 0 ? ` a maximum tam nastane asi o ${lagLabel} později než na povrchu.` : ".");
+    detail = `Když povrch vystoupí o ${AMPLITUDE} °C nad průměr, v této hloubce teplota vystoupí jen o ${formatCs(AMPLITUDE * ratio, 1)} °C.`;
   }
-  const description = `Průběh teploty během jedné periody. Přerušovaná křivka ukazuje povrch s výkyvem ${AMPLITUDE} °C kolem průměru, plná křivka hloubku ${depthText}. ${sentence}`;
+  const description = `Průběh teploty během jedné periody. Přerušovaná křivka ukazuje povrch s výkyvem ${AMPLITUDE} °C kolem průměru, plná křivka hloubku ${depthText}. ${sentence}${detail ? ` ${detail}` : ""}`;
 
-  return <>
+  const chart = (
     <svg className={`${aid.chart} ${styles.waveChart}`} viewBox={`0 0 ${W} ${H}`} role="img" aria-label={description}>
       {[-10, -5, 0, 5, 10].map(value => <g key={value}>
         <line className={value === 0 ? styles.axis : styles.grid} x1={LEFT} x2={RIGHT} y1={yAt(value)} y2={yAt(value)} />
@@ -89,25 +92,19 @@ export function PermafrostWaveAid() {
       <circle className={styles.surfaceDot} cx={surfacePeakX} cy={yAt(AMPLITUDE)} r={6} />
       {negligible ? null : <circle className={styles.depthDot} cx={deepPeakX} cy={deepPeakY} r={6} />}
     </svg>
+  );
 
-    <ul className={aid.legend}>
+  return <AidLayout
+    legend={<>
       <li><span className={`${aid.swatch} ${styles.dashed} ${styles.colorAbove}`} aria-hidden="true" />přerušovaná čára: povrch</li>
       <li><span className={`${aid.swatch} ${styles.colorBelow}`} aria-hidden="true" />plná čára: hloubka {depthText}</li>
-    </ul>
-
-    <output className={aid.readout} aria-live="polite">{sentence}</output>
-
-    <div className={aid.controls}>
-      <div className={aid.control}>
-        <label htmlFor={`${id}-hloubka`}>Hloubka: <span className={aid.controlValue}>{depthText}</span></label>
-        <input id={`${id}-hloubka`} type="range" min={0} max={12} step={0.25} value={depth} onChange={event => setDepth(Number(event.target.value))} />
-      </div>
-      <fieldset className={styles.group}>
-        <legend>Jak dlouho trvá jeden výkyv</legend>
-        <div className={aid.buttonRow}>
-          {periods.map(item => <button key={item.id} type="button" className={aid.button} aria-pressed={periodId === item.id} onClick={() => setPeriodId(item.id)}>{item.label}</button>)}
-        </div>
-      </fieldset>
-    </div>
-  </>;
+    </>}
+    chart={chart}
+    sliderIds={[`${id}-hloubka`]}
+    sliders={<AidSlider id={`${id}-hloubka`} label="Hloubka" shown={depthText} valueText={depthText} min={0} max={12} step={0.25} value={depth} onChange={setDepth} />}
+    result={sentence}
+    choices={<AidChoices legend="Jak dlouho trvá jeden výkyv"
+      options={periods.map(item => ({ key: item.id, label: item.label, pressed: periodId === item.id, onSelect: () => setPeriodId(item.id) }))} />}
+    more={detail ? <p className={aid.note}>{detail}</p> : null}
+  />;
 }

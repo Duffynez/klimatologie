@@ -2,11 +2,12 @@ import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/radiosounding/example.json";
+import { FigureSource, FileList } from "./FileLinks";
 
 const dataPath = "/data/methods/radiosounding";
 const number = (value: number, digits = 1) => value.toLocaleString("cs-CZ", {
   minimumFractionDigits: digits, maximumFractionDigits: digits,
-});
+}).replace("-", "−");
 
 export function RadiosoundingArticle() {
   return (
@@ -18,8 +19,9 @@ export function RadiosoundingArticle() {
           pod balonem. Radiosonda během výstupu opakovaně měří teplotu a vlhkost vzduchu,
           podle provedení také tlak, a své údaje vysílá rádiem na zem. Z její polohy a pohybu
           získáváme výšku a vítr. Uspořádáním těchto údajů podle výšky vzniká <strong>výškový profil</strong>,
-          tedy záznam toho, jak se vlastnosti atmosféry mění směrem vzhůru.{" "}
-          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, kapitola 2)</SourceLink>
+          tedy záznam toho, jak se vlastnosti atmosféry mění směrem vzhůru{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">(Sommer a kol. 2023, kapitola 2)</SourceLink>.{" "}
+          Opakované výstupy jsou jedním z podkladů pozorování <a href="/pozorovani/stratosfericke-ochlazovani/#radiosondy">teploty stratosféry</a>.
         </p>
         <p>
           Podrobně si postup vysvětlíme na sondě Vaisala RS41-SGP, která má čidla teploty,
@@ -34,16 +36,16 @@ export function RadiosoundingArticle() {
           Balon je naplněný vodíkem nebo heliem. Tyto plyny mají menší hustotu než okolní vzduch,
           takže vztlak může zvednout balon i zavěšenou sondu. Při výstupu tlak okolního vzduchu
           klesá a plyn uvnitř balonu se rozpíná. Obal se postupně napíná, až praskne. Sonda potom
-          klesá, zpravidla s padákem. Pozemní anténa přijímá její údaje během letu, jak ukazuje
-          <SourceLink id="WEB_NOAA_Radiosonde_Observation_27e1f005"> popis provozu americké
+          klesá, zpravidla s padákem. Pozemní anténa přijímá její údaje během letu, jak ukazuje{" "}
+          <SourceLink id="WEB_NOAA_Radiosonde_Observation_27e1f005">popis provozu americké
           meteorologické služby</SourceLink>.
         </p>
         <p>
           Teplotní a vlhkostní čidlo vyčnívají na raménku z těla sondy přímo do proudícího vzduchu.
           Elektronika, baterie a přijímač družicové navigace jsou chráněné uvnitř. Dlouhý závěs
           odděluje sondu od balonu, aby čidla měřila vzduch co nejméně ovlivněný jeho povrchem.
-          Při stoupání kolem čidel stále proudí nový vzduch z právě procházené vrstvy.
-          <SourceLink id="2023_GRUAN_RS41_TD8"> Kapitola 2 dokumentace</SourceLink> zachycuje
+          Při stoupání kolem čidel stále proudí nový vzduch z právě procházené vrstvy.{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">Kapitola 2 dokumentace</SourceLink> zachycuje
           uspořádání i jednotlivé součásti.
         </p>
         <ArticleFigure
@@ -54,10 +56,12 @@ export function RadiosoundingArticle() {
           sizes="(max-width: 700px) 100vw, 770px">
           Vypouštění radiosondy z lodi Ronald H. Brown při výzkumu atmosféry a oceánu ATOMIC
           v lednu 2020. Balon vlevo vynáší malý přístroj, který právě pouští výzkumnice vpravo.
-          Z bílé skříňky vyčnívá raménko s čidly vystavenými vzduchu.
-          Foto: Richard Marchbanks, CIRES/NOAA. Zdroj:{" "}
+          Z bílé skříňky vyčnívá raménko s čidly vystavenými vzduchu.{" "}
+          <FigureSource>
+            Foto: Richard Marchbanks, CIRES/NOAA. Zdroj:{" "}
           <SourceLink id="2020_NOAA_ATOMIC_Photos">fotogalerie ATOMIC</SourceLink>,
           {" "}<SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínky použití NOAA</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <figure className="method-flow">
           <div className="method-flow__track" aria-label="Cesta od vzduchu kolem sondy k výškovému profilu">
@@ -70,22 +74,24 @@ export function RadiosoundingArticle() {
             <div><span>4</span><strong>Profil atmosféry</strong><small>Teplota, vlhkost a vítr jsou přiřazené k výšce a času.</small></div>
           </div>
           <figcaption>
+          Šipky ukazují předání odečtů elektronice, rádiový přenos a sestavení profilu.
+          Část převodů může proběhnout už v sondě, jejich rozdělení mezi přístroj a pozemní
+          software závisí na systému.{" "}
+          <FigureSource>
             Vlastní schéma podle <SourceLink id="2023_GRUAN_RS41_TD8">GRUAN-TD-8, kapitol 2 a 7</SourceLink>.
-            Šipky ukazují předání odečtů elektronice, rádiový přenos a sestavení profilu.
-            Část převodů může proběhnout už v sondě, jejich rozdělení mezi přístroj a pozemní software
-            závisí na systému.
-          </figcaption>
+          </FigureSource>
+        </figcaption>
         </figure>
 
         <h3>Jak získáme teplotu, vlhkost a tlak</h3>
         <p>
           Každé čidlo převádí působení okolního vzduchu na změnu elektrické vlastnosti, kterou umí
-          elektronika odečíst. Aby z ní vznikl údaj ve stupních nebo procentech, potřebujeme
-          <strong> kalibraci</strong>. V laboratoři vystavíme čidlo známým podmínkám a jeho odečty
+          elektronika odečíst. Aby z ní vznikl údaj ve stupních nebo procentech, potřebujeme{" "}
+          <strong>kalibraci</strong>. V laboratoři vystavíme čidlo známým podmínkám a jeho odečty
           porovnáme s referenčními přístroji. Z těchto porovnání stanovíme vztah, podle kterého
-          pak převádíme odečet při letu na měřenou veličinu.{" "}
-          <SourceLink id="2017_Vaisala_RS41">(Vaisala, kapitoly 2 a 3)</SourceLink>{" "}
-          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíly 3.2.1 a 5.3)</SourceLink>
+          pak převádíme odečet při letu na měřenou veličinu{" "}
+          <SourceLink id="2017_Vaisala_RS41">(Vaisala 2017, kapitoly 2 a 3</SourceLink>,{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">Sommer a kol. 2023, oddíly 3.2.1 a 5.3)</SourceLink>.
         </p>
         <p>
           Referenční teploměry a vlhkoměry výrobce mají doložený řetězec porovnání až k jednotkám
@@ -101,34 +107,35 @@ export function RadiosoundingArticle() {
           Odpor vyjadřuje, jak silně materiál brání průchodu elektrického proudu. Elektronika
           odečte odpor a podle kalibračního vztahu mu přiřadí teplotu čidla. Protože čidlo
           přijímá a odevzdává teplo okolnímu vzduchu, jeho teplota sleduje teplotu procházené
-          vrstvy. Samotný princip podrobněji vysvětluje
-          <a href="/metody/odporova-termometrie-a-termistory/"> odporová termometrie</a>,
+          vrstvy. Samotný princip podrobněji vysvětluje{" "}
+          <a href="/metody/odporova-termometrie-a-termistory/">odporová termometrie</a>,
           provedení sondy <SourceLink id="2017_Vaisala_RS41">kapitola 2 dokumentace RS41</SourceLink>.
         </p>
+        <h3 id="vlhkostni-cidlo">Jak sonda měří vlhkost</h3>
         <p>
-          Vlhkostní čidlo zjišťuje <strong>relativní vlhkost</strong>, značenou RH z anglického
-          <em> relative humidity</em>. Vodní pára tvoří část vzduchu a přispívá k jeho tlaku.
+          Vlhkostní čidlo zjišťuje <strong>relativní vlhkost</strong>, značenou RH z anglického{" "}
+          <em>relative humidity</em>. Vodní pára tvoří část vzduchu a přispívá k jeho tlaku.
           Relativní vlhkost porovnává tento příspěvek s tlakem páry při nasycení za téže teploty.
           Při nasycení je pára v rovnováze s kapalnou vodou, do které se vrací stejné množství
           molekul, jaké se z ní vypařuje. Poměr vyjádřený v procentech říká, jak blízko je vzduch
           tomuto stavu. Tlak při nasycení s teplotou roste, a proto údaj o relativní vlhkosti
-          vždy patří k určité teplotě.{" "}
-          <SourceLink id="2021_NIST_Humidity_Calibration">(NIST, oddíl 3)</SourceLink>
+          vždy patří k určité teplotě{" "}
+          <SourceLink id="2021_NIST_Humidity_Calibration">(Meyer a kol. 2021, oddíl 3)</SourceLink>.
         </p>
         <p>
           Čidlo obsahuje tenkou vrstvu polymeru, látky tvořené dlouhými molekulovými řetězci,
           mezi dvěma vodivými vrstvami. Polymer přijímá a uvolňuje vodu podle relativní
-          vlhkosti okolí. Přijatá voda mění elektrickou
-          <strong> kapacitu</strong>, tedy množství náboje, které se v čidle uloží při daném napětí.
+          vlhkosti okolí. Přijatá voda mění elektrickou{" "}
+          <strong>kapacitu</strong>, tedy množství náboje, které se v čidle uloží při daném napětí.
           Elektronika změnu kapacity odečte a kalibrační vztah ji převede na relativní vlhkost
-          u povrchu čidla. Podrobnější vysvětlení nabízí
-          <a href="/metody/hygrometrie/"> hygrometrie</a>.{" "}
-          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíl 2.1.3.2)</SourceLink>
+          u povrchu čidla. Podrobnější vysvětlení nabízí{" "}
+          <a href="/metody/hygrometrie/">hygrometrie</a>{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">(Sommer a kol. 2023, oddíl 2.1.3.2)</SourceLink>.
         </p>
         <p>
           Vlhkostní prvek RS41 se za letu vyhřívá, aby na něm voda nekondenzovala a nenamrzala.
-          Je proto teplejší než okolní vzduch a má vlastní teplotní čidlo.{" "}
-          <SourceLink id="2017_Vaisala_RS41">(Vaisala, kapitola 3)</SourceLink>{" "}
+          Je proto teplejší než okolní vzduch a má vlastní teplotní čidlo{" "}
+          <SourceLink id="2017_Vaisala_RS41">(Vaisala 2017, kapitola 3)</SourceLink>.{" "}
           Software z jeho teploty
           a relativní vlhkosti určí tlak vodní páry. Ten potom porovná s tlakem při nasycení
           za teploty okolního vzduchu, kterou dodá platinový teploměr. Tak získá relativní
@@ -136,13 +143,14 @@ export function RadiosoundingArticle() {
           při níž by ochlazovaný vzduch za stejného tlaku a obsahu páry dosáhl nasycení.
           Převod relativní vlhkosti popisuje <SourceLink id="2023_GRUAN_RS41_TD8">dokumentace GRUAN v oddílu 2.1.3.2, rovnice 2.2–2.4</SourceLink>.
         </p>
+        <h3 id="tlak-a-priprava-sondy">Měření tlaku a příprava před startem</h3>
         <p>
           Tlakové čidlo varianty RS41-SGP má tenkou křemíkovou membránu nad uzavřenou dutinou.
           Tlak okolního vzduchu membránu prohýbá. Tím se mění vzdálenost vodivých ploch v čidle,
           a tedy i jejich elektrická kapacita. Převod určený při známých tlacích a teplotách
           poskytne tlak vzduchu. V meteorologii jej běžně udáváme v hektopascalech, značka hPa,
-          přičemž jeden hektopascal je sto pascalů.
-          <SourceLink id="2023_GRUAN_RS41_TD8"> Oddíl 2.1.3.3</SourceLink> popisuje konstrukci tohoto čidla.
+          přičemž jeden hektopascal je sto pascalů.{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">Oddíl 2.1.3.3</SourceLink> popisuje konstrukci tohoto čidla.
         </p>
         <p>
           Před vypuštěním projde sonda pozemní přípravou. Obsluha ověří její funkci, ohřev odstraní
@@ -150,8 +158,8 @@ export function RadiosoundingArticle() {
           vlhkosti. Tlakové čidlo se porovná s barometrem, přístrojem pro měření tlaku na stanici.
           Do systému se zadá poloha
           stanice a výšky referenčních přístrojů, aby pozemní a letová měření používala společný
-          výškový základ. Průběh přípravy uvádí
-          <SourceLink id="2023_GRUAN_RS41_TD8"> dokumentace v oddílech 3.1.1 a 3.2</SourceLink>.
+          výškový základ. Průběh přípravy uvádí{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">dokumentace v oddílech 3.1.1 a 3.2</SourceLink>.
         </p>
 
         <h3>Kde sonda měří a jak určuje vítr</h3>
@@ -159,14 +167,14 @@ export function RadiosoundingArticle() {
           Ke každému odečtu potřebujeme znát místo měření. Přijímač družicového systému GPS,
           anglicky <em>Global Positioning System</em>, sleduje časování signálů několika družic.
           Z doby jejich cesty a známých poloh družic určuje polohu sondy. Opakovaná určení polohy
-          poskytují zeměpisnou šířku, délku a výšku podél celé dráhy letu.{" "}
-          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíl 2.1.3.4 a příloha D.2)</SourceLink>
+          poskytují zeměpisnou šířku, délku a výšku podél celé dráhy letu{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">(Sommer a kol. 2023, oddíl 2.1.3.4 a příloha D.2)</SourceLink>.
         </p>
         <p>
           Výška z GPS se nejprve vztahuje k referenčnímu elipsoidu, hladké ploše, která matematicky
           přibližuje tvar Země. Software ji pomocí modelu střední mořské hladiny převede na
-          nadmořskou výšku. V meteorologických souborech se navíc často používá
-          <strong> geopotenciální výška</strong>. Ta upravuje výškovou souřadnici podle toho,
+          nadmořskou výšku. V meteorologických souborech se navíc často používá{" "}
+          <strong>geopotenciální výška</strong>. Ta upravuje výškovou souřadnici podle toho,
           že tíhové zrychlení není ve všech zeměpisných šířkách a výškách stejné.
           Díky tomu lze při výpočtech s tíhou vzduchu používat jednu standardní hodnotu
           tíhového zrychlení. Udává se v geopotenciálních metrech, značka gpm. Je blízká běžné
@@ -178,16 +186,16 @@ export function RadiosoundingArticle() {
           a proto jeho posun za známý čas poskytuje rychlost a směr proudění. Software odděluje
           plynulý pohyb soupravy od kývání sondy na závěsu a od drobných výkyvů navigačních údajů.
           Svislý pohyb má jiný význam: výstup zajišťuje i vlastní vztlak balonu, takže rychlost
-          stoupání není přímo rychlostí svislého proudění vzduchu.{" "}
-          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíly 4.4.3 a 4.4.4)</SourceLink>
+          stoupání není přímo rychlostí svislého proudění vzduchu{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">(Sommer a kol. 2023, oddíly 4.4.3 a 4.4.4)</SourceLink>.
         </p>
         <p>
           Konkrétní výpočet větru se liší podle zpracování. Software výrobce využívá spolu
           s polohou také Dopplerův jev, změnu přijímané frekvence družicových signálů způsobenou
-          vzájemným pohybem. Referenční síť výškových měření GRUAN,
-          <em> GCOS Reference Upper-Air Network</em>, počítá vítr ze změn vyhlazených souřadnic za čas.
-          Vyhlazení potlačí rychlé výkyvy a zachová pomalejší pohyb soupravy.
-          <SourceLink id="2023_GRUAN_RS41_TD8"> Strana 24 a oddíl 4.4.3</SourceLink> rozlišují
+          vzájemným pohybem. Referenční síť výškových měření GRUAN,{" "}
+          <em>GCOS Reference Upper-Air Network</em>, počítá vítr ze změn vyhlazených souřadnic za čas.
+          Vyhlazení potlačí rychlé výkyvy a zachová pomalejší pohyb soupravy.{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">Strana 24 a oddíl 4.4.3</SourceLink> rozlišují
           oba postupy. GRUAN je součástí globálního systému sledování klimatu a poskytuje také
           podrobný postup zpracování s vyčíslenými nejistotami.
         </p>
@@ -199,8 +207,8 @@ export function RadiosoundingArticle() {
           Její základ vzniká v laboratoři: čidlo se ozařuje při různém tlaku a proudění
           a zjišťuje se, o kolik se ohřeje nad teplotu vzduchu. Při letu software tento vztah
           použije spolu s odhadem osvětlení a větrání čidla. Odhadnutý příspěvek slunečního
-          ohřevu od naměřené teploty odečte.{" "}
-          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíl 4.1)</SourceLink>
+          ohřevu od naměřené teploty odečte{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">(Sommer a kol. 2023, oddíl 4.1)</SourceLink>.
         </p>
         <p>
           Další zpracování se týká rychlosti odezvy. Čidlo potřebuje určitý čas, aby se přizpůsobilo
@@ -214,8 +222,8 @@ export function RadiosoundingArticle() {
           či dopočítané veličiny. Zvolíme-li teplotu a vyneseme ji proti výšce, dostaneme
           teplotní profil. Ukáže, ve kterých vrstvách se směrem vzhůru ochlazuje a kde naopak
           otepluje. Stejným způsobem lze číst změny vlhkosti nebo větru.
-          Jednotlivé body vznikají postupně během letu na místech, kam sondu unáší vítr.{" "}
-          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, kapitola 7)</SourceLink>
+          Jednotlivé body vznikají postupně během letu na místech, kam sondu unáší vítr{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">(Sommer a kol. 2023, kapitola 7)</SourceLink>.
         </p>
         <p>
           K porovnání dvou výšek můžeme vypočítat průměrnou změnu teploty na kilometr.
@@ -228,11 +236,11 @@ export function RadiosoundingArticle() {
         </p>
         <p>
           Místo výšky může svislou polohu určovat tlak. <strong>Tlaková hladina</strong> je
-          úroveň se zvoleným tlakem vzduchu. Její výška se mění podle teploty vzduchu pod ní.{" "}
-          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO č. 8, svazek I, oddíl 12.5.4.1)</SourceLink>{" "}
+          úroveň se zvoleným tlakem vzduchu. Její výška se mění podle teploty vzduchu pod ní{" "}
+          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">(WMO 2024, příručka č. 8, svazek I, oddíl 12.5.4.1)</SourceLink>.{" "}
           Tlaková hladina proto umožňuje porovnávat měření při stejném tlaku i tehdy, když se nacházejí
-          v různých nadmořských výškách. Převody vysvětluje
-          <a href="/metody/mereni-tlaku-a-hydrostaticke-vysky/"> měření tlaku a hydrostatické výšky</a>,
+          v různých nadmořských výškách. Převody vysvětluje{" "}
+          <a href="/metody/mereni-tlaku-a-hydrostaticke-vysky/">měření tlaku a hydrostatické výšky</a>,
           výpočet tlaku z výšky sondy <SourceLink id="2023_GRUAN_RS41_TD8">dokumentace GRUAN v oddílu 4.4.2</SourceLink>.
         </p>
 
@@ -244,27 +252,29 @@ export function RadiosoundingArticle() {
         <p>
           Jednotlivý profil zachycuje stav atmosféry během letu. Pro klimatologii spojujeme
           opakované výstupy z mnoha stanic a porovnáváme stejné tlakové hladiny či výšky
-          ve srovnatelných termínech. Tak lze sledovat dlouhodobé změny popsané v článcích
-          <a href="/pozorovani/stratosfericke-ochlazovani/#radiosondy"> Teplota stratosféry</a> a
-          <a href="/pozorovani/narust-vlhkosti/#radiosondy"> Vlhkost atmosféry</a>.{" "}
-          <SourceLink id="DOI_10_1029_2005jd006169">(Free a kol., metody)</SourceLink>
+          ve srovnatelných termínech. Tak lze sledovat dlouhodobé změny popsané v článcích{" "}
+          <a href="/pozorovani/stratosfericke-ochlazovani/#radiosondy">Teplota stratosféry</a> a{" "}
+          <a href="/pozorovani/narust-vlhkosti/#radiosondy">Vlhkost atmosféry</a>{" "}
+          <SourceLink id="DOI_10_1029_2005jd006169">(Free a kol. 2005, metody)</SourceLink>.{" "}
+          Porovnání výškových teplotních profilů s ozonem pomáhá testovat,{" "}
+          <a href="/mechanismy/zmeny-ozonu-ve-stratosfere/#test-profily">proč se nad Antarktidou ochladila jarní stratosféra</a>.
         </p>
         <p>
           <SourceLink id="WEB_NOAA_Integrated_Global_Radiosonde_Archive_IGRA_ab0ea6c1">Integrovaný
           globální radiosondový archiv, IGRA</SourceLink>, shromažďuje měření z různých stanic
           a kontroluje jejich kvalitu. Pro dlouhodobá porovnání na tuto kontrolu navazuje
           homogenizace. Ta pomocí historie stanic a porovnání měření hledá a upravuje skoky
-          způsobené změnami přístrojů nebo provozu. Postup rozvádí
-          <a href="/metody/kontrola-kvality-a-homogenizace/"> kontrola kvality a homogenizace</a>.
+          způsobené změnami přístrojů nebo provozu. Postup rozvádí{" "}
+          <a href="/metody/kontrola-kvality-a-homogenizace/">kontrola kvality a homogenizace</a>.
         </p>
         <p>
-          Konkrétní klimatické zpracování představili
-          <SourceLink id="DOI_10_1029_2005jd006169"> Freeová a spoluautoři v roce 2005</SourceLink>.
+          Konkrétní klimatické zpracování představili{" "}
+          <SourceLink id="DOI_10_1029_2005jd006169">Freeová a spoluautoři v roce 2005</SourceLink>.
           Z měření 85 stanic sestavili oblastní průměry teplotních odchylek na třinácti
           tlakových hladinách pro období 1958–2004. Odchylka vyjadřuje rozdíl proti
           zvolenému dlouhodobému průměru, takže ukazuje, jak se teplota v čase mění.
-          Výsledkem je soubor RATPAC,
-          <em> Radiosonde Atmospheric Temperature Products for Assessing Climate</em>, určený
+          Výsledkem je soubor RATPAC,{" "}
+          <em>Radiosonde Atmospheric Temperature Products for Assessing Climate</em>, určený
           ke sledování vývoje teploty atmosféry. Práce dokládá výběr vstupů a úpravy
           nehomogenit. Sonda zde poskytuje místní měření, jejich souhrn a následné zpracování
           umožňují sledovat změny klimatu.
@@ -281,22 +291,23 @@ export function RadiosoundingArticle() {
           vítr. Studie obsahuje zapojení, kalibraci i skutečný záznam letu. Dnešní sondy
           používají digitální přenos a družicovou navigaci.
         </p>
+        <h3 id="vypocet-tlaku">Výpočet tlaku bez tlakového čidla</h3>
         <p>
           Družicové určení výšky umožňuje také konstrukci bez tlakového čidla, například RS41-SG.
           Výchozí tlak dodá barometr na stanici. Z něj se postupuje vzhůru po tenkých vrstvách,
           jejichž tloušťku známe z navigace a teplotu a vlhkost z čidel.
           Výpočet předpokládá <strong>hydrostatickou rovnováhu</strong>: rozdíl tlaku mezi
           dolní a horní hranicí vrstvy vyvažuje tíhu vzduchu uvnitř. Z vlastností vrstvy
-          tak můžeme určit, o kolik v ní tlak klesne.{" "}
-          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíl 4.4.2)</SourceLink>
+          tak můžeme určit, o kolik v ní tlak klesne{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">(Sommer a kol. 2023, oddíl 4.4.2)</SourceLink>.
         </p>
         <p>
           Teplota a vlhkost vstupují do výpočtu proto, že ovlivňují hustotu vzduchu, a tedy
           hmotnost dané vrstvy. Jejich společný vliv vyjadřuje <strong>virtuální teplota</strong>.
           Je to teplota, kterou by měl suchý vzduch se stejným tlakem a hustotou jako měřený
           vlhký vzduch. Díky tomuto přepočtu můžeme použít vztah pro suchý vzduch i tehdy,
-          když obsahuje vodní páru.{" "}
-          <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, oddíl 4.4.2)</SourceLink>
+          když obsahuje vodní páru{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">(Sommer a kol. 2023, oddíl 4.4.2)</SourceLink>.
         </p>
         <p>
           Pro vrstvu s přibližně stálou virtuální teplotou platí v geopotenciální výšce:
@@ -313,36 +324,36 @@ export function RadiosoundingArticle() {
           Značka exp označuje exponenciální funkci. Záporný výraz v jejím argumentu zajistí,
           že při postupu vzhůru dostaneme menší tlak. Tvar s geopotenciální výškou
           a standardním tíhovým zrychlením uvádí{" "}
-          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">příručka WMO č. 8, svazek I, oddíl 12.5.5.2</SourceLink>, konstantu R<sub>d</sub>{" "}
+          <SourceLink id="WEB_World_Meteorological_Organiz_prirucka_WMO_c_8_f7933a04">příručka Světové meteorologické organizace (WMO) č. 8, svazek I, oddíl 12.5.5.2</SourceLink>, konstantu R<sub>d</sub>{" "}
           a virtuální teplotu <SourceLink id="2023_GRUAN_RS41_TD8">GRUAN, oddíl 4.4.2</SourceLink>.
         </p>
         <p>
           Vypočtený tlak na horní hranici se stane výchozím tlakem pro další vrstvu.
-          Postup opakujeme s její teplotou a vlhkostí až do konce profilu.
-          <SourceLink id="2023_GRUAN_RS41_TD8"> Oddíl 4.4.2 dokumentace GRUAN</SourceLink>
+          Postup opakujeme s její teplotou a vlhkostí až do konce profilu.{" "}
+          <SourceLink id="2023_GRUAN_RS41_TD8">Oddíl 4.4.2 dokumentace GRUAN</SourceLink>
           {" "}uvádí výpočet s geometrickou výškou a místním tíhovým zrychlením, který vychází
           ze stejné rovnováhy. Obě provedení sondy tedy poskytují tlakový profil,
           jedno z tlakového čidla a druhé výpočtem z výšky a vlastností vzduchu.
         </p>
 
-        <h2 id="nejistoty">Nejistoty a ověření měření</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek nejvíce ovlivňují ohřev čidel sluncem, rychlost jejich reakce a podmínky letu.
-          Korekce tyto vlivy omezují, jemné přechody mezi vrstvami však mohou zůstat vyhlazené.
-          <SourceLink id="DOI_10_5194_amt_9_3115_2016"> Porovnání dvaceti společných letů RS41 a RS92
+          Korekce tyto vlivy omezují, jemné přechody mezi vrstvami však mohou zůstat vyhlazené.{" "}
+          <SourceLink id="DOI_10_5194_amt_9_3115_2016">Porovnání dvaceti společných letů RS41 a RS92
           v Oklahomě</SourceLink> zjistilo pod 28 km velikost mediánu teplotního rozdílu nejvýše 0,13 °C.
           Medián je prostřední hodnota rozdílů mezi sondami po jejich seřazení v dané výšce. Takové porovnání
           ověřuje vzájemnou shodu za podmínek kampaně, společnou chybu obou přístrojů může přehlédnout.
         </p>
         <details className="method-details">
-          <summary>Podrobnosti o přesnosti, rozlišení a porovnání sond</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <p>
             Ohřev sluncem závisí na záření, tlaku a proudění kolem čidla. V chladu se navíc
             zpomaluje reakce vlhkoměru. Sekundový přenos dat proto neznamená, že sonda rozliší
             každou tenkou vrstvu. Záleží i na rychlosti výstupu, vyhlazování a výpadcích příjmu.
             Hodnoty převedené na standardní tlakové hladiny mohou být interpolované,
-            tedy odhadnuté mezi sousedními záznamy.
-            <SourceLink id="2023_GRUAN_RS41_TD8"> GRUAN, oddíly 4.1 a 4.2</SourceLink>, dokládá
+            tedy odhadnuté mezi sousedními záznamy.{" "}
+            <SourceLink id="2023_GRUAN_RS41_TD8">GRUAN, oddíly 4.1 a 4.2</SourceLink>, dokládá
             zkoušky odezvy i nejistoty korekcí.
           </p>
           <p>
@@ -356,8 +367,8 @@ export function RadiosoundingArticle() {
             Jde o parametry tohoto výrobku, nikoli všech radiosond.
           </p>
           <p>
-            Stabilitu kalibrace po skladování prověřují pozemní kontroly.
-            <SourceLink id="2023_GRUAN_RS41_TD8"> GRUAN v oddílu 3.2</SourceLink> přidává porovnání
+            Stabilitu kalibrace po skladování prověřují pozemní kontroly.{" "}
+            <SourceLink id="2023_GRUAN_RS41_TD8">GRUAN v oddílu 3.2</SourceLink> přidává porovnání
             se samostatnými referencemi v ustálené vlhkostní komoře. Výsledky používá
             k posouzení kvality a nejistoty, nikoli k dalšímu seřízení. Chování v chladném
             a řídkém vzduchu ověřují laboratorní zkoušky a skutečné lety.
@@ -376,13 +387,13 @@ export function RadiosoundingArticle() {
             a teplotní měření. U výpočtu změny teploty na kilometr potřebujeme nejistoty obou
             teplot a výšek i jejich společné chyby. Pražský soubor použitý níže tyto podklady
             neobsahuje, proto nejistotu výsledku nevyčíslujeme. Počet desetinných míst
-            vyjadřuje způsob zápisu, nikoli přesnost měření.{" "}
-            <SourceLink id="2023_GRUAN_RS41_TD8">(GRUAN, kapitola 6 a příloha D.3)</SourceLink>
+            vyjadřuje způsob zápisu, nikoli přesnost měření{" "}
+            <SourceLink id="2023_GRUAN_RS41_TD8">(Sommer a kol. 2023, kapitola 6 a příloha D.3)</SourceLink>.
           </p>
           <p>
             Při sestupu se mění větrání a orientace sondy i procházená část atmosféry.
             Produkt RS41-GDP.1 popsaný v <SourceLink id="2023_GRUAN_RS41_TD8">dokumentaci GRUAN</SourceLink>
-            {" "}proto zahrnuje jen výstup. <SourceLink id="2025_CHMU_Radiosonde_Format">ČHMÚ zveřejňuje
+            {" "}proto zahrnuje jen výstup. <SourceLink id="2025_CHMU_Radiosonde_Format">Český hydrometeorologický ústav (ČHMÚ) zveřejňuje
             výstup a sestup odděleně</SourceLink>.
           </p>
           <p>
@@ -395,12 +406,11 @@ export function RadiosoundingArticle() {
           </p>
         </details>
 
-        <h2 id="priklad">Skutečný profil z Prahy-Libuše</h2>
+        <h2 id="priklad">Příklad: profil z Prahy-Libuše</h2>
         <p>
           Na měření z <strong>1. ledna 2025</strong> si ukážeme, jak číst teplotní profil
           a vypočítat změnu teploty ve vybrané vrstvě. Použijeme vzestupnou část letu
-          z <SourceLink id="2025_CHMU_Prague_Radiosonde_January">měsíčního archivu Českého
-          hydrometeorologického ústavu, ČHMÚ</SourceLink>. Sonda odstartovala v 11:15:10 UTC,
+          z <SourceLink id="2025_CHMU_Prague_Radiosonde_January">měsíčního archivu ČHMÚ</SourceLink>. Sonda odstartovala v 11:15:10 UTC,
           tedy koordinovaného světového času. Pozorování je zařazené k termínu 12:00 UTC,
           jednotlivé údaje však mají vlastní časy podle toho, kdy sonda danou vrstvou prolétla.
           Soubor obsahuje 5 059 záznamů a končí po 87 minutách a 34 sekundách ve výšce
@@ -415,8 +425,8 @@ export function RadiosoundingArticle() {
         </p>
         <p>
           Tabulka vybírá osm okamžiků letu. Každý řádek spojuje čas od vypuštění, geopotenciální
-          výšku a teplotu v daném místě. Úplný profil obsahuje podle
-          <SourceLink id="2025_CHMU_Radiosonde_Format"> popisu formátu ČHMÚ</SourceLink>
+          výšku a teplotu v daném místě. Úplný profil obsahuje podle{" "}
+          <SourceLink id="2025_CHMU_Radiosonde_Format">popisu formátu ČHMÚ</SourceLink>
           {" "}také tlak, vlhkost, rosný bod, vítr a zeměpisné souřadnice.
         </p>
         <figure className="method-data-output method-data-output--compact">
@@ -435,8 +445,11 @@ export function RadiosoundingArticle() {
           </div>
           <figcaption>
             Výběr osmi původních záznamů ze vzestupné části letu. Časy označují jednotlivá pozorování,
-            nikoli desetiminutové průměry. Hodnoty jsme neinterpolovali. Zdroj:
-            <SourceLink id="2025_CHMU_Prague_Radiosonde_January"> ČHMÚ, Praha-Libuš, leden 2025</SourceLink>.
+            nikoli desetiminutové průměry. Hodnoty jsme neinterpolovali.{" "}
+            <FigureSource>
+              Zdroj:{" "}
+            <SourceLink id="2025_CHMU_Prague_Radiosonde_January">ČHMÚ, Praha-Libuš, leden 2025</SourceLink>.
+            </FigureSource>
           </figcaption>
         </figure>
         <ArticleFigure
@@ -445,10 +458,13 @@ export function RadiosoundingArticle() {
           width={1280}
           height={1440}
           sizes="(max-width: 700px) 100vw, 770px">
-          Vlastní graf ze všech 5 059 záznamů <SourceLink id="2025_CHMU_Prague_Radiosonde_January">ČHMÚ</SourceLink>.
-          Vodorovná osa ukazuje teplotu ve °C, svislá geopotenciální výšku v tisících gpm. Zelená
-          křivka spojuje zveřejněné hodnoty bez dodatečného vyhlazení. Oranžové body a světlý pás
-          vymezují vrstvu použitou ve výpočtu níže. Časové mezery mezi záznamy nejsou všude stejné.
+          Vodorovná osa ukazuje teplotu ve °C, svislá geopotenciální výšku v tisících gpm.
+          Zelená křivka spojuje všech 5 059 zveřejněných hodnot bez dodatečného vyhlazení.
+          Oranžové body a světlý pás vymezují vrstvu použitou ve výpočtu níže.
+          Časové mezery mezi záznamy nejsou všude stejné.{" "}
+          <FigureSource>
+            Vlastní graf ze všech 5 059 záznamů <SourceLink id="2025_CHMU_Prague_Radiosonde_January">ČHMÚ</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <p>
           Graf ukazuje celý teplotní profil. Pro výpočet zvolíme vrstvu mezi desátou a dvacátou
@@ -470,24 +486,29 @@ export function RadiosoundingArticle() {
           Dráhu můžeme sledovat i v zeměpisných souřadnicích. Od startu do posledního záznamu
           se délka změnila z 14,44690° na 17,65844° východní délky a šířka z 50,00780°
           na 50,24151° severní šířky. Sonda tedy během výstupu postupovala převážně na východ.
-          Profil spojuje měření z těchto postupně navštívených míst.{" "}
-          <SourceLink id="2025_CHMU_Prague_Radiosonde_January">(ČHMÚ: původní profil)</SourceLink>
+          Profil spojuje měření z těchto postupně navštívených míst{" "}
+          <SourceLink id="2025_CHMU_Prague_Radiosonde_January">(ČHMÚ 2025, původní profil)</SourceLink>.
         </p>
         <details className="method-details">
-          <summary>Data a skript pro zopakování výpočtu</summary>
+          <summary>Data a postup pro zopakování</summary>
+          <p>
+            Soubory umožňují zopakovat výběr záznamů do tabulky i výpočet změny teploty s výškou.
+          </p>
           <p>
             Stáhněte tři soubory do jedné složky a spusťte <code>node reproduce.mjs</code> v Node.js 22
             nebo novějším. Skript nepotřebuje síť ani další knihovny. Ověří kontrolní součet původního
             CSV, počet záznamů, časy a číselné hodnoty. Vypíše tabulkový výběr i výsledek výpočtu.
           </p>
-          <ul>
-            <li><a href={`${dataPath}/25010112_Praha_ascent_111510.csv`} download>Úplný původní profil ČHMÚ</a></li>
-            <li><a href={`${dataPath}/example.json`} download>Původ, výběr, verze formátu a kontrolní součty</a></li>
-            <li><a href={`${dataPath}/reproduce.mjs`} download>Výpočet a kontrola vstupů</a></li>
-          </ul>
+          <FileList
+            files={[
+              { href: `${dataPath}/25010112_Praha_ascent_111510.csv`, label: "Úplný původní profil ČHMÚ" },
+              { href: `${dataPath}/example.json`, label: "Původ, výběr, verze formátu a kontrolní součty" },
+              { href: `${dataPath}/reproduce.mjs`, label: "Výpočet a kontrola vstupů" },
+            ]}
+          />
           <p>
-            Původní soubor <code>25010112_Praha_ascent_111510.csv</code> odpovídá
-            <SourceLink id="2025_CHMU_Radiosonde_Format"> formátu ČHMÚ 1.0 z 1. dubna 2025</SourceLink>.
+            Původní soubor <code>25010112_Praha_ascent_111510.csv</code> odpovídá{" "}
+            <SourceLink id="2025_CHMU_Radiosonde_Format">formátu ČHMÚ 1.0 z 1. dubna 2025</SourceLink>.
             CSV ukládá hodnoty oddělené čárkami. Zachováváme jej beze změny včetně původních konců řádků.
             Kontrolní součty SHA-256 v metadatech
             určují obsah tohoto souboru i celého měsíčního archivu staženého 4. října 2026.
@@ -495,8 +516,8 @@ export function RadiosoundingArticle() {
             časové body. Kontroly slouží tomuto příkladu a nenahrazují validaci poskytovatele.
           </p>
           <p>
-            Zdroj dat: Český hydrometeorologický ústav, opendata.chmi.cz.
-            <SourceLink id="2026_CHMU_Open_Data_Licence"> ČHMÚ uvádí licenci Creative Commons BY 4.0</SourceLink>.
+            Zdroj dat: Český hydrometeorologický ústav, opendata.chmi.cz.{" "}
+            <SourceLink id="2026_CHMU_Open_Data_Licence">ČHMÚ uvádí licenci Creative Commons BY 4.0</SourceLink>.
             Původní soubor poskytujeme se stejným uvedením původu. Tabulka a graf jsou naše zpracování.
             Graf lze stáhnout také jako <a href="/media/radiosounding/prague-temperature-profile.svg" download>vektorový obrázek</a>.
           </p>
@@ -510,16 +531,13 @@ export function RadiosoundingArticle() {
           </p>
           <p>
             Radiosondáž umožňuje měřit teplotu, vlhkost, tlak a vítr od země až do
-            stratosféry. Balony obvykle praskají ve výšce 30–35 km, některé vystoupají i výše.{" "}
-            <SourceLink id="2025_CHMU_Radiosonde_Format">(ČHMÚ: popis radiosondážních dat)</SourceLink>{" "}
+            stratosféry. Balony obvykle praskají ve výšce 30–35 km, některé vystoupají i výše{" "}
+            <SourceLink id="2025_CHMU_Radiosonde_Format">(ČHMÚ 2025, popis radiosondážních dat)</SourceLink>.{" "}
             Měření poskytují podklady pro předpověď počasí a při dlouhodobém opakování
-            ukazují změny teploty a vlhkosti jednotlivých vrstev atmosféry.{" "}
-            <SourceLink id="WEB_NOAA_Radiosonde_Observation_27e1f005">(NOAA: radiosondová pozorování)</SourceLink>
+            ukazují změny teploty a vlhkosti jednotlivých vrstev atmosféry{" "}
+            <SourceLink id="WEB_NOAA_Radiosonde_Observation_27e1f005">(NOAA, radiosondová pozorování)</SourceLink>.
           </p>
         </div>
-        <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
-          <p>Porovnání výškových teplotních profilů s ozonem pomáhá testovat, <a href="/mechanismy/zmeny-ozonu-ve-stratosfere/#test-profily">proč se nad Antarktidou ochladila jarní stratosféra</a>.</p>
-        </aside>
       </div>
     </article>
   );

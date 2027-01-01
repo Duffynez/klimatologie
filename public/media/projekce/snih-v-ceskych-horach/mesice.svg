@@ -66,12 +66,12 @@
 			<rect x="406" y="96.0" width="13" height="1.0833333333333286" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
 			<text x="381.71" y="80" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,160) scale(1,-1)">duben</text>
 			<rect x="14" y="50" width="11" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,74%,75%); fill-rule: evenodd;"/>
-			<text x="30" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,102) scale(1,-1)">2001–2020</text>
-			<rect x="108" y="50" width="11" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
-			<text x="124" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,102) scale(1,-1)">nízké emise</text>
-			<rect x="212" y="50" width="11" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
-			<text x="228" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,102) scale(1,-1)">velmi vysoké emise</text>
-			<text x="350" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">(2071–2100)</text>
+			<text x="30" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,102) scale(1,-1)">výpočet 2001–2020</text>
+			<rect x="142" y="50" width="11" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<text x="158" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,102) scale(1,-1)">nízké emise</text>
+			<rect x="232" y="50" width="11" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
+			<text x="248" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,102) scale(1,-1)">velmi vysoké emise</text>
+			<text x="360" y="51" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,102) scale(1,-1)">(2071–2100)</text>
 			<text x="14" y="32" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,64) scale(1,-1)">Svislá čára: nejnižší a nejvyšší výpočet (4 pro nízké, 23 pro velmi vysoké emise).</text>
 			<text x="14" y="14" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,28) scale(1,-1)">Vlastní výpočet z dat Matiu a Hanzer (2022).</text>
 		</g>

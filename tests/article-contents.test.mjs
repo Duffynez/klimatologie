@@ -98,7 +98,8 @@ test("every h2 of an article has an id and is listed in the contents in page ord
     if (headings.includes("")) wrong.push(address + " (h2 without id)");
     const side = sectionHrefsOf(sideContents(html) ?? "");
     if (side.slice(0, headings.length).join() !== headings.join()) wrong.push(address + " (contents: " + side.join() + "; headings: " + headings.join() + ")");
-    // Za oddíly článku smí obsah uvést jen oddíl, který za článek přidává stránka (Podklady k projekci, Kam dál).
+    // Za oddíly článku smí obsah uvést jen oddíl, který za článek přidává stránka
+    // (Zdroje a data v Projekcích, Kam dál). V Pozorování stojí Kam dál uvnitř článku a patří mezi jeho nadpisy.
     const after = headingIds(main.slice(end));
     for (const anchor of side.slice(headings.length)) {
       if (!after.includes(anchor)) wrong.push(address + " (contents entry outside the article: " + anchor + ")");

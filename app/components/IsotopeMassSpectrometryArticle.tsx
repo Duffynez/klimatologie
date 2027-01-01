@@ -1,6 +1,7 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
+import { FigureSource, FileList } from "./FileLinks";
 
 const dataPath = "/data/methods/isotope-mass-spectrometry";
 
@@ -14,8 +15,9 @@ export function IsotopeMassSpectrometryArticle() {
           poměru jejich hmotnosti a náboje. Umožňuje určit složení vzorku a zastoupení izotopů,
           tedy různě těžkých atomů stejného prvku. Její provedení zaměřené na přesné porovnávání
           izotopových poměrů se označuje zkratkou <strong>IRMS</strong> z anglického
-          isotope ratio mass spectrometry.{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, kapitola 6)</SourceLink>
+          isotope ratio mass spectrometry{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, kapitola 6)</SourceLink>.{" "}
+          Naměřený vývoj izotopového složení uhlíku uvádí pozorování <a href="/pozorovani/atmosfericka-koncentrace-co2/#uhlik-a-kyslik">atmosférického CO₂</a>.
         </p>
         <p>
           V klimatologii se takto zkoumá voda ze srážek a ledových jader i uhlík z plynů,
@@ -33,8 +35,8 @@ export function IsotopeMassSpectrometryArticle() {
           Nejrozšířenější kyslík ¹⁶O má osm neutronů, kyslík ¹⁸O jich má deset.
           Číslo u značky prvku udává součet protonů a neutronů. Oba jsou stabilní izotopy,
           které se samovolně radioaktivně nerozpadají. Voda obsahuje molekuly s oběma podobami
-          kyslíku a také malé množství molekul s izotopem ¹⁷O.{" "}
-          <SourceLink id="2019_OpenStax_Chemistry_2e">(Chemistry 2e, oddíl 2.3)</SourceLink>
+          kyslíku a také malé množství molekul s izotopem ¹⁷O{" "}
+          <SourceLink id="2019_OpenStax_Chemistry_2e">(Flowers a kol. 2019, Chemistry 2e, oddíl 2.3)</SourceLink>.
         </p>
         <p>
           Molekula vody s ¹⁸O má větší hmotnost než molekula s ¹⁶O. Tato odlišnost ovlivňuje
@@ -49,8 +51,8 @@ export function IsotopeMassSpectrometryArticle() {
           Měřenou veličinou bude <strong>poměr počtu atomů ¹⁸O k počtu atomů ¹⁶O</strong>,
           označený <InlineMath tex={String.raw`R`} />. Tento poměr nemá jednotku.
           Porovnáváním stejných izotopů v různých vodách zjistíme i malé rozdíly ve složení.
-          Přístroj k tomu potřebuje oddělit částice obsahující lehký a těžký kyslík.{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, oddíl 3.2)</SourceLink>
+          Přístroj k tomu potřebuje oddělit částice obsahující lehký a těžký kyslík{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, oddíl 3.2)</SourceLink>.
         </p>
 
         <h3>Jak připravíme vodu k měření</h3>
@@ -58,23 +60,23 @@ export function IsotopeMassSpectrometryArticle() {
           Odebranou vodu uchováváme v těsně uzavřené nádobce. U srážek k ní patří místo a období
           odběru, u roztátého vzorku ledového jádra také hloubka, ze které pochází.
           Pro popisovaný rozbor USGS obvykle odměřuje 2 ml vody. Voda se uzavře do skleněné
-          nádoby s malým množstvím oxidu uhličitého. USGS nádobu udržuje při teplotě 25 °C.{" "}
-          <SourceLink id="DOI_10_3133_tm10C2">(USGS, postup analýzy)</SourceLink>
+          nádoby s malým množstvím oxidu uhličitého. USGS nádobu udržuje při teplotě 25 °C{" "}
+          <SourceLink id="DOI_10_3133_tm10C2">(Révész a Coplen 2008, postup analýzy)</SourceLink>.
         </p>
         <p>
           Oxid uhličitý se rozpouští a reaguje s vodou. Při těchto reakcích se mezi CO₂ a vodou
           vyměňují atomy kyslíku. Po dostatečně dlouhé době vznikne <strong>izotopová rovnováha</strong>:
           výměna pokračuje oběma směry, ale poměrné zastoupení izotopů v každé látce už zůstává stálé.
-          CO₂ přitom získá složení závislé na izotopovém složení vody a na teplotě.
-          <SourceLink id="DOI_10_3133_tm10C2"> Postup USGS</SourceLink> uvádí pro běžné vzorky
+          CO₂ přitom získá složení závislé na izotopovém složení vody a na teplotě.{" "}
+          <SourceLink id="DOI_10_3133_tm10C2">Postup USGS</SourceLink> uvádí pro běžné vzorky
           sedmihodinové ustavování rovnováhy za protřepávání.
         </p>
         <p>
           Poměr ¹⁸O/¹⁶O v CO₂ se od poměru ve vodě liší, protože i při této výměně působí
           frakcionace. Převod zjistíme pomocí vod se známým složením, které připravíme stejně
           jako vzorky. Z nádoby pak odebereme CO₂, odstraníme doprovodnou vodní páru
-          a plyn přivedeme do spektrometru.{" "}
-          <SourceLink id="DOI_10_3133_tm10C2">(USGS, postup analýzy)</SourceLink>
+          a plyn přivedeme do spektrometru{" "}
+          <SourceLink id="DOI_10_3133_tm10C2">(Révész a Coplen 2008, postup analýzy)</SourceLink>.
         </p>
         <ArticleFigure className="article-figure article-figure--instrument"
           src="/media/isotope-mass-spectrometry/usgs-irms-laboratory.jpg"
@@ -84,9 +86,11 @@ export function IsotopeMassSpectrometryArticle() {
           Laboratoř stabilních izotopů USGS v Restonu ve Virginii. Sestava zahrnuje
           spektrometr Delta V Plus, dva elementární analyzátory a zařízení GasBench
           pro přípravu a přívod vzorků. Lahve u zadní stěny zásobují přístroje plyny.
-          Snímek ukazuje současnější vybavení laboratoře, jejíž metodika je podkladem výkladu.
-          Fotografie USGS, <SourceLink id="2023_USGS_IRMS_Photo">zveřejněna 30. ledna 2023,
+          Snímek ukazuje současnější vybavení laboratoře, jejíž metodika je podkladem výkladu.{" "}
+          <FigureSource>
+            Fotografie USGS, <SourceLink id="2023_USGS_IRMS_Photo">zveřejněna 30. ledna 2023,
           Public Domain</SourceLink>. Datum pořízení a jméno fotografa nejsou uvedeny.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Proč se v magnetickém poli oddělí různé hmotnosti</h3>
@@ -95,24 +99,24 @@ export function IsotopeMassSpectrometryArticle() {
           elektronů uvolňovaných z rozžhaveného vlákna. Elektron nese záporný náboj.
           Když náraz jeden elektron z neutrální molekuly vyrazí, zůstane v ní převaha
           kladného náboje a vznikne <strong>iont CO₂⁺</strong>. Elektrické pole tyto ionty
-          urychlí a soustava elektrod z nich vytvoří úzký svazek.{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, oddíl 6.1)</SourceLink>{" "}
+          urychlí a soustava elektrod z nich vytvoří úzký svazek{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, oddíl 6.1)</SourceLink>.{" "}
           Vnitřek přístroje se čerpá na vysoké vakuum, aby ionty mohly prolétnout bez častých srážek
-          s okolním plynem.{" "}
-          <SourceLink id="WEB_LibreTexts_How_the_Mass_Spectrometer_Works">(Clark, LibreTexts, oddíl o vakuu)</SourceLink>
+          s okolním plynem{" "}
+          <SourceLink id="WEB_LibreTexts_How_the_Mass_Spectrometer_Works">(Clark, LibreTexts, oddíl o vakuu)</SourceLink>.
         </p>
         <p>
           Svazek vstoupí do magnetického pole, které zakřiví jeho dráhu. U iontů se stejným
           nábojem urychlených stejným napětím má dráha těžšího iontu větší poloměr,
-          protože jej magnetické pole vychýlí méně.{" "}
-          <SourceLink id="WEB_LibreTexts_How_the_Mass_Spectrometer_Works">(Clark, LibreTexts, oddíl o vychýlení iontů)</SourceLink>{" "}
+          protože jej magnetické pole vychýlí méně{" "}
+          <SourceLink id="WEB_LibreTexts_How_the_Mass_Spectrometer_Works">(Clark, LibreTexts, oddíl o vychýlení iontů)</SourceLink>.{" "}
           Různě těžké ionty se proto rozestoupí a dopadnou na různá místa.
           Tím vzniká rozlišení podle <InlineMath tex={String.raw`m/z`} />:{" "}
           <InlineMath tex={String.raw`m`} /> je hmotnost vyjádřená v atomových hmotnostních
           jednotkách a <InlineMath tex={String.raw`z`} /> počet elementárních nábojů iontu.
           Atomová hmotnostní jednotka přibližně odpovídá hmotnosti jednoho protonu nebo neutronu.
-          Zde sledujeme kladné ionty s jedním nábojem, takže <InlineMath tex={String.raw`z=1`} />.{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, slovníček na s. 5 a oddíl 6.1)</SourceLink>
+          Zde sledujeme kladné ionty s jedním nábojem, takže <InlineMath tex={String.raw`z=1`} />{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, slovníček na s. 5 a oddíl 6.1)</SourceLink>.
         </p>
         <p>
           Většina molekul CO₂ obsahuje jeden uhlík ¹²C a dva kyslíky ¹⁶O. Součet těchto
@@ -129,25 +133,25 @@ export function IsotopeMassSpectrometryArticle() {
           Dopadající ionty na něj přenášejí náboj, a vzniká tak elektrický proud.
           Více iontů za sekundu znamená větší proud. Zesilovače převedou velmi malé proudy
           na měřitelná napětí, která elektronika zaznamená. Pro určení složení se porovnávají
-          velikosti jednotlivých signálů, zejména signálu 46 vůči 44.{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, oddíl 6.1)</SourceLink>
+          velikosti jednotlivých signálů, zejména signálu 46 vůči 44{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, oddíl 6.1)</SourceLink>.
         </p>
         <p>
           V provedení se <strong>dvojím vstupem</strong> má přístroj dva zásobníky plynu:
           jeden se vzorkem, druhý s pracovním CO₂. Ventil je opakovaně střídá, takže stejný
           zdroj iontů a stejné detektory postupně změří oba plyny za podobného tlaku.
           Odezvu vzorku tak porovnáváme s plynem měřeným jen o krátkou chvíli dříve a po něm.
-          Průměr těchto porovnání popisuje, jak se vzorek liší od pracovního plynu.{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, oddíl 6.2.1)</SourceLink>
+          Průměr těchto porovnání popisuje, jak se vzorek liší od pracovního plynu{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, oddíl 6.2.1)</SourceLink>.
         </p>
         <p>
           Převod na poměr atomů kyslíku zahrnuje ještě složení jednotlivých svazků.
           Do svazku 46 totiž přispívají i vzácné molekuly s kyslíkem ¹⁷O a uhlíkem ¹³C.
           Výpočet jejich podíl odečítá s využitím signálů 45 a 46 a přijatého vztahu
-          mezi zastoupením kyslíku ¹⁷O a ¹⁸O.{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, oddíl 10.4.1)</SourceLink>{" "}
-          Zohledňuje se také rozdílné zesílení detektorů.{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, oddíl 6.1)</SourceLink>{" "}
+          mezi zastoupením kyslíku ¹⁷O a ¹⁸O{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, oddíl 10.4.1)</SourceLink>.{" "}
+          Zohledňuje se také rozdílné zesílení detektorů{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, oddíl 6.1)</SourceLink>.{" "}
           Měření vůči pracovnímu plynu popisuje{" "}
           <SourceLink id="DOI_10_3133_tm10C2">metodika USGS</SourceLink>.
         </p>
@@ -157,12 +161,13 @@ export function IsotopeMassSpectrometryArticle() {
           alt="Voda předává izotopovou informaci CO₂. Vzorek a pracovní plyn střídavě vstupují do iontového zdroje, magnet rozděluje ionty a detektory zaznamenávají proudy pro výpočet izotopového složení."
           width={1000}
           height={650}>
-          Vlastní schéma měření. Modré šipky vedou od vody k upravenému CO₂,
-          oranžová větev přivádí pracovní plyn. Ventil střídá oba plyny.
-          Barevné křivky uvnitř přístroje znázorňují rozdělení iontů do tří svazků,
-          detektory měří jejich elektrické proudy. Referenční vody procházejí celým
-          postupem stejně jako vzorek. Schéma není v měřítku, rozestupy drah jsou zvětšené.{" "}
-          <SourceLink id="DOI_10_3133_tm10C2">(USGS, postup analýzy)</SourceLink>
+          Schéma měření. Modré šipky vedou od vody k upravenému CO₂, oranžová větev přivádí pracovní plyn.
+          Ventil střídá oba plyny. Barevné křivky uvnitř přístroje znázorňují rozdělení iontů do tří svazků,
+          detektory měří jejich elektrické proudy. Referenční vody procházejí celým postupem stejně jako vzorek.
+          Schéma není v měřítku, rozestupy drah jsou zvětšené.{" "}
+          <FigureSource>
+            Vlastní schéma podle: <SourceLink id="DOI_10_3133_tm10C2">Révész a Coplen 2008, postup analýzy</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Jak dostanou různé laboratoře společnou stupnici</h3>
@@ -171,8 +176,8 @@ export function IsotopeMassSpectrometryArticle() {
           výsledků zajišťují <strong>referenční vody se známým izotopovým složením</strong>.
           Laboratoř je zpracuje od ustavení rovnováhy s CO₂ až po odečet signálů stejně
           jako neznámou vodu. Kalibrace tak propojí odezvu celého postupu s vlastností
-          původního kapalného vzorku.{" "}
-          <SourceLink id="DOI_10_3133_tm10C2">(USGS, kalibrace a normalizace)</SourceLink>
+          původního kapalného vzorku{" "}
+          <SourceLink id="DOI_10_3133_tm10C2">(Révész a Coplen 2008, kalibrace a normalizace)</SourceLink>.
         </p>
         <p>
           Výsledek se obvykle zapisuje jako <InlineMath tex={String.raw`\delta^{18}\mathrm{O}`} />,
@@ -186,8 +191,8 @@ export function IsotopeMassSpectrometryArticle() {
           <InlineMath tex={String.raw`R_{\mathrm{VSMOW}}`} /> stejný poměr v referenci.
           Oba jsou bezrozměrné. Promile, značka ‰, znamená tisícinu.
           Nulová delta označuje shodný poměr, záporná menší zastoupení těžkého kyslíku
-          vůči lehkému a kladná větší.{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, oddíl 3.3)</SourceLink>
+          vůči lehkému a kladná větší{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, oddíl 3.3)</SourceLink>.
         </p>
         <p>
           Stupnice má dva pevné body: VSMOW s δ¹⁸O = 0 ‰ a vodu SLAP s δ¹⁸O = −55,5 ‰.
@@ -196,8 +201,8 @@ export function IsotopeMassSpectrometryArticle() {
           Stejným převodem pak zpracuje vzorky. V metodice USGS se takto používají laboratorní
           vody navázané na tyto mezinárodní reference. Novější materiály VSMOW2 a SLAP2
           tutéž stupnici přenášejí do dalších měření, například do níže uvedeného{" "}
-          <SourceLink id="DOI_10_1021_ac402366t">porovnání tří laboratoří</SourceLink>.{" "}
-          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, oddíl 4.2.4)</SourceLink>
+          <SourceLink id="DOI_10_1021_ac402366t">porovnání tří laboratoří</SourceLink>{" "}
+          <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025, oddíl 4.2.4)</SourceLink>.
         </p>
 
         <h3 id="vyuziti-izotopu">Co se z izotopů dozvíme o klimatu</h3>
@@ -206,8 +211,8 @@ export function IsotopeMassSpectrometryArticle() {
           kyslíkem se přednostně odstraňují do srážek. Ve zbývající páře jejich podíl klesá.
           Další srážky tak mohou mít stále zápornější δ¹⁸O. Rozbor odebrané vody zachycuje
           výsledek tohoto vývoje. Spolu s místem odběru a meteorologickými údaji pomáhá
-          sledovat původ vlhkosti a podmínky, za kterých vznikl déšť nebo sníh.{" "}
-          <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard, oddíl 2)</SourceLink>
+          sledovat původ vlhkosti a podmínky, za kterých vznikl déšť nebo sníh{" "}
+          <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard 1964, oddíl 2)</SourceLink>.
         </p>
         <p>
           <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">Dansgaardova studie z roku 1964</SourceLink>{" "}
@@ -224,8 +229,13 @@ export function IsotopeMassSpectrometryArticle() {
           jádra</a> vytvoří řadu hodnot podle hloubky. Určení stáří vrstev ji převede na časovou řadu.
           Vztah k tehdejší teplotě a pohybu vlhkosti je následná interpretace, kterou rozvíjí{" "}
           <a href="/metody/izotopova-paleotermometrie/">izotopová paleotermometrie</a>.
-          Hmotnostní spektrometr k ní dodává změřené izotopové složení.{" "}
-          <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard, oddíl 2.3.1)</SourceLink>
+          Hmotnostní spektrometr k ní dodává změřené izotopové složení{" "}
+          <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">(Dansgaard 1964, oddíl 2.3.1)</SourceLink>.
+        </p>
+        <p>
+          Izotopové složení uhlíku využívá také článek{" "}
+          <a href="/mechanismy/puvod-rustu-atmosferickeho-co2/#fosilni-uhlik">Proč v atmosféře přibývá CO₂?</a>{" "}
+          Ukazuje, jak rozbory přispívají k určení původu atmosférického uhlíku.
         </p>
 
         <h3>Jak se metoda vyvíjela a jaká má další provedení</h3>
@@ -274,17 +284,17 @@ export function IsotopeMassSpectrometryArticle() {
           Převod izotopového záznamu na teplotu navíc závisí na původu vlhkosti a historii srážek.
         </p>
         <details className="article-details">
-          <summary>Podrobnosti o nejistotách a ověření</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <p>
             Odpařování z netěsné nádobky mění složení samotného vzorku. Při přípravě CO₂
             je důležitá stálá teplota a dostatek času pro rovnováhu. Rozpuštěné soli mohou
             ovlivnit vztah mezi vodou a CO₂, proto USGS stanovuje pro slané vody odlišné
-            podmínky. Tyto vlivy se týkají přípravy před vstupem do spektrometru.{" "}
-            <SourceLink id="DOI_10_3133_tm10C2">(USGS, interference a omezení)</SourceLink>
+            podmínky. Tyto vlivy se týkají přípravy před vstupem do spektrometru{" "}
+            <SourceLink id="DOI_10_3133_tm10C2">(Révész a Coplen 2008, interference a omezení)</SourceLink>.
           </p>
           <p>
             Zbytky předchozího plynu mohou ovlivnit další měření. Proměny odezvy se sledují
-            opakovanými referencemi v průběhu série, vedle nich se měří samostatné kontrolní vody.
+            opakovanými referencemi v průběhu série, vedle nich se měří samostatné kontrolní vody.{" "}
             <SourceLink id="DOI_10_3133_tm10C2">USGS</SourceLink> uvádí, že přibližně třetinu vzorků
             připravuje a měří dvakrát v různých dnech. Pravidelně zařazuje také externí kontrolní vzorek.
             U popsané validace vod od −55 do +5 ‰ uvádí přesnost a shodu s referencemi ±0,07 ‰.
@@ -305,14 +315,14 @@ export function IsotopeMassSpectrometryArticle() {
             přístrojové přesnosti se zahrnutím nejistoty referencí. Tyto údaje proto
             neslučujeme do jedné společné chyby. Samostatně by bylo nutné posoudit nejistotu
             klimatické interpretace. Izotopové složení srážek závisí na teplotě i na dalších
-            dějích v koloběhu vody, jak dokládá <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">Dansgaardova studie</SourceLink>.{" "}
-            <SourceLink id="DOI_10_1021_ac402366t">(Berman a kol., tabulka 1)</SourceLink>
+            dějích v koloběhu vody, jak dokládá <SourceLink id="DOI_10_3402_tellusa_v16i4_8993">Dansgaardova studie</SourceLink>{" "}
+            <SourceLink id="DOI_10_1021_ac402366t">(Berman a kol. 2013, tabulka 1)</SourceLink>.
           </p>
         </details>
 
         <h2 id="priklad">Příklad: stejná voda ve třech laboratořích</h2>
         <p>
-          Použijeme mezinárodní referenční vodu GISP.
+          Použijeme mezinárodní referenční vodu GISP.{" "}
           <SourceLink id="DOI_10_1021_ac402366t">Tabulka 1 studie Bermanové a kolegů (2013)</SourceLink>{" "}
           uvádí její rozbory dvěma laboratořemi IRMS a jednou optickou metodou.
           Začínáme zveřejněnými průměry δ¹⁸O po kalibraci, původní elektrické signály
@@ -335,8 +345,8 @@ export function IsotopeMassSpectrometryArticle() {
           LSCE je francouzská Laboratoire des Sciences du Climat et de l’Environnement,
           JHU je americká Johns Hopkins University. Počty v tabulce označují opakovaná měření
           s vysokou přesností, z nichž každé už zahrnuje více dílčích odečtů.
-          Význam uvedených nejistot je rozepsán v předchozím rozbalovacím oddílu.{" "}
-          <SourceLink id="DOI_10_1021_ac402366t">(Berman a kol., tabulka 1)</SourceLink>
+          Význam uvedených nejistot je rozepsán v předchozím rozbalovacím oddílu{" "}
+          <SourceLink id="DOI_10_1021_ac402366t">(Berman a kol. 2013, tabulka 1)</SourceLink>.
         </p>
         <p>
           Pro výsledek LSCE upravíme již vysvětlenou definici delty. Přičtení jedničky
@@ -366,19 +376,24 @@ export function IsotopeMassSpectrometryArticle() {
           fyzikálně odlišných postupů u stejné vody.
         </p>
         <details className="article-details">
-          <summary>Data a postup pro zopakování výpočtu</summary>
+          <summary>Data a postup pro zopakování</summary>
+          <p>
+            Soubory umožňují zopakovat výpočet relativních poměrů ze tří laboratoří a rozdílů mezi nimi.
+          </p>
           <p>
             Přepis obsahuje tři experimentální řádky GISP a sloupec δ¹⁸O z tabulky 1.
             Nepřebírá vážený souhrn ani další izotopy. Studie byla vydána v roce 2013,
             konkrétní kalendářní data těchto rozborů tabulka neuvádí.
             Tři řádky jsme 6. listopadu 2026 porovnali s veřejným autorským rukopisem
-            v repozitáři PMC. Odkaz na plný text na kartě zdroje vede přímo k tabulce.
+            v repozitáři PMC. Odkaz na plný text v záznamu zdroje vede přímo k tabulce.
           </p>
-          <ul>
-            <li><a href={`${dataPath}/gisp-comparison.csv`}>Přepis tří výsledků v CSV</a></li>
-            <li><a href={`${dataPath}/example.json`}>Původ, význam nejistot a kontrolní výsledky</a></li>
-            <li><a href={`${dataPath}/reproduce.py`}>Skript pro zopakování výpočtu</a></li>
-          </ul>
+          <FileList
+            files={[
+              { href: `${dataPath}/gisp-comparison.csv`, label: "Přepis tří výsledků" },
+              { href: `${dataPath}/example.json`, label: "Původ, význam nejistot a kontrolní výsledky" },
+              { href: `${dataPath}/reproduce.py`, label: "Skript pro zopakování výpočtu" },
+            ]}
+          />
           <p>
             Uložte soubory do jedné složky a spusťte <code>python reproduce.py</code>.
             Skript používá standardní knihovnu Pythonu 3. Ověří přepis tabulky,
@@ -387,9 +402,6 @@ export function IsotopeMassSpectrometryArticle() {
           </p>
         </details>
 
-        <aside className="article-related-mechanism" aria-label="Navazující vysvětlení">
-          <p>Izotopové složení uhlíku využívá také článek <a href="/mechanismy/puvod-rustu-atmosferickeho-co2/#fosilni-uhlik">Proč v atmosféře přibývá CO₂?</a> Ukazuje, jak rozbory přispívají k určení původu atmosférického uhlíku. Naměřený vývoj jeho izotopového složení uvádí <a href="/pozorovani/atmosfericka-koncentrace-co2/#uhlik-a-kyslik">pozorování atmosférického CO₂</a>.</p>
-        </aside>
 
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
@@ -403,9 +415,9 @@ export function IsotopeMassSpectrometryArticle() {
             Metoda umožňuje určovat izotopové složení vody, plynů i pevných vzorků a z
             něj zkoumat koloběh vody, původ uhlíku či minulé klima. Postup USGS pro
             kyslík ve vodě je ověřen pro odchylky izotopového poměru přibližně od −55 do
-            +5 ‰ vůči referenční vodě VSMOW. Tento rozsah zahrnuje vodu od polárního sněhu po vodu obohacenou výparem.{" "}
-            <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS, 2025)</SourceLink>,{" "}
-            <SourceLink id="DOI_10_3133_tm10C2">(Révész a Coplen: metoda USGS)</SourceLink>
+            +5 ‰ vůči referenční vodě VSMOW. Tento rozsah zahrnuje vodu od polárního sněhu po vodu obohacenou výparem{" "}
+            <SourceLink id="2025_FIRMS_IRMS_Guide">(FIRMS 2025</SourceLink>,{" "}
+            <SourceLink id="DOI_10_3133_tm10C2">Révész a Coplen 2008)</SourceLink>.
           </p>
         </div>
       </div>

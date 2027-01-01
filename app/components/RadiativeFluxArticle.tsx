@@ -1,6 +1,7 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
+import { FigureSource, FileList } from "./FileLinks";
 
 export function RadiativeFluxArticle() {
   return (
@@ -12,9 +13,10 @@ export function RadiativeFluxArticle() {
           přes jednotku plochy. U zemského povrchu měříme zvlášť záření přicházející
           shora a záření odcházející vzhůru. Jejich rozdíl ukazuje, jak rychle povrch
           zářením energii získává nebo ztrácí. Vysvětlíme si pozemní měřicí sestavu
-          používanou v síti SURFRAD americké agentury NOAA, která dlouhodobě sleduje
-          radiační bilanci povrchu. Na konci výkladu připojíme měření z družic.{" "}
-          <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA: účel a uspořádání sítě SURFRAD)</SourceLink>
+          používanou v síti SURFRAD amerického úřadu pro oceán a atmosféru NOAA, která dlouhodobě sleduje
+          radiační bilanci povrchu. Na konci výkladu připojíme měření z družic{" "}
+          <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA, účel a uspořádání sítě SURFRAD)</SourceLink>.{" "}
+          Globální využití ukazuje pozorování <a href="/pozorovani/oblaka-a-radiacni-bilance/#mereni">radiačního účinku oblaků</a>.
         </p>
 
         <h3>Co představují čtyři měřené složky</h3>
@@ -25,8 +27,8 @@ export function RadiativeFluxArticle() {
           pro vodorovnou plochu.
           Abychom získali její radiační bilanci, potřebujeme zachytit všechny směry,
           ze kterých k ní záření přichází. Přístroj obrácený vzhůru proto přijímá
-          záření z celé oblohy nad horizontem.{" "}
-          <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, oddíly 5.1 a 8.1–8.2)</SourceLink>
+          záření z celé oblohy nad horizontem{" "}
+          <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, oddíly 5.1 a 8.1–8.2)</SourceLink>.
         </p>
         <p>
           Přístroje rozlišují dvě široká pásma záření. Krátkovlnné pásmo zachycuje
@@ -36,8 +38,8 @@ export function RadiativeFluxArticle() {
           To k povrchu přichází také v noci. Označení krátkovlnné a dlouhovlnné
           odkazuje na vlnovou délku, tedy vzdálenost mezi sousedními vrcholy
           elektromagnetické vlny. Pro bilanci tak máme čtyři složky: sluneční
-          a tepelné záření, obě směrem dolů i vzhůru.{" "}
-          <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA: měřené složky záření)</SourceLink>
+          a tepelné záření, obě směrem dolů i vzhůru{" "}
+          <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA, měřené složky záření)</SourceLink>.
         </p>
         <ArticleFigure plain
           src="/media/radiative-fluxes/four-fluxes.svg"
@@ -48,8 +50,11 @@ export function RadiativeFluxArticle() {
           Oranžové šipky označují sluneční záření, modré tepelné záření.
           Šipka dolů znamená příjem povrchu, šipka vzhůru jeho výdej.
           Značky S a L použijeme také ve výpočtu. Šířky šipek nevyjadřují
-          velikost toků. Vlastní schéma podle{" "}
+          velikost toků.{" "}
+          <FigureSource>
+            Vlastní schéma podle{" "}
           <SourceLink id="WEB_NOAA_SURFRAD_Overview">uspořádání měření SURFRAD</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Jak sluneční záření vytvoří elektrický signál</h3>
@@ -59,9 +64,9 @@ export function RadiativeFluxArticle() {
           plochu. Černý povrch záření pohlcuje a ohřívá se. Teplo se z něj současně
           odvádí do těla přístroje. Při silnějším ozáření tak vzniká větší rozdíl
           teplot mezi přijímací plochou a tělem. Kopulka propouští měřené sluneční
-          záření a chrání přijímač před počasím.{" "}
-          <SourceLink id="WEB_NOAA_Radiation_Instruments">(NOAA: pyranometr Eppley PSP)</SourceLink>{" "}
-          a <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, oddíl 8.1.6)</SourceLink>
+          záření a chrání přijímač před počasím{" "}
+          <SourceLink id="WEB_NOAA_Radiation_Instruments">(NOAA, pyranometr Eppley PSP</SourceLink>,{" "}
+          <SourceLink id="DOI_10_2172_1432706">Andreas a kol. 2018, oddíl 8.1.6)</SourceLink>.
         </p>
         <p>
           Rozdíl teplot snímá termočlánek, tvořený spojenými vodiči z různých
@@ -71,9 +76,9 @@ export function RadiativeFluxArticle() {
           více a jejich napětí se sčítají. Celé sestavě se říká termoelektrická
           baterie. Záznamová elektronika měří její napětí, které se mění podle
           dopadajícího záření. Samotný převod energie záření na elektrický údaj
-          tedy probíhá přes ohřev přijímací plochy.{" "}
-          <SourceLink id="WEB_NOAA_Radiation_Instruments">(NOAA: termoelektrická čidla radiometrů)</SourceLink>{" "}
-          a <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, oddíl 8.1.6)</SourceLink>
+          tedy probíhá přes ohřev přijímací plochy{" "}
+          <SourceLink id="WEB_NOAA_Radiation_Instruments">(NOAA, termoelektrická čidla radiometrů</SourceLink>,{" "}
+          <SourceLink id="DOI_10_2172_1432706">Andreas a kol. 2018, oddíl 8.1.6)</SourceLink>.
         </p>
         <ArticleFigure plain
           src="/media/radiative-fluxes/pyranometer.svg"
@@ -81,11 +86,12 @@ export function RadiativeFluxArticle() {
           height={540}
           imageStyle={{ maxWidth: "35rem", width: "100%", height: "auto", marginInline: "auto" }}
           alt="Zjednodušený řez pyranometrem. Sluneční záření prochází kopulkou na černou plochu. Termočlánky mezi ní a tělem přístroje vytvářejí měřené napětí.">
-          Černá plocha pohlcuje záření. Termočlánky využívají její rozdíl teplot
-          vůči tělu přístroje, vodiče odvádějí elektrický signál do záznamové
-          jednotky. Vlastní zjednodušený řez, bez skutečných rozměrů a vnitřního
-          zapojení, podle{" "}
-          <SourceLink id="WEB_NOAA_Radiation_Instruments">popisu NOAA</SourceLink>.
+          Černá plocha pohlcuje záření. Termočlánky využívají její rozdíl teplot vůči tělu
+          přístroje, vodiče odvádějí elektrický signál do záznamové jednotky.
+          Řez je zjednodušený, bez skutečných rozměrů a vnitřního zapojení.{" "}
+          <FigureSource>
+            Vlastní kresba podle <SourceLink id="WEB_NOAA_Radiation_Instruments">popisu NOAA</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <p>
           Aby napětí dostalo význam ve W/m², potřebujeme kalibraci. Při ní přístroj
@@ -100,9 +106,9 @@ export function RadiativeFluxArticle() {
           v mikrovoltech na W/m². Vztah používáme v podmínkách, pro které platí
           daná kalibrace. Kalibrace může popisovat také změnu citlivosti s teplotou
           přístroje nebo směrem dopadu záření. Při zpracování se potom použije
-          citlivost odpovídající těmto podmínkám.{" "}
-          <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, převod napětí v oddílech 8.1.2.4 a 8.3.2, směr dopadu v oddílech 5.3.4 a 8.1.4)</SourceLink>{" "}
-          a <SourceLink id="WEB_NOAA_Radiation_Instruments">(NOAA: teplotní závislost pyranometru PSP)</SourceLink>
+          citlivost odpovídající těmto podmínkám{" "}
+          <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, převod napětí v oddílech 8.1.2.4 a 8.3.2, směr dopadu v oddílech 5.3.4 a 8.1.4</SourceLink>,{" "}
+          <SourceLink id="WEB_NOAA_Radiation_Instruments">NOAA, teplotní závislost pyranometru PSP)</SourceLink>.
         </p>
 
         <h3>Přímé slunce a světlo rozptýlené oblohou</h3>
@@ -113,8 +119,8 @@ export function RadiativeFluxArticle() {
           Této druhé složce říkáme difuzní záření. Zastíníme-li pyranometru
           samotné Slunce malým kotoučkem, dostaneme měření difuzní složky.
           Pro přímou složku slouží pyrheliometr, přístroj s úzkým průhledem,
-          který motorická montáž průběžně natáčí ke Slunci.{" "}
-          <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA: samostatná měření přímé a difuzní složky)</SourceLink>
+          který motorická montáž průběžně natáčí ke Slunci{" "}
+          <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA, samostatná měření přímé a difuzní složky)</SourceLink>.
         </p>
         <p>
           Pyrheliometr přijímá paprsky kolmo na svou měřicí plochu. My je ale
@@ -134,8 +140,8 @@ export function RadiativeFluxArticle() {
           je jedna, u obzoru je úhel 90° a přímý příspěvek k vodorovné ploše klesá
           k nule. Tento vztah použijeme v příkladu se Sluncem nad obzorem. NOAA
           součet obou složek upřednostňuje před samostatným nezastíněným
-          pyranometrem.{" "}
-          <SourceLink id="WEB_NOAA_SURFRAD_Readme">(NOAA: „Net radiation processing“)</SourceLink>
+          pyranometrem{" "}
+          <SourceLink id="WEB_NOAA_SURFRAD_Readme">(NOAA, „Net radiation processing“)</SourceLink>.
         </p>
         <ArticleFigure plain
           src="/media/radiative-fluxes/table-mountain-tracker.jpg"
@@ -146,10 +152,13 @@ export function RadiativeFluxArticle() {
           dlouhých ramenech stíní čidla pod nimi. Sestava obsahuje pyranometr,
           pyrgeometr i samostatné čidlo ultrafialového záření. Trubicový
           pyrheliometr je upevněn po straně. Bílé pláště kolem čidel slouží
-          k jejich ochraně a ventilaci. Nedatovaný snímek a identifikace
+          k jejich ochraně a ventilaci.{" "}
+          <FigureSource>
+            Nedatovaný snímek a identifikace
           přístrojů: <SourceLink id="WEB_NOAA_SURFRAD_Table_Mountain">NOAA Global Monitoring Laboratory, Boulder, Colorado, USA</SourceLink>.
           Převzato beze změny, veřejná doména podle{" "}
           <SourceLink id="WEB_NOAA_GML_Terms">podmínek NOAA GML</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <p>
           Stejné rozdělení na přímé a difuzní záření pomáhá vytvořit kalibrační
@@ -158,12 +167,12 @@ export function RadiativeFluxArticle() {
           proudem o známém výkonu. Tím navážeme měření záření na měření elektrického
           výkonu. K přímé složce převedené na vodorovnou plochu přidáme difuzní
           složku z referenčního pyranometru. Tak vznikne hodnota, se kterou
-          porovnáme napětí kalibrovaného přístroje.{" "}
-          <SourceLink id="WEB_NOAA_Radiation_Instruments">(NOAA: dutinový radiometr)</SourceLink>{" "}
-          a <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, oddíl 8.3)</SourceLink>{" "}
+          porovnáme napětí kalibrovaného přístroje{" "}
+          <SourceLink id="WEB_NOAA_Radiation_Instruments">(NOAA, dutinový radiometr</SourceLink>,{" "}
+          <SourceLink id="DOI_10_2172_1432706">Andreas a kol. 2018, oddíl 8.3)</SourceLink>.{" "}
           Referenční přístroje sítě
-          SURFRAD jsou navázány na světovou radiační referenci v Davosu.{" "}
-          <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA: kalibrace sítě SURFRAD)</SourceLink>
+          SURFRAD jsou navázány na světovou radiační referenci v Davosu{" "}
+          <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA, kalibrace sítě SURFRAD)</SourceLink>.
         </p>
 
         <h3>Proč při měření tepelného záření měříme také teplotu čidla</h3>
@@ -174,8 +183,8 @@ export function RadiativeFluxArticle() {
           3,5 až 50 mikrometrů, tedy miliontin metru. Přijímač je přitom sám tělesem o určité teplotě
           a tepelné záření také vydává. Jeho ohřev nebo ochlazení proto závisí
           na rozdílu mezi přijímanou a vydávanou energií. Napětí termočlánků
-          zachycuje právě tuto výměnu.{" "}
-          <SourceLink id="DOI_10_5194_amt_19_983_2026">(Michalsky a kol. 2026, oddíl 1 a obrázek 1)</SourceLink>
+          zachycuje právě tuto výměnu{" "}
+          <SourceLink id="DOI_10_5194_amt_19_983_2026">(Michalsky a kol. 2026, oddíl 1 a obrázek 1)</SourceLink>.
         </p>
         <p>
           Chceme-li zjistit přicházející záření, musíme k údaji o této výměně
@@ -184,8 +193,8 @@ export function RadiativeFluxArticle() {
           kopulky, protože i ona část záření pohltí, vydává vlastní záření a ovlivňuje
           výměnu s přijímačem. Zpracování tak spojuje tři měřené údaje: napětí,
           teplotu těla a teplotu kopulky. Teploty se získávají pomocí termistorů,
-          jejichž princip vysvětluje <a href="/metody/odporova-termometrie-a-termistory/">článek o odporové termometrii</a>.{" "}
-          <SourceLink id="DOI_10_5194_amt_19_983_2026">(Michalsky a kol. 2026, rovnice 1–3)</SourceLink>
+          jejichž princip vysvětluje <a href="/metody/odporova-termometrie-a-termistory/">článek o odporové termometrii</a>{" "}
+          <SourceLink id="DOI_10_5194_amt_19_983_2026">(Michalsky a kol. 2026, rovnice 1–3)</SourceLink>.
         </p>
         <p>
           Kalibrace pyrgeometru určí koeficienty, které tyto údaje převádějí
@@ -195,8 +204,8 @@ export function RadiativeFluxArticle() {
           s trojicí referenčních pyrgeometrů kalibrovaných ve světovém radiačním
           centru v Davosu. Porovnání probíhá pod skutečnou oblohou za různých
           podmínek, aby zahrnulo různé teploty i hodnoty záření. Konečným výstupem
-          je opět tok ve W/m².{" "}
-          <SourceLink id="DOI_10_5194_amt_19_983_2026">(Michalsky a kol. 2026, oddíl 3)</SourceLink>
+          je opět tok ve W/m²{" "}
+          <SourceLink id="DOI_10_5194_amt_19_983_2026">(Michalsky a kol. 2026, oddíl 3)</SourceLink>.
         </p>
 
         <h3>Radiační bilance povrchu</h3>
@@ -206,8 +215,8 @@ export function RadiativeFluxArticle() {
           přijímá sluneční záření odražené povrchem a pyrgeometr jeho dlouhovlnné
           záření. V síti SURFRAD jsou dolů hledící přístroje na rameni věže
           přibližně deset metrů nad zemí.
-          Sestava se rozmísťuje tak, aby věž nestínila čidla sledující oblohu.{" "}
-          <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA: uspořádání stanice)</SourceLink>
+          Sestava se rozmísťuje tak, aby věž nestínila čidla sledující oblohu{" "}
+          <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA, uspořádání stanice)</SourceLink>.
         </p>
         <p>
           Příjem energie nyní sečteme a výdej odečteme. Čistý radiační tok
@@ -219,8 +228,8 @@ export function RadiativeFluxArticle() {
           tepelné záření. Šipky určují směr vůči povrchu. Všechny členy i výsledek
           mají jednotku W/m². Kladné <InlineMath tex="R" /> znamená, že povrch
           získává zářením více energie, než zářením ztrácí. Záporné číslo znamená
-          čistou ztrátu. Této bilanci se říká také radiační bilance povrchu.{" "}
-          <SourceLink id="WEB_NOAA_SURFRAD_Readme">(NOAA: definice čistých toků)</SourceLink>
+          čistou ztrátu. Této bilanci se říká také radiační bilance povrchu{" "}
+          <SourceLink id="WEB_NOAA_SURFRAD_Readme">(NOAA, definice čistých toků)</SourceLink>.
         </p>
         <p>
           Záznamová jednotka stanice sleduje přístroje během celého dne.
@@ -229,8 +238,8 @@ export function RadiativeFluxArticle() {
           Ve veřejném souboru pak vedle každé veličiny najdeme příznak, zda prošla
           kontrolami. Z těchto údajů můžeme sestavit průběh během dne i delší
           průměry. Pro průměr celé hodiny potřebujeme měření pokrývající celou
-          hodinu, aby některá její část ve výsledku nechyběla.{" "}
-          <SourceLink id="WEB_NOAA_SURFRAD_Readme">(NOAA: časové průměry a příznaky kvality)</SourceLink>
+          hodinu, aby některá její část ve výsledku nechyběla{" "}
+          <SourceLink id="WEB_NOAA_SURFRAD_Readme">(NOAA, časové průměry a příznaky kvality)</SourceLink>.
         </p>
         <p>
           Průměrný tok ještě můžeme převést na energii přijatou za sledované
@@ -244,8 +253,8 @@ export function RadiativeFluxArticle() {
           Vztah plyne z významu wattu jako joulu za sekundu. Proměnlivý tok
           zachytíme průměrem za celé období, případně sečteme energii jednotlivých
           měřených intervalů. U stejně dlouhých minutových intervalů dávají oba
-          postupy stejný výsledek.{" "}
-          <SourceLink id="WEB_NOAA_SURFRAD_Readme">(vlastní převod jednotek nad minutovými průměry NOAA)</SourceLink>
+          postupy stejný výsledek{" "}
+          <SourceLink id="WEB_NOAA_SURFRAD_Readme">(NOAA, minutové průměry, vlastní převod jednotek)</SourceLink>.
         </p>
         <p>
           Radiační příjem se podílí na ohřevu povrchu, výparu vody i tání sněhu.
@@ -254,8 +263,8 @@ export function RadiativeFluxArticle() {
           radiační měření umožňují sledovat změny přísunu slunečního záření,
           odrazivosti povrchu i tepelné výměny s atmosférou. Síť SURFRAD poskytuje
           taková místní měření také pro kontrolu klimatických modelů a výpočtů
-          založených na družicových datech.{" "}
-          <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA: použití radiační bilance)</SourceLink>
+          založených na družicových datech{" "}
+          <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA, použití radiační bilance)</SourceLink>.
         </p>
 
         <h3 id="druzicova-bilance">Historie a měření z družic</h3>
@@ -269,10 +278,11 @@ export function RadiativeFluxArticle() {
           Autor přístroj popsal na základě šesti let jeho používání. Moderní
           dutinové radiometry rozvíjejí stejnou myšlenku elektrické náhrady ohřevu.
           Automatické stanice k ní přidaly soustavný záznam všech čtyř složek
-          bilance a společné kalibrační reference.{" "}
-          <SourceLink id="1899_Angstrom_Pyrheliometer">(Ångström 1899)</SourceLink>{" "}
-          a <SourceLink id="WEB_NOAA_Radiation_Instruments">(NOAA: dutinové radiometry)</SourceLink>
+          bilance a společné kalibrační reference{" "}
+          <SourceLink id="1899_Angstrom_Pyrheliometer">(Ångström 1899</SourceLink>,{" "}
+          <SourceLink id="WEB_NOAA_Radiation_Instruments">NOAA, dutinové radiometry)</SourceLink>.
         </p>
+        <h3 id="mereni-z-druzic">Měření záření z družic</h3>
         <p>
           Družicové radiometry sledují záření odcházející ze Země do vesmíru.
           Program CERES, anglicky <em>Clouds and the Earth’s Radiant Energy
@@ -280,18 +290,18 @@ export function RadiativeFluxArticle() {
           záření. Družice však vidí každé místo jen z určitého směru. K výpočtu
           celkového toku proto slouží vztahy popisující, jak se záření rozděluje
           do různých směrů. Autoři je odvodili z měření CERES pod různými úhly
-          zvlášť pro různé typy povrchu a podmínky oblačnosti.{" "}
-          <SourceLink id="DOI_10_5194_amt_8_611_2015">(Su a kol. 2015, oddíl 2 a rovnice 1–2)</SourceLink>
+          zvlášť pro různé typy povrchu a podmínky oblačnosti{" "}
+          <SourceLink id="DOI_10_5194_amt_8_611_2015">(Su a kol. 2015, oddíl 2 a rovnice 1–2)</SourceLink>.
         </p>
         <p>
           Spojením jednotlivých měření v prostoru a čase vznikají například
-          měsíční mapy produktu EBAF, anglicky
-          <em> Energy Balanced and Filled</em>, které popisují radiační bilanci
+          měsíční mapy produktu EBAF, anglicky{" "}
+          <em>Energy Balanced and Filled</em>, které popisují radiační bilanci
           na horní hranici atmosféry. Příchozí sluneční energii do bilance
           dodávají samostatná družicová měření Slunce. Přepočítávají se podle
           osvětlení jednotlivých částí Země. Od příjmu pak odečítáme záření
-          odražené zpět do vesmíru a odcházející tepelné záření.{" "}
-          <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">(Loeb a kol. 2018, produkt Edition 4.0)</SourceLink>
+          odražené zpět do vesmíru a odcházející tepelné záření{" "}
+          <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">(Loeb a kol. 2018, produkt Edition 4.0)</SourceLink>.
         </p>
         <p>
           Tato bilance zahrnuje Zemi jako celek. Její dlouhodobý přebytek souvisí
@@ -301,9 +311,9 @@ export function RadiativeFluxArticle() {
           nezávislého odhadu ukládání tepla, zatímco družice poskytují její
           prostorové a časové změny. Získání toků přímo u povrchu navíc vyžaduje
           výpočet průchodu záření atmosférou. Tyto výpočty můžeme porovnat
-          s pozemními radiometry.{" "}
-          <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">(Loeb a kol. 2018, oddíl 2b)</SourceLink>{" "}
-          a <SourceLink id="DOI_10_1029_2020EA001224">(Hinkelman a Marchand 2020)</SourceLink>
+          s pozemními radiometry{" "}
+          <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">(Loeb a kol. 2018, oddíl 2b</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1029_2020EA001224">Hinkelman a Marchand 2020)</SourceLink>.
         </p>
         <p>
           Takové porovnání provedli Hinkelmanová a Marchand pro ostrov Macquarie
@@ -312,9 +322,20 @@ export function RadiativeFluxArticle() {
           o 10 W/m² více příchozího slunečního záření a o 10 W/m² méně příchozího
           dlouhovlnného záření. Rozdíly se měnily během dne i roku. Pozemní
           stanice tak umožnila určit, kterou část širšího výpočtu je potřeba
-          zlepšit, například popis nízké oblačnosti v noci.{" "}
-          <SourceLink id="DOI_10_1029_2020EA001224">(Hinkelman a Marchand 2020, oddíly 2–4)</SourceLink>
+          zlepšit, například popis nízké oblačnosti v noci{" "}
+          <SourceLink id="DOI_10_1029_2020EA001224">(Hinkelman a Marchand 2020, oddíly 2–4)</SourceLink>.
         </p>
+
+        <h3 id="vyuziti-mereni">K čemu měření toků slouží</h3>
+        <p>Souvislost měřených toků s ohříváním planety a s rostoucím výdejem tepelného záření rozvíjí článek <a href="/mechanismy/energeticka-bilance-zeme/#toky-energie">Proč v klimatickém systému přibývá energie</a>. Pohlcování a vyzařování jednotlivých vrstev atmosféry vysvětluje článek <a href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/#vyska-vyzarovani">Proč další CO₂ mění tepelné záření Země</a>.</p>
+
+        <p>Samostatné měření odraženého slunečního a odcházejícího tepelného záření umožnilo ověřit také <a href="/mechanismy/sopecne-aerosoly/#test-zareni">změnu energetické bilance po erupci Pinatuba</a>.</p>
+
+        <p>Další použití družicových radiačních měření ukazuje <a href="/pozorovani/stopy-v-oblacich/#mereni">pozorování stop lodí a průmyslu v oblacích</a>. Na ně navazuje vysvětlení, <a href="/mechanismy/prumyslove-aerosoly-a-oblaka/#rozptyl-svetla">proč menší kapky mění odraz slunečního záření</a>.</p>
+
+        <p>Konkrétní použití družicových toků ukazuje <a href="/pozorovani/ubytek-arktickeho-ledu/#odrazivost-arktidy">pozorování odrazivosti arktického oceánu</a>. Rozlišuje měřený úsek CERES a starší rekonstrukci podle map ledu.</p>
+        <p>Článek <a href="/mechanismy/odrazivost-snehu-a-ledu-jako-zpetna-vazba/">Jak úbytek sněhu a ledu mění příjem sluneční energie?</a> využívá měření odraženého záření k ověření zpětné vazby povrchové odrazivosti.</p>
+        <p>Globální využití těchto měření ukazuje <a href="/pozorovani/oblaka-a-radiacni-bilance/#mereni">pozorování radiačního účinku oblaků</a>. Navazující mechanismus vysvětluje, <a href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/">jak změny oblaků zesilují nebo tlumí oteplování</a>.</p>
 
         <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
@@ -324,11 +345,11 @@ export function RadiativeFluxArticle() {
           pyrgeometrů na datech oddělených od kalibračních dat. Mediány rozdílů
           proti referenčním přístrojům zůstaly menší než 1 W/m².
           To dokládá dobrou shodu přístrojů, celková nejistota však zahrnuje
-          i nejistotu společné reference.{" "}
-          <SourceLink id="DOI_10_5194_amt_19_983_2026">(Michalsky a kol. 2026, oddíl 4 a obrázek 7)</SourceLink>
+          i nejistotu společné reference{" "}
+          <SourceLink id="DOI_10_5194_amt_19_983_2026">(Michalsky a kol. 2026, oddíl 4 a obrázek 7)</SourceLink>.
         </p>
         <details className="method-details">
-          <summary>Podrobnosti nejistot a nezávislé kontroly</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <h3>Sluneční záření a stav stanice</h3>
           <p>
             Pyranometr musí správně vážit záření dopadající pod různými úhly.
@@ -339,8 +360,8 @@ export function RadiativeFluxArticle() {
             <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, oddíly 5.2.4, 5.2.6 a 8.4.3 a příloha B)</SourceLink>{" "}
             i porovnávání přímé, difuzní a celkové složky. Tato
             měření mají odlišné přístrojové chyby, ale sdílejí kalibrační
-            návaznost. Jejich shoda proto neodhalí každou společnou odchylku.{" "}
-            <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA: kontrola a kalibrace)</SourceLink>
+            návaznost. Jejich shoda proto neodhalí každou společnou odchylku{" "}
+            <SourceLink id="WEB_NOAA_SURFRAD_Overview">(NOAA, kontrola a kalibrace)</SourceLink>.
           </p>
           <p>
             Černý přijímač pyranometru se může vyzařováním ochlazovat vůči okolí.
@@ -349,8 +370,8 @@ export function RadiativeFluxArticle() {
             tok doporučuje součet přímé a difuzní složky. Pyranometr pro difuzní
             záření používá od roku 2001 černou a bílou přijímací plochu, jejichž
             podobné tepelné vyzařování tento vliv výrazně potlačuje. Nulový
-            příznak kvality sám o sobě neznamená nulovou chybu měření.{" "}
-            <SourceLink id="WEB_NOAA_SURFRAD_Readme">(NOAA: zpracování slunečních měření)</SourceLink>
+            příznak kvality sám o sobě neznamená nulovou chybu měření{" "}
+            <SourceLink id="WEB_NOAA_SURFRAD_Readme">(NOAA, zpracování slunečních měření)</SourceLink>.
           </p>
           <h3>Pyrgeometry a jejich reference</h3>
           <p>
@@ -362,8 +383,8 @@ export function RadiativeFluxArticle() {
             Porovnáním kalibrací z let 2018, 2022 a 2024 také zkoumali její
             stabilitu. Rozdíly vypočtených toků byly většinou do 1 W/m².
             Čísla popisují konkrétní přístroje a test, nejsou univerzální
-            nejistotou všech pyrgeometrů.{" "}
-            <SourceLink id="DOI_10_5194_amt_19_983_2026">(Michalsky a kol. 2026, oddíl 4)</SourceLink>
+            nejistotou všech pyrgeometrů{" "}
+            <SourceLink id="DOI_10_5194_amt_19_983_2026">(Michalsky a kol. 2026, oddíl 4)</SourceLink>.
           </p>
           <h3>Prostor, čas a společné vstupy</h3>
           <p>
@@ -373,9 +394,9 @@ export function RadiativeFluxArticle() {
             Srovnání na Macquarie využívá odlišné pozorovací postupy, zahrnuje
             však i tyto rozdíly pokrytí. U globálního produktu CERES EBAF je navíc
             průměrná bilance ukotvena odhadem ukládání tepla. Shodu tohoto průměru
-            s oceánskými údaji proto nelze pokládat za zcela nezávislou kontrolu.{" "}
-            <SourceLink id="DOI_10_1029_2020EA001224">(Hinkelman a Marchand 2020)</SourceLink>{" "}
-            a <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">(Loeb a kol. 2018)</SourceLink>
+            s oceánskými údaji proto nelze pokládat za zcela nezávislou kontrolu{" "}
+            <SourceLink id="DOI_10_1029_2020EA001224">(Hinkelman a Marchand 2020</SourceLink>,{" "}
+            <SourceLink id="DOI_10_1175_JCLI_D_17_0208_1">Loeb a kol. 2018)</SourceLink>.
           </p>
         </details>
 
@@ -386,8 +407,8 @@ export function RadiativeFluxArticle() {
           na stanici tehdy odpovídal intervalu od poledne do jedné hodiny odpoledne
           místního letního času. Vstupem jsou veřejné minutové toky, které NOAA
           již převedla z přístrojových signálů pomocí kalibrací. Náš výpočet
-          navazuje sestavením bilance a časovým průměrem.{" "}
-          <SourceLink id="DATA_NOAA_SURFRAD_tbl23172">(NOAA: soubor tbl23172.dat, přístup 27. října 2026)</SourceLink>
+          navazuje sestavením bilance a časovým průměrem{" "}
+          <SourceLink id="DATA_NOAA_SURFRAD_tbl23172">(NOAA 2023, soubor tbl23172.dat, přístup 27. října 2026)</SourceLink>.
         </p>
         <p>
           Pro každou minutu vypočítáme příchozí sluneční tok z přímé a difuzní
@@ -425,8 +446,8 @@ export function RadiativeFluxArticle() {
           dodalo povrchu čistě asi 2,37 megajoulu na metr čtvereční. Sluneční
           příjem se přitom během hodiny výrazně měnil, jak ukazuje graf.
           Hodinový výsledek zahrnuje celý tento proměnlivý průběh.
-          Vlastní výpočet používá hodnoty před zaokrouhlením tabulky.{" "}
-          <SourceLink id="DATA_NOAA_SURFRAD_tbl23172">(výpočet z minutových dat NOAA)</SourceLink>
+          Vlastní výpočet používá hodnoty před zaokrouhlením tabulky{" "}
+          <SourceLink id="DATA_NOAA_SURFRAD_tbl23172">(vlastní výpočet z dat NOAA 2023)</SourceLink>.
         </p>
         <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll plain
           src="/media/radiative-fluxes/hour.png"
@@ -436,17 +457,22 @@ export function RadiativeFluxArticle() {
           Vodorovná osa ukazuje čas UTC, svislé osy toky ve W/m².
           Horní panel rozlišuje čtyři složky barevně podle legendy.
           Dolní panel ukazuje jejich bilanci, čárkovaná čára hodinový průměr.
-          Body představují minutové průměry a jsou označené časem konce minuty.
-          Vlastní graf z <SourceLink id="DATA_NOAA_SURFRAD_tbl23172">dat NOAA GML</SourceLink>.
+          Body představují minutové průměry a jsou označené časem konce minuty.{" "}
+          <FigureSource>
+            Vlastní graf z <SourceLink id="DATA_NOAA_SURFRAD_tbl23172">dat NOAA GML</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <details className="method-details">
-          <summary>Data a postup pro zopakování výpočtu</summary>
+          <summary>Data a postup pro zopakování</summary>
+          <p>
+            Soubory umožňují zopakovat výpočet radiační bilance jedné hodiny na stanici Table Mountain.
+          </p>
           <p>
             Původní soubor má označení verze 1 a obsahuje 1 440 minutových
             záznamů. Čas označuje konec měřeného intervalu. Pro hodinu
             18:00–19:00 UTC proto vybíráme záznamy 18:01 až 19:00 včetně.
-            Úhel Slunce uvedený na řádku se vztahuje ke středu dané minuty.{" "}
-            <SourceLink id="WEB_NOAA_SURFRAD_Readme">(NOAA: popis formátu a časových značek)</SourceLink>
+            Úhel Slunce uvedený na řádku se vztahuje ke středu dané minuty{" "}
+            <SourceLink id="WEB_NOAA_SURFRAD_Readme">(NOAA, popis formátu a časových značek)</SourceLink>.
           </p>
           <p>
             Skript používá sloupce 8 (úhel Slunce), 11 (sluneční tok vzhůru),
@@ -464,12 +490,16 @@ export function RadiativeFluxArticle() {
             při přepočtu totiž používáme již zaokrouhlené zveřejněné toky a úhly.
             Soubor NOAA v příkladu nijak nepřepisujeme.
           </p>
-          <ul>
-            <li><a href="/data/methods/radiative-fluxes/tbl23172.dat" download>Původní denní soubor NOAA</a> a <a href="/data/methods/radiative-fluxes/source-README.txt" download>jeho dokumentace a licence CC0 1.0</a>.</li>
-            <li><a href="/data/methods/radiative-fluxes/hour.csv" download>Vybraná hodina a mezivýsledky v CSV</a>.</li>
-            <li><a href="/data/methods/radiative-fluxes/example.json" download>Původ dat, nastavení a kontrolní otisky</a>.</li>
-            <li><a href="/data/methods/radiative-fluxes/reproduce.py" download>Výpočet v Pythonu</a> a <a href="/data/methods/radiative-fluxes/plot.py" download>skript pro graf</a>.</li>
-          </ul>
+          <FileList
+            files={[
+              { href: "/data/methods/radiative-fluxes/tbl23172.dat", label: "Původní denní soubor NOAA" },
+              { href: "/data/methods/radiative-fluxes/source-README.txt", label: "Dokumentace a licence CC0 1.0" },
+              { href: "/data/methods/radiative-fluxes/hour.csv", label: "Vybraná hodina a mezivýsledky" },
+              { href: "/data/methods/radiative-fluxes/example.json", label: "Původ dat, nastavení a kontrolní otisky" },
+              { href: "/data/methods/radiative-fluxes/reproduce.py", label: "Výpočet v Pythonu" },
+              { href: "/data/methods/radiative-fluxes/plot.py", label: "Skript pro graf" },
+            ]}
+          />
           <p>
             Denní soubor, soubor example.json a skript reproduce.py uložíme
             do stejné složky. Příkaz <code>python reproduce.py</code> provede
@@ -479,16 +509,6 @@ export function RadiativeFluxArticle() {
             Boulder, Colorado, USA. Úprava a výpočet: Klimatologie.eu.
           </p>
         </details>
-
-        <p>Souvislost měřených toků s ohříváním planety a s rostoucím výdejem tepelného záření rozvíjí článek <a href="/mechanismy/energeticka-bilance-zeme/#toky-energie">Proč v klimatickém systému přibývá energie</a>. Pohlcování a vyzařování jednotlivých vrstev atmosféry vysvětluje článek <a href="/mechanismy/radiacni-pusobeni-sklenikovych-plynu/#vyska-vyzarovani">Proč další CO₂ mění tepelné záření Země</a>.</p>
-
-        <p>Samostatné měření odraženého slunečního a odcházejícího tepelného záření umožnilo ověřit také <a href="/mechanismy/sopecne-aerosoly/#test-zareni">změnu energetické bilance po erupci Pinatuba</a>.</p>
-
-        <p>Další použití družicových radiačních měření ukazuje <a href="/pozorovani/stopy-v-oblacich/#mereni">pozorování stop lodí a průmyslu v oblacích</a>. Na ně navazuje vysvětlení, <a href="/mechanismy/prumyslove-aerosoly-a-oblaka/#rozptyl-svetla">proč menší kapky mění odraz slunečního záření</a>.</p>
-
-        <p>Konkrétní použití družicových toků ukazuje <a href="/pozorovani/ubytek-arktickeho-ledu/#odrazivost-arktidy">pozorování odrazivosti arktického oceánu</a>. Rozlišuje měřený úsek CERES a starší rekonstrukci podle map ledu.</p>
-        <p><a href="/mechanismy/odrazivost-snehu-a-ledu-jako-zpetna-vazba/">Jak úbytek sněhu a ledu mění příjem sluneční energie?</a> Navazující mechanismus využívá měření odraženého záření k ověření zpětné vazby povrchové odrazivosti.</p>
-<p>Globální využití těchto měření ukazuje <a href="/pozorovani/oblaka-a-radiacni-bilance/#mereni">pozorování radiačního účinku oblaků</a>. Navazující mechanismus vysvětluje, <a href="/mechanismy/oblaka-a-jejich-klimaticke-zpetne-vazby/">jak změny oblaků zesilují nebo tlumí oteplování</a>.</p>
 
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
@@ -502,8 +522,8 @@ export function RadiativeFluxArticle() {
             Tato měření umožňují určit příkon i výdej energie zářením ve W/m² a sledovat
             vliv oblaků, sněhu či vegetace na energetickou bilanci. Běžné širokopásmové
             pozemní přístroje zachycují sluneční záření v pásmu 0,3–3 µm a tepelné
-            záření v pásmu 3,5–50 µm.{" "}
-            <SourceLink id="DOI_10_2172_1432706">(Andreas, 2018: příručka radiometrů)</SourceLink>
+            záření v pásmu 3,5–50 µm{" "}
+            <SourceLink id="DOI_10_2172_1432706">(Andreas a kol. 2018, příručka radiometrů)</SourceLink>.
           </p>
         </div>
       </div>

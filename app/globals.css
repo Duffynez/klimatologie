@@ -2470,13 +2470,15 @@ img[data-zoomable] {
 /* === konec: styly === */
 
 /* === obrazky === */
-/* Schémata v obalech figureScroll a graphScroll (moduly článků Mechanismů a tři grafy v Pozorování) mají v modulech
-   pevnou nejmenší šířku 680 až 980 px. Tady ji rušíme: schéma se ukáže celé na šířku sloupce a nejvýš
-   na výšku okna. Čitelné přiblížení s posunem nabízí prohlížeč obrázků (značka lupy, ImageLightbox.tsx).
-   Obal označuje ArticleFigure atributem data-figure-scroll, moduly článků se nemění. */
+/* Vysvětlující schémata Mechanismů (vlastnost schema v ArticleFigure.tsx) a tři grafy v Pozorování v obalech
+   figureScroll a graphScroll. Schéma se ukáže celé na šířku obalu. Na široké obrazovce se zmenšuje na výšku okna,
+   ale nikdy pod --schema-min-width: při 770 px (šířka sloupce textu) má nejmenší text schémat aspoň 11 px.
+   Článek s drobnějším písmem ve schématu nastaví ve svém modulu hodnotu větší. Čitelné přiblížení na telefonu
+   nabízí prohlížeč obrázků (značka lupy, ImageLightbox.tsx). */
+figure img[data-schema],
 figure [data-figure-scroll] img {
   /* Poměr stran zapisuje ArticleFigure do proměnné --image-ratio. Šířka tak platí už před načtením souboru. */
-  width: min(100%, 85vh * var(--image-ratio, 100));
+  width: min(100%, max(85vh * var(--image-ratio, 100), var(--schema-min-width, 770px)));
   min-width: 0;
   margin-inline: auto;
 }
@@ -2627,3 +2629,40 @@ figure [data-figure-scroll] img {
   }
 }
 /* === konec: zdroje === */
+
+/* === soubory === Zdroj obrázku a odkazy na data, komponenta FileLinks.tsx. */
+.figure-source,
+.figure-files {
+  display: block;
+  margin-top: 0.35em;
+  color: var(--muted);
+  font-size: 0.9em;
+}
+
+.file-list {
+  padding-left: 1.2em;
+}
+
+.file-list__meta {
+  color: var(--muted);
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+/* === dusledkyB === Malé číselné tabulky v Důsledcích se na telefon vejdou bez posunu. */
+@media (max-width: 430px) {
+  .consequence-numbers :is(th, td) {
+    padding-inline: 6px;
+  }
+}
+/* === konec: dusledkyB === */
+
+/* === mechanismy === Podnadpis uvnitř dlouhé zkoušky, podřízený podbarvenému nadpisu testu. */
+.article-minor-heading {
+  margin: 32px 0 12px;
+  color: var(--ink);
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+/* === konec: mechanismy === */

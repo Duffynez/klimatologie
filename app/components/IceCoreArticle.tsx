@@ -1,4 +1,5 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
+import { FigureSource, FileList } from "./FileLinks";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -12,9 +13,13 @@ export function IceCoreArticle() {
           Uchovává postupně navrstvený sníh, příměsi, které s ním dopadly na povrch,
           a vzduch uzavřený později v bublinkách. Analýza těchto složek umožňuje
           zkoumat minulé prostředí. Zde se zaměříme na měření oxidu uhličitého
-          v zachovaném vzduchu, konkrétně na postup používaný pro antarktický Law Dome.{" "}
+          v zachovaném vzduchu, konkrétně na postup používaný pro antarktický Law Dome{" "}
           <SourceLink id="WEB_AAD_Ice_Cores">(Australian Antarctic Program)</SourceLink>{" "}
-          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíl 2)</SourceLink>
+          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíl 2)</SourceLink>.
+        </p>
+        <p>
+          Ze vzduchu v ledu vychází starší část pozorování{" "}
+          <a href="/pozorovani/atmosfericka-koncentrace-co2/#vzduch-v-ledu">oxidu uhličitého v atmosféře</a>.
         </p>
 
         <h3>Jak se vzduch uzavře do ledu</h3>
@@ -23,8 +28,8 @@ export function IceCoreArticle() {
           vrstvy ty starší. Zatížení roste, sněhová zrna se přeskupují a spojují
           a volného prostoru mezi nimi ubývá. Vzniká firn, starý zrnitý sníh,
           který je hustší než čerstvá sněhová pokrývka, ale stále obsahuje
-          propojené vzduchové póry.{" "}
-          <SourceLink id="DOI_10_5194_cp_16_503_2020">(Fourteau a kol. 2020, oddíl 2)</SourceLink>
+          propojené vzduchové póry{" "}
+          <SourceLink id="DOI_10_5194_cp_16_503_2020">(Fourteau a kol. 2020, oddíl 2)</SourceLink>.
         </p>
         <p>
           Těmito póry mohou molekuly plynů pronikat do hloubky i zpět k povrchu.
@@ -32,8 +37,8 @@ export function IceCoreArticle() {
           v jeho složení. Tento děj se nazývá difuze. Vzduch ve firnu se tak
           dál vyměňuje s atmosférou, zatímco sníh, který ho obklopuje, už stárne.
           Teprve při dalším zhutnění se spojení mezi póry přeruší a vzniknou
-          uzavřené bublinky.{" "}
-          <SourceLink id="DOI_10_5194_acp_13_1485_2013">(Trudinger a kol. 2013, oddíl 1)</SourceLink>
+          uzavřené bublinky{" "}
+          <SourceLink id="DOI_10_5194_acp_13_1485_2013">(Trudinger a kol. 2013, oddíl 1)</SourceLink>.
         </p>
         <p>
           <strong>Vzduch je proto mladší než led, ve kterém se nachází.</strong>{" "}
@@ -42,8 +47,8 @@ export function IceCoreArticle() {
           směs vzduchu různého stáří. Jednomu vzorku tedy přiřazujeme reprezentativní
           datum vzduchu a časové rozpětí, které vzorek zachycuje.
           Právě tento způsob vzniku záznamu určuje, jak podrobně lze sledovat
-          změny dávné atmosféry.{" "}
-          <SourceLink id="DOI_10_5194_cp_16_503_2020">(Fourteau a kol. 2020)</SourceLink>
+          změny dávné atmosféry{" "}
+          <SourceLink id="DOI_10_5194_cp_16_503_2020">(Fourteau a kol. 2020)</SourceLink>.
         </p>
         <ArticleFigure
           src="/media/ice-cores/princip.svg"
@@ -53,9 +58,12 @@ export function IceCoreArticle() {
           V horní části probíhá výměna vzduchu s atmosférou, níže zůstává vzduch
           uzavřený v ledu. Modré kroužky představují póry a bublinky, šipky
           ukazují pohyb vzduchu a následnou práci se vzorkem. Schéma nemá
-          hloubkové měřítko. Vlastní zpracování podle{" "}
-          <SourceLink id="DOI_10_5194_cp_16_503_2020">Fourteaua a kol.</SourceLink> a{" "}
-          <SourceLink id="DOI_10_5194_essd_11_473_2019">Rubina a kol.</SourceLink>
+          hloubkové měřítko.
+          <FigureSource>
+            Vlastní zpracování podle{" "}
+            <SourceLink id="DOI_10_5194_cp_16_503_2020">Fourteaua a kol.</SourceLink> a{" "}
+            <SourceLink id="DOI_10_5194_essd_11_473_2019">Rubina a kol.</SourceLink>
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Kde vrtat a jak odebrat vzorek</h3>
@@ -65,8 +73,8 @@ export function IceCoreArticle() {
           Takové podmínky nabízí Law Dome při pobřeží východní Antarktidy.
           Jeho rychle přibývající sníh vytváří silné roční vrstvy a vzduch se
           uzavírá dostatečně brzy, aby nejmladší ledové vzorky časově navazovaly
-          na přímé měření atmosféry.{" "}
-          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíly 2.1 a 3.1)</SourceLink>
+          na přímé měření atmosféry{" "}
+          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíly 2.1 a 3.1)</SourceLink>.
         </p>
         <p>
           Vrták odebírá jádro postupně po kratších úsecích. Po každém záběru se
@@ -75,10 +83,10 @@ export function IceCoreArticle() {
           Jádro se rozděluje mezi jednotlivé analýzy a úseky se zabalí a označí.
           Například jádro WAIS Divide je uložené v mrazicím archivu Národní
           laboratoře ledových jader v USA.
-          Do laboratoře putuje zmrazené, aby se zachoval led i uzavřený vzduch.{" "}
+          Do laboratoře putuje zmrazené, aby se zachoval led i uzavřený vzduch{" "}
           <SourceLink id="WEB_AAD_Ice_Cores">(Australian Antarctic Program)</SourceLink>{" "}
           <SourceLink id="1988_Stauffer_Ice_Core_Processing">(Stauffer a kol. 1988)</SourceLink>{" "}
-          <SourceLink id="WEB_WAIS_Core_Drill_Photo">(WAIS Divide: uložení jádra)</SourceLink>
+          <SourceLink id="WEB_WAIS_Core_Drill_Photo">(WAIS Divide: uložení jádra)</SourceLink>.
         </p>
         <ArticleFigure className="article-figure article-figure--instrument"
           src="/media/ice-cores/core-and-drill.jpg"
@@ -88,10 +96,12 @@ export function IceCoreArticle() {
           Vlevo je vnitřní tubus čtyřpalcového vrtáku, vpravo metrový úsek
           jádra WDC06B. Naviják a stožár v pozadí slouží ke spouštění vrtáku.
           Snímek ukazuje odběr v projektu WAIS Divide, nikoli vrt Law Dome.
-          Foto: Joseph Souney, sezóna 2006–2007. Zmenšeno pro web.
-          Použito pro vzdělávání podle{" "}
-          <SourceLink id="WEB_WAIS_Photo_Usage">podmínek galerie</SourceLink>.{" "}
-          <SourceLink id="WEB_WAIS_Core_Drill_Photo">Původní fotografie a popis</SourceLink>.
+          <FigureSource>
+            Foto: Joseph Souney, sezona 2006–2007. Zmenšeno pro web.
+            Použito pro vzdělávání podle{" "}
+            <SourceLink id="WEB_WAIS_Photo_Usage">podmínek galerie</SourceLink>.{" "}
+            <SourceLink id="WEB_WAIS_Core_Drill_Photo">Původní fotografie a popis</SourceLink>.
+          </FigureSource>
         </ArticleFigure>
         <p>
           Pro rozbor plynu se odřízne vnější povrch vybraného kusu jádra.
@@ -99,8 +109,8 @@ export function IceCoreArticle() {
           a manipulaci. V laboratoři australské Organizace pro vědecký a průmyslový výzkum
           Commonwealthu (CSIRO) se obvykle připraví přibližně kilogram ledu
           a před uvolněním vzduchu se důkladně ochladí. Tento vzorek
-          obsahuje mnoho bublinek, jejichž společný obsah bude analyzátor měřit.{" "}
-          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíl 2.2)</SourceLink>
+          obsahuje mnoho bublinek, jejichž společný obsah bude analyzátor měřit{" "}
+          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíl 2.2)</SourceLink>.
         </p>
 
         <h3 id="rozbor-vzduchu">Jak se změří vzduch z bublinek</h3>
@@ -110,8 +120,8 @@ export function IceCoreArticle() {
           Při mechanickém třepání se pak led strouhá o stěny válce. Bublinky
           se otevřou a jejich obsah zaplní vyčerpaný prostor. Led přitom zůstává
           zmrzlý, proto se postup označuje jako suchá extrakce, tedy uvolnění
-          plynu bez roztavení vzorku.{" "}
-          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíl 2.2)</SourceLink>
+          plynu bez roztavení vzorku{" "}
+          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíl 2.2)</SourceLink>.
         </p>
         <p>
           Uvolněný vzduch projde silně ochlazeným úsekem aparatury, takzvanou
@@ -121,8 +131,8 @@ export function IceCoreArticle() {
           v malé nádobce.
           Po zahřátí této pasti se plyny znovu uvolní a promíchají.
           Z připraveného ledu laboratoř získává obvykle jen desítky mililitrů
-          vzduchu, které musí rozdělit mezi jednotlivé rozbory.{" "}
-          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíly 2.2–2.3)</SourceLink>
+          vzduchu, které musí rozdělit mezi jednotlivé rozbory{" "}
+          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíly 2.2–2.3)</SourceLink>.
         </p>
         <p>
           CO₂ se v tomto provedení měří plynovou chromatografií.
@@ -142,23 +152,23 @@ export function IceCoreArticle() {
           Reference musí pokrýt také nižší koncentrace starého vzduchu.
           Publikovaný soubor Law Dome používá pro CO₂ kalibrační stupnici
           X2007 Světové meteorologické organizace (WMO). Ta přiřazuje referenčním
-          směsím navzájem porovnatelné hodnoty koncentrace.{" "}
-          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019)</SourceLink>
+          směsím navzájem porovnatelné hodnoty koncentrace{" "}
+          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019)</SourceLink>.
         </p>
         <p>
           Součástí zpracování je také měření známého vzduchu, který projde
           aparaturou spolu s laboratorně připraveným ledem bez viditelných bublinek.
           Rozdíl proti známému složení ukáže příspěvek samotné extrakce a umožní
-          jej opravit ve výsledku vzorku.{" "}
-          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíl 2.2)</SourceLink>
+          jej opravit ve výsledku vzorku{" "}
+          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíl 2.2)</SourceLink>.
         </p>
         <p>
           Další oprava se týká vzduchu ještě před uzavřením bublinek.
           Vlivem gravitace se ve spodní části firnu mírně zvyšuje zastoupení
           těžších molekul, mezi něž patří CO₂. Změřenou koncentraci proto
           zpracování sníží o tento vypočtený příspěvek, aby odpovídala
-          složení atmosféry nad povrchem.{" "}
-          <SourceLink id="DOI_10_5194_essd_11_473_2019_supplement">(Rubino a kol. 2019, doplněk S1.2)</SourceLink>
+          složení atmosféry nad povrchem{" "}
+          <SourceLink id="DOI_10_5194_essd_11_473_2019_supplement">(Rubino a kol. 2019, doplněk S1.2)</SourceLink>.
         </p>
 
         <h3>Jak měření přiřadíme k datu</h3>
@@ -167,11 +177,11 @@ export function IceCoreArticle() {
           Na Law Dome se počítají roční vrstvy podle pravidelných změn jeho
           složení. Vodík a kyslík ve vodě mají i těžší varianty atomů, izotopy.
           Jejich zastoupení ve sněhu se v průběhu roku mění. Opakování tohoto
-          průběhu spolu se sezónními změnami chemických příměsí umožňuje postupovat
+          průběhu spolu se sezonními změnami chemických příměsí umožňuje postupovat
           jádrem rok po roce. Plummerová a kolegové tak sestavili datování
           více než dvou tisíciletí jádra DSS bez přizpůsobování předem známým
-          datům sopečných erupcí.{" "}
-          <SourceLink id="DOI_10_5194_cp_8_1929_2012">(Plummer a kol. 2012, oddíl 2)</SourceLink>
+          datům sopečných erupcí{" "}
+          <SourceLink id="DOI_10_5194_cp_8_1929_2012">(Plummer a kol. 2012, oddíl 2)</SourceLink>.
         </p>
         <p>
           Datum vzduchu vyžaduje ještě popis jeho pohybu ve firnu.
@@ -179,8 +189,8 @@ export function IceCoreArticle() {
           jejichž nedávný vývoj v atmosféře už znají. Model počítá, jak se takový
           vývoj postupně šíří do hloubky. Rychlost promíchávání se nastavuje tak,
           aby vypočtené složení odpovídalo odebranému vzduchu. Výsledkem je
-          odhad, jak starý vzduch a v jakých podílech daná hloubka obsahuje.{" "}
-          <SourceLink id="DOI_10_5194_acp_13_1485_2013">(Trudinger a kol. 2013)</SourceLink>
+          odhad, jak starý vzduch a v jakých podílech daná hloubka obsahuje{" "}
+          <SourceLink id="DOI_10_5194_acp_13_1485_2013">(Trudinger a kol. 2013)</SourceLink>.
         </p>
         <p>
           Pro datování uzavřeného vzduchu se tento popis propojí se stářím ledu
@@ -196,8 +206,8 @@ export function IceCoreArticle() {
           kalendářní rok vzduchu. Kladné{" "}
           <InlineMath tex={String.raw`\Delta t`} /> udává, o kolik let je led
           starší než vzduch. Jde o přepočet mezi dvěma způsoby datování téhož
-          vzorku. Velikost rozdílu se určuje pro daný vrt a podmínky tvorby ledu.{" "}
-          <SourceLink id="DOI_10_5194_essd_11_473_2019_supplement">(Rubino a kol. 2019, doplněk S1)</SourceLink>
+          vzorku. Velikost rozdílu se určuje pro daný vrt a podmínky tvorby ledu{" "}
+          <SourceLink id="DOI_10_5194_essd_11_473_2019_supplement">(Rubino a kol. 2019, doplněk S1)</SourceLink>.
         </p>
 
         <h3>Co datovaný výsledek umožňuje zjistit</h3>
@@ -206,8 +216,8 @@ export function IceCoreArticle() {
           Postupným proměřením jádra vzniká záznam jeho změn.
           Law Dome umožňuje podrobně sledovat poslední dvě tisíciletí
           a spojit starší vzduch s měřením z otevřeného firnu a dnešní atmosféry.
-          Tím prodlužuje přístrojová pozorování do doby před jejich začátkem.{" "}
-          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019)</SourceLink>{" "}
+          Tím prodlužuje přístrojová pozorování do doby před jejich začátkem{" "}
+          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019)</SourceLink>.{" "}
           Celkový průběh rozebírá článek{" "}
           <a href="/pozorovani/atmosfericka-koncentrace-co2/#vzduch-v-ledu">Oxid uhličitý v atmosféře</a>.
         </p>
@@ -220,10 +230,10 @@ export function IceCoreArticle() {
           U bublinek naproti tomu analyzujeme zachovaný vzorek vzduchu.
           Při vzájemném porovnání těchto záznamů proto používáme jejich příslušná
           data, datum ledu pro vodu a datum plynu pro složení atmosféry.
-          Obě stáří uvádí pro každou hloubku vedle sebe například tabulka z jádra Vostok.{" "}
+          Obě stáří uvádí pro každou hloubku vedle sebe například tabulka z jádra Vostok{" "}
           <SourceLink id="WEB_AAD_Ice_Cores">(Australian Antarctic Program)</SourceLink>{" "}
           <SourceLink id="1990_CDIAC_Vostok">(Barnola a kol. 1990)</SourceLink>{" "}
-          <SourceLink id="DOI_10_5194_essd_11_473_2019_supplement">(Rubino a kol. 2019, doplněk)</SourceLink>
+          <SourceLink id="DOI_10_5194_essd_11_473_2019_supplement">(Rubino a kol. 2019, doplněk)</SourceLink>.
         </p>
 
         <p>
@@ -240,9 +250,9 @@ export function IceCoreArticle() {
           Vývoj později přinesl jemnější rozmělňování a automatizaci.
           Odstředivý mikrotom popsaný Bereiterem a kolegy v roce 2013 při otáčení
           ořezává led pevným nožem. Z analyzovaných vzorků uvolňoval alespoň
-          90 % vzduchu a následně měřil CO₂ infračerveným analyzátorem.{" "}
+          90 % vzduchu a následně měřil CO₂ infračerveným analyzátorem{" "}
           <SourceLink id="DOI_10_3189_1984aog5_1_160_164">(Stauffer a kol. 1984)</SourceLink>{" "}
-          <SourceLink id="DOI_10_5194_amt_6_251_2013">(Bereiter a kol. 2013)</SourceLink>
+          <SourceLink id="DOI_10_5194_amt_6_251_2013">(Bereiter a kol. 2013)</SourceLink>.
         </p>
         <p>
           Vedle mechanického rozmělňování se používá sublimace, při níž led
@@ -251,11 +261,11 @@ export function IceCoreArticle() {
           klatráty. Tavení je další možností, využívanou například při analýze
           metanu. Pro CO₂ je vhodnější suchý postup, protože při tavení se
           část CO₂ může rozpouštět a kapalná voda umožňuje chemické reakce.
-          Volba způsobu uvolnění proto závisí na sledovaném plynu i podobě ledu.{" "}
-          <SourceLink id="DOI_10_5194_amt_6_251_2013">(Bereiter a kol. 2013, úvod)</SourceLink>
+          Volba způsobu uvolnění proto závisí na sledovaném plynu i podobě ledu{" "}
+          <SourceLink id="DOI_10_5194_amt_6_251_2013">(Bereiter a kol. 2013, úvod)</SourceLink>.
         </p>
 
-        <h2 id="nejistoty">Nejistoty a ověření výsledku</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Přesnost záznamu ovlivňuje uvolnění a analýza plynu, určení data
           i promíchání vzduchu před uzavřením. Krátké výkyvy se ve směsi různě
@@ -264,11 +274,11 @@ export function IceCoreArticle() {
           a z jižního pólu shodoval s náhodnými rozdíly do 4 ppm. Přetrvávají i nevysvětlené rozdíly,
           například záznam WAIS Divide
           ze západní Antarktidy ležel v průměru přibližně o 3 ppm výše.
-          Tyto rozdíly jsou podstatné při posuzování drobných změn.{" "}
-          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíly 1 a 3.2)</SourceLink>
+          Tyto rozdíly jsou podstatné při posuzování drobných změn{" "}
+          <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019, oddíly 1 a 3.2)</SourceLink>.
         </p>
         <details className="article-details">
-          <summary>Podrobnosti k nejistotám a nezávislé kontrole</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <p>
             Nejistota jednotlivé koncentrace v souboru Law Dome zahrnuje analýzu,
             opravu vlivu extrakce a kvalitu konkrétního vzorku. Autoři ji odvozují
@@ -276,9 +286,9 @@ export function IceCoreArticle() {
             příznaků kvality. Vzorky s prokazatelným závažným problémem, například
             s vrstvou taveniny, vyřazují. Uvedená nejistota nezahrnuje dodatečné
             rozdíly mezi vrty. Pro část předindustriálního období tyto rozdíly
-            podle autorů mohou dosahovat až 5 ppm.{" "}
+            podle autorů mohou dosahovat až 5 ppm{" "}
             <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019)</SourceLink>{" "}
-            <SourceLink id="DOI_10_5194_essd_11_473_2019_supplement">(doplněk S1)</SourceLink>
+            <SourceLink id="DOI_10_5194_essd_11_473_2019_supplement">(Rubino a kol. 2019, doplněk S1)</SourceLink>.
           </p>
           <p>
             Rozdíl stáří ledu a vzduchu není totéž co šířka časového záběru vzorku.
@@ -287,8 +297,8 @@ export function IceCoreArticle() {
             přirozený časový záběr nezúží. Model pohybu vzduchu má navíc nejisté
             parametry. Trudingerová a kolegové proto zkoumali více nastavení,
             která vyhovují naměřeným profilům plynů, a vyčíslili jejich dopad
-            na odhad stáří.{" "}
-            <SourceLink id="DOI_10_5194_acp_13_1485_2013">(Trudinger a kol. 2013)</SourceLink>
+            na odhad stáří{" "}
+            <SourceLink id="DOI_10_5194_acp_13_1485_2013">(Trudinger a kol. 2013)</SourceLink>.
           </p>
           <p>
             Porovnání více jader odebraných na Law Dome kontroluje místní
@@ -297,9 +307,9 @@ export function IceCoreArticle() {
             a je proto nezávislejší. Shoda s dnešním vzduchem zase prověřuje
             návaznost obou způsobů odběru. Při jejím posouzení je nutné vědět,
             že známé atmosférické průběhy slouží také k nastavení modelu firnu.
-            Takové porovnání samo o sobě není nezávislým ověřením datování.{" "}
+            Takové porovnání samo o sobě není nezávislým ověřením datování{" "}
             <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019)</SourceLink>{" "}
-            <SourceLink id="DOI_10_5194_acp_13_1485_2013">(Trudinger a kol. 2013)</SourceLink>
+            <SourceLink id="DOI_10_5194_acp_13_1485_2013">(Trudinger a kol. 2013)</SourceLink>.
           </p>
         </details>
 
@@ -310,8 +320,8 @@ export function IceCoreArticle() {
           a s převzatým datováním. Ukázka proto začíná čtením hotových výsledků,
           nikoli původním elektrickým signálem chromatografu.
           Tabulka uvádí kalendářní roky. Číslice za desetinnou čárkou určují
-          polohu uvnitř roku.{" "}
-          <SourceLink id="DOI_10_25919_5bfe29ff807fb">(Rubino a kol., data CSIRO, verze 3)</SourceLink>
+          polohu uvnitř roku{" "}
+          <SourceLink id="DOI_10_25919_5bfe29ff807fb">(Rubino a kol. 2019, data, verze 3)</SourceLink>.
         </p>
         <div className="method-data-output method-data-output--compact">
           <div className="method-data-output__table-wrap">
@@ -343,11 +353,12 @@ export function IceCoreArticle() {
           Porovnáváme dvě měření směsí různě starého vzduchu přiřazených
           k uvedeným datům. Samotné odečtení nerozhoduje o příčině nárůstu,
           ukazuje však konkrétní výsledek, kterým ledový archiv doplňuje
-          přímé pozorování atmosféry.{" "}
-          <SourceLink id="DOI_10_25919_5bfe29ff807fb">(Data CSIRO)</SourceLink>
+          přímé pozorování atmosféry{" "}
+          <SourceLink id="DOI_10_25919_5bfe29ff807fb">(Rubino a kol. 2019, data)</SourceLink>.
         </p>
         <details className="article-details">
           <summary>Data a postup pro zopakování</summary>
+          <p>Z těchto souborů zopakujete porovnání dvou měření CO₂ z Law Dome.</p>
           <p>
             Použit je původní soubor Law_Dome_GHG_2000years.xlsx, list CO2byCore,
             řádky 2 a 5. Datová kolekce má verzi 3 z 4. září 2024,
@@ -363,16 +374,16 @@ export function IceCoreArticle() {
             0,942 a 0,628 ppm. Jejich význam a sestavení popisuje doplněk
             metodické studie. Neobsahují nejistotu datování ani všechny možné
             společné odchylky měření. Rozdíl 38,318 ppm proto ponecháváme jako
-            aritmetický výsledek a věcně jej shrnujeme zaokrouhleně.{" "}
-            <SourceLink id="DOI_10_5194_essd_11_473_2019_supplement">(Rubino a kol. 2019, doplněk S1.3)</SourceLink>
+            aritmetický výsledek a věcně jej shrnujeme zaokrouhleně{" "}
+            <SourceLink id="DOI_10_5194_essd_11_473_2019_supplement">(Rubino a kol. 2019, doplněk S1.3)</SourceLink>.
           </p>
-          <ul>
-            <li><a href="/data/methods/ice-cores/Law_Dome_GHG_2000years.xlsx">Původní datový soubor XLSX</a></li>
-            <li><a href="/data/methods/ice-cores/de08-extract.csv">Výběr obou vzorků v CSV</a></li>
-            <li><a href="/data/methods/ice-cores/reproduce.py">Skript Python pro čtení originálu a zopakování výpočtu</a></li>
-            <li><a href="/data/methods/ice-cores/provenance.json">Původ dat, výběr a kontrolní součty</a></li>
-            <li><a href="/data/methods/ice-cores/README.txt">Návod a citace</a></li>
-          </ul>
+          <FileList files={[
+            { href: "/data/methods/ice-cores/Law_Dome_GHG_2000years.xlsx", label: "Původní datový soubor XLSX" },
+            { href: "/data/methods/ice-cores/de08-extract.csv", label: "Výběr obou vzorků v CSV" },
+            { href: "/data/methods/ice-cores/reproduce.py", label: "Skript Python pro čtení originálu a zopakování výpočtu" },
+            { href: "/data/methods/ice-cores/provenance.json", label: "Původ dat, výběr a kontrolní součty" },
+            { href: "/data/methods/ice-cores/README.txt", label: "Návod a citace" },
+          ]} />
           <p>
             Uložte soubory do společné složky a spusťte <code>python reproduce.py</code>.
             Skript vystačí se standardní knihovnou, zkontroluje otisky souborů,
@@ -393,11 +404,11 @@ export function IceCoreArticle() {
             Ledová jádra umožňují měřit minulé koncentrace CO₂, metanu a oxidu dusného a
             rekonstruovat teplotu, sněžení, prašnost i sopečné události. Souvislé
             antarktické řady koncentrace CO₂ sahají 800 000 let nazpět. Led z míst
-            s vydatným sněžením zachycuje změny podrobněji.{" "}
+            s vydatným sněžením zachycuje změny podrobněji{" "}
             <SourceLink id="WEB_AAD_Ice_Cores">(Australian Antarctic Program: teplota, prach a sopky)</SourceLink>,{" "}
             <SourceLink id="DOI_10_5194_essd_11_473_2019">(Rubino a kol. 2019: plyny a podrobnost záznamu)</SourceLink>,{" "}
             <SourceLink id="1993_Alley">(Alley a kol. 1993: přírůstky sněhu)</SourceLink>,{" "}
-            <SourceLink id="WEB_NOAA_NOAA_WDS_Paleoclimatology_Antarctic_Ice_Cores_Re_1183d28b">(NOAA: řada CO₂ za 800 000 let)</SourceLink>
+            <SourceLink id="WEB_NOAA_NOAA_WDS_Paleoclimatology_Antarctic_Ice_Cores_Re_1183d28b">(americký úřad pro oceán a atmosféru NOAA: záznam CO₂ za 800 000 let)</SourceLink>.
           </p>
         </div>
       </div>

@@ -2,6 +2,7 @@ import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/phenology-monitoring/example.json";
+import { FigureSource, FileList } from "./FileLinks";
 
 const dataPath = "/data/methods/phenology-monitoring";
 const shortDate = (iso: string) => {
@@ -13,13 +14,14 @@ export function PhenologyMonitoringArticle() {
   return (
     <article className="article-layout">
       <div className="article-prose">
-        <h2 id="postup">Jak se sleduje sezónní vývoj rostlin a živočichů</h2>
+        <h2 id="postup">Jak se sleduje sezonní vývoj rostlin a živočichů</h2>
         <p className="article-prose__intro">
           Standardizované fenologické pozorování je opakované sledování vývojových fází rostlin
           a aktivity živočichů podle společných pravidel. Zjišťuje, kdy se objevují listy,
           otevírají květy, dozrávají plody nebo nastávají další pravidelně se vracející události.
-          Spojením pozorování z více let poznáváme, jak se jejich načasování mění.{" "}
-          <SourceLink id="DOI_10_1007_s00484_014_0789_5">(Denny a kol., popis metody)</SourceLink>
+          Spojením pozorování z více let poznáváme, jak se jejich načasování mění{" "}
+          <SourceLink id="DOI_10_1007_s00484_014_0789_5">(Denny a kol. 2014, popis metody)</SourceLink>.{" "}
+          Jak se načasování přírodních jevů mění, ukazuje pozorování <a href="/pozorovani/fenologicke-posuny/#terenni-pozorovani">fenologických posunů</a>.
         </p>
         <p>
           V průběhu roku se mění podmínky, ve kterých organismy žijí. Na jaře například teplo
@@ -27,9 +29,9 @@ export function PhenologyMonitoringArticle() {
           vyrůstá a rozvíjí se, mění se i jeho vzhled. Právě takové viditelné změny nám dovolují
           rozpoznat postup vývoje a přiřadit mu datum. Vymezenou část vývoje nazýváme <strong>fenofází</strong>.
           Může jí být rašení pupenů nebo přítomnost rozvinutých listů. Její hranice určujeme
-          popisem znaků, které má pozorovatel hledat.{" "}
-          <SourceLink id="2016_USANPN_Focus_On_Leaves">(USA-NPN: vývoj listových pupenů)</SourceLink>
-          <SourceLink id="DOI_10_1111_gcb_15000">(Menzel a kol., vliv teploty na jarní vývoj)</SourceLink>
+          popisem znaků, které má pozorovatel hledat{" "}
+          <SourceLink id="2016_USANPN_Focus_On_Leaves">(USA-NPN 2016, vývoj listových pupenů</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1111_gcb_15000">Menzel a kol. 2020, vliv teploty na jarní vývoj)</SourceLink>.
         </p>
         <p>
           Podrobně projdeme sledování označených rostlin v americké národní fenologické síti
@@ -46,9 +48,9 @@ export function PhenologyMonitoringArticle() {
           a každému sledovanému jedinci přidělíme trvalé označení. Díky němu spojujeme jednotlivé
           návštěvy do záznamu o téže rostlině. Výběr přizpůsobíme otázce výzkumu. Chceme-li poznat
           vývoj v určitém porostu, sledujeme v něm více jedinců. Chceme-li porovnat různá prostředí,
-          zařadíme rostliny z míst, která tato prostředí zastupují, a každé z nich vedeme jako samostatné místo.{" "}
-          <SourceLink id="2010_USANPN_How_to_Observe">(USA-NPN, výběr míst a rostlin, s. 4–12)</SourceLink>{" "}
-          <SourceLink id="DOI_10_1007_s00484_014_0789_5">(Denny a kol., s. 598)</SourceLink>
+          zařadíme rostliny z míst, která tato prostředí zastupují, a každé z nich vedeme jako samostatné místo{" "}
+          <SourceLink id="2010_USANPN_How_to_Observe">(USA-NPN 2010, výběr míst a rostlin, s. 4–12</SourceLink>,{" "}
+          <SourceLink id="DOI_10_1007_s00484_014_0789_5">Denny a kol. 2014, s. 598)</SourceLink>.
         </p>
         <p>
           Pro vybraný druh použijeme společný popis sledované fáze. U javoru červeného
@@ -65,7 +67,7 @@ export function PhenologyMonitoringArticle() {
           si pozorovatelé vyjasní, co už definici splňuje. Tím získají společné měřítko pro další
           návštěvy. Při každé další návštěvě se řídí toutéž definicí fáze. Program školení
           a další postupy sjednocení popisuje{" "}
-          <SourceLink id="DOI_10_3133_ofr20181060">metodická dokumentace USA-NPN (Rosemartin a kol., 2018)</SourceLink>.
+          <SourceLink id="DOI_10_3133_ofr20181060">metodická dokumentace USA-NPN (Rosemartin a kol. 2018)</SourceLink>.
         </p>
         <ArticleFigure
           src="/media/phenology-monitoring/nps-field-observations.jpg"
@@ -73,10 +75,12 @@ export function PhenologyMonitoringArticle() {
           height={960}
           alt="Skupina pozorovatelů mezi kvetoucími rostlinami v horách. Jedna účastnice prohlíží rostlinu, druhá zapisuje údaje do formuláře.">
           Fenologické pozorování v národním parku Great Smoky Mountains.
-          Pracovníci NPS a členové AmeriCorps prohlížejí rostliny a zaznamenávají údaje do formuláře.
-          Foto <SourceLink id="2021_NPS_Phenology_Field_Photo">National Park Service</SourceLink>,
+          Pracovníci NPS a členové AmeriCorps prohlížejí rostliny a zaznamenávají údaje do formuláře.{" "}
+          <FigureSource>
+            Foto <SourceLink id="2021_NPS_Phenology_Field_Photo">National Park Service</SourceLink>,
           zveřejněno v únoru 2021, datum pořízení neuvedeno. Snímky vytvořené NPS jsou podle{" "}
           <SourceLink id="WEB_NPS_Public_Domain">podmínek NPS</SourceLink> zpravidla volným dílem.
+          </FigureSource>
         </ArticleFigure>
 
         <h3>Co zapíšeme při jedné návštěvě</h3>
@@ -86,8 +90,8 @@ export function PhenologyMonitoringArticle() {
           list splňující definici. Pokud rostlinu prohlédneme a takový list nenajdeme, zapíšeme <strong>ne</strong>.
           Když stav nedokážeme posoudit, použijeme <strong>nevím</strong>. Každý zápis patří
           ke konkrétní rostlině, fázi a datu návštěvy. Jedno „ano“ tak říká, že na dané rostlině
-          byly při této návštěvě živé rozvinuté listy.{" "}
-          <SourceLink id="DOI_10_3133_ofr20181060">(USGS, zaznamenávání fenofází)</SourceLink>
+          byly při této návštěvě živé rozvinuté listy{" "}
+          <SourceLink id="DOI_10_3133_ofr20181060">(Rosemartin a kol. 2018, zaznamenávání fenofází)</SourceLink>.
         </p>
         <p>
           Sledované fáze posuzujeme samostatně. Na jedné větvi už mohou být rozvinuté listy,
@@ -101,7 +105,7 @@ export function PhenologyMonitoringArticle() {
 
         <h3>Jak z návštěv určíme nástup fáze</h3>
         <p>
-          K rostlině se vracíme už před očekávaným nástupem fáze a potom v průběhu sezóny.
+          K rostlině se vracíme už před očekávaným nástupem fáze a potom v průběhu sezony.
           USA-NPN doporučuje alespoň jednu návštěvu týdně a při rychlých změnách dvě až tři.
           Častější pozorování umožňuje zachytit změnu v kratším časovém rozmezí.
           Toto doporučení uvádějí <SourceLink id="DOI_10_5334_cstp_464">Crimmins a Posthumus (2022)</SourceLink>{" "}
@@ -112,8 +116,8 @@ export function PhenologyMonitoringArticle() {
           Při dřívější návštěvě fáze ještě neprobíhala, při pozdější už ano. Její nástup proto
           klademe mezi tyto návštěvy. Délku tohoto rozmezí získáme odečtením obou dat.
           Počítáme přitom s tím, že pozorovatel fázi správně rozpoznal a že mezi návštěvami
-          nezůstalo nezachycené její dřívější opakování.{" "}
-          <SourceLink id="DOI_10_3133_ofr20181060">(USGS, zpracování stavových záznamů)</SourceLink>
+          nezůstalo nezachycené její dřívější opakování{" "}
+          <SourceLink id="DOI_10_3133_ofr20181060">(Rosemartin a kol. 2018, zpracování stavových záznamů)</SourceLink>.
         </p>
         <p>
           Pro výpočty můžeme datum vyjádřit jako <strong>pořadový den roku</strong>.
@@ -143,17 +147,17 @@ export function PhenologyMonitoringArticle() {
           </div>
           <figcaption>
             Schéma opakovaného sledování rostliny. Šipky ukazují, jak určení jedince a fáze
-            umožní spojit jednotlivé zápisy a získat časové rozmezí nástupu.{" "}
-            <SourceLink id="DOI_10_3133_ofr20181060">(USGS: fenologické pozorování)</SourceLink>
+            umožní spojit jednotlivé zápisy a získat časové rozmezí nástupu{" "}
+            <SourceLink id="DOI_10_3133_ofr20181060">(Rosemartin a kol. 2018, fenologické pozorování)</SourceLink>.
           </figcaption>
         </figure>
         <p>
-          Pozorování po prvním „ano“ doplní průběh sezóny. Poslední „ano“ a následující „ne“
+          Pozorování po prvním „ano“ doplní průběh sezony. Poslední „ano“ a následující „ne“
           obdobně ohraničí ukončení fáze. Pokud se fáze později vrátí, nový přechod z „ne“
           na „ano“ založí další období jejího výskytu. Tím lze zachytit i opakované kvetení
           nebo nové rašení listů. Úplný výstup tedy tvoří jak původní datované zápisy,
-          tak údaje o nástupu a konci jednotlivých období.{" "}
-          <SourceLink id="DOI_10_1007_s00484_014_0789_5">(Denny a kol., stavové pozorování)</SourceLink>
+          tak údaje o nástupu a konci jednotlivých období{" "}
+          <SourceLink id="DOI_10_1007_s00484_014_0789_5">(Denny a kol. 2014, stavové pozorování)</SourceLink>.
         </p>
         <p>
           Zápis přítomnosti lze doplnit údajem o <strong>intenzitě</strong>, tedy o tom, v jakém
@@ -170,17 +174,21 @@ export function PhenologyMonitoringArticle() {
           U stejného druhu a stejné fáze porovnáváme, zda nástup přichází dříve, nebo později.
           Záznamy z více míst pak ukážou, jak se načasování liší mezi oblastmi. Pro srovnání
           spojíme údaje se stejným významem fáze a zachováme informaci o zastoupených rostlinách,
-          místech a letech. Právě tuto cestu sleduje článek o <a href="/pozorovani/fenologicke-posuny/#terenni-pozorovani">fenologických posunech</a>.{" "}
-          <SourceLink id="DOI_10_1111_gcb_15000">(Menzel a kol., metody)</SourceLink>
+          místech a letech. Právě tuto cestu sleduje článek o <a href="/pozorovani/fenologicke-posuny/#terenni-pozorovani">fenologických posunech</a>{" "}
+          <SourceLink id="DOI_10_1111_gcb_15000">(Menzel a kol. 2020, metody)</SourceLink>.
         </p>
         <p>
           Vztah ke klimatu zkoumáme připojením údajů o podmínkách, za kterých vývoj probíhal.
           U jarních fází porovnáme jejich data například s teplotou před nástupem.
           Oteplení může urychlit růst, důležitý je však i předchozí zimní chlad,
           který u mnoha dřevin pomáhá ukončit období vegetačního klidu. Účinky těchto podmínek
-          rozlišujeme porovnáním více sezón a míst. Tak zjišťujeme, která část proměnlivosti
-          načasování souvisí s teplotou.{" "}
-          <SourceLink id="DOI_10_1111_gcb_15000">(Menzel a kol., diskuse)</SourceLink>
+          rozlišujeme porovnáním více sezon a míst. Tak zjišťujeme, která část proměnlivosti
+          načasování souvisí s teplotou{" "}
+          <SourceLink id="DOI_10_1111_gcb_15000">(Menzel a kol. 2020, diskuse)</SourceLink>.
+        </p>
+        <p>
+          Záznam určuje, kdy událost nastala. Příčiny jejího posunu vyžadují také pokusy s teplotou, světlem a dalšími podmínkami.
+          Jejich porovnání nabízí článek <a href="/mechanismy/biologicke-mechanismy-fenologickych-zmen/">Proč se mění doba kvetení rostlin a tahu ptáků?</a>
         </p>
         <p>
           <SourceLink id="DOI_10_1111_gcb_15000">Menzel a kolegové (2020)</SourceLink>{" "}
@@ -222,18 +230,18 @@ export function PhenologyMonitoringArticle() {
           <SourceLink id="DOI_10_3133_ofr20181060">metodika USA-NPN</SourceLink>.
         </p>
 
-        <h2 id="nejistoty">Nejistoty a ověření pozorování</h2>
+        <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňuje rozpoznání fáze, odstup návštěv a výběr sledovaných organismů.
-          Datum prvního „ano“ může za skutečným nástupem zaostávat, zvláště při řídkém pozorování.
-          <SourceLink id="DOI_10_5334_cstp_464"> Crimmins a Posthumus (2022)</SourceLink>{" "}
+          Datum prvního „ano“ může za skutečným nástupem zaostávat, zvláště při řídkém pozorování.{" "}
+          <SourceLink id="DOI_10_5334_cstp_464">Crimmins a Posthumus (2022)</SourceLink>{" "}
           porovnali záznamy pozorovatelů šeříků: u těch, kteří otevřeli včasnou e-mailovou
           připomínku, trvalo rozmezí mezi posledním „ne“ a prvním „ano“ v průměru 5,2 dne,
           u příjemců, kteří ji neotevřeli, 7,0 dne. Porovnání ukazuje význam četnosti návštěv,
           samo však nedokazuje, že rozdíl způsobila připomínka.
         </p>
         <details className="method-details">
-          <summary>Podrobnosti o nejistotách a ověření</summary>
+          <summary>Podrobný rozbor nejistot</summary>
           <h3>Rozpoznání fáze a časové rozmezí</h3>
           <p>
             Drobné rozvíjející se listy vysoko v koruně lze přehlédnout. Souběžné hodnocení
@@ -248,8 +256,8 @@ export function PhenologyMonitoringArticle() {
             Pokud prvnímu „ano“ nepředchází „ne“, nemáme spodní hranici nástupu.
             Rozmezí mezi návštěvami vyjadřuje časové pokrytí, nikoli statistický interval
             spolehlivosti. Denní rozlišení databáze také neznamená, že datum známe s přesností
-            jednoho dne. Chybná odpověď nebo nezachycené opakování fáze může změnit i určené hranice.{" "}
-            <SourceLink id="DOI_10_3133_ofr20181060">(USGS, intervaly mezi návštěvami)</SourceLink>
+            jednoho dne. Chybná odpověď nebo nezachycené opakování fáze může změnit i určené hranice{" "}
+            <SourceLink id="DOI_10_3133_ofr20181060">(Rosemartin a kol. 2018, intervaly mezi návštěvami)</SourceLink>.
           </p>
           <h3>Co skutečně ověřovalo porovnání šeříků</h3>
           <p>
@@ -257,39 +265,39 @@ export function PhenologyMonitoringArticle() {
             skupiny podle doručení a otevření připomínky. U skupiny bez doručené zprávy činilo
             průměrné rozmezí 6,5 dne. Hodnoty 5,2, 7,0 a 6,5 dne pocházejí z výsledků
             pro rašení listových pupenů, z obrázku 2a. Výběr zahrnoval případy, kdy teplotní model
-            předpověděl nástup nejpozději v den jeho nahlášení, a vylučoval výrazně odlehlé hodnoty.{" "}
-            <SourceLink id="DOI_10_5334_cstp_464">(Crimmins a Posthumus, obr. 2a a metody)</SourceLink>
+            předpověděl nástup nejpozději v den jeho nahlášení, a vylučoval výrazně odlehlé hodnoty{" "}
+            <SourceLink id="DOI_10_5334_cstp_464">(Crimmins a Posthumus 2022, obr. 2a a metody)</SourceLink>.
           </p>
           <p>
             Skupiny nevznikly náhodným rozdělením a pozorovatelé se mohli lišit i motivací.
             Studie zároveň porovnávala hlášená data s modelem, který sloužil k načasování
             připomínek. To je společná reference, nikoli nezávislé terénní určení skutečného
-            data nástupu. Uváděné délky rozmezí proto nepřevádíme na obecnou chybu metody.{" "}
-            <SourceLink id="DOI_10_5334_cstp_464">(Crimmins a Posthumus, obr. 2a)</SourceLink>
+            data nástupu. Uváděné délky rozmezí proto nepřevádíme na obecnou chybu metody{" "}
+            <SourceLink id="DOI_10_5334_cstp_464">(Crimmins a Posthumus 2022, obr. 2a)</SourceLink>.
           </p>
           <h3>Výběr míst a změny v čase</h3>
           <p>
             Průběh vývoje se může lišit i uvnitř jednoho lesa. V Harvard Forest rašily javory cukrové
-            v podrostu dříve než vzrostlé stromy téhož druhu, u buku tomu bylo naopak.{" "}
-            <SourceLink id="2009_Richardson_OKeefe_Understory">(Richardson a O’Keefe 2009, obr. 6)</SourceLink>{" "}
+            v podrostu dříve než vzrostlé stromy téhož druhu, u buku tomu bylo naopak{" "}
+            <SourceLink id="2009_Richardson_OKeefe_Understory">(Richardson a O’Keefe 2009, obr. 6)</SourceLink>.{" "}
             Proměna výběru rostlin nebo četnosti návštěv tak může posunout souhrnný výsledek.
-            Dlouhodobé srovnání proto prověřuje stálost výběru, definic a způsobu pozorování.{" "}
-            <SourceLink id="DOI_10_1007_s00484_014_0789_5">(Denny a kol., s. 592)</SourceLink>{" "}
+            Dlouhodobé srovnání proto prověřuje stálost výběru, definic a způsobu pozorování{" "}
+            <SourceLink id="DOI_10_1007_s00484_014_0789_5">(Denny a kol. 2014, s. 592)</SourceLink>.{" "}
             U tažných ptáků datum prvního záznamu závisí také na početnosti druhu, úsilí pozorovatelů
             a na tom, jak snadno lze ptáka zjistit. Pozorování může znemožnit i špatné počasí.
-            Samotný první záznam druhu proto nemusí být jeho skutečným příchodem.{" "}
-            <SourceLink id="2011_Linden_First_Arrival_Dates">(Lindén 2011)</SourceLink>
+            Samotný první záznam druhu proto nemusí být jeho skutečným příchodem{" "}
+            <SourceLink id="2011_Linden_First_Arrival_Dates">(Lindén 2011)</SourceLink>.
           </p>
           <p>
             Určení klimatické příčiny vyžaduje další analýzu. Načasování ovlivňuje také délka dne,
-            dostupnost vody a u pěstovaných rostlin odrůda nebo zásahy člověka.
-            <SourceLink id="DOI_10_1111_gcb_15000"> Menzel a kolegové</SourceLink>{" "}
+            dostupnost vody a u pěstovaných rostlin odrůda nebo zásahy člověka.{" "}
+            <SourceLink id="DOI_10_1111_gcb_15000">Menzel a kolegové</SourceLink>{" "}
             proto rozlišovali plané rostliny, plodiny a zemědělské činnosti. Jednotlivý časný rok
             sám nevyjadřuje dlouhodobý posun celé oblasti.
           </p>
         </details>
 
-        <h2 id="priklad">Skutečný příklad z Harvard Forest</h2>
+        <h2 id="priklad">Příklad: olistění stromů v Harvard Forest</h2>
         <p>
           Použijeme záznamy tří javorů červených, <em>Acer rubrum</em>, z výzkumné lokality
           Harvard Forest v Massachusetts. Pocházejí z jara 2016 a do databáze USA-NPN je poskytla
@@ -297,8 +305,8 @@ export function PhenologyMonitoringArticle() {
           Z veřejného exportu vybereme fázi <em>Leaves</em>,
           tedy přítomnost živých rozvinutých listů. Pro malou ukázku zpracování vezmeme tři stromy
           s nejnižšími číselnými identifikátory na dané ploše. Každý má 31 návštěv od 11. března
-          do 23. května. Jde o výběr pro vysvětlení výpočtu, nikoli o odhad nástupu jara pro celý les.
-          <SourceLink id="DATA_USANPN_Harvard_Leaves_2016"> Původní dotaz do databáze USA-NPN</SourceLink>{" "}
+          do 23. května. Jde o výběr pro vysvětlení výpočtu, nikoli o odhad nástupu jara pro celý les.{" "}
+          <SourceLink id="DATA_USANPN_Harvard_Leaves_2016">Původní dotaz do databáze USA-NPN</SourceLink>{" "}
           poskytl export z 19. října 2026.
         </p>
         <p>
@@ -336,17 +344,22 @@ export function PhenologyMonitoringArticle() {
           height={792}
           alt="Tři javory přecházejí ze zápisu ne na ano v různých dnech. Rozmezí nástupu je 11.–13. května, 27.–29. dubna a 22.–25. dubna 2016.">
           Svislá osa rozlišuje stromy, vodorovná ukazuje data návštěv od 20. dubna do 18. května 2016.
-          Šedý křížek znamená „ne“, zelený bod „ano“ a oranžový úsek ohraničuje nástup fáze.
-          Vlastní zpracování dat <SourceLink id="DATA_USANPN_Harvard_Leaves_2016">USA-NPN / NEON</SourceLink>, CC BY 4.0.
+          Šedý křížek znamená „ne“, zelený bod „ano“ a oranžový úsek ohraničuje nástup fáze.{" "}
+          <FigureSource>
+            Vlastní zpracování dat <SourceLink id="DATA_USANPN_Harvard_Leaves_2016">USA-NPN / NEON</SourceLink>, CC BY 4.0.
+          </FigureSource>
         </ArticleFigure>
         <p>
           Stromy mají rozdílná data prvního „ano“, i když rostly na stejné sledované ploše.
           U všech tří přitom návštěvy ohraničily nástup na dva až tři dny.
           Výsledkem jsou tři záznamy o konkrétních jedincích. Jejich opakováním v dalších letech
-          by vznikl podklad pro srovnání načasování mezi sezónami.
+          by vznikl podklad pro srovnání načasování mezi sezonami.
         </p>
         <details className="method-details">
-          <summary>Data a postup pro zopakování příkladu</summary>
+          <summary>Data a postup pro zopakování</summary>
+          <p>
+            Soubory umožňují zopakovat určení časového rozmezí, ve kterém u tří stromů nastala sledovaná fáze.
+          </p>
           <p>
             Export obsahuje 930 záznamů pro lokalitu 57027, označenou
             HARV_053.phenology.phe – primary, druh 3 a fázi 483. Dotaz pokrývá 1. leden až 31. květen 2016.
@@ -354,13 +367,15 @@ export function PhenologyMonitoringArticle() {
             Začínáme zveřejněnými zápisy stavu v databázi, původní terénní formuláře nejsou součástí exportu.
             Přesné označení rostlin, identifikátory krajních pozorování a úplnou adresu dotazu obsahuje přiložený popis.
           </p>
-          <ul>
-            <li><a href={`${dataPath}/harvard-leaves.json`}>Původní odpověď veřejné databáze, JSON</a></li>
-            <li><a href={`${dataPath}/selected-visits.csv`}>Všech 93 použitých záznamů, CSV</a></li>
-            <li><a href={`${dataPath}/example.json`}>Původ, výběr, kontrolní otisk a výsledky</a></li>
-            <li><a href={`${dataPath}/reproduce.py`}>Skript pro kontrolu dat a opakování výpočtu</a></li>
-            <li><a href={`${dataPath}/plot.py`}>Skript pro vytvoření grafu</a></li>
-          </ul>
+          <FileList
+            files={[
+              { href: `${dataPath}/harvard-leaves.json`, label: "Původní odpověď veřejné databáze" },
+              { href: `${dataPath}/selected-visits.csv`, label: "Všech 93 použitých záznamů" },
+              { href: `${dataPath}/example.json`, label: "Původ, výběr, kontrolní otisk a výsledky" },
+              { href: `${dataPath}/reproduce.py`, label: "Skript pro kontrolu dat a opakování výpočtu" },
+              { href: `${dataPath}/plot.py`, label: "Skript pro vytvoření grafu" },
+            ]}
+          />
           <p>
             Výpočet seřadí návštěvy každého stromu, najde první stav 1 („ano“) a předchozí stav 0 („ne“)
             a odečte jejich data. U vybraných stromů nejsou neznámé stavy ani dvojí zápisy pro stejný den.
@@ -386,22 +401,18 @@ export function PhenologyMonitoringArticle() {
         <div className="method-conclusion">
           <p>
             Společné definice a opakované návštěvy promění pozorování rostlin a
-            živočichů v dohledatelný záznam jejich sezónního vývoje. Zápisy přítomnosti
+            živočichů v dohledatelný záznam jejich sezonního vývoje. Zápisy přítomnosti
             a intenzity jednotlivých fází umožňují mezi místy i roky porovnávat stejné
             biologické děje.
           </p>
           <p>
             Fenologické pozorování umožňuje určovat začátek, konec a trvání rašení,
-            kvetení, dozrávání, opadu listů i sezónních projevů živočichů. Při
+            kvetení, dozrávání, opadu listů i sezonních projevů živočichů. Při
             každodenní návštěvě lze nástup zachycené fáze vymezit intervalem 1 dne, při
-            týdenní intervalem 7 dní. Dlouhodobé záznamy ukazují posuny biologického kalendáře.{" "}
-            <SourceLink id="DOI_10_1007_s00484_014_0789_5">(Denny a kol., 2014)</SourceLink>
+            týdenní intervalem 7 dní. Dlouhodobé záznamy ukazují posuny biologického kalendáře{" "}
+            <SourceLink id="DOI_10_1007_s00484_014_0789_5">(Denny a kol. 2014)</SourceLink>.
           </p>
         </div>
-        <p>
-          Záznam určuje, kdy událost nastala. Příčiny jejího posunu vyžadují také pokusy s teplotou, světlem a dalšími podmínkami.
-          Jejich porovnání nabízí článek <a href="/mechanismy/biologicke-mechanismy-fenologickych-zmen/">Proč se mění doba kvetení rostlin a tahu ptáků?</a>
-        </p>
       </div>
     </article>
   );

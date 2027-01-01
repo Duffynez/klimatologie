@@ -19,7 +19,7 @@ SNOW, RAIN, OBS = [HexColor(v) for v in ("#2f6f9f", "#8a5a2b", "#16383b")]
 # Stejný scénář má ve všech grafech stejnou barvu a stejný název jako v textu.
 SCENARIO = {
     "RCP2.6": HexColor("#096e73"),
-    "RCP4.5": HexColor("#3e5b7a"),
+    "RCP4.5": HexColor("#a56a12"),
     "RCP8.5": HexColor("#8f2d1a"),
 }
 NAMES = DATA["scenarios"]

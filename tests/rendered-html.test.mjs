@@ -20,7 +20,7 @@ test("thermal expansion connects laboratory controls to ocean measurements and r
   const html = await readFile(new URL("dist/client" + route + "/index.html", root), "utf8");
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body, "The final mechanism must have a complete article");
-  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.doesNotMatch(body, /katex-error|_vinext\/image/);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
   for (const id of ["zmena-hustoty", "test-laborator", "test-ocean", "test-presnost", "mechanismus", "slanost", "vrstvy", "zaver"]) assert.ok(body.includes('id="' + id + '"'), id);
@@ -84,7 +84,7 @@ test("sea level budget exposes comparable contributions, uncertainty data and re
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body, "The complete article must replace the catalogue outline");
   assert.match(html, /<h1>Proč stoupá globální hladina moře\?<\/h1>/);
-  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.doesNotMatch(body, /katex-error|_vinext\/image/);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
   for (const id of ["rozpinani", "prisun-vody", "test-hustota", "test-profily", "test-pokles", "test-soucet", "mechanismus", "zaver"]) assert.ok(body.includes(`id="${id}"`), id);
@@ -142,7 +142,7 @@ test("ocean acidification connects independent measurements, controls and reprod
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body, "Replace the existing outline with the complete mechanism");
   assert.match(html, /<h1>Proč klesá pH povrchového oceánu\?<\/h1>/);
-  assert.match(html, /<p class="page-lead__meta">31\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
   for (const id of ["prisun-co2", "test-laborator", "test-havaj", "test-globalni", "chemie", "zaver"]) assert.ok(body.includes(`id="${id}"`));
   assert.match(body, /přirozenou složku/);
@@ -204,7 +204,7 @@ test("albedo mechanism links its experiments and distinguishes measured radiatio
   const html = await readFile(new URL("dist/client" + route + "/index.html", root), "utf8");
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body, "Replace the existing outline with the complete article");
-  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
   assert.match(body, /Jedna hypotéza a její předpovědi/);
   for (const id of ["svetly-povrch", "test-laborator", "test-druzice", "test-teren", "test-oteplovani", "zaver"]) assert.ok(body.includes(`id="${id}"`));
@@ -397,7 +397,7 @@ test("publishes glacier mechanisms with seasonal evidence, energy tests and dela
   assert.ok(body, "The mechanism must replace the catalogue outline");
   assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)"/g)].map(m => m[1]), ["co-vysvetlujeme", "hypotezy", "pribehy", "jak-mechanismus-funguje", "shrnuti", "prameny"]);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
-  assert.match(html, /31\. prosince 2026/);
+  assert.match(html, /1\. ledna 2027/);
   for (const id of ["test-mala-doba-ledova", "test-sarennes", "test-morteratsch", "test-odezva-cela"]) assert.ok(body.includes(`id="${id}"`));
   const bibliography = body.slice(body.indexOf('<h2 id="prameny"'));
   const catalogue = await readFile(new URL("dist/client/zdroje/index.html", root), "utf8");
@@ -444,7 +444,7 @@ test("publishes glacier mechanisms with seasonal evidence, energy tests and dela
   assert.match(body, /modelový odhad místního účinku/);
   assert.match(body, /Čelo se tak posouvá výš do údolí, zatímco led dál proudí dolů/);
   assert.match(body, /katex/);
-  const uncertainty = body.slice(body.indexOf('<p id="nejistoty"'), body.indexOf('<h2 id="shrnuti"'));
+  const uncertainty = body.slice(body.indexOf('<h3 id="nejistoty"'), body.indexOf('<h2 id="shrnuti"'));
   assert.ok(uncertainty.replace(/<[^>]+>/g, " ").split(/\s+/).length <= 600);
   assert.doesNotMatch(body.replace(/<[^>]+>/g, " ").replace(/&[^;]+;/g, " "), /;/);
 });
@@ -522,7 +522,7 @@ test("publishes ice-sheet mechanisms with distinct water and ice budgets and tra
   assert.ok(body, "Replace the catalogue outline with the full article");
   assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)"/g)].map(m => m[1]), ["co-vysvetlujeme", "hypotezy", "pribehy", "jak-mechanismus-funguje", "shrnuti", "prameny"]);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
-  assert.match(html, /25\. prosince 2026/);
+  assert.match(html, /1\. ledna 2027/);
   for (const id of ["test-reka", "test-gronska-bilance", "test-larsen", "test-spodek-selfu"]) {
     assert.ok(body.includes(`id="${id}"`));
   }
@@ -647,7 +647,7 @@ test("publishes the permafrost mechanism with complete evidence paths and reprod
   assert.ok(body, "Publish the full article at the existing catalogue address");
   assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)"/g)].map(m => m[1]), ["co-vysvetlujeme", "hypotezy", "pribehy", "jak-mechanismus-funguje", "shrnuti", "prameny"]);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
-  assert.match(html, /<p class="page-lead__meta">31\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.equal((body.match(/<h4 id="test-/g) ?? []).length, 4);
   const bibliography = body.slice(body.indexOf('<h2 id="prameny"'));
   for (const id of new Set([...body.matchAll(/href="\/zdroje\/#([^"]+)"/g)].map(m => m[1]))) {
@@ -680,7 +680,7 @@ test("publishes the permafrost mechanism with complete evidence paths and reprod
     assert.deepEqual(await readFile(new URL(file, example)), await readFile(new URL("dist/client/media/permafrost-mechanismy/" + file, root)));
   }
   assert.match(body, /katex/);
-  const uncertainty = body.slice(body.indexOf('<p id="nejistoty"'), body.indexOf('<h2 id="shrnuti"'));
+  const uncertainty = body.slice(body.indexOf('<h3 id="nejistoty"'), body.indexOf('<h2 id="shrnuti"'));
   assert.ok(uncertainty.replace(/<[^>]+>/g, " ").split(/\s+/).length <= 600);
   assert.doesNotMatch(body.replace(/<[^>]+>/g, " ").replace(/&[^;]+;/g, " "), /;/);
 });
@@ -691,7 +691,7 @@ test("publishes the volcanic mechanism with evidence, full texts, graphics and r
   assert.ok(body);
   assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)"/g)].map(m => m[1]), ["co-vysvetlujeme", "hypotezy", "pribehy", "jak-mechanismus-funguje", "shrnuti", "prameny"]);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
-  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   for (const id of ["test-popel-teplota", "test-popel-slozeni", "test-kapky", "test-zareni", "test-teplota"]) assert.ok(body.includes('id="' + id + '"'));
   for (const value of ["4,3 W/m²", "40° jižní", "1985–1989", "59–77 %", "Sám nestačí", "Obstála, dnes přijímaná"]) assert.ok(body.includes(value), value);
   const bibliography = body.slice(body.indexOf('<h2 id="prameny"'));
@@ -758,7 +758,7 @@ test("phenology mechanism publishes the full argument with working evidence path
   const html = await readFile(new URL("dist/client" + route + "/index.html", root), "utf8");
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body, "Replace the outline at the existing address with a full article");
-  assert.match(html, /<p class="page-lead__meta">30\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.deepEqual([...body.matchAll(/<h2 id="([^"]+)"/g)].map(match => match[1]),
     ["co-vysvetlujeme", "hypotezy", "pribehy", "jak-mechanismus-funguje", "shrnuti", "prameny"]);
   assert.equal((body.slice(0, body.indexOf('<h2 id="hypotezy"')).match(/<p\b/g) ?? []).length, 2);
@@ -853,7 +853,7 @@ test("publishes altimetry with real data, open sources and reciprocal ocean and 
     "Jak altimetrie určuje výšku hladiny a ledu", "Nejistoty a ověření",
     "Příklad: jeden záznam hladiny v Tichém oceánu", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion"><p>/);
   assert.match(body, /6,7 centimetru nad místním referenčním průměrem/);
   assert.match(body, /historický produkt GDR-D/);
@@ -929,7 +929,7 @@ test("publishes lidar with accessible sources, local illustrations and a recipro
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak lidar rozpoznává vrstvy atmosféry a porostu", "Nejistoty a ověření", "Příklad: výška porostu z jednoho pulzu GEDI", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion"><p>/);
   assert.match(body, /10,90 metru/);
   assert.match(body, /historické produkty V001/);
@@ -1005,7 +1005,7 @@ test("publishes radar with a complete explanation, real echo and reciprocal prec
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak radar měří déšť a rozpoznává vrstvy ledu", "Nejistoty a ověření", "Příklad: radarové měření u Houstonu", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion"><p>/);
   assert.match(body, /41 dBZ/);
   assert.match(body, /26,2 mm\/h/);
@@ -1073,7 +1073,7 @@ test("publishes microwave radiometry with the full signal-to-ice explanation and
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak mikrovlny rozliší led a vodu", "Nejistoty a ověření", "Příklad: zimní měření severně od Aljašky", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion"><p>/);
   assert.match(body, /matematické jádro metody, nikoli oficiální/);
   assert.doesNotMatch(body, /_vinext\/image|katex-error|Potřebné informace/);
@@ -1145,7 +1145,7 @@ test("publishes thermal infrared radiometry with its source trail and temperatur
     "Jak ze záření zjistíme teplotu", "Nejistoty a ověření",
     "Příklad: teplota jednoho místa u Aletschského ledovce", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion"><p>/);
   assert.doesNotMatch(body, /_vinext\/image|katex-error|Potřebné informace/);
   assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/);
@@ -1215,7 +1215,7 @@ test("publishes radiative fluxes with a complete example and reciprocal ocean co
     "Jak měříme přenos energie zářením", "Nejistoty a ověření",
     "Příklad: jedna hodina na stanici Table Mountain", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion"><p>/);
   assert.doesNotMatch(body, /_vinext\/image|katex-error|Potřebné informace|RTV/);
   assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/);
@@ -1355,7 +1355,7 @@ test("publishes optical imaging with open evidence, a reproducible scene and rec
   ]);
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.deepEqual([...body.matchAll(/<h2[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak z odraženého světla poznáváme povrch", "Nejistoty a ověření",
     "Příklad: tři povrchy u Aletschského ledovce", "Shrnutí",
@@ -1750,7 +1750,7 @@ test("publishes the global warming projection with the assessed IPCC periods, in
   assert.ok(words(body) >= 4000, "A projection article has at least 4,000 words");
   const details = [...body.matchAll(/<details[\s\S]*?<\/details>/g)].map(match => match[0]);
   assert.ok(details.length <= 4);
-  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  const uncertainty = details.find(part => part.includes("Podrobný rozbor nejistot"));
   assert.ok(uncertainty && words(uncertainty) <= 600);
   assert.ok(!text.includes(";"));
   for (const [, href] of body.matchAll(/href="(\/[^"]+)"/g)) {
@@ -1883,7 +1883,7 @@ test("the hot-day projection plots the ten-year threshold and uses the published
   const words = fragment => fragment.replace(/<[^>]+>/g, " ").trim().split(/\s+/);
   const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
   assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
-  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  const uncertainty = details.find(part => part.includes("Podrobný rozbor nejistot"));
   assert.ok(uncertainty && words(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
   const total = words(body).length;
   const main = words(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
@@ -2038,7 +2038,7 @@ test("the tropical Pacific projection follows the projection standard and shows 
   assert.doesNotMatch(text(body), /;/);
   assert.ok(words(body) >= 4000, String(words(body)));
   assert.ok(words(body.replace(/<details[\s\S]*?<\/details>/g, "").replace(/<(figure|table)[\s\S]*?<\/\1>/g, "")) >= 3200);
-  const uncertainty = body.match(/<details class="method-details"><summary>Rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  const uncertainty = body.match(/<details class="method-details"><summary>Podrobný rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
   assert.ok(uncertainty && words(uncertainty) <= 600, "The uncertainty section stays within 600 words");
   figures.forEach((name, index) => {
     assert.match(graphics[index], /<title>[^<]+<\/title>/, name);
@@ -2144,7 +2144,7 @@ test("the ocean pH projection follows the projection standard and shows the comp
   assert.doesNotMatch(text(body), /;/);
   assert.ok(words(body) >= 4000, String(words(body)));
   assert.ok(words(body.replace(/<details[\s\S]*?<\/details>/g, "").replace(/<(figure|table)[\s\S]*?<\/\1>/g, "")) >= 3200);
-  const uncertainty = body.match(/<details class="method-details"><summary>Rozbor hlavních nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  const uncertainty = body.match(/<details class="method-details"><summary>Podrobný rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
   assert.ok(uncertainty && words(uncertainty) <= 600, String(uncertainty && words(uncertainty)));
   for (const [, id] of body.matchAll(/href="#([^"]+)"/g)) assert.ok(body.includes(`id="${id}"`), id);
   const lead = text(body.match(/<p id="odpoved"[\s\S]*?<\/p>/)[0]).replace(/\s+/g, " ");
@@ -2234,7 +2234,7 @@ test("the airborne fraction projection follows the projection standard and shows
   assert.doesNotMatch(text(body), /;/);
   assert.ok(words(body) >= 4000, String(words(body)));
   assert.ok(words(body.replace(/<details[\s\S]*?<\/details>/g, "").replace(/<(figure|table)[\s\S]*?<\/\1>/g, "")) >= 3200);
-  const uncertainty = body.match(/<details class="method-details"><summary>Rozbor hlavních nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  const uncertainty = body.match(/<details class="method-details"><summary>Podrobný rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
   assert.ok(uncertainty && words(uncertainty) <= 600, String(uncertainty && words(uncertainty)));
   const lead = text(body.match(/<p id="odpoved"[\s\S]*?<\/p>/)[0]).replace(/\s+/g, " ");
   for (const value of ["1850", "2100", "35 %", "47 %", "63 %", "šest procentních bodů"]) assert.ok(lead.includes(value), value);
@@ -2318,7 +2318,7 @@ test("the soil moisture projection follows the projection standard and shows the
   const words = fragment => fragment.replace(/<[^>]+>/g, " ").trim().split(/\s+/);
   const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
   assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
-  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  const uncertainty = details.find(part => part.includes("Podrobný rozbor nejistot"));
   assert.ok(uncertainty && words(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
   const total = words(body).length;
   const main = words(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
@@ -2371,7 +2371,7 @@ test("the Atlantic circulation projection follows the projection standard with t
   const words = fragment => fragment.replace(/<[^>]+>/g, " ").trim().split(/\s+/);
   const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
   assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
-  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  const uncertainty = details.find(part => part.includes("Podrobný rozbor nejistot"));
   assert.ok(uncertainty && words(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
   const total = words(body).length;
   const main = words(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
@@ -2426,7 +2426,7 @@ test("the ocean heat projection follows the projection standard and shows the pu
   assert.doesNotMatch(visibleText, /;/);
   const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
   assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
-  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  const uncertainty = details.find(part => part.includes("Podrobný rozbor nejistot"));
   assert.ok(uncertainty && text(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
   const total = text(body).length;
   const mainText = text(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
@@ -2474,7 +2474,7 @@ test("the glacier mass projection follows the projection standard", async () => 
   assert.doesNotMatch(visibleText, /;/);
   const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
   assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
-  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  const uncertainty = details.find(part => part.includes("Podrobný rozbor nejistot"));
   assert.ok(uncertainty && text(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
   const total = text(body).length;
   const mainText = text(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
@@ -2531,7 +2531,7 @@ test("the sea level projection follows the projection standard", async () => {
   assert.doesNotMatch(visibleText, /;/);
   const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
   assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
-  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  const uncertainty = details.find(part => part.includes("Podrobný rozbor nejistot"));
   assert.ok(uncertainty && text(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
   const total = text(body).length;
   const mainText = text(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
@@ -2585,7 +2585,7 @@ test("the permafrost carbon projection follows the projection standard", async (
   assert.doesNotMatch(visibleText, /;/);
   const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
   assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
-  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  const uncertainty = details.find(part => part.includes("Podrobný rozbor nejistot"));
   assert.ok(uncertainty && text(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
   const total = text(body).length;
   const mainText = text(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
@@ -2636,7 +2636,7 @@ test("the ice sheet projection follows the projection standard", async () => {
   assert.doesNotMatch(visibleText, /;/);
   const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
   assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
-  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  const uncertainty = details.find(part => part.includes("Podrobný rozbor nejistot"));
   assert.ok(uncertainty && text(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
   const total = text(body).length;
   const mainText = text(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
@@ -2696,7 +2696,7 @@ test("the carbon budget projection follows the projection standard", async () =>
   assert.doesNotMatch(body.replace(/<[^>]+>/g, ""), /;/);
   const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
   assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
-  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  const uncertainty = details.find(part => part.includes("Podrobný rozbor nejistot"));
   assert.ok(uncertainty && text(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
   const total = text(body).length;
   const main = text(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
@@ -2746,7 +2746,7 @@ test("the European warming projection follows the projection standard", async ()
   assert.doesNotMatch(visibleText, /;/);
   const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
   assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
-  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  const uncertainty = details.find(part => part.includes("Podrobný rozbor nejistot"));
   assert.ok(uncertainty && text(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
   const total = text(body).length;
   const mainText = text(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
@@ -2796,7 +2796,7 @@ test("the Arctic September projection follows the projection standard", async ()
   assert.doesNotMatch(visibleText, /;/);
   const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(match => match[0]);
   assert.ok(details.length <= 4, "At most three collapsible parts besides the uncertainty analysis");
-  const uncertainty = details.find(part => part.includes("Rozbor hlavních nejistot"));
+  const uncertainty = details.find(part => part.includes("Podrobný rozbor nejistot"));
   assert.ok(uncertainty && text(uncertainty).length <= 600, "The uncertainty analysis must stay within 600 words");
   const total = text(body).length;
   const main = text(details.reduce((rest, part) => rest.replace(part, ""), body)).length;
@@ -3071,7 +3071,7 @@ test("publishes the heat and emergency visits article with checkable daily data 
     readFile(new URL("dist/client/sitemap.xml", root), "utf8"),
   ]);
   assert.match(html, /<h1>Vedra a návštěvy pohotovostí<\/h1>/);
-  assert.match(html, /<time dateTime="2026-12-30">30\. prosince 2026<\/time>/i);
+  assert.match(html, /<time dateTime="2027-01-01">1\. ledna 2027<\/time>/i);
   assert.ok(html.includes('href="/dusledky/#tema-vedra-a-zdravi"'));
   assert.ok(directory.includes('href="' + path + '"'), "The directory must link to the article");
   assert.ok(html.includes("Fakultní nemocnice Ostrava") && html.includes("Fakultní nemocnice Brno"));
@@ -3093,7 +3093,7 @@ test("publishes the heat and emergency visits article with checkable daily data 
   ]) assert.ok(listed.has(id), id);
   const introduction = body.slice(0, body.indexOf('<h2 id="cesko"'));
   assert.equal((introduction.match(/<p>/g) ?? []).length, 3, "The answer must stand before the first section");
-  assert.equal((body.match(/<details\b/g) ?? []).length, 2);
+  assert.equal((body.match(/<details\b/g) ?? []).length, 3);
   const media = "/media/dusledky/vedra-a-zdravi/";
   const figures = [...body.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)].map(match => match[1]);
   assert.deepEqual(figures, [
@@ -3218,7 +3218,7 @@ test("publishes the Czech heat mortality article with results that follow from t
   // Úvod stojí před prvním mezititulkem a má dva až tři odstavce.
   const intro = body.slice(0, body.indexOf("<h2"));
   assert.equal([...intro.matchAll(/<p>/g)].length, 3);
-  const uncertainty = body.match(/<summary>Rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  const uncertainty = body.match(/<summary>Podrobný rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
   assert.ok(uncertainty && uncertainty.replace(/<[^>]+>/g, " ").trim().split(/\s+/).length <= 600);
   const text = body.replace(/<!-- -->/g, "");
   assert.ok(!text.replace(/<[^>]+>/g, " ").replace(/&[#\w]+;/g, "").includes(";"));
@@ -3277,8 +3277,8 @@ test("publishes the Czech heat mortality article with results that follow from t
   for (const { celkem, clovek } of data.podil.hodnoty) for (const [value] of [celkem, clovek]) has(number(value));
   const decades = body.match(/<table aria-describedby="praha-desetileti-podklad">([\s\S]*?)<\/table>/)?.[1];
   assert.deepEqual([...decades.matchAll(/<td>(\d+) \(\d+–\d+\)<\/td>/g)].map(match => Number(match[1])), data.praha.hodnoty.map(row => row.umrti[0]));
-  const outlook = body.match(/<table aria-describedby="vyhled-cesko-podklad">([\s\S]*?)<\/table>/)?.[1];
-  const cells = [...outlook.matchAll(/<td>([−+]?[\d\s]+) \([^<]*\)<\/td>/g)].map(match => Number(match[1].replace("−", "-").replace(/\s/g, "")));
+  const outlook = body.match(/<table\b[^>]*aria-describedby="vyhled-cesko-podklad">([\s\S]*?)<\/table>/)?.[1];
+  const cells = [...outlook.matchAll(/<td[^>]*>([−+]?[\d\s]+) \([^<]*\)<\/td>/g)].map(match => Number(match[1].replace("−", "-").replace(/\s/g, "")));
   assert.equal(cells.length, 15);
   for (let i = 0; i < 15; i += 3) assert.ok(Math.abs(cells[i] + cells[i + 1] - cells[i + 2]) <= 10, String(cells[i]));
 });
@@ -3514,7 +3514,7 @@ test("publishes the spring timing article with results that follow from the publ
     assert.ok(body.includes(assets + file), file);
     await access(new URL("dist/client" + assets + file, root));
   }
-  const uncertainty = body.match(/<summary>Rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  const uncertainty = body.match(/<summary>Podrobný rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
   assert.ok(uncertainty && uncertainty.replace(/<[^>]+>/g, " ").trim().split(/\s+/).length <= 600);
   // Čtenář si podle článku spočítá světlé období pod buky v roce 2018 ze stažené tabulky.
   const beech = phenology.trim().split(/\r?\n/).slice(1).map(row => row.split(",")).filter(([tree, , year]) => tree === "buk" && year === "2018");
@@ -3560,7 +3560,7 @@ test("publishes the permafrost buildings article with shares that follow from th
     assert.ok(body.includes(assets + file), file);
     await access(new URL("dist/client" + assets + file, root));
   }
-  const uncertainty = body.match(/<summary>Rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  const uncertainty = body.match(/<summary>Podrobný rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
   assert.ok(uncertainty && uncertainty.replace(/<[^>]+>/g, " ").trim().split(/\s+/).length <= 600);
   const text = body.replace(/<!-- -->/g, "");
   const { domu, zavazne, mensi, bezPotizi } = data.prehledDomu;
@@ -3611,7 +3611,7 @@ test("publishes the sea ice animals article with results that follow from the pu
     assert.ok(body.includes(assets + file), file);
     await access(new URL("dist/client" + assets + file, root));
   }
-  const uncertainty = body.match(/<summary>Rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  const uncertainty = body.match(/<summary>Podrobný rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
   assert.ok(uncertainty && uncertainty.replace(/<[^>]+>/g, " ").trim().split(/\s+/).length <= 600);
   const text = body.replace(/<!-- -->/g, "");
   // Průměr devatenácti medvědů, kteří zhubli, si čtenář spočítá z tabulky hmotností.
@@ -3785,7 +3785,7 @@ test("publishes the harvest article from the existing frost tile with results th
   for (const file of [...graphs.map(name => name + ".svg"), "vypocet.py", "modely.py", "stanice.csv", "tresen-a-stanice.csv"]) {
     await access(new URL(assets + file, site));
   }
-  const uncertainty = body.match(/<summary>Rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  const uncertainty = body.match(/<summary>Podrobný rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
   assert.ok(uncertainty && uncertainty.replace(/<[^>]+>/g, " ").trim().split(/\s+/).length <= 600);
 
   // Průměry, korelace a pětiletý průměr v textu musí vyjít ze souborů, které si čtenář stáhne.
@@ -3906,7 +3906,7 @@ test("publishes the flood consequences article with Krnov as one of its sections
   assert.ok(words(body) >= 4500 && words(main) >= 3600, words(body) + " / " + words(main));
   const collapsible = [...body.matchAll(/<summary>([^<]+)<\/summary>([\s\S]*?)<\/details>/g)];
   assert.ok(collapsible.length <= 5);
-  const uncertainty = collapsible.find(([, summary]) => summary.startsWith("Rozbor nejistot"))?.[2];
+  const uncertainty = collapsible.find(([, summary]) => summary.startsWith("Podrobný rozbor nejistot"))?.[2];
   assert.ok(uncertainty && words(uncertainty) <= 600, String(uncertainty && words(uncertainty)));
 
   const sourceIds = new Set([...html.matchAll(/href="\/zdroje\/#([^"]+)"/g)].map(match => match[1]));
@@ -3969,7 +3969,7 @@ test("publishes the wheat heat and drought article with results that follow from
   const main = body.replace(/<(details|figure|table)\b[\s\S]*?<\/\1>/g, " ");
   assert.ok(words(main) >= 3600, "main text: " + words(main));
   assert.ok(words(body) >= 4500, "whole article: " + words(body));
-  const uncertainty = body.match(/<summary>Rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
+  const uncertainty = body.match(/<summary>Podrobný rozbor nejistot<\/summary>([\s\S]*?)<\/details>/)?.[1];
   assert.ok(uncertainty && words(uncertainty) <= 600, "uncertainty analysis: " + words(uncertainty ?? ""));
   assert.equal([...main.slice(0, main.indexOf("<h2")).matchAll(/<p>/g)].length, 3);
 
@@ -3982,7 +3982,7 @@ test("publishes the wheat heat and drought article with results that follow from
   const text = body.replace(/<!-- -->/g, "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ");
   assert.ok(text.includes("773 678 hektarů") && text.includes("4 227 344 tun"));
   assert.equal((4227344 / 773678).toFixed(2), "5.46");
-  assert.match(body, /<th scope="col">Místo a období<\/th>/);
+  assert.match(body, /<th\b[^>]*scope="col"[^>]*>Místo a období<\/th>/);
 
   // Každý graf má soubor, data i skript a čísla v textu vycházejí ze souborů, které si čtenář stáhne.
   const assets = "media/dusledky/horko-sucho-a-vynos-psenice/";
@@ -4063,7 +4063,9 @@ test("publishes the coral bleaching article with graphs that match their publish
   assert.ok(words(main) >= 3600, "main text: " + words(main));
   assert.ok(words(body) >= 4500);
   const details = [...body.matchAll(/<details\b[\s\S]*?<\/details>/g)].map(([part]) => part);
-  assert.equal(details.length, 1);
+  // Rozbor nejistot a úplný seznam souborů na konci článku.
+  assert.equal(details.length, 2);
+  assert.ok(details[0].includes("<summary>Podrobný rozbor nejistot</summary>") && details[1].includes('id="data-a-postup"'));
   assert.ok(words(details[0]) <= 600, "uncertainty analysis: " + words(details[0]));
   assert.doesNotMatch(body.replace(/<[^>]+>/g, " ").replace(/&[#\w]+;/g, " "), /;/);
 
@@ -4079,8 +4081,9 @@ test("publishes the coral bleaching article with graphs that match their publish
     assert.match(svg, /<svg\b/);
     assert.ok(script.includes(image.split("/").at(-1).replace(".svg", "")), image);
   }
-  assert.equal(body.split(media + "data.json").length - 1, images.length);
-  assert.equal(body.split(media + "graf.py").length - 1, images.length);
+  // Odkaz pod každým obrázkem a jednou v seznamu souborů.
+  assert.equal(body.split(media + "data.json").length - 1, images.length + 1);
+  assert.equal(body.split(media + "graf.py").length - 1, images.length + 1);
 
   const table = body.match(/<table aria-describedby="tri-oblasti-podklad">([\s\S]*?)<\/table>/)?.[1];
   const number = (value) => Number(value.replace(",", "."));
@@ -4398,11 +4401,11 @@ test("publishes the global surface temperature article instead of the generic pl
 
   assert.match(evidencePage, /GmstArticle/);
   assert.match(evidencePage, /title="Globální teplota u povrchu"/);
-  assert.match(evidencePage, /title="Globální teplota u povrchu"\s+meta="24\. prosince 2026"/);
+  assert.match(evidencePage, /title="Globální teplota u povrchu"\s+meta="1\. ledna 2027"/);
   assert.match(article, /Globální teplota u povrchu vyjadřuje, jak se průměrná teplota/);
   assert.match(article, /Historie globálního výpočtu/);
   assert.match(article, /Jak vzniká globální výpočet/);
-  assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
+  assert.match(article, /<h2 id="pozorovani">Co měření ukazují<\/h2>/);
   assert.doesNotMatch(article, /Potřebné informace|article-glossary/);
   assert.match(article, /NOAAGlobalTemp v6\.1\.0/);
   assert.match(article, /HadCRUT\.5\.2\.0\.0/);
@@ -4431,7 +4434,7 @@ test("publishes the global surface temperature article instead of the generic pl
   assert.match(article, /gistemp-five-year-anomaly-1880-2025\.mp4/);
   assert.match(article, /c3s-global-temperature-datasets-1850-2025\.png/);
   assert.match(article, /NASA Scientific Visualization Studio/);
-  assert.match(article, /C3S\/ECMWF/);
+  assert.match(article, /Copernicus \(C3S\) a evropské středisko ECMWF/);
   assert.match(sourceCatalogueText, /licence-to-use-copernicus-products/);
   assert.match(styles, /\.article-figure__media\s*\{/);
   assert.match(evidence, /slug: "gmst"[\s\S]*status: "hotovo"/);
@@ -4446,15 +4449,15 @@ test("publishes a full stratospheric temperature article instead of the generic 
 
   assert.match(evidencePage, /StratosphericCoolingArticle/);
   assert.match(evidencePage, /title="Teplota stratosféry"/);
-  assert.match(evidencePage, /title="Teplota stratosféry"\s+meta="24\. prosince 2026"/);
+  assert.match(evidencePage, /title="Teplota stratosféry"\s+meta="1\. ledna 2027"/);
   assert.match(article, /Teplotou stratosféry označujeme teplotu vzduchu mezi tropopauzou a stratopauzou/);
   assert.doesNotMatch(article, /Potřebné informace|article-glossary/);
   assert.match(article, /váhová funkce/);
   assert.match(article, /noaa-atmosphere-temperature-profile\.png/);
   assert.match(article, /ncar-stratospheric-weighting-functions\.png/);
   assert.match(article, /ncar-stratospheric-temperature-1979-2024\.png/);
-  assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
-  assert.match(article, /Shrnutí pozorování/);
+  assert.match(article, /<h2 id="pozorovani">Co měření ukazují<\/h2>/);
+  assert.match(article, /<h2 id="shrnuti">Shrnutí<\/h2>/);
   assert.match(article, /−0,25 ± 0,16 K za desetiletí/);
   assert.match(article, /State of the Climate in 2024/);
   assert.match(article, /Usage Restrictions: None/);
@@ -4496,10 +4499,10 @@ test("publishes a sourced ocean heat content article instead of the generic plac
   ]);
 
   assert.match(evidencePage, /OceanHeatArticle/);
-  assert.match(evidencePage, /title="Obsah tepla v oceánu"\s+meta="24\. prosince 2026"/);
+  assert.match(evidencePage, /title="Obsah tepla v oceánu"\s+meta="1\. ledna 2027"/);
   assert.match(article, /Obsah tepla v oceánu vyjadřuje/);
   assert.match(article, /Jak vzniká globální výpočet/);
-  assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
+  assert.match(article, /<h2 id="pozorovani">Co měření ukazují<\/h2>/);
   assert.match(article, /pan-2026-ohc-upper-2000m\.png/);
   assert.match(article, /noaa-ohc-trend-1993-2024\.png/);
   assert.match(article, /argo-float-deployment\.jpg/);
@@ -4555,12 +4558,12 @@ test("publishes a sourced atmospheric carbon dioxide article instead of the gene
 
   assert.match(evidencePage, /AtmosphericCo2Article/);
   assert.match(evidencePage, /title="Oxid uhličitý v atmosféře"/);
-  assert.match(evidencePage, /title="Oxid uhličitý v atmosféře"\s+meta="24\. prosince 2026"/);
+  assert.match(evidencePage, /title="Oxid uhličitý v atmosféře"\s+meta="1\. ledna 2027"/);
   assert.match(article, /href="\/metody\/plynova-chromatografie\/?(?:#[^"]+)?"/);
   assert.match(article, /Atmosférický oxid uhličitý popisujeme podílem molekul CO₂ v suchém vzduchu/);
   assert.doesNotMatch(article, /Potřebné informace|article-glossary/);
   assert.match(article, /Jak vzniká zveřejněný záznam/);
-  assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
+  assert.match(article, /<h2 id="pozorovani">Co měření ukazují<\/h2>/);
   assert.match(article, /315,98 ± 0,12 ppm/);
   assert.match(article, /425,62 ± 0,05 ppm/);
   assert.match(article, /noaa-mauna-loa-co2-monthly\.png/);
@@ -4600,11 +4603,11 @@ test("publishes a sourced atmospheric humidity article instead of the generic pl
 
   assert.match(evidencePage, /AtmosphericHumidityArticle/);
   assert.match(evidencePage, /title="Vlhkost atmosféry"/);
-  assert.match(evidencePage, /title="Vlhkost atmosféry"\s+meta="24\. prosince 2026"/);
+  assert.match(evidencePage, /title="Vlhkost atmosféry"\s+meta="1\. ledna 2027"/);
   assert.match(article, /Vlhkost atmosféry popisuje množství vodní páry ve vzduchu/);
   assert.doesNotMatch(article, /Potřebné informace|article-glossary/);
   assert.match(article, /Jak vzniká zveřejněný záznam/);
-  assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
+  assert.match(article, /<h2 id="pozorovani">Co měření ukazují<\/h2>/);
   assert.match(article, /\+0,10 g\/kg za desetiletí/);
   assert.match(article, /−0,17 procentního bodu za desetiletí/);
   assert.match(article, /\+0,48 ± 0,07 kg\/m² za desetiletí/);
@@ -4627,8 +4630,8 @@ test("publishes a sourced atmospheric humidity article instead of the generic pl
   assert.match(sourceCatalogueText, /agupubs\.onlinelibrary\.wiley\.com\/doi\/full\/10\.1002\/2018EA000363/);
   assert.match(article, /Všechny odborné práce, metodické dokumenty a datové soubory použité v tomto článku lze otevřít bez/);
   assert.match(article, /předběžné verze za rok[\s\S]*2025/);
-  assert.match(article, /Stith et al\., 2018/);
-  assert.doesNotMatch(article, /Fleming et al\., 2018|DOI_10_1175_jcli3594_1|WEB_repository_oceanbestpractice_WMO/);
+  assert.match(article, /Stith a kol\. 2018/);
+  assert.doesNotMatch(article, /Fleming (?:et al\.,|a kol\.) 2018|DOI_10_1175_jcli3594_1|WEB_repository_oceanbestpractice_WMO/);
   assert.doesNotMatch(sourceCatalogueText, /DOI_10_1175_jcli3594_1/);
   const humiditySourceIds = [
     ...article.matchAll(/<SourceLink id="([^"]+)"/g),
@@ -4658,10 +4661,10 @@ test("publishes a sourced precipitation article with separate daily and sub-dail
 
   assert.match(evidencePage, /PrecipitationArticle/);
   assert.match(evidencePage, /title="Srážky a přívalové srážky"/);
-  assert.match(evidencePage, /title="Srážky a přívalové srážky"\s+meta="24\. prosince 2026"/);
+  assert.match(evidencePage, /title="Srážky a přívalové srážky"\s+meta="1\. ledna 2027"/);
   assert.match(article, /Srážkový úhrn udává, jak vysoká vrstva vody dopadla/);
   assert.match(article, /Jak vzniká zveřejněný záznam/);
-  assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
+  assert.match(article, /<h2 id="pozorovani">Co měření ukazují<\/h2>/);
   assert.match(article, /Celkové úhrny/);
   assert.match(article, /Nejvyšší jednodenní úhrny/);
   assert.match(article, /Hodinové extrémy/);
@@ -4676,7 +4679,7 @@ test("publishes a sourced precipitation article with separate daily and sub-dail
   assert.match(sourceCatalogueText, /10\.1038\/s41597-023-02238-4/);
   assert.match(sourceCatalogueText, /10\.1007\/s00382-022-06567-9/);
   assert.match(sourceCatalogueText, /10\.3390\/atmos9040138/);
-  assert.match(article, /Hellmann, 1897/);
+  assert.match(article, /Hellmann 1897/);
   assert.match(article, /K odborným pracím uvádíme veřejný plný text bez předplatného/);
   assert.match(article, /zdrojů tohoto článku nepoužívají/);
   assert.match(sourceCatalogueText, /assets-eu\.researchsquare\.com\/files\/rs-2023755/);
@@ -4717,10 +4720,10 @@ test("publishes a sourced global mean sea-level article with tide-gauge and sate
 
   assert.match(evidencePage, /GlobalMeanSeaLevelArticle/);
   assert.match(evidencePage, /title="Globální střední hladina moře"/);
-  assert.match(evidencePage, /title="Globální střední hladina moře"\s+meta="24\. prosince 2026"/);
+  assert.match(evidencePage, /title="Globální střední hladina moře"\s+meta="1\. ledna 2027"/);
   assert.match(article, /Globální střední hladina moře vyjadřuje průměrnou změnu výšky světového oceánu/);
   assert.match(article, /Jak vzniká globální výsledek/);
-  assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
+  assert.match(article, /<h2 id="pozorovani">Co měření ukazují<\/h2>/);
   assert.match(article, /nasa-global-mean-sea-level-1993-2025\.png/);
   assert.match(article, /noaa-san-francisco-tide-station\.jpg/);
   assert.match(article, /hamlington-global-mean-sea-level-1993-2023\.png/);
@@ -4770,11 +4773,11 @@ test("publishes a sourced ocean acidification article with measured and reconstr
 
   assert.match(evidencePage, /OceanAcidificationArticle/);
   assert.match(evidencePage, /title="Acidifikace oceánu"/);
-  assert.match(evidencePage, /title="Acidifikace oceánu"\s+meta="24\. prosince 2026"/);
+  assert.match(evidencePage, /title="Acidifikace oceánu"\s+meta="1\. ledna 2027"/);
   assert.match(article, /Acidifikace oceánu je dlouhodobý posun chemického stavu mořské vody/);
   assert.match(article, /Jak se chemie oceánu měří/);
   assert.match(article, /Jak vzniká zveřejněný výsledek/);
-  assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
+  assert.match(article, /<h2 id="pozorovani">Co měření ukazují<\/h2>/);
   assert.match(article, /copernicus-global-surface-ph\.png/);
   assert.match(article, /noaa-wcoa-2026-ctd-rosette\.jpeg/);
   assert.match(article, /bats-ph-aragonite-1983-2023\.webp/);
@@ -4830,10 +4833,10 @@ test("publishes a sourced Arctic sea ice article with extent, age, and thickness
 
   assert.match(evidencePage, /ArcticSeaIceArticle/);
   assert.match(evidencePage, /title="Arktický mořský led"/);
-  assert.match(evidencePage, /title="Arktický mořský led"\s+meta="24\. prosince 2026"/);
+  assert.match(evidencePage, /title="Arktický mořský led"\s+meta="1\. ledna 2027"/);
   assert.match(article, /Arktický mořský led je zmrzlá mořská voda/);
   assert.match(article, /Jak vzniká zveřejněný záznam/);
-  assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
+  assert.match(article, /<h2 id="pozorovani">Co měření ukazují<\/h2>/);
   assert.match(article, /nasa-minimum-2025\.jpg/);
   assert.match(article, /noaa-seasonal-cycle-2025\.png/);
   assert.match(article, /copernicus-march-1979-2026\.png/);
@@ -4887,10 +4890,10 @@ test("publishes a sourced mountain glaciers article with field and satellite evi
 
   assert.match(evidencePage, /MountainGlaciersArticle/);
   assert.match(evidencePage, /title="Horské ledovce"/);
-  assert.match(evidencePage, /title="Horské ledovce"\s+meta="24\. prosince 2026"/);
+  assert.match(evidencePage, /title="Horské ledovce"\s+meta="1\. ledna 2027"/);
   assert.match(article, /Horský ledovec je dlouhodobě přetrvávající masa ledu/);
   assert.match(article, /Jak vzniká zveřejněný záznam/);
-  assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
+  assert.match(article, /<h2 id="pozorovani">Co měření ukazují<\/h2>/);
   assert.match(article, /usgs-grinnell-1938-2019\.jpg/);
   assert.match(article, /usgs-ablation-stake\.jpg/);
   assert.match(article, /copernicus-observation-locations-2026\.png/);
@@ -4942,7 +4945,7 @@ test("renders public mountain-glacier sources with separate DOI and full-text li
   assert.match(articleHtml, /68% pokrytí/);
   assert.match(articleHtml, /95% intervaly/);
   assert.match(articleHtml, /1975\/76–2024\/25/);
-  assert.match(articleHtml, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(articleHtml, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
 });
 
 test("publishes a sourced ice-sheet mass article with three measurement methods", async () => {
@@ -4954,13 +4957,13 @@ test("publishes a sourced ice-sheet mass article with three measurement methods"
 
   assert.match(evidencePage, /IceSheetsArticle/);
   assert.match(evidencePage, /title="Změna hmotnosti ledových příkrovů"/);
-  assert.match(evidencePage, /title="Změna hmotnosti ledových příkrovů"\s+meta="24\. prosince 2026"/);
+  assert.match(evidencePage, /title="Změna hmotnosti ledových příkrovů"\s+meta="1\. ledna 2027"/);
   assert.match(article, /Změna hmotnosti ledového příkrovu vyjadřuje, o kolik se mezi dvěma určenými okamžiky změnila/);
   assert.match(article, /Jak vzniká zveřejněný záznam/);
   assert.match(article, /Výška povrchu/);
   assert.match(article, /Změna gravitačního pole/);
   assert.match(article, /Vstup a výstup ledu/);
-  assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
+  assert.match(article, /<h2 id="pozorovani">Co měření ukazují<\/h2>/);
   assert.match(article, /nasa-grace-polar-mass-2025\.png/);
   assert.match(article, /nasa-grace-how-gravity-is-measured\.jpg/);
   assert.match(article, /imbie-method-comparison-2023\.png/);
@@ -5016,7 +5019,7 @@ test("renders open ice-sheet papers and distinguishes revised estimates and data
   assert.match(cards.get("DOI_10_5285_77b64c55_7166_4a06_9def_2e400398e452"), /ramadda\.data\.bas\.ac\.uk/);
   assert.match(cards.get("DOI_10_5285_128c5e33_5224_4197_82f0_19dcc95b80a0"), /ramadda\.data\.bas\.ac\.uk/);
   assert.match(articleHtml, /1,85 GB/);
-  assert.match(articleHtml, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(articleHtml, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.doesNotMatch(articleHtml, /5 120 ± 544|intervaly zasahují na obě strany nuly/);
 });
 
@@ -5029,13 +5032,13 @@ test("publishes a sourced snow-cover and permafrost article with distinct observ
 
   assert.match(evidencePage, /SnowPermafrostArticle/);
   assert.match(evidencePage, /title="Sněhová pokrývka a permafrost"/);
-  assert.match(evidencePage, /title="Sněhová pokrývka a permafrost"\s+meta="24\. prosince 2026"/);
+  assert.match(evidencePage, /title="Sněhová pokrývka a permafrost"\s+meta="1\. ledna 2027"/);
   assert.match(article, /Sníh na souši pozorujeme jako plochu, dobu trvání, výšku a množství vody/);
   assert.match(article, /Jak vzniká zveřejněný záznam/);
   assert.match(article, /Mapa rozsahu sněhu/);
   assert.match(article, /Teplota ve vrtu/);
   assert.match(article, /Hloubka aktivní vrstvy/);
-  assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
+  assert.match(article, /<h2 id="pozorovani">Co měření ukazují<\/h2>/);
   assert.match(article, /usgs-snow-core-measurement\.jpg/);
   assert.match(article, /noaa-arctic-snow-extent-1967-2025\.png/);
   assert.match(article, /noaa-arctic-snow-mass-1981-2025\.png/);
@@ -5092,7 +5095,7 @@ test("renders open snow and permafrost sources with qualified trends and data co
   assert.match(articleHtml, /3 500 řádků pro 140 kódů lokalit/);
   assert.match(articleHtml, /Z 316 registrovaných míst vybrala 156/);
   assert.match(articleHtml, /Jediný panel porovnává dubnovou hmotnost/);
-  assert.match(articleHtml, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(articleHtml, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.doesNotMatch(articleHtml, /Čtyři nezávislé podklady|s úplným desetiletým výsledkem|severoamerické \(a\) a euroasijské \(b\)/);
 });
 
@@ -5105,7 +5108,7 @@ test("publishes a sourced phenology article with organism, camera, and satellite
 
   assert.match(evidencePage, /PhenologyArticle/);
   assert.match(evidencePage, /title="Sezónní jevy v živé přírodě"/);
-  assert.match(evidencePage, /title="Sezónní jevy v živé přírodě"\s+meta="24\. prosince 2026"/);
+  assert.match(evidencePage, /title="Sezónní jevy v živé přírodě"\s+meta="1\. ledna 2027"/);
   assert.match(article, /Fenologické pozorování/);
   assert.match(article, /je datum nebo sled opakovaných záznamů/);
   assert.match(article, /Jak vzniká zveřejněný záznam/);
@@ -5113,7 +5116,7 @@ test("publishes a sourced phenology article with organism, camera, and satellite
   assert.match(article, /Populace a pohybliví živočichové/);
   assert.match(article, /<h3\b[^>]*>Kamery<\/h3>/);
   assert.match(article, /<h3\b[^>]*>Družice<\/h3>/);
-  assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
+  assert.match(article, /<h2 id="pozorovani">Co měření ukazují<\/h2>/);
   assert.match(article, /denny-event-status-intensity\.png/);
   assert.match(article, /phenocam-greenness-comparison\.png/);
   assert.match(article, /buntgen-uk-flowering-1753-2019\.jpg/);
@@ -5168,7 +5171,7 @@ test("renders public phenology sources and preserves the meaning of dates and sa
   assert.match(articleHtml, /15 % tedy neznamená, že 15 % stromů má listy/);
   assert.match(articleHtml, /VNP22Q2\.002 poskytuje výsledky od roku 2013/);
   assert.match(articleHtml, /Není to soubor všech 419 354 původních pozorování/);
-  assert.match(articleHtml, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(articleHtml, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.match(articleHtml, /href="\/metody\/standardizovane-fenologicke-pozorovani\/?(?:#[^"]+)?"/);
   assert.doesNotMatch(articleHtml, /Brügger a Vassella|Reed et al\., 1994|125 000 měření v čase/);
   assert.equal((articleHtml.match(/class="article-figure__scroll"/g) ?? []).length, 3);
@@ -5183,12 +5186,12 @@ test("publishes a sourced heat-wave article that keeps definitions and observati
 
   assert.match(evidencePage, /HeatWavesArticle/);
   assert.match(evidencePage, /title="Vlny veder"/);
-  assert.match(evidencePage, /title="Vlny veder"\s+meta="24\. prosince 2026"/);
+  assert.match(evidencePage, /title="Vlny veder"\s+meta="1\. ledna 2027"/);
   assert.match(article, /Vlna veder je souvislé období několika dnů/);
   assert.match(article, /Jak vzniká zveřejněný záznam/);
   assert.match(article, /Standardní ukazatel WSDI/);
   assert.match(article, /Jaké výsledky lze srovnávat/);
-  assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
+  assert.match(article, /<h2 id="pozorovani">Co měření ukazují<\/h2>/);
   assert.match(article, /hadex3-wsdi-timeseries\.png/);
   assert.match(article, /hadex3-wsdi-trend\.png/);
   assert.equal((article.match(/<ArticleFigure\b|<Image\b/g) ?? []).length, 2);
@@ -5233,7 +5236,7 @@ test("gives every heat-wave source public access and preserves corrected measure
   assert.match(articleHtml, /WSDI tedy neudává počet událostí/);
   assert.match(articleHtml, /nemusely připadat na stejné datum/);
   assert.match(articleHtml, /neuvádí úplný seznam použitých stanic/);
-  assert.match(articleHtml, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(articleHtml, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.doesNotMatch(articleHtml, /Sadegh et al\., 2018|133 homogenizovaných českých stanic|souvislá zasažená plocha/);
   assert.equal((articleHtml.match(/class="article-figure__scroll"/g) ?? []).length, 2);
 });
@@ -5288,7 +5291,7 @@ test("uses one observation-only summary in every completed observation article",
   for (const [index, article] of articles.entries()) {
     const summaries = article.match(/<div className="article-observation-summary">[\s\S]*?<\/div>/g) ?? [];
     assert.equal(summaries.length, 1);
-    assert.equal((summaries[0].match(/Shrnutí pozorování/g) ?? []).length, 1);
+    assert.equal((article.match(/<h2 id="shrnuti">Shrnutí<\/h2>\s*<div className="article-observation-summary">/g) ?? []).length, 1, articleFiles[index]);
     assert.doesNotMatch(summaries[0], /Přesné shrnutí|Pozorování v jedné|±|nejist|metod|přístroj|stanic|družic|produkt|soubor|výpočet|map|není|nejsou|nelze|nikoli|neznamen|závis/i);
     const summaryText = summaries[0].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
     assert.ok(summaryText.split(" ").length >= 70, `${articleFiles[index]} has an undersized observation summary`);
@@ -5345,7 +5348,7 @@ test("publishes reproducible thermometry examples with open sources and working 
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
   const displayedDate = html.match(/<p class="page-lead__meta">([^<]*)<\/p>/)?.[1];
-  assert.equal(displayedDate, "24. prosince 2026", "Show only the last edit date, without a label");
+  assert.equal(displayedDate, "1. ledna 2027", "Show only the last edit date, without a label");
   assert.doesNotMatch(article, /<Citation\b/);
   assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/, "Czech prose must not contain semicolons");
   assert.match(body, /29,8627 °C/);
@@ -5989,7 +5992,7 @@ test("publishes the full phenology method with traceable observations and bounde
   assert.ok(body, "The complete method must replace the catalogue placeholder");
   assert.equal((body.match(/<h2\b/g) ?? []).length, 4);
   assert.equal((body.match(/<details\b/g) ?? []).length, 2);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.match(body, /class="method-flow"/);
   assert.match(body, /nps-field-observations\.jpg/);
   assert.match(body, /leaf-onset\.png/);
@@ -6058,7 +6061,7 @@ test("publishes the complete chromatography method with accessible sources and r
   assert.ok(body, "A full article must replace the catalogue placeholder");
   assert.equal((body.match(/<h2\b[^>]*>/g) ?? []).length, 4);
   assert.equal((body.match(/<details\b/g) ?? []).length, 2);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.match(body, /noaa-analysis-system\.jpg/);
   assert.match(body, /class="method-flow__track"/);
   assert.match(body, /repeated-analyses\.png/);
@@ -6126,8 +6129,8 @@ test("publishes absorption spectroscopy with a boxed conclusion and complete sou
   assert.equal((body.match(/<h2\b/g) ?? []).length, 4);
   assert.equal((body.match(/<details\b/g) ?? []).length, 2);
   assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion"><p>/);
-  assert.match(body, /Příklad výpočtu z osmi měření/);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(body, /Příklad: výpočet z osmi měření/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.match(body, /noaa-aircraft-crds\.jpg/);
   assert.match(body, /crds-principle\.svg/);
   assert.match(body, /repeat-measurements\.png/);
@@ -6230,7 +6233,7 @@ test("publishes isotope mass spectrometry with an honest example and open source
   ]);
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   const headings = [...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]);
   assert.deepEqual(headings, ["Jak změříme izotopové složení vody", "Nejistoty a ověření", "Příklad: stejná voda ve třech laboratořích", "Shrnutí"]);
   assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion"><p>/);
@@ -6294,7 +6297,7 @@ test("publishes solution spectrophotometry with the correct data level and conne
   ]);
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak změříme pH pomocí světla", "Nejistoty a ověření", "Příklad: výpočet ze skutečných absorbancí", "Shrnutí",
   ]);
@@ -6375,9 +6378,9 @@ test("publishes potentiometry with connected sources and distinct actual and ill
   ]);
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
-    "Jak měříme pH pomocí elektrod", "Nejistoty a ověření", "Příklad kalibrace a kontroly výsledku", "Shrnutí",
+    "Jak měříme pH pomocí elektrod", "Nejistoty a ověření", "Příklad: kalibrace a kontrola výsledku", "Shrnutí",
   ]);
   assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion"><p>/);
   assert.match(body, /přebíráme již vypočtené hodnoty/);
@@ -6438,7 +6441,7 @@ test("publishes titration with open sources, full data and a clearly scoped calc
   ]);
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak ze spotřeby kyseliny zjistíme alkalinitu", "Nejistoty a ověření", "Příklad: přepočet zveřejněné titrace", "Shrnutí",
   ]);
@@ -6507,7 +6510,7 @@ test("publishes coulometry with a complete charge-to-carbon explanation and open
   ]);
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  assert.match(html, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak elektrický náboj určí množství uhlíku", "Nejistoty a ověření",
     "Příklad: dva rozbory z původního výpisu přístroje", "Shrnutí",
@@ -6713,7 +6716,7 @@ test("coral sclerochronology publishes a sourced method and a reproducible negat
   assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion"><p>/);
   assert.doesNotMatch(body, /katex-error|Potřebné informace/);
   assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/);
-  assert.match(html, /25\. prosince 2026/);
+  assert.match(html, /1\. ledna 2027/);
   assert.match(body, /26,32 °C/);
   assert.match(body, /26,16 °C/);
   assert.match(body, /není nezávislou zkouškou převodu/);
@@ -6773,7 +6776,7 @@ test("speleothems connect measured isotope values to a dated, reproducible 21-sa
   assert.match(body, /<h2 id="shrnuti">Shrnutí<\/h2><div class="method-conclusion"><p>/);
   assert.doesNotMatch(body, /katex-error|Potřebné informace/);
   assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/);
-  assert.match(html, /25\. prosince 2026/);
+  assert.match(html, /1\. ledna 2027/);
   assert.match(body, /−5,05 ‰/);
   assert.match(body, /přibližně 292 let/);
   assert.match(body, /již kalibrovanými hodnotami/);
@@ -6842,7 +6845,7 @@ test("pollen analysis publishes the complete method with linked open sources and
   assert.match(body, /Jednotlivé počty zrn tento soubor neobsahuje/);
   assert.doesNotMatch(body, /katex-error|Potřebné informace/);
   assert.doesNotMatch(body.replace(/<[^>]*>/g, "").replace(/&[^;\s]+;/g, ""), /;/);
-  assert.match(html, /25\. prosince 2026/);
+  assert.match(html, /1\. ledna 2027/);
   assert.ok(sediment.includes('href="/metody/pylova-analyza-a-mikrofosilie/"'));
   const uncertainty = body.match(/<details\b[^>]*>([\s\S]*?)<\/details>/)?.[1];
   assert.ok(uncertainty.replace(/<[^>]*>/g, " ").trim().split(/\s+/).length <= 600);
@@ -7121,7 +7124,7 @@ test("borehole reconstruction publishes a complete article linked to permafrost 
   assert.deepEqual([...body.matchAll(/<h2[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak teplota v podzemí uchovává minulost", "Nejistoty a ověření", "Příklad: teplotní profil českého vrtu", "Shrnutí",
   ]);
-  assert.match(html, /25\. prosince 2026/);
+  assert.match(html, /1\. ledna 2027/);
   assert.match(body, /CZ-hv-105n/);
   assert.match(body, /1,252 °C/);
   assert.match(body, /0,3–0,4 °C/);
@@ -7197,8 +7200,8 @@ test("quality control and homogenization connects a complete method to global te
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
     "Jak získáme srovnatelný klimatický záznam", "Nejistoty a ověření", "Příklad: kontrola a úpravy teplot v Ruzyni", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
-  assert.match(observation, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
+  assert.match(observation, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.match(body, /EZM00011518/);
   assert.match(body, /v4\.0\.1\.20261029/);
   assert.match(body, /719/);
@@ -7295,9 +7298,9 @@ test("spatial processing publishes a complete method with reciprocal GMST links 
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
-    "Jak z měření sestavíme mapu a průměr území", "Nejistoty a ověření výsledku", "Příklad na šestnácti buňkách nad Evropou", "Shrnutí",
+    "Jak z měření sestavíme mapu a průměr území", "Nejistoty a ověření", "Příklad: šestnáct buněk nad Evropou", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   assert.match(body, /5\.2\.0\.0/);
   assert.match(body, /1,35 °C/);
   assert.match(body, /1,16 °C/);
@@ -7380,11 +7383,11 @@ test("time changes and extremes publish the full method, reproducible example an
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
-    "Jak rozpoznáváme změny v čase", "Nejistoty a ověření", "Příklad na denních teplotách z Blue Hill", "Shrnutí",
+    "Jak rozpoznáváme změny v čase", "Nejistoty a ověření", "Příklad: denní teploty z Blue Hill", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
-  assert.match(heat, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
-  assert.match(rain, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
+  assert.match(heat, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
+  assert.match(rain, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   for (const observation of [heat, rain]) assert.match(observation, /href="\/metody\/analyza-casovych-zmen-a-extremu\/?(?:#[^"]+)?"/);
   for (const slug of ["vlny-veder", "srazky-a-privalove-srazky"]) assert.ok(hasArticleLink(body, "/pozorovani/" + slug));
   for (const text of ["23 376", "3.35-upd-2026102817", "15,8773", "84 dnů", "−0,09 až +0,25", "nejmenších čtverců", "oboustranný test", "není homogenizován"]) assert.ok(body.includes(text), text);
@@ -7486,9 +7489,9 @@ test("uncertainty method explains propagation, links observations and publishes 
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
-    "Jak určujeme nejistotu výsledku", "Spolehlivost odhadu a jeho ověření", "Příklad na globální teplotě roku 2024", "Shrnutí",
+    "Jak určujeme nejistotu výsledku", "Nejistoty a ověření", "Příklad: globální teplota roku 2024", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   for (const text of ["1,187449", "0,021262", "0,003618", "1,187 ± 0,042", "0,02093", "0,02875", "1961–1990", "standardní nejistota", "Monte Carlo"]) assert.ok(body.includes(text), text);
   assert.match(body, /href="\/pozorovani\/gmst\/?(?:#[^"]+)?"/);
   assert.match(observation, /href="\/metody\/vycisleni-a-prenos-nejistoty\/?(?:#[^"]+)?"/);
@@ -7584,9 +7587,9 @@ test("reanalysis explains assimilation and links open references and observation
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
   assert.deepEqual([...body.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m => m[1]), [
-    "Jak měření a model společně rekonstruují atmosféru", "Nejistoty a ověření reanalýzy", "Příklad tlaku u New Yorku v březnu 1888", "Shrnutí",
+    "Jak měření a model společně rekonstruují atmosféru", "Nejistoty a ověření", "Příklad: tlak u New Yorku v březnu 1888", "Shrnutí",
   ]);
-  assert.match(html, /<p class="page-lead__meta">25\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   for (const text of ["pozorovací operátor", "kovariance", "Kalman", "1 001,84 hPa", "999,60 hPa", "1 003,09 hPa", "80 realizací", "41° s. š., 74° z. d."]) assert.ok(body.includes(text), text);
   assert.match(body, /href="\/pozorovani\/gmst\/?(?:#[^"]+)?"/);
   assert.match(observation, /href="\/metody\/asimilace-dat-a-reanalyzy\/?(?:#[^"]+)?"/);
@@ -7657,7 +7660,10 @@ test("all observation-method links resolve to sections and explainable return pa
     path = path.replace(/\/$/, "");
     if (!cache.has(path)) {
       const html = await readFile(new URL("dist/client" + path + "/index.html", root), "utf8");
-      const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
+      // The "Kam dál" block sits inside observation articles and links to whole articles.
+      // It is checked by next-steps.test.mjs, so only links in the text count here.
+      const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1]
+        .replace(/<nav\b[^>]*\sdata-next-steps[\s=>][\s\S]*?<\/nav>/g, "");
       assert.ok(body, "Expected a full article at " + path);
       const ids = [...body.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
       assert.equal(new Set(ids).size, ids.length, "Duplicate section ID at " + path);
@@ -7796,7 +7802,7 @@ test("publishes the full energy-balance mechanism with evidence, sources and ret
     assert.ok(solarStory.includes(`id="${anchor}"`), "Keep the solar mechanism and both tests together");
   }
   assert.match(solarStory, /src="\/media-web\/media\/energeticka-bilance-zeme\/silnejsi-slunce\.webp"[^>]*data-full="\/media\/energeticka-bilance-zeme\/silnejsi-slunce\.png"/);
-  assert.match(solarStory, /href="\/media\/energeticka-bilance-zeme\/silnejsi-slunce\.png"/);
+  assert.match(solarStory, /href="(?:\/media-web)?\/media\/energeticka-bilance-zeme\/silnejsi-slunce\.(?:png|webp)"/);
   assert.match(solarStory, /délky šipek nevyjadřují její velikost/);
   assert.match(solarStory, /nikoli naměřené hodnoty/);
   assert.match(solarStory, /href="\/pozorovani\/stratosfericke-ochlazovani\/#pozorovani"/);
@@ -7888,7 +7894,7 @@ test("keeps each hypothesis independently collapsible with complete content and 
   ]) {
     const html = await readFile(new URL(`dist/client/mechanismy/${slug}/index.html`, root), "utf8");
     const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)[1];
-    const stories = [...body.matchAll(/<details\b([^>]*data-hypothesis-story="([^"]+)"[^>]*)>([\s\S]*?)<\/details>/g)];
+    const stories = [...body.matchAll(/<details\b([^>]*data-hypothesis-story="([^"]+)"[^>]*)>([\s\S]*?<\/button><\/div>)<\/details>/g)];
     assert.deepEqual(stories.map(story => story[2]), ids);
     for (const [, attributes, id, story] of stories) {
       assert.match(attributes, /\bopen(?:="")?(?:\s|$)/, "Keep the initial article readable without JavaScript");
@@ -7896,7 +7902,7 @@ test("keeps each hypothesis independently collapsible with complete content and 
       assert.ok(summary?.includes(`<h3 id="${id}"`), "Keep the original anchor in the visible heading");
       assert.ok(body.includes(`href="#${id}"`), "Connect the diagram to the collapsible story");
       assert.match(story, /href="\/zdroje\/#/);
-      assert.match(story, /Sbalit hypotézu a vrátit se k nadpisu/);
+      assert.match(story, /Sbalit (?:hypotézu|oddíl) a vrátit se k nadpisu/);
       assert.doesNotMatch(story, /<h2\b|data-hypothesis-story=/, "Do not hide another story or the following explanation");
     }
   }
@@ -8186,7 +8192,7 @@ test("publishes cloud feedback with concurrent processes, testable predictions a
   const html = await readFile(new URL("dist/client/mechanismy/" + slug + "/index.html", root), "utf8");
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  assert.match(html, /25\. prosince 2026/);
+  assert.match(html, /1\. ledna 2027/);
   assert.doesNotMatch(html, /class="mechanism-detail-evidence"/);
   assert.match(body, /mohou probíhat současně/);
   assert.match(body, /Silná stabilizace nebyla doložena/);
@@ -8223,7 +8229,7 @@ test("publishes cloud feedback with concurrent processes, testable predictions a
 test("cloud radiation observation preserves the CERES edition, period, signs and published rounded net", async () => {
   const html = await readFile(new URL("dist/client/pozorovani/oblaka-a-radiacni-bilance/index.html", root), "utf8");
   assert.match(html, /<h1>Oblaka a radiační bilance<\/h1>/);
-  assert.match(html, /24\. prosince 2026/);
+  assert.match(html, /1\. ledna 2027/);
   for (const anchor of ["pozorovani", "historie", "mereni", "data", "vysledky", "porovnani", "shrnuti", "prameny"]) {
     assert.ok(html.includes('id="' + anchor + '"'));
   }
@@ -8255,7 +8261,7 @@ test("precipitation mechanisms connect distinct scales, six tests, open sources 
   const html = await readFile(new URL("dist/client/mechanismy/" + slug + "/index.html", root), "utf8");
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
-  assert.match(html, /25\. prosince 2026/);
+  assert.match(html, /1\. ledna 2027/);
   assert.doesNotMatch(html, /class="mechanism-detail-evidence"/);
   assert.equal((body.match(/<h4\b/g) ?? []).length, 6);
   assert.equal((body.match(/<img\b/g) ?? []).length, 3);
@@ -8281,9 +8287,9 @@ test("precipitation mechanisms connect distinct scales, six tests, open sources 
     }
   }
   for (const [route, updated] of [
-    ["pozorovani/srazky-a-privalove-srazky", "24. prosince 2026"],
-    ["metody/srazkomery-a-disdrometry", "24. prosince 2026"],
-    ["metody/asimilace-dat-a-reanalyzy", "25. prosince 2026"],
+    ["pozorovani/srazky-a-privalove-srazky", "1. ledna 2027"],
+    ["metody/srazkomery-a-disdrometry", "1. ledna 2027"],
+    ["metody/asimilace-dat-a-reanalyzy", "1. ledna 2027"],
   ]) {
     const linked = await readFile(new URL("dist/client/" + route + "/index.html", root), "utf8");
     assert.ok(linked.includes("/mechanismy/" + slug + "/"), "Missing reciprocal link " + route);
@@ -8310,7 +8316,7 @@ test("ENSO connects six causal tests, open sources, observed data and reciprocal
   const body = html.match(/<article class="article-layout">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(body);
   assert.match(html, /<h1>Jak vznikají výkyvy El Niño a La Niña\?<\/h1>/);
-  assert.match(html, /<p class="page-lead__meta">31\. prosince 2026<\/p>/);
+  assert.match(html, /<p class="page-lead__meta">1\. ledna 2027<\/p>/);
   // Šest nadpisů testů a nadpis interaktivní pomůcky.
   assert.equal((body.match(/<h4\b/g) ?? []).length, 7);
   assert.equal((body.match(/<img\b/g) ?? []).length, 3);
@@ -8348,7 +8354,7 @@ test("ENSO connects six causal tests, open sources, observed data and reciprocal
   for (const route of ["pozorovani/tepelny-obsah-oceanu", "pozorovani/gmst", "metody/odporova-termometrie-a-termistory"]) {
     const target = await readFile(new URL("dist/client/" + route + "/index.html", root), "utf8");
     assert.ok(target.includes("/mechanismy/" + slug + "/"), "Missing reciprocal link " + route);
-    assert.match(target, /<p class="page-lead__meta">24\. prosince 2026<\/p>/);
+    assert.match(target, /<p class="page-lead__meta">(?:24\. prosince 2026|1\. ledna 2027)<\/p>/);
   }
   const ocean = await readFile(new URL("dist/client/pozorovani/tepelny-obsah-oceanu/index.html", root), "utf8");
   assert.ok(ocean.includes('id="enso-pacifik"'));

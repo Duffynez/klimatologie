@@ -30,6 +30,8 @@ const minimum = {
 
 // Blok „Kam dál“ se skládá z katalogů a z odkazů v textu obou konců vazby, proto se
 // mezi redakční odkazy článku nepočítá. Hlídá ho tests/next-steps.test.mjs.
+// Výjimkou jsou Pozorování: dřívější samostatný rámeček s odkazy na projekce v nich nahradil
+// právě „Kam dál“, který stojí v článku před zdroji. Počítá se proto jeho skupina Projekce.
 function mainOf(html) {
   const match = html.match(/<main[\s\S]*?<\/main>/);
   return match ? match[0].replace(/<nav\b[^>]*\sdata-next-steps[\s=>][\s\S]*?<\/nav>/g, "") : "";
@@ -55,6 +57,11 @@ for (const section of sections) {
 }
 
 const sectionOf = (route) => route.split("/")[1];
+const nextStepsTargets = (route) => {
+  const html = readFileSync(join(dist, route, "index.html"), "utf8");
+  const block = html.match(/<nav\b[^>]*\sdata-next-steps[\s=>][\s\S]*?<\/nav>/)?.[0] ?? "";
+  return [...block.matchAll(/\shref="(\/(?:metody|mechanismy|projekce|dusledky)\/[a-z0-9-]+)\/?"/g)].map((match) => match[1]);
+};
 const inSection = (section) => [...articles.keys()].filter((route) => sectionOf(route) === section).sort();
 
 test("sestavení obsahuje články všech sekcí řetězce", () => {
@@ -75,7 +82,10 @@ for (const section of ["projekce", "dusledky"]) {
 for (const [pair, expected] of Object.entries(minimum)) {
   const [from, to] = pair.split(" → ");
   test(`počet článků s odkazem ${pair} neklesl pod ${expected}`, () => {
-    const linking = inSection(from).filter((route) => [...articles.get(route)].some((target) => sectionOf(target) === to));
+    const linking = inSection(from).filter((route) => {
+      const targets = from === "pozorovani" ? nextStepsTargets(route) : [...articles.get(route)];
+      return targets.some((target) => sectionOf(target) === to);
+    });
     const missing = inSection(from).filter((route) => !linking.includes(route));
     assert.ok(
       linking.length >= expected,

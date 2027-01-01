@@ -23,21 +23,21 @@
 			<path d="M 384,52 L 384,252" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="377.328" y="37" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,74) scale(1,-1)">40</text>
 			<text x="152.282" y="21" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,42) scale(1,-1)">miliardy tun uhlíku v rašeliništích, 2090–2099</text>
-			<text x="14" y="224" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(24%,35%,47%); stroke:none;" transform="translate(0,448) scale(1,-1)">Nízké emise</text>
+			<text x="14" y="224" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,448) scale(1,-1)">Nízké emise</text>
 			<text x="14" y="210" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,420) scale(1,-1)">SSP1-2.6</text>
-			<rect x="160.0" y="211" width="139.43999999999994" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="160.0" y="211" width="139.43999999999994" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
 			<text x="266.14199999999994" y="218" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,436) scale(1,-1)">24,9</text>
-			<text x="14" y="176" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(3%,43%,45%); stroke:none;" transform="translate(0,352) scale(1,-1)">Střední emise</text>
+			<text x="14" y="176" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(64%,41%,7%); stroke:none;" transform="translate(0,352) scale(1,-1)">Střední emise</text>
 			<text x="14" y="162" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,324) scale(1,-1)">SSP2-4.5</text>
-			<rect x="160.0" y="163" width="207.2" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,43%,45%); fill-rule: evenodd;"/>
+			<rect x="160.0" y="163" width="207.2" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,41%,7%); fill-rule: evenodd;"/>
 			<text x="333.902" y="170" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,340) scale(1,-1)">37,0</text>
-			<text x="14" y="128" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(54%,41%,7%); stroke:none;" transform="translate(0,256) scale(1,-1)">Vysoké emise</text>
+			<text x="14" y="128" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(76%,34%,10%); stroke:none;" transform="translate(0,256) scale(1,-1)">Vysoké emise</text>
 			<text x="14" y="114" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,228) scale(1,-1)">SSP3-7.0</text>
-			<rect x="160.0" y="115" width="219.51999999999998" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,41%,7%); fill-rule: evenodd;"/>
+			<rect x="160.0" y="115" width="219.51999999999998" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,34%,10%); fill-rule: evenodd;"/>
 			<text x="346.222" y="122" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,244) scale(1,-1)">39,2</text>
-			<text x="14" y="80" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(63%,23%,14%); stroke:none;" transform="translate(0,160) scale(1,-1)">Velmi vysoké emise</text>
+			<text x="14" y="80" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(56%,17%,10%); stroke:none;" transform="translate(0,160) scale(1,-1)">Velmi vysoké emise</text>
 			<text x="14" y="66" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,132) scale(1,-1)">SSP5-8.5</text>
-			<rect x="160.0" y="67" width="221.2" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,23%,14%); fill-rule: evenodd;"/>
+			<rect x="160.0" y="67" width="221.2" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(56%,17%,10%); fill-rule: evenodd;"/>
 			<text x="347.902" y="74" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,148) scale(1,-1)">39,5</text>
 		</g>
 	</g>

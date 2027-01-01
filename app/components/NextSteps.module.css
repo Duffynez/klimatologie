@@ -1,4 +1,6 @@
-/* Blok „Kam dál“ drží šířku sloupce textu článku. */
+/* Blok „Kam dál“ drží šířku sloupce textu článku. Stojí za článkem, v Pozorování přímo v textu
+   článku před zdroji. Selektory proto začínají třídou .block, aby je nepřebila pravidla
+   .article-prose v app/globals.css. */
 .block {
   width: min(100%, 770px);
   margin-top: 56px;
@@ -18,14 +20,14 @@
   margin-top: 36px;
 }
 
-.title {
+.block .title {
   margin: 0 0 26px;
   font-size: clamp(1.5rem, 2.2vw, 1.9rem);
   scroll-margin-top: 106px;
 }
 
 /* Čtenářské cesty: první věc v bloku, aby čtenář cesty nemusel další krok hledat mezi odkazy. */
-.paths {
+.block .paths {
   display: grid;
   gap: 10px;
   margin: 0 0 30px;
@@ -33,7 +35,7 @@
   list-style: none;
 }
 
-.paths li {
+.block .paths li {
   padding: 14px 18px 15px;
   border: 1px solid var(--line);
   border-left: 4px solid var(--sea);
@@ -41,18 +43,18 @@
   background: var(--white);
 }
 
-.pathPosition,
-.pathNext {
+.block .pathPosition,
+.block .pathNext {
   margin: 0;
   line-height: 1.45;
 }
 
-.pathPosition {
+.block .pathPosition {
   color: var(--muted);
   font-size: 0.9rem;
 }
 
-.pathPosition a {
+.block .paths .pathPosition a {
   color: var(--sea);
   font-weight: 700;
   text-decoration: underline;
@@ -60,13 +62,13 @@
   text-underline-offset: 3px;
 }
 
-.pathNext {
+.block .pathNext {
   margin-top: 4px;
   color: var(--ink);
   font-size: 1.02rem;
 }
 
-.pathNext a {
+.block .paths .pathNext a {
   color: var(--sea);
   font-weight: 800;
   text-decoration: underline;
@@ -74,24 +76,24 @@
   text-underline-offset: 3px;
 }
 
-.paths a:hover,
-.paths a:focus-visible {
+.block .paths p a:hover,
+.block .paths p a:focus-visible {
   color: var(--sea-dark);
 }
 
-.paths a:focus-visible {
+.block .paths p a:focus-visible {
   outline: 2px solid var(--sea);
   outline-offset: 2px;
 }
 
-.groups {
+.block .groups {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 28px 40px;
 }
 
 /* Štítek skupiny: název sekce verzálkami, otázka sekce běžným písmem („Pozorování: co se změnilo?“). */
-.label {
+.block .label {
   margin: 0 0 6px;
   color: var(--coral);
   font-family: Arial, Helvetica, sans-serif;
@@ -103,7 +105,7 @@
   text-transform: uppercase;
 }
 
-.labelQuestion {
+.block .labelQuestion {
   line-height: 1;
   color: var(--muted);
   font-size: 0.85rem;
@@ -112,13 +114,13 @@
   text-transform: none;
 }
 
-.links {
+.block .links {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.links a {
+.block .links li a {
   display: block;
   padding: 7px 0;
   color: var(--sea);
@@ -128,14 +130,14 @@
   text-decoration: none;
 }
 
-.links a:hover,
-.links a:focus-visible {
+.block .links li a:hover,
+.block .links li a:focus-visible {
   color: var(--sea-dark);
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 
-.links a:focus-visible {
+.block .links li a:focus-visible {
   outline: 2px solid var(--sea);
   outline-offset: 2px;
 }
@@ -146,21 +148,21 @@
     padding-top: 32px;
   }
 
-  .groups {
+  .block .groups {
     grid-template-columns: minmax(0, 1fr);
     gap: 24px;
   }
 
-  .links a {
+  .block .links li a {
     padding: 9px 0;
   }
 
-  .paths li {
+  .block .paths li {
     padding: 13px 14px 14px;
   }
 
   /* Odkaz na další krok je na telefonu samostatný řádek s plochou pro prst. */
-  .pathNext a {
+  .block .paths .pathNext a {
     display: block;
     padding: 6px 0;
   }
