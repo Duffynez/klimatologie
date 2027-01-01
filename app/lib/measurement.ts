@@ -12,7 +12,7 @@
  * Adresa pro příjem událostí ve tvaru `https://KOD.goatcounter.com/count`.
  * Prázdná hodnota měření vypíná.
  */
-export const eventEndpoint = "";
+export const eventEndpoint = "https://klimatologie.goatcounter.com/count";
 
 export type MeasuredEvent = {
   /** Název události, například `citace/DOI_10_1029_2010GL045777`. */
