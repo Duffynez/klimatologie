@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 
@@ -32,22 +32,24 @@ function Figure({ id, file, height, alt, ownCalculation = false, children }: {
   children: ReactNode;
 }) {
   return (
-    <figure id={id} className="article-figure max-w-xl">
-      <Image className="article-figure__media h-auto" width={440} height={height} unoptimized src={`${media}/${file}.svg`} alt={alt} />
-      <figcaption>
-        {children}{" "}
-        {ownCalculation ? (
-          <>
-            <a className="text-link" href={`${media}/vypocty.json`} download>Stáhnout výsledky výpočtu (JSON)</a>
-            {" · "}<a className="text-link" href={`${media}/vrty.csv`} download>Stáhnout seznam vrtů (CSV)</a>
-            {" · "}<a className="text-link" href={`${media}/vypocet.py`} download>Stáhnout skript výpočtu (Python)</a>
-            {" · "}
-          </>
-        ) : null}
-        <a className="text-link" href={`${media}/data.json`} download>Stáhnout převzatá data s původem (JSON)</a>
-        {" · "}<a className="text-link" href={`${media}/graf.py`} download>Stáhnout skript grafů (Python)</a>
-      </figcaption>
-    </figure>
+    <ArticleFigure id={id} className="article-figure max-w-xl"
+      imageClassName="article-figure__media h-auto"
+      width={440}
+      height={height}
+      src={`${media}/${file}.svg`}
+      alt={alt}>
+      {children}{" "}
+      {ownCalculation ? (
+        <>
+          <a className="text-link" href={`${media}/vypocty.json`} download>Stáhnout výsledky výpočtu (JSON)</a>
+          {" · "}<a className="text-link" href={`${media}/vrty.csv`} download>Stáhnout seznam vrtů (CSV)</a>
+          {" · "}<a className="text-link" href={`${media}/vypocet.py`} download>Stáhnout skript výpočtu (Python)</a>
+          {" · "}
+        </>
+      ) : null}
+      <a className="text-link" href={`${media}/data.json`} download>Stáhnout převzatá data s původem (JSON)</a>
+      {" · "}<a className="text-link" href={`${media}/graf.py`} download>Stáhnout skript grafů (Python)</a>
+    </ArticleFigure>
   );
 }
 

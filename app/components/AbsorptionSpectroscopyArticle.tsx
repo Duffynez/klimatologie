@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -72,18 +72,19 @@ export function AbsorptionSpectroscopyArticle() {
           se voda zachytí. <SourceLink id="2021_NOAA_CO2_Analysis">Metodika</SourceLink> uvádí
           lázeň přibližně −75 °C. Vysušený vzduch potom vstupuje do analyzátoru.
         </p>
-        <figure className="article-figure article-figure--instrument">
-          <Image src="/media/absorption-spectroscopy/noaa-aircraft-crds.jpg" alt="Laserový analyzátor CO₂ a metanu v modrém leteckém stojanu s přívodními hadicemi, kabely a pomocným vybavením." width={426} height={277} className="article-figure__media" unoptimized />
-          <figcaption>
-            Analyzátor CO₂ a metanu metodou CRDS v leteckém přístrojovém stojanu NOAA.
-            Na snímku jsou přístrojové skříně, přívody a nosný rám. Samotná optická komora
-            se zrcadly je uvnitř. Jde o terénní využití stejného principu, laboratorní příklad
-            níže pochází z jiné sestavy. <SourceLink id="WEB_NOAA_CSL_CO2_CH4_Instrument">Foto
-            poskytla NOAA Chemical Sciences Laboratory, Boulder, Colorado, USA</SourceLink>.
-            Datum snímku a konkrétní model nejsou uvedeny. Snímek je volně použitelný
-            podle <SourceLink id="WEB_NOAA_CSL_Terms">podmínek NOAA CSL</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--instrument"
+          src="/media/absorption-spectroscopy/noaa-aircraft-crds.jpg"
+          alt="Laserový analyzátor CO₂ a metanu v modrém leteckém stojanu s přívodními hadicemi, kabely a pomocným vybavením."
+          width={426}
+          height={277}>
+          Analyzátor CO₂ a metanu metodou CRDS v leteckém přístrojovém stojanu NOAA.
+          Na snímku jsou přístrojové skříně, přívody a nosný rám. Samotná optická komora
+          se zrcadly je uvnitř. Jde o terénní využití stejného principu, laboratorní příklad
+          níže pochází z jiné sestavy. <SourceLink id="WEB_NOAA_CSL_CO2_CH4_Instrument">Foto
+          poskytla NOAA Chemical Sciences Laboratory, Boulder, Colorado, USA</SourceLink>.
+          Datum snímku a konkrétní model nejsou uvedeny. Snímek je volně použitelný
+          podle <SourceLink id="WEB_NOAA_CSL_Terms">podmínek NOAA CSL</SourceLink>.
+        </ArticleFigure>
 
         <h3 id="opticka-dutina">Proč měříme dobu slábnutí světla</h3>
         <p>
@@ -109,21 +110,20 @@ export function AbsorptionSpectroscopyArticle() {
           <SourceLink id="DOI_10_5194_amt_8_3867_2015">Yver Kwok a kolegové (2015)</SourceLink>{" "}
           popisují tento postup u souboru laboratorních a terénních analyzátorů.
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image src="/media/absorption-spectroscopy/crds-principle.svg" alt="Laser, zrcadla a detektor. Schéma ukazuje opakovaný průchod světla vzorkem a rychlejší pokles signálu při absorpci CO₂." width={1000} height={510} className="article-figure__media" unoptimized />
-          </div>
-          <figcaption>
-            Schéma principu, nikoli naměřená data. Oranžové šipky nahoře ukazují dráhu světla,
-            modré svislice zrcadla. Pro přehlednost jsou průchody nakresleny vedle sebe.
-            Dole je vodorovně čas od vypnutí přívodu světla a svisle signál detektoru.
-            Oranžová křivka klesá rychleji, protože k ostatním ztrátám přibývá absorpce CO₂.
-            Schéma má dvě zrcadla{" "}
-            <SourceLink id="WEB_NOAA_CSL_CRDS_Principle">(NOAA: princip CRDS)</SourceLink>,
-            používané analyzátory mohou mít i tři.{" "}
-            <SourceLink id="DOI_10_5194_amt_3_375_2010">(Chen a kol., oddíl 2)</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/absorption-spectroscopy/crds-principle.svg"
+          alt="Laser, zrcadla a detektor. Schéma ukazuje opakovaný průchod světla vzorkem a rychlejší pokles signálu při absorpci CO₂."
+          width={1000}
+          height={510}>
+          Schéma principu, nikoli naměřená data. Oranžové šipky nahoře ukazují dráhu světla,
+          modré svislice zrcadla. Pro přehlednost jsou průchody nakresleny vedle sebe.
+          Dole je vodorovně čas od vypnutí přívodu světla a svisle signál detektoru.
+          Oranžová křivka klesá rychleji, protože k ostatním ztrátám přibývá absorpce CO₂.
+          Schéma má dvě zrcadla{" "}
+          <SourceLink id="WEB_NOAA_CSL_CRDS_Principle">(NOAA: princip CRDS)</SourceLink>,
+          používané analyzátory mohou mít i tři.{" "}
+          <SourceLink id="DOI_10_5194_amt_3_375_2010">(Chen a kol., oddíl 2)</SourceLink>
+        </ArticleFigure>
         <p>
           Pro určení absorpce potřebujeme od celkového ubývání oddělit ztráty, které způsobuje
           samotná dutina a ostatní pozadí. Změříme je na vlnové délce, kterou CO₂ nepohlcuje,
@@ -416,17 +416,16 @@ export function AbsorptionSpectroscopyArticle() {
           Ta vyjadřuje rozptyl opakovaných rozborů téže lahve. K celkovému CO₂ by bylo
           potřeba připočíst ostatní izotopové podoby, jak bylo vysvětleno výše.
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image src={`${dataPath}/repeat-measurements.png`} alt="Osm výsledků pro izotopovou podobu 626 mezi 386,725 a 386,733 ppm a vodorovná čára jejich průměru 386,728 ppm." width={1800} height={900} className="article-figure__media" unoptimized />
-          </div>
-          <figcaption>
-            Vodorovně je pořadí opakovaných měření, svisle molární zlomek ¹⁶O¹²C¹⁶O v ppm.
-            Modré body vznikly dosazením zveřejněných poměrů do kalibrační přímky,
-            oranžová čára označuje jejich průměr. Graf ukazuje rozbory jednoho vzorku
-            během necelé hodiny. Nejde o změny CO₂ v atmosféře. Vlastní výpočet z tabulky NOAA.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src={`${dataPath}/repeat-measurements.png`}
+          alt="Osm výsledků pro izotopovou podobu 626 mezi 386,725 a 386,733 ppm a vodorovná čára jejich průměru 386,728 ppm."
+          width={1800}
+          height={900}>
+          Vodorovně je pořadí opakovaných měření, svisle molární zlomek ¹⁶O¹²C¹⁶O v ppm.
+          Modré body vznikly dosazením zveřejněných poměrů do kalibrační přímky,
+          oranžová čára označuje jejich průměr. Graf ukazuje rozbory jednoho vzorku
+          během necelé hodiny. Nejde o změny CO₂ v atmosféře. Vlastní výpočet z tabulky NOAA.
+        </ArticleFigure>
         <details className="article-details">
           <summary>Data a postup pro zopakování výpočtu</summary>
           <p>

@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -64,18 +64,18 @@ export function AltimetryArticle() {
           a <SourceLink id="DOI_10_1016_j_rse_2019_111325">(Neumann a kol. 2019)</SourceLink>
         </p>
 
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/altimetry/principle.svg"
-            alt="Družice je ve výšce H nad referenčním elipsoidem. Měří vzdálenost r k hladině. Výška hladiny h je rozdíl H minus r."
-            width={760} height={670} sizes="(max-width: 760px) 100vw, 760px" unoptimized />
-          <figcaption>
-            Výška družice a vzdálenost k hladině pocházejí z různých měření.
-            Modrá šipka označuje výšku družice, oranžová opravenou vzdálenost
-            a zelená jejich rozdíl. Přerušovaná čára je matematická reference.
-            Vlastní schéma podle <SourceLink id="WEB_Jason3_Handbook_2018">příručky Jasonu-3</SourceLink>.
-            Svislé vzdálenosti nejsou v měřítku.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/altimetry/principle.svg"
+          alt="Družice je ve výšce H nad referenčním elipsoidem. Měří vzdálenost r k hladině. Výška hladiny h je rozdíl H minus r."
+          width={760}
+          height={670}
+          sizes="(max-width: 760px) 100vw, 760px">
+          Výška družice a vzdálenost k hladině pocházejí z různých měření.
+          Modrá šipka označuje výšku družice, oranžová opravenou vzdálenost
+          a zelená jejich rozdíl. Přerušovaná čára je matematická reference.
+          Vlastní schéma podle <SourceLink id="WEB_Jason3_Handbook_2018">příručky Jasonu-3</SourceLink>.
+          Svislé vzdálenosti nejsou v měřítku.
+        </ArticleFigure>
 
         <h3>Co radar zachytí nad zvlněným oceánem</h3>
         <p>
@@ -190,20 +190,20 @@ export function AltimetryArticle() {
           <SourceLink id="DOI_10_1016_j_rse_2019_111325">(Neumann a kol. 2019)</SourceLink>{" "}
           a <SourceLink id="DOI_10_1016_j_rse_2019_111352">(Smith a kol. 2019)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/altimetry/atlas-cleanroom.jpg"
-            alt="Technici v čistém prostoru u laserového výškoměru ATLAS. Ve stříbřitě zakrytém tělese je otevřený velký kruhový vstup přijímacího dalekohledu."
-            width={1024} height={576} sizes="(max-width: 760px) 100vw, 760px" unoptimized />
-          <figcaption>
-            Přístroj ATLAS při přípravě v čistém prostoru. Velký kruhový
-            otvor patří přijímacímu dalekohledu, který soustřeďuje vracející
-            se světlo. Stříbřitý materiál kolem přístroje slouží jako tepelná
-            izolace. Jde o snímek přístroje z videozáznamu NASA.
-            Kredit: NASA&apos;s Goddard Space Flight Center.{" "}
-            <SourceLink id="WEB_NASA_ATLAS_Testing_11709">Původní záznam</SourceLink>{" "}
-            a <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4">podmínky použití médií NASA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/altimetry/atlas-cleanroom.jpg"
+          alt="Technici v čistém prostoru u laserového výškoměru ATLAS. Ve stříbřitě zakrytém tělese je otevřený velký kruhový vstup přijímacího dalekohledu."
+          width={1024}
+          height={576}
+          sizes="(max-width: 760px) 100vw, 760px">
+          Přístroj ATLAS při přípravě v čistém prostoru. Velký kruhový
+          otvor patří přijímacímu dalekohledu, který soustřeďuje vracející
+          se světlo. Stříbřitý materiál kolem přístroje slouží jako tepelná
+          izolace. Jde o snímek přístroje z videozáznamu NASA.
+          Kredit: NASA&apos;s Goddard Space Flight Center.{" "}
+          <SourceLink id="WEB_NASA_ATLAS_Testing_11709">Původní záznam</SourceLink>{" "}
+          a <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4">podmínky použití médií NASA</SourceLink>.
+        </ArticleFigure>
         <p>
           ATLAS zaznamenává časy příchodu jednotlivých fotonů, tedy
           jednotlivých částic světla. Část vyslaného světla vede

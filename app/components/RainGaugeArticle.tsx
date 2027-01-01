@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/rain-gauges/example.json";
@@ -80,17 +80,17 @@ export function RainGaugeArticle() {
           namrzání a sněžení. Uspořádání zachycuje <SourceLink id="2026_NOAA_Geonor_Description">technický
           popis NOAA</SourceLink>.
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/rain-gauges/noaa-uscrn-precipitation-gauges.png"
-            alt="Váhový srážkoměr vpravo uvnitř kruhu kovových lamel a záložní srážkoměr vlevo. Oba stojí uvnitř dřevěného větrolamu."
-            width={1300} height={975} sizes="(max-width: 700px) 100vw, 770px" unoptimized />
-          <figcaption>
-            Srážkoměry na stanici USCRN. Vpravo je váhový přístroj obklopený lamelami
-            větrolamu, vlevo záložní srážkoměr s překlápěcími nádobkami. Vnější dřevěná
-            konstrukce dále zmírňuje proudění vzduchu. Fotografie: <SourceLink id="2018_NOAA_USCRN_Precipitation_Photo">NOAA NCEI</SourceLink>,
-            použita podle <SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínek NOAA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/rain-gauges/noaa-uscrn-precipitation-gauges.png"
+          alt="Váhový srážkoměr vpravo uvnitř kruhu kovových lamel a záložní srážkoměr vlevo. Oba stojí uvnitř dřevěného větrolamu."
+          width={1300}
+          height={975}
+          sizes="(max-width: 700px) 100vw, 770px">
+          Srážkoměry na stanici USCRN. Vpravo je váhový přístroj obklopený lamelami
+          větrolamu, vlevo záložní srážkoměr s překlápěcími nádobkami. Vnější dřevěná
+          konstrukce dále zmírňuje proudění vzduchu. Fotografie: <SourceLink id="2018_NOAA_USCRN_Precipitation_Photo">NOAA NCEI</SourceLink>,
+          použita podle <SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínek NOAA</SourceLink>.
+        </ArticleFigure>
         <p>
           Uvnitř každého snímače je napnutá kovová struna. Přibývající voda zvětšuje
           zatížení, a tím i napnutí struny. Napjatější struna kmitá rychleji.{" "}
@@ -196,17 +196,17 @@ export function RainGaugeArticle() {
           množství dopadajícího světla na elektrické napětí, takže průchod částice
           zaznamená jako krátký pokles napětí.
         </p>
-        <figure className="article-figure article-figure--portrait" style={{ maxWidth: 400 }}>
-          <Image className="article-figure__media" src="/media/rain-gauges/nasa-impacts-parsivel.png"
-            alt="Disdrometr Parsivel se dvěma protilehlými hlavami na ramenech ve tvaru písmene V, upevněný nad skříní na travnatém stanovišti."
-            width={400} height={400} sizes="(max-width: 440px) 100vw, 400px" unoptimized />
-          <figcaption>
-            Optický disdrometr Parsivel v terénu. Částice procházejí mezerou mezi
-            dvěma hlavami s vysílačem a přijímačem. Fotografie: <SourceLink id="2022_NASA_IMPACTS_Parsivel_Photo">NASA,
-            přehled přístrojů kampaně IMPACTS 2022</SourceLink>, použita podle
-            <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4"> podmínek NASA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--portrait" style={{ maxWidth: 400 }}
+          src="/media/rain-gauges/nasa-impacts-parsivel.png"
+          alt="Disdrometr Parsivel se dvěma protilehlými hlavami na ramenech ve tvaru písmene V, upevněný nad skříní na travnatém stanovišti."
+          width={400}
+          height={400}
+          sizes="(max-width: 440px) 100vw, 400px">
+          Optický disdrometr Parsivel v terénu. Částice procházejí mezerou mezi
+          dvěma hlavami s vysílačem a přijímačem. Fotografie: <SourceLink id="2022_NASA_IMPACTS_Parsivel_Photo">NASA,
+          přehled přístrojů kampaně IMPACTS 2022</SourceLink>, použita podle
+          <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4"> podmínek NASA</SourceLink>.
+        </ArticleFigure>
         <p>
           Velikost poklesu napětí nese informaci o velikosti částice. Větší částice
           zastíní větší část světla. Převod mezi zastíněním a velikostí se určuje
@@ -509,16 +509,18 @@ export function RainGaugeArticle() {
           déšť kolísat. Pro jeho podrobnější průběh bychom potřebovali úhrny za ještě
           kratší intervaly.
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/rain-gauges/blue-hill-rain.png" alt="Pětiminutová intenzita deště na Blue Hill stoupá z 3,6 na 31,2 mm za hodinu a potom klesá. Hodinový průměr je 9,2 mm za hodinu." width={1600} height={1120} sizes="(max-width: 800px) 100vw, 850px" unoptimized />
-          <figcaption>
-            Vlastní výpočet z <SourceLink id="2025_USCRN_Blue_Hill_Subhourly">dat NOAA</SourceLink>.
-            Modré sloupce pokrývají jednotlivé pětiminutové intervaly, jejich výška udává
-            průměrnou intenzitu v mm/h. Přerušovaná čára ukazuje průměr celé hodiny.
-            Časová osa používá místní standardní čas. Nejvyšší sloupec od 14:25 do 14:30
-            patří nejsilnějšímu pětiminutovému úseku.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/rain-gauges/blue-hill-rain.png"
+          alt="Pětiminutová intenzita deště na Blue Hill stoupá z 3,6 na 31,2 mm za hodinu a potom klesá. Hodinový průměr je 9,2 mm za hodinu."
+          width={1600}
+          height={1120}
+          sizes="(max-width: 800px) 100vw, 850px">
+          Vlastní výpočet z <SourceLink id="2025_USCRN_Blue_Hill_Subhourly">dat NOAA</SourceLink>.
+          Modré sloupce pokrývají jednotlivé pětiminutové intervaly, jejich výška udává
+          průměrnou intenzitu v mm/h. Přerušovaná čára ukazuje průměr celé hodiny.
+          Časová osa používá místní standardní čas. Nejvyšší sloupec od 14:25 do 14:30
+          patří nejsilnějšímu pětiminutovému úseku.
+        </ArticleFigure>
 
         <details className="method-details">
           <summary>Výběr dat a opakování výpočtu</summary>

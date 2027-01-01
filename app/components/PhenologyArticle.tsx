@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 
 export function PhenologyArticle() {
@@ -42,30 +42,22 @@ export function PhenologyArticle() {
           v několika barevných a infračervených pásmech.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/phenology/denny-event-status-intensity.png"
-              alt="Srovnání jediného data události, opakovaných záznamů přítomnosti a záznamů přítomnosti s intenzitou u listů a květů"
-              width={2286}
-              height={1004}
-              sizes="(max-width: 900px) 100vw, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Tři způsoby zápisu téhož sezónního děje. Nahoře je pouze první den události. Uprostřed jsou opakovaná
-            pozorování přítomnosti (černý bod) a nepřítomnosti (prázdný bod). Dole je navíc intenzita: vlevo podíl
-            koruny s listy a zbarvenými listy, vpravo počet otevřených květů. Panel a zachycuje listy jednoho javoru
-            cukrového v Maine, panel b květy jedné zlatice v Massachusetts v roce 2012. Druhé krátké kvetení na konci
-            roku je vidět jen v opakovaných záznamech. Vodorovná osa udává den roku. Dole vlevo plná křivka
-            a kruhy ukazují přítomné listy, přerušovaná křivka a trojúhelníky zbarvené listy. Počty květů
-            vpravo mají násobkovou stupnici 1, 10, 100, 1 000 a 10 000. Zdroj:{" "}
-            <SourceLink id="DOI_10_1007_s00484_014_0789_5">Denny et al., 2014, obr. 1</SourceLink>,
-            licence CC BY.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/phenology/denny-event-status-intensity.png"
+          alt="Srovnání jediného data události, opakovaných záznamů přítomnosti a záznamů přítomnosti s intenzitou u listů a květů"
+          width={2286}
+          height={1004}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Tři způsoby zápisu téhož sezónního děje. Nahoře je pouze první den události. Uprostřed jsou opakovaná
+          pozorování přítomnosti (černý bod) a nepřítomnosti (prázdný bod). Dole je navíc intenzita: vlevo podíl
+          koruny s listy a zbarvenými listy, vpravo počet otevřených květů. Panel a zachycuje listy jednoho javoru
+          cukrového v Maine, panel b květy jedné zlatice v Massachusetts v roce 2012. Druhé krátké kvetení na konci
+          roku je vidět jen v opakovaných záznamech. Vodorovná osa udává den roku. Dole vlevo plná křivka
+          a kruhy ukazují přítomné listy, přerušovaná křivka a trojúhelníky zbarvené listy. Počty květů
+          vpravo mají násobkovou stupnici 1, 10, 100, 1 000 a 10 000. Zdroj:{" "}
+          <SourceLink id="DOI_10_1007_s00484_014_0789_5">Denny et al., 2014, obr. 1</SourceLink>,
+          licence CC BY.
+        </ArticleFigure>
 
         <h2 id="historie">Historie pozorování</h2>
         <p>
@@ -190,29 +182,21 @@ export function PhenologyArticle() {
           <SourceLink id="DOI_10_5194_essd_17_6531_2025">Young et al., 2025</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/phenology/phenocam-greenness-comparison.png"
-              alt="Roční průběh dvou ukazatelů zelenosti z fenologických kamer ve dvou listnatých lesích"
-              width={1892}
-              height={913}
-              sizes="(max-width: 900px) 100vw, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Dva ukazatele ze stejných kamerových záběrů listnatého lesa: fialové body jsou cameraNDVI, zelená čára
-            vyhlazený podíl zelené barvy Gcc. Vlevo je stanoviště Morgan Monroe v roce 2022, vpravo Harvard Forest v
-            roce 2019. Prudký jarní vrchol Gcc vzniká velmi sytou barvou mladých listů, zatímco cameraNDVI jej nemá a na podzim
-            klesá pozvolněji. Vodorovná osa uvádí měsíce (Feb únor, Apr duben, Jun červen, Aug srpen,
-            Oct říjen, Dec prosinec), levá svislá osa cameraNDVI a pravá Gcc. Hodnoty na obou
-            osách jsou bezrozměrné. Graf ukazuje průběhy ukazatelů, nikoli dvě shodná měření data rašení. Zdroj:{" "}
-            <SourceLink id="DOI_10_5194_essd_17_6531_2025">Young et al., 2025, obr. 5</SourceLink>,
-            licence CC BY 4.0.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/phenology/phenocam-greenness-comparison.png"
+          alt="Roční průběh dvou ukazatelů zelenosti z fenologických kamer ve dvou listnatých lesích"
+          width={1892}
+          height={913}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Dva ukazatele ze stejných kamerových záběrů listnatého lesa: fialové body jsou cameraNDVI, zelená čára
+          vyhlazený podíl zelené barvy Gcc. Vlevo je stanoviště Morgan Monroe v roce 2022, vpravo Harvard Forest v
+          roce 2019. Prudký jarní vrchol Gcc vzniká velmi sytou barvou mladých listů, zatímco cameraNDVI jej nemá a na podzim
+          klesá pozvolněji. Vodorovná osa uvádí měsíce (Feb únor, Apr duben, Jun červen, Aug srpen,
+          Oct říjen, Dec prosinec), levá svislá osa cameraNDVI a pravá Gcc. Hodnoty na obou
+          osách jsou bezrozměrné. Graf ukazuje průběhy ukazatelů, nikoli dvě shodná měření data rašení. Zdroj:{" "}
+          <SourceLink id="DOI_10_5194_essd_17_6531_2025">Young et al., 2025, obr. 5</SourceLink>,
+          licence CC BY 4.0.
+        </ArticleFigure>
 
         <h3 id="druzice">Družice</h3>
         <p>
@@ -484,29 +468,21 @@ export function PhenologyArticle() {
           částech. <SourceLink id="DOI_10_1098_rspb_2021_2456">Büntgen et al., 2022</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/phenology/buntgen-uk-flowering-1753-2019.jpg"
-              alt="Rozdělení 419 354 britských pozorování prvního kvetení podle dne roku a dvou období"
-              width={782}
-              height={380}
-              sizes="(max-width: 900px) 100vw, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Rozložení 419 354 britských dat prvního kvetení během roku. Šedá ukazuje všechna pozorování z let
-            1753–2019, modrá 122 574 pozorování do roku 1986 a červená 296 780 pozorování z let 1987–2019. Svislé čáry
-            označují průměrný den každého souboru: 132 ve starší a 106 v novější části, rozdíl 25,94 dne. Graf zobrazuje
-            rozdělení všech zahrnutých zápisů, nikoli křivku jediného druhu nebo stejné skupiny míst v každém roce.
-            Vodorovná osa je den roku (DOY). Záporné hodnoty označují kvetení už na podzim předchozího roku.
-            Svislá osa uvádí počty pozorování v tisících.
-            Zdroj: <SourceLink id="DOI_10_1098_rspb_2021_2456">Büntgen et al., 2022, obr. 2</SourceLink>,
-            licence CC BY 4.0.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/phenology/buntgen-uk-flowering-1753-2019.jpg"
+          alt="Rozdělení 419 354 britských pozorování prvního kvetení podle dne roku a dvou období"
+          width={782}
+          height={380}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Rozložení 419 354 britských dat prvního kvetení během roku. Šedá ukazuje všechna pozorování z let
+          1753–2019, modrá 122 574 pozorování do roku 1986 a červená 296 780 pozorování z let 1987–2019. Svislé čáry
+          označují průměrný den každého souboru: 132 ve starší a 106 v novější části, rozdíl 25,94 dne. Graf zobrazuje
+          rozdělení všech zahrnutých zápisů, nikoli křivku jediného druhu nebo stejné skupiny míst v každém roce.
+          Vodorovná osa je den roku (DOY). Záporné hodnoty označují kvetení už na podzim předchozího roku.
+          Svislá osa uvádí počty pozorování v tisících.
+          Zdroj: <SourceLink id="DOI_10_1098_rspb_2021_2456">Büntgen et al., 2022, obr. 2</SourceLink>,
+          licence CC BY 4.0.
+        </ArticleFigure>
 
         <h3 id="ptaci">Ptáci</h3>
         <p>

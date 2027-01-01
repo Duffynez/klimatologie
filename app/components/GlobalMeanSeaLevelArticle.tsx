@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 
 export function GlobalMeanSeaLevelArticle() {
@@ -40,24 +40,18 @@ export function GlobalMeanSeaLevelArticle() {
           když se jejich svislé osy na první pohled neshodují.
         </p>
 
-        <figure className="article-figure article-figure--wide">
-          <Image
-            className="article-figure__media"
-            src="/media/sea-level/nasa-global-mean-sea-level-1993-2025.png"
-            alt="Družicové měření globální střední hladiny moře od roku 1993 do roku 2025"
-            width={3840}
-            height={2160}
-            sizes="(max-width: 900px) 100vw, 900px"
-            unoptimized
-          />
-          <figcaption>
-            Globální střední hladina moře z navazujících družicových misí od roku 1993 do konce roku 2025. Světlá křivka
-            ponechává pravidelné kolísání během roku. Vodorovné čáry po jednom centimetru usnadňují čtení celkové změny.
-            Graf vyjadřuje rozdíl vůči počátku záznamu, nikoli absolutní výšku oceánu. Zdroj:{" "}
-            <SourceLink id="WEB_NASA_NASA_Scientific_Visualization_Studio_Global_Mean_def00bc2">NASA Scientific Visualization Studio</SourceLink>.
-            Použití podle <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4">pravidel NASA pro média</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--wide"
+          src="/media/sea-level/nasa-global-mean-sea-level-1993-2025.png"
+          alt="Družicové měření globální střední hladiny moře od roku 1993 do roku 2025"
+          width={3840}
+          height={2160}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Globální střední hladina moře z navazujících družicových misí od roku 1993 do konce roku 2025. Světlá křivka
+          ponechává pravidelné kolísání během roku. Vodorovné čáry po jednom centimetru usnadňují čtení celkové změny.
+          Graf vyjadřuje rozdíl vůči počátku záznamu, nikoli absolutní výšku oceánu. Zdroj:{" "}
+          <SourceLink id="WEB_NASA_NASA_Scientific_Visualization_Studio_Global_Mean_def00bc2">NASA Scientific Visualization Studio</SourceLink>.
+          Použití podle <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4">pravidel NASA pro média</SourceLink>.
+        </ArticleFigure>
 
         <h2 id="historie">Historie měření</h2>
         <p>
@@ -110,24 +104,18 @@ export function GlobalMeanSeaLevelArticle() {
           <SourceLink id="WEB_NASA_Sentinel_6B_Extends_Global_Ocean_Height_Record_N_4996a256">NASA: Sentinel-6B</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--wide">
-          <Image
-            className="article-figure__media"
-            src="/media/sea-level/noaa-san-francisco-tide-station.jpg"
-            alt="Historická budova pobřežního vodočtu v San Francisku"
-            width={960}
-            height={376}
-            sizes="(max-width: 900px) 100vw, 900px"
-            unoptimized
-          />
-          <figcaption>
-            Pobřežní měřicí stanice v San Francisku. Uvnitř historické budovy pracoval plovák v uklidňovací šachtě.
-            Současná stanice používá elektronická čidla. Každý přístroj měří moře vůči bodům na molu a pevnině, proto jde
-            o relativní hladinu v jednom místě. Fotografie:{" "}
-            <SourceLink id="WEB_NOAA_What_is_a_tide_gauge_ecb1078b">NOAA Ocean Service</SourceLink>.
-            Dílo federální vlády USA je veřejnou doménou.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--wide"
+          src="/media/sea-level/noaa-san-francisco-tide-station.jpg"
+          alt="Historická budova pobřežního vodočtu v San Francisku"
+          width={960}
+          height={376}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Pobřežní měřicí stanice v San Francisku. Uvnitř historické budovy pracoval plovák v uklidňovací šachtě.
+          Současná stanice používá elektronická čidla. Každý přístroj měří moře vůči bodům na molu a pevnině, proto jde
+          o relativní hladinu v jednom místě. Fotografie:{" "}
+          <SourceLink id="WEB_NOAA_What_is_a_tide_gauge_ecb1078b">NOAA Ocean Service</SourceLink>.
+          Dílo federální vlády USA je veřejnou doménou.
+        </ArticleFigure>
 
         <h2 id="jak-se-meri">Jak se hladina měří</h2>
         <h3 id="pobrezni-mereni">Pobřežní stanice</h3>
@@ -283,25 +271,19 @@ export function GlobalMeanSeaLevelArticle() {
           <SourceLink id="DOI_10_5194_os_19_431_2023">Guérou et al., 2023</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--wide">
-          <Image
-            className="article-figure__media"
-            src="/media/sea-level/hamlington-global-mean-sea-level-1993-2023.png"
-            alt="Družicový vývoj globální střední hladiny moře s proloženou zrychlující křivkou"
-            width={1000}
-            height={596}
-            sizes="(max-width: 900px) 100vw, 900px"
-            unoptimized
-          />
-          <figcaption>
-            Modrá čára je družicový záznam globální střední hladiny. Červená čára je kvadratické proložení, jehož sklon se
-            v čase mění. Rámeček uvádí průměrný sklon 3,3 ± 0,3 mm za rok, změnu tempa 0,077 ± 0,061 mm za rok za rok a
-            odhad sklonu 2,1 ± 1,0 mm za rok na začátku oproti 4,5 ± 1,0 mm za rok na konci. Intervaly jsou 90%. Obrázek 1
-            z práce <SourceLink id="DOI_10_1038_s43247_024_01761_5">Hamlington et al., 2024</SourceLink>,{" "}
-            převzato beze změny,{" "}
-            licence <SourceLink id="WEB_Creative_Commons_BY_NC_ND_4_0">CC BY-NC-ND 4.0</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--wide"
+          src="/media/sea-level/hamlington-global-mean-sea-level-1993-2023.png"
+          alt="Družicový vývoj globální střední hladiny moře s proloženou zrychlující křivkou"
+          width={1000}
+          height={596}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Modrá čára je družicový záznam globální střední hladiny. Červená čára je kvadratické proložení, jehož sklon se
+          v čase mění. Rámeček uvádí průměrný sklon 3,3 ± 0,3 mm za rok, změnu tempa 0,077 ± 0,061 mm za rok za rok a
+          odhad sklonu 2,1 ± 1,0 mm za rok na začátku oproti 4,5 ± 1,0 mm za rok na konci. Intervaly jsou 90%. Obrázek 1
+          z práce <SourceLink id="DOI_10_1038_s43247_024_01761_5">Hamlington et al., 2024</SourceLink>,{" "}
+          převzato beze změny,{" "}
+          licence <SourceLink id="WEB_Creative_Commons_BY_NC_ND_4_0">CC BY-NC-ND 4.0</SourceLink>.
+        </ArticleFigure>
 
         <h2 id="data">Zveřejňovaná data</h2>
         <h3>PSMSL: jednotlivé pobřežní stanice</h3>
@@ -380,25 +362,19 @@ export function GlobalMeanSeaLevelArticle() {
           TOPEX/Poseidon. Teprve při shodném období a shodných volbách lze porovnat jednotlivé milimetry přímo.
         </p>
 
-        <figure className="article-figure article-figure--wide">
-          <Image
-            className="article-figure__media"
-            src="/media/sea-level/copernicus-regional-sea-level-trends-1999-2025.png"
-            alt="Mapa regionálních změn hladiny oceánu od února 1999 do května 2025"
-            width={3103}
-            height={2399}
-            sizes="(max-width: 900px) 100vw, 900px"
-            unoptimized
-          />
-          <figcaption>
-            Průměrná roční změna hladiny v jednotlivých částech oceánu od února 1999 do května 2025. Červená znamená
-            vzestup, modrá pokles. Stupnice sahá od −10 do +10 mm za rok. Mapa ukazuje, proč globální průměr nelze použít
-            jako předpověď pro konkrétní pobřeží. Zdroj a kredit: C3S/ECMWF/CMEMS,{" "}
-            <SourceLink id="WEB_Copernicus_Sea_level_Copernicus_b943a537">Copernicus Climate Change Service</SourceLink>.
-            Vytvořeno s použitím informací služby Copernicus Climate Change Service 2026. Evropská komise ani ECMWF
-            nenesou odpovědnost za další použití.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--wide"
+          src="/media/sea-level/copernicus-regional-sea-level-trends-1999-2025.png"
+          alt="Mapa regionálních změn hladiny oceánu od února 1999 do května 2025"
+          width={3103}
+          height={2399}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Průměrná roční změna hladiny v jednotlivých částech oceánu od února 1999 do května 2025. Červená znamená
+          vzestup, modrá pokles. Stupnice sahá od −10 do +10 mm za rok. Mapa ukazuje, proč globální průměr nelze použít
+          jako předpověď pro konkrétní pobřeží. Zdroj a kredit: C3S/ECMWF/CMEMS,{" "}
+          <SourceLink id="WEB_Copernicus_Sea_level_Copernicus_b943a537">Copernicus Climate Change Service</SourceLink>.
+          Vytvořeno s použitím informací služby Copernicus Climate Change Service 2026. Evropská komise ani ECMWF
+          nenesou odpovědnost za další použití.
+        </ArticleFigure>
 
         <h3 id="bilance-hladiny">Kontrola pomocí hmotnosti a objemu vody</h3>
         <p>

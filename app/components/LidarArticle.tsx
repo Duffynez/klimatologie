@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -43,20 +43,20 @@ export function LidarArticle() {
           <SourceLink id="WEB_GEDI_Geolocation_ATBD_2019">(Luthcke a kol. 2019, oddíly 2 a 4)</SourceLink>
         </p>
 
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/lidar/principle.svg"
-            alt="Lidar vysílá pulz dolů. Návrat z vyšší vrstvy přichází dříve, návrat z nižší vrstvy později. Atmosférické měření skládá profil oblaků a aerosolu, měření porostu rozlišuje návraty z korun a půdy."
-            width={760} height={830} sizes="(max-width: 760px) 100vw, 760px" unoptimized />
-          <figcaption>
-            Modré šipky ukazují vyslané světlo, oranžové jeho návrat.
-            V obou kresbách míří přístroj dolů. Z času se určí poloha,
-            další zpracování se řídí tím, zda měříme atmosféru, nebo porost.
-            Kresba není v měřítku a šířky šipek nevyjadřují sílu signálu.
-            Vlastní schéma podle{" "}
-            <SourceLink id="WEB_CALIPSO_Final_Report_2026">dokumentace CALIOP</SourceLink>{" "}
-            a <SourceLink id="DOI_10_1016_j_srs_2020_100002">popisu GEDI</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/lidar/principle.svg"
+          alt="Lidar vysílá pulz dolů. Návrat z vyšší vrstvy přichází dříve, návrat z nižší vrstvy později. Atmosférické měření skládá profil oblaků a aerosolu, měření porostu rozlišuje návraty z korun a půdy."
+          width={760}
+          height={830}
+          sizes="(max-width: 760px) 100vw, 760px">
+          Modré šipky ukazují vyslané světlo, oranžové jeho návrat.
+          V obou kresbách míří přístroj dolů. Z času se určí poloha,
+          další zpracování se řídí tím, zda měříme atmosféru, nebo porost.
+          Kresba není v měřítku a šířky šipek nevyjadřují sílu signálu.
+          Vlastní schéma podle{" "}
+          <SourceLink id="WEB_CALIPSO_Final_Report_2026">dokumentace CALIOP</SourceLink>{" "}
+          a <SourceLink id="DOI_10_1016_j_srs_2020_100002">popisu GEDI</SourceLink>.
+        </ArticleFigure>
 
         <h3>Měření atmosféry přístrojem CALIOP</h3>
         <p>
@@ -161,20 +161,20 @@ export function LidarArticle() {
           mezi nimi.{" "}
           <SourceLink id="DOI_10_1016_j_srs_2020_100002">(Dubayah a kol. 2020)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/lidar/gedi-receiver.jpg"
-            alt="Velké kruhové zrcadlo přijímacího dalekohledu GEDI v čistém prostoru. V zrcadle je vidět odraz inženýrky Bente Eegholmové při práci na optickém sestavení."
-            width={1200} height={801} sizes="(max-width: 800px) 100vw, 800px" unoptimized />
-          <figcaption>
-            Přijímací dalekohled GEDI při přípravě v Goddardově středisku NASA.
-            Hlavní zrcadlo shromažďuje slabé světlo vracející se z porostu
-            a půdy. Vidíme v něm odraz Bente Eegholmové, která vedla optické
-            sestavení. Foto Desiree Stover / NASA, před odesláním přístroje
-            k vypuštění, zveřejněno 1. února 2019.{" "}
-            <SourceLink id="WEB_NASA_GEDI_Receiver_Photo_2019">Původní snímek</SourceLink>,{" "}
-            <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4">podmínky použití NASA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/lidar/gedi-receiver.jpg"
+          alt="Velké kruhové zrcadlo přijímacího dalekohledu GEDI v čistém prostoru. V zrcadle je vidět odraz inženýrky Bente Eegholmové při práci na optickém sestavení."
+          width={1200}
+          height={801}
+          sizes="(max-width: 800px) 100vw, 800px">
+          Přijímací dalekohled GEDI při přípravě v Goddardově středisku NASA.
+          Hlavní zrcadlo shromažďuje slabé světlo vracející se z porostu
+          a půdy. Vidíme v něm odraz Bente Eegholmové, která vedla optické
+          sestavení. Foto Desiree Stover / NASA, před odesláním přístroje
+          k vypuštění, zveřejněno 1. února 2019.{" "}
+          <SourceLink id="WEB_NASA_GEDI_Receiver_Photo_2019">Původní snímek</SourceLink>,{" "}
+          <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4">podmínky použití NASA</SourceLink>.
+        </ArticleFigure>
         <p>
           Část pulzu se vrátí z horních větví. Další světlo pokračuje mezerami
           mezi listy a větvemi níže a část dosáhne půdy. Přijímač zaznamenává
@@ -396,19 +396,19 @@ export function LidarArticle() {
           v okolí půdy a další nad ním. Čárkovaná čára označuje RH98 převzaté
           z téhož produktu.
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/lidar/gedi-waveform.svg"
-            alt="Skutečný návrat pulzu GEDI z porostu v Cerradu. Vodorovná osa ukazuje signál po odečtení pozadí, svislá výšku nad odhadnutou půdou. RH98 je 10,90 metru."
-            width={760} height={720} sizes="(max-width: 760px) 100vw, 760px" unoptimized />
-          <figcaption>
-            Modrá křivka je záznam L1B po odečtení pozadí, bez našeho dalšího
-            vyhlazení. Šedá čára označuje půdu, oranžová RH98 z L2A.
-            Vodorovné hodnoty jsou číselné jednotky přijímače po odečtení
-            pozadí, nikoli počet listů. Graf zobrazuje výškový výřez, ke stažení
-            je všech 878 vzorků. Vlastní graf z{" "}
-            <SourceLink id="WEB_rGEDI_Frozen_Samples_2026">dat GEDI ve výřezu rGEDI</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/lidar/gedi-waveform.svg"
+          alt="Skutečný návrat pulzu GEDI z porostu v Cerradu. Vodorovná osa ukazuje signál po odečtení pozadí, svislá výšku nad odhadnutou půdou. RH98 je 10,90 metru."
+          width={760}
+          height={720}
+          sizes="(max-width: 760px) 100vw, 760px">
+          Modrá křivka je záznam L1B po odečtení pozadí, bez našeho dalšího
+          vyhlazení. Šedá čára označuje půdu, oranžová RH98 z L2A.
+          Vodorovné hodnoty jsou číselné jednotky přijímače po odečtení
+          pozadí, nikoli počet listů. Graf zobrazuje výškový výřez, ke stažení
+          je všech 878 vzorků. Vlastní graf z{" "}
+          <SourceLink id="WEB_rGEDI_Frozen_Samples_2026">dat GEDI ve výřezu rGEDI</SourceLink>.
+        </ArticleFigure>
         <p>
           První vzorek leží podle L1B ve výšce 840,0280 metru a poslední
           ve výšce 708,6272 metru vůči referenčnímu elipsoidu.

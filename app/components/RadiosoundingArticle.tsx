@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/radiosounding/example.json";
@@ -46,20 +46,19 @@ export function RadiosoundingArticle() {
           <SourceLink id="2023_GRUAN_RS41_TD8"> Kapitola 2 dokumentace</SourceLink> zachycuje
           uspořádání i jednotlivé součásti.
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media"
-            src="/media/methods/radiosounding/noaa-atomic-radiosonde-launch.png"
-            alt="Vypouštění bílého balonu a malé radiosondy s vyčnívajícím raménkem z paluby výzkumné lodi Ronald H. Brown."
-            width={1666} height={916} sizes="(max-width: 700px) 100vw, 770px" unoptimized />
-          <figcaption>
-            Vypouštění radiosondy z lodi Ronald H. Brown při výzkumu atmosféry a oceánu ATOMIC
-            v lednu 2020. Balon vlevo vynáší malý přístroj, který právě pouští výzkumnice vpravo.
-            Z bílé skříňky vyčnívá raménko s čidly vystavenými vzduchu.
-            Foto: Richard Marchbanks, CIRES/NOAA. Zdroj:{" "}
-            <SourceLink id="2020_NOAA_ATOMIC_Photos">fotogalerie ATOMIC</SourceLink>,
-            {" "}<SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínky použití NOAA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/methods/radiosounding/noaa-atomic-radiosonde-launch.png"
+          alt="Vypouštění bílého balonu a malé radiosondy s vyčnívajícím raménkem z paluby výzkumné lodi Ronald H. Brown."
+          width={1666}
+          height={916}
+          sizes="(max-width: 700px) 100vw, 770px">
+          Vypouštění radiosondy z lodi Ronald H. Brown při výzkumu atmosféry a oceánu ATOMIC
+          v lednu 2020. Balon vlevo vynáší malý přístroj, který právě pouští výzkumnice vpravo.
+          Z bílé skříňky vyčnívá raménko s čidly vystavenými vzduchu.
+          Foto: Richard Marchbanks, CIRES/NOAA. Zdroj:{" "}
+          <SourceLink id="2020_NOAA_ATOMIC_Photos">fotogalerie ATOMIC</SourceLink>,
+          {" "}<SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínky použití NOAA</SourceLink>.
+        </ArticleFigure>
         <figure className="method-flow">
           <div className="method-flow__track" aria-label="Cesta od vzduchu kolem sondy k výškovému profilu">
             <div><span>1</span><strong>Sonda pod balonem</strong><small>Čidla reagují na vzduch v právě procházené vrstvě.</small></div>
@@ -440,20 +439,17 @@ export function RadiosoundingArticle() {
             <SourceLink id="2025_CHMU_Prague_Radiosonde_January"> ČHMÚ, Praha-Libuš, leden 2025</SourceLink>.
           </figcaption>
         </figure>
-        <figure className="article-figure">
-          <Image
-            className="article-figure__media"
-            src="/media/radiosounding/prague-temperature-profile.png"
-            alt="Teplotní profil z Prahy-Libuše 1. ledna 2025. Teplota nejprve převážně klesá, kolem třinácti tisíc geopotenciálních metrů dosahuje minima a výše kolísá. Vyznačeny jsou záznamy v desáté a dvacáté minutě."
-            width={1280} height={1440} sizes="(max-width: 700px) 100vw, 770px" unoptimized
-          />
-          <figcaption>
-            Vlastní graf ze všech 5 059 záznamů <SourceLink id="2025_CHMU_Prague_Radiosonde_January">ČHMÚ</SourceLink>.
-            Vodorovná osa ukazuje teplotu ve °C, svislá geopotenciální výšku v tisících gpm. Zelená
-            křivka spojuje zveřejněné hodnoty bez dodatečného vyhlazení. Oranžové body a světlý pás
-            vymezují vrstvu použitou ve výpočtu níže. Časové mezery mezi záznamy nejsou všude stejné.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/radiosounding/prague-temperature-profile.png"
+          alt="Teplotní profil z Prahy-Libuše 1. ledna 2025. Teplota nejprve převážně klesá, kolem třinácti tisíc geopotenciálních metrů dosahuje minima a výše kolísá. Vyznačeny jsou záznamy v desáté a dvacáté minutě."
+          width={1280}
+          height={1440}
+          sizes="(max-width: 700px) 100vw, 770px">
+          Vlastní graf ze všech 5 059 záznamů <SourceLink id="2025_CHMU_Prague_Radiosonde_January">ČHMÚ</SourceLink>.
+          Vodorovná osa ukazuje teplotu ve °C, svislá geopotenciální výšku v tisících gpm. Zelená
+          křivka spojuje zveřejněné hodnoty bez dodatečného vyhlazení. Oranžové body a světlý pás
+          vymezují vrstvu použitou ve výpočtu níže. Časové mezery mezi záznamy nejsou všude stejné.
+        </ArticleFigure>
         <p>
           Graf ukazuje celý teplotní profil. Pro výpočet zvolíme vrstvu mezi desátou a dvacátou
           minutou letu, vyznačenou oranžovými body. V dolním bodě byla teplota −10,1 °C

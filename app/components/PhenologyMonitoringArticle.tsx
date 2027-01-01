@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/phenology-monitoring/example.json";
@@ -67,18 +67,17 @@ export function PhenologyMonitoringArticle() {
           a další postupy sjednocení popisuje{" "}
           <SourceLink id="DOI_10_3133_ofr20181060">metodická dokumentace USA-NPN (Rosemartin a kol., 2018)</SourceLink>.
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/phenology-monitoring/nps-field-observations.jpg"
-            width={1280} height={960} unoptimized
-            alt="Skupina pozorovatelů mezi kvetoucími rostlinami v horách. Jedna účastnice prohlíží rostlinu, druhá zapisuje údaje do formuláře." />
-          <figcaption>
-            Fenologické pozorování v národním parku Great Smoky Mountains.
-            Pracovníci NPS a členové AmeriCorps prohlížejí rostliny a zaznamenávají údaje do formuláře.
-            Foto <SourceLink id="2021_NPS_Phenology_Field_Photo">National Park Service</SourceLink>,
-            zveřejněno v únoru 2021, datum pořízení neuvedeno. Snímky vytvořené NPS jsou podle{" "}
-            <SourceLink id="WEB_NPS_Public_Domain">podmínek NPS</SourceLink> zpravidla volným dílem.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/phenology-monitoring/nps-field-observations.jpg"
+          width={1280}
+          height={960}
+          alt="Skupina pozorovatelů mezi kvetoucími rostlinami v horách. Jedna účastnice prohlíží rostlinu, druhá zapisuje údaje do formuláře.">
+          Fenologické pozorování v národním parku Great Smoky Mountains.
+          Pracovníci NPS a členové AmeriCorps prohlížejí rostliny a zaznamenávají údaje do formuláře.
+          Foto <SourceLink id="2021_NPS_Phenology_Field_Photo">National Park Service</SourceLink>,
+          zveřejněno v únoru 2021, datum pořízení neuvedeno. Snímky vytvořené NPS jsou podle{" "}
+          <SourceLink id="WEB_NPS_Public_Domain">podmínek NPS</SourceLink> zpravidla volným dílem.
+        </ArticleFigure>
 
         <h3>Co zapíšeme při jedné návštěvě</h3>
         <p>
@@ -331,17 +330,15 @@ export function PhenologyMonitoringArticle() {
           a každá značka jedné návštěvě. Sledujeme, kde šedé křížky „ne“ vystřídají zelené
           body „ano“. Oranžová spojnice označuje právě rozmezí, které jsme vypočítali.
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image className="article-figure__media" src={`${dataPath}/leaf-onset.png`} width={1800} height={792} unoptimized
-              alt="Tři javory přecházejí ze zápisu ne na ano v různých dnech. Rozmezí nástupu je 11.–13. května, 27.–29. dubna a 22.–25. dubna 2016." />
-          </div>
-          <figcaption>
-            Svislá osa rozlišuje stromy, vodorovná ukazuje data návštěv od 20. dubna do 18. května 2016.
-            Šedý křížek znamená „ne“, zelený bod „ano“ a oranžový úsek ohraničuje nástup fáze.
-            Vlastní zpracování dat <SourceLink id="DATA_USANPN_Harvard_Leaves_2016">USA-NPN / NEON</SourceLink>, CC BY 4.0.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src={`${dataPath}/leaf-onset.png`}
+          width={1800}
+          height={792}
+          alt="Tři javory přecházejí ze zápisu ne na ano v různých dnech. Rozmezí nástupu je 11.–13. května, 27.–29. dubna a 22.–25. dubna 2016.">
+          Svislá osa rozlišuje stromy, vodorovná ukazuje data návštěv od 20. dubna do 18. května 2016.
+          Šedý křížek znamená „ne“, zelený bod „ano“ a oranžový úsek ohraničuje nástup fáze.
+          Vlastní zpracování dat <SourceLink id="DATA_USANPN_Harvard_Leaves_2016">USA-NPN / NEON</SourceLink>, CC BY 4.0.
+        </ArticleFigure>
         <p>
           Stromy mají rozdílná data prvního „ano“, i když rostly na stejné sledované ploše.
           U všech tří přitom návštěvy ohraničily nástup na dva až tři dny.

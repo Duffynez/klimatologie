@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -68,19 +68,17 @@ export function PotentiometryArticle() {
           v milivoltech, tedy v tisícinách voltu. Uspořádání měřicího článku stanovuje také{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">oceánografický postup 6a</SourceLink>.
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image src="/media/potentiometry/electrode-principle.svg" width={900} height={560} unoptimized
-              alt="Skleněná a referenční elektroda ponořené do společného vzorku. Vodiče vedou k voltmetru. Ve spodní části schématu známý pufr a vzorek poskytují dvě napětí pro výpočet pH." />
-          </div>
-          <figcaption>
-            Dvě oddělené elektrody pro přehlednost. Oranžově je citlivá skleněná baňka,
-            zeleně kapalný spoj reference. Černé čáry představují vodiče, spodní šipky postup
-            zpracování. Vnitřní roztok skleněné elektrody je oddělen od vzorku sklem.
-            Vlastní schéma podle <SourceLink id="2008_USGS_pH_Field_Manual">USGS</SourceLink> a{" "}
-            <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">postupu 6a</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll plain
+          src="/media/potentiometry/electrode-principle.svg"
+          width={900}
+          height={560}
+          alt="Skleněná a referenční elektroda ponořené do společného vzorku. Vodiče vedou k voltmetru. Ve spodní části schématu známý pufr a vzorek poskytují dvě napětí pro výpočet pH.">
+          Dvě oddělené elektrody pro přehlednost. Oranžově je citlivá skleněná baňka,
+          zeleně kapalný spoj reference. Černé čáry představují vodiče, spodní šipky postup
+          zpracování. Vnitřní roztok skleněné elektrody je oddělen od vzorku sklem.
+          Vlastní schéma podle <SourceLink id="2008_USGS_pH_Field_Manual">USGS</SourceLink> a{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">postupu 6a</SourceLink>.
+        </ArticleFigure>
         <h3>Jak kalibrace přiřadí napětí hodnotu pH</h3>
         <p>
           Při stálé teplotě se napětí dobře fungujícího článku mění přibližně lineárně s pH.
@@ -204,20 +202,20 @@ export function PotentiometryArticle() {
           <a href="/metody/spektrofotometrie/">spektrofotometrie</a>, která místo elektrického
           potenciálu využívá pohlcování světla indikátorovým barvivem.
         </p>
-        <figure className="article-figure">
-          <Image src="/media/potentiometry/seafet-pap-frame.jpg" width={873} height={582} unoptimized
-            alt="Šedé válcové pouzdro přístroje SeaFET upevněné mezi dalšími senzory na kovovém měřicím rámu." />
-          <figcaption>
-            SeaFET číslo 257 na měřicím rámu pro observatoř Porcupine Abyssal Plain.
-            Jeho šedé válcové pouzdro je v zadní části snímku. Kovová konstrukce nese více
-            přístrojů, samotná citlivá plocha pH čidla zde není rozlišitelná.
-            Snímek zachycuje polovodičovou variantu, nikoli skleněnou elektrodu ze schématu.
-            © National Oceanography Centre, 2019. Susan Hartman a kol.,{" "}
-            <SourceLink id="2019_NOC_Discovery_103">RRS Discovery Cruise 103, Cruise Report 61, s. 60</SourceLink>.
-            NERC Open Research Archive (NORA). Převzato beze změn pro vzdělávací použití podle{" "}
-            <SourceLink id="2022_NORA_Reuse_Policy">podmínek repozitáře</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/potentiometry/seafet-pap-frame.jpg"
+          width={873}
+          height={582}
+          alt="Šedé válcové pouzdro přístroje SeaFET upevněné mezi dalšími senzory na kovovém měřicím rámu.">
+          SeaFET číslo 257 na měřicím rámu pro observatoř Porcupine Abyssal Plain.
+          Jeho šedé válcové pouzdro je v zadní části snímku. Kovová konstrukce nese více
+          přístrojů, samotná citlivá plocha pH čidla zde není rozlišitelná.
+          Snímek zachycuje polovodičovou variantu, nikoli skleněnou elektrodu ze schématu.
+          © National Oceanography Centre, 2019. Susan Hartman a kol.,{" "}
+          <SourceLink id="2019_NOC_Discovery_103">RRS Discovery Cruise 103, Cruise Report 61, s. 60</SourceLink>.
+          NERC Open Research Archive (NORA). Převzato beze změn pro vzdělávací použití podle{" "}
+          <SourceLink id="2022_NORA_Reuse_Policy">podmínek repozitáře</SourceLink>.
+        </ArticleFigure>
         <h2 id="nejistoty">Nejistoty a ověření</h2>
         <p>
           Výsledek ovlivňují zejména referenční roztoky, teplota a změny potenciálu kapalného

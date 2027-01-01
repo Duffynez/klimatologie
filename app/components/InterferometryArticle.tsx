@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -29,19 +29,18 @@ export function InterferometryArticle() {
           <SourceLink id="WEB_ESA_InSAR_TM19_2007">(ESA, část A, kapitola 1)</SourceLink>{" "}
           <SourceLink id="WEB_ESA_Sentinel1A_Radar_Photo_2014">(ESA: anténa Sentinel-1A)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/interferometry/sentinel-1a-radar.jpg" width={3500} height={2330}
-            className="article-figure__media" unoptimized
-            alt="Rozložená radarová anténa Sentinel-1A vybíhá doleva od těla družice. Bílá konstrukce nad ní slouží k pozemní zkoušce rozkládání." />
-          <figcaption>
-            Zkouška rozkládání antény Sentinel-1A v Cannes 21. ledna 2014.
-            Dlouhá sestava panelů vlevo je radarová anténa, tělo družice je vpravo.
-            Bílý rám a závěsy během zkoušky odlehčují anténu, která bude pracovat
-            ve stavu beztíže. Foto © ESA–S. Corvaja, 2014.{" "}
-            <SourceLink id="WEB_ESA_Sentinel1A_Radar_Photo_2014">Původní snímek</SourceLink>,{" "}
-            <SourceLink id="WEB_ESA_Media_Terms_2024">podmínky použití snímků ESA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/interferometry/sentinel-1a-radar.jpg"
+          width={3500}
+          height={2330}
+          alt="Rozložená radarová anténa Sentinel-1A vybíhá doleva od těla družice. Bílá konstrukce nad ní slouží k pozemní zkoušce rozkládání.">
+          Zkouška rozkládání antény Sentinel-1A v Cannes 21. ledna 2014.
+          Dlouhá sestava panelů vlevo je radarová anténa, tělo družice je vpravo.
+          Bílý rám a závěsy během zkoušky odlehčují anténu, která bude pracovat
+          ve stavu beztíže. Foto © ESA–S. Corvaja, 2014.{" "}
+          <SourceLink id="WEB_ESA_Sentinel1A_Radar_Photo_2014">Původní snímek</SourceLink>,{" "}
+          <SourceLink id="WEB_ESA_Media_Terms_2024">podmínky použití snímků ESA</SourceLink>.
+        </ArticleFigure>
         <p>
           Při letu radar pozoruje stejné místo z několika po sobě následujících
           poloh. Zpracování společně využije tyto návraty i přesné údaje
@@ -127,19 +126,18 @@ export function InterferometryArticle() {
           o velikosti dvou pí společně vysvětlují čtyři pí ve jmenovateli.{" "}
           <SourceLink id="WEB_ESA_InSAR_TM19_2007">(ESA, rovnice A-2.6)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/interferometry/phase-principle.svg" width={640} height={660}
-            className="article-figure__media" unoptimized
-            alt="Dvě polohy povrchu ve stejné spojnici s radarem. Posun povrchu d prodlouží cestu signálu tam i zpět celkem o 2d. Jeden celý cyklus fáze odpovídá posunu o polovinu vlnové délky." />
-          <figcaption>
-            Princip převodu fáze na posun. Modrá a oranžová značka představují
-            dvě polohy stejného odrážejícího místa. Šipky ukazují cestu tam
-            i zpět, oranžová část její prodloužení. Schéma porovnává polohy
-            po odečtení rozdílné geometrie přeletů. Není v měřítku a nezobrazuje
-            skutečné měření. Vlastní kresba podle{" "}
-            <SourceLink id="WEB_ESA_InSAR_TM19_2007">příručky ESA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/interferometry/phase-principle.svg"
+          width={640}
+          height={660}
+          alt="Dvě polohy povrchu ve stejné spojnici s radarem. Posun povrchu d prodlouží cestu signálu tam i zpět celkem o 2d. Jeden celý cyklus fáze odpovídá posunu o polovinu vlnové délky.">
+          Princip převodu fáze na posun. Modrá a oranžová značka představují
+          dvě polohy stejného odrážejícího místa. Šipky ukazují cestu tam
+          i zpět, oranžová část její prodloužení. Schéma porovnává polohy
+          po odečtení rozdílné geometrie přeletů. Není v měřítku a nezobrazuje
+          skutečné měření. Vlastní kresba podle{" "}
+          <SourceLink id="WEB_ESA_InSAR_TM19_2007">příručky ESA</SourceLink>.
+        </ArticleFigure>
         <p>
           Výstupem je mapa posunů ve směru pohledu za dobu mezi snímky.
           Vydělením posunu touto dobou dostaneme průměrnou rychlost v témže směru.

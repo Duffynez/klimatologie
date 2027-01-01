@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/conductometry/example.json";
@@ -90,20 +90,19 @@ export function ConductometryArticle() {
           <SourceLink id="2010_McTaggart_CTD_Processing">(McTaggart a kol. 2010, zpracování dat ze soupravy SBE 9plus)</SourceLink>
         </p>
 
-        <figure className="article-figure">
-          <Image className="article-figure__media"
-            src="/media/methods/conductometry/nasa-roger-revelle-ctd.jpg"
-            alt="Příprava soupravy CTD na lodi Roger Revelle. Pod kruhem šedých lahví jsou upevněné měřicí přístroje, hadice a kabely."
-            width={1280} height={853} sizes="(max-width: 700px) 100vw, 770px" unoptimized />
-          <figcaption>
-            Souprava CTD na lodi Roger Revelle, srpen 2018. Měřicí přístroje jsou upevněné
-            pod šedými odběrovými lahvemi. Společný záznam vodivosti, teploty a tlaku umožňuje
-            vypočítat salinitu vody v jednotlivých hloubkách.
-            Foto: NASA / Katy Mersmann. Zdroj:{" "}
-            <SourceLink id="2018_NASA_Roger_Revelle_CTD_Photo">A conductivity, temperature and depth device</SourceLink>,
-            {" "}<SourceLink id="WEB_CC_BY_2_0">CC BY 2.0</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/methods/conductometry/nasa-roger-revelle-ctd.jpg"
+          alt="Příprava soupravy CTD na lodi Roger Revelle. Pod kruhem šedých lahví jsou upevněné měřicí přístroje, hadice a kabely."
+          width={1280}
+          height={853}
+          sizes="(max-width: 700px) 100vw, 770px">
+          Souprava CTD na lodi Roger Revelle, srpen 2018. Měřicí přístroje jsou upevněné
+          pod šedými odběrovými lahvemi. Společný záznam vodivosti, teploty a tlaku umožňuje
+          vypočítat salinitu vody v jednotlivých hloubkách.
+          Foto: NASA / Katy Mersmann. Zdroj:{" "}
+          <SourceLink id="2018_NASA_Roger_Revelle_CTD_Photo">A conductivity, temperature and depth device</SourceLink>,
+          {" "}<SourceLink id="WEB_CC_BY_2_0">CC BY 2.0</SourceLink>.
+        </ArticleFigure>
 
         <h3>Kalibrace a výpočet vodivosti</h3>
         <p>
@@ -535,18 +534,18 @@ export function ConductometryArticle() {
           stejná. Graf níže ukazuje právě tuto změnu vodivosti. Téměř stejně slaná
           voda tak při různých teplotách poskytuje výrazně odlišnou elektrickou odezvu.
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/conductometry/conductivity-temperature.png"
-            alt="Šest kalibračních bodů. Při zvýšení teploty přibližně z −1 na 32,5 °C roste vodivost z 2,789 na 6,039 S/m, zatímco vypočtená praktická salinita všech bodů zůstává mezi 34,580 a 34,606."
-            width={1600} height={1040} sizes="(max-width: 700px) 100vw, 770px" unoptimized />
-          <figcaption>
-            Vodorovná osa ukazuje teplotu lázně, svislá vypočtenou vodivost.
-            Zelené body jsou skutečné kalibrační odečty převedené na vodivost, spojnice
-            pouze vedou mezi nimi. Vodivost se mezi krajními body zvětšila přibližně
-            2,17krát, ačkoli se salinita měnila jen málo. Nápisy u krajních bodů udávají
-            jejich vypočtenou praktickou salinitu, která nemá jednotku.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/conductometry/conductivity-temperature.png"
+          alt="Šest kalibračních bodů. Při zvýšení teploty přibližně z −1 na 32,5 °C roste vodivost z 2,789 na 6,039 S/m, zatímco vypočtená praktická salinita všech bodů zůstává mezi 34,580 a 34,606."
+          width={1600}
+          height={1040}
+          sizes="(max-width: 700px) 100vw, 770px">
+          Vodorovná osa ukazuje teplotu lázně, svislá vypočtenou vodivost.
+          Zelené body jsou skutečné kalibrační odečty převedené na vodivost, spojnice
+          pouze vedou mezi nimi. Vodivost se mezi krajními body zvětšila přibližně
+          2,17krát, ačkoli se salinita měnila jen málo. Nápisy u krajních bodů udávají
+          jejich vypočtenou praktickou salinitu, která nemá jednotku.
+        </ArticleFigure>
         <details className="method-details">
           <summary>Koeficienty, data a zopakování výpočtu</summary>
           <p>

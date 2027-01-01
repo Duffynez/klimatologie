@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -210,18 +210,18 @@ export function TimeExtremesArticle() {
           <a href="/pozorovani/srazky-a-privalove-srazky/#ukazatele">srážkách a přívalových srážkách</a>.
         </p>
 
-        <figure className="article-figure">
-          <Image src="/media/time-extremes/workflow.svg" width={760} height={1160}
-            alt="Schéma dvou cest ze stejných denních teplot. Roční průměry vedou k trendu, denní maxima také k ročnímu extrému a počtu dnů nad hranicí." />
-          <figcaption>
-            Denní údaje mohou odpovídat na různé otázky. Pro trend průměrné
-            úrovně nejprve počítáme průměry, pro extrémy nejvyšší hodnoty nebo
-            překročení hranice. Teprve potom sledujeme změnu těchto ukazatelů
-            v čase. Vlastní schéma podle{" "}
-            <SourceLink id="BOOK_Hyndman_Athanasopoulos_2021">výkladu časových modelů</SourceLink>{" "}
-            a <SourceLink id="WEB_Met_Office_uzivatelska_prirucka_HadEX3_6eb86927">definic HadEX3</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/time-extremes/workflow.svg"
+          width={760}
+          height={1160}
+          alt="Schéma dvou cest ze stejných denních teplot. Roční průměry vedou k trendu, denní maxima také k ročnímu extrému a počtu dnů nad hranicí.">
+          Denní údaje mohou odpovídat na různé otázky. Pro trend průměrné
+          úrovně nejprve počítáme průměry, pro extrémy nejvyšší hodnoty nebo
+          překročení hranice. Teprve potom sledujeme změnu těchto ukazatelů
+          v čase. Vlastní schéma podle{" "}
+          <SourceLink id="BOOK_Hyndman_Athanasopoulos_2021">výkladu časových modelů</SourceLink>{" "}
+          a <SourceLink id="WEB_Met_Office_uzivatelska_prirucka_HadEX3_6eb86927">definic HadEX3</SourceLink>.
+        </ArticleFigure>
 
         <h3>Společné ukazatele umožňují porovnávat regiony</h3>
         <p>
@@ -365,17 +365,17 @@ export function TimeExtremesArticle() {
           než 25 °C. První číslo vyjadřuje výšku ročního extrému,
           druhé četnost překročení teplotní hranice.
         </p>
-        <figure className="article-figure">
-          <Image src="/media/time-extremes/blue-hill-trends.svg" width={800} height={1160}
-            alt="Dva grafy pro Blue Hill v letech 1961 až 2024. Horní ukazuje anomálie ročních průměrů denních maxim, dolní nejvyšší denní maximum každého roku. Oba mají vlastní proloženou přímku." />
-          <figcaption>
-            Tečky představují roční hodnoty, přímky jejich lineární trendy.
-            Nahoře jsou odchylky průměrů denních maxim vůči letům 1961–1990.
-            Dole jsou absolutní roční maxima TXx. Svislé osy mají různé
-            měřítko, protože zobrazují jiné ukazatele.
-            Vlastní výpočet z <SourceLink id="DATA_NOAA_GHCND_Blue_Hill_USW00014753">denních dat stanice Blue Hill</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/time-extremes/blue-hill-trends.svg"
+          width={800}
+          height={1160}
+          alt="Dva grafy pro Blue Hill v letech 1961 až 2024. Horní ukazuje anomálie ročních průměrů denních maxim, dolní nejvyšší denní maximum každého roku. Oba mají vlastní proloženou přímku.">
+          Tečky představují roční hodnoty, přímky jejich lineární trendy.
+          Nahoře jsou odchylky průměrů denních maxim vůči letům 1961–1990.
+          Dole jsou absolutní roční maxima TXx. Svislé osy mají různé
+          měřítko, protože zobrazují jiné ukazatele.
+          Vlastní výpočet z <SourceLink id="DATA_NOAA_GHCND_Blue_Hill_USW00014753">denních dat stanice Blue Hill</SourceLink>.
+        </ArticleFigure>
         <p>
           Pro roční maximum TXx vychází sklon přibližně +0,08 °C
           za desetiletí a stejným postupem určený interval přibližně

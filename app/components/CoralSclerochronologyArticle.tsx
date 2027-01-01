@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -61,19 +61,18 @@ export function CoralSclerochronologyArticle() {
           v hloubce tří metrů získala jádro označené F14.{" "}
           <SourceLink id="DOI_10_1126_sciadv_ado5107">(D’Olivo a kol. 2024, odběr a příprava F14)</SourceLink>
         </p>
-        <figure className="article-figure article-figure--instrument">
-          <Image className="article-figure__media" src="/media/coral-sclerochronology/coral-coring.jpg"
-            alt="Potápěč drží podvodní vrtačku nad mohutnou korálovou kolonií. Dlouhá vrtací sestava směřuje svisle do kostry a v místě odběru se uvolňuje světlý zákal."
-            width={1000} height={1333} unoptimized />
-          <figcaption>
-            Odběr jádra korálu <i>Diploria strigosa</i> v národním parku
-            Dry Tortugas na Floridě, přibližně v roce 2015.
-            Dutá vrtací sestava umožňuje vyjmout souvislý váleček kostry.
-            Snímek ukazuje práci s korálovým archivem v jiném místě než u F14.
-            USGS, fotograf samostatně neuveden, public domain, beze změny.{" "}
-            <SourceLink id="WEB_USGS_Coral_Coring_2015">Původ a podmínky použití fotografie</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--instrument"
+          src="/media/coral-sclerochronology/coral-coring.jpg"
+          alt="Potápěč drží podvodní vrtačku nad mohutnou korálovou kolonií. Dlouhá vrtací sestava směřuje svisle do kostry a v místě odběru se uvolňuje světlý zákal."
+          width={1000}
+          height={1333}>
+          Odběr jádra korálu <i>Diploria strigosa</i> v národním parku
+          Dry Tortugas na Floridě, přibližně v roce 2015.
+          Dutá vrtací sestava umožňuje vyjmout souvislý váleček kostry.
+          Snímek ukazuje práci s korálovým archivem v jiném místě než u F14.
+          USGS, fotograf samostatně neuveden, public domain, beze změny.{" "}
+          <SourceLink id="WEB_USGS_Coral_Coring_2015">Původ a podmínky použití fotografie</SourceLink>.
+        </ArticleFigure>
         <p>
           V laboratoři se z jádra podélně odřízne deska.
           Její řez odhalí růstové vrstvy a poskytne přístup k materiálu
@@ -105,20 +104,19 @@ export function CoralSclerochronologyArticle() {
           autoři do ročního záznamu nezařadili.{" "}
           <SourceLink id="DOI_10_1126_sciadv_ado5107">(D’Olivo a kol. 2024, datování a roční zpracování)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/coral-sclerochronology/coral-workflow.svg"
-            alt="Ilustrační řez kostrou rozlišuje roční pásy a místa odběru prášku. Datování přiřadí místům roky, chemický rozbor hodnoty Sr/Ca. Spojením vznikne datovaný chemický záznam, který porovnáme s teplotou moře."
-            width={640} height={760} unoptimized />
-          <figcaption>
-            Levá větev přiřazuje místům v kostře čas, pravá chemické složení.
-            Spojením obou vznikne záznam Sr/Ca v jednotlivých letech.
-            Dvojice světlého a tmavého pásu představuje jeden rok,
-            oranžové body odběry prášku. Rozměry a pásy jsou ilustrační.
-            Vlastní schéma podle{" "}
-            <SourceLink id="WEB_USGS_Coral_Geochemistry">metodiky USGS</SourceLink>{" "}
-            a <SourceLink id="DOI_10_1126_sciadv_ado5107">studie F14</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/coral-sclerochronology/coral-workflow.svg"
+          alt="Ilustrační řez kostrou rozlišuje roční pásy a místa odběru prášku. Datování přiřadí místům roky, chemický rozbor hodnoty Sr/Ca. Spojením vznikne datovaný chemický záznam, který porovnáme s teplotou moře."
+          width={640}
+          height={760}>
+          Levá větev přiřazuje místům v kostře čas, pravá chemické složení.
+          Spojením obou vznikne záznam Sr/Ca v jednotlivých letech.
+          Dvojice světlého a tmavého pásu představuje jeden rok,
+          oranžové body odběry prášku. Rozměry a pásy jsou ilustrační.
+          Vlastní schéma podle{" "}
+          <SourceLink id="WEB_USGS_Coral_Geochemistry">metodiky USGS</SourceLink>{" "}
+          a <SourceLink id="DOI_10_1126_sciadv_ado5107">studie F14</SourceLink>.
+        </ArticleFigure>
 
         <h3>Jak změříme chemické složení</h3>
         <p>
@@ -416,21 +414,20 @@ export function CoralSclerochronologyArticle() {
           Jde o vlastní přepočet zveřejněných vstupů podle popsaného postupu.
           Pro posouzení shody je potřeba celý společný úsek, který ukazuje graf.
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/coral-sclerochronology/annual-comparison.svg"
-            alt="Roční průběhy teploty 1883 až 1997. Modrá křivka ERSSTv5 a oranžový přepočet korálu F14 mají stejné průměry a rozptyl, ale řada jednotlivých ročních výkyvů se liší."
-            width={680} height={540} unoptimized />
-          <figcaption>
-            Vodorovná osa udává rok, svislá roční teplotu v °C.
-            Modře je ERSSTv5, oranžově náš přepočet korálového Sr/Ca.
-            Celé zobrazené období bylo použito k nastavení převodu.
-            Vlastní výpočet dává korelaci 0,393, tedy přibližně 0,39
-            jako v obrázku 1B původní studie. Křivky nejsou vyhlazené.
-            <SourceLink id="DOI_10_25921_t9g1_vr70"> Data F14</SourceLink>,{" "}
-            <SourceLink id="DOI_10_7289_V5T72FNM">ERSSTv5</SourceLink>{" "}
-            a <a href="/data/methods/coral-sclerochronology/annual-comparison.csv">tabulka vlastního výpočtu</a>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/coral-sclerochronology/annual-comparison.svg"
+          alt="Roční průběhy teploty 1883 až 1997. Modrá křivka ERSSTv5 a oranžový přepočet korálu F14 mají stejné průměry a rozptyl, ale řada jednotlivých ročních výkyvů se liší."
+          width={680}
+          height={540}>
+          Vodorovná osa udává rok, svislá roční teplotu v °C.
+          Modře je ERSSTv5, oranžově náš přepočet korálového Sr/Ca.
+          Celé zobrazené období bylo použito k nastavení převodu.
+          Vlastní výpočet dává korelaci 0,393, tedy přibližně 0,39
+          jako v obrázku 1B původní studie. Křivky nejsou vyhlazené.
+          <SourceLink id="DOI_10_25921_t9g1_vr70"> Data F14</SourceLink>,{" "}
+          <SourceLink id="DOI_10_7289_V5T72FNM">ERSSTv5</SourceLink>{" "}
+          a <a href="/data/methods/coral-sclerochronology/annual-comparison.csv">tabulka vlastního výpočtu</a>.
+        </ArticleFigure>
         <details className="article-details">
           <summary>Data a postup pro zopakování výpočtu</summary>
           <p>

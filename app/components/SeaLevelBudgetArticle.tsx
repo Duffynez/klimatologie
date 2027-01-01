@@ -1,3 +1,4 @@
+import ArticleFigure from "@/app/components/ArticleFigure";
 import Image from "@/app/components/ArticleImage";
 import { Equation } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
@@ -205,15 +206,18 @@ export function SeaLevelBudgetArticle() {
       V grafu patří první dva řádky jednotlivým příspěvkům, pod jejich součtem jsou dva odhady celkového vzestupu.
       Body udávají průměrné tempo za roky 1993–2018 a úsečky jeho nejistotu.<SourceLink id="DOI_10_1038_s41586_020_2591_3"> (Frederikse a kol. 2020, tab. 1)</SourceLink>
     </p>
-      <figure className={`article-figure ${styles.explanatoryFigure}`}>
-        <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Graf bilance hladiny, na úzké obrazovce posuvný do stran">
-          <a href={`${media}/bilance-1993-2018.svg`} aria-label="Otevřít graf bilance v plné velikosti"><Image className="article-figure__media" src={`${media}/bilance-1993-2018.svg`} width={1100} height={650} alt="Trendy 1993–2018 v milimetrech za rok: rozpínání 1,19, přísun vody 1,97, jejich součet 3,16, pobřežní rekonstrukce 3,35 a družice 3,32. Graf uvádí 90% intervaly všech odhadů, které se u součtu a obou celkových měření překrývají." unoptimized /></a>
-        </div>
-        <figcaption>Přepis hodnot z <SourceLink id="DOI_10_1038_s41586_020_2591_3">Frederikse a kol. 2020, tab. 1</SourceLink>.
-          Vlastní graf Klimatologie.eu připravený s pomocí AI, CC BY 4.0.
-          <a href={`${media}/frederikse-2020-tabulka-1.csv`}> Číselné podklady</a>, <a href={`${media}/vypocty.mjs`}>kontrolní výpočet</a> a <a href={`${media}/podklady.txt`}>původ údajů</a>.
-        </figcaption>
-      </figure>
+      <ArticleFigure className={`article-figure ${styles.explanatoryFigure}`}
+        scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Graf bilance hladiny, na úzké obrazovce posuvný do stran" }}
+        link={`${media}/bilance-1993-2018.svg`}
+        linkLabel="Otevřít graf bilance v plné velikosti"
+        src={`${media}/bilance-1993-2018.svg`}
+        width={1100}
+        height={650}
+        alt="Trendy 1993–2018 v milimetrech za rok: rozpínání 1,19, přísun vody 1,97, jejich součet 3,16, pobřežní rekonstrukce 3,35 a družice 3,32. Graf uvádí 90% intervaly všech odhadů, které se u součtu a obou celkových měření překrývají.">
+        Přepis hodnot z <SourceLink id="DOI_10_1038_s41586_020_2591_3">Frederikse a kol. 2020, tab. 1</SourceLink>.
+        Vlastní graf Klimatologie.eu připravený s pomocí AI, CC BY 4.0.
+        <a href={`${media}/frederikse-2020-tabulka-1.csv`}> Číselné podklady</a>, <a href={`${media}/vypocty.mjs`}>kontrolní výpočet</a> a <a href={`${media}/podklady.txt`}>původ údajů</a>.
+      </ArticleFigure>
     <p>
       Druhou kontrolu poskytly stanice na pobřeží, které měří hladinu vůči místní souši.
       Když autoři z jejich záznamů rekonstruovali globální hladinu, vyšel vzestup 3,35 mm za rok s 90% intervalem 2,91–3,82 mm za rok.

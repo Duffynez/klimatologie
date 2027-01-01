@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -88,19 +88,19 @@ export function OpticalImagingArticle() {
           vznikají řádky obrazu.{" "}
           <SourceLink id="2019_USGS_Landsat8_Handbook">(USGS, oddíl 2.2)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/optical-imaging/oli-before-flight.jpg" width={1430} height={639} unoptimized
-            alt="Dvě fotografie přístroje OLI před letem. Vlevo je odkrytá konstrukce s chladičem a kalibračními panely, vpravo přístroj zakrytý bílou tepelnou izolací." />
-          <figcaption>
-            OLI před instalací na družici Landsat 8. Na levém snímku je u levého
-            okraje chladič a uprostřed jsou vidět zadní strany panelů pro sluneční
-            kalibraci. Detektory jsou uvnitř přístroje. Pravý snímek
-            ukazuje stejný přístroj s tepelnou izolací.
-            Převzato beze změny z{" "}
-            <SourceLink id="DOI_10_3390_rs61110286">Knight a Kvaran (2014), obr. 2</SourceLink>,
-            © autoři, <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">CC BY 4.0</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/optical-imaging/oli-before-flight.jpg"
+          width={1430}
+          height={639}
+          alt="Dvě fotografie přístroje OLI před letem. Vlevo je odkrytá konstrukce s chladičem a kalibračními panely, vpravo přístroj zakrytý bílou tepelnou izolací.">
+          OLI před instalací na družici Landsat 8. Na levém snímku je u levého
+          okraje chladič a uprostřed jsou vidět zadní strany panelů pro sluneční
+          kalibraci. Detektory jsou uvnitř přístroje. Pravý snímek
+          ukazuje stejný přístroj s tepelnou izolací.
+          Převzato beze změny z{" "}
+          <SourceLink id="DOI_10_3390_rs61110286">Knight a Kvaran (2014), obr. 2</SourceLink>,
+          © autoři, <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">CC BY 4.0</SourceLink>.
+        </ArticleFigure>
         <p>
           Každému obrazovému prvku neboli pixelu musíme přiřadit místo na Zemi.
           Zpracování využívá polohu a orientaci družice, geometrii přístroje,
@@ -159,17 +159,18 @@ export function OpticalImagingArticle() {
           porovnávat podle toho, jak silně v nich povrch odráží světlo.{" "}
           <SourceLink id="DOI_10_1016_j_rse_2006_03_002">(Schaepman-Strub a kol. 2006, oddíl 2)</SourceLink>
         </p>
-        <figure className="article-figure">
-            <Image src="/media/optical-imaging/principle.svg" width={450} height={990} unoptimized style={{ maxWidth: "28rem", width: "100%", height: "auto", marginInline: "auto" }}
-              alt="Schéma cesty od slunečního světla přes odraz od povrchu, měření v pásmech, kalibraci a atmosférickou korekci až k mapě povrchu." />
-          <figcaption>
-            Šipky sledují cestu světla a potom návazné zpracování dat.
-            Level 1 zachovává pohled přístroje nad atmosférou, Level 2 poskytuje
-            odhad vlastností povrchu po atmosférické korekci. Vlastní schéma podle{" "}
-            <SourceLink id="2019_USGS_Landsat8_Handbook">příručky Landsatu 8</SourceLink>{" "}
-            a <SourceLink id="2024_USGS_Landsat_C2_L2_Guide">příručky Level 2</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/optical-imaging/principle.svg"
+          width={450}
+          height={990}
+          imageStyle={{ maxWidth: "28rem", width: "100%", height: "auto", marginInline: "auto" }}
+          alt="Schéma cesty od slunečního světla přes odraz od povrchu, měření v pásmech, kalibraci a atmosférickou korekci až k mapě povrchu.">
+          Šipky sledují cestu světla a potom návazné zpracování dat.
+          Level 1 zachovává pohled přístroje nad atmosférou, Level 2 poskytuje
+          odhad vlastností povrchu po atmosférické korekci. Vlastní schéma podle{" "}
+          <SourceLink id="2019_USGS_Landsat8_Handbook">příručky Landsatu 8</SourceLink>{" "}
+          a <SourceLink id="2024_USGS_Landsat_C2_L2_Guide">příručky Level 2</SourceLink>.
+        </ArticleFigure>
         <p>
           Ve stahovaném souboru je odrazivost uložena úsporně jako celé číslo.
           U produktu Landsat Collection 2 Level 2 ji převedeme zpět takto:
@@ -432,20 +433,20 @@ export function OpticalImagingArticle() {
           odrazivostí, nepředstavují průměr celé oblasti. Jejich příznaky
           kvality neoznačují mrak, oblačný stín ani přesycení detektoru.
         </p>
-        <figure className="article-figure">
-          <Image src="/media/optical-imaging/aletsch-samples.png" width={1088} height={1696} unoptimized
-            style={{ maxWidth: "30rem", width: "100%", height: "auto", marginInline: "auto" }}
-            alt="Snímek Aletschského ledovce a okolních svahů se třemi vyznačenými pixely: A na ledovcovém povrchu, B na odkrytém svahu a C ve vegetaci." />
-          <figcaption>
-            Barevný obraz je sestaven z červeného, zeleného a modrého pásma
-            B4, B3 a B2. Pro zobrazení byl upraven kontrast. Kroužky označují
-            polohy pixelů, jejich velikost je zvětšena pro čitelnost.
-            S označuje sever, měřítko odpovídá mapové síti UTM.
-            Vlastní zpracování <SourceLink id="2023_Landsat_Aletsch_STAC">dat USGS</SourceLink>,
-            data public domain. Indexy níže počítáme z původních čísel,
-            nikoli z barev tohoto obrázku.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/optical-imaging/aletsch-samples.png"
+          width={1088}
+          height={1696}
+          imageStyle={{ maxWidth: "30rem", width: "100%", height: "auto", marginInline: "auto" }}
+          alt="Snímek Aletschského ledovce a okolních svahů se třemi vyznačenými pixely: A na ledovcovém povrchu, B na odkrytém svahu a C ve vegetaci.">
+          Barevný obraz je sestaven z červeného, zeleného a modrého pásma
+          B4, B3 a B2. Pro zobrazení byl upraven kontrast. Kroužky označují
+          polohy pixelů, jejich velikost je zvětšena pro čitelnost.
+          S označuje sever, měřítko odpovídá mapové síti UTM.
+          Vlastní zpracování <SourceLink id="2023_Landsat_Aletsch_STAC">dat USGS</SourceLink>,
+          data public domain. Indexy níže počítáme z původních čísel,
+          nikoli z barev tohoto obrázku.
+        </ArticleFigure>
         <h3>Nejprve převedeme uložená čísla na odrazivost</h3>
         <p>
           Pixel A má v zeleném pásmu uloženou hodnotu 24 804
@@ -486,18 +487,16 @@ export function OpticalImagingArticle() {
           dosahuje 0,681. Z týchž čtyř měření jsme tak získali dva různé
           popisy povrchu, každý zaměřený na jiný rozdíl mezi pásmy.
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image src="/media/optical-imaging/band-comparison.png" width={1440} height={864} unoptimized
-              alt="Sloupcový graf odrazivostí tří pixelů. Ledovcový povrch silně odráží ve viditelných pásmech a velmi slabě v B6. Vegetace výrazněji odráží v B5 než v červeném B4." />
-          </div>
-          <figcaption>
-            Každá barva sleduje jeden pixel ve čtyřech pásmech. Výška sloupce
-            je odrazivost povrchu bez jednotky. Rozdíly, které indexy shrnují
-            do jednoho čísla, jsou zde vidět přímo. Vlastní výpočet z{" "}
-            <SourceLink id="2023_Landsat_Aletsch_STAC">dat USGS</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll plain
+          src="/media/optical-imaging/band-comparison.png"
+          width={1440}
+          height={864}
+          alt="Sloupcový graf odrazivostí tří pixelů. Ledovcový povrch silně odráží ve viditelných pásmech a velmi slabě v B6. Vegetace výrazněji odráží v B5 než v červeném B4.">
+          Každá barva sleduje jeden pixel ve čtyřech pásmech. Výška sloupce
+          je odrazivost povrchu bez jednotky. Rozdíly, které indexy shrnují
+          do jednoho čísla, jsou zde vidět přímo. Vlastní výpočet z{" "}
+          <SourceLink id="2023_Landsat_Aletsch_STAC">dat USGS</SourceLink>.
+        </ArticleFigure>
         <details className="method-details">
           <summary>Data, přesné polohy a zopakování výpočtu</summary>
           <p>

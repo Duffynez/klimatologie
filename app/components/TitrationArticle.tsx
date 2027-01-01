@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -98,19 +98,17 @@ export function TitrationArticle() {
           <a href="/metody/potenciometrie/">článek o potenciometrii</a>.{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 3b, oddíl 7.2)</SourceLink>
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image src="/media/titration/open-cell.svg" width={900} height={540} unoptimized
-              alt="Byreta dávkuje kyselinu do míchané mořské vody. Elektroda měří napětí, teploměr teplotu a proud vzduchu odvádí oxid uhličitý. Počítač spojuje tyto údaje s přidaným objemem." />
-          </div>
-          <figcaption>
-            Otevřená titrační soustava. Oranžová cesta vede kyselinu z byrety do vzorku,
-            modře je vyznačena voda a její teplotní plášť. Elektroda a teploměr poskytují
-            údaje pro výpočet, přiváděný vzduch pomáhá odstraňovat CO₂.
-            Vlastní schéma podle{" "}
-            <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">postupu 3b, obrázku 1</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll plain
+          src="/media/titration/open-cell.svg"
+          width={900}
+          height={540}
+          alt="Byreta dávkuje kyselinu do míchané mořské vody. Elektroda měří napětí, teploměr teplotu a proud vzduchu odvádí oxid uhličitý. Počítač spojuje tyto údaje s přidaným objemem.">
+          Otevřená titrační soustava. Oranžová cesta vede kyselinu z byrety do vzorku,
+          modře je vyznačena voda a její teplotní plášť. Elektroda a teploměr poskytují
+          údaje pro výpočet, přiváděný vzduch pomáhá odstraňovat CO₂.
+          Vlastní schéma podle{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">postupu 3b, obrázku 1</SourceLink>.
+        </ArticleFigure>
         <h3>Jak probíhá jedna titrace</h3>
         <p>
           První větší dávka kyseliny sníží pH vzorku přibližně do oblasti 3,5 až 4.
@@ -132,22 +130,22 @@ export function TitrationArticle() {
           a jeho novější pracovní verze{" "}
           <SourceLink id="2016_NOAA_SOP3b_Open_Cell">SOP 3b z roku 2016</SourceLink>.
         </p>
-        <figure className="article-figure">
-          <Image src="/media/titration/vindta-noc.jpg" width={688} height={542} unoptimized
-            alt="Laboratorní systém VINDTA v National Oceanography Centre. Vlevo je dávkovací jednotka kyseliny, dole uprostřed skleněná titrační nádoba na míchadle, do níž zasahuje elektroda." />
-          <figcaption>
-            Systém VINDTA 3C v National Oceanography Centre, používaný při rozborech
-            mořské vody pro projekt DEFRApH zaměřený na acidifikaci britských vod.
-            Vlevo stojí dávkovač kyseliny, dole uprostřed je titrační nádoba
-            s elektrodou. Další skleněné části slouží i k samostatné analýze anorganického
-            uhlíku. Jde o automatizované provedení, jehož pracovní postup se v detailech
-            liší od zde vysvětlené otevřené titrace.
-            Snímek beze změn z{" "}
-            <SourceLink id="2011_Hartman_VINDTA">Hartman, Dumousseaud a Roberts (2011), NOC Internal Document 01, obrázek 1.1, s. 9</SourceLink>.
-            NERC Open Research Archive (NORA), vzdělávací užití podle{" "}
-            <SourceLink id="2022_NORA_Reuse_Policy">podmínek repozitáře</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/titration/vindta-noc.jpg"
+          width={688}
+          height={542}
+          alt="Laboratorní systém VINDTA v National Oceanography Centre. Vlevo je dávkovací jednotka kyseliny, dole uprostřed skleněná titrační nádoba na míchadle, do níž zasahuje elektroda.">
+          Systém VINDTA 3C v National Oceanography Centre, používaný při rozborech
+          mořské vody pro projekt DEFRApH zaměřený na acidifikaci britských vod.
+          Vlevo stojí dávkovač kyseliny, dole uprostřed je titrační nádoba
+          s elektrodou. Další skleněné části slouží i k samostatné analýze anorganického
+          uhlíku. Jde o automatizované provedení, jehož pracovní postup se v detailech
+          liší od zde vysvětlené otevřené titrace.
+          Snímek beze změn z{" "}
+          <SourceLink id="2011_Hartman_VINDTA">Hartman, Dumousseaud a Roberts (2011), NOC Internal Document 01, obrázek 1.1, s. 9</SourceLink>.
+          NERC Open Research Archive (NORA), vzdělávací užití podle{" "}
+          <SourceLink id="2022_NORA_Reuse_Policy">podmínek repozitáře</SourceLink>.
+        </ArticleFigure>
         <h3>Od titrační křivky ke spotřebě kyseliny</h3>
         <p>
           Výpočet stojí na jednoduché bilanci: od množství přidané kyseliny odečteme
@@ -365,19 +363,17 @@ export function TitrationArticle() {
           desetinásobnou koncentraci H⁺. Proložená přímka protne vodorovnou
           osu při hmotnosti kyseliny 3,161427 g, což odpovídá objemu asi 3,08754 ml.
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image src="/media/titration/gran-example.svg" width={900} height={510} unoptimized
-              alt="Granův graf z jednadvaceti zveřejněných odečtů. Body leží blízko přímky, která po prodloužení protíná osu hmotnosti kyseliny při 3,1614 gramu." />
-          </div>
-          <figcaption>
-            Vodorovná osa udává hmotnost přidaného titrantu, svislá pomocnou
-            veličinu G. Modré body jsou přepočtené odečty, oranžová přímka
-            jejich proložení. Přerušovaný úsek vede k odhadnutému bodu ekvivalence.
-            Vlastní výpočet z dat příručky, stále jde o počáteční Granův odhad.{" "}
-            <SourceLink id="2016_NOAA_SOP3b_Open_Cell">(SOP 3b, oddíl 7.4)</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll plain
+          src="/media/titration/gran-example.svg"
+          width={900}
+          height={510}
+          alt="Granův graf z jednadvaceti zveřejněných odečtů. Body leží blízko přímky, která po prodloužení protíná osu hmotnosti kyseliny při 3,1614 gramu.">
+          Vodorovná osa udává hmotnost přidaného titrantu, svislá pomocnou
+          veličinu G. Modré body jsou přepočtené odečty, oranžová přímka
+          jejich proložení. Přerušovaný úsek vede k odhadnutému bodu ekvivalence.
+          Vlastní výpočet z dat příručky, stále jde o počáteční Granův odhad.{" "}
+          <SourceLink id="2016_NOAA_SOP3b_Open_Cell">(SOP 3b, oddíl 7.4)</SourceLink>
+        </ArticleFigure>
         <p>
           V této odhadnuté dávce je po přepočtu gramů na kilogramy
           přibližně 0,00031760 mol kyseliny. Vydělíme je hmotností původní vody:

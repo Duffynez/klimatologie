@@ -4513,7 +4513,7 @@ test("publishes a sourced atmospheric carbon dioxide article instead of the gene
   assert.match(article, /noaa-mauna-loa-co2-monthly\.png/);
   assert.match(article, /noaa-global-co2-monthly\.png/);
   assert.match(article, /noaa-co2-800000-years\.png/);
-  assert.equal((article.match(/unoptimized/g) ?? []).length, 5);
+  assert.equal((article.match(/<ArticleFigure\b|<Image\b/g) ?? []).length, 5);
   assert.match(sourceCatalogueText, /keeling_proceeding_1957\.pdf/);
   assert.match(sourceCatalogueText, /10\.1111\/j\.2153-3490\.1960\.tb01300\.x/);
   assert.match(sourceCatalogueText, /10\.3189\/1984AoG5-1-160-164/);
@@ -4559,7 +4559,7 @@ test("publishes a sourced atmospheric humidity article instead of the generic pl
   assert.match(article, /hadisdh-relative-humidity-trend-1973-2024\.png/);
   assert.match(article, /nasa-water-vapor-noaa20\.jpg/);
   assert.match(article, /noaa-rawinsonde-launch\.jpg/);
-  assert.equal((article.match(/unoptimized/g) ?? []).length, 4);
+  assert.equal((article.match(/<ArticleFigure\b|<Image\b/g) ?? []).length, 4);
   assert.match(sourceCatalogueText, /10\.1175\/JCLI3816\.1/);
   assert.match(sourceCatalogueText, /10\.1175\/2008JCLI2274\.1/);
   assert.match(sourceCatalogueText, /10\.5194\/cp-10-1983-2014/);
@@ -4617,7 +4617,7 @@ test("publishes a sourced precipitation article with separate daily and sub-dail
   assert.match(article, /hadex3-rx1day-timeseries\.png/);
   assert.match(article, /hadex3-rx1day-trend\.png/);
   assert.match(article, /gsdr-i-station-coverage\.png/);
-  assert.equal((article.match(/unoptimized/g) ?? []).length, 7);
+  assert.equal((article.match(/<ArticleFigure\b|<Image\b/g) ?? []).length, 7);
   assert.match(sourceCatalogueText, /10\.1175\/JCLI-D-12-00502\.1/);
   assert.match(sourceCatalogueText, /10\.1029\/2019JD032263/);
   assert.match(sourceCatalogueText, /10\.1038\/s41597-023-02238-4/);
@@ -4672,7 +4672,7 @@ test("publishes a sourced global mean sea-level article with tide-gauge and sate
   assert.match(article, /noaa-san-francisco-tide-station\.jpg/);
   assert.match(article, /hamlington-global-mean-sea-level-1993-2023\.png/);
   assert.match(article, /copernicus-regional-sea-level-trends-1999-2025\.png/);
-  assert.equal((article.match(/unoptimized/g) ?? []).length, 4);
+  assert.equal((article.match(/<ArticleFigure\b|<Image\b/g) ?? []).length, 4);
   assert.match(sourceCatalogueText, /10\.1007\/s10712-019-09525-z/);
   assert.match(sourceCatalogueText, /10\.1038\/s41586-020-2591-3/);
   assert.match(sourceCatalogueText, /10\.5194\/essd-11-1189-2019/);
@@ -4726,7 +4726,7 @@ test("publishes a sourced ocean acidification article with measured and reconstr
   assert.match(article, /noaa-wcoa-2026-ctd-rosette\.jpeg/);
   assert.match(article, /bats-ph-aragonite-1983-2023\.webp/);
   assert.match(article, /copernicus-surface-ph-trend-map\.png/);
-  assert.equal((article.match(/unoptimized/g) ?? []).length, 4);
+  assert.equal((article.match(/<ArticleFigure\b|<Image\b/g) ?? []).length, 4);
   assert.match(sourceCatalogueText, /10\.5670\/oceanog\.2010\.22/);
   assert.match(sourceCatalogueText, /10\.5194\/os-7-597-2011/);
   assert.match(sourceCatalogueText, /10\.1073\/pnas\.0906044106/);
@@ -4786,7 +4786,7 @@ test("publishes a sourced Arctic sea ice article with extent, age, and thickness
   assert.match(article, /copernicus-march-1979-2026\.png/);
   assert.match(article, /copernicus-september-1979-2025\.png/);
   assert.match(article, /noaa-sea-ice-age-1985-2005-2025\.png/);
-  assert.equal((article.match(/unoptimized/g) ?? []).length, 5);
+  assert.equal((article.match(/<ArticleFigure\b|<Image\b/g) ?? []).length, 5);
   assert.match(article, /4,60 milionu km²/);
   assert.match(article, /14,29 milionu km²/);
   assert.match(article, /95 000/);
@@ -4843,7 +4843,7 @@ test("publishes a sourced mountain glaciers article with field and satellite evi
   assert.match(article, /copernicus-observation-locations-2026\.png/);
   assert.match(article, /copernicus-annual-mass-1976-2025\.png/);
   assert.match(article, /copernicus-cumulative-mass-1976-2025\.png/);
-  assert.equal((article.match(/unoptimized/g) ?? []).length, 5);
+  assert.equal((article.match(/<ArticleFigure\b|<Image\b/g) ?? []).length, 5);
   assert.match(article, /−408 ± 132 Gt/);
   assert.match(article, /−9 583 ± 1 211 Gt/);
   assert.match(article, /26,4 ± 3,3 mm/);
@@ -4912,7 +4912,7 @@ test("publishes a sourced ice-sheet mass article with three measurement methods"
   assert.match(article, /nasa-grace-how-gravity-is-measured\.jpg/);
   assert.match(article, /imbie-method-comparison-2023\.png/);
   assert.match(article, /imbie-cumulative-mass-2023\.png/);
-  assert.equal((article.match(/unoptimized/g) ?? []).length, 4);
+  assert.equal((article.match(/<ArticleFigure\b|<Image\b/g) ?? []).length, 4);
   assert.match(article, /7 563 ± 699 Gt/);
   assert.match(article, /4 892 ± 457 Gt/);
   assert.match(article, /2 671 ± 530 Gt/);
@@ -4988,7 +4988,7 @@ test("publishes a sourced snow-cover and permafrost article with distinct observ
   assert.match(article, /noaa-arctic-snow-mass-1981-2025\.png/);
   assert.match(article, /biskaborn-global-permafrost-2007-2016\.png/);
   assert.match(article, /noaa-alaska-permafrost-2024\.jpg/);
-  assert.equal((article.match(/unoptimized/g) ?? []).length, 5);
+  assert.equal((article.match(/<ArticleFigure\b|<Image\b/g) ?? []).length, 5);
   assert.match(article, /15 %/);
   assert.match(article, /50 %/);
   assert.match(article, /3 062 ± 35 Gt/);
@@ -5066,7 +5066,7 @@ test("publishes a sourced phenology article with organism, camera, and satellite
   assert.match(article, /buntgen-uk-flowering-1753-2019\.jpg/);
   assert.match(sourceCatalogueText, /10\.1016\/j\.agrformet\.2018\.03\.003/);
   assert.doesNotMatch(article, /10\.1016\/j\.agrformet\.2018\.02\.032/);
-  assert.equal((article.match(/unoptimized/g) ?? []).length, 3);
+  assert.equal((article.match(/<ArticleFigure\b|<Image\b/g) ?? []).length, 3);
   assert.match(article, /125 000/);
   assert.match(article, /96 996/);
   assert.match(article, /419 354/);
@@ -5138,7 +5138,7 @@ test("publishes a sourced heat-wave article that keeps definitions and observati
   assert.match(article, /<h2 id="pozorovani">Pozorování<\/h2>/);
   assert.match(article, /hadex3-wsdi-timeseries\.png/);
   assert.match(article, /hadex3-wsdi-trend\.png/);
-  assert.equal((article.match(/unoptimized/g) ?? []).length, 2);
+  assert.equal((article.match(/<ArticleFigure\b|<Image\b/g) ?? []).length, 2);
   assert.match(article, /0,61 dne/);
   assert.match(article, /6 °C·den/);
   assert.match(article, /Od 3\. do 16\. srpna 2015/);

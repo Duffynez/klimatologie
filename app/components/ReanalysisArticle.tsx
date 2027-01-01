@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -151,16 +151,17 @@ export function ReanalysisArticle() {
           vztahům v modelu.{" "}
           <SourceLink id="DOI_10_1002_qj_3598">(prostorový dosah oprav a jejich postupné zavádění)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/methods/reanalysis/assimilation-cycle.svg" alt="Cyklus asimilace: krátká předpověď, modelový tlak na stanici, porovnání s měřením, úprava atmosféry a pokračování do dalšího času." width={640} height={910} />
-          <figcaption>
-            Šipky ukazují návaznost kroků. Měření opravuje krátkou předpověď
-            v odpovídajícím čase. Vztahy mezi realizacemi určují i změny dalších
-            veličin. Upravený soubor stavů je výchozím bodem dalšího cyklu.
-            Vlastní schéma podle metodiky 20CRv3.{" "}
-            <SourceLink id="DOI_10_1002_qj_3598">(popis postupu)</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/methods/reanalysis/assimilation-cycle.svg"
+          alt="Cyklus asimilace: krátká předpověď, modelový tlak na stanici, porovnání s měřením, úprava atmosféry a pokračování do dalšího času."
+          width={640}
+          height={910}>
+          Šipky ukazují návaznost kroků. Měření opravuje krátkou předpověď
+          v odpovídajícím čase. Vztahy mezi realizacemi určují i změny dalších
+          veličin. Upravený soubor stavů je výchozím bodem dalšího cyklu.
+          Vlastní schéma podle metodiky 20CRv3.{" "}
+          <SourceLink id="DOI_10_1002_qj_3598">(popis postupu)</SourceLink>
+        </ArticleFigure>
 
         <h3>Opakované cykly vytvoří souvislý záznam</h3>
         <p>
@@ -383,16 +384,17 @@ export function ReanalysisArticle() {
           na <strong>999,60 hPa</strong>. Výsledek popisuje vybrané místo,
           nikoli nejnižší tlak v centru celé bouře.
         </p>
-        <figure className="article-figure">
-          <Image src="/media/methods/reanalysis/new-york-pressure.svg" alt="Rekonstruovaný tlak u New Yorku 10.–15. března 1888 klesá z hodnot nad 1 030 hPa k minimu 999,60 hPa dne 13. března ve 21 UTC a potom opět roste." width={700} height={650} />
-          <figcaption>
-            Vodorovná osa udává čas, svislá tlak na hladině moře v hPa.
-            Pásmo zobrazuje rozptýlení 80 modelových realizací.
-            Vlastní graf z veřejných dat NOAA Physical Sciences Laboratory,
-            20CRv3si, stažených 31. října 2026.{" "}
-            <SourceLink id="DATA_NOAA_20CRv3_Pressure_1888">(veřejná data)</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/methods/reanalysis/new-york-pressure.svg"
+          alt="Rekonstruovaný tlak u New Yorku 10.–15. března 1888 klesá z hodnot nad 1 030 hPa k minimu 999,60 hPa dne 13. března ve 21 UTC a potom opět roste."
+          width={700}
+          height={650}>
+          Vodorovná osa udává čas, svislá tlak na hladině moře v hPa.
+          Pásmo zobrazuje rozptýlení 80 modelových realizací.
+          Vlastní graf z veřejných dat NOAA Physical Sciences Laboratory,
+          20CRv3si, stažených 31. října 2026.{" "}
+          <SourceLink id="DATA_NOAA_20CRv3_Pressure_1888">(veřejná data)</SourceLink>
+        </ArticleFigure>
         <p>
           Pro průměr osmi pravidelných okamžiků dne 13. března sečteme hodnoty
           z tabulky a vydělíme je osmi. Výpočet používá plné dostupné hodnoty,

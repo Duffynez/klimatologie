@@ -1,3 +1,4 @@
+import ArticleFigure from "@/app/components/ArticleFigure";
 import Image from "@/app/components/ArticleImage";
 import { Equation } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
@@ -172,15 +173,18 @@ export function OceanAcidificationMechanismArticle() {
         Každý bod v grafu představuje jeden odhad. Čím dál vlevo od nuly leží, tím rychlejšímu poklesu pH odpovídá.
         Úsečka u každého bodu vyznačuje jednu standardní chybu odhadu sklonu na každou stranu, tedy statistickou nejistotu tempa za celé sledované období.
       </p>
-      <figure className={`article-figure ${styles.explanatoryFigure}`}>
-        <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Graf změny pH u Havaje, na úzké obrazovce posuvný do stran">
-          <a href={`${media}/aloha-srovnani.svg`} aria-label="Otevřít havajské srovnání v plné velikosti"><Image className="article-figure__media" src={`${media}/aloha-srovnani.svg`} width={1100} height={620} alt="Stanice ALOHA: očekávaný sklon pH −0,016 ± 0,0003 za desetiletí, výpočet z rozborů vody −0,019 ± 0,002 a samostatné optické měření −0,014 ± 0,002. Optické měření pokrývá kratší, přerušované období." unoptimized /></a>
-        </div>
-        <figcaption>Hodnoty publikované v <SourceLink id="DOI_10_1073_pnas_0906044106">Dore a kol. 2009, s. 12236 a obr. 1</SourceLink>, přepočtené z roku na desetiletí.
-          Vlastní graf Klimatologie.eu připravený s pomocí AI, CC BY 4.0.
-          <a href={`${media}/aloha-trendy.csv`}> Číselné podklady</a>, <a href={`${media}/vypocty.mjs`}>výpočet</a> a <a href={`${media}/podklady.txt`}>původ údajů</a>.
-        </figcaption>
-      </figure>
+      <ArticleFigure className={`article-figure ${styles.explanatoryFigure}`}
+        scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Graf změny pH u Havaje, na úzké obrazovce posuvný do stran" }}
+        link={`${media}/aloha-srovnani.svg`}
+        linkLabel="Otevřít havajské srovnání v plné velikosti"
+        src={`${media}/aloha-srovnani.svg`}
+        width={1100}
+        height={620}
+        alt="Stanice ALOHA: očekávaný sklon pH −0,016 ± 0,0003 za desetiletí, výpočet z rozborů vody −0,019 ± 0,002 a samostatné optické měření −0,014 ± 0,002. Optické měření pokrývá kratší, přerušované období.">
+        Hodnoty publikované v <SourceLink id="DOI_10_1073_pnas_0906044106">Dore a kol. 2009, s. 12236 a obr. 1</SourceLink>, přepočtené z roku na desetiletí.
+        Vlastní graf Klimatologie.eu připravený s pomocí AI, CC BY 4.0.
+        <a href={`${media}/aloha-trendy.csv`}> Číselné podklady</a>, <a href={`${media}/vypocty.mjs`}>výpočet</a> a <a href={`${media}/podklady.txt`}>původ údajů</a>.
+      </ArticleFigure>
       <p>
         Autoři ve svém porovnání nezjistili průkazný rozdíl mezi třemi odhady. Růst CO₂ ve vzduchu tak u Havaje vystihl i rychlost, jakou pH klesalo.
         Barvivo poskytlo samostatnou kontrolu, protože k odečtení pH z barvy vzorku vědci nepotřebovali znát jeho obsah uhlíku ani alkalinitu.

@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -54,18 +54,17 @@ export function BoreholeTemperatureArticle() {
           <SourceLink id="DOI_10_5194_cp_17_451_2021">(Cuesta-Valero a kol. 2021, model vedení tepla)</SourceLink>
         </p>
 
-        <figure className="article-figure">
-          <Image src="/media/borehole-temperature/principle.svg" width={960} height={1080}
-            alt="Schéma ukazuje ohřívaný povrch, šíření tepla do podzemí a sondu ve vrtu. Navazují měřený teplotní profil, odečtení hlubinného pozadí a hledání minulé teploty povrchu."
-            className="article-figure__media" unoptimized />
-          <figcaption>
-            Vlastní schéma principu. Rezavé šipky znázorňují přenos tepla
-            z otepleného povrchu, zelená přenos z hlubšího zemského nitra.
-            Teploměr na kabelu změří jejich společný projev v různých hloubkách.
-            Dolní část ukazuje pořadí zpracování. Nákres není v měřítku.{" "}
-            <SourceLink id="DOI_10_5194_cp_17_451_2021">(fyzikální vztahy a postup)</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/borehole-temperature/principle.svg"
+          width={960}
+          height={1080}
+          alt="Schéma ukazuje ohřívaný povrch, šíření tepla do podzemí a sondu ve vrtu. Navazují měřený teplotní profil, odečtení hlubinného pozadí a hledání minulé teploty povrchu.">
+          Vlastní schéma principu. Rezavé šipky znázorňují přenos tepla
+          z otepleného povrchu, zelená přenos z hlubšího zemského nitra.
+          Teploměr na kabelu změří jejich společný projev v různých hloubkách.
+          Dolní část ukazuje pořadí zpracování. Nákres není v měřítku.{" "}
+          <SourceLink id="DOI_10_5194_cp_17_451_2021">(fyzikální vztahy a postup)</SourceLink>
+        </ArticleFigure>
 
         <h3>Co změříme ve vrtu</h3>
         <p>
@@ -101,21 +100,20 @@ export function BoreholeTemperatureArticle() {
           Princip čidla rozvádí článek o{" "}
           <a href="/metody/odporova-termometrie-a-termistory/">odporové termometrii a termistorech</a>.
         </p>
-        <figure className="article-figure">
-          <Image src="/media/borehole-temperature/koluktak-logging.jpeg" width={1378} height={1034}
-            alt="Terénní stan a ústí vrtu Koluktak v aljašské tundře. Nad ústím je kladka vedoucí kabel teplotní sondy do vrtu."
-            className="article-figure__media" unoptimized />
-          <figcaption>
-            Měření teploty ve vrtu Koluktak na Aljašce. Nad ústím vrtu je
-            vedena měřicí kabeláž. Teplotní čidlo se spouští pod zem,
-            viditelná armatura patří k ústí vrtu. Tato stanoviště slouží
-            sledování teploty trvale zmrzlého podloží i studiu klimatické
-            teplotní stopy. Fotografie z práce G. D. Clowa / USGS (2014),
-            obrázek 3. Převzato beze změny, licence CC BY 3.0.{" "}
-            <SourceLink id="WEB_Clow_Koluktak_Fig3_2014">(původní snímek, obrázek 3 na straně 203)</SourceLink>{" "}
-            <SourceLink id="WEB_CC_BY_3_0">(licence)</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/borehole-temperature/koluktak-logging.jpeg"
+          width={1378}
+          height={1034}
+          alt="Terénní stan a ústí vrtu Koluktak v aljašské tundře. Nad ústím je kladka vedoucí kabel teplotní sondy do vrtu.">
+          Měření teploty ve vrtu Koluktak na Aljašce. Nad ústím vrtu je
+          vedena měřicí kabeláž. Teplotní čidlo se spouští pod zem,
+          viditelná armatura patří k ústí vrtu. Tato stanoviště slouží
+          sledování teploty trvale zmrzlého podloží i studiu klimatické
+          teplotní stopy. Fotografie z práce G. D. Clowa / USGS (2014),
+          obrázek 3. Převzato beze změny, licence CC BY 3.0.{" "}
+          <SourceLink id="WEB_Clow_Koluktak_Fig3_2014">(původní snímek, obrázek 3 na straně 203)</SourceLink>{" "}
+          <SourceLink id="WEB_CC_BY_3_0">(licence)</SourceLink>
+        </ArticleFigure>
 
         <h3>Jak oddělíme hlubinné teplo</h3>
         <p>
@@ -397,18 +395,17 @@ export function BoreholeTemperatureArticle() {
           Velikost a časový průběh změny na povrchu by se teprve hledaly
           inverzí celého tohoto profilu.
         </p>
-        <figure className="article-figure">
-          <Image src="/media/borehole-temperature/hv105n-profile.svg" width={760} height={1080}
-            alt="Dva grafy vrtu HV-105n. Naměřená teplota v horní části přesahuje přímku hlubinného pozadí. Po odečtení pozadí je v 50 metrech kladná odchylka 1,252 °C, která směrem dolů slábne."
-            className="article-figure__media" unoptimized />
-          <figcaption>
-            Horní graf porovnává měřené teploty s přímkou pozadí.
-            Dolní graf ukazuje jejich rozdíl. V obou roste hloubka směrem
-            dolů. Šedý pás označuje úsek 200–300 m použitý k odhadu pozadí,
-            rezavý bod výpočet v 50 metrech. Vlastní zpracování dat{" "}
-            <SourceLink id="WEB_NOAA_Borehole_CZ_HV105N_2016">NOAA, vrt CZ-hv-105n</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/borehole-temperature/hv105n-profile.svg"
+          width={760}
+          height={1080}
+          alt="Dva grafy vrtu HV-105n. Naměřená teplota v horní části přesahuje přímku hlubinného pozadí. Po odečtení pozadí je v 50 metrech kladná odchylka 1,252 °C, která směrem dolů slábne.">
+          Horní graf porovnává měřené teploty s přímkou pozadí.
+          Dolní graf ukazuje jejich rozdíl. V obou roste hloubka směrem
+          dolů. Šedý pás označuje úsek 200–300 m použitý k odhadu pozadí,
+          rezavý bod výpočet v 50 metrech. Vlastní zpracování dat{" "}
+          <SourceLink id="WEB_NOAA_Borehole_CZ_HV105N_2016">NOAA, vrt CZ-hv-105n</SourceLink>.
+        </ArticleFigure>
         <details className="article-details">
           <summary>Data a přesný postup pro zopakování</summary>
           <p>

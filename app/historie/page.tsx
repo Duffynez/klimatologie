@@ -1,5 +1,5 @@
+import ArticleFigure from "@/app/components/ArticleFigure";
 import type { Metadata } from "next";
-import Image from "@/app/components/ArticleImage";
 import { Citation } from "../components/Citation";
 import { PageLead } from "../components/PageLead";
 import { HistoryTimeline, type HistoryTimelineItem } from "../components/HistoryTimeline";
@@ -95,14 +95,16 @@ export default function HistoryPage() {
               <MilestoneParagraph key={paragraphIndex} paragraph={paragraph} lead={paragraphIndex === 0} />
             ))}
             {event.image && (
-              <figure className={styles.figure}>
-                <Image src={event.image.src} alt={event.image.alt} width={event.image.width} height={event.image.height}
-                  sizes="(max-width: 700px) 90vw, 680px" unoptimized />
-                <figcaption>{event.image.caption}{" "}{event.image.credit}{" "}
-                  {event.image.license && <><a href={event.image.license.href}>{event.image.license.label}</a>.{" "}</>}
-                  <Citation id={event.image.sourceId} />
-                </figcaption>
-              </figure>
+              <ArticleFigure className={styles.figure} plain
+                src={event.image.src}
+                alt={event.image.alt}
+                width={event.image.width}
+                height={event.image.height}
+                sizes="(max-width: 700px) 90vw, 680px">
+                {event.image.caption}{" "}{event.image.credit}{" "}
+                {event.image.license && <><a href={event.image.license.href}>{event.image.license.label}</a>.{" "}</>}
+                <Citation id={event.image.sourceId} />
+              </ArticleFigure>
             )}
             <details className={styles.sources}>
               <summary>Prameny k milníku</summary>

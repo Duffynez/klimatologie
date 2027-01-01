@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -87,20 +87,20 @@ export function MicrowaveRadiometryArticle() {
           <SourceLink id="WEB_NASA_SSMI_SWG_1984">(NASA 1984, oddíl 5.1)</SourceLink>{" "}
           a <SourceLink id="WEB_NASA_SSMI_Validation_1992">(Cavalieri, ed., 1992, tabulka 2.3)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/microwave-radiometry/ssmi-prototype.png"
-            alt="Prototyp radiometru SSM/I s velkým horním reflektorem, nosnou konstrukcí, malým kalibračním zrcadlem a elektronikou ve spodní části."
-            width={883} height={1100} sizes="(max-width: 700px) 100vw, 640px" unoptimized />
-          <figcaption>
-            Prototyp SSM/I připravený pro umístění na družici, vyobrazený ve zprávě
-            NASA z roku 1984. Horní reflektor soustřeďuje záření, konstrukce pod ním
-            jej drží nad přijímací anténou. Malé zrcadlo obrací její pohled do kosmu,
-            za ním leží teplá kalibrační reference. Spodní část obsahuje elektroniku
-            a mechanismus otáčení. Původní anglické značky označují tyto součásti.
-            Výřez obrázku 19 ze zprávy <SourceLink id="WEB_NASA_SSMI_SWG_1984">NASA Science Working Group, s. 42</SourceLink>.
-            Autor jednotlivé fotografie není uveden, archiv NTRS povoluje veřejné užití vládního díla.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/microwave-radiometry/ssmi-prototype.png"
+          alt="Prototyp radiometru SSM/I s velkým horním reflektorem, nosnou konstrukcí, malým kalibračním zrcadlem a elektronikou ve spodní části."
+          width={883}
+          height={1100}
+          sizes="(max-width: 700px) 100vw, 640px">
+          Prototyp SSM/I připravený pro umístění na družici, vyobrazený ve zprávě
+          NASA z roku 1984. Horní reflektor soustřeďuje záření, konstrukce pod ním
+          jej drží nad přijímací anténou. Malé zrcadlo obrací její pohled do kosmu,
+          za ním leží teplá kalibrační reference. Spodní část obsahuje elektroniku
+          a mechanismus otáčení. Původní anglické značky označují tyto součásti.
+          Výřez obrázku 19 ze zprávy <SourceLink id="WEB_NASA_SSMI_SWG_1984">NASA Science Working Group, s. 42</SourceLink>.
+          Autor jednotlivé fotografie není uveden, archiv NTRS povoluje veřejné užití vládního díla.
+        </ArticleFigure>
         <p>
           Přijaté mikrovlny vyvolávají elektrický signál. Přijímač vybere frekvenční
           pásmo a polarizaci, signál zesílí a změří jeho průměrný výkon. Elektronika
@@ -186,20 +186,20 @@ export function MicrowaveRadiometryArticle() {
           s pozorováním stejné směsi.{" "}
           <SourceLink id="WEB_NASA_SSMI_SWG_1984">(NASA 1984, oddíl 3.2, rovnice 3 a 4)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/microwave-radiometry/mixing.svg"
-            alt="Tři referenční povrchy se skládají do směsi. Její tři modelové jasové teploty poskytují dva poměry, které porovnáváme s družicovým měřením."
-            width={560} height={650} sizes="(max-width: 560px) 100vw, 560px" unoptimized />
-          <figcaption>
-            Vlastní schéma směšovacího modelu. Modrá představuje vodu, světlá
-            jednoletý a tmavší víceletý led. Šipky ukazují výpočet tří modelových
-            jasových teplot a jejich porovnání s měřením pomocí dvou poměrů.
-            Hledáme takové podíly, při kterých oba poměry souhlasí.
-            Schéma nezobrazuje skutečné rozložení ker. Podle{" "}
-            <SourceLink id="WEB_NASA_SSMI_SWG_1984">NASA 1984</SourceLink> a{" "}
-            <SourceLink id="WEB_NASA_SSMI_Validation_1992">Cavalieriho, ed., 1992</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/microwave-radiometry/mixing.svg"
+          alt="Tři referenční povrchy se skládají do směsi. Její tři modelové jasové teploty poskytují dva poměry, které porovnáváme s družicovým měřením."
+          width={560}
+          height={650}
+          sizes="(max-width: 560px) 100vw, 560px">
+          Vlastní schéma směšovacího modelu. Modrá představuje vodu, světlá
+          jednoletý a tmavší víceletý led. Šipky ukazují výpočet tří modelových
+          jasových teplot a jejich porovnání s měřením pomocí dvou poměrů.
+          Hledáme takové podíly, při kterých oba poměry souhlasí.
+          Schéma nezobrazuje skutečné rozložení ker. Podle{" "}
+          <SourceLink id="WEB_NASA_SSMI_SWG_1984">NASA 1984</SourceLink> a{" "}
+          <SourceLink id="WEB_NASA_SSMI_Validation_1992">Cavalieriho, ed., 1992</SourceLink>.
+        </ArticleFigure>
         <p>
           Z modelových teplot vytvoříme stejné dva poměry jako z měření. Potom
           hledáme takové <InlineMath tex="f" /> a <InlineMath tex="m" />, aby se oba

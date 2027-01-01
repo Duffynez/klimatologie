@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/resistance-thermometry/example.json";
@@ -24,18 +24,17 @@ export function ResistanceThermometryArticle() {
           <em> U.S. Climate Reference Network</em>, zkráceně USCRN.
         </p>
 
-        <figure className="article-figure article-figure--instrument">
-          <Image className="article-figure__media"
-            src="/media/methods/resistance-thermometry/noaa-uscrn-mauna-loa.jpg"
-            alt="Stožár stanice USCRN na Mauna Loa se třemi bílými kryty teplotních sond a solárním panelem v sopečné krajině."
-            width={640} height={480} sizes="(max-width: 700px) 100vw, 620px" unoptimized />
-          <figcaption>
-            Stanice USCRN u observatoře Mauna Loa. Teplotní sondy jsou uvnitř tří bílých krytů
-            na ramenech stožáru. Kryty je chrání před sluncem a ventilátory k nim přivádějí
-            okolní vzduch. Foto: <SourceLink id="WEB_NOAA_MLO_USCRN_Photos">NOAA Mauna Loa Observatory</SourceLink>,
-            {" "}<SourceLink id="WEB_NOAA_Using_Content_FAQ">volně použitelné dílo NOAA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--instrument"
+          src="/media/methods/resistance-thermometry/noaa-uscrn-mauna-loa.jpg"
+          alt="Stožár stanice USCRN na Mauna Loa se třemi bílými kryty teplotních sond a solárním panelem v sopečné krajině."
+          width={640}
+          height={480}
+          sizes="(max-width: 700px) 100vw, 620px">
+          Stanice USCRN u observatoře Mauna Loa. Teplotní sondy jsou uvnitř tří bílých krytů
+          na ramenech stožáru. Kryty je chrání před sluncem a ventilátory k nim přivádějí
+          okolní vzduch. Foto: <SourceLink id="WEB_NOAA_MLO_USCRN_Photos">NOAA Mauna Loa Observatory</SourceLink>,
+          {" "}<SourceLink id="WEB_NOAA_Using_Content_FAQ">volně použitelné dílo NOAA</SourceLink>.
+        </ArticleFigure>
 
         <h3 id="princip">Proč odpor platiny prozrazuje její teplotu</h3>
         <p>
@@ -73,17 +72,16 @@ export function ResistanceThermometryArticle() {
           Vzduch krytem protahuje ventilátor. Proudění usnadňuje výměnu tepla mezi vzduchem
           a sondou, aby čidlo sledovalo teplotu měřeného vzduchu.
         </p>
-        <figure className="article-figure article-figure--instrument">
-          <Image src="/media/methods/resistance-thermometry/uscrn-platinum-resistance-thermometer.png"
-            alt="Platinová teplotní sonda USCRN s kovovým pouzdrem a přívodním kabelem."
-            width={325} height={244} unoptimized />
-          <figcaption>
-            Sonda USCRN. Platinový prvek je uvnitř pouzdra, kabel jej spojuje s elektronikou.
-            Radiační kryt s ventilátorem na fotografii není. Zdroj:{" "}
-            <SourceLink id="2026_USCRN_Measurements">NOAA/NCEI</SourceLink>,{" "}
-            <SourceLink id="WEB_NOAA_Podminky_pouziti_NOAA_17f3c88c">podmínky použití NOAA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--instrument" plain
+          src="/media/methods/resistance-thermometry/uscrn-platinum-resistance-thermometer.png"
+          alt="Platinová teplotní sonda USCRN s kovovým pouzdrem a přívodním kabelem."
+          width={325}
+          height={244}>
+          Sonda USCRN. Platinový prvek je uvnitř pouzdra, kabel jej spojuje s elektronikou.
+          Radiační kryt s ventilátorem na fotografii není. Zdroj:{" "}
+          <SourceLink id="2026_USCRN_Measurements">NOAA/NCEI</SourceLink>,{" "}
+          <SourceLink id="WEB_NOAA_Podminky_pouziti_NOAA_17f3c88c">podmínky použití NOAA</SourceLink>.
+        </ArticleFigure>
 
         <h3>Jak elektronika změří odpor</h3>
         <p>
@@ -167,17 +165,16 @@ export function ResistanceThermometryArticle() {
           metrologická návaznost. Umožňuje porovnávat teploty naměřené různými přístroji
           a laboratořemi.
         </p>
-        <figure className="article-figure">
-          <Image src="/media/methods/resistance-thermometry/nist-sprt-calibration-laboratory.png"
-            alt="Laboratoř NIST s aparaturami pro pevné teplotní body a měřicími můstky."
-            width={1225} height={579} unoptimized />
-          <figcaption>
-            Laboratoř NIST pro etalonové platinové teploměry. Aparatury vytvářejí pevné teplotní
-            body, měřicí můstky přesně porovnávají odpory.
-            Foto: NIST, zveřejněno 2025,{" "}
-            <SourceLink id="WEB_nist_gov_SPRT_Calibration_Laboratory_NIST_eaa9779d">původní obrazový zdroj</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/methods/resistance-thermometry/nist-sprt-calibration-laboratory.png"
+          alt="Laboratoř NIST s aparaturami pro pevné teplotní body a měřicími můstky."
+          width={1225}
+          height={579}>
+          Laboratoř NIST pro etalonové platinové teploměry. Aparatury vytvářejí pevné teplotní
+          body, měřicí můstky přesně porovnávají odpory.
+          Foto: NIST, zveřejněno 2025,{" "}
+          <SourceLink id="WEB_nist_gov_SPRT_Calibration_Laboratory_NIST_eaa9779d">původní obrazový zdroj</SourceLink>.
+        </ArticleFigure>
 
         <h3>Jak přístroj vypočítá teplotu</h3>
         <p>

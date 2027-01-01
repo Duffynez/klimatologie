@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -77,17 +77,17 @@ export function SpatialAveragesArticle() {
           <SourceLink id="DOI_10_1029_2019jd032352">(pokrytí standardní mřížky)</SourceLink>
         </p>
 
-        <figure className="article-figure">
-          <Image src="/media/spatial-averages/workflow.svg" width={760} height={1160}
-            alt="Postup zpracování: měsíční teploty stanic, odchylky od místních průměrů, hodnoty buněk a plošně vážený průměr." />
-          <figcaption>
-            Čtyři kroky základního postupu. Teploty nejprve převedeme na odchylky
-            od místních průměrů. Stanice uvnitř jedné buňky pak poskytnou společný
-            odhad a buňky přispějí do výsledku podle své plochy. Šipky ukazují
-            návaznost operací. Vlastní schéma podle{" "}
-            <SourceLink id="DOI_10_1029_2019jd032352">metodiky CRUTEM5</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/spatial-averages/workflow.svg"
+          width={760}
+          height={1160}
+          alt="Postup zpracování: měsíční teploty stanic, odchylky od místních průměrů, hodnoty buněk a plošně vážený průměr.">
+          Čtyři kroky základního postupu. Teploty nejprve převedeme na odchylky
+          od místních průměrů. Stanice uvnitř jedné buňky pak poskytnou společný
+          odhad a buňky přispějí do výsledku podle své plochy. Šipky ukazují
+          návaznost operací. Vlastní schéma podle{" "}
+          <SourceLink id="DOI_10_1029_2019jd032352">metodiky CRUTEM5</SourceLink>.
+        </ArticleFigure>
 
         <h3 id="plosne-vazeni">Váhu buňky určuje plocha</h3>
         <p>
@@ -370,18 +370,18 @@ export function SpatialAveragesArticle() {
           je nespojujeme s teplotou moře ani neořezáváme podle podílu souše.{" "}
           <SourceLink id="DOI_10_1029_2019jd032352">(význam mřížky a plošné průměrování)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/spatial-averages/january-2024.svg" width={800} height={1000}
-            alt="Šestnáct buněk CRUTEM5 za leden 2024. Jižní pás má kladnější anomálie, severní pás je zčásti chladnější než průměr let 1961 až 1990." />
-          <figcaption>
-            Čísla a barvy označují lednovou anomálii v °C vůči období 1961–1990.
-            Červená znamená teplejší a modrá chladnější měsíc. Osy vymezují
-            zeměpisnou délku a šířku. Obdélníkové zobrazení používá stejné
-            rozestupy stupňů, skutečná plocha buněk se však k severu zmenšuje.
-            Vlastní graf z dat{" "}
-            <SourceLink id="DATA_CRUTEM_5_2_0_0_Grids">CRUTEM5, licence OGL v3</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/spatial-averages/january-2024.svg"
+          width={800}
+          height={1000}
+          alt="Šestnáct buněk CRUTEM5 za leden 2024. Jižní pás má kladnější anomálie, severní pás je zčásti chladnější než průměr let 1961 až 1990.">
+          Čísla a barvy označují lednovou anomálii v °C vůči období 1961–1990.
+          Červená znamená teplejší a modrá chladnější měsíc. Osy vymezují
+          zeměpisnou délku a šířku. Obdélníkové zobrazení používá stejné
+          rozestupy stupňů, skutečná plocha buněk se však k severu zmenšuje.
+          Vlastní graf z dat{" "}
+          <SourceLink id="DATA_CRUTEM_5_2_0_0_Grids">CRUTEM5, licence OGL v3</SourceLink>.
+        </ArticleFigure>
         <p>
           V každém šířkovém pásu leží čtyři stejně velké buňky. Nejdříve proto
           můžeme spočítat jejich obyčejný průměr a potom vážit čtyři vzniklé

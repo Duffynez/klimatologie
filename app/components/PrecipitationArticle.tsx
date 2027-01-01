@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 
 export function PrecipitationArticle() {
@@ -36,23 +36,17 @@ export function PrecipitationArticle() {
           porovnat mezi stanicemi a mezi roky. Samotné slovo „příval“ k tomu nestačí. <SourceLink id="DOI_10_1038_s41597_023_02238_4">Pritchard et al., 2023</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--portrait">
-          <Image
-            className="article-figure__media"
-            src="/media/precipitation/noaa-tipping-bucket.jpg"
-            alt="Automatický překlápěcí srážkoměr na meteorologické stanici"
-            width={636}
-            height={586}
-            sizes="(max-width: 600px) 100vw, 500px"
-            unoptimized
-          />
-          <figcaption>
-            Automatický překlápěcí srážkoměr. Voda protéká nálevkou do malé dvoudílné nádoby. Po naplnění jedné části se
-            mechanismus překlopí a elektricky zaznamená známý přírůstek. Součet překlopení dává úhrn a jejich časové
-            rozestupy umožňují určit intenzitu. Princip popisuje <SourceLink id="WEB_World_Meteorological_Organiz_Guide_to_Instruments_and_Methods_of_Observation_93c4c4a4">WMO, svazek I, oddíl 6.2.3</SourceLink>. Fotografie:{" "}
-            <SourceLink id="WEB_NOAA_Tipping_Bucket_46c6ad8b">NOAA/National Weather Service</SourceLink>. Dílo federální vlády USA.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--portrait"
+          src="/media/precipitation/noaa-tipping-bucket.jpg"
+          alt="Automatický překlápěcí srážkoměr na meteorologické stanici"
+          width={636}
+          height={586}
+          sizes="(max-width: 600px) 100vw, 500px">
+          Automatický překlápěcí srážkoměr. Voda protéká nálevkou do malé dvoudílné nádoby. Po naplnění jedné části se
+          mechanismus překlopí a elektricky zaznamená známý přírůstek. Součet překlopení dává úhrn a jejich časové
+          rozestupy umožňují určit intenzitu. Princip popisuje <SourceLink id="WEB_World_Meteorological_Organiz_Guide_to_Instruments_and_Methods_of_Observation_93c4c4a4">WMO, svazek I, oddíl 6.2.3</SourceLink>. Fotografie:{" "}
+          <SourceLink id="WEB_NOAA_Tipping_Bucket_46c6ad8b">NOAA/National Weather Service</SourceLink>. Dílo federální vlády USA.
+        </ArticleFigure>
 
         <h2 id="historie">Historie měření</h2>
         <p>
@@ -92,21 +86,15 @@ export function PrecipitationArticle() {
           pětiminutové intenzity vysvětluje metoda <a href="/metody/srazkomery-a-disdrometry/#princip">Srážkoměry a disdrometry</a>.
         </p>
 
-        <figure className="article-figure article-figure--portrait">
-          <Image
-            className="article-figure__media"
-            src="/media/precipitation/noaa-eight-inch-rain-gauge.jpg"
-            alt="Kovový sběrný srážkoměr umístěný na meteorologické stanici"
-            width={612}
-            height={390}
-            sizes="(max-width: 600px) 100vw, 500px"
-            unoptimized
-          />
-          <figcaption>
-            Klasický sběrný srážkoměr. Nálevka vede vodu do užší vnitřní nádoby, ze které se určí denní nebo 24hodinový
-            úhrn. Fotografie a popis: <SourceLink id="WEB_NOAA_National_Weather_Service_Aberdeen_SD_Cooperative_cbfa36f2">NOAA/National Weather Service</SourceLink>. Dílo federální vlády USA.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--portrait"
+          src="/media/precipitation/noaa-eight-inch-rain-gauge.jpg"
+          alt="Kovový sběrný srážkoměr umístěný na meteorologické stanici"
+          width={612}
+          height={390}
+          sizes="(max-width: 600px) 100vw, 500px">
+          Klasický sběrný srážkoměr. Nálevka vede vodu do užší vnitřní nádoby, ze které se určí denní nebo 24hodinový
+          úhrn. Fotografie a popis: <SourceLink id="WEB_NOAA_National_Weather_Service_Aberdeen_SD_Cooperative_cbfa36f2">NOAA/National Weather Service</SourceLink>. Dílo federální vlády USA.
+        </ArticleFigure>
 
         <p>
           Vítr odklání kapky a zejména sněhové vločky nad ústím přístroje, smáčení stěn část vody zadrží a část se může
@@ -338,23 +326,15 @@ export function PrecipitationArticle() {
           planetě. Starší část má řidší pokrytí a jednotlivé roky silně kolísají. <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/precipitation/hadex3-prcptot-timeseries.png"
-              alt="Časový vývoj odchylky ročního úhrnu srážek nad pevninou ve čtyřech datových souborech od roku 1901"
-              width={1908}
-              height={1280}
-              sizes="(max-width: 850px) 1200px, 770px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Odchylka celkového ročního úhrnu na mokrých dnech v milimetrech. Černě HadEX3, červeně HadEX2, zeleně HadEX
-            a modře GHCNDEX. Přerušovaná čára je průměr 1961–1990. Převzato beze změny z <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_cd3aac80">HadEX3</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/precipitation/hadex3-prcptot-timeseries.png"
+          alt="Časový vývoj odchylky ročního úhrnu srážek nad pevninou ve čtyřech datových souborech od roku 1901"
+          width={1908}
+          height={1280}
+          sizes="(max-width: 850px) 1200px, 770px">
+          Odchylka celkového ročního úhrnu na mokrých dnech v milimetrech. Černě HadEX3, červeně HadEX2, zeleně HadEX
+          a modře GHCNDEX. Přerušovaná čára je průměr 1961–1990. Převzato beze změny z <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_cd3aac80">HadEX3</SourceLink>.
+        </ArticleFigure>
 
         <p>
           Globální průměr zakrývá protichůdné změny. Mapa pro roky 1950–2018 ukazuje nárůst v rozsáhlých částech severní
@@ -364,23 +344,15 @@ export function PrecipitationArticle() {
           rovnoměrný vývoj všech míst. <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_cd3aac80">Met Office: mapa PRCPTOT, HadEX3</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/precipitation/hadex3-prcptot-trend.png"
-              alt="Mapa změny celkového ročního úhrnu srážek nad pevninou v letech 1950 až 2018"
-              width={1908}
-              height={1280}
-              sizes="(max-width: 850px) 1200px, 770px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Změna celkového ročního úhrnu na mokrých dnech v letech 1950–2018. Zelené odstíny znamenají více, hnědé méně
-            milimetrů za desetiletí. Černé body označují statisticky významný trend podle kritéria autorů. Mapa: <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_cd3aac80">HadEX3</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/precipitation/hadex3-prcptot-trend.png"
+          alt="Mapa změny celkového ročního úhrnu srážek nad pevninou v letech 1950 až 2018"
+          width={1908}
+          height={1280}
+          sizes="(max-width: 850px) 1200px, 770px">
+          Změna celkového ročního úhrnu na mokrých dnech v letech 1950–2018. Zelené odstíny znamenají více, hnědé méně
+          milimetrů za desetiletí. Černé body označují statisticky významný trend podle kritéria autorů. Mapa: <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_cd3aac80">HadEX3</SourceLink>.
+        </ArticleFigure>
 
         <h2 id="jednodenni-uhrny">Nejvyšší jednodenní úhrny</h2>
         <p>
@@ -390,24 +362,16 @@ export function PrecipitationArticle() {
           <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/precipitation/hadex3-rx1day-timeseries.png"
-              alt="Časový vývoj odchylky nejvyššího jednodenního ročního úhrnu ve čtyřech datových souborech"
-              width={1908}
-              height={1280}
-              sizes="(max-width: 850px) 1200px, 770px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Plošně vážená odchylka nejvyššího jednodenního úhrnu od průměru 1961–1990. Černě HadEX3, červeně HadEX2,
-            zeleně HadEX a modře GHCNDEX. Čtyři zpracování se v překryvu shodují na dlouhodobém růstu, jednotlivé roky se
-            však výrazně liší. Graf: <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_cd3aac80">HadEX3</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/precipitation/hadex3-rx1day-timeseries.png"
+          alt="Časový vývoj odchylky nejvyššího jednodenního ročního úhrnu ve čtyřech datových souborech"
+          width={1908}
+          height={1280}
+          sizes="(max-width: 850px) 1200px, 770px">
+          Plošně vážená odchylka nejvyššího jednodenního úhrnu od průměru 1961–1990. Černě HadEX3, červeně HadEX2,
+          zeleně HadEX a modře GHCNDEX. Čtyři zpracování se v překryvu shodují na dlouhodobém růstu, jednotlivé roky se
+          však výrazně liší. Graf: <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_cd3aac80">HadEX3</SourceLink>.
+        </ArticleFigure>
 
         <p>
           Prostorové rozložení není rovnoměrné, kladné hodnoty jsou však častější než záporné. Westra a kol. analyzovali
@@ -417,24 +381,16 @@ export function PrecipitationArticle() {
           <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/precipitation/hadex3-rx1day-trend.png"
-              alt="Mapa změny nejvyššího jednodenního ročního úhrnu v letech 1950 až 2018"
-              width={1908}
-              height={1280}
-              sizes="(max-width: 850px) 1200px, 770px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Změna nejvyššího jednodenního úhrnu v letech 1950–2018. Zelená znamená nárůst, hnědá pokles v milimetrech za
-            desetiletí. Černé body označují statisticky významný trend podle kritéria autorů. Šedé oblasti nebyly
-            vyhodnoceny. Mapa: <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_cd3aac80">HadEX3</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/precipitation/hadex3-rx1day-trend.png"
+          alt="Mapa změny nejvyššího jednodenního ročního úhrnu v letech 1950 až 2018"
+          width={1908}
+          height={1280}
+          sizes="(max-width: 850px) 1200px, 770px">
+          Změna nejvyššího jednodenního úhrnu v letech 1950–2018. Zelená znamená nárůst, hnědá pokles v milimetrech za
+          desetiletí. Černé body označují statisticky významný trend podle kritéria autorů. Šedé oblasti nebyly
+          vyhodnoceny. Mapa: <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_cd3aac80">HadEX3</SourceLink>.
+        </ArticleFigure>
 
         <h2 id="hodinove-srazky">Hodinové a několikahodinové srážky</h2>
         <p>
@@ -443,24 +399,16 @@ export function PrecipitationArticle() {
           a Austrálie. Velká část Afriky, Jižní Ameriky a Blízkého východu zůstává řídká. <SourceLink id="DOI_10_1038_s41597_023_02238_4">Pritchard et al., 2023</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/precipitation/gsdr-i-station-coverage.png"
-              alt="Mapa délky hodinových srážkových záznamů a graf počtu dostupných stanic v jednotlivých letech"
-              width={685}
-              height={602}
-              sizes="(max-width: 850px) 900px, 770px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Nahoře jsou stanice GSDR-I obarvené podle účinné délky záznamu. Dole je počet stanic s méně než 20 % mezer v
-            jednotlivých letech. Maximum 7 150 současně dostupných stanic připadá na rok 2008. Počet stanic se
-            mění zčásti kvůli proměnám měřicích sítí a zčásti proto, že se aktuální záznamy obtížně získávají. Obrázek 2 z <SourceLink id="DOI_10_1038_s41597_023_02238_4">Pritchard et al., 2023</SourceLink>, licence CC BY 4.0.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/precipitation/gsdr-i-station-coverage.png"
+          alt="Mapa délky hodinových srážkových záznamů a graf počtu dostupných stanic v jednotlivých letech"
+          width={685}
+          height={602}
+          sizes="(max-width: 850px) 900px, 770px">
+          Nahoře jsou stanice GSDR-I obarvené podle účinné délky záznamu. Dole je počet stanic s méně než 20 % mezer v
+          jednotlivých letech. Maximum 7 150 současně dostupných stanic připadá na rok 2008. Počet stanic se
+          mění zčásti kvůli proměnám měřicích sítí a zčásti proto, že se aktuální záznamy obtížně získávají. Obrázek 2 z <SourceLink id="DOI_10_1038_s41597_023_02238_4">Pritchard et al., 2023</SourceLink>, licence CC BY 4.0.
+        </ArticleFigure>
 
         <p>
           Některé dlouhé regionální záznamy ukazují růst krátkodobých extrémů. Lenderink a kol. nalezli dlouhodobé zvýšení

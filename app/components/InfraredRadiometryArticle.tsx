@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -76,18 +76,18 @@ export function InfraredRadiometryArticle() {
           změří a uloží jako číselný údaj pro příslušné místo v obrazu.{" "}
           <SourceLink id="DOI_10_3390_rs6098803">(Montanaro a kol. 2014, oddíl 1.2)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/infrared-radiometry/tirs-testing.jpg" width={3327} height={2550} unoptimized
-            alt="Technik v ochranném oděvu u přístroje TIRS a kalibračního vybavení po zkoušce v tepelné vakuové komoře NASA Goddard." />
-          <figcaption>
-            Přístroj TIRS pro budoucí Landsat 8 při pozemních zkouškách v NASA
-            Goddard, 4. října 2011. Snímek zachycuje přístroj spolu s testovacím
-            a kalibračním vybavením. Drobné detektory jsou uvnitř optické sestavy.
-            Foto: NASA/Goddard/Bill Hrybyk.{" "}
-            <SourceLink id="WEB_NASA_TIRS_Test_2011">Původ a popis fotografie</SourceLink>,{" "}
-            <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4">podmínky vzdělávacího použití NASA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/infrared-radiometry/tirs-testing.jpg"
+          width={3327}
+          height={2550}
+          alt="Technik v ochranném oděvu u přístroje TIRS a kalibračního vybavení po zkoušce v tepelné vakuové komoře NASA Goddard.">
+          Přístroj TIRS pro budoucí Landsat 8 při pozemních zkouškách v NASA
+          Goddard, 4. října 2011. Snímek zachycuje přístroj spolu s testovacím
+          a kalibračním vybavením. Drobné detektory jsou uvnitř optické sestavy.
+          Foto: NASA/Goddard/Bill Hrybyk.{" "}
+          <SourceLink id="WEB_NASA_TIRS_Test_2011">Původ a popis fotografie</SourceLink>,{" "}
+          <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4">podmínky vzdělávacího použití NASA</SourceLink>.
+        </ArticleFigure>
 
         <h3>Jak signál dostane fyzikální význam</h3>
         <p>
@@ -138,18 +138,18 @@ export function InfraredRadiometryArticle() {
           příspěvky rozlišit.{" "}
           <SourceLink id="DOI_10_3390_rs61111244">(Cook a kol. 2014, rovnice 7)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/infrared-radiometry/radiance-paths.svg" width={600} height={570} unoptimized
-            style={{ maxWidth: "37.5rem", width: "100%", height: "auto", marginInline: "auto" }}
-            alt="Vlastní vyzařování povrchu a odražené záření atmosféry procházejí zeslabující atmosférou. Ta k měření přidává vlastní záření směrem k družici." />
-          <figcaption>
-            Oranžová šipka sleduje vlastní vyzařování povrchu. Zelená ukazuje záření
-            atmosféry odražené od povrchu a modrá přímý příspěvek atmosféry směrem
-            k družici. Přerušované úseky připomínají zeslabení při průchodu vzduchem.
-            Vlastní zjednodušené schéma pro bezoblačnou scénu podle{" "}
-            <SourceLink id="DOI_10_3390_rs61111244">Cooka a kol. (2014)</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/infrared-radiometry/radiance-paths.svg"
+          width={600}
+          height={570}
+          imageStyle={{ maxWidth: "37.5rem", width: "100%", height: "auto", marginInline: "auto" }}
+          alt="Vlastní vyzařování povrchu a odražené záření atmosféry procházejí zeslabující atmosférou. Ta k měření přidává vlastní záření směrem k družici.">
+          Oranžová šipka sleduje vlastní vyzařování povrchu. Zelená ukazuje záření
+          atmosféry odražené od povrchu a modrá přímý příspěvek atmosféry směrem
+          k družici. Přerušované úseky připomínají zeslabení při průchodu vzduchem.
+          Vlastní zjednodušené schéma pro bezoblačnou scénu podle{" "}
+          <SourceLink id="DOI_10_3390_rs61111244">Cooka a kol. (2014)</SourceLink>.
+        </ArticleFigure>
         <p>
           Atmosférické příspěvky počítá model přenosu záření. Dostane informaci,
           jak se nad sledovaným místem mění s výškou teplota vzduchu, jeho tlak
@@ -388,22 +388,20 @@ export function InfraredRadiometryArticle() {
           <SourceLink id="2023_Landsat_Aletsch_Thermal_Window">Na kartě dat je ke stažení použitý tepelný výřez</SourceLink>.{" "}
           <SourceLink id="DOI_10_5066_P9OGBGM6">(Datová sada USGS)</SourceLink>
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image src="/media/infrared-radiometry/temperature-map.png" width={1440} height={1296} unoptimized
-              alt="Stejný výřez Aletschského ledovce a okolí v odraženém světle a v teplotě povrchu. Bod C leží v jižní vegetované části výřezu." />
-          </div>
-          <figcaption>
-            Vlevo obraz odraženého světla, vpravo hotová povrchová teplota USGS
-            v okamžiku přeletu. Barvy vpravo vyjadřují stupně Celsia podle stupnice,
-            šedě jsou vyřazená nebo chybějící teplotní data. Vyřazujeme označené
-            oblaky, jejich okolní masku, cirry, stíny a příznaky saturace nebo
-            zakrytí terénem. C označuje místo výpočtu. Vlastní zobrazení{" "}
-            <SourceLink id="2023_Landsat_Aletsch_STAC">optického</SourceLink> a{" "}
-            <SourceLink id="2023_Landsat_Aletsch_Thermal_Window">tepelného výřezu</SourceLink>{" "}
-            z dat USGS. Výřez měří přibližně 10,2 × 17,9 km.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll plain
+          src="/media/infrared-radiometry/temperature-map.png"
+          width={1440}
+          height={1296}
+          alt="Stejný výřez Aletschského ledovce a okolí v odraženém světle a v teplotě povrchu. Bod C leží v jižní vegetované části výřezu.">
+          Vlevo obraz odraženého světla, vpravo hotová povrchová teplota USGS
+          v okamžiku přeletu. Barvy vpravo vyjadřují stupně Celsia podle stupnice,
+          šedě jsou vyřazená nebo chybějící teplotní data. Vyřazujeme označené
+          oblaky, jejich okolní masku, cirry, stíny a příznaky saturace nebo
+          zakrytí terénem. C označuje místo výpočtu. Vlastní zobrazení{" "}
+          <SourceLink id="2023_Landsat_Aletsch_STAC">optického</SourceLink> a{" "}
+          <SourceLink id="2023_Landsat_Aletsch_Thermal_Window">tepelného výřezu</SourceLink>{" "}
+          z dat USGS. Výřez měří přibližně 10,2 × 17,9 km.
+        </ArticleFigure>
         <p>
           Pro bod C přečteme z doprovodných vrstev následující hodnoty. Zář u družice
           pochází z měření přístroje, atmosférické členy z modelu a emisivita

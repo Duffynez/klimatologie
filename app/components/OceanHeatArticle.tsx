@@ -1,3 +1,4 @@
+import ArticleFigure from "@/app/components/ArticleFigure";
 import Image from "@/app/components/ArticleImage";
 import { SourceLink } from "./SourceLink";
 import oceanTransportStyles from "./OceanHeatTransportArticle.module.css";
@@ -117,24 +118,18 @@ export function OceanHeatArticle() {
           <SourceLink id="WEB_International_Argo_Program_How_do_floats_work_a29220d7">Argo: popis měřicího cyklu</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--instrument">
-          <Image
-            className="article-figure__media"
-            src="/media/ocean-heat/argo-float-deployment.jpg"
-            alt="Autonomní plovák Argo spouštěný z boku výzkumné lodi do oceánu."
-            width={1184}
-            height={1071}
-            unoptimized
-          />
-          <figcaption>
-            Plovák Argo při vypuštění z lodi. Po ponoření pořizuje opakované profily teploty, tlaku a vodivosti.
-            Foto: Tomas Szumski / Marine Institute. Zdroj: Argo Program. Argo dovoluje použití fotografie na
-            webech při uvedení programu a fotografa.{" "}
-            <SourceLink id="WEB_International_Argo_Program_Photos_13d900af">
-              Původní fotografie a podmínky použití
-            </SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--instrument"
+          src="/media/ocean-heat/argo-float-deployment.jpg"
+          alt="Autonomní plovák Argo spouštěný z boku výzkumné lodi do oceánu."
+          width={1184}
+          height={1071}>
+          Plovák Argo při vypuštění z lodi. Po ponoření pořizuje opakované profily teploty, tlaku a vodivosti.
+          Foto: Tomas Szumski / Marine Institute. Zdroj: Argo Program. Argo dovoluje použití fotografie na
+          webech při uvedení programu a fotografa.{" "}
+          <SourceLink id="WEB_International_Argo_Program_Photos_13d900af">
+            Původní fotografie a podmínky použití
+          </SourceLink>
+        </ArticleFigure>
 
         <p>
           Lodní sonda, která přímo měří vodivost, teplotu a tlak a označuje se zkratkou CTD, může při spouštění na
@@ -448,24 +443,18 @@ export function OceanHeatArticle() {
           je watt na metr čtvereční, tedy průměrná rychlost změny za celé zobrazené období.
         </p>
 
-        <figure className="article-figure">
-          <Image
-            className="article-figure__media"
-            src="/media/ocean-heat/noaa-ohc-trend-1993-2024.png"
-            alt="Mapa trendu obsahu tepla v oceánu od hladiny do dvou tisíc metrů v letech 1993 až 2024, s kladnými hodnotami oranžově a zápornými modře."
-            width={1400}
-            height={1200}
-            unoptimized
-          />
-          <figcaption>
-            Změna obsahu tepla ve vrstvě 0–2 000 metrů, 1993–2024. Oranžová označuje kladný a modrá záporný trend.
-            Šedé oblasti nemají v tomto výpočtu statisticky významnou změnu. Vizualizace: NOAA Climate.gov. Data:
-            Pacific Marine Environmental Laboratory (PMEL) / John Lyman. Nezměněný materiál NOAA, veřejná doména.{" "}
-            <SourceLink id="WEB_content_drupal_climate_gov_Climate_Change_Ocean_Heat_Content_a227e082">
-              Původní mapa a popis
-            </SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/ocean-heat/noaa-ohc-trend-1993-2024.png"
+          alt="Mapa trendu obsahu tepla v oceánu od hladiny do dvou tisíc metrů v letech 1993 až 2024, s kladnými hodnotami oranžově a zápornými modře."
+          width={1400}
+          height={1200}>
+          Změna obsahu tepla ve vrstvě 0–2 000 metrů, 1993–2024. Oranžová označuje kladný a modrá záporný trend.
+          Šedé oblasti nemají v tomto výpočtu statisticky významnou změnu. Vizualizace: NOAA Climate.gov. Data:
+          Pacific Marine Environmental Laboratory (PMEL) / John Lyman. Nezměněný materiál NOAA, veřejná doména.{" "}
+          <SourceLink id="WEB_content_drupal_climate_gov_Climate_Change_Ocean_Heat_Content_a227e082">
+            Původní mapa a popis
+          </SourceLink>
+        </ArticleFigure>
 
         <p>
           Na mapě jsou vedle rozsáhlých oblastí s přírůstkem také oblasti s poklesem. Globální hodnota může růst,
@@ -490,24 +479,32 @@ export function OceanHeatArticle() {
         <h3 id="enso-pacifik">El Niño a La Niña: povrch a voda pod ním</h3>
         <p>Teplota povrchu rovníkového Pacifiku střídá výrazné teplé a chladné výkyvy. Jejich průběh lze sledovat indexem ONI. Ten je tříměsíčním průměrem teplotní odchylky v oblasti Niño3.4, mezi 5° jižní a 5° severní šířky a 170° až 120° západní délky. Níže používáme verzi ERSSTv6 a odchylky od obvyklé teploty stejné části roku. Referenční třicetiletá období NOAA aktualizuje po pěti letech. Tabulka začíná rokem 1950, náš graf vybírá roky 1996–1999. <SourceLink id="WEB_NOAA_ONI_ERSSTV6">(NOAA, ONI)</SourceLink></p>
         <p>ONI zachycuje povrchovou část výkyvu. O vodě pod hladinou vypovídají teplotní profily. Pozorovací soustava budovaná během programu TOGA v letech 1985–1994 umožnila událost 1997–1998 sledovat společně nad vodou i pod ní. Bóje TAO zaznamenávaly vítr, povrchovou teplotu a teploty v různých hloubkách. V publikovaných řezech se porovnávají pětidenní průměry z rovníkového pásu. <SourceLink id="DOI_10_1126_science_283_5404_950">(McPhaden 1999, obrázky 1 a 2)</SourceLink></p>
-        <figure className="article-figure">
-          <div className={ensoStyles.figureScroll} tabIndex={0} role="region" aria-label="Graf teplotních výkyvů Pacifiku, posuvný do stran">
-            <a href="/media/enso-mechanismus/oni-1996-1999.svg" aria-label="Otevřít graf ONI v plné velikosti"><Image className="article-figure__media" src="/media/enso-mechanismus/oni-1996-1999.svg" width={1200} height={540} alt="Index ONI v letech 1996–1999. Teplý vrchol dosahuje +2,4 °C za listopad 1997 až leden 1998, o rok později odchylka činí −1,5 °C." unoptimized /></a>
-          </div>
-          <figcaption>Vodorovná osa udává prostřední měsíc tříměsíčního průměru, svislá teplotní odchylku v °C. Oranžová plocha je nad referenčním průměrem, modrá pod ním. Výřez zachycuje jednu silnou událost a následné ochlazení, nikoli dlouhodobý trend. Zdrojová tabulka neuvádí interval spolehlivosti jednotlivých hodnot. <SourceLink id="WEB_NOAA_ONI_ERSSTV6">NOAA CPC, ERSSTv6</SourceLink>, výřez stažený 13. listopadu 2026. <a href="/media/enso-mechanismus/oni-1996-1999.csv">Číselná data</a>, <a href="/media/enso-mechanismus/oni-provenance.json">původ a zpracování</a>, <a href="/media/enso-mechanismus/graf.py">reprodukční skript</a>. Vlastní graf, CC BY 4.0.</figcaption>
-        </figure>
+        <ArticleFigure
+          scroll={{ className: ensoStyles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Graf teplotních výkyvů Pacifiku, posuvný do stran" }}
+          link="/media/enso-mechanismus/oni-1996-1999.svg"
+          linkLabel="Otevřít graf ONI v plné velikosti"
+          src="/media/enso-mechanismus/oni-1996-1999.svg"
+          width={1200}
+          height={540}
+          alt="Index ONI v letech 1996–1999. Teplý vrchol dosahuje +2,4 °C za listopad 1997 až leden 1998, o rok později odchylka činí −1,5 °C.">
+          Vodorovná osa udává prostřední měsíc tříměsíčního průměru, svislá teplotní odchylku v °C. Oranžová plocha je nad referenčním průměrem, modrá pod ním. Výřez zachycuje jednu silnou událost a následné ochlazení, nikoli dlouhodobý trend. Zdrojová tabulka neuvádí interval spolehlivosti jednotlivých hodnot. <SourceLink id="WEB_NOAA_ONI_ERSSTV6">NOAA CPC, ERSSTv6</SourceLink>, výřez stažený 13. listopadu 2026. <a href="/media/enso-mechanismus/oni-1996-1999.csv">Číselná data</a>, <a href="/media/enso-mechanismus/oni-provenance.json">původ a zpracování</a>, <a href="/media/enso-mechanismus/graf.py">reprodukční skript</a>. Vlastní graf, CC BY 4.0.
+        </ArticleFigure>
         <p>Za listopad 1997 až leden 1998 činí v této verzi ONI +2,4 °C. Za listopad 1998 až leden 1999 už −1,5 °C. Hodnoty vyjadřují odchylku od sezonního základu, nikoli rozdíl dvou absolutních teplot. NOAA dnes pro operativní sledování ENSO používá relativní index RONI. Zde zůstáváme u výslovně označené historické řady ONI. <SourceLink id="WEB_NOAA_ONI_ERSSTV6">(NOAA, datová tabulka a dokumentace)</SourceLink></p>
         <p>Meinen a McPhaden z teplotních profilů odvodili také objem vody nad 20 °C v pásu 5° S–5° N, 120° E–80° W. Během události 1997–1998 se tento objem zmenšil téměř o čtvrtinu. Jde o objem v části Pacifiku, ne o úbytek tepla z celého oceánu. Studie používá rozbor BMRC, který není totožný s dnešní řadou GODAS. <SourceLink id="DOI_10_1175_MEINEN_MCPHADEN_2000">(Meinen a McPhaden 2000, obrázek 4)</SourceLink></p>
         <p>Dnešní veřejné odhady zásoby teplé vody spojují teplotní profily bójí, plováků Argo a dalších měření s oceánským modelem GODAS. Poskytovatel zpřístupňuje měsíční objemy, jejich odchylky i dokumentaci a odkazuje na historický archiv BMRC. Význam tohoto spojení měření s modelem vysvětluje metoda <a href="/metody/asimilace-dat-a-reanalyzy/#ocean">asimilace dat a reanalýzy</a>. <SourceLink id="WEB_NOAA_PACIFIC_WWV">(NOAA, WWV)</SourceLink></p>
 
         <h3 id="jizni-ocean">Pomalý ohřev hladiny a příjem tepla v Jižním oceánu</h3>
         <p>Armour a kolegové porovnali povrchové teploty z dat NOAA ERSST v3b za roky 1950–2012. Jižně od 50° jižní šířky vyšel trend 0,02 °C za deset let, mezi 40° a 50° jižní šířky 0,11 °C a pro celý světový oceán 0,08 °C. Jde o rychlost změny průměrné teploty hladiny, nikoli o teplotu vody ani o obsah tepla celého sloupce. Graf přebírá zaokrouhlené hodnoty z textu studie. <SourceLink id="DOI_10_1038_ngeo2731">(Armour a kol. 2016, úvod a metody)</SourceLink></p>
-        <figure className={`article-figure ${oceanTransportStyles.explanatoryFigure}`}>
-          <div className={oceanTransportStyles.figureScroll} tabIndex={0} role="region" aria-label="Graf povrchových trendů, na úzké obrazovce posuvný do stran">
-            <a href="/media/pohlcovani-a-presun-tepla-oceanem/povrchove-trendy.png" aria-label="Otevřít graf povrchových trendů v plné velikosti"><Image className="article-figure__media" src="/media/pohlcovani-a-presun-tepla-oceanem/povrchove-trendy.png" width={1440} height={780} alt="Za roky 1950–2012 činil povrchový trend jižně od 50° jižní šířky 0,02 stupně za deset let, v pásu 40–50° 0,11 stupně a v celém oceánu 0,08 stupně." unoptimized /></a>
-          </div>
-          <figcaption>Délka sloupců udává trend povrchové teploty v °C za deset let. Šedý sloupec je celosvětové porovnání. Studie u těchto tří zaokrouhlených údajů neuvádí jednotlivé intervaly nejistoty, proto je nedokreslujeme. Vlastní graf, CC BY 4.0. <SourceLink id="DOI_10_1038_ngeo2731">Zdroj hodnot</SourceLink>, <a href="/media/pohlcovani-a-presun-tepla-oceanem/armour2016-sst.csv">CSV</a> a <SourceLink id="MEDIA_OCEAN_HEAT_TRANSPORT_2026">postup zpracování</SourceLink>.</figcaption>
-        </figure>
+        <ArticleFigure className={`article-figure ${oceanTransportStyles.explanatoryFigure}`}
+          scroll={{ className: oceanTransportStyles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Graf povrchových trendů, na úzké obrazovce posuvný do stran" }}
+          link="/media/pohlcovani-a-presun-tepla-oceanem/povrchove-trendy.png"
+          linkLabel="Otevřít graf povrchových trendů v plné velikosti"
+          src="/media/pohlcovani-a-presun-tepla-oceanem/povrchove-trendy.png"
+          width={1440}
+          height={780}
+          alt="Za roky 1950–2012 činil povrchový trend jižně od 50° jižní šířky 0,02 stupně za deset let, v pásu 40–50° 0,11 stupně a v celém oceánu 0,08 stupně.">
+          Délka sloupců udává trend povrchové teploty v °C za deset let. Šedý sloupec je celosvětové porovnání. Studie u těchto tří zaokrouhlených údajů neuvádí jednotlivé intervaly nejistoty, proto je nedokreslujeme. Vlastní graf, CC BY 4.0. <SourceLink id="DOI_10_1038_ngeo2731">Zdroj hodnot</SourceLink>, <a href="/media/pohlcovani-a-presun-tepla-oceanem/armour2016-sst.csv">CSV</a> a <SourceLink id="MEDIA_OCEAN_HEAT_TRANSPORT_2026">postup zpracování</SourceLink>.
+        </ArticleFigure>
         <p>Pro období 1982–2012 autoři přidali podpovrchové teploty EN4 a Ishii a vyhodnocení toků přes hladinu OAFlux. Největší ohřev vodního sloupce ležel v pásu kolem 40–50° jižní šířky. V rychleji se ohřívajících severnějších oblastech přitom změna povrchového toku směřovala k větším ztrátám energie. V jižnějších oblastech s pomalým ohřevem či ochlazením naopak příjem přes hladinu rostl. Mapy změny povrchového toku a ukládání tepla se tedy nepřekrývaly. <SourceLink id="DOI_10_1038_ngeo2731">(Armour a kol. 2016, obrázek 1)</SourceLink></p>
         <p>OAFlux kombinuje meteorologické údaje s výpočtem výměny tepla a radiačními produkty, nejde o přímé měření toku v každém bodě mapy. V tomto porovnání chyběly hodnoty pod mořským ledem. Podpovrchové rekonstrukce se shodovaly v hlavním rozložení změn, jejich přesná velikost závisela také na řidším pokrytí starších měření. Uvedené historické trendy nepřenášíme automaticky na každé pozdější období. <SourceLink id="DOI_10_1038_ngeo2731">(Armour a kol. 2016, metody)</SourceLink></p>
         <p>Polohu hluboce promíchané vrstvy určovali Sallée a kolegové z lodních profilů a Argo podle změn hustoty vody. Nejhlubší zimní vrstvy ležely při severním okraji proudu obtékajícího Antarktidu. V některých oblastech přesáhl rozdíl mezi zimní a letní hloubkou 400 metrů. To umožňuje porovnat místo hlubokého promíchávání s místem pomalého a rychlého oteplování. <SourceLink id="DOI_10_1002_jgrc_20157">(Sallée a kol. 2013, oddíly 2–3)</SourceLink></p>

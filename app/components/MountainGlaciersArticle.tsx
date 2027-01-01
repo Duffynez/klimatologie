@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 
 export function MountainGlaciersArticle() {
@@ -35,25 +35,19 @@ export function MountainGlaciersArticle() {
           vymezuje <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">glosář UNESCO a WGMS</SourceLink>.
         </p>
 
-        <figure className="article-figure">
-          <Image
-            className="article-figure__media"
-            src="/media/mountain-glaciers/usgs-grinnell-1938-2019.jpg"
-            alt="Grinnellův ledovec fotografovaný ze stejného stanoviště v letech 1938 a 2019"
-            width={1666}
-            height={1250}
-            sizes="(max-width: 900px) 100vw, 900px"
-            unoptimized
-          />
-          <figcaption>
-            Grinnellův ledovec v americké Montaně v letech 1938 a 2019, fotografovaný z vrcholu Mount Gould. Snímek
-            ukazuje změnu jednoho konkrétního ledovce. Opakovaná fotografie zachytí polohu čela a viditelný rozsah ledu.
-            Sama o sobě však neurčí změnu hmotnosti ani vývoj ledovců v jiných oblastech. Fotografie: T. J. Hileman,
-            Glacier National Park Archives, a Lisa
-            McKeon, americká geologická služba USGS. Zdroj: <SourceLink id="WEB_U_S_Geological_Survey_Grinnell_Glacier_Pair_248d244b">USGS</SourceLink>.
-            Licence: volné dílo.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/mountain-glaciers/usgs-grinnell-1938-2019.jpg"
+          alt="Grinnellův ledovec fotografovaný ze stejného stanoviště v letech 1938 a 2019"
+          width={1666}
+          height={1250}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Grinnellův ledovec v americké Montaně v letech 1938 a 2019, fotografovaný z vrcholu Mount Gould. Snímek
+          ukazuje změnu jednoho konkrétního ledovce. Opakovaná fotografie zachytí polohu čela a viditelný rozsah ledu.
+          Sama o sobě však neurčí změnu hmotnosti ani vývoj ledovců v jiných oblastech. Fotografie: T. J. Hileman,
+          Glacier National Park Archives, a Lisa
+          McKeon, americká geologická služba USGS. Zdroj: <SourceLink id="WEB_U_S_Geological_Survey_Grinnell_Glacier_Pair_248d244b">USGS</SourceLink>.
+          Licence: volné dílo.
+        </ArticleFigure>
 
         <h2 id="historie">Historie pozorování</h2>
         <p>
@@ -147,24 +141,18 @@ export function MountainGlaciersArticle() {
           <SourceLink id="WEB_World_Glacier_Monitoring_Ser_glosar_UNESCO_a_WGMS_06fc9a79">Cogley et al., 2011</SourceLink>
         </p>
 
-        <figure className="article-figure">
-          <Image
-            className="article-figure__media"
-            src="/media/mountain-glaciers/usgs-ablation-stake.jpg"
-            alt="Výrazně odkrytá měřicí tyč na Wolverine Glacier na Aljašce"
-            width={3360}
-            height={2520}
-            sizes="(max-width: 900px) 100vw, 900px"
-            unoptimized
-          />
-          <figcaption>
-            Měřicí tyč na Wolverine Glacier na Aljašce na konci léta 2019. Na začátku období byla pod sněhovým
-            povrchem. Porovnání počátečního a konečného odečtu ukazuje úbytek sněhu a ledu v tomto bodě.
-            Fotografie: Emily Baker, americká geologická služba USGS. Zdroj:{" "}
-            <SourceLink id="WEB_U_S_Geological_Survey_Ablation_Stake_on_Wolverine_Glacier_276f80c5">USGS</SourceLink>.
-            Licence: volné dílo.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/mountain-glaciers/usgs-ablation-stake.jpg"
+          alt="Výrazně odkrytá měřicí tyč na Wolverine Glacier na Aljašce"
+          width={3360}
+          height={2520}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Měřicí tyč na Wolverine Glacier na Aljašce na konci léta 2019. Na začátku období byla pod sněhovým
+          povrchem. Porovnání počátečního a konečného odečtu ukazuje úbytek sněhu a ledu v tomto bodě.
+          Fotografie: Emily Baker, americká geologická služba USGS. Zdroj:{" "}
+          <SourceLink id="WEB_U_S_Geological_Survey_Ablation_Stake_on_Wolverine_Glacier_276f80c5">USGS</SourceLink>.
+          Licence: volné dílo.
+        </ArticleFigure>
 
         <h3 id="vyskove-mapy">Rozdíl dvou výškových map</h3>
         <p>
@@ -213,29 +201,21 @@ export function MountainGlaciersArticle() {
           ledovce vzdálenější. <SourceLink id="DOI_10_5194_essd_17_1977_2025">Dussaillant et al., 2025, metodika a ověření</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/mountain-glaciers/copernicus-observation-locations-2026.png"
-              alt="Mapa světa s přibližně 500 terénně měřenými a 200 000 družicově měřenými ledovci"
-              width={8640}
-              height={6822}
-              sizes="(max-width: 900px) 1400px, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Žluté body označují přibližně 500 ledovců s glaciologickým terénním měřením v souhrnu za více let,
-            světle modré body přibližně 200 000 ledovců s geodetickým družicovým měřením. Nejde o 500 terénních
-            záznamů v každém roce: vyhodnocení roku 2025 využilo přibližně 150. Mapa ukazuje rozdíl v prostorovém
-            pokrytí obou metod. Překrývající se body mohou splývat. Data: WGMS, inventář obrysů RGI 6.0 a globální
-            síť sledování ledovců GTN-G. Graf: klimatická služba Copernicus (C3S), Evropské středisko pro střednědobé
-            předpovědi počasí (ECMWF) a WGMS, 2026. Zdroje:{" "}
-            <SourceLink id="WEB_Copernicus_Glaciers_Copernicus_5ae74590">Copernicus Climate Indicator: Glaciers, obr. 3b</SourceLink> a{" "}
-            <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network, 2026</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/mountain-glaciers/copernicus-observation-locations-2026.png"
+          alt="Mapa světa s přibližně 500 terénně měřenými a 200 000 družicově měřenými ledovci"
+          width={8640}
+          height={6822}
+          sizes="(max-width: 900px) 1400px, 900px">
+          Žluté body označují přibližně 500 ledovců s glaciologickým terénním měřením v souhrnu za více let,
+          světle modré body přibližně 200 000 ledovců s geodetickým družicovým měřením. Nejde o 500 terénních
+          záznamů v každém roce: vyhodnocení roku 2025 využilo přibližně 150. Mapa ukazuje rozdíl v prostorovém
+          pokrytí obou metod. Překrývající se body mohou splývat. Data: WGMS, inventář obrysů RGI 6.0 a globální
+          síť sledování ledovců GTN-G. Graf: klimatická služba Copernicus (C3S), Evropské středisko pro střednědobé
+          předpovědi počasí (ECMWF) a WGMS, 2026. Zdroje:{" "}
+          <SourceLink id="WEB_Copernicus_Glaciers_Copernicus_5ae74590">Copernicus Climate Indicator: Glaciers, obr. 3b</SourceLink> a{" "}
+          <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network, 2026</SourceLink>.
+        </ArticleFigure>
 
         <h3 id="nejistota">Co znamená uvedená nejistota</h3>
         <p>
@@ -355,26 +335,18 @@ export function MountainGlaciersArticle() {
           </section>
         </div>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/mountain-glaciers/copernicus-annual-mass-1976-2025.png"
-              alt="Sloupcový graf roční globální změny hmotnosti ledovců od roku 1976 do roku 2025"
-              width={1200}
-              height={915}
-              sizes="(max-width: 900px) 720px, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Roční globální změna hmotnosti ledovců v letech 1976–2025 v gigatunách. Modré sloupce označují rok s
-            přírůstkem, červené rok s úbytkem. Nula znamená stejnou celkovou hmotnost na začátku a konci daného
-            glaciologického roku. Graf neukazuje interval nejistoty jednotlivých let, proto jsou přesná čísla v textu
-            uváděna s nejistotou z primární studie. Data: WGMS. Graf: C3S/ECMWF/WGMS, 2026. Zdroj:{" "}
-            <SourceLink id="WEB_Copernicus_Glaciers_Copernicus_5ae74590">Copernicus Climate Indicator: Glaciers, obr. 1</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/mountain-glaciers/copernicus-annual-mass-1976-2025.png"
+          alt="Sloupcový graf roční globální změny hmotnosti ledovců od roku 1976 do roku 2025"
+          width={1200}
+          height={915}
+          sizes="(max-width: 900px) 720px, 900px">
+          Roční globální změna hmotnosti ledovců v letech 1976–2025 v gigatunách. Modré sloupce označují rok s
+          přírůstkem, červené rok s úbytkem. Nula znamená stejnou celkovou hmotnost na začátku a konci daného
+          glaciologického roku. Graf neukazuje interval nejistoty jednotlivých let, proto jsou přesná čísla v textu
+          uváděna s nejistotou z primární studie. Data: WGMS. Graf: C3S/ECMWF/WGMS, 2026. Zdroj:{" "}
+          <SourceLink id="WEB_Copernicus_Glaciers_Copernicus_5ae74590">Copernicus Climate Indicator: Glaciers, obr. 1</SourceLink>.
+        </ArticleFigure>
 
         <h2 id="srovnani">Srovnání měřicích postupů</h2>
         <p>
@@ -524,29 +496,21 @@ export function MountainGlaciersArticle() {
           oblasti mají větší plochu ledovců. <SourceLink id="DOI_10_1038_s43017_026_00777_z">WGMS Network, 2026</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/mountain-glaciers/copernicus-cumulative-mass-1976-2025.png"
-              alt="Křivka kumulované globální změny hmotnosti ledovců od roku 1976 do roku 2025"
-              width={1200}
-              height={970}
-              sizes="(max-width: 900px) 720px, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Kumulovaná globální změna hmotnosti od začátku glaciologického roku 1976. Křivka sčítá kladné a záporné
-            roční hodnoty. Světle modré pole vyjadřuje zveřejněnou nejistotu. Grafická verze Copernicus popisuje koncový
-            součet jako −9 581 Gt, zatímco související recenzovaná práce WGMS uvádí −9 583 ± 1 211 Gt.
-            Součet −9 583 Gt obsahují i{" "}
-            <SourceLink id="DOI_10_5904_wgms_amce_2026_02_10">zveřejněná data WGMS</SourceLink>. Příčinu rozdílu 2 Gt
-            podklady nevysvětlují, proto jej nepřisuzujeme automaticky zaokrouhlení.
-            V textu používáme údaj z práce. Data: WGMS. Graf: C3S/ECMWF/WGMS, 2026. Zdroj:{" "}
-            <SourceLink id="WEB_Copernicus_Glaciers_Copernicus_5ae74590">Copernicus Climate Indicator: Glaciers, obr. 4</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/mountain-glaciers/copernicus-cumulative-mass-1976-2025.png"
+          alt="Křivka kumulované globální změny hmotnosti ledovců od roku 1976 do roku 2025"
+          width={1200}
+          height={970}
+          sizes="(max-width: 900px) 720px, 900px">
+          Kumulovaná globální změna hmotnosti od začátku glaciologického roku 1976. Křivka sčítá kladné a záporné
+          roční hodnoty. Světle modré pole vyjadřuje zveřejněnou nejistotu. Grafická verze Copernicus popisuje koncový
+          součet jako −9 581 Gt, zatímco související recenzovaná práce WGMS uvádí −9 583 ± 1 211 Gt.
+          Součet −9 583 Gt obsahují i{" "}
+          <SourceLink id="DOI_10_5904_wgms_amce_2026_02_10">zveřejněná data WGMS</SourceLink>. Příčinu rozdílu 2 Gt
+          podklady nevysvětlují, proto jej nepřisuzujeme automaticky zaokrouhlení.
+          V textu používáme údaj z práce. Data: WGMS. Graf: C3S/ECMWF/WGMS, 2026. Zdroj:{" "}
+          <SourceLink id="WEB_Copernicus_Glaciers_Copernicus_5ae74590">Copernicus Climate Indicator: Glaciers, obr. 4</SourceLink>.
+        </ArticleFigure>
 
         <div className="article-observation-summary">
           <p className="eyebrow">Shrnutí pozorování</p>

@@ -1,3 +1,4 @@
+import ArticleFigure from "@/app/components/ArticleFigure";
 import Image from "@/app/components/ArticleImage";
 import { Equation } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
@@ -157,18 +158,21 @@ export function ThermalExpansionArticle() {
       Vpravo zůstává teplota 15 °C a mění se slanost. Čáry jsou výpočet pro zadané podmínky. Stejné měřítko obou svislých os umožňuje porovnat velikost změn hustoty.
       <SourceLink id="DOI_10_1016_0198_0149_81_90122_9"> (Millero a Poisson 1981, s. 628–629)</SourceLink>
     </p>
-    <figure className={`article-figure ${styles.explanatoryFigure}`}>
-      <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Graf hustoty, na úzké obrazovce posuvný do stran">
-        <a href={`${media}/hustota.svg`} aria-label="Otevřít graf hustoty v plné velikosti"><Image className="article-figure__media" src={`${media}/hustota.svg`} width={1100} height={680} alt="Při praktické salinitě 35 klesá vypočtená hustota při ohřevu od 0 do 30 °C stále rychleji. Při 15 °C roste hustota s praktickou salinitou od 30 do 40. Křivky používají rovnici z roku 1981 při tlaku jedné atmosféry." unoptimized /></a>
-      </div>
-      <figcaption>Vlastní výpočet a graf Klimatologie.eu s pomocí AI, CC BY 4.0.
-        Historická rovnice používá tehdejší teplotní stupnici IPTS-68 a praktickou salinitu.
-        Příklad slouží k vysvětlení závislostí, pro současné oceánské výpočty používáme TEOS-10 včetně tlaku a složení.
-        <SourceLink id="DOI_10_1016_0198_0149_81_90122_9"> Původní rovnice</SourceLink>,
-        <a href={`${media}/hustota-vypocet.csv`}> čísla grafu</a>,
-        <a href={`${media}/vypocty.mjs`}> přepočet</a> a <a href={`${media}/grafika.mjs`}>vykreslení</a>.
-      </figcaption>
-    </figure>
+    <ArticleFigure className={`article-figure ${styles.explanatoryFigure}`}
+      scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Graf hustoty, na úzké obrazovce posuvný do stran" }}
+      link={`${media}/hustota.svg`}
+      linkLabel="Otevřít graf hustoty v plné velikosti"
+      src={`${media}/hustota.svg`}
+      width={1100}
+      height={680}
+      alt="Při praktické salinitě 35 klesá vypočtená hustota při ohřevu od 0 do 30 °C stále rychleji. Při 15 °C roste hustota s praktickou salinitou od 30 do 40. Křivky používají rovnici z roku 1981 při tlaku jedné atmosféry.">
+      Vlastní výpočet a graf Klimatologie.eu s pomocí AI, CC BY 4.0.
+      Historická rovnice používá tehdejší teplotní stupnici IPTS-68 a praktickou salinitu.
+      Příklad slouží k vysvětlení závislostí, pro současné oceánské výpočty používáme TEOS-10 včetně tlaku a složení.
+      <SourceLink id="DOI_10_1016_0198_0149_81_90122_9"> Původní rovnice</SourceLink>,
+      <a href={`${media}/hustota-vypocet.csv`}> čísla grafu</a>,
+      <a href={`${media}/vypocty.mjs`}> přepočet</a> a <a href={`${media}/grafika.mjs`}>vykreslení</a>.
+    </ArticleFigure>
     <p>
       Začněme s jedním metrem krychlovým, tedy s tisícem litrů vody. Při stálém tlaku jedné atmosféry a praktické salinitě 35 vychází pro ohřev z 5 na 6 °C zvětšení objemu o <strong>119 mililitrů</strong>.
       Vezmeme-li jiný vzorek o počátečním objemu tisíc litrů a stejné slanosti, tentokrát při 25 °C, ohřev na 26 °C přidá k objemu přibližně <strong>301 mililitrů</strong>.

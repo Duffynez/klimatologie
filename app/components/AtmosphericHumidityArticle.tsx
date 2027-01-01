@@ -1,3 +1,4 @@
+import ArticleFigure from "@/app/components/ArticleFigure";
 import Image from "@/app/components/ArticleImage";
 import { SourceLink } from "./SourceLink";
 
@@ -55,27 +56,21 @@ export function AtmosphericHumidityArticle() {
           <SourceLink id="DOI_10_1002_2018ea000363">Mears et al., 2018</SourceLink>
         </p>
 
-        <figure className="article-figure">
-          <Image
-            className="article-figure__media"
-            src="/media/atmospheric-humidity/nasa-water-vapor-noaa20.jpg"
-            alt="Družice NOAA-20 nad Zemí, za ní prostorové zobrazení vodní páry a pod ním mapa jejího celkového množství ve sloupci"
-            width={1024}
-            height={576}
-            sizes="(max-width: 850px) 100vw, 770px"
-            unoptimized
-          />
-          <figcaption>
-            Dva způsoby zobrazení téhož přeletu družice NOAA-20 v lednu 2021. Bílá struktura znázorňuje rozložení
-            vlhkosti s výškou, barva na povrchu celkové množství vodní páry ve sloupci. Jde o prostorovou orientaci,
-            nikoli o graf dlouhodobé změny. Výška i hustota bílé vrstvy jsou ve vizualizaci zvětšeny. Data: přístroj
-            ATMS na NOAA-20. Vizualizace a kredit:{" "}
-            <SourceLink id="WEB_NASA_NASA_Scientific_Visualization_Studio_3D_Water_Va_cbd0352b">
-              NASA Scientific Visualization Studio
-            </SourceLink>
-            .
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/atmospheric-humidity/nasa-water-vapor-noaa20.jpg"
+          alt="Družice NOAA-20 nad Zemí, za ní prostorové zobrazení vodní páry a pod ním mapa jejího celkového množství ve sloupci"
+          width={1024}
+          height={576}
+          sizes="(max-width: 850px) 100vw, 770px">
+          Dva způsoby zobrazení téhož přeletu družice NOAA-20 v lednu 2021. Bílá struktura znázorňuje rozložení
+          vlhkosti s výškou, barva na povrchu celkové množství vodní páry ve sloupci. Jde o prostorovou orientaci,
+          nikoli o graf dlouhodobé změny. Výška i hustota bílé vrstvy jsou ve vizualizaci zvětšeny. Data: přístroj
+          ATMS na NOAA-20. Vizualizace a kredit:{" "}
+          <SourceLink id="WEB_NASA_NASA_Scientific_Visualization_Studio_3D_Water_Va_cbd0352b">
+            NASA Scientific Visualization Studio
+          </SourceLink>
+          .
+        </ArticleFigure>
 
         <h2 id="historie">Historie měření</h2>
         <p>
@@ -179,25 +174,19 @@ export function AtmosphericHumidityArticle() {
           na kterém lze sledovat cestu od zveřejněného souboru k výškovému profilu.
         </p>
 
-        <figure className="article-figure article-figure--portrait">
-          <Image
-            className="article-figure__media"
-            src="/media/atmospheric-humidity/noaa-rawinsonde-launch.jpg"
-            alt="Vypuštěný meteorologický balón s padákem a malou radiosondou zavěšenou pod ním"
-            width={1184}
-            height={1796}
-            sizes="(max-width: 600px) 100vw, 460px"
-            unoptimized
-          />
-          <figcaption>
-            Radiosonda krátce po vypuštění. Nahoře je balón, uprostřed padák a dole přístrojová skříňka, která během
-            letu měří mimo jiné teplotu, tlak a relativní vlhkost a údaje vysílá přijímací stanici. Fotografie a popis:{" "}
-            <SourceLink id="WEB_NOAA_NOAA_Photo_Library_NSSL_00df5c76">
-              NOAA Photo Library, NSSL
-            </SourceLink>
-            . Dílo federální vlády USA.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--portrait"
+          src="/media/atmospheric-humidity/noaa-rawinsonde-launch.jpg"
+          alt="Vypuštěný meteorologický balón s padákem a malou radiosondou zavěšenou pod ním"
+          width={1184}
+          height={1796}
+          sizes="(max-width: 600px) 100vw, 460px">
+          Radiosonda krátce po vypuštění. Nahoře je balón, uprostřed padák a dole přístrojová skříňka, která během
+          letu měří mimo jiné teplotu, tlak a relativní vlhkost a údaje vysílá přijímací stanici. Fotografie a popis:{" "}
+          <SourceLink id="WEB_NOAA_NOAA_Photo_Library_NSSL_00df5c76">
+            NOAA Photo Library, NSSL
+          </SourceLink>
+          . Dílo federální vlády USA.
+        </ArticleFigure>
 
         <p>
           Vlhkostní čidlo radiosondy reaguje pomaleji v chladném vzduchu a za dne jej ovlivňuje sluneční záření.

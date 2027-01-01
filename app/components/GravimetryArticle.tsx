@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -66,20 +66,19 @@ export function GravimetryArticle() {
           se vzájemná vzdálenost mění, a z měření GPS.{" "}
           <SourceLink id="DOI_10_1002_2014JB011547">(Watkins a kol. 2015, oddíl 3.3)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/gravimetry/grace-fo-clean-room.jpg" width={6569} height={4693}
-            className="article-figure__media" unoptimized
-            alt="Dvě družice GRACE-FO s bílými panely v čistém prostoru. Každá je upevněna mezi velkými oblouky pozemního otočného přípravku." />
-          <figcaption>
-            Dvojice GRACE-FO při přípravě na základně Vandenberg v Kalifornii.
-            Bílé hranaté sestavy jsou těla družic, velké oblouky kolem nich
-            patří k pozemním otočným přípravkům. Měřicí přístroje jsou součástí
-            družic. Snímek NASA zveřejnila 12. března 2018.
-            Foto NASA/JPL-Caltech/USAF.{" "}
-            <SourceLink id="WEB_NASA_GRACEFO_PIA22341_2018">Původní snímek</SourceLink>,{" "}
-            <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4">podmínky použití NASA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/gravimetry/grace-fo-clean-room.jpg"
+          width={6569}
+          height={4693}
+          alt="Dvě družice GRACE-FO s bílými panely v čistém prostoru. Každá je upevněna mezi velkými oblouky pozemního otočného přípravku.">
+          Dvojice GRACE-FO při přípravě na základně Vandenberg v Kalifornii.
+          Bílé hranaté sestavy jsou těla družic, velké oblouky kolem nich
+          patří k pozemním otočným přípravkům. Měřicí přístroje jsou součástí
+          družic. Snímek NASA zveřejnila 12. března 2018.
+          Foto NASA/JPL-Caltech/USAF.{" "}
+          <SourceLink id="WEB_NASA_GRACEFO_PIA22341_2018">Původní snímek</SourceLink>,{" "}
+          <SourceLink id="WEB_NASA_Guidelines_for_using_NASA_Images_and_Media_Guide_e6f9e9e4">podmínky použití NASA</SourceLink>.
+        </ArticleFigure>
         <p>
           Abychom průběh vzdálenosti přiřadili místům na Zemi, potřebujeme znát
           dráhy obou družic. Ty určují přijímače družicového navigačního systému
@@ -175,18 +174,17 @@ export function GravimetryArticle() {
           pobřeží.{" "}
           <SourceLink id="DOI_10_1002_2016WR019344">(Wiese a kol. 2016)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image src="/media/gravimetry/measurement-to-mass.svg" width={640} height={850}
-            className="article-figure__media" unoptimized
-            alt="Postup od změn vzdálenosti dvojice družic přes určení drah a oddělení dalších sil k měsíčnímu rozložení hmoty a součtu změny hmotnosti ve vybrané oblasti." />
-          <figcaption>
-            Cesta od přístrojových záznamů k výsledku. Šipky ukazují návaznost
-            kroků. Mapa vzniká společným vyhodnocením mnoha přeletů, poté se
-            její hodnoty sečtou pro vybrané území. Schéma Klimatologie.eu podle{" "}
-            <SourceLink id="WEB_GRACEFO_L1_Handbook_2019">příručky GRACE-FO</SourceLink>{" "}
-            a <SourceLink id="DOI_10_1002_2016WR019344">Wieseho a kol. (2016)</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/gravimetry/measurement-to-mass.svg"
+          width={640}
+          height={850}
+          alt="Postup od změn vzdálenosti dvojice družic přes určení drah a oddělení dalších sil k měsíčnímu rozložení hmoty a součtu změny hmotnosti ve vybrané oblasti.">
+          Cesta od přístrojových záznamů k výsledku. Šipky ukazují návaznost
+          kroků. Mapa vzniká společným vyhodnocením mnoha přeletů, poté se
+          její hodnoty sečtou pro vybrané území. Schéma Klimatologie.eu podle{" "}
+          <SourceLink id="WEB_GRACEFO_L1_Handbook_2019">příručky GRACE-FO</SourceLink>{" "}
+          a <SourceLink id="DOI_10_1002_2016WR019344">Wieseho a kol. (2016)</SourceLink>.
+        </ArticleFigure>
 
         <h3>Co znamenají hodnoty na mapě</h3>
         <p>

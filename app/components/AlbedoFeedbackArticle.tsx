@@ -1,3 +1,4 @@
+import ArticleFigure from "@/app/components/ArticleFigure";
 import Image from "@/app/components/ArticleImage";
 import { Equation, InlineMath } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
@@ -137,16 +138,19 @@ export function AlbedoFeedbackArticle() {
         Hodnoty platí v průměru pro celou severní polokouli. Autoři vynásobili průměrnou roční změnu podle trendu třiceti, aby vyjádřili změnu za celé sledované období.
         <SourceLink id="DOI_10_1038_ngeo1062"> (Flanner a kol. 2011, tab. 2)</SourceLink>
       </p>
-      <figure className={`article-figure ${styles.explanatoryFigure}`}>
-        <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Graf dvanácti výpočtů, na úzké obrazovce posuvný do stran">
-          <a href={`${media}/srovnani-vypoctu.svg`} aria-label="Otevřít graf v plné velikosti"><Image className="article-figure__media" src={`${media}/srovnani-vypoctu.svg`} width={1100} height={660} alt="Dvanáct variant Flannerova výpočtu dává růst pohlceného slunečního záření od 0,26 do 0,72 W/m², v průměru 0,45 W/m² nad severní polokoulí za období 1979–2008. Všechny varianty mají stejné znaménko." unoptimized /></a>
-        </div>
-        <figcaption>Změna bilance slunečního záření nad atmosférou podle tabulky 2 studie <SourceLink id="DOI_10_1038_ngeo1062">Flanner a kol. 2011</SourceLink>.
-          Dvě varianty atmosféry vycházejí z klimatických modelů, dvě z družicových údajů o oblacích. Body označují zvolené předpoklady, nikoli meze pravděpodobnosti.
-          Vlastní graf Klimatologie.eu připravený s pomocí AI, CC BY 4.0.
-          <a href={`${media}/flanner-2011-tabulka-2.csv`}> Čísla v CSV</a>, <a href={`${media}/vypocty.mjs`}>výpočet průměru</a> a <a href={`${media}/podklady.txt`}>původ a omezení</a>.
-        </figcaption>
-      </figure>
+      <ArticleFigure className={`article-figure ${styles.explanatoryFigure}`}
+        scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Graf dvanácti výpočtů, na úzké obrazovce posuvný do stran" }}
+        link={`${media}/srovnani-vypoctu.svg`}
+        linkLabel="Otevřít graf v plné velikosti"
+        src={`${media}/srovnani-vypoctu.svg`}
+        width={1100}
+        height={660}
+        alt="Dvanáct variant Flannerova výpočtu dává růst pohlceného slunečního záření od 0,26 do 0,72 W/m², v průměru 0,45 W/m² nad severní polokoulí za období 1979–2008. Všechny varianty mají stejné znaménko.">
+        Změna bilance slunečního záření nad atmosférou podle tabulky 2 studie <SourceLink id="DOI_10_1038_ngeo1062">Flanner a kol. 2011</SourceLink>.
+        Dvě varianty atmosféry vycházejí z klimatických modelů, dvě z družicových údajů o oblacích. Body označují zvolené předpoklady, nikoli meze pravděpodobnosti.
+        Vlastní graf Klimatologie.eu připravený s pomocí AI, CC BY 4.0.
+        <a href={`${media}/flanner-2011-tabulka-2.csv`}> Čísla v CSV</a>, <a href={`${media}/vypocty.mjs`}>výpočet průměru</a> a <a href={`${media}/podklady.txt`}>původ a omezení</a>.
+      </ArticleFigure>
       <p>
         Všech dvanáct bodů leží vpravo od nuly. Ve všech variantách tedy severní polokoule v důsledku ústupu sněhu a ledu pohlcovala více slunečního záření.
         Odhady sahají od 0,26 do 0,72 W/m². Jejich průměr je 0,45 W/m² a přibližně polovina vypočteného přírůstku připadá na sníh na pevnině, druhá na mořský led.

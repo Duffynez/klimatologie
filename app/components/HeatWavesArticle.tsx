@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 
 export function HeatWavesArticle() {
@@ -352,31 +352,23 @@ export function HeatWavesArticle() {
           navíc třeba dlouhé referenční období a jeho místní percentily. Jedna epizoda sama neurčuje klimatický trend.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/heatwaves/hadex3-wsdi-timeseries.png"
-              alt="Roční odchylka počtu dnů WSDI nad světovou souší v souborech HadEX3, HadEX2, HadEX a GHCNDEX od roku 1901 do roku 2018"
-              width={2400}
-              height={1650}
-              sizes="(max-width: 900px) 100vw, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Vodorovná osa ukazuje roky, svislá odchylku ročního počtu dnů WSDI vůči průměru let 1961–1990 nad
-            pokrytou světovou souší. Přerušovaná nula znamená tento průměr. Záporná hodnota znamená méně dnů
-            vůči němu, nikoli záporný počet dnů. Zkratka „Ann“ označuje roční hodnoty. Černá
-            je HadEX3, červená HadEX2, zelená starší HadEX a modrá GHCNDEX. Každá křivka používá vlastní dostupné
-            buňky, takže rozdíly nejsou pouze rozdíly v teplotě. Mění se také vstupní stanice a pokrytí. HadEX3 pro
-            globální výpočet vybírá buňky s alespoň 90% úplností a váží je podle plochy. Všechny čtyři výpočty v době
-            společného pokrytí zachycují vzestup od konce 20. století, jednotlivé roky i velikost odchylky se liší.
-            Starší části s řídkým pokrytím nereprezentují stejnou plochu jako novější roky.
-            Zdroj: <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_b4e2ac85">Met Office HadEX3</SourceLink>,
-            původní graf beze změny, © Crown copyright, Met Office, Open Government Licence.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/heatwaves/hadex3-wsdi-timeseries.png"
+          alt="Roční odchylka počtu dnů WSDI nad světovou souší v souborech HadEX3, HadEX2, HadEX a GHCNDEX od roku 1901 do roku 2018"
+          width={2400}
+          height={1650}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Vodorovná osa ukazuje roky, svislá odchylku ročního počtu dnů WSDI vůči průměru let 1961–1990 nad
+          pokrytou světovou souší. Přerušovaná nula znamená tento průměr. Záporná hodnota znamená méně dnů
+          vůči němu, nikoli záporný počet dnů. Zkratka „Ann“ označuje roční hodnoty. Černá
+          je HadEX3, červená HadEX2, zelená starší HadEX a modrá GHCNDEX. Každá křivka používá vlastní dostupné
+          buňky, takže rozdíly nejsou pouze rozdíly v teplotě. Mění se také vstupní stanice a pokrytí. HadEX3 pro
+          globální výpočet vybírá buňky s alespoň 90% úplností a váží je podle plochy. Všechny čtyři výpočty v době
+          společného pokrytí zachycují vzestup od konce 20. století, jednotlivé roky i velikost odchylky se liší.
+          Starší části s řídkým pokrytím nereprezentují stejnou plochu jako novější roky.
+          Zdroj: <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_b4e2ac85">Met Office HadEX3</SourceLink>,
+          původní graf beze změny, © Crown copyright, Met Office, Open Government Licence.
+        </ArticleFigure>
 
         <h2 id="srovnani">Jaké výsledky lze srovnávat</h2>
         <p>
@@ -419,28 +411,20 @@ export function HeatWavesArticle() {
           <SourceLink id="DOI_10_1029_2019jd032263">Dunn et al., 2020</SourceLink>.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/heatwaves/hadex3-wsdi-trend.png"
-              alt="Mapa sklonu ročního počtu dnů WSDI na světové souši v HadEX3 pro období 1950 až 2018"
-              width={2400}
-              height={1650}
-              sizes="(max-width: 900px) 100vw, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Změna ročního počtu dnů WSDI v HadEX3 za desetiletí pro období označené v grafu jako 1950–2018. Červené
-            a žluté odstíny znamenají více dnů za desetiletí, modré méně. Jednotlivé barevné třídy mají různé
-            rozsahy, jejich hranice jsou uvedeny pod mapou. Tečky označují buňky, kde 95% interval odhadu sklonu nezahrnuje nulu. Šedá pevnina nemá
-            dostatečné staniční pokrytí: pro mapu je potřeba alespoň 66 % ročních hodnot a poslední platný rok nejdříve
-            2009. Prázdná oblast proto neznamená nulovou změnu. Zdroj:{" "}
-            <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_b4e2ac85">Met Office HadEX3</SourceLink>, původní
-            graf beze změny, © Crown copyright, Met Office, Open Government Licence.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll
+          src="/media/heatwaves/hadex3-wsdi-trend.png"
+          alt="Mapa sklonu ročního počtu dnů WSDI na světové souši v HadEX3 pro období 1950 až 2018"
+          width={2400}
+          height={1650}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Změna ročního počtu dnů WSDI v HadEX3 za desetiletí pro období označené v grafu jako 1950–2018. Červené
+          a žluté odstíny znamenají více dnů za desetiletí, modré méně. Jednotlivé barevné třídy mají různé
+          rozsahy, jejich hranice jsou uvedeny pod mapou. Tečky označují buňky, kde 95% interval odhadu sklonu nezahrnuje nulu. Šedá pevnina nemá
+          dostatečné staniční pokrytí: pro mapu je potřeba alespoň 66 % ročních hodnot a poslední platný rok nejdříve
+          2009. Prázdná oblast proto neznamená nulovou změnu. Zdroj:{" "}
+          <SourceLink id="WEB_Met_Office_Met_Office_Hadley_Centre_observations_datasets_b4e2ac85">Met Office HadEX3</SourceLink>, původní
+          graf beze změny, © Crown copyright, Met Office, Open Government Licence.
+        </ArticleFigure>
 
         <h3>Počet dnů, délka a součet překročení se nemění stejně</h3>
         <p>

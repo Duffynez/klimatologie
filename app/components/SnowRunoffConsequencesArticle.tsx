@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import type { ReactNode } from "react";
 import { SourceLink } from "./SourceLink";
 
@@ -26,10 +26,14 @@ function Figure({ id, file, height, alt, children }: {
   children: ReactNode;
 }) {
   return (
-    <figure id={id} className="article-figure max-w-xl">
-      <Image className="article-figure__media h-auto" width={440} height={height} unoptimized src={`${media}/${file}.svg`} alt={alt} />
-      <figcaption>{children}</figcaption>
-    </figure>
+    <ArticleFigure id={id} className="article-figure max-w-xl"
+      imageClassName="article-figure__media h-auto"
+      width={440}
+      height={height}
+      src={`${media}/${file}.svg`}
+      alt={alt}>
+      {children}
+    </ArticleFigure>
   );
 }
 

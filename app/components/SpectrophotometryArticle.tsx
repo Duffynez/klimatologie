@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -68,16 +68,16 @@ export function SpectrophotometryArticle() {
           P16N v roce 2006, jejichž obsluhu popisuje{" "}
           <SourceLink id="2006_NOAA_P16N_pH_Method">veřejná dokumentace NOAA</SourceLink>.
         </p>
-        <figure className="article-figure" style={{ maxWidth: "28rem", marginInline: "auto" }}>
-          <Image src="/media/spectrophotometry/usgs-shipboard-ph.jpg" width={2592} height={3872} unoptimized
-            alt="Pracovník obsluhuje spektrofotometr a počítač v palubní laboratoři ledoborce. Bílý přístroj s prostorem pro vzorek je vlevo dole." />
-          <figcaption>
-            Palubní analýza pH při výzkumu acidifikace Kanadské pánve v Severním ledovém oceánu.
-            Spektrofotometr je vlevo dole, počítač zaznamenává měření.
-            Zdroj: <SourceLink id="2011_USGS_Shipboard_pH_Photo">USGS, zveřejněno 17. srpna 2011</SourceLink>.
-            Public Domain, bez úprav.
-          </figcaption>
-        </figure>
+        <ArticleFigure style={{ maxWidth: "28rem", marginInline: "auto" }} plain
+          src="/media/spectrophotometry/usgs-shipboard-ph.jpg"
+          width={2592}
+          height={3872}
+          alt="Pracovník obsluhuje spektrofotometr a počítač v palubní laboratoři ledoborce. Bílý přístroj s prostorem pro vzorek je vlevo dole.">
+          Palubní analýza pH při výzkumu acidifikace Kanadské pánve v Severním ledovém oceánu.
+          Spektrofotometr je vlevo dole, počítač zaznamenává měření.
+          Zdroj: <SourceLink id="2011_USGS_Shipboard_pH_Photo">USGS, zveřejněno 17. srpna 2011</SourceLink>.
+          Public Domain, bez úprav.
+        </ArticleFigure>
 
         <h3>Co znamenají čísla ze spektrofotometru</h3>
         <p>
@@ -177,18 +177,16 @@ export function SpectrophotometryArticle() {
           kyvetou počítali ze spekter pH při různých koncentracích barviva.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image src="/media/spectrophotometry/ph-principle.svg" width={1100} height={590} unoptimized
-              alt="Světlo prochází kyvetou s vodou a indikátorem do detektoru. Dvě absorbance po odečtení pozadí dávají poměr R. Kalibrační vztah s teplotou a salinitou jej převádí na pH směsi, následuje korekce přídavku barviva." />
-          </div>
-          <figcaption>
-            Vlastní schéma měřicího postupu. Horní šipka sleduje světlo, spodní šipky zpracování
-            jeho signálu. Fialová a žlutá označují dvě měřené vlnové délky. Schéma znázorňuje
-            funkce součástí, nikoli konstrukci určitého modelu přístroje.{" "}
-            <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(schéma podle SOP 6b)</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll plain
+          src="/media/spectrophotometry/ph-principle.svg"
+          width={1100}
+          height={590}
+          alt="Světlo prochází kyvetou s vodou a indikátorem do detektoru. Dvě absorbance po odečtení pozadí dávají poměr R. Kalibrační vztah s teplotou a salinitou jej převádí na pH směsi, následuje korekce přídavku barviva.">
+          Vlastní schéma měřicího postupu. Horní šipka sleduje světlo, spodní šipky zpracování
+          jeho signálu. Fialová a žlutá označují dvě měřené vlnové délky. Schéma znázorňuje
+          funkce součástí, nikoli konstrukci určitého modelu přístroje.{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(schéma podle SOP 6b)</SourceLink>
+        </ArticleFigure>
 
         <h3>Co výsledek říká o oceánu</h3>
         <p>

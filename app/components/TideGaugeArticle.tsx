@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 import { Equation, InlineMath } from "./Equation";
 import example from "../../public/data/methods/tide-gauges/example.json";
@@ -113,19 +113,19 @@ export function TideGaugeArticle() {
           kterou potřebujeme pro převod vzdálenosti na výšku vody.
           Podobu límce i postup popisuje <SourceLink id="2013_NOAA_Radar_Installation">NOAA</SourceLink>.
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/tide-gauges/noaa-radar-levelling.jpeg"
-            alt="Dvě fotografie měření výškové reference na pobřežní stanici. Vlevo technik u celé sestavy, vpravo měřicí lať vedle radarového čidla na rameni nad vodou."
-            width={1120} height={754} sizes="(max-width: 700px) 100vw, 770px" unoptimized />
-          <figcaption>
-            Měření výškové reference radarového vodočtu WaterLog H-3611i.
-            Vlevo je pohled na sestavu stanice, vpravo detail čidla a měřicí latě
-            u montážního límce. Límec poskytuje určený bod pro geodetické připojení
-            přístroje. Fotografie: <SourceLink id="2013_NOAA_Radar_Installation">NOAA CO-OPS,
-            instalační příručka, dolní část obrázku 3-9 na straně 29</SourceLink>.
-            Převzato podle <SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínek použití NOAA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/tide-gauges/noaa-radar-levelling.jpeg"
+          alt="Dvě fotografie měření výškové reference na pobřežní stanici. Vlevo technik u celé sestavy, vpravo měřicí lať vedle radarového čidla na rameni nad vodou."
+          width={1120}
+          height={754}
+          sizes="(max-width: 700px) 100vw, 770px">
+          Měření výškové reference radarového vodočtu WaterLog H-3611i.
+          Vlevo je pohled na sestavu stanice, vpravo detail čidla a měřicí latě
+          u montážního límce. Límec poskytuje určený bod pro geodetické připojení
+          přístroje. Fotografie: <SourceLink id="2013_NOAA_Radar_Installation">NOAA CO-OPS,
+          instalační příručka, dolní část obrázku 3-9 na straně 29</SourceLink>.
+          Převzato podle <SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínek použití NOAA</SourceLink>.
+        </ArticleFigure>
         <p>
           Od výšky přístroje H odečteme svislou vzdálenost r k vodě.
           Zbude výška hladiny h nad stejnou nulou:
@@ -481,18 +481,18 @@ export function TideGaugeArticle() {
             </table>
           </div>
         </div>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/tide-gauges/san-francisco-datums.png"
-            alt="Dvě stejně tvarované křivky hladiny v San Francisku 1. ledna 2025, lišící se pouze svislým posunem 0,951 metru podle výškové reference."
-            width={1600} height={1120} sizes="(max-width: 900px) 100vw, 900px" unoptimized />
-          <figcaption>
-            Vodorovná osa ukazuje čas UTC, svislá výšku vody v metrech nad zvolenou nulou.
-            Modrá plná čára používá MLLW, hnědá přerušovaná MSL. Obě mají stejné vzestupy a poklesy,
-            protože spojují šestiminutové hodnoty téhož měření. Jejich stálý svislý odstup 0,951 m
-            je rozdíl referencí. Druhá čára tak ukazuje změnu nuly, nikoli měření druhým přístrojem.
-            Vlastní graf z <SourceLink id="2025_NOAA_San_Francisco_Day">dat NOAA</SourceLink>, Klimatologie.eu, CC BY 4.0.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/tide-gauges/san-francisco-datums.png"
+          alt="Dvě stejně tvarované křivky hladiny v San Francisku 1. ledna 2025, lišící se pouze svislým posunem 0,951 metru podle výškové reference."
+          width={1600}
+          height={1120}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Vodorovná osa ukazuje čas UTC, svislá výšku vody v metrech nad zvolenou nulou.
+          Modrá plná čára používá MLLW, hnědá přerušovaná MSL. Obě mají stejné vzestupy a poklesy,
+          protože spojují šestiminutové hodnoty téhož měření. Jejich stálý svislý odstup 0,951 m
+          je rozdíl referencí. Druhá čára tak ukazuje změnu nuly, nikoli měření druhým přístrojem.
+          Vlastní graf z <SourceLink id="2025_NOAA_San_Francisco_Day">dat NOAA</SourceLink>, Klimatologie.eu, CC BY 4.0.
+        </ArticleFigure>
 
         <h3>Denní průměr a rozsah kolísání</h3>
         <p>

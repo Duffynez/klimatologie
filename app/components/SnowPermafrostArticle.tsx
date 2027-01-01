@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 
 export function SnowPermafrostArticle() {
@@ -46,24 +46,18 @@ export function SnowPermafrostArticle() {
           <SourceLink id="WEB_World_Meteorological_Organiz_WMO_OSCAR_nbsp_nbsp_Details_for_Variable_Snow_wa_142b8371">Světová meteorologická organizace</SourceLink>.
         </p>
 
-        <figure className="article-figure">
-          <Image
-            className="article-figure__media"
-            src="/media/snow-permafrost/usgs-snow-core-measurement.jpg"
-            alt="Pracovník měří skládacím metrem vyjmutý sněhový válec na ledovci Sperry v Montaně, vpravo stojí jádrový vrták"
-            width={1000}
-            height={667}
-            sizes="(max-width: 900px) 100vw, 900px"
-            unoptimized
-          />
-          <figcaption>
-            Měření sněhu na ledovci Sperry v americké Montaně. Pracovník měří délku sněhového válce vyjmutého ze sněhu,
-            vpravo stojí jádrový vrták. Z délky, průřezu a hmotnosti válce se určí hustota sněhu a množství vody.
-            Zdroj fotografie:{" "}
-            <SourceLink id="WEB_U_S_Geological_Survey_Snow_core_measurement_04ddf039">USGS</SourceLink>, fotografie
-            vlády USA, volné dílo.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/snow-permafrost/usgs-snow-core-measurement.jpg"
+          alt="Pracovník měří skládacím metrem vyjmutý sněhový válec na ledovci Sperry v Montaně, vpravo stojí jádrový vrták"
+          width={1000}
+          height={667}
+          sizes="(max-width: 900px) 100vw, 900px">
+          Měření sněhu na ledovci Sperry v americké Montaně. Pracovník měří délku sněhového válce vyjmutého ze sněhu,
+          vpravo stojí jádrový vrták. Z délky, průřezu a hmotnosti válce se určí hustota sněhu a množství vody.
+          Zdroj fotografie:{" "}
+          <SourceLink id="WEB_U_S_Geological_Survey_Snow_core_measurement_04ddf039">USGS</SourceLink>, fotografie
+          vlády USA, volné dílo.
+        </ArticleFigure>
 
         <p>
           Jedno místo nereprezentuje celou krajinu. Na sněhoměrné trase se proto odběr opakuje v předem určených
@@ -474,28 +468,20 @@ export function SnowPermafrostArticle() {
           <SourceLink id="DOI_10_25923_cfhv_c239">NOAA Arctic Report Card 2025</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/snow-permafrost/noaa-arctic-snow-extent-1967-2025.png"
-              alt="Květnové a červnové odchylky rozsahu sněhu v severoamerické a euroasijské Arktidě v letech 1967 až 2025"
-              width={1600}
-              height={759}
-              sizes="(max-width: 900px) 1200px, 1000px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Standardizované odchylky rozsahu sněhu v květnu (a) a červnu (b) v letech 1967–2025. Nula je průměr let
-            1991–2020 a svislá osa vyjadřuje, kolikrát je rozdíl velký vůči běžnému kolísání v tomto období
-            (směrodatné odchylce), nikoli plochu v km². Černá patří
-            severoamerické a červená euroasijské části Arktidy. Kolečka jsou jednotlivé roky, silné čáry pětileté
-            klouzavé průměry a plný bod rok 2025. Zdroj:{" "}
-            <SourceLink id="DOI_10_25923_cfhv_c239">Mudryk et al., NOAA Arctic Report Card 2025, obr. 1</SourceLink>.
-            Převzato bez úprav podle <SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínek použití obsahu NOAA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/snow-permafrost/noaa-arctic-snow-extent-1967-2025.png"
+          alt="Květnové a červnové odchylky rozsahu sněhu v severoamerické a euroasijské Arktidě v letech 1967 až 2025"
+          width={1600}
+          height={759}
+          sizes="(max-width: 900px) 1200px, 1000px">
+          Standardizované odchylky rozsahu sněhu v květnu (a) a červnu (b) v letech 1967–2025. Nula je průměr let
+          1991–2020 a svislá osa vyjadřuje, kolikrát je rozdíl velký vůči běžnému kolísání v tomto období
+          (směrodatné odchylce), nikoli plochu v km². Černá patří
+          severoamerické a červená euroasijské části Arktidy. Kolečka jsou jednotlivé roky, silné čáry pětileté
+          klouzavé průměry a plný bod rok 2025. Zdroj:{" "}
+          <SourceLink id="DOI_10_25923_cfhv_c239">Mudryk et al., NOAA Arctic Report Card 2025, obr. 1</SourceLink>.
+          Převzato bez úprav podle <SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínek použití obsahu NOAA</SourceLink>.
+        </ArticleFigure>
 
         <p>
           Doba tání se v téže zprávě porovnává z týdenních map. V letech 2010–2024 začínalo květnové a červnové tání
@@ -522,28 +508,20 @@ export function SnowPermafrostArticle() {
           nezávislých měření. Jejich rozpětí ukazuje rozdíly postupů, ale nezachytí chybu společnou jejich vstupům.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/snow-permafrost/noaa-arctic-snow-mass-1981-2025.png"
-              alt="Dubnové odchylky hmotnosti sněhu v severoamerické a euroasijské Arktidě v letech 1981 až 2025"
-              width={1500}
-              height={1500}
-              sizes="(max-width: 900px) 1100px, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Jediný panel porovnává dubnovou hmotnost sněhu v severoamerické (černá) a euroasijské (červená) Arktidě
-            v letech 1981–2025. Svislá osa je standardizovaná odchylka od průměru 1991–2020, definovaná u předchozího
-            grafu. Kolečka jsou roční hodnoty, silné čáry pětileté průměry a barevná pásma rozpětí dostupných
-            datových produktů, nikoli úplný interval nejistoty. Plný bod označuje rok 2025. Graf ukazuje
-            duben. Květnová a červnová procenta v textu pocházejí z odděleného měsíčního vyhodnocení stejné zprávy.
-            Zdroj: <SourceLink id="DOI_10_25923_cfhv_c239">Mudryk et al., NOAA Arctic Report Card 2025, obr. 4</SourceLink>.
-            Převzato bez úprav podle <SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínek NOAA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/snow-permafrost/noaa-arctic-snow-mass-1981-2025.png"
+          alt="Dubnové odchylky hmotnosti sněhu v severoamerické a euroasijské Arktidě v letech 1981 až 2025"
+          width={1500}
+          height={1500}
+          sizes="(max-width: 900px) 1100px, 900px">
+          Jediný panel porovnává dubnovou hmotnost sněhu v severoamerické (černá) a euroasijské (červená) Arktidě
+          v letech 1981–2025. Svislá osa je standardizovaná odchylka od průměru 1991–2020, definovaná u předchozího
+          grafu. Kolečka jsou roční hodnoty, silné čáry pětileté průměry a barevná pásma rozpětí dostupných
+          datových produktů, nikoli úplný interval nejistoty. Plný bod označuje rok 2025. Graf ukazuje
+          duben. Květnová a červnová procenta v textu pocházejí z odděleného měsíčního vyhodnocení stejné zprávy.
+          Zdroj: <SourceLink id="DOI_10_25923_cfhv_c239">Mudryk et al., NOAA Arctic Report Card 2025, obr. 4</SourceLink>.
+          Převzato bez úprav podle <SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínek NOAA</SourceLink>.
+        </ArticleFigure>
 
         <p>
           GlobSnow vyjadřuje výsledek také jako hmotnost. Na nezaledněné pevnině severně od 40° mimo hory dosahovala v
@@ -675,29 +653,21 @@ export function SnowPermafrostArticle() {
           <SourceLink id="DOI_10_1038_s41467_018_08240_4">Biskaborn et al., 2019</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/snow-permafrost/biskaborn-global-permafrost-2007-2016.png"
-              alt="Globální mapy teploty permafrostu a její změny ve vrtech mezi lety 2007 a 2016"
-              width={2002}
-              height={1382}
-              sizes="(max-width: 900px) 1300px, 1000px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Měření sítě GTN-P. Mapy (a) a (b) ukazují průměrnou roční teplotu půdy v letech 2014–2016 na severní
-            polokouli a v Antarktidě ve 129 vrtech. Barvu hodnoty udává čtverec u každého vrtu. Mapy (c) a (d)
-            ukazují trend ze 123 vrtů za období 2007–2016 v °C za desetiletí. Barvu změny udává kolečko.
-            Modré pozadí vyznačuje souvislý a fialové méně souvislý
-            permafrost, nikoli teplotu naměřenou ve vrtu. Zdroj:{" "}
-            <SourceLink id="DOI_10_1038_s41467_018_08240_4">Biskaborn et al., 2019, obr. 2</SourceLink>,
-            licence <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">CC BY 4.0</SourceLink>.
-            Mapový podklad World Borders má podle původního popisku licenci CC BY-SA 3.0. Obrázek převzat bez úprav.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/snow-permafrost/biskaborn-global-permafrost-2007-2016.png"
+          alt="Globální mapy teploty permafrostu a její změny ve vrtech mezi lety 2007 a 2016"
+          width={2002}
+          height={1382}
+          sizes="(max-width: 900px) 1300px, 1000px">
+          Měření sítě GTN-P. Mapy (a) a (b) ukazují průměrnou roční teplotu půdy v letech 2014–2016 na severní
+          polokouli a v Antarktidě ve 129 vrtech. Barvu hodnoty udává čtverec u každého vrtu. Mapy (c) a (d)
+          ukazují trend ze 123 vrtů za období 2007–2016 v °C za desetiletí. Barvu změny udává kolečko.
+          Modré pozadí vyznačuje souvislý a fialové méně souvislý
+          permafrost, nikoli teplotu naměřenou ve vrtu. Zdroj:{" "}
+          <SourceLink id="DOI_10_1038_s41467_018_08240_4">Biskaborn et al., 2019, obr. 2</SourceLink>,
+          licence <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">CC BY 4.0</SourceLink>.
+          Mapový podklad World Borders má podle původního popisku licenci CC BY-SA 3.0. Obrázek převzat bez úprav.
+        </ArticleFigure>
 
         <h3 id="hluboke-profily">Hluboké profily a jejich opakované měření</h3>
         <p>
@@ -749,31 +719,23 @@ export function SnowPermafrostArticle() {
           na severu Aljašky a 0,1 až 0,3 °C za desetiletí ve vnitrozemí a na jižním úpatí Brooksova pohoří.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/snow-permafrost/noaa-alaska-permafrost-2024.jpg"
-              alt="Mapa aljašských vrtů a grafy teplot permafrostu v severní Aljašce a vnitrozemí do roku 2024"
-              width={1600}
-              height={2249}
-              sizes="(max-width: 900px) 1100px, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Nahoře jsou polohy dlouhodobých vrtů na Aljašce: žluté trojúhelníky označují sever, oranžové vnitrozemí.
-            Barvy podkladu rozlišují, jak souvisle je permafrost v krajině zastoupen. Horní část grafu pod mapou
-            ukazuje průměrnou roční teplotu v hloubce 15 m ve vnitrozemí (Interior), dolní část v hloubce 20 m
-            na severu (North Slope). V každé z obou částí patří jedna barva jednomu vrtu. Ve druhé části se tytéž
-            barvy opakují pro jiné vrty. Vodorovná osa
-            zachycuje roky přibližně 1978–2024 a svislá teplotu ve °C. Zápornější hodnota znamená chladnější půdu. Různý
-            začátek křivek ukazuje, že vrty nemají shodně dlouhý záznam. Zdroj:{" "}
-            <SourceLink id="WEB_NOAA_Arctic_Terrestrial_Carbon_Cycling_NOAA_Arctic_4138f338">NOAA Arctic Report Card 2024</SourceLink>.
-            Graf připravila Christina Shintani. Převzato bez úprav podle{" "}
-            <SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínek NOAA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/snow-permafrost/noaa-alaska-permafrost-2024.jpg"
+          alt="Mapa aljašských vrtů a grafy teplot permafrostu v severní Aljašce a vnitrozemí do roku 2024"
+          width={1600}
+          height={2249}
+          sizes="(max-width: 900px) 1100px, 900px">
+          Nahoře jsou polohy dlouhodobých vrtů na Aljašce: žluté trojúhelníky označují sever, oranžové vnitrozemí.
+          Barvy podkladu rozlišují, jak souvisle je permafrost v krajině zastoupen. Horní část grafu pod mapou
+          ukazuje průměrnou roční teplotu v hloubce 15 m ve vnitrozemí (Interior), dolní část v hloubce 20 m
+          na severu (North Slope). V každé z obou částí patří jedna barva jednomu vrtu. Ve druhé části se tytéž
+          barvy opakují pro jiné vrty. Vodorovná osa
+          zachycuje roky přibližně 1978–2024 a svislá teplotu ve °C. Zápornější hodnota znamená chladnější půdu. Různý
+          začátek křivek ukazuje, že vrty nemají shodně dlouhý záznam. Zdroj:{" "}
+          <SourceLink id="WEB_NOAA_Arctic_Terrestrial_Carbon_Cycling_NOAA_Arctic_4138f338">NOAA Arctic Report Card 2024</SourceLink>.
+          Graf připravila Christina Shintani. Převzato bez úprav podle{" "}
+          <SourceLink id="WEB_NOAA_Using_Content_FAQ">podmínek NOAA</SourceLink>.
+        </ArticleFigure>
 
         <p>
           Aktivní vrstva se mezi místy výrazně liší. Strand et al. vyhodnotili roky 2000–2018 a pro pět severských

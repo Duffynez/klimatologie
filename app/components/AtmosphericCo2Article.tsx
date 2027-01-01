@@ -1,3 +1,4 @@
+import ArticleFigure from "@/app/components/ArticleFigure";
 import Image from "@/app/components/ArticleImage";
 import { SourceLink } from "./SourceLink";
 
@@ -108,24 +109,18 @@ export function AtmosphericCo2Article() {
           </SourceLink>
         </p>
 
-        <figure className="article-figure">
-          <Image
-            className="article-figure__media"
-            src="/media/atmospheric-co2/mauna-loa-1958.jpg"
-            alt="Letecký pohled na observatoř Mauna Loa v roce 1958"
-            width={2817}
-            height={2156}
-            sizes="(max-width: 850px) 100vw, 770px"
-            unoptimized
-          />
-          <figcaption>
-            Observatoř Mauna Loa v roce 1958, kdy zde začalo pravidelné měření atmosférického CO₂. Stanice leží
-            přibližně 3 400 metrů nad mořem. Nad okolní inverzní vrstvou často zachytává vzduch přenášený přes
-            rozsáhlou část Tichého oceánu. Fotografie: NOAA Global Monitoring Laboratory, galerie observatoře
-            Mauna Loa. Dílo federální vlády USA.{" "}
-            <SourceLink id="WEB_NOAA_Mauna_Loa_Observatory_NOAA_Global_Monitoring_Lab_fe0040dc">Původ fotografie</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/atmospheric-co2/mauna-loa-1958.jpg"
+          alt="Letecký pohled na observatoř Mauna Loa v roce 1958"
+          width={2817}
+          height={2156}
+          sizes="(max-width: 850px) 100vw, 770px">
+          Observatoř Mauna Loa v roce 1958, kdy zde začalo pravidelné měření atmosférického CO₂. Stanice leží
+          přibližně 3 400 metrů nad mořem. Nad okolní inverzní vrstvou často zachytává vzduch přenášený přes
+          rozsáhlou část Tichého oceánu. Fotografie: NOAA Global Monitoring Laboratory, galerie observatoře
+          Mauna Loa. Dílo federální vlády USA.{" "}
+          <SourceLink id="WEB_NOAA_Mauna_Loa_Observatory_NOAA_Global_Monitoring_Lab_fe0040dc">Původ fotografie</SourceLink>
+        </ArticleFigure>
 
         <p>
           NOAA zahájila vlastní pravidelné odběry na Niwot Ridge v Coloradu v roce 1967 a průběžná měření na
@@ -184,22 +179,16 @@ export function AtmosphericCo2Article() {
           <SourceLink id="WEB_NOAA_Aircraft_Analysis">popis laboratorní sestavy NOAA</SourceLink>.
         </p>
 
-        <figure className="article-figure article-figure--sample">
-          <Image
-            className="article-figure__media"
-            src="/media/atmospheric-co2/noaa-air-flasks.jpg"
-            alt="Dvojice skleněných baněk NOAA používaných pro odběr okolního vzduchu"
-            width={300}
-            height={399}
-            sizes="300px"
-            unoptimized
-          />
-          <figcaption>
-            Skleněné baňky NOAA pro odběr okolního vzduchu. V síti se vzorky zpravidla odebírají v párech a
-            odesílají do laboratoře v Boulderu. Fotografie a popis: NOAA Global Monitoring Laboratory, „Surface
-            Flasks“. Dílo federální vlády USA.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--sample"
+          src="/media/atmospheric-co2/noaa-air-flasks.jpg"
+          alt="Dvojice skleněných baněk NOAA používaných pro odběr okolního vzduchu"
+          width={300}
+          height={399}
+          sizes="300px">
+          Skleněné baňky NOAA pro odběr okolního vzduchu. V síti se vzorky zpravidla odebírají v párech a
+          odesílají do laboratoře v Boulderu. Fotografie a popis: NOAA Global Monitoring Laboratory, „Surface
+          Flasks“. Dílo federální vlády USA.
+        </ArticleFigure>
 
         <h3 id="vzduch-v-ledu">Vzduch uzavřený v ledu</h3>
         <p>

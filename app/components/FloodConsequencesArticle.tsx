@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import type { ReactNode } from "react";
 import { ProjectionStudyFigure } from "./ProjectionStudyFigure";
 import { SourceLink } from "./SourceLink";
@@ -281,21 +281,21 @@ export function FloodConsequencesArticle() {
           <SourceLink id={extent}>(vrstva skutečného rozlivu)</SourceLink>{" "}
           <SourceLink id={chmuFinal}>(závěrečná zpráva, obr. 9.15)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <a href={mapMedia + "/rozliv.png"} aria-label="Otevřít mapu rozlivu v Krnově v plné velikosti">
-            <Image className="article-figure__media" src={mapMedia + "/rozliv.png"} width={1800} height={1200}
-              sizes="(max-width: 900px) 100vw, 780px" unoptimized
-              alt="Modře vyznačené území se táhne podél Opavy a Opavice a pokrývá velkou souvislou část centra Krnova. Dva body označují vodočty před soutokem." />
-          </a>
-          <figcaption>
-            Modrá výplň ukazuje zmapovaný rozliv na české straně hranice, body polohu obou vodočtů.
-            Výřez zahrnuje centrum města a část obou údolí. Podklad © ČÚZK jsme převedli do odstínů
-            šedi a překryli daty VÚV TGM a ČHMÚ.{" "}
-            <SourceLink id="DATA_CUZK_ZTM10">(topografická mapa)</SourceLink>{" "}
-            <SourceLink id={extent}>(původní rozliv)</SourceLink>{" "}
-            <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">(licence CC BY 4.0)</SourceLink>
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          link={mapMedia + "/rozliv.png"}
+          linkLabel="Otevřít mapu rozlivu v Krnově v plné velikosti"
+          src={mapMedia + "/rozliv.png"}
+          width={1800}
+          height={1200}
+          sizes="(max-width: 900px) 100vw, 780px"
+          alt="Modře vyznačené území se táhne podél Opavy a Opavice a pokrývá velkou souvislou část centra Krnova. Dva body označují vodočty před soutokem.">
+          Modrá výplň ukazuje zmapovaný rozliv na české straně hranice, body polohu obou vodočtů.
+          Výřez zahrnuje centrum města a část obou údolí. Podklad © ČÚZK jsme převedli do odstínů
+          šedi a překryli daty VÚV TGM a ČHMÚ.{" "}
+          <SourceLink id="DATA_CUZK_ZTM10">(topografická mapa)</SourceLink>{" "}
+          <SourceLink id={extent}>(původní rozliv)</SourceLink>{" "}
+          <SourceLink id="WEB_Creative_Commons_Deed_Attribution_4_0_International_Creative_Comm_f3dd853d">(licence CC BY 4.0)</SourceLink>
+        </ArticleFigure>
         <p>
           Hranici vody hydrologové složili z několika stop. Po povodni zaměřili místa, kam voda
           vystoupila, a využili snímky z letadel a družic. Snímek pořízený při poklesu hladiny

@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -106,21 +106,19 @@ export function CoulometryArticle() {
           reakce se zachyceným CO₂ potřebuje.{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">(SOP 2, oddíl 3)</SourceLink>
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image src="/media/coulometry/principle.svg" width={900} height={630} unoptimized
-              alt="Známá dávka vody se okyselí a CO₂ přejde nosným plynem do měřicí nádoby. Světelný detektor řídí proud vytvářející OH⁻ a přístroj sčítá prošlý náboj." />
-          </div>
-          <figcaption>
-            Modrá část schématu znázorňuje přípravu vzorku a přenos CO₂.
-            V zelené měřicí části se kyselost vyrovnává tvorbou OH⁻.
-            Oranžové šipky ukazují řízení proudu podle barvy roztoku a záznam náboje.
-            Vlastní schéma podle{" "}
-            <SourceLink id="DOI_10_2172_10194787">Johnsonova popisu měřicí soustavy</SourceLink>{" "}
-            a{" "}
-            <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">SOP 2</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll plain
+          src="/media/coulometry/principle.svg"
+          width={900}
+          height={630}
+          alt="Známá dávka vody se okyselí a CO₂ přejde nosným plynem do měřicí nádoby. Světelný detektor řídí proud vytvářející OH⁻ a přístroj sčítá prošlý náboj.">
+          Modrá část schématu znázorňuje přípravu vzorku a přenos CO₂.
+          V zelené měřicí části se kyselost vyrovnává tvorbou OH⁻.
+          Oranžové šipky ukazují řízení proudu podle barvy roztoku a záznam náboje.
+          Vlastní schéma podle{" "}
+          <SourceLink id="DOI_10_2172_10194787">Johnsonova popisu měřicí soustavy</SourceLink>{" "}
+          a{" "}
+          <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">SOP 2</SourceLink>.
+        </ArticleFigure>
         <h3>Jak převádíme náboj na množství CO₂</h3>
         <p>
           Proud říká, jak rychle prochází elektrický náboj. Při stálém proudu
@@ -153,21 +151,21 @@ export function CoulometryArticle() {
           Reakce a jejich vzájemné poměry uvádí{" "}
           <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">SOP 2, oddíl 3</SourceLink>.
         </p>
-        <figure className="article-figure">
-          <Image src="/media/coulometry/coulometer-usgs.jpg" width={2868} height={4032} unoptimized
-            style={{ maxHeight: "36rem", width: "auto", marginInline: "auto" }}
-            alt="Modrý laboratorní coulometr UIC s ovládací obrazovkou a tmavým krytem měřicí části pod ní, používaný pro rozpuštěný anorganický uhlík ve vodě." />
-          <figcaption>
-            Coulometr UIC pro rozbory rozpuštěného anorganického uhlíku ve vodě.
-            Nahoře je ovládací obrazovka, pod ní zakrytá měřicí část. Příprava
-            vzorku a oddělení CO₂ probíhají v připojené aparatuře.
-            USGS používá tento druh přístroje také při{" "}
-            <SourceLink id="2026_USGS_Gas_Hydrates_Biogeochemistry">výzkumu uhlíkového cyklu v mořském prostředí</SourceLink>.
-            Foto{" "}
-            <SourceLink id="2018_USGS_Coulometer_Photo">Adrian Mann / USGS, Woods Hole Coastal and Marine Science Center</SourceLink>,
-            zveřejněno 6. listopadu 2018, public domain.
-          </figcaption>
-        </figure>
+        <ArticleFigure plain
+          src="/media/coulometry/coulometer-usgs.jpg"
+          width={2868}
+          height={4032}
+          imageStyle={{ maxHeight: "36rem", width: "auto", marginInline: "auto" }}
+          alt="Modrý laboratorní coulometr UIC s ovládací obrazovkou a tmavým krytem měřicí části pod ní, používaný pro rozpuštěný anorganický uhlík ve vodě.">
+          Coulometr UIC pro rozbory rozpuštěného anorganického uhlíku ve vodě.
+          Nahoře je ovládací obrazovka, pod ní zakrytá měřicí část. Příprava
+          vzorku a oddělení CO₂ probíhají v připojené aparatuře.
+          USGS používá tento druh přístroje také při{" "}
+          <SourceLink id="2026_USGS_Gas_Hydrates_Biogeochemistry">výzkumu uhlíkového cyklu v mořském prostředí</SourceLink>.
+          Foto{" "}
+          <SourceLink id="2018_USGS_Coulometer_Photo">Adrian Mann / USGS, Woods Hole Coastal and Marine Science Center</SourceLink>,
+          zveřejněno 6. listopadu 2018, public domain.
+        </ArticleFigure>
         <h3>Jak vznikne kalibrovaný výsledek</h3>
         <p>
           Odezva bývá ukládána jako počet elektronických impulzů, v dokumentaci
@@ -345,19 +343,17 @@ export function CoulometryArticle() {
           28,70801 ml vody o hustotě 1,026871 g/ml, tedy přibližně 0,0294794 kg.
           Pro první rozbor přístroj zaznamenal následující průběh:
         </p>
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image src="/media/coulometry/record.svg" width={900} height={490} unoptimized
-              alt="Deset kumulativních odečtů prvního rozboru. Počet impulzů rychle roste během prvních čtyř minut a potom se ustálí na 301133." />
-          </div>
-          <figcaption>
-            Vodorovná osa udává minuty podle výpisu, svislá nasčítané impulzy
-            coulometru. Body jsou zveřejněné odečty prvního rozboru, spojnice
-            usnadňuje sledování jejich pořadí. Ustálení ukazuje konec přísunu
-            měřitelného CO₂ ze vzorku. Vlastní graf dat z{" "}
-            <SourceLink id="DOI_10_2172_10194787">obrázku 10 manuálu</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile" scroll plain
+          src="/media/coulometry/record.svg"
+          width={900}
+          height={490}
+          alt="Deset kumulativních odečtů prvního rozboru. Počet impulzů rychle roste během prvních čtyř minut a potom se ustálí na 301133.">
+          Vodorovná osa udává minuty podle výpisu, svislá nasčítané impulzy
+          coulometru. Body jsou zveřejněné odečty prvního rozboru, spojnice
+          usnadňuje sledování jejich pořadí. Ustálení ukazuje konec přísunu
+          měřitelného CO₂ ze vzorku. Vlastní graf dat z{" "}
+          <SourceLink id="DOI_10_2172_10194787">obrázku 10 manuálu</SourceLink>.
+        </ArticleFigure>
         <p>
           Poslední odečet prvního rozboru je 301 133 impulzů. Tehdejší převod
           přístroje používal 4824,45 impulzu na mikromol, takže první podíl dává

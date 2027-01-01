@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -62,20 +62,19 @@ export function DendrochronologyArticle() {
           dřeva lze odebrat také příčný řez kmenem.{" "}
           <SourceLink id="2003_GrissinoMayer_IncrementBorer">(Grissino-Mayer 2003, s. 64–70)</SourceLink>
         </p>
-        <figure className="article-figure article-figure--instrument">
-          <Image className="article-figure__media" src="/media/dendrochronology/increment-borer.png"
-            alt="Tři snímky odběru dřeva: otáčení modrou příčnou rukojetí nebozezu, vytažení tenkého válečku kovovou lžičkou a detail letokruhů na získaném vývrtu."
-            width={1336} height={1763} unoptimized />
-          <figcaption>
-            Odběr borovice těžké při výzkumu růstu a minulého prostředí
-            v Dinosaur National Monument v USA. Nahoře je přírůstový nebozez
-            v kmeni a vyjímání vzorku, dole vývrt s viditelnými letokruhy.
-            USGS zveřejnil sestavu v roce 2023.
-            Foto ReBecca Hunt-Foster / National Park Service.{" "}
-            <SourceLink id="WEB_USGS_Tree_Coring_2023">Původ a kontext snímků</SourceLink>.{" "}
-            <SourceLink id="WEB_NPS_Public_Domain">Dílo americké federální správy, public domain v USA</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--instrument"
+          src="/media/dendrochronology/increment-borer.png"
+          alt="Tři snímky odběru dřeva: otáčení modrou příčnou rukojetí nebozezu, vytažení tenkého válečku kovovou lžičkou a detail letokruhů na získaném vývrtu."
+          width={1336}
+          height={1763}>
+          Odběr borovice těžké při výzkumu růstu a minulého prostředí
+          v Dinosaur National Monument v USA. Nahoře je přírůstový nebozez
+          v kmeni a vyjímání vzorku, dole vývrt s viditelnými letokruhy.
+          USGS zveřejnil sestavu v roce 2023.
+          Foto ReBecca Hunt-Foster / National Park Service.{" "}
+          <SourceLink id="WEB_USGS_Tree_Coring_2023">Původ a kontext snímků</SourceLink>.{" "}
+          <SourceLink id="WEB_NPS_Public_Domain">Dílo americké federální správy, public domain v USA</SourceLink>.
+        </ArticleFigure>
         <p>
           Vývrt se upevní do podložky a jeho povrch se jemně obrousí,
           aby pod lupou nebo mikroskopem vynikla rozhraní letokruhů.
@@ -112,18 +111,17 @@ export function DendrochronologyArticle() {
           radiouhlíkové metody i zkoumání minulých podmínek.{" "}
           <SourceLink id="DOI_10_1017_S003382220003304X">(Friedrich a kol., 2004)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/dendrochronology/crossdating.svg"
-            alt="Staré dřevo a živý strom mají překrývající se úsek se stejným pořadím užších a širších letokruhů. Jejich přiřazení prodlouží kalendářní záznam do minulosti."
-            width={720} height={620} unoptimized />
-          <figcaption>
-            Sloupky představují proměnlivou šířku letokruhů, nikoli řez kmenem.
-            Barevně vyznačený překryv spojuje stejné roky v obou vzorcích.
-            Staré dřevo prodlužuje záznam vlevo, živý strom jej ukotvuje
-            ke známým rokům vpravo. Vlastní ilustrační schéma podle{" "}
-            <SourceLink id="WEB_NPS_Dendrochronology_2019">popisu křížového datování</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/dendrochronology/crossdating.svg"
+          alt="Staré dřevo a živý strom mají překrývající se úsek se stejným pořadím užších a širších letokruhů. Jejich přiřazení prodlouží kalendářní záznam do minulosti."
+          width={720}
+          height={620}>
+          Sloupky představují proměnlivou šířku letokruhů, nikoli řez kmenem.
+          Barevně vyznačený překryv spojuje stejné roky v obou vzorcích.
+          Staré dřevo prodlužuje záznam vlevo, živý strom jej ukotvuje
+          ke známým rokům vpravo. Vlastní ilustrační schéma podle{" "}
+          <SourceLink id="WEB_NPS_Dendrochronology_2019">popisu křížového datování</SourceLink>.
+        </ArticleFigure>
 
         <h3>Měření šířky a porovnání průběhů</h3>
         <p>
@@ -370,18 +368,17 @@ export function DendrochronologyArticle() {
           vyjde −0,061. V tomto porovnání tedy nejlépe souhlasí původní
           přiřazení ke stejným rokům.
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/dendrochronology/width-comparison.svg"
-            alt="Dva průběhy naměřených šířek letokruhů od roku 1950 do roku 1989 ve stejném měřítku. Vzorky sdílejí některé vzestupy a poklesy, ale liší se velikostí přírůstků."
-            width={720} height={680} unoptimized />
-          <figcaption>
-            Vodorovná osa ukazuje kalendářní rok, svislé osy šířku letokruhu
-            v milimetrech. Oba panely mají stejné měřítko. Vykresleny jsou
-            původní šířky, bez vyhlazení a odstranění věkového průběhu.
-            Vlastní graf ze{" "}
-            <SourceLink id="DATA_Briffa_2013_Yamal">zveřejněného souboru YAD</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/dendrochronology/width-comparison.svg"
+          alt="Dva průběhy naměřených šířek letokruhů od roku 1950 do roku 1989 ve stejném měřítku. Vzorky sdílejí některé vzestupy a poklesy, ale liší se velikostí přírůstků."
+          width={720}
+          height={680}>
+          Vodorovná osa ukazuje kalendářní rok, svislé osy šířku letokruhu
+          v milimetrech. Oba panely mají stejné měřítko. Vykresleny jsou
+          původní šířky, bez vyhlazení a odstranění věkového průběhu.
+          Vlastní graf ze{" "}
+          <SourceLink id="DATA_Briffa_2013_Yamal">zveřejněného souboru YAD</SourceLink>.
+        </ArticleFigure>
         <p>
           Ukázka vysvětluje, proč při datování hledáme delší společný vzor.
           Porovnání dvou vzorků a tří posunů ověřuje jen malou část práce.

@@ -49,7 +49,7 @@ Založte všechny nové záznamy v centrálním katalogu podle `docs/SOURCES-AND
 
 ### Krok 3: média
 
-Uložte zveřejňovaná média do samostatné složky `public/media/<slug-nebo-tema>/`. Rastrový obrázek uložte v původní podobě, vložte ho komponentou `ArticleImage` a spusťte `node scripts/build-image-variants.mjs`, který pro zobrazení vytvoří zmenšenou kopii ve WebP ([ARCHITECTURE.md, oddíl Zmenšené kopie obrázků](ARCHITECTURE.md#zmenšené-kopie-obrázků)). K videu přiložte české titulky ve formátu WebVTT, i když je bez zvuku. Nepoužívejte vzdálený obrázek jako jedinou kopii zveřejněného vizuálu. U každého obrázku uchovejte dohledatelný zdroj a licenci v článku nebo v databázi zdrojů.
+Uložte zveřejňovaná média do samostatné složky `public/media/<slug-nebo-tema>/`. Obrázek s popiskem vložte komponentou `ArticleFigure` ([ARCHITECTURE.md, oddíl Obrázek s popiskem](ARCHITECTURE.md#obrázek-s-popiskem)), samostatný obrázek komponentou `ArticleImage`. Rastrový obrázek uložte v původní podobě a spusťte `node scripts/build-image-variants.mjs`, který pro zobrazení vytvoří zmenšenou kopii ve WebP ([ARCHITECTURE.md, oddíl Zmenšené kopie obrázků](ARCHITECTURE.md#zmenšené-kopie-obrázků)). K videu přiložte české titulky ve formátu WebVTT, i když je bez zvuku. Nepoužívejte vzdálený obrázek jako jedinou kopii zveřejněného vizuálu. U každého obrázku uchovejte dohledatelný zdroj a licenci v článku nebo v databázi zdrojů.
 
 ### Krok 4: komponenta článku
 

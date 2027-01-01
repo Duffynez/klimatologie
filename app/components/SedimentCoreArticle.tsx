@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { Equation, InlineMath } from "./Equation";
 import { SourceLink } from "./SourceLink";
 
@@ -86,19 +86,18 @@ export function SedimentCoreArticle() {
           Archivní polovina umožňuje opakované prohlížení a další měření.{" "}
           <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">(Abrantesová a kol. 2024, oddíl 1.5)</SourceLink>
         </p>
-        <figure className="article-figure article-figure--instrument">
-          <Image className="article-figure__media" src="/media/sediment-cores/whole-core-logger.jpg"
-            alt="Hisashi Ikeda stojí u vodorovné měřicí dráhy se sedimentárním jádrem v plastovém obalu. Nad dráhou jsou snímače a obrazovky s průběhy měření."
-            width={750} height={1000} unoptimized />
-          <figcaption>
-            Hisashi Ikeda u přístroje pro měření celých jader na lodi
-            JOIDES Resolution během expedice 397 v roce 2022.
-            Jádro se posouvá v měřicí dráze mezi snímači vlastností sedimentu.
-            Foto: Xiaolei Pang / IODP, IODP JRSO, beze změny.{" "}
-            <SourceLink id="WEB_IODP_397_Logger_Photo">Původní snímek</SourceLink>.{" "}
-            <SourceLink id="WEB_IODP_Photo_License">Licence CC BY 4.0</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--instrument"
+          src="/media/sediment-cores/whole-core-logger.jpg"
+          alt="Hisashi Ikeda stojí u vodorovné měřicí dráhy se sedimentárním jádrem v plastovém obalu. Nad dráhou jsou snímače a obrazovky s průběhy měření."
+          width={750}
+          height={1000}>
+          Hisashi Ikeda u přístroje pro měření celých jader na lodi
+          JOIDES Resolution během expedice 397 v roce 2022.
+          Jádro se posouvá v měřicí dráze mezi snímači vlastností sedimentu.
+          Foto: Xiaolei Pang / IODP, IODP JRSO, beze změny.{" "}
+          <SourceLink id="WEB_IODP_397_Logger_Photo">Původní snímek</SourceLink>.{" "}
+          <SourceLink id="WEB_IODP_Photo_License">Licence CC BY 4.0</SourceLink>.
+        </ArticleFigure>
         <p>
           Fotografie rozříznutého jádra zachytí barvy a rozhraní vrstev.
           Další přístroje měří například hustotu nebo magnetickou susceptibilitu,
@@ -142,19 +141,18 @@ export function SedimentCoreArticle() {
           Core Composite Depth below Sea Floor, tedy složená hloubka pod dnem.{" "}
           <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">(Abrantesová a kol. 2024, oddíl 8)</SourceLink>
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/sediment-cores/princip.svg"
-            alt="Dva vrty mají stejné barevné vrstvy, ale mezery na různých místech. Po přiřazení odpovídajících vrstev se ze zeleně označených úseků sestaví návazný sloupec, ke kterému se následně přiřadí stáří."
-            width={720} height={860} unoptimized />
-          <figcaption>
-            Barevné pásy znázorňují stejné vrstvy ve dvou blízkých vrtech.
-            Přerušení bílými mezerami představuje chybějící odběr.
-            Zelené obrysy označují vybrané úseky. Sestavení společného
-            sloupce ještě neurčuje jeho stáří. Vlastní schéma podle{" "}
-            <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">metodiky expedice 397</SourceLink>,
-            bez hloubkového měřítka.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/sediment-cores/princip.svg"
+          alt="Dva vrty mají stejné barevné vrstvy, ale mezery na různých místech. Po přiřazení odpovídajících vrstev se ze zeleně označených úseků sestaví návazný sloupec, ke kterému se následně přiřadí stáří."
+          width={720}
+          height={860}>
+          Barevné pásy znázorňují stejné vrstvy ve dvou blízkých vrtech.
+          Přerušení bílými mezerami představuje chybějící odběr.
+          Zelené obrysy označují vybrané úseky. Sestavení společného
+          sloupce ještě neurčuje jeho stáří. Vlastní schéma podle{" "}
+          <SourceLink id="DOI_10_14379_iodp_proc_397_102_2024">metodiky expedice 397</SourceLink>,
+          bez hloubkového měřítka.
+        </ArticleFigure>
 
         <h3>Jak hloubce přiřadíme stáří</h3>
         <p>
@@ -365,19 +363,18 @@ export function SedimentCoreArticle() {
           centimetrového vzorkování. Skutečné časové rozlišení dále ovlivňuje
           promíchání a uchování sedimentu.
         </p>
-        <figure className="article-figure">
-          <Image className="article-figure__media" src="/media/sediment-cores/age-depth.svg"
-            alt="Dva body vztahu stáří a složené hloubky: 179,62 metru při stáří 1 441,8 tisíce let a 180,92 metru při 1 457,4 tisíce let. Jejich spojnice vyjadřuje průměrné tempo v úseku."
-            width={720} height={520} unoptimized />
-          <figcaption>
-            Hloubka roste směrem dolů, stáří doprava.
-            Body jsou publikované datovací úrovně. Spojnice znázorňuje
-            průměrné tempo mezi nimi. Původní tabulka uvádí pro tento interval
-            stejný výsledek, přibližně 8,33 cm za tisíc let.
-            Vlastní graf z{" "}
-            <SourceLink id="DOI_10_14379_iodp_proc_397_204supp_2026">dat Hodella a kolegů</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/sediment-cores/age-depth.svg"
+          alt="Dva body vztahu stáří a složené hloubky: 179,62 metru při stáří 1 441,8 tisíce let a 180,92 metru při 1 457,4 tisíce let. Jejich spojnice vyjadřuje průměrné tempo v úseku."
+          width={720}
+          height={520}>
+          Hloubka roste směrem dolů, stáří doprava.
+          Body jsou publikované datovací úrovně. Spojnice znázorňuje
+          průměrné tempo mezi nimi. Původní tabulka uvádí pro tento interval
+          stejný výsledek, přibližně 8,33 cm za tisíc let.
+          Vlastní graf z{" "}
+          <SourceLink id="DOI_10_14379_iodp_proc_397_204supp_2026">dat Hodella a kolegů</SourceLink>.
+        </ArticleFigure>
         <details className="article-details">
           <summary>Data a postup pro zopakování</summary>
           <p>

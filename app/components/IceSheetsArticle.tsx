@@ -1,4 +1,4 @@
-import Image from "@/app/components/ArticleImage";
+import ArticleFigure from "@/app/components/ArticleFigure";
 import { SourceLink } from "./SourceLink";
 
 export function IceSheetsArticle() {
@@ -53,28 +53,20 @@ export function IceSheetsArticle() {
           <SourceLink id="DOI_10_5194_essd_15_1597_2023">Otosaka et al., 2023, oddíl 3</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/ice-sheets/nasa-grace-polar-mass-2025.png"
-              alt="Mapy změny hmotnosti pevninského ledu v Grónsku a Antarktidě od dubna 2002 do března 2025"
-              width={1920}
-              height={1080}
-              sizes="(max-width: 900px) 980px, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Změna hmotnosti pevninského ledu od dubna 2002 do března 2025 podle družic GRACE a GRACE-FO. Barva
-            vyjadřuje změnu hmotnosti přepočtenou na metry vodního ekvivalentu: červená označuje úbytek, modrá
-            přírůstek. Vodní ekvivalent je tloušťka vrstvy vody o stejné hmotnosti jako změna sněhu a ledu.
-            Malý graf má na vodorovné ose roky, na svislé změnu hmotnosti v Gt. Žlutá křivka ukazuje Grónsko,
-            modrá Antarktidu. Šedé plochy kolem Antarktidy jsou plovoucí ledové šelfy. Vizualizace používá pouze
-            gravitační měření a má hrubší prostorové rozlišení než fotografie nebo výšková mapa. Zdroj a kredit:{" "}
-            <SourceLink id="WEB_NASA_NASA_Scientific_Visualization_Studio_GRACE_and_G_1879a9f3">NASA a JPL/Caltech, 2025</SourceLink>.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/ice-sheets/nasa-grace-polar-mass-2025.png"
+          alt="Mapy změny hmotnosti pevninského ledu v Grónsku a Antarktidě od dubna 2002 do března 2025"
+          width={1920}
+          height={1080}
+          sizes="(max-width: 900px) 980px, 900px">
+          Změna hmotnosti pevninského ledu od dubna 2002 do března 2025 podle družic GRACE a GRACE-FO. Barva
+          vyjadřuje změnu hmotnosti přepočtenou na metry vodního ekvivalentu: červená označuje úbytek, modrá
+          přírůstek. Vodní ekvivalent je tloušťka vrstvy vody o stejné hmotnosti jako změna sněhu a ledu.
+          Malý graf má na vodorovné ose roky, na svislé změnu hmotnosti v Gt. Žlutá křivka ukazuje Grónsko,
+          modrá Antarktidu. Šedé plochy kolem Antarktidy jsou plovoucí ledové šelfy. Vizualizace používá pouze
+          gravitační měření a má hrubší prostorové rozlišení než fotografie nebo výšková mapa. Zdroj a kredit:{" "}
+          <SourceLink id="WEB_NASA_NASA_Scientific_Visualization_Studio_GRACE_and_G_1879a9f3">NASA a JPL/Caltech, 2025</SourceLink>.
+        </ArticleFigure>
 
         <h2 id="historie">Historie pozorování</h2>
         <p>
@@ -171,24 +163,18 @@ export function IceSheetsArticle() {
           <SourceLink id="DOI_10_1038_s41558_019_0456_2">Tapley et al., 2019, rámeček 1</SourceLink>
         </p>
 
-        <figure className="article-figure">
-          <Image
-            className="article-figure__media"
-            src="/media/ice-sheets/nasa-grace-how-gravity-is-measured.jpg"
-            alt="Čtyři fáze přeletu dvojice družic GRACE-FO nad oblastí s větší hmotností"
-            width={798}
-            height={719}
-            sizes="(max-width: 900px) 100vw, 760px"
-            unoptimized
-          />
-          <figcaption>
-            Princip gravitačního měření ve čtyřech okamžicích přeletu. Družice udržují přibližně stejnou dráhu, ale
-            jejich vzájemná vzdálenost se při průletu nad místem s větší hmotností nejprve zvětší a potom zmenší. Z
-            mnoha takových změn vzniká měsíční mapa. Obrázek vysvětluje měření vzdálenosti, nikoli velikost změny
-            grónského nebo antarktického ledu. Zdroj: <SourceLink id="WEB_NASA_How_GRACE_FO_Measures_Gravity_GRACE_FO_3fe022bf">NASA/JPL</SourceLink>.
-            Kredit podle zdrojové stránky: NASA.
-          </figcaption>
-        </figure>
+        <ArticleFigure
+          src="/media/ice-sheets/nasa-grace-how-gravity-is-measured.jpg"
+          alt="Čtyři fáze přeletu dvojice družic GRACE-FO nad oblastí s větší hmotností"
+          width={798}
+          height={719}
+          sizes="(max-width: 900px) 100vw, 760px">
+          Princip gravitačního měření ve čtyřech okamžicích přeletu. Družice udržují přibližně stejnou dráhu, ale
+          jejich vzájemná vzdálenost se při průletu nad místem s větší hmotností nejprve zvětší a potom zmenší. Z
+          mnoha takových změn vzniká měsíční mapa. Obrázek vysvětluje měření vzdálenosti, nikoli velikost změny
+          grónského nebo antarktického ledu. Zdroj: <SourceLink id="WEB_NASA_How_GRACE_FO_Measures_Gravity_GRACE_FO_3fe022bf">NASA/JPL</SourceLink>.
+          Kredit podle zdrojové stránky: NASA.
+        </ArticleFigure>
 
         <p>
           Gravitační mapa zachytí všechny přesuny hmoty, nejen led. Už při výpočtu gravitačního pole se proto odstraňuje
@@ -398,28 +384,20 @@ export function IceSheetsArticle() {
           výrazně ovlivňuje gravitační odhad. <SourceLink id="DOI_10_5194_essd_15_1597_2023">Otosaka et al., 2023</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/ice-sheets/imbie-method-comparison-2023.png"
-              alt="Srovnání změny hmotnosti Antarktidy a Grónska podle výškoměrů, gravitačních družic a metody vstup–výstup"
-              width={4695}
-              height={2969}
-              sizes="(max-width: 900px) 980px, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Srovnání průměrné roční změny hmotnosti ve třech skupinách měření ve vydání IMBIE z roku 2023. Panel a zachycuje roky
-            2002–2019 pro celou Antarktidu (AIS), západní Antarktidu (WAIS), východní Antarktidu (EAIS) a Antarktický
-            poloostrov (APIS). Panel b zachycuje Grónsko (GrIS) v letech 2003–2018. Růžová označuje družicové
-            výškoměry, zelená gravitační měření a modrá metodu vstup–výstup. Úsečky vyjadřují nejistotu. Šedý obdélník
-            je spojený odhad IMBIE s nejistotou spočtenou z chyb vstupních odhadů. Hodnoty pod nulou znamenají úbytek. Zdroj: obr. 3 v práci{" "}
-            <SourceLink id="DOI_10_5194_essd_15_1597_2023">Otosaka et al., 2023</SourceLink>.
-            Licence CC BY 4.0, obrázek převzat beze změny.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/ice-sheets/imbie-method-comparison-2023.png"
+          alt="Srovnání změny hmotnosti Antarktidy a Grónska podle výškoměrů, gravitačních družic a metody vstup–výstup"
+          width={4695}
+          height={2969}
+          sizes="(max-width: 900px) 980px, 900px">
+          Srovnání průměrné roční změny hmotnosti ve třech skupinách měření ve vydání IMBIE z roku 2023. Panel a zachycuje roky
+          2002–2019 pro celou Antarktidu (AIS), západní Antarktidu (WAIS), východní Antarktidu (EAIS) a Antarktický
+          poloostrov (APIS). Panel b zachycuje Grónsko (GrIS) v letech 2003–2018. Růžová označuje družicové
+          výškoměry, zelená gravitační měření a modrá metodu vstup–výstup. Úsečky vyjadřují nejistotu. Šedý obdélník
+          je spojený odhad IMBIE s nejistotou spočtenou z chyb vstupních odhadů. Hodnoty pod nulou znamenají úbytek. Zdroj: obr. 3 v práci{" "}
+          <SourceLink id="DOI_10_5194_essd_15_1597_2023">Otosaka et al., 2023</SourceLink>.
+          Licence CC BY 4.0, obrázek převzat beze změny.
+        </ArticleFigure>
 
         <p>
           Graf současně ukazuje hranici takového srovnání. Každý sloupec je průměr za celé společné období, takže
@@ -477,28 +455,20 @@ export function IceSheetsArticle() {
           <SourceLink id="DOI_10_5194_essd_15_1597_2023">Otosaka et al., 2023</SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/ice-sheets/imbie-cumulative-mass-2023.png"
-              alt="Kumulovaná změna hmotnosti Grónska, Antarktidy a jejích tří oblastí v letech 1992 až 2020"
-              width={4532}
-              height={2204}
-              sizes="(max-width: 900px) 980px, 900px"
-              unoptimized
-            />
-          </div>
-          <figcaption>
-            Kumulovaná změna hmotnosti od ledna 1992 do prosince 2020. Modrá křivka ukazuje Grónsko, fialová celou
-            Antarktidu, zelená západní Antarktidu, žlutá východní Antarktidu a červená Antarktický poloostrov. Levá osa
-            je změna v gigatunách, pravá odpovídající příspěvek ke globální střední hladině moře. Barevná pole
-            vyjadřují nejistotu vypočtenou skládáním chyb v čase. Plné čáry jsou vyhodnocení z roku 2023,
-            čárkované starší vydání IMBIE. Graf neobsahuje revizi publikovanou v roce 2026. Zdroj:
-            obr. 4 v práci <SourceLink id="DOI_10_5194_essd_15_1597_2023">Otosaka et al., 2023</SourceLink>.
-            Licence CC BY 4.0, obrázek převzat beze změny.
-          </figcaption>
-        </figure>
+        <ArticleFigure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide" scroll
+          src="/media/ice-sheets/imbie-cumulative-mass-2023.png"
+          alt="Kumulovaná změna hmotnosti Grónska, Antarktidy a jejích tří oblastí v letech 1992 až 2020"
+          width={4532}
+          height={2204}
+          sizes="(max-width: 900px) 980px, 900px">
+          Kumulovaná změna hmotnosti od ledna 1992 do prosince 2020. Modrá křivka ukazuje Grónsko, fialová celou
+          Antarktidu, zelená západní Antarktidu, žlutá východní Antarktidu a červená Antarktický poloostrov. Levá osa
+          je změna v gigatunách, pravá odpovídající příspěvek ke globální střední hladině moře. Barevná pole
+          vyjadřují nejistotu vypočtenou skládáním chyb v čase. Plné čáry jsou vyhodnocení z roku 2023,
+          čárkované starší vydání IMBIE. Graf neobsahuje revizi publikovanou v roce 2026. Zdroj:
+          obr. 4 v práci <SourceLink id="DOI_10_5194_essd_15_1597_2023">Otosaka et al., 2023</SourceLink>.
+          Licence CC BY 4.0, obrázek převzat beze změny.
+        </ArticleFigure>
 
         <h3>Aktualizace IMBIE do roku 2023</h3>
         <p>
