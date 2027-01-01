@@ -11,7 +11,7 @@ test("the about page names the author and gives a working e-mail link", async ()
   const html = await readFile(new URL("o-projektu/index.html", client), "utf8");
   const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? "";
   assert.match(main, /<h1>O projektu<\/h1>/);
-  assert.match(main, /<p[^>]*>Matouš Brunát<\/p>/);
+  assert.match(main, /<p[^>]*>Hlavní autor: Matouš Brunát<\/p>/);
   assert.match(main, /<a href="mailto:mates\.brunat@gmail\.com">mates\.brunat@gmail\.com<\/a>/);
   assert.match(html, /"@type":"AboutPage"/);
   const sitemap = await readFile(new URL("sitemap.xml", client), "utf8");
