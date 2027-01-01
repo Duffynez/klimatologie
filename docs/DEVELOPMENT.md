@@ -249,7 +249,7 @@ Cloudflare Web Analytics počítá jen zobrazení stránek. Vlastní události a
 
 S událostí odchází jen její název a cesta stránky. Neodchází identifikátor čtenáře, cookie, velikost obrazovky ani odkazující stránka. Úspěšná hledání se neměří. Dotaz se zaznamená malými písmeny, nejvýš 60 znaků, a text podobný e-mailu nebo dlouhému číslu se zahodí. Čtenář se zapnutým Do Not Track nebo Global Privacy Control se neměří. Stejná událost se z jedné stránky odešle nejvýš jednou.
 
-Událost se posílá jako požadavek na obrázek na adresu `eventEndpoint` s parametry `p` (název), `e=true` a `t` (cesta stránky). Tomu odpovídá příjem služby GoatCounter, adresa má tvar `https://KOD.goatcounter.com/count`. **Dokud je `eventEndpoint` prázdný, web nic neodesílá.** Pravidla hlídá `tests/measurement.test.mjs`.
+Událost se posílá jako požadavek na obrázek na adresu `eventEndpoint` s parametry `p` (název), `e=true` a `t` (cesta stránky). Tomu odpovídá příjem služby GoatCounter, web posílá na `https://klimatologie.goatcounter.com/count`. Přehled událostí je na `https://klimatologie.goatcounter.com`, účet spravuje provozovatelka. Prázdný `eventEndpoint` měření vypne. Pravidla hlídá `tests/measurement.test.mjs`.
 
 Dashboard analytiky ani účet nejsou součástí repozitáře. Do Gitu se neukládají přihlašovací údaje.
 
