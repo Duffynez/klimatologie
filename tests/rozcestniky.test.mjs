@@ -91,8 +91,10 @@ test("the same topic carries the same group name in every section", async () => 
 test("mechanism tiles mark main questions and name what the links to observations are", async () => {
   const html = await page("/mechanismy/");
   const tiles = [...html.matchAll(/<article class="mechanism-tile">[\s\S]*?<\/article>/g)].map(([tile]) => tile);
-  assert.equal(tiles.length, 23);
-  assert.equal(tiles.filter((tile) => tile.includes('<p class="mechanism-tile__category">Hlavní otázka</p>')).length, 8);
+  const catalogue = await readFile(new URL("../app/data/mechanisms.ts", import.meta.url), "utf8");
+  assert.equal(tiles.length, [...catalogue.matchAll(/^ {4}slug: "/gm)].length);
+  assert.ok(tiles.length >= 23, "Published mechanisms must not disappear: " + tiles.length);
+  assert.equal(tiles.filter((tile) => tile.includes('<p class="mechanism-tile__category">Hlavní otázka</p>')).length, [...catalogue.matchAll(/^ {4}isMainQuestion: true/gm)].length);
   for (const tile of tiles) {
     assert.match(tile, /<p class="mechanism-tile__observation-label">Vysvětluje pozorování<\/p><ul>(?:<li><a class="text-link" href="\/pozorovani\/[^"]+">[^<]+<\/a><\/li>)+<\/ul>/);
   }
@@ -187,7 +189,7 @@ test("the consequences directory has no hidden topic cards and old topic anchors
   const html = await page("/dusledky/");
   const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1];
   const tiles = [...main.matchAll(/<article class="mechanism-tile" id="tema-([^"]+)"><a class="mechanism-tile__content" id="([^"]+)" href="\/dusledky\/([^"/]+)\/">/g)];
-  assert.equal(tiles.length, 16);
+  assert.ok(tiles.length >= 16, "Published consequences must not disappear: " + tiles.length);
   assert.equal((main.match(/<article\b/g) ?? []).length, tiles.length, "Every article element is a visible tile");
   for (const [, tileId, linkId, slug] of tiles) {
     assert.equal(linkId, tileId, "Old address /dusledky/#" + tileId + " lands on the tile");

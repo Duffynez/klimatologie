@@ -2,6 +2,23 @@
 
 Tento dokument popisuje současný technický stav repozitáře. Odborný obsah článků se řídí soubory `CLAUDE.md` a `CONTENT.md`. Vlastní standardy mají [pozorování](../OBSERVATIONS.md), [metody](../METHODS.md), [mechanismy](../MECHANISMS.md), [projekce](../PROJECTIONS.md) a [důsledky](../CONSEQUENCES.md). Společný jazyk a srozumitelný výklad stanovuje [STYLE.md](../STYLE.md). Podklady pro konkrétní úkol vybíráme podle [CLAUDE.md](../CLAUDE.md).
 
+Soubor je dlouhý, čtěte jen oddíl, kterého se změna týká. Kdo na webu začíná, čte nejdřív [START.md](START.md).
+
+- [1. Základní charakter projektu](#1-základní-charakter-projektu): základní technologie
+- [2. Cesta požadavku stránkou](#2-cesta-požadavku-stránkou): hlavička, odkazy, přístupnost, obrázky a tabulky na telefonu
+- [3. Přehled adres](#3-přehled-adres): která stránka je ve kterém souboru, hledání, Kam dál, obsah článku
+- [4. Katalog není totéž co článek](#4-katalog-není-totéž-co-článek): rozcestníky a připojení článků po sekcích
+- [5. Článkové komponenty](#5-článkové-komponenty): z čeho se skládá článek, rovnice
+- [6. Datové katalogy](#6-datové-katalogy): který soubor v `app/data` co určuje
+- [7. Systém zdrojů](#7-systém-zdrojů): karta zdroje a citace
+- [8. Historická osa](#8-historická-osa): osa Historie a její filtry
+- [9. Interaktivní části](#9-interaktivní-části): krajina na úvodu, knihovna zdrojů, interaktivní pomůcky
+- [10. Vzhled a média](#10-vzhled-a-média): obrázky, pevné mezery, barvy a tmavý režim
+- [11. SEO, doména a analytika](#11-seo-doména-a-analytika): vyhledávače, náhled při sdílení, měření
+- [12. Co se edituje ručně a co se generuje](#12-co-se-edituje-ručně-a-co-se-generuje): generované soubory
+- [13. Build a nasazení](#13-build-a-nasazení): kontroly a nasazení
+- [14. Známé konstrukční dluhy](#14-známé-konstrukční-dluhy): známá slabá místa
+
 ## 1. Základní charakter projektu
 
 Klimatologie.eu je staticky exportovaná aplikace napsaná v Reactu a TypeScriptu. Používá konvence Next.js App Routeru, ale sestavení zajišťuje Vinext nad Vite.
@@ -47,7 +64,7 @@ Přístupnost hlídají tato společná místa:
 
 Tyto zásady kontroluje `tests/accessibility.test.mjs`.
 
-Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržované pole `navigation` v `app/components/SiteHeader.tsx`. Přidání nové hlavní sekce proto vyžaduje změnu routy i navigace. Položka sekce, ve které čtenář je, má atribut `aria-current="page"` a tmavý text s podtržením. Platí to pro rozcestník i pro každou stránku pod ním, úvodní stránka označí Úvod. Stránky mimo sekce (`/zacnete-tady/`, `/hledat/`) a stránka 404 neoznačí nic. Adresu stránky zjišťuje `usePathname`, kterou Vinext 0.0.50 dovolí jen v klientské komponentě. `SiteHeader` je proto klientská komponenta. Při statickém exportu se předvykreslí, takže označení je už v HTML každé stránky. Stránku 404 hlavička pozná podle značky `data-not-found` z `app/not-found.tsx`, protože ji GitHub Pages zobrazí i na adrese uvnitř sekce. Označení hlídá `tests/directories.test.mjs`. Odkazy „Začněte tady“ na `/zacnete-tady/` a „Hledat“ na `/hledat/` stojí v hlavičce mimo seznam navigace, aby osm odkazů na telefonu dál tvořilo mřížku 4 × 2. Na počítači jsou na konci řádku za navigací, do šířky 900 px vpravo vedle názvu webu s dotykovou výškou 40 px (třídy `.site-start-link` a `.site-search-link` v `app/globals.css`). Odkaz Začněte tady má podobu orámovaného tlačítka a na své stránce nese `aria-current="page"`. Mezi 901 a 1 000 px se hlavička vejde na jeden řádek díky menším mezerám a z odkazu Hledat zůstane jen lupa, popisek dál čtou čtečky. Patička (`SiteFooter.tsx`) opakuje celé menu: Začněte tady, sedm sekcí ze seznamu `app/data/sections.ts` a Hledat, na telefonu ve třech sloupcích s dotykovou výškou 44 px. Hlídá to `tests/menu.test.mjs` a `tests/uvod.test.mjs`.
+Hlavní navigace není odvozena automaticky ze složek. Je to ručně udržované pole `navigation` v `app/components/SiteHeader.tsx`. Přidání nové hlavní sekce proto vyžaduje změnu routy i navigace. Položka sekce, ve které čtenář je, má atribut `aria-current="page"` a tmavý text s podtržením. Platí to pro rozcestník i pro každou stránku pod ním, úvodní stránka označí Úvod. Stránky mimo sekce (`/zacnete-tady/`, `/hledat/`) a stránka 404 neoznačí nic. Adresu stránky zjišťuje `usePathname`, která funguje jen v klientské komponentě. `SiteHeader` je proto klientská komponenta. Při statickém exportu se předvykreslí, takže označení je už v HTML každé stránky. Stránku 404 hlavička pozná podle značky `data-not-found` z `app/not-found.tsx`, protože ji GitHub Pages zobrazí i na adrese uvnitř sekce. Označení hlídá `tests/directories.test.mjs`. Odkazy „Začněte tady“ na `/zacnete-tady/` a „Hledat“ na `/hledat/` stojí v hlavičce mimo seznam navigace, aby osm odkazů na telefonu dál tvořilo mřížku 4 × 2. Na počítači jsou na konci řádku za navigací, do šířky 900 px vpravo vedle názvu webu s dotykovou výškou 40 px (třídy `.site-start-link` a `.site-search-link` v `app/globals.css`). Odkaz Začněte tady má podobu orámovaného tlačítka a na své stránce nese `aria-current="page"`. Mezi 901 a 1 000 px se hlavička vejde na jeden řádek díky menším mezerám a z odkazu Hledat zůstane jen lupa, popisek dál čtou čtečky. Patička (`SiteFooter.tsx`) opakuje celé menu: Začněte tady, sedm sekcí ze seznamu `app/data/sections.ts` a Hledat, na telefonu ve třech sloupcích s dotykovou výškou 44 px. Hlídá to `tests/menu.test.mjs` a `tests/uvod.test.mjs`.
 
 ### Vnitřní adresy
 
@@ -129,21 +146,7 @@ Přenos se měří v prohlížeči nad hotovým sestavením: počítají se pož
 | `/projekce/uzemi/[scope]/` | `app/projekce/uzemi/[scope]/page.tsx` | Tři statické výběry podle území. Stejný rozcestník v `ProjectionDirectory` zachovává tematické skupiny. Štítek stránky má tvar „Projekce / Území“. Článek patří do výběru svého hlavního území (`area`) a do výběrů dalších území z pole `furtherAreas`. |
 | `/projekce/[slug]/` | `app/projekce/[slug]/page.tsx` | Popis tématu nebo celý článek s odkazy na pozorování, mechanismus a zdroj projekce. |
 | `/dusledky/` | `app/dusledky/page.tsx` | Tematické oblasti, otázky a příklady v `app/data/consequences.ts`. |
-| `/dusledky/vedra-a-zdravi/` | `app/dusledky/vedra-a-zdravi/page.tsx` | Článek o návštěvách pohotovostí a výjezdech záchranky za veder s deseti obrazy ze složky `public/media/dusledky/vedra-a-zdravi/`, propojený s dlaždicí přes `articleHref`. |
-| `/dusledky/umrti-v-horkych-dnech/` | `app/dusledky/umrti-v-horkych-dnech/page.tsx` | Úmrtí v horkých dnech: srpen 2015, česká vedra od roku 1994, cesta od horka k úmrtí, ohrožené skupiny, Evropa a svět, účinek ochrany, vývoj, podíl člověka a výhled. Dvanáct vlastních grafů, výpočet úmrtí po letech 2005–2026 z týdenních dat Eurostatu a teplot ČHMÚ. |
-| `/dusledky/povodne/` | `app/dusledky/povodne/page.tsx` | Povodně a jejich následky: září 2024 v Česku s oddílem o Krnově, české povodně od roku 1997 v cenách roku 2024, oběti a duševní zdraví, Evropa a svět, ochrana, vývoj od roku 1950, vliv oteplování a výhled. Data a skripty grafů jsou v `public/media/dusledky/povodne/`, mapa rozlivu v `public/media/dusledky/povoden-v-krnove/`. |
-| `/dusledky/priliv-v-pobreznich-ulicich/` | `app/dusledky/priliv-v-pobreznich-ulicich/page.tsx` | Zaplavování ulic při přílivu: Benátky od roku 1983, čidla na silnicích Severní Karolíny, doprava, obchody a domy, osm vodočtů světa, bariéry, podíl člověka a výhled. |
-| `/dusledky/povoden-v-krnove/` | `app/dusledky/povoden-v-krnove/page.tsx` | Původní adresa samostatného článku o Krnově. Přesměruje na `/dusledky/povodne/` a zachová kotvu, bez kotvy vede na oddíl `#krnov`. Není v sitemapě. Původní ID tématu převádí na rozcestníku `legacyTopicIds` v `app/data/consequences.ts`. |
-| `/dusledky/jarni-mraz-v-sadech/` | `app/dusledky/jarni-mraz-v-sadech/page.tsx` | Jarní mráz a úroda: české sady v letech 2024 a 2026, doba květu, ovocné druhy, réva, cukrovka a pšenice, Štýrsko a Michigan, kropení, vývoj od roku 1961, podíl člověka a výhled. Jedenáct vlastních grafů, výpočty z teplot a fenologie ČHMÚ a z modelů CMIP6. Dlaždice zachovává původní ID tématu. |
-| `/dusledky/horko-sucho-a-vynos-psenice/` | `app/dusledky/horko-sucho-a-vynos-psenice/page.tsx` | Pokus se suchem a závlahou v Praze-Ruzyni, české výnosy 1961–2026 podle teploty a vláhy května a června, horko při kvetení, půda, závlaha, podíl změny klimatu a výhled. Data a skripty grafů jsou v `public/media/dusledky/horko-sucho-a-vynos-psenice/`. |
-| `/dusledky/snih-a-letni-prutoky/` | `app/dusledky/snih-a-letni-prutoky/page.tsx` | Vydra v létě 2025, deset českých horských řek po zimách s málo a hodně sněhem, Alpy, Pád, Kalifornie, nádrže, vývoj od roku 1981, lidský vliv na sníh a výhled. |
-| `/dusledky/sucho-a-odumirani-smrku/` | `app/dusledky/sucho-a-odumirani-smrku/page.tsx` | Česká kůrovcová kalamita 2018–2021 v evidenci těžby, pokusy se suchem, rozdíly mezi porosty, Evropa, smíšený les, podíl oteplování a výhled. |
-| `/dusledky/posun-jara-a-souhra-druhu/` | `app/dusledky/posun-jara-a-souhra-druhu/page.tsx` | Rozcházející se načasování jara: české světlé období bylin v roce 2018, lužní les na Dyji, sýkory a housenky, srnčata, květy a opylovači, podíl člověka a výhled. Původní ID tématu `hnizdeni-a-potrava` převádí `legacyTopicIds` v `app/data/consequences.ts`. |
-| `/dusledky/nizka-voda-a-ricni-plavba/` | `app/dusledky/nizka-voda-a-ricni-plavba/page.tsx` | Nízká voda na Labi od roku 1888 a náklad v roce 2018, ponor lodí, Rýn, Dunaj, Mississippi a Amazonie, přehrady a jezy, podíl oteplování a výhled. Původní ID tématu `nizka-voda-a-plavba-na-labi` převádí `legacyTopicIds`. |
-| `/dusledky/permafrost-a-stavby/` | `app/dusledky/permafrost-a-stavby/page.tsx` | Domy, potrubí a silnice na tajícím permafrostu: prohlídka domů a mapa propadů v Point Lay, Špicberky, Alpy a ruská města, větraný prostor a chladicí trubky, vývoj, podíl oteplování a výhled škod. |
-| `/dusledky/okyselovani-more-a-schranky/` | `app/dusledky/okyselovani-more-a-schranky/page.tsx` | Úhyn larev v oregonské líhni v roce 2008, nasycení vody a první schránka, rozdíly mezi druhy, plovoucí plži, Balt a Severní moře, úprava vody a šlechtění, schránky ze sbírek, podíl lidských emisí a výhled. Původní ID tématu `okyselovani-more-a-ustrice` převádí `legacyTopicIds`. |
-| `/dusledky/zvirata-bez-morskeho-ledu/` | `app/dusledky/zvirata-bez-morskeho-ledu/page.tsx` | Úbytek mořského ledu a zvířata na něm závislá: vážení medvědů u Hudsonova zálivu, období bez ledu od roku 1979, mláďata tuleňů, mroži a tučňáci, rozdíly mezi pěti oblastmi, umělé závěje, podíl člověka a výhled. Původní ID tématu `ledni-medvedi-na-sousi` převádí `legacyTopicIds`. |
-| `/dusledky/vytapeni-a-chlazeni-domu/` | `app/dusledky/vytapeni-a-chlazeni-domu/page.tsx` | Plyn v únoru 2024 a 2025, denostupně, energie českých domácností, nevytopené a přehřáté byty, Evropa, zateplení a stínění, podíl oteplování a výhled. |
+| `/dusledky/<id>/` | `app/dusledky/<id>/page.tsx` a `layout.tsx` | Každý článek má vlastní složku a komponentu `*Article.tsx`. Dlaždici s ním spojuje pole `articleHref` v `app/data/consequences.ts`. Výčet a přesměrované adresy jsou v [ARTICLE-NOTES.md](ARTICLE-NOTES.md). |
 | `/historie/` | `app/historie/page.tsx` | `app/data/history.ts` a zdroje podle ID. |
 | `/zdroje/` | `app/zdroje/page.tsx` | Spojené pole `sources` z `app/data/sources.ts`. |
 
@@ -161,7 +164,7 @@ Vzhled seznamu kroků je v modulu `app/zacnete-tady/page.module.css`. Kroky jsou
 
 ### Hledání přes celý web
 
-Stránka `/hledat/` hledá v prohlížeči, bez serveru. Index má jeden záznam pro každou položku katalogů pozorování, metod, mechanismů, projekcí a důsledků a pro každý milník historie, dnes 188 záznamů a asi 175 kB. Vzniká při sestavení ve třech krocích:
+Stránka `/hledat/` hledá v prohlížeči, bez serveru. Index má jeden záznam pro každou položku katalogů pozorování, metod, mechanismů, projekcí a důsledků a pro každý milník historie, dohromady necelých 200 záznamů. Vzniká při sestavení ve třech krocích:
 
 1. `app/hledat/searchIndex.ts` vezme z katalogů `app/data/*.ts` adresu, název a popis, který se ve výsledku zobrazí. Z dalších polí (kategorie, delší shrnutí, rozlišující důkazy, otázka a příklad důsledku, odstavce milníku) uloží jen slova, která v názvu a popisu ještě nejsou. Podle nich se hledá, ale nezobrazují se.
 2. Nadpisy oddílů článků nejsou v katalozích, ale v komponentách `*Article.tsx`. Skript `scripts/build-search-index.mjs` je vytáhne ze zdrojových souborů do verzovaného `app/data/searchHeadings.json`. Článek k adrese přiřadí podle větví `slug === "…"` v routách `app/<sekce>/[slug]/page.tsx` a podle složek `app/dusledky/<id>/page.tsx`. Do indexu se dostanou nadpisy `h2` a ty nadpisy `h3`, které mají kotvu. Nadpisy opakované ve čtyřech a více článcích (Shrnutí, Nejistoty a ověření) se vynechají.
@@ -191,7 +194,7 @@ Vazby se nezapisují ručně v článcích. Modul `app/data/articleLinks.ts` skl
 
 Vazba zapsaná u jednoho článku se zobrazí u obou konců. Uzly grafu jsou jen hotové články: položky katalogů, u projekcí slugs z `projectionArticleSlugs` a u důsledků témata s `articleHref`. Odkaz na rozcestník po rozdělené položce se zahodí, původní ID důsledku se převede přes `legacyTopicIds`. Když má skupina víc než čtyři kandidáty, vybírá funkce `nextSteps` podle síly vazby: nejdřív vazba z katalogu, potom odkaz v textu oběma směry, potom pořadí, v jakém text článku na druhý článek odkazuje, a nakonec pořadí v katalogu. Samotná redakční doplňková vazba je nejslabší, takže v plné skupině žádný odkaz z textu nevytlačí.
 
-Komponenta `app/components/NextSteps.tsx` s modulem `NextSteps.module.css` blok vykreslí. Dostane sekci a slug, u důsledků název složky článku. Je vložená před odkaz zpět ve větvích rout `app/<sekce>/[slug]/page.tsx` a ve stránkách `app/dusledky/<id>/page.tsx`. Routa pozorování ji místo toho předává komponentě článku v propu `beforeSources` a článek ho vykreslí těsně před `<h2 id="prameny">`. Selektory modulu začínají třídou `.block`, aby je uvnitř článku nepřebila pravidla `.article-prose`. Pro stránku, která není hotovým článkem (rozcestník po rozdělené položce, přesměrování), nevykreslí nic. Odkazy jsou obyčejné `<a>`. Dnes má blok všech 123 článků a 36 z nich je krokem některé cesty. Odkaz na předchozí a další článek v sekci blok nemá, protože katalogy řadí položky podle oblastí a kategorií, ne podle doporučeného pořadí čtení. To nabízí stránka „Začněte tady“.
+Komponenta `app/components/NextSteps.tsx` s modulem `NextSteps.module.css` blok vykreslí. Dostane sekci a slug, u důsledků název složky článku. Je vložená před odkaz zpět ve větvích rout `app/<sekce>/[slug]/page.tsx` a ve stránkách `app/dusledky/<id>/page.tsx`. Routa pozorování ji místo toho předává komponentě článku v propu `beforeSources` a článek ho vykreslí těsně před `<h2 id="prameny">`. Selektory modulu začínají třídou `.block`, aby je uvnitř článku nepřebila pravidla `.article-prose`. Pro stránku, která není hotovým článkem (rozcestník po rozdělené položce, přesměrování), nevykreslí nic. Odkazy jsou obyčejné `<a>`. Blok má každý článek. Odkaz na předchozí a další článek v sekci blok nemá, protože katalogy řadí položky podle oblastí a kategorií, ne podle doporučeného pořadí čtení. To nabízí stránka „Začněte tady“.
 
 Po přidání článku nebo po změně odkazů v textu je potřeba spustit `node scripts/build-article-links.mjs` a změněný JSON uložit do stejného commitu. Volba `--check` soubor jen ověří. Zastaralý soubor i obsah bloku hlídá `tests/next-steps.test.mjs`: každý článek má právě jeden blok aspoň s jednou skupinou, blok neodkazuje sám na sebe a všechny jeho odkazy vedou na existující články. Test `tests/chain-links.test.mjs` blok při počítání redakčních odkazů vynechává.
 
@@ -228,7 +231,7 @@ Neexistující adresu i volání `notFound()` vykreslí `app/not-found.tsx` ve s
 
 Vinext z této stránky při statickém exportu sám vytvoří `dist/client/404.html`. Samostatný krok po sestavení není potřeba. GitHub Pages tento soubor vrací se stavem 404 na každé neexistující adrese v libovolné hloubce, proto musí všechny odkazy i cesty ke stylům a skriptům začínat lomítkem.
 
-Vinext 0.0.50 u `not-found.tsx` nečte export `metadata`. Hlavičku převezme z kořenového layoutu a sám doplní `<meta name="robots" content="noindex">`. Titulek záložky proto po načtení nastaví klientská komponenta `app/components/DocumentTitle.tsx`. Stránka 404 nemá vlastní adresu a do sitemapy nepatří. Výsledný soubor kontroluje `tests/not-found.test.mjs`.
+Vinext ve verzi 0.0.50 u `not-found.tsx` nečetl export `metadata`, u novější verze jsme to neověřovali. Hlavičku převezme z kořenového layoutu a sám doplní `<meta name="robots" content="noindex">`. Titulek záložky proto po načtení nastaví klientská komponenta `app/components/DocumentTitle.tsx`. Stránka 404 nemá vlastní adresu a do sitemapy nepatří. Výsledný soubor kontroluje `tests/not-found.test.mjs`.
 
 ## 4. Katalog není totéž co článek
 
@@ -255,11 +258,11 @@ Záznam vytvoří dlaždici a statickou adresu, ale plný článek vznikne teprv
 2. je importována v `app/pozorovani/[slug]/page.tsx`;
 3. route obsahuje větev pro její slug, úvod, datum a samotnou komponentu.
 
-Všech současných sedmnáct pozorování má vlastní komponentu. Obecná náhradní stránka na konci routy zůstává jako pojistka pro budoucí katalogovou položku bez plného článku.
+Všechna současná pozorování mají vlastní komponentu. Obecná náhradní stránka na konci routy zůstává jako pojistka pro budoucí katalogovou položku bez plného článku.
 
 ### Metody
 
-`app/data/methods.ts` obsahuje 45 témat v pěti skupinách: přímá měření, laboratorní analýza, dálkový průzkum, přírodní archivy a zpracování dat a vyhodnocování výsledků. Katalog vytváří všechny jejich adresy. Plné články mají témata Odporová termometrie a termistory, Hygrometrie, Radiosondáž, Měření tlaku a hydrostatické výšky, Konduktometrie, Srážkoměry a disdrometry, Pobřežní měření hladiny a výšková reference, Měření výšky, hustoty a vodní hodnoty sněhu, Terénní měření bilance ledovců, Měření hloubky sezónního rozmrzání, Standardizované fenologické pozorování, Plynová chromatografie, Absorpční spektroskopie plynů, Hmotnostní a izotopová spektrometrie, Spektrofotometrie roztoků, Potenciometrie, Titrace, Coulometrie, Optické a multispektrální snímkování, Fotogrammetrie a porovnávání výškových modelů, Měření radiačních toků, Pasivní infračervená radiometrie, Pasivní mikrovlnná radiometrie, Radarové měření srážek a struktury sněhu a ledu, Lidarové měření atmosféry a vegetace, Radarová a laserová altimetrie, Radarová interferometrie a sledování pohybu povrchu, Družicová gravimetrie, Rádiové zákryty GNSS, Pozemní měření vodní páry pomocí GNSS, Ledová jádra a analýza uzavřeného vzduchu, Sedimentární jádra a stratigrafie, Dendrochronologie, Korálová sclerochronologie, Krápníky a jeskynní sedimenty, Pylová analýza a mikrofosilie, Izotopová paleotermometrie, Chemické a biologické paleoteploměry, Radiometrické a expoziční datování, Rekonstrukce teploty z vrtů, Kontrola kvality a homogenizace, Prostorové zpracování a plošné průměry, Analýza časových změn a extrémů, Vyčíslení a přenos nejistoty a Asimilace dat a reanalýzy. Všech 45 katalogových témat má plný článek. Připojení případného dalšího tématu vyžaduje stejnou ruční vazbu jako u pozorování.
+`app/data/methods.ts` obsahuje témata v pěti skupinách: přímá měření, laboratorní analýza, dálkový průzkum, přírodní archivy a zpracování dat a vyhodnocování výsledků. Katalog vytváří všechny jejich adresy. Všechna témata mají plný článek. Připojení dalšího tématu vyžaduje stejnou ruční vazbu jako u pozorování.
 
 Titrace a coulometrie mají samostatné položky `/metody/titrace/` a `/metody/coulometrie/`. Původní adresa `/metody/titrace-a-coulometrie/` zůstává ve statickém exportu jako krátký ukazatel na oba postupy (věta, že téma je rozdělené, a dvě dlaždice), ale nezapočítává se mezi položky katalogu. Stránka má `noindex` a kanonickou adresu `/metody/`, proto není v sitemapě. Ostatní zavedené slugs zůstávají zachované i při zpřesnění názvu. Sitemap obsahuje všechny adresy článků o metodách.
 
@@ -267,24 +270,11 @@ Titrace a coulometrie mají samostatné položky `/metody/titrace/` a `/metody/c
 
 Úvodní diagram hotových mechanismů sjednocuje `HypothesisDiagram.tsx` a jeho CSS modul. Společná komponenta obsahuje návod, sémantický seznam hypotéz a čtyři kroky každé větve. Hodnocení stojí v HTML hned za názvem, tři zbývající kroky jsou v prvku `details`. Od šířky 821 px a v tisku ho CSS drží otevřený (`::details-content`) a hodnocení řadí na konec řádku, na užší obrazovce se rozbaluje klepnutím. Prohlížeč bez podpory `::details-content` ukáže rozbalovací podobu i na široké obrazovce. Článková komponenta `EnergyHypothesisDiagram.tsx` dodává konkrétní obsah, podmínky a kotvy pro energetickou bilanci. Diagram funguje bez klientského JavaScriptu, rozložení přizpůsobuje CSS. Samotné příběhy obaluje klientská komponenta `HypothesisStory.tsx` s vlastním CSS modulem. Používá nativní `details` se zachovanými kotvami nadpisů, výchozí HTML obsahuje celé otevřené příběhy. JavaScript doplňuje sbalení z konce příběhu s návratem k nadpisu a otevření cílového příběhu při navigaci na jeho nadpis nebo vnitřní kotvu.
 
-`app/data/mechanisms.ts` obsahuje 23 témat s pěti tematickými kategoriemi. Všech 23 témat má plné články s komponentami `EarthEnergyBalanceArticle.tsx`, `GreenhouseRadiationArticle.tsx`, `CarbonDioxideOriginArticle.tsx`, `SolarVariabilityArticle.tsx`, `VolcanicAerosolsArticle.tsx`, `HeatWaveMechanismsArticle.tsx`, `PhenologyMechanismsArticle.tsx`, `AnthropogenicAerosolsArticle.tsx`, `OzoneStratosphereArticle.tsx`, `PermafrostMechanismsArticle.tsx`, `OceanHeatTransportArticle.tsx`, `IceSheetMechanismsArticle.tsx`, `WaterVapourFeedbackArticle.tsx`, `GlacierMechanismsArticle.tsx`, `SnowCoverMechanismsArticle.tsx`, `SeaIceMechanismsArticle.tsx`, `AlbedoFeedbackArticle.tsx`, `CloudFeedbackArticle.tsx`, `OceanAcidificationMechanismArticle.tsx`, `SeaLevelBudgetArticle.tsx`, `PrecipitationMechanismsArticle.tsx`, `InternalVariabilityArticle.tsx` a `ThermalExpansionArticle.tsx`, připojenými v `app/mechanismy/[slug]/page.tsx`. Další plné články vyžadují stejnou ruční vazbu komponenty a routy jako u metod.
-
-Článek o bilanci horských ledovců zachovává adresu `/mechanismy/hmotnostni-bilance-horskych-ledovcu/`. Dvě hypotézy spojují čtyři testy se sezonní bilancí, energetickými měřeními a historií čel. Je obousměrně propojený s doplněným pozorováním horských ledovců a metodou terénní bilance. Schémata, jejich generátor, přepis tabulky Sarennes a početní příklady jsou v `public/media/horske-ledovce-mechanismy/`.
-
-
-Článek o antarktickém jarním ochlazení zachovává adresu `/mechanismy/zmeny-ozonu-ve-stratosfere/`. Porovnává příspěvek růstu CO₂ s úbytkem ozonu, obsahuje dvě AI ilustrace a veřejný přepis antarktické části tabulky Ivy a kol. (2016). Je obousměrně propojený s doplněným antarktickým oddílem pozorování teploty stratosféry, radiosondáží a absorpční spektroskopií.
-
-Článek o aerosolech zachovává adresu `/mechanismy/prumyslove-aerosoly-a-oblaka/`. Dvě hypotézy o lodních stopách doplňují AI ilustrace. Je obousměrně propojený s novým pozorováním `/pozorovani/stopy-v-oblacich/`, metodou optického snímkování a měřením radiačních toků. Pozorování v `CloudTracksArticle.tsx` obsahuje původní snímek NASA a reprodukovatelný graf přepsaných výsledků tabulky S1 studie Diamond (2023), uložený s podklady v `public/media/stopy-v-oblacich/`.
-
-Článek o vlnách veder zachovává adresu `/mechanismy/mechanismy-vln-veder/`. Má dvě hypotézy a rozlišuje vznik jedné události od dlouhodobé změny její pravděpodobnosti a teploty. Je obousměrně propojený s pozorováním vln veder a mechanismem působení skleníkových plynů. Výšková pozorování mají obousměrný odkaz na radiosondáž. Vlastní kvalitativní SVG vytváří `scripts/generate-heatwave-schematics.mjs`, jejich zdroje, číselné podklady a výslovně vymyšlený početní příklad jsou v `public/media/mechanismy-vln-veder/`.
+`app/data/mechanisms.ts` obsahuje témata v šesti skupinách (`mechanismCategories`). Všechna témata mají plné články připojené v `app/mechanismy/[slug]/page.tsx`. Komponentu vypíše `pnpm article /mechanismy/<slug>/`, poznámky k jednotlivým článkům jsou v [ARTICLE-NOTES.md](ARTICLE-NOTES.md). Další plné články vyžadují stejnou ruční vazbu komponenty a routy jako u metod.
 
 Rozcestník `/mechanismy/` člení témata do skupin podle pole `category`, stejně jako ostatní sekce. Pořadí skupin určuje `mechanismCategories` v katalogu. Hlavní otázky označuje `isMainQuestion` v katalogu. Označení patří plnému článku, jehož otázka přímo vystihuje výsledek navázaného pozorování. Hlavní otázky stojí ve skupině první a dlaždice je označuje štítkem „Hlavní otázka“. Dlaždice uvádí otázku a stručný popis `cardSummary`. Volitelné pole `observations` přidává pod nadpisek „Vysvětluje pozorování“ odkazy na související pozorování nebo jejich konkrétní oddíly. Delší `summary` a rozlišující důkazy používají detailní stránky.
 
-Článek „Proč v klimatickém systému přibývá energie“ je obousměrně propojený s pozorováním globální teploty, teploty stratosféry, koncentrace CO₂, obsahu tepla v oceánu a metodou měření radiačních toků. Zachovává adresu `/mechanismy/energeticka-bilance-zeme/`. Článek „Proč další CO₂ mění tepelné záření Země“ zachovává adresu `/mechanismy/radiacni-pusobeni-sklenikovych-plynu/`. Je obousměrně propojený s prvním mechanismem, pozorováním CO₂ a metodami absorpční spektroskopie a měření radiačních toků. Jeho dvě hypotézy používají společný `HypothesisDiagram`. Vlastní CSS modul upravuje jen ilustrační tabulku pohlcování. Článek „Proč v atmosféře přibývá CO₂?“ je propojený s pozorováním CO₂, acidifikací oceánu a hmotnostní a izotopovou spektrometrií. Obsahuje tři příběhy, tři vlastní ilustrační grafiky a veřejné číselné podklady. Zpětné odkazy v pozorováních jsou oddělené jako navazující vysvětlení.
-
-Článek o mořském ledu zachovává adresu `/mechanismy/vznik-tani-a-pohyb-morskeho-ledu/`. Dvě hypotézy a čtyři testy rozlišují plošný a objemový vývoz, místní tání a dlouhodobé příčiny změn. Je obousměrně propojený s pozorováním arktického ledu a mikrovlnnou radiometrií. Schémata, původní export tabulky sedmi bójí a reprodukční výpočet jsou v `public/media/morsky-led-mechanismy/`.
-
-Sníh na souši a mořský led mají samostatná témata. Původní adresa `/mechanismy/energeticka-bilance-snehu-a-morskeho-ledu/` zůstává jako krátký ukazatel na obě nástupnické stránky ve stejné podobě jako u titrace a do počtu 23 témat se nezapočítává. Má `noindex` a kanonickou adresu `/mechanismy/`. Zpětné vazby oblaků a odrazivosti sněhu a ledu mají vlastní položky. Rozsah ostatních témat a jejich rozlišujících důkazů určuje katalog. Přejmenované položky o vlhkosti, aerosolech z lidské činnosti a hustotě mořské vody si zachovávají původní slugs. Sitemap obsahuje všech 23 témat, zachovanou starou adresu ne.
+Sníh na souši a mořský led mají samostatná témata. Původní adresa `/mechanismy/energeticka-bilance-snehu-a-morskeho-ledu/` zůstává jako krátký ukazatel na obě nástupnické stránky ve stejné podobě jako u titrace a mezi témata katalogu se nezapočítává. Má `noindex` a kanonickou adresu `/mechanismy/`. Zpětné vazby oblaků a odrazivosti sněhu a ledu mají vlastní položky. Rozsah ostatních témat a jejich rozlišujících důkazů určuje katalog. Přejmenované položky o vlhkosti, aerosolech z lidské činnosti a hustotě mořské vody si zachovávají původní slugs. Sitemap obsahuje všechna témata, zachovanou starou adresu ne.
 
 ### Projekce a důsledky
 
@@ -328,8 +318,15 @@ Rovnice zapisujeme v TeXu přes `Equation` a `InlineMath` ze souboru `app/compon
 | `articleLinks.ts` | Graf vazeb mezi články pro blok „Kam dál“. Skládá je z katalogů a z `articleTextLinks.json`, sám obsahuje jen malou tabulku redakčních doplňkových vazeb `editorialLinks`. |
 | `articleTextLinks.json` | Generovaný seznam redakčních odkazů z textu článků na jiné články. |
 | `articleLengths.json` | Generované délky výkladu článků ve slovech pro doby čtení na stránce `/zacnete-tady/`. |
+| `searchHeadings.json` | Generované nadpisy oddílů pro hledání a obsah článku. |
+| `fileSizes.json` | Generované velikosti souborů ke stažení pro seznam souborů v článku (`FileLinks.tsx`). |
+| `imageVariants.json` | Generovaný seznam zmenšených kopií obrázků. |
+| `landscape.ts` | Místo každého pozorování v krajině na úvodní stránce, jeho výsledek a nákres. |
+| `searchSynonyms.ts` | Slova, pod kterými čtenář článek hledá. |
+| `readingPaths.ts` | Čtenářské cesty na stránce `/zacnete-tady/`. |
+| `sections.ts` | Názvy, otázky a popisy sedmi sekcí webu. |
 | `sources.ts` | Typ `Source`, základní zdroje, spojení katalogů a funkce pro odkazy. |
-| `articleSources.ts` | Většina zdrojů odborných článků a jejich stav otevřeného přístupu. |
+| `articleSources.ts` | Většina zdrojů odborných článků a jejich stav otevřeného přístupu. Soubor má asi 1,5 MB, nečtěte ho celý, hledejte příkazem `pnpm source`. |
 | `sourceArchive.ts` | Generované mapování z ID zdroje na soubor na Google Drivu. |
 
 Slugs a ID jsou veřejná rozhraní. Změna slugu rozbije adresu a sitemapu. Změna ID zdroje rozbije citace, kotvy `/zdroje/#ID`, historické milníky a případné archivní mapování.
@@ -419,7 +416,7 @@ Pomůcky v odborných článcích mají společný rámec `InteractiveAid.tsx` s
 
 Společný vzhled určuje `app/globals.css`, místní úpravy používají také CSS moduly u komponent, například diagramů hypotéz a obrázku slunečního ohřevu. Globální třída může ovlivnit více stránek, proto po její změně kontrolujeme všechny dotčené typy obrazovek. Článkový CSS modul omezuje změnu na příslušný článek.
 
-Veřejná média jsou v `public`. Cesta `/media/sea-level/graf.png` odpovídá souboru `public/media/sea-level/graf.png`.
+Veřejná média jsou v `public`. Cesta `/media/sea-level/copernicus-regional-sea-level-trends-1999-2025.png` odpovídá souboru `public/media/sea-level/copernicus-regional-sea-level-trends-1999-2025.png`.
 
 ### Zmenšené kopie obrázků
 
@@ -488,7 +485,7 @@ Nová veřejná adresa se do sitemapy dostane sama, jakmile ji sestavení vytvo�
 
 Metadata každé stránky vyrábí funkce `pageMetadata` v `app/lib/pageMetadata.ts`. Z titulku, popisu a cesty sestaví titulek a popis stránky, kanonickou adresu s koncovým lomítkem, značky Open Graph (`og:title`, `og:description`, `og:url`, `og:type`, `og:site_name`, `og:image`) a kartu `summary_large_image`. Náhled nese titulek stránky bez přípony webu a stejný popis jako stránka. Články předávají `type: "article"`, rozcestníky a přehledy zůstávají `website`. Úvodní stránka předává jen cestu a ponechává výchozí titulek a popis z `app/layout.tsx`.
 
-Vinext 0.0.50 skládá metadata layoutu a stránky po celých klíčích. Objekt `openGraph`, `twitter` nebo `alternates` ze stránky nahradí stejnojmenný objekt z layoutu celý. Stránka, která by zapsala jen část objektu `openGraph`, by proto ztratila obrázek náhledu. Každá nová routa volá `pageMetadata` a tyto objekty ručně neskládá. Kořenový layout kanonickou adresu ani `og:url` nenastavuje, protože by je zdědila stránka 404.
+Vinext skládá metadata layoutu a stránky po celých klíčích. Objekt `openGraph`, `twitter` nebo `alternates` ze stránky nahradí stejnojmenný objekt z layoutu celý. Stránka, která by zapsala jen část objektu `openGraph`, by proto ztratila obrázek náhledu. Každá nová routa volá `pageMetadata` a tyto objekty ručně neskládá. Kořenový layout kanonickou adresu ani `og:url` nenastavuje, protože by je zdědila stránka 404.
 
 Výchozí obrázek náhledu je `public/og.jpg` o rozměru 1200 × 630 px. Jeho adresu, rozměry a alternativní text drží konstanta `shareImage` ve stejném souboru. Vlastní obrázek jednotlivých článků se nepoužívá, katalogy hlavní obrázek článku neevidují. Přesměrovací stránka `/dusledky/povoden-v-krnove/` má kanonickou adresu i `og:url` cílového článku a značku `noindex`. Výsledek na všech sestavených stránkách kontroluje `tests/share-preview.test.mjs`.
 
@@ -496,17 +493,21 @@ Výchozí obrázek náhledu je `public/og.jpg` o rozměru 1200 × 630 px. Jeho a
 
 | Cesta | Režim |
 | --- | --- |
-| `app/**`, kromě `app/data/sourceArchive.ts`, `app/data/searchHeadings.json`, `app/data/articleTextLinks.json` a `app/data/articleLengths.json` | Ručně spravovaný zdroj webu. |
-| `public/**` | Ručně vybraná veřejná média a infrastrukturní soubory. |
+| `app/**`, kromě `app/data/sourceArchive.ts`, `app/data/searchHeadings.json`, `app/data/articleTextLinks.json`, `app/data/articleLengths.json`, `app/data/fileSizes.json`, `app/data/imageVariants.json` a `app/data/aids/` | Ručně spravovaný zdroj webu. |
+| `public/**`, kromě `public/media-web/` | Ručně vybraná veřejná média a infrastrukturní soubory. |
 | `tests/**` | Ručně spravované pojistky. |
 | `app/data/sourceArchive.ts` | Generuje `pnpm sync:drive-archive`. |
 | `app/data/searchHeadings.json` | Generuje `node scripts/build-search-index.mjs` z nadpisů oddílů článků. Je verzovaný. Čte ho hledání i obsah článku. |
 | `app/data/articleTextLinks.json` | Generuje `node scripts/build-article-links.mjs` z odkazů v textu článků. Je verzovaný. |
 | `app/data/articleLengths.json` | Generuje `node scripts/build-article-lengths.mjs` z textu článků. Je verzovaný. |
+| `app/data/fileSizes.json` | Generuje `node scripts/build-file-sizes.mjs` ze souborů ke stažení v `public/media` a `public/data`. Je verzovaný. |
+| `app/data/imageVariants.json`, `public/media-web/**` | Generuje `node scripts/build-image-variants.mjs` z rastrových obrázků. Jsou verzované. |
 | `audits/**` | Výstupy konkrétního archivního auditu; jsou verzované jako záznam procesu. |
 | `source-archive/**` | Lokální stažené soubory; Git je ignoruje. |
 | `.vinext/**`, `dist/**`, `.next/**`, `outputs/**`, `work/**` | Dočasné nebo sestavené výstupy; Git je ignoruje. |
 | `node_modules/**` | Lokální závislosti; Git je ignoruje. |
+
+Pět odvozených souborů z článků a médií (`searchHeadings.json`, `articleTextLinks.json`, `articleLengths.json`, `fileSizes.json`, `imageVariants.json`) obnoví najednou `pnpm generate`.
 
 Auditní JSON není automaticky živým obrazem současného katalogu. Obsahuje počty a rozhodnutí z okamžiku posledního spuštění. Po změně zdrojů se může od aktuálního webu lišit, dokud neproběhne nový audit.
 
@@ -543,9 +544,3 @@ Dokumentace má také popsat místa, kde architektura není ideální:
 - jeden globální CSS soubor má velký rozsah dopadu.
 
 Tyto body nejsou důvodem k okamžitému přepisu. Jsou upozorněním pro budoucí změny: nová abstrakce má vzniknout až tehdy, když skutečně zjednoduší správu a zachová stabilní adresy a ID.
-
-Článek „Jak sluneční cyklus ovlivňuje klima?“ je propojený s novým pozorováním slunečního příkonu (`SolarIrradianceArticle.tsx`), teplotou stratosféry a měřením radiačních toků. Obsahuje dva příběhy, dvě vysvětlující grafiky a veřejné číselné podklady. Pozorování přikládá nezměněná denní data SORCE TIM v20, CSV průměrů, metadata, skript reprodukce a datový graf.
-
-Oblačné zpětné vazby mají tři příběhy současně působících procesů, tři AI ilustrace a šest testů. CloudFeedbackArticle.tsx je obousměrně propojen s novým pozorováním CloudRadiationArticle.tsx na /pozorovani/oblaka-a-radiacni-bilance/ a třemi metodami. Pozorování obsahuje graf z veřejného přepisu tabulky CERES EBAF 4.0. Podklady a reprodukční skript jsou v public/media/oblaka-a-radiacni-bilance/, ilustrace a prompty v public/media/oblaka-a-jejich-klimaticke-zpetne-vazby/.
-
-Srážkové mechanismy v `PrecipitationMechanismsArticle.tsx` mají tři souběžná vysvětlení, šest testů a tři AI ilustrace. Obousměrně navazují na pozorování srážek, srážkoměry a reanalýzy. Podklady a zadání grafik jsou v `public/media/termodynamika-a-dynamika-srazek/`.

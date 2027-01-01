@@ -23,7 +23,7 @@ const length = (text) => [...text].length;
 
 test("observation summaries say what is measured instead of repeating one template", async () => {
   const summaries = catalogue(await source("evidence"), "summary");
-  assert.equal(summaries.length, 17);
+  assert.ok(summaries.length >= 17, "Could not read the catalogue: " + summaries.length);
   const directory = await page("/pozorovani/");
 
   for (const [slug, summary] of summaries) {
@@ -37,7 +37,7 @@ test("observation summaries say what is measured instead of repeating one templa
 
 test("method summaries are one plain sentence of 70 to 130 characters", async () => {
   const summaries = catalogue(await source("methods"), "summary");
-  assert.equal(summaries.length, 45);
+  assert.ok(summaries.length >= 45, "Could not read the catalogue: " + summaries.length);
   const directory = await page("/metody/");
   // Odborná slova, která popisek nesmí předpokládat. Článek je vysvětluje až ve výkladu.
   const jargon = /speleotém|alkenon|TEX₈₆|kosmogenn|nuklid|aktivit[ayu] iontů|psychrometr|salinit|alkalinit|izotop|karbonát|aerosol|morén|anorganick|interferometri|homogeniz|reanalýz/i;
@@ -57,7 +57,7 @@ test("projection summaries stay short and do not open with the question from the
   const text = await source("projections");
   const summaries = catalogue(text, "summary");
   const titles = new Map(catalogue(text, "title"));
-  assert.equal(summaries.length, 22);
+  assert.ok(summaries.length >= 22, "Could not read the catalogue: " + summaries.length);
   const directory = await page("/projekce/");
 
   for (const [slug, summary] of summaries) {
@@ -74,7 +74,7 @@ test("projection summaries stay short and do not open with the question from the
 test("every consequence tile asks one short question", async () => {
   const text = await source("consequences");
   const topics = [...text.matchAll(/\n {12}id: "([^"]+)",\n {12}title: "[^"]+",\n(?: {12}articleHref: "[^"]+",\n)?(?: {12}question: "([^"]+)",\n)?/g)];
-  assert.equal(topics.length, 16, "Could not read the consequence catalogue");
+  assert.ok(topics.length >= 16, "Could not read the consequence catalogue");
   const directory = await page("/dusledky/");
 
   for (const [, id, question] of topics) {
@@ -87,7 +87,7 @@ test("every consequence tile asks one short question", async () => {
 
 test("mechanism tiles do not describe the article by a bare noun phrase with technical terms", async () => {
   const summaries = catalogue(await source("mechanisms"), "cardSummary");
-  assert.equal(summaries.length, 23);
+  assert.ok(summaries.length >= 23, "Could not read the catalogue: " + summaries.length);
   for (const [slug, summary] of summaries) {
     assert.doesNotMatch(summary, /^(Pohlcování a vyzařování|Změny odrazivosti|Zdroje oxidu uhličitého)/, "Old noun phrase in " + slug);
     assert.ok(length(summary) <= 130, "Length of " + slug + ": " + length(summary));

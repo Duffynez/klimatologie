@@ -67,6 +67,12 @@ pnpm test
 
 Tento příkaz nejprve znovu vytvoří produkční build (`pnpm build`) a potom spustí všechny soubory `tests/*.test.mjs`. Nad už hotovým sestavením lze testy pustit samostatně příkazem `pnpm test:built`, jeden soubor příkazem `node --test tests/<soubor>.test.mjs`. Nový okruh testů patří do vlastního souboru `tests/<téma>.test.mjs`, spustí se automaticky.
 
+Obsahový test nového článku patří do `tests/<slug>.test.mjs`. Testy katalogů počítají položky z katalogu, nový článek proto žádné číslo v testech měnit nemusí.
+
+`tests/docs.test.mjs` hlídá tuto dokumentaci: odkazy a kotvy v souborech `.md`, existenci uvedených souborů a příkazů a to, že `pnpm generate` spouští všechny skripty `build-*.mjs`.
+
+`tests/soubory.test.mjs` hlídá seznamy souborů ke stažení a shodu `app/data/fileSizes.json` se soubory v `public`.
+
 `tests/rendered-html.test.mjs` obsahuje pojistky jednotlivých článků a katalogů. Testy kontrolují například:
 
 - existenci katalogů a hlavních sekcí;
@@ -105,6 +111,15 @@ Testy nejsou náhradou odborné kontroly. Mohou potvrdit přítomnost citace, al
 ## 4. Doporučené pořadí před commitem
 
 ```bash
+pnpm generate
+pnpm check
+```
+
+`pnpm generate` obnoví všechny soubory odvozené z článků a médií. `pnpm check` spustí najednou lint, kontrolu typů, audit zdrojů, sestavení a testy, trvá asi minutu a vypíše jen výsledek a podstatu chyb. Celé výpisy uloží do `outputs/check/`. Po chybě opakujte jen kontrolu, která neprošla, například `node --test tests/<soubor>.test.mjs`. Testy čtou sestavený web, po změně v `app` nebo `public` proto nejdřív spusťte `pnpm build`.
+
+Jednotlivé kontroly lze spustit i zvlášť:
+
+```bash
 pnpm lint
 pnpm typecheck
 pnpm audit:sources
@@ -113,7 +128,15 @@ pnpm test
 
 `pnpm test` už build obsahuje. Samostatný `pnpm build` má smysl při diagnostice nebo když potřebujete pouze export.
 
-Po přidání článku nebo po změně nadpisů oddílů spusťte před těmito kontrolami `node scripts/build-search-index.mjs`, který obnoví `app/data/searchHeadings.json` pro stránku `/hledat/`. Po přidání článku nebo po změně odkazů mezi články spusťte také `node scripts/build-article-links.mjs`, který obnoví `app/data/articleTextLinks.json` pro blok „Kam dál“. Po přidání článku nebo po větší změně jeho délky spusťte `node scripts/build-article-lengths.mjs`, který obnoví `app/data/articleLengths.json` pro doby čtení na stránce `/zacnete-tady/`. Po přidání nebo změně rastrového obrázku spusťte `node scripts/build-image-variants.mjs`, který vytvoří zmenšenou kopii ve WebP a obnoví `app/data/imageVariants.json`.
+`pnpm generate` spouští tyto skripty, každý lze pustit i samostatně:
+
+| Skript | Obnoví | Kdy je potřeba |
+| --- | --- | --- |
+| `scripts/build-search-index.mjs` | `app/data/searchHeadings.json` pro hledání a obsah článku | nový článek, změna nadpisu nebo kotvy |
+| `scripts/build-article-links.mjs` | `app/data/articleTextLinks.json` pro blok „Kam dál“ | nový článek, změna odkazů mezi články |
+| `scripts/build-article-lengths.mjs` | `app/data/articleLengths.json` pro doby čtení | nový článek, větší změna délky |
+| `scripts/build-file-sizes.mjs` | `app/data/fileSizes.json` pro seznam souborů ke stažení | nový nebo změněný soubor s daty či skript v `public` |
+| `scripts/build-image-variants.mjs` | `app/data/imageVariants.json` a `public/media-web/` | nový nebo změněný rastrový obrázek |
 
 Stejné čtyři kontroly spouští i workflow na GitHubu u každého pull requestu a před každým nasazením (oddíl 7). Místní spuštění chybu odhalí dřív, než nasazení zastaví.
 

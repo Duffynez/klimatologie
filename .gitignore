@@ -43,3 +43,6 @@ next-env.d.ts
 
 # Local archive of source documents. The manifest stays in /audits.
 /source-archive/
+
+# TypeScript incremental cache
+*.tsbuildinfo

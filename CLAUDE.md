@@ -30,19 +30,30 @@ Tato pravidla stanovila provozovatelka webu. Platí pro lidi i pro všechny AI n
 - Uvádíme podstatné nejistoty a meze, ověření a významné rozdíly výsledků. Porovnáváme nezávislé postupy. Jejich shoda má větší poznávací váhu než opakování stejného zdroje.
 - Zdroje zapojujeme k tvrzením. Opíráme se o původní práce a veřejná data podle prvního pravidla výše. Podmínky dostupnosti stanovuje [CONTENT.md](CONTENT.md).
 
+## Rychlá orientace v kódu
+
+Před první změnou webu přečti [docs/START.md](docs/START.md): mapa souborů, postup podle úkolu a časté chyby na dvou stranách. Místo procházení repozitáře použij příkazy:
+
+- `pnpm article <adresa nebo výraz>`: soubory článku, vazby a co mu chybí k připojení
+- `pnpm source <slova nebo ID>`: hledání v katalogu zdrojů, který je na čtení celý příliš velký
+- `pnpm generate`: obnoví všechny odvozené soubory po změně článku, obrázku nebo dat
+- `pnpm check`: všechny povinné kontroly najednou se stručným výpisem
+
 ## Které dokumenty použít
 
 Na začátku úkolu se seznam s příslušnými pravidly podle této tabulky. Čti jen dokumenty nebo oddíly potřebné pro daný úkol. Již přečtené a nezměněné části dostupné v aktuálním kontextu používej bez opakovaného načítání. Pokud jejich aktuální znění nemáš k dispozici nebo se změnily, přečti je znovu.
 
 | Práce | Závazný podklad |
 | --- | --- |
+| První orientace ve stavbě webu | [docs/START.md](docs/START.md). |
 | Psaní a jazyková redakce | [STYLE.md](STYLE.md), společná pravidla jazyka a vysvětlování. |
 | Tvorba nebo věcná revize obsahu | Příslušné oddíly [CONTENT.md](CONTENT.md). Pozorování, metody, mechanismy, projekce a důsledky používají také vlastní standard podle následujícího řádku. |
 | Redakce vysvětlení nebo struktury článku | Vedle společných pravidel v [CONTENT.md](CONTENT.md) a [STYLE.md](STYLE.md) používají odborné články podle typu [OBSERVATIONS.md](OBSERVATIONS.md), [METHODS.md](METHODS.md), [MECHANISMS.md](MECHANISMS.md), [PROJECTIONS.md](PROJECTIONS.md) nebo [CONSEQUENCES.md](CONSEQUENCES.md). |
 | Výběr, obsah nebo podoba historických milníků | [HISTORY.md](HISTORY.md). |
 | Přidání či připojení článku, tématu nebo média k webu | [docs/CONTENT-WORKFLOW.md](docs/CONTENT-WORKFLOW.md). |
 | Citace, dostupnost zdrojů a archiv | Pravidla zdrojů v [CONTENT.md](CONTENT.md), technický postup v [docs/SOURCES-AND-ARCHIVE.md](docs/SOURCES-AND-ARCHIVE.md). |
-| Změny směrování, katalogů, komponent nebo sestavení | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). |
+| Změny směrování, katalogů, komponent nebo sestavení | Příslušný oddíl [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), vyber ho podle obsahu na začátku souboru. |
+| Zvláštnosti konkrétního článku, přesměrované adresy | [docs/ARTICLE-NOTES.md](docs/ARTICLE-NOTES.md). |
 | Spouštění, testování nebo nasazení webu | [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md). |
 
 ## Kontrola změn
@@ -53,6 +64,6 @@ Dokumentace nenahrazuje prohlédnutí dotčeného kódu. Při rozporu nejprve zj
 
 ## Pokyny pro AI nástroje
 
-Tento soubor je jediný hlavní vstup pro všechny AI nástroje. `GEMINI.md` a `.github/copilot-instructions.md` na něj pouze odkazují a pravidla neopakují. Nové pravidlo zapíšeme na jeho hlavní místo podle tabulky výše, nikoli do souboru konkrétního nástroje.
+Tento soubor je jediný hlavní vstup pro všechny AI nástroje. `GEMINI.md` a `.github/copilot-instructions.md` na něj pouze odkazují a pravidla neopakují. Nové pravidlo zapíšeme na jeho hlavní místo podle tabulky výše, nikoli do souboru konkrétního nástroje. Kdo změní stavbu webu, společnou komponentu nebo postup, upraví ve stejném commitu i popis v `docs`, aby další nástroj nevycházel ze starého stavu.
 
 Rozpracovanou práci předáváme v pracovní větvi a jejích commitech. Předávací poznámky v kořeni repozitáře po dokončení práce odstraníme, aby nezastaraly a nepletly další nástroje.

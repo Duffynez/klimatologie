@@ -1,3 +1,4 @@
+import { contextOnlyLinks } from "../scripts/context-links.mjs";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { access, readdir } from "node:fs/promises";
@@ -1565,7 +1566,7 @@ test("publishes the interactive landscape with every observation and its measure
   assert.doesNotMatch(home, /SkeletonPreview|codex-preview/);
 });
 
-test("publishes forty-five measurement and analysis methods with working routes", async () => {
+test("publishes all measurement and analysis methods with working routes", async () => {
   const [detailPage, methods, styles, catalogueHtml, sitemap] = await Promise.all([
     readFile(new URL("app/metody/[slug]/page.tsx", root), "utf8"),
     readFile(new URL("app/data/methods.ts", root), "utf8"),
@@ -1575,9 +1576,10 @@ test("publishes forty-five measurement and analysis methods with working routes"
   ]);
 
   const methodRecords = [...methods.matchAll(/slug: "([^"]+)"/g)];
-  assert.equal(methodRecords.length, 45);
-  assert.equal(new Set(methodRecords.map((match) => match[1])).size, 45);
-  assert.equal((catalogueHtml.match(/class="method-tile"/g) ?? []).length, 45);
+  // Zveřejněných metod je nejméně 45. Nový článek číslo měnit nemusí.
+  assert.ok(methodRecords.length >= 45, "Published methods must not disappear: " + methodRecords.length);
+  assert.equal(new Set(methodRecords.map((match) => match[1])).size, methodRecords.length);
+  assert.equal((catalogueHtml.match(/class="method-tile"/g) ?? []).length, methodRecords.length);
   assert.equal((catalogueHtml.match(/class="method-catalog__group"/g) ?? []).length, 5);
   assert.match(catalogueHtml, /Zpracování dat a vyhodnocování výsledků/);
   for (const [, slug] of methodRecords) {
@@ -1620,7 +1622,7 @@ test("preserves the former titration and coulometry address as a two-method guid
   assert.ok(!sitemap.includes("/metody/titrace-a-coulometrie/"));
 });
 
-test("groups all 23 mechanism topics by their link to observations and preserves the split snow-and-sea-ice address", async () => {
+test("groups all mechanism topics by their link to observations and preserves the split snow-and-sea-ice address", async () => {
   const [catalogue, mechanisms, sitemap, legacy] = await Promise.all([
     readFile(new URL("dist/client/mechanismy/index.html", root), "utf8"),
     readFile(new URL("app/data/mechanisms.ts", root), "utf8"),
@@ -1628,18 +1630,18 @@ test("groups all 23 mechanism topics by their link to observations and preserves
     readFile(new URL("dist/client/mechanismy/energeticka-bilance-snehu-a-morskeho-ledu/index.html", root), "utf8"),
   ]);
   const records = [...mechanisms.matchAll(/slug: "([^"]+)",\s+title: "([^"]+)"/g)];
-  assert.equal(records.length, 23);
-  assert.equal(new Set(records.map(([, slug]) => slug)).size, 23);
-  assert.equal((catalogue.match(/class="mechanism-tile"/g) ?? []).length, 23);
+  assert.ok(records.length >= 23, "Published mechanisms must not disappear: " + records.length);
+  assert.equal(new Set(records.map(([, slug]) => slug)).size, records.length);
+  assert.equal((catalogue.match(/class="mechanism-tile"/g) ?? []).length, records.length);
   // Skupiny podle tématu jako v ostatních sekcích. Hlavní otázky stojí ve skupině první a nesou štítek.
   const groups = [...catalogue.matchAll(/<section class="mechanism-catalog__group" aria-labelledby="([^"]+)"><div class="mechanism-catalog__heading"><h2 id="[^"]+">([^<]+)<\/h2><span>(\d+) člán(?:ek|ky|ků)<\/span><\/div>([\s\S]*?)<\/section>/g)];
-  assert.deepEqual(groups.map(([, id, title, count]) => [id, title, Number(count)]), [
-    ["zareni-a-slozeni-atmosfery", "Záření a složení atmosféry", 7],
-    ["oblaka-srazky-a-proudeni", "Oblaka, srážky a proudění", 4],
-    ["ocean-a-hladina-more", "Oceán a hladina moře", 4],
-    ["snih-a-led", "Sníh a led", 6],
-    ["ziva-priroda", "Živá příroda", 1],
-    ["extremy", "Extrémy", 1],
+  assert.deepEqual(groups.map(([, id, title]) => [id, title]), [
+    ["zareni-a-slozeni-atmosfery", "Záření a složení atmosféry"],
+    ["oblaka-srazky-a-proudeni", "Oblaka, srážky a proudění"],
+    ["ocean-a-hladina-more", "Oceán a hladina moře"],
+    ["snih-a-led", "Sníh a led"],
+    ["ziva-priroda", "Živá příroda"],
+    ["extremy", "Extrémy"],
   ]);
   assert.doesNotMatch(catalogue, /Hlavní otázky|Další otázky|Kryosféra/);
   const groupNav = catalogue.match(/<nav class="mechanism-catalog__nav catalog-group-nav" aria-label="Skupiny článků">([\s\S]*?)<\/nav>/)?.[1];
@@ -1654,7 +1656,7 @@ test("groups all 23 mechanism topics by their link to observations and preserves
     assert.deepEqual(marked, marked.toSorted((a, b) => Number(b) - Number(a)), "Main questions come first in " + id);
     tiles.forEach((tile, index) => { if (marked[index]) mainSlugs.push(mechanismSlugs(tile)[0]); });
   }
-  assert.deepEqual(mainSlugs, [
+  const publishedMainQuestions = [
     "energeticka-bilance-zeme",
     "puvod-rustu-atmosferickeho-co2",
     "prumyslove-aerosoly-a-oblaka",
@@ -1663,12 +1665,13 @@ test("groups all 23 mechanism topics by their link to observations and preserves
     "vznik-tani-a-pohyb-morskeho-ledu",
     "hmotnostni-bilance-horskych-ledovcu",
     "hmotnostni-bilance-a-dynamika-ledovych-prikrovu",
-  ]);
+  ];
+  assert.deepEqual(mainSlugs.filter((slug) => publishedMainQuestions.includes(slug)), publishedMainQuestions);
   assert.deepEqual(groups.flatMap(([, , , , body]) => mechanismSlugs(body)).toSorted(), records.map(([, slug]) => slug).toSorted());
   const cards = [...catalogue.matchAll(/<article class="mechanism-tile">[\s\S]*?<\/article>/g)].map(([card]) => card);
   const linkedCards = cards.filter((card) => card.includes('class="mechanism-tile__observations"'));
   assert.equal(cards.length, records.length);
-  assert.equal(linkedCards.length, 23);
+  assert.equal(linkedCards.length, records.length);
   const firstCard = cards[0];
   assert.match(firstCard, /<\/a><div class="mechanism-tile__observations"><p class="mechanism-tile__observation-label">Vysvětluje pozorování<\/p>/);
   assert.match(firstCard, /href="\/pozorovani\/tepelny-obsah-oceanu\/#souvislost-s-bilanci"[^>]*>Přírůstek energie v klimatickém systému<\/a>/);
@@ -1689,7 +1692,8 @@ test("groups all 23 mechanism topics by their link to observations and preserves
     assert.ok(sitemap.includes(`<loc>https://klimatologie.eu/mechanismy/${slug}/</loc>`), "Missing sitemap route " + slug);
     const html = await readFile(new URL(`dist/client/mechanismy/${slug}/index.html`, root), "utf8");
     assert.ok(html.includes(`<h1>${title}</h1>`), "Wrong detail title " + slug);
-    if (!["energeticka-bilance-zeme", "radiacni-pusobeni-sklenikovych-plynu", "puvod-rustu-atmosferickeho-co2", "slunecni-promenlivost", "sopecne-aerosoly", "mechanismy-vln-veder", "biologicke-mechanismy-fenologickych-zmen", "prumyslove-aerosoly-a-oblaka", "zmeny-ozonu-ve-stratosfere", "prenos-tepla-do-pudy-a-tani-permafrostu", "pohlcovani-a-presun-tepla-oceanem", "hmotnostni-bilance-a-dynamika-ledovych-prikrovu", "vodni-para-jako-zpetna-vazba", "hmotnostni-bilance-horskych-ledovcu", "vznik-a-zanik-snehove-pokryvky-na-sousi", "vznik-tani-a-pohyb-morskeho-ledu", "odrazivost-snehu-a-ledu-jako-zpetna-vazba", "pohlcovani-co2-oceanem-a-uhlicitanova-chemie", "oblaka-a-jejich-klimaticke-zpetne-vazby", "bilance-globalni-hladiny-more", "termodynamika-a-dynamika-srazek", "vnitrni-promenlivost-atmosfery-a-oceanu", "tepelna-roztaznost-morske-vody"].includes(slug)) {
+    // Téma bez plného článku. Zveřejněné články hlídá tests/mechanismy.test.mjs.
+    if (!html.includes('<article class="article-layout">')) {
       assert.match(html, /Co musí toto vysvětlení objasnit/);
       assert.match(html, /<section class="mechanism-detail-evidence"[^>]*>[\s\S]*<p>[^<]+<\/p><\/section>/);
     }
@@ -2904,7 +2908,8 @@ test("links each projection topic and consequence to observations, a mechanism a
       topics.push([slug, evidence]);
     }
   }
-  assert.deepEqual(topics.map(([slug]) => slug), [
+  // Zveřejněné projekce v pořadí rozcestníku. Nová projekce se sem dopisovat nemusí.
+  const publishedProjections = [
     "globalni-otepleni", "teplota-po-zastaveni-emisi-co2", "otepleni-evropy",
     "cetnost-mimoradne-horkych-dnu", "delka-vln-veder",
     "rozlozeni-srazek", "nejdestivejsi-den", "letni-prutok", "sucho-a-pudni-vlhkost",
@@ -2912,7 +2917,12 @@ test("links each projection topic and consequence to observations, a mechanism a
     "snih-v-ceskych-horach", "arkticke-zari", "ledove-prikrovy", "permafrost-a-uhlik",
     "vzestup-hladiny", "ohrev-svetoveho-oceanu", "atlanticka-cirkulace",
     "okyselovani-oceanu", "podil-co2-v-atmosfere", "zbyvajici-uhlikovy-rozpocet",
-  ]);
+  ];
+  assert.deepEqual(topics.map(([slug]) => slug).filter((slug) => publishedProjections.includes(slug)), publishedProjections);
+  // Území nových projekcí se berou z katalogu. Zařazení zveřejněných článků drží tabulky níže.
+  const catalogueAreas = new Map((await readFile(new URL("app/data/projections.ts", root), "utf8"))
+    .split(/^ {2}\{\n(?= {4}slug: ")/m).slice(1)
+    .map((record) => [record.match(/slug: "([^"]+)"/)[1], { area: record.match(/^ {4}area: "([^"]+)"/m)?.[1], note: record.match(/^ {4}furtherAreas: \[(\w+)/m)?.[1] }]));
   const localAreas = {
     "otepleni-evropy": "Evropa",
     "delka-vln-veder": "Evropa",
@@ -2932,6 +2942,12 @@ test("links each projection topic and consequence to observations, a mechanism a
     "sucho-a-pudni-vlhkost": "s výsledkem pro Česko",
     "zbyvajici-uhlikovy-rozpocet": "s výsledkem pro Česko",
   };
+  for (const slug of areas.keys()) {
+    if (publishedProjections.includes(slug)) continue;
+    const { area, note } = catalogueAreas.get(slug);
+    if (area !== "Celý svět") localAreas[slug] = area;
+    if (note) czechNotes[slug] = { czechResult: "s výsledkem pro Česko", czechSection: "s oddílem o Česku" }[note];
+  }
   const fullLabel = (slug) => (localAreas[slug] ?? "Celý svět") + (czechNotes[slug] ? ", " + czechNotes[slug] : "");
   for (const [slug, { area }] of areas) assert.equal(area, fullLabel(slug), slug);
   for (const slug of Object.keys(czechNotes)) {
@@ -2942,7 +2958,7 @@ test("links each projection topic and consequence to observations, a mechanism a
   const views = [
     ["/projekce/", "Všechna území", [...areas.keys()]],
     ["/projekce/uzemi/svet/", "Celý svět", [...areas.keys()].filter(slug => !localAreas[slug])],
-    ["/projekce/uzemi/regiony/", "Regiony světa", Object.keys(localAreas).filter(slug => localAreas[slug] !== "Česko")],
+    ["/projekce/uzemi/regiony/", "Regiony světa", [...areas.keys()].filter(slug => localAreas[slug] && localAreas[slug] !== "Česko")],
     ["/projekce/uzemi/cesko/", "Česko", [...areas.keys()].filter(inCzechia)],
   ];
   const capitalized = (text) => text.charAt(0).toUpperCase() + text.slice(1);
@@ -2980,7 +2996,8 @@ test("links each projection topic and consequence to observations, a mechanism a
   assert.doesNotMatch(projections + consequences, /chybějící zdroj/);
   assert.doesNotMatch(projections + consequences, /Obsah připravujeme/);
 
-  const areasWithTopics = {
+  // Zveřejněná témata v pořadí rozcestníku. Nové téma se sem dopisovat nemusí.
+  const publishedTopics = {
     "zdravi-a-sidla": {
       "lidske-zdravi": ["vedra-a-zdravi", "umrti-v-horkych-dnech"],
       "povodne-a-zivot-na-pobrezi": ["povodne", "priliv-v-pobreznich-ulicich"],
@@ -2997,13 +3014,19 @@ test("links each projection topic and consequence to observations, a mechanism a
   };
   const fullArticles = new Set(["vedra-a-zdravi", "umrti-v-horkych-dnech", "povodne", "jarni-mraz-v-sadech", "horko-sucho-a-vynos-psenice", "sucho-a-odumirani-smrku", "snih-a-letni-prutoky", "sucho-a-voda-ve-studnich", "beleni-a-obnova-koralu", "vytapeni-a-chlazeni-domu", "nizka-voda-a-ricni-plavba", "priliv-v-pobreznich-ulicich", "okyselovani-more-a-schranky", "posun-jara-a-souhra-druhu", "permafrost-a-stavby", "zvirata-bez-morskeho-ledu"]);
   const consequenceSections = [...consequences.matchAll(/<section\b[^>]*aria-labelledby="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
-  assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(areasWithTopics));
+  assert.deepEqual(consequenceSections.map(([, id]) => id), Object.keys(publishedTopics));
   const { consequenceAreas } = await import(
     "data:text/javascript;base64," + Buffer.from(stripTypeScriptTypes(consequenceData)).toString("base64")
   );
   const topicsById = new Map(consequenceAreas.flatMap(area =>
     area.groups.flatMap(group => group.topics.map(topic => [topic.id, topic]))
   ));
+  const areasWithTopics = Object.fromEntries(consequenceAreas.map(area => [area.id, Object.fromEntries(area.groups.map(group => [group.id, group.topics.map(topic => topic.id)]))]));
+  for (const [areaId, groups] of Object.entries(publishedTopics)) {
+    for (const [groupId, ids] of Object.entries(groups)) {
+      assert.deepEqual(areasWithTopics[areaId][groupId].filter(id => ids.includes(id)), ids, "Published topics stay in " + groupId);
+    }
+  }
   for (const id of fullArticles) {
     assert.equal(topicsById.get(id)?.articleHref, `/dusledky/${id}/`, id);
   }
@@ -6194,11 +6217,12 @@ test("reproduces the optical response calibration without inventing the missing 
   }
 });
 
-test("keeps the current catalogue of seventeen observations", async () => {
+test("keeps every published observation in the catalogue", async () => {
   const evidence = await readFile(new URL("app/data/evidence.ts", root), "utf8");
   const slugs = [...evidence.matchAll(/\{ slug: "([^"]+)"/g)].map((match) => match[1]);
 
-  assert.deepEqual(slugs, [
+  // Zveřejněné adresy v tomto pořadí. Nové pozorování se sem dopisovat nemusí.
+  const published = [
     "oblaka-a-radiacni-bilance",
     "gmst",
     "stratosfericke-ochlazovani",
@@ -6216,7 +6240,8 @@ test("keeps the current catalogue of seventeen observations", async () => {
     "snehova-pokryvka-a-permafrost",
     "fenologicke-posuny",
     "vlny-veder",
-  ]);
+  ];
+  assert.deepEqual(slugs.filter((slug) => published.includes(slug)), published);
   assert.match(evidence, /title: "Globální teplota u povrchu"/);
   assert.match(evidence, /title: "Teplota stratosféry"/);
   assert.match(evidence, /title: "Oxid uhličitý v atmosféře"/);
@@ -7687,13 +7712,6 @@ test("all observation-method links resolve to sections and explainable return pa
   }
   // These archives compare past climate with modern records, rather than supplying
   // their measurements. The content gap is documented in OBSERVATION-METHOD-LINKS.md.
-  const contextOnly = new Set([
-    "/metody/radiometricke-a-expozicni-datovani -> /pozorovani/ustup-ledovcu",
-    "/metody/krapniky-a-jeskynni-sedimenty -> /pozorovani/srazky-a-privalove-srazky",
-    "/metody/koralova-sclerochronologie -> /pozorovani/gmst",
-    "/metody/dendrochronologie -> /pozorovani/gmst",
-    "/metody/sedimentarni-jadra-a-stratigrafie -> /pozorovani/atmosfericka-koncentrace-co2",
-  ]);
   const seenContext = new Set();
   for (const section of ["pozorovani", "metody"]) {
     for (const dir of await readdir(new URL("dist/client/" + section + "/", root), { withFileTypes: true })) {
@@ -7707,7 +7725,7 @@ test("all observation-method links resolve to sections and explainable return pa
         const destination = await article(target);
         assert.ok(destination.ids.has(decodeURIComponent(hash)), `${path}: missing ${target}#${hash}`);
         const pair = path + " -> " + target.replace(/\/$/, "");
-        if (contextOnly.has(pair)) {
+        if (contextOnlyLinks.has(pair)) {
           assert.ok(!hasArticleLink(destination.body, path), "Remove obsolete context exception: " + pair);
           seenContext.add(pair);
         } else {
@@ -7716,7 +7734,7 @@ test("all observation-method links resolve to sections and explainable return pa
       }
     }
   }
-  assert.deepEqual(seenContext, contextOnly, "Keep the documented context exceptions current");
+  assert.deepEqual(seenContext, contextOnlyLinks, "Keep the documented context exceptions current");
 });
 
 

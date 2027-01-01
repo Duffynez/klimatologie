@@ -16,7 +16,7 @@ const articles = await Promise.all(slugs.map(async (slug) => {
 const textOf = (html) => html.replace(/<!--[\s\S]*?-->/g, "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 
 test("every mechanism has one Shrnutí above a box without an inner heading, followed by Zdroje a data", () => {
-  assert.equal(articles.length, 23);
+  assert.ok(articles.length >= 23, "Published mechanisms must not disappear: " + articles.length);
   for (const { slug, body } of articles) {
     assert.equal(body.split('<h2 id="shrnuti">Shrnutí</h2>').length - 1, 1, slug);
     assert.equal(body.split('<h2 id="prameny">Zdroje a data</h2>').length - 1, 1, slug);

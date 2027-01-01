@@ -37,7 +37,7 @@ const eyebrow = (html) => html.match(/<section class="page-lead"><div><p class="
 const links = (fragment) => [...fragment.matchAll(/<a href="([^"]*)">([^<]*)<\/a>/g)].map((match) => [match[1], match[2]]);
 const ids = (html) => [...html.matchAll(/\sid="([^"]+)"/g)].map((match) => match[1]);
 
-test("the observation directory groups all 17 tiles under headings with counts", async () => {
+test("the observation directory groups all tiles under headings with counts", async () => {
   const html = await page("/pozorovani/");
   const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
   assert.ok(main, "Missing main content");
@@ -60,8 +60,9 @@ test("the observation directory groups all 17 tiles under headings with counts",
 
   // Názvy skupin jsou stejné jako u téhož tématu v ostatních sekcích, bez odborného slova Kryosféra.
   assert.deepEqual(titles, ["Atmosféra", "Oceán a hladina moře", "Sníh a led", "Živá příroda", "Extrémy"]);
-  assert.equal(slugs.length, 17);
-  assert.equal(new Set(slugs).size, 17, "Every observation belongs to exactly one group");
+  // Nejméně tolik jich už je zveřejněných. Nový článek číslo měnit nemusí.
+  assert.ok(slugs.length >= 17, "Published observations must not disappear: " + slugs.length);
+  assert.equal(new Set(slugs).size, slugs.length, "Every observation belongs to exactly one group");
   const articles = (await routesUnder("/pozorovani/")).filter((route) => route !== "/pozorovani/");
   assert.deepEqual(slugs.toSorted(), articles.map((route) => route.split("/")[2]).toSorted());
 });
