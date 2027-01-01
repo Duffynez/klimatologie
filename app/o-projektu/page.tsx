@@ -52,12 +52,30 @@ export default function AboutPage() {
             Popper tím otázku neuzavřel. Na obecném pravidle se filosofové dodnes neshodli, i když u konkrétních
             případů se shodnou mnohem snáz <SourceLink id="WEB_SEP_Hansson_Pseudo_Science">(Hansson
             2025)</SourceLink>. Samotná vyvratitelnost nestačí, protože vyvratitelné je i tvrzení, které už měření
-            vyvrátila a někdo ho opakuje dál. Záleží tedy i na tom, co člověk s tvrzením udělá, když přestane sedět.
+            vyvrátila a někdo ho opakuje dál. Na větě samotné se to tedy poznat nedá. Záleží i na tom, co s ní lidé
+            udělají, když přestane sedět.
+          </p>
+          <p>
+            V devadesátých letech jedna věc neseděla dost nápadně. Družicový záznam teploty spodní atmosféry ukazoval
+            mnohem slabší oteplování než teploměry na zemi a tenhle rozpor sloužil ke zpochybňování klimatických
+            modelů i oteplování způsobeného člověkem <SourceLink id="2006_CCSP_Lower_Atmosphere">(Karl a kol. 2006, s.
+            III)</SourceLink>. Roku 1998 zjistili Frank Wentz a Matthias Schabel z jiného týmu, že družice postupně
+            klesají a že pokles dráhy o pouhý kilometr vyrobí v záznamu ochlazování, které ve vzduchu není. Autoři
+            záznamu John Christy, Roy Spencer a William Braswell opravu do svých dat zapracovali. V článku z roku 2000
+            popsali i chybu, kterou našli sami a která působila opačným směrem, a opravili ji také <SourceLink
+            id="DOI_10_1175_Christy_2000_MTTDCA">(Christy a kol. 2000)</SourceLink>. Trend se tím změnil jen málo. Do
+            roku 2006 se ale v družicových i balonových datech našly a opravily další chyby a výrazný rozpor v
+            celosvětovém průměru zmizel <SourceLink id="2006_CCSP_Lower_Atmosphere">(Karl a kol. 2006, s.
+            III)</SourceLink>.
+          </p>
+          <p>
             Carl Sagan o vědě napsal, že je to způsob myšlení, nejen soubor poznatků, a že má opravu chyb zabudovanou
-            v sobě <SourceLink id="1995_Sagan_Demon_Haunted_World">(Sagan 1995, kap. 2)</SourceLink>. Jeho rady, jak
-            posoudit cizí tvrzení, jsou střízlivé: chtít nezávislé potvrzení a mít po ruce víc než jedno vysvětlení.
-            Odvolání na autoritu u něj váží málo <SourceLink id="1995_Sagan_Demon_Haunted_World">(Sagan 1995, kap.
-            12)</SourceLink>.
+            v sobě <SourceLink id="1995_Sagan_Demon_Haunted_World">(Sagan 1995, kap. 2)</SourceLink>. Tady je vidět,
+            jak ten mechanismus vypadá zblízka: chybu najde konkurence, autoři ji opraví a přiloží další, na kterou
+            přišli sami. K tomu sedí i jeho rady, jak posoudit cizí tvrzení: chtít nezávislé potvrzení, mít po ruce
+            víc než jedno vysvětlení a na autoritu moc nedat <SourceLink id="1995_Sagan_Demon_Haunted_World">(Sagan
+            1995, kap. 12)</SourceLink>. Ani tenhle spor autorita nerozhodla. Rozhodly věci jako výška družice nad
+            zemí.
           </p>
           <p>
             Podle toho web vypadá. Od důležitých tvrzení vede odkaz k původní studii nebo k datům v <a
