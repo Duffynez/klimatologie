@@ -86,7 +86,7 @@ test("the main menu marks exactly the current section on every page of a section
   assert.ok(checked > 130, "Expected directories and articles of all sections, found " + checked);
 
   assert.deepEqual(currentMenuItems(await page("/")), [["/", "Úvod"]]);
-  for (const route of ["/zacnete-tady/", "/hledat/"]) {
+  for (const route of ["/zacnete-tady/", "/hledat/", "/o-projektu/"]) {
     assert.deepEqual(currentMenuItems(await page(route)), [], route + " belongs to no section");
   }
   assert.deepEqual(currentMenuItems(await readFile(new URL("404.html", client), "utf8")), []);
