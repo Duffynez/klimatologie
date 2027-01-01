@@ -1,5 +1,4 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
-import Image from "@/app/components/ArticleImage";
 import { Equation } from "./Equation";
 import { HypothesisDiagram, type MechanismHypothesis } from "./HypothesisDiagram";
 import { HypothesisStory } from "./HypothesisStory";
@@ -85,19 +84,22 @@ export function OceanAcidificationMechanismArticle() {
         Ve schématu ukazují modré šipky výměnu CO₂ přes hladinu, oranžové jeho přeměny ve vodě.
         Zeleně jsou vyznačeny děje, které mění podmínky na jednotlivých místech.
       </p>
-      <figure className={`article-figure ${styles.explanatoryFigure}`}>
-        <div className={styles.figureScroll} tabIndex={0} role="region" aria-label="Chemické schéma, na úzké obrazovce posuvné do stran">
-          <a href={`${media}/mechanismus.svg`} aria-label="Otevřít chemické schéma v plné velikosti"><Image className="article-figure__media" src={`${media}/mechanismus.svg`} width={1100} height={690} alt="Rostoucí CO₂ ve vzduchu podporuje jeho příjem přes hladinu. V povrchové vodě přibývá vodíkových iontů a klesá pH, zatímco část uhličitanů přechází na hydrogenuhličitany. Teplota, promíchávání a biologická činnost mění místní odezvu." unoptimized /></a>
-        </div>
-        <div className={styles.testPanels}>{tests.map(test => <section className={styles.testPanel} key={test.title}>
+      <ArticleFigure
+        className={`article-figure ${styles.explanatoryFigure}`}
+        scroll={{ className: styles.figureScroll, tabIndex: 0, role: "region", "aria-label": "Chemické schéma, na úzké obrazovce posuvné do stran" }}
+        link={`${media}/mechanismus.svg`}
+        linkLabel="Otevřít chemické schéma v plné velikosti"
+        src={`${media}/mechanismus.svg`}
+        width={1100}
+        height={690}
+        alt="Rostoucí CO₂ ve vzduchu podporuje jeho příjem přes hladinu. V povrchové vodě přibývá vodíkových iontů a klesá pH, zatímco část uhličitanů přechází na hydrogenuhličitany. Teplota, promíchávání a biologická činnost mění místní odezvu."
+        after={<div className={styles.testPanels}>{tests.map(test => <section className={styles.testPanel} key={test.title}>
           <h4>{test.title}</h4><dl><dt>Předpověď</dt><dd>{test.prediction}</dd><dt>Zkouška</dt><dd>{test.test}</dd><dt>Výsledek</dt><dd>{test.result}</dd></dl>
-        </section>)}</div>
-        <figcaption>Vlastní kvalitativní schéma Klimatologie.eu připravené s pomocí AI, CC BY 4.0. Šipky nevyjadřují měřená množství.
+        </section>)}</div>}>Vlastní kvalitativní schéma Klimatologie.eu připravené s pomocí AI, CC BY 4.0. Šipky nevyjadřují měřená množství.
           Chemie podle <SourceLink id="WEB_NOAA_Dickson_et_al_2007_prirucka_standardnich_mericic_9661bd2a">Dicksona a kol. 2007</SourceLink>,
           rozlišení příspěvků podle <SourceLink id="DOI_10_1029_2023gb007765">Ma a kol. 2023</SourceLink>.
           <a href={`${media}/podklady.txt`}> Prameny a podklady</a>.
-        </figcaption>
-      </figure>
+        </ArticleFigure>
 
       <p>
         Jak velké tyto změny jsou, si můžete spočítat sami. Pomůcka řeší stejné rovnice pro dva vzorky téže vody, jaké popisuje úvodní myšlenkový pokus.

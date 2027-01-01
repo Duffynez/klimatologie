@@ -401,10 +401,11 @@ Blok obrázku s popiskem vkládají články komponentou `app/components/Article
 | `id`, `style` a další atributy | Předají se prvku `<figure>`. |
 | `scroll` | Posuvný obal kolem obrázku. `scroll` bez hodnoty dá `<div class="article-figure__scroll">`, objekt předá obalu vlastní atributy (třídu modulu, `tabIndex`, `role`, `aria-label`). |
 | `link`, `linkLabel` | Odkaz kolem obrázku, obvykle na soubor v plné velikosti, a jeho přístupný název. |
+| `after` | Obsah mezi obrázkem a popiskem, například klíč k barvám nebo panely testů. |
 | `plain` | Obrázek bez třídy `article-figure__media`, tedy bez rámečku a bílého podkladu. |
 | `imageClassName`, `imageStyle` | Vlastní třída a styl obrázku. |
 
-Figury s tabulkou, vloženým SVG, videem, panelem testů nebo dalším obsahem mezi obrázkem a popiskem zůstávají zapsané ručně.
+Figury bez obrázku, tedy s tabulkou, schématem postupu, vloženým SVG, videem nebo interaktivní pomůckou, zůstávají zapsané ručně.
 
 Do složky `public/media-web/` se ručně nic neukládá. Po přidání nebo změně rastrového obrázku spusťte `node scripts/build-image-variants.mjs` a vzniklé soubory přidejte do commitu. Shodu hlídá `tests/image-variants.test.mjs`.
  Média jsou verzována spolu s webem a musí mít v článku popis, zdroj a oprávnění k použití podle redakčního standardu.

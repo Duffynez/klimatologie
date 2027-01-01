@@ -1,5 +1,4 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
-import Image from "@/app/components/ArticleImage";
 import { SourceLink } from "./SourceLink";
 
 export function StratosphericCoolingArticle() {
@@ -233,16 +232,13 @@ export function StratosphericCoolingArticle() {
           Proč různé kanály zachycují různé vrstvy, vysvětlují oddíly o <a href="/metody/pasivni-mikrovlnna-radiometrie/#teplota-atmosfery">mikrovlnném měření teploty atmosféry</a> a <a href="/metody/pasivni-infracervena-radiometrie/#teplota-atmosfery">infračerveném sondování</a>.
         </p>
 
-        <figure className="article-figure article-figure--portrait">
-          <Image
-            className="article-figure__media"
-            src="/media/stratosphere/ncar-stratospheric-weighting-functions.png"
-            alt="Váhové funkce čtyř družicových měření TLS, SSU1, SSU2 a SSU3 od zemského povrchu do šedesáti kilometrů."
-            width={1592}
-            height={1888}
-            unoptimized
-          />
-          <div className="article-figure__key" aria-label="Vysvětlení grafu váhových funkcí">
+        <ArticleFigure
+          className="article-figure article-figure--portrait"
+          src="/media/stratosphere/ncar-stratospheric-weighting-functions.png"
+          alt="Váhové funkce čtyř družicových měření TLS, SSU1, SSU2 a SSU3 od zemského povrchu do šedesáti kilometrů."
+          width={1592}
+          height={1888}
+          after={<div className="article-figure__key" aria-label="Vysvětlení grafu váhových funkcí">
             <p>
               <strong>TLS:</strong> dolní stratosféra, přibližně 13–22 km, maximum kolem 17 km.
             </p>
@@ -255,8 +251,7 @@ export function StratosphericCoolingArticle() {
             <p>
               <strong>SSU3:</strong> široká vrstva přibližně 35–55 km, maximum kolem 45 km.
             </p>
-          </div>
-          <figcaption>
+          </div>}>
             Váhové funkce družicových měření. Výška na svislé ose ukazuje, odkud signál přichází. Šířka křivky
             ukazuje relativní příspěvek dané výšky. Překryv křivek je skutečnou vlastností měření, takže kanály
             nejsou ostře oddělené výškové přihrádky. Graf: William Randel, NSF NCAR Climate Data Guide, beze změny.
@@ -264,8 +259,7 @@ export function StratosphericCoolingArticle() {
             <SourceLink id="WEB_University_Corporation_for_A_Stratospheric_Temperature_Satellite_Datasets_Use_394cf021">
               Původní obrázek a odborný popis
             </SourceLink>
-          </figcaption>
-        </figure>
+          </ArticleFigure>
 
         <p>
           Obrázek je klíčem ke čtení všech dalších hodnot. Teplota TLS není teplotou přesně v 17 kilometrech a
@@ -535,18 +529,14 @@ export function StratosphericCoolingArticle() {
           důležitá, protože novější části vznikly z odlišných přístrojů a zpracovatelských postupů.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/stratosphere/ncar-stratospheric-temperature-1979-2024.png"
-              alt="Globální měsíční odchylky teploty dolní, střední a horní stratosféry od roku 1979 do roku 2024 ve čtyřech výškových stopách."
-              width={3268}
-              height={4217}
-              unoptimized
-            />
-          </div>
-          <div className="article-figure__key" aria-label="Vysvětlení srovnávacího grafu">
+        <ArticleFigure
+          className="article-figure article-figure--scroll-mobile article-figure--scroll-wide"
+          scroll
+          src="/media/stratosphere/ncar-stratospheric-temperature-1979-2024.png"
+          alt="Globální měsíční odchylky teploty dolní, střední a horní stratosféry od roku 1979 do roku 2024 ve čtyřech výškových stopách."
+          width={3268}
+          height={4217}
+          after={<div className="article-figure__key" aria-label="Vysvětlení srovnávacího grafu">
             <p>
               <strong>TLS, dolní stopa:</strong> asi 13–22 km, UAH, NOAA a RSS v červených odstínech.
             </p>
@@ -565,8 +555,7 @@ export function StratosphericCoolingArticle() {
             <p>
               <strong>Modrá:</strong> návaznost původního SSU vytvořená z profilů MLS.
             </p>
-          </div>
-          <figcaption>
+          </div>}>
             Odsezónované globální měsíční odchylky teploty čtyř širokých vrstev, 1979–2024. Jednotlivé stopy jsou
             svisle posunuté. Šedá čára označuje jejich vlastní nulu. Graf: William Randel, NSF NCAR Climate Data
             Guide, aktualizace odborného přehledu v roce 2025, beze změny. Stránka uvádí „Usage Restrictions:
@@ -574,8 +563,7 @@ export function StratosphericCoolingArticle() {
             <SourceLink id="WEB_University_Corporation_for_A_Stratospheric_Temperature_Satellite_Datasets_Use_394cf021">
               Původní graf, data a úplný kredit
             </SourceLink>
-          </figcaption>
-        </figure>
+          </ArticleFigure>
 
         <p>
           Graf dovoluje číst tři vlastnosti současně. Všechny čtyři stopy končí níže než na začátku. Pokles je

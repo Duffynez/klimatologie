@@ -1,5 +1,4 @@
 import ArticleFigure from "@/app/components/ArticleFigure";
-import Image from "@/app/components/ArticleImage";
 import { SourceLink } from "./SourceLink";
 
 export function AtmosphericCo2Article() {
@@ -421,33 +420,27 @@ export function AtmosphericCo2Article() {
           dostatek stanic v různých zeměpisných šířkách.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/atmospheric-co2/noaa-mauna-loa-co2-monthly.png"
-              alt="Měsíční molární zlomek oxidu uhličitého na observatoři Mauna Loa od roku 1958"
-              width={800}
-              height={600}
-              sizes="(max-width: 850px) 720px, 770px"
-              unoptimized
-            />
-          </div>
-          <div className="article-figure__key" aria-label="Vysvětlení grafu Mauna Loa">
+        <ArticleFigure
+          className="article-figure article-figure--scroll-mobile"
+          scroll
+          src="/media/atmospheric-co2/noaa-mauna-loa-co2-monthly.png"
+          alt="Měsíční molární zlomek oxidu uhličitého na observatoři Mauna Loa od roku 1958"
+          width={800}
+          height={600}
+          sizes="(max-width: 850px) 720px, 770px"
+          after={<div className="article-figure__key" aria-label="Vysvětlení grafu Mauna Loa">
             <p>
               <strong>Červená křivka:</strong> měsíční hodnoty včetně pravidelného průběhu uvnitř roku.
             </p>
             <p>
               <strong>Černá křivka:</strong> dlouhodobý průběh po odhadu sezónního kolísání.
             </p>
-          </div>
-          <figcaption>
+          </div>}>
             Atmosférický CO₂ na Mauna Loa od roku 1958. Graf spojuje měření Scripps Institution of Oceanography a
             NOAA Global Monitoring Laboratory. Verze grafu: 6. července 2026. Zdroj:{" "}
             <SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_f1c52261">NOAA GML</SourceLink>,
             převzato beze změny. Dílo federální vlády USA.
-          </figcaption>
-        </figure>
+          </ArticleFigure>
 
         <p>
           Globální graf NOAA má stejnou jednotku, ale jiný zeměpisný význam. Vychází z více povrchových stanic a
@@ -456,34 +449,28 @@ export function AtmosphericCo2Article() {
           lišit.
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/atmospheric-co2/noaa-global-co2-monthly.png"
-              alt="Globální měsíční průměr molárního zlomku oxidu uhličitého od roku 1979"
-              width={800}
-              height={600}
-              sizes="(max-width: 850px) 720px, 770px"
-              unoptimized
-            />
-          </div>
-          <div className="article-figure__key" aria-label="Vysvětlení globálního grafu NOAA">
+        <ArticleFigure
+          className="article-figure article-figure--scroll-mobile"
+          scroll
+          src="/media/atmospheric-co2/noaa-global-co2-monthly.png"
+          alt="Globální měsíční průměr molárního zlomku oxidu uhličitého od roku 1979"
+          width={800}
+          height={600}
+          sizes="(max-width: 850px) 720px, 770px"
+          after={<div className="article-figure__key" aria-label="Vysvětlení globálního grafu NOAA">
             <p>
               <strong>Červené body:</strong> globální měsíční průměry povrchového vzduchu.
             </p>
             <p>
               <strong>Černá křivka:</strong> tentýž výpočet po odhadu sezónního kolísání.
             </p>
-          </div>
-          <figcaption>
+          </div>}>
             Globální měsíční průměr CO₂ vypočtený NOAA z povrchových míst sledujících mořské pozadí. Poslední rok
             je předběžný. Verze grafu: 6. července 2026. Zdroj:{" "}
             <SourceLink id="WEB_NOAA_Trends_in_CO2_NOAA_Global_Monitoring_Laboratory_f1c52261">NOAA GML</SourceLink>,
             datová citace Lan, Tans a Thoning,
             DOI 10.15138/9N0H-ZH07. Převzato beze změny.
-          </figcaption>
-        </figure>
+          </ArticleFigure>
 
         <p>
           Také dva globální produkty mohou dát pro stejný rok odlišné číslo. NOAA uvádí pro rok 2024 hodnotu
@@ -560,32 +547,26 @@ export function AtmosphericCo2Article() {
           </SourceLink>
         </p>
 
-        <figure className="article-figure article-figure--scroll-mobile article-figure--scroll-wide">
-          <div className="article-figure__scroll">
-            <Image
-              className="article-figure__media"
-              src="/media/atmospheric-co2/noaa-co2-800000-years.png"
-              alt="Oxid uhličitý ze vzduchu v antarktickém ledu za posledních 800 tisíc let a moderní průměr roku 2024"
-              width={1400}
-              height={1200}
-              sizes="(max-width: 850px) 980px, 770px"
-              unoptimized
-            />
-          </div>
-          <div className="article-figure__key" aria-label="Vysvětlení grafu ledových jader">
+        <ArticleFigure
+          className="article-figure article-figure--scroll-mobile article-figure--scroll-wide"
+          scroll
+          src="/media/atmospheric-co2/noaa-co2-800000-years.png"
+          alt="Oxid uhličitý ze vzduchu v antarktickém ledu za posledních 800 tisíc let a moderní průměr roku 2024"
+          width={1400}
+          height={1200}
+          sizes="(max-width: 850px) 980px, 770px"
+          after={<div className="article-figure__key" aria-label="Vysvětlení grafu ledových jader">
             <p>
               <strong>Fialová křivka:</strong> CO₂ ze vzduchu uzavřeného v antarktických ledových jádrech.
             </p>
             <p>
               <strong>Růžový bod:</strong> globální roční průměr z přímých povrchových měření pro rok 2024.
             </p>
-          </div>
-          <figcaption>
+          </div>}>
             Atmosférický CO₂ za posledních 800 000 let. Vodorovná osa směřuje od dávné minulosti vlevo k
             současnosti vpravo. Graf: NOAA Climate.gov, zveřejněno 30. dubna 2025. Ledová data podle Lüthi et al.
             (2008) z archivu NOAA/NCEI, moderní hodnota NOAA GML. Převzato beze změny. Dílo federální vlády USA.
-          </figcaption>
-        </figure>
+          </ArticleFigure>
 
         <p>
           OCO-2 od roku 2014 zachycuje XCO₂ v úzkých stopách po celé Zemi. Po filtraci oblačnosti, aerosolů a
