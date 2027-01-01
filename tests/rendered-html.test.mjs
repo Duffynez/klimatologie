@@ -1538,7 +1538,7 @@ test("publishes the interactive landscape with every observation and its measure
   assert.ok(directory && hasArticleLink(directory, "/mechanismy/"));
   assert.match(layout, /siteName/);
   assert.match(layout, /static\.cloudflareinsights\.com\/beacon\.min\.js/);
-  assert.match(layout, /5e5e8b07ed9f445d82e999e0de1c8f65/);
+  assert.match(layout, /3112c89910e34b7abc8013fa7f1c7ff6/);
   assert.match(header, /label: "Úvod"[\s\S]*label: "Pozorování"[\s\S]*label: "Metody"[\s\S]*label: "Mechanismy"[\s\S]*label: "Projekce"[\s\S]*label: "Důsledky"[\s\S]*label: "Historie"[\s\S]*label: "Zdroje"/);
   assert.doesNotMatch(header, /Slovníček|Otázky|Osobnosti|\/slovnicek|\/disidenti|\/osobnosti/);
   assert.doesNotMatch(footer, /Jak pracujeme s daty|Zápisník projektu|\/metody|\/blog/);

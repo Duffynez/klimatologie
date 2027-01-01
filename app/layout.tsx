@@ -57,7 +57,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           type="module"
           defer
           src="https://static.cloudflareinsights.com/beacon.min.js"
-          data-cf-beacon='{"token":"5e5e8b07ed9f445d82e999e0de1c8f65"}'
+          data-cf-beacon='{"token":"3112c89910e34b7abc8013fa7f1c7ff6"}'
         />
       </body>
     </html>
