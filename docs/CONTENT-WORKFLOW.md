@@ -158,13 +158,7 @@ Stránka `/zacnete-tady/` vede čtenáře přes hotové články. Po dokončení
 Pro souvislý odborný výklad používejte:
 
 ```tsx
-<SourceLink id="DOI_10_xxx">Autor et al., rok</SourceLink>
-```
-
-Pro kompaktní bibliografickou značku mimo souvislý text používejte následující komponentu. Historická osa ji nepotřebuje, citace milníků vykresluje sama z pole `references`:
-
-```tsx
-<Citation id="stabilni_ID" />
+<SourceLink id="DOI_10_xxx">(Autor a kol. rok)</SourceLink>
 ```
 
 Do odborného odstavce nevkládejte ručně externí URL. Čtenář má nejprve přejít na kartu zdroje, kde vidí úplnou identitu dokumentu a oddělené odkazy na DOI, plný text, data nebo archivní kopii.

@@ -1,8 +1,9 @@
 // Úvodní stránka, patička a společné odkazy pro první návštěvu.
 // Spouští se nad hotovým sestavením v dist/client (viz docs/DEVELOPMENT.md, oddíl 3).
 import assert from "node:assert/strict";
-import { readFile, readdir } from "node:fs/promises";
+import { readdir } from "node:fs/promises";
 import test from "node:test";
+import { readFile } from "./readBuilt.mjs";
 
 const root = new URL("../", import.meta.url);
 const client = new URL("dist/client/", root);

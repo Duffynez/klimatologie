@@ -12,7 +12,7 @@
 		<g transform="">
 			<rect x="0" y="0" width="440" height="350" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
 			<text x="14" y="326" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(8%,21%,23%); stroke:none;" transform="translate(0,652) scale(1,-1)" text-anchor="start">Praha po desetiletích</text>
-			<text x="14" y="306" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,612) scale(1,-1)" text-anchor="start">Úmrtí připsaná horku za sezónu, květen až září</text>
+			<text x="14" y="306" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,612) scale(1,-1)" text-anchor="start">Úmrtí připsaná horku za sezonu, květen až září</text>
 			<path d="M 44,82 L 430,82" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>
 			<text x="38" y="78.0" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(27%,36%,38%); stroke:none;" transform="translate(0,156) scale(1,-1)" text-anchor="end">0</text>
 			<path d="M 44,128.25 L 430,128.25" style="stroke: rgb(86%,89%,88%); stroke-linecap: butt; stroke-width: 1;"/>

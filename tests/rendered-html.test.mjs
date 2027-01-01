@@ -1,9 +1,10 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { access, readFile, readdir } from "node:fs/promises";
+import { access, readdir } from "node:fs/promises";
 import test from "node:test";
 import { stripTypeScriptTypes } from "node:module";
 import { runInNewContext } from "node:vm";
+import { readFile } from "./readBuilt.mjs";
 
 // Obsah článku bez položek, které v HTML článku nemají nadpis s kotvou: pododdíly s kotvou
 // přidělovanou až v prohlížeči (data-generated) a závěrečný blok Kam dál. Obojí hlídá
@@ -5107,8 +5108,8 @@ test("publishes a sourced phenology article with organism, camera, and satellite
   ]);
 
   assert.match(evidencePage, /PhenologyArticle/);
-  assert.match(evidencePage, /title="Sezónní jevy v živé přírodě"/);
-  assert.match(evidencePage, /title="Sezónní jevy v živé přírodě"\s+meta="1\. ledna 2027"/);
+  assert.match(evidencePage, /title="Sezonní jevy v živé přírodě"/);
+  assert.match(evidencePage, /title="Sezonní jevy v živé přírodě"\s+meta="1\. ledna 2027"/);
   assert.match(article, /Fenologické pozorování/);
   assert.match(article, /je datum nebo sled opakovaných záznamů/);
   assert.match(article, /Jak vzniká zveřejněný záznam/);

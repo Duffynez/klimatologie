@@ -394,7 +394,7 @@ export function GlobalMeanSeaLevelArticle({ beforeSources }: { beforeSources?: R
           Všechna rozpětí jsou 95% intervaly z proložení trendu spolu s ročním cyklem.
           Autoři při odhadu těchto intervalů předpokládali nezávislost jednotlivých časových vzorků.
           Čtyři roky mají výraznou meziroční proměnlivost a širokou nejistotu, nejde o dlouhodobé klimatické tempo <SourceLink id="DOI_10_1029_2008GL036010">(Leuliette a Miller 2009, tab. 1)</SourceLink>.
-          <a href="/media/tepelna-roztaznost/leuliette-2009-tabulka-1.csv"> Veřejný přepis tabulky trendů</a>.
+          <a href="/media/tepelna-roztaznost/leuliette-2009-tabulka-1.csv" download> Veřejný přepis tabulky trendů</a>.
         </p>
 
         <h2 id="pozorovani">Co měření ukazují</h2>

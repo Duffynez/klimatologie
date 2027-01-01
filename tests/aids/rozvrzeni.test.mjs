@@ -2,8 +2,8 @@
 // podrobnosti, krátký popisek a rozbalovací část „Jak pomůcka počítá“.
 // Test čte sestavený web v dist/client. Komponenty: app/components/InteractiveAid.tsx a AidLayout.tsx.
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { readFile } from "../readBuilt.mjs";
 
 const root = new URL("../../", import.meta.url);
 const page = slug => readFile(new URL(`dist/client/mechanismy/${slug}/index.html`, root), "utf8");

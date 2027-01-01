@@ -1,4 +1,4 @@
-// Kotva skupiny v rozcestníku odvozená z jejího názvu: „Led a sníh“ dává „led-a-snih“.
+// Kotva skupiny v rozcestníku odvozená z jejího názvu: „Sníh a led“ dává „snih-a-led“.
 // Stejnou funkci používá rozcestník pro `id` nadpisu i štítek článku pro odkaz na skupinu.
 export function groupAnchor(title: string) {
   return title

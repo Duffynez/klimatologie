@@ -40,7 +40,7 @@
  },
  "praha": {
   "zdroj": "Urban a kol. 2022, doi:10.1016/j.uclim.2022.101197, tabulky 1 a 2",
-  "popis": "Praha, květen až září, průměr na sezónu, 95% interval spolehlivosti",
+  "popis": "Praha, květen až září, průměr na sezonu, 95% interval spolehlivosti",
   "hodnoty": [
    {"obdobi": "1982–1989", "umrti": [61, 32, 89], "dnyVeder": 2.6},
    {"obdobi": "1990–1999", "umrti": [43, 20, 65], "dnyVeder": 4.9},

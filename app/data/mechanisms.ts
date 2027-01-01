@@ -62,7 +62,7 @@ export const climateMechanisms: ClimateMechanism[] = [
       { href: "/pozorovani/atmosfericka-koncentrace-co2/#pozorovani", label: "Růst koncentrace CO₂ v atmosféře" },
     ],
     summary: "Při spalování uhlí i při rozkladu dřeva vzniká CO₂. Oba zdroje pomáhá rozlišit stáří uhlíku ve vzduchu. Změny kyslíku a rozbory mořské vody zase ukazují, kolik uhlíku zachytily rostliny a oceán.",
-    distinguishingEvidence: "Porovnání emisí a pohlcování CO₂ s jeho přírůstkem v atmosféře, izotopovým složením uhlíku a poklesem kyslíku. Sezónní a zeměpisné rozdíly ověřují úlohu vegetace a přenosu vzduchu.",
+    distinguishingEvidence: "Porovnání emisí a pohlcování CO₂ s jeho přírůstkem v atmosféře, izotopovým složením uhlíku a poklesem kyslíku. Sezonní a zeměpisné rozdíly ověřují úlohu vegetace a přenosu vzduchu.",
   },
   {
     slug: "slunecni-promenlivost",
@@ -211,7 +211,7 @@ export const climateMechanisms: ClimateMechanism[] = [
       { href: "/pozorovani/ubytek-arktickeho-ledu/#odrazivost-arktidy", label: "Měřená odrazivost arktického oceánu" },
     ],
     summary: "Po ústupu sněhu nebo ledu dopadá sluneční světlo na tmavší půdu či vodu. V létě může takto odkrytá plocha pohltit dost energie pro další tání. Za polární noci stejný úbytek ledu žádnou sluneční energii navíc nepřinese.",
-    distinguishingEvidence: "Současná měření sněhu a ledu, odrazivosti a pohlceného záření. Porovnání období s rozdílným slunečním osvitem a zohlednění oblačnosti ověřují velikost i sezónní průběh této zpětné vazby.",
+    distinguishingEvidence: "Současná měření sněhu a ledu, odrazivosti a pohlceného záření. Porovnání období s rozdílným slunečním osvitem a zohlednění oblačnosti ověřují velikost i sezonní průběh této zpětné vazby.",
   },
   {
     slug: "vznik-tani-a-pohyb-morskeho-ledu",
@@ -227,7 +227,7 @@ export const climateMechanisms: ClimateMechanism[] = [
   },
   {
     slug: "vznik-a-zanik-snehove-pokryvky-na-sousi",
-    title: "Proč se mění množství sněhu a délka sněhové sezóny?",
+    title: "Proč se mění množství sněhu a délka sněhové sezony?",
     category: "Sníh a led",
     cardSummary: "Proč na jaře může ubýt vody ve sněhu i po vlhké zimě a kdy sníh zmizí z krajiny.",
     observations: [

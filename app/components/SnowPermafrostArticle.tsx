@@ -529,7 +529,7 @@ export function SnowPermafrostArticle({ beforeSources }: { beforeSources?: React
         </p>
         <p>
           Zvláštní porovnání průměrů 1945–1955 a 1990–1997 uvádí tabulka 1 původní práce.
-          <a href="/media/snehova-pokryvka-mechanismy/mote-2005-tabulka-1.csv"> Její číselný přepis</a> zachovává čtyři oblasti,
+          <a href="/media/snehova-pokryvka-mechanismy/mote-2005-tabulka-1.csv" download> Její číselný přepis</a> zachovává čtyři oblasti,
           změny měřené i modelované zásoby a změny srážek. Procenta jsou rozdílem pozdějšího a dřívějšího průměru,
           vyděleným dřívějším průměrem a vynásobeným stem. Nejde o trend za desetiletí.
           Přepis umožňuje zkontrolovat publikované srovnání, nenahrazuje původní jednotlivé odběry.
@@ -566,7 +566,7 @@ export function SnowPermafrostArticle({ beforeSources }: { beforeSources?: React
           Obrázek 3 původní práce zveřejňuje průběh vodní hodnoty na stanicích Giant Forest, Big Meadows a Farewell Gap
           ve výškách 1 951, 2 317 a 2 896 metrů. Obrázek 4 zachycuje výšku sněhu a rozdíly sousedních čidel.
           Tyto záznamy slouží ke kontrole vypočtené sezony, nikoli k odvození dlouhodobého trendu.
-          <a href="/media/snehova-pokryvka-mechanismy/podklady.txt"> Podklady článku</a> odkazují také na veřejné doplňkové tabulky.
+          <a href="/media/snehova-pokryvka-mechanismy/podklady.txt" download> Podklady článku</a> odkazují také na veřejné doplňkové tabulky.
           Úplné modelové vstupy a výstupy studie poskytuje na vyžádání, proto samotný otevřený článek neumožňuje zopakovat celý výpočet.
         </p>
 
@@ -604,9 +604,9 @@ export function SnowPermafrostArticle({ beforeSources }: { beforeSources?: React
           Rozpětí variant v tabulce 2 je 0,26–0,72 W/m². Vyjadřuje citlivost na vstupní předpoklady, nikoli statistický interval spolehlivosti <SourceLink id="DOI_10_1038_ngeo1062">(Flanner a kol. 2011, tab. 2)</SourceLink>.
         </p>
         <p>
-          Veřejný text popisuje datové produkty a výpočet. <a href="/media/albedo-snehu-a-ledu/flanner-2011-tabulka-2.csv">Přepis dvanácti hodnot v CSV</a>{" "}
-          a <a href="/media/albedo-snehu-a-ledu/vypocty.mjs">krátký skript</a> umožňují ověřit uvedený průměr.
-          <a href="/media/albedo-snehu-a-ledu/podklady.txt"> Podklady</a> uvádějí také rozdíl mezi spodní hodnotou v tabulce a v souvislém textu studie.
+          Veřejný text popisuje datové produkty a výpočet. <a href="/media/albedo-snehu-a-ledu/flanner-2011-tabulka-2.csv" download>Přepis dvanácti hodnot v CSV</a>{" "}
+          a <a href="/media/albedo-snehu-a-ledu/vypocty.mjs" download>krátký skript</a> umožňují ověřit uvedený průměr.
+          <a href="/media/albedo-snehu-a-ledu/podklady.txt" download> Podklady</a> uvádějí také rozdíl mezi spodní hodnotou v tabulce a v souvislém textu studie.
           Tato kontrola tabulky nenahrazuje opakování celého radiačního výpočtu z původních map.
         </p>
 

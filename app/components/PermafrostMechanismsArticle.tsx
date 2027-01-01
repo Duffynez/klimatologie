@@ -270,7 +270,7 @@ export function PermafrostMechanismsArticle() {
         Pro rok o 365,25 dne vychází <InlineMath tex={String.raw`d\approx4{,}01\,\mathrm{m}`} />.
         V hloubce osmi metrů tak zbývá asi 14 % povrchové amplitudy a nejvyšší teplota přichází přibližně o 116 dní později než na povrchu.
         Odvození odpovídá rovnici vedení tepla použité v <SourceLink id="DOI_10_3133_ofr82535">Lachenbruchově práci</SourceLink>.
-        <a href={`${media}/vypocty.csv`}> Číselné vstupy a výsledky</a> a <a href={`${media}/vypocty.mjs`}>spustitelný výpočet</a> umožňují příklad zopakovat.
+        <a href={`${media}/vypocty.csv`} download> Číselné vstupy a výsledky</a> a <a href={`${media}/vypocty.mjs`} download>spustitelný výpočet</a> umožňují příklad zopakovat.
       </p>
     </details>
 

@@ -188,7 +188,7 @@ export function SeaIceMechanismsArticle() {
       <p>
         U bóje 5 odtálo zespodu 0,16 m ledu. Při hustotě 900 kg/m³ použité ve studii ubylo 144 kg ledu na metr čtvereční.
         Když tuto hmotnost vynásobíme 334 kJ/kg potřebnými k tání, vyjde asi <strong>48 MJ/m²</strong>.
-        <a href={`${media}/vypocty.mjs`}>Zveřejněný výpočet</a> takto přepočítá všech sedm řádků.
+        <a href={`${media}/vypocty.mjs`} download>Zveřejněný výpočet</a> takto přepočítá všech sedm řádků.
         V pravém sloupci najdeme, kolik energie podle samostatného odhadu přijala okolní voda. U bóje 5 to bylo 131 MJ/m²{" "}
         <SourceLink id="DOI_10_3189_172756411795931714">(Perovich a kol. 2011, rovnice 4 a tabulka 1)</SourceLink>.
       </p>

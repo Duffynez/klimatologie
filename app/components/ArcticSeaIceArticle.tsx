@@ -538,7 +538,7 @@ export function ArcticSeaIceArticle({ beforeSources }: { beforeSources?: ReactNo
           Archiv nabízí <SourceLink id="DOI_10_21334_npolar_2020_696b80db">měsíční výsledky od června 1992 do srpna 2014</SourceLink>
           jako CSV a XLS pod CC BY 4.0. Mezery při nefunkčních sonarech zůstávají v záznamu označené.
           Ověřený CSV má proti měsíční tabulce studie opačná znaménka a nejasné označení jednotek.
-          Zdejší trendy proto přebíráme ze studie. <a href="/media/morsky-led-mechanismy/podklady.txt">Konkrétní rozdíl v souboru</a> uvádíme v podkladech <SourceLink id="DOI_10_1029_2019jc016039">(Spreen a kol. 2020, oddíl 2)</SourceLink>.
+          Zdejší trendy proto přebíráme ze studie. <a href="/media/morsky-led-mechanismy/podklady.txt" download>Konkrétní rozdíl v souboru</a> uvádíme v podkladech <SourceLink id="DOI_10_1029_2019jc016039">(Spreen a kol. 2020, oddíl 2)</SourceLink>.
         </p>
         <p>
           Objemový vývoz v hlavním výpočtu s pohybem podle laboratoře NASA Jet Propulsion Laboratory, zkráceně JPL, klesal přibližně o 27 % za desetiletí.

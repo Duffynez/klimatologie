@@ -55,7 +55,7 @@ Vnitřní adresa stránky končí lomítkem, i když za ní následuje kotva neb
 
 Adresy vznikají na těchto místech:
 
-- citace skládají `/zdroje/#ID` v `Citation.tsx`, `SourceLink.tsx` a v citacích a seznamu zdrojů na ose v `app/historie/page.tsx`;
+- citace skládají `/zdroje/#ID` v `SourceLink.tsx` a v citacích a seznamu zdrojů na ose v `app/historie/page.tsx`;
 - dlaždice skládají `/sekce/slug/` v `TopicCatalog.tsx` a v rozcestnících sekcí. Vlastnost `basePath` je předpona bez koncového lomítka (`/metody`);
 - hlavní menu má adresy v poli `navigation` v `SiteHeader.tsx`;
 - katalogy v `app/data` nesou hotové adresy v polích `href` a `articleHref`;
@@ -353,7 +353,7 @@ sources.ts spojí obě pole
 sourceArchiveFiles případně doplní Drive ID neotevřeným archivovaným zdrojům
 ```
 
-`SourceLink` a `Citation` vyhledávají záznam přes `sourceById`. Pokud ID neexistuje, vykreslí viditelné upozornění o chybějícím zdroji. Testy mají takovou chybu zachytit ještě před nasazením.
+`SourceLink` vyhledává záznam přes `sourceById`. Pokud ID neexistuje, vykreslí viditelné upozornění o chybějícím zdroji. Testy mají takovou chybu zachytit ještě před nasazením.
 
 `SourceCard` odvozuje tlačítka z polí záznamu. Podobu karty sjednocuje `app/components/sourcePresentation.ts`, katalog se kvůli ní nemění:
 
@@ -454,11 +454,15 @@ Figury bez obrázku, tedy s tabulkou, schématem postupu, vloženým SVG, videem
 Do složky `public/media-web/` se ručně nic neukládá. Po přidání nebo změně rastrového obrázku spusťte `node scripts/build-image-variants.mjs` a vzniklé soubory přidejte do commitu. Shodu hlídá `tests/image-variants.test.mjs`.
  Média jsou verzována spolu s webem a musí mít v článku popis, zdroj a oprávnění k použití podle redakčního standardu.
 
+### Pevné mezery
+
+Autor píše v komponentách obyčejné mezery. Modul `tieTextPlugin` ze `scripts/tie-text.mjs`, zapojený ve `vite.config.ts`, je při sestavení nahradí pevnými mezi číslem a jednotkou, kolem ±, mezi skupinami číslic a za jednopísmennou předložkou nebo spojkou. Mění jen text mezi značkami JSX v souborech `app/**/*.tsx`. Testy, které v sestaveném HTML hledají text, proto načítají stránky pomocí `tests/readBuilt.mjs`, který pevné mezery převede na obyčejné. Pravidla hlídá `tests/mezery.test.mjs`.
+
 ### Paleta a tmavý režim
 
 Barvy rozvržení jsou proměnné v `app/globals.css` (`--paper`, `--white`, `--ink`, `--muted`, `--line`, `--sea`, `--coral`, barvy typů zdrojů `--source-*`, barvy časové osy `--history-*` a další). `--white` znamená plochu karty, ne bílou barvu: text na ploše vyplněné akcentem používá `--on-accent`, tmavý pruh se světlým textem `--band`, `--on-band` a `--on-band-muted`.
 
-Tmavý režim se řídí nastavením zařízení a nemá přepínač. Zapíná ho jediný blok `@media screen and (prefers-color-scheme: dark)` v `app/globals.css`, který předefinuje proměnné palety a nastaví `color-scheme: dark`. Smazáním nebo zakomentováním tohoto bloku se tmavý režim vypne celý. CSS moduly proto dotaz `prefers-color-scheme` nepoužívají a tmavé hodnoty berou jen z proměnných. Při tisku se tmavá sada nepoužije.
+Tmavý režim se řídí nastavením zařízení, dokud si čtenář v patičce nevybere světlý nebo tmavý vzhled (`ThemeSwitch.tsx`). Volba je v úložišti prohlížeče pod klíčem `klimatologie.vzhled` a provádí ji `applyTheme` v `app/components/theme.ts`: změní podmínku tmavého bloku na `screen` nebo `not all`, pravidla se proto nepíší dvakrát. Týž skript na začátku `<body>` použije uloženou volbu před vykreslením stránky. Zapíná ho jediný blok `@media screen and (prefers-color-scheme: dark)` v `app/globals.css`, který předefinuje proměnné palety a nastaví `color-scheme: dark`. Smazáním nebo zakomentováním tohoto bloku se tmavý režim vypne celý. CSS moduly proto dotaz `prefers-color-scheme` nepoužívají a tmavé hodnoty berou jen z proměnných. Při tisku se tmavá sada nepoužije.
 
 Pravidla pro nové styly:
 

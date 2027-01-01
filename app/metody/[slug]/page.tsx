@@ -510,7 +510,7 @@ export default async function MethodDetail({ params }: { params: Promise<{ slug:
       <div className="page-shell">
         <PageLead
           eyebrow="Metody / Přímá měření"
-          title="Měření hloubky sezónního rozmrzání"
+          title="Měření hloubky sezonního rozmrzání"
           meta="1. ledna 2027" />
         <ThawDepthArticle />
         <NextSteps section="metody" slug={slug} />

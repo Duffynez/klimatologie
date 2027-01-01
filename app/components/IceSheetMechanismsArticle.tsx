@@ -295,7 +295,7 @@ export function IceSheetMechanismsArticle() {
     </p>
     <p>
       <SourceLink id="DOI_10_5285_128c5e33_5224_4197_82f0_19dcc95b80a0">Veřejná data IMBIE</SourceLink> uvádějí průběh změn hmotnosti i nejistotu každé měsíční hodnoty sloučeného odhadu.
-      Zde lze z <a href={`${media}/tabulka-4.csv`}>přepisu čtyř řádků</a> zopakovat <a href={`${media}/bilance.mjs`}>výpočet součtů příspěvků</a>.
+      Zde lze z <a href={`${media}/tabulka-4.csv`} download>přepisu čtyř řádků</a> zopakovat <a href={`${media}/bilance.mjs`} download>výpočet součtů příspěvků</a>.
       Nejistoty přebíráme z původní práce.
     </p>
 

@@ -174,7 +174,7 @@ export function ThermalExpansionArticle() {
     <p>
       Začněme s jedním metrem krychlovým, tedy s tisícem litrů vody. Při stálém tlaku jedné atmosféry a praktické salinitě 35 vychází pro ohřev z 5 na 6 °C zvětšení objemu o <strong>119 mililitrů</strong>.
       Vezmeme-li jiný vzorek o počátečním objemu tisíc litrů a stejné slanosti, tentokrát při 25 °C, ohřev na 26 °C přidá k objemu přibližně <strong>301 mililitrů</strong>.
-      V obou případech jsme vodu ohřáli o jediný stupeň. V teplejší vodě však při tomto kroku hustota klesla více, jak ukazuje strmější část levé křivky. Počáteční hmotnosti a oba výsledky obsahují <a href={`${media}/priklady.json`}>podklady k výpočtu</a>.
+      V obou případech jsme vodu ohřáli o jediný stupeň. V teplejší vodě však při tomto kroku hustota klesla více, jak ukazuje strmější část levé křivky. Počáteční hmotnosti a oba výsledky obsahují <a href={`${media}/priklady.json`} download>podklady k výpočtu</a>.
     </p>
     <h3 id="slanost">Kolik místa zabere kilogram slanější vody?</h3>
     <p>

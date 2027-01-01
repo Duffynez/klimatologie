@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import { ImageLightbox, type LightboxImage, type LightboxSource } from "./ImageLightbox";
+import { themeEvent } from "./theme";
 import lightboxStyles from "./ImageLightbox.module.css";
 
 // Společná obsluha širokého obsahu v článcích: posuvné obaly a zvětšení obrázků.
@@ -313,6 +314,7 @@ export function WideContent() {
     window.addEventListener("load", schedule);
     const scheme = window.matchMedia("(prefers-color-scheme: dark)");
     scheme.addEventListener("change", schedule);
+    window.addEventListener(themeEvent, schedule);
     // Líně načtené obrázky a rozbalené pomůcky mění výšku obsahu, po změně měříme znovu.
     const sizes = new ResizeObserver(schedule);
     sizes.observe(main);
@@ -327,6 +329,7 @@ export function WideContent() {
       window.removeEventListener("resize", schedule);
       window.removeEventListener("load", schedule);
       scheme.removeEventListener("change", schedule);
+      window.removeEventListener(themeEvent, schedule);
       sizes.disconnect();
     };
   }, [address]);

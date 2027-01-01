@@ -146,7 +146,7 @@ export function SeaLevelBudgetArticle() {
         Na každém metru čtverečním váží milimetrová vrstva sladké vody jeden kilogram, počítáme-li s hustotou 1 000 kg/m³.
         Na ploše oceánu zaokrouhlené na 360 milionů km² to dává asi <strong>360 gigatun vody na jeden milimetr hladiny</strong>.
         Jedna gigatuna je miliarda tun.
-        Tentýž <a href={`${media}/vypocty.mjs`}>přepočet</a> dovoluje předpovědět i pokles hladiny, pokud víme, kolik vody oceán ztratil <SourceLink id="DOI_10_1029_2012gl053055">(Boening a kol. 2012)</SourceLink>.
+        Tentýž <a href={`${media}/vypocty.mjs`} download>přepočet</a> dovoluje předpovědět i pokles hladiny, pokud víme, kolik vody oceán ztratil <SourceLink id="DOI_10_1029_2012gl053055">(Boening a kol. 2012)</SourceLink>.
       </p>
       <p>
         Právě takové měření dříve chybělo.

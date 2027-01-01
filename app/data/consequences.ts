@@ -311,8 +311,8 @@ export const consequenceAreas: ConsequenceArea[] = [
             articleHref: "/dusledky/posun-jara-a-souhra-druhu/",
             question: "Co se stane, když se jaro rostlin a zvířat posune různě?",
             description: "Na jaře 2018 měly sasanky pod českými buky jen devět dní na světle místo obvyklých třiadvaceti. Podobně se rozcházejí sýkory a housenky. Opožděná mláďata na to doplácejí, početnost celých druhů se ale většinou drží.",
-            observation: { href: "/pozorovani/fenologicke-posuny/#pozorovani", label: "Posuny sezónních jevů u rostlin a ptáků" },
-            mechanism: { href: "/mechanismy/biologicke-mechanismy-fenologickych-zmen/#jak-mechanismus-funguje", label: "Jak prostředí mění načasování sezónních jevů" },
+            observation: { href: "/pozorovani/fenologicke-posuny/#pozorovani", label: "Posuny sezonních jevů u rostlin a ptáků" },
+            mechanism: { href: "/mechanismy/biologicke-mechanismy-fenologickych-zmen/#jak-mechanismus-funguje", label: "Jak prostředí mění načasování sezonních jevů" },
             study: {
               title: "Sýkory koňadry v parku Hoge Veluwe",
               summary: "V letech 2001 až 2020 potřebovala mláďata nejvíc potravy průměrně sedm dní po vrcholu housenek. Hnízda opožděná o 15 až 20 dní měla asi polovinu obvyklého počtu potomků, kteří později sami zahnízdili. Počet sýkor přitom kvůli nesouladu neklesal.",

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { readFile } from "./readBuilt.mjs";
 
 const root = new URL("../", import.meta.url);
 
@@ -73,7 +73,7 @@ test("landscape names each group once, for cards and buttons alike", async () =>
   const buttons = home.match(/<div[^>]*role="group"[^>]*aria-label="Oblast pozorování"[^>]*>([\s\S]*?)<\/div>/)?.[1];
   assert.ok(buttons, "Missing group buttons");
   const names = [...buttons.matchAll(/<button\b[^>]*>([^<]+)<\/button>/g)].map(match => match[1]);
-  assert.deepEqual(names, ["Záření a oblaka", "Vzduch", "Led a sníh", "Počasí a příroda", "Oceán"]);
+  assert.deepEqual(names, ["Záření a oblaka", "Vzduch", "Sníh a led", "Počasí a příroda", "Oceán"]);
   for (const name of names) {
     assert.equal(home.split(">" + name + "</span>").length - 1, 1, "Card in the drawing must carry the same name: " + name);
   }

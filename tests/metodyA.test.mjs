@@ -1,7 +1,7 @@
 // Jednotná stavba prvních 23 článků Metod: názvy oddílů, blok dat, popisky a odkazy za shrnutím.
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { readFile } from "./readBuilt.mjs";
 
 const root = new URL("../dist/client/", import.meta.url);
 const page = (path) => readFile(new URL(`${path}index.html`, root), "utf8");

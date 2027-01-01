@@ -1,8 +1,8 @@
 // Společná stavba druhé poloviny článků Metod: názvy bloků, seznam souborů, popisky a odkazy.
 // Kontroluje hotové sestavení v dist/client. Spouští se po `pnpm build` (viz docs/DEVELOPMENT.md, oddíl 3).
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { readFile } from "./readBuilt.mjs";
 
 const root = new URL("../", import.meta.url);
 

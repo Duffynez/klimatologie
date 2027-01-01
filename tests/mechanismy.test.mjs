@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { readFile } from "./readBuilt.mjs";
 
 // Společná podoba článků o mechanismech: shrnutí, oddíl zdrojů, schémata a přehled hypotéz.
 

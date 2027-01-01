@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { stripTypeScriptTypes } from "node:module";
+import { readFile } from "./readBuilt.mjs";
 
 // Stránka Zdroje: názvy, příchod z citace, sjednocené typy a tlačítka karet, odlehčení stránky.
 
@@ -27,8 +27,8 @@ test("the page is called Zdroje and says what it holds", async () => {
   assert.match(html, /<section class="page-lead"><div><p class="eyebrow">Zdroje<\/p><h1>Kde si to ověřím\?<\/h1>/);
   const lead = html.match(/<p class="page-lead__description">([\s\S]*?)<\/p>/)?.[1].replace(/<!-- -->/g, "");
   assert.ok(lead?.startsWith(description), "The lead must start with the sentence from app/data/sections.ts");
-  const count = lead.match(/knihovně je (\d[\d\u00a0]*) zdrojů\.$/)?.[1];
-  assert.equal(Number(count?.replace(/\u00a0/g, "")), cards.length);
+  const count = lead.match(/knihovně je (\d[\d\s]*) zdrojů\.$/)?.[1];
+  assert.equal(Number(count?.replace(/\s/g, "")), cards.length);
   assert.doesNotMatch(html, /Databáze pramenů|Databáze zdrojů/);
   assert.match(html, /<section class="source-library" aria-label="Knihovna zdrojů">/);
 });
@@ -42,7 +42,7 @@ test("the page shows cards in parts and keeps the whole catalogue for reading wi
   assert.equal(live.length, 50, "The live list starts with 50 cards");
   assert.ok((livePage.match(/<[a-z]/g) ?? []).length < 2500, "The page outside the static list must stay small");
   const more = livePage.match(/<div class="source-list__more">[\s\S]*?<\/div>/)?.[0].replace(/<!-- -->/g, "");
-  assert.match(more ?? "", /<p>Zobrazeno 50 z [\d\u00a0]+\.<\/p><button type="button">Zobrazit dalších 50<\/button>/);
+  assert.match(more ?? "", /<p>Zobrazeno 50 z [\d\s]+\.<\/p><button type="button">Zobrazit dalších 50<\/button>/);
 });
 
 test("the catalogue is not sent again inside the scripts of the page", async () => {
