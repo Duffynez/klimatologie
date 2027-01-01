@@ -1,8 +1,8 @@
 // Jednotná stavba devíti článků Pozorování: názvy oddílů, nadpis shrnutí, zdroj obrázku
 // na vlastním řádku a zápis citací. Obsah článků hlídá tests/rendered-html.test.mjs.
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { readFile } from "./readBuilt.mjs";
 
 const root = new URL("../", import.meta.url);
 const slugs = [

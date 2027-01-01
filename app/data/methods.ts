@@ -69,7 +69,7 @@ export const measurementMethods: MeasurementMethod[] = [
   },
   {
     slug: "mereni-hloubky-sezonniho-rozmrzani",
-    title: "Měření hloubky sezónního rozmrzání",
+    title: "Měření hloubky sezonního rozmrzání",
     category: "Přímá měření",
     summary: "Jak hluboko v létě rozmrzne půda nad trvale zmrzlou vrstvou, se měří kovovou sondou nebo teploměry ve vrtu.",
   },

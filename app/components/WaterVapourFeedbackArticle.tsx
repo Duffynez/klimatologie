@@ -201,7 +201,7 @@ export function WaterVapourFeedbackArticle() {
         Ve všech pěti teplejších lednech změna množství páry podle výpočtu zvýšila čistý příjem energie Země.
         V přepočtu na jeden stupeň rozdílu v globální povrchové teplotě činil tento příspěvek v průměru 2,04 wattu
         na metr čtvereční. Jednotlivé odhady sahaly od 0,94 do 2,69 W/m² na stupeň. Rozpětí ukazuje, jak se od sebe
-        lišilo pět lednových srovnání. Hodnoty najdete v <a href={`${media}/dessler2008.csv`}>přepisu tabulky 1 v CSV</a>{" "}
+        lišilo pět lednových srovnání. Hodnoty najdete v <a href={`${media}/dessler2008.csv`} download>přepisu tabulky 1 v CSV</a>{" "}
         <SourceLink id="DOI_10_1029_2008GL035333">(Dessler a kol. 2008)</SourceLink>.
       </p>
       <p>

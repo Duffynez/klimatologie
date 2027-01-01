@@ -371,7 +371,7 @@ def development():
 
 def prague():
     d = canvas(350, "Praha po desetiletích")
-    text(d, 14, 306, "Úmrtí připsaná horku za sezónu, květen až září", 13, MUTED)
+    text(d, 14, 306, "Úmrtí připsaná horku za sezonu, květen až září", 13, MUTED)
     bottom, scale = 82, 1.85
     for v in (0, 25, 50, 75, 100):
         line(d, 44, bottom + v * scale, 430, bottom + v * scale)

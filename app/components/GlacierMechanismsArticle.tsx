@@ -140,7 +140,7 @@ export function GlacierMechanismsArticle() {
       </p>
       <p>
         Změna přišla v zimních měřeních o několik let dříve než v letních. Čísla z různých období proto nesčítáme do změny roční bilance.
-        V <a href={`${media}/sarennes-tabulka-1.csv`}>přepisu tabulky</a> lze zkontrolovat oba rozdíly průměrů. Původní tabulka k nim vlastní intervaly nejistoty neuvádí.
+        V <a href={`${media}/sarennes-tabulka-1.csv`} download>přepisu tabulky</a> lze zkontrolovat oba rozdíly průměrů. Původní tabulka k nim vlastní intervaly nejistoty neuvádí.
       </p>
     </HypothesisStory>
 
@@ -317,7 +317,7 @@ export function GlacierMechanismsArticle() {
       Pokud na tání připadá celý den o 10 W/m² více, dodá se za 86 400 sekund na každý metr čtvereční navíc 864 000 joulů.
       To stačí na roztavení asi 2,6 kilogramu ledu na metr čtvereční, tedy na vrstvu vody vysokou 2,6 milimetru.
       Skutečný odtok může být menší, protože část vody se ve sněhu zadrží nebo znovu zmrzne.
-      <a href={`${media}/vypocty.mjs`}> Přepočet příkladu</a>.
+      <a href={`${media}/vypocty.mjs`} download> Přepočet příkladu</a>.
     </p>
 
     <h3 id="ustup-cela">Čelo ustupuje, i když led stále teče dolů</h3>

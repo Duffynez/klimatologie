@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { readFile } from "./readBuilt.mjs";
 
 const root = new URL("../", import.meta.url);
 const slugs = ["okyselovani-oceanu", "otepleni-evropy", "pacificke-pasaty", "permafrost-a-uhlik", "podil-co2-v-atmosfere",

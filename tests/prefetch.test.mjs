@@ -32,7 +32,6 @@ test("no source file uses the Link component", async () => {
 test("header and citation links are plain anchors", async () => {
   const header = await read("app/components/SiteHeader.tsx");
   assert.match(header, /<a key=\{item\.href\} href=\{item\.href\}/, "Main navigation must render plain anchors");
-  assert.match(await read("app/components/Citation.tsx"), /<a\s[^>]*href=\{`\/zdroje\/#\$\{source\.id\}`\}/);
   assert.match(await read("app/components/SourceLink.tsx"), /<a\s[^>]*href=\{`\/zdroje\/#\$\{source\.id\}`\}/);
 });
 

@@ -1,8 +1,9 @@
+import { ThemeSwitch } from "./ThemeSwitch";
 import { siteSections } from "../data/sections";
 
 // Patička opakuje celé menu, aby čtenář na konci stránky nemusel rolovat nahoru:
 // Začněte tady, všech sedm sekcí ze společného seznamu a Hledat.
-// Další ovládací prvek (například přepínač vzhledu) patří do bloku site-footer__about pod větu o webu.
+// Pod větou o webu stojí přepínač vzhledu.
 export function SiteFooter() {
   return (
     <footer className="site-footer">
@@ -10,6 +11,7 @@ export function SiteFooter() {
         <div className="site-footer__about">
           <p className="site-footer__brand">Klimatologie.eu</p>
           <p>Český rozcestník k datům, metodám a původním zdrojům o klimatu.</p>
+          <ThemeSwitch />
         </div>
         <nav className="site-footer__links" aria-label="Navigace v patičce">
           <a href="/zacnete-tady/">Začněte tady</a>

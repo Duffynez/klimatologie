@@ -903,7 +903,7 @@ export const historyEvents: HistoryEvent[] = [
     importance: 1,
     paragraphs: [
       {
-        text: "Charles David Keeling zahájil v březnu 1958 na Mauna Loa měření pomocí infračerveného analyzátoru. Předcházela mu práce na přesnosti měření a rozlišování místních vlivů od složení volné atmosféry. Během prvních let záznam ukázal sezónní kolísání i růst průměrné koncentrace mezi roky.",
+        text: "Charles David Keeling zahájil v březnu 1958 na Mauna Loa měření pomocí infračerveného analyzátoru. Předcházela mu práce na přesnosti měření a rozlišování místních vlivů od složení volné atmosféry. Během prvních let záznam ukázal sezonní kolísání i růst průměrné koncentrace mezi roky.",
         references: [
           {
             sourceId: "1958_Keeling",

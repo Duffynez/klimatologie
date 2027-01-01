@@ -286,7 +286,7 @@ def models_vs_obs():
 def europe():
     h = DATA["haarsma2013"]["hurricaneForceStormsAugOct"]
     d = canvas(230, "Bouře o síle hurikánu u západní Evropy")
-    text(d, 14, 188, "Počet za 30 simulovaných sezón srpen až říjen", 12, MUTED)
+    text(d, 14, 188, "Počet za 30 simulovaných sezon srpen až říjen", 12, MUTED)
     x = lambda v: 150 + 18 * v
     for tick in range(0, 15, 2):
         line(d, x(tick), 70, x(tick), 170)
@@ -300,7 +300,7 @@ def europe():
     text(d, 14, 32, "Norsko, Severní moře a Biskajský záliv, vítr nad 32,6 m/s.", 11, MUTED)
     text(d, 14, 18, "Model EC-Earth 25 km, konec století. Haarsma a kol. 2013. Výpočet.", 11, MUTED)
     save(d, "evropa.svg", "Bouře o síle hurikánu u západní Evropy v současném a budoucím klimatu modelu",
-         "V 30 simulovaných sezónách současného klimatu vznikly u západní Evropy 2 bouře o síle hurikánu, "
+         "V 30 simulovaných sezonách současného klimatu vznikly u západní Evropy 2 bouře o síle hurikánu, "
          "v budoucím klimatu 13. Budoucí bouře jsou téměř všechny tropického původu.")
 
 

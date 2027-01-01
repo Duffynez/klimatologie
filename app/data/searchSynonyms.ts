@@ -23,7 +23,7 @@ export const searchSynonyms: Record<string, string[]> = {
   "/pozorovani/ustup-ledovcu/": ["tání ledovců", "ústup ledovců", "úbytek ledovců", "alpské ledovce", "ledovce v Alpách", "glaciers"],
   "/pozorovani/nestabilita-prikrovu/": ["Grónsko", "Antarktida", "tání Grónska", "tání Antarktidy", "ledový příkrov", "ledovcový štít", "pevninský ledovec", "ice sheet"],
   "/pozorovani/snehova-pokryvka-a-permafrost/": ["sníh", "věčně zmrzlá půda", "trvale zmrzlá půda", "zmrzlá půda", "úbytek sněhu", "kolik je sněhu"],
-  "/pozorovani/fenologicke-posuny/": ["fenologie", "dřívější jaro", "posun jara", "rašení a kvetení", "kvetení stromů", "tah ptáků", "vegetační sezóna"],
+  "/pozorovani/fenologicke-posuny/": ["fenologie", "dřívější jaro", "posun jara", "rašení a kvetení", "kvetení stromů", "tah ptáků", "vegetační sezona"],
   "/pozorovani/vlny-veder/": ["vedro", "horko", "vlna horka", "tropické dny", "extrémní teploty", "horké léto", "heat wave"],
 
   // Metody

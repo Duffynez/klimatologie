@@ -9,7 +9,7 @@
     "doi": "10.1038/s41598-017-12520-2",
     "source": "Obrázek 2, tabulka 1 a oddíl Methods",
     "models": "27 modelů CMIP5, z každého první výpočet, historický výpočet 1861–2005 a scénář RCP8.5 2006–2100",
-    "definition": "Vlna veder: nejméně 3 dny po sobě s denním maximem teploty nad 90. percentilem pro daný kalendářní den, percentil z let 1861–1890 v témže modelu (okno 15 dnů). Sezóna květen až září. Délka = délka nejdelší vlny sezóny.",
+    "definition": "Vlna veder: nejméně 3 dny po sobě s denním maximem teploty nad 90. percentilem pro daný kalendářní den, percentil z let 1861–1890 v témže modelu (okno 15 dnů). Sezona květen až září. Délka = délka nejdelší vlny sezony.",
     "warming": "Globální oteplení vůči letům 1861–1890. Úroveň platí, když trvá nejméně 5 let po sobě. Charakteristika vlny je průměr za těchto 5 let.",
     "range": "1. až 99. percentil souboru modelů, uveden jen u sklonů v tabulce 1. Rozpětí změn při jednotlivých úrovních práce kvůli délce článku neuvádí (oddíl Methods).",
     "regions": {
@@ -41,28 +41,28 @@
       ],
       "rows": [
         [
-          "dny ve vlnách veder za sezónu",
+          "dny ve vlnách veder za sezonu",
           "MED",
           24.2,
           17.4,
           31.3
         ],
         [
-          "dny ve vlnách veder za sezónu",
+          "dny ve vlnách veder za sezonu",
           "NEU",
           16.1,
           7.4,
           25.1
         ],
         [
-          "počet vln za sezónu",
+          "počet vln za sezonu",
           "MED",
           1.5,
           0.4,
           2.2
         ],
         [
-          "počet vln za sezónu",
+          "počet vln za sezonu",
           "NEU",
           1.3,
           0.3,
@@ -90,7 +90,7 @@
     "doi": "10.1038/s41467-020-16970-7",
     "source": "Tabulka 1 (trendy 1950–2017) a oddíl Methods",
     "data": "Berkeley Earth, denní maxima teploty v mřížce 1° × 1°",
-    "definition": "Stejná jako u Perkins-Kirkpatrick a Gibson, ale percentil z let 1961–1990. Sezóna květen až září.",
+    "definition": "Stejná jako u Perkins-Kirkpatrick a Gibson, ale percentil z let 1961–1990. Sezona květen až září.",
     "unit": "dny za desetiletí, všechny uvedené trendy průkazné na hladině 5 %",
     "rows": [
       [

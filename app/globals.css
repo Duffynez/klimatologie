@@ -413,25 +413,6 @@ h3 {
   margin: 0;
 }
 
-.citation {
-  color: var(--source-science);
-  font-weight: 800;
-  text-decoration-color: currentColor;
-  text-underline-offset: 3px;
-}
-
-.citation--book {
-  color: var(--source-book);
-}
-
-.citation--politics {
-  color: var(--source-politics);
-}
-
-.citation--organization {
-  color: var(--source-organization);
-}
-
 .citation--missing {
   color: var(--coral);
 }
@@ -1779,10 +1760,6 @@ img[data-zoomable] {
   margin: 11px 0 8px;
 }
 
-.timeline__title-row .citation {
-  flex: 0 0 auto;
-  font-size: 0.76rem;
-}
 
 .site-footer {
   border-top: 1px solid var(--line);
@@ -2666,3 +2643,62 @@ figure [data-figure-scroll] img {
   line-height: 1.4;
 }
 /* === konec: mechanismy === */
+
+/* === vzhled === Přepínač světlého a tmavého vzhledu v patičce (ThemeSwitch.tsx). */
+.theme-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.theme-switch legend {
+  margin-bottom: 6px;
+  padding: 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.theme-switch label {
+  position: relative;
+  display: inline-flex;
+}
+
+.theme-switch input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.theme-switch span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 0.85rem;
+}
+
+.theme-switch input:checked + span {
+  border-color: var(--sea);
+  background: var(--sea);
+  color: var(--on-accent);
+  font-weight: 700;
+}
+
+.theme-switch input:focus-visible + span {
+  outline: 3px solid var(--sea);
+  outline-offset: 2px;
+}
+
+@media (scripting: none) {
+  .theme-switch {
+    display: none;
+  }
+}

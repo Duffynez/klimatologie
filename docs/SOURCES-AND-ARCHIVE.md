@@ -53,7 +53,7 @@ Používané rodiny ID:
 
 ID musí být jedinečné a po zveřejnění se nesmí změnit. Používá se současně:
 
-- v `SourceLink` a `Citation`;
+- v `SourceLink`;
 - jako HTML `id` karty na `/zdroje`;
 - v adrese `/zdroje#ID`;
 - v historické ose;

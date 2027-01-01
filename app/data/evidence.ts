@@ -25,7 +25,7 @@ export const evidenceTopics: EvidenceTopic[] = [
   { slug: "ustup-ledovcu", title: "Horské ledovce", category: "Sníh a led", summary: "U ledovců se měří poloha čela, plocha, výška povrchu a hmotnost. Mezi roky 2000 a 2023 ztratily hmotnost ve všech 19 sledovaných oblastech.", status: "hotovo" },
   { slug: "nestabilita-prikrovu", title: "Změna hmotnosti ledových příkrovů", category: "Sníh a led", summary: "Hmotnost ledu v Grónsku a Antarktidě se určuje z výšky povrchu, zemské tíže a toku ledu. Oba příkrovy za sledovaná desetiletí hmotnost ztratily.", status: "hotovo" },
   { slug: "snehova-pokryvka-a-permafrost", title: "Sněhová pokrývka a permafrost", category: "Sníh a led", summary: "Měří se plocha sněhu a voda v něm uložená, teplota trvale zmrzlé půdy (permafrostu) a hloubka, do které půda během roku rozmrzne.", status: "hotovo" },
-  { slug: "fenologicke-posuny", title: "Sezónní jevy v živé přírodě", category: "Živá příroda", summary: "Pozorovatelé, kamery a družice zapisují, kdy raší listy, kvetou rostliny a táhnou ptáci. V Evropě většina jarních fází rostlin přichází dřív.", status: "hotovo" },
+  { slug: "fenologicke-posuny", title: "Sezonní jevy v živé přírodě", category: "Živá příroda", summary: "Pozorovatelé, kamery a družice zapisují, kdy raší listy, kvetou rostliny a táhnou ptáci. V Evropě většina jarních fází rostlin přichází dřív.", status: "hotovo" },
   { slug: "vlny-veder", title: "Vlny veder", category: "Extrémy", summary: "Vlny veder se určují z denních maxim a minim teploty. Od poloviny 20. století dnů ve vlnách veder ve většině sledovaných oblastí souše přibylo.", status: "hotovo" },
 ];
 

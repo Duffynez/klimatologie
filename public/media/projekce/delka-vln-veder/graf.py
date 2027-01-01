@@ -72,7 +72,7 @@ def rate(quantity, region):
 
 
 LONGEST = "délka nejdelší vlny (dny)"
-DAYS = "dny ve vlnách veder za sezónu"
+DAYS = "dny ve vlnách veder za sezonu"
 
 
 def at_level(quantity, region, warming):
@@ -133,7 +133,7 @@ def main_result():
     text(d, 14, 20, "studie ho pro jednotlivé úrovně neuvádí. Část A je náš odečet z obr. 2c,", 11, MUTED)
     text(d, 14, 6, "část B tabulka 1. Perkins-Kirkpatrick a Gibson (2017).", 11, MUTED)
     save(d, "hlavni-vysledek.svg", "Prodloužení nejdelší vlny veder podle globálního oteplení",
-         "Při globálním oteplení o 2 °C oproti letům 1861–1890 je nejdelší vlna veder sezóny podle mediánu "
+         "Při globálním oteplení o 2 °C oproti letům 1861–1890 je nejdelší vlna veder sezony podle mediánu "
          "27 modelů ve Středomoří asi o 7 dní delší, v severní a střední Evropě asi o 6 dní. Při 4 °C je to asi "
          "30 a 14 dní. Průměrné tempo mezi 0,5 a 5 °C je ve Středomoří 8,5 dne na 1 °C s rozpětím modelů 4 až 17,5, "
          "v severní a střední Evropě 4,2 dne s rozpětím 1,9 až 13.")

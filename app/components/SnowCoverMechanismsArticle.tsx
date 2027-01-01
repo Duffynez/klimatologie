@@ -113,7 +113,7 @@ export function SnowCoverMechanismsArticle() {
         <SourceLink id="DOI_10_1175_bams_86_1_39">Mote a kol. (2005, tabulka 1)</SourceLink> porovnali měření také s výpočtem zásoby z údajů srážkoměrů a teploměrů.
         Největší rozdíl vyšel v Kalifornii, kde model dával pokles o 24,6 %, zatímco měření ukázalo jen 2,2 %.
         V místech odběrů byly jednotlivé nadmořské výšky zastoupeny jinak než v modelu. Autoři k regionálním průměrům neuvádějí intervaly nejistoty.
-        <a href={`${media}/mote-2005-tabulka-1.csv`}> Přepis tabulky</a> umožňuje porovnat všechny čtyři oblasti.
+        <a href={`${media}/mote-2005-tabulka-1.csv`} download> Přepis tabulky</a> umožňuje porovnat všechny čtyři oblasti.
       </p>
       <p>
         O kolik jarní zásobu změnila teplota, nelze určit prostým odečtením dvou procentních změn. Každá má jiný základ, jednou jde o všechny zimní srážky, podruhé o vodu ve sněhu k 1. dubnu.
@@ -174,7 +174,7 @@ export function SnowCoverMechanismsArticle() {
       <Equation tex={[String.raw`m = \frac{Q\,t}{L_f}`, String.raw`= \frac{30\ \mathrm{W\,m^{-2}}\times86\,400\ \mathrm{s}}{334\,000\ \mathrm{J\,kg^{-1}}}`, String.raw`\approx 7{,}8\ \mathrm{kg\,m^{-2}}`]} />
       <p>
         Při tomto příkonu by metr čtvereční získal za den 2,592 megajoulu, což stačí k roztátí asi 7,8 kilogramu ledu. To odpovídá 7,8 milimetru vody. O tolik klesne zásoba jen tehdy, když všechna vzniklá voda odteče a žádná další nepřibude.{" "}
-        <SourceLink id="DOI_10_6028_jres_023_043">Laboratorní převod podle Osborna (1939)</SourceLink> používá i <a href={`${media}/vypocty.mjs`}>zveřejněný výpočet</a>.
+        <SourceLink id="DOI_10_6028_jres_023_043">Laboratorní převod podle Osborna (1939)</SourceLink> používá i <a href={`${media}/vypocty.mjs`} download>zveřejněný výpočet</a>.
       </p>
       <h4 id="pokus-kaweah" className="article-minor-heading">Co ukázal výpočet pro povodí řeky Kaweah</h4>
       <p>

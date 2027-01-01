@@ -189,7 +189,7 @@ export const landscapeGroups: LandscapeGroup[] = [
   },
   {
     id: "ice",
-    title: "Led a sníh",
+    title: "Sníh a led",
     initialSlug: "ustup-ledovcu",
     observations: [
       {

@@ -213,7 +213,7 @@ export function HeatWaveMechanismsArticle() {
     </div>
     <p>
       V první řadě překročí hranici jen čtvrtý až šestý den. Po oteplení ji překročí už druhý až sedmý den. <strong>V obou řadách je jedna vlna.</strong> Její délka vzrostla ze tří dnů na šest a vrchol z 33 na 35 °C.
-      Všechny hodnoty obsahuje <a href={`${media}/ilustracni-rada.csv`}>tabulka ke stažení</a>.
+      Všechny hodnoty obsahuje <a href={`${media}/ilustracni-rada.csv`} download>tabulka ke stažení</a>.
     </p>
     <p>
       Sílu téže vlny můžeme vyjádřit i součtem denních překročení. Den s maximem 32 °C přispěje dvěma stupni nad hranicí. V první řadě se tak sečtou 2 + 3 + 1, tedy šest stupňodnů. Ve druhé jich napočítáme šestnáct.

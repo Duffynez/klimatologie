@@ -235,7 +235,7 @@ export default async function EvidenceDetail({ params }: { params: Promise<{ slu
       <div className="page-shell">
         <PageLead
           eyebrow={"Pozorování / " + topic.category}
-          title="Sezónní jevy v živé přírodě"
+          title="Sezonní jevy v živé přírodě"
           meta="1. ledna 2027" />
         <PhenologyArticle beforeSources={<NextSteps section="pozorovani" slug={slug} />} />
         <a className="text-link" href="/pozorovani/">&larr; Zpět na všechna pozorování</a>

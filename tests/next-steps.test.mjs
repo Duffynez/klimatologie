@@ -4,11 +4,12 @@
 // Řádek čtenářské cesty na začátku bloku a redakční doplňkové vazby hlídá tests/cesty.test.mjs.
 // Spouští se po `pnpm build` (viz docs/DEVELOPMENT.md, oddíl 3).
 import assert from "node:assert/strict";
-import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import test from "node:test";
 import { buildArticleTextLinks, serializeArticleTextLinks, textLinksFile } from "../scripts/build-article-links.mjs";
+import { readFileSync } from "./readBuilt.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const dist = process.env.NEXT_STEPS_DIST ?? join(root, "dist", "client");

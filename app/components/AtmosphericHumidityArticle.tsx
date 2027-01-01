@@ -635,7 +635,7 @@ export function AtmosphericHumidityArticle({ beforeSources }: { beforeSources?: 
           stejně silné záření, nikoli teplota vzduchu v jediném bodě. Rozdíl obou signálů rostl.
           Výpočty přenosu záření spojily tento vývoj s přibýváním páry ve výšce.
           Značka ± zde označuje dvě standardní chyby lineárního trendu. Podklady jsou
-          v <a href="/media/vodni-para-jako-zpetna-vazba/chung2014.csv">CSV přepisu obrázku 1</a>{" "}
+          v <a href="/media/vodni-para-jako-zpetna-vazba/chung2014.csv" download>CSV přepisu obrázku 1</a>{" "}
           (<SourceLink id="DOI_10_1073_pnas_1409659111">Chung a kol. 2014, obrázek 1</SourceLink>).
         </p>
         <div className="method-data-output method-data-output--compact">
