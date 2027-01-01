@@ -4,31 +4,59 @@ import { evidenceTopics } from "./evidence";
 import { climateMechanisms } from "./mechanisms";
 import { measurementMethods } from "./methods";
 import { projectionArticleSlugs, projections } from "./projections";
+import { siteSection } from "./sections";
 
 // Obousměrný graf vazeb mezi hotovými články pěti sekcí. Z něj se skládá blok „Kam dál“
-// na konci článku (app/components/NextSteps.tsx). Graf má dva zdroje:
+// na konci článku (app/components/NextSteps.tsx). Graf má tři zdroje:
 //
 // 1. Vazby zapsané v katalozích: pole `observation` a `mechanism` u projekcí a důsledků
 //    a pole `observations` u mechanismů.
 // 2. Redakční odkazy v textu článků. Ze zdrojových souborů je vytahuje
 //    scripts/build-article-links.mjs do verzovaného articleTextLinks.json.
 //
+// 3. Redakční doplňkové vazby v tabulce `editorialLinks` níže. Slouží tam, kde spolu články
+//    tematicky sousedí, ale jejich text na sebe neodkazuje.
+//
 // Vazba zapsaná u jednoho článku se zobrazí u obou konců. Odkaz na kotvu oddílu se počítá
-// jako vazba na celý článek. Graf neobsahuje žádnou vazbu, která není v katalogu ani v textu.
+// jako vazba na celý článek. Graf neobsahuje žádnou vazbu mimo tyto tři zdroje.
 
 export type ArticleSection = "metody" | "pozorovani" | "mechanismy" | "projekce" | "dusledky";
 
 /** Pořadí skupin v bloku: stejné jako pořadí kroků na stránce Začněte tady. */
 const sectionOrder: ArticleSection[] = ["metody", "pozorovani", "mechanismy", "projekce", "dusledky"];
 
-/** Štítek skupiny, která vede do jiné sekce. */
-const chainLabels: Record<ArticleSection, string> = {
-  metody: "Jak se to měří",
-  pozorovani: "Co se změnilo",
-  mechanismy: "Proč se to děje",
-  projekce: "Co bude dál",
-  dusledky: "Co to znamená",
-};
+// Redakční doplňkové vazby: dvojice článků, které se mají nabízet navzájem, i když na sebe
+// jejich text neodkazuje. Zapisují se jen věcně zjevná sousedství a každá dvojice má důvod.
+// Vazba platí oběma směry a je slabší než vazba z katalogu i z textu, takže v plné skupině
+// žádný odkaz z textu nevytlačí. Adresa, která nevede na hotový článek, zastaví sestavení.
+const editorialLinks: { pair: [string, string]; reason: string }[] = [
+  {
+    pair: ["/dusledky/jarni-mraz-v-sadech/", "/dusledky/posun-jara-a-souhra-druhu/"],
+    reason: "Oba články vycházejí z dřívějšího nástupu jara a jdou po sobě ve čtenářské cestě Jaro.",
+  },
+  {
+    pair: ["/dusledky/jarni-mraz-v-sadech/", "/dusledky/horko-sucho-a-vynos-psenice/"],
+    reason: "Oba sledují českou úrodu a článek o mrazu má vlastní graf pšenice.",
+  },
+  {
+    pair: ["/dusledky/horko-sucho-a-vynos-psenice/", "/dusledky/sucho-a-voda-ve-studnich/"],
+    reason: "Oba popisují následky sucha v české krajině.",
+  },
+  {
+    pair: ["/dusledky/zvirata-bez-morskeho-ledu/", "/dusledky/permafrost-a-stavby/"],
+    reason: "Oba popisují důsledky oteplení Arktidy.",
+  },
+];
+
+/**
+ * Štítek skupiny, která vede do jiné sekce: název sekce a otázka, na kterou sekce odpovídá.
+ * Obojí pochází z app/data/sections.ts, takže se sekce jmenuje stejně jako v menu, na úvodu
+ * a v rozcestnících. Komponenta obě části vypisuje jako „Pozorování: co se změnilo?“.
+ */
+function chainLabel(section: ArticleSection) {
+  const { name, question } = siteSection(section);
+  return `${name}: ${question.charAt(0).toLocaleLowerCase("cs")}${question.slice(1)}`;
+}
 
 /** Štítek skupiny s články stejné sekce. Stojí v bloku vždy poslední. */
 const sameSectionLabels: Record<ArticleSection, string> = {
@@ -44,11 +72,14 @@ export const nextStepsGroupLimit = 4;
 
 type Article = { href: string; section: ArticleSection; title: string; position: number };
 /** `order` uvádí pro každý konec vazby, kolikátý v pořadí je odkaz v jeho textu. */
-type Edge = { catalogue: boolean; order: Map<string, number> };
+type Edge = { catalogue: boolean; editorial: boolean; order: Map<string, number> };
 
 export type NextStepsGroup = {
   section: ArticleSection;
+  /** Celý štítek skupiny, například „Pozorování: co se změnilo?“ nebo „Související metody“. */
   label: string;
+  /** Vede skupina do stejné sekce, jako je článek? */
+  sameSection: boolean;
   links: { href: string; title: string }[];
 };
 
@@ -87,12 +118,14 @@ const neighbours = new Map<string, Set<string>>();
 
 const edgeKey = (a: string, b: string) => [a, b].sort().join(" ");
 
-function addLink(from: string | undefined, to: string | undefined, source: "catalogue" | number) {
+function addLink(from: string | undefined, to: string | undefined, source: "catalogue" | "editorial" | number) {
   if (!from || !to || from === to) return;
   const key = edgeKey(from, to);
-  const edge = edges.get(key) ?? { catalogue: false, order: new Map<string, number>() };
+  const edge = edges.get(key) ?? { catalogue: false, editorial: false, order: new Map<string, number>() };
   if (source === "catalogue") {
     edge.catalogue = true;
+  } else if (source === "editorial") {
+    edge.editorial = true;
   } else if (!edge.order.has(from)) {
     edge.order.set(from, source);
   }
@@ -120,13 +153,25 @@ for (const topic of climateMechanisms) {
 for (const [from, targets] of Object.entries(textLinks as Record<string, string[]>)) {
   targets.forEach((to, index) => addLink(articleAddress(from), articleAddress(to), index));
 }
+for (const { pair } of editorialLinks) {
+  const [a, b] = pair.map(articleAddress);
+  if (!a || !b || a === b) throw new Error(`Redakční vazba nevede mezi dvěma hotovými články: ${pair.join(" a ")}`);
+  addLink(a, b, "editorial");
+}
 
 // Slabost vazby z pohledu článku `from`, nižší číslo znamená silnější vazbu. Nejsilnější je
 // vazba z katalogu, potom odkaz v textu oběma směry. Při shodě rozhoduje, jak brzy text
-// článku `from` na druhý článek odkazuje. Odkaz jen z druhé strany je až za těmito.
+// článku `from` na druhý článek odkazuje. Odkaz jen z druhé strany je až za těmito
+// a samotná redakční doplňková vazba je poslední.
 function weakness(from: string, to: string) {
   const edge = edges.get(edgeKey(from, to))!;
+  if (!edge.catalogue && edge.order.size === 0) return 4_000_000;
   return (edge.catalogue ? 0 : 2_000_000) + (edge.order.size > 1 ? 0 : 1_000_000) + (edge.order.get(from) ?? 999_999);
+}
+
+/** Adresa hotového článku, pod kterou ho znají čtenářské cesty. Jiná stránka vrátí `undefined`. */
+export function nextStepsAddress(section: ArticleSection, slug: string) {
+  return articleAddress(`/${section}/${slug}/`);
 }
 
 /**
@@ -135,7 +180,7 @@ function weakness(from: string, to: string) {
  * podle pořadí v katalogu. Článek sám mezi odkazy není.
  */
 export function nextSteps(section: ArticleSection, slug: string): NextStepsGroup[] {
-  const address = articleAddress(`/${section}/${slug}/`);
+  const address = nextStepsAddress(section, slug);
   if (!address) return [];
   const own = articles.get(address)!.section;
   const linked = [...(neighbours.get(address) ?? [])].map((href) => articles.get(href)!);
@@ -143,7 +188,8 @@ export function nextSteps(section: ArticleSection, slug: string): NextStepsGroup
   return [...sectionOrder.filter((item) => item !== own), own]
     .map((target) => ({
       section: target,
-      label: target === own ? sameSectionLabels[target] : chainLabels[target],
+      label: target === own ? sameSectionLabels[target] : chainLabel(target),
+      sameSection: target === own,
       links: linked
         .filter((article) => article.section === target)
         .sort((a, b) => weakness(address, a.href) - weakness(address, b.href) || a.position - b.position)

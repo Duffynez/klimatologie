@@ -1,5 +1,6 @@
 // Společný obsah článku: každý článek pěti sekcí má obsah, odkazy obsahu vedou na kotvy téže
 // stránky, každý nadpis h2 článku má id a id se na stránce neopakují.
+// Pododdíly, plovoucí tlačítko a odvozené kotvy hlídá tests/obsah.test.mjs.
 // Test čte sestavený web v dist/client. Komponenta: app/components/ArticleContents.tsx.
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
@@ -28,6 +29,10 @@ const pages = articlePages();
 const mainOf = (html) => html.match(/<main\b[^>]*>([\s\S]*)<\/main>/)?.[1] ?? "";
 const idsOf = (html) => [...html.matchAll(/\sid="([^"]*)"/g)].map((match) => match[1]);
 const hrefsOf = (part) => [...part.matchAll(/<a\b[^>]*\bhref="#([^"]+)"/g)].map((match) => match[1]);
+// Odkazy na oddíly (nadpisy h2) bez pododdílů.
+const sectionHrefsOf = (part) => [...part.matchAll(/<a\b[^>]*\bhref="#([^"]+)"[^>]*\bdata-contents-level="2"/g)].map((match) => match[1]);
+// Pododdíly bez id ve zdroji článku. Kotvu jim přiděluje až prohlížeč, v HTML proto není.
+const generatedHrefsOf = (part) => [...part.matchAll(/<li data-generated=""><a\b[^>]*\bhref="#([^"]+)"/g)].map((match) => match[1]);
 const collapsedContents = (html) => html.match(/<details class="method-details[^"]*"><summary>Obsah článku<\/summary><nav aria-label="Části článku">([\s\S]*?)<\/nav><\/details>/)?.[1];
 const sideContents = (html) => html.match(/<nav\b[^>]*aria-label="Obsah článku"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
 
@@ -69,14 +74,14 @@ test("every contents link leads to an id on the same page", () => {
     const collapsed = hrefsOf(collapsedContents(html) ?? "");
     const side = hrefsOf(sideContents(html) ?? "");
     if (collapsed.length < 2) broken.push(address + " (fewer than two contents links)");
+    const generated = new Set(generatedHrefsOf(collapsedContents(html) ?? ""));
     for (const anchor of [...collapsed, ...side]) {
-      if (!ids.has(anchor)) broken.push(address + "#" + anchor);
+      if (!ids.has(anchor) && !generated.has(anchor)) broken.push(address + "#" + anchor);
     }
     // Sloupec má navíc odkaz Nahoru na začátek stránky.
     if (side.at(-1) !== "obsah") broken.push(address + " (side column without the link to the top)");
-    // Sloupec vypisuje oddíly, sbalený obsah navíc jejich pododdíly, ve stejném pořadí.
-    const sideSections = side.slice(0, -1);
-    if (sideSections.join() !== collapsed.filter((anchor) => sideSections.includes(anchor)).join()) broken.push(address + " (side column differs from the collapsed contents)");
+    // Sloupec i sbalený obsah vypisují stejné oddíly a pododdíly ve stejném pořadí.
+    if (side.slice(0, -1).join() !== collapsed.join()) broken.push(address + " (side column differs from the collapsed contents)");
   }
   assert.deepEqual(broken, [], "Broken contents links");
 });
@@ -91,9 +96,9 @@ test("every h2 of an article has an id and is listed in the contents in page ord
     const headings = headingIds(main.slice(start, end));
     if (headings.length < 2) wrong.push(address + " (fewer than two h2)");
     if (headings.includes("")) wrong.push(address + " (h2 without id)");
-    const side = hrefsOf(sideContents(html) ?? "").slice(0, -1);
+    const side = sectionHrefsOf(sideContents(html) ?? "");
     if (side.slice(0, headings.length).join() !== headings.join()) wrong.push(address + " (contents: " + side.join() + "; headings: " + headings.join() + ")");
-    // Za oddíly článku smí obsah uvést jen oddíl, který za článek přidává stránka (Podklady k projekci).
+    // Za oddíly článku smí obsah uvést jen oddíl, který za článek přidává stránka (Podklady k projekci, Kam dál).
     const after = headingIds(main.slice(end));
     for (const anchor of side.slice(headings.length)) {
       if (!after.includes(anchor)) wrong.push(address + " (contents entry outside the article: " + anchor + ")");
@@ -117,7 +122,7 @@ test("ids are unique on every article page", () => {
 test("the contents work without JavaScript and the side column is limited to wide screens with scripting", () => {
   const { html } = pages.find((page) => page.address === "/pozorovani/gmst/");
   // Sbalený obsah je nativní prvek details s obyčejnými odkazy.
-  assert.match(collapsedContents(html), /<ul><li><a href="#co-pozorujeme">Co pozorujeme<\/a>/);
+  assert.match(collapsedContents(html), /<ol class="[^"]*"><li[^>]*><a href="#co-pozorujeme" data-contents-level="2">Co pozorujeme<\/a>/);
   const styles = readdirSync(new URL("_next/static/css/", client)).filter((name) => name.endsWith(".css"))
     .map((name) => readFileSync(new URL("_next/static/css/" + name, client), "utf8")).join("\n");
   // Minifikace může podmínku šířky přepsat, proto hledáme jen podmínku scripting.

@@ -6,6 +6,9 @@
 }
 
 .text a {
+  display: inline-block;
+  padding-block: 8px;
+  margin-block: -8px;
   color: var(--sea);
   font-weight: 800;
 }
@@ -27,9 +30,19 @@
   text-decoration: none;
 }
 
+.card .section {
+  margin: 0 26px 8px 0;
+  color: var(--sea);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .card h2 {
-  margin: 0 26px 9px 0;
-  font-size: 1.5rem;
+  margin: 0 0 9px;
+  font-size: 1.4rem;
+  line-height: 1.2;
 }
 
 .card p {

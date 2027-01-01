@@ -10,8 +10,11 @@ const titleSuffix = " | Klimatologie.eu";
 const shareImage = origin + "/og.jpg";
 
 // Přesměrovací stránky: kanonická adresa míří na cílový článek, ne na vlastní cestu.
+// Staré adresy rozdělených článků míří na rozcestník své sekce.
 const canonicalOverrides = new Map([
   ["/dusledky/povoden-v-krnove/", "/dusledky/povodne/"],
+  ["/metody/titrace-a-coulometrie/", "/metody/"],
+  ["/mechanismy/energeticka-bilance-snehu-a-morskeho-ledu/", "/mechanismy/"],
 ]);
 
 // Úvod, stránky první úrovně (rozcestníky sekcí, Historie, Zdroje a další přehledy), územní výběry projekcí

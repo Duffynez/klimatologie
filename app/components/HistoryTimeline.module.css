@@ -9,9 +9,12 @@
   --history-branch-accent: var(--history-observations);
   --history-branch-surface: var(--history-observations-surface);
   --history-branch-border: var(--history-observations-border);
+  /* Výška přilepené hlavičky webu. Po načtení ji komponenta změří, do té doby platí odhad. */
+  --history-sticky-top: 69px;
+  --history-jump-height: 48px;
   max-width: 1020px;
   margin: 24px auto 72px;
-  scroll-margin-top: 110px;
+  scroll-margin-top: calc(var(--history-sticky-top) + 16px);
 }
 
 .timeline [data-history-branch="all"] {
@@ -143,8 +146,12 @@
 .importanceChoice .choiceCount { margin-left: auto; }
 .importanceCheckbox { flex: 0 0 auto; width: 18px; height: 18px; margin: 0; accent-color: var(--sea); cursor: pointer; }
 .selectAllImportances { min-height: 44px; margin-top: 0; padding: 8px 0; border: 0; background: transparent; color: var(--sea); font: inherit; font-size: 0.875rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
-.reset { padding: 7px 10px; background: transparent; color: var(--sea); border-color: var(--line); font-size: 0.82rem; }
-.reset:hover { border-color: var(--sea); }
+.reset { flex: 0 0 auto; padding: 9px 16px; border-color: var(--sea); background: var(--sea); color: var(--on-accent); font-size: 0.9rem; font-weight: 700; }
+.reset:hover { border-color: var(--ink); background: var(--ink); color: var(--white); }
+.countHelp { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 0.82rem; }
+.applyBar { position: sticky; bottom: 0; z-index: 2; grid-column: 1 / -1; margin: 0 -14px; padding: 10px 14px; border-top: 1px solid var(--line); background: var(--white); }
+.apply { width: 100%; min-height: 48px; padding: 10px 14px; border: 1px solid var(--sea); border-radius: 3px; background: var(--sea); color: var(--on-accent); font: inherit; font-weight: 700; text-align: center; cursor: pointer; }
+.apply:disabled { border-color: var(--line); background: transparent; color: var(--muted); cursor: default; }
 .categoryChoice { display: flex; flex-direction: column; align-items: stretch; border-top: 4px solid var(--history-accent); }
 .choiceHeading { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-weight: 700; }
 .choiceCount { padding: 0 6px; border: 1px solid currentColor; border-radius: 20px; font-size: 0.75rem; }
@@ -155,7 +162,8 @@
 
 .filters button:focus-visible,
 .categoryLink:focus-visible,
-.periodNav a:focus-visible,
+.jumpNav a:focus-visible,
+.yearLink:focus-visible,
 .sources summary:focus-visible,
 .related a:focus-visible,
 .empty button:focus-visible {
@@ -163,21 +171,33 @@
   outline-offset: 3px;
 }
 
-.count { flex: 1 1 auto; margin: 0; font-size: 0.88rem; color: var(--muted); }
+.count { flex: 1 1 280px; margin: 0; color: var(--ink); font-size: 1rem; line-height: 1.5; }
 .categoryLink { color: var(--sea); font-size: 0.88rem; text-underline-offset: 3px; }
 
-.periodNav {
+/* Přilepený proužek: odkaz Nahoru a skok po desetiletích. Na úzké obrazovce se posouvá do strany. */
+.jumpNav {
+  position: sticky;
+  top: var(--history-sticky-top);
+  z-index: 5;
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 8px 20px;
-  padding: 18px 0 0;
+  align-items: center;
+  gap: 14px;
+  min-height: var(--history-jump-height);
+  margin-top: 14px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--white);
   font-size: 0.9rem;
 }
 
-.periodNav span { color: var(--muted); }
-.periodNav a { color: var(--sea); text-underline-offset: 4px; }
-.period { scroll-margin-top: 110px; }
+.jumpNav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--sea); text-underline-offset: 4px; white-space: nowrap; }
+.jumpTop { flex: 0 0 auto; gap: 5px; padding-right: 14px; border-right: 1px solid var(--line); font-weight: 700; }
+.jumpLabel { flex: 0 0 auto; color: var(--muted); }
+.jumpList { display: flex; flex: 1 1 auto; gap: 0 16px; min-width: 0; margin: 0; padding: 0; list-style: none; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; }
+.jumpList li { flex: 0 0 auto; }
+.jumpAnchor { display: block; height: 0; scroll-margin-top: calc(var(--history-sticky-top) + var(--history-jump-height) + 16px); }
+.period { scroll-margin-top: calc(var(--history-sticky-top) + var(--history-jump-height) + 4px); }
 .period[hidden], .event[hidden] { display: none; }
 
 .periodTitle {
@@ -190,7 +210,7 @@
 }
 
 .events { list-style: none; margin: 0; padding: 0; }
-.event { margin: 18px 0; padding: 0; scroll-margin-top: 110px; }
+.event { margin: 18px 0; padding: 0; scroll-margin-top: calc(var(--history-sticky-top) + var(--history-jump-height) + 12px); }
 
 .milestone {
   --source-book: var(--history-book);
@@ -206,6 +226,10 @@
 }
 
 .date { padding-top: 2px; }
+.yearLink { display: block; width: fit-content; color: var(--history-accent); text-decoration: none; }
+.yearLink:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.event:target .milestone { border-top-color: var(--coral); border-right-color: var(--coral); border-bottom-color: var(--coral); box-shadow: 0 0 0 4px var(--target-glow); }
+.arrivalNote { margin: 0 0 10px; padding: 10px 14px; border-left: 4px solid var(--coral); background: var(--white); color: var(--ink); font-size: 0.92rem; line-height: 1.5; }
 .date time { display: block; color: var(--history-accent); font-family: Georgia, "Times New Roman", serif; font-size: 1.9rem; line-height: 1.15; }
 .date span { display: block; margin-top: 9px; color: var(--muted); font-size: 0.76rem; line-height: 1.45; }
 .body { min-width: 0; max-width: 78ch; }
@@ -222,11 +246,11 @@
 .figure img { display: block; max-width: 100%; height: auto; border-radius: 3px; }
 .figure figcaption { margin-top: 10px; color: var(--muted); font-size: 0.875rem; line-height: 1.6; }
 .figure a { color: var(--sea); }
-.references { font-size: 0.82rem; line-height: 1.6; }
 .references > span { display: inline; }
-.locator { color: var(--muted); }
-.related { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 19px; font-size: 0.86rem; }
-.related a { color: var(--sea); text-underline-offset: 3px; }
+.related { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--history-border); }
+.relatedLabel { flex-basis: 100%; color: var(--muted); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.related a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 14px; border: 1px solid var(--sea); border-radius: 3px; background: var(--white); color: var(--sea); font-size: 0.95rem; font-weight: 700; line-height: 1.35; text-decoration: none; }
+.related a:hover { background: var(--sea); color: var(--on-accent); }
 .sources { margin-top: 18px; font-size: 0.85rem; }
 .sources summary { width: fit-content; cursor: pointer; color: var(--muted); text-underline-offset: 3px; }
 .sources summary:hover { color: var(--sea); }
@@ -238,6 +262,15 @@
 .legacyNotice:target { display: block; }
 .legacyNotice h2 { font-size: 1.2rem; margin: 0 0 12px; }
 .legacyNotice a { color: var(--sea); }
+
+@media (max-width: 999px) {
+  .timeline { --history-sticky-top: 93px; }
+}
+
+@media (max-width: 620px) {
+  /* Hlavička webu tu není přilepená. */
+  .timeline { --history-sticky-top: 0px; }
+}
 
 @media (max-width: 900px) {
   .filterControls { grid-template-columns: minmax(0, 1fr); }
@@ -258,12 +291,14 @@
   .date { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 16px; }
   .date span { margin: 0; }
   .title { font-size: 1.3rem; }
-  .periodNav { gap: 8px 16px; font-size: 0.875rem; }
-  .periodNav span { flex-basis: 100%; }
-  .timeline, .period, .event, .legacyNotice { scroll-margin-top: 145px; }
+  .jumpNav { gap: 10px; padding: 0 10px; font-size: 0.875rem; }
+  .jumpTop { padding-right: 10px; }
+  .jumpLabel { display: none; }
+  .filterFooter .reset { flex: 1 1 100%; min-height: 48px; text-align: center; }
+  .related a { flex: 1 1 100%; }
 }
 
 @media print {
-  .filters, .periodNav, .related { display: none; }
+  .filters, .jumpNav, .arrivalNote, .related { display: none; }
   .milestone { break-inside: avoid; }
 }

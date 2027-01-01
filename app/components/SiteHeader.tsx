@@ -53,6 +53,10 @@ export function SiteHeader() {
             </a>
           ))}
         </nav>
+        {/* Začněte tady a Hledat stojí mimo seznam sekcí, aby menu na telefonu zůstalo dva řádky po čtyřech. */}
+        <a className="site-start-link" href="/zacnete-tady/" aria-current={isCurrentSection("/zacnete-tady/", pathname) ? "page" : undefined}>
+          Začněte tady
+        </a>
         <a className="site-search-link" href="/hledat/">
           <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true" focusable="false">
             <circle cx="6.8" cy="6.8" r="4.6" />

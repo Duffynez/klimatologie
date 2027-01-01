@@ -17,10 +17,16 @@ test("404.html is a full page in the site design that works at any URL depth", a
   const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
   assert.ok(main, "404.html must have main content");
   assert.match(main, /href="\/"/, "Missing link to the home page");
+  assert.match(main, /<a href="\/hledat\/">hledání<\/a>/, "Missing link to the search page");
+  // Otázka a věta každé sekce jsou ze společného seznamu, stejné jako v rozcestníku na úvodu.
+  const home = await readFile(new URL("dist/client/index.html", root), "utf8");
   for (const section of sections) {
     const card = main.match(new RegExp('<a[^>]+href="/' + section + '/"[^>]*>([\\s\\S]*?)</a>'))?.[1];
     assert.ok(card, "Missing section link " + section);
-    assert.match(card, /<h2>[^<]+<\/h2><p>[^<]+\.<\/p>/, "Section card needs a title and one sentence: " + section);
+    const parts = card.match(/^<p[^>]*>([^<]+)<\/p><h2>([^<]+\?)<\/h2><p>([^<]+\.)<\/p>/);
+    assert.ok(parts, "Section card needs a name, a question and one sentence: " + section);
+    const tile = home.match(new RegExp('<a[^>]*class="path-link"[^>]*href="/' + section + '/"[^>]*>([\\s\\S]*?)</a>'))?.[1] ?? "";
+    assert.ok(tile.includes("<h3>" + parts[2] + "</h3><p>" + parts[3] + "</p>"), "Home directory must describe the section in the same words: " + section);
     assert.doesNotMatch(card, /;/);
     await access(new URL("dist/client/" + section + "/index.html", root));
   }

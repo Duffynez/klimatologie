@@ -1,6 +1,7 @@
 "use client";
 
 import { Fragment, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore, type MouseEvent, type ReactNode } from "react";
+import { evidenceBySlug } from "../data/evidence";
 import { landscapeGroups, type LandscapeGroup, type LandscapeObservation, type LandscapePoint } from "../data/landscape";
 import styles from "./ObservationLandscape.module.css";
 
@@ -51,8 +52,18 @@ function restoreSelection(saved: string | null): Selection {
   }
 }
 
+// Hlavní odkaz vede na začátek článku a nese jeho název z katalogu pozorování,
+// protože krajina používá kratší lidová jména. Druhý odkaz míří rovnou na oddíl s výsledky.
 function articleHref(observation: LandscapeObservation) {
-  return `/pozorovani/${observation.slug}/#${observation.articleSection ?? "pozorovani"}`;
+  return `/pozorovani/${observation.slug}/`;
+}
+
+function articleTitle(observation: LandscapeObservation) {
+  return evidenceBySlug(observation.slug)?.title ?? observation.title;
+}
+
+function resultsHref(observation: LandscapeObservation) {
+  return `${articleHref(observation)}#${observation.articleSection ?? "pozorovani"}`;
 }
 
 function pointStyle([x, y]: LandscapePoint) {
@@ -87,7 +98,7 @@ function LandscapeMap({ shown, active, onPick, onOpenDetail }: {
     if (!element) return;
     const wires = element.querySelector<SVGSVGElement>("svg[data-connectors]")!;
     const paths = wires.querySelectorAll("path");
-    const cards = element.querySelectorAll<HTMLButtonElement>("[data-map-card]");
+    const cards = element.querySelectorAll<HTMLElement>("[data-map-card]");
     const pins = element.querySelectorAll<HTMLButtonElement>("[data-main-pin]");
     function placeLines() {
       const origin = wires.getBoundingClientRect();
@@ -130,27 +141,30 @@ function LandscapeMap({ shown, active, onPick, onOpenDetail }: {
         </svg>
         <div role="group" aria-label="Výsledky vybraných měření">
           {shown.map(({ group: area, observation: item }) => (
-            <button type="button" key={area.id} className={styles.callout} data-map-card={area.id}
-              aria-pressed={area.id === group.id} aria-controls="detail-pozorovani" onClick={() => onPick(item.slug)}
-              aria-label={[item.metric.title, item.metric.value, item.metric.context, item.metric.period].join(". ")}>
-              <span className={styles.shortName}>{area.shortTitle}</span>
-              <span className={styles.metricTitle}>{item.metric.title}</span>
-              <strong className={styles.metricValue}>{item.metric.value}</strong>
-              <span className={styles.metricPeriod}>{item.metric.context}<br />{item.metric.period}</span>
-            </button>
+            <div key={area.id} className={styles.callout} data-map-card={area.id} data-active={area.id === group.id}>
+              <button type="button" aria-pressed={area.id === group.id} aria-controls="detail-pozorovani" onClick={() => onPick(item.slug)}
+                aria-label={[item.metric.title, item.metric.value, item.metric.context, item.metric.period].join(". ")}>
+                <span className={styles.shortName}>{area.title}</span>
+                <span className={styles.metricTitle}>{item.metric.title}</span>
+                <strong className={styles.metricValue}>{item.metric.value}</strong>
+                <span className={styles.metricPeriod}>{item.metric.context}<br />{item.metric.period}</span>
+              </button>
+              {area.id === group.id && (
+                <a className={styles.calloutLink} href={articleHref(item)} aria-label={`Otevřít článek: ${articleTitle(item)}`}>Otevřít článek →</a>
+              )}
+            </div>
           ))}
         </div>
       </div>
       <figcaption className={styles.caption}>
-        <span className={styles.hint}>Karty a značky v kresbě přepínají pozorování.</span>
         <span className={styles.chosen} data-landscape-choice={observation.slug}>
           <span className={styles.chosenMetric}>
             <b>{observation.metric.title}</b><strong>{observation.metric.value}</strong>
             <span>{observation.metric.context} · {observation.metric.period}</span>
           </span>
           <span className={styles.chosenLinks}>
-            <a href={articleHref(observation)} aria-label={`Celé pozorování: ${observation.title}`}>Celé pozorování →</a>
-            <a href="#detail-pozorovani" onClick={onOpenDetail}>Jak se to měří ↓</a>
+            <a href={articleHref(observation)}>{`Článek: ${articleTitle(observation)} →`}</a>
+            <a href="#detail-pozorovani" onClick={onOpenDetail}>Ukázat nákres měření ↓</a>
           </span>
         </span>
         <span className={styles.scope}>Kresba spojuje místa měření z různých částí světa.</span>
@@ -217,6 +231,16 @@ export function ObservationLandscape({ sourceLinks }: { sourceLinks: Record<stri
       <div className={`section-shell ${styles.inner}`}>
         <div className={styles.intro}>
           <h1>Klima, které můžete zkoumat sami.</h1>
+          <div className={styles.lead}>
+            <p>
+              Klimatologie.eu zpřístupňuje poznatky o klimatu i lidem bez odborného vzdělání.
+              U důležitých tvrzení odkazuje na původní studie a veřejná data.
+            </p>
+            <a className={`action action--primary ${styles.start}`} href="/zacnete-tady/">Začněte tady →</a>
+          </div>
+        </div>
+        <div className={styles.controls}>
+          <p className={styles.hint}>Karty a značky v kresbě přepínají pozorování.</p>
           <label className={styles.picker}>
             Zobrazit v krajině
             <select value={observation.slug} onChange={event => pick(event.target.value)} aria-controls="krajina-pozorovani detail-pozorovani">
@@ -252,7 +276,8 @@ export function ObservationLandscape({ sourceLinks }: { sourceLinks: Record<stri
               <h3 id="nazev-pozorovani">{observation.title}</h3>
               <p>{observation.description}</p>
               <div className={styles.links}>
-                <a href={articleHref(observation)}>Celé pozorování →</a>
+                <a className={styles.articleLink} href={articleHref(observation)}>{`Článek: ${articleTitle(observation)} →`}</a>
+                <a href={resultsHref(observation)}>Přejít na výsledky měření</a>
                 {sourceLinks[observation.slug]}
               </div>
               {observation.slug === "ustup-ledovcu" && (

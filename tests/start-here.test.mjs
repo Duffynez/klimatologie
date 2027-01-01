@@ -41,7 +41,8 @@ test("the start page offers at least four reading paths with at least four steps
   const { main, paths } = await readingPaths();
   assert.match(main, /<h1>Začněte tady<\/h1>/);
   assert.match(main, /každý článek ale můžete číst i samostatně/, "The page must say that articles stand on their own");
-  assert.ok(paths.length >= 4 && paths.length <= 6, "Expected four to six paths, found " + paths.length);
+  // Jedna krátká cesta bez metod a šest cest od měření k důsledku. Délky a návaznost v článcích hlídá tests/cesty.test.mjs.
+  assert.ok(paths.length >= 4 && paths.length <= 7, "Expected four to seven paths, found " + paths.length);
   assert.equal(new Set(paths.map(({ id }) => id)).size, paths.length, "Path anchors must be unique");
 
   for (const { id, title, intro, steps } of paths) {
@@ -78,16 +79,19 @@ test("every step names its section, links to an existing full article and descri
   assert.deepEqual([...covered].sort(), Object.keys(sections).sort(), "Paths must cover all five article sections");
 });
 
-test("the start page is linked from the home directory and the footer, not from the main menu", async () => {
+test("the start page is linked from the home directory, the footer and the header beside the section menu", async () => {
   const home = await readFile(new URL("index.html", client), "utf8");
   const directory = home.match(/<section[^>]*aria-labelledby="rozcestnik-nadpis"[\s\S]*?<\/section>/)?.[0] ?? "";
+  // První dlaždice rozcestníku, před dlaždicemi sekcí.
   const intro = directory.split('class="path-link"')[0];
-  assert.match(intro, /<a[^>]*href="\/zacnete-tady\/"[^>]*>Začněte tady<\/a>/, "Missing link in the home directory intro");
+  assert.match(intro, /<a[^>]*href="\/zacnete-tady\/"[^>]*>[\s\S]*?<h3>Začněte tady<\/h3>/, "Missing start tile in the home directory");
 
   const footer = home.match(/<footer class="site-footer">[\s\S]*?<\/footer>/)?.[0] ?? "";
   assert.match(footer, /<a[^>]*href="\/zacnete-tady\/"[^>]*>Začněte tady<\/a>/, "Missing link in the footer");
   const header = home.match(/<header class="site-header">[\s\S]*?<\/header>/)?.[0] ?? "";
-  assert.doesNotMatch(header, /zacnete-tady/);
+  // Odkaz stojí vedle Hledat, mimo osmipoložkový seznam sekcí.
+  assert.doesNotMatch(header.match(/<nav[\s\S]*?<\/nav>/)?.[0] ?? "", /zacnete-tady/);
+  assert.match(header.replace(/<nav[\s\S]*?<\/nav>/, ""), /<a class="site-start-link" href="\/zacnete-tady\/"[^>]*>Začněte tady<\/a>/);
 
   const sitemap = await readFile(new URL("sitemap.xml", client), "utf8");
   assert.ok(sitemap.includes("<loc>https://klimatologie.eu/zacnete-tady/</loc>"));

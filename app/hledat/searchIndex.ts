@@ -1,4 +1,4 @@
-// Sestaví index pro stránku /hledat/ z katalogů a z verzovaných nadpisů oddílů.
+// Sestaví index pro stránku /hledat/ z katalogů, ze slov čtenářů a z verzovaných nadpisů oddílů.
 // Běží při sestavení webu, do prohlížeče se dostane jen výsledné pole záznamů.
 
 import { searchKeywords, type SearchEntry, type SearchHeading } from "../components/siteSearch";
@@ -9,6 +9,7 @@ import { climateMechanisms } from "../data/mechanisms";
 import { measurementMethods } from "../data/methods";
 import { projections } from "../data/projections";
 import headingsByAddress from "../data/searchHeadings.json";
+import { searchSynonyms, sectionSearchWords } from "../data/searchSynonyms";
 
 type StoredHeading = [level: number, anchor: string, text: string];
 const storedHeadings = headingsByAddress as unknown as Record<string, StoredHeading[]>;
@@ -32,13 +33,16 @@ function headingsFor(address: string): SearchHeading[] | undefined {
 
 function entry(section: number, address: string, title: string, description: string, more: string[], year?: number): SearchEntry {
   const headings = headingsFor(address);
-  const keywords = searchKeywords(more, [title, description, ...(headings ?? []).map((heading) => heading[1])]);
+  // Slova čtenářů (lidové názvy, synonyma, zkratky) mají vlastní pole, při řazení stojí hned za názvem.
+  const synonyms = (searchSynonyms[address] ?? []).join(";");
+  const keywords = searchKeywords(more, [title, description, synonyms, ...(headings ?? []).map((heading) => heading[1])]);
   return {
     s: section,
     u: address,
     t: title,
     d: description,
     ...(year === undefined ? {} : { y: year }),
+    ...(synonyms ? { a: synonyms } : {}),
     ...(keywords ? { k: keywords } : {}),
     ...(headings ? { h: headings } : {}),
   };
@@ -66,10 +70,10 @@ export function buildSearchEntries(): SearchEntry[] {
         [mechanism.category, mechanism.summary, mechanism.distinguishingEvidence])),
     ...projections.map((projection) =>
       entry(3, "/projekce/" + projection.slug + "/", projection.title, projection.summary,
-        [projection.category, projection.area, projection.description])),
+        [projection.category, projection.area, projection.description, ...(sectionSearchWords.projekce ?? [])])),
     ...consequenceAreas.flatMap((area) => area.groups.flatMap((group) => group.topics.map((topic) =>
       entry(4, topic.articleHref ?? "/dusledky/#" + topic.id, topic.title, topic.description,
-        [area.title, group.title, topic.question ?? "", topic.study?.title ?? "", topic.study?.summary ?? ""])))),
+        [area.title, group.title, topic.question ?? "", topic.study?.title ?? "", topic.study?.summary ?? "", ...(sectionSearchWords.dusledky ?? [])])))),
     ...historyEvents.map((event) =>
       entry(5, "/historie/#milnik-" + event.id, event.title, leadSentences(event.paragraphs[0].text),
         event.paragraphs.map((paragraph) => paragraph.text), event.year)),

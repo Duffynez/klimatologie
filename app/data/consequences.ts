@@ -57,7 +57,8 @@ export const consequenceAreas: ConsequenceArea[] = [
             id: "vedra-a-zdravi",
             title: "Vedra a návštěvy pohotovostí",
             articleHref: "/dusledky/vedra-a-zdravi/",
-            description: "O kolik lidí za veder víc přichází na pohotovosti a s čím. Ostravsko v červnu 2026, česká záchranka podle věku, Evropa a svět, účinek výstrah, vývoj, podíl oteplování a výhled.",
+            question: "O kolik víc lidí přichází za veder na pohotovost a s čím?",
+            description: "Článek ukazuje Ostravsko v červnu 2026, českou záchranku podle věku, Evropu a svět, účinek výstrah, vývoj, podíl oteplování a výhled.",
             observation: { href: "/pozorovani/vlny-veder/#vedra-v-cesku", label: "Jak v Česku přibývá tropických dnů" },
             mechanism: { href: "/mechanismy/mechanismy-vln-veder/#predpoved-2021", label: "Jak oteplení zesílilo tuto vlnu veder" },
             study: {
@@ -333,6 +334,7 @@ export const consequenceAreas: ConsequenceArea[] = [
             id: "beleni-a-obnova-koralu",
             title: "Bělení a obnova korálových útesů",
             articleHref: "/dusledky/beleni-a-obnova-koralu/",
+            question: "Kolik korálů útes po mořském vedru ztratí a stihne se obnovit, než přijde další?",
             description: "Severní část Velkého bariérového útesu ztratila po mořském vedru roku 2024 čtvrtinu živých korálů. Obnova útesů trvá zpravidla 6 až 12 let a těžká vybělení přicházejí v kratších odstupech.",
             observation: { href: "/pozorovani/tepelny-obsah-oceanu/#mereni-profilu", label: "Měření teploty vody v různých hloubkách" },
             mechanism: { href: "/mechanismy/pohlcovani-a-presun-tepla-oceanem/#pres-hladinu", label: "Jak oceán přijímá a ztrácí teplo na hladině" },

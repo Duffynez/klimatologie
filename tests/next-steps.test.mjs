@@ -1,6 +1,7 @@
 // Blok „Kam dál“ na konci článku nad hotovým sestavením v dist/client.
 // Blok skládá app/data/articleLinks.ts z katalogů a z redakčních odkazů v textu,
 // které scripts/build-article-links.mjs ukládá do app/data/articleTextLinks.json.
+// Řádek čtenářské cesty na začátku bloku a redakční doplňkové vazby hlídá tests/cesty.test.mjs.
 // Spouští se po `pnpm build` (viz docs/DEVELOPMENT.md, oddíl 3).
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
@@ -26,12 +27,14 @@ const notArticles = new Map([
 // Výjimku doplňte jmenovitě a s důvodem.
 const withoutBlock = new Map([]);
 
+// První štítek má skupina, která vede do jiné sekce: název sekce a její otázka z app/data/sections.ts.
+// Druhý štítek má skupina s články stejné sekce.
 const groupLabels = {
-  metody: ["Jak se to měří", "Související metody"],
-  pozorovani: ["Co se změnilo", "Související pozorování"],
-  mechanismy: ["Proč se to děje", "Související mechanismy"],
-  projekce: ["Co bude dál", "Související projekce"],
-  dusledky: ["Co to znamená", "Související důsledky"],
+  metody: ["Metody: jak to víme?", "Související metody"],
+  pozorovani: ["Pozorování: co se změnilo?", "Související pozorování"],
+  mechanismy: ["Mechanismy: proč se to děje?", "Související mechanismy"],
+  projekce: ["Projekce: co bude dál?", "Související projekce"],
+  dusledky: ["Důsledky: co to znamená pro lidi a přírodu?", "Související důsledky"],
 };
 const groupLimit = 4;
 

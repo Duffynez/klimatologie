@@ -88,7 +88,9 @@ Tento příkaz nejprve znovu vytvoří produkční build (`pnpm build`) a potom 
 
 `tests/start-here.test.mjs` kontroluje stránku `/zacnete-tady/`: počet cest a kroků, že každý krok vede na hotový článek se stejným názvem, že cesty pokrývají všech pět odborných sekcí a že na stránku vede odkaz z úvodní stránky a z patičky.
 
-`tests/site-search.test.mjs` kontroluje hledání přes celý web: čisté funkce hledání (diakritika, tvary slov, pořadí výsledků), shodu `app/data/searchHeadings.json` s nadpisy v článcích, existenci všech adres a kotev z indexu v sestavení, stránku `/hledat/` a odkaz „Hledat“ v hlavičce. Když test hlásí zastaralý soubor nadpisů, spusťte `node scripts/build-search-index.mjs` a změněný JSON přidejte do commitu. Skript nepotřebuje sestavený web a běží pod sekundu.
+`tests/cesty.test.mjs` kontroluje délky a návaznost čtenářských cest: shodu `app/data/articleLengths.json` s články (s tolerancí 150 slov), počet článků a dobu čtení u cesty a délku u kroku, přehled cest před první cestou, krátkou první cestu bez metod, řádek cesty s pořadím a dalším krokem v bloku „Kam dál“ každého kroku a redakční doplňkové vazby. Když test hlásí zastaralé délky, spusťte `node scripts/build-article-lengths.mjs` a změněný JSON přidejte do commitu.
+
+`tests/site-search.test.mjs` kontroluje hledání přes celý web: čisté funkce hledání (diakritika, tvary slov, pořadí výsledků), shodu `app/data/searchHeadings.json` s nadpisy v článcích, existenci všech adres a kotev z indexu v sestavení, stránku `/hledat/` a odkaz „Hledat“ v hlavičce. Když test hlásí zastaralý soubor nadpisů, spusťte `node scripts/build-search-index.mjs` a změněný JSON přidejte do commitu. Skript nepotřebuje sestavený web a běží pod sekundu. `tests/hledani.test.mjs` hlídá slova čtenářů v `app/data/searchSynonyms.ts` (záznam pro každý článek, žádný klíč navíc), řazení podle síly shody, opravu překlepu a texty sekcí na stránce `/hledat/`.
 
 `tests/next-steps.test.mjs` kontroluje blok „Kam dál“ na konci článků: shodu `app/data/articleTextLinks.json` s odkazy v textu článků, přítomnost právě jednoho bloku aspoň s jednou skupinou v každém článku pěti sekcí, štítky a pořadí skupin, nejvýš čtyři odkazy ve skupině, existenci cílových článků a umístění bloku před odkazem zpět. Když test hlásí zastaralý soubor vazeb, spusťte `node scripts/build-article-links.mjs` a změněný JSON přidejte do commitu.
 
@@ -111,7 +113,7 @@ pnpm test
 
 `pnpm test` už build obsahuje. Samostatný `pnpm build` má smysl při diagnostice nebo když potřebujete pouze export.
 
-Po přidání článku nebo po změně nadpisů oddílů spusťte před těmito kontrolami `node scripts/build-search-index.mjs`, který obnoví `app/data/searchHeadings.json` pro stránku `/hledat/`. Po přidání článku nebo po změně odkazů mezi články spusťte také `node scripts/build-article-links.mjs`, který obnoví `app/data/articleTextLinks.json` pro blok „Kam dál“. Po přidání nebo změně rastrového obrázku spusťte `node scripts/build-image-variants.mjs`, který vytvoří zmenšenou kopii ve WebP a obnoví `app/data/imageVariants.json`.
+Po přidání článku nebo po změně nadpisů oddílů spusťte před těmito kontrolami `node scripts/build-search-index.mjs`, který obnoví `app/data/searchHeadings.json` pro stránku `/hledat/`. Po přidání článku nebo po změně odkazů mezi články spusťte také `node scripts/build-article-links.mjs`, který obnoví `app/data/articleTextLinks.json` pro blok „Kam dál“. Po přidání článku nebo po větší změně jeho délky spusťte `node scripts/build-article-lengths.mjs`, který obnoví `app/data/articleLengths.json` pro doby čtení na stránce `/zacnete-tady/`. Po přidání nebo změně rastrového obrázku spusťte `node scripts/build-image-variants.mjs`, který vytvoří zmenšenou kopii ve WebP a obnoví `app/data/imageVariants.json`.
 
 Stejné čtyři kontroly spouští i workflow na GitHubu u každého pull requestu a před každým nasazením (oddíl 7). Místní spuštění chybu odhalí dřív, než nasazení zastaví.
 
@@ -216,7 +218,7 @@ Po pushi:
 
 Mapu webu a strukturovaná data vytváří `scripts/finish-build.mjs`. Příkaz `pnpm build` ho spouští hned po `vinext build`, nad hotovým `dist/client`. V `public` žádný soubor sitemapy není a při novém článku není potřeba žádný ruční krok.
 
-- **`sitemap.xml`** obsahuje každou sestavenou stránku, jejíž kanonická adresa vede na ni samu a která nemá `noindex` ani přesměrování. Chybová stránka a přesměrování `/dusledky/povoden-v-krnove/` se tak vynechají samy.
+- **`sitemap.xml`** obsahuje každou sestavenou stránku, jejíž kanonická adresa vede na ni samu a která nemá `noindex` ani přesměrování. Chybová stránka, přesměrování `/dusledky/povoden-v-krnove/` a staré adresy rozdělených článků (`/metody/titrace-a-coulometrie/`, `/mechanismy/energeticka-bilance-snehu-a-morskeho-ledu/`) se tak vynechají samy.
 - **Strukturovaná data** jsou blok JSON-LD (schema.org) v hlavičce každé stránky ze sitemapy. Článek, tedy stránka s `og:type` `article`, dostane popis `Article` s názvem, popisem, adresou, sekcí, datem poslední úpravy z hlavičky článku a seznamem `citation`. Seznam tvoří zdroje, na jejichž karty text článku odkazuje, s názvem, autory, rokem a DOI podle karty na stránce `/zdroje/`. Ostatní stránky dostanou popis `WebPage` nebo `CollectionPage`, úvodní stránka popis `WebSite` s hledáním. Všechny stránky kromě úvodní mají drobečkovou cestu `BreadcrumbList`.
 
 Skript čte jen sestavené HTML. Titulek a popis bere z metadat stránky, proto je stačí udržovat v `pageMetadata`. Vývojový server strukturovaná data ani sitemapu nevytváří.

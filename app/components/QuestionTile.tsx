@@ -7,10 +7,12 @@ type QuestionTileProps = {
   categoryId?: string;
   href?: string;
   id?: string;
+  /** Druhá kotva na odkazu uvnitř dlaždice, například pro starší adresu téhož tématu. */
+  linkId?: string;
   children?: ReactNode;
 };
 
-export function QuestionTile({ title, summary, category, categoryId, href, id, children }: QuestionTileProps) {
+export function QuestionTile({ title, summary, category, categoryId, href, id, linkId, children }: QuestionTileProps) {
   const content = (
     <>
       {category && <p className="mechanism-tile__category" id={categoryId}>{category}</p>}
@@ -18,17 +20,13 @@ export function QuestionTile({ title, summary, category, categoryId, href, id, c
       <p>{summary}</p>
     </>
   );
-  // Nativní odkaz na fragment otevře i sbalený příklad, ve kterém leží jeho cíl.
-  const localFragment = href?.startsWith("#");
 
   return (
     <article className="mechanism-tile" id={id}>
       {href ? (
-        localFragment
-          ? <a className="mechanism-tile__content" href={href}>{content}</a>
-          : <a className="mechanism-tile__content" href={href}>{content}</a>
+        <a className="mechanism-tile__content" id={linkId} href={href}>{content}</a>
       ) : (
-        <div className="mechanism-tile__content">{content}</div>
+        <div className="mechanism-tile__content" id={linkId}>{content}</div>
       )}
       {children}
     </article>

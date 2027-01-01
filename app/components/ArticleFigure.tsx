@@ -1,5 +1,5 @@
 import type { AnchorHTMLAttributes, CSSProperties, HTMLAttributes, ReactNode } from "react";
-import ArticleImage from "@/app/components/ArticleImage";
+import ArticleImage, { fullSizeImageHref } from "@/app/components/ArticleImage";
 
 type DataAttributes = { [name: `data-${string}`]: string | undefined };
 
@@ -22,7 +22,7 @@ type ArticleFigureProps = Omit<HTMLAttributes<HTMLElement>, "children"> & {
    * objekt předá obalu vlastní atributy.
    */
   scroll?: boolean | (HTMLAttributes<HTMLDivElement> & DataAttributes);
-  /** Odkaz kolem obrázku, obvykle na soubor v plné velikosti. */
+  /** Odkaz kolem obrázku, obvykle na soubor v plné velikosti. Prohlížeč obrázků ho zachytí. */
   link?: string | AnchorHTMLAttributes<HTMLAnchorElement>;
   /** Přístupný název odkazu kolem obrázku. */
   linkLabel?: string;
@@ -55,6 +55,13 @@ export default function ArticleFigure({
   children,
   ...figure
 }: ArticleFigureProps) {
+  // Obrázek v obalu `scroll` (schémata Mechanismů) se omezuje i výškou okna. Šířku z výšky umí CSS
+  // spočítat jen z poměru stran, proto ho obrázek dostává v proměnné (pravidlo v app/globals.css).
+  const ratio = Number(width) / Number(height);
+  const ratioStyle = scroll && scroll !== true && ratio > 0 && Number.isFinite(ratio)
+    ? ({ "--image-ratio": Number(ratio.toFixed(4)), ...imageStyle } as CSSProperties)
+    : imageStyle;
+
   let media: ReactNode = (
     <ArticleImage
       className={plain ? undefined : imageClassName}
@@ -64,18 +71,22 @@ export default function ArticleFigure({
       height={height}
       sizes={sizes}
       priority={priority}
-      style={imageStyle}
+      style={ratioStyle}
     />
   );
 
   if (link) {
     const anchor = typeof link === "string" ? { href: link } : link;
-    media = <a aria-label={linkLabel} {...anchor}>{media}</a>;
+    // Odkaz na tentýž obrázek vede na kopii ve WebP, pokud má plné rozměry (místo PNG o 2 MB).
+    // S JavaScriptem kliknutí otevře prohlížeč obrázků, odkaz zůstává pro čtenáře bez něj.
+    const href = anchor.href === src ? fullSizeImageHref(src) : anchor.href;
+    media = <a aria-label={linkLabel} {...anchor} href={href}>{media}</a>;
   }
 
   if (scroll) {
     const frame = scroll === true ? { className: "article-figure__scroll" } : scroll;
-    media = <div {...frame}>{media}</div>;
+    // Značka pro společné pravidlo v app/globals.css, které ruší pevnou nejmenší šířku z modulů článků.
+    media = <div {...frame} data-figure-scroll={scroll === true ? undefined : ""}>{media}</div>;
   }
 
   return (

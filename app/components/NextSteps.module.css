@@ -24,12 +24,73 @@
   scroll-margin-top: 106px;
 }
 
+/* Čtenářské cesty: první věc v bloku, aby čtenář cesty nemusel další krok hledat mezi odkazy. */
+.paths {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 30px;
+  padding: 0;
+  list-style: none;
+}
+
+.paths li {
+  padding: 14px 18px 15px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--sea);
+  border-radius: 7px;
+  background: var(--white);
+}
+
+.pathPosition,
+.pathNext {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.pathPosition {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.pathPosition a {
+  color: var(--sea);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.pathNext {
+  margin-top: 4px;
+  color: var(--ink);
+  font-size: 1.02rem;
+}
+
+.pathNext a {
+  color: var(--sea);
+  font-weight: 800;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.paths a:hover,
+.paths a:focus-visible {
+  color: var(--sea-dark);
+}
+
+.paths a:focus-visible {
+  outline: 2px solid var(--sea);
+  outline-offset: 2px;
+}
+
 .groups {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 28px 40px;
 }
 
+/* Štítek skupiny: název sekce verzálkami, otázka sekce běžným písmem („Pozorování: co se změnilo?“). */
 .label {
   margin: 0 0 6px;
   color: var(--coral);
@@ -38,7 +99,17 @@
   font-weight: 800;
   letter-spacing: 0.08em;
   line-height: 1.4;
+  min-height: 1.2rem;
   text-transform: uppercase;
+}
+
+.labelQuestion {
+  line-height: 1;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .links {
@@ -82,5 +153,15 @@
 
   .links a {
     padding: 9px 0;
+  }
+
+  .paths li {
+    padding: 13px 14px 14px;
+  }
+
+  /* Odkaz na další krok je na telefonu samostatný řádek s plochou pro prst. */
+  .pathNext a {
+    display: block;
+    padding: 6px 0;
   }
 }

@@ -2,56 +2,11 @@ import type { Metadata } from "next";
 import { SourceLink } from "./components/SourceLink";
 import { ObservationLandscape } from "./components/ObservationLandscape";
 import { landscapeGroups } from "./data/landscape";
-import { sources } from "./data/sources";
+import { siteSections } from "./data/sections";
 import { pageMetadata } from "./lib/pageMetadata";
 
 // Titulek a popis úvodní stránky zůstávají výchozí z app/layout.tsx, přibývá kanonická adresa a og:url.
 export const metadata: Metadata = pageMetadata({ path: "/" });
-
-const paths = [
-  {
-    href: "/pozorovani/",
-    section: "Pozorování",
-    question: "Co se změnilo?",
-    text: "Zveřejněná měření ukazují, jak se mění teplota, oceán, led, srážky a složení vzduchu.",
-  },
-  {
-    href: "/metody/",
-    section: "Metody",
-    question: "Jak to víme?",
-    text: "Popisujeme, jak měření vznikají a jak se z nich počítají zveřejněné výsledky.",
-  },
-  {
-    href: "/mechanismy/",
-    section: "Mechanismy",
-    question: "Proč se to děje?",
-    text: "Porovnáváme možná vysvětlení pozorovaných změn a důkazy, které mezi nimi rozlišují.",
-  },
-  {
-    href: "/projekce/",
-    section: "Projekce",
-    question: "Co bude dál?",
-    text: "Jak se mohou změnit teploty, srážky, sníh a oceán v Česku, v Evropě a ve světě.",
-  },
-  {
-    href: "/dusledky/",
-    section: "Důsledky",
-    question: "Co to znamená pro lidi a přírodu?",
-    text: "Vedra a zdraví, voda v krajině, úroda a živá příroda s příklady z výzkumu.",
-  },
-  {
-    href: "/historie/",
-    section: "Historie",
-    question: "Jak se na to přišlo?",
-    text: "Časová osa milníků vědeckého poznání, klimatické politiky a vnímání ve společnosti.",
-  },
-  {
-    href: "/zdroje/",
-    section: "Zdroje",
-    question: "Kde si to ověřím?",
-    text: "Katalog původních studií, veřejných dat a historických dokumentů s odkazy.",
-  },
-];
 
 export default function Home() {
   const sourceLinks = Object.fromEntries(landscapeGroups.flatMap(group =>
@@ -73,15 +28,20 @@ export default function Home() {
             <h2 id="rozcestnik-nadpis">Rozcestník</h2>
             <p>
               Sekce webu postupují od měření přes jejich vysvětlení k důsledkům. Historie a Zdroje ukazují,
-              jak poznání vznikalo a kde si je můžete ověřit. Doporučené pořadí čtení nabízí
-              stránka <a className="text-link" href="/zacnete-tady/">Začněte tady</a>.
+              jak poznání vznikalo a kde si je můžete ověřit.
             </p>
           </div>
-          {paths.map(({ href, section, question, text }) => (
+          <a className="path-link path-link--start" href="/zacnete-tady/">
+            <p className="path-link__section">První návštěva</p>
+            <h3>Začněte tady</h3>
+            <p>Doporučené pořadí čtení přes hotové články.</p>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          {siteSections.map(({ href, name, question, description }) => (
             <a className="path-link" href={href} key={href}>
-              <p className="path-link__section">{section}</p>
+              <p className="path-link__section">{name}</p>
               <h3>{question}</h3>
-              <p>{text}</p>
+              <p>{description}</p>
               <span aria-hidden="true">&rarr;</span>
             </a>
           ))}
@@ -120,16 +80,6 @@ export default function Home() {
               </p>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section className="source-band" aria-labelledby="knihovna-nadpis">
-        <div className="section-shell source-band__inner">
-          <div>
-            <h2 id="knihovna-nadpis">Knihovna zdrojů</h2>
-            <p>V katalogu je {sources.length.toLocaleString("cs-CZ")} záznamů o studiích, datech a dalších dokumentech.</p>
-          </div>
-          <a className="action action--primary" href="/zdroje/">Otevřít katalog</a>
         </div>
       </section>
     </>

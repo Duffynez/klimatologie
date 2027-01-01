@@ -46,7 +46,7 @@ test("the observation directory groups all 17 tiles under headings with counts",
   const titles = [];
   const slugs = [];
   for (const [, id, body] of groups) {
-    const heading = body.match(/^<div class="mechanism-catalog__heading"><h2 id="([^"]+)">([^<]+)<\/h2><span>(\d+)<\/span><\/div>/);
+    const heading = body.match(/^<div class="mechanism-catalog__heading"><h2 id="([^"]+)">([^<]+)<\/h2><span>(\d+) člán(?:ek|ky|ků)<\/span><\/div>/);
     assert.ok(heading, "Group " + id + " must start with a heading and a count");
     assert.equal(heading[1], id);
     const tiles = [...body.matchAll(/<article class="mechanism-tile"><a\b[^>]*\bhref="\/pozorovani\/([a-z0-9-]+)\/"[^>]*>([\s\S]*?)<\/a>/g)];
@@ -58,7 +58,8 @@ test("the observation directory groups all 17 tiles under headings with counts",
     titles.push(heading[2]);
   }
 
-  assert.deepEqual(titles, ["Atmosféra", "Oceány", "Kryosféra", "Živá příroda", "Extrémy"]);
+  // Názvy skupin jsou stejné jako u téhož tématu v ostatních sekcích, bez odborného slova Kryosféra.
+  assert.deepEqual(titles, ["Atmosféra", "Oceán a hladina moře", "Sníh a led", "Živá příroda", "Extrémy"]);
   assert.equal(slugs.length, 17);
   assert.equal(new Set(slugs).size, 17, "Every observation belongs to exactly one group");
   const articles = (await routesUnder("/pozorovani/")).filter((route) => route !== "/pozorovani/");
@@ -97,7 +98,8 @@ test("the label above an article title links to the directory of its section", a
     const directory = "/" + section + "/";
     const anchors = new Set(ids(await page(directory)));
     for (const route of await routesUnder(directory)) {
-      // Rozcestník a výběry projekcí podle území mají jako štítek jen název, bez odkazu.
+      // Rozcestník má jako štítek jen název sekce. Výběry projekcí podle území a staré adresy
+      // rozdělených článků hlídá tests/rozcestniky.test.mjs.
       if (route === directory || route.startsWith("/projekce/uzemi/")) continue;
       const label = eyebrow(await page(route));
       assert.ok(label, "Missing label above the title on " + route);
@@ -117,7 +119,7 @@ test("the label above an article title links to the directory of its section", a
     }
   }
   assert.ok(articles > 120, "Expected all articles, found " + articles);
-  assert.ok(groupLinks > 90, "Expected group links in observations, methods, projections and consequences, found " + groupLinks);
+  assert.ok(groupLinks > 115, "Expected group links in all five sections, found " + groupLinks);
 });
 
 test("directories do not change their own label into a link", async () => {

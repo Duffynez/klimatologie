@@ -33,6 +33,9 @@ test("running text of articles uses the dark ink colour", () => {
   for (const selector of [
     ".article-prose p",
     ".method-data-output td",
+    // Popisek vysvětluje osy a barvy grafu, proto má barvu běžného textu.
+    ".article-figure figcaption",
+    ".method-data-output figcaption",
     ".method-grid p",
     ".mechanism-detail-evidence > p:last-child",
   ]) {
@@ -42,9 +45,7 @@ test("running text of articles uses the dark ink colour", () => {
 
 test("secondary elements of articles keep the muted colour", () => {
   for (const selector of [
-    ".article-figure figcaption",
     ".article-figure__key p",
-    ".method-data-output figcaption",
     ".page-lead__meta",
     ".article-source-groups li",
   ]) {

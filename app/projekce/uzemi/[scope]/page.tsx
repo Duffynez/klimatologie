@@ -6,7 +6,7 @@ import { pageMetadata } from "../../../lib/pageMetadata";
 
 type ScopePageProps = { params: Promise<{ scope: string }> };
 
-// Titulek a popis pro vyhledávače. Na stránce se nezobrazují.
+// Titulek a popis pro vyhledávače. Na stránce se nezobrazují, území tam nese štítek „Projekce / Území“.
 const scopeMetadata: Record<ProjectionScope, { title: string; description: string }> = {
   svet: {
     title: "Projekce klimatu pro celý svět",
@@ -18,7 +18,7 @@ const scopeMetadata: Record<ProjectionScope, { title: string; description: strin
   },
   cesko: {
     title: "Projekce klimatu pro Česko",
-    description: "Projekce pro území Česka: délka sněhové sezony v horách a letní průtok řek napájených sněhem. S odkazy na měření a data.",
+    description: "Projekce s výsledkem nebo oddílem pro Česko: sněhová sezona v horách, letní průtok řek, oteplení, srážky, sucho a český díl uhlíkového rozpočtu.",
   },
 };
 

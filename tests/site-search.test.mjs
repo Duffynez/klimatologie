@@ -51,16 +51,16 @@ test("every word of the query must be found and results are ordered title, descr
   assert.deepEqual(addresses("   "), []);
   assert.deepEqual(addresses("a"), [], "Single letters are ignored");
   assert.deepEqual(addresses("xyzqw"), []);
-  // V sekci Pozorování: název „Horské ledovce“ před nadpisem oddílu „Příspěvek ledovců“.
-  assert.deepEqual(addresses("ledovce").slice(0, 2), ["/pozorovani/ustup-ledovcu/", "/pozorovani/gmsl/"]);
+  // Název „Horské ledovce“ před popisem metody a ten před nadpisem oddílu „Příspěvek ledovců“, bez ohledu na sekci.
+  assert.deepEqual(addresses("ledovce"), ["/pozorovani/ustup-ledovcu/", "/metody/terenni-mereni-bilance-ledovcu/", "/pozorovani/gmsl/"]);
   // „hmotnosti“ je u ledovců v popisu i nadpisu, výš ale stojí shoda v názvu jiného článku.
   const [title, description] = searchSite(index, "hladina");
   assert.equal(title.entry.u, "/pozorovani/gmsl/");
   assert.equal(description.entry.u, "/pozorovani/ustup-ledovcu/");
   assert.ok(title.score > description.score);
-  // Výsledky drží pořadí sekcí.
-  const sections = searchSite(index, "CO2").map((result) => result.entry.s);
-  assert.deepEqual(sections, [...sections].sort((a, b) => a - b));
+  // Výsledky se řadí podle síly shody, při stejné síle podle pořadí sekcí.
+  const found = searchSite(index, "CO2");
+  assert.deepEqual(found.map((result) => result.score), found.map((result) => result.score).sort((a, b) => b - a));
 });
 
 test("a match in a section heading is returned with its anchor", () => {

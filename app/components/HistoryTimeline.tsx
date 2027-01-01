@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useState, useSyncExternalStore, type ReactNode } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore, type MouseEvent, type ReactNode } from "react";
 import type { HistoryBranch, HistoryCategory, HistoryImportance, HistoryPeriod } from "../data/history";
-import { allHistoryFilters, defaultHistoryFilters, historyFiltersForAnchor, historyFiltersFromSearch, historySearchForFilters, matchesHistoryFilters, toggleHistoryImportance, type HistoryFilters } from "./historyFilters";
+import { allHistoryFilters, historyDecadeStops, historyFiltersFromSearch, historyMilestoneNoun, historySearchForFilters, historySelectionForLocation, historySelectionSentence, matchesHistoryFilters, toggleHistoryImportance, type HistoryFilters } from "./historyFilters";
 import styles from "./HistoryTimeline.module.css";
 
 export type HistoryTimelineItem = {
@@ -42,9 +42,11 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
   // Static HTML remains complete and does not depend on query parameters.
   const locationHref = useSyncExternalStore(subscribeToLocation, locationSnapshot, serverLocationSnapshot);
   const location = locationHref ? new URL(locationHref) : null;
-  const filters = location
-    ? historyFiltersForAnchor(items, location.hash) ?? historyFiltersFromSearch(location.search) ?? defaultHistoryFilters
-    : allHistoryFilters;
+  // A milestone link keeps the current selection when its target is part of it.
+  // Otherwise it reveals the whole timeline and the target card says so.
+  const { filters, target, revealed } = location
+    ? historySelectionForLocation(items, location.hash, location.search)
+    : { filters: allHistoryFilters, target: null, revealed: false };
   const mobile = useSyncExternalStore(subscribeToMobile, mobileSnapshot, serverMobileSnapshot);
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
   const filtersOpen = !mobile || mobileFiltersOpen;
@@ -54,6 +56,10 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
   const visibleItems = items.filter(matches);
   const visiblePeriods = periods.filter(period =>
     visibleItems.some(item => item.year >= period.from && item.year <= period.to));
+  const stops = historyDecadeStops(visibleItems);
+  const stopIds = new Map(stops.map(stop => [stop.id, stop.decade]));
+  const countHelp = "Počet milníků při současném výběru ostatních filtrů";
+  const rootRef = useRef<HTMLDivElement>(null);
   const countFor = (overrides: Partial<typeof filters>) =>
     items.filter(item => matchesHistoryFilters(item, { ...filters, ...overrides })).length;
 
@@ -73,16 +79,44 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
     selectedImportances.length ? `důležitost ${selectedImportances.join(", ")}` : "žádný stupeň",
   ].join(" · ");
 
+  // While a link has revealed the whole timeline, a jump inside the page would replace its anchor
+  // and drop back to the earlier selection. Store the full selection in the address first.
+  const keepRevealedSelection = (event: MouseEvent<HTMLDivElement>) => {
+    if (!revealed || !(event.target instanceof Element) || !event.target.closest('a[href^="#"]')) return;
+    const url = new URL(window.location.href);
+    url.search = historySearchForFilters(allHistoryFilters, url.search);
+    window.history.replaceState(window.history.state, "", url);
+  };
+  // On a phone the open panel is taller than the screen. Its button closes it and shows the result.
+  const showResults = () => {
+    setMobileFiltersOpen(false);
+    requestAnimationFrame(() => requestAnimationFrame(() =>
+      rootRef.current?.querySelector("li[data-history-year]:not([hidden])")?.scrollIntoView()));
+  };
+  const targetId = target?.id;
+
   useEffect(() => {
-    if (!locationHref) return;
-    const hash = new URL(locationHref).hash;
-    if (!historyFiltersForAnchor(items, hash)) return;
-    const frame = requestAnimationFrame(() => document.getElementById(hash.slice(1))?.scrollIntoView());
+    if (!targetId) return;
+    const frame = requestAnimationFrame(() => document.getElementById("milnik-" + targetId)?.scrollIntoView());
     return () => cancelAnimationFrame(frame);
-  }, [items, locationHref]);
+  }, [targetId, locationHref]);
+
+  // The jump strip sticks below the site header, whose height depends on the width of the window.
+  useEffect(() => {
+    const header = document.querySelector<HTMLElement>(".site-header");
+    const root = rootRef.current;
+    if (!header || !root) return;
+    const update = () => root.style.setProperty("--history-sticky-top",
+      (getComputedStyle(header).position === "sticky" ? Math.ceil(header.getBoundingClientRect().height) : 0) + "px");
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(header);
+    window.addEventListener("resize", update);
+    return () => { observer.disconnect(); window.removeEventListener("resize", update); };
+  }, []);
 
   return (
-    <div id="historicka-osa" className={styles.timeline}>
+    <div id="historicka-osa" className={styles.timeline} ref={rootRef} onClickCapture={keepRevealedSelection}>
       <div className={styles.filters} role="region" aria-label="Filtry historické osy">
         <button type="button" className={styles.filterToggle} hidden={!mobile}
           aria-expanded={filtersOpen} aria-controls="history-filter-controls"
@@ -105,7 +139,7 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
                   checked={selectedImportances.includes(option.value)}
                   onChange={() => setSelection(toggleHistoryImportance(filters, option.value))} />
                 <span>{option.value} · {option.label}</span>
-                <span className={styles.choiceCount} aria-hidden="true">
+                <span className={styles.choiceCount} aria-hidden="true" title={countHelp}>
                   {countFor({ importances: [option.value] })}
                 </span>
               </label>
@@ -120,14 +154,14 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
           <div className={styles.branchChoices}>
             <button type="button" className={styles.branchChoice} data-history-branch="all"
               aria-pressed={branch === "all"} onClick={() => selectBranch("all")}>
-              Všechny <span className={styles.choiceCount} aria-hidden="true">{countFor({ branch: "all", category: "all" })}</span>
+              Všechny <span className={styles.choiceCount} aria-hidden="true" title={countHelp}>{countFor({ branch: "all", category: "all" })}</span>
             </button>
             {branches.map(option => (
               <button key={option.value} type="button" className={styles.branchChoice}
                 data-history-branch={option.value}
                 aria-pressed={branch === option.value} onClick={() => selectBranch(option.value)}>
                 {option.label}{" "}
-                <span className={styles.choiceCount} aria-hidden="true">
+                <span className={styles.choiceCount} aria-hidden="true" title={countHelp}>
                   {countFor({ branch: option.value, category: "all" })}
                 </span>
               </button>
@@ -142,7 +176,7 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
               onClick={() => setSelection({ ...filters, category: "all" })}>
               <span className={styles.choiceHeading}>
                 <span>Všechny oblasti</span>
-                <span className={styles.choiceCount} aria-hidden="true">
+                <span className={styles.choiceCount} aria-hidden="true" title={countHelp}>
                   {countFor({ branch: "science", category: "all" })}
                 </span>
               </span>
@@ -155,7 +189,7 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
                 onClick={() => setSelection({ ...filters, category: option.value })}>
                 <span className={styles.choiceHeading}>
                   <span>{option.label}</span>
-                  <span className={styles.choiceCount} aria-hidden="true">
+                  <span className={styles.choiceCount} aria-hidden="true" title={countHelp}>
                     {countFor({ branch: "science", category: option.value })}
                   </span>
                 </span>
@@ -166,12 +200,24 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
             ))}
           </div>
         </fieldset>
+        <p className={styles.countHelp}>Čísla u voleb udávají počet milníků při současném výběru ostatních filtrů.</p>
+        {mobile && (
+          <div className={styles.applyBar}>
+            <button type="button" className={styles.apply} onClick={showResults} disabled={!visibleItems.length}>
+              {visibleItems.length
+                ? `Zobrazit ${visibleItems.length} ${historyMilestoneNoun(visibleItems.length)} ↓`
+                : "Výběru neodpovídá žádný milník"}
+            </button>
+          </div>
+        )}
         </div>
         <div className={styles.filterFooter}>
         <p className={styles.count} role="status" aria-live="polite" aria-atomic="true">
-          Zobrazeno {visibleItems.length} z {items.length} milníků
+          {historySelectionSentence(filters, visibleItems.length, items.length)}
         </p>
-        <button type="button" className={styles.reset} onClick={reset}>Zobrazit celou osu</button>
+        {visibleItems.length < items.length && (
+          <button type="button" className={styles.reset} onClick={reset}>Zobrazit celou osu</button>
+        )}
         {activeCategory?.href && (
           <a className={styles.categoryLink} href={activeCategory.href}>
             Prozkoumat {activeCategory.label.toLocaleLowerCase("cs")} →
@@ -182,9 +228,22 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
       <noscript><p>Filtry vyžadují JavaScript. Níže je celý výběr milníků všech tří stupňů důležitosti.</p></noscript>
 
       {visibleItems.length ? (
-        <nav className={styles.periodNav} aria-label="Období historické osy">
-          <span>Přejít na období</span>
-          {visiblePeriods.map(period => <a key={period.id} href={`#${period.id}`}>{period.label}</a>)}
+        <nav className={styles.jumpNav} aria-label="Skok po desetiletích">
+          <a className={styles.jumpTop} href="#historicka-osa"><span aria-hidden="true">↑</span> Nahoru</a>
+          <span className={styles.jumpLabel}>Přejít na desetiletí</span>
+          <ul className={styles.jumpList}>
+            {stops.map(stop => {
+              // The first decade of a period leads to the heading of the period.
+              const period = visiblePeriods.find(option =>
+                visibleItems.find(item => item.year >= option.from && item.year <= option.to)?.id === stop.id);
+              return (
+                <li key={stop.decade}>
+                  <a href={"#" + (period?.id ?? "desetileti-" + stop.decade)}
+                    title={`Milníky z let ${stop.decade}–${stop.decade + 9}`}>{stop.decade}</a>
+                </li>
+              );
+            })}
+          </ul>
         </nav>
       ) : (
         <div className={styles.empty}>
@@ -205,6 +264,13 @@ export function HistoryTimeline({ items, periods, branches, categories, importan
               <li key={item.id} id={`milnik-${item.id}`} className={styles.event}
                 data-history-year={item.year} data-history-branch={item.branch}
                 data-history-category={item.category} data-history-importance={item.importance} hidden={!matches(item)}>
+                {stopIds.has(item.id) && <span id={"desetileti-" + stopIds.get(item.id)} className={styles.jumpAnchor} />}
+                {revealed && targetId === item.id && (
+                  <p className={styles.arrivalNote}>
+                    Odkaz vede na tento milník. {historyFiltersFromSearch(location?.search ?? "") ? "Zvolený" : "Výchozí"} výběr
+                    ho neobsahuje, proto ukazujeme celou osu se všemi {items.length} milníky.
+                  </p>
+                )}
                 {item.content}
               </li>
             ))}

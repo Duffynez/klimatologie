@@ -1,59 +1,32 @@
-import {
-  Source,
-  sourceCategoryMeta,
-  sourceDownloadUrl,
-  sourceDriveUrl,
-  sourceViewUrl,
-} from "../data/sources";
+import type { Source } from "../data/sources";
+import { sourceActions, sourceKind, sourceKindLabels, sourceTypeDetail, sourceYearText } from "./sourcePresentation";
 
+// Karta jednoho zdroje. Typ, rok a tlačítka sjednocuje sourcePresentation.ts, katalog se nemění.
+// Značku <article> s třídou a id čte po sestavení scripts/finish-build.mjs, proto má jen tyto dva atributy
+// a odkazy začínají atributem href. Značky jsou úsporné, protože celý katalog je ve stránce i pro čtení
+// bez JavaScriptu. Šipku a slova „otevře se v nové kartě“ u tlačítek doplňuje CSS (globals.css).
 export function SourceCard({ source }: { source: Source }) {
-  const category = sourceCategoryMeta[source.category];
-  const downloadUrl = sourceDownloadUrl(source);
-  const driveUrl = sourceDriveUrl(source);
-  const isRelatedMaterial = source.archiveRelation === "related-material";
-  const isDoi = source.externalUrl?.startsWith("https://doi.org/");
-  const isDataSource = source.type === "Datový soubor" || source.type === "Datový portál nebo soubor";
-  const isImageSource = source.type === "Obrazový zdroj";
-  const externalLabel = source.externalLinkLabel ?? (isDoi
-    ? "Otevřít DOI"
-    : source.availability === "open-access" ? "Otevřít veřejný zdroj" : "Otevřít původní zdroj");
-  const openAccessLabel = source.openAccessLinkLabel ?? (isDataSource
-    ? "Otevřít veřejná data"
-    : isImageSource ? "Otevřít obrázek" : "Otevřít plný text");
+  const typeDetail = sourceTypeDetail(source);
 
   return (
     <article className={`source-card source-card--${source.category}`} id={source.id}>
       <div className="source-card__meta">
-        <span className="source-card__category">{category.label}</span>
-        <span>{source.type}</span>
-        <time dateTime={`${source.year}`}>{source.yearLabel ?? source.year}</time>
+        <span className="source-card__category">{sourceKindLabels[sourceKind(source)]}</span>
+        <time dateTime={`${source.year}`}>{sourceYearText(source)}</time>
       </div>
       <div className="source-card__body">
         <h2>{source.title}</h2>
         <p className="source-card__author">{source.author}</p>
+        {typeDetail ? <p className="source-card__type">{typeDetail}</p> : null}
         <p className="source-card__publication">{source.publication}</p>
       </div>
       <div className="source-card__actions">
-        {source.externalUrl ? (
-          <a href={sourceViewUrl(source)} target="_blank" rel="noreferrer">
-            {externalLabel}
+        {sourceActions(source).map((action) => (
+          <a href={action.href} key={action.href} className={action.primary ? "is-primary" : undefined} title={action.original ?? undefined} target="_blank" rel="noreferrer">
+            {action.label}
+            {action.note ? <small>{action.note}</small> : null}
           </a>
-        ) : null}
-        {source.openAccessUrl && source.openAccessUrl !== source.externalUrl ? (
-          <a href={source.openAccessUrl} target="_blank" rel="noreferrer">
-            {openAccessLabel}
-          </a>
-        ) : null}
-        {driveUrl ? (
-          <a href={driveUrl} target="_blank" rel="noreferrer">
-            {isRelatedMaterial ? "Otevřít související soubor" : "Otevřít kopii na Google Drive"}
-          </a>
-        ) : null}
-        {downloadUrl ? (
-          <a href={downloadUrl} target="_blank" rel="noreferrer">
-            {isRelatedMaterial ? "Stáhnout související soubor" : "Stáhnout kopii"}
-          </a>
-        ) : null}
+        ))}
       </div>
     </article>
   );
