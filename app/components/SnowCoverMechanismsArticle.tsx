@@ -285,7 +285,7 @@ export function SnowCoverMechanismsArticle() {
       </p>
     </div>
 
-    <p>Výhled sněhové pokrývky počítá projekce <a href="/projekce/snih-v-ceskych-horach/">O kolik se může zkrátit sněhová sezona v horách?</a> Řekám, které sníh zásobuje, se věnuje projekce <a href="/projekce/letni-prutok/">Jak se do konce století změní letní průtok řek napájených sněhem?</a> Co menší zásoba sněhu znamená pro řeky v létě, sleduje článek <a href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</a>.</p>
+    <p>Výhled sněhové pokrývky počítá projekce <a href="/projekce/snih-v-ceskych-horach/">O kolik se může zkrátit sněhová sezona v českých horách?</a> Řekám, které sníh zásobuje, se věnuje projekce <a href="/projekce/letni-prutok/">Jak se do konce století změní letní průtok řek napájených sněhem?</a> Co menší zásoba sněhu znamená pro řeky v létě, sleduje článek <a href="/dusledky/snih-a-letni-prutoky/">Zimní sníh a letní průtoky řek</a>.</p>
 
     <h2 id="prameny">Zdroje a data</h2>
     <div className="article-source-groups">

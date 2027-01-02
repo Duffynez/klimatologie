@@ -49,7 +49,7 @@ export function AltimetryArticle() {
         </p>
         <p>
           Druhým údajem je poloha samotné družice. U Jasonu-3 se její dráha
-          určuje z měření globálního polohového systému GPS, rádiových
+          určuje z měření globálního polohového systému GPS a z rádiových
           signálů pozemních sledovacích stanic. Laserová měření ze Země
           poskytují další kontrolu dráhy.
           Souřadnice se vztahují k soustavě se začátkem ve středu hmotnosti Země.

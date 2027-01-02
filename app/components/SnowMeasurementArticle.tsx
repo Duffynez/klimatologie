@@ -284,7 +284,7 @@ export function SnowMeasurementArticle() {
           vrstvy. Její stlačení totiž sníží povrch, aniž ubude hmotnost{" "}
           <SourceLink id="DOI_10_5194_essd_18_1729_2026">(Nilsson a Gardner 2026)</SourceLink>.
         </p>
-        <p>Jak se může měnit délka sněhové sezony, počítá projekce <a href="/projekce/snih-v-ceskych-horach/">O kolik se může zkrátit sněhová sezona v horách?</a></p>
+        <p>Jak se může měnit délka sněhové sezony, počítá projekce <a href="/projekce/snih-v-ceskych-horach/">O kolik se může zkrátit sněhová sezona v českých horách?</a></p>
 
         <h3>Celý sněhový sloupec a vývoj měřidel</h3>
         <p>

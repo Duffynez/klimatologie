@@ -368,8 +368,8 @@ export function FloodConsequencesArticle() {
           Krnovu v září 2024.
         </ConsequenceFigure>
         <p>
-          Velikost změny se cestou mění. Když je půda plná vody, může o něco vydatnější déšť zvýšit
-          průtok výrazně víc než o stejný podíl. V rovném zastavěném údolí pak několik
+          Velikost změny se cestou mění. Krajina první část deště zadrží a do řeky pošle až zbytek.
+          Když už další vodu nepojme, odteče téměř všechen déšť navíc. Průtok proto může vzrůst o větší podíl než samotný déšť. V rovném zastavěném údolí pak několik
           decimetrů hladiny rozhoduje o celých ulicích, v sevřeném údolí se voda prohloubí
           a dalších domů zasáhne málo. Podíl zjištěný pro déšť proto neplatí pro
           průtok a podíl zjištěný pro průtok neplatí pro domy (<SourceLink id={miersch}>srovnání změny srážek a průtoků</SourceLink>).{" "}

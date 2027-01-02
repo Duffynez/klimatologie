@@ -450,8 +450,8 @@ export function AirborneFractionProjectionArticle() {
           tunu.
         </p>
         <p>
-          Podíl tak zesiluje rozdíl mezi scénáři. Velmi vysoký scénář má v letech 2015–2100 asi 6,7krát větší
-          emise než nízký. Přírůstek CO₂ v ovzduší je však větší asi patnáctkrát. Ve vysokém scénáři se totiž sčítá
+          Podíl tak zesiluje rozdíl mezi scénáři. Velmi vysokému scénáři odpovídají v modelech v letech 2015–2100
+          asi 5,6krát větší emise než nízkému. Přírůstek CO₂ v ovzduší je však větší asi patnáctkrát. Ve vysokém scénáři se totiž sčítá
           větší množství emisí s větším dílem, který v ovzduší zůstane <SourceLink id={rcmip}>(emise a koncentrace scénářů, soubor RCMIP)</SourceLink> <SourceLink id={own}>(vlastní výpočet Klimatologie.eu)</SourceLink>.
         </p>
 
