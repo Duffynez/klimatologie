@@ -41,7 +41,7 @@ Náhled při práci spustí `pnpm dev` na `http://localhost:3000/`. Závislosti 
 | Obrázek s popiskem | `ArticleFigure`, v projekcích `ProjectionStudyFigure`, v důsledcích `ConsequenceFigure` |
 | Soubory ke stažení | `app/components/FileLinks.tsx` |
 | Hypotézy v mechanismech | `HypothesisDiagram`, `HypothesisStory` |
-| Interaktivní pomůcka | `InteractiveAid`, `AidLayout`, výpočet v `app/lib/aids` |
+| Interaktivní pomůcka | `InteractiveAid`, `AidLayout`, výpočet v `app/lib/aids`, pravidla v [MECHANISMS.md](../MECHANISMS.md#interaktivní-pomůcky) |
 | Rovnice | `Equation` a `InlineMath` |
 | Barvy a společný vzhled | `app/globals.css`, místní styly v CSS modulu u komponenty |
 | Grafy, data a skripty článku | `public/media/<téma>/`, u projekcí `public/media/projekce/<slug>/`, u důsledků `public/media/dusledky/<id>/` |

@@ -1,12 +1,11 @@
 import type { ReactNode } from "react";
 import styles from "./InteractiveAid.module.css";
 
-export type InteractiveAidKind = "data" | "model" | "example";
+export type InteractiveAidKind = "data" | "model";
 
 const kindLabels: Record<InteractiveAidKind, string> = {
   data: "Naměřená data",
   model: "Zjednodušený model",
-  example: "Vymyšlený příklad",
 };
 
 /**
