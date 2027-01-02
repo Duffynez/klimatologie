@@ -460,8 +460,8 @@ export function HighTideFloodingArticle() {
           používá všechny dny s měřením.
         </Figure>
         <p>
-          O rozdílu rozhoduje, jak moc se od sebe liší jednotlivé dny. Na atolu Majuro nebo v Sydney dosahují
-          denní maxima podobných výšek, takže vyšší hladina přes hranici přesune najednou mnoho dnů. V německém
+          O rozdílu rozhoduje, kolik dnů končí jen těsně pod hranicí. Na atolu Majuro nebo v Sydney dosahují
+          nejvyšší přílivy roku podobných výšek. Deset centimetrů navíc proto na Majuru přesune přes hranici dalších dvacet dnů v roce. V německém
           Cuxhavenu nejvyšší vodu ženou k pobřeží zimní bouře a denní maxima se liší i o metry. Deset
           centimetrů tam počet dnů téměř nezmění. Britský Newlyn a francouzské La Rochelle leží mezi nimi,
           protože tam kolísá příliv během měsíce víc než ve Středomoří{" "}

@@ -207,7 +207,7 @@ export function SpectrophotometryArticle() {
           sleduje stanici ALOHA severně od Havaje. Dore a kolegové porovnávali přímo měřené
           pH s pH vypočteným z dalších dvou měření. První určuje celkové množství
           rozpuštěného anorganického uhlíku, tedy uhlíku v CO₂ a jeho odvozených rozpuštěných
-          formách. Druhé určuje celkovou alkalitu, která popisuje schopnost vody neutralizovat kyselinu. Přímá měření v jejich
+          formách. Druhé určuje celkovou alkalinitu, která popisuje schopnost vody neutralizovat kyselinu. Přímá měření v jejich
           studii pokrývala roky 1992–1998 a 2003–2007. Obě cesty zachytily pokles pH.
           Porovnání více chemických veličin pomáhá rozlišit dlouhodobou acidifikaci od
           změn spojených s teplotou, promícháváním a činností organismů. Podrobnosti

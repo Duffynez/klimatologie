@@ -652,8 +652,7 @@ export function GlacierMassProjectionArticle() {
         <h2 id="shrnuti">Shrnutí</h2>
         <div className="method-conclusion">
           <p>
-            Ledovce mimo grónský a antarktický příkrov ztratí mezi lety 2015 a 2100 přibližně čtvrtinu až
-            polovinu své hmotnosti. Při oteplení o 1,5 °C oproti letům 1850–1900 jde o 26 ± 6 %, při oteplení
+            Ledovce mimo grónský a antarktický příkrov ztratí mezi lety 2015 a 2100 přibližně čtvrtinu až dvě pětiny své hmotnosti. Při oteplení o 1,5 °C oproti letům 1850–1900 jde o 26 ± 6 %, při oteplení
             o 4 °C o 41 ± 11 %. Hladinu moře tím zvednou o 90 až 154 mm. Výpočty s modely GloGEM a OGGM dávají
             při stejných scénářích emisí podobná čísla, jsou však kalibrované na stejná měření <SourceLink id={rounce}>(Rounce a kol. 2023)</SourceLink> <SourceLink id={zekollari24}>(Zekollari a kol. 2024)</SourceLink>.
           </p>
