@@ -49,6 +49,7 @@ Na začátku úkolu se seznam s příslušnými pravidly podle této tabulky. Č
 | Psaní a jazyková redakce | [STYLE.md](STYLE.md), společná pravidla jazyka a vysvětlování. |
 | Tvorba nebo věcná revize obsahu | Příslušné oddíly [CONTENT.md](CONTENT.md). Pozorování, metody, mechanismy, projekce a důsledky používají také vlastní standard podle následujícího řádku. |
 | Redakce vysvětlení nebo struktury článku | Vedle společných pravidel v [CONTENT.md](CONTENT.md) a [STYLE.md](STYLE.md) používají odborné články podle typu [OBSERVATIONS.md](OBSERVATIONS.md), [METHODS.md](METHODS.md), [MECHANISMS.md](MECHANISMS.md), [PROJECTIONS.md](PROJECTIONS.md) nebo [CONSEQUENCES.md](CONSEQUENCES.md). |
+| Návrh, stavba nebo úprava interaktivní pomůcky | Osm pravidel v [MECHANISMS.md, oddílu Interaktivní pomůcky](MECHANISMS.md#interaktivní-pomůcky), technický vzor v [docs/ARCHITECTURE.md, oddílu 9](docs/ARCHITECTURE.md#9-interaktivní-části). |
 | Výběr, obsah nebo podoba historických milníků | [HISTORY.md](HISTORY.md). |
 | Přidání či připojení článku, tématu nebo média k webu | [docs/CONTENT-WORKFLOW.md](docs/CONTENT-WORKFLOW.md). |
 | Citace, dostupnost zdrojů a archiv | Pravidla zdrojů v [CONTENT.md](CONTENT.md), technický postup v [docs/SOURCES-AND-ARCHIVE.md](docs/SOURCES-AND-ARCHIVE.md). |

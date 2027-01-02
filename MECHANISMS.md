@@ -89,7 +89,26 @@ Za shrnutím následuje oddíl „Zdroje a data“ s prameny, odkazy na veřejn�
 4. **Vysvětlíme význam grafických prvků.** Popíšeme směr a význam šipek, barvy, panely, osy a značky. Barvu doplníme textem. Rozlišíme předpověď od naměřeného výsledku a kvalitativní schéma od číselného grafu. U čísel uvedeme veličinu, jednotku, období, oblast a podstatnou nejistotu. Je-li velikost symbolu nebo šipky pouze schematická, musí to být zřejmé.
 5. **Ověříme grafiku a zpřístupníme podklady.** Při vlastním zpracování můžeme vycházet z odborných obrázků a využít AI pro ilustraci. Tvrzení, popisky, směry šipek a čísla ověříme proti zdrojům. Citujeme u grafiky i v příslušném výkladu a zdroje zařadíme do pramenů. Uvedeme původ, licenci, případné použití AI a zpřístupníme číselné podklady podle [CONTENT.md](CONTENT.md). Připojení média popisuje [docs/CONTENT-WORKFLOW.md, oddíl 9](docs/CONTENT-WORKFLOW.md#9-obrázky-a-grafy).
 6. **Odlišíme začátky příběhů a větších zkoušek.** Příběhy hypotéz mají větší odstup, oddělovací linku, výraznější nadpis a stejné číslované označení bez ohledu na hodnocení, například „Hypotéza 1“. Označení odpovídá tomu, jak článek tyto části sám nazývá (oddíl 2). Jediný příběh číslo nemá. Testu dáme vlastní podnadpis, když otevírá samostatnou otázku nebo když se k němu čtenář potřebuje vracet. Nadpis tuto otázku či porovnání pojmenuje a odliší se od běžných podnadpisů jemným podbarvením a postranním pruhem. Testy můžeme očíslovat, pokud čísla pomáhají najít tutéž zkoušku v grafice a v textu. Zachováme hierarchii nadpisů, čitelnost na mobilu a funkční kotvy. Schéma se na každé obrazovce ukáže celé, na telefonu ho čtenář zvětší klepnutím. Návod k posouvání ani odkaz na soubor v plné velikosti proto do popisku nepíšeme. Na počítači má nejmenší text schématu aspoň 11 px.
-7. **Interaktivní pomůcku stavíme na doloženém podkladu.** Pomůcka umožní čtenáři změnit jednu podmínku a vidět následek, nejlépe tak, že si sám zopakuje zkoušku z článku. Stojí na veřejných naměřených datech nebo na vztahu z původní práce a její výchozí stav odpovídá příkladu ve výkladu. V záhlaví nese viditelné označení druhu: naměřená data, zjednodušený model, nebo vymyšlený příklad. U modelu uvedeme rovnici či postup, předpoklady a to, co zanedbává, a neukazujeme přesnější čísla, než jaká model unese. Popisek stručně řekne, co graf ukazuje a jak ho číst. Rozbalovací část „Jak pomůcka počítá“ pod ním uvede zdroje, odkaz na data, spustitelný výpočet a licenci. Výsledek nastavení říká jedna věta pod grafem. Výchozí stav včetně grafu a slovního výsledku je čitelný bez JavaScriptu. Technický vzor popisuje [docs/ARCHITECTURE.md, oddíl 9](docs/ARCHITECTURE.md#9-interaktivní-části).
+7. **Interaktivní pomůcku stavíme podle vlastních pravidel.** Stanovuje je následující oddíl [Interaktivní pomůcky](#interaktivní-pomůcky).
+
+## Interaktivní pomůcky
+
+Pomůcka dá čtenáři do ruky příčiny. Pohne jimi a jev odpoví podle doloženého vztahu. Mechanismus tak pochopí, protože si ho sám vyzkouší. Každá pomůcka splňuje osm pravidel. Nejdůležitější jsou první a čtvrté.
+
+1. **Jedna pomůcka, jedna myšlenka.** Po minutě má čtenář umět říct: „Když přidám Y, X udělá tohle, protože…, ale jen dokud Z…“ Tuto větu napíšeme dřív, než začneme stavět. Když ji napsat nejde, pomůcku nestavíme.
+2. **Čtenář hýbe příčinou.** Mění něco, co by se mohlo změnit ve skutečnosti, například teplotu, množství sněhu nebo emise. Výběr let, posun řady ani přepínání výřezů dat příčinou nejsou. Čas smí posouvat, když sleduje, jak se následek jeho zásahu vyvíjí.
+3. **Nejvýš dvě nebo tři páky, které se ovlivňují.** Co udělá jedna, závisí na nastavení druhé. Pokud se jejich účinky jen sčítají, jedna je zbytečná.
+4. **Nejdřív tip, pak překvapení.** Pomůcka začíná otázkou, na kterou si čtenář tipne odpověď. Výsledek není samozřejmý: něco se zlomí, otočí nebo přijde se zpožděním.
+5. **Je vidět proč.** Obraz ukazuje, co se děje uvnitř, tedy toky, vrstvy nebo zásoby, ne jen výslednou křivku. Kde to jde, dá se děj vypnout, třeba „co kdyby led neodrážel světlo?“ Vypnutí označíme jako myšlenkový pokus.
+6. **Počítá se podle původních studií.** Vztah i vstupní hodnoty doložíme původní prací nebo veřejnými daty. Aspoň jedno nastavení jde porovnat se skutečným měřením a výchozí stav odpovídá příkladu ve výkladu. Vymyšlená čísla v pomůcce nejsou.
+7. **Přiznává, co zjednodušuje.** Uvedeme postup nebo rovnici, předpoklady a to, co model zanedbává. Neukazujeme přesnější čísla, než jaká model unese. Kde se výsledek od měření liší, řekneme to.
+8. **Funguje na telefonu** a jde pochopit bez návodu. Nad grafem stačí otázka a krátká výzva.
+
+**Poslední zkouška:** kdyby pomůcku stejně dobře nahradily tři obrázky vedle sebe, je to listovačka a na web nepatří. Samotná data ukážeme běžným grafem.
+
+V záhlaví nese pomůcka viditelné označení druhu: zjednodušený model, nebo naměřená data. Popisek stručně řekne, co graf ukazuje a jak ho číst. Rozbalovací část „Jak pomůcka počítá“ pod ním uvede postup, předpoklady, zdroje, odkaz na data, spustitelný výpočet a licenci. Výsledek nastavení říká jedna věta pod grafem. Výchozí stav včetně grafu a této věty je čitelný bez JavaScriptu.
+
+Technický vzor popisuje [docs/ARCHITECTURE.md, oddíl 9](docs/ARCHITECTURE.md#9-interaktivní-části).
 
 ## Obsahová kontrola autora
 
